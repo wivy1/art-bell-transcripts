@@ -1534,7 +1534,7 @@ In addition to that, it was also in July of 1947 that the Dead Sea Scrolls were 
 Right.
 
 [02:22:29] John Lash:  
-Okay. and those three things all happened in the same month in 1947, and we're still trying to unravel that connection. So I think, yeah, it's extremely timely, and gets more so as the days go by.
+Okay. And those three things all happened in the same month in 1947, and we're still trying to unravel that connection. So I think, yeah, it's extremely timely, and gets more so as the days go by.
 
 [02:22:47] Art Bell:  
 Wow, gee, you know, ABC just a few weeks ago, a couple weeks ago, said the whole thing Roswell was myth.

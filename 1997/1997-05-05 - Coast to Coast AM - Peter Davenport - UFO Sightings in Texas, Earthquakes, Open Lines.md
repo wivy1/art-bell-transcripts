@@ -5,7 +5,7 @@
 **Topics:** UFO Sightings in Texas, Earthquakes, Open Lines
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest. I bid you all good evening or good morning, as the case may be, in whatever exotic time zone you reside in, from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south well into South America, north to the Poland worldwide. On the internet, this is Coast to Coast AM. Good morning, everybody. Great to be here. I have the distinct pleasure and honor. Isn't that the way they say it? Of welcoming WPHT AM in the nation's fifth largest market, Philadelphia, Pennsylvania. And I know that area well, for I once lived in a little town called Media, Pennsylvania, about 12 miles outside of Philly. And as a matter of fact, Philadelphia was where I got my first ham license, the FCC office in Philadelphia. I'll never forget that. Very nervous moment. My mom drove me into Philadelphia, and I took the test. It's also an area where I acquired my first pinball machine. A place called Chester, Pennsylvania. I was about thirteen, I think. I'll never forget that. someday I'll tell you that story. Anyway, we are proud to have WPHT in Philadelphia. Along, they are, by the way, a very non-trivial radio station. They're twelve ten on the dial and fifty thousand watts of clear channel kaboom. So they are heard. I don't know in a circle that seems to you know primary coverage nighttime that goes up to Vermont, New Hampshire, probably out to eastern Ohio and then down south, it probably can be heard in North Carolina, and you get the picture if you draw a circle around Philadelphia. Plus the ships at sea, of course. So welcome, welcome to the program, and I want to thank Diane Kridland for helping us get on there. Thank you, Diane. Hopefully, we will not disappoint you. It's going to be mainly open lines tonight, and so I suspect we'll open the lines for Philadelphia at some point down the line here a little bit. But first, there is some breaking news, and it involves something seen in Texas. And I guess the calls began coming in to the Seattle UFO Reporting Center, and something very big has been seen down Texas Way. So in a moment, we will speak with Peter Davenport. And if any of you between Austin and Dallas saw whatever in the heck this was, I would like to open my East of the Rockies line for you, or any other line you can manage to get through on. And if everybody else would just hold off a little bit, this is kind of an ongoing tonight kind of thing. There was a well, we'll tell you all about it in a moment. But if whatever it was was seen by yourself, then please call us at 1-800-825-5033. 1-800-825-5033. You're going to hear all about it in just one moment.
+From the high desert and the great American Southwest. I bid you all good evening or good morning, as the case may be, in whatever exotic time zone you reside in, from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south well into South America, north to the Poland worldwide. On the internet, this is Coast to Coast AM. Good morning, everybody. Great to be here. I have the distinct pleasure and honor. Isn't that the way they say it? Of welcoming WPHT AM in the nation's fifth largest market, Philadelphia, Pennsylvania. And I know that area well, for I once lived in a little town called Media, Pennsylvania, about 12 miles outside of Philly. And as a matter of fact, Philadelphia was where I got my first ham license, the FCC office in Philadelphia. I'll never forget that. Very nervous moment. My mom drove me into Philadelphia, and I took the test. It's also an area where I acquired my first pinball machine. A place called Chester, Pennsylvania. I was about thirteen, I think. I'll never forget that. Someday I'll tell you that story. Anyway, we are proud to have WPHT in Philadelphia. Along, they are, by the way, a very non-trivial radio station. They're twelve ten on the dial and fifty thousand watts of clear channel kaboom. So they are heard. I don't know in a circle that seems to you know primary coverage nighttime that goes up to Vermont, New Hampshire, probably out to eastern Ohio and then down south, it probably can be heard in North Carolina, and you get the picture if you draw a circle around Philadelphia. Plus the ships at sea, of course. So welcome, welcome to the program, and I want to thank Diane Kridland for helping us get on there. Thank you, Diane. Hopefully, we will not disappoint you. It's going to be mainly open lines tonight, and so I suspect we'll open the lines for Philadelphia at some point down the line here a little bit. But first, there is some breaking news, and it involves something seen in Texas. And I guess the calls began coming in to the Seattle UFO Reporting Center, and something very big has been seen down Texas Way. So in a moment, we will speak with Peter Davenport. And if any of you between Austin and Dallas saw whatever in the heck this was, I would like to open my East of the Rockies line for you, or any other line you can manage to get through on. And if everybody else would just hold off a little bit, this is kind of an ongoing tonight kind of thing. There was a well, we'll tell you all about it in a moment. But if whatever it was was seen by yourself, then please call us at 1-800-825-5033. 1-800-825-5033. You're going to hear all about it in just one moment.
 
 [00:05:24] Art Bell:  
 All right. Once again, what I want to do is hold open my East of the Rockies line only for people who have seen the object that you're about to hear described. This is an ongoing story. The Seattle UFO Reporting Center is one of the biggest and busiest in the nation, and the guy who runs it is Peter Davenport. Here he is. Hi, Peter.
@@ -1348,7 +1348,7 @@ Hello, Art. I'm down here in Cookeville, Tennessee. Name is Ed. Got you on 1210,
 You think so? Well, the Republic, sir, I've got news for you, is in trouble.
 
 [01:20:09] Caller 27 (Ed):  
-Oh no, it is, and I agree with a lot that you wrote about. That's that. Of course, is not why I called. it's not why I called. I did call because of Richard Hoagland, and I have attended a Richard Hoagland seminar in Boulder several years ago in the month of February. I think it was ninety-five. Yes. And I think one thing that we need to realize as Americans, we need to realize who we are. We think we're free men and women, but we really and truly are the slaves of a civilian and military industrial complex.
+Oh no, it is, and I agree with a lot that you wrote about. That's that. Of course, is not why I called. It's not why I called. I did call because of Richard Hoagland, and I have attended a Richard Hoagland seminar in Boulder several years ago in the month of February. I think it was ninety-five. Yes. And I think one thing that we need to realize as Americans, we need to realize who we are. We think we're free men and women, but we really and truly are the slaves of a civilian and military industrial complex.
 
 [01:20:47] Art Bell:  
 You know, I actually, I actually disagree with that.
@@ -1758,7 +1758,7 @@ Gloucester City, New Jersey, right across the river from Philly.
 All right. And hearing twelve ten like a bomb, I imagine.
 
 [01:53:46] Caller 34:  
-Like a bomb. actually, it's the first time I ever heard you guys, and I've been enjoying the show.
+Like a bomb. Actually, it's the first time I ever heard you guys, and I've been enjoying the show.
 
 [01:53:53] Art Bell:  
 It's a little weird and a little different. It's going to take people time to adjust to it. We talk about things that are. weird,
@@ -1965,7 +1965,7 @@ No, we're technological wrecks.
 I know we are, and I, you know, I wish that it goes along with my comment about like the environment and how when we're starting new industries, I wish that we would think about the environment at the very beginning, like space. It goes along with that. We should really ask ourselves what is the benefit of this technology? Because you know, like the internet, there's all kinds of information out there, and you know what? I want to tell you something. 99% of it is useless.
 
 [02:01:16] Art Bell:  
-I I know useless junk. Thank you. She's absolutely right about that. You've got to learn how to. I think the answer is that you've got to learn how to manage the technology capability that you have. If you go to the internet, you incessantly visit chat rooms and read the unending garbage that is up there. It is, after a while, in control of you. If, on the other hand, you are selective about its use and use it as an information resource, as one would use a library, then you are its master, as opposed to the other way around. But there is there is a pretty good argument or discussion, I think, to be had about the value of technology and whether it really is helping our lives right now or it's more of a negative. And I'm really not sure what the answer is because a lot of people are so far buried into it. east of the Rockies, you're on the air.
+I I know useless junk. Thank you. She's absolutely right about that. You've got to learn how to. I think the answer is that you've got to learn how to manage the technology capability that you have. If you go to the internet, you incessantly visit chat rooms and read the unending garbage that is up there. It is, after a while, in control of you. If, on the other hand, you are selective about its use and use it as an information resource, as one would use a library, then you are its master, as opposed to the other way around. But there is there is a pretty good argument or discussion, I think, to be had about the value of technology and whether it really is helping our lives right now or it's more of a negative. And I'm really not sure what the answer is because a lot of people are so far buried into it. East of the Rockies, you're on the air.
 
 [02:02:18] Caller 37 (Jeff):  
 Hi, hi, Art. Hello. East of the Rockies, this is Jeff from Dover, Delaware.
@@ -2013,7 +2013,7 @@ Cleaning oneself does not translate to eating oneself.
 Ah, very good, sir.
 
 [02:04:20] Art Bell:  
-I appreciate your call. Oh man, come on, folks! Cat flavored cat food, please. that is truly disgusting. However, mouse flavored cat food-now that really does have possibilities. And the one reason that they're not doing it is because the owners, I'm convinced, would not like it, or somebody is convinced. Let me change. That's absolutely wrong. I think it would be cool, and if I saw it on a store shelf, I would buy it. East of the Rockies, you are on the air. Good morning. Hello there. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
+I appreciate your call. Oh man, come on, folks! Cat flavored cat food, please. That is truly disgusting. However, mouse flavored cat food-now that really does have possibilities. And the one reason that they're not doing it is because the owners, I'm convinced, would not like it, or somebody is convinced. Let me change. That's absolutely wrong. I think it would be cool, and if I saw it on a store shelf, I would buy it. East of the Rockies, you are on the air. Good morning. Hello there. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
 
 [02:05:02] Caller 38 (Michael):  
 Good morning, Art. This is Michael from Kelso.
@@ -2360,7 +2360,7 @@ Yeah, I hear. That's what I've been hearing.
 Huh.
 
 [02:20:45] Caller 42 (Adam):  
-Hearing loud and clear here. there's a guy that's been calling in. Well, I haven't heard for a while. His name is Will.
+Hearing loud and clear here. There's a guy that's been calling in. Well, I haven't heard for a while. His name is Will.
 
 [02:20:52] Art Bell:  
 Oh yes.
@@ -2870,7 +2870,7 @@ Oh, I see. Did you mean Bob Crane or Wayne Green? Bob Crane. Bob Crane. Yes. Oh,
 Yeah, so I his company that I hear on there, C. Crane Company, and I just have always been interested to hear what he's about and you know how he got his start and this net and everything else. And he just,
 
 [02:37:13] Art Bell:  
-You know, how he got his start, I can tell you. How's that? he was a listener to talk radio, and you know how radio fades in and out at a big distance. Yeah, he was simply trying to figure out how to hear a talk show that he wanted to hear. Uh huh. And there came the what's called the Select-A-Tenna. Uh huh. And in order to just help people out, he decided to begin selling the Select-A-Tenna. He was a carpenter.
+You know, how he got his start, I can tell you. How's that? He was a listener to talk radio, and you know how radio fades in and out at a big distance. Yeah, he was simply trying to figure out how to hear a talk show that he wanted to hear. Uh huh. And there came the what's called the Select-A-Tenna. Uh huh. And in order to just help people out, he decided to begin selling the Select-A-Tenna. He was a carpenter.
 
 [02:37:40] Caller 50 (Brad):  
 Really,
@@ -3683,7 +3683,7 @@ All right, I give up. All my lines are open to wherever they're normally open to
 Well, figures I'd get a fax from Bob Crane, who says I was a woodworker, not a carpenter. One day I hope to make a wooden radio. He's not kidding about that either. Well, shows you what I know. I don't even know what the difference is. A woodworker, a carpenter. A carpenter works with wood, so technically, a carpenter could be a woodworker. But I suppose you would say a woodworker could not be a carpenter. Would that be right? I don't know. Anyway, he was a woodworker, but carpenters work with wood. Oh well, this comes under the category of mouse-flavored cat food. Wildcard line, you're back on the air again, and you were talking about suicide. Right. Having thoughts of suicide, and the lines don't talk to people who just have thoughts. They want to know about people who are about to do it.
 
 [03:10:55] Caller 64 (Tony):  
-Right. that seems to be the abundance of the helpline that I had found through my experience. Especially one of the the most recent circumstances being that episode up in Rancho Santa Fe. Well,
+Right. That seems to be the abundance of the helpline that I had found through my experience. Especially one of the the most recent circumstances being that episode up in Rancho Santa Fe. Well,
 
 [03:11:10] Art Bell:  
 They wanted they they didn't want to call a helpline. They didn't want to outreach to anybody. They wanted to do exactly what they did.
@@ -4025,7 +4025,7 @@ But then they said they were space vehicles, so
 Well out of the atmosphere. okay. Thank you. I think that what you're referring to is an engine that, even in the upper recesses of the atmosphere, is capable of blasting itself along. It's not exactly a rocket, and it's not exactly a jet. I'm not an expert in the field, but it does operate in the upper reaches of the atmosphere, and then may actually be able to leave the atmosphere and go to a yet another mode of propulsion. Very interesting stuff. West of the Rockies, you're on the air. Hi.
 
 [03:22:48] Caller 70 (Chris):  
-Hey, Art. my name is Chris. I'm in San Diego.
+Hey, Art. My name is Chris. I'm in San Diego.
 
 [03:22:50] Art Bell:  
 Yes, Chris.
@@ -4268,4 +4268,4 @@ Ah, rumors central.
 Hey, good morning, America, and all you Canadians out there. Have a good day, hey.
 
 [03:29:28] Art Bell:  
-All right, take care. I'll tell you. No, that's one I haven't heard, and I didn't really want to hear. Anyway, listen, that's it, folks. We're out of time for this night. we'll do it again tomorrow night. Now listen, at the beginning of the program tomorrow night, Linda Moulton Howe, and she will be talking about a whole bunch of these environmental things that we have discussed here. So look for that. She's normally on Dreamland. Rare is the appearance on Coast, but tomorrow night for the first couple of hours, a very unusual treat, Linda Moulton Howe. That's it for tonight. Wherever you are in this great cosmos, good night.
+All right, take care. I'll tell you. No, that's one I haven't heard, and I didn't really want to hear. Anyway, listen, that's it, folks. We're out of time for this night. We'll do it again tomorrow night. Now listen, at the beginning of the program tomorrow night, Linda Moulton Howe, and she will be talking about a whole bunch of these environmental things that we have discussed here. So look for that. She's normally on Dreamland. Rare is the appearance on Coast, but tomorrow night for the first couple of hours, a very unusual treat, Linda Moulton Howe. That's it for tonight. Wherever you are in this great cosmos, good night.

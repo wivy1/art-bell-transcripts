@@ -295,7 +295,7 @@ But it wasn't a good sign.
 Yeah, not a good sign at all. So, but, but still, not anything that would have drawn Andrew Jackson to come and visit to try and see
 
 [00:50:27] Neal Sibley:  
-That. Yeah. Now, what what happened then was, at about the same time, the children began to see strange animals that they could not identify. and then sometime afterwards, they began to hear scratching sounds on the windows and the door and knocking sounds.
+That. Yeah. Now, what what happened then was, at about the same time, the children began to see strange animals that they could not identify. And then sometime afterwards, they began to hear scratching sounds on the windows and the door and knocking sounds.
 
 [00:50:42] Art Bell:  
 Of course,
@@ -460,7 +460,7 @@ No, I've heard.
 I just feel that we're going to trace your roots back to this farm. I just,
 
 [00:57:32] Art Bell:  
-Ha ha. you know, I said no relation, but I have no way of knowing that, of course, for sure, and frankly, I hope there is no relation based on what's happened to you. I I hope there's no relation. So this became
+Ha ha. You know, I said no relation, but I have no way of knowing that, of course, for sure, and frankly, I hope there is no relation based on what's happened to you. I I hope there's no relation. So this became
 
 [00:57:52] Neal Sibley:  
 It became nationwide known.
@@ -942,7 +942,7 @@ There was nothing that went unnoticed. It could be everywhere at once.
 Oh boy, you know that fits into everything that I think I understand about the nature of what we're talking about-the crossing of time and space, the non-locality of everything, really being in touch with everything-even though we may not be aware of it-at the frequency at which we operate, scientists now are talking about this great non-locality where everything is connected to everything and everything is known. There's all kinds of science beginning to develop around all of this.
 
 [01:21:31] Neal Sibley:  
-Well, this thing certainly demonstrated that it had the power to do pretty much whatever it wanted to do, and of course, when it was telling on everybody, it said the preacher's doing the most preaching about drinking or doing the most drinking, and it was telling on everybody. if you beat your wife or your children, he would tell on you. They said when this thing left, it was a model community. So in one sense, it did seem to serve the community as far as it straightened everybody up, as you can imagine.
+Well, this thing certainly demonstrated that it had the power to do pretty much whatever it wanted to do, and of course, when it was telling on everybody, it said the preacher's doing the most preaching about drinking or doing the most drinking, and it was telling on everybody. If you beat your wife or your children, he would tell on you. They said when this thing left, it was a model community. So in one sense, it did seem to serve the community as far as it straightened everybody up, as you can imagine.
 
 [01:21:57] Art Bell:  
 Ah, yeah. I mean, what would you do if your deepest and darkest secrets were revealed on Sunday morning at church?
@@ -1086,7 +1086,7 @@ Now, the dead don't talk. It's a spirit. It's a demon spirit. Can deceive you, a
 Yeah.
 
 [01:30:03] Neal Sibley:  
-So anyhow, it basically tries to win him over. and of course he John Bell Jr. absolutely wants nothing to do with this thing. Mm-hmm. And only after three months, it finally invited his best friend to come over, and it told him essentially that it would it was going to depart, and that it would return in seven years, to which add a hundred. That would have been 1935.
+So anyhow, it basically tries to win him over. And of course he John Bell Jr. absolutely wants nothing to do with this thing. Mm-hmm. And only after three months, it finally invited his best friend to come over, and it told him essentially that it would it was going to depart, and that it would return in seven years, to which add a hundred. That would have been 1935.
 
 [01:30:36] Art Bell:  
 Right.

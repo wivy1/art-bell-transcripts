@@ -467,7 +467,7 @@ Oh yeah, yeah. It's scary sometimes when you hear that big screaming, yelling, h
 Yes. Have you ever done that?
 
 [00:40:57] Elaine:  
-Well, yeah. I was leaving one night real late to go to another town about 80 miles away, and we left about three o'clock in the morning. Went out to the car, and that scream happened. Oh, it was so scary. Sometimes it's scarier than at other times. you know, sometimes it's really, really scary, and sometimes, you know, they're just trying to communicate.
+Well, yeah. I was leaving one night real late to go to another town about 80 miles away, and we left about three o'clock in the morning. Went out to the car, and that scream happened. Oh, it was so scary. Sometimes it's scarier than at other times. You know, sometimes it's really, really scary, and sometimes, you know, they're just trying to communicate.
 
 [00:41:22] Art Bell:  
 I can't imagine it being something that you get used to, Elaine. By any chance, was that recording was that done about when? Can you tell me?
@@ -530,7 +530,7 @@ Skin or hair?
 The same color. The hair would have been like an off white, like a dirty. I even told her one time maybe he came in from somewhere else and he lives here and got dirty, you know, because he's no longer white. He's like off gray or sooty or dirty because he's just you know they get so dirty and sweaty down here. He was like, it was a grayish white color.
 
 [00:44:18] Art Bell:  
-I can't, you know, especially with the violence that has happened. albeit maybe another Bigfoot, that would just scare the hell out of me. I mean, to have it appear at the bathroom window, or the bedroom window, or any window, would do me in. do you have the same feeling of the trepidation, the fear that your mom does that it's you know dangerous?
+I can't, you know, especially with the violence that has happened. albeit maybe another Bigfoot, that would just scare the hell out of me. I mean, to have it appear at the bathroom window, or the bedroom window, or any window, would do me in. Do you have the same feeling of the trepidation, the fear that your mom does that it's you know dangerous?
 
 [00:44:47] Sierra:  
 Yeah, because sometimes I don't go outside anymore after a certain time, and I used to always go work on my cars. You know, there's no problem to go out to your garage in Hawaii at one in the morning. There was no change in how you felt. Right. But here, you go outside. It's spooky, and you know it's something genuinely real, and it's scary enough to make you want to go back inside, and just not not even want to go out late because of everything from the disappearances you hear to what it's. I no longer want to just go down a back road because you just never know.
@@ -1187,7 +1187,7 @@ All right. Well, let me ask you this: you've been listening to her now, what for
 No, I absolutely believe her. I think she sounds extremely convincing. She definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And to be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
 
 [01:35:41] Art Bell:  
-I've got to agree with you. I really have got to agree with you. I've heard a lot of pros on. This lady is so down to earth. you know, I've looked for holes in the story, and if you want to consider the shirt that the thing was wearing, a hole, I guess that would be one.
+I've got to agree with you. I really have got to agree with you. I've heard a lot of pros on. This lady is so down to earth. You know, I've looked for holes in the story, and if you want to consider the shirt that the thing was wearing, a hole, I guess that would be one.
 
 [01:35:59] Caller 8 (Tom):  
 I mean, I think that's actually so far in left field that that I mean that that that could be believable. I mean these these be these beings or creatures whatever they are could very well be making their own clothing or things that they put on to protect themselves from the elements.
@@ -1724,7 +1724,7 @@ Thank you very much.
 Thank you for my call.
 
 [02:12:58] Art Bell:  
-All right, you're, you're. Thank you for making it. and you were a little breaking up there, but okay. Let's stick with the phone for a moment and go to Pennsylvania. Hello there. You're on the air with Elaine. Hello, Pennsylvania.
+All right, you're, you're. Thank you for making it. And you were a little breaking up there, but okay. Let's stick with the phone for a moment and go to Pennsylvania. Hello there. You're on the air with Elaine. Hello, Pennsylvania.
 
 [02:13:18] Caller 18:  
 Dooby dooby doo. On Bigfoot looking at you. I mean, look, look. Elaine sounds like a very nice woman, but she's either a pathological liar or a complete kook. I mean, she said earlier in the interview, right, that the Bigfoot sits there so long in one particular area that it actually kills the grass. But she can't get a photograph of it. There's just no way. We get photographs of celebrities. We get photographs of obscure, rare creatures of all you know sizes and shapes. I just can't buy that she can't get a clear shot of this Bigfoot for years.

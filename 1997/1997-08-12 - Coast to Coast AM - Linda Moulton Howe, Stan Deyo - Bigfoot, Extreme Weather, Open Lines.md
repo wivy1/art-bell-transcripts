@@ -1967,7 +1967,7 @@ Yes.
 If you did get him, he would tell you to turn your radio off.
 
 [02:21:55] Caller 20 (Joseph):  
-Oh, okay. my radio's off now.
+Oh, okay. My radio's off now.
 
 [02:21:58] Art Bell:  
 Good. Then it's me.
@@ -2870,7 +2870,7 @@ And
 that's what we need. That's what we need is somebody who's real in office, as opposed to a politician.
 
 [02:46:17] Art Bell:  
-Yeah, I know, but we're probably not going to get it. so I, you know, so as a result, I view what they're doing back there as not very relevant to our lives, and I don't talk about it a lot, except when it, you know, like I dug into the UPS strike yesterday because it's very relevant,
+Yeah, I know, but we're probably not going to get it. So I, you know, so as a result, I view what they're doing back there as not very relevant to our lives, and I don't talk about it a lot, except when it, you know, like I dug into the UPS strike yesterday because it's very relevant,
 
 [02:46:34] Caller 26:  
 Right,

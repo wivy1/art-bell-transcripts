@@ -68,7 +68,7 @@ Right. How do we know that Dr. Acker had the attitude you described-that he felt
 Because I did something that you didn't hear about, nor did any of the American people. I cross-matched Dr. Acker's personality profile with those of 36 serial killers studied by the FBI. I used the FBI's methods and materials to evaluate and investigate the case, and Dr. Acker maintained a classic organized serial killer personality profile, crime scene profile, and developmental history. That's how come I can say with a great deal of confidence, and I published this in December '94 issue of the British Dental Journal, initially in a article called "Murder and Cover Up" could explain the Florida Dental Aids mystery, and then that subsequently led to the publication of my last book called "Deadly Innocence: The Kimberly Bergalis Case." Now, the American news media blacked it out. I was interviewed on the BBC. British dentists and the British people know more about this issue than the American people.
 
 [00:07:09] Art Bell:  
-Well, that's frequently true of BBC reporting. It's very thorough. so how many people did he infect?
+Well, that's frequently true of BBC reporting. It's very thorough. So how many people did he infect?
 
 [00:07:19] Leonard G. Horowitz:  
 Dr. Actor is now known to have infected. Somehow, they say, according to the government, it's a mystery. Still, it's no mystery if you read, you know, my material. You read Deadly Innocence, and they say six, and there's very like there's definitely six. There may be as many as a dozen.
@@ -116,7 +116,7 @@ Doctor, backtracking for just one second, I've never heard. How did Doctor Acker
 Got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He waited 2 years at least.
 
 [00:11:14] Art Bell:  
-I see. Fascinating. let's let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
+I see. Fascinating. Let's let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
 
 [00:11:38] Leonard G. Horowitz:  
 Well, what that means is that's exactly what I learned. What they did to the monkeys is they, and when I say they, I'm talking about now the famed or infamous Dr. Robert Gallo, the alleged discoverer of the AIDS virus
@@ -284,7 +284,7 @@ Before they dropped a fuel air bomb on a community, yes.
 Right, indeed. And so they found this monkey. The monkey lived because it had developed antibodies, and that was the monkey that was required to develop the vaccine. And though that movie was basically mostly true, it's all based on fact, except the Hollywood ending, where they find this monkey and it's 48 hours to develop a vaccine to save the United States, that was shows you what they do with the monkeys that live these experiments. They send them to the vaccine production facilities, and that's exactly where the first Ebola-like virus broke out. The Mar Marburg was entitled Marburg. It broke out simultaneously in three vaccine production facilities in 1967 in Belgrade, Yugoslavia, Frankfurt, Germany, and Marburg, Germany, where it got its name.
 
 [00:25:10] Art Bell:  
-Wow. let me ask you about that movie before we leave. That the contention was that if something like Ebola got loose, and I've often I've wondered about that, if it did in a community about that size somewhere in the United States, and it was getting loose just about the way it was in that movie. In real life, I suspect that that last-minute cure would not have been found, and that they would have been facing the choice that I thought they were facing, and that is to destroy that community and those American citizens. What would happen, do you suppose, Doctor, in modern America if a community began to come down with Ebola? They
+Wow. Let me ask you about that movie before we leave. That the contention was that if something like Ebola got loose, and I've often I've wondered about that, if it did in a community about that size somewhere in the United States, and it was getting loose just about the way it was in that movie. In real life, I suspect that that last-minute cure would not have been found, and that they would have been facing the choice that I thought they were facing, and that is to destroy that community and those American citizens. What would happen, do you suppose, Doctor, in modern America if a community began to come down with Ebola? They
 
 [00:25:56] Leonard G. Horowitz:  
 Would do probably what they did in that movie. They would cordon it off militarily, and they would seriously consider bombing the place, firebombing the place. They would burn the bodies. They wouldn't touch the bodies.
@@ -726,7 +726,7 @@ When Kissinger took over as NSC advisor under Richard Nixon in 1968, he almost i
 He was the trainer of the American intelligence assets at the European Command School at Oberammergau, and he trained the Nazi hunters to seek out and find Nazis, not for war crime trials, but for service to American intelligence and American industry. Among the people that they brought over was Erich Traub, Hitler's top biological weapons developer.
 
 [00:54:41] Art Bell:  
-Great. just our kind of guy, I guess, huh?
+Great. Just our kind of guy, I guess, huh?
 
 [00:54:44] Leonard G. Horowitz:  
 Yep, and we'll take it from there when we get back.
@@ -891,7 +891,7 @@ Yes, yeah. All the hepatitis viruses are, are you know, coming about again. You 
 Okay.
 
 [01:11:40] Leonard G. Horowitz:  
-Saul Krugman, New York University Medical Center, another documented biological weapons contracting firm, in 1965 started to study what was called the Australian antigen. That was the hepatitis B virus. He used as his study population Willowbrook State School mentally retarded children. he inoculated hundreds of children. Many of them died with what he thought was a cancer virus, hepatitis B, and so many of them developed hepatitis, died, and then by 1970 he was advanced in his research. He felt he was close to developing a vaccine. He then handed the research over to Merck Sharp & Dohme, a fellow by the name of Maurice Hilleman, who was a world-leading vaccine developer for the military as well as the largest pharmaceutical company in the world, Merck. Now they worked, as I said, with the FDA, the Centers for Disease Control, and National Institute for Allergies and Infectious Diseases to develop four subtypes of an experimental hepatitis B vaccine that was used in different parts of the world, and where what they did is they pulled the viruses out of the children. They tried to grow it in the children. They couldn't grow enough in the children. They reported. They then tried to grow the viruses on cultures. They couldn't grow it in the cultures. They ended up saying that they had to grow it and pull it because they needed massive amounts of virus. They ended up growing it in contaminated monkeys. Oh
+Saul Krugman, New York University Medical Center, another documented biological weapons contracting firm, in 1965 started to study what was called the Australian antigen. That was the hepatitis B virus. He used as his study population Willowbrook State School mentally retarded children. He inoculated hundreds of children. Many of them died with what he thought was a cancer virus, hepatitis B, and so many of them developed hepatitis, died, and then by 1970 he was advanced in his research. He felt he was close to developing a vaccine. He then handed the research over to Merck Sharp & Dohme, a fellow by the name of Maurice Hilleman, who was a world-leading vaccine developer for the military as well as the largest pharmaceutical company in the world, Merck. Now they worked, as I said, with the FDA, the Centers for Disease Control, and National Institute for Allergies and Infectious Diseases to develop four subtypes of an experimental hepatitis B vaccine that was used in different parts of the world, and where what they did is they pulled the viruses out of the children. They tried to grow it in the children. They couldn't grow enough in the children. They reported. They then tried to grow the viruses on cultures. They couldn't grow it in the cultures. They ended up saying that they had to grow it and pull it because they needed massive amounts of virus. They ended up growing it in contaminated monkeys. Oh
 
 [01:13:06] Art Bell:  
 My God!
@@ -1714,7 +1714,7 @@ And it's not directly below an air conditioning duct, or some reason why no,
 No. Matter of fact, I've got the heat duct turned turned off right now and covered up just in case that could be a route of escape.
 
 [02:03:26] Art Bell:  
-Oh, that's right. I that's right. I hadn't even thought about that. It might get away that way through the ducting. so it's colder there, and you can document that.
+Oh, that's right. I that's right. I hadn't even thought about that. It might get away that way through the ducting. So it's colder there, and you can document that.
 
 [02:03:35] Rodney:  
 Oh yeah, I've got a thermometer right now. One reading seventy two, and one reading about sixty-five right now.
@@ -2496,7 +2496,7 @@ Even
 A good person would do that. Trapped.
 
 [02:26:46] Art Bell:  
-That's true. it is kind of a spiritual equivalent to kidnapping. Right. However, I think you're safe as far as any law would go. Certainly, you you really couldn't be convicted of doing something for which there is no there is no law. I mean, there's a law covering kidnapping people, but not spirits.
+That's true. It is kind of a spiritual equivalent to kidnapping. Right. However, I think you're safe as far as any law would go. Certainly, you you really couldn't be convicted of doing something for which there is no there is no law. I mean, there's a law covering kidnapping people, but not spirits.
 
 [02:27:08] Art Bell:  
 Huh. Uh huh. So I think you're safe, except perhaps cosmically. East of the Rockies, you're on the air with Rodney. Hello.
@@ -3284,7 +3284,7 @@ Well, you better get that picture and then send that to Art Bell right away, so 
 All right. Thank you. All right. Now I've got several pieces of advice by fax. My fax machine is going absolutely crackers here. Aren't? What are some things that Everett has predicted? Aside from the air disaster, which we've already documented for you as true, what else did he predict?
 
 [02:50:26] Rodney:  
-Okay. I told you earlier in the show that there was two more questions since the email that I sent you, and the well, it wasn't really a question. It was a statement, and he said that within two weeks we would find the ancient records. and I have no idea what this is about.
+Okay. I told you earlier in the show that there was two more questions since the email that I sent you, and the well, it wasn't really a question. It was a statement, and he said that within two weeks we would find the ancient records. And I have no idea what this is about.
 
 [02:50:42] Art Bell:  
 All right. That's one.
@@ -3668,7 +3668,7 @@ Okay. There's always the
 Unknown. Fear of the unknown.
 
 [03:02:43] Caller 29 (Ken):  
-Yeah, that's exactly right. All right. Well, it's just a manifestation that is similar to you. you're a spirit being.
+Yeah, that's exactly right. All right. Well, it's just a manifestation that is similar to you. You're a spirit being.
 
 [03:02:51] Art Bell:  
 And what would you say if, if he flipped the switch and tomorrow you read in the paper there in Arkansas about Rodney's house burning down?

@@ -2009,7 +2009,7 @@ How many felons?
 Yeah, how many people? I mean, you take a CEO of a everyday company or just a janitor at some place, and how many felons do
 
 [02:18:04] Art Bell:  
-they? Well, I don't know if that's totally fair. I mean, even in the Reagan administration, the Bush administration, there were a lot of people who ended up copping to felonies. Now, when you're talking about government, there's a lot of felons, you know, in any administration. Let's face it. Well, maybe that should be a warning sign. but the truth is, there's a lot of crooks in government.
+they? Well, I don't know if that's totally fair. I mean, even in the Reagan administration, the Bush administration, there were a lot of people who ended up copping to felonies. Now, when you're talking about government, there's a lot of felons, you know, in any administration. Let's face it. Well, maybe that should be a warning sign. But the truth is, there's a lot of crooks in government.
 
 [02:18:27] Caller 19:  
 Well, it's true. What was the other thing I wanted to ask you about? yeah, also with Falakai or
@@ -2390,7 +2390,7 @@ And I'm gonna put some Art Bell stuff in it.
 Are you? Yeah, good.
 
 [02:26:48] Caller 22 (Nathaniel):  
-Yeah, I'm a little nervous. yeah, I have an idea for you-a guest idea, which I think you'd be crazy not to consider.
+Yeah, I'm a little nervous. Yeah, I have an idea for you-a guest idea, which I think you'd be crazy not to consider.
 
 [02:26:57] Art Bell:  
 All right. I.

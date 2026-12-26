@@ -972,7 +972,7 @@ Basically, somebody went down the stairs and turned them all down at the same ti
 Yeah, I agree with that.
 
 [01:07:28] Peter Davenport:  
-Yeah, why? it's hard to imagine, for example, three aircraft in formation. Let's say a military formation, and if they were afterburners, for example, everybody retarding power so precisely that their afterburners would all look the same as they got smaller and shorter.
+Yeah, why? It's hard to imagine, for example, three aircraft in formation. Let's say a military formation, and if they were afterburners, for example, everybody retarding power so precisely that their afterburners would all look the same as they got smaller and shorter.
 
 [01:07:47] Captain Carl:  
 Yeah, even the Thunderbirds aren't that good.
@@ -1307,7 +1307,7 @@ Full report, along with our diagrams and descriptions, is is available on our we
 And that is, by the way, the most conventionally bought explanation for what happened. So, okay, that was flight 800. Now this one.
 
 [01:41:49] Edward A. Dames:  
-Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. there was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is is retrieved,
+Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. There was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is is retrieved,
 
 [01:43:04] Art Bell:  
 Wow,
@@ -1850,7 +1850,7 @@ I heard about it.
 Well, he took off in what some might consider to be a comedy routine. I don't think it was, or at least it was only half that, and he was saying he was hoping for bigger, bigger disasters. You know he has some complaints about the current state of the gene pool here, and so he was kind of joking. But we were talking about earthquakes. He said, " Let's have a 25. I mean, I really want something big. You know, I'm just looking over at the latest information on our sun, Ed. And George might get his way. We've got a rounded sunspot count right now of 340. The A index is 30, and the solar storms are coming one after another after another, and we're just headed into the really heavy maximum period, and I know you've got a word or two to say about what's going on with our sun, but it's really raging up there right now, Ed. So, is George going to be happy?
 
 [02:25:42] Edward A. Dames:  
-I think he'll be very happy. Yes, we look at we we seem to be bored in America. We look outward for titillating things, excitement more and more. The real excitement is inside, but we keep looking outside, and people find that fulfilling disasters because we I guess we've fallen into some drab rut or routine. but the excitement's on the inside, the real excitement. However, you might not find that until you get a kick in the derriere. We're about to get some.
+I think he'll be very happy. Yes, we look at we we seem to be bored in America. We look outward for titillating things, excitement more and more. The real excitement is inside, but we keep looking outside, and people find that fulfilling disasters because we I guess we've fallen into some drab rut or routine. But the excitement's on the inside, the real excitement. However, you might not find that until you get a kick in the derriere. We're about to get some.
 
 [02:26:19] Art Bell:  
 We're about to get kicked.
@@ -1916,7 +1916,7 @@ In fact, it's ironic that I you know I've been on your show now for three years.
 Yes,
 
 [02:30:28] Edward A. Dames:  
-Since October 3 years ago, and I talked about UFOs and what the government knew, what it didn't know, and and and there had always been the hope that someone would come out from the sanctum sanctorum and talk about these things. but then when you do, then it's a firestorm of condemnation and accusations.
+Since October 3 years ago, and I talked about UFOs and what the government knew, what it didn't know, and and and there had always been the hope that someone would come out from the sanctum sanctorum and talk about these things. But then when you do, then it's a firestorm of condemnation and accusations.
 
 [02:30:51] Art Bell:  
 That's correct.
@@ -1937,7 +1937,7 @@ Non-trivial. CIA is non-trivial.
 Yes, but what's with army and navy and Air Force intelligence officers, the break the break is clean. You just, I mean, you're not free to discuss operational intelligence. Of course, highly classified things, our nation's systems, and the higher the clearance that you have, the more serious it becomes if you do breach
 
 [02:31:48] Art Bell:  
-That. All right, you folks read between the lines, and we'll leave that subject. Listen, Ed, I've been interviewing Joyce Riley now for I don't know years too, and she is a nurse, and she has been crusading for those Gulf War vets who are claiming that some sort of biological agent was used on them, and they're getting sick in mass. The government's dragging its feet, as it always does. the question is what kind of biological weapons or no? Let's even back up from that. Were there biological agents used against American servicemen during during Desert Storm?
+That. All right, you folks read between the lines, and we'll leave that subject. Listen, Ed, I've been interviewing Joyce Riley now for I don't know years too, and she is a nurse, and she has been crusading for those Gulf War vets who are claiming that some sort of biological agent was used on them, and they're getting sick in mass. The government's dragging its feet, as it always does. The question is what kind of biological weapons or no? Let's even back up from that. Were there biological agents used against American servicemen during during Desert Storm?
 
 [02:32:29] Edward A. Dames:  
 No. And on your show a year and a half ago, I told you what the or the genesis of the Gulf War syndrome was.
@@ -2126,7 +2126,7 @@ Not Oahu. Well, Oahu might as well be a suburb of L.A.
 Well, well, it's still Hawaii, though. You know, it's. But
 
 [02:46:24] Edward A. Dames:  
-The population density and the nature of the population is a city. and that's true. It's different.
+The population density and the nature of the population is a city. And that's true. It's different.
 
 [02:46:33] Art Bell:  
 So I guess what I'm asking is, have you picked a place that you actually considered to be relatively safe, or just a place from which it would be good to exit?

@@ -19,7 +19,7 @@ Time with
 Boy, it feels good to be back. I'll tell you. By the way, one more medical addendum, and my doctor doubled my dose of anti-inflammatories. I take a very, very strong anti-inflammatory, and now I'm taking twice as much. Coming up at the top of the hour is Ky Michaelson. He's a guy who built all the rockets for the movie *October Sky*. Remember that awesome movie? Ky Michaelson, top of the hour tonight.
 
 [00:23:53] Art Bell:  
-By the way, one more medical addendum for all of us, not just me. West Nile virus is sickening people far earlier this summer than usual, spreading so quickly, it's hit 33 states. I mean, you remember when it was just in New York, and now it's hit 33 states as far west as South Dakota, and they say it's going to reach California this year or next. Nobody knows how bad the mosquito-borne illness might get. Although a rapidly growing outbreak among 32 people in Louisiana began a month earlier than West Nile has ever struck in the USA, big worry indeed. But it's clear the virus, first detected in New York City a mere three years ago, has become a permanent summertime threat in most states. So apparently, in the next year or two, it will be everywhere, including where you are. first time caller line. You're on the air. Good morning,
+By the way, one more medical addendum for all of us, not just me. West Nile virus is sickening people far earlier this summer than usual, spreading so quickly, it's hit 33 states. I mean, you remember when it was just in New York, and now it's hit 33 states as far west as South Dakota, and they say it's going to reach California this year or next. Nobody knows how bad the mosquito-borne illness might get. Although a rapidly growing outbreak among 32 people in Louisiana began a month earlier than West Nile has ever struck in the USA, big worry indeed. But it's clear the virus, first detected in New York City a mere three years ago, has become a permanent summertime threat in most states. So apparently, in the next year or two, it will be everywhere, including where you are. First time caller line. You're on the air. Good morning,
 
 [00:24:49] Caller 1 (Teresa):  
 Art.
@@ -446,7 +446,7 @@ I think UFOs would show up all over the place. After all, there was a star that.
 Wasn't there some mention about lots of strange things in the sky prior to that moment when Gabe's horn lets loose?
 
 [00:41:02] Caller 4 (Walter):  
-Well, we shouldn't we shouldn't be afraid of it. I mean, we gotta we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. so I think UFOs would be everywhere.
+Well, we shouldn't we shouldn't be afraid of it. I mean, we gotta we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. So I think UFOs would be everywhere.
 
 [00:41:17] Art Bell:  
 Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And and why wouldn't you want to just wait a little bit longer for all of that to come down? It's drastic.
@@ -1587,7 +1587,7 @@ Well, I didn't develop. We, yeah, the stunt people, yes.
 Well, do you get some sort of continuing residual benefit from?
 
 [01:56:27] Ky Michaelson:  
-That's where I made my mistake. you know, back then there was a lot of things that really should have patented, and we didn't do that. And like our defender that other people have used, I've actually, you know, we developed it, but there was an Academy Award one with that piece of equipment, you know, and we got no credit at all for it.
+That's where I made my mistake. You know, back then there was a lot of things that really should have patented, and we didn't do that. And like our defender that other people have used, I've actually, you know, we developed it, but there was an Academy Award one with that piece of equipment, you know, and we got no credit at all for it.
 
 [01:56:47] Art Bell:  
 So
@@ -1914,7 +1914,7 @@ I'm moving.
 No, it sounds like. Anyway, go ahead, sir.
 
 [02:16:00] Caller 5:  
-Gee whiz, I'm sorry. yeah, I was wondering if we were going to have a bicentennial visit again over the Capitol, and I guess it turns out we did. Because they were just saying that 50 years, you know, it was years ago that we had all those sightings over the Capitol.
+Gee whiz, I'm sorry. Yeah, I was wondering if we were going to have a bicentennial visit again over the Capitol, and I guess it turns out we did. Because they were just saying that 50 years, you know, it was years ago that we had all those sightings over the Capitol.
 
 [02:16:14] Art Bell:  
 Yeah, you're talking about the recent attempt at interception by the F-16s, yes?
@@ -2490,7 +2490,7 @@ You could see the blackness. You could see it's like horizontally, it was purple
 Yep.
 
 [02:44:55] Art Bell:  
-And that was cool beyond belief. What wasn't cool was the airplane. it was real hot. In fact, you couldn't put your hand on the windows. You know, a lot of times in a flight where you kind of you get sleepy and you put your head down, you burn your head on the window.
+And that was cool beyond belief. What wasn't cool was the airplane. It was real hot. In fact, you couldn't put your hand on the windows. You know, a lot of times in a flight where you kind of you get sleepy and you put your head down, you burn your head on the window.
 
 [02:45:09] Ky Michaelson:  
 Yeah, the thing stretches and shrinks, you know,
@@ -2733,7 +2733,7 @@ I'm in Oklahoma.
 Okay, not a lot of time. So go ahead. Okay,
 
 [02:52:38] Caller 21 (Bobby):  
-Yeah. me and my fiance would just like to say if there is any Indian land that he would like to use, then we have about 6 acres of land out here in Oklahoma that he could use, and it's Indian land.
+Yeah. Me and my fiance would just like to say if there is any Indian land that he would like to use, then we have about 6 acres of land out here in Oklahoma that he could use, and it's Indian land.
 
 [02:52:51] Ky Michaelson:  
 Yeah, we need thou we need a thousand acres. I mean, a thousand acres. We need at least we need at least 26 miles. So there's a problem there.

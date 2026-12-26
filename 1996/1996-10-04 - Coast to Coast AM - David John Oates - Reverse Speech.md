@@ -1597,7 +1597,7 @@ Yes, I have. I've done. I did quite a lot of work on it all about 10 years ago. 
 Do you actually have one that you can pick out when the break comes here that says I am possessed by Satan?
 
 [01:24:43] David John Oates:  
-I don't. you know what? I don't have speaking tongues on my computer, but I can, I can. Sure, I'll have to go to my other system.
+I don't. You know what? I don't have speaking tongues on my computer, but I can, I can. Sure, I'll have to go to my other system.
 
 [01:24:51] Art Bell:  
 Or, or do you have any that deal with Satan in general?

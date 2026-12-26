@@ -1999,7 +1999,7 @@ Now, here's something that I would like to try out on my audience. Lately, when 
 I know I make international calls down to Brazil now and again. I'm married to a lady from Brazil, and she. Every once in a while, we get, you know busy signal. Our all circuits are busy. Stuff like that.
 
 [01:31:37] Art Bell:  
-Yeah, you got either a fast busy signal or an all circuits are busy. Now I've been getting that a lot lately, and that never used to happen except you know like Christmas Day or something. Mm-hmm. So I'm suspicious that that something's going on with our phone companies. I don't know what, but something's happening. Is it just that more people are using the phone? Is it the fact that we broke up the phone companies, and now the resources are divided in some way? Why would all of a sudden? I've been meaning to mention this last few days to you. I don't know if any of the rest of you have experienced this. but I've been getting that about half the time I call out now. Maybe that has something to do with our area code change here. I don't know. First time caller line, you're on the air. Hi.
+Yeah, you got either a fast busy signal or an all circuits are busy. Now I've been getting that a lot lately, and that never used to happen except you know like Christmas Day or something. Mm-hmm. So I'm suspicious that that something's going on with our phone companies. I don't know what, but something's happening. Is it just that more people are using the phone? Is it the fact that we broke up the phone companies, and now the resources are divided in some way? Why would all of a sudden? I've been meaning to mention this last few days to you. I don't know if any of the rest of you have experienced this. But I've been getting that about half the time I call out now. Maybe that has something to do with our area code change here. I don't know. First time caller line, you're on the air. Hi.
 
 [01:32:33] Caller 23 (Wayne):  
 Good evening, Art. How are you doing tonight?
@@ -2098,7 +2098,7 @@ Oh, I'm sure that knowing knowing your integrity with sponsors, I'm sure that yo
 Why would they do that?
 
 [01:35:52] Caller 24 (Nick):  
-To control currency or to control any means of exchange, so that they can reissue a new currency or whatever they want to do. I suppose that would be my best guess, anyway. and in regard to your thing about the phone companies, yeah, I'm having a lot of the same trouble. I work for a small radio station up here.
+To control currency or to control any means of exchange, so that they can reissue a new currency or whatever they want to do. I suppose that would be my best guess, anyway. And in regard to your thing about the phone companies, yeah, I'm having a lot of the same trouble. I work for a small radio station up here.
 
 [01:36:11] Art Bell:  
 You too,

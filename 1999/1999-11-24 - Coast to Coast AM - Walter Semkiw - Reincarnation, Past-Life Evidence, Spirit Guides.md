@@ -89,7 +89,7 @@ Well, must be a different Montana. There's a couple out here, but I let me tell 
 So say hello.
 
 [00:19:24] Caller 1 (Mike):  
-Hello, you guys. Let's keep let's keep an eye on quality, eh? anyway, I listen. I worked on the night shift, but I no longer do now. I work for the same company. However, I work days. I don't get to listen to much as you. But guess what? I was sitting at the break room table, the other day, and I was showing somebody some contrail pictures that I took in this area. Oh yeah. And guess what? We've got them up here in Kalispell and all over Montana. I saw the last one as recent as two days ago.
+Hello, you guys. Let's keep let's keep an eye on quality, eh? Anyway, I listen. I worked on the night shift, but I no longer do now. I work for the same company. However, I work days. I don't get to listen to much as you. But guess what? I was sitting at the break room table, the other day, and I was showing somebody some contrail pictures that I took in this area. Oh yeah. And guess what? We've got them up here in Kalispell and all over Montana. I saw the last one as recent as two days ago.
 
 [00:19:57] Art Bell:  
 Well, sir. Sir, where you have big skies, you have big contrails.
@@ -856,7 +856,7 @@ Sure.
 You said in the beginning we don't really have an ego, and we and that's right. We're babies and we're children and we're innocent and we haven't really built the ego yet. It's a slow, ongoing, continuous process through adulthood. But also at the end of life, we tend to sublimate the ego. So it kind of comes and then goes.
 
 [01:14:46] Walter Semkiw:  
-Right. No, I think you know, and it's an interesting thing in principle in embryology is that I think the term is phylogeny follows ontogeny. That the development of the embryo follows the development of the species. and in the same way, I think that the evolution of a soul over many, many lifetimes is sort of reflected in the individual lifetime of one person. Where, as children, we're all kind of helpless and powerless, and the first thing we have to do is is learn to survive and become powerful. And in the process, a lot of times we do dumb things, and and and you know, people who are most likely to hurt other people are are males between the age of like twenty and thirty.
+Right. No, I think you know, and it's an interesting thing in principle in embryology is that I think the term is phylogeny follows ontogeny. That the development of the embryo follows the development of the species. And in the same way, I think that the evolution of a soul over many, many lifetimes is sort of reflected in the individual lifetime of one person. Where, as children, we're all kind of helpless and powerless, and the first thing we have to do is is learn to survive and become powerful. And in the process, a lot of times we do dumb things, and and and you know, people who are most likely to hurt other people are are males between the age of like twenty and thirty.
 
 [01:15:35] Art Bell:  
 Yeah, I had my, you know, I did that. I hurt people. Yeah,
@@ -1011,7 +1011,7 @@ Doctor, do you think love is the strongest force in the universe?
 I guess I would agree with that.
 
 [01:32:41] Art Bell:  
-When you watched that movie, let let us talk about that for a moment. What dreams may come with Robin Williams? God, what a movie! there was a momentary-I don't know if you caught it-there was one reference to God, short, sweet, and almost went by. If you blinked, you missed it. I think at one point Robin Williams said something about God, and the answer by the guide was, "He's up there." That was it. In the whole movie, that was the only reference to God. And the storyline, of course, is Robin Williams follows or tries to follow his wife into hell. She commits suicide, and she has, in effect, condemned herself to hell. Do you believe there's a when we pass away? Is there a kind of a staging area for souls? Is is there a traditional heaven? Is there a traditional Hell, or do we have all that messed up?
+When you watched that movie, let let us talk about that for a moment. What dreams may come with Robin Williams? God, what a movie! There was a momentary-I don't know if you caught it-there was one reference to God, short, sweet, and almost went by. If you blinked, you missed it. I think at one point Robin Williams said something about God, and the answer by the guide was, "He's up there." That was it. In the whole movie, that was the only reference to God. And the storyline, of course, is Robin Williams follows or tries to follow his wife into hell. She commits suicide, and she has, in effect, condemned herself to hell. Do you believe there's a when we pass away? Is there a kind of a staging area for souls? Is is there a traditional heaven? Is there a traditional Hell, or do we have all that messed up?
 
 [01:33:47] Walter Semkiw:  
 Well, first of all, I don't really want to comment on that because I don't really know. You know, one thing I really want to be clear about is what I have evidence of and what I know from evidence.
@@ -1121,7 +1121,7 @@ That's karma. That's karma in action.
 [01:39:26] Walter Semkiw:  
 Here's though another interesting sequence. I just recently got.
 
-I'm getting involved in a relationship now where it's again a karmic thing because on the first day we met, we were starting to talk about being getting married. again, it was like an instantaneous thing.
+I'm getting involved in a relationship now where it's again a karmic thing because on the first day we met, we were starting to talk about being getting married. Again, it was like an instantaneous thing.
 
 [01:39:47] Art Bell:  
 Right.

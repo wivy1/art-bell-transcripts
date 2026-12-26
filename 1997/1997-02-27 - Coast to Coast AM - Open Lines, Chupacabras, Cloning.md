@@ -2771,7 +2771,7 @@ Who saw this newscast? I guess. I'm in Austin, Texas. This is JJ from Austin.
 You know the story, JJ, is that the chupacabra, whatever it is, has been taken to Austin for examination.
 
 [02:32:34] Caller 64 (JJ):  
-Yeah. as a matter of fact, when you reported that last night, I was one of the good people that did not call up and harass. I'm sorry.
+Yeah. As a matter of fact, when you reported that last night, I was one of the good people that did not call up and harass. I'm sorry.
 
 [02:32:46] Art Bell:  
 I did not give those call letters on the air. I promised the guy they went nuts all.
@@ -3317,7 +3317,7 @@ And you know what it showed?
 What?
 
 [02:54:35] Art Bell:  
-It was just a scene of a living room, and it showed a little fish bowl, with a single piranha in the fish bowl. and then sitting in the background, there was this cat, and both of his front legs were in splints.
+It was just a scene of a living room, and it showed a little fish bowl, with a single piranha in the fish bowl. And then sitting in the background, there was this cat, and both of his front legs were in splints.
 
 [02:54:52] Caller 71:  
 That is funny.
@@ -3633,7 +3633,7 @@ Hi, I'm calling from Summit City, California. This is Madonna.
 Madonna, not the Madonna.
 
 [03:05:54] Caller 77 (Madonna):  
-No, no, no. But I am a nanny. if I were a dictator, I would ban all testing on lab animals, and I would turn the prisons into the lab testing.
+No, no, no. But I am a nanny. If I were a dictator, I would ban all testing on lab animals, and I would turn the prisons into the lab testing.
 
 [03:06:10] Art Bell:  
 So, what's now being done to lab animals, you would begin doing to prisoners?

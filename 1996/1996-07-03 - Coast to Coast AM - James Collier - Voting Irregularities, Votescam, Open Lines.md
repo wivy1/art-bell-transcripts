@@ -2063,7 +2063,7 @@ I'm in Sacramento, California.
 Okay.
 
 [01:46:13] Caller 18:  
-And in our county, the way they did it was our voting place, our our polling place, just disappeared. And so I called up and asked why, and they said they couldn't afford to have it there. There wasn't enough people, and yet the houses had grown. it was middle upper income or middle class, you know, nice homes, a predominantly Republican area. So I called and asked why, and they said, "Well, you'll have to mail them in." Now, what I found strange was you have to do the mail in early, but they don't count those until late. In other words, they don't count those till last.
+And in our county, the way they did it was our voting place, our our polling place, just disappeared. And so I called up and asked why, and they said they couldn't afford to have it there. There wasn't enough people, and yet the houses had grown. It was middle upper income or middle class, you know, nice homes, a predominantly Republican area. So I called and asked why, and they said, "Well, you'll have to mail them in." Now, what I found strange was you have to do the mail in early, but they don't count those until late. In other words, they don't count those till last.
 
 [01:46:48] James Collier:  
 Right,

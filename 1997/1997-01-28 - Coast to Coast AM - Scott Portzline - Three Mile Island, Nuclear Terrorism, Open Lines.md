@@ -86,7 +86,7 @@ Yes, very rapidly. The pressure goes up, the temperature goes up. You're losing 
 What are the reactor people doing while all this is going on? The personnel?
 
 [00:14:09] Scott Portzline:  
-Well, they're confused. In fact, they're so confused. I would hate to have been a reactor operator on that day. you would have had to want to run home because nothing made sense. Your control panel was giving you certain information that was incorrect and inaccurate. Their manuals on how to take the reactor down during this process didn't describe the situation that they were seeing, and nothing they knew to do was helping. They'd adjust something, think they have it under control, and 15 minutes later, be the exact opposite or just going haywire again. So they had a great deal of trouble, especially during the first few hours, understanding what was happening.
+Well, they're confused. In fact, they're so confused. I would hate to have been a reactor operator on that day. You would have had to want to run home because nothing made sense. Your control panel was giving you certain information that was incorrect and inaccurate. Their manuals on how to take the reactor down during this process didn't describe the situation that they were seeing, and nothing they knew to do was helping. They'd adjust something, think they have it under control, and 15 minutes later, be the exact opposite or just going haywire again. So they had a great deal of trouble, especially during the first few hours, understanding what was happening.
 
 [00:14:49] Art Bell:  
 Well, wouldn't physical observation have helped? In other words, didn't they have cameras placed? Couldn't they see this cooling water flowing out where it should not have been. Didn't they know those valves that were closed were closed?
@@ -832,7 +832,7 @@ Fuel is the weak point. And these cans, by the way, have just been found to have
 Been stay current, man. All right. Well, to me, frankly, it doesn't sound like the two of you disagree very much at all. And on the most important point of all, frankly, and that is with respect to the possibility of terrorism and how open we are to the possibility of terrorism. Whatever occurred at Three Mile Island, we agree it occurred. And so, if you agree with Scott that we are open to the possibility of nuclear sabotage and a plant going up with 100,000 people dying, then that's what we're here to talk about. And there'll be more of it in a moment.
 
 [01:22:35] Art Bell:  
-My guest is Scott Portzline. For 13 years, he has studied the Three Mile Island accident slash sabotage, whatever it was. That's controversial. Not controversial, apparently, is the threat to our nuclear facilities from those who would do us damage. And there are many of those people in the world. If you have questions for Scott on these subjects, we'll do another hour coming up. right, back now to Scott Portzline. Scott knows about things nuclear. He's been looking into Three Mile Island for 13 years, covering more than 30,000 pages of documents, testimony, memorandums. He has testified to the U.S. Senate, Pennsylvania House of Representatives, the U.S. Nuclear Regulatory Commission, the Advisory Committee on Reactor Safeguards. Following a vehicle intrusion at Three Mile Island, he has his own website. We have a link to that website, and if you want to see something that will chill your bones, go on up to my website now, and link. You'll see the link to Scott's right there. In the meantime, back now to Scott. Are you there?
+My guest is Scott Portzline. For 13 years, he has studied the Three Mile Island accident slash sabotage, whatever it was. That's controversial. Not controversial, apparently, is the threat to our nuclear facilities from those who would do us damage. And there are many of those people in the world. If you have questions for Scott on these subjects, we'll do another hour coming up. Right, back now to Scott Portzline. Scott knows about things nuclear. He's been looking into Three Mile Island for 13 years, covering more than 30,000 pages of documents, testimony, memorandums. He has testified to the U.S. Senate, Pennsylvania House of Representatives, the U.S. Nuclear Regulatory Commission, the Advisory Committee on Reactor Safeguards. Following a vehicle intrusion at Three Mile Island, he has his own website. We have a link to that website, and if you want to see something that will chill your bones, go on up to my website now, and link. You'll see the link to Scott's right there. In the meantime, back now to Scott. Are you there?
 
 [01:24:18] Scott Portzline:  
 Yes, I am.
@@ -1174,7 +1174,7 @@ Real quick, I'll mention a few questions. I'll let you get on with the show. Did
 No, not not not personally, and it doesn't relate to what we're talking about right now. Scott, what do you know about the reactor near him? I believe that problem
 
 [01:44:46] Scott Portzline:  
-Was with the control rods. They're called control rods, not cooling rods, and they go down into the core to interfere with the transmission of the neutrons. That's how one of the methods of stopping when and controlling the chain reaction. and I believe the problem-I didn't follow up on-but I believe the problem was the drop times of control rods. In other words, these are controlled with electric drive motors, and gravity will allow them to drop very quickly into the core. They must meet a guideline of how quickly they drop, and over a period of time, they develop some sort of crud, and they can't drop quickly enough. So I think that's what that problem was, and and I'm sure-well, I'm not sure-but you would hope by now that they have it at an acceptable level without having to re-analyze the condition. And and sometimes what the new industry will do is say, okay, we're going to change where that guideline is in in our favor, so they can continue operating.
+Was with the control rods. They're called control rods, not cooling rods, and they go down into the core to interfere with the transmission of the neutrons. That's how one of the methods of stopping when and controlling the chain reaction. And I believe the problem-I didn't follow up on-but I believe the problem was the drop times of control rods. In other words, these are controlled with electric drive motors, and gravity will allow them to drop very quickly into the core. They must meet a guideline of how quickly they drop, and over a period of time, they develop some sort of crud, and they can't drop quickly enough. So I think that's what that problem was, and and I'm sure-well, I'm not sure-but you would hope by now that they have it at an acceptable level without having to re-analyze the condition. And and sometimes what the new industry will do is say, okay, we're going to change where that guideline is in in our favor, so they can continue operating.
 
 [01:45:46] Art Bell:  
 Uh huh. And what was that about power lines cut?
@@ -1519,7 +1519,7 @@ Because it wouldn't just be the wind that took the radiation with the water. The
 Water.
 
 [02:13:36] Art Bell:  
-Yeah, I think this is a very serious, very serious danger, and I think Scott is right on target. And I don't care what anybody has to say. We should examine possibilities and prepare for them, because the alternative is horrible if something would occur. You know, big deal that we thank you would increase budgets later. That we should have the National Guard surrounding nuclear plants. I don't know if we need all that. I don't know. I haven't done 13 years of research as he has. but I'm thoughtful on the matter, and if you matter, and if you listen to this program, you should be too. First time caller line, you're on the air. Hi. Hello.
+Yeah, I think this is a very serious, very serious danger, and I think Scott is right on target. And I don't care what anybody has to say. We should examine possibilities and prepare for them, because the alternative is horrible if something would occur. You know, big deal that we thank you would increase budgets later. That we should have the National Guard surrounding nuclear plants. I don't know if we need all that. I don't know. I haven't done 13 years of research as he has. But I'm thoughtful on the matter, and if you matter, and if you listen to this program, you should be too. First time caller line, you're on the air. Hi. Hello.
 
 [02:14:28] Caller 27 (Dorothy):  
 Hello.
@@ -1899,7 +1899,7 @@ I was wanting to call about the sighting that was seen here in the DFW area.
 Yes.
 
 [02:35:35] Caller 36 (Doc):  
-It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky.
+It was mentioned all over the radio that early morning. But there was a lot of UFO sightings, green lights in the sky.
 
 [02:35:43] Art Bell:  
 I know. I'm hearing a lot about it.

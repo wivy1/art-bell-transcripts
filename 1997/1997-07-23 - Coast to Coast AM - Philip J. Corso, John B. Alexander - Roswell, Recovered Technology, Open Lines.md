@@ -2503,7 +2503,7 @@ Art, I appreciate you and appreciate you bringing information to us. But it got 
 All right, thank you very much. Now I understand that reaction. I mean, you can only end up after listening to that believing one of two things: either the colonel is exactly what he appears and sounds to be, which is what I believe, or that he is a liar. And I don't believe that. I simply flat don't believe that. I believe he's telling the truth, and when you when that settles in on you and you realize what it means, for our history, for what we believe about ourselves. And our current technology and where we're going and our future. And the fact that there are others, then yeah, you wake up, and you have a cup of coffee or eat breakfast or do something, but your mind goes for a while. Wildcard line, you're on the air. Hi.
 
 [03:00:21] Caller 16 (Richard):  
-Hello, Art. this Richard in Kelso, Washington. I was just. Well, first of all, it's a great program. for one, believe Colonel Corso, and I was wondering if anyone had called or faxed you about the guest that Laura Lee had on her program Saturday night.
+Hello, Art. This Richard in Kelso, Washington. I was just. Well, first of all, it's a great program. for one, believe Colonel Corso, and I was wondering if anyone had called or faxed you about the guest that Laura Lee had on her program Saturday night.
 
 [03:00:40] Art Bell:  
 No.
@@ -2566,7 +2566,7 @@ But if you have him on again, it might be interesting to ask him if he had given
 Well, if that was true, then he should have called the book "The Day Before Roswell." I'll ask him when we have him on again. If we do,
 
 [03:09:19] Caller 17:  
-You know, it hit me during your program. I recalled that, and I'm pretty sure what he was trying to describe was some infrared photography that was actually the way he described it. It flew over a factory that was on a Sunday, and the photograph showed how many cars were in the parking lot the day before. they flew over a shed out in the desert and showed that a gentleman had been sitting in a rocking chair reading a newspaper the day before.
+You know, it hit me during your program. I recalled that, and I'm pretty sure what he was trying to describe was some infrared photography that was actually the way he described it. It flew over a factory that was on a Sunday, and the photograph showed how many cars were in the parking lot the day before. They flew over a shed out in the desert and showed that a gentleman had been sitting in a rocking chair reading a newspaper the day before.
 
 [03:09:47] Art Bell:  
 Oh boy!

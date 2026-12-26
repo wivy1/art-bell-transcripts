@@ -493,7 +493,7 @@ Exactly, and quick. That was it. I got very sick. You know, I vomited and everyt
 Yeah.
 
 [00:47:41] Caller 4 (Letty):  
-So meanwhile, I'm trying to convince people, and I'm getting so upset and so distraught that my aunt starts paying attention to me. Within an hour, my grandmother was over at the house, and a friend of hers had called her to let her know that my father had been in an accident. They didn't know that he'd been shot. That he'd been in some sort of accident. and I'm trying to convince them he's dead. And immediately, of course, you know they think I'm overreacting. I know he's been shot; he's dead. And sure enough, right around that same time that I got the phone call, a little bit after eleven, is right around the time that he died. And to this day, my uncle knows that I did call him to tell him that my father was dead. But no one else can, you know, confirm the fact that I heard the phone ring that I picked up the phone.
+So meanwhile, I'm trying to convince people, and I'm getting so upset and so distraught that my aunt starts paying attention to me. Within an hour, my grandmother was over at the house, and a friend of hers had called her to let her know that my father had been in an accident. They didn't know that he'd been shot. That he'd been in some sort of accident. And I'm trying to convince them he's dead. And immediately, of course, you know they think I'm overreacting. I know he's been shot; he's dead. And sure enough, right around that same time that I got the phone call, a little bit after eleven, is right around the time that he died. And to this day, my uncle knows that I did call him to tell him that my father was dead. But no one else can, you know, confirm the fact that I heard the phone ring that I picked up the phone.
 
 [00:48:25] Art Bell:  
 Doesn't matter. Obviously, obviously, it happened. Did did you recognize the voice on the phone?
@@ -966,7 +966,7 @@ And we're sitting round table talking to her, and she says, "Grandma's behind mo
 Really.
 
 [01:04:25] Caller 7 (Ken):  
-And my ex-wife said she just she felt this chill. and my daughter says grandma's putting her hand on mommy's shoulder and saying everything's going to be okay.
+And my ex-wife said she just she felt this chill. And my daughter says grandma's putting her hand on mommy's shoulder and saying everything's going to be okay.
 
 [01:04:42] Art Bell:  
 And how long did this continue?
@@ -1413,13 +1413,13 @@ I had my brother was murdered on October 24th of last year. Or actually, he supp
 I recall. Yes.
 
 [01:22:30] Caller 11:  
-And I was talking about the Forbes article of May seventeenth and how it tied into the microchip that had been stolen from me, and had gone into some detail about me being a partner and consultant with Taylor Kramer before he disappeared and Blair Newman. People on the well up in San Francisco know Blair very, very well, an esteemed computer scientist, as was Taylor Kramer. So after I got off the air with you, about two days later, I took a great deal of the evidence in that case, and I took it over to my brother's place that he had just bought out in the desert, 17 acres outside Mojave, very short distance outside Mojave. Well, a day and a half later, he disappeared. His body was found by his girlfriend. The story gets better. Now it's a ghost story. I won't get off topic. I promise you. my brother and I had practiced many, many times growing up. Oh, tricks of telepathy, where we would sit across from each other, and he would look at a playing card, and I would guess what card it was. Well, we called twenty-four of them in a row, both you know, suit and rank of the card.
+And I was talking about the Forbes article of May seventeenth and how it tied into the microchip that had been stolen from me, and had gone into some detail about me being a partner and consultant with Taylor Kramer before he disappeared and Blair Newman. People on the well up in San Francisco know Blair very, very well, an esteemed computer scientist, as was Taylor Kramer. So after I got off the air with you, about two days later, I took a great deal of the evidence in that case, and I took it over to my brother's place that he had just bought out in the desert, 17 acres outside Mojave, very short distance outside Mojave. Well, a day and a half later, he disappeared. His body was found by his girlfriend. The story gets better. Now it's a ghost story. I won't get off topic. I promise you. My brother and I had practiced many, many times growing up. Oh, tricks of telepathy, where we would sit across from each other, and he would look at a playing card, and I would guess what card it was. Well, we called twenty-four of them in a row, both you know, suit and rank of the card.
 
 [01:23:46] Art Bell:  
 Impossible.
 
 [01:23:47] Caller 11:  
-Until we really freaked each other out. After twenty-four, we just and my brother was into telekinesis a little bit. and we also would really, very much enjoy startling the heck out of each other while we were growing up. You know, lying in wait, lurking, and you know, tearing the pants off of each other.
+Until we really freaked each other out. After twenty-four, we just and my brother was into telekinesis a little bit. And we also would really, very much enjoy startling the heck out of each other while we were growing up. You know, lying in wait, lurking, and you know, tearing the pants off of each other.
 
 [01:24:07] Art Bell:  
 I do a lot of that too,

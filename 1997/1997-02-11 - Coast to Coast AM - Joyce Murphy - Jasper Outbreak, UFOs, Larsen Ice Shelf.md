@@ -583,7 +583,7 @@ Yes,
 They had some problems with landfill. They had some waste disposals that were not quite legal, and a lot of schools, I understand, ended up being built on these sites that were waste was buried illegally. But that day was totally dry. There was no no rain, and I don't think there had been any for quite a while. So nothing was oozing up out of the ground or, you know, anything like that. But that was just another theory that someone had.
 
 [00:30:29] Art Bell:  
-Really, really bizarre stuff. All right, here's an Associated Press report. Let me read you part of this. An elementary school in Jasper, it says. I'm not sure the date of this. Will stay closed for at least one more day, while officials scurry to try to find out what happened to 45 of its students who got sick after spending a noon recess on the school's playground on Friday. The fifth and sixth graders developed fatigue, a rash, nausea, headaches, and had difficulty in breathing. That's quite a set of symptoms. Seven students were admitted to a Harrison hospital for observation. Three emergency workers who came in contact with the students were treated. One of them was hospitalized. The school closed that afternoon, and that is the Associated Press, Joyce. so obviously not spring fever. Obviously something really did occur there. Maybe it'll remain a mystery. I guess I would ask you, Joyce. You're dealing with UFOs, and I'm sure delving into the government cover-up business and all the rest of it. If the authorities knew what this was, and frankly, I'm with the caller from Jasper. I think they know too. But if they knew, would they tell us?
+Really, really bizarre stuff. All right, here's an Associated Press report. Let me read you part of this. An elementary school in Jasper, it says. I'm not sure the date of this. Will stay closed for at least one more day, while officials scurry to try to find out what happened to 45 of its students who got sick after spending a noon recess on the school's playground on Friday. The fifth and sixth graders developed fatigue, a rash, nausea, headaches, and had difficulty in breathing. That's quite a set of symptoms. Seven students were admitted to a Harrison hospital for observation. Three emergency workers who came in contact with the students were treated. One of them was hospitalized. The school closed that afternoon, and that is the Associated Press, Joyce. So obviously not spring fever. Obviously something really did occur there. Maybe it'll remain a mystery. I guess I would ask you, Joyce. You're dealing with UFOs, and I'm sure delving into the government cover-up business and all the rest of it. If the authorities knew what this was, and frankly, I'm with the caller from Jasper. I think they know too. But if they knew, would they tell us?
 
 [00:32:00] Joyce Murphy:  
 No, I stood back. It's easier to cut, just not say anything.
@@ -1933,7 +1933,7 @@ In Saint Louis.
 Okay, Sam.
 
 [01:48:11] Caller 18 (Sam):  
-I just had a simple, couple of statements. A lot of them got lost waiting. let's see. I'll just stick to the simplest one that I remember.
+I just had a simple, couple of statements. A lot of them got lost waiting. Let's see. I'll just stick to the simplest one that I remember.
 
 [01:48:24] Art Bell:  
 All right.
@@ -2218,7 +2218,7 @@ Exceptionally satisfied.
 Glad. I was wondering when you were in Mexico. Folks here in the United States are always hearing about the political problems in Mexico and the potential for revolution.
 
 [01:58:42] Art Bell:  
-Thank you for asking. Yes, I have some news about that, and I'll get it on the air. I, of course, was in Sinaloa in Mexico, and I asked a number of people about the political situation in Mexico, and all of them gave me a thumbs down, indicating the situation is deteriorating rapidly. Now this has come from every single person that I've talked to. so I'm warning you. I'm telling you that you're not hearing about the political dissatisfaction in Mexico. But if you think people are dissatisfied here, you should see the way they are in Mexico. Expect trouble. That's what I would tell you. Expect trouble in Mexico. West of the Rockies, you're on the air.
+Thank you for asking. Yes, I have some news about that, and I'll get it on the air. I, of course, was in Sinaloa in Mexico, and I asked a number of people about the political situation in Mexico, and all of them gave me a thumbs down, indicating the situation is deteriorating rapidly. Now this has come from every single person that I've talked to. So I'm warning you. I'm telling you that you're not hearing about the political dissatisfaction in Mexico. But if you think people are dissatisfied here, you should see the way they are in Mexico. Expect trouble. That's what I would tell you. Expect trouble in Mexico. West of the Rockies, you're on the air.
 
 [01:59:39] Caller 24:  
 Well, hello, Art. How are you doing?
@@ -2430,7 +2430,7 @@ Yes.
 So what answers do you have that you can enlighten us all with?
 
 [02:09:38] Caller 26:  
-That. Well, the DNA. There's some hieroglyphics that can't be read. they find out that in DNA, they there is the messages or ideas are put in between the genes, and they're attached by enzymes. But the the Mayans knew how to start these enzymes. Somebody will catch on. I know. I know. It's pretty simple. If you go to the hieroglyphics and you find out how the mind works, it takes a scientist because I've been going through a lot of DNA stuff because my son had a brain tumor, and that's what gave me the courage to go through these fears in order to find the answer, but it's actually you have to change your belief systems, and you have to have the truth. And once you find that, you will find the answers. It'll take me about an hour to explain it all, but I don't want to do that on the air, because people will get the wrong idea. And that's about all I can say, Art.
+That. Well, the DNA. There's some hieroglyphics that can't be read. They find out that in DNA, they there is the messages or ideas are put in between the genes, and they're attached by enzymes. But the the Mayans knew how to start these enzymes. Somebody will catch on. I know. I know. It's pretty simple. If you go to the hieroglyphics and you find out how the mind works, it takes a scientist because I've been going through a lot of DNA stuff because my son had a brain tumor, and that's what gave me the courage to go through these fears in order to find the answer, but it's actually you have to change your belief systems, and you have to have the truth. And once you find that, you will find the answers. It'll take me about an hour to explain it all, but I don't want to do that on the air, because people will get the wrong idea. And that's about all I can say, Art.
 
 [02:11:01] Art Bell:  
 Appreciate your call, sir. Wish we understood what you meant. What I got out of that was that the Mayans had decoded DNA, and that is that information is contained in hieroglyphics. that have not been decoded, but that you know that. So maybe tomorrow night Whitley is going to talk a little bit about the Mayans and their calendar. As a matter of fact, as we talk about the this incredible Larsen ice shelf business, it's getting ready to collapse the entire ice shelf. And you know I'm curious if that occurs, and I was talking with Whitley about this earlier. What are the implications? In other words, let's assume whether it's global warming or for whatever other reason, this ice shelf is going to let go. What will happen? What effect will that have? Everybody is agreeing the Larsen Ice Shelf is going to let go, but they have nobody seems to know what's going to happen when it does. What does it mean for us? Wildcard line, you're on the air. Hi.
@@ -2865,7 +2865,7 @@ You remember you always were mentioning the quickening.
 Yes.
 
 [02:26:50] Caller 32 (Michael):  
-Well, I know for a fact, sometime this year, and I can't say when, but there will be an horrendous explosion in the heavens. and when this occurs, there will be a total whiteout. In other words, everything on Earth will be totally white.
+Well, I know for a fact, sometime this year, and I can't say when, but there will be an horrendous explosion in the heavens. And when this occurs, there will be a total whiteout. In other words, everything on Earth will be totally white.
 
 [02:27:09] Art Bell:  
 How do you know this?

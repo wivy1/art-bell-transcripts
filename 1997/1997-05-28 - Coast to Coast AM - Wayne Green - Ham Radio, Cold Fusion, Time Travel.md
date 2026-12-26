@@ -2699,7 +2699,7 @@ Uh-huh. Well, there was a little secession movement underway recently in Texas.
 Yeah. That wasn't much.
 
 [02:25:18] Art Bell:  
-Uh-huh. they've been signing petitions in Alaska for years now. Mm-hmm. I used to live there. I know.
+Uh-huh. They've been signing petitions in Alaska for years now. Mm-hmm. I used to live there. I know.
 
 [02:25:25] Wayne Green:  
 Yeah.
@@ -2798,7 +2798,7 @@ It will be fought tooth and nail.
 Next, next, caller?
 
 [02:28:50] Caller 6 (Richard):  
-Yeah, and I agree that people should exercise their political voices a lot louder and a lot more than they do. my thought on time travel is that time is a fluid, and we alter time as we go along. Nothing is written in stone, so time travel is theoretically possible. And if you go under the premise that we, with our ability to manipulate our technology, we will come up with a way to travel through time. Now, your question is, if time travel is possible, how come we don't see any time travelers?
+Yeah, and I agree that people should exercise their political voices a lot louder and a lot more than they do. My thought on time travel is that time is a fluid, and we alter time as we go along. Nothing is written in stone, so time travel is theoretically possible. And if you go under the premise that we, with our ability to manipulate our technology, we will come up with a way to travel through time. Now, your question is, if time travel is possible, how come we don't see any time travelers?
 
 [02:29:28] Art Bell:  
 That's it.
@@ -2864,7 +2864,7 @@ Well, it's too arid. I've heard various schemes as as you pointed out earlier, W
 Douglas has a wonderful book on that.
 
 [02:31:58] Art Bell:  
-Varying degrees of success with it. Yeah. and it does it does make some sense. But it seems.
+Varying degrees of success with it. Yeah. And it does it does make some sense. But it seems.
 
 [02:32:07] Wayne Green:  
 Had some success with hydrogen peroxide too. Not a lot.

@@ -929,7 +929,7 @@ Hi. This is Renee from Spokane, Washington.
 Hello, Renee. Hi,
 
 [01:19:45] Caller 4 (Renee):  
-Renee. Hi. I am. I have a concealed weapons permit, and I carry a Glock nine millimeter. if I'm driving through town at night and I come up to a red light and someone gets in my car and threatens rape, what what kind of rights do I have there as far as protecting myself with my gun?
+Renee. Hi. I am. I have a concealed weapons permit, and I carry a Glock nine millimeter. If I'm driving through town at night and I come up to a red light and someone gets in my car and threatens rape, what what kind of rights do I have there as far as protecting myself with my gun?
 
 [01:20:03] Art Bell:  
 Good question.
@@ -1175,7 +1175,7 @@ Specifically about different scenarios to show you this is what the jury's going
 All right, get get that out, and and after the bottom of the hour, we will give you an example. So stand by that for that, everybody. My guest is Alex Jason, and he'll be right back.
 
 [01:45:08] Art Bell:  
-Tell you something, folks. Great radio ain't made; it just happens. All right, back now to my guest, Alex Jason. And Alex, a lot of Canadians are listening right now. We're heard all over Canada, and they have a very, very different attitude about guns in Canada. And a lot of Canadians look down at the U.S. and they think of us as the wild, wild West, and they think we're out of our minds. People there don't have a lot of guns. and they think we should not have guns. And frankly, around the world, it's closing in. Gun confiscation in Australia. A lot of countries are moving away from ownership of guns. Is it going to be a battle that eventually is going to be lost for the gun owner citizen?
+Tell you something, folks. Great radio ain't made; it just happens. All right, back now to my guest, Alex Jason. And Alex, a lot of Canadians are listening right now. We're heard all over Canada, and they have a very, very different attitude about guns in Canada. And a lot of Canadians look down at the U.S. and they think of us as the wild, wild West, and they think we're out of our minds. People there don't have a lot of guns. And they think we should not have guns. And frankly, around the world, it's closing in. Gun confiscation in Australia. A lot of countries are moving away from ownership of guns. Is it going to be a battle that eventually is going to be lost for the gun owner citizen?
 
 [01:46:07] Alexander Jason:  
 Oh gosh, Art, it's a big question. I don't know. I'm just like you. I'm sort of an observer, hoping for the best, and believing that we should have the right to defend ourselves and to have weapons that responsible citizens should be. So I don't know. I just I hope we can continue.
@@ -1202,7 +1202,7 @@ Hi. This is Kevin in Nashville.
 Hi, Kevin.
 
 [01:47:08] Caller 7 (Kevin):  
-Well, I'm really enjoying the show tonight. Your guest has given us a lot of really good information and advice. and I agree with just about everything you said tonight, excluding the issue of velocity.
+Well, I'm really enjoying the show tonight. Your guest has given us a lot of really good information and advice. And I agree with just about everything you said tonight, excluding the issue of velocity.
 
 [01:47:22] Art Bell:  
 All right, and this would come up, of course.
@@ -1312,7 +1312,7 @@ If you're going to have to draw and fire quickly, the second shot is to ensure t
 You get one end where it's supposed to go because the first one may not go where it's supposed
 
 [01:55:11] Alexander Jason:  
-Go. Well, sure, but I think you should continue to shoot. Well, give an example. As a police woman responded to a dispute at a house, and she drove up there, and a guy came on the porch and shot her in the chest. and she had a vest on. The vest stopped the bullet. She shot back and waited. She fired twice and waited because she did her thing. Fired twice and waited, and the guy took the time while she was waiting to raise his gun up and shoot her again before he died. Killed her.
+Go. Well, sure, but I think you should continue to shoot. Well, give an example. As a police woman responded to a dispute at a house, and she drove up there, and a guy came on the porch and shot her in the chest. And she had a vest on. The vest stopped the bullet. She shot back and waited. She fired twice and waited because she did her thing. Fired twice and waited, and the guy took the time while she was waiting to raise his gun up and shoot her again before he died. Killed her.
 
 [01:55:39] Caller 8:  
 We tell him two rounds center mass, then the pelvic girdle, and then the last shot

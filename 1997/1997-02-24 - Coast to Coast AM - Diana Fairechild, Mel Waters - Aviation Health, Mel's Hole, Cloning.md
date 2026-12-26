@@ -1110,7 +1110,7 @@ The human touch, in other words.
 Yes.
 
 [01:15:32] Art Bell:  
-All right. one more west of the Rockies. You're on the air with Diana Fairechild. Where are you, please?
+All right. One more west of the Rockies. You're on the air with Diana Fairechild. Where are you, please?
 
 [01:15:38] Caller 7 (Daryl):  
 Hi, this is Daryl in San Clemente.
@@ -2904,7 +2904,7 @@ Yeah.
 The way I would see it, there's basically two options he has. One, he can play the fool in shining armor, surround himself with media, and go up against the government. Or two, I've always had a saying that I'm a pacifist due to cowardice. You know, he can take as much as he can get, change his name, and run like the coward he truly is. You know.
 
 [02:52:59] Art Bell:  
-Oh, I, I, I don't think that's fair. You know, look, you if you're if you were facing, you know, it's easy to sit there at a distance whether Mel's story is true or not. you know, faced with what he said he faces, I, I think you, you armchair generals out there taking unfair shots. If it was you and they were going to accuse you of having a drug lab? I think I don't think you'd be so brave then yourself, would you?
+Oh, I, I, I don't think that's fair. You know, look, you if you're if you were facing, you know, it's easy to sit there at a distance whether Mel's story is true or not. You know, faced with what he said he faces, I, I think you, you armchair generals out there taking unfair shots. If it was you and they were going to accuse you of having a drug lab? I think I don't think you'd be so brave then yourself, would you?
 
 [02:53:27] Caller 26 (Frog):  
 Oh no, if it was me, I'd take the money and I'd get out because ain't no way I'd go up against the government.

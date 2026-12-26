@@ -4144,7 +4144,7 @@ I know.
 Pretty much the you know at this, and then the cat became you know just totally gentle. Got to where you could pet it, but from to this day it's been a year and a half, and that cat gets right up in his chair, sits there. Doesn't let anybody near that chair.
 
 [02:42:52] Art Bell:  
-I'm I hear you, and I believe you also. No need to ask. My cat Comet is probably a little mentally damaged. He's my wild cat, and I think that he was out in the wild, starving so long that he was mentally damaged. And so it has been a several year process now of bringing him back, and he is to the point now where I can do anything I want with him. He's sort of my cat, but and my wife, but mainly me. I mean, I used to go in there armored, you know, to pet him. some story. I'll tell it again someday. Anyway, he's my cat, and really nobody else's. He has no truck with strangers. Think they'd put it that way down in Texas. West of the Rockies, you're on the air. Hello.
+I'm I hear you, and I believe you also. No need to ask. My cat Comet is probably a little mentally damaged. He's my wild cat, and I think that he was out in the wild, starving so long that he was mentally damaged. And so it has been a several year process now of bringing him back, and he is to the point now where I can do anything I want with him. He's sort of my cat, but and my wife, but mainly me. I mean, I used to go in there armored, you know, to pet him. Some story. I'll tell it again someday. Anyway, he's my cat, and really nobody else's. He has no truck with strangers. Think they'd put it that way down in Texas. West of the Rockies, you're on the air. Hello.
 
 [02:43:51] Caller 86 (Gino):  
 Yeah, I got a truth or trash story.

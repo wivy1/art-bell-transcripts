@@ -466,10 +466,10 @@ I already did. I gave him a call last Tuesday, matter of fact.
 Excellent. Thank you.
 
 [00:44:45] Caller 7 (Bruce):  
-That's all I want to let you know. keep up the good work, and looking forward to getting on another station down here.
+That's all I want to let you know. Keep up the good work, and looking forward to getting on another station down here.
 
 [00:44:50] Art Bell:  
-All right, my friend. Thank you. It's coming in the next few days. we don't know who it'll be just yet. It'll be one of them down there. That's for sure. This is interesting too, and I thought I would get it out to you, just because it makes you think. If we could shrink the Earth's population to a village of precisely 100 people, now think about that for a moment. Shrink the entire Earth's population to a village of 100 people, with all existing human ratios remaining the same, the village, Hillary's no doubt, would look like this. There'd be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. That's it. 57 Asians, 21 Europeans, 14 from the West, and eight Africans. 51 would be female, 49 male. 70 would be non-white, 30 would be white. 70 would be non-Christian, 30 would be Christian. 50% of the entire world's wealth would be in the hands of six people, and all six would be citizens of the USA. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer from malnutrition. One would be near death. One would be near birth. Only one would have a college education. No one would own a computer. Wow. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. I thought that was priceless, and I want to thank Jerry, who's a good friend of mine, for sending it along. Thank you, Jerry. First-time caller line, you're on the air.
+All right, my friend. Thank you. It's coming in the next few days. We don't know who it'll be just yet. It'll be one of them down there. That's for sure. This is interesting too, and I thought I would get it out to you, just because it makes you think. If we could shrink the Earth's population to a village of precisely 100 people, now think about that for a moment. Shrink the entire Earth's population to a village of 100 people, with all existing human ratios remaining the same, the village, Hillary's no doubt, would look like this. There'd be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. That's it. 57 Asians, 21 Europeans, 14 from the West, and eight Africans. 51 would be female, 49 male. 70 would be non-white, 30 would be white. 70 would be non-Christian, 30 would be Christian. 50% of the entire world's wealth would be in the hands of six people, and all six would be citizens of the USA. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer from malnutrition. One would be near death. One would be near birth. Only one would have a college education. No one would own a computer. Wow. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. I thought that was priceless, and I want to thank Jerry, who's a good friend of mine, for sending it along. Thank you, Jerry. First-time caller line, you're on the air.
 
 [00:46:43] Caller 8 (Chuck):  
 Yeah, sorry.
@@ -2055,7 +2055,7 @@ Because
 You are.
 
 [02:03:11] Art Bell:  
-Well, you're sweet. Thank you, dear. Good night. All right, good night. That is our ten. We call her a 10 for a good reason. Boy, that just sets your mind buzzing. An anti gravity bed. Just imagine the applications. Many of which I wouldn't even discuss on this radio show for an anti gravity bed. Nothing that would, of course, completely remove gravity, but anything that would take, say, 75% of the gravity away. The applications for that are totally mind boggling. An anti gravity bed. Oh man. the next billionaire. That's who you'd have. Billion dollars, you'd make a billion easy. We'll be right back.
+Well, you're sweet. Thank you, dear. Good night. All right, good night. That is our ten. We call her a 10 for a good reason. Boy, that just sets your mind buzzing. An anti gravity bed. Just imagine the applications. Many of which I wouldn't even discuss on this radio show for an anti gravity bed. Nothing that would, of course, completely remove gravity, but anything that would take, say, 75% of the gravity away. The applications for that are totally mind boggling. An anti gravity bed. Oh man. The next billionaire. That's who you'd have. Billion dollars, you'd make a billion easy. We'll be right back.
 
 [02:05:09] Art Bell:  
 Figure you need a little adrenaline. Just about this time of the morning, they do it. Pointer Sisters. You know how I like them. Good morning, everybody, and welcome back to Coast to Coast AM. I'm Art Bell, and I've got a word here about aliens in Vermont. It's a follow-up fax to that phone call of just a little while ago about the whole sky there.
@@ -3037,7 +3037,7 @@ Good. This is Brian. I'm calling from Los Angeles.
 Yes, Brian.
 
 [02:46:16] Caller 36 (Brian):  
-Got a question for you. it was probably about six weeks ago on your show. someone had mentioned. You had someone on. I can't remember who the guest was. That there was another incident. It was either shortly before or shortly after the TWA 800 flight that a private jet had had been shot down. Also,
+Got a question for you. It was probably about six weeks ago on your show. someone had mentioned. You had someone on. I can't remember who the guest was. That there was another incident. It was either shortly before or shortly after the TWA 800 flight that a private jet had had been shot down. Also,
 
 [02:46:41] Art Bell:  
 That was Richard C. Hoagland, and he came back later and documented that. Indeed, it is true.

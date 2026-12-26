@@ -290,7 +290,7 @@ In their own time and when it pleases them. And frankly, I'm not sure we're read
 If we face a crisis, Jim, environmental or otherwise, do you think they would step in?
 
 [00:40:30] Jim Marrs:  
-No, I really don't. But I know I think the people, and I think maybe I don't know if the Heaven's Gate group fell into this bunch or not. there's a lot of people out there who kind of are secretly and sometimes not so secretly thinking that our space brothers are going to land and save our bacon here. You know, and I'm here to tell you, I don't think that's going to happen.
+No, I really don't. But I know I think the people, and I think maybe I don't know if the Heaven's Gate group fell into this bunch or not. There's a lot of people out there who kind of are secretly and sometimes not so secretly thinking that our space brothers are going to land and save our bacon here. You know, and I'm here to tell you, I don't think that's going to happen.
 
 [00:40:53] Art Bell:  
 Okay, I don't either.
@@ -2099,7 +2099,7 @@ Right?
 And if that's true, that means that time travelers could be anywhere throughout history, past, present, and future.
 
 [03:07:46] Art Bell:  
-Well, they could be, but thank you, Pete. There's no evidence yet of time travelers that I know of. Now, you know, I could make an appeal. Wonder if I had to do that. Are there any time travelers out there? Are there any of you who would admit to being here from another time? That's really a good idea. You know how I devote different lines to things from time to time. How about a time line? timeline, a special line opened just for time travelers. God, that's a good idea. I'm going to. I think I'm going to do that tomorrow night. I think I'm going to have open lines tomorrow night. I'm not sure just yet, and we may have a surprise toward the end of the week. At the end of the week, I'm not sure. A timeline. east of the Rockies, you're on the air. Hi.
+Well, they could be, but thank you, Pete. There's no evidence yet of time travelers that I know of. Now, you know, I could make an appeal. Wonder if I had to do that. Are there any time travelers out there? Are there any of you who would admit to being here from another time? That's really a good idea. You know how I devote different lines to things from time to time. How about a time line? Timeline, a special line opened just for time travelers. God, that's a good idea. I'm going to. I think I'm going to do that tomorrow night. I think I'm going to have open lines tomorrow night. I'm not sure just yet, and we may have a surprise toward the end of the week. At the end of the week, I'm not sure. A timeline. East of the Rockies, you're on the air. Hi.
 
 [03:08:49] Caller 19 (Jim):  
 Hey, good morning, Mr. Bell.

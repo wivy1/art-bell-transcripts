@@ -2401,7 +2401,7 @@ Yeah, and you never brought up any arguments against it.
 Yes, we did.
 
 [03:17:27] Caller 29:  
-And you know, you got another one. This Hogan, he comes on your show, and he says, "Yeah," and there's and there's buildings up on the moon too, and of course they're glass, so you can't see them. and then there's buildings up on Mars, and now we got buildings up on the moon of Mars. But how about him addressing the 25 points brought out on this book?
+And you know, you got another one. This Hogan, he comes on your show, and he says, "Yeah," and there's and there's buildings up on the moon too, and of course they're glass, so you can't see them. And then there's buildings up on Mars, and now we got buildings up on the moon of Mars. But how about him addressing the 25 points brought out on this book?
 
 [03:17:51] Art Bell:  
 Oh, you mean Wayne Green's

@@ -362,7 +362,7 @@ Because the first sock is green.
 Right.
 
 [00:24:39] Michio Kaku:  
-This means that even though you know something on the planet Earth, that is the laser beam is pointing up. this means that 20 light years away, you now know that beam is pointing down. Okay, but it doesn't mean that you can send information, usable information, like Morse code or the Wall Street Journal, or you know, if you could do it this way, you could actually have a time machine this way.
+This means that even though you know something on the planet Earth, that is the laser beam is pointing up. This means that 20 light years away, you now know that beam is pointing down. Okay, but it doesn't mean that you can send information, usable information, like Morse code or the Wall Street Journal, or you know, if you could do it this way, you could actually have a time machine this way.
 
 [00:25:00] Art Bell:  
 All right. Yeah.
@@ -1461,7 +1461,7 @@ That's all right. What is your question?
 I would think the ideal person for that would be Stephen Hawking.
 
 [01:35:11] Art Bell:  
-Oh. Oh well, yes, indeed, Doctor. he makes a good point. In other words, I would imagine that once that technology would become available, the very few incredible brains like we have-right? We have so few, and that's a good question unto itself, really. We have Stephen Hawking, we had Einstein, we have you, and we have a few others, but they're the numbers are awfully small. Are we evolving, continuing to evolve as a human race, and why do we have so few Einsteins?
+Oh. Oh well, yes, indeed, Doctor. He makes a good point. In other words, I would imagine that once that technology would become available, the very few incredible brains like we have-right? We have so few, and that's a good question unto itself, really. We have Stephen Hawking, we had Einstein, we have you, and we have a few others, but they're the numbers are awfully small. Are we evolving, continuing to evolve as a human race, and why do we have so few Einsteins?
 
 [01:35:50] Michio Kaku:  
 Well, the human race as a race is probably not evolving at all anymore. Anyone can have children. Anyone can go across continents with an airplane. There are no more bottlenecks like Australia that would accelerate evolution. So our evolution has pretty much been stopped. What you see is what you're going to get a hundred years from now, unless we tinker with our genes. Okay. However, if you take a look at Einstein's brain, which has been preserved, as you know, and scientists are now beginning to look at it very carefully, we find that there are anomalies in Einstein's brain. There was one part of the brain that deals with abstract thoughts, visualizations of abstract things like equations and things. Right. That was highly developed in Einstein's brain. Now, of course, it's difficult to you know make sense out of this information. But one part of Einstein's brain that dealt with very abstract thought, the kind of thinking that you need for equations and things, it's very developed in Einstein's brain, and the question is, was he born that way, or can you make yourself become like that? I'm of the opinion that you can develop it yourself.
@@ -1512,7 +1512,7 @@ Would do it to monitor us.
 Have you heard about this recent story about this incredible gigawatt transmission from a very very specific place on the north pole of Jupiter? X rays, massive massive gigawatts of X rays that about every 45 minutes issue a burst.
 
 [01:41:00] Michio Kaku:  
-Mm hmm. Well, I haven't heard about that. However, Jupiter is an enormous emitter of electromagnetic radiation. Oh yeah. It just staggers the imagination how much radiation comes out of Jupiter. Our space probes were practically blinded when they got close to Jupiter, so we have to be very careful. but it's so far the radiation that we've observed is not necessarily consistent with any pattern. You're suggesting that there's some kind of pattern here.
+Mm hmm. Well, I haven't heard about that. However, Jupiter is an enormous emitter of electromagnetic radiation. Oh yeah. It just staggers the imagination how much radiation comes out of Jupiter. Our space probes were practically blinded when they got close to Jupiter, so we have to be very careful. But it's so far the radiation that we've observed is not necessarily consistent with any pattern. You're suggesting that there's some kind of pattern here.
 
 [01:41:24] Art Bell:  
 Well, the scientists who just took another look at it apparently they saw this back in the 70s and sort of just passed by it and came back and took another look at it here recently, and they were using words like beacon, and they mentioned E.T. Really interesting.

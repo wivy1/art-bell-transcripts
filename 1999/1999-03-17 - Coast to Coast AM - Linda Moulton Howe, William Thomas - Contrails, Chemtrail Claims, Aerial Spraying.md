@@ -1501,7 +1501,7 @@ Ah, I wouldn't have the slightest idea.
 I wouldn't want to have a slightest idea, but that kind of story makes me nervous.
 
 [03:02:09] Art Bell:  
-Boy, this-you know-I'm on this website, and it is just full of contrails, contrail evidence all over the nation. Holy moly! And I guess it has-I'm looking here carefully. Pictures. Let's see. It says, and this just in: Again, for those of you who are keeping track or score of the contrail sprayings, here's an update. Today, March 11th, the skies over West Asheville were once again completely full of contrails. there were far too many for me to count, but I had fun photographing them from all angles. I must say that today there was a kind of artistic flair in the way they were being sprayed. The photos of today's spraying are going to be great. I can just feel it. Great. All right, Wildcard Line, you're on the air with William Thomas. Hello.
+Boy, this-you know-I'm on this website, and it is just full of contrails, contrail evidence all over the nation. Holy moly! And I guess it has-I'm looking here carefully. Pictures. Let's see. It says, and this just in: Again, for those of you who are keeping track or score of the contrail sprayings, here's an update. Today, March 11th, the skies over West Asheville were once again completely full of contrails. There were far too many for me to count, but I had fun photographing them from all angles. I must say that today there was a kind of artistic flair in the way they were being sprayed. The photos of today's spraying are going to be great. I can just feel it. Great. All right, Wildcard Line, you're on the air with William Thomas. Hello.
 
 [03:03:08] Caller 8 (Dan):  
 Yeah. Hello, Art. This is Dan in Virginia.
@@ -1756,7 +1756,7 @@ Maybe this is a good time of any to work on Experiment Number Eight. Maybe God c
 I don't even. But I don't even know what the hell we're dealing with. I you know I'm scared to death of that stuff as you know and I don't even know what we're dealing with here.
 
 [03:19:45] Caller 12:  
-I have a few comments. my neighbors and I've noticed a lot of people around here have been getting the sickness, and it just don't go. It comes back, goes away, comes back, and it's bad. I purposely tried to expose myself, and I did. These sick people, and I would wouldn't get it. So I figured a flu I can catch it. Another thing, I seen small fighter jet flying over a school, and he took a sharp left and out the wingtips. I don't know if they do it. I seen the sprays, and be careful, Art. Watch it don't poison your mail on you. That'd be the next thing. But
+I have a few comments. My neighbors and I've noticed a lot of people around here have been getting the sickness, and it just don't go. It comes back, goes away, comes back, and it's bad. I purposely tried to expose myself, and I did. These sick people, and I would wouldn't get it. So I figured a flu I can catch it. Another thing, I seen small fighter jet flying over a school, and he took a sharp left and out the wingtips. I don't know if they do it. I seen the sprays, and be careful, Art. Watch it don't poison your mail on you. That'd be the next thing. But
 
 [03:20:27] Art Bell:  
 Oh, listen, we've opened up envelopes that are said to have Anthrax in it, you know. We've had all kinds of nasty little surprises here. Our mail, our mail is monitored, and the FBI is involved.

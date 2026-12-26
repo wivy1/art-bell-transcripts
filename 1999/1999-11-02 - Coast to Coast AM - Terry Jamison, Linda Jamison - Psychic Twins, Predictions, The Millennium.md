@@ -491,7 +491,7 @@ Well,
 Listen, glad you had a good time, and thanks.
 
 [00:42:28] Art Bell:  
-Okay, you bet. Take care. We are presently dubbing from eight millimeter to VHS, and when I get the VHS dubbed here shortly, I'll probably put it up on streaming video for you to see. and you can see what we saw, at least a great deal of it at Mackinac. I had my camcorder going, so we'll probably put that up for you in a little bit. Coming up shortly, the Jamison twins, and they are psychic twins, and they're going to have some prophecy for us. And prophecy is something we're going to be doing a lot of as we head toward the two thousand year mark. Two thousand years, can you imagine that? Anyway, that's coming up next from the High Desert. I'm Art Bell. This is Coast to Coast AM.
+Okay, you bet. Take care. We are presently dubbing from eight millimeter to VHS, and when I get the VHS dubbed here shortly, I'll probably put it up on streaming video for you to see. And you can see what we saw, at least a great deal of it at Mackinac. I had my camcorder going, so we'll probably put that up for you in a little bit. Coming up shortly, the Jamison twins, and they are psychic twins, and they're going to have some prophecy for us. And prophecy is something we're going to be doing a lot of as we head toward the two thousand year mark. Two thousand years, can you imagine that? Anyway, that's coming up next from the High Desert. I'm Art Bell. This is Coast to Coast AM.
 
 [00:45:24] Art Bell:  
 Good morning, everybody. We continue to play oldies, music of this recent music that is relatively of this millennium. As we prepare to turn the clock toward two thousand, this is already November. Can you believe it? Well, we've got a likely pair coming up for the millennium. They actually call themselves the Millennium Twins. They are the Jamison Twins, and they are known the world over as the Psychic Twins. They're also accomplished painters, comedians, singers, songwriters, producers, designers, models.
@@ -908,7 +908,7 @@ Yes, exactly. They're spirit beings on the astral plane.
 Boy, that would be that would complicate things severely.
 
 [01:14:39] Unknown Speaker 7:  
-Well, think of it this way, Art. You could have a communication with a murder victim, say, alive in the third astral plane, who will be able to give testimony against their killers through this technology, tape recorders and instruments. Yes, that receive a direct transmission from spirit beings. so the whole judicial process would have to change. Consequently,
+Well, think of it this way, Art. You could have a communication with a murder victim, say, alive in the third astral plane, who will be able to give testimony against their killers through this technology, tape recorders and instruments. Yes, that receive a direct transmission from spirit beings. So the whole judicial process would have to change. Consequently,
 
 [01:15:04] Art Bell:  
 Boy, it sure would. You know, it would be a long time before such a thing would be admitted to the courts. But
@@ -932,7 +932,7 @@ The dead.
 Well,
 
 [01:15:44] Art Bell:  
-That's right. and your dead partner might not be real wild about you flying around in your new little sports car from the insurance money and meeting some new guy.
+That's right. And your dead partner might not be real wild about you flying around in your new little sports car from the insurance money and meeting some new guy.
 
 [01:15:54] Unknown Speaker 7:  
 Right. Exactly.
@@ -1067,7 +1067,7 @@ Well, it's pretty clear around 2004, 2005 at the latest.
 Yeah.
 
 [01:21:38] Unknown Speaker 7:  
-And actually, astrology does support this in some of my research. so it's very likely. Now, prophecy is a prediction of events based on the present, and it's not really a fixed thing. In other words, we do have free will; we can change our destiny. We totally believe this. I have
+And actually, astrology does support this in some of my research. So it's very likely. Now, prophecy is a prediction of events based on the present, and it's not really a fixed thing. In other words, we do have free will; we can change our destiny. We totally believe this. I have
 
 [01:22:02] Art Bell:  
 I have interviewed many many prophets, ladies, and some of the best: Gordon Michael Scallion and Lori Toye, and a lot of the very best out there. And they all say the same thing: that prophecy is not fixed in stone; that it can change. But as you get closer to an event, it begins to get locked into stone. As you get very close to the event, you believe that's true.
@@ -1367,7 +1367,7 @@ Let me ask.
 Any problems or just conflicts that might be coming up in the future that maybe someone really shouldn't be going there?
 
 [01:38:34] Unknown Speaker 23:  
-Okay. next year I would avoid going there around February, February March. Yeah. I'm. I'm not really feeling strong feelings about Korea right now. Sorry, I can't be more specific than that. I don't see a big breakdown in the communist leadership structure for a while.
+Okay. Next year I would avoid going there around February, February March. Yeah. I'm. I'm not really feeling strong feelings about Korea right now. Sorry, I can't be more specific than that. I don't see a big breakdown in the communist leadership structure for a while.
 
 [01:39:03] Art Bell:  
 Okay.
@@ -1783,7 +1783,7 @@ Do you know what the tenth planet is, ladies?
 I don't actually.
 
 [01:56:12] Art Bell:  
-It's Sitchin's work. he thinks that the human race originated from the visitation of an alien race that lived on a planet that returns every how how many years, sir? Three thousand six hundred. Thirty-six hundred years. Yes. Anything on that at all?
+It's Sitchin's work. He thinks that the human race originated from the visitation of an alien race that lived on a planet that returns every how how many years, sir? Three thousand six hundred. Thirty-six hundred years. Yes. Anything on that at all?
 
 [01:56:33] Caller 20 (Mike):  
 I don't. I don't see that returning at all. Do you, Linda?
@@ -2534,7 +2534,7 @@ Okay.
 Well, I have a couple of friends. I've actually three old friends who just recently got really heavily involved in this group. It's basically I don't know if you know what it is. It's an offshoot of what was the Human Potential Movement in the '70s. It was big in the '70s, '80s. Mmm. Groups like I don't know if I should name anything.
 
 [02:24:20] Art Bell:  
-Well. probably not. Probably not.
+Well. Probably not. Probably not.
 
 [02:24:24] Caller 33 (Joe):  
 No.
@@ -2765,7 +2765,7 @@ Paul from Wisconsin.
 Yes. I unfortunately do not have internet, and I was wondering if you could tell me what supposedly is going to happen on November seventh, to the best of your knowledge.
 
 [02:32:52] Art Bell:  
-All I can tell you is that there is a big rumor that something is going to fall from the sky. three somethings actually, will fall from the sky on November 7th. But as far as I know, it is only that, a rumor.
+All I can tell you is that there is a big rumor that something is going to fall from the sky. Three somethings actually, will fall from the sky on November 7th. But as far as I know, it is only that, a rumor.
 
 [02:33:08] Caller 37 (Paul):  
 All right. Okay.

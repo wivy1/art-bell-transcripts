@@ -123,7 +123,7 @@ Right been on the show before, but just about to enter really into the last part
 [00:18:04] Art Bell:  
 Although she's got a lot open about it, yeah, she's in New Hampshire right now. She's a Democrat. She's going to-I guess she's staying up awfully late to be on the air with us right now. She's an educator. She was an elementary school teacher, a reading specialist, and owner-operator of four daycare centers. As a university professor, she taught both graduate and undergraduate classes. Dr. Harder currently travels the world lecturing on a variety of topics ranging all the way from business, education, political activism, personal and spiritual growth.
 
-She has a bachelor's and master's degree from Indiana University and a PhD in education from Indiana State University. she's a businesswoman, an author. She is a mother as well. She has two daughters, Carrie Anne, twenty-four, and Stacy Elizabeth, twenty. And here she is from New Hampshire, Dr. Harder. Welcome to welcome back to the program.
+She has a bachelor's and master's degree from Indiana University and a PhD in education from Indiana State University. She's a businesswoman, an author. She is a mother as well. She has two daughters, Carrie Anne, twenty-four, and Stacy Elizabeth, twenty. And here she is from New Hampshire, Dr. Harder. Welcome to welcome back to the program.
 
 [00:19:02] Heather Anne Harder:  
 Thank you. It's a joy to be with you again.
@@ -298,7 +298,7 @@ That's right.
 Something took place that caused the man to be quiet.
 
 [00:33:31] Art Bell:  
-Yeah, that sit down that I was talking about a little while ago. Hold on, everybody, stay right where you are. We'll take a break here at the top of the hour, and then we'll continue with Dr. Heather Anne Harder, who is a Democrat, running for the presidency. Very, very interesting woman. I've interviewed her before. And those eyes can read license plates and the part in your hair. That's another issue. Privacy. privacy. Also Stephen Bassett, America's only UFO lobbyist. I'm Art Bell, and this is
+Yeah, that sit down that I was talking about a little while ago. Hold on, everybody, stay right where you are. We'll take a break here at the top of the hour, and then we'll continue with Dr. Heather Anne Harder, who is a Democrat, running for the presidency. Very, very interesting woman. I've interviewed her before. And those eyes can read license plates and the part in your hair. That's another issue. Privacy. Privacy. Also Stephen Bassett, America's only UFO lobbyist. I'm Art Bell, and this is
 
 [00:34:30] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -342,7 +342,7 @@ Are you asking me, or
 I'm asking anybody who wants to answer.
 
 [00:39:39] Stephen Bassett:  
-Well, I'll say this: that they they can do anything they want. The point is they will do it in front of the American people. the House and the Senate, the presidency have had a free ride on this for 40 years. They've never even had to go on record. The public has not even been in position to really ask them questions. They've had to say nothing on the subject. Let's hear what they have to say. And if it's to make a joke out of it, then that's what they do. But I think you know, and I know, there's a lot of people in this country that will not be happy about candidates for office trying to blow this off because we're far beyond that point. And I invite Dr. Harder to comment what she thinks would happen.
+Well, I'll say this: that they they can do anything they want. The point is they will do it in front of the American people. The House and the Senate, the presidency have had a free ride on this for 40 years. They've never even had to go on record. The public has not even been in position to really ask them questions. They've had to say nothing on the subject. Let's hear what they have to say. And if it's to make a joke out of it, then that's what they do. But I think you know, and I know, there's a lot of people in this country that will not be happy about candidates for office trying to blow this off because we're far beyond that point. And I invite Dr. Harder to comment what she thinks would happen.
 
 [00:40:15] Heather Anne Harder:  
 Well, first of all, I don't think they'd have the nerve to do this because they've done polls already that show more people in this country believe in the existence of UFOs than believe that they'll ever see a Social Security check. I think the media does the blowing off for them and tries to discount and make the issue go away. The candidates are very mute on the topic because they don't want to alienate any voters. But the Democratic Party is the party of the people. What's happened over time is the party is only representing such a very very small percentage of the people. Most of the people out there don't use their political voice at any level. We need to get those people back engaged in the political system, and then what happens is the elected officials then have to address all people. It is our we have removed ourselves from the political system and thus given our power by proxy to a very very small percentage of the people to represent us.
@@ -1346,7 +1346,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:07:54] Art Bell:  
 All right, we're going to finish up what Richard is dropping on us about the Polar Lander, the lost Polar Lander, or is it the found Polar Lander? We don't know yet, I guess.
 
-And then he has graciously consented to stick around and take phone calls if you want to ask Richard C. Hoagland a question. We're going to get to that shortly. so stay right where you are. Richard C. Hoagland. Richard, Okay, so we've got the Mars, the Mars Lander spacecraft that was was declared lost officially by NASA on January seventeenth.
+And then he has graciously consented to stick around and take phone calls if you want to ask Richard C. Hoagland a question. We're going to get to that shortly. So stay right where you are. Richard C. Hoagland. Richard, Okay, so we've got the Mars, the Mars Lander spacecraft that was was declared lost officially by NASA on January seventeenth.
 
 [02:08:35] Art Bell:  
 Now, now we have a private company that thinks it's received signals.
@@ -1478,7 +1478,7 @@ Which means all the official effort, all the honest guys looking for the lander,
 Yeah.
 
 [02:14:05] Richard C. Hoagland:  
-Our model is that what they were hearing was a faint echo bounced off the Martian ionosphere around the curvature of Mars from the other side over the horizon. and yes, it would be a muffled signal, exactly like it was buried underground.
+Our model is that what they were hearing was a faint echo bounced off the Martian ionosphere around the curvature of Mars from the other side over the horizon. And yes, it would be a muffled signal, exactly like it was buried underground.
 
 [02:14:27] Art Bell:  
 First of all, we don't know anything about how UHF would duct or propagate on Mars. So, your contention is at least reasonable that.
@@ -2242,7 +2242,7 @@ But you did under you do understand the symbology of that?
 Oh, absolutely, and that's why I'm very intrigued with our guy from Alberta who claims there's a bunch of shuttle astronauts doing our saloon numbers.
 
 [02:55:29] Caller 5 (Dave):  
-That's the point. and the second thing, and real quick, and I'm in them out, is that with this Jack Parsons, who was one of the founders and one of the key players in the Jet Propulsion Laboratory, which a lot of people still nickname that facility the Jack Parsons Laboratory JPL.
+That's the point. And the second thing, and real quick, and I'm in them out, is that with this Jack Parsons, who was one of the founders and one of the key players in the Jet Propulsion Laboratory, which a lot of people still nickname that facility the Jack Parsons Laboratory JPL.
 
 [02:55:47] Richard C. Hoagland:  
 Absolutely.

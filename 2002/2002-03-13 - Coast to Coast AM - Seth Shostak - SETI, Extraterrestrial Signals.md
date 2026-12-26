@@ -34,7 +34,7 @@ Salt Lake City.
 [00:26:36] Caller 1 (Michelle):  
 Okay. Yeah.
 
-This is Michelle. the other night you had mentioned something about the Pentagon and the airplane and everything. And the other night I saw a blurb about it on the news. I think it was with Dan Rather, one of the evening shows.
+This is Michelle. The other night you had mentioned something about the Pentagon and the airplane and everything. And the other night I saw a blurb about it on the news. I think it was with Dan Rather, one of the evening shows.
 
 [00:26:47] Art Bell:  
 Yes.
@@ -321,7 +321,7 @@ And it's kind of like the Douglas Adams books. It's kind of like learning how to
 Well, that's what another caller said. That's right. What I find interesting about this, and this really is hard science, and that is that if you were given wings, all laughter and joking aside, they say that you would begin to develop neural pathways to your wings, meaning that eventually, you could perhaps even manipulate your wings. You'd have to have wing therapy, I'm sure, in which you would slowly move the feather or something. I don't really. Actually, I guess you wouldn't have feathers. You'd have flaps, fat flaps. There we go again. Wildcard line, you're on the air. Hello.
 
 [00:37:07] Caller 6:  
-Oh hi. how are you doing, Art?
+Oh hi. How are you doing, Art?
 
 [00:37:08] Art Bell:  
 I'm doing okay, sir. Where are you?
@@ -1218,7 +1218,7 @@ How how often how often do you get it? We're going off cry.
 Well, if we had that second antenna going, it would only be every couple of days. But because we're working with just one antenna, I've got to tell you, it happens every couple of hours.
 
 [01:43:07] Art Bell:  
-Every couple of hours. Well, how are you? Let's say you go off and you come back, and the signal remains there without Jodrell Bank. then what?
+Every couple of hours. Well, how are you? Let's say you go off and you come back, and the signal remains there without Jodrell Bank. Then what?
 
 [01:43:21] Seth Shostak:  
 That's been a problem for us. We've had at least one signal where we move the telescope away, and the signal goes away, which is you know what you expect if it's really ET, and then you move the antenna back and it comes back and there it is again. You know, yes. All you can do is keep doing that. That's all you can do. If you have one antenna, you just keep going back and forth on the star, off the star, on the star, off the star.
@@ -1614,7 +1614,7 @@ Well, the telescope is proceeding apace. You know, it's a big engineering job, a
 How will that compare in gain, overall gain, to what you're using now?
 
 [02:16:17] Seth Shostak:  
-Well, in fact, it's smaller. It will be the equivalent of an antenna that's about the size of a football field. In other words, it's like 300 feet in diameter. Okay, and this telescope here is a thousand feet in diameter. so you know it will be less sensitive. But on the other hand,
+Well, in fact, it's smaller. It will be the equivalent of an antenna that's about the size of a football field. In other words, it's like 300 feet in diameter. Okay, and this telescope here is a thousand feet in diameter. So you know it will be less sensitive. But on the other hand,
 
 [02:16:35] Art Bell:  
 Yes,

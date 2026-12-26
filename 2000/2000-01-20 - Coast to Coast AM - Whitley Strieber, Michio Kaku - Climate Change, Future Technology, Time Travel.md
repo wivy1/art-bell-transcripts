@@ -58,7 +58,7 @@ That's right.
 So you know, a lot of people look back in history, like the old World's Fair, where they predicted the way things would be now, and it didn't come true. However, it seems like the predictions you're talking about now are already on the burner.
 
 [00:11:43] Michio Kaku:  
-That's right, because we have what is called Moore's Law, that every 18 months, computer power doubles, and by taking a calculator, you can calculate that by 2020, computer chips will cost a penny, which means that when you want to access the internet, you'll talk to your watch. your watch will be the portal to the internet, and your glasses will teleconference with your home office, even if you're at the beach. Okay, you're at the beach, and your glasses ring, so you pick up your glasses and say hello, and your boss says we have a mandatory meeting at the home office, and you say no problem, just download the conference in my glasses, and I will participate at the meeting.
+That's right, because we have what is called Moore's Law, that every 18 months, computer power doubles, and by taking a calculator, you can calculate that by 2020, computer chips will cost a penny, which means that when you want to access the internet, you'll talk to your watch. Your watch will be the portal to the internet, and your glasses will teleconference with your home office, even if you're at the beach. Okay, you're at the beach, and your glasses ring, so you pick up your glasses and say hello, and your boss says we have a mandatory meeting at the home office, and you say no problem, just download the conference in my glasses, and I will participate at the meeting.
 
 [00:12:23] Art Bell:  
 Is this a good thing?
@@ -562,7 +562,7 @@ That's what we dreamed about in the fifties and sixties, right? Today we've got 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:07] Art Bell:  
-It's more than a brave new world we're talking about, isn't it, Doctor Michio Kaku, Professor Kaku? he is my guest tonight. One of the best minds, really, in the country right now. A man who can break it down so you can understand it. We're talking about longevity. We'll get back to that in a moment. Once again, Professor Kaku and Professor, if this really does occur, if we can, for example, double or triple our lifespan, or even stop it and reverse it, is that a good thing?
+It's more than a brave new world we're talking about, isn't it, Doctor Michio Kaku, Professor Kaku? He is my guest tonight. One of the best minds, really, in the country right now. A man who can break it down so you can understand it. We're talking about longevity. We'll get back to that in a moment. Once again, Professor Kaku and Professor, if this really does occur, if we can, for example, double or triple our lifespan, or even stop it and reverse it, is that a good thing?
 
 [00:44:42] Michio Kaku:  
 Well, I think it's a good thing because I think the human potential can be fully realized. You realize that the population of Europe is collapsing right now. People just aren't having kids in Europe anymore. It takes 2.1 children to be have a constant population, and the birth rate in large parts of Europe are down to about 1.7, 1.5. But I think if people live longer, okay, they can have fewer children, live longer, and still have a stable population.
@@ -1138,7 +1138,7 @@ Right, right here.
 Listen, I want to give you an opportunity. I know you have any number of books. I have in front of me "Visions." I know you have Hyperspace. You have other books. If somebody were to begin, doctor, to read, you know, a first timer, what would you recommend they would read first of your works?
 
 [01:26:16] Michio Kaku:  
-Well, I would recommend that they read Visions because that takes us twenty, fifty, hundred years into the future, and then I would recommend Beyond Einstein and Hyperspace because then we're talking about going a few thousand years into the future when we have the ability to manipulate hyperspace, and of course that's far beyond anything that we could do at the present time. So I would first start with Visions because it starts with the year 2020, and then works its way up to 2100, and I've interviewed one hundred fifty of the world's top scientists for that book. That book is the most authoritative, the most scientifically valid understanding of the next century by 150 interviews with the scientists who are inventing the future. these are the people inventing the future in their laboratories, and this is their story presented in the book Visions. A thousand, of course, far beyond that.
+Well, I would recommend that they read Visions because that takes us twenty, fifty, hundred years into the future, and then I would recommend Beyond Einstein and Hyperspace because then we're talking about going a few thousand years into the future when we have the ability to manipulate hyperspace, and of course that's far beyond anything that we could do at the present time. So I would first start with Visions because it starts with the year 2020, and then works its way up to 2100, and I've interviewed one hundred fifty of the world's top scientists for that book. That book is the most authoritative, the most scientifically valid understanding of the next century by 150 interviews with the scientists who are inventing the future. These are the people inventing the future in their laboratories, and this is their story presented in the book Visions. A thousand, of course, far beyond that.
 
 [01:27:09] Art Bell:  
 A thousand scientists.
@@ -1177,7 +1177,7 @@ That's why we call it the first time caller.
 Well, the question I have is, Dr. Kaku was talking about computers becoming more advanced, and I'm an internet programmer myself. And people have always made the comment that as computers get more complex, the need for programmers are going to diminish. And I've always maintained the opposite that as computers get more complex, you're going to need programmers to deal with those complex systems. Say in 20 years, how does Dr. Kaku feel the role of programmers will fit into the scheme of things regarding computer advancements and development?
 
 [01:29:58] Michio Kaku:  
-Right, you're absolutely right. you know we can mass produce hardware. In fact, we'll be buying chips like we buy pork bellies. We'll be buying it by the ton. Chips will be as cheap as bubble gum wrappers and as ubiquitous as paper. However, you cannot mass produce the human brain. In order to create a software programmer, you have to give birth to one the old-fashioned way. Then have to change his diapers and send it to college. It takes twenty-five years to grow a software programmer.
+Right, you're absolutely right. You know we can mass produce hardware. In fact, we'll be buying chips like we buy pork bellies. We'll be buying it by the ton. Chips will be as cheap as bubble gum wrappers and as ubiquitous as paper. However, you cannot mass produce the human brain. In order to create a software programmer, you have to give birth to one the old-fashioned way. Then have to change his diapers and send it to college. It takes twenty-five years to grow a software programmer.
 
 [01:30:25] Caller 1 (Clay):  
 Oh yeah,
@@ -1249,7 +1249,7 @@ Right? And in the future, we'll gradually start to put some intelligence on the 
 That's not long.
 
 [01:37:53] Michio Kaku:  
-That's not long, right? So I think that again, in the twenty-first century, we'll gradually have the power of a god, but we're going to have to have the wisdom to exercise this power so that we don't mess with our genes too much, and that we don't invade people's privacy, but that we unleash people's initiatives and make them healthier, make them more vigorous, make them happier, more prosperous. that's the hope of the 21st century.
+That's not long, right? So I think that again, in the twenty-first century, we'll gradually have the power of a god, but we're going to have to have the wisdom to exercise this power so that we don't mess with our genes too much, and that we don't invade people's privacy, but that we unleash people's initiatives and make them healthier, make them more vigorous, make them happier, more prosperous. That's the hope of the 21st century.
 
 [01:38:16] Art Bell:  
 Well, why isn't part of that hope, for example, making people smarter? Well,

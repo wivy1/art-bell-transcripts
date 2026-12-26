@@ -1878,7 +1878,7 @@ Oh great! All right, here it comes. Stand by, everybody.
 Is anyone here? Does anyone want to talk to me?
 
 [02:09:14] Art Bell:  
-Ooh, that's awfully clear. very, very clear. There was blood.
+Ooh, that's awfully clear. Very, very clear. There was blood.
 
 [02:09:19] Brendan Cook:  
 And again, it's clear it's a kid.

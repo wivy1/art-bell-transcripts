@@ -1874,7 +1874,7 @@ Yeah, most people who've been in it don't. All right, please give it a try. Gene
 Okay.
 
 [02:18:30] Art Bell:  
-Thank you very very much. Oh, I'm sorry. I thought that was it. fascinating.
+Thank you very very much. Oh, I'm sorry. I thought that was it. Fascinating.
 
 You know that that fellow sounded serious to me, and his device sounded serious too. Hello, you're on Dark Matter.
 

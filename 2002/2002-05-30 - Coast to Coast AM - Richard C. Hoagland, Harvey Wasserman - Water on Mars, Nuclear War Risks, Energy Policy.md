@@ -26,7 +26,7 @@ Yesterday afternoon, which is the day before the press conference. The press con
 Right.
 
 [00:06:32] Richard C. Hoagland:  
-And I was preparing to have some reporters. You know, I still know a few in the networks to go over and ask some really important and interesting and exciting questions, as opposed to the dullard type questions we've been getting lately. so I was going to you know call my friends at ABC and some folks at CNN, and I wanted to make double sure that I had the times and the place and all that. So I went to the NASA website, and lo and behold, on the NASA TV schedule, the science update as they build it a week ago was gone.
+And I was preparing to have some reporters. You know, I still know a few in the networks to go over and ask some really important and interesting and exciting questions, as opposed to the dullard type questions we've been getting lately. So I was going to you know call my friends at ABC and some folks at CNN, and I wanted to make double sure that I had the times and the place and all that. So I went to the NASA website, and lo and behold, on the NASA TV schedule, the science update as they build it a week ago was gone.
 
 [00:07:03] Art Bell:  
 Gone.
@@ -619,7 +619,7 @@ Stories, and look, I remember I learned my journalism. You know that hat I wear 
 Well, it sure is. I, you know, I don't know what else to say. It's the whole thing. Because
 
 [00:32:59] Richard C. Hoagland:  
-It's real. it's not the way a reporter's supposed to operate. You're supposed to say.
+It's real. It's not the way a reporter's supposed to operate. You're supposed to say.
 
 [00:33:03] Art Bell:  
 Well, how how would the once great American press, the independent snarly pit bull press, get so co opted, Richard?

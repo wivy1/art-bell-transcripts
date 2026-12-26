@@ -30,7 +30,7 @@ I want to read this story again. I think a lot of people are scared to death ove
 
 Well, at a recent high school assembly, he threatened to cancel the April 23rd dance rather than let mixed racial couples attend. When one student with a white father and a black mother asked which race her date ought to be, she says the principal answered, quote, "Well, that's a problem. Your mom and dad made a mistake." End quote. Bad. Humphries later apologized for the ruling, which a school board member says stemmed from racial tension over interracial dating at that school. On Monday, this last, about 150 people crowded a school board hearing requested by the NAACP. A vote on whether to fire Humphries could come as soon as next week. So we're coming up on it.
 
-Should this man be fired, in your opinion, for what he said? And more interestingly, do you now have a problem with interracial dating and/or marriage? Had a couple of people comment on it yesterday, but I would like more. and I wonder if you would. How do you feel about it when you sit down and think about it? Does the prospect of interracial dating or marriage bother you? Do you think it is a good thing for society, or do you think the mixing is terrible? Poor idea. No matter what race, color, or creed you are, you may wish to comment on this.
+Should this man be fired, in your opinion, for what he said? And more interestingly, do you now have a problem with interracial dating and/or marriage? Had a couple of people comment on it yesterday, but I would like more. And I wonder if you would. How do you feel about it when you sit down and think about it? Does the prospect of interracial dating or marriage bother you? Do you think it is a good thing for society, or do you think the mixing is terrible? Poor idea. No matter what race, color, or creed you are, you may wish to comment on this.
 
 At any rate, there you've got it. Those are a few of the items that I thought you might want to comment on, and I'm going to get started earlier this morning than usual with your comment in this first hour. And as I have continued to tell you, and will tell you again, we're going to have Al Bielek here at midnight, or in about another 40 minutes or so, and I think you're going to find, as long as he is there, that it's going to be an absolutely fascinating interview. If you are interested at all in the prospects or the possibility of time travel, I'll tell you this is a show you don't want to miss.
 
@@ -1582,7 +1582,7 @@ It was retired in 1946, put into mothballs. 1951, President Truman took the Eldr
 Huh.
 
 [02:01:26] Al Bielek:  
-And that was the saga of the Eldridge. insofar as I am concerned, I remained in the Navy as a career officer, and for a number of years. A Neumann took me aside and says, " I don't know whether to believe your story or not."
+And that was the saga of the Eldridge. Insofar as I am concerned, I remained in the Navy as a career officer, and for a number of years. A Neumann took me aside and says, " I don't know whether to believe your story or not."
 
 And not very much of a problem. I'm going to build a little time machine here, and I'm going to send you back in the future, and you're going to bring proof back to me of what has happened, that your story is true. Now, unbeknownst to the Navy, because he worked at that time with the Institute, and the Navy was not directly funding the Institute and had no control over it.
 

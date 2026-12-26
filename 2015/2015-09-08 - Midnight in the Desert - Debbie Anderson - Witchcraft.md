@@ -215,7 +215,7 @@ Yeah, JC, huh? You're breaking up right now, actually, which is really weird. I 
 The person whom you are trying to reach is currently unavailable. Please leave a message after the beep.
 
 [00:18:43] Art Bell:  
-Whoa, that beep hurt. Hi there. You're going to get this a long time from now, Linda. I tried calling you and you weren't there, so I'm going to try your landline number. And I'm going to do that after we take a break. So if somebody would like to make a call right now, I think I'll take a call and see. See, that's what I get. So is this going to be my night? Ah, we'll try the call again. Really weird stuff. Really weird. you all heard that developing, and it just got scratchier and scratchier. Really weird stuff. So we're trying Linda again. I think what she's done probably is that she's gone to a landline. You know,
+Whoa, that beep hurt. Hi there. You're going to get this a long time from now, Linda. I tried calling you and you weren't there, so I'm going to try your landline number. And I'm going to do that after we take a break. So if somebody would like to make a call right now, I think I'll take a call and see. See, that's what I get. So is this going to be my night? Ah, we'll try the call again. Really weird stuff. Really weird. You all heard that developing, and it just got scratchier and scratchier. Really weird stuff. So we're trying Linda again. I think what she's done probably is that she's gone to a landline. You know,
 
 [00:19:34] Unknown Speaker 1 (recording):  
 The person whom you're trying to reach is currently unavailable.
@@ -629,7 +629,7 @@ And we try to do as best for her as we can. I don't think we should. We don't. W
 Okay, so I've got a lot of experience, Debbie, with groups, right? Groups like church groups, or oh, I don't know, baseball fans with you know kids playing softball and stuff, little league, internet groups, groups of all kinds, and and you know a coven is a group, and you're in a coven. Now, groups have this way of-I don't know-sort of deteriorating into political infighting, and I would imagine that that would be true even in a coven. Would I be right?
 
 [00:45:19] Debbie Anderson:  
-You would be absolutely right. That's why there-it's a very fluid nature of a coven. I know that Christian churches generally have a stable population. People come and go from covens, and there may be a core group that have learned to work together and work well, and can bring those energies up. and then there are people who come and go, and you know, are there for a couple of months or a couple of years, and and decide it's not for them.
+You would be absolutely right. That's why there-it's a very fluid nature of a coven. I know that Christian churches generally have a stable population. People come and go from covens, and there may be a core group that have learned to work together and work well, and can bring those energies up. And then there are people who come and go, and you know, are there for a couple of months or a couple of years, and and decide it's not for them.
 
 [00:45:56] Art Bell:  
 But I mean, there there are jealousies. There's egos involved, like any group, right?
@@ -1522,7 +1522,7 @@ Yes. Okay. I'm more of a Celtic witch mage, so different different traditions, d
 All right, sir.
 
 [01:37:15] Caller 10 (Brad):  
-I'm also been referred to as the snarky pagan. Do you find that using a bit of humor and yes, the ritual thing? And I want to get back to the ritual thing that you said, and I'm going to try and hurry this up, Art, because I've been in radio too. Doing ritual, setting the stage. Do you find that when you do, you know, ground cast call, call the circle, do the whole the ritual thing, it actually does build the intent? and you collect that magic, that energy work, collect it, focus it, and send it out to whomever or wherever your intent be.
+I'm also been referred to as the snarky pagan. Do you find that using a bit of humor and yes, the ritual thing? And I want to get back to the ritual thing that you said, and I'm going to try and hurry this up, Art, because I've been in radio too. Doing ritual, setting the stage. Do you find that when you do, you know, ground cast call, call the circle, do the whole the ritual thing, it actually does build the intent? And you collect that magic, that energy work, collect it, focus it, and send it out to whomever or wherever your intent be.
 
 [01:38:00] Art Bell:  
 All right, that's where we're going to have to hold it. Go ahead.

@@ -2150,7 +2150,7 @@ Disorder and I were talking about that earlier.
 Very discouraging. This is really discouraging. It doesn't. It just doesn't sound like a safe computer world out there at all.
 
 [02:19:13] Pete Shipley:  
-It actually is just as safe as the freeways. I mean, you get on the road, stay in your lane, don't cut people off, don't be stupid, make sure your brakes work. and basically keep your certs up to date too.
+It actually is just as safe as the freeways. I mean, you get on the road, stay in your lane, don't cut people off, don't be stupid, make sure your brakes work. And basically keep your certs up to date too.
 
 [02:19:25] Art Bell:  
 There was this officer in the military not long ago, who was gay, and I guess he was using some chat rooms on AOL, and somehow or another it all got out, and he had to leave the military service, or he ended up leaving the military service, or whatever.

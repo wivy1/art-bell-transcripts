@@ -1079,7 +1079,7 @@ All right, do me a favor and back about an inch away from the phone. Your your i
 Okay, can you hear me now?
 
 [01:03:58] Art Bell:  
-I can. Yeah, I hear you fine. it just eliminates the popping. Okay. all right. So now here we are. You're experimenting with animals. they're turning up elsewhere. They're disappearing and then turning up elsewhere. So you've got to sit down and start. I'm sure you were asking yourself, okay, so what the hell's happening here? What have I? What am I doing to these creatures? Obviously, they're okay, but is it time travel? Is it just shifting? Is it disappearance and and shifting of location? Or, I mean, you had to begin to wonder about the theory of what was going on.
+I can. Yeah, I hear you fine. It just eliminates the popping. Okay. All right. So now here we are. You're experimenting with animals. They're turning up elsewhere. They're disappearing and then turning up elsewhere. So you've got to sit down and start. I'm sure you were asking yourself, okay, so what the hell's happening here? What have I? What am I doing to these creatures? Obviously, they're okay, but is it time travel? Is it just shifting? Is it disappearance and and shifting of location? Or, I mean, you had to begin to wonder about the theory of what was going on.
 
 [01:04:40] Michael Marcum:  
 Yeah, I mean, yeah, I mean, the low power tests-they were actually, well, they weren't just stopping once, like disappear in the in the center of the tornado and reappear, like nearby right away. Sometimes they would disappear for a minute, sometimes two minutes. So,
@@ -1247,7 +1247,7 @@ This is all the time I thought you were dead.
 Well, from everybody else's point of view, for two years I didn't exist. I mean, if you if you basically do a social security search on me, for two years they won't be a peep.
 
 [01:13:53] Art Bell:  
-Oh, I believe it. I trust me. I believe it. I searched for you. I looked for you, and you did not exist. It's true. so I, where to pick up on the story? All right. So now you're slowly beginning to remember. but at this point you don't have a home. You're what 800 miles away from where you ought to be, or where you started, and as your memory slowly comes back, I mean, what do you do? Do you go up to somebody's door, knock on the door, or wander into a town, or what?
+Oh, I believe it. I trust me. I believe it. I searched for you. I looked for you, and you did not exist. It's true. So I, where to pick up on the story? All right. So now you're slowly beginning to remember. But at this point you don't have a home. You're what 800 miles away from where you ought to be, or where you started, and as your memory slowly comes back, I mean, what do you do? Do you go up to somebody's door, knock on the door, or wander into a town, or what?
 
 [01:14:29] Michael Marcum:  
 Yeah, eventually. Well, it's like it's like okay. Well, I just well, it's in the middle of a field. I figured okay, just maintain one direction. Eventually, you'll hit a road. Well, at least if I get a road, I'll have some idea where I am. Well, and what? Basically, long story short, I ended up meandering my way to Fairfield, which is well, it's not exactly a small town. It's just north of Cincinnati. So
@@ -1256,7 +1256,7 @@ Yeah, eventually. Well, it's like it's like okay. Well, I just well, it's in the
 Okay,
 
 [01:14:56] Michael Marcum:  
-End up yeah, end up basically okay from Fairfield. it's like okay, I know where I am now. So, and long story short, I ended up going from Fairfield to a homeless shelter because keep in mind, well, after a few hours, it's like okay, oh, I remember my name now. So,
+End up yeah, end up basically okay from Fairfield. It's like okay, I know where I am now. So, and long story short, I ended up going from Fairfield to a homeless shelter because keep in mind, well, after a few hours, it's like okay, oh, I remember my name now. So,
 
 [01:15:14] Art Bell:  
 Madman, did your ID? I mean, like, did you have your wallet with you? I presume you probably removed any metallic objects before you jumped. I would hope.
@@ -1866,7 +1866,7 @@ Jazmunda from down under. I know he's in Australia. He's wondering if you were u
 Well, kind of. Technically, the Millennium wasn't. Depending on who you ask, the Millennium didn't start to 2001 anyway. So.
 
 [02:03:29] Art Bell:  
-Good point. It is depending on who you ask, indeed. but of course, it just gone, huh?
+Good point. It is depending on who you ask, indeed. But of course, it just gone, huh?
 
 [02:03:38] Michael Marcum:  
 Yeah, pretty much. I mean, it was kind of depressing, but I'm more. I was at that point. I was more excited than depressed. So...
@@ -2061,7 +2061,7 @@ I've listened to the original broadcast back in the mid-'90s when I was a teenag
 Well, in that case, can you verify that what you heard then is basically what you heard now?
 
 [02:11:06] Caller 9 (Dimitri):  
-Yeah, except for the new stuff. I would say so, and I, as I said, you know, many years went on since the original broadcast, and it just this story just stuck with me. It was always in the back of my mind. I would think about it every now and again. I always wondered what happened to Madman, and you know, I tried every now and again to hop online and try to see if there was any new information. Just maybe a couple of months ago, I probably spent a whole day digging online, and you know, came up with little things here and there, and actually found the story about him, you know, appearing 800 miles away. And I thought for some reason that that was some bogus story, but now hearing it from you know Michael Marcum himself, I gotta say, hey, you know what, that really did happen. But what I wanted to ask is, okay, so there was a warehouse where all of this equipment was set up. and you know, I'm sure all these people were there watching Michael jump in. He disappeared. Obviously, you know, this was there was something to this machine, to all this machinery. It wasn't just a joke. I mean, guy either teleported someplace, whether he went, you know, forward or backwards in time. It doesn't matter because either one of those scenarios would still be out of this world, and I just don't see anyone scrapping this stuff because there is a lot more to it than just you know,
+Yeah, except for the new stuff. I would say so, and I, as I said, you know, many years went on since the original broadcast, and it just this story just stuck with me. It was always in the back of my mind. I would think about it every now and again. I always wondered what happened to Madman, and you know, I tried every now and again to hop online and try to see if there was any new information. Just maybe a couple of months ago, I probably spent a whole day digging online, and you know, came up with little things here and there, and actually found the story about him, you know, appearing 800 miles away. And I thought for some reason that that was some bogus story, but now hearing it from you know Michael Marcum himself, I gotta say, hey, you know what, that really did happen. But what I wanted to ask is, okay, so there was a warehouse where all of this equipment was set up. And you know, I'm sure all these people were there watching Michael jump in. He disappeared. Obviously, you know, this was there was something to this machine, to all this machinery. It wasn't just a joke. I mean, guy either teleported someplace, whether he went, you know, forward or backwards in time. It doesn't matter because either one of those scenarios would still be out of this world, and I just don't see anyone scrapping this stuff because there is a lot more to it than just you know,
 
 [02:12:33] Art Bell:  
 Oh, I don't know,
@@ -2607,7 +2607,7 @@ The guy you mean? You mean Madman had money?
 Yeah. What happened to his bank accounts? What happened to the utilities that he was paying? Was he in arrears? Did he take care of that?
 
 [02:49:25] Art Bell:  
-After you've been gone two years, it's all a good question, really, Mike. you have did you have money in the bank? You were not a…
+After you've been gone two years, it's all a good question, really, Mike. You have did you have money in the bank? You were not a…
 
 [02:49:33] Michael Marcum:  
 You know what? I wish I did. Basically, it was like one of those deals where it was like maybe a dollar or something. I mostly spent all the money on basically parts for this thing, so

@@ -254,7 +254,7 @@ I believe that it did to a certain extent. I do not believe that it totally prot
 All right.
 
 [00:30:00] Joyce Riley:  
-That went off during the Gulf War, the United States alarms, the American military, the colonels, etc., the commanders of the units said, "Oh, disregard those alarms; they're malfunctioning. Our equipment is not good." However, the checks had the state of the art equipment. When the check alarms went off, it was fully known by all the NBC NCOs, and I say NBC meaning the nuclear, biological, and chemical NCOs, that the check alarms were the gold standard. Check alarms went off. The checks told the Americans that is registered on the NBC logs, the nuclear, biological, and chemical logs of Schwarzkopf. Those are in the property or the responsibility of Central Command. he was the commander in chief. Central Command. We have logs showing, and these were previously classified and have been declassified. Logs showing that the check alarms were sounding. The American troops were told, "Do not go to MOP four. Don't worry about it. It's all a mistake." So the check alarm checks did go to MOP four. Now, the New York Times, Feldsteinen in his excellent article that just appeared, stated that the checks were in MOP four and they looked over and saw the military troops unprotected. They asked the question of what is going on, and the American commander said, "We don't want to panic our troops." Now, think about this, America.
+That went off during the Gulf War, the United States alarms, the American military, the colonels, etc., the commanders of the units said, "Oh, disregard those alarms; they're malfunctioning. Our equipment is not good." However, the checks had the state of the art equipment. When the check alarms went off, it was fully known by all the NBC NCOs, and I say NBC meaning the nuclear, biological, and chemical NCOs, that the check alarms were the gold standard. Check alarms went off. The checks told the Americans that is registered on the NBC logs, the nuclear, biological, and chemical logs of Schwarzkopf. Those are in the property or the responsibility of Central Command. He was the commander in chief. Central Command. We have logs showing, and these were previously classified and have been declassified. Logs showing that the check alarms were sounding. The American troops were told, "Do not go to MOP four. Don't worry about it. It's all a mistake." So the check alarm checks did go to MOP four. Now, the New York Times, Feldsteinen in his excellent article that just appeared, stated that the checks were in MOP four and they looked over and saw the military troops unprotected. They asked the question of what is going on, and the American commander said, "We don't want to panic our troops." Now, think about this, America.
 
 [00:31:27] Art Bell:  
 I'm thinking that just appeared in the New York
@@ -458,7 +458,7 @@ Exactly.
 So forth.
 
 [00:51:31] Joyce Riley:  
-They also said, or he also said, and he, by the way, is the Assistant Secretary of Health Affairs for the Pentagon. He also said there is no single illness in the Gulf War. that is true.
+They also said, or he also said, and he, by the way, is the Assistant Secretary of Health Affairs for the Pentagon. He also said there is no single illness in the Gulf War. That is true.
 
 [00:51:45] Art Bell:  
 That may be true. Yeah,
@@ -1088,7 +1088,7 @@ Yeah, we had those. What they did was they told us that the fact that the Iraqis
 Oh my.
 
 [01:38:04] Caller 8 (Peter):  
-Yeah, good cover, huh? Well, anyways, they told us we were supposed to be getting a series of three shots. We only got two for some odd reason, and we were also told that you know we would be going into an area that could possibly be infected with anthrax, but the shots were voluntary. You know, they were armed people, but you know, nobody in my unit refused. another thing I wanted to ask Joyce is here is an odd thing. I've got some good buddies who came down with some really severe symptoms of this. I was in the same place at the same time. Like I said, I spent a month in Kuwait. Was all over the country, and I was in Riyadh and Dharan for Scud missile attacks. And I'm other than some mild flu symptoms that last couple months. I'm pretty much asymptomatic, and wonder if she's run across that. Now another thing I'm wondering too
+Yeah, good cover, huh? Well, anyways, they told us we were supposed to be getting a series of three shots. We only got two for some odd reason, and we were also told that you know we would be going into an area that could possibly be infected with anthrax, but the shots were voluntary. You know, they were armed people, but you know, nobody in my unit refused. Another thing I wanted to ask Joyce is here is an odd thing. I've got some good buddies who came down with some really severe symptoms of this. I was in the same place at the same time. Like I said, I spent a month in Kuwait. Was all over the country, and I was in Riyadh and Dharan for Scud missile attacks. And I'm other than some mild flu symptoms that last couple months. I'm pretty much asymptomatic, and wonder if she's run across that. Now another thing I'm wondering too
 
 [01:39:00] Art Bell:  
 Will hold it. One thing at a time. Okay,

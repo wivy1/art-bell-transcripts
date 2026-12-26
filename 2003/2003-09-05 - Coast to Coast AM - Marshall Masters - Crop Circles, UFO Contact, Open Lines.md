@@ -350,7 +350,7 @@ Not good. Well, first off, if anyone lands and they come out and they say, " Tak
 It's an obvious whaler, yeah.
 
 [00:32:59] Marshall Masters:  
-Obvious whaler. and then there's a third ship, and they're trying to put themselves between you and the whaler, and putting themselves at risk.
+Obvious whaler. And then there's a third ship, and they're trying to put themselves between you and the whaler, and putting themselves at risk.
 
 [00:33:06] Art Bell:  
 The Greenpeace guys,
@@ -392,7 +392,7 @@ Believe.
 Oh, lots of times.
 
 [00:36:06] Marshall Masters:  
-Yes, it's a matter of faith, all right. And perhaps that's a message that says, you know, human beings don't have a corner on spirituality, right? And so they're getting that across, but also it's... maybe it's encouragement. It's saying, look, you're going through a tough time. If you look at Aboriginals and the Hopis, you know, they talk about the Ant people coming back to help us again. And so there is this deep time history background. If you look at, especially in the Aboriginal history, where after a terrible tribulation for the planet, creatures did come from space and helped us to get back on our feet. They helped us to help ourselves. and actually, in modern day prophecy, from what I'm reading from like sites from Baboka, they're saying the same thing's going to happen again. That we're going to hit the wall, our civilization's going to collapse, and they're going to come back and help us to help ourselves and get back on our feet. So we can sit here and project our fears, or we can just simply trust our own instincts to meet them head on, one on one. Not be you know not that we would provoke, but it's in essence, you listen with your eyes. You see what they do, not so much as what they say, but you see what they do.
+Yes, it's a matter of faith, all right. And perhaps that's a message that says, you know, human beings don't have a corner on spirituality, right? And so they're getting that across, but also it's... maybe it's encouragement. It's saying, look, you're going through a tough time. If you look at Aboriginals and the Hopis, you know, they talk about the Ant people coming back to help us again. And so there is this deep time history background. If you look at, especially in the Aboriginal history, where after a terrible tribulation for the planet, creatures did come from space and helped us to get back on our feet. They helped us to help ourselves. And actually, in modern day prophecy, from what I'm reading from like sites from Baboka, they're saying the same thing's going to happen again. That we're going to hit the wall, our civilization's going to collapse, and they're going to come back and help us to help ourselves and get back on our feet. So we can sit here and project our fears, or we can just simply trust our own instincts to meet them head on, one on one. Not be you know not that we would provoke, but it's in essence, you listen with your eyes. You see what they do, not so much as what they say, but you see what they do.
 
 [00:37:28] Art Bell:  
 Uh huh. The crop circles that halted in Great Britain-do you believe they just halted or were stopped?
@@ -719,7 +719,7 @@ So I figure I'll try to get a couple hours sleep. Come back the next night. Next
 I hope. By the way, you were using a C. Crane LED light.
 
 [00:57:44] Caller 4:  
-Yeah. yeah, yeah. Sure, I'm going to pay eighty bucks for a flashlight. At any rate, no, it's a great. They have great products. I just on a budget.
+Yeah. Yeah, yeah. Sure, I'm going to pay eighty bucks for a flashlight. At any rate, no, it's a great. They have great products. I just on a budget.
 
 [00:57:51] Art Bell:  
 All right, so here you are. So here
@@ -1315,7 +1315,7 @@ I know. Yeah, but this one was rather strange. It looked like a contrail, and it
 Okay, then what? What is it? You say it was like a contrail. What gives you the idea it was not a contrail?
 
 [01:28:58] Caller 13 (Matt):  
-Well, you know how you see you see planes off in the distance, and you can see their contrail. This one had was like a contrail, but I couldn't see any visible plane or such thing. And it traveled rather slowly. it went behind the apartment building, so I didn't see it any longer, and I didn't see it come out the other side or anything like that. But you know, things like that happen. You never know what it is.
+Well, you know how you see you see planes off in the distance, and you can see their contrail. This one had was like a contrail, but I couldn't see any visible plane or such thing. And it traveled rather slowly. It went behind the apartment building, so I didn't see it any longer, and I didn't see it come out the other side or anything like that. But you know, things like that happen. You never know what it is.
 
 [01:29:28] Art Bell:  
 Well, maybe it was one of ours. Maybe it was a spy plane. I mean, we fly those things so high that potentially there could be a contrail produced under the right conditions, but you wouldn't. You know, it's too far away to see the actual craft producing it.
@@ -1732,7 +1732,7 @@ Fine, but believe what?
 Believe in the energy that was sent by the comet. It increased the energy of the creativity of a human being. Okay, when it came, and
 
 [01:43:55] Art Bell:  
-Well, there are many, the Hopi, and obviously you, and many others who give comets a great deal of credence. The Hopi, of course, believe that the that comets are the harbinger of very large change. That they will announce change, and then they will bring change. And in fact, science would pretty much back that up with regard to comets. Comets certainly have brought change. In fact, others would even argue that comets have brought life. That the ice particles, or rather the what's contained within the ice particles, is what distributes life, kind of like a cosmic Johnny Appleseed. That comets go blazing through empty space, space occasionally coming upon a planet suitable for life, and that as they re-enter that planet, that planet's atmosphere, they distribute the seeds of life. so there are many many people who attach a great deal of significance to comets, perhaps not without reason, either. All right, well we're talking about some pretty interesting things. Sounds like contact night. Anyway, you're welcome to join us. You know the numbers. I'm Art Bell in for George Noory on this early Saturday morning.
+Well, there are many, the Hopi, and obviously you, and many others who give comets a great deal of credence. The Hopi, of course, believe that the that comets are the harbinger of very large change. That they will announce change, and then they will bring change. And in fact, science would pretty much back that up with regard to comets. Comets certainly have brought change. In fact, others would even argue that comets have brought life. That the ice particles, or rather the what's contained within the ice particles, is what distributes life, kind of like a cosmic Johnny Appleseed. That comets go blazing through empty space, space occasionally coming upon a planet suitable for life, and that as they re-enter that planet, that planet's atmosphere, they distribute the seeds of life. So there are many many people who attach a great deal of significance to comets, perhaps not without reason, either. All right, well we're talking about some pretty interesting things. Sounds like contact night. Anyway, you're welcome to join us. You know the numbers. I'm Art Bell in for George Noory on this early Saturday morning.
 
 [01:47:08] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
@@ -1771,7 +1771,7 @@ That's correct. Back in 1969, shortly before the Apollo 11 moon launch, I was on
 Sure.
 
 [01:49:26] Caller 20 (Gary):  
-And my buddy and I were in a. We had 22 scouts attending, and it was approximately two o'clock in the morning. And my buddy and I were lying in a two-man tent, telling dirty cow jokes. I remember that vividly. And an object approached out of the east, headed due west. At first, we thought it was a small aircraft because of the fact that we had a small private airport 5 miles due west of us. And but it seemed unusual that a small airplane would be landing that time of evening. Usually, most of the smaller aircraft would land during the day. The object then, all of a sudden, approached us rapidly, and it got within 50 feet of us. It was hovering silently. it had lights rotating its around its outer rim, rotating rapidly in opposing directions.
+And my buddy and I were in a. We had 22 scouts attending, and it was approximately two o'clock in the morning. And my buddy and I were lying in a two-man tent, telling dirty cow jokes. I remember that vividly. And an object approached out of the east, headed due west. At first, we thought it was a small aircraft because of the fact that we had a small private airport 5 miles due west of us. And but it seemed unusual that a small airplane would be landing that time of evening. Usually, most of the smaller aircraft would land during the day. The object then, all of a sudden, approached us rapidly, and it got within 50 feet of us. It was hovering silently. It had lights rotating its around its outer rim, rotating rapidly in opposing directions.
 
 [01:50:25] Art Bell:  
 How big was this?
@@ -1807,7 +1807,7 @@ This happened in Gaithersburg, Maryland.
 Okay.
 
 [01:52:37] Caller 20 (Gary):  
-I noticed a wobbly, wavy ripple effect, like water, and all of a sudden, a elongated opening appeared in the lower section of the craft, and a very bright, white, intense light came out of it. And then, a larger opening then appeared, and then a very small ramp elongated out of the craft to the ground. Immediately, and from my 30 years of research since that encounter, I can honestly say that the occupant that departed the craft was a typical gray, very short, large head, dark eyes. Approached us and stopped within 10 feet of us, and then I also noticed two other humanoid forms on each side of the doorway peering out, and they appeared to be wearing jumpsuits. they had long hair. I couldn't distinguish the color. It was pretty dark, even though they were in the white, very bright white light. But anyway, the occupant of the craft basically immediately gave me, I imagine, telepathically because I didn't see its mouth move, and its mouth was no more than a slit. Gave me an equation. and then immediately, I would say within 30 seconds, panicked and turned and literally ran back into the craft. And according to the people that are investigating my cases currently,
+I noticed a wobbly, wavy ripple effect, like water, and all of a sudden, a elongated opening appeared in the lower section of the craft, and a very bright, white, intense light came out of it. And then, a larger opening then appeared, and then a very small ramp elongated out of the craft to the ground. Immediately, and from my 30 years of research since that encounter, I can honestly say that the occupant that departed the craft was a typical gray, very short, large head, dark eyes. Approached us and stopped within 10 feet of us, and then I also noticed two other humanoid forms on each side of the doorway peering out, and they appeared to be wearing jumpsuits. They had long hair. I couldn't distinguish the color. It was pretty dark, even though they were in the white, very bright white light. But anyway, the occupant of the craft basically immediately gave me, I imagine, telepathically because I didn't see its mouth move, and its mouth was no more than a slit. Gave me an equation. and then immediately, I would say within 30 seconds, panicked and turned and literally ran back into the craft. And according to the people that are investigating my cases currently,
 
 [01:54:23] Art Bell:  
 You've got the

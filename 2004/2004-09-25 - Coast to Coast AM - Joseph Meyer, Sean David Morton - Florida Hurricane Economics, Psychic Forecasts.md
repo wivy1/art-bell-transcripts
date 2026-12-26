@@ -220,7 +220,7 @@ Yeah, yeah, and then plus debris on the road. They didn't get to pick all of it 
 Do you have a sense of how much damage? If you were to close your eyes and imagine, how bad is it going to be when the sun comes up?
 
 [00:17:40] Caller 3:  
-It's probably be pretty bad. yeah, it's going to be bad, a lot worse than Frances, but not as bad as Ivan.
+It's probably be pretty bad. Yeah, it's going to be bad, a lot worse than Frances, but not as bad as Ivan.
 
 [00:17:50] Art Bell:  
 Well, you know that that's what I've been hearing. Quite some bit worse than Frances. All right. Well, listen. Where have you been staying in the house?
@@ -1423,7 +1423,7 @@ In the past, or what's going to happen in the future?
 Yeah, sort of to confirm a psychic vision of what's going to happen in the future. Yes.
 
 [01:58:18] Sean David Morton:  
-Yeah. It's once again, it's all the remote viewing aspect of it is all about focus, and it's all about you know, for example, a remote viewing target. Usually, you won't really know what it is. You'll get a coordinate of you know seven five eight aqua, and whoever the monitor is will have an idea of what it is they want to project you to, and then you describe, you know the picture. Let's say you're you know because it's all about it's like being in Mary Poppins and jumping in a chalk painting. You are you get a 360 degree holographic vision where if the monitor knows what he's doing, you can then move backwards and forwards and up and down in time, you know, all around the specific space of the event. As I said, the effect that I was getting, you know, the first thing that I got. Let's take Jeanne as an example of this. And when I wrote you my questions a couple of days ago, and I said, look, there's six hurricanes. Jeanne is like five and number six. you know, the first thing I got on it was just was debris just flying in the air like missiles, if you will. You know, here's what I got. I got it was like a thousand Trojan arrows flying through the air, and like people under shields and hiding from arrows because that was the first thing I got was all this debris being picked up by the winds, and the debris itself being picked up by the winds, causing more damage than the storm normally would. And as I said, I believe there's going to be one more. I I well,
+Yeah. It's once again, it's all the remote viewing aspect of it is all about focus, and it's all about you know, for example, a remote viewing target. Usually, you won't really know what it is. You'll get a coordinate of you know seven five eight aqua, and whoever the monitor is will have an idea of what it is they want to project you to, and then you describe, you know the picture. Let's say you're you know because it's all about it's like being in Mary Poppins and jumping in a chalk painting. You are you get a 360 degree holographic vision where if the monitor knows what he's doing, you can then move backwards and forwards and up and down in time, you know, all around the specific space of the event. As I said, the effect that I was getting, you know, the first thing that I got. Let's take Jeanne as an example of this. And when I wrote you my questions a couple of days ago, and I said, look, there's six hurricanes. Jeanne is like five and number six. You know, the first thing I got on it was just was debris just flying in the air like missiles, if you will. You know, here's what I got. I got it was like a thousand Trojan arrows flying through the air, and like people under shields and hiding from arrows because that was the first thing I got was all this debris being picked up by the winds, and the debris itself being picked up by the winds, causing more damage than the storm normally would. And as I said, I believe there's going to be one more. I I well,
 
 [01:59:40] Art Bell:  
 By the way, there's a Lisa out there.
@@ -1844,7 +1844,7 @@ I'm just saying that the people inside. Once again, I've been asked to work on a
 Yes.
 
 [02:35:08] Sean David Morton:  
-In that case, they said that, and I was not involved in this one, but I did ask them specifically about it. they said that they were using remote viewing that confirmed for them Israeli intelligence, which then is what tracked him down to the spider hole.
+In that case, they said that, and I was not involved in this one, but I did ask them specifically about it. They said that they were using remote viewing that confirmed for them Israeli intelligence, which then is what tracked him down to the spider hole.
 
 [02:35:22] Art Bell:  
 Well, wait a minute. I am told that our any government involvement with remote viewing ended.

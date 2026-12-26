@@ -20,7 +20,7 @@ Well, Art, this is a a non implant case that we've been investigating for some y
 The Gary, well, okay, give us a brief overview of that case. What happened?
 
 [00:05:00] Roger Leir:  
-He's a gentleman with a family who was a fireman, and his job in the fire department was that of an arson investigator. he was sort of a professional at collecting physical evidence in the first place.
+He's a gentleman with a family who was a fireman, and his job in the fire department was that of an arson investigator. He was sort of a professional at collecting physical evidence in the first place.
 
 [00:05:19] Art Bell:  
 Okay.
@@ -1331,7 +1331,7 @@ Yes, of course. Right now we can. The technology.
 We in what?
 
 [01:15:36] Richard C. Hoagland:  
-Well, what you would do is to redo the shuttle into a heavy lift vehicle. You would automate it. I mean, the whole thing could be flown automatically. you would assemble the material for the mission in Earth orbit. You then send your crew up on the new space plane that they're designing, like the old Apollo capsules.
+Well, what you would do is to redo the shuttle into a heavy lift vehicle. You would automate it. I mean, the whole thing could be flown automatically. You would assemble the material for the mission in Earth orbit. You then send your crew up on the new space plane that they're designing, like the old Apollo capsules.
 
 [01:15:55] Art Bell:  
 Yes.

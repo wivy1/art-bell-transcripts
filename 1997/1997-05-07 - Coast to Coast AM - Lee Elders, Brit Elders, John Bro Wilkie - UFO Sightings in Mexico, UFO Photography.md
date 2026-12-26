@@ -368,7 +368,7 @@ What is your best guess? UFOs appear attracted to volcanoes and volcanic activit
 Well, we've really examined that. First of all, they are attracted to Earth anomalies. They seem to be attracted to solar eclipses, volcanoes, this sort of thing. Different types of metallic outcroppings and mountain ranges seem to attract them. The volcano situation could be a form of energy being emitted that perhaps in our third dimensional world we are unaware of what this is. This may be attracting them.
 
 [00:38:30] Art Bell:  
-All right, let me give you a hypothesis and see if you can disagree with it. Suppose I were to suggest you that we get a lot of UFO reports in areas of magnetic anomaly. We get a lot of UFO reports near the sun, as evidenced by the photograph I've got. We get a lot of UFO reports near volcanoes. These are all major events of one sort or another, geophysical or the sun otherwise. why is it not reasonable to imagine that that these are artifacts of the of this energy? That tremendous amount of energy, of course, in a volcano, we can't even duplicate it with atomic weapons. When they do go off, that it's somehow just an artifact of all that energy, making some sort of a dimensional a passing possible.
+All right, let me give you a hypothesis and see if you can disagree with it. Suppose I were to suggest you that we get a lot of UFO reports in areas of magnetic anomaly. We get a lot of UFO reports near the sun, as evidenced by the photograph I've got. We get a lot of UFO reports near volcanoes. These are all major events of one sort or another, geophysical or the sun otherwise. Why is it not reasonable to imagine that that these are artifacts of the of this energy? That tremendous amount of energy, of course, in a volcano, we can't even duplicate it with atomic weapons. When they do go off, that it's somehow just an artifact of all that energy, making some sort of a dimensional a passing possible.
 
 [00:39:35] Brit Elders:  
 Well, as in the photographs that you have on the web page, these objects are structured. Yeah, it isn't just a blob of energy or a plasma-type object of some form that we can't quite identify. These are solid, structured objects. They reflect light. They, when we run them through the computers, we find out that they seem to absorb light in certain areas, and so that takes out the artifacting aspect. However, I think you may be onto something here when you're talking about the fact that they're attracted to earthquakes and volcanoes and and things that emit tremendous amounts of energy. And maybe it's because they're utilizing that energy. I don't know. It might be an energy that we don't understand that they do and they they get a grasp of. but there's something there that definitely seems to hold an appeal for them.
@@ -470,7 +470,7 @@ I hope there are not any reports of humans who have lived after the blood has be
 Not that we've heard of. No, no.
 
 [00:46:47] Art Bell:  
-Huh. Good. if you had to make a guess about this creature, and I know, I've had a million emails and faxes from people who say, you know, people up in America right now laugh about this. It's on T-shirts and coffee cups, and you know, they chuckle about it. But when you bring the subject up in Mexico, nobody laughs.
+Huh. Good. If you had to make a guess about this creature, and I know, I've had a million emails and faxes from people who say, you know, people up in America right now laugh about this. It's on T-shirts and coffee cups, and you know, they chuckle about it. But when you bring the subject up in Mexico, nobody laughs.
 
 [00:47:08] Lee Elders:  
 It's very serious in Mexico, also Puerto Rico and other areas. In that they've had experience, especially some of these poor villages, people that do not have too much, especially indoor plumbing. They now form groups to go out at night. They're very frightened by it.
@@ -644,7 +644,7 @@ No, they won't. These two guys came forward. All they ask is that we backlight t
 Good Lord.
 
 [01:04:38] Lee Elders:  
-So they're very upset now. The airline people down there-they don't want to talk about it. Obviously, the government-they don't know what's going on, so they don't want to talk about it. So the pilots are up in arms. They have a very strong union down there, and they can literally register a voice that needs to be heard. Now, I understand Jaime has tried to get several appointments with the head of the transportation department in Mexico City, but he's been unable to as yet. Another thing they pointed out, which was very interesting to us, you mentioned earlier this dimensional thing. the air traffic controllers tell us that all of a sudden these blips appear over Teotihuacan. That's the Temple of the Moon and Sun, which is north east or yeah northeast of Mexico City, about fifty miles.
+So they're very upset now. The airline people down there-they don't want to talk about it. Obviously, the government-they don't know what's going on, so they don't want to talk about it. So the pilots are up in arms. They have a very strong union down there, and they can literally register a voice that needs to be heard. Now, I understand Jaime has tried to get several appointments with the head of the transportation department in Mexico City, but he's been unable to as yet. Another thing they pointed out, which was very interesting to us, you mentioned earlier this dimensional thing. The air traffic controllers tell us that all of a sudden these blips appear over Teotihuacan. That's the Temple of the Moon and Sun, which is north east or yeah northeast of Mexico City, about fifty miles.
 
 [01:05:31] Lee Elders:  
 They appear there, they travel, they chart them on radar all the way into the volcano, the Popocatépetl area. Then they disappear. It's almost like they fly through a door, an unseen door, and this is very curious to them because they ask us if we believed in the dimensional thing, and we said yes, we think it's possible, and they said, well, that would explain what we're seeing on radar.
@@ -926,7 +926,7 @@ Yeah, please do that, and please be very careful because you're dealing with pos
 Oh, absolutely. It could make you absolutely go blind. Or it could ruin your equipment very quickly.
 
 [01:24:42] Art Bell:  
-All right, John. Listen, we're out of time. I've got to run, John. but thank you, and we'll have you on. The photographs and the video photography done by Brit and Lee Elders seem to me to be the kind of things we need if we are going to go to Washington and get a congressional hearing. This kind of evidence, at the very least, you've got some incredible videotapes, you two. How do we? How do people get them? I want to give you a chance to promo those tapes. How do they get them?
+All right, John. Listen, we're out of time. I've got to run, John. But thank you, and we'll have you on. The photographs and the video photography done by Brit and Lee Elders seem to me to be the kind of things we need if we are going to go to Washington and get a congressional hearing. This kind of evidence, at the very least, you've got some incredible videotapes, you two. How do we? How do people get them? I want to give you a chance to promo those tapes. How do they get them?
 
 [01:25:09] Lee Elders:  
 Okay, it's very simple, Art. We have a direct toll free number in the Phoenix. You can call and order the tapes through that number, Visa, Mastercard. The number is one eight eight eight eight one four six four nine four.
@@ -1025,7 +1025,7 @@ Well no they really don't glow. I mean the closer they get I'd say the orange on
 All right. Well, that's what we're getting a lot of these days. You two, what do you have to say? Triangular form. That seems to be a repeating. as Phoenix, Mexico City, Belgium. The one Belgium. the only sighting I ever had was an absolute triangle. Mine was close, very close. And so repeating, again and again and again, triangles. Why triangles?
 
 [01:29:07] Brit Elders:  
-I have no idea why triangles. it's just so common. Sometimes they seem to be three objects creating a triangular form, and sometimes it seems to be a triangular-shaped object. So I don't know what it is with triangles that they have an attraction to, but they do have one. I would like to say that on the orange craft, we have several reports and several videos from Mexico. There's also several reports out of Arizona, of orange spherical craft. In fact, we've had a professor in Mexico that took some remarkable video footage and still photographs of one, and that sounds very similar to what she's seeing.
+I have no idea why triangles. It's just so common. Sometimes they seem to be three objects creating a triangular form, and sometimes it seems to be a triangular-shaped object. So I don't know what it is with triangles that they have an attraction to, but they do have one. I would like to say that on the orange craft, we have several reports and several videos from Mexico. There's also several reports out of Arizona, of orange spherical craft. In fact, we've had a professor in Mexico that took some remarkable video footage and still photographs of one, and that sounds very similar to what she's seeing.
 
 [01:29:50] Art Bell:  
 Sure does. All right, east of the Rockies, you're on the air with Lee and Brit Elders. Hi.
@@ -1385,7 +1385,7 @@ Yes.
 Like I was just wondering, is you know, is that a common thing? Like, does that happen a lot?
 
 [01:46:16] Art Bell:  
-I really don't know. I'm nobody to know that. Thank you for the call. I have no idea. All I know is what I saw, and I would say I saw that three or four times in the years that I commuted to Las Vegas. and I'm telling you, it was heartily impressive. So, you know, I don't know. I don't know. I saw him. First time caller line, you're on the air. Hi.
+I really don't know. I'm nobody to know that. Thank you for the call. I have no idea. All I know is what I saw, and I would say I saw that three or four times in the years that I commuted to Las Vegas. And I'm telling you, it was heartily impressive. So, you know, I don't know. I don't know. I saw him. First time caller line, you're on the air. Hi.
 
 [01:46:43] Caller 9 (Nancy):  
 Yeah, hi, Art. I love your show. This is Nancy from Vancouver, Washington.

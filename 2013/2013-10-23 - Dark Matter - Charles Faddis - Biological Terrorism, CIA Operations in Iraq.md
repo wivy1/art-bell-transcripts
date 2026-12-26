@@ -827,7 +827,7 @@ Well, the first thing that's going to happen in any situation is you're going to
 How do you feel about proliferation? It's an interesting conundrum because, on the one hand, any nation developing nuclear weapons is immediately a pariah, and they remain a pariah and they suffer every possible sanction that anybody can think up. However, it seems like once they actually get nuclear weapons, then they get to join the club.
 
 [02:37:21] Charles Faddis:  
-Right. Well, this is a really interesting question. This brings us to sort of the question of Iran and the lessons that they drew from our invading Iraq. one of the big-I mean-they've been pursuing a nuclear weapon for some time, but one of the clear lessons to them was: you guys wouldn't have been so fast, so quick to go beat up on Saddam if you'd thought he actually had a few nuclear weapons and the capacity to deliver them. You would have treated him with a lot more respect and restraint.
+Right. Well, this is a really interesting question. This brings us to sort of the question of Iran and the lessons that they drew from our invading Iraq. One of the big-I mean-they've been pursuing a nuclear weapon for some time, but one of the clear lessons to them was: you guys wouldn't have been so fast, so quick to go beat up on Saddam if you'd thought he actually had a few nuclear weapons and the capacity to deliver them. You would have treated him with a lot more respect and restraint.
 
 [02:37:54] Art Bell:  
 Absolutely, would have been afraid.

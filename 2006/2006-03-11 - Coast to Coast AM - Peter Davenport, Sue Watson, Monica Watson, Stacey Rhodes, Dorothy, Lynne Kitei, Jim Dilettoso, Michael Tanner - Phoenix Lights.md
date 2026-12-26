@@ -1876,7 +1876,7 @@ Exactly, that was very unusual in the minds of the search party members.
 Well, the shoes 60 feet in the tree. Was Mr. Sees ever found?
 
 [02:19:58] Peter Davenport:  
-Also unusual. He was. His remains were found quite tragically. and they were found suspended in underbrush. According to the information available to me, he had a very unusual object clamped to his upper arm. I don't know what that object was, but people who saw it said it was very unusual. He was clad only in his undergarments, and it is reported to our center here in Seattle that the remains were so badly mutilated that apparently even perhaps his son could not recognize the remains as having been those.
+Also unusual. He was. His remains were found quite tragically. And they were found suspended in underbrush. According to the information available to me, he had a very unusual object clamped to his upper arm. I don't know what that object was, but people who saw it said it was very unusual. He was clad only in his undergarments, and it is reported to our center here in Seattle that the remains were so badly mutilated that apparently even perhaps his son could not recognize the remains as having been those.
 
 [02:20:38] Art Bell:  
 Oh, good Lord! Have you been able to confirm?

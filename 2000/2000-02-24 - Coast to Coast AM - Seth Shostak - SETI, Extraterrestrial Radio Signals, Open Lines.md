@@ -620,7 +620,7 @@ Well, it was good. Yeah. Well, Jill is now worried that all the computers back i
 Oh, oh no! These are not the same servers. I hope that that do other important things for SETI.
 
 [00:49:18] Seth Shostak:  
-Well, it's not for analyzing the data. That's all done right here on the site. Actually, that's something that many people don't realize. All the data are analyzed right here, real time. so you don't have to worry about that.
+Well, it's not for analyzing the data. That's all done right here on the site. Actually, that's something that many people don't realize. All the data are analyzed right here, real time. So you don't have to worry about that.
 
 [00:49:34] Art Bell:  
 What else is on the server that would be important if the server is potentially not working anymore?
@@ -2231,7 +2231,7 @@ All right. Well, listen. I'll back that up. I have seen what she's talking about
 Yeah, well, I don't think you'd want to keep it secret. I mean, something like that-you, you, you'd want to let it loose on as many experts as you could, of course.
 
 [02:31:25] Art Bell:  
-Oh, Seth. Oh. Oh, Seth. I'm, you know, I'm out here near Area 51, as you know. the valley, right across from me is where Area 51 is, and that is a little naive from my point of view that you'd want to let as many people know about it as possible. Hey, we've got anti-gravitic technology, world. Here you go, Chinese. Here you go, Russians. I don't think we'd do that. I don't think our government would do that. In fact, I know they wouldn't, Seth. They'd keep it secret as long as they possibly could.
+Oh, Seth. Oh. Oh, Seth. I'm, you know, I'm out here near Area 51, as you know. The valley, right across from me is where Area 51 is, and that is a little naive from my point of view that you'd want to let as many people know about it as possible. Hey, we've got anti-gravitic technology, world. Here you go, Chinese. Here you go, Russians. I don't think we'd do that. I don't think our government would do that. In fact, I know they wouldn't, Seth. They'd keep it secret as long as they possibly could.
 
 [02:32:03] Seth Shostak:  
 Well, I don't know. I'm not sure. I want to take on that that particular point, Art. As far as these big things go, I mean, if they're really there, why is it that I just never seem to see them in these, you know, in the satellite photos from up above? Now, mind you, there are occasionally instances where the military craft will, and I've heard stories like this. You know, just for the fun of it, the pilots will sort of, you know, scare some people by zooming in close and turning on the bright lights and stuff like that. Yes, sure. You know, that that kind of thing. You've got to watch out for that.

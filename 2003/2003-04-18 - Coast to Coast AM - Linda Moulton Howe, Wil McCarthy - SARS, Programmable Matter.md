@@ -498,7 +498,7 @@ Technology counter technology.
 Sure.
 
 [01:02:03] Art Bell:  
-Hacking anti hackers and firewalls. Right, it's all the same thing. Yin and Yang. how many years away from the need for that kind of protection? Do you imagine? I mean, you write science fiction, so you should be able to reach out and imagine. Are we? I mean, how many more years before somebody is capable of producing some little thing that can replicate itself and go hauling off from Weehawken?
+Hacking anti hackers and firewalls. Right, it's all the same thing. Yin and Yang. How many years away from the need for that kind of protection? Do you imagine? I mean, you write science fiction, so you should be able to reach out and imagine. Are we? I mean, how many more years before somebody is capable of producing some little thing that can replicate itself and go hauling off from Weehawken?
 
 [01:02:33] Wil McCarthy:  
 Oh, I think something like that might be technologically possible within the next 20 years, and you know, certainly that's a sobering thing that we want to consider. But you know, I also don't think, truthfully, that if someone produced a self-replicating machine that had no safety features at all, that was designed to try to eat the Earth, I don't think it would be all that successful. In the same way that the early computer viruses weren't all that successful.

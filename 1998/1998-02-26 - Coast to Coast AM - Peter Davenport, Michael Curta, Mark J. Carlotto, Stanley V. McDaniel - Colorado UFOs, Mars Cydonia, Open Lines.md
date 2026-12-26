@@ -2588,7 +2588,7 @@ Well,
 It is. They did a 20/20 segment on this, and they proved beyond any doubt, that animals, for example, they did a test and they did it again and again and again, where the owner of an animal, a dog, would come home at an unexpected time. The moment that person would leave work and head for home, the dog would become agitated, go to the door, know the owner was on the way. Now, if that's not telepathic, what is it?
 
 [02:57:43] Caller 18 (Kay):  
-I watched my mom. she had an old retired leader dog, and I watched that happen over and over and over again.
+I watched my mom. She had an old retired leader dog, and I watched that happen over and over and over again.
 
 [02:57:50] Art Bell:  
 Yeah.

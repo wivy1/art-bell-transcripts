@@ -1168,7 +1168,7 @@ Yeah.
 Okay. Yeah, that seems like that's what it's saying. All right, he cut. What did he cut?
 
 [01:33:39] Barbara McBeath:  
-And I don't know if that girl was cut. I know he. I know that the man shot her. but I don't know. We tried to research that, and we haven't been able to find anything about that.
+And I don't know if that girl was cut. I know he. I know that the man shot her. But I don't know. We tried to research that, and we haven't been able to find anything about that.
 
 [01:33:53] Art Bell:  
 All right, these are all recorded in your home. These are, in your opinion, very different voices. Yes.
@@ -1501,7 +1501,7 @@ Oh no, no, definitely. And for one, it is to me definitely a child. There's no q
 You had no children anywhere near.
 
 [01:56:04] Brendan Cook:  
-We never have children. We don't allow anyone under the age of 18 anywhere near our investigations. the other odd thing is for about 15 to 20 seconds at the end of this recording, you hear water and you hear it splashing and splashing back and forth and almost a thrashing sound. And then you're going to hear a thud, and the sound just dies. The entire you hear nothing else after that. In fact, the next thing you'd hear is me coming in to pick up the laptop and move it. We didn't include that on this clip, obviously. But
+We never have children. We don't allow anyone under the age of 18 anywhere near our investigations. The other odd thing is for about 15 to 20 seconds at the end of this recording, you hear water and you hear it splashing and splashing back and forth and almost a thrashing sound. And then you're going to hear a thud, and the sound just dies. The entire you hear nothing else after that. In fact, the next thing you'd hear is me coming in to pick up the laptop and move it. We didn't include that on this clip, obviously. But
 
 [01:56:42] Art Bell:  
 How do you interpret that splashing and thrashing?

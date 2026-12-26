@@ -32,7 +32,7 @@ Was there anything in the hard science of genetics that led you toward a spiritu
 Well, I guess for myself, you might say that the two were always combined. I always was fascinated by nature, you know, by creation, if we want to put it in theological terms, and because I, you know, I believe that they're in nature. I mean, the awe and the wonder that, for me at any rate, I get when I investigate that is, in one sense, part of I suppose the awe and the wonder that I have experienced in many ways throughout my life, and the the two sort of naturally went together.
 
 [00:08:38] Art Bell:  
-All right. and I'm sure we'll come back to that. Now, the other day when this story broke, the world seemed to go into sort of a state of catatonic shock, and you know, the news was everywhere. I'm sure you heard it, and I wonder what your reaction was when you first heard this.
+All right. And I'm sure we'll come back to that. Now, the other day when this story broke, the world seemed to go into sort of a state of catatonic shock, and you know, the news was everywhere. I'm sure you heard it, and I wonder what your reaction was when you first heard this.
 
 [00:09:01] Kevin FitzGerald:  
 Well, you know, it was very interesting because when I first heard it, I, the thing that was most incredible to me was from the scientific end of things that I had been told that if this cloning had come from an adult animal, and as you mentioned before, most of the research had been done on embryos or fetal tissue or something like this in animals because they thought that's where you had to go. So that was an amazing breakthrough. That's an incredible breakthrough, and you're right; it does have ramifications for our own medical applications. It's going to have ramifications. I certainly hope even for cancer genetics, where I work. So I was I was quite surprised. I mean, I would say pleasantly surprised that that someone had been able to overcome the technical obstacles to this. Now, if you look closely at the research and it's been published, I believe in the journal Nature, you will find that it's not been terribly successful as of yet. I mean, they've done it once out of 277, I believe it was original tries. Now, what they did is they attempted to form this fusion of cells between an adult cell and an egg cell without a nucleus, and I believe they had some something around 17 or so of these successfully done, so they could implant them back into the sheep, and then one of those was able to implant and further develop, and you had a a young ewe that was sort of the delayed identical twin of its mother.
@@ -203,7 +203,7 @@ Well, concern in the sense
 Of of the possibility of something the baboon had then being transferred to the AIDS patient, who would then perhaps transfer it to somebody else, and so forth and so on.
 
 [00:34:11] Kevin FitzGerald:  
-Right, right. Well, I think the situation. I actually never did know all the details of that situation. and I think this is similar in the sense to the baboon heart, in the sense that these were done as drastic last resort measures to keep someone alive.
+Right, right. Well, I think the situation. I actually never did know all the details of that situation. And I think this is similar in the sense to the baboon heart, in the sense that these were done as drastic last resort measures to keep someone alive.
 
 [00:34:28] Art Bell:  
 Sure.
@@ -347,7 +347,7 @@ Well, I mean, in one sense, there's more cancer because there's more people livi
 How much of the human genome have we mapped?
 
 [00:53:32] Kevin FitzGerald:  
-Oh, that's a good question. I'm trying to remember what the latest statistics were on that. It depends, I guess, again on how you look at it. But they are ahead of schedule. That much I can tell you. They, what is it earlier on? I think they predicted they'd be done by 2005, and I think they'll be done ahead of schedule at that point. But again, you got to remember, we're talking about mapping the human genome. somebody's somebody's genes are being sequenced, are being mapped. So if it's not you and it's not me, you know, our particular sequence is going to differ from that sequence. Now, not by very much, but obviously in some significant ways.
+Oh, that's a good question. I'm trying to remember what the latest statistics were on that. It depends, I guess, again on how you look at it. But they are ahead of schedule. That much I can tell you. They, what is it earlier on? I think they predicted they'd be done by 2005, and I think they'll be done ahead of schedule at that point. But again, you got to remember, we're talking about mapping the human genome. Somebody's somebody's genes are being sequenced, are being mapped. So if it's not you and it's not me, you know, our particular sequence is going to differ from that sequence. Now, not by very much, but obviously in some significant ways.
 
 [00:54:22] Art Bell:  
 And yet, once this mapping is complete, one imagines our ability to manipulate, which seems to be growing by the day, as evidenced by this recent story, combined with this cloning technique, would make possible all kinds of things that a lot of people wonder whether we ought to be doing. And now, let me ask you this, so we can get it out of the way. You're a Jesuit priest.
@@ -1281,7 +1281,7 @@ Uh huh.
 I found one on the website, and and when I went on to it, I wanted to see the ultimate UFO page, [unclear], something like that, [unclear]. And when I punched it up, it said you're unauthorized, forbidden.
 
 [02:37:13] Art Bell:  
-What's up with that? I can't answer for somebody else's website. it may be that you do need some sort of authorization, or it may be that you've got a browser problem, or you know who knows. Where are you calling from, sir?
+What's up with that? I can't answer for somebody else's website. It may be that you do need some sort of authorization, or it may be that you've got a browser problem, or you know who knows. Where are you calling from, sir?
 
 [02:37:31] Caller 12:  
 I'm calling from the Antelope Valley. We're not far from you.
@@ -1482,7 +1482,7 @@ and stuff like that. What do you think?
 I know not.
 
 [02:44:22] Caller 15:  
-Well, it was just a thought. You know, I want to say one more thing. Remember a long, a long time ago? Well, no, not a long time ago. Maybe a couple months. a guy called you up, and he said that he was signing the whole show to his deaf friends.
+Well, it was just a thought. You know, I want to say one more thing. Remember a long, a long time ago? Well, no, not a long time ago. Maybe a couple months. A guy called you up, and he said that he was signing the whole show to his deaf friends.
 
 [02:44:40] Art Bell:  
 Oh, signing the show? Yes, I recall that.
@@ -1659,7 +1659,7 @@ I'm very well, thank you.
 Well, I think I have your flu bug.
 
 [02:53:36] Art Bell:  
-Yeah, it's going round. We have at our network in Oregon about 40 employees, and I think that about 10 of them at any given moment lately have been down with the flu. so it's a horrible little bug going around and getting just about everybody.
+Yeah, it's going round. We have at our network in Oregon about 40 employees, and I think that about 10 of them at any given moment lately have been down with the flu. So it's a horrible little bug going around and getting just about everybody.
 
 [02:53:55] Caller 19:  
 Well, I'm glad to hear that. That at least you survived it. So I have a feeling I have the chance of surviving this too.
@@ -1773,7 +1773,7 @@ Dreamland. I I don't know.
 You know I have a pitiful little radio and I strain strain on Sunday nights, trying to get you, and I can't ever do it.
 
 [02:56:54] Art Bell:  
-Well, my advice is always the same. It is pick up the phone on Monday morning, call the program director, and very politely request that he carry Dreamland. and then you've got a pretty good chance, you know. And and now that you've said it on the air, why maybe more people in Monroe will call, and before you know it, you'll have Dreamland because they really do listen to their audience.
+Well, my advice is always the same. It is pick up the phone on Monday morning, call the program director, and very politely request that he carry Dreamland. And then you've got a pretty good chance, you know. And and now that you've said it on the air, why maybe more people in Monroe will call, and before you know it, you'll have Dreamland because they really do listen to their audience.
 
 [02:57:20] Caller 21 (Chris):  
 Yeah, I certainly hope so.

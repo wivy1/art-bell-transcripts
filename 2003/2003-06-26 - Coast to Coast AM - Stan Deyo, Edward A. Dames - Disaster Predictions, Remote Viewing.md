@@ -748,7 +748,7 @@ Is that they
 Were killed on foreign?
 
 [01:20:04] Art Bell:  
-Yes, yes. Well, wherever they were killed, nevertheless, Ed, is it naive to believe that our government doesn't do that kind of thing? We know they've done it in the past. so let's get that one out of the way right away. They say they don't do it now.
+Yes, yes. Well, wherever they were killed, nevertheless, Ed, is it naive to believe that our government doesn't do that kind of thing? We know they've done it in the past. So let's get that one out of the way right away. They say they don't do it now.
 
 [01:20:18] Edward A. Dames:  
 No, we don't do wet operations anymore. But that doesn't mean we can't subcontract it.
@@ -1024,7 +1024,7 @@ The other shoe is the avian-borne diseases, aren't because again, here in the ca
 Yes.
 
 [01:38:43] Edward A. Dames:  
-Okay. Isolate and quarantine a group. Let the disease run its course. Treat the people, and it's gone. But in the case of avian-borne diseases, birds that have been bitten by a mosquito that's transmitting a virus. it's economically unfeasible, absolutely outside of any the realm of any economic practicality to control that. And birds fly very far, very fast, and they transmit it to other mosquito populations that are all over the place. So, if this spreads, if this happens quickly, and it will, just hold on to your hat.
+Okay. Isolate and quarantine a group. Let the disease run its course. Treat the people, and it's gone. But in the case of avian-borne diseases, birds that have been bitten by a mosquito that's transmitting a virus. It's economically unfeasible, absolutely outside of any the realm of any economic practicality to control that. And birds fly very far, very fast, and they transmit it to other mosquito populations that are all over the place. So, if this spreads, if this happens quickly, and it will, just hold on to your hat.
 
 [01:39:28] Art Bell:  
 I wish that we could have some understanding of scale. I mean, that should be the kind of thing that you could remote view. If not, when? Then at least scale. I mean,
@@ -1273,7 +1273,7 @@ But this is a reality.
 Planet X never did hit when she said it would hit. Now, is Planet X is it in fact a reality? And if so, where is she, and when's she coming round the corner?
 
 [01:59:41] Edward A. Dames:  
-I don't know. It is a reality, and it does appear to be the causative agent for this precess or this wobble. We're not quite sure. It's so difficult to to. We're looking at an unprecedented geophysical event, and it's very very difficult. but there is a passing space body.
+I don't know. It is a reality, and it does appear to be the causative agent for this precess or this wobble. We're not quite sure. It's so difficult to to. We're looking at an unprecedented geophysical event, and it's very very difficult. But there is a passing space body.
 
 [02:00:02] Art Bell:  
 Well, there you know, there's a lot more than Miss Lieder to say that that may be the case. Scientists, in fact, have spotted an object that's a burned-out sun or a large dark planet, or they don't know what out there. And then, of course, there is Mr. Sitchin that I've had the pleasure of interviewing, and there's a lot I think to that, and a lot of ancient things say it happened before.
@@ -1822,7 +1822,7 @@ We've already, in a worrisome kind of way, Ed, we've seen the pole wandering aro
 The core of the Earth is changing. The core is changing. The core of the Earth is changing, and whether or not that's linked to this to solar activity, I'm not sure yet. But the core is changing. We keep looking at the superficial stuff, but it's actually the core of the Earth that's changing.
 
 [02:34:31] Art Bell:  
-Just like Gordon-Michael Scallion. all right, I've got some calls lined up. People would like to ask you varying questions. So let's take the plunge. First time caller line, you're on the air with Major Ed Dames and Art Bell. Hey. Hello. First time caller line, are you there?
+Just like Gordon-Michael Scallion. All right, I've got some calls lined up. People would like to ask you varying questions. So let's take the plunge. First time caller line, you're on the air with Major Ed Dames and Art Bell. Hey. Hello. First time caller line, are you there?
 
 [02:34:45] Caller 1:  
 Good morning.
@@ -1917,7 +1917,7 @@ Well, I can say the conjecture is that he was one of our own. He was a graduate 
 Can you say anything about the motivation of the person who sent out this poisonous terrorism? Why?
 
 [02:38:16] Edward A. Dames:  
-Yeah, we actually did a profile, a study, a psychological profile of this guy. he there was he was resentful, resentful the fact that he that he was. There's a lot to this art. I really don't want to go into the profile, but it's the profile of a typical disgruntled employee. It's sort of like going postal using another mechanism.
+Yeah, we actually did a profile, a study, a psychological profile of this guy. He there was he was resentful, resentful the fact that he that he was. There's a lot to this art. I really don't want to go into the profile, but it's the profile of a typical disgruntled employee. It's sort of like going postal using another mechanism.
 
 [02:38:42] Art Bell:  
 Is it like the occasional bad seed fireman that sets a fire?
@@ -2028,7 +2028,7 @@ And I just I don't feel I I pretty much know now. And there was a lady that call
 All right, let's boil this down and turn it around as a question for Major Dames because it's one thing that I've asked about over a long period of time that until extremely recently the major hasn't commented on, and that's what the chemtrails, what they are, what he knows about the chemtrails. That's one you've always dodged quite, quite quickly, major. Any care to comment?
 
 [02:44:32] Edward A. Dames:  
-Suppose we needed a global. Suppose you don't know where the next missile is coming from, and this has been as a tactician, this has been our problem for the last 20 years. You know, now all of a sudden a rogue state can get a hold of a missile, whether it's North Korea or whether it's the Russian mafia along with you know the Ukrainian military commander launching one or whatever. You don't know where it's coming from, so you need a global defense. and let's say, unfortunately, that your global defense-let's say for some reason you needed to modify the atmosphere-but that it would ensure that you could defend yourself against an attack from anywhere. Let's just say that.
+Suppose we needed a global. Suppose you don't know where the next missile is coming from, and this has been as a tactician, this has been our problem for the last 20 years. You know, now all of a sudden a rogue state can get a hold of a missile, whether it's North Korea or whether it's the Russian mafia along with you know the Ukrainian military commander launching one or whatever. You don't know where it's coming from, so you need a global defense. And let's say, unfortunately, that your global defense-let's say for some reason you needed to modify the atmosphere-but that it would ensure that you could defend yourself against an attack from anywhere. Let's just say that.
 
 [02:45:13] Art Bell:  
 Let's

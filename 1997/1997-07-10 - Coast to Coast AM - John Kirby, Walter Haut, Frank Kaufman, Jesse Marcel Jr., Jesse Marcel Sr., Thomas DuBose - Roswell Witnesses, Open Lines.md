@@ -2003,7 +2003,7 @@ Well, my guess would be by the time you saw the camera shots, the dust probably 
 It would just seem like that it would be. I know there was an article in, I think, in Time magazine. I think when this first happened, and they showed the landers sitting there on the moon. Now this is, of course, after they've got out and taken pictures and so forth. But there's no disturbed dust around it, and it's always. I've always thought about it. I guess for 25 years now or so. You know, I've thought about this thing. You know, why? Why would that happen? I mean, it would seem like it would just be blown away to the sides.
 
 [02:32:16] Art Bell:  
-Well, here's a better question, and here's and this covers our landing on the moon and now our landing on Mars. huh. if you were going to fake a landing on the moon, you would deal with that right up front. I mean, everybody would be expecting to see a lot of dust move around. So, you would arrange, if you were faking it, for there to be a lot of dust moving around.
+Well, here's a better question, and here's and this covers our landing on the moon and now our landing on Mars. huh. If you were going to fake a landing on the moon, you would deal with that right up front. I mean, everybody would be expecting to see a lot of dust move around. So, you would arrange, if you were faking it, for there to be a lot of dust moving around.
 
 [02:32:43] Caller 13 (Gene):  
 Yeah.

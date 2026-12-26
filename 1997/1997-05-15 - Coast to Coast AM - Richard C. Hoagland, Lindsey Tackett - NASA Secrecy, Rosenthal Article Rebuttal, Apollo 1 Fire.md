@@ -213,7 +213,7 @@ The only problem I see with you is it seems you're not asleep. But and that was 
 All right, mind control. Well, if 90% of the American people sit down and watch the evening news, and they get an agenda instead of the truth, their minds are being controlled. So to that degree, we have mind control. Is would that be right, Richard?
 
 [00:31:08] Richard C. Hoagland:  
-Well, let me give you an example of what I call inadvertent mind control on the Heaven's Gate thing. You know, since obviously I've been now linked to it, what I did was on our show raise the question, which I had not heard anyone else in any media coverage in any interview situation raise, which is how do we really know these people committed suicide? and I did that because I just wanted to inject a note of questioning into a set of assumptions. Everyone covering the story assumed that these people would do what they did in the ways that they did it, and yet when I was looking at the interviews with members of this group, and I don't even want to call it a cult because I think that's a very pejorative. These people had sincerely held beliefs. Nichelle Nichols, who was a friend of mine, her brother died in this scenario, and we you know need to respect those people for being people first and foremost.
+Well, let me give you an example of what I call inadvertent mind control on the Heaven's Gate thing. You know, since obviously I've been now linked to it, what I did was on our show raise the question, which I had not heard anyone else in any media coverage in any interview situation raise, which is how do we really know these people committed suicide? And I did that because I just wanted to inject a note of questioning into a set of assumptions. Everyone covering the story assumed that these people would do what they did in the ways that they did it, and yet when I was looking at the interviews with members of this group, and I don't even want to call it a cult because I think that's a very pejorative. These people had sincerely held beliefs. Nichelle Nichols, who was a friend of mine, her brother died in this scenario, and we you know need to respect those people for being people first and foremost.
 
 [00:32:06] Art Bell:  
 Richard,
@@ -303,7 +303,7 @@ Well, two callers ago, Richard, a man as his first question, you will recall, sa
 My honest answer is I don't know. My suspicion is, and this is going to be a little complicated, but follow the logic here. If we had that capability, which is basically out of Bill Cooper, all right? Yep. We were on Mars in '62 or something. If we, if, if a group of elite people using hyperdimensional physics and technology and spaceships and all that had been out there already, we would never have gotten to see any of the NASA data that we've seen. They simply would have vacuumed it before it ever reached the archives. Sure. So by that logic, no, we're not, because if we'd been, we never would have been allowed to view what's really there. I
 
 [00:39:42] Art Bell:  
-Tend to agree with that. do we have technology that is not publicly known? I think the answer to that is probably clearly, absolutely yes.
+Tend to agree with that. Do we have technology that is not publicly known? I think the answer to that is probably clearly, absolutely yes.
 
 [00:39:54] Richard C. Hoagland:  
 I think is a provisional yes, and I'm working hard on the analysis of this STS-80. My colleagues and I are really putting effort into it. We're going to provide a video that everybody can get access to. We're going to give you a preview copy art so that you can kind of describe your impressions of the analysis before anybody else. I think that's fair,
@@ -807,7 +807,7 @@ Sounds to me like there's a really loaded thing here. It's more than merely an i
 Well, or for that matter, Richard, if the whole matter is so inconsequential, and you are not worth the air you breathe, why are you worth a two-page Associated Press national news article?
 
 [01:20:07] Lindsey Tackett:  
-And he didn't even mention Dr. Van Flandern. He did not say one word about the good doctor, about Dr. Van Flandern. Not one word. and I mentioned him. I mentioned Dr. Van Flandern a couple of times, but for one reason or another, he just cruised right by him.
+And he didn't even mention Dr. Van Flandern. He did not say one word about the good doctor, about Dr. Van Flandern. Not one word. And I mentioned him. I mentioned Dr. Van Flandern a couple of times, but for one reason or another, he just cruised right by him.
 
 [01:20:23] Art Bell:  
 Well, he did that in the conversation with Richard as well.
@@ -837,7 +837,7 @@ No, sir.
 Or is is there any integrity all at all in requesting the very worst so you can write an article that takes a specific agenda slant. Oh,
 
 [01:21:49] Lindsey Tackett:  
-That's called yellow press, and I used those exact words on him, and that's when he just he quivered because he didn't know what the heck to say. I said, Mr. Rosenthal, is that not yellow press journalism? Now I now I was an anchor for NTV when I was in high school, and I had a great teacher. Her name was Mrs. Briard. this is where I was living in Monroe, Louisiana.
+That's called yellow press, and I used those exact words on him, and that's when he just he quivered because he didn't know what the heck to say. I said, Mr. Rosenthal, is that not yellow press journalism? Now I now I was an anchor for NTV when I was in high school, and I had a great teacher. Her name was Mrs. Briard. This is where I was living in Monroe, Louisiana.
 
 [01:22:12] Art Bell:  
 Yes.
@@ -894,7 +894,7 @@ What is it?
 His fax number is two zero two seven seven six nine five seven zero, and I'll say it again. His fax number is two zero two seven seven six nine five seven zero.
 
 [01:23:58] Art Bell:  
-Really? this should be interesting. I think it would
+Really? This should be interesting. I think it would
 
 [01:24:01] Richard C. Hoagland:  
 Be a good idea for the audience to let Mr. Rosenthal know what their feelings are regarding the matter. And what I'd like to do is to read you a letter which came to me, which we're posting on our website tonight, from a Mr. Mark James in Bellmore, New York.
@@ -1406,7 +1406,7 @@ All right, caller. My fax number is area code seven zero two seven two seven eig
 All right. Do you get that? I I can barely hear you. Okay. One quick thing. At the when when Dennis went down there, they they he couldn't. They wouldn't let him inside. They had the hearse come to the gate with his son. I'd forget if it was in a casket and body bag. Okay, look. Got it that far. Gave it to him, and that was it.
 
 [02:08:53] Art Bell:  
-All right, all right. We don't have time for any more. I'll follow up. You get me the information. We'll go from there. here's the fax for you, Richard, from Mike in Indiana. Art, please ask Richard if he thinks the Challenger accident was sabotage as well.
+All right, all right. We don't have time for any more. I'll follow up. You get me the information. We'll go from there. Here's the fax for you, Richard, from Mike in Indiana. Art, please ask Richard if he thinks the Challenger accident was sabotage as well.
 
 [02:09:11] Richard C. Hoagland:  
 Well, I have not investigated Challenger, and you know, I mean, if I were to even voice an opinion, it would simply be an opinion. There was an exhaustive study. Again, Richard Feynman, the Nobel laureate for physics, had this extremely elegant demonstration with the with the caulking compound, the so-called O-rings, in the ice water in the in the glass.
@@ -1789,7 +1789,7 @@ You know, I'll give you one that I'm wondering about, Richard, the assassination
 Yep. Yep.
 
 [02:35:26] Art Bell:  
-I'm a little curious about this. haven't we had the ability to check ballistics since the day Martin Luther King and long before he was killed? And if they fire this gun and they conclude with ballistic tests that it was not the gun that fired the bullet that killed Martin Luther King, isn't that going to be a little bit embarrassing for them?
+I'm a little curious about this. Haven't we had the ability to check ballistics since the day Martin Luther King and long before he was killed? And if they fire this gun and they conclude with ballistic tests that it was not the gun that fired the bullet that killed Martin Luther King, isn't that going to be a little bit embarrassing for them?
 
 [02:35:48] Richard C. Hoagland:  
 Well, it's going to be embarrassing for a whole range of people.
@@ -1816,7 +1816,7 @@ Hello. Hi, my name is Rick from Long Beach.
 Hi, Rick. How are you doing tonight?
 
 [02:37:08] Caller 10 (Rick):  
-Okay. All right. Yeah, I just wanted to I wanted to comment on some stuff that Richard had said earlier pertaining to is you know ideas that those people on the Apollo craft were murdered. I thought, you know, Richard, you know, the way you present yourself on the radio and from a few of the things I've read about you, you're very discreet about the you, you know, that you, you let out, you know, especially on the air, I've noticed that you're very concise and you don't normally say things unless you can absolutely back it up. And I can remember on a number of occasions, you know, when when you actually stated that that you didn't have the material yet for solid proof, and that's why tonight, you know, I was kind of disappointed, you know, when I heard you actually say, you know, that you these people were murdered, and there's a couple of reasons for it. you know, I was listening the night that you were talking about the the 39 people that committed suicide, you know, supposedly, and I remember using the word " hypothetically" when you first started that conversation out, and so, you know, this guy with the AP that had a field day with and that had happened once before with another group. You see, I understand what you guys are talking about with that. Okay, where that was misrepresentation. It was just phantasmagoria. It's just you know media hype. And tonight, I get the impression that that you may just set yourself up for that again. The reason I say that is because you use the term circumstantial evidence and things like that, and it's just it's kind of disappointing because the way you present yourself normally, I can listen to what you say, and I can buy a lot of that. You know, I don't understand a lot of physics or anything, but I can entertain your ideas with an open mind and actually go over them. And tonight, the way you presented yourself with this murder, you know, accusation or whatever. You didn't use any hypothetical sense or anything, and I think maybe that might have that might hurt you. I know that. I found it to be a disappointment. And all.
+Okay. All right. Yeah, I just wanted to I wanted to comment on some stuff that Richard had said earlier pertaining to is you know ideas that those people on the Apollo craft were murdered. I thought, you know, Richard, you know, the way you present yourself on the radio and from a few of the things I've read about you, you're very discreet about the you, you know, that you, you let out, you know, especially on the air, I've noticed that you're very concise and you don't normally say things unless you can absolutely back it up. And I can remember on a number of occasions, you know, when when you actually stated that that you didn't have the material yet for solid proof, and that's why tonight, you know, I was kind of disappointed, you know, when I heard you actually say, you know, that you these people were murdered, and there's a couple of reasons for it. You know, I was listening the night that you were talking about the the 39 people that committed suicide, you know, supposedly, and I remember using the word " hypothetically" when you first started that conversation out, and so, you know, this guy with the AP that had a field day with and that had happened once before with another group. You see, I understand what you guys are talking about with that. Okay, where that was misrepresentation. It was just phantasmagoria. It's just you know media hype. And tonight, I get the impression that that you may just set yourself up for that again. The reason I say that is because you use the term circumstantial evidence and things like that, and it's just it's kind of disappointing because the way you present yourself normally, I can listen to what you say, and I can buy a lot of that. You know, I don't understand a lot of physics or anything, but I can entertain your ideas with an open mind and actually go over them. And tonight, the way you presented yourself with this murder, you know, accusation or whatever. You didn't use any hypothetical sense or anything, and I think maybe that might have that might hurt you. I know that. I found it to be a disappointment. And all.
 
 [02:39:12] Richard C. Hoagland:  
 Well, I'm sorry you're disappointed, but when you're dealing with something as serious as this, you have to call the spade a spade. If the deaths were not accidental, they were murder. It's very binary. All right. Either either they died inadvertently or they died because someone wanted them to die.

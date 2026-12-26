@@ -377,7 +377,7 @@ I got hit. Answered your own question.
 I got hit, but I'm still in disbelief. I don't understand why it happened, or you know.
 
 [00:33:35] Art Bell:  
-Close your eyes, and imagine yourself alone in the mill, in the dark, at night, for the next month. then imagine yourself involuntarily one day rising into the air and slowly sailing toward the operating mill machine.
+Close your eyes, and imagine yourself alone in the mill, in the dark, at night, for the next month. Then imagine yourself involuntarily one day rising into the air and slowly sailing toward the operating mill machine.
 
 [00:33:59] Caller 1:  
 That's not exactly the picture-perfect sight.
@@ -515,7 +515,7 @@ Yeah, so that makes it even worse. Yeah.
 Well, you're communicating, but we have not made an advance here. Is what I want to say.
 
 [00:38:05] Caller 3:  
-No. Well, I was wanting to tell that guy that called about the ghost. just think. you're never alone. Even when you think the time you think you're most alone, you never will be.
+No. Well, I was wanting to tell that guy that called about the ghost. Just think. You're never alone. Even when you think the time you think you're most alone, you never will be.
 
 [00:38:22] Art Bell:  
 Well, then you. What do you think that it would do him no good whatsoever to get out of there?
@@ -1171,7 +1171,7 @@ Well,
 But that that you don't get joyrides in the SR.
 
 [01:11:58] Art Bell:  
-Let me. Oh, yeah, I hear you. All right. Well, I'll tell you something. I did get to go in the Concorde to France. Okay. We flew at sixty thousand plus, and it was really cool. I mean, you could look down and you could already see clearly the curvature of the Earth below you. and so you know, normal airliners at about thirty two thousand, right? Exactly. Exactly. You get up about double that, and it really begins to get interesting. Exactly. And so I can only imagine what it looks like from say one hundred and twenty thousand. twenty
+Let me. Oh, yeah, I hear you. All right. Well, I'll tell you something. I did get to go in the Concorde to France. Okay. We flew at sixty thousand plus, and it was really cool. I mean, you could look down and you could already see clearly the curvature of the Earth below you. And so you know, normal airliners at about thirty two thousand, right? Exactly. Exactly. You get up about double that, and it really begins to get interesting. Exactly. And so I can only imagine what it looks like from say one hundred and twenty thousand. twenty
 
 [01:12:30] Albert Taylor:  
 thousand. I, you know, I would look like look almost looking down at a marble. I would say you can definitely see the curvature of the earth. And and you know at the speed that the SR-71 travels, you think about this. It made it to, I, I, and quote me if I'm wrong on the speed record. I think from the west coast to the east coast in something like an hour and forty five minutes.
@@ -1516,7 +1516,7 @@ Right, exactly. That was the first thing that really so that forced me into for 
 Yeah,
 
 [01:34:00] Albert Taylor:  
-I came up with Verity Press publishing, which you know produced the first book, and that forced Verity Press publishing into bankruptcy. times started getting even worse where I had all of a sudden I went from possibility of doing very well to having zero income. I mean, absolutely nothing. And over a period of two months after I got that letter, I had already separated from my family, was living in another place. I was sitting there two months later with an eviction notice, with the a letter from the repo man was looking for my car. I had a letter from the utilities people who were going to cut off my electricity in about a week or two.
+I came up with Verity Press publishing, which you know produced the first book, and that forced Verity Press publishing into bankruptcy. Times started getting even worse where I had all of a sudden I went from possibility of doing very well to having zero income. I mean, absolutely nothing. And over a period of two months after I got that letter, I had already separated from my family, was living in another place. I was sitting there two months later with an eviction notice, with the a letter from the repo man was looking for my car. I had a letter from the utilities people who were going to cut off my electricity in about a week or two.
 
 The gas.
 
@@ -2609,7 +2609,7 @@ And I kind of laugh. You know, I was laughing along, but it was one of those hal
 Well, Al's best shot was making me part of it, which sobered me up. Yeah,
 
 [02:43:25] Caller 9:  
-Yeah. yeah. Actually, I mean, you've had past guests on before, like oh, I found the show with John Hogue really, really interesting because I'm not into Nostradamus or anything like that, but some of the things that two of you are revealing about your backgrounds, about his ex-Protestant background, and and it it was like I'm like, they understand, you know, it's like there's that nervousness, like you're an agnostic, you're in the middle ground, but you're just not sure what to believe, and instead of talking about like all kinds of Christian notions of like supernatural or satanic conspiracy theories, which we could talk about all night, because in fact, a lot of what Mr. Taylor was saying tonight, some of these New Agey type messages,
+Yeah. Yeah. Actually, I mean, you've had past guests on before, like oh, I found the show with John Hogue really, really interesting because I'm not into Nostradamus or anything like that, but some of the things that two of you are revealing about your backgrounds, about his ex-Protestant background, and and it it was like I'm like, they understand, you know, it's like there's that nervousness, like you're an agnostic, you're in the middle ground, but you're just not sure what to believe, and instead of talking about like all kinds of Christian notions of like supernatural or satanic conspiracy theories, which we could talk about all night, because in fact, a lot of what Mr. Taylor was saying tonight, some of these New Agey type messages,
 
 [02:44:12] Art Bell:  
 Yeah,

@@ -1385,7 +1385,7 @@ Yeah. Oh, god, she was frightening, and as chilling as it gets. She said she was
 Yeah, she was dead serious, and she was going to do it, and could do it,
 
 [01:20:49] Art Bell:  
-And could do it. That's that was going to be my next question. how can how can somebody like yourself determine that a soul is going to go to hell, particularly that of a child. How could that be done? Or maybe I don't want to know.
+And could do it. That's that was going to be my next question. How can how can somebody like yourself determine that a soul is going to go to hell, particularly that of a child. How could that be done? Or maybe I don't want to know.
 
 [01:21:06] Evelyn Paglini:  
 It's not so much to determine. You have to find out who the practitioner is, what the sect they belong to, and have they made a commitment to the dark side and offered a child as part of the sacrifice for the power they are going to receive.
@@ -1625,7 +1625,7 @@ Plural. It would take it would take many, or are the many more powerful than the
 The many are definitely more powerful than the one, especially if they are trained practitioners with a discipline behind them. If they do not have the discipline, then one good one can do it.
 
 [01:32:58] Art Bell:  
-Okay. and you're saying there's an ongoing war in this field that none of us know really anything about.
+Okay. And you're saying there's an ongoing war in this field that none of us know really anything about.
 
 [01:33:06] Evelyn Paglini:  
 Yes.

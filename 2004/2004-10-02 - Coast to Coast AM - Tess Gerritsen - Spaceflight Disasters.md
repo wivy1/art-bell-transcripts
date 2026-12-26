@@ -510,7 +510,7 @@ Okay, back just a little away from your phone. You're taking your s's and going 
 Okay.
 
 [00:52:03] Art Bell:  
-Unusually, we have a good connection. So yeah, you can be a little further back. so then, did you know anything when you before you first put pen to paper? Did you know anything about the effects of the human body, physiologically physiological effects in microgravity?
+Unusually, we have a good connection. So yeah, you can be a little further back. So then, did you know anything when you before you first put pen to paper? Did you know anything about the effects of the human body, physiologically physiological effects in microgravity?
 
 [00:52:22] Tess Gerritsen:  
 Only what I had been reading, you know, in the popular literature and newspapers. I think I'm a pretty well-informed person, but it did involve quite a bit of research in aerospace medicine.

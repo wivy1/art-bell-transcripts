@@ -650,7 +650,7 @@ Oh my God!
 How many people have been?
 
 [01:09:10] Ronald Klatz:  
-Let me finish a second on you. Yeah, the drug that he's using to block ACE has been in clinical practice for the last 25 years. It's been commonly used as an antihypertensive medication, and so it's out there. It's been tried. We know it's safe, and now he's applying this drug that is commonly used to a new purpose for a new purpose. And that's what most of the anti-aging drugs are all about, including human growth hormone, including DHEA. I'm giving you some examples of commonly used anti-aging drugs: melatonin, pregnenolone, progesterone. all these different drugs that are being used in anti-aging medicine have basically been out there for quite some time. This is kind of interesting because this is a new one, but again, it's been out there for a long time. But if he's right, what he has found is a death hormone or a death drug that our bodies produce that lead to this inevitable spiral of aging.
+Let me finish a second on you. Yeah, the drug that he's using to block ACE has been in clinical practice for the last 25 years. It's been commonly used as an antihypertensive medication, and so it's out there. It's been tried. We know it's safe, and now he's applying this drug that is commonly used to a new purpose for a new purpose. And that's what most of the anti-aging drugs are all about, including human growth hormone, including DHEA. I'm giving you some examples of commonly used anti-aging drugs: melatonin, pregnenolone, progesterone. All these different drugs that are being used in anti-aging medicine have basically been out there for quite some time. This is kind of interesting because this is a new one, but again, it's been out there for a long time. But if he's right, what he has found is a death hormone or a death drug that our bodies produce that lead to this inevitable spiral of aging.
 
 [01:10:07] Art Bell:  
 And so then, what he has produced is an anti-death drug.
@@ -1387,7 +1387,7 @@ Yes.
 Obviously, you know, you can't have a continuing, you know, present rate of population, anything even close to it, if people are virtually immortal or even lived hundreds of years. It would change. It would have to change everything, right?
 
 [01:57:43] Ronald Klatz:  
-Well, it will change everything. and it's already starting to in the first world. You know, people are living. You know, realize that it's only been. You know, there's been no such thing as old age in Western in the world. Period. Prior to the 1950s, old age was unknown. People never lived long enough to worry about social security. Never worried about nursing homes. These are relatively new events. Only in the last fifty years, hundred years at the most. we are evolving, and in the Western world, our population rate is actually zero. Populate is actually negative population growth. Ah, the only reason why we're expanding in the United States is because of immigration. But Italy has a reproductive rate per couple of 1.4 per couple, and you know, and and break even is 2.2. In Germany, it's 1.6. In Great Britain, it's like 1.5. In the United States, it's I believe it's something like 1.7. So
+Well, it will change everything. And it's already starting to in the first world. You know, people are living. You know, realize that it's only been. You know, there's been no such thing as old age in Western in the world. Period. Prior to the 1950s, old age was unknown. People never lived long enough to worry about social security. Never worried about nursing homes. These are relatively new events. Only in the last fifty years, hundred years at the most. We are evolving, and in the Western world, our population rate is actually zero. Populate is actually negative population growth. Ah, the only reason why we're expanding in the United States is because of immigration. But Italy has a reproductive rate per couple of 1.4 per couple, and you know, and and break even is 2.2. In Germany, it's 1.6. In Great Britain, it's like 1.5. In the United States, it's I believe it's something like 1.7. So
 
 [01:58:46] Art Bell:  
 Immigration is the way things are going with immigration. We might as well set up a DMV in Tijuana. The way it's going.
@@ -2187,7 +2187,7 @@ They're not all bad things there, and these are sociological issues that must be
 You certainly may.
 
 [02:41:03] Ronald Klatz:  
-You know, the Academy of Anti AIMS really couldn't exist without its sponsors, and two of the strongest supporters of our work in education research is Market America and Medaus Pharmacy. and I just wanted to thank them for making it possible for me to be here to talk with you.
+You know, the Academy of Anti AIMS really couldn't exist without its sponsors, and two of the strongest supporters of our work in education research is Market America and Medaus Pharmacy. And I just wanted to thank them for making it possible for me to be here to talk with you.
 
 [02:41:19] Art Bell:  
 Okay, so they're your they're sponsors.
@@ -2280,7 +2280,7 @@ Okay,
 I find it hard to believe that a lot of people don't want to survive. That should be the main function of any animal is survival.
 
 [02:44:45] Art Bell:  
-Well, you know, the day before it happens, it probably is, as the doctors pointed out. But you know, when people are safely in say middle age, thirty and forty, they can sort of make this detached judgment that well, you know, hey, I'll go when I go, whatever. it's easy to do that. But then, when you're facing it, it's a different situation.
+Well, you know, the day before it happens, it probably is, as the doctors pointed out. But you know, when people are safely in say middle age, thirty and forty, they can sort of make this detached judgment that well, you know, hey, I'll go when I go, whatever. It's easy to do that. But then, when you're facing it, it's a different situation.
 
 [02:45:04] Ronald Klatz:  
 All right, this caller makes a very good point, and that is about a 30, a 300 year old Einstein.

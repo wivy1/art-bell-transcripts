@@ -2183,7 +2183,7 @@ I have two daughters by two different marriages, and one's in their forties, and
 Oh, I can't either.
 
 [03:03:34] Caller 19:  
-Well, okay. Anyway, and this followed her through life. You know, she's quite adult now. But anyway, when she was in her late twenties, I kind of suggested maybe she could take some classes, meditation classes or something, to get rid of this fear, something to get rid of the fear. Anyway, she took a therapy class and a meditation class, and she actually was able to pull it up. and what it was, it apparently in some lifetime she describes the place and the clothing of the day. When I think I she doesn't have a date, but probably a hundred years ago or so, she came into the room as a young woman, and there was a man in the closet. He came out, and I guess she screamed, and as she turned around, he stabbed her and he killed her.
+Well, okay. Anyway, and this followed her through life. You know, she's quite adult now. But anyway, when she was in her late twenties, I kind of suggested maybe she could take some classes, meditation classes or something, to get rid of this fear, something to get rid of the fear. Anyway, she took a therapy class and a meditation class, and she actually was able to pull it up. And what it was, it apparently in some lifetime she describes the place and the clothing of the day. When I think I she doesn't have a date, but probably a hundred years ago or so, she came into the room as a young woman, and there was a man in the closet. He came out, and I guess she screamed, and as she turned around, he stabbed her and he killed her.
 
 [03:04:24] Art Bell:  
 That would do it.
@@ -2390,7 +2390,7 @@ Well, I would think that they'd be unlikely to print a whole lot without getting
 Well, that we don't know. Apparently, it's a it's a group of people. She's just appears to be the spokeswoman for another party of people as well, and there's great interest in the Western Australian deserts. If people do have a map or have access to a map, you find Perth in Western Australia, and you traverse in about 1,500 kilometres to the east, or around 1,000 miles thereabouts, and you find a place called Kalgoorlie. That's K A L G W O R L I E, and it's between halfway between the South Australian border and Kalgoorlie, and on the eastern side of the Great Victorian Desert, one of the most inhospitable places on the planet.
 
 [03:19:27] Art Bell:  
-Does does she give any information about when this occurred? how long ago?
+Does does she give any information about when this occurred? How long ago?
 
 [03:19:35] Caller 23 (Ross):  
 About three weeks ago. That's what she says. Now, apparently, she says they need a non magnetic welder, which is a MIG welder, and some lifting equipment and some water, and that's all they require. They don't. She also said that they don't want to get involved in a Roswell situation. So obviously, they've been watching the internet, and they just want to be able to get some help so they can get back on their way. According to this woman.

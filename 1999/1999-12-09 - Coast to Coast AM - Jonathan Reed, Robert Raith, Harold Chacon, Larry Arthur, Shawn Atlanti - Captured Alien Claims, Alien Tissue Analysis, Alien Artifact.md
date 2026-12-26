@@ -748,7 +748,7 @@ Have you shared these with colleagues?
 Yeah, yeah. It was really impressive. They were they dropped from their seats actually. We did in the sampling we use what is called gel electrophoresis, and it's a technique that we use for sampling genetic material and chromosomes. They have the genetic material, and at this time, at this time, the only thing that we could find that it was closely closely resembling those nine chromosomes were dolphins only. Dolphins.
 
 [01:14:08] Art Bell:  
-Doctor, doctor, I'm just a layman, so I'm going to ask a layman like question in behalf of the audience. as you well know, people can tamper with photographs on computers and fake them. Is there any way that you can see that anybody easily could have tampered with something at the molecular chromosome level to have produced this as a hoax?
+Doctor, doctor, I'm just a layman, so I'm going to ask a layman like question in behalf of the audience. As you well know, people can tamper with photographs on computers and fake them. Is there any way that you can see that anybody easily could have tampered with something at the molecular chromosome level to have produced this as a hoax?
 
 [01:14:35] Harold Chacon:  
 Okay. In terms of the of the technology that humanity has right now,
@@ -1384,7 +1384,7 @@ Absolutely nothing. And Jonathan refused to whore this out to anyone for any rea
 I agree.
 
 [01:54:39] Robert Raith:  
-This is incredibly important information. Art, we are not alone in the universe. we are not alone. And Jonathan's information and what he's been through is absolutely proof of that. You have individuals like Richard C. Hoagland, who is a great and wonderful individual. You have Whitley Strieber, with all these other people, we know we are not alone. That there are aliens, there are creatures. The test that Mr. Chacon did independently proved conclusively that there is another creature, unlike anything science has ever witnessed, ever viewed, ever seen, ever cataloged.
+This is incredibly important information. Art, we are not alone in the universe. We are not alone. And Jonathan's information and what he's been through is absolutely proof of that. You have individuals like Richard C. Hoagland, who is a great and wonderful individual. You have Whitley Strieber, with all these other people, we know we are not alone. That there are aliens, there are creatures. The test that Mr. Chacon did independently proved conclusively that there is another creature, unlike anything science has ever witnessed, ever viewed, ever seen, ever cataloged.
 
 [01:55:23] Art Bell:  
 I admit it's strong evidence. Shawn, anything else that you would like to add?
@@ -1576,7 +1576,7 @@ Okay, tell you what I've done, and I want to get your permission before we do it
 Do it. Do it. Do it.
 
 [02:12:23] Art Bell:  
-Done. All right. All right, gentlemen, hold on. Keith, you heard the permission given, so go ahead as soon as you have received it, Keith. Go ahead and post the negatives. I don't, I don't know if that's even ever been done before, a scan of a negative, but I would like to prove to the audience that they are the legitimate negatives of the photographs that you can see the full photographs that are scanned perfectly. I think he says humbly, I've been scanning for quite a while now, but we're going to get the negatives up there. So there you've got it, you have it rather. And if you want to go to my website here in a few moments, those negatives will be available for you to see. So in a moment we're going to resume the story. right, once again, everybody, the photographs and now the negatives as well, for whatever that's worth. I don't think we've ever done that before. Are on my website or about to be at `www.artbell.com`. And by the way, my guests also have a website up. And before we resume the story, I want to get that address out. What what is that, Robert? What is the website you have?
+Done. All right. All right, gentlemen, hold on. Keith, you heard the permission given, so go ahead as soon as you have received it, Keith. Go ahead and post the negatives. I don't, I don't know if that's even ever been done before, a scan of a negative, but I would like to prove to the audience that they are the legitimate negatives of the photographs that you can see the full photographs that are scanned perfectly. I think he says humbly, I've been scanning for quite a while now, but we're going to get the negatives up there. So there you've got it, you have it rather. And if you want to go to my website here in a few moments, those negatives will be available for you to see. So in a moment we're going to resume the story. Right, once again, everybody, the photographs and now the negatives as well, for whatever that's worth. I don't think we've ever done that before. Are on my website or about to be at `www.artbell.com`. And by the way, my guests also have a website up. And before we resume the story, I want to get that address out. What what is that, Robert? What is the website you have?
 
 [02:16:15] Robert Raith:  
 `www.odysseylink.net`. `www.odysseylink.net`. Absolutely, it's a O D Y S S E Y L I N K. dot net, and and through there you can also order our book.
@@ -1728,7 +1728,7 @@ Actually viewable?
 Yes.
 
 [02:23:58] Jonathan Reed:  
-Probably. probably nine tenths of it.
+Probably. Probably nine tenths of it.
 
 [02:24:03] Art Bell:  
 So you've got a lot of photographs I don't even have yet.
@@ -2114,7 +2114,7 @@ And I looked in the mirror, the rear view mirror in the car, and I could see the
 No dream.
 
 [02:42:37] Jonathan Reed:  
-And I went in the house. You know, I just went in the house. I couldn't deal with it. I just could not deal with it at that time. and and later on, you know, an hour or so later, I came back out and it was there, and I thought, well, what can I do with this? Where can I hide it? Where can I put it? And I thought, well, it's dead, it's neat. I'll put it in the freezer in the garage. At least I don't have to deal with it.
+And I went in the house. You know, I just went in the house. I couldn't deal with it. I just could not deal with it at that time. And and later on, you know, an hour or so later, I came back out and it was there, and I thought, well, what can I do with this? Where can I hide it? Where can I put it? And I thought, well, it's dead, it's neat. I'll put it in the freezer in the garage. At least I don't have to deal with it.
 
 [02:43:01] Art Bell:  
 That's where you put bodies.
@@ -2834,7 +2834,7 @@ That's true. That's true.
 My position is that I don't care about whether it's true or not. I just want to know what he thinks he understands as a result of this. That makes it meaningful to risk his life and the lives of others to go public.
 
 [03:13:27] Art Bell:  
-All right. That's a decent enough question. and really, doctor, that's right. You could have shut up about all of this and gone on with life. What What was so compelling about it that made you decide to go public?
+All right. That's a decent enough question. And really, doctor, that's right. You could have shut up about all of this and gone on with life. What What was so compelling about it that made you decide to go public?
 
 [03:13:41] Jonathan Reed:  
 Two of my friends that were involved with me during these nine days, I thought were both dead. One of them is. I found this wonderful woman that was like a second mother to me, and I found her dead after three hours earlier speaking to her. She was holding material, some of my evidence for me, and I found her dead in her kitchen, and no sign of any of the material she was holding for me. My friend Gary, I thought was dead the last time we were on the show.
@@ -3266,7 +3266,7 @@ And the intimidation that their friend received physically,
 Yes,
 
 [03:35:02] Caller 12:  
-Happens at the federal political level here. My best friend, it happened to him. He was taken away for a couple of weeks and convinced not to enter into federal politics. it happens for a number of different reasons, including the one that you're mentioning.
+Happens at the federal political level here. My best friend, it happened to him. He was taken away for a couple of weeks and convinced not to enter into federal politics. It happens for a number of different reasons, including the one that you're mentioning.
 
 [03:35:20] Art Bell:  
 Yeah. In other words, this story of a shadow government or a shadow cabal behind everything.

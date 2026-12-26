@@ -1292,7 +1292,7 @@ Malachi.
 Yes.
 
 [01:27:57] Art Bell:  
-Okay. and when did this occur, and where did you go, or?
+Okay. And when did this occur, and where did you go, or?
 
 [01:28:02] Caller 14 (Cross):  
 Actually, it's happened on multiple occasions. The first time I went to the year 2045.
@@ -2270,7 +2270,7 @@ Now,
 Yes.
 
 [02:16:47] Caller 22:  
-Then we get to the creepy part, and this is the scary part. supposedly, this doctor that had invited us over, he just bought the house. He'd only been living there for a month. commit suicide in his garage. from some obscure reason.
+Then we get to the creepy part, and this is the scary part. Supposedly, this doctor that had invited us over, he just bought the house. He'd only been living there for a month. commit suicide in his garage. from some obscure reason.
 
 [02:17:11] Art Bell:  
 This is some time later. How much? This is

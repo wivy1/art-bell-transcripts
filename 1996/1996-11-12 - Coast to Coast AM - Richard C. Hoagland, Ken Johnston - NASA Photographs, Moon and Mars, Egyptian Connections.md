@@ -700,7 +700,7 @@ And it looks as if, and that's what Ken provided as provided and will do across 
 The masons. All right, hold it right there, gentlemen. Also, if anybody saw the CNN piece that aired about twelve o five central time on Richard C. Hoagland, I would appreciate a fax outlining exactly what they said. My fax number is seven o two seven two seven eight four nine nine. We'll be right back with the brotherhood.
 
 [01:26:03] Richard C. Hoagland:  
-We have made a stunning major political breakthrough. Is that we now can discuss things that are not interpretive. They don't require a scientific discipline. they don't require the ability to see structures on the moon or on Mars.
+We have made a stunning major political breakthrough. Is that we now can discuss things that are not interpretive. They don't require a scientific discipline. They don't require the ability to see structures on the moon or on Mars.
 
 [01:26:21] Art Bell:  
 I understand where you're going and why you're going. Yes.

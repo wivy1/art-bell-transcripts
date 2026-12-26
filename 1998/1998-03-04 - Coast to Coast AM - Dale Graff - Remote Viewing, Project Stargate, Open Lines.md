@@ -1904,7 +1904,7 @@ And I also think that even as people work in remote viewing or any form of psi o
 All right, west of the Rockies, you are on the air with Dale Graff. Where are you, please? Is this me? Well, only you know that for sure. But it sounds like you. Where are you?
 
 [02:38:28] Caller 12 (Kyle):  
-I'm in Salem, Oregon. Okay. This is Kyle. We saw the lights in Keizer, by the way. that's like two miles away from our house. Anyways, Art, I just wanted to tell you that you're a total riot. My brother and I sit here and do our 3D animation, just crack up all night, every night. Anyways, I want to warm up to you really quick, Art. I used to live in Henderson, Nevada. Of course. We used to go to Pahrump all the time to get illegal fireworks for the Fourth of July and stuff. And we had a firework fight once. And one of them.
+I'm in Salem, Oregon. Okay. This is Kyle. We saw the lights in Keizer, by the way. That's like two miles away from our house. Anyways, Art, I just wanted to tell you that you're a total riot. My brother and I sit here and do our 3D animation, just crack up all night, every night. Anyways, I want to warm up to you really quick, Art. I used to live in Henderson, Nevada. Of course. We used to go to Pahrump all the time to get illegal fireworks for the Fourth of July and stuff. And we had a firework fight once. And one of them.
 
 [02:38:57] Art Bell:  
 Would you please quit advertising my town? Besides, I have a guest. Do you have a question for my guest?
@@ -2027,7 +2027,7 @@ I think if you don't have a balanced lifestyle, you can let your fantasies get i
 Monsters from the id.
 
 [02:45:48] Dale Graff:  
-Yeah, right. And in fact, what usually what happens, I think. Now I can't speak this with absolute certainty because I don't believe there's a careful study done on this. But I've seen evidence in the literature, not from anything on the program, but in the literature, where it's like a dream figure. you stir up dream symbolisms, and these are these are meant more as warnings, as concerns, you know, telling you to slow down, get off the fast track for a while.
+Yeah, right. And in fact, what usually what happens, I think. Now I can't speak this with absolute certainty because I don't believe there's a careful study done on this. But I've seen evidence in the literature, not from anything on the program, but in the literature, where it's like a dream figure. You stir up dream symbolisms, and these are these are meant more as warnings, as concerns, you know, telling you to slow down, get off the fast track for a while.
 
 [02:46:12] Art Bell:  
 I've got you.
@@ -2063,7 +2063,7 @@ Yes. Hi.
 Sir, please get off a speakerphone if that's what you're on.
 
 [02:49:02] Caller 14:  
-Actually, okay. this better?
+Actually, okay. This better?
 
 [02:49:04] Art Bell:  
 You just please. Do you have a regular phone to pick up there?

@@ -62,7 +62,7 @@ Yeah, you know, I, I have no thoughts on the matter. It was an articulate, well-
 Absolutely. Well, thank you for putting it up. I think that it was definitely a lot to think about, and I look forward to the next hour.
 
 [00:24:07] Art Bell:  
-Okay. Do you do listen? Do you have any thoughts, on Jerry Falwell? On you know, Jerry Falwell was talking about the Antichrist being alive now, right? and then you had to apologize for that because he said he was Jewish, and now he's saying that Teletubby is gay. I mean, that's one of that. That's a let's see. One, we've got U.S. urges Serbs to accept NATO force. Senate debates impeachment charges. U.N. wants settlement summit. And then the next story is Falwell calls Teletubby gay.
+Okay. Do you do listen? Do you have any thoughts, on Jerry Falwell? On you know, Jerry Falwell was talking about the Antichrist being alive now, right? And then you had to apologize for that because he said he was Jewish, and now he's saying that Teletubby is gay. I mean, that's one of that. That's a let's see. One, we've got U.S. urges Serbs to accept NATO force. Senate debates impeachment charges. U.N. wants settlement summit. And then the next story is Falwell calls Teletubby gay.
 
 [00:24:38] Caller 1 (Sean):  
 Yeah, I think I had the same reaction that you did when you first announced that earlier on. I just started laughing. I think it's going a little too far. I'm not sure. I don't know a lot about Jerry Falwell, but it seems to me that he seems to like to say a lot of things, and he seems to like to, you know, to get attention. Is I'm not. I don't know. I I

@@ -1199,7 +1199,7 @@ I think you're in big trouble.
 I probably am. But as far as I'm concerned, they're simply not priests. And right, I think that this has a lot to do with the increase of evil, because
 
 [01:21:36] Art Bell:  
-All right. Let's let's since you're willing to deal with such controversy and we're talking about evil, then let's talk about some evil, Father. in your church, there has been a tremendous amount-or so it would seem-of pedophilia, and pedophilia, Father, has been covered up. I think it's been proven again and again and again by the church. You perhaps might want to comment on that.
+All right. Let's let's since you're willing to deal with such controversy and we're talking about evil, then let's talk about some evil, Father. In your church, there has been a tremendous amount-or so it would seem-of pedophilia, and pedophilia, Father, has been covered up. I think it's been proven again and again and again by the church. You perhaps might want to comment on that.
 
 [01:22:09] Rama P. Coomaraswamy:  
 Well, I think a great deal of it has to do with the fact that the clergy are not saying a valid mass. If you consider the fact that when you say a true mass-that is, the Tridentine mass-you are opening your soul, your very being, to what comes from above. When you say a false mass, you're playing with rituals, but you're not opening yourself to what is above. You're opening yourself to what is below.
@@ -1553,7 +1553,7 @@ Yeah, but weren't they gospels and writings of disciples who knew Jesus Christ a
 Well, the problem was that there were heresies in those days, and they often would take a writing, say a writing attributed to one of the other apostles, and they would insert passages in it which were not acceptable, and so in order to be very careful to only have in the New Testament what was certain, they would eliminate things that were questionable.
 
 [01:45:13] Art Bell:  
-Okay, Father Amy Melinda Wilson. you know what? I just read read her whole name, and so now I'm not going to be able to do the the the. Well, yes, I will. What the heck? Amy says the guest had me until he started talking about women in the roles. Women have been priests in shamanic religions for thousands of years, and even God is female in many of them because she's the creator and giver of life. How dare him be so sexist?
+Okay, Father Amy Melinda Wilson. You know what? I just read read her whole name, and so now I'm not going to be able to do the the the. Well, yes, I will. What the heck? Amy says the guest had me until he started talking about women in the roles. Women have been priests in shamanic religions for thousands of years, and even God is female in many of them because she's the creator and giver of life. How dare him be so sexist?
 
 [01:45:48] Rama P. Coomaraswamy:  
 Well, first of all, I'm not sexist. I have the greatest respect for women, and I mean, I think they're absolutely wonderful. Even though I am a celibate Catholic priest, I happen to have been married for some almost getting on to 60 years, and not quite. And I have great great grandchildren, so I have nothing but the greatest respect for my wife. And I look back at my daughter in law and who has four children, and I am amazed at the virtues that she shows in the way of patience and and and love. I mean, this is a not a sexist attitude on my part.
@@ -1790,7 +1790,7 @@ Okay.
 Art, didn't Father Martin say that there was a before he passed away that he there was a really bad problem with homosexuality in the Catholic Church? And Father, wouldn't the John Jay report that 81 of the sexual abuse cases in the Catholic Church were homosexual in nature? Don't we have a major problem? Don't in the scandal homosexual in nature? And do you have any information with the mysterious deaths of Father Minkler and Kunz of the Albany and Madison dioceses?
 
 [01:56:12] Rama P. Coomaraswamy:  
-I don't have any information about that. it is true that Father Malachi did speak of the problem of homosexuality long before it was recognized as even a problem.
+I don't have any information about that. It is true that Father Malachi did speak of the problem of homosexuality long before it was recognized as even a problem.
 
 [01:56:26] Art Bell:  
 Ah, okay. East of the Rockies, you're on the air with Father Coomaraswamy.
@@ -2347,7 +2347,7 @@ Well, yes, I think that there have been,
 But I'm very hesitant to be specific about that. However, I think she is quite right to be fearful of this person and to take every precaution to avoid him.
 
 [02:23:56] Art Bell:  
-Okay. east of the Rockies, you're on the air with Father Coomaraswamy. Hi.
+Okay. East of the Rockies, you're on the air with Father Coomaraswamy. Hi.
 
 [02:24:02] Caller 29:  
 Yes. Hi, Father. I just want to know, with the exception of using a sixth sense of the five senses that God gave us, is there any way to recognize pure evil using sight, hearing, touch, taste, smell? I mean, I have come across some people that I am sure are pure evil, but I'm not quite sure what I saw in them, what I felt in them, what I smelled in them. You know, I mean, is there a way to recognize pure evil using our God-given senses?

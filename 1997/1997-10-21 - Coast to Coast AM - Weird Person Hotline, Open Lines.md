@@ -610,7 +610,7 @@ And I think that it's probably a lot quieter than its user.
 Yes. Well, we haven't solved that problem yet, and there's another problem. If we could just develop one that would do laundry.
 
 [00:50:25] Art Bell:  
-Yeah, yeah, there's that. And Yeah, there's that. Does it offer its user a cigarette? one other quick question: When your machine completes its intended function,
+Yeah, yeah, there's that. And Yeah, there's that. Does it offer its user a cigarette? One other quick question: When your machine completes its intended function,
 
 [00:50:37] Caller 5:  
 No, but that would be a very good accessory.
@@ -4297,7 +4297,7 @@ All right.
 And also, the person that I talked to, this author, he's written a couple of books, and he has gotten some footage of about 20 seconds of a hovering disc back there. And I don't know if I want to give his name on the air, but I'm sure you probably know him. If you don't,
 
 [03:13:51] Art Bell:  
-you want to see a disc, boy. Take a look at the new Las Vegas photograph we've got up on the website. All right. The following is an Art Bell bulletin. I'm going to be doing a book signing. It's going to be this coming Saturday. Today is already Wednesday, huh? So it's going to be Saturday, Wednesday, Thursday, Friday, Friday, Saturday, and it's going to be at the Barnes and Noble bookstore in Encinitas, California. Now that's just north of San Diego and an easy little drive from L.A. Slightly difficult, perhaps, from Arizona, but well within reach and of a lot of California locations. It is the only book signing I'm ever going to do. This one. It will begin at 10:00 a.m. in the morning. So please pass the word to your friends. Because I'm going to hear a lot of " Gee, I didn't hear about it." Later. It's the only one I'm ever going to do. This is it. The one opportunity you have to get a signed copy of The Quickening with me there personally. it's going to be at Barnes and Noble at 1040 North El Camino Real. 1040 North El Camino Real. Be there Saturday. I'll be there. West of the Rockies, you're on the air without much time. Hello. Hello. How you doing?
+you want to see a disc, boy. Take a look at the new Las Vegas photograph we've got up on the website. All right. The following is an Art Bell bulletin. I'm going to be doing a book signing. It's going to be this coming Saturday. Today is already Wednesday, huh? So it's going to be Saturday, Wednesday, Thursday, Friday, Friday, Saturday, and it's going to be at the Barnes and Noble bookstore in Encinitas, California. Now that's just north of San Diego and an easy little drive from L.A. Slightly difficult, perhaps, from Arizona, but well within reach and of a lot of California locations. It is the only book signing I'm ever going to do. This one. It will begin at 10:00 a.m. in the morning. So please pass the word to your friends. Because I'm going to hear a lot of " Gee, I didn't hear about it." Later. It's the only one I'm ever going to do. This is it. The one opportunity you have to get a signed copy of The Quickening with me there personally. It's going to be at Barnes and Noble at 1040 North El Camino Real. 1040 North El Camino Real. Be there Saturday. I'll be there. West of the Rockies, you're on the air without much time. Hello. Hello. How you doing?
 
 [03:15:16] Caller 37 (Jeff):  
 I'm doing fine.

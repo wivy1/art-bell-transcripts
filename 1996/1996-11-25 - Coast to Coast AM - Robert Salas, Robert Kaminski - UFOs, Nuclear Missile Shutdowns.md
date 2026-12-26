@@ -412,7 +412,7 @@ Yes.
 What what did they what did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
 
 [00:22:28] Robert Salas:  
-Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the at the incident. so I know it was not a an exercise of any kind. we lost to alert at least fifteen weapons. and that would not have and that would not have been an exercise. I mean, we would not have have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
+Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the at the incident. So I know it was not a an exercise of any kind. We lost to alert at least fifteen weapons. And that would not have and that would not have been an exercise. I mean, we would not have have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
 
 [00:23:24] Art Bell:  
 So the great cone of silence descended after your debriefing.
@@ -751,7 +751,7 @@ And I can arrange that. I can arrange that for you.
 Okay, good.
 
 [00:45:21] Art Bell:  
-So, what I would like to do, if there's anything else you can think of that we ought to know, I guess I could ask you the same question I asked Robert. This is such an incredible revelation. if the public had been told at the time, or let me redo that. Why do you think at the time this was slam shot classified? Public wasn't told. and why do you think it's getting out now?
+So, what I would like to do, if there's anything else you can think of that we ought to know, I guess I could ask you the same question I asked Robert. This is such an incredible revelation. If the public had been told at the time, or let me redo that. Why do you think at the time this was slam shot classified? Public wasn't told. And why do you think it's getting out now?
 
 [00:45:48] Robert Kaminski:  
 Well, first of all, I think people are beginning a little bolder now, and it's been past several years that I think it be classified. That's the first thing. But secondly, I think the originally why it wasn't is people were afraid to talk about it because of scorn and laughter, and behind the scenes there may have been a second layer, another layer of governmental management pulling the string.

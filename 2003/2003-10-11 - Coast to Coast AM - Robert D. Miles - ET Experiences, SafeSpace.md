@@ -672,7 +672,7 @@ Well, I said, I said okay. You know, first of all, there was no reluctance on my
 But but even though you've got a beautiful woman on your hands, people don't have colors and energy almost beyond description, and beautiful women popping up out of thin air every day. So, are you sure that you were in? I don't know your right state of mind. I mean, to accept this calmly, as you just finished telling me, is not necessarily logical.
 
 [01:00:41] Robert D. Miles:  
-Well, and I don't think a lot of what we're going to be talking about is logical. and you know, over the years, I've tried to logically figure it out. And the more I think that I try to put logic to it, although there has been some developments in science and in quantum physics and other things, but you know, I think that some of this defies what we as a class zero society accept as logic.
+Well, and I don't think a lot of what we're going to be talking about is logical. And you know, over the years, I've tried to logically figure it out. And the more I think that I try to put logic to it, although there has been some developments in science and in quantum physics and other things, but you know, I think that some of this defies what we as a class zero society accept as logic.
 
 [01:01:10] Art Bell:  
 When you say there've been developments in physics and other sciences and areas, did you mean to say that confirm things that you learned?
@@ -2054,7 +2054,7 @@ Yes, but there's going to have to be more, Robert,
 And leadership.
 
 [02:26:09] Art Bell:  
-I wouldn't want to press for, for example, a demonstration of a miracle. but I'm telling you, in this modern world, Robert, to preach what you're preaching is fine, and there's a lot of people doing it, and the world is still headed down that same rough road we talked about a little while ago. They're preaching their hearts away and using God's name and others in trying to get things redirected. So you're going to have to have more than good words to turn things around.
+I wouldn't want to press for, for example, a demonstration of a miracle. But I'm telling you, in this modern world, Robert, to preach what you're preaching is fine, and there's a lot of people doing it, and the world is still headed down that same rough road we talked about a little while ago. They're preaching their hearts away and using God's name and others in trying to get things redirected. So you're going to have to have more than good words to turn things around.
 
 [02:26:37] Robert D. Miles:  
 Well, and I think that's why we need the demonstrations. We need the we need the communities. We need the examples of people doing things that are positive, and then those need to be to be shown, and they need to be brought into the minds of people that they can do it too, and that they can work together and they can create together. I mean, look what we did with our space program when we had the goals, when we were looking at expansion instead of contraction.

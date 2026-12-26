@@ -764,7 +764,7 @@ Well, this is why you should not do this without supervision. This should not be
 Right, but I'm going beyond that.
 
 [01:47:11] Richard C. Hoagland:  
-But the more complex version should obviously conducted by well trained people in laboratory settings with proper humility and awareness that science is not toys. I mean, we're talking about fundamental forces of the universe, here, so have some respect. You know, don't turn the ray gun on yourself and look into it and then press the trigger. All right? One of the ways you could do this would be to stack the disks. In other words, you take these little ceramic disks, and you basically make a sandwich, and let's say you stack three or four of them, and you have spacers in between so they're not physically touching, right? and then you spin the stack of them together.
+But the more complex version should obviously conducted by well trained people in laboratory settings with proper humility and awareness that science is not toys. I mean, we're talking about fundamental forces of the universe, here, so have some respect. You know, don't turn the ray gun on yourself and look into it and then press the trigger. All right? One of the ways you could do this would be to stack the disks. In other words, you take these little ceramic disks, and you basically make a sandwich, and let's say you stack three or four of them, and you have spacers in between so they're not physically touching, right? And then you spin the stack of them together.
 
 [01:47:59] Art Bell:  
 Richard, layered materials

@@ -1267,7 +1267,7 @@ Ah, yeah, I enjoy your show, there, Art. Very interesting. I tried to get throug
 Yes.
 
 [02:25:39] Caller 10 (Pete):  
-But I think I brokered a better source tonight. Ah, I used to work at a shipyard. and I worked on a naval barge called the Empress or Empress II. And the words that come out since then, it was a simulator, or actually a radiator. It radiated electromagnetic pulse. Now I've never seen the thing operated. The only feedback I've heard about is something about killing fish in the Gulf of Mexico one time. I don't know what was about that. What I would like to ask Dr. Alexander is: Does this electromagnetic pulse, as far as it harms electronics or polarizes the conductive materials in it, is vacuum tube or analog electronics more susceptible than digital CMOS TTL.
+But I think I brokered a better source tonight. Ah, I used to work at a shipyard. And I worked on a naval barge called the Empress or Empress II. And the words that come out since then, it was a simulator, or actually a radiator. It radiated electromagnetic pulse. Now I've never seen the thing operated. The only feedback I've heard about is something about killing fish in the Gulf of Mexico one time. I don't know what was about that. What I would like to ask Dr. Alexander is: Does this electromagnetic pulse, as far as it harms electronics or polarizes the conductive materials in it, is vacuum tube or analog electronics more susceptible than digital CMOS TTL.
 
 [02:26:33] Art Bell:  
 Oh, I can answer that. The answer is no.
@@ -1403,7 +1403,7 @@ Diesel engine because it was running on compression.
 That's correct.
 
 [02:36:31] Caller 12 (Rod):  
-I see. Yes. On the subject of non-destructive weapons, isn't it intriguing the reports of abduction cases? You know how they go, stating the silver wand used to help subdue, or perhaps unwilling abductee. It's just a thought, you know, from all the stories you read from anywhere from, oh, TV shows, tabloids, books, and things like that. kind of seems like if this is true, it would be a non-destructive weapon.
+I see. Yes. On the subject of non-destructive weapons, isn't it intriguing the reports of abduction cases? You know how they go, stating the silver wand used to help subdue, or perhaps unwilling abductee. It's just a thought, you know, from all the stories you read from anywhere from, oh, TV shows, tabloids, books, and things like that. Kind of seems like if this is true, it would be a non-destructive weapon.
 
 [02:37:06] Art Bell:  
 Well, there are, Doctor. Are there not the equivalent of silver wands? Certainly, that when they touch somebody, would disable a biological electrical system.

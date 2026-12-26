@@ -236,7 +236,7 @@ All right. In my lifetime, there have been a number of comets that have really b
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:44] Art Bell:  
-It is cutting one of the most spectacular paths across our sky you're ever going to see. I think in your whole lifetime. If you don't go out and see Hale-Bopp in the next month or two, you're out of your tree. That's what I would say. and my guest is Alan Hale, co-discoverer of Comet Hale-Bopp, that bears his name. I call it your comet, Doctor Hale, but you've written a book called Everybody's Comet.
+It is cutting one of the most spectacular paths across our sky you're ever going to see. I think in your whole lifetime. If you don't go out and see Hale-Bopp in the next month or two, you're out of your tree. That's what I would say. And my guest is Alan Hale, co-discoverer of Comet Hale-Bopp, that bears his name. I call it your comet, Doctor Hale, but you've written a book called Everybody's Comet.
 
 [00:21:13] Alan Hale:  
 Mm-hmm.
@@ -433,7 +433,7 @@ Yes.
 Although, depending on how the results are, the Martian fossils that were putatively announced last year that may give us a sample of two, if that turns out to be verified. But my own personal feeling is that we know life got started here on the Earth, and it's hard to believe that life would be so rare. The processes would actually be so so rare that would only take place once. If it, the same physics and the same chemistry that works here on Earth should work everywhere else throughout the universe. It did. Life got started here. Life should therefore get started as long as the environmental conditions are suitable anywhere. Really, not the universe. So my own feeling is is that there is probably a lot of life throughout the universe.
 
 [00:36:20] Art Bell:  
-Creation, evolution, common, not rare. okay. Enter the comet. Now, is it possible that a comet? Remember when you were a kid and you had a daisy and you went and the seeds went everywhere? is a comet possibly a sort of a Johnny, a universal Johnny Appleseed, delivering the seeds of life?
+Creation, evolution, common, not rare. Okay. Enter the comet. Now, is it possible that a comet? Remember when you were a kid and you had a daisy and you went and the seeds went everywhere? Is a comet possibly a sort of a Johnny, a universal Johnny Appleseed, delivering the seeds of life?
 
 [00:36:44] Alan Hale:  
 Oh, that idea has been batted around occasionally. I don't think there's a lot of support or a lot of evidence for that particular idea. One idea which does have some support among a lot of astronomers is we know that one of the primary constituents of a comet is water.
@@ -577,7 +577,7 @@ And
 All right, comets are said. Now this this is mythology and legend and Native American lore, but obviously comets are said to be harbingers of change. And I'm sure you get a lot of that. Could there, you know, at the basis, at the bottom of a lot of what is called myth, there's some grain of truth. And let's see, comets as harbingers of change. Where might such a myth have come from?
 
 [00:46:19] Alan Hale:  
-Actually, it's not that hard to understand. Put yourself back in the shoes of someone who was living, say, five or six hundred years ago. there the people then were familiar, of course, with the normal nighttime star patterns that we that they saw and that we see today.
+Actually, it's not that hard to understand. Put yourself back in the shoes of someone who was living, say, five or six hundred years ago. There the people then were familiar, of course, with the normal nighttime star patterns that we that they saw and that we see today.
 
 [00:46:34] Art Bell:  
 Right.
@@ -820,7 +820,7 @@ That would be us. My guest is Dr. Alan Hale, co-discoverer of this incredible it
 Yes, I did. I expected to get some questions about it, so I plunked myself down in front of the tube for a few hours and watched it.
 
 [01:02:06] Art Bell:  
-Okay. So did I. And I thought, by the way, it started out at least dramatically very well, and by the time that movie was over, had I been there, I'd have stepped on that little kid's hands and let him drop into the crater. I was so angry at him. I mean, it's like he went on a straight beeline for the ground zero impact point. I was so angry. Anyway, obviously there are things out there that could impact Earth. We've had a few close calls, and I've been doing talk radio a long time, Doctor. And I remember several years ago hearing several reports about. Guess what, folks? Scientists just announced that two days ago we had a very, very close call with an object, and we heard about it two days after it passed our orbit near Earth. what are the chances that in our lifetimes, in our lifetimes, something or another, pretty big, will hit Earth?
+Okay. So did I. And I thought, by the way, it started out at least dramatically very well, and by the time that movie was over, had I been there, I'd have stepped on that little kid's hands and let him drop into the crater. I was so angry at him. I mean, it's like he went on a straight beeline for the ground zero impact point. I was so angry. Anyway, obviously there are things out there that could impact Earth. We've had a few close calls, and I've been doing talk radio a long time, Doctor. And I remember several years ago hearing several reports about. Guess what, folks? Scientists just announced that two days ago we had a very, very close call with an object, and we heard about it two days after it passed our orbit near Earth. What are the chances that in our lifetimes, in our lifetimes, something or another, pretty big, will hit Earth?
 
 [01:03:10] Alan Hale:  
 It depends on the size of the object. If you're talking something that's ten meters, fifteen meters, we've had two hits this century that we know of, both were in Siberia. If we're talking larger objects, say a hundred meters or so, I'm pulling a number out of the air here, but perhaps every few thousand years we'll have something like that, or maybe even a longer timescale than that. The object which made the meteor crater near Flagstaff, Arizona, was made about forty-nine thousand years ago, and that was about a hundred meters in diameter. At least that's what Gene Shoemaker tells me. If we're talking about big objects that are a few miles in diameter, ones that could really wipe us out as far as life forms here on the Earth, we're probably talking about something which happens over timescales of many millions of years, if not tens of millions of years. The Cretaceous-Tertiary impact was 65 million years ago, and that seems to be the last really significant impact. So the chances of something like that happening in our lifetime are probably very remote, but it's not zero.
@@ -991,7 +991,7 @@ It's somewhere in that ballpark, I believe.
 Mm-hmm. All right. So your forecast for this comet, and this surprised me when we talked the other day. I had thought that around April 1st at the latest it would be at its brightest, but that is not necessarily so. And the truth is, you said it could continue to brighten through April. Is that right?
 
 [01:13:58] Alan Hale:  
-Through part of April. My feeling is is well, its brightest will probably be right at the near the very beginning of April. It may start to fade slowly, although with who knows? again, these comets do weird things from time to time. But the tail development will will probably be better towards the middle of April. I mean, that's I'm kind of assuming here that comet's going to behave like a typical comet and, of course, get dangerous after a while. But the comet should be a brilliant object at least through the end of April, at least, and will actually still be bright, although fading by May and June still. But
+Through part of April. My feeling is is well, its brightest will probably be right at the near the very beginning of April. It may start to fade slowly, although with who knows? Again, these comets do weird things from time to time. But the tail development will will probably be better towards the middle of April. I mean, that's I'm kind of assuming here that comet's going to behave like a typical comet and, of course, get dangerous after a while. But the comet should be a brilliant object at least through the end of April, at least, and will actually still be bright, although fading by May and June still. But
 
 [01:14:39] Art Bell:  
 All right, we will not pass, or will we, through the orbit of Hale-Bopp?
@@ -1696,7 +1696,7 @@ Right on. All right.
 Well, may far be far up and far in the north along the northern horizon, but you will be able to see it.
 
 [01:53:54] Art Bell:  
-All right. Well, if we have the time, we would attract some calls from Fairbanks. that's way up north. I presume they would be able to see it all the night long. All right, west of the Rockies, you're on the air with Dr. Alan Hale. Good morning.
+All right. Well, if we have the time, we would attract some calls from Fairbanks. That's way up north. I presume they would be able to see it all the night long. All right, west of the Rockies, you're on the air with Dr. Alan Hale. Good morning.
 
 [01:54:08] Caller 6 (Jack):  
 Yeah, good good morning. Ah, this is Jack from the Oregon coast. I'm in Folsom, unfortunately. Yeah. And good evening, or good morning, I guess, is Dr. Hale.
@@ -1864,7 +1864,7 @@ So that may account for the many reports of that being a UFO.
 Yeah. In fact, Venus is probably the most commonly reported UFO of any object.
 
 [01:59:16] Art Bell:  
-Huh? you did acknowledge earlier in the program that there is a great likelihood that life is fairly common out there.
+Huh? You did acknowledge earlier in the program that there is a great likelihood that life is fairly common out there.
 
 [01:59:25] Unknown Speaker 2:  
 Mm-hmm.
@@ -2005,7 +2005,7 @@ This is Clyde in Tampa, Florida.
 All right. Hi, Clyde.
 
 [02:17:54] Caller 10 (Clyde):  
-I wasn't expecting you to answer so soon. Sorry. I'm the score two for Velikovsky. are you you aware of any of the that Velikovsky theorem of the Planet X?
+I wasn't expecting you to answer so soon. Sorry. I'm the score two for Velikovsky. Are you you aware of any of the that Velikovsky theorem of the Planet X?
 
 [02:18:05] Art Bell:  
 Oh yeah. Why yes, I am.
@@ -2152,7 +2152,7 @@ Heard some heterodyning, like it was sort of on there. But whoever was tuning th
 Well, you know, somebody of your radio expertise, I would have expected that you would have recorded it. What's the matter with you?
 
 [02:26:56] Caller 13:  
-I didn't have a recorder near the radio. That's what got me a little bit ticked off. and I, in fact, I was wondering if I heard HAARP at all because I don't know CW, so I didn't know there was a HAARP message. I did hear the Morse code.
+I didn't have a recorder near the radio. That's what got me a little bit ticked off. And I, in fact, I was wondering if I heard HAARP at all because I don't know CW, so I didn't know there was a HAARP message. I did hear the Morse code.
 
 [02:27:07] Art Bell:  
 Oh yes, there is a message. Yeah, it was in Morse code, and there's a definite message. You would have known if you could read CW exactly what was said, and I've got it in front of me, but I don't want to read it.
@@ -2595,7 +2595,7 @@ All right.
 Thank you, sir.
 
 [02:40:04] Art Bell:  
-Thank you very much. Many of you have no idea. That was cool. Anybody from Hawaii? Let me try that. What the hell? I'm into punishment. My West of the Rockies line. If you recorded HAARP in Hawaii, and my understanding is that it's slammed in Hawaii, and that's or even out in the Pacific. Try me on the West of the Rockies line, or even the international line. Let me give both: 1-800-618-8255, 1-800-618-8255, or internationally. Ah, if you heard it way out in the Pacific, if it was that strong in Hawaii, then it may have been propagating toward the toward the south and west instead of the east. Very interesting. The international line here is 800-893-0903, 800-893-0903. West of the Rockies, you're on the air. Hi. Hello there. Well, you know what? I think that's somebody's idea of what HAARP probably should sound like. That is not HAARP. That is an idiot. and that is not HAARP. What you heard previously was indeed HAARP, but it shows you that there are many minds out there with obviously too much time upon their hands. Wildcard line, you're on the air. Hi.
+Thank you very much. Many of you have no idea. That was cool. Anybody from Hawaii? Let me try that. What the hell? I'm into punishment. My West of the Rockies line. If you recorded HAARP in Hawaii, and my understanding is that it's slammed in Hawaii, and that's or even out in the Pacific. Try me on the West of the Rockies line, or even the international line. Let me give both: 1-800-618-8255, 1-800-618-8255, or internationally. Ah, if you heard it way out in the Pacific, if it was that strong in Hawaii, then it may have been propagating toward the toward the south and west instead of the east. Very interesting. The international line here is 800-893-0903, 800-893-0903. West of the Rockies, you're on the air. Hi. Hello there. Well, you know what? I think that's somebody's idea of what HAARP probably should sound like. That is not HAARP. That is an idiot. And that is not HAARP. What you heard previously was indeed HAARP, but it shows you that there are many minds out there with obviously too much time upon their hands. Wildcard line, you're on the air. Hi.
 
 [02:41:44] Caller 21:  
 Yes, I'd like to talk to you about the Hale-Bopp comet.
@@ -2838,7 +2838,7 @@ Oh, Art, I want to give it to you so bad.
 Okay. You ready to copy my address?
 
 [02:46:13] Caller 23:  
-Just a second. I have part of it down already. Second, we're finding stupid things. Ah. I know this is frustrating. Ah, okay. go ahead.
+Just a second. I have part of it down already. Second, we're finding stupid things. Ah. I know this is frustrating. Ah, okay. Go ahead.
 
 [02:46:28] Art Bell:  
 Art Bell, you got that part right.
@@ -3096,7 +3096,7 @@ Us, Mister Randy? A great man I have met, and is someone correct when he, they, 
 You're not making any sense, Will, and you're talking in a very stilted way.
 
 [02:54:42] Caller 26 (Will):  
-It is. is it wrong for Ames to imply that a disappeared drum player had a secret life on your show?
+It is. Is it wrong for Ames to imply that a disappeared drum player had a secret life on your show?
 
 [02:54:52] Art Bell:  
 Why would it be wrong when his sister agreed, Will?
@@ -3189,7 +3189,7 @@ No. Well, it's saying that we're at a break, and I'm afraid I've got to go. So w
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:58:22] Art Bell:  
-Hale-Bopp's out there right now. Northeast sky from where I am, about twenty degrees above the horizon. there she is, tail and all, cutting across the night sky. Really, is something to see. You can see it right now. If you're here in the West, I, you know, of course, can't speak for all the time zones, and we're across many of them right now. But I would suspect in the Mountain and Western time zones. Let's see, three, four, five, six thirty. No, Eastern time zone. It's a little late now, but Central, Mountain, Western time zones. Go take a look. It is incredible.
+Hale-Bopp's out there right now. Northeast sky from where I am, about twenty degrees above the horizon. There she is, tail and all, cutting across the night sky. Really, is something to see. You can see it right now. If you're here in the West, I, you know, of course, can't speak for all the time zones, and we're across many of them right now. But I would suspect in the Mountain and Western time zones. Let's see, three, four, five, six thirty. No, Eastern time zone. It's a little late now, but Central, Mountain, Western time zones. Go take a look. It is incredible.
 
 [02:59:05] Art Bell:  
 That's Maria. She's going to be out in Boulder City here soon too. All right, back to the phone lines, open lines west of the Rockies. You're on the air. Hello.
@@ -3330,7 +3330,7 @@ What time is it there now? Right now.
 Right now, it's quarter to six.
 
 [03:04:26] Art Bell:  
-So that's a little late. if you run outside right now, you might still see it. Is the sun up yet?
+So that's a little late. If you run outside right now, you might still see it. Is the sun up yet?
 
 [03:04:34] Caller 31 (John):  
 No, come won't be up for probably about a half hour.

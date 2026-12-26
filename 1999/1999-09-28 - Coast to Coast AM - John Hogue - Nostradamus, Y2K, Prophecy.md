@@ -2254,7 +2254,7 @@ It's a little, it's a little unsure.
 You know, if they're listening, it's crazy. You kind of wonder if some of the stuff you hear from Major Ed Dames, you know, North Korea firing a missile at South Korea.
 
 [03:21:34] Art Bell:  
-I know, not as outrageous as you might think. Ed Dames has said that he sees the first nuclear device used by North Korea against the South. one never knows. They're making a lot of sounds about peace now, and how North Korea is getting making peaceful sounds toward the U.S. and so forth and so on. I don't think I buy it. They've been putting all of their national gross gross national product, or nearly all, to the point their own people are starving. Toward arming, and they're going to do something with it.
+I know, not as outrageous as you might think. Ed Dames has said that he sees the first nuclear device used by North Korea against the South. One never knows. They're making a lot of sounds about peace now, and how North Korea is getting making peaceful sounds toward the U.S. and so forth and so on. I don't think I buy it. They've been putting all of their national gross gross national product, or nearly all, to the point their own people are starving. Toward arming, and they're going to do something with it.
 
 [03:22:09] John Hogue:  
 A lot of fear, a lot of hunger, and it's really that's another very important flashpoint. And Taiwan in July of 1999 nearly went to war with China. Yep. Well, because of the statements of the president of Taiwan.

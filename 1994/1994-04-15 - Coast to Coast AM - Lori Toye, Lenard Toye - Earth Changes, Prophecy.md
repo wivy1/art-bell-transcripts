@@ -1985,7 +1985,7 @@ I'm KVI in Seattle.
 Yes, ma'am.
 
 [01:57:23] Caller 23:  
-Yeah, I just had a couple. I don't necessarily want to burn Lori, Lori. I don't really want to burn you, but I did have a couple of observations. about even biblically, the wise men use stars and different things to guide them. there's a lot of prophecy seer type things in the biblical days.
+Yeah, I just had a couple. I don't necessarily want to burn Lori, Lori. I don't really want to burn you, but I did have a couple of observations. about even biblically, the wise men use stars and different things to guide them. There's a lot of prophecy seer type things in the biblical days.
 
 I think that what with the coming of Christ, though, that was all to bring them to Christ and then to leave behind those things.
 

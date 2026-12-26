@@ -50,7 +50,7 @@ Not a good. But I think they were the ones that showed up with purple hair and g
 Well, that's why when on the evening news you see a description of a court case, you see only artist renderings of what was going on. They sit out there and sketch what was going on because that's all they're allowed to do.
 
 [00:08:00] Peter Gersten:  
-That is correct. So, and they had some cases called before they called the CAUS case, and and they actually even admitted some attorneys into federal court right before they called the case. so I was watching the judge, and the judge was schmoozing with some of the new attorneys that were being admitted. He was asking them about what alma mater they went to, and they were talking about basketball in the NCAA. So it was it was a pretty light light atmosphere as well as high energy. So I felt pretty comfortable. And then they call the CAUS case, and there's a podium, and each of the attorneys have to get up and speak in front of the podium. You know, looking at the judge, so I couldn't see how many people were coming in, and the court I guess held about seventy eighty people, and unbeknownst to me, while I was speaking, more people were coming in, and basically it was standing room only.
+That is correct. So, and they had some cases called before they called the CAUS case, and and they actually even admitted some attorneys into federal court right before they called the case. So I was watching the judge, and the judge was schmoozing with some of the new attorneys that were being admitted. He was asking them about what alma mater they went to, and they were talking about basketball in the NCAA. So it was it was a pretty light light atmosphere as well as high energy. So I felt pretty comfortable. And then they call the CAUS case, and there's a podium, and each of the attorneys have to get up and speak in front of the podium. You know, looking at the judge, so I couldn't see how many people were coming in, and the court I guess held about seventy eighty people, and unbeknownst to me, while I was speaking, more people were coming in, and basically it was standing room only.
 
 [00:08:56] Art Bell:  
 Right.
@@ -673,7 +673,7 @@ Well, glad that didn't
 It didn't happen, huh?
 
 [01:06:50] Joel Rothschild:  
-Yeah, glad glad that nothing like that happened. and that was you know that was the beginning. That was the very very first thing that happened.
+Yeah, glad glad that nothing like that happened. And that was you know that was the beginning. That was the very very first thing that happened.
 
 [01:06:58] Art Bell:  
 Okay.
@@ -1026,7 +1026,7 @@ It doesn't seem like one life is enough time to work it all off.
 No.
 
 [01:30:45] Art Bell:  
-You know that's what it's based on, of course, that you keep coming back until you get it to some degree right. and one life doesn't seem like a long enough time to do that.
+You know that's what it's based on, of course, that you keep coming back until you get it to some degree right. And one life doesn't seem like a long enough time to do that.
 
 [01:30:55] Joel Rothschild:  
 There's a great book. There was an MD, Brian Weiss. Do you know Brian Weiss?
@@ -1232,7 +1232,7 @@ I'm the guy who just sent you the life after death photographs on the email.
 Okay.
 
 [01:48:42] Caller 2 (Mark):  
-Yeah. My best friend Jim also died of AIDS, and we made a pact that he would give me a signal once he made it to the other side. And Art, one of the photos that I sent to Joel. my friend Jim died on the eighth of September, ninety four. My next door neighbor was taking a photograph of the moon with a flash camera exactly one year to the day after Jim's death. Jim showed up in the photograph. This has happened so many times in my life. My loved ones who have died have have kind of barged their way into photographs. What I have found as time goes along, for those who are interested in contacting people or being contacted, it calls for a change in perspective. And this is the change. We tend to think of ourselves as being visited by them, like they peek through our windows, like they come into our world. That's not true. We are right now living in their world. Once you let that change in perspective take over in your life, you will be more open to it, and you'll be amazed the things that are going to happen to you in terms of getting contacts from the other side.
+Yeah. My best friend Jim also died of AIDS, and we made a pact that he would give me a signal once he made it to the other side. And Art, one of the photos that I sent to Joel. My friend Jim died on the eighth of September, ninety four. My next door neighbor was taking a photograph of the moon with a flash camera exactly one year to the day after Jim's death. Jim showed up in the photograph. This has happened so many times in my life. My loved ones who have died have have kind of barged their way into photographs. What I have found as time goes along, for those who are interested in contacting people or being contacted, it calls for a change in perspective. And this is the change. We tend to think of ourselves as being visited by them, like they peek through our windows, like they come into our world. That's not true. We are right now living in their world. Once you let that change in perspective take over in your life, you will be more open to it, and you'll be amazed the things that are going to happen to you in terms of getting contacts from the other side.
 
 [01:49:47] Art Bell:  
 That's an interesting. That that is an interesting perspective. Have you yet, Joel, seen the Sixth Sense?
@@ -1382,7 +1382,7 @@ Yep, absolutely. And I'm very sad to admit that. And you know, a lot of friends 
 Were there ever moments when you wished that presence that you felt, those voices that you heard were not happening.
 
 [01:58:39] Joel Rothschild:  
-Yes, absolutely. Another another on the mark question, boy. there was a time when, like that that story with the girl that was pregnant, there was a couple other experiences where I had a message similar to the sixth sense, someone, and after the experience, I was drained, almost felt physically jet lagged, and there was a period of a time where I I I wished it wasn't
+Yes, absolutely. Another another on the mark question, boy. There was a time when, like that that story with the girl that was pregnant, there was a couple other experiences where I had a message similar to the sixth sense, someone, and after the experience, I was drained, almost felt physically jet lagged, and there was a period of a time where I I I wished it wasn't
 
 [01:59:11] Art Bell:  
 Happening. Where it was taking your energy.
@@ -1778,7 +1778,7 @@ Hello.
 Hello again. I can barely hear you, too, dear. So you're going to have to yell at us.
 
 [02:23:59] Caller 10 (Gemma):  
-Oh, I'm sorry. yeah, this is Gemma from Portland, and I don't really listen to this show that often. But I have pretty much every night for a week and a half.
+Oh, I'm sorry. Yeah, this is Gemma from Portland, and I don't really listen to this show that often. But I have pretty much every night for a week and a half.
 
 [02:24:08] Art Bell:  
 A week and a half, huh?
@@ -1796,7 +1796,7 @@ Hello.
 Yeah.
 
 [02:24:25] Caller 10 (Gemma):  
-Okay. Sorry. I don't want this to sound silly or flighty or anything, but I had a cat whose name was Kitten Fuzzy Paw, and I loved him a lot. Of course, he loved me. He was my kitty cat, and he was at my mom's house. I had just moved to Oregon from San Francisco, and he was at my mom's house, and I was moving into a house, a whole new town where I didn't know anyone, and I had met a few people, and I met this person, this guy, who was in my life, and but I'd only just met him. oh God, I'm kind of embarrassed. anyhow, he was at my mom's house, and I had had a dream. I was asleep. I had had this dream that I was holding kitten Fuzzy Paw and rubbing his stomach like I always did, and he was, he was introducing me to this guy Trace, okay? And then I woke up from the dream, and I sleep on my stomach, and I woke up on my stomach, and it was sunrise, and it was like an early summer morning, and I could see the brick wall outside my window, and I could hear birds chirping and whatever. But I had this really pleasant feeling all over, and then about 10 minutes later, I started dozing off again. And my mom called me, and she had called just about 20 minutes earlier. She had let Kit and Fuzzy Paws out to run around, and he got hit by a car and was killed. And that was like right when I was dreaming the dream. And then this person that I had met-I'm not going to say his name-but he was in my life for five and a half years, and it was a pretty intense love. And I just-I don't know. I've always-
+Okay. Sorry. I don't want this to sound silly or flighty or anything, but I had a cat whose name was Kitten Fuzzy Paw, and I loved him a lot. Of course, he loved me. He was my kitty cat, and he was at my mom's house. I had just moved to Oregon from San Francisco, and he was at my mom's house, and I was moving into a house, a whole new town where I didn't know anyone, and I had met a few people, and I met this person, this guy, who was in my life, and but I'd only just met him. Oh God, I'm kind of embarrassed. Anyhow, he was at my mom's house, and I had had a dream. I was asleep. I had had this dream that I was holding kitten Fuzzy Paw and rubbing his stomach like I always did, and he was, he was introducing me to this guy Trace, okay? And then I woke up from the dream, and I sleep on my stomach, and I woke up on my stomach, and it was sunrise, and it was like an early summer morning, and I could see the brick wall outside my window, and I could hear birds chirping and whatever. But I had this really pleasant feeling all over, and then about 10 minutes later, I started dozing off again. And my mom called me, and she had called just about 20 minutes earlier. She had let Kit and Fuzzy Paws out to run around, and he got hit by a car and was killed. And that was like right when I was dreaming the dream. And then this person that I had met-I'm not going to say his name-but he was in my life for five and a half years, and it was a pretty intense love. And I just-I don't know. I've always-
 
 [02:26:13] Art Bell:  
 I know
@@ -1888,7 +1888,7 @@ Fine.
 You guys are having a great show tonight. I really have enjoyed listening to you. I just like to say, I really, I believe that there's something to the strong bond of love that makes you maybe see something that other people don't see, or feel something that other people don't feel. The best thing I can relate it to is my dog Max died of throat cancer, and Max was just the greatest dog. I mean, I loved him to death. To this day, I just still can't get over his passing away. But every night for about a week, Max would come to the foot of my bed, and he would just sit there. And I would wake up, very peaceful, warm feeling, and I'd look at him, and he would just vanish after a few moments.
 
 [02:35:42] Art Bell:  
-Yeah, I know. A lot of people scoff at this, but I had a cat that died, and I went through that with my cat. I still do. it's you know, I people who have not experienced it, I'm afraid, are going to be scoffing and scoffing and scoffing. But that's all right. I felt it. I know. I I know what you have felt and seen, and and and it's true. I mean, it's true. Whatever you want to say, it's true. I appreciate it. First-time caller line, you're on the air with Joel Rothschild. Hi.
+Yeah, I know. A lot of people scoff at this, but I had a cat that died, and I went through that with my cat. I still do. It's you know, I people who have not experienced it, I'm afraid, are going to be scoffing and scoffing and scoffing. But that's all right. I felt it. I know. I I know what you have felt and seen, and and and it's true. I mean, it's true. Whatever you want to say, it's true. I appreciate it. First-time caller line, you're on the air with Joel Rothschild. Hi.
 
 [02:36:14] Caller 14:  
 Oh, hi.

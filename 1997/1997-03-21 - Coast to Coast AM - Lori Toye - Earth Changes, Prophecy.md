@@ -41,7 +41,7 @@ Well, you know, it's always so hard to identify when something of this nature be
 Mm-hmm.
 
 [00:08:04] Lori Toye:  
-And I was called out to go pick up an ad from a health food store. and so I scoot on out and walk in the door, and I'm there ready to pick up this ad and scoot back to the office. And the lady stands up at the counter there, and she points her finger right at me and she says, "You have work to do for Master Saint Germain."
+And I was called out to go pick up an ad from a health food store. And so I scoot on out and walk in the door, and I'm there ready to pick up this ad and scoot back to the office. And the lady stands up at the counter there, and she points her finger right at me and she says, "You have work to do for Master Saint Germain."
 
 [00:08:27] Art Bell:  
 Most people would say, "Okay, okay, thank you very much. Let me back out here."
@@ -92,7 +92,7 @@ Okay, are these ascended masters?
 Yes, yes, as I understand it, this is what they are.
 
 [00:11:25] Art Bell:  
-All right, so I've always been trying to get this straight in my mind. I lean toward reincarnation. I think reincarnation is probably true. That's a personal view. but what you're saying is, this person, this master, somehow got off that great cycle of reincarnation, life after life after life after life, and ascended to something greater and eternal.
+All right, so I've always been trying to get this straight in my mind. I lean toward reincarnation. I think reincarnation is probably true. That's a personal view. But what you're saying is, this person, this master, somehow got off that great cycle of reincarnation, life after life after life after life, and ascended to something greater and eternal.
 
 [00:11:56] Lori Toye:  
 That's right, to another dimension. And when when they do go to this next dimension of understanding and expression, that then they dedicate their life in service to their other brothers and sisters who are still trapped, so to speak, in this other other lower dimension. And they help them develop spiritually so that they may achieve the same freedom that they are now enjoying. It was really fascinating to me at the time because I hadn't ever been exposed to anything of that nature. I had, you know, been raised on a farm and was a Missouri Synod Lutheran. So this was very intriguing to me. And so I said, well, listen, why don't you give me some material that I can read, you know, about this man and his teaching, and I'll see if it's something that I'm interested in. And I picked up [unclear: a rat] and I left. And at that moment, Art, I didn't realize it then, but I became a student of the Ascended Masters, and I studied their teachings for about five years. The lady later on, her name Florence, became a good friend of mine, and she sort of directed me to different teachings that I could read, you know, where I could gain a greater understanding.
@@ -734,7 +734,7 @@ Yeah, that's a good way to put it.
 We're really all in it together, and there isn't going to be one area that that isn't going to, you know, go through the changes that are prophesied if we do indeed enter this time of prophecy. In the mid in the Midwest, we're seeing that right now with the flooding of the Ohio River, Mississippi, and the Missouri River.
 
 [01:05:38] Art Bell:  
-I have never, Lori in all my time alive, which admittedly is not long in the cosmic realm of things. But I have never seen weather, never seen weather like we're having now. Ed Dames, the remote viewer I referred to earlier, said soon the jet stream will begin coming down on deck, and he said that many many months ago. And I started to watch some weather forecasts of this incredible weather we've been having. And I'll be damned if they didn't start saying the weather guys on the Weather Channel, in effect, we've got hundred mile per hour plus winds hitting the northwest at times, Oregon, that those areas, even way back east, Massachusetts. literally, what's occurring is the weather guys said it. The jet stream is coming down near the deck.
+I have never, Lori in all my time alive, which admittedly is not long in the cosmic realm of things. But I have never seen weather, never seen weather like we're having now. Ed Dames, the remote viewer I referred to earlier, said soon the jet stream will begin coming down on deck, and he said that many many months ago. And I started to watch some weather forecasts of this incredible weather we've been having. And I'll be damned if they didn't start saying the weather guys on the Weather Channel, in effect, we've got hundred mile per hour plus winds hitting the northwest at times, Oregon, that those areas, even way back east, Massachusetts. Literally, what's occurring is the weather guys said it. The jet stream is coming down near the deck.
 
 [01:06:32] Lori Toye:  
 Oh yeah, and also the El Ninos, you know, in California, that that affects what's known as a Rossby wave, which sends an oceanic current, you know, clear over to Africa and back, which has the scientists are now claiming is the reason for the flooding of the Mississippi and the Missouri River. But my dad's a farmer, and from several generations of farmer and farmers, and he says he this is just incredible what's happening.
@@ -1112,7 +1112,7 @@ Oh, okay. Okay, yeah. You know, some of that coastline is going to be depleted d
 By what percentage is Alaska reduced?
 
 [01:28:52] Lori Toye:  
-You'll see the northern slope gone. Oh, gosh. at least one eighth of it is gone.
+You'll see the northern slope gone. Oh, gosh. At least one eighth of it is gone.
 
 [01:28:59] Art Bell:  
 One eighth gone.
@@ -1769,7 +1769,7 @@ Sometimes it's really hard to remember all the prophecies. I know the United Sta
 New land over New Zealand.
 
 [02:06:45] Lori Toye:  
-Yeah, you would think that there'd be sinking land everywhere, but that is not necessarily true. That's why people see the world map; they get a whole new perspective. It's a it's a different type of scope. There is another golden city vortex. It's prophecy to actually be over the island of New Zealand, and that's on some of the new lands that are prophecy to rise up during that time. Interesting. Their neighbor Australia does break in half, and it does. There is a new inland sea. that particular prophecy, it was interesting to me because at one of the prophecy conferences, Chet Snow, who spoke at that conference,
+Yeah, you would think that there'd be sinking land everywhere, but that is not necessarily true. That's why people see the world map; they get a whole new perspective. It's a it's a different type of scope. There is another golden city vortex. It's prophecy to actually be over the island of New Zealand, and that's on some of the new lands that are prophecy to rise up during that time. Interesting. Their neighbor Australia does break in half, and it does. There is a new inland sea. That particular prophecy, it was interesting to me because at one of the prophecy conferences, Chet Snow, who spoke at that conference,
 
 [02:07:32] Art Bell:  
 I know Chet.

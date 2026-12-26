@@ -366,7 +366,7 @@ And and women report going out to the park and they're out there fishing, and th
 Only by women." All right, we did a show once, an entire program, on spontaneous human combustion. Right, it is a very strange topic, Captain. As a matter of fact, I've got some photographs of one doctor, for example, who burned up. They're very gory up on my website, and all that you see is this spot. He was in the bathroom, doing his thing at the moment that he burned, and all that's left is his leg, and the charred remains of a very incredibly intense fire that occurred locally. Didn't even set the house on fire. Charred it. In fact, burned right through the floor, but didn't set any of the rest of the house on fire. But burned him up completely, with the exception of one leg. Pretty horrible, but it's a real photograph. And I understand there was a combustion incident in the Tampa Triangle, wasn't there?
 
 [00:28:15] Bill Miller:  
-That's right. Perhaps one of the most studied scientifically instances of spontaneous human combustion did occur right here in St. Petersburg, Florida, in the heart of the Tampa Triangle. It was the case of Mary Hardy Reeser. And you know what you're saying is right. it just takes incredible heat to consume a body. Funeral directors say that to cremate a human body, it takes temperatures of at least 2,500 to 3,000 degrees Fahrenheit for several hours.
+That's right. Perhaps one of the most studied scientifically instances of spontaneous human combustion did occur right here in St. Petersburg, Florida, in the heart of the Tampa Triangle. It was the case of Mary Hardy Reeser. And you know what you're saying is right. It just takes incredible heat to consume a body. Funeral directors say that to cremate a human body, it takes temperatures of at least 2,500 to 3,000 degrees Fahrenheit for several hours.
 
 [00:28:43] Art Bell:  
 Yep,
@@ -483,7 +483,7 @@ Really?
 They've had over a million visitors since December.
 
 [00:35:13] Art Bell:  
-Well, Captain, I have a kind of a theory about these things, and I don't know whether you want to hear it or not. It involves. I wrote a book called The Quickening, which, by the way, folks, please don't call. You cannot order it right now; it's not even available. It's all sold out. But the idea, Captain, is that things on this Earth, human behavior, social human behavior, the way we're treating each other, our economy, our ecology, the environment-in other words, everything, the weather, you name it-everything is getting faster. Everything is speeding up at an exponential rate, and we're headed toward an event. and as we get closer to this event, things like apparitions, Marian apparitions, and that sort of thing are increasing, and they definitely are. And that's my theory about that. I believe we're being given a message of some kind. I'm not exactly sure what or what we're being told, but I suspect it has something to do with straightening out our act, or else. You have any thoughts?
+Well, Captain, I have a kind of a theory about these things, and I don't know whether you want to hear it or not. It involves. I wrote a book called The Quickening, which, by the way, folks, please don't call. You cannot order it right now; it's not even available. It's all sold out. But the idea, Captain, is that things on this Earth, human behavior, social human behavior, the way we're treating each other, our economy, our ecology, the environment-in other words, everything, the weather, you name it-everything is getting faster. Everything is speeding up at an exponential rate, and we're headed toward an event. And as we get closer to this event, things like apparitions, Marian apparitions, and that sort of thing are increasing, and they definitely are. And that's my theory about that. I believe we're being given a message of some kind. I'm not exactly sure what or what we're being told, but I suspect it has something to do with straightening out our act, or else. You have any thoughts?
 
 [00:36:34] Bill Miller:  
 I think you're right on target, Art.
@@ -1213,7 +1213,7 @@ Area 51 or whatever that.
 No, Area 51 is here in the desert. But oh, the building. Wright-Patterson is indeed a very unusual area.
 
 [01:16:22] Caller 11:  
-Okay. Well, my dad was-he was kind of high up in Secret Service, so I can't say a whole lot. but he's retired and moved to West Virginia. And I had the privilege to live in West Virginia for three years with Dad and and Mom in a remote area.
+Okay. Well, my dad was-he was kind of high up in Secret Service, so I can't say a whole lot. But he's retired and moved to West Virginia. And I had the privilege to live in West Virginia for three years with Dad and and Mom in a remote area.
 
 [01:16:41] Art Bell:  
 Yes.

@@ -577,7 +577,7 @@ Is it accurate?
 The first word on the list is art, and the second word on the list is bill. It's of course an alphabetical deal. I
 
 [00:46:26] Art Bell:  
-Can see this is going to be fun tonight, John. you have seen that list though.
+Can see this is going to be fun tonight, John. You have seen that list though.
 
 [00:46:33] John A. Nolan:  
 In actuality, no, I have not. I do not know what the list
@@ -1652,7 +1652,7 @@ Okay. Well, I was giving you as an example.
 Yeah, caller, your broader question about security for a safety.
 
 [01:42:40] Caller 8 (Dago Dave):  
-Yeah. Well, you know, it takes me back to my original statement. you know how free is a society if the government is afraid of its own people.
+Yeah. Well, you know, it takes me back to my original statement. You know how free is a society if the government is afraid of its own people.
 
 [01:42:54] John A. Nolan:  
 How free is the society if the government is afraid of its own people?

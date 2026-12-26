@@ -1442,7 +1442,7 @@ You think they were engaging in an ancient ceremonial something toast moment ach
 Well, I know they were engaged in the ceremony because they admit that. It's speculation as to which ceremony to whom, but if you know anything of your Roman Catholicism, it traces back to Isis, it traces back to Egypt. It's all one. It's all one art. We've got them.
 
 [01:43:24] Art Bell:  
-Well, but what have we got? I mean, we I clearly see where you've taken me to this point, Richard. what have we got? Is what is the next step?
+Well, but what have we got? I mean, we I clearly see where you've taken me to this point, Richard. What have we got? Is what is the next step?
 
 [01:43:34] Richard C. Hoagland:  
 The next step is Apollo 12. When Apollo 12 landed on November 19th with Alan Bean and Pete Conrad at the controls, Orion, not Sirius, but the belt stars of Orion were located at 19.5 degrees above the western horizon.

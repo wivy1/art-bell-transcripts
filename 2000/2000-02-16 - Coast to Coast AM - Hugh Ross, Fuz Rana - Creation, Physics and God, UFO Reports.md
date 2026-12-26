@@ -263,7 +263,7 @@ Yes, which I would conclude is also consistent with the biblical statement on wh
 And man's appearance on Earth.
 
 [00:28:21] Hugh Ross:  
-Man's appearance on Earth, if you were to appeal to a biblical date, would be very roughly 10,000 to 60,000 years ago. genealogies in the Bible are not complete. If you're looking for scientific dates, we've published a book, The Genesis Question, which lists six independent dates you can use through scientific investigation to get the origin of human beings, and they fall from 30,000 years ago to above 50,000 years ago.
+Man's appearance on Earth, if you were to appeal to a biblical date, would be very roughly 10,000 to 60,000 years ago. Genealogies in the Bible are not complete. If you're looking for scientific dates, we've published a book, The Genesis Question, which lists six independent dates you can use through scientific investigation to get the origin of human beings, and they fall from 30,000 years ago to above 50,000 years ago.
 
 [00:28:55] Art Bell:  
 So then you take the literal view of Genesis and creation.
@@ -281,7 +281,7 @@ No, I think that is Earth time.
 Well, if it is Earth time, then it should have been done in six Earth days.
 
 [00:29:40] Hugh Ross:  
-The Hebrew word for day, yom, can mean a long period of time, twenty four hours or approximately twelve hours. All three are listed there in the Hebrew lexicon. Also in Biblical Hebrew, there is no word for a long period of time except that word day. as in English, we have several dozen options for describing a long period of time. In Biblical Hebrew, your only option is that word yom, that's translated day in most of our English translations.
+The Hebrew word for day, yom, can mean a long period of time, twenty four hours or approximately twelve hours. All three are listed there in the Hebrew lexicon. Also in Biblical Hebrew, there is no word for a long period of time except that word day. As in English, we have several dozen options for describing a long period of time. In Biblical Hebrew, your only option is that word yom, that's translated day in most of our English translations.
 
 [00:30:15] Art Bell:  
 If there was, and I'm still struggling with this prior to the Big Bang thing, if there was no time and matter and space, well, there must have been space. You're going to get silly layman's questions.
@@ -475,7 +475,7 @@ While you have two factors governing the dynamics of the universe from the creat
 Right.
 
 [00:52:25] Hugh Ross:  
-And so gravity acts as a brake on the expansion of the universe. but what that article is referring to is a discovery made by 31 astronomers. They published their results last June, to the effect that there is a property of the space fabric of the universe. It's something that Einstein hypothesized decades ago, that the space fabric has within it energy to sustain self stretching of that space fabric. And what's unusual about this space energy is that the larger the space fabric of the universe becomes, the more energy it gains to sustain that self stretching. So what this means is that when the universe is much younger when it's smaller in size. Gravity will be the dominant aspect governing the dynamics of the universe. The second factor that they call the cosmological constant at that time would be quite weak because the smaller the universe is, the weaker that it expresses that self-stretching. But as the universe gets bigger and bigger, the effect of gravity becomes weaker and weaker because the different mass of bodies in the universe get farther and farther apart. But as the space fabric stretches more and more, it gains more and more energy to continue that self-stretching.
+And so gravity acts as a brake on the expansion of the universe. But what that article is referring to is a discovery made by 31 astronomers. They published their results last June, to the effect that there is a property of the space fabric of the universe. It's something that Einstein hypothesized decades ago, that the space fabric has within it energy to sustain self stretching of that space fabric. And what's unusual about this space energy is that the larger the space fabric of the universe becomes, the more energy it gains to sustain that self stretching. So what this means is that when the universe is much younger when it's smaller in size. Gravity will be the dominant aspect governing the dynamics of the universe. The second factor that they call the cosmological constant at that time would be quite weak because the smaller the universe is, the weaker that it expresses that self-stretching. But as the universe gets bigger and bigger, the effect of gravity becomes weaker and weaker because the different mass of bodies in the universe get farther and farther apart. But as the space fabric stretches more and more, it gains more and more energy to continue that self-stretching.
 
 [00:53:55] Art Bell:  
 Well, that's one very logical explanation. The other, by these particular scientists is going on with the article, looking for a way out of this perplexity. Several cosmologists are now suggesting that the cosmic acceleration may be an effect from some other universe. Is that an equally plausible explanation?
@@ -869,7 +869,7 @@ Right,
 And the today's today's situation.
 
 [01:37:22] Hugh Ross:  
-Yeah, we've written about that in a book called The Genesis Question, has just come out a few months ago and addresses these subjects. our position is that the nephilim were here; they're not here now. I mean, there are some Christians running around making the claim that the nephilim have returned. We're highly skeptical of that claim. There's no evidence. There's certainly no biblical support for that. What you find in the pages of the Bible is that the last of these nephilim disappeared at the hand of David's mighty men. So once you get past David's mighty men 3,000 years ago, we no longer see the nephilim on the face of the earth.
+Yeah, we've written about that in a book called The Genesis Question, has just come out a few months ago and addresses these subjects. Our position is that the nephilim were here; they're not here now. I mean, there are some Christians running around making the claim that the nephilim have returned. We're highly skeptical of that claim. There's no evidence. There's certainly no biblical support for that. What you find in the pages of the Bible is that the last of these nephilim disappeared at the hand of David's mighty men. So once you get past David's mighty men 3,000 years ago, we no longer see the nephilim on the face of the earth.
 
 [01:38:03] Caller 3:  
 You wouldn't say that you wouldn't give any credence to the the the flood of reports of abductions, the the sightings, et cetera, to possibly think that he's using the same old methods, the same ships that he that Gabriel came down with.
@@ -1007,7 +1007,7 @@ Well, I think from the aspect of Satan and the demons,
 Yes.
 
 [01:56:02] Hugh Ross:  
-The best place to mess up God's plan is to go to church. And so I wouldn't surprise me at all that there are demons running around the Vatican. I think there's some demons running around my church as well. but you know, God has not left us without defenses.
+The best place to mess up God's plan is to go to church. And so I wouldn't surprise me at all that there are demons running around the Vatican. I think there's some demons running around my church as well. But you know, God has not left us without defenses.
 
 [01:56:20] Art Bell:  
 East of the Rockies. Good morning. You're on the air with Dr. Hugh Ross and Dr. Fuz Rana.
@@ -1129,7 +1129,7 @@ It's really a blessing to speak to everybody tonight. It's really I have to echo
 Yes,
 
 [02:05:13] Caller 6 (Mark):  
-I believe he's a staunch atheist. and I know in the Bible we really can't know God. It says we can't know God without Him revealing Himself to us. But one of His key questions is, "Prove to me God exists." And I'm just wondering how y'all would approach that scientifically, you know, with intelligent design of the universe. But I would think that you would really have to cry out or ask God to reveal Himself to you to get the truth.
+I believe he's a staunch atheist. And I know in the Bible we really can't know God. It says we can't know God without Him revealing Himself to us. But one of His key questions is, "Prove to me God exists." And I'm just wondering how y'all would approach that scientifically, you know, with intelligent design of the universe. But I would think that you would really have to cry out or ask God to reveal Himself to you to get the truth.
 
 [02:05:46] Art Bell:  
 All right, let's let's ask. I mean, Matthew Alper, the gentleman I referred to, that wrote the book, "The God Part of the Brain," would indeed is indeed a devout atheist and would say, "Prove to me that God exists." To which you would reply?
@@ -1242,7 +1242,7 @@ I'm saying it does. This is not something that's happened only in the past; it c
 Then, then there would be essentially a reset switch hit, and there wouldn't be many of us around.
 
 [02:17:07] Hugh Ross:  
-Well, I mean we're able to withstand it. When we see the temperatures dropping by 10 degrees every couple of minutes, we go inside and get more clothing. for example, in the Canadian prairies, when those kinds of conditions take place, they lose a lot of cattle.
+Well, I mean we're able to withstand it. When we see the temperatures dropping by 10 degrees every couple of minutes, we go inside and get more clothing. For example, in the Canadian prairies, when those kinds of conditions take place, they lose a lot of cattle.
 
 [02:17:23] Art Bell:  
 Well, let's try this out then. There are many scientists who believe that the Earth's magnetic poles have switched before, have done reversals,

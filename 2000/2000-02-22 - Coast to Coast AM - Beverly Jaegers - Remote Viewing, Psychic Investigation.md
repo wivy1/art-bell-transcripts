@@ -655,7 +655,7 @@ I was raised around that, so I knew about that.
 So when you remote view situations like this, you're hardened enough to be able to do it in enough of a detached way to keep yourself together.
 
 [00:32:16] Beverly Jaegers:  
-Yeah, it's not exactly hardening, but amongst the police officers that are in the squad, who've been trained to use ESP, when you get past that hard exterior, you find the kindest, nicest people you'd ever hope to know. someday I'll introduce you to the group.
+Yeah, it's not exactly hardening, but amongst the police officers that are in the squad, who've been trained to use ESP, when you get past that hard exterior, you find the kindest, nicest people you'd ever hope to know. Someday I'll introduce you to the group.
 
 [00:32:35] Art Bell:  
 Yeah, they're good people.
@@ -679,7 +679,7 @@ Well, we've had a couple that the officer was just left lying there. No one knew
 So, in other words, whatever police department this is-and we won't say-I guess it doesn't matter. Very serious crime involving a police officer's life, and they called you not as a last resort, but as a first resort. Now, most Americans think that psychics are only called in on cases that the police can't solve, been working on for a long time, have no leads, nothing to go on whatsoever. Then they pick up the telephone and call somebody like you. Not true, huh?
 
 [00:34:15] Beverly Jaegers:  
-No, not the majority of cases. We work with police departments from here to wherever. We're working one right now in California. We're in Missouri, but that has nothing to do with it because it really doesn't matter where it is. it's the job they're giving us. But a lot of times they will call us in while the crime is still hot.
+No, not the majority of cases. We work with police departments from here to wherever. We're working one right now in California. We're in Missouri, but that has nothing to do with it because it really doesn't matter where it is. It's the job they're giving us. But a lot of times they will call us in while the crime is still hot.
 
 [00:34:40] Art Bell:  
 That's really interesting. Is it better for you, as a psychic, to be called in while the evidence is still warm, so to speak?
@@ -1075,7 +1075,7 @@ And
 The Bible is rife with such. And how did Jonah get in the whale? He was trying to escape something. He was told he had to do. Not a Bible freak at all. I'm anathema to this, but we have a strong belief that man does have free will, but that there is a guiding force, and it's God. And some people are going to be upset. Some people are not going to like to hear that. Other people are going to say, "Yay, yay!" But that's what most of us believe.
 
 [01:04:16] Art Bell:  
-All right. Tomorrow night, I'm going to do what I've done for years, every now and then. And I just devote a night. I don't have a guest. I just take calls, and all I do is take ghost stories from the audience. let me tell you, the lines boil, and the stories are really serious, and they're really scary as a result of that. And so it makes obviously for great programming. But Beverly, I have been-I've wanted to know about. It obviously goes to whether we have a life or a continued existence of some form of consciousness after we physically die, and these ghost stories would seem to say that. Oh, you bet. We don't just end when we physically expire. That there is something else out there, and that's why I view these stories as very important. And I wonder, from what you've seen as a sensitive, whether you have any comment on that?
+All right. Tomorrow night, I'm going to do what I've done for years, every now and then. And I just devote a night. I don't have a guest. I just take calls, and all I do is take ghost stories from the audience. Let me tell you, the lines boil, and the stories are really serious, and they're really scary as a result of that. And so it makes obviously for great programming. But Beverly, I have been-I've wanted to know about. It obviously goes to whether we have a life or a continued existence of some form of consciousness after we physically die, and these ghost stories would seem to say that. Oh, you bet. We don't just end when we physically expire. That there is something else out there, and that's why I view these stories as very important. And I wonder, from what you've seen as a sensitive, whether you have any comment on that?
 
 [01:05:19] Beverly Jaegers:  
 Oh, plenty. Do we have enough time? Remind me. I want to tell you a story about a skeptical science guy. After, after this, we spent about 15 years as resource consultants for media, UFOs, mutilated cattle, ghosts, haunted houses, whatever. We ended up doing about 15 years of looking at this phenomena. We have seen things that could not be explained any other way. In fact, a couple of times we were able to photograph something of what we could see. And I will cheerfully say right now, no. life goes on in some form.
@@ -1837,7 +1837,7 @@ Had you had you known what was occurring, you would have known that that was one
 Yeah, you're probably right.
 
 [01:43:01] Beverly Jaegers:  
-I do want to I want to make sure. Look, people are listening tonight. They're going to think I've got a head bigger than the moon, and that we are omniscient and we know every answer there ever was. And that is not the case. We are people with jobs, with children, with families, with paychecks, with bills, and these are not putting us in the category of Michio Kaku or anybody like that who really knows something. we have honed a skill that everybody has and are using it for what we consider extremely important things. But it doesn't mean that we're anything other than the person next to us on the bus.
+I do want to I want to make sure. Look, people are listening tonight. They're going to think I've got a head bigger than the moon, and that we are omniscient and we know every answer there ever was. And that is not the case. We are people with jobs, with children, with families, with paychecks, with bills, and these are not putting us in the category of Michio Kaku or anybody like that who really knows something. We have honed a skill that everybody has and are using it for what we consider extremely important things. But it doesn't mean that we're anything other than the person next to us on the bus.
 
 [01:43:46] Art Bell:  
 Oh, you know, I suppose you have a point. I mean, really, if if I had known and been experienced with what came washing over me, you're right. I'd have gone out and moved my car, and it wouldn't have been hit. I never thought about that, actually.
@@ -2172,7 +2172,7 @@ I think five or six of them, maybe maybe a few more. Barnes and Noble, most book
 Wow.
 
 [01:56:50] Beverly Jaegers:  
-Carry them, and a couple of them are are very hard to get right now because they don't have any, but they will come back hopefully. and they have the address I gave you this mail.
+Carry them, and a couple of them are are very hard to get right now because they don't have any, but they will come back hopefully. And they have the address I gave you this mail.
 
 [01:57:04] Art Bell:  
 Yes.

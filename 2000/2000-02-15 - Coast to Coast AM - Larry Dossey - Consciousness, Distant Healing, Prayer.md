@@ -147,7 +147,7 @@ That would fit the requirement for some people in that area. There are others, h
 All right, let's get down to brass tacks. When we talk about non-local activity of the brain, the mind, or the soul, whatever you want to call it, we're talking about something real. Really being able to leave the body, for example. Really being able to have precognition. We could go rolling through a whole litany of things that seem impossible with what we know conventionally. What is the best evidence that that these things really are happening?
 
 [00:24:16] Larry Dossey:  
-The evidence which I really like are, you know, those wonderful double-blind, randomized, prospective, controlled experiments that medical scientists do to, for example, test the effect of a new medication. As it's turned out, you can use that same study design art to test the effects of your intentions at a distance, your wishes, your thoughts, and what is commonly called prayer. this has actually been done in study after study in the past few years with positive results. I think there's no way that one can look at this evidence in an even-handed way and easily dismiss it.
+The evidence which I really like are, you know, those wonderful double-blind, randomized, prospective, controlled experiments that medical scientists do to, for example, test the effect of a new medication. As it's turned out, you can use that same study design art to test the effects of your intentions at a distance, your wishes, your thoughts, and what is commonly called prayer. This has actually been done in study after study in the past few years with positive results. I think there's no way that one can look at this evidence in an even-handed way and easily dismiss it.
 
 [00:25:00] Art Bell:  
 Prayer.
@@ -184,7 +184,7 @@ That's interesting.
 And so, my point here is that this is big data. This is not something you would want to walk away from and just say this is meaningless. This has to do with life and death. And this data was presented to the American Heart Association's annual meeting about a year and a half ago, and it was received extremely cordially. This study, as a matter of fact, is being expanded to five major United States hospitals even now. There are many other studies which supplement this and go along with it and replicate these findings. So, I just don't want people to think that this is just there's only one study out there where this has been done.
 
 [00:27:52] Art Bell:  
-All right, at the expense of boring my audience, I've got to relate something to you. If you're a casual listener to the program, you may know. If not, well, that's fine. I conducted with my audience, in the millions, millions of people out there, about eight experiments, doctor. We began because I had a guest who said, you know, it's possible to concentrate and actually affect a cloud. It's called cloud busting. You know, you go out, you see a wispy little cloud, and you begin concentrating on it, and you can punch a hole in it, or dissipate it, or make it bigger, or do whatever you want. I thought silly. but that brought on the concept of well, then why not involve millions of people and just give something a try?
+All right, at the expense of boring my audience, I've got to relate something to you. If you're a casual listener to the program, you may know. If not, well, that's fine. I conducted with my audience, in the millions, millions of people out there, about eight experiments, doctor. We began because I had a guest who said, you know, it's possible to concentrate and actually affect a cloud. It's called cloud busting. You know, you go out, you see a wispy little cloud, and you begin concentrating on it, and you can punch a hole in it, or dissipate it, or make it bigger, or do whatever you want. I thought silly. But that brought on the concept of well, then why not involve millions of people and just give something a try?
 
 And so, they were having fires and it was terrible down in Florida, northern Florida, and they were having a drought. There was no rain in the forecast. I had millions of people concentrate on rain for Florida. No forecast of rain. Within 24 hours, even sooner, it rained. We did the same in Texas. We did the same same thing up in British Columbia where they were having fires. We then began to concentrate on some people who were ill. The people involved said they could feel waves of energy coming at them, and one person who should have died didn't die, and the other is still-you know-the question mark's still out on him. But we definitely helped him. I've seen it happen, Doctor. I got scared of it.
 
@@ -445,7 +445,7 @@ Right. But she, this woman had her revenge because the radiologist was back in m
 Yes, but it doesn't really matter to the story, does it?
 
 [00:53:40] Larry Dossey:  
-That's right. The story shows how this quality of the mind can serve us, Art, and I think this is makes really good sense from an evolutionary point of view because, you know, evolutionary biologists say that if we develop a quality that has survival value, it tends to be internalized genetically and perpetuated down through the species. so it may be that this has become part of our genetic packet. This ability to acquire information like this that can serve us well in terms of survival.
+That's right. The story shows how this quality of the mind can serve us, Art, and I think this is makes really good sense from an evolutionary point of view because, you know, evolutionary biologists say that if we develop a quality that has survival value, it tends to be internalized genetically and perpetuated down through the species. So it may be that this has become part of our genetic packet. This ability to acquire information like this that can serve us well in terms of survival.
 
 [00:54:10] Art Bell:  
 Let me ask you this, Doctor.
@@ -534,7 +534,7 @@ Really?
 Yes. He began to become very disenchanted with the mechanical way of practicing medicine that's inherent in radiology. So he got so upset that he left the profession, and I'm not sure what he went into. Art.
 
 [01:00:33] Art Bell:  
-Wow. a lot of other physicians, when they encounter, I know I've talked to physicians, for example, who have encountered people a lot of near-death experiences, and they either seem to embrace them and consider the concept, or just on a regular basis simply reject them. And I get a lot more who just simply reject them.
+Wow. A lot of other physicians, when they encounter, I know I've talked to physicians, for example, who have encountered people a lot of near-death experiences, and they either seem to embrace them and consider the concept, or just on a regular basis simply reject them. And I get a lot more who just simply reject them.
 
 [01:01:04] Larry Dossey:  
 Yes, my experience is exactly the same. That's one reason why I think that we need more than anything in this field a good theoretical framework which says, "Look, this is how this could happen." And you know, a lot of the problems for doctors who deny these sorts of things is that they're just simply horribly informed. Most of them don't know what the word " non-local" even means. Most of them don't know that there's a major difference between classical Newtonian physics and quantum relativistic physics, and so doctors, you know, really need to do some homework before making these confident declarations about what's possible and what isn't possible.
@@ -950,7 +950,7 @@ Hi. Doctor, I have a short story and then a question for you.
 Okay.
 
 [01:35:24] Caller 4:  
-And the story, I used to be a teacher naturalist at this outdoor ed camp, and this guy I worked with always told me a story about this college he went to down in Southern California, where on the first day of this Tai Chi kind of class, it was called Qi Gong or something like that. Mm-hmm. the teacher would sit half the class down in a row, and have the other half stand behind them, and would do some sort of brief meditation form thing, and then push and make a sound, and all the people standing up would like get pushed back, like knocked over, like by a force, and the people sitting down didn't get pounded. And my question was actually about biofeedback, and if you were thinking this might be a more standard practice in the future, because if people like yogis and even from what I've heard, average everyday people can actually control their physicality, is it going to become standard practice for us to start practicing that in a focused setting?
+And the story, I used to be a teacher naturalist at this outdoor ed camp, and this guy I worked with always told me a story about this college he went to down in Southern California, where on the first day of this Tai Chi kind of class, it was called Qi Gong or something like that. Mm-hmm. The teacher would sit half the class down in a row, and have the other half stand behind them, and would do some sort of brief meditation form thing, and then push and make a sound, and all the people standing up would like get pushed back, like knocked over, like by a force, and the people sitting down didn't get pounded. And my question was actually about biofeedback, and if you were thinking this might be a more standard practice in the future, because if people like yogis and even from what I've heard, average everyday people can actually control their physicality, is it going to become standard practice for us to start practicing that in a focused setting?
 
 [01:36:30] Art Bell:  
 All right, one imagine might imagine for example, yogis we know can control their heart rate. Now, if somebody was having a heart problem, would you be able to take that ability? and control your heart rate and stop what otherwise might turn into a big problem suddenly for you.
@@ -1294,7 +1294,7 @@ I just read his book. It's called Defeating Dark Angels.
 Yes.
 
 [02:03:37] Caller 9 (Kathy):  
-And it has a lot to do with what you've been speaking about for the last three hours. it was really quite Interesting to have a medical doctor kind of confirm some of the stuff I've been reading about.
+And it has a lot to do with what you've been speaking about for the last three hours. It was really quite Interesting to have a medical doctor kind of confirm some of the stuff I've been reading about.
 
 [02:03:52] Art Bell:  
 Well, that's what I thought too, and some of what he said has to be startling to an awful lot of people. It just has to be startling.
@@ -1418,7 +1418,7 @@ And I was wondering, do you? Is that primarily where you hang out on ten meters 
 [02:08:56] Art Bell:  
 All right, well, let me answer the question for you on the air. Listen on the air. My gosh, that's a loud truck. Yes, I generally hang out on 29.6. I split my attention between 29.6 FM, narrowband FM, and 29.5. Now, 29.6 is a calling frequency, so I'm not on there a lot. But occasionally, I pop in there, and then generally go down to 29.5.
 
-And the reason I hang out there is because I like the FM. I like the quality of the audio. I'm one of those old timers who, although I understand the efficiency and the spectrum saving capability of single sideband, it still sounds like crap. and so you can't go on the AM these days without being criticized on the ham bands for being a spectrum hog. FM narrow band FM offers audio quality that is reminiscent of the old AM days, and that's why you'll find me up there. West of the Rockies. You're on the air. Hello,
+And the reason I hang out there is because I like the FM. I like the quality of the audio. I'm one of those old timers who, although I understand the efficiency and the spectrum saving capability of single sideband, it still sounds like crap. And so you can't go on the AM these days without being criticized on the ham bands for being a spectrum hog. FM narrow band FM offers audio quality that is reminiscent of the old AM days, and that's why you'll find me up there. West of the Rockies. You're on the air. Hello,
 
 [02:10:05] Caller 13 (Andrew):  
 Mr. Bell. This is Andrew in Fritzland. Oh, oops, I mean Phoenix.

@@ -1867,7 +1867,7 @@ Yes, sir. Windsor.
 Right.
 
 [02:38:57] Art Bell:  
-Thank you much. I appreciate your call. He's right. Most of the North Slope oil goes to Japan. How that results in more oil for us, I've never fully understood. I guess it has to do with oil as money, money as oil. and I don't know. A wild card line. You're on the air. Hello.
+Thank you much. I appreciate your call. He's right. Most of the North Slope oil goes to Japan. How that results in more oil for us, I've never fully understood. I guess it has to do with oil as money, money as oil. And I don't know. A wild card line. You're on the air. Hello.
 
 [02:39:21] Caller 6 (Richard):  
 Well, hello, Art. Once again, and I'm grateful for the privilege of attempting a brief answer to a superb question you gave me the other night. Yes, it is I, Richard, and I'm not going to go through the details of the special time disruption I went through, but I was imbibing on a controlled substance. And your question was, why should anybody believe you? And my.

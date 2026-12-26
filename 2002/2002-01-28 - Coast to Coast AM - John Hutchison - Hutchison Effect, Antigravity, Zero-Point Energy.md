@@ -418,7 +418,7 @@ You began at what age?
 Oh, good heavens! I was intrigued by this stuff since I was probably five years old.
 
 [00:21:44] Art Bell:  
-Five years old. so then you were well into experimentation in your teens.
+Five years old. So then you were well into experimentation in your teens.
 
 [00:21:48] John Hutchison:  
 Oh yes, I scared down Vancouver into believing that there was a UFO invasion. You
@@ -702,7 +702,7 @@ Really?
 Yeah, we just seemed to squeeze it in and out, in and out.
 
 [00:36:39] Art Bell:  
-Now I could see, I can imagine an effect on a metallic object. it's hard to imagine an effect on water or milk or something in a glass, and yet, or rubber,
+Now I could see, I can imagine an effect on a metallic object. It's hard to imagine an effect on water or milk or something in a glass, and yet, or rubber,
 
 [00:36:51] John Hutchison:  
 Yeah.

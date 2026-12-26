@@ -164,7 +164,7 @@ If I have the occasion and the time and the convenience, it's all a matter of co
 Yes.
 
 [00:17:45] Malachi Martin:  
-But depending on those ordinary human factors, which sometimes determine our fate, depending on those, there is a spiritual treatment, spiritual, not therapy. it's the wrong word to use. It's a spiritual treatment, which can resolve peacefully and successfully the struggle one has with one's sexuality-homosexuality or heterosexuality or transsexuality, for that matter. But that's a very delicate spiritual operation that must be done with authority and skill. But it can be done. It is not an irreparable and unchangeable situation. No, it's possible. But the one thing that the person involved must get in their mind is: it's not a therapy. It's not the work of a therapist as such. It doesn't rely on psychological or psychophysical factors, although it treats those factors because they're involved in all sexuality.
+But depending on those ordinary human factors, which sometimes determine our fate, depending on those, there is a spiritual treatment, spiritual, not therapy. It's the wrong word to use. It's a spiritual treatment, which can resolve peacefully and successfully the struggle one has with one's sexuality-homosexuality or heterosexuality or transsexuality, for that matter. But that's a very delicate spiritual operation that must be done with authority and skill. But it can be done. It is not an irreparable and unchangeable situation. No, it's possible. But the one thing that the person involved must get in their mind is: it's not a therapy. It's not the work of a therapist as such. It doesn't rely on psychological or psychophysical factors, although it treats those factors because they're involved in all sexuality.
 
 [00:18:51] Art Bell:  
 Oh, isn't that interesting? So it's not psychotherapy, and it's not an exorcism.
@@ -931,7 +931,7 @@ Well, he may. He may finally sign it and then resign. He
 May. I see.
 
 [01:29:59] Malachi Martin:  
-The pressure on him is very big. Now, by the way, the pressure is big because it comes not merely from his own people, his own colleagues, as it were, bishops and cardinals. It comes from very powerful organisations who share the same opinion as those colleagues, or the colleagues share the same opinion. For instance, there's no doubt about it that the thinking of the World Wildlife Fund in this matter, beginning with Prince Philip of Edinburgh and going down along, or of the Ford Foundation, the Rockefeller Foundation, the Pew and Drapeau funds, they all think the same thing. They're all very keen on controlling the population, and they agree with those who would like to see a change of pope. And everybody acknowledges the pope's achievements and his work for peace and his compassion. we all know that. But they say we need a younger man now. The book is about that and about the pressures on John Paul.
+The pressure on him is very big. Now, by the way, the pressure is big because it comes not merely from his own people, his own colleagues, as it were, bishops and cardinals. It comes from very powerful organisations who share the same opinion as those colleagues, or the colleagues share the same opinion. For instance, there's no doubt about it that the thinking of the World Wildlife Fund in this matter, beginning with Prince Philip of Edinburgh and going down along, or of the Ford Foundation, the Rockefeller Foundation, the Pew and Drapeau funds, they all think the same thing. They're all very keen on controlling the population, and they agree with those who would like to see a change of pope. And everybody acknowledges the pope's achievements and his work for peace and his compassion. We all know that. But they say we need a younger man now. The book is about that and about the pressures on John Paul.
 
 [01:30:51] Art Bell:  
 Well, I would like to get your views on it. And to start with, let me ask you: I have no idea such a document existed. Would it not, in a way, for him to hold on in a way past the point where this document would have taken effect had it been signed? For him to hold on and then sign it at the very end, would that not be, in essence, morally wrong if not sinful?
@@ -1290,7 +1290,7 @@ Yes, I am. I'm dyed in the wool in that. It has informed my entire existence and
 So you must have a great sympathy then for the Pope who is being assaulted by the liberals.
 
 [02:01:18] Malachi Martin:  
-Yes, I am. But see, I do know that there's this inconsistency in my Pope, which I regret very much. But he has it, and I have to bow in front of consistencies. most of our characters are inconsistency, are inconsistent, and his inconsistencies as follows: that on questions of say abortion, contraception, homosexuality, genetic experiments, anything like that, he is absolutely adamant, absolutely adamant. On everything else, he's liberal. He really is liberal. By the way, if you go to the Holy Father and say to the Holy Father, "May I commission abortion?", he will he gets airborne. You know, sparks fly.
+Yes, I am. But see, I do know that there's this inconsistency in my Pope, which I regret very much. But he has it, and I have to bow in front of consistencies. Most of our characters are inconsistency, are inconsistent, and his inconsistencies as follows: that on questions of say abortion, contraception, homosexuality, genetic experiments, anything like that, he is absolutely adamant, absolutely adamant. On everything else, he's liberal. He really is liberal. By the way, if you go to the Holy Father and say to the Holy Father, "May I commission abortion?", he will he gets airborne. You know, sparks fly.
 
 [02:02:00] Art Bell:  
 Sure.
@@ -2008,7 +2008,7 @@ What? All right, thank you, my friend, doctor. Hold on, we've got another hour a
 We have, Art. If you're okay, I'm
 
 [02:28:47] Art Bell:  
-Okay. well, you know, at fifty-one, I'm sitting here wondering about your constitution. I guess I need to ask you about that. I don't know how you do it.
+Okay. Well, you know, at fifty-one, I'm sitting here wondering about your constitution. I guess I need to ask you about that. I don't know how you do it.
 
 [02:28:54] Malachi Martin:  
 Oh, listen, here I'll tell you why I do it, Art. First of all, I know I'm in the hands of a master. I'm not flattering you. I'm telling you the truth. There's nobody like you in this profession. Number one, number two, this is a chance to speak to my fellow human beings. And when am I going to get it again?

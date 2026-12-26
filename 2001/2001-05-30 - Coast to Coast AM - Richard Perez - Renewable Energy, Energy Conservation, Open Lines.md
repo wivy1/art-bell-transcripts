@@ -2879,7 +2879,7 @@ they had a house in Byers, Colorado.
 I'm very interested. Actually, that is the temperature that I prefer, 70.
 
 [03:01:12] Caller 28:  
-Me too. And I will share this with you because I think it's very significant for a lot of people, you know, so that they can maintain their energy and comfort. Okay. what it is, you create an earth-bermed house, and it's about three stories. And they use what they call the prairie dog principle, which means that you create a tunnel underneath the top level, and it's like a culvert, and it comes out in an L shape, so it comes level with the house. And they used an envelope principle, which in essence creates like an airlock from your front door into an inner door. And they had the whole south side solar glass, and in the bottom was a swimming pool, and it kept the house continuous at 70 degrees, winter and summer, by using you know the earth's atmosphere.
+Me too. And I will share this with you because I think it's very significant for a lot of people, you know, so that they can maintain their energy and comfort. Okay. What it is, you create an earth-bermed house, and it's about three stories. And they use what they call the prairie dog principle, which means that you create a tunnel underneath the top level, and it's like a culvert, and it comes out in an L shape, so it comes level with the house. And they used an envelope principle, which in essence creates like an airlock from your front door into an inner door. And they had the whole south side solar glass, and in the bottom was a swimming pool, and it kept the house continuous at 70 degrees, winter and summer, by using you know the earth's atmosphere.
 
 [03:02:18] Art Bell:  
 So in other words, the temperature of the earth propagated through the swimming pool into the house.
@@ -2942,7 +2942,7 @@ Yes.
 It would be an interesting question to pose these people: what if they if there's the presence of what we call aborted babies, in other words, we deem life. Some people deem life to start at different instances for a baby.
 
 [03:04:43] Art Bell:  
-Well, I can't imagine in what form, and I think most people can't. We don't. I don't know how we would. I don't know. On the other side, aborted babies, I can't doubt it. My own personal answer would be that such in such case, there would be a reincarnation. I guess I tend toward believing reincarnation. and I think that that would occur very quickly. That's just me. Wildcard line, you're on the air. Hello.
+Well, I can't imagine in what form, and I think most people can't. We don't. I don't know how we would. I don't know. On the other side, aborted babies, I can't doubt it. My own personal answer would be that such in such case, there would be a reincarnation. I guess I tend toward believing reincarnation. And I think that that would occur very quickly. That's just me. Wildcard line, you're on the air. Hello.
 
 [03:05:24] Caller 30:  
 Hey, greetings, Art.
@@ -3278,7 +3278,7 @@ Yes. Oh, yes.
 In what in what direction?
 
 [03:19:34] Caller 35:  
-I believe it's in the in a delayed sense. I don't believe that I've traveled in any direction. Just delayed it. I haven't. I don't know if we can get past that point. We can delay the time, but I maybe at a point maybe stand still and directional points. we can stop time enough to where we can get from one place to the other. I think minutely.
+I believe it's in the in a delayed sense. I don't believe that I've traveled in any direction. Just delayed it. I haven't. I don't know if we can get past that point. We can delay the time, but I maybe at a point maybe stand still and directional points. We can stop time enough to where we can get from one place to the other. I think minutely.
 
 [03:20:02] Art Bell:  
 Well, how have you done this?

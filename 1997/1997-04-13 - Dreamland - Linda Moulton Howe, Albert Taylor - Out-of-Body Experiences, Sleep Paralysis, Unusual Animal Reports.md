@@ -215,7 +215,7 @@ Let Let us go back to before what I just read. This began for you as it began as
 Right.
 
 [00:39:42] Art Bell:  
-It's lightning. It's terrifying. absolutely terrifying, and I must confess, confess Albert, I have still, I can't get past the terror.
+It's lightning. It's terrifying. Absolutely terrifying, and I must confess, confess Albert, I have still, I can't get past the terror.
 
 [00:39:53] Albert Taylor:  
 Yeah.
@@ -257,7 +257,7 @@ I'd say so. I'd say so. Wait, what about that? All right. So you're in this weir
 Okay. Well, basically, something happens while you're in the paralysis. Usually, you start feeling like a low-level vibration, and it may start anywhere in the body or all over the body. What you have to do is consciously think, "I want to increase the vibration," and it readily responds to anything that you want or desire. And as it does increase, it gets to a point where you may even hear a click or a pop, or you may be totally just disconnecting and start rapidly rising up above the body, or a small portion of your body, like the legs, may start floating upward.
 
 [00:42:29] Art Bell:  
-Huh? your legs independently?
+Huh? Your legs independently?
 
 [00:42:33] Albert Taylor:  
 Well, yeah. That's in the beginning. See, it was really funny because in the beginning, sometimes my legs would just float upward, and I couldn't dislodge any part of my body above the waist, so I would literally be stuck. Maybe sometimes even half
@@ -496,7 +496,7 @@ Another sign of the future: Kodak's introducing the first digital camera for und
 For the ABC Information Network, I'm Chuck Sivertsen.
 
 [00:58:53] Luke Burbank:  
-It's eight oh five. I'm Luke Burbank, KOMO News one thousand. Headlines briefly on some of the stories we're following. A sixteen month year old sixteen month old girl continues to fight for her life in Tacoma. She nearly drowned yesterday afternoon at her family's home in Carbonado. A hiker who fell into the Snoqualmie River near North Bend continues to improve. His condition's been upgraded to satisfactory condition. and Tacoma police still aren't saying how they caught the man they arrested for murdering a 12-year-old babysitter last summer. Authorities say the 21-year-old man had been a person of interest since the case began. Newsview traffic with floating bridges first. No problems on 520 or I 90, I 5 and I 405 look great. Also, traffic a service of Washington Mutual. Is your bank charging you for going below the minimum balance? Then consider Washington Mutual, where free checking is just that, free. Washington Mutual keeping the Northwest safe for truth, justice and free checking. Their FDIC insured. The weather center on Cougar Mountain forecasting clouds overnight, rain tomorrow, highs near 50. Luke Burbank, KOMO News One Thousand.
+It's eight oh five. I'm Luke Burbank, KOMO News one thousand. Headlines briefly on some of the stories we're following. A sixteen month year old sixteen month old girl continues to fight for her life in Tacoma. She nearly drowned yesterday afternoon at her family's home in Carbonado. A hiker who fell into the Snoqualmie River near North Bend continues to improve. His condition's been upgraded to satisfactory condition. And Tacoma police still aren't saying how they caught the man they arrested for murdering a 12-year-old babysitter last summer. Authorities say the 21-year-old man had been a person of interest since the case began. Newsview traffic with floating bridges first. No problems on 520 or I 90, I 5 and I 405 look great. Also, traffic a service of Washington Mutual. Is your bank charging you for going below the minimum balance? Then consider Washington Mutual, where free checking is just that, free. Washington Mutual keeping the Northwest safe for truth, justice and free checking. Their FDIC insured. The weather center on Cougar Mountain forecasting clouds overnight, rain tomorrow, highs near 50. Luke Burbank, KOMO News One Thousand.
 
 [00:59:53] Unknown Speaker 3:  
 Now back to Dreamland with Art Bell on KOMO News One Thousand.
@@ -550,7 +550,7 @@ Well, yeah, I guess that you know when when I said that prayer in the past when 
 Well, better he should get it than the other
 
 [01:07:25] Albert Taylor:  
-Guys. Right. He's going to get it anyway. that that particular prayer I think kind of comes from fear. But see, you don't have to necessarily. In my case, and a lot of other people and students that I've had, you don't have to pray at all. I mean, I recommend prayer. Don't get me wrong, but you don't have to do it to pray for protection because you are protected. No matter if you pray for it not. As a matter of fact, what you are doing is you're a child going out into a schoolyard and there is a teacher or or a guide if you want to call it. They're looking after you. No matter even if you try to hurt yourself, there's someone there to help you.
+Guys. Right. He's going to get it anyway. That that particular prayer I think kind of comes from fear. But see, you don't have to necessarily. In my case, and a lot of other people and students that I've had, you don't have to pray at all. I mean, I recommend prayer. Don't get me wrong, but you don't have to do it to pray for protection because you are protected. No matter if you pray for it not. As a matter of fact, what you are doing is you're a child going out into a schoolyard and there is a teacher or or a guide if you want to call it. They're looking after you. No matter even if you try to hurt yourself, there's someone there to help you.
 
 [01:08:05] Art Bell:  
 Well, having said that, before the top of the hour, we never. You know, I'm coming back to it. I said, did you ever have a bad experience? And you said yes. And you said, but it was my own fault. So tell us about that, please.
@@ -604,7 +604,7 @@ Yes, exactly. She said, "How did you know that?" And I said, "I know what I said
 All right, another question.
 
 [01:11:51] Art Bell:  
-When you're traveling out of your body, you're able, obviously, you've told us to observe things and people and places and things. but you also said you can go through walls, correct? You just pass right through them,
+When you're traveling out of your body, you're able, obviously, you've told us to observe things and people and places and things. But you also said you can go through walls, correct? You just pass right through them,
 
 [01:12:06] Albert Taylor:  
 Right?
@@ -1043,7 +1043,7 @@ Isn't could not dreams fall into the category of an out of body experience? Yes,
 It is possible.
 
 [01:41:53] Caller 3:  
-I mean, an out of body experience is something you're aware of. Dreams happen almost all the time. but you're not aware of it.
+I mean, an out of body experience is something you're aware of. Dreams happen almost all the time. But you're not aware of it.
 
 [01:42:01] Caller 3:  
 So, wouldn't they counteract?

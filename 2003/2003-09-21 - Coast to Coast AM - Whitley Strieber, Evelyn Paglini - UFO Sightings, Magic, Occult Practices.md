@@ -569,7 +569,7 @@ Like I said, power is a double-edged sword, and it is the hand of the wielder of
 Well, most of the in quotes here witches that I've spoken with in the past and over the years I've tried to talk to many, most say they only are a white witch, a Wicca person, and there is no such thing as dark magic. There is no such thing as negative energy of that kind. They say it doesn't work. You can try all day long to do something negative with magic, and you can't do it. It just can't be done. That's the way the universe works. They say all is love and light.
 
 [00:51:19] Evelyn Paglini:  
-Well, I don't know what tradition or sect of Wiccan that you are talking to. I know that they have a balance. I know that they do not want, okay, to harm another. That is their principle. But I cannot believe that they would not say that evil or negativity or the dark forces do exist because they do. I have always been and will always be. if they choose not to manifest or to use it, that's one thing. But to say it does not exist, like I don't believe that.
+Well, I don't know what tradition or sect of Wiccan that you are talking to. I know that they have a balance. I know that they do not want, okay, to harm another. That is their principle. But I cannot believe that they would not say that evil or negativity or the dark forces do exist because they do. I have always been and will always be. If they choose not to manifest or to use it, that's one thing. But to say it does not exist, like I don't believe that.
 
 [00:51:53] Art Bell:  
 Well, I think the reason perhaps they say that is they just don't want. It has a lot to do, after all, with belief and faith and things. And maybe they feel that if they say that, that people will just conclude that and think that way, and that's.
@@ -1881,7 +1881,7 @@ No, we did not.
 Okay, well then let's finish it up, please.
 
 [02:10:52] Evelyn Paglini:  
-Okay, after they have done their half an hour to forty-five minutes, they can snuff out the candle. And because you started out 12 inches apart, what you're going to do on that first night is you're going to move the subject approximately two to three inches closer. You're going to do that every single night until one of the image candles reaches below the waist. then you're going to put the two candles together. You're going to bind them with a red thread or with a red string, which is called a binding action. And then you're going to complete the ritual until both candles are completely burned, half an hour to 45 minutes per night, and put emotion and intensity behind it. But remember, it is not what you are feeling; it is what you want the subject to feel and act toward you.
+Okay, after they have done their half an hour to forty-five minutes, they can snuff out the candle. And because you started out 12 inches apart, what you're going to do on that first night is you're going to move the subject approximately two to three inches closer. You're going to do that every single night until one of the image candles reaches below the waist. Then you're going to put the two candles together. You're going to bind them with a red thread or with a red string, which is called a binding action. And then you're going to complete the ritual until both candles are completely burned, half an hour to 45 minutes per night, and put emotion and intensity behind it. But remember, it is not what you are feeling; it is what you want the subject to feel and act toward you.
 
 [02:11:47] Art Bell:  
 And when you're all done with this, as I presume we are now, how long before you can begin to see the fulfillment of your expectations?
@@ -1908,7 +1908,7 @@ But that's obviously something that is. Is it fair to say scared you, or
 Let's just say that once you cannot infiltrate and do your job, then you must remove yourself and pass it on to those who are eager and disciplined and proficient at the game.
 
 [02:13:54] Art Bell:  
-All right, this may seem a silly. No, it isn't a silly question. I monitor, you know, the fast blast computer messages I get. I get hundreds of those, and the telephones, of course, I monitor. And by a large margin, Evelyn, it's more females interested in all of this than males. why?
+All right, this may seem a silly. No, it isn't a silly question. I monitor, you know, the fast blast computer messages I get. I get hundreds of those, and the telephones, of course, I monitor. And by a large margin, Evelyn, it's more females interested in all of this than males. Why?
 
 [02:14:17] Evelyn Paglini:  
 Well, now I found that to be both. I mean, yes, the natural tendency would be for the me female because of the emotion, and because of being able to tap into the goddess. But, quite frankly, recently, the last ten fifteen years, I would have to say equal.
@@ -2102,7 +2102,7 @@ Off? Attach itself to you, absolutely, especially while you're blossoming, while
 So not only what as you're healing yourself, you have to be you have to be more you have to be very careful of what's around.
 
 [02:22:20] Evelyn Paglini:  
-It's like taking a shower, honey. Once you remove a negativity and you start to open yourself and blossom, if you if if you walked outside, you'd catch a cold. so you have to towel dry and put something on. The removal of the negativity is one thing. You forgot to do the second. You forgot to put the shield up.
+It's like taking a shower, honey. Once you remove a negativity and you start to open yourself and blossom, if you if if you walked outside, you'd catch a cold. So you have to towel dry and put something on. The removal of the negativity is one thing. You forgot to do the second. You forgot to put the shield up.
 
 [02:22:39] Caller 5 (Tammy):  
 Well, they don't tell you that, Neola.
@@ -2375,7 +2375,7 @@ Excuse me.
 I said I'm listening.
 
 [02:37:20] Caller 9 (Patrick):  
-Okay. It involved two metallic Band-Aid boxes. One was small and one big. Both were empty except we put one Band-Aid in one of the boxes and then close both lids. And I take one in each hand and place them on a table or a desk about 12 to 15 inches apart. And then, in cycles, start moving them closer together and further apart, back and forth about six or seven times, but without allowing them to touch each other. And the final time of moving them closer together, I would allow them to hit each other. And at that point, we'd open the lid of the bandaid box where we'd put the bandaid, and the box was empty. And we'd open the box, we'd open the lid of the other box, and the bandaid would be in there. And naturally, I was very curious to figure out how this worked, so I kept repeating the trick over and over again. And I was able to do it whether he was there or not. but he warned me.
+Okay. It involved two metallic Band-Aid boxes. One was small and one big. Both were empty except we put one Band-Aid in one of the boxes and then close both lids. And I take one in each hand and place them on a table or a desk about 12 to 15 inches apart. And then, in cycles, start moving them closer together and further apart, back and forth about six or seven times, but without allowing them to touch each other. And the final time of moving them closer together, I would allow them to hit each other. And at that point, we'd open the lid of the bandaid box where we'd put the bandaid, and the box was empty. And we'd open the box, we'd open the lid of the other box, and the bandaid would be in there. And naturally, I was very curious to figure out how this worked, so I kept repeating the trick over and over again. And I was able to do it whether he was there or not. But he warned me.
 
 [02:38:16] Art Bell:  
 You're saying it's not the old shell game you were playing. You're saying the band aid really moved.
@@ -2426,7 +2426,7 @@ Well, have are you into meditation and visualization?
 Oh yes.
 
 [02:39:44] Evelyn Paglini:  
-All right. then, drop then drop down to your levels and put yourself back there, sir. And tap into that energy and that essence, and once again you will have the awakening. The talent resides within you, not within the space.
+All right. Then, drop then drop down to your levels and put yourself back there, sir. And tap into that energy and that essence, and once again you will have the awakening. The talent resides within you, not within the space.
 
 [02:40:00] Caller 10:  
 Right. I'm a Reiki master, and I've been I've gotten away from that. Are you familiar with Reiki?
@@ -2494,7 +2494,7 @@ May I make a suggestion, sir? I'd like to give a warning out. You have been ment
 Yes.
 
 [02:43:22] Evelyn Paglini:  
-You are going to see an escalation of this, and I'm talking about what we have experienced with hurricanes and tornadoes. we're going to have volcanic uprisings, and we're going to have major earthquakes. The elements have been called into action, so please tell your audience, your listeners, to become prepared.
+You are going to see an escalation of this, and I'm talking about what we have experienced with hurricanes and tornadoes. We're going to have volcanic uprisings, and we're going to have major earthquakes. The elements have been called into action, so please tell your audience, your listeners, to become prepared.
 
 [02:43:44] Art Bell:  
 I think that a lot of people know that instinctually, as I did prior to writing that book. I just knew it. I could feel it with every fiber of my body. I knew what was coming, and I still do. All right, east of the Rockies, you're on the air with Dr. Evelyn Paglini. Hi,
@@ -2643,7 +2643,7 @@ Absolutely.
 Ah. Ah, magic. Well, any final words for the potentials out there, Evelyn?
 
 [02:47:52] Evelyn Paglini:  
-That for the average person, don't fear it. Get acquainted with it. Use it. stay in balance. It will improve your life. It will open up so many doors, and it will raise your spiritual awakening.
+That for the average person, don't fear it. Get acquainted with it. Use it. Stay in balance. It will improve your life. It will open up so many doors, and it will raise your spiritual awakening.
 
 [02:48:11] Art Bell:  
 And make you a better person, and it really can do material things for you as well. It can enrich you or send you down the road to fame or whatever it is you, I guess, desire, huh?

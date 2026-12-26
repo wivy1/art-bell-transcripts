@@ -557,7 +557,7 @@ How so?
 Oh, all the doors started opening, slamming in the house, and doors started moving. Furniture was moving around, and I tried to go to bed, and the mirrors were shaking, rattling on the walls. The walls was rattling. I tried to go to bed, and it felt like a pack of dogs jumped on me and started biting me.
 
 [00:27:43] Art Bell:  
-Holy smokes, Lawrence. and you were using the you tried to use the light.
+Holy smokes, Lawrence. And you were using the you tried to use the light.
 
 [00:27:53] Lawrence Notts:  
 I used the flashlight. I just back off. I hooked up a seven hundred fifty thousand candlepower spotlight for open air, open country spotting, and I cause he hooked that up to bed, and I used it. It had a lot of power, and I tipped it over back and forth in the room, and and they would back off, but they, but soon as I dropped the light off, it and it started again. So
@@ -752,7 +752,7 @@ Yeah. Okay.
 All right then. We're going to delay our coming up guests, and we'll keep Lawrence on for a while. What you're hearing is obviously a real ghost story that's happening now in West Virginia. We'll get more of it when when we get back in a moment.
 
 [00:41:42] Art Bell:  
-Good morning, everybody. We're in the middle of a ghost story, a real one. My guest is Lawrence Notts. He's in West Virginia. He's disabled. He built the house that he lives in. He recently, well, I guess actually three years ago now, allowed a timber company to come in and cut the timber on his land, land he owns, but land which was Native American land apparently at one time. And immediately following that, he began to get haunted. And when I say haunted, I mean what he's had to say has been incredible. He would lay his arm off the bed, and something unseen would grab it like a another arm or hand grabbing you, grab hold of him. He tried it again; it happened again. There's quite. I just can't encapsulate the entire thing, but it happened to his mother. She took off. It happened to his fiance. she took off. I had Sonny Nestor in West Virginia, who's a friend of Lawrence's, on the air last hour, and he verified what Lawrence is telling me. Lawrence has had his eyes gouged, like people sticking pins in your eyes. He's had his bed rise up off the floor. He's got videotapes of all of this. So, why is Lawrence there? Well, Lawrence built his house. It's his house. He's not going to leave. He had an exorcism performed. One spirit left the home, but two came back. Light seems to affect them. He's rigged up strobe lights. He's got flashlights. He had his mother using flashlights and his fiance, and finally they they, excuse the expression, gave up the ghost and left. So. We'll go back to Lawrence in West Virginia in a moment.
+Good morning, everybody. We're in the middle of a ghost story, a real one. My guest is Lawrence Notts. He's in West Virginia. He's disabled. He built the house that he lives in. He recently, well, I guess actually three years ago now, allowed a timber company to come in and cut the timber on his land, land he owns, but land which was Native American land apparently at one time. And immediately following that, he began to get haunted. And when I say haunted, I mean what he's had to say has been incredible. He would lay his arm off the bed, and something unseen would grab it like a another arm or hand grabbing you, grab hold of him. He tried it again; it happened again. There's quite. I just can't encapsulate the entire thing, but it happened to his mother. She took off. It happened to his fiance. She took off. I had Sonny Nestor in West Virginia, who's a friend of Lawrence's, on the air last hour, and he verified what Lawrence is telling me. Lawrence has had his eyes gouged, like people sticking pins in your eyes. He's had his bed rise up off the floor. He's got videotapes of all of this. So, why is Lawrence there? Well, Lawrence built his house. It's his house. He's not going to leave. He had an exorcism performed. One spirit left the home, but two came back. Light seems to affect them. He's rigged up strobe lights. He's got flashlights. He had his mother using flashlights and his fiance, and finally they they, excuse the expression, gave up the ghost and left. So. We'll go back to Lawrence in West Virginia in a moment.
 
 [00:44:11] Art Bell:  
 This these now entities, two of them, are able to be tracked in two ways. Lawrence has had a compass, and as these entities move about the room, the compass follows them. His dog, until the dog was killed, would chase these entities. The compass would follow them around the room, and the compass would just move around. His hair would stand up, moving in the direction of the entities. It's just an amazing story. This man is living with all of this right now. Lawrence, are you there?
@@ -1163,7 +1163,7 @@ Yeah, his my advice to him, and I get this from my my half brother was listening
 When something as serious as grave robbing occurs,
 
 [01:07:13] Katia Romanoff:  
-Yeah, that's just it's sacrilege. It's iconoclasm. It's a desecration. You know, that's holy ground, and it's been disturbed. So these entities are all stirred up. There have been studies. we would call this perhaps morphogenetic mind forms. There is no way the laws of thermonuclear dynamics. There's there's no way to get rid of something. So for those who out there who are skeptics and don't believe in ghosts and spirits, just think. There's nowhere to go for our thought processes, for our personalities, for our minds, so they can center and cluster around a sacred site like this, especially one that has the negative connotation of being disturbed.
+Yeah, that's just it's sacrilege. It's iconoclasm. It's a desecration. You know, that's holy ground, and it's been disturbed. So these entities are all stirred up. There have been studies. We would call this perhaps morphogenetic mind forms. There is no way the laws of thermonuclear dynamics. There's there's no way to get rid of something. So for those who out there who are skeptics and don't believe in ghosts and spirits, just think. There's nowhere to go for our thought processes, for our personalities, for our minds, so they can center and cluster around a sacred site like this, especially one that has the negative connotation of being disturbed.
 
 [01:08:02] Art Bell:  
 I'm curious, either one of you, why you think a dead spirit? I had some guests on last night who wouldn't agree. There's any such thing as a dead spirit. Right,
@@ -1463,7 +1463,7 @@ Scaring me, kind of.
 So you're going to different regions of the United States, or are you? Do you sometimes go to other countries? And what about times?
 
 [01:28:29] Art Bell:  
-No, it's always it's always been, but all good questions. It's always been in this country so far, and it's always been, you know, not actually not always. one time, I had a dream, prior to the second or at the beginning of the Second World War. Now, bear in mind, I was not born until 1945. All right, I'm 54 years old, June 17th of this year, I'll be 55. So, I had a yeah, I had one dream that occurred prior to my own birth.
+No, it's always it's always been, but all good questions. It's always been in this country so far, and it's always been, you know, not actually not always. One time, I had a dream, prior to the second or at the beginning of the Second World War. Now, bear in mind, I was not born until 1945. All right, I'm 54 years old, June 17th of this year, I'll be 55. So, I had a yeah, I had one dream that occurred prior to my own birth.
 
 [01:29:07] Katia Romanoff:  
 Okay, any others? All the rest are contemporary.
@@ -1514,7 +1514,7 @@ You're at a new phase in your life.
 Oh, great.
 
 [01:32:44] Katia Romanoff:  
-As the fortune teller told you, you're entering this new phase, and you the barriers are coming down in your mind. All the doors come open when we sleep in our mind, and you're able to cross over to the other side. you've learned your lessons with regular, typical dreams. You've accomplished what needed to be accomplished, and now the dream weaver is throwing this at you, saying, "Hey, how about this?" It wants to get your attention, to alert you to the other side again. In your profession, you deal with the paranormal every night.
+As the fortune teller told you, you're entering this new phase, and you the barriers are coming down in your mind. All the doors come open when we sleep in our mind, and you're able to cross over to the other side. You've learned your lessons with regular, typical dreams. You've accomplished what needed to be accomplished, and now the dream weaver is throwing this at you, saying, "Hey, how about this?" It wants to get your attention, to alert you to the other side again. In your profession, you deal with the paranormal every night.
 
 [01:33:19] Art Bell:  
 I'm not happy about this. I'm serious. I'm not happy about this.
@@ -1712,7 +1712,7 @@ Can't say that.
 It's very reassuring to tell tell those who've lost a loved one. Don't worry.
 
 [01:47:13] Art Bell:  
-They'll come back. They'll be back. Very reassuring. but I'm I see I I go right to the other extreme. It's also possible in my mind that when we die, the worms crawl in and the worms crawl out, and there is nothing but velvet blackness.
+They'll come back. They'll be back. Very reassuring. But I'm I see I I go right to the other extreme. It's also possible in my mind that when we die, the worms crawl in and the worms crawl out, and there is nothing but velvet blackness.
 
 [01:47:26] Katia Romanoff:  
 Right. Well, the worms are going to crawl no matter what, Art. Yes, your your flesh is just your your garment.
@@ -1853,7 +1853,7 @@ And remember, they come to balance our sexual energies.
 They're generally big teases, you know. Dreams are big teases, but but not always. Sometimes you justify a cigarette when you wake up, you know.
 
 [01:53:52] Art Bell:  
-So there's a lighter side to dreaming too, and that that really is a lighter side. Sometimes, and I was talking to my wife about this earlier tonight. she said she's she's her she's been awakened at times by my laughing. I wake myself up. Dead asleep, dead asleep. But she wakes up, and I'm laughing.
+So there's a lighter side to dreaming too, and that that really is a lighter side. Sometimes, and I was talking to my wife about this earlier tonight. She said she's she's her she's been awakened at times by my laughing. I wake myself up. Dead asleep, dead asleep. But she wakes up, and I'm laughing.
 
 [01:54:15] Katia Romanoff:  
 Well, now that's not REM sleep, obviously. If you're laughing,
@@ -1997,7 +1997,7 @@ Right. You are having a dream and you're responding to it with your full range o
 Yeah.
 
 [01:59:44] Katia Romanoff:  
-It would be nice if you could remember the dream, and deal with it. But it's okay if you don't, because you'll get the same message in another form. That's the beauty of dreams. If you don't get it the first time, it'll come again and again, just like recurring nightmares and recurring dreams. that means we haven't gotten the message.
+It would be nice if you could remember the dream, and deal with it. But it's okay if you don't, because you'll get the same message in another form. That's the beauty of dreams. If you don't get it the first time, it'll come again and again, just like recurring nightmares and recurring dreams. That means we haven't gotten the message.
 
 [02:00:03] Art Bell:  
 Gotcha. All right. Well, anyway, the heck with me. That's enough. I wanted to get that out, because I guess I wanted to see if other people were experiencing it. I wanted to run it by the two of you. What I want to do next is allow the audience to get in here and say what they want to say. And so that's what we'll do. As he grabs some more dream bumper music, irresistible.
@@ -2990,7 +2990,7 @@ Well, no, I'm not sure.
 Your astral body, that is.
 
 [03:09:02] Caller 9 (Wolfe):  
-Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
+Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? Okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
 
 [03:09:48] Art Bell:  
 Right?

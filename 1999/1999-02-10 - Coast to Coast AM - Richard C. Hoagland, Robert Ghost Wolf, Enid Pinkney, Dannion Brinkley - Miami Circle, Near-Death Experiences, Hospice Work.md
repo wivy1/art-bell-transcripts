@@ -1686,7 +1686,7 @@ Now I'm not. I want to correct one thing. I'm not in the VAs every day, but I'm 
 Well, you're in hospices.
 
 [02:04:36] Dannion Brinkley:  
-Hospice every day, every chance I get. If I'm not on the road, I was in it all day yesterday. we lost two on the floor, but heaven gained them. And this is something that we all have to come to find as an important part of our lives. And if a person wants to really change their life, they go see a veteran, and they not only can tell you what hell is like, without any question, but they can teach you so much stuff. I learned so much from these guys, seventy-five and eighty years old, who not only fought in a war because both of us are veterans too, aren't?
+Hospice every day, every chance I get. If I'm not on the road, I was in it all day yesterday. We lost two on the floor, but heaven gained them. And this is something that we all have to come to find as an important part of our lives. And if a person wants to really change their life, they go see a veteran, and they not only can tell you what hell is like, without any question, but they can teach you so much stuff. I learned so much from these guys, seventy-five and eighty years old, who not only fought in a war because both of us are veterans too, aren't?
 
 [02:05:11] Art Bell:  
 Yep.
@@ -2052,7 +2052,7 @@ There are a number of astronauts like Neil Armstrong who.
 They have to toe the line.
 
 [02:29:02] Art Bell:  
-Yeah, but you know what, Dan? Sometimes they don't exactly toe the line. and Neil Armstrong at the White House, made some statements that were extremely provocative, indicating that he knew things that, if we knew, would change everything. I mean, those kinds of statements. I cannot perfectly paraphrase what he said, but he's let go with a couple of shockers, and you're telling me they do know a lot of things.
+Yeah, but you know what, Dan? Sometimes they don't exactly toe the line. And Neil Armstrong at the White House, made some statements that were extremely provocative, indicating that he knew things that, if we knew, would change everything. I mean, those kinds of statements. I cannot perfectly paraphrase what he said, but he's let go with a couple of shockers, and you're telling me they do know a lot of things.
 
 [02:29:37] Dannion Brinkley:  
 Oh, Art, listen. If you had heard what I heard, if you would have heard what I heard, it changed me that day. All of a sudden, that became a scope in the way I look at my life and what is the possibilities out there. And then I, you know, how I am. I'm going into. I'm so nosy, and I've tested a theory that I believe that if someone came forth and they had just you know a little backing, they would know exactly where to go to prove once and for all through where the government is and the cover-up psychologies if it's true. When I heard these three guys talking and I heard the guy tell them what they could say and what they couldn't, and then help them create phraseology because they really want to unburden themselves and they think that we deserve to know.

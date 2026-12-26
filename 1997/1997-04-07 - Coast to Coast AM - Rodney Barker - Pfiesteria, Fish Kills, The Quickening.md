@@ -674,7 +674,7 @@ Right.
 Which supposedly we're supposed to have stringent laws about things that come into the United States.
 
 [01:03:43] Art Bell:  
-Somebody violated a law, by the way. it is against the law to import for distribution for that purpose. So there's going to be a lot of
+Somebody violated a law, by the way. It is against the law to import for distribution for that purpose. So there's going to be a lot of
 
 [01:03:50] Caller 3 (Alex):  
 Oh, okay.
@@ -719,7 +719,7 @@ Well, I mean, they've been talking about that. Is if we don't act as a result of
 With the story I've got from Wilmington, Delaware, and the story from South Africa, and people I think have seen that on CNN, red tide there, with just thousands of things crawling out of the sea. It's unbelievable. Thousands of tons, excuse me. This may already have spread. I mean, it may be too late in that regard.
 
 [01:09:21] Rodney Barker:  
-Well, I mean, I like to think. Yeah, the only way to stop this, I propose they do extensive monitoring and detection systems in all the hot spots of North Carolina this summer, and then issue alerts like you have in LA, pollution alerts. Have them publicly posted in the newspaper. What the levels of this organism are, where, when are the days you don't go fishing or don't go swimming? that doesn't solve the problem. That, but immediately addresses the concern of people. In the long run, the only way they're going to solve it is really not solving it, but manage it, and that is by cutting back on the nutrients and the pollutants that are going into the rivers.
+Well, I mean, I like to think. Yeah, the only way to stop this, I propose they do extensive monitoring and detection systems in all the hot spots of North Carolina this summer, and then issue alerts like you have in LA, pollution alerts. Have them publicly posted in the newspaper. What the levels of this organism are, where, when are the days you don't go fishing or don't go swimming? That doesn't solve the problem. That, but immediately addresses the concern of people. In the long run, the only way they're going to solve it is really not solving it, but manage it, and that is by cutting back on the nutrients and the pollutants that are going into the rivers.
 
 [01:09:58] Art Bell:  
 What do you think the chances are we'll actually do that?
@@ -1025,7 +1025,7 @@ Hi, I'm Larry. I'm calling from Watertown, Wisconsin. Tonight, I've lived in Wes
 Right?
 
 [01:33:35] Caller 8 (Larry):  
-Catfish, and I started. You know, I drove by one on the way home from work, so I have my wife. You know, I dip some out for the have the guy dip some of the fish out for my wife. and her health has started to go downhill. And they've just opened a new fish market town that she's been patronizing, and she's took very seriously ill. She's been eating orange ruffey and some other things, and I just spoke with her when the program came on. You know, we have a lot of trouble getting you on the radio in Western North Carolina in the mountains, and she is she's very ill. She's you know the point she can't sleep, pains, or she's starting to become forgetful. She locked herself out of the house. Didn't even take a purse or keys, and you know how a woman is with her purse.
+Catfish, and I started. You know, I drove by one on the way home from work, so I have my wife. You know, I dip some out for the have the guy dip some of the fish out for my wife. And her health has started to go downhill. And they've just opened a new fish market town that she's been patronizing, and she's took very seriously ill. She's been eating orange ruffey and some other things, and I just spoke with her when the program came on. You know, we have a lot of trouble getting you on the radio in Western North Carolina in the mountains, and she is she's very ill. She's you know the point she can't sleep, pains, or she's starting to become forgetful. She locked herself out of the house. Didn't even take a purse or keys, and you know how a woman is with her purse.
 
 [01:34:18] Art Bell:  
 Well, these are symptoms typical of what Rodney has described. That doesn't mean that's what this is, though. Although it does sound eerily familiar, doesn't it, Rodney?
@@ -1052,7 +1052,7 @@ Yeah. Is there any danger of that organism being in the mountain streams in West
 No, no. Let me let me reassure you about that. I mean, you may have other sources of pollution in your mountain streams, but in terms of Western or North Carolina, I mean, I know there's paper mills up there, and I know there's been some spraying up there, so that might be the source of your problem. This particular organism, no. I mean, I don't want to alarm you about it. That doesn't seem to be. I mean, you don't need to worry about this causing those problems.
 
 [01:35:59] Art Bell:  
-All right. first time caller line. You're on the air with Rodney Barker. Hi.
+All right. First time caller line. You're on the air with Rodney Barker. Hi.
 
 [01:36:04] Caller 9 (Francis):  
 Hi.
@@ -1181,7 +1181,7 @@ Hey, how you all doing?
 Well, you're listening.
 
 [01:42:39] Caller 11 (Harold):  
-This is Harold in Jacksonville, North Carolina. I had one quick question. I'll get off and listen to the answer on the air. but we've have have down here an epidemic of rabies in the possum and raccoon population, and I was just curious to know if, by chance, this bug in the water is what's causing the rabies epidemic.
+This is Harold in Jacksonville, North Carolina. I had one quick question. I'll get off and listen to the answer on the air. But we've have have down here an epidemic of rabies in the possum and raccoon population, and I was just curious to know if, by chance, this bug in the water is what's causing the rabies epidemic.
 
 [01:42:58] Rodney Barker:  
 No, no, absolutely not, and and we will have to be careful. But if we're talking about demand for a response to the science here, we have to be scientific.

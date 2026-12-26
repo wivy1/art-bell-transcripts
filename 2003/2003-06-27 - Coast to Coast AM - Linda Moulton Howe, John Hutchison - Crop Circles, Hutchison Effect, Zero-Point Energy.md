@@ -967,7 +967,7 @@ Well, there's one application I'm thinking about, and it's a very simple process
 Well, what
 
 [01:18:41] John Hutchison:  
-Related to the Hutchison effect, but it would allow me to continue on with the experiments. but it's a zero-point energy cell.
+Related to the Hutchison effect, but it would allow me to continue on with the experiments. But it's a zero-point energy cell.
 
 [01:18:47] Art Bell:  
 That'll work. A zero-point energy cell.
@@ -1120,7 +1120,7 @@ And they were once used basically for sonar.
 Sonar. So
 
 [01:24:16] John Hutchison:  
-This material, barium titanate, is actually classified by the Aircraft Safety Commission people as a self-reactive material. So if I go back and study self-reactive materials, I understand that Westinghouse, for instance, would make common tar and wax self-reactive through vaporization process and pass it through a high tension direct current, maybe 40,000 volts, and it's re-liquefied in a capacitor. so I have one of these old self-reactive capacitors.
+This material, barium titanate, is actually classified by the Aircraft Safety Commission people as a self-reactive material. So if I go back and study self-reactive materials, I understand that Westinghouse, for instance, would make common tar and wax self-reactive through vaporization process and pass it through a high tension direct current, maybe 40,000 volts, and it's re-liquefied in a capacitor. So I have one of these old self-reactive capacitors.
 
 [01:24:49] Art Bell:  
 So then they get what? They get something that produces a voltage.
@@ -2233,7 +2233,7 @@ Let me ask you straight out, John. If I were to order one of these tapes or have
 Exactly. All of those videos are solid stuff. Even the TV show.
 
 [02:17:52] Art Bell:  
-Well, then I suppose a hundred bucks isn't too much for that. I mean, if you suddenly became a believer in all of this, a hundred bucks wouldn't be a big investment. and it's that good, huh?
+Well, then I suppose a hundred bucks isn't too much for that. I mean, if you suddenly became a believer in all of this, a hundred bucks wouldn't be a big investment. And it's that good, huh?
 
 [02:18:02] John Hutchison:  
 It's that good. I guarantee it.
@@ -2592,7 +2592,7 @@ Oh yeah. Well, I really don't know the answer to that, John. It's about perhaps 
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [02:30:33] Art Bell:  
-George is probably off on an island somewhere, sipping martinis with pretty island girls and palm fronds, and it's probably not that, but that's what you want to imagine, right? Anyway, he's recharging his batteries with some good zero-point something or another, and he'll be back Monday. In the meantime, I'm Art Bell. How you doing? My guest is John Hutchison, and he's either, I suppose, from many points of view out there, a total raving lunatic, or he's a man onto something that could literally save civilization, pull it up by its bootstraps, and give it the energy it's going to need to survive. We'll be right back. I'm curious, John. very curious. Do you invite more media attention? I mean, if after doing this program, for example, you get calls from I I don't know the BBC, independents up there, American television stations or networks that want to come and film your effect. Do you invite that? Do you want that, or is that a pain in the butt?
+George is probably off on an island somewhere, sipping martinis with pretty island girls and palm fronds, and it's probably not that, but that's what you want to imagine, right? Anyway, he's recharging his batteries with some good zero-point something or another, and he'll be back Monday. In the meantime, I'm Art Bell. How you doing? My guest is John Hutchison, and he's either, I suppose, from many points of view out there, a total raving lunatic, or he's a man onto something that could literally save civilization, pull it up by its bootstraps, and give it the energy it's going to need to survive. We'll be right back. I'm curious, John. Very curious. Do you invite more media attention? I mean, if after doing this program, for example, you get calls from I I don't know the BBC, independents up there, American television stations or networks that want to come and film your effect. Do you invite that? Do you want that, or is that a pain in the butt?
 
 [02:31:50] John Hutchison:  
 I kind of enjoy interacting with people. I you know if you get a good producer and director, it's kind of fun to do these things because I find kids love it. You know the finished product. I get kind of shy. I don't want to go outside. You know I kind of hide away for a while when it airs.

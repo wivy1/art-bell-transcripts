@@ -1035,7 +1035,7 @@ And so, if anybody wants to come and interview you and actually get the facts, t
 Boy, it would be nice for a change.
 
 [02:14:30] Art Bell:  
-Wouldn't it be? and actually, in fairness to you, you did give the facts to USA Today. They just chose not to include them in the story.
+Wouldn't it be? And actually, in fairness to you, you did give the facts to USA Today. They just chose not to include them in the story.
 
 [02:14:39] William Thomas:  
 Absolutely, and that's what embarrasses me as a journalist and outrages me is that they selectively discarded the facts that contradicted their own agenda.

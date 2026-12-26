@@ -1810,7 +1810,7 @@ All right. First, my apologies to the previous caller. That you know, I'm just s
 All right. Several people wanting to confirm you were taken aboard one craft and returned to Earth, or returned to the ground, whatever the case may be, on a second craft. In your opinion, right?
 
 [02:32:01] Travis Walton:  
-Yeah, of a different configuration. The more rounded, more polished one is the one that brought me back, and I did see two, possibly three of those in that big hangar-like structure, whether it was a larger craft or a building. he was pulling me along pretty rapidly. I was having a lot of trouble just keeping my footing, and he was in quite a bit of hurry. And it might have been for my own benefit that there was it was kind of a medical emergency, rather than trying to keep me from seeing too much.
+Yeah, of a different configuration. The more rounded, more polished one is the one that brought me back, and I did see two, possibly three of those in that big hangar-like structure, whether it was a larger craft or a building. He was pulling me along pretty rapidly. I was having a lot of trouble just keeping my footing, and he was in quite a bit of hurry. And it might have been for my own benefit that there was it was kind of a medical emergency, rather than trying to keep me from seeing too much.
 
 [02:32:41] Art Bell:  
 Got it. All right, we're coming toward the end. Sushi dog or somebody like that. You're on Skype and on the air. Hi.

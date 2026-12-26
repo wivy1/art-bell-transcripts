@@ -99,7 +99,7 @@ Yeah, you know, which I thought you know was kind of odd. And she says, "Well, i
 Yeah, rooms can have a feel to them.
 
 [00:15:44] Ken:  
-Mm-hmm. so this went on, and it was kind of funny because every now and then, like sometimes I'd fall asleep on the couch, and I'd be woke up to like somebody whispering in your ear, you know, like really weird kind of like saying something that was like, you know, like leave me alone. You know, I'm trying to sleep and look, and there's nobody there. So you know, I just kind of like, oh, I was dreaming. You know, I just passed it off.
+Mm-hmm. So this went on, and it was kind of funny because every now and then, like sometimes I'd fall asleep on the couch, and I'd be woke up to like somebody whispering in your ear, you know, like really weird kind of like saying something that was like, you know, like leave me alone. You know, I'm trying to sleep and look, and there's nobody there. So you know, I just kind of like, oh, I was dreaming. You know, I just passed it off.
 
 [00:16:16] Art Bell:  
 Right.
@@ -513,7 +513,7 @@ No. There's more.
 Okay.
 
 [00:33:45] Ken:  
-Great! The phone's gonna start going yet. Go up and get the other phone. let's see where are we? after Greg had been pinned, there was a time he went out one night. We were setting up and was talking in bed, and we heard the door downstairs shut, and we heard girl laughter, and we thought, oh, Greg's home and brought some friends with him. So she gets up, Sherry goes downstairs, comes running back up there. There's nobody there, which there was nobody there. He never came home that night. And so just little things like that kept going on until he had a girlfriend moving with him, and Jamie started encountering.
+Great! The phone's gonna start going yet. Go up and get the other phone. Let's see where are we? After Greg had been pinned, there was a time he went out one night. We were setting up and was talking in bed, and we heard the door downstairs shut, and we heard girl laughter, and we thought, oh, Greg's home and brought some friends with him. So she gets up, Sherry goes downstairs, comes running back up there. There's nobody there, which there was nobody there. He never came home that night. And so just little things like that kept going on until he had a girlfriend moving with him, and Jamie started encountering.
 
 [00:34:28] Art Bell:  
 It sounds like you're getting ready to change change telephones here, something.
@@ -2672,7 +2672,7 @@ In the containers along with forks and spoons and stuff like that. She was sitti
 This would slow you down, yeah. As a boyfriend,
 
 [02:24:19] Caller 13 (Shane):  
-Yeah. It got to the point where where nobody would date her because that was it. Sure, but you know this this went on and on. It didn't seem to bother her little brother. It didn't seem to bother her mother. You know, it was very focused around Janet, and you know it went on until we were you know well up in our teens. But it never, like I said, it wouldn't when I was in the house. if it did anything, it was mischievous things like hide things,
+Yeah. It got to the point where where nobody would date her because that was it. Sure, but you know this this went on and on. It didn't seem to bother her little brother. It didn't seem to bother her mother. You know, it was very focused around Janet, and you know it went on until we were you know well up in our teens. But it never, like I said, it wouldn't when I was in the house. If it did anything, it was mischievous things like hide things,
 
 [02:24:48] Art Bell:  
 Right?
@@ -3176,7 +3176,7 @@ Well, maybe you ate too much pokefish.
 It's possible.
 
 [02:50:23] Art Bell:  
-I don't know. it's it is definitely a strange world we live in, isn't it?
+I don't know. It's it is definitely a strange world we live in, isn't it?
 
 [02:50:31] Caller 19:  
 Yes. I thought it was kind of creepy because I had never seen pictures of her before ever, and it was just like looking into a mirror.

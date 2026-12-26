@@ -2939,7 +2939,7 @@ Yeah, but you're violating a basic principle of nature here by calling on my tim
 Sorry about that.
 
 [02:44:31] Art Bell:  
-All right. Now you, yeah, right. Sorry about that. That's my timeline. When I declare a line for a specific purpose, I mean that's why I wasn't being rude to you. I just said, are you a time traveler? And you said no, and so you got a click. That's the way it works. The timeline is only for time travelers. we're talking H. G. Wells stuff here. Levers, buttons, machines, people who have actually physically traveled in time. Area code 702-727-1222. It won't take much time. This is CBC.
+All right. Now you, yeah, right. Sorry about that. That's my timeline. When I declare a line for a specific purpose, I mean that's why I wasn't being rude to you. I just said, are you a time traveler? And you said no, and so you got a click. That's the way it works. The timeline is only for time travelers. We're talking H. G. Wells stuff here. Levers, buttons, machines, people who have actually physically traveled in time. Area code 702-727-1222. It won't take much time. This is CBC.
 
 [02:46:36] Unknown Speaker 1 (recording):  
 Now here again, Art Bell.

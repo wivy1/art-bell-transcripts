@@ -535,7 +535,7 @@ When I opened the box, it was very beautiful velvet, like really old soft soft v
 Right.
 
 [00:35:46] Caller 7 (Wanda):  
-And you could tell that it had been had something under it that was making, you know, the with pieces that were making the impressions for these tools to lay. All right, there were five different tools. and they were all made out of some glass, the strangest shapes. It did have a switch in it and a cord. I remember looking at that cord that would plug into the wall; it was electric.
+And you could tell that it had been had something under it that was making, you know, the with pieces that were making the impressions for these tools to lay. All right, there were five different tools. And they were all made out of some glass, the strangest shapes. It did have a switch in it and a cord. I remember looking at that cord that would plug into the wall; it was electric.
 
 [00:36:18] Art Bell:  
 All right, so you tried to find out, ma'am. I presume what this box was. You consulted with some people in the time you had.
@@ -1994,7 +1994,7 @@ Right.
 I saw that. Millions of Americans have seen it. Something's up there doing that. Mm-hmm. So I guess it's not so much of a surprise. Governments really can keep secrets. They kept the secret of the atom bomb. They kept the secret of the F-117 and a lot of other aircraft while they were under development. Mm-hmm. So I saw a program I don't know the other day on Discovery I think it was on what we've got right now that we don't talk much about. Well, then you've got to imagine what do we have really in the real secret, you know, area 51s of the world.
 
 [02:20:14] David Darling:  
-Yeah. yeah. Well, you know, that's true. That's true. I mean, yeah. Obviously, they're further ahead than anything we does out in the open. That's quite clear. I mean, the stealth aircraft, you know, suddenly appeared from you know the shadows.
+Yeah. Yeah. Well, you know, that's true. That's true. I mean, yeah. Obviously, they're further ahead than anything we does out in the open. That's quite clear. I mean, the stealth aircraft, you know, suddenly appeared from you know the shadows.
 
 [02:20:29] Art Bell:  
 Well, I mean, you're a scientist. Do you ever get other scientists whispering things in your ear about stuff they know?

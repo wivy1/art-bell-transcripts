@@ -1574,7 +1574,7 @@ All right. Good. As a matter of fact, call me Wednesday. We'll be open lines all
 Okay. Then.
 
 [03:07:01] Art Bell:  
-All right. Take care. Wouldn't be fair to those who have been waiting so long. not that person for sure. Wildcard line, you're on the air. Hi. Hi. Hello.
+All right. Take care. Wouldn't be fair to those who have been waiting so long. Not that person for sure. Wildcard line, you're on the air. Hi. Hi. Hello.
 
 [03:07:11] Caller 5:  
 Hello.
@@ -2243,7 +2243,7 @@ Oh, you think so? They don't read those, and at least write back and say thank y
 No, no, I don't think they appreciate it.
 
 [03:27:41] Art Bell:  
-Well, maybe not. but you know, I'm kind of getting a collective feeling here from talking to so many people with predictions. So many of them have been earthquakes. Yeah. You know. Plus, I, as I said earlier, I look at the earthquake map, and it's like they're all around me-north, south, east, west-they're all around me.
+Well, maybe not. But you know, I'm kind of getting a collective feeling here from talking to so many people with predictions. So many of them have been earthquakes. Yeah. You know. Plus, I, as I said earlier, I look at the earthquake map, and it's like they're all around me-north, south, east, west-they're all around me.
 
 [03:28:01] Caller 12:  
 Yeah, I've been watching that too. What I'm basing it on is basic patterns.

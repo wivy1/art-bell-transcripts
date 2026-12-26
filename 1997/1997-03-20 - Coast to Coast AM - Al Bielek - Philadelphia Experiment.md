@@ -649,7 +649,7 @@ Pulsing. All right, hold it right there, Al. Relax. We've got several minutes. W
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:42:48] Art Bell:  
-You are listening to what I consider to be a historic interview with Al Bielek, now 70 years of age, and one of the last survivors of the Philadelphia Experiment. That experiment to make a ship invisible. In the first hour, we have traced technically and carefully the origins of this experiment, its genesis, the the electronic a detail behind this experiment from the lab to a ship. And now we're going to talk about the USS Eldridge in a moment. just a very quick note. We've got something so hot it's burning on the web page. It's a photograph grabbed from a six-minute piece of footage smuggled out of Area 51 and delivered to me by Sean David Morton, who will be with us in an hour. It's a picture of an alien being interrogated by a U.S. general. We'll tell you the entire story in an hour. In the meantime, get up there if you want to see this photograph, which is copyrighted and may not be reproduced in any way, and is only on our web page with exclusive permission from Rocket Video, arranged by Sean Morton. nobody else has been able to get their hands on this, so you're seeing something for the first time ever. It's on the website now at `www.artbell.com`. All right, the genesis of the experiment with Einstein, with Tesla, with an entire group of people in the lab using electric, magnetic, and gravitic fields, the beginning of the experiment, a partial success, then the addition of an RF field on a smaller ship, invisibility was achieved in 1940. Al Bielek then went out to sea for a while, came back, and went to work on what is now known as the Philadelphia Experiment. Also, welcome back, Al, from Atlanta, Georgia. So there you were, and getting ready to perform, and loading up all this equipment on the Eldridge. How long did it take to outfit the Eldridge for the experiment?
+You are listening to what I consider to be a historic interview with Al Bielek, now 70 years of age, and one of the last survivors of the Philadelphia Experiment. That experiment to make a ship invisible. In the first hour, we have traced technically and carefully the origins of this experiment, its genesis, the the electronic a detail behind this experiment from the lab to a ship. And now we're going to talk about the USS Eldridge in a moment. Just a very quick note. We've got something so hot it's burning on the web page. It's a photograph grabbed from a six-minute piece of footage smuggled out of Area 51 and delivered to me by Sean David Morton, who will be with us in an hour. It's a picture of an alien being interrogated by a U.S. general. We'll tell you the entire story in an hour. In the meantime, get up there if you want to see this photograph, which is copyrighted and may not be reproduced in any way, and is only on our web page with exclusive permission from Rocket Video, arranged by Sean Morton. Nobody else has been able to get their hands on this, so you're seeing something for the first time ever. It's on the website now at `www.artbell.com`. All right, the genesis of the experiment with Einstein, with Tesla, with an entire group of people in the lab using electric, magnetic, and gravitic fields, the beginning of the experiment, a partial success, then the addition of an RF field on a smaller ship, invisibility was achieved in 1940. Al Bielek then went out to sea for a while, came back, and went to work on what is now known as the Philadelphia Experiment. Also, welcome back, Al, from Atlanta, Georgia. So there you were, and getting ready to perform, and loading up all this equipment on the Eldridge. How long did it take to outfit the Eldridge for the experiment?
 
 [00:45:25] Al Bielek:  
 Actually, it took almost a year. The Eldridge was unlike what the Navy's official record says. Of course, they acknowledge an Eldridge. The official record, I will not quote, but the actual record was: it was launched in July of '42, and the keel was actually in the process of being laid in July '42. It was launched September 42. Went into dry dock for 90 days at Philadelphia Navy Yard. It was actually built up at the Newark Shipbuilding Yards, at Kearny, New Jersey, Kearny and Newark. And there was 90 days approximately in dry dock, getting the heavy equipment put in. Was von Neumann went to the drawing boards, picked a number which was DE 173. It was not commissioned at that time and had no name. And said leave gun turret number two unfinished and a certain part of the interior open to put some pretty heavy equipment in it, which is the way they left the ship. And when in dry dock, they install the two very large alternators, 75 kva each.
@@ -670,7 +670,7 @@ Yes, actually of a very unusual design. It was a primary only, and it was tapere
 So that really was conical shaped.
 
 [00:47:40] Al Bielek:  
-It was. That was Tesla liked to design all of his transformers or his coils in a conical shape. He said they were more efficient that way. I don't think anybody's been able to prove it yet that he was right or wrong. But today, it's much more convenient to wind coils in the more linear fashion that lends itself to machinery. but that's beside the point. All of that stuff had to be put on the elevator control panel, the control room, and the basic master oscillator, the master pulse generator, a special piece of equipment called a zero time reference generator.
+It was. That was Tesla liked to design all of his transformers or his coils in a conical shape. He said they were more efficient that way. I don't think anybody's been able to prove it yet that he was right or wrong. But today, it's much more convenient to wind coils in the more linear fashion that lends itself to machinery. But that's beside the point. All of that stuff had to be put on the elevator control panel, the control room, and the basic master oscillator, the master pulse generator, a special piece of equipment called a zero time reference generator.
 
 [00:48:14] Art Bell:  
 Wait a minute. The master oscillator. Do you mean there for RF?
@@ -1521,7 +1521,7 @@ So what you're telling me is we have, and have had, time travel for a long time.
 We have indeed.
 
 [01:41:05] Art Bell:  
-All right, Al, hold tight. We'll be right back to you. time travel, and the details. This is CBC. Good morning.
+All right, Al, hold tight. We'll be right back to you. Time travel, and the details. This is CBC. Good morning.
 
 [01:42:27] Ross Mitchell:  
 What a wonderful world. Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -1758,9 +1758,9 @@ Yeah.
 Go ahead.
 
 [01:56:22] Caller 4:  
-Bielek, it's well, sorry, sir. It's nice to talk to you. Okay. we have a question.
+Bielek, it's well, sorry, sir. It's nice to talk to you. Okay. We have a question.
 
-Yeah, I was kind of wondering. now, I know this is this is kind of it's kind of a hard question to ask, but how how do you know necessary? How do you really know where or what time you arrived at when you arrived at that time?
+Yeah, I was kind of wondering. Now, I know this is this is kind of it's kind of a hard question to ask, but how how do you know necessary? How do you really know where or what time you arrived at when you arrived at that time?
 
 [01:56:50] Art Bell:  
 All right. Are you referring to the first when he jumped the ship?
@@ -1799,7 +1799,7 @@ Hey, I got a question. Is it possible? Oh, well, and great show. Thank you for e
 All right. In other words, yeah. If time travel, it's a pretty good question. If time travel is an established reality, then from time to time, we ought to see people virtually appearing, or I suppose disappearing.
 
 [01:59:11] Al Bielek:  
-Yes, that's true. I have been witness to that myself. and they didn't completely materialize, but they sort of slip through. You saw them slipping through if you were fortunate enough to be looking at the right direction at the right time. Because I'm sure this has happened where people never saw it. But one of the problems is you cannot have universal, rampant, uncontrolled time travel because you can cause severe disruptions in the fabric of time itself, and that is one of the problems that occurred due to the lockup of the two experiments, 43 and 83.
+Yes, that's true. I have been witness to that myself. And they didn't completely materialize, but they sort of slip through. You saw them slipping through if you were fortunate enough to be looking at the right direction at the right time. Because I'm sure this has happened where people never saw it. But one of the problems is you cannot have universal, rampant, uncontrolled time travel because you can cause severe disruptions in the fabric of time itself, and that is one of the problems that occurred due to the lockup of the two experiments, 43 and 83.
 
 [01:59:47] Art Bell:  
 You bet.

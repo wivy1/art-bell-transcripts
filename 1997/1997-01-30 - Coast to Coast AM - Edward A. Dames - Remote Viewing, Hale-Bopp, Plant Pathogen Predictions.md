@@ -95,13 +95,13 @@ I do, or anyone else that runs. If you are a training remote viewer, you simply 
 So, in other words, I take. I want everybody to understand this. I take as the control a random number. That random number means flight 800 or whatever the target is.
 
 [00:16:31] Ed Dames:  
-That that's correct, and we have to qualify, of course, what we mean by flight 800. You write down the name of the target. You're taught to remote view specific problems, and that's what this process is. It's a problem-solving tool. Unconscious is our best friend, and it's a master problem solver. So it knows at the collective level and the personal unconscious level what the target is. That we used to say in the intelligence business, it's okay to fool the enemy. It's not okay to fool the enemy, or it's okay to fool the enemy, but it's not okay to fool yourself. You're really at the unconscious level. It's already at the target. It's already in, since we, our individual unconsciousness, is immersed in the collective. you're all you're doing is turning your unconscious attention to the target in the collective.
+That that's correct, and we have to qualify, of course, what we mean by flight 800. You write down the name of the target. You're taught to remote view specific problems, and that's what this process is. It's a problem-solving tool. Unconscious is our best friend, and it's a master problem solver. So it knows at the collective level and the personal unconscious level what the target is. That we used to say in the intelligence business, it's okay to fool the enemy. It's not okay to fool the enemy, or it's okay to fool the enemy, but it's not okay to fool yourself. You're really at the unconscious level. It's already at the target. It's already in, since we, our individual unconsciousness, is immersed in the collective. You're all you're doing is turning your unconscious attention to the target in the collective.
 
 [00:17:21] Art Bell:  
 But that assignment of the target-that's the one part I've never quite understood. In other words, Ed Dames assigns a random number, which means a certain target.
 
 [00:17:31] Ed Dames:  
-Let me put it this way: let's let's not talk about the target reference number. One could as easily say, "Ready, set, go." Oh. If in your in your conscious mind, if your intent was turned toward a specific target-a person, a place, a thing, or an event, or a problem set-your unconscious is automatically grabbing that book in the Akashic Records library or the Matrix, as we say in my business, in the collective unconscious. think of it as a big database.
+Let me put it this way: let's let's not talk about the target reference number. One could as easily say, "Ready, set, go." Oh. If in your in your conscious mind, if your intent was turned toward a specific target-a person, a place, a thing, or an event, or a problem set-your unconscious is automatically grabbing that book in the Akashic Records library or the Matrix, as we say in my business, in the collective unconscious. Think of it as a big database.
 
 [00:18:01] Art Bell:  
 All right, hold it right there, Ed. We'll be right back to you. Bottom of the hour already. Ed Dames is my guest. It's going to be an interesting night.
@@ -356,7 +356,7 @@ All right, hold hold tight, Ed. We're at the top of the hour. We'll be right bac
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:38] Art Bell:  
-It is and I'm Art Bell. My guest is Psi Tech's Major Ed Dames, and in a moment, Ed Dames on Courtney Brown. right, back now to Psi Tech's Major Ed Dames. I understand that in the remote viewing community, everybody follows what's going on very carefully, and I'm sure that Ed has followed what has gone on with Courtney Brown, and I know that all of you have. So, obviously, Ed, we would like to get your take on the whole Courtney Brown affair.
+It is and I'm Art Bell. My guest is Psi Tech's Major Ed Dames, and in a moment, Ed Dames on Courtney Brown. Right, back now to Psi Tech's Major Ed Dames. I understand that in the remote viewing community, everybody follows what's going on very carefully, and I'm sure that Ed has followed what has gone on with Courtney Brown, and I know that all of you have. So, obviously, Ed, we would like to get your take on the whole Courtney Brown affair.
 
 [00:42:24] Ed Dames:  
 I can give you my take on that. I, I'm not going to take the kid gloves off, but I will give you my take. I do have to let the cat out of the bag, however, on something that's important, and I'll have more to say about it. It is it is a series, a home study course that my company has put together for the public, it took us 13 years to come up with a breakthrough to be able to teach this using videotapes, and we have now we have that available now.
@@ -598,7 +598,7 @@ Those things don't relate to Hale-Bopp. There, there are. But I want to set the 
 All right.
 
 [01:03:12] Ed Dames:  
-By revisiting some of these issues, these the the frogs, for instance. We we already we already talked about why the frogs are are mutating and dying, and that's directly attributable to the ozone layer. Any any egg, anything in the any living thing in the developmental stages that is directly exposed to increasingly high levels of short wave ultraviolet UVB is going to die, mutate, and die, and that's happening now. So we talked about that. we talk about a lot of insect pollinators, daytime pollinators, bees and other insects that pollinate our fruit, our fruit trees and other crops. They are dying from increased UV. The weather changes, you see, and that's going to get worse. And what that will do is preclude, as I've mentioned so many times before, growing crops, food crops, the way that we have done in the past. In fact, very, very rapidly this year, beginning this year, food prices are going to skyrocket because there isn't going to be a lot of food because because of these vicissitudes of weather. So we're going to have to start thinking about growing food in a different way, a different fashion.
+By revisiting some of these issues, these the the frogs, for instance. We we already we already talked about why the frogs are are mutating and dying, and that's directly attributable to the ozone layer. Any any egg, anything in the any living thing in the developmental stages that is directly exposed to increasingly high levels of short wave ultraviolet UVB is going to die, mutate, and die, and that's happening now. So we talked about that. We talk about a lot of insect pollinators, daytime pollinators, bees and other insects that pollinate our fruit, our fruit trees and other crops. They are dying from increased UV. The weather changes, you see, and that's going to get worse. And what that will do is preclude, as I've mentioned so many times before, growing crops, food crops, the way that we have done in the past. In fact, very, very rapidly this year, beginning this year, food prices are going to skyrocket because there isn't going to be a lot of food because because of these vicissitudes of weather. So we're going to have to start thinking about growing food in a different way, a different fashion.
 
 [01:04:31] Art Bell:  
 Well, we supply a lot of the food to the rest of the world.
@@ -652,7 +652,7 @@ An engineered plant pathogen. Mm-hmm. And that plant pathogen will strike down, 
 It will kill everything.
 
 [01:08:39] Ed Dames:  
-All breathe everything that's green, all the plants, including the food. So people will have nothing to eat, and these are airborne pathogens, so they'll spread to all the continents very quickly. And that means lots of green things will disappear. There will be no food for cattle. There will be no food for milk cows. you'll have massive starvation in Africa and other third world countries, and I mean massive. It is very grim. Then the green things in the forest will begin to die, and all of the food that we eat will go away. We'll turn, of course, to the oceans, and we'll fish the oceans out. And we're. I'm going to give you some timelines on this too.
+All breathe everything that's green, all the plants, including the food. So people will have nothing to eat, and these are airborne pathogens, so they'll spread to all the continents very quickly. And that means lots of green things will disappear. There will be no food for cattle. There will be no food for milk cows. You'll have massive starvation in Africa and other third world countries, and I mean massive. It is very grim. Then the green things in the forest will begin to die, and all of the food that we eat will go away. We'll turn, of course, to the oceans, and we'll fish the oceans out. And we're. I'm going to give you some timelines on this too.
 
 [01:09:20] Art Bell:  
 Timelines, yes. I'm
@@ -907,7 +907,7 @@ Well, I mean that if if that had been the case, if if Psi Tech had been, we don'
 What were you when this whole Courtney Brown thing was coming down, and you were listening to it, hearing about it? What were your reactions, Ed?
 
 [01:30:31] Ed Dames:  
-You know, I already knew what would happen a year earlier, having remote viewed the future of the the Farsight Institute, and so I I knew essentially what would happen. It was just a matter of time. so I felt very sorry for Courtney, more sorry than I did angry.
+You know, I already knew what would happen a year earlier, having remote viewed the future of the the Farsight Institute, and so I I knew essentially what would happen. It was just a matter of time. So I felt very sorry for Courtney, more sorry than I did angry.
 
 [01:30:52] Art Bell:  
 I guess it's too early since you haven't done the work to ask you what a number of factors are asking, and that is if Courtney was set up or had knowledge. That I guess is going to take a quite a session for you to determine.
@@ -931,7 +931,7 @@ Oh, I know. Here's here's what the here's the deal, Art. People can talk about t
 All right, here's somebody who says, wouldn't Psi Tech have a whole lot to gain by discrediting the Farsight Institute, particularly with a brand new home study course product coming out. I could answer that one. I think that you discredit Farsight. Once this is out, it seems to me the remote viewing companies, institutes, people who have done it and taught people for you know it is thousands of dollars to go through the course. And again, again, you're in effect going to put yourself out of business fairly quickly.
 
 [01:33:25] Ed Dames:  
-They are not teaching a skill. Well, we're in another business after that. I'll mention in a moment. They're not teaching a skill. They're teaching a group experience, and they cannot go away armed with a skill from those other courses. That's different from these the training tapes that's I think putting on the streets, and it was very difficult to develop those protocols. but what what Psi Tech will be doing is we all of our in-house resources will be devoted, I'd say about 90% to working with very some of the world's best physicians and doctors on this on on medical problems. We want to save as many lives as possible, and we'll need to work with the experts on that.
+They are not teaching a skill. Well, we're in another business after that. I'll mention in a moment. They're not teaching a skill. They're teaching a group experience, and they cannot go away armed with a skill from those other courses. That's different from these the training tapes that's I think putting on the streets, and it was very difficult to develop those protocols. But what what Psi Tech will be doing is we all of our in-house resources will be devoted, I'd say about 90% to working with very some of the world's best physicians and doctors on this on on medical problems. We want to save as many lives as possible, and we'll need to work with the experts on that.
 
 [01:34:06] Art Bell:  
 All right, dear Art, I'm sorry, but it seems to me that everyone, including you in this case, are confusing the issue about Courtney Brown and the fake photo. Ed Dames implies that all of the Courtney Brown remote viewing was false because the photo he received from the alleged professor was not was false rather, but the Courtney people were not remote viewing that photo. They were viewing the Ed, actually Chuck Shramek photo, which has not been shown to be a fake. Well, there's big argument about that, but it is true that what Courtney claimed to remote view was the Shramek photograph, not the one that he used as backup, that that has now been shown to be a fraud, but the Shramek photograph. Now, let me ask you this, in all fairness to Courtney, Ed, he did find something definitely anomalous and hollow. He said, following or near Hale-Bopp, you are describing a sphere, hollow.
@@ -1036,7 +1036,7 @@ That's the spiritual event.
 That's what it would appear to be. That something happens on Earth in the past that affects the entire Earth in the future all at once, and that when when you look around, everything is different. You appear to be somewhere else, and in fact, you're in a you've left on to a different event trajectory, a different time, parallel time, if you will. That's the best that we can do at this juncture. We're having a very difficult time with this. We'll continue to explore it, but we're being quickly overcome by other events, as I mentioned.
 
 [01:44:48] Art Bell:  
-All right, dear Art, and President Clinton just recently signed a bill to spend millions of dollars to clean up and thoroughly reorganize our food inspections, processing, and so forth. might this have anything to do with what you're talking about tonight? Could the government secretly be remote viewing and know the food problems are on the way?
+All right, dear Art, and President Clinton just recently signed a bill to spend millions of dollars to clean up and thoroughly reorganize our food inspections, processing, and so forth. Might this have anything to do with what you're talking about tonight? Could the government secretly be remote viewing and know the food problems are on the way?
 
 [01:45:11] Ed Dames:  
 No, it's not that. There are some secret studies that go to the president, but that's not one. One of them is, for instance, the Center for Disease Control has a study that's not publicly available, and that deals with mass epidemics of influenza, and it only goes to the White House direct because people responsible agencies like the CDC don't want to start a mass panic or hysteria or have it get out of hand. Yeah, conspiracy theories pop up and mass hysteria manifests itself, but that one has nothing to do with knowledge or foreknowledge or prescience on the part of the administration.
@@ -1939,7 +1939,7 @@ Like your arteries corrode if you don't take care of your body.
 Yes.
 
 [02:33:24] Ed Dames:  
-The workers that go to work in those plants there are very low salary, and sometimes they don't get paid at all. So you can imagine what maintenance is like, or preventative maintenance maintenance on reactors in Bulgaria, when people don't show up for work. There is no maintenance, much less operation. They're going to go, and you're going to have a number of mini Chernobyls. so lots of uninhabitable regions. We have problems here too that that aren't talked about in America.
+The workers that go to work in those plants there are very low salary, and sometimes they don't get paid at all. So you can imagine what maintenance is like, or preventative maintenance maintenance on reactors in Bulgaria, when people don't show up for work. There is no maintenance, much less operation. They're going to go, and you're going to have a number of mini Chernobyls. So lots of uninhabitable regions. We have problems here too that that aren't talked about in America.
 
 [02:33:54] Art Bell:  
 Yes, I know.
@@ -2065,7 +2065,7 @@ All right, we will do that. Following the break here at the top of the hour. Oka
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. It
 
 [02:44:01] Art Bell:  
-Is. All right. from Bellevue, Nebraska, Ed. The following: If this is to come to pass, what about the rainforests all over the world? They're a direct link to the weather around the world. And if they didn't exist, we here in the U.S. would not receive much rain. And without rain, the U.S. would be without water. And without water, nothing would grow.
+Is. All right. From Bellevue, Nebraska, Ed. The following: If this is to come to pass, what about the rainforests all over the world? They're a direct link to the weather around the world. And if they didn't exist, we here in the U.S. would not receive much rain. And without rain, the U.S. would be without water. And without water, nothing would grow.
 
 [02:44:36] Ed Dames:  
 That's exactly right. That's one of the reasons we're perceiving a barren earth because of that kind of quickening. That's when you when you talk about a quickening, there's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and atmospherics.
@@ -2224,7 +2224,7 @@ In a global sense, yes.
 Yeah. Okay, west of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:50:07] Caller 20:  
-Hello, Art, Ned. Hi. Hi. I just wanted to make a little link here. you had Chris Conrad on. I caught that interview, and I thought that was a great interview. And I wanted to mention that with all that's going on globally, with all the weather or the weather pattern changes, I wanted to mention that hemp flourishes in the ultraviolet light, and it's a it's a strong survivor. It's a it's a survivor of a plant, and also that people are gaining experience growing it indoors already illegally right now. But that's not for the hemp plant. That's for marijuana. But you know, people are are are learning technology like that, and I just wanted to know your views on that.
+Hello, Art, Ned. Hi. Hi. I just wanted to make a little link here. You had Chris Conrad on. I caught that interview, and I thought that was a great interview. And I wanted to mention that with all that's going on globally, with all the weather or the weather pattern changes, I wanted to mention that hemp flourishes in the ultraviolet light, and it's a it's a strong survivor. It's a it's a survivor of a plant, and also that people are gaining experience growing it indoors already illegally right now. But that's not for the hemp plant. That's for marijuana. But you know, people are are are learning technology like that, and I just wanted to know your views on that.
 
 [02:50:55] Art Bell:  
 Well, I would think though it might thrive in ultraviolet, and I believe that's correct.

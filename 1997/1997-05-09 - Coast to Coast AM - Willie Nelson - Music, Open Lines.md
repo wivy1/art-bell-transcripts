@@ -107,7 +107,7 @@ The first country person that I really met, who I had a great deal of admiration
 She's a great. She's beautiful. Yeah.
 
 [00:07:57] Art Bell:  
-Oh, she certainly is. And so I guess that's right. Word. I've got a lot of admiration for women too. All right. You're doing a lot of work for the American farmers. what really is the situation now with a small family farmer, I mean things are really changing, aren't they?
+Oh, she certainly is. And so I guess that's right. Word. I've got a lot of admiration for women too. All right. You're doing a lot of work for the American farmers. What really is the situation now with a small family farmer, I mean things are really changing, aren't they?
 
 [00:08:18] Willie Nelson:  
 Well, yeah. Let me give you an example of what they once were. We used to have over eight million small family farmers, and this was like forty years ago. Now we're down to less than two million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're everybody's losing land.
@@ -284,7 +284,7 @@ I I for years, I've said I thought pot ought to be decriminalized, legalized,
 Right.
 
 [00:21:50] Art Bell:  
-And this fits right in with a small farmer because there's a lot of farmers right now down through, well, actually all over America, but in the mountains in the east especially, that are growing pot. I think it's number one cash crop in California. you know, I think it was, I think it was the Wall Street Journal a couple years ago ran an article and said that if we were to legalize pot in all its forms, hemp for use commercially and and pot, that the government would derive about five hundred billion dollars a year Just from allowing that to occur, how do you feel about that?
+And this fits right in with a small farmer because there's a lot of farmers right now down through, well, actually all over America, but in the mountains in the east especially, that are growing pot. I think it's number one cash crop in California. You know, I think it was, I think it was the Wall Street Journal a couple years ago ran an article and said that if we were to legalize pot in all its forms, hemp for use commercially and and pot, that the government would derive about five hundred billion dollars a year Just from allowing that to occur, how do you feel about that?
 
 [00:22:33] Willie Nelson:  
 We could balance the budget in 20 minutes if we, if you, if you just pass the law where everyone could grow, and every business that was hemp-related could go ahead. At one time, the American government encouraged our farmers to grow hemp, even after they made it illegal back in 1937 by throwing it in with a lot of hard drugs like heroin and cocaine.
@@ -445,7 +445,7 @@ Texas. Figure she's listening to you?
 Probably not. She runs a Montessori school there in Texas, and and you know she's probably in bed sleeping.
 
 [00:33:50] Art Bell:  
-In bed sleeping, yeah. my wife is, you know, I believe in the soulmate thing. Me
+In bed sleeping, yeah. My wife is, you know, I believe in the soulmate thing. Me
 
 [00:33:59] Willie Nelson:  
 Too.
@@ -463,7 +463,7 @@ Don't look there.
 Well, you know, there are some understanding women out there. God bless
 
 [00:34:20] Art Bell:  
-Them. Yeah, indeed, God bless them. Listen, country music in general. What's happening is is country music becoming more popular? is it waning? What What do you sense is happening? Not just with you, I mean the the whole industry.
+Them. Yeah, indeed, God bless them. Listen, country music in general. What's happening is is country music becoming more popular? Is it waning? What What do you sense is happening? Not just with you, I mean the the whole industry.
 
 [00:34:36] Willie Nelson:  
 Oh, it's growing. It's there. I have never yet met anybody who became a country music fan and then left it. So anybody who was one 50 years ago is still one today. He may not be able to turn on the radio and hear his kind of country music, but he's still a fan. And then there's the new fans who have picked up their heroes along the way. You know, from Alan Jackson, Garth Brooks, all these guys. There's millions and millions of new fans out there. So I see the country music is healthy as ever been, or healthier.
@@ -580,7 +580,7 @@ It brings you back to your center, kind of.
 Yeah.
 
 [00:44:11] Art Bell:  
-Yeah. All right, Willie. Hold on. We're going to go to the phones in a moment. back now to Willie Nelson. Willie, I got a couple of faxes as I want to read you questions. Then we're going to go to the phones. All
+Yeah. All right, Willie. Hold on. We're going to go to the phones in a moment. Back now to Willie Nelson. Willie, I got a couple of faxes as I want to read you questions. Then we're going to go to the phones. All
 
 [00:44:21] Willie Nelson:  
 Right.
@@ -622,7 +622,7 @@ All right. One more. Please ask Willie to say a few words about Patsy Cline.
 Well, first of all, Patsy Cline was, you know, one of the greatest of our time. Recorded " Crazy," a song that I wrote, which went on. Her recording of it became the best all-time jukebox song. It played more than any other song in the world ever. You know, I love Patsy.
 
 [00:46:55] Art Bell:  
-One last, I guess. This is for my audience. We talk about a lot of weird things on this program, Willie. it's somebody's understanding here that you're pretty close friends with Jimmy Carter. You know him pretty well.
+One last, I guess. This is for my audience. We talk about a lot of weird things on this program, Willie. It's somebody's understanding here that you're pretty close friends with Jimmy Carter. You know him pretty well.
 
 [00:47:08] Willie Nelson:  
 Yeah, I sure do.
@@ -1380,7 +1380,7 @@ Oh.
 And I hang on to that one with both hands.
 
 [01:13:24] Art Bell:  
-Yeah, I hear you. your sister. She's you're pretty close to your sister.
+Yeah, I hear you. Your sister. She's you're pretty close to your sister.
 
 [01:13:29] Willie Nelson:  
 Oh yeah, yeah. We're probably as close as blood relatives can get. We played music together all our lives.
@@ -1886,7 +1886,7 @@ Yeah, and actually, the media is way behind in giving it to us.
 That's right. That's exactly right. All right, west of the Rockies, you're on the air with Willie Nelson. Good morning. Where are you, please?
 
 [01:34:28] Caller 16 (Marsha):  
-Hi, I'm from Lake County. my name's Marsha, and hi Willie.
+Hi, I'm from Lake County. My name's Marsha, and hi Willie.
 
 [01:34:32] Willie Nelson:  
 Hi.
@@ -2071,7 +2071,7 @@ Yeah, this is Gary from Richland, Washington.
 Yes, sir.
 
 [01:43:17] Caller 19 (Gary):  
-And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. what are some of the newer singer songwriters today that you respect or listen to, and and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
+And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
 Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
@@ -2667,7 +2667,7 @@ Thank you.
 Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and and I was really glad to know you from that.
 
 [02:02:38] Art Bell:  
-Yeah, you know, this caller is saying something really important, and they don't necessarily have to be a fan of your music to be a fan of your soul. And there is something about you, Willie, and and I don't know what it is, but it's like people can feel your soul. People can feel your realness. that's a big part of it. And it's not just music.
+Yeah, you know, this caller is saying something really important, and they don't necessarily have to be a fan of your music to be a fan of your soul. And there is something about you, Willie, and and I don't know what it is, but it's like people can feel your soul. People can feel your realness. That's a big part of it. And it's not just music.
 
 [02:03:05] Willie Nelson:  
 Well, I think, yeah, I think people can they feel what you feel if you feel it deeply enough.
@@ -2715,7 +2715,7 @@ There's just so much basic truth in that song. Yeah, it's a funny thing. I sat h
 Yeah,
 
 [02:05:36] Art Bell:  
-It sets my mood. you know, somebody's asking here, and I'll ask: Have you ever had any experience with? We sometimes talk about ghosts or spirits here, and I'm not altogether sure what happens to a person's spirit. You know, after their body's gone, have you ever had any experience that you could not explain with regard to something like that?
+It sets my mood. You know, somebody's asking here, and I'll ask: Have you ever had any experience with? We sometimes talk about ghosts or spirits here, and I'm not altogether sure what happens to a person's spirit. You know, after their body's gone, have you ever had any experience that you could not explain with regard to something like that?
 
 [02:05:58] Willie Nelson:  
 No. not really. I believe other people do have them, but I've never had one.

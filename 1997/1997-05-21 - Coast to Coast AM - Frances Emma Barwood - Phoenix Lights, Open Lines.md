@@ -407,7 +407,7 @@ Well, you know, little odds and ends, little snickers and stuff like that. Which
 I couldn't agree more. Now did they look into it? What did what did the air force base say? They said is is the article correct? They said we just don't know anything about it. We're not investigating or what?
 
 [00:31:14] Frances Emma Barwood:  
-That's true. They issued a press release and said it wasn't anything we had anything to do with and we're not investigating. And you know every department that they called to find out the news media called to find out you know it was the same thing and including the city of Phoenix. but I didn't know that at the time, and I just couldn't understand it because I'm kind of inquisitive by nature.
+That's true. They issued a press release and said it wasn't anything we had anything to do with and we're not investigating. And you know every department that they called to find out the news media called to find out you know it was the same thing and including the city of Phoenix. But I didn't know that at the time, and I just couldn't understand it because I'm kind of inquisitive by nature.
 
 [00:31:39] Art Bell:  
 Well, I don't understand it now. The Air Force had something called Project Blue Book that looked into UFOs many, many years ago, and the conclusion was that yes, there were a percentage of sightings that simply could not be explained. But according to the Air Force, they did not, whatever they were, represent a threat to national security. And I have a very hard time with that one. If something is above our airspace, and in this case, above your city, and it's massive, and it doesn't represent a threat to national security, then what does?
@@ -494,7 +494,7 @@ They were waiting for Benson to finish his cartoon.
 I guess, but you know it's real curious to me. It's just real curious. I I figure, hey, why not? Let's look at the whole darn thing and you know do process of elimination. And if it is you know some military thing, well then the military should say, hey, listen, it was one of ours. We're doing some secret stuff. And I say,
 
 [00:39:17] Art Bell:  
-Okay. in my whole life, Frances, I've only seen one thing. It was guess what? A triangle. Several years ago now, about 150 feet above me, totally noiseless. My wife saw it with me. We watched it pass above our heads and float across the valley. Not fly, float. This thing was doing about 30 miles an hour.
+Okay. In my whole life, Frances, I've only seen one thing. It was guess what? A triangle. Several years ago now, about 150 feet above me, totally noiseless. My wife saw it with me. We watched it pass above our heads and float across the valley. Not fly, float. This thing was doing about 30 miles an hour.
 
 [00:39:35] Frances Emma Barwood:  
 That's what they say with this.
@@ -1215,7 +1215,7 @@ Not even that.
 Not even that.
 
 [01:18:33] Art Bell:  
-And that's just-it's such a puzzle to me, Frances. Truly, it is. and again, I go back to this: if it's not a threat business, then what have we got the Air Force for? If they're not supposed-if something that large is hovering over a major population center, and they don't even go to check it out, then what good are they?
+And that's just-it's such a puzzle to me, Frances. Truly, it is. And again, I go back to this: if it's not a threat business, then what have we got the Air Force for? If they're not supposed-if something that large is hovering over a major population center, and they don't even go to check it out, then what good are they?
 
 [01:18:51] Frances Emma Barwood:  
 Well, and you know, I wish they'd have a little more faith in human beings. You know, if they're if it is something that they are doing, and they tell us, hey, we're doing it, fine, that's it. If it's something from somewhere else, and they say, you know, this is something from somewhere else, you know, people would be some people would be a little upset, but you know, eventually they find it out anyway. And so, you know, why why hide things?
@@ -1290,7 +1290,7 @@ That's right. I screen when I have a guest so that I know it's relevant. But on 
 Yeah, I know that. And second of all, about the first two hours last night. I'm an avid horror and science fiction film buff, and just this is another thing that leads me to believe that we're just one step closer to Tuesday being a Soylent Green day. You know.
 
 [01:36:00] Art Bell:  
-Yeah. that was a hard program. That was a hard program. It was a hard program to even decide to do. and I just. I hope a lot of people ordered it and pass it around. Something's got to be done about that.
+Yeah. That was a hard program. That was a hard program. It was a hard program to even decide to do. and I just. I hope a lot of people ordered it and pass it around. Something's got to be done about that.
 
 [01:36:18] Caller 10 (Patrick):  
 Yeah, and just out of curiosity, you're familiar with that, right? Soylent Green.
@@ -2324,7 +2324,7 @@ Well, there was. Well, wait a minute. Now there was a problem. I understand at t
 Okay. Well, from a point of military, from a military point of view, let's put it this way: you're giving somebody an order and they disobey it. On top of it, they go ahead and lie. And this person, person in command of nuclear weapons.
 
 [02:29:58] Art Bell:  
-That's not totally accurate. she could not arm and release nuclear weapons on her own. She flies an airplane that carries nuclear weapons, sir.
+That's not totally accurate. She could not arm and release nuclear weapons on her own. She flies an airplane that carries nuclear weapons, sir.
 
 [02:30:08] Caller 22:  
 Right.
@@ -2552,7 +2552,7 @@ They are. I know.
 Our government is a beautiful thing, and people like you and Tim McVeigh who want to tear down our government should just should just you should not be on the airways.
 
 [02:43:13] Art Bell:  
-Now you're putting me in the same class as Timothy McVeigh. J C. I'm curious. if I were to tell you to walk off a pier, would you do it?
+Now you're putting me in the same class as Timothy McVeigh. J C. I'm curious. If I were to tell you to walk off a pier, would you do it?
 
 [02:43:17] Caller 25 (J.C.):  
 You have murdered before 39 people out chasing a comet. I'd say that's a pretty high body count.
@@ -3288,7 +3288,7 @@ No.
 No. No. I was what I couldn't. What I can't understand is all my life I was born in 1940. I'm 50. I'm going on 57, and what I couldn't understand is the wave of the aura is becoming more jagged. And I was wondering if any of your people that you have on have said anything about it.
 
 [03:17:22] Art Bell:  
-No, you're the first one. but I would imagine if the planet had an aura, which I wasn't aware of, that it would be at the very least right now getting a bit jagged.
+No, you're the first one. But I would imagine if the planet had an aura, which I wasn't aware of, that it would be at the very least right now getting a bit jagged.
 
 [03:17:33] Caller 31:  
 It is. It's not the normal waviness of it. You know how an aurora is, the waviness of the aurora.

@@ -1667,7 +1667,7 @@ Hi. I'm really into the works of Zecharia Sitchin.
 Yes, I've had him as a guest several times.
 
 [02:58:40] Caller 13:  
-Yes, I've heard him once on your show. he's really great. what I find is like all these things with Mars and everything that's going on. I think that that difference between church and science they kind of really explain themselves out if you think of the kind of the link that Zecharia Sitchin kind of did. Because when I don't know if it makes a lot of sense to me about you know the planets and everything. If a fallen angel fell from a planet that came in closer to us, like the 12th planet.
+Yes, I've heard him once on your show. He's really great. What I find is like all these things with Mars and everything that's going on. I think that that difference between church and science they kind of really explain themselves out if you think of the kind of the link that Zecharia Sitchin kind of did. Because when I don't know if it makes a lot of sense to me about you know the planets and everything. If a fallen angel fell from a planet that came in closer to us, like the 12th planet.
 
 [02:59:09] Art Bell:  
 Sure.
@@ -1901,7 +1901,7 @@ I screen my calls only when I have a guest.
 Oh, okay.
 
 [03:17:44] Art Bell:  
-And then only to be sure that what they want to, in other words, if I have a guest and somebody wants to talk to me or ask me a question that has nothing to do with what the guest is saying, then I don't allow that on the air. I say call back when we're having open lines. so to prevent you know it just sounding silly, I screen the calls in that regard only. In other words, if they want to ask the guest a question or they have a comment for the guest or whatever, but that it is relevant.
+And then only to be sure that what they want to, in other words, if I have a guest and somebody wants to talk to me or ask me a question that has nothing to do with what the guest is saying, then I don't allow that on the air. I say call back when we're having open lines. So to prevent you know it just sounding silly, I screen the calls in that regard only. In other words, if they want to ask the guest a question or they have a comment for the guest or whatever, but that it is relevant.
 
 [03:18:18] Caller 18:  
 Okay, well, it just it seemed like he's into the business with the Pleiadians and has he intimates that he's got what secret knowledge from extraterrestrials or whatever, and it just seems odd to me that I've heard him on the air quite a few times, and I was just wondering how he was able to get through so frequently with this kind of,

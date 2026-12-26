@@ -905,7 +905,7 @@ I guess we just hadn't gotten around to it. I don't claim to have invented Super
 Bryce, with your experience in network television, how many shows are proposed to the major networks versus how many eventually get on the air?
 
 [01:07:14] Bryce Zabel:  
-It's a it's a shocking amount that they develop every every year. First of all, you know there's 10,000 members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very very difficult. And and so you know, when once you get one on, you want to do everything you can to keep it on. That's for sure.
+It's a it's a shocking amount that they develop every every year. First of all, you know there's 10,000 members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. The network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very very difficult. And and so you know, when once you get one on, you want to do everything you can to keep it on. That's for sure.
 
 [01:08:01] Art Bell:  
 See, that's good. You just stopped a bunch of 18-year-olds from packing from your earlier statement.
@@ -2210,7 +2210,7 @@ All right.
 All right, thank you,
 
 [02:14:09] Art Bell:  
-Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. first time caller line, you're on the air. Hi.
+Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. First time caller line, you're on the air. Hi.
 
 [02:15:04] Caller 23:  
 Yeah, hi, Art. I saw that flash last night.
@@ -2606,10 +2606,10 @@ Very well be it.
 All I know is the reverse speech business is going to rock you back on. Did you hear the first show?
 
 [02:27:43] Caller 28:  
-Yes, I did. and it stunned me.
+Yes, I did. And it stunned me.
 
 [02:27:46] Art Bell:  
-Yeah, very thought provoking, isn't it? Yeah, very scary. Well, we're going to repeat some of that for those who didn't hear it, and that's why I'm starting the program tomorrow night at midnight, because I'm telling you, this will blow your mind. This is something new under the sun, and David John Oates really has his act together. So look forward to that. Barring, of course, some major news event or something that will sweep us off our collective feet, we'll be doing that tomorrow night. Now, once again, don't forget: in the next half hour, in all likelihood, we will be interviewing somebody who actually came down on this green fireball. you're not going to want to miss that, so don't tune out. First time caller line, you're on the air. Hello.
+Yeah, very thought provoking, isn't it? Yeah, very scary. Well, we're going to repeat some of that for those who didn't hear it, and that's why I'm starting the program tomorrow night at midnight, because I'm telling you, this will blow your mind. This is something new under the sun, and David John Oates really has his act together. So look forward to that. Barring, of course, some major news event or something that will sweep us off our collective feet, we'll be doing that tomorrow night. Now, once again, don't forget: in the next half hour, in all likelihood, we will be interviewing somebody who actually came down on this green fireball. You're not going to want to miss that, so don't tune out. First time caller line, you're on the air. Hello.
 
 [02:28:36] Caller 29:  
 Hi, Art Bell.
@@ -3572,7 +3572,7 @@ Good. Where are you from? Can you tell us?
 I am from Mars.
 
 [03:01:37] Art Bell:  
-Mars. Tell me, we've all been wondering. it must be you have your radio on. I'm going to have to leave the line if you leave your radio on, whether you're from Mars or not.
+Mars. Tell me, we've all been wondering. It must be you have your radio on. I'm going to have to leave the line if you leave your radio on, whether you're from Mars or not.
 
 [03:01:51] Art Bell:  
 Do you have your radio down now?
@@ -3587,7 +3587,7 @@ It's off. That's good. Aliens are just like humans. They got to turn their radio
 Yeah, alien,
 
 [03:02:02] Art Bell:  
-Alien radio. Alien radio. That's what it is. Oh yes. we don't we don't see evidence of anybody living on Mars, so we can only presume that you live below the surface there on Mars. Oh yeah, definitely. Definitely. Yes. Uh huh. Why are? Far below are you here?
+Alien radio. Alien radio. That's what it is. Oh yes. We don't we don't see evidence of anybody living on Mars, so we can only presume that you live below the surface there on Mars. Oh yeah, definitely. Definitely. Yes. Uh huh. Why are? Far below are you here?
 
 [03:02:17] Caller 47 (Purvis):  
 I am here to straighten out things on Earth.

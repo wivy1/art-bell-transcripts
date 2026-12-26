@@ -583,7 +583,7 @@ That's actually not very many at all.
 Well, still a lot more than the UN.
 
 [00:48:03] Phillip H. Krapf:  
-Yeah, that's true. and that's from as many different planets. Now, also, you know, the cosmos is a very, very large place, and so they would not be able to explore anything but a very, very, very small portion of it.
+Yeah, that's true. And that's from as many different planets. Now, also, you know, the cosmos is a very, very large place, and so they would not be able to explore anything but a very, very, very small portion of it.
 
 [00:48:20] Art Bell:  
 You know, Phil, did they give you any indication at all of the species that they have studied? You know, I mean, twenty-seven thousand got in the club.
@@ -1548,7 +1548,7 @@ Well, it's true.
 If we could overcome the fears.
 
 [01:45:01] Art Bell:  
-But it's I agree with you. Thank you. But it's the other. You see, it's the 180. I feel that love is probably ultimately the most potent force in the universe. I really believe that. But there's also, and I said this earlier myself. There's a primal part of me that wants to kill every last one of those bastards that knocked those buildings down, and killed our citizens. It was an act of war. Clear, clear, clear, act of war. As clear as you can get, my opinion. And I think they should be dead. And if they and if they think of reincarnation, then it's time for them to reincarnate, or whatever. but they should be dead. So the primal part of me fights with the knowing part of me about love, and I do not have that resolved, which may mean that I am not as evolved as some would hope that I would be. But you see, I think that's true of very many of us. Wildcard line, you're on the air. Hello.
+But it's I agree with you. Thank you. But it's the other. You see, it's the 180. I feel that love is probably ultimately the most potent force in the universe. I really believe that. But there's also, and I said this earlier myself. There's a primal part of me that wants to kill every last one of those bastards that knocked those buildings down, and killed our citizens. It was an act of war. Clear, clear, clear, act of war. As clear as you can get, my opinion. And I think they should be dead. And if they and if they think of reincarnation, then it's time for them to reincarnate, or whatever. But they should be dead. So the primal part of me fights with the knowing part of me about love, and I do not have that resolved, which may mean that I am not as evolved as some would hope that I would be. But you see, I think that's true of very many of us. Wildcard line, you're on the air. Hello.
 
 [01:46:12] Caller 12:  
 Good morning, Art.
@@ -1563,7 +1563,7 @@ Hi, I I was wondering about what your opinion is on reincarnation, as opposed to
 Thank you.
 
 [01:46:28] Caller 12:  
-I really enjoyed how you and Ramona got together and so forth, and you talk about being soul mates. and I was curious as to what is the tone of that experience of being soul soulmates.
+I really enjoyed how you and Ramona got together and so forth, and you talk about being soul mates. And I was curious as to what is the tone of that experience of being soul soulmates.
 
 [01:46:41] Art Bell:  
 Really,
@@ -1767,7 +1767,7 @@ Hey Art. Hey yes. I'm in Honolulu, listening on KHVH.
 Yes, sir.
 
 [01:56:12] Caller 16:  
-Back on the good old masked mind experiments. you were voicing your concern about the problem of unintended consequences.
+Back on the good old masked mind experiments. You were voicing your concern about the problem of unintended consequences.
 
 [01:56:25] Art Bell:  
 You bet.
@@ -2300,7 +2300,7 @@ That's not a good idea.
 Well, we always stayed on our side of the line. But a friend of mine who does run a website on Area 51 has excellent pictures of the Black Hawk.
 
 [02:24:27] Art Bell:  
-I'm sure. Yeah, I'm sure. Look, I listen, everybody. I do not look. If you go, I'm not going to say I don't recommend. I mean, what the hell? We have the extraterrestrial highway, right? So you're going to go up near that area. But really, honest to God, folks, I'm serious about this. Do not try and penetrate Area 51. Number one, you're not going to make it. You're flat not going to make it. They have security there. They have ground sensors. They've got helicopters. They've got really upsetting guys in vehicles that will chase you. All kinds. The sheriff will get you. You will spend time in jail. Many things are possible, but do not try to go into Area 51. Respect where you have to stop. You still may well see something because it is going on up there. It is going on. Was going on. There's no question about it. What they are? There's lots of questions, but that it is occurring, no question whatsoever. so if you if you're going to head up there, listen to what I say. Wildcard line, you're on the air. Hello.
+I'm sure. Yeah, I'm sure. Look, I listen, everybody. I do not look. If you go, I'm not going to say I don't recommend. I mean, what the hell? We have the extraterrestrial highway, right? So you're going to go up near that area. But really, honest to God, folks, I'm serious about this. Do not try and penetrate Area 51. Number one, you're not going to make it. You're flat not going to make it. They have security there. They have ground sensors. They've got helicopters. They've got really upsetting guys in vehicles that will chase you. All kinds. The sheriff will get you. You will spend time in jail. Many things are possible, but do not try to go into Area 51. Respect where you have to stop. You still may well see something because it is going on up there. It is going on. Was going on. There's no question about it. What they are? There's lots of questions, but that it is occurring, no question whatsoever. So if you if you're going to head up there, listen to what I say. Wildcard line, you're on the air. Hello.
 
 [02:25:41] Caller 23 (Brandy):  
 Good morning, Mister Bell.

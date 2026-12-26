@@ -1077,13 +1077,13 @@ I'm in New Orleans.
 New Orleans. All right. Well, you're east of the Rockies. You qualify.
 
 [01:48:02] Caller 5:  
-Yes. this may go along with what you had said earlier. about why can't we remember?
+Yes. This may go along with what you had said earlier. about why can't we remember?
 
 [01:48:12] Art Bell:  
 Yes.
 
 [01:48:13] Caller 5:  
-And it really has to do with making an analogy with children. If children understood why, as you put it, if you don't get math in first grade, you're gonna get it in third grade. You're gonna get it in seventh grade. these are life experiences, and if you already knew all the things that you have to know in a lifetime, then it would really do you no good to live that life. What does Dr. Sprinkle think about that?
+And it really has to do with making an analogy with children. If children understood why, as you put it, if you don't get math in first grade, you're gonna get it in third grade. You're gonna get it in seventh grade. These are life experiences, and if you already knew all the things that you have to know in a lifetime, then it would really do you no good to live that life. What does Dr. Sprinkle think about that?
 
 [01:48:54] R. Leo Sprinkle:  
 Yeah, I can hear the breathlessness.

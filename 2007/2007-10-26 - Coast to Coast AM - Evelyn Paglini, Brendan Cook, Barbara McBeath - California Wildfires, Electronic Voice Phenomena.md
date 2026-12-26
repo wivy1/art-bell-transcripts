@@ -275,7 +275,7 @@ And that involves a lot of natural disasters as well as man-made.
 Okay, natural disasters, yeah,
 
 [00:23:53] Evelyn Paglini:  
-As well as man-made. I still feel that there is going to be a virus unleashed. I had mentioned that the last time we had talked. and that is part of the reason why I have been kind of under the weather. It seems like sometimes I need a brick to fall on my head to get the message right.
+As well as man-made. I still feel that there is going to be a virus unleashed. I had mentioned that the last time we had talked. And that is part of the reason why I have been kind of under the weather. It seems like sometimes I need a brick to fall on my head to get the message right.
 
 [00:24:08] Art Bell:  
 Yeah, I had a shot in the arm earlier today. I got my flu shot. We both got our flu shots today, with a baby in the house. Of course, we felt it was.
@@ -2209,7 +2209,7 @@ I'm sure that you have people calling and volunteering and wanting to be part of
 Yeah, we deal with it.
 
 [02:06:08] Barbara McBeath:  
-You know, we take people with us. You know, I mean, it's not always just the five of us, and sometimes all five of us can't go at the at the location. but you know, on serious investigations or places that don't want it publicized, you know, or they're afraid of people knowing about it, we're very discreet about that. We'll keep it to just GIS members.
+You know, we take people with us. You know, I mean, it's not always just the five of us, and sometimes all five of us can't go at the at the location. But you know, on serious investigations or places that don't want it publicized, you know, or they're afraid of people knowing about it, we're very discreet about that. We'll keep it to just GIS members.
 
 [02:06:34] Brendan Cook:  
 Yeah, and we're more than happy to point people in directions of other groups. You know, ones that do allow members to come in, because it goes back to what we were saying. If we want people to do this if this is something that interests them. We're simply here, you know, to show people this is what's there.
@@ -2775,7 +2775,7 @@ Yes.
 Yes. Hi. Out of Sacramento, California. It seems to me, and this has always bothered me about the EVPs, is there seems to be a certain hypersuggestibility in one's own language. Have you guys ever attempted to check out the EVPs in different languages? Because there should be a certain universality to all this.
 
 [02:31:26] Brendan Cook:  
-Oh, there is. Yeah, definitely. I know we talked about this earlier. we have German EVPs. There are German websites, especially in Germany, for some reason, it's very, very popular there. But the majority of those recordings are German. There's French. You know, it seems to.
+Oh, there is. Yeah, definitely. I know we talked about this earlier. We have German EVPs. There are German websites, especially in Germany, for some reason, it's very, very popular there. But the majority of those recordings are German. There's French. You know, it seems to.
 
 [02:31:44] Art Bell:  
 Okay, the Germans and the French, the other GIS recording people that you've been in touch with, do they also get the same relatively short, usually short, sometimes relevant, sometimes not relevant? In other words, does it follow you know the same pattern that we have here?

@@ -2180,7 +2180,7 @@ I just wanted to make a comment. Found your show very interesting, but kind of t
 Kind of chilling in a way.
 
 [03:10:12] Caller 17 (Sean):  
-But I also had a comment about Major Dames when he was on. You know, I've heard a lot of talk about the old the silent government. Kind of get a little bit of a glimpse into the possibility that it really exists. you know, when he was talking about, you know, the president not.
+But I also had a comment about Major Dames when he was on. You know, I've heard a lot of talk about the old the silent government. Kind of get a little bit of a glimpse into the possibility that it really exists. You know, when he was talking about, you know, the president not.
 
 [03:10:40] Art Bell:  
 Oh, I, I think it exists, all right. Listen, I'm sorry, I've got to leave you so quickly. We're headed toward the bottom of the hour. I really want to complain about these new cellular phones. I've got one, and if I'm in an area where it's digital, it'll sound just like that phone did. Now, I don't consider this an advance in technology at all. I think they sound like crap. What's the matter with these people? Down with digital, back with what we had. Good, straight old AM or FM modulation. This digital stuff—they just don't have it together yet. We'll be right back.
@@ -2285,7 +2285,7 @@ our government officials giggle too.
 You're quite an apologist, aren't you?
 
 [03:17:26] Art Bell:  
-No, I'm just telling you the truth. Our government officials giggle about that question all the time. You do. Well, that that there is yet another candidate for Mensa. they better grab them up quick. Wildcard line, you're on the air.
+No, I'm just telling you the truth. Our government officials giggle about that question all the time. You do. Well, that that there is yet another candidate for Mensa. They better grab them up quick. Wildcard line, you're on the air.
 
 [03:17:48] Caller 20:  
 Hi. Yes, Mr. Bell.

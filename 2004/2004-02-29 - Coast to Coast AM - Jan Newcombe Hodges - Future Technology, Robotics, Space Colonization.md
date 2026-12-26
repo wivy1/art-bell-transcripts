@@ -704,7 +704,7 @@ We sure are. And you think that's all because of big companies, huh?
 Yes, I do. I was involved in that deeply.
 
 [00:53:14] Art Bell:  
-Okay, well. right. Let some of these things. Let's hit them. I mean, how do you know about all of these different, or why do you? I'll just ask questions. Antigravity, for example. Now, there's a fascinating topic, antigravity.
+Okay, well. Right. Let some of these things. Let's hit them. I mean, how do you know about all of these different, or why do you? I'll just ask questions. Antigravity, for example. Now, there's a fascinating topic, antigravity.
 
 [00:53:28] Jan Newcombe Hodges:  
 Yeah.

@@ -245,7 +245,7 @@ I don't understand that.
 That's a toughie.
 
 [00:19:50] Art Bell:  
-All right, I want to talk a little bit about the speed of light, but we're here at the bottom of the hour, doctor. So hang tight. We'll be back to you. Doctor Edgar Mitchell, Apollo 14 astronaut, a man who walked on the moon, is my guest, and I do want to know more about the speed of light. By the way, late word: Madman Marcum is okay. Mike Murphy at KCMO found him for me. Sent me facts earlier today. Said the thing about the cap wasn't true. Don't know how that got in the paper. but he's okay, and the experiment continues. So I have not missed it, and Madman's still out there. We'll be right back.
+All right, I want to talk a little bit about the speed of light, but we're here at the bottom of the hour, doctor. So hang tight. We'll be back to you. Doctor Edgar Mitchell, Apollo 14 astronaut, a man who walked on the moon, is my guest, and I do want to know more about the speed of light. By the way, late word: Madman Marcum is okay. Mike Murphy at KCMO found him for me. Sent me facts earlier today. Said the thing about the cap wasn't true. Don't know how that got in the paper. But he's okay, and the experiment continues. So I have not missed it, and Madman's still out there. We'll be right back.
 
 [00:20:53] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -290,7 +290,7 @@ The main gist of where I was hitting with that book, as a result of 25 years of 
 And
 
 [00:24:27] Edgar Mitchell:  
-We seem to have done that. It's been it was has been well received. The idea is that 400 years ago, the great philosopher Rene Descartes came to the conclusion that mind and matter were totally separate realms of reality that didn't interact with each other. and it turns out that's not really true. That we now understand in this century that we cannot investigate matter without being concerned about the mind that's doing the investigating. So we're finding ourselves in an interactive system instead of a system that's independent, and that's quite a different thing. That the way we were taught, even when I was going to school.
+We seem to have done that. It's been it was has been well received. The idea is that 400 years ago, the great philosopher Rene Descartes came to the conclusion that mind and matter were totally separate realms of reality that didn't interact with each other. And it turns out that's not really true. That we now understand in this century that we cannot investigate matter without being concerned about the mind that's doing the investigating. So we're finding ourselves in an interactive system instead of a system that's independent, and that's quite a different thing. That the way we were taught, even when I was going to school.
 
 [00:25:12] Art Bell:  
 Well, we understand we understand much more about matter than we do mind
@@ -539,7 +539,7 @@ So that journey, like the journey near death for many people, changed you. Mm-hm
 Yeah, it's very similar. As a matter of fact, there's a lot of similarities between what we call the near-death experience and what I later learned to call my own experience, which is called a samadhi experience in the in the mystical literature and the of the Eastern philosophic traditions.
 
 [00:47:51] Art Bell:  
-Mm-hmm. that happened to you. What do you know of the other astronauts who made, or even today's modern astronauts, but Neil Armstrong and others have made many interesting statements that seem to suggest Neil Armstrong in the White House, for example, that there are and I don't have the exact quote in front of me, but it's quite famous by now about lifting veils of from truth and or falsehood and realizing truths and we have places to go that you can barely imagine. In other words, the astronauts who went to the moon as you did, what do you know about their experiences?
+Mm-hmm. That happened to you. What do you know of the other astronauts who made, or even today's modern astronauts, but Neil Armstrong and others have made many interesting statements that seem to suggest Neil Armstrong in the White House, for example, that there are and I don't have the exact quote in front of me, but it's quite famous by now about lifting veils of from truth and or falsehood and realizing truths and we have places to go that you can barely imagine. In other words, the astronauts who went to the moon as you did, what do you know about their experiences?
 
 [00:48:35] Edgar Mitchell:  
 Well, many of them, particularly those who had the opportunity on the way home, like myself, whose job was completed with the lunar surface activity, that was our lunar module pilot. That was our job was to be responsible for the lunar surface work. So on the way home, we were systems engineers, as it were, with an operating spacecraft and not much to do except be contemplative and look out the window and think about things.
@@ -893,7 +893,7 @@ Of course.
 Now, with regard to the implant, I've personally been involved in working with a group that, and I think it's on the internet. I don't happen to have the internet address right in front of me at the moment, but they did sponsor some of the examination of implants, so-called implanted material, we find nothing exotic about it at all. Now, that's these particular samples, and the custody of it was very closely handled and examined by very several prestigious university laboratories. Those particular samples didn't look like anything. That isn't to say that they're all that way. We haven't examined but just a couple so far, and would be pleased to see something that really showed exotic, you know, exotic material. I do not know of any such material at the moment. These are carbon, and I know the source you're talking about, and I will have to say we're seeing things that, frankly, indicate a little sloppiness in the way things were handled.
 
 [01:16:41] Art Bell:  
-Mm-hmm. what about all of the tens of thousands, hundreds of thousands of UFO sightings? Just a bunch of noise, or something?
+Mm-hmm. What about all of the tens of thousands, hundreds of thousands of UFO sightings? Just a bunch of noise, or something?
 
 [01:16:51] Edgar Mitchell:  
 No, I don't. I don't think. I personally don't think so. Some of it may be, and it's not that people aren't validly reporting what they think they see, but the collective unconscious, if you will, is starting to accept these ideas now, and so people will interpret even bad dreams, for example, as a UFO encounter. That's what I mean. There's some really good, solid stuff surrounded by a lot of stuff that's not quite so solid.
@@ -1280,7 +1280,7 @@ Yeah, that's very, that's very awe-inspiring. That's very aha. That's exactly wh
 Didn't they have you do a lot of training, Doctor, underwater?
 
 [01:40:24] Edgar Mitchell:  
-We did quite a bit. In later later times, they've done even more. one of the best training, of course, is to get in a zero g aircraft and fly ballistic trajectories. You get the zero g experience for a few seconds at a time. But underwater does quite a good job of simulating that.
+We did quite a bit. In later later times, they've done even more. One of the best training, of course, is to get in a zero g aircraft and fly ballistic trajectories. You get the zero g experience for a few seconds at a time. But underwater does quite a good job of simulating that.
 
 [01:40:43] Art Bell:  
 Zero g. How did it affect you? Is it the feeling? I was told it was the feeling of fall. I'll tell you what. Let's hold this. We're at the bottom of the hour, so let's hold this till we come back. It's too good a question. Zero g. My guest is Dr. Edgar Mitchell, Apollo 14 astronaut. I'm Art Bell, and this is CBC.
@@ -1451,7 +1451,7 @@ Yes, ma'am.
 I'm calling on behalf of my son. He's asleep. He's a 17-year-old high school senior, and this question is with regard to the speed of light. Last year, my son was interested in developing a science fair project having to do with affecting the speed of light, and in his industrial tech R and D class, he built a device where he sent a laser beam through a perpendicular cross-sectional. I'm reading what he wrote: electromagnetic field, and he got a change in the light meter measuring device. And when he took his data to several university physics professors. He was told it was not possible to augment the speed of light because electromagnetic fields only worked on charged particles, and photons were not charged particles. So he dropped the whole idea. So my question is, or his question is, can EM fields affect the speed of light?
 
 [01:52:50] Edgar Mitchell:  
-I'm not prepared to answer that exactly in the way. I'd have to. We'd have to be more specific. That is quite true. Photons are not charged particles. But what we're talking about here is the magnetic permeability and the electrostatic permittivity as affecting the speed of light, and those are electrostatic qualities of deep space. and I don't have a reference exactly where he might look that up. But Doctor, I have a paper on it, but it's not-it's a not a published paper. Oh yes, it is. Right, right, right, right. It's in Physics Essays, Volume 9, Number 1, March, 1996.
+I'm not prepared to answer that exactly in the way. I'd have to. We'd have to be more specific. That is quite true. Photons are not charged particles. But what we're talking about here is the magnetic permeability and the electrostatic permittivity as affecting the speed of light, and those are electrostatic qualities of deep space. And I don't have a reference exactly where he might look that up. But Doctor, I have a paper on it, but it's not-it's a not a published paper. Oh yes, it is. Right, right, right, right. It's in Physics Essays, Volume 9, Number 1, March, 1996.
 
 [01:53:34] Caller 7:  
 Volume 1, Volume 9, Number 1, nineteen
@@ -1631,7 +1631,7 @@ And quantum holograms,
 Yes, sir.
 
 [02:04:31] Edgar Mitchell:  
-The idea here is that the non-local resonances of a computer chip are quite different than the non-local resonances of a biological, of biological matter. My contention is that argument alone is sufficient to say we really can't create life. Life in that way, or consciousness. Right. That the awareness of that level of matter is quite different than the awareness of a brain, and so they're just two different things. But now, artificial intelligence folks are going to disagree with us. There's going to be a lot of arguments on this, but I think this new work in quantum holography and non-locality we were talking about earlier will be the telling work, frankly. fascinating. As a matter of fact, I'm predicting that someone is going to get the Nobel Prize in consciousness studies for this very work we're discussing sometime in the next decade or so,
+The idea here is that the non-local resonances of a computer chip are quite different than the non-local resonances of a biological, of biological matter. My contention is that argument alone is sufficient to say we really can't create life. Life in that way, or consciousness. Right. That the awareness of that level of matter is quite different than the awareness of a brain, and so they're just two different things. But now, artificial intelligence folks are going to disagree with us. There's going to be a lot of arguments on this, but I think this new work in quantum holography and non-locality we were talking about earlier will be the telling work, frankly. Fascinating. As a matter of fact, I'm predicting that someone is going to get the Nobel Prize in consciousness studies for this very work we're discussing sometime in the next decade or so,
 
 [02:05:38] Art Bell:  
 Next 10 years.
@@ -1817,7 +1817,7 @@ Please.
 All right. Well, in a few short moments that I've been exposed to Dr. Mitchell, I have drawn some parallels with some other people's work, like Deepak Chopra and Carlos Castaneda, and how the universe is all interconnected. Now, I was just wondering if there is a point where science will not be able to catch up to it, and there's the unknowable where nothing will could be explained.
 
 [02:15:29] Edgar Mitchell:  
-Well, first of all, let me say I know Deepak Chopra quite well. We've done some work together in the past. Haven't talked to him recently, but the last time I saw him was back in July at a conference, and never have met Carlos Castaneda. that, I think that, by the way, is a pen name. But nevertheless, I think there's some good information coming there. Now, the model that I propose, my dyadic model, says that it's a natural universe and thereby knowable. The non knowability comes out of the Cartesian duality that says that mind and matter are two separate realms. Therefore, there is a supernatural or unfathomable or unknowable realm. The model that I propose says it's a natural universe and it is knowable, and it's knowable by its information or its patterns of energy, and it's still creating. The universe is creative. we are creating. In our little sector of the world, of the universe, at least we are presumably the most advanced species on the forefront of evolutionary development.
+Well, first of all, let me say I know Deepak Chopra quite well. We've done some work together in the past. Haven't talked to him recently, but the last time I saw him was back in July at a conference, and never have met Carlos Castaneda. That, I think that, by the way, is a pen name. But nevertheless, I think there's some good information coming there. Now, the model that I propose, my dyadic model, says that it's a natural universe and thereby knowable. The non knowability comes out of the Cartesian duality that says that mind and matter are two separate realms. Therefore, there is a supernatural or unfathomable or unknowable realm. The model that I propose says it's a natural universe and it is knowable, and it's knowable by its information or its patterns of energy, and it's still creating. The universe is creative. We are creating. In our little sector of the world, of the universe, at least we are presumably the most advanced species on the forefront of evolutionary development.
 
 [02:16:42] Art Bell:  
 It's nice to think that, isn't it?
@@ -1970,7 +1970,7 @@ Well, I don't know that we're going to be doing it with manned exploration in th
 All right, Doctor. This leads me to a fairly sensitive question for you. I remember we spoke earlier briefly about the use of microwave from space. How do you feel about exploitation of space for military purposes?
 
 [02:25:57] Edgar Mitchell:  
-Well, I think there's nothing wrong with surveillance in near Earth orbit. We still have crazies around the world that we need to keep tabs on. What I object to enormously is active weaponry in space, particularly the sort of exotic weaponry that was anticipated by the Star Wars or SDI scenarios, space is far too sensitive environmentally. You get floating objects floating around junk in space, and it's not going anywhere except to clutter up space forever. And we can't afford that. the first Star Wars scenario is the last one because it's too environmentally sensitive.
+Well, I think there's nothing wrong with surveillance in near Earth orbit. We still have crazies around the world that we need to keep tabs on. What I object to enormously is active weaponry in space, particularly the sort of exotic weaponry that was anticipated by the Star Wars or SDI scenarios, space is far too sensitive environmentally. You get floating objects floating around junk in space, and it's not going anywhere except to clutter up space forever. And we can't afford that. The first Star Wars scenario is the last one because it's too environmentally sensitive.
 
 [02:26:40] Art Bell:  
 Now I understand that there are treaties that say this should not happen. That's
@@ -2444,7 +2444,7 @@ Well, that can happen.
 Oh, did. I was wondering what you thought of the new Fox, news station.
 
 [02:59:42] Art Bell:  
-Do you know I haven't seen it yet, and I've got a satellite dish here, and I should whiz it over and take a look. but I actually haven't seen it yet. What do you think?
+Do you know I haven't seen it yet, and I've got a satellite dish here, and I should whiz it over and take a look. But I actually haven't seen it yet. What do you think?
 
 [02:59:52] Caller 24:  
 Well, it seems to be on 19, and it seems to be based at a, you know, like they like they did their new football broadcast at a audience more my age because they have a. While they're actually talking, they have facts appearing on the screen. In like writing on the left side, underneath the picture.

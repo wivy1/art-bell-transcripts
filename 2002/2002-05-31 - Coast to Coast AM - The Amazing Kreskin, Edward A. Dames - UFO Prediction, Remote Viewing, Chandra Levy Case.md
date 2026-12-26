@@ -251,7 +251,7 @@ Oh, you're talking about the number of craft.
 You would have him on when he felt something coming.
 
 [00:21:55] Art Bell:  
-Yeah, yeah, and that's exactly what he did. He came on when he said he's now discerned the date and the time this is going to happen. So it's appropriate that he come back, and but that's even though he didn't give us the date and time, which he could have. He obviously wants to have a meeting to announce this, but you know, all things considered, he still got to say it's a pretty cojones filled prediction, especially when you get down to naming the date and the time, even even though he didn't name it here, in a pretty close in. I mean, probably now closer than the end of June, because originally it was either in May or June, right? So it's now almost June. The timeline is closing in, but but to name the exact date and time. huh. wildcard line, you're on the air. Hello.
+Yeah, yeah, and that's exactly what he did. He came on when he said he's now discerned the date and the time this is going to happen. So it's appropriate that he come back, and but that's even though he didn't give us the date and time, which he could have. He obviously wants to have a meeting to announce this, but you know, all things considered, he still got to say it's a pretty cojones filled prediction, especially when you get down to naming the date and the time, even even though he didn't name it here, in a pretty close in. I mean, probably now closer than the end of June, because originally it was either in May or June, right? So it's now almost June. The timeline is closing in, but but to name the exact date and time. huh. Wildcard line, you're on the air. Hello.
 
 [00:22:55] Caller 2:  
 Hello, Art.
@@ -290,7 +290,7 @@ Anyway, that it's pretty neat. He's a performer. So I was thinking, well, maybe 
 But you see, that would cost more than fifty thousand dollars, of course.
 
 [00:24:11] Caller 2:  
-Yeah, yeah. But if you know Russians and science and stuff, you know it just is a joke. You know, some say, "Okay, yeah, let's just do this as a joke." But you know, Russians are pretty loose people. But anyway, the world's going to hell in a handbasket, as you know. With this crisis, seems India and Pakistan. So I don't know. Maybe that could escalate because you know the saying, "When the cat's away, the mice will play." If India and Pakistan get into anything, guess what? Iraq, you know, they have something. And when we're trying to you know cause something from happening down there, our back's going to be turned, and Iraq will pull slip you know slip a fast one and hit Israel or something. I just heard on the news. I hope callers could call in that heard this. I heard part of it. They said Iraq was just received a missile casing from Russia or China, just one of them, and they have it. They have something valuable they want to put on that is a very expensive rocket, and I believe that's probably game game for Israel. And I'd like to hear that again on the news because they said that they're trying to. They found the box that it came in with the satellite sitting it there, and then when we came to investigate it, they burnt it. They cover up their tracks, but I really am scared that something's going to happen in this world. I don't see why everybody's going crazy right now. I mean, everything's fine. So I mean, our country is fine. we live a decent life. I don't see there's any major droughts or any reasons for people to be trying to kill each other. And
+Yeah, yeah. But if you know Russians and science and stuff, you know it just is a joke. You know, some say, "Okay, yeah, let's just do this as a joke." But you know, Russians are pretty loose people. But anyway, the world's going to hell in a handbasket, as you know. With this crisis, seems India and Pakistan. So I don't know. Maybe that could escalate because you know the saying, "When the cat's away, the mice will play." If India and Pakistan get into anything, guess what? Iraq, you know, they have something. And when we're trying to you know cause something from happening down there, our back's going to be turned, and Iraq will pull slip you know slip a fast one and hit Israel or something. I just heard on the news. I hope callers could call in that heard this. I heard part of it. They said Iraq was just received a missile casing from Russia or China, just one of them, and they have it. They have something valuable they want to put on that is a very expensive rocket, and I believe that's probably game game for Israel. And I'd like to hear that again on the news because they said that they're trying to. They found the box that it came in with the satellite sitting it there, and then when we came to investigate it, they burnt it. They cover up their tracks, but I really am scared that something's going to happen in this world. I don't see why everybody's going crazy right now. I mean, everything's fine. So I mean, our country is fine. We live a decent life. I don't see there's any major droughts or any reasons for people to be trying to kill each other. And
 
 [00:25:36] Art Bell:  
 Yet here it is, though.
@@ -482,7 +482,7 @@ I've just been wanting to bring that up to you ever since you mentioned it.
 All right, I appreciate it. Thank you. East of the Rockies, you might have a little time. Hello.
 
 [00:36:10] Caller 7:  
-Hi, Art. first time caller. Wondering about whether or not Major Ed Dames has been contacted with respect to Chandra Levy's issue. And and his prediction that she
+Hi, Art. First time caller. Wondering about whether or not Major Ed Dames has been contacted with respect to Chandra Levy's issue. And and his prediction that she
 
 [00:36:22] Art Bell:  
 Wait, wait, wait, whoa, whoa, whoa. Major Dames is coming on in like 10 minutes.
@@ -703,7 +703,7 @@ Well, we want we want to be make sure we're successful on this. Well, like I say
 All right, all right, Ed. Hold on, we're at the bottom of the hour. It's very interesting. I mean, Ed could have easily, because of all the talk that's going on in D.C. right now, just said, well, the body was in the Potomac and was moved, or a million other things, because they just really don't know, and it seems so impossible they didn't find the body. But no, he's just saying straight out, it was a miss. Every time I expect something of Ed, it seems like I get the exact opposite. It's really interesting. We're going to ask you, incidentally, about India-Pakistan and the ongoing tensions in a moment. I'm Art Bell. This is Coast.
 
 [00:59:38] Art Bell:  
-Once again, Major Dames, Major Dames, welcome back. All right, listen. I don't know if you can do anything to alleviate fears or enhance them, but of course the world is kind of hanging right now on this Pakistan-India situation. damn serious. I mean, they're recommending Americans leave the area. Probably at minimum sixty thousand, they said in India. I mean, that's pretty serious. Now they got to go on their own nickel, take an airliner. So it's not like the military jets are waiting. We're taking Americans away ourselves, yet. But it's pretty worrisome what's going on over there. Do you have any words for all this?
+Once again, Major Dames, Major Dames, welcome back. All right, listen. I don't know if you can do anything to alleviate fears or enhance them, but of course the world is kind of hanging right now on this Pakistan-India situation. Damn serious. I mean, they're recommending Americans leave the area. Probably at minimum sixty thousand, they said in India. I mean, that's pretty serious. Now they got to go on their own nickel, take an airliner. So it's not like the military jets are waiting. We're taking Americans away ourselves, yet. But it's pretty worrisome what's going on over there. Do you have any words for all this?
 
 [01:00:27] Edward A. Dames:  
 I do. I do have some words. I think they'd be more comforting than than Dr. Damesh, actually. In 1991, at the I worked at the Office of Secretary Defense level in intelligence. I worked the nuclear nonproliferation problem, and I was watching India very carefully. So I know a lot about India's nuclear program, and I want to provide a scenario to you. And I listened to your guest last night, and to the callers, and yourself. Excellent program, by the way.
@@ -988,7 +988,7 @@ I don't have the that kind of calculation. I don't know. That's the kind of stuf
 Well, I hear numbers ranging up to 150 on one side and quite a lower number on the Pakistani side. But that's still a lot of weapons.
 
 [01:17:56] Edward A. Dames:  
-No, there's not that many weapons there. no, there's not that many weapons there.
+No, there's not that many weapons there. No, there's not that many weapons there.
 
 [01:18:01] Art Bell:  
 All right, well, I'm sure that you've given a lot of comfort to some people out there tonight, anyway, in the situation.
@@ -1024,7 +1024,7 @@ It's very interesting. Yeah. All right. Listen.
 But I have been listening to your program, and I I really enjoy I've enjoyed your shows lately quite a bit. And you both your guests and your callers very interesting shows.
 
 [01:20:35] Art Bell:  
-Uh huh. Thank you. On a past program, I threw out to you another assignment. One of the strangest things, one of the more inexplicable things in the entire world, other than the pyramids, you know, at Giza, I've been in them. They're inexplicable. Even the experts in Egypt get to a point where they throw up their hands and they say we don't have the slightest idea how they were built. in Florida, there's this coral castle, and this man who built this coral castle and seemingly did the absolute impossible, and moved these giant rocks, tons and tons of giant rocks in building this coral castle, and then at one point had to move the whole damn thing and virtually did it overnight. I mean, he did things that just and and then we have this picture, Ed, of the inside the coral castle, what appears to be some sort of mechanical magnetic. It almost looks like I don't know some sort of something out of a movie, some sort of mechanical device that's got magnetism or even electromagnetism involved and a hand crank. It's a doggone thing. But I mean, all of this is history. This man really did do this, and I sort of assigned you, see what you can find out about the construction of the Coral Castle, and I'd really really love to hear what you've got to say on the subject.
+Uh huh. Thank you. On a past program, I threw out to you another assignment. One of the strangest things, one of the more inexplicable things in the entire world, other than the pyramids, you know, at Giza, I've been in them. They're inexplicable. Even the experts in Egypt get to a point where they throw up their hands and they say we don't have the slightest idea how they were built. In Florida, there's this coral castle, and this man who built this coral castle and seemingly did the absolute impossible, and moved these giant rocks, tons and tons of giant rocks in building this coral castle, and then at one point had to move the whole damn thing and virtually did it overnight. I mean, he did things that just and and then we have this picture, Ed, of the inside the coral castle, what appears to be some sort of mechanical magnetic. It almost looks like I don't know some sort of something out of a movie, some sort of mechanical device that's got magnetism or even electromagnetism involved and a hand crank. It's a doggone thing. But I mean, all of this is history. This man really did do this, and I sort of assigned you, see what you can find out about the construction of the Coral Castle, and I'd really really love to hear what you've got to say on the subject.
 
 [01:22:04] Edward A. Dames:  
 Well, we cracked it, Art.
@@ -1045,7 +1045,7 @@ Yeah, yeah, he was, and and but it's kind of sad in a way when you find out, you
 Well, I don't care. I want the answer anyway.
 
 [01:22:42] Edward A. Dames:  
-Okay, I'll give it to you. the guy was an absolute genius. He was ingenious. He built all those gearboxes and things like that that you're seeing. The what your what the kinds of the pictures that you have.
+Okay, I'll give it to you. The guy was an absolute genius. He was ingenious. He built all those gearboxes and things like that that you're seeing. The what your what the kinds of the pictures that you have.
 
 [01:22:54] Art Bell:  
 Yes.
@@ -1264,7 +1264,7 @@ Uh...
 And the security at that site is abysmally poor. So, as you might guess, I've sent notices to the FBI, to Ridge's office, and to all of the cognizant authorities connected with that particular site.
 
 [01:34:25] Art Bell:  
-Okay, that brings up a really interesting question that I would like answered. you remote view something as a target. You know that there are enemy resources being directed against this target. Does your telling the government or coming on this program and naming that target, or telling people where they can get the name in this case, does that almost automatically change the outcome?
+Okay, that brings up a really interesting question that I would like answered. You remote view something as a target. You know that there are enemy resources being directed against this target. Does your telling the government or coming on this program and naming that target, or telling people where they can get the name in this case, does that almost automatically change the outcome?
 
 [01:34:55] Edward A. Dames:  
 I hope so.
@@ -1297,7 +1297,7 @@ Well, about seven years ago, six and a half years ago, in training class and at 
 Always said this. You've always said underground.
 
 [01:39:12] Edward A. Dames:  
-Right, but this started to happen more and more frequently. Now, as of the last few months, even viewers that in certain qualified ways in which this never happened before, anybody that looks at their future in any way, shape, or form, any future that they have, and any path into the future, yes, starting to sketch themselves underground. Even young people, old people, everybody. And and we wondered what what is causing this to happen? Why are people underground? and that's what led us to investigate what was going on. What was going on appears to be what Zecharia Sitchin has called the tenth planet, Nibiru. That the Sumerians were right. The next passage around is real. The planet is real. The next passage is imminent, and the effects are catastrophic this time around. And 2001 KX76, astronomical union's label on one of the objects is a good candidate for this. For being Nibiru.
+Right, but this started to happen more and more frequently. Now, as of the last few months, even viewers that in certain qualified ways in which this never happened before, anybody that looks at their future in any way, shape, or form, any future that they have, and any path into the future, yes, starting to sketch themselves underground. Even young people, old people, everybody. And and we wondered what what is causing this to happen? Why are people underground? And that's what led us to investigate what was going on. What was going on appears to be what Zecharia Sitchin has called the tenth planet, Nibiru. That the Sumerians were right. The next passage around is real. The planet is real. The next passage is imminent, and the effects are catastrophic this time around. And 2001 KX76, astronomical union's label on one of the objects is a good candidate for this. For being Nibiru.
 
 [01:40:19] Art Bell:  
 What What do you know the effects would be if this planet or whatever it is comes close to us on a trajectory that brings it close to us relatively to Earth? What would happen?
@@ -1816,7 +1816,7 @@ Yeah.
 From from the North Pole.
 
 [02:12:27] Art Bell:  
-Exactly, just like a beacon, it was said. Listen, Ed, hold on, we'll pick up on that, just like a beacon. From the North Pole there, Jupiter. Scientists are not saying it's they believe extraterrestrial or anything like that necessarily, but they are suggesting that it's just like a beacon. All right, there is one matter that I absolutely have to clean up. You know, in view of the announcement just made about all the water on Mars, the incredible announcement, the canceling of the news conference by NASA about the water on Mars, saying virtually that the leaks had set it all. I wonder what leaks are talking about. it's just astounding circumstances with regard to Mars. Ed did say a number of things about Mars. One of which was that there were robots on Mars. Ed, are those—somebody asks—our robots?
+Exactly, just like a beacon, it was said. Listen, Ed, hold on, we'll pick up on that, just like a beacon. From the North Pole there, Jupiter. Scientists are not saying it's they believe extraterrestrial or anything like that necessarily, but they are suggesting that it's just like a beacon. All right, there is one matter that I absolutely have to clean up. You know, in view of the announcement just made about all the water on Mars, the incredible announcement, the canceling of the news conference by NASA about the water on Mars, saying virtually that the leaks had set it all. I wonder what leaks are talking about. It's just astounding circumstances with regard to Mars. Ed did say a number of things about Mars. One of which was that there were robots on Mars. Ed, are those—somebody asks—our robots?
 
 [02:13:35] Edward A. Dames:  
 No, they're not ours. They belong to someone else. They're actually sentient machines. They're very. First, we thought they were actual life forms, but they're not. They're machines. They were placed there. They're doing something. They were

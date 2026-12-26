@@ -2245,7 +2245,7 @@ Yes, I am.
 Okay.
 
 [03:20:37] Caller 27:  
-Okay. the reason I've called twice before, I called recently to inform you of the death of Anton LaVey, and once before that to debate Doctor Paglini's thoughts on curses and karma.
+Okay. The reason I've called twice before, I called recently to inform you of the death of Anton LaVey, and once before that to debate Doctor Paglini's thoughts on curses and karma.
 
 [03:20:49] Art Bell:  
 Oh yes.

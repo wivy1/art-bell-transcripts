@@ -1178,7 +1178,7 @@ But if they have their ulcer and it continues on, why you've got treatment after
 That's right.
 
 [01:34:57] Art Bell:  
-Yeah, I know. I'm pretty cynical about all of this myself. It's all true. Wayne, I would like to get your comment on a couple of things. One is the weather. you know, there's no doubt about it. There are there's such bizarre weather going on. Europe is getting slammed with storm after storm after storm. Hundred mile an hour winds. I just got a story tonight indicating that in France alone, during these last two storms, they lost three hundred million trees. Can you imagine three hundred million trees? We're getting storms in places more violent than we've ever had. Tornadoes that are impossibly large and fast.
+Yeah, I know. I'm pretty cynical about all of this myself. It's all true. Wayne, I would like to get your comment on a couple of things. One is the weather. You know, there's no doubt about it. There are there's such bizarre weather going on. Europe is getting slammed with storm after storm after storm. Hundred mile an hour winds. I just got a story tonight indicating that in France alone, during these last two storms, they lost three hundred million trees. Can you imagine three hundred million trees? We're getting storms in places more violent than we've ever had. Tornadoes that are impossibly large and fast.
 
 [01:35:42] Wayne Green:  
 Up here we have no snow. We this is the least snow, or I should say, no snow in history.
@@ -1298,7 +1298,7 @@ It's the doggonest thing I ever heard, Wayne. I made my first six-meter contact 
 No, I used to have a lot of fun during the previous sunspot cycles, and sit there and talk to Cuba for an hour or so.
 
 [01:39:47] Art Bell:  
-Yeah, Cuba. Mr. only thing I get to talk to in Cuba now is Guantanamo Bay. Okay, Wayne. Now hold on. We'll be right back. We're at the bottom of the hour, and we're going to open lines. Any question you have for Wayne Green is absolutely fair game this night, whether it be ham radio or health-related. We've got some health-related news for you. anything you want? He's here for you.
+Yeah, Cuba. Mr. only thing I get to talk to in Cuba now is Guantanamo Bay. Okay, Wayne. Now hold on. We'll be right back. We're at the bottom of the hour, and we're going to open lines. Any question you have for Wayne Green is absolutely fair game this night, whether it be ham radio or health-related. We've got some health-related news for you. Anything you want? He's here for you.
 
 [01:41:17] Art Bell:  
 Oh, it takes all kinds. Wait till you hear the fax I've got from Greg in Redmond, Oregon. Correction: email just a few moments ago.

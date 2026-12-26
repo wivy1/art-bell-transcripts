@@ -26,7 +26,7 @@ Well, that's the first thing that came to my mind. Later on, I talked to him abo
 And all the missiles were shutting down.
 
 [00:02:58] Robert Salas (recording):  
-Well. my recollection was that most of our missiles shut down. The
+Well. My recollection was that most of our missiles shut down. The
 
 [00:03:06] Linda Moulton Howe (recording):  
 Implication was that there was some connection between this red UFO at the gate and an electronic and electromagnetic interruption with the missiles.
@@ -47,7 +47,7 @@ Well, why do you think they chose a policy of lying about it?
 Well, that's a good question, and I think I I can't answer it. I'd like to have the the government answer. I'd like to have the Air Force answer why they're covering these incidents up, and because I think the public has a right to know. Right. They have a right to know that there's very strange and unexplained things that have happened involving UFOs, which are obviously not of this planet.
 
 [00:05:13] Linda Moulton Howe (recording):  
-And the manufacturer of the missiles? did they go over them, and and did they have any explanation for how this could have
+And the manufacturer of the missiles? Did they go over them, and and did they have any explanation for how this could have
 
 [00:05:21] Robert Salas (recording):  
 Happened? No, we we've been able to contact two of the engineers who have to be have worked for Boeing at the time that investigated this incident, and they both told us that they were never able to determine the cause, definitive cause. The Air Force considered this a very critical incident. I have one of the documents we received under FOI request. I believe it was Fifteenth Air Force Headquarters to to Boeing asking for assistance in doing. evaluation, and they said this was a to use the words document was very a cause of grave concern to to the Air Force, and I don't think they would use that terminology if they had any ideas as to how this could have happened.

@@ -1474,7 +1474,7 @@ How do you know that?
 Because it darted out in front of the car, and as soon as we turned the lights on, it went and it moved through the branches of the trees, maneuvered through the branches of the trees at a velocity you wouldn't believe. It was incredible.
 
 [01:45:27] Brad Steiger:  
-Yeah. Again, I don't know what we're dealing with here, but I had an experience when I was a teenager. I'm a farm boy originally, small Iowa town, and I'm doing chores one night, and I hear girls screaming at the end of our lane. and I can make out three girls. And again, you know, small town, so I could figure out who they were, but I could not imagine why they were screaming.
+Yeah. Again, I don't know what we're dealing with here, but I had an experience when I was a teenager. I'm a farm boy originally, small Iowa town, and I'm doing chores one night, and I hear girls screaming at the end of our lane. And I can make out three girls. And again, you know, small town, so I could figure out who they were, but I could not imagine why they were screaming.
 
 [01:45:54] Art Bell:  
 Sure.
@@ -2074,7 +2074,7 @@ No, there's no money to give us, and where's it going to come from? We're going 
 That's right. That's right. Maybe you would like to comment on some recent news of, and this is sort of unrelated. Maybe, maybe it's related to the way you do what you do, responding to federal judges' orders. This is the lead story of this hour. The Bush administration turned over thousands of documents today related to Vice President Dick Cheney's energy task force, and now most of the papers were blanked out. Now, I wonder if trouble in this area, in in some loose way, with regard to behavior, relates to what's going on with the whole dump site.
 
 [02:23:53] Harry Reid:  
-Of course, it does, and that is why that I've joined in the litigation that has been filed against the vice president. shouldn't we, as the American people, know who he met with to come up with an energy policy for this country?
+Of course, it does, and that is why that I've joined in the litigation that has been filed against the vice president. Shouldn't we, as the American people, know who he met with to come up with an energy policy for this country?
 
 [02:24:06] Art Bell:  
 You bet.

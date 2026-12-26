@@ -1550,7 +1550,7 @@ Yeah, suddenly they're out of the car. Oh yeah, there's a lot of stories about t
 I have, and and you know, in various neighborhoods, they give the ghost different names, and you know, sometimes refer to it as the vanishing hitchhiker. And yeah, again, you know, that's a tough one to really call an urban legend because I believe that things like that can absolutely happen. And I think you know, is it possible? Yeah, can you can any of us ever prove that it happened? No. And the only other thing is that it seems to have happened in so many different towns that you got to believe that in many cases it's just a local piece of folklore. It didn't really happen.
 
 [01:44:58] Caller 3:  
-Yeah. Okay. thanks.
+Yeah. Okay. Thanks.
 
 [01:45:00] Art Bell:  
 All right. What about this Nike shoe rebate thing?

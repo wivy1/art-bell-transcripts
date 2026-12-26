@@ -49,7 +49,7 @@ Well, yeah, he was. He was living in an old folks' home, and he had cancer that 
 I hear you.
 
 [00:11:16] Caller 1:  
-And pretty much most of the things that he said, people just took as erratic rambling. but during his, I guess, last month or so, I spent a lot of time with him, and he used to be chief in the in the small farm town that I live in. And when I say small, I mean what?
+And pretty much most of the things that he said, people just took as erratic rambling. But during his, I guess, last month or so, I spent a lot of time with him, and he used to be chief in the in the small farm town that I live in. And when I say small, I mean what?
 
 [00:11:37] Art Bell:  
 What do you mean, chief? You mean police chief?
@@ -109,7 +109,7 @@ And I guess it was. I guess they were going out there to play around and just be
 of thing we all did when we were kids.
 
 [00:13:35] Caller 1:  
-They broke the lock on the old hydraulic plant. Mm-hmm. And they went in. and I guess it was just a matter of exploration and.
+They broke the lock on the old hydraulic plant. Mm-hmm. And they went in. And I guess it was just a matter of exploration and.
 
 [00:13:44] Art Bell:  
 Of course, a hydraulic plant would be a really interesting place to explore as a kid.

@@ -43,7 +43,7 @@ Even admiring yourself. My God, I look good here. Look at me.
 Yeah. If you will, so I just, you know, just happened to look down at my face and, you know, my shoulders and everything. I was wiping my shoulders and everything off with my towel, and just happened to look back up in the mirror, and I wasn't looking at myself.
 
 [00:22:14] Art Bell:  
-What? You mean you had you saw yourself? Do you think it was like from a few seconds before, or in some pose that you had never been in at all? I mean, you saw yourself not looking at yourself. holy moly! Was it a previous image or or what?
+What? You mean you had you saw yourself? Do you think it was like from a few seconds before, or in some pose that you had never been in at all? I mean, you saw yourself not looking at yourself. Holy moly! Was it a previous image or or what?
 
 [00:22:36] Caller 1 (Sandy):  
 I would know. That's what I'm. You know, that's what I was asking my friend. I was like, "Well, wow." You know, I was telling him. I said, "Man, was that a you know been?"
@@ -601,7 +601,7 @@ What you do, Well, what they told me, you take a source of light, usually a cand
 What what exactly did you see?
 
 [00:49:02] Caller 8 (Kelly):  
-Well, at first I didn't see anything, but then once I got relaxed, I started to see myself turn into a man. That's I was kind of it was like a picture, but it was not very clear. the man was taller than me. He had a lot of facial hair, and he was dark. But above my head,
+Well, at first I didn't see anything, but then once I got relaxed, I started to see myself turn into a man. That's I was kind of it was like a picture, but it was not very clear. The man was taller than me. He had a lot of facial hair, and he was dark. But above my head,
 
 [00:49:25] Art Bell:  
 How old are you?
@@ -910,7 +910,7 @@ Go to your computer and do it forthwith.
 I sure will, and I encourage everyone to try it because, you know what I mean? It's really incredible.
 
 [01:10:02] Art Bell:  
-Oh, you're you're. Listen, you're probably dead right on. you do at that moment have a connection with infinity, and maybe that opens a door to all kinds of things, and maybe that it not only explains the mirrors, but it becomes intensified or magnified, doing the kind of thing you're talking about.
+Oh, you're you're. Listen, you're probably dead right on. You do at that moment have a connection with infinity, and maybe that opens a door to all kinds of things, and maybe that it not only explains the mirrors, but it becomes intensified or magnified, doing the kind of thing you're talking about.
 
 [01:10:24] Caller 9 (Mike):  
 After we started doing this, me and a couple of my buddies, we started seeing UFOs. We started filming UFOs.
@@ -2922,7 +2922,7 @@ A warning from Attorney General John Ashcroft to banks from Maine to Virginia: B
 There is no specific threat being communicated to any specific institution. We are not changing our assessment of the overall national threat level, and we are not asking banks to close or urging people to stay away from banks.
 
 [02:56:51] Pete Combs:  
-Government agents questioning the Al Qaeda's most senior man in custody, Abu Zubaydah, apparently got word of the possible attack during his interrogation. the USA is still on yellow alert. That means increased vigilance. A new survey shows Europeans have a better opinion of President Bush now than they did in the months before September 11th. But the survey also shows they don't think much of his foreign policy. And while almost 70% of Americans support a war against Saddam Hussein, many European countries are still divided on the issue. Some are outright opposed. USA Radio News.
+Government agents questioning the Al Qaeda's most senior man in custody, Abu Zubaydah, apparently got word of the possible attack during his interrogation. The USA is still on yellow alert. That means increased vigilance. A new survey shows Europeans have a better opinion of President Bush now than they did in the months before September 11th. But the survey also shows they don't think much of his foreign policy. And while almost 70% of Americans support a war against Saddam Hussein, many European countries are still divided on the issue. Some are outright opposed. USA Radio News.
 
 [02:58:01] Pete Combs:  
 Dear world, please send money. Signed, Afghanistan. Countries around the world are being urged to step in and help make up for the war-torn nation's financial shortfalls. And the head of the World Bank now wants those countries that have promised to send money to put the check in the mail.
@@ -3690,7 +3690,7 @@ He thought he was going to bring me back a tiki idol, but that's not my story ac
 Okay, go ahead then.
 
 [03:41:06] Caller 35:  
-But I was actually in Honolulu, and that's where the story takes place. I was due to fly back to the mainland about two days. and some friends and I decided to jump to Maui real quick, and we got there. And pretty much, I wasn't keeping an eye on the bank account. So when we got back to the Maui airport to fly back, so I could catch my flight, my credit card was maxed out.
+But I was actually in Honolulu, and that's where the story takes place. I was due to fly back to the mainland about two days. And some friends and I decided to jump to Maui real quick, and we got there. And pretty much, I wasn't keeping an eye on the bank account. So when we got back to the Maui airport to fly back, so I could catch my flight, my credit card was maxed out.
 
 [03:41:33] Caller 35:  
 So I just read this book called The Bourne Identity, and I thought I'd just shadow someone onto the plane, and so I tried it. I was feeling pretty bold.

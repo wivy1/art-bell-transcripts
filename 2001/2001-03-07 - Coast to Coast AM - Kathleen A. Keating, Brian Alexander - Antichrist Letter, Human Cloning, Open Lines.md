@@ -3704,7 +3704,7 @@ Ah, I'm the guy that said that ah I had an evil spirit inside of me.
 You have an evil spirit inside of you.
 
 [03:02:05] Caller 36 (Tony):  
-Ah, yes. you know, after listening to a couple of your call-ins tonight,
+Ah, yes. You know, after listening to a couple of your call-ins tonight,
 
 [03:02:08] Art Bell:  
 You don't feel as evil, huh?
@@ -3998,7 +3998,7 @@ All right. Well, I really appreciate your calling and getting through.
 Yep, good on you. our lovely show.
 
 [03:17:05] Art Bell:  
-Okay, thank thank you, my friend. Take care. All right. So there you are. New Zealand, Germany, Hong Kong, England, now New Zealand. We can put those down. We'll see if we can dredge any others up from around the world. Maybe the answer is that you've got to find out what your country code is, and dial that, and then dial the 800 number, 800, 8930903. So people are somehow figuring this out. We'll get the straight information, but this sounded pretty good. on the international line, you're on the air. Hello, where are you, please?
+Okay, thank thank you, my friend. Take care. All right. So there you are. New Zealand, Germany, Hong Kong, England, now New Zealand. We can put those down. We'll see if we can dredge any others up from around the world. Maybe the answer is that you've got to find out what your country code is, and dial that, and then dial the 800 number, 800, 8930903. So people are somehow figuring this out. We'll get the straight information, but this sounded pretty good. On the international line, you're on the air. Hello, where are you, please?
 
 [03:17:43] Caller 39:  
 I'm in England.
@@ -4097,7 +4097,7 @@ If it's over there, the best thing they can do is see. I live on in the middle o
 Boy, I'll tell you what. If you try that in Texas, you get shot.
 
 [03:21:21] Caller 39:  
-Well, I know that. but they have closed down all the footpaths now, and horses. The only scary part is the horses. To exercise the horses now, they have them out on the main roads, which is it's difficult driving anyway around here because there are so many on the roads. But I mean, there were horses walking down Main Street of some of the small towns yesterday, and on the on the not on the dual carriageways, but definitely on the main roads because there it's you know the only place they can exercise them. But all the you know all the cars and everything like that run over this disinfected straw. Wow! But if you don't take such extreme measures, you can see what's happened. I know yesterday what it was. The cases were at 92. Now I'm headed for Ireland next week because of the Saint Patrick's Day parade. They've canceled the parade because most of the floats are made on farms outside of the city, and they don't want the people from outside the city coming into town, and they don't want people traveling. Basically.
+Well, I know that. But they have closed down all the footpaths now, and horses. The only scary part is the horses. To exercise the horses now, they have them out on the main roads, which is it's difficult driving anyway around here because there are so many on the roads. But I mean, there were horses walking down Main Street of some of the small towns yesterday, and on the on the not on the dual carriageways, but definitely on the main roads because there it's you know the only place they can exercise them. But all the you know all the cars and everything like that run over this disinfected straw. Wow! But if you don't take such extreme measures, you can see what's happened. I know yesterday what it was. The cases were at 92. Now I'm headed for Ireland next week because of the Saint Patrick's Day parade. They've canceled the parade because most of the floats are made on farms outside of the city, and they don't want the people from outside the city coming into town, and they don't want people traveling. Basically.
 
 [03:22:33] Art Bell:  
 Okay, so this is really a big deal now in Europe.

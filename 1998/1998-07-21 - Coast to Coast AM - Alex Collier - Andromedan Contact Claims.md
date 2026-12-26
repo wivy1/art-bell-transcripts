@@ -175,7 +175,7 @@ I'm sorry to hear about your second moon, but.
 No, no, no, not my second moon. Your second moon too.
 
 [00:21:16] Caller 3:  
-Yeah, I know. I'm. I'm only kidding you. but I wanted to throw something out at you. When you said that, it reminded me of a report I heard on the BBC about 15 years ago.
+Yeah, I know. I'm. I'm only kidding you. But I wanted to throw something out at you. When you said that, it reminded me of a report I heard on the BBC about 15 years ago.
 
 [00:21:32] Art Bell:  
 About what?
@@ -451,7 +451,7 @@ I called to talk about that ship fire, but being this this, I didn't catch. Did 
 November. You know, and November is just a good time for them to do it because we are going to have a meteor shower, and I hope a bunch of them go crashing right through this piece of crap.
 
 [00:32:22] Caller 8 (John):  
-You know, there's one. Well, there's one group that's going to be more more aggravated by this than anybody. and that's the astronomers.
+You know, there's one. Well, there's one group that's going to be more more aggravated by this than anybody. And that's the astronomers.
 
 [00:32:31] Art Bell:  
 Oh, what? Exactly right. Exactly right. Now, what is that going to do to Earth-based telescopes? It's going to trash them. It's going to trash them.

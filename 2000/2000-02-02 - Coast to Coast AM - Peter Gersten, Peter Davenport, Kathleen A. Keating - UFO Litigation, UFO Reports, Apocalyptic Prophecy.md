@@ -429,7 +429,7 @@ And I was looking north out my backyard.
 Mm-hmm.
 
 [00:27:32] Unknown Speaker 1 (recording):  
-And as I looked up, I saw two looked like two spotlights in a row coming towards me, and I thought it was a CHP helicopter. But I thought, why would there be two lights instead of one? and it wasn't shining down. It was shining straight in the sky. And as I watched it, I thought, well, I better watch this a little more because it's really strange. It was flying very low. It was flying low enough to where I could make out exactly the shape of it and what it looked like. I couldn't tell you the color, but I can tell you it was very clear. It was clearly a saucer. It was round like a saucer. I didn't see anything on top of it. I only saw the bottom as it flew over. As it flew over my house, the two spotlights turned off. There were a there was a ring of red lights, little tiny red lights underneath it that blinked around in a circle. It flew very slowly, and I could have taken a picture if I had a camera, but I didn't. I watched it going south, I believe, and I watched it until it was out of sight, till I could no longer see it. That's what happened.
+And as I looked up, I saw two looked like two spotlights in a row coming towards me, and I thought it was a CHP helicopter. But I thought, why would there be two lights instead of one? And it wasn't shining down. It was shining straight in the sky. And as I watched it, I thought, well, I better watch this a little more because it's really strange. It was flying very low. It was flying low enough to where I could make out exactly the shape of it and what it looked like. I couldn't tell you the color, but I can tell you it was very clear. It was clearly a saucer. It was round like a saucer. I didn't see anything on top of it. I only saw the bottom as it flew over. As it flew over my house, the two spotlights turned off. There were a there was a ring of red lights, little tiny red lights underneath it that blinked around in a circle. It flew very slowly, and I could have taken a picture if I had a camera, but I didn't. I watched it going south, I believe, and I watched it until it was out of sight, till I could no longer see it. That's what happened.
 
 [00:28:47] Art Bell:  
 Well, there's a classic report if I ever heard one. I mean, straight out saucer UFO description.
@@ -854,7 +854,7 @@ But wouldn't the Church's position, Kathleen, be that a return of God would not 
 This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:57:13] Art Bell:  
-Maybe there is one who will stop the rain. Maybe that's who Kathleen is talking about. So we'll get back to all of this in a moment. She was a close confidante of Malachi Martin. She's got some books out, a one being Torn Sky, being actually under development as a major motion picture right now. But at the moment, we're talking about The Final Warning, and we'll be right back. right. Once again, here is Kathleen. Welcome back, Kathleen.
+Maybe there is one who will stop the rain. Maybe that's who Kathleen is talking about. So we'll get back to all of this in a moment. She was a close confidante of Malachi Martin. She's got some books out, a one being Torn Sky, being actually under development as a major motion picture right now. But at the moment, we're talking about The Final Warning, and we'll be right back. Right. Once again, here is Kathleen. Welcome back, Kathleen.
 
 [00:57:49] Kathleen A. Keating:  
 Thanks, Art.
@@ -1006,7 +1006,7 @@ Wasn't Christopher Walken, was it?
 No, no, you know this guy's much too good looking for that. No offense, Christopher, but creepy nonetheless.
 
 [01:03:33] Kathleen A. Keating:  
-And then I realized who it was from a picture that I had seen, and to me right then it was like Holy Mary, Mother of God, you know what did I get myself into this time? and I stepped further behind the door and I started to close the door.
+And then I realized who it was from a picture that I had seen, and to me right then it was like Holy Mary, Mother of God, you know what did I get myself into this time? And I stepped further behind the door and I started to close the door.
 
 [01:03:49] Art Bell:  
 Yes.
@@ -1564,7 +1564,7 @@ Yes
 Yes
 
 [01:36:33] Kathleen A. Keating:  
-Is meant to become more frequent, more more catastrophic, more storms, more devastation, and the point is to put us on our knees to ask God for help. nobody's doing it. You have a handful of people here and there that, oh, thank God, I made it through, and that's great. But we all need to turn back to God. We all need to realize that our very breath is because He allows it.
+Is meant to become more frequent, more more catastrophic, more storms, more devastation, and the point is to put us on our knees to ask God for help. Nobody's doing it. You have a handful of people here and there that, oh, thank God, I made it through, and that's great. But we all need to turn back to God. We all need to realize that our very breath is because He allows it.
 
 [01:37:00] Art Bell:  
 Okay. It says there will appear a giant cross in the sky.
@@ -2023,7 +2023,7 @@ Right,
 Wouldn't he be immediately, nearly immediately, in the modern way crucified? I mean, the world the world is waiting and expecting the Antichrist.
 
 [02:03:40] Kathleen A. Keating:  
-Right, but don't we crucify Jesus every day by our actions? Doesn't he get re crucified? you know, we think that God doesn't feel because with Jesus was crucified, he died and resurrected, and he's supposedly immune to all the pain, and the sin that's on earth, but he's not. He continues to feel that, and the pain that the the eternal Father feels is to see Jesus suffer again and again with the abominations throughout the Christian Church. Is it isn't just the Catholic Church, that is throwing God away?
+Right, but don't we crucify Jesus every day by our actions? Doesn't he get re crucified? You know, we think that God doesn't feel because with Jesus was crucified, he died and resurrected, and he's supposedly immune to all the pain, and the sin that's on earth, but he's not. He continues to feel that, and the pain that the the eternal Father feels is to see Jesus suffer again and again with the abominations throughout the Christian Church. Is it isn't just the Catholic Church, that is throwing God away?
 
 [02:04:12] Art Bell:  
 Will it be clear enough that we will understand? We really won't, will we? In other words, we will think that Christ has returned. That that'll be the nature of the Antichrist.

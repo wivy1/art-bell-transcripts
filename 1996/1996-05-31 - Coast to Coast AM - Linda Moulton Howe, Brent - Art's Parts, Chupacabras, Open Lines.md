@@ -286,7 +286,7 @@ Yes.
 Yes.
 
 [00:31:24] Linda Moulton Howe:  
-Quite a bit smaller, but it is interesting that now here is our case. here is a historic case that has always been sort of hanging out there in the history of UFO phenomena. As what were these pieces, and the fact that they did find a slight density anomaly there. Now I know that some people I've talked to that have alleged artifacts, they're going to start looking at this density issue in other pieces that have come up. It may be that this is an area that may begin to separate out something where we would have everybody says, "Well, how can we prove that this wasn't built or manufactured on the Earth?"
+Quite a bit smaller, but it is interesting that now here is our case. Here is a historic case that has always been sort of hanging out there in the history of UFO phenomena. As what were these pieces, and the fact that they did find a slight density anomaly there. Now I know that some people I've talked to that have alleged artifacts, they're going to start looking at this density issue in other pieces that have come up. It may be that this is an area that may begin to separate out something where we would have everybody says, "Well, how can we prove that this wasn't built or manufactured on the Earth?"
 
 [00:32:06] Art Bell:  
 We may be on the road with these parts to proving that.

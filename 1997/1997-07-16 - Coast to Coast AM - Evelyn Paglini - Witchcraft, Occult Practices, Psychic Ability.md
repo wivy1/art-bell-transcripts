@@ -1400,7 +1400,7 @@ That's right. That's what she said.
 And it will build. It will reinforce. But you have to believe it. So you've got to reinforce it every day until it becomes that suit of armor. Until you know it's impenetrable. And once it is impenetrable, nothing but that which is of good and of love will be able to penetrate.
 
 [02:18:48] Caller 8:  
-That's right. Well, the other thing was, I believe I felt evil twice in my life. Like really felt it. One time, this is going to sound strange, but we were at a psychic, and my girlfriend was talking to the guy, and all of a sudden, just this overwhelming feeling came over me, and I felt like we had to get out of there. And and later in the car, I was asking her what they were talking about. well, she had the tape, and it ended up being that he was saying, you know, leave your boyfriend, da da da da. He's not the right guy for you. Well, I don't know if that was evil so much as maybe just a feeling of, I don't know what you call it. But the other time that I've actually felt something strange was in my apartment coming in, and just something that overcame me. And what I, I guess it's more of a question than a statement. That does it help if you? Like for me, I at this this is weird. I train in certain martial arts, and all of a sudden I felt like warrior spirit in a sense. Like I I felt like okay, if you're gonna.
+That's right. Well, the other thing was, I believe I felt evil twice in my life. Like really felt it. One time, this is going to sound strange, but we were at a psychic, and my girlfriend was talking to the guy, and all of a sudden, just this overwhelming feeling came over me, and I felt like we had to get out of there. And and later in the car, I was asking her what they were talking about. Well, she had the tape, and it ended up being that he was saying, you know, leave your boyfriend, da da da da. He's not the right guy for you. Well, I don't know if that was evil so much as maybe just a feeling of, I don't know what you call it. But the other time that I've actually felt something strange was in my apartment coming in, and just something that overcame me. And what I, I guess it's more of a question than a statement. That does it help if you? Like for me, I at this this is weird. I train in certain martial arts, and all of a sudden I felt like warrior spirit in a sense. Like I I felt like okay, if you're gonna.
 
 [02:19:53] Evelyn Paglini:  
 It's your chi force. Welcome to the club. Now you understand.
@@ -1658,7 +1658,7 @@ Hi, my name is Ken. I'm calling from Southern California.
 Yes, Ken.
 
 [02:36:42] Caller 13 (Ken):  
-Hi. I wanted to pose this hypothetical question. we understand that that there is a force in magic. I myself have experienced it with druid rune magic. But wouldn't it be logical that since this is a power, that the government or the secret government could be experimenting with it?
+Hi. I wanted to pose this hypothetical question. We understand that that there is a force in magic. I myself have experienced it with druid rune magic. But wouldn't it be logical that since this is a power, that the government or the secret government could be experimenting with it?
 
 [02:37:03] Art Bell:  
 Oh, that's actually a very, very good question. He's right, Evelyn. If this is a real power, if this is demonstrably real, then surely there are lots of secret societies. Some of them with government people on high people, and surely they would have been dabbling in this sort of thing, and not necessarily for the good.

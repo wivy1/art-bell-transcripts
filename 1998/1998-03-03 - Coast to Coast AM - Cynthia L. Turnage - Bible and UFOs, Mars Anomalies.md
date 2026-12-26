@@ -2129,7 +2129,7 @@ Yeah, they were built by Earth slaves.
 Huh?
 
 [01:47:41] Caller 18:  
-The extraterrestrials had brought slaves from Earth to Mars and Moon and different hidden planets and asteroids because they've got that capability of traveling that far by far easy. Have you ever seen the movie, like Contact? you know I mean that's like peanuts to them, you know.
+The extraterrestrials had brought slaves from Earth to Mars and Moon and different hidden planets and asteroids because they've got that capability of traveling that far by far easy. Have you ever seen the movie, like Contact? You know I mean that's like peanuts to them, you know.
 
 [01:47:56] Cynthia L. Turnage:  
 Yeah, and you know it's real interesting. Carl Sagan's spent his whole career talking about how there were no extraterrestrials, and then he writes this book, Contact, and it's this movie's made after he's dead. That's quite a statement.

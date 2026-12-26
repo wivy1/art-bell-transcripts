@@ -158,7 +158,7 @@ Yes.
 I thought we'd do a reprise. I want to see your unspoiled reaction to image number two.
 
 [00:24:58] Art Bell:  
-Okay. Image number two. let me get it closer. I don't know, Richard. It looks like a mangled engagement ring.
+Okay. Image number two. Let me get it closer. I don't know, Richard. It looks like a mangled engagement ring.
 
 [00:25:16] Richard C. Hoagland:  
 Okay.
@@ -1242,7 +1242,7 @@ In May of 1989. That's correct. It says May of eighty of ninety four in.
 All right, you do. You tell me about how it happened, and then we'll discuss the witnesses that I know about.
 
 [02:17:06] Whitley Strieber:  
-I will tell you precisely what happened. It was a May evening. It was warm. The windows were open in our bedroom. About eleven thirty at night, I was up reading, Annie was asleep. I had just turned out the light when I noticed a figure standing in the doorway of the room, which was at the foot of the bed, about 10 feet across or 15 feet across, a bedroom. Now, situation is this: this is a new cabin, bigger. there is a bank of light switches beside the bed, which I can flip on and completely flood the outside of the cabin with floodlights all around the cabin. Underneath the bed is a loaded Benelli riot gun. In the bedside table is a little pistol, an AMT Backup, a difficult pistol to use, but I do know how to use it. And I'm
+I will tell you precisely what happened. It was a May evening. It was warm. The windows were open in our bedroom. About eleven thirty at night, I was up reading, Annie was asleep. I had just turned out the light when I noticed a figure standing in the doorway of the room, which was at the foot of the bed, about 10 feet across or 15 feet across, a bedroom. Now, situation is this: this is a new cabin, bigger. There is a bank of light switches beside the bed, which I can flip on and completely flood the outside of the cabin with floodlights all around the cabin. Underneath the bed is a loaded Benelli riot gun. In the bedside table is a little pistol, an AMT Backup, a difficult pistol to use, but I do know how to use it. And I'm
 
 [02:18:10] Art Bell:  
 Man. I'm with you all the way. I'd have guns too.
@@ -1755,7 +1755,7 @@ Great, Whitley. This summer, I listened to an interview you did with a gentleman
 Yes,
 
 [03:00:11] Caller 7:  
-And made me go out and buy all three of his books, and you wrote, I think, the foreword to the third one. and it was a terrifying interview. It was very interesting material, and I was just wondering, since you kind of took that on and obviously seemed interested in supporting this gentleman, do you have any thoughts to maybe people who go missing are involved in some of what you've experienced, or?
+And made me go out and buy all three of his books, and you wrote, I think, the foreword to the third one. And it was a terrifying interview. It was very interesting material, and I was just wondering, since you kind of took that on and obviously seemed interested in supporting this gentleman, do you have any thoughts to maybe people who go missing are involved in some of what you've experienced, or?
 
 [03:00:40] Whitley Strieber:  
 Yeah, I have thought that. I have thought that there are some people who maybe go into this and don't come back. That has concerned me a lot. And while David's stories don't have any, there's nothing in any of them that would indicate that that does happen. I just, I'm not so sure. I see why it wouldn't. You know, in other words, I have a feeling that there may be some people who go deeply into this. I know, I know a few cases of people who have gone into it in another way. Who have, who have kind of, the visitors have come deep into their lives and they kind of roll up the carpet. In other words, they live. They go way back in the woods and live very simply and quietly by themselves. Because you know, you've been talking about how this is so scary and so on and so forth. But there's another side to this, and that's that once you get past the hard stuff, if you do, which I eventually did, obviously, I wouldn't have kept doing it. It becomes a like like being part of a larger world. It's an extraordinary and beautiful experience, and on the one hand, now on the other hand, one of the stories that David has in one of his books took place. A young guy, kid, was out partying in the woods, and at night. And when the party was over and everybody had gone home, he was no longer there. He was gone, and he stayed gone. There's never been a trace of him found. That happened a couple of miles from the cabin where I used to go out in the woods all the time and meet the visitors. Not only that, it happened apparently on or very close to an incident where they were trying very hard to get me to come with them, and I wouldn't do it. So I have to say, I think it is a possibility.
@@ -1851,7 +1851,7 @@ Well, some people referred to them. They referred to themselves in some cases as
 Well, you obviously mentioned that somewhere, Whitley. He did pull that somewhere along the line.
 
 [03:11:53] Caller 8:  
-I remember that. it was a Walken that played you in the movie.
+I remember that. It was a Walken that played you in the movie.
 
 [03:12:02] Whitley Strieber:  
 Christopher Walken did, yeah. He played somebody in the movie. It wasn't me, but in any case, that's another story entirely.
