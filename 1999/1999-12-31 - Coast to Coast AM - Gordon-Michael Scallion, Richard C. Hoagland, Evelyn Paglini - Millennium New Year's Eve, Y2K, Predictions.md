@@ -352,7 +352,7 @@ They nevertheless, however, didn't make it. I mean, they essentially became exti
 [00:49:59] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
 
-[00:50:01] Unknown Speaker 4:  
+[00:50:01] Unknown Speaker 4 (recording):  
 Please listen to this important message.
 
 [00:50:02] Unknown Speaker 1 (recording):  

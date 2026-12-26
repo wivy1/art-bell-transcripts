@@ -1516,10 +1516,10 @@ All right, gentlemen, that's where we're going to have to hold it for a moment. 
 [02:03:44] Unknown Speaker 1 (recording):  
 The talk station, AM 1500 KSTP.
 
-[02:03:48] Unknown Speaker 2:  
+[02:03:48] Art Bell (recording):  
 Live on AM 1500 KSTP.
 
-[02:03:54] Ross Mitchell (recording):  
+[02:03:54] Unknown Speaker 2 (recording):  
 You can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 1-800-825-5033. If you've never called Art before, you may use the first-time caller line at 702-727-1222, and the wild card line is 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air.
 
 [02:05:04] Ross Mitchell (recording):  

@@ -514,10 +514,10 @@ Talk on the FM? You bet. We're Talk 102, WTAZ.
 [01:05:19] Unknown Speaker 1 (recording):  
 Twinkle, twinkle little star. I wonder what you are. Up above the world so high. Like a diamond in the sky.
 
-[01:05:37] Unknown Speaker 2:  
+[01:05:37] Unknown Speaker 2 (recording):  
 I'm Sean Kim. Life is no lullaby for children growing up in poverty. And children are the largest group of Americans living in poverty. But this is a problem we can solve. Programs that provide kids with proper medical care, balanced meals, and counseling are truly making a difference. Become part of the solution. Volunteer now. You don't need any special skills. Just a desire to help children. For more information, call one eight hundred six children. Change the world of a child, and you change the world. A public service announcement coming in.
 
-[01:06:18] Unknown Speaker 3:  
+[01:06:18] Unknown Speaker 3 (recording):  
 I want to talk to you, parents, because I'm a smoker. I'm 16, and I've been smoking now for five years, and I'm trying to quit. It's hard. It's really hard to quit. I mean, I feel like I need it all the time. So why did I start? I guess I thought it was like the thing to do. I wanted people to think that I was cool. I guess I believed all those cigarette ads. Now it's not cool to smoke. I'm being spent. All my money is going to some guy making cigarettes, and he's made a lot of money off me. You think he cares if I die? Don't let your kids smoke. Don't let them be stupid.
 
 [01:07:04] Unknown Speaker 4 (recording):  
@@ -535,13 +535,13 @@ This is Danielle Lin, host of A Word on Health. On my program, I interview the l
 [01:08:37] Unknown Speaker 7 (recording):  
 Every Saturday and Sunday morning at ten Pacific time, Danielle Lin will educate you on a variety of health topics. Listen in on Talk Radio Network.
 
-[01:09:00] Unknown Speaker 8:  
-We all know it's fun to rock and roll and party, but if you're going to drink, please don't drive. Plan ahead and choose a designated driver. Music lives, and so should you. Don't drink and drive. Have somebody else do the driving.
+[01:08:57] Kevin (recording):  
+Hi, this is Kevin of Candlebox for RADD, Recording Artists Against Drunk Driving. We all know it's fun to rock and roll and party, but if you're going to drink, please don't drive. Plan ahead and choose a designated driver. Music lives, and so should you. Don't drink and drive. Have somebody else do the driving.
 
-[01:09:17] Unknown Speaker 9:  
+[01:09:17] Unknown Speaker 8 (recording):  
 Brought to you by this station and the National Association of Broadcasters.
 
-[01:09:23] Unknown Speaker 10 (recording):  
+[01:09:23] Unknown Speaker 9 (recording):  
 You're listening to Coast to Coast AM here on Talk 102.
 
 [01:09:44] Ross Mitchell (recording):  
@@ -775,7 +775,7 @@ I'm on the air?
 [01:28:11] Art Bell:  
 On the air, you are. Yes, turn your radio off.
 
-[01:28:14] Unknown Speaker 11 (recording):  
+[01:28:14] Unknown Speaker 10 (recording):  
 Call the Wild Card lines, area 702-727-1295.
 
 [01:28:19] Art Bell:  
@@ -1320,5 +1320,5 @@ Bye, guys.
 [02:06:47] Art Bell:  
 Have a good night. Dannion Brinkley, CBC. We'll be right back.
 
-[02:06:52] Unknown Speaker 12:  
+[02:06:52] Unknown Speaker 11:  
 You. Thank you. A great pleasure to interview,

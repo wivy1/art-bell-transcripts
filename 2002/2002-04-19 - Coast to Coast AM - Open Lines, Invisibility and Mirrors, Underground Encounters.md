@@ -3427,7 +3427,7 @@ Hi, Art. How are you?
 [03:26:41] Art Bell (recording):  
 I'm just fine. I don't know why, why does, why do people say how are you?
 
-[03:26:49] Ross Mitchell:  
+[03:26:49] Ross Mitchell (recording):  
 This is
 
 [03:26:56] Art Bell (recording):  
