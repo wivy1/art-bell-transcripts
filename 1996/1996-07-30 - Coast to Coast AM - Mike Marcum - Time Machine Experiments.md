@@ -1402,10 +1402,10 @@ Oh, it's well, since the output current is only three milliamp, it's really tiny
 Was I said? Look, I think no matter what happens, it is going to be incredibly dramatic.
 
 [00:50:27] Mike Marcum:  
-Yeah. Yeah. I think if I remember right, I think it's like thirty gauge.
+Yeah. Yeah. I think if I remember right, I think it's like 30 gauge.
 
 [00:50:29] Art Bell:  
-Thirty gauge. All right. Well, it's going to be very, very, very dramatic event, and I'm really serious. I will fly out when you're ready, and I will videotape it, and we will either use it to document actual time travel, or use it as a memorial, which I guarantee will be run on many outlets and many people across the country will see your last milliseconds. You know what would be awful though, if you went through, and it looked like you were zapped, and there was nothing left of you, we really wouldn't know whether you had gone to another.
+30 gauge. All right. Well, it's going to be very, very, very dramatic event, and I'm really serious. I will fly out when you're ready, and I will videotape it, and we will either use it to document actual time travel, or use it as a memorial, which I guarantee will be run on many outlets and many people across the country will see your last milliseconds. You know what would be awful though, if you went through, and it looked like you were zapped, and there was nothing left of you, we really wouldn't know whether you had gone to another.
 
 [00:51:07] Mike Marcum:  
 Yeah, that's the down part of it. You know, if it's successful and it's one of those deals where I end up in another universe, if this thing does like a black hole does, which essentially it's the same thing, it's basically a hole in the space time continuum. If it's a successful jump, I'll be the only one that knows it. So,

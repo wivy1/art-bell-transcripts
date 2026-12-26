@@ -764,10 +764,10 @@ Yeah, in principle. Also, the force of a hydrogen bomb is unlimited. Many people
 No, see, I didn't know that. I've never heard that.
 
 [01:53:34] Michio Kaku:  
-Yeah, there's a ceiling with regards to uranium bombs. There's only so much energy you can get out of a uranium bomb, like Hiroshima or Nagasaki. But a hydrogen bomb has no limit, and hydrogen bombs are based on stages, and you simply pack stages one after the other, and you could blow the whole planet apart. Of course, the Pentagon is not interested in doing this. The Russians sent the world's record by detonating a bomb that was about something like eighty megatons.
+Yeah, there's a ceiling with regards to uranium bombs. There's only so much energy you can get out of a uranium bomb, like Hiroshima or Nagasaki. But a hydrogen bomb has no limit, and hydrogen bombs are based on stages, and you simply pack stages one after the other, and you could blow the whole planet apart. Of course, the Pentagon is not interested in doing this. The Russians sent the world's record by detonating a bomb that was about something like 80 megatons.
 
 [01:54:01] Art Bell:  
-Eighty or a hundred megatons. I remember that.
+80 or 100 megatons. I remember that.
 
 [01:54:03] Michio Kaku:  
 Yeah, that's right. That was the biggest bomb ever detonated. And then the question came: you know, how far could they go? And the answer is, they could go on forever. It's unlimited. However, militarily, it's useless because you simply make a big hole and lots of fallout, and it has no military advantage. It's just basically a threat to beat your chest and to scare the enemy, but it has no practical application. But yeah, the hydrogen bombs have basically no limit to their

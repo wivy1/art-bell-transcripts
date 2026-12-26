@@ -2477,7 +2477,7 @@ Oh, I don't know. I, you know, people are saying it really is that that it reall
 Yeah. Are you a Pentium based?
 
 [03:02:22] Art Bell:  
-No. I've got a old sixty six two here, and I've also got a hundred megahertz laptop.
+No. I've got a old sixty six two here, and I've also got a 100 megahertz laptop.
 
 [03:02:33] Caller 41 (Jim):  
 Yeah, I got a forty six laptop. What kind of RAM are you using? You use more than four?

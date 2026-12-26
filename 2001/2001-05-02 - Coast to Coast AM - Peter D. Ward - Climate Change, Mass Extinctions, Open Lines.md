@@ -2045,7 +2045,7 @@ Oh boy, yeah, completely. The way carbon dioxide works now, when you double the 
 right?
 
 [02:51:43] Peter D. Ward:  
-Mostly nitrogen, a little bit of oxygen, and a tiny, tiny bit. So we are simply doubling a tiny trace amount, and up goes the temperature, one point five. Doubled again, another one point five. Doubled again, animal life on this planet stops at a temperature of 45 degrees centigrade. So when you're looking at about one hundred and forty, one hundred and fifty degrees, the mitochondria in our cells quit working. That's the upper limit for life on the planet.
+Mostly nitrogen, a little bit of oxygen, and a tiny, tiny bit. So we are simply doubling a tiny trace amount, and up goes the temperature, one point five. Doubled again, another one point five. Doubled again, animal life on this planet stops at a temperature of 45 degrees centigrade. So when you're looking at about 140, 150 degrees, the mitochondria in our cells quit working. That's the upper limit for life on the planet.
 
 [02:52:10] Art Bell:  
 Really?

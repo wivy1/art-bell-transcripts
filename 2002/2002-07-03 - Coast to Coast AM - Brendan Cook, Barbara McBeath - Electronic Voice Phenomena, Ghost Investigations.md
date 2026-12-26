@@ -1442,7 +1442,7 @@ Okay. Stay
 Oh, that is so freaky! It's like, okay, come on, one step in the light and you're there. And you say, and then it got very cold very quickly. Ah,
 
 [01:31:47] Brendan Cook:  
-That's correct. It did. It actually, it seemed like it must have dropped ten or fifteen degrees. I mean, it was just such a sudden temperature change.
+That's correct. It did. It actually, it seemed like it must have dropped 10 or 15 degrees. I mean, it was just such a sudden temperature change.
 
 [01:31:56] Art Bell:  
 As you were hearing that,

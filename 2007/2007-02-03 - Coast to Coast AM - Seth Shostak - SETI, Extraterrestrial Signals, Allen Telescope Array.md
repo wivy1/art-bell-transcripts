@@ -491,7 +491,7 @@ Well, when it's done, the telescope will extend over about two thirds of a mile 
 Well, the whole way that you build the way that you build telescopes, radio telescopes, has actually changed in the last 10 or 15 years, simply because electronics has gotten much cheaper.
 
 [00:52:03] Art Bell:  
-And boy, it sure has. I remember when I first got into the satellite business long ago, Seth. You could buy a 95 degree or 100 degree LNA at that time for about $1,200. My God, you can go out now and spend about 40 bucks and get a I don't know, fifteen degree LNA, something like that.
+And boy, it sure has. I remember when I first got into the satellite business long ago, Seth. You could buy a 95 degree or 100 degree LNA at that time for about $1,200. My God, you can go out now and spend about 40 bucks and get a I don't know, 15 degree LNA, something like that.
 
 [00:52:24] Seth Shostak:  
 Yes, low noise amplifier. Right. Exactly. Well, that's part of the change. So in the old days, if you were building a radio telescope, well, the electronics was so gosh darn expensive you couldn't afford to build lots of antennas.

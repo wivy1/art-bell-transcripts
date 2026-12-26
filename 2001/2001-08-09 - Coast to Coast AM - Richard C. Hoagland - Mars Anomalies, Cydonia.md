@@ -3467,7 +3467,7 @@ That's one hell of a hang gliding cliff, right?
 Oh, it sure is.
 
 [02:36:36] Richard C. Hoagland:  
-Nobody's been able to explain this cliff. It is our proposal that this cliff was because Olympus stuck up above the ocean, and that cliff is where the water, for hundreds of millions of years, beat against the shore, like the White Cliffs of Dover, and eroded those basalt lava flows into vertical or semi-vertical cliffs. They're actually twenty, thirty degree angles, over hundreds of millions of years. When Arthur did the Snows of Olympus 10 years ago, he painted a scene which we have in the paper, of Tharsis surrounded by an ocean, beating at those cliffs. Now he claims that's what will happen if we terraform a future Mars and melt the ice caps and the water rises.
+Nobody's been able to explain this cliff. It is our proposal that this cliff was because Olympus stuck up above the ocean, and that cliff is where the water, for hundreds of millions of years, beat against the shore, like the White Cliffs of Dover, and eroded those basalt lava flows into vertical or semi-vertical cliffs. They're actually 20, 30 degree angles, over hundreds of millions of years. When Arthur did the Snows of Olympus 10 years ago, he painted a scene which we have in the paper, of Tharsis surrounded by an ocean, beating at those cliffs. Now he claims that's what will happen if we terraform a future Mars and melt the ice caps and the water rises.
 
 [02:37:27] Art Bell:  
 Right.

@@ -149,7 +149,7 @@ No.
 Oh, right on.
 
 [00:27:07] Art Bell:  
-No. As a matter of fact, she jumped up to my twenty pounder. My twenty pounder hardly even moved, and then just pawed her in the face a couple times, and she was disappointed that she couldn't make friends. So now she's a sweetheart.
+No. As a matter of fact, she jumped up to my 20 pounder. My 20 pounder hardly even moved, and then just pawed her in the face a couple times, and she was disappointed that she couldn't make friends. So now she's a sweetheart.
 
 [00:27:20] Caller 2 (Jessie):  
 What does Comet think of her?

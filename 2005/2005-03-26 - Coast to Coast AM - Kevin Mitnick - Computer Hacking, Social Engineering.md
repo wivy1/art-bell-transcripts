@@ -1523,7 +1523,7 @@ So you know, so I love doing that. Like and when I was in high school, like you 
 It could have gone the other way, though.
 
 [01:56:30] Kevin Mitnick:  
-Definitely, I remember the teacher. This is this is hilarious. Artie, at the time we had dial phones in class, right? And we had this old Olivetti one hundred and ten baud acoustic coupler terminal that we'd used to dial into this PDP-11/70, which is a piece of DEC hardware that was running this operating system called RSTS/E. And this is what we learned on. And I remember that I remember my friends and I we were dialing into a USC into their computers so we could play these really cool games like Star Wars and Grok and Adventure.
+Definitely, I remember the teacher. This is this is hilarious. Artie, at the time we had dial phones in class, right? And we had this old Olivetti 110 baud acoustic coupler terminal that we'd used to dial into this PDP-11/70, which is a piece of DEC hardware that was running this operating system called RSTS/E. And this is what we learned on. And I remember that I remember my friends and I we were dialing into a USC into their computers so we could play these really cool games like Star Wars and Grok and Adventure.
 
 [01:57:02] Art Bell:  
 Hmm.

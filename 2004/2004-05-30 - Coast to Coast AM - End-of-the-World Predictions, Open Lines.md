@@ -79,7 +79,7 @@ We had about six this evening that did not go. You know, because when you're doi
 When you say don't go, you mean like one of the big one of those big giant firecrackers, the ones that go into the sky. Oh yes. Yeah. Right.
 
 [00:15:22] Caller 2 (Stephen):  
-We're shooting shells that weigh, Art. Sometimes they weigh twelve, fourteen pounds apiece.
+We're shooting shells that weigh, Art. Sometimes they weigh 12, 14 pounds apiece.
 
 [00:15:25] Art Bell:  
 And they didn't when they just don't go. How long do you wait before you go up and look down into the barrel?

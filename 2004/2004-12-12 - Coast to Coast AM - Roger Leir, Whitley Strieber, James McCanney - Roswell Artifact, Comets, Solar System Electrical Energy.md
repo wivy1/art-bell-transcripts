@@ -131,7 +131,7 @@ Okay.
 The other thing, one of the other things they measured was some kind of spectrographic analysis of the colors of the material, and they determined that this piece had reached temperatures above 1 million degrees centigrade.
 
 [00:10:48] Art Bell:  
-That'd be the sun's temperature. Just about the center of the sun. A million degrees, I believe.
+That'd be the sun's temperature. Just about the center of the sun. 1 million degrees, I believe.
 
 [00:10:53] Roger Leir:  
 So that's pretty hot. And now, physically, you could, without any laboratory, we did this many times. You could hold one end of it and dip it into just cold water, and the end that we you were holding got so cold that it would actually burn your fingers. You'd have to drop it.

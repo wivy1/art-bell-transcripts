@@ -1982,7 +1982,7 @@ We got wiped out.
 I remember the news stories about it. Yeah.
 
 [02:41:10] Caller 16:  
-Would you believe a lot of the farms around here made ninety to a hundred bushels per acre, interesting, non-irrigated, and the soybean crop was a record. The corn crop was a record. We had grain stacked up around the elevators like you wouldn't believe. There was simply no place to put it. So while you're hearing all these people telling you, "Oh, get it on the soybean thing," you know, like that, we're setting ourselves up to have another year just like last year. I mean, it's just been beautiful weather conditions, and the wheat just looks fantastic. It's just beginning to head out here now. So it's strange that you know, in all the years they've been planting wheat in Kansas, nobody had ever heard of a hundred bushel per acre before, and a lot of people got it last year.
+Would you believe a lot of the farms around here made 90 to 100 bushels per acre, interesting, non-irrigated, and the soybean crop was a record. The corn crop was a record. We had grain stacked up around the elevators like you wouldn't believe. There was simply no place to put it. So while you're hearing all these people telling you, "Oh, get it on the soybean thing," you know, like that, we're setting ourselves up to have another year just like last year. I mean, it's just been beautiful weather conditions, and the wheat just looks fantastic. It's just beginning to head out here now. So it's strange that you know, in all the years they've been planting wheat in Kansas, nobody had ever heard of 100 bushel per acre before, and a lot of people got it last year.
 
 [02:41:53] Art Bell:  
 Well, I am not surprised.

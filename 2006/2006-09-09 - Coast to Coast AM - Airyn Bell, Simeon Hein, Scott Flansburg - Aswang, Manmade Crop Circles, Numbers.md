@@ -1444,7 +1444,7 @@ Well, you know.
 I do. I go to Google and I put in Celsius and Fahrenheit, and it gives you a little conversion table.
 
 [02:29:37] Caller 20 (Alan):  
-Well, you know. Well, I got a Kia over here, and it's got the little button you push, and it tells you the outside temperature, right? And sometimes I'll push the button, it says, like, sixteen Celsius or twenty-one Celsius. You know, I'm American, I just can't convert. You know, that means absolutely nothing to me. So I got to convert it into Fahrenheit.
+Well, you know. Well, I got a Kia over here, and it's got the little button you push, and it tells you the outside temperature, right? And sometimes I'll push the button, it says, like, 16 Celsius or 21 Celsius. You know, I'm American, I just can't convert. You know, that means absolutely nothing to me. So I got to convert it into Fahrenheit.
 
 [02:29:56] Scott Flansburg:  
 Well, you know, just an easy way to do that conversion is just double the number and add 30. The exact formula is 1.8 times and add 32. You know, multiply the Celsius times 1.8 and then add 32. So you said 20. So if you did 20 times 1.8, you'd get 36, and then you add -

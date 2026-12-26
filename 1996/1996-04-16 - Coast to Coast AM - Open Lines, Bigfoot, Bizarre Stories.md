@@ -783,7 +783,7 @@ More of a scream.
 A scream.
 
 [00:55:47] Caller 11 (Bugs):  
-I mean, a woman can't scream the screeching sound, the way this thing screamed, and it just-I mean-it just put chills down your spine. But I seen it move. I seen it coming toward me, and it was on all fours coming toward me, and I fired, and the forty-four. I'm shooting a two hundred forty grain hollow point with an overcharge. literally knocked that thing back about three or four feet. It got up and it come after me again, and I fired again. It did three times that way, and the fourth time, it stood completely up. And when it did, Bert Dog and my other buddy cut loose on it, and they went through the head.
+I mean, a woman can't scream the screeching sound, the way this thing screamed, and it just-I mean-it just put chills down your spine. But I seen it move. I seen it coming toward me, and it was on all fours coming toward me, and I fired, and the forty-four. I'm shooting a 240 grain hollow point with an overcharge. literally knocked that thing back about three or four feet. It got up and it come after me again, and I fired again. It did three times that way, and the fourth time, it stood completely up. And when it did, Bert Dog and my other buddy cut loose on it, and they went through the head.
 
 [00:56:37] Art Bell:  
 All right, I take it the thicket was low enough so that when this creature stood up all the way, it was standing high enough so they could get a shot at it.
@@ -1780,13 +1780,13 @@ Yes, I did, but his facts are all wrong to be such a liar.
 Well, I mean, we can only take them one at a time. Now there were three friends from who did Vietnam service. That's not a big surprise, anyway. Well,
 
 [01:45:12] Caller 27:  
-no, but for all of them to be snipers is. But for one thing, he was very detailed on a three. He said a three hundred Weatherby, a two forty three. He was shooting a two hundred eighty grain bullet out of the Weatherby and a one hundred twenty five grain bullet out of the two forty three. There are no such bullets.
+no, but for all of them to be snipers is. But for one thing, he was very detailed on a three. He said a three hundred Weatherby, a two forty three. He was shooting a 280 grain bullet out of the Weatherby and a 125 grain bullet out of the two forty three. There are no such bullets.
 
 [01:45:28] Art Bell:  
 Well, you can load them that way, I suppose.
 
 [01:45:29] Caller 27:  
-No, the heaviest bullet available for the two forty three is a one hundred seven grain Sierra Match King.
+No, the heaviest bullet available for the two forty three is a 107 grain Sierra Match King.
 
 [01:45:36] Art Bell:  
 I know, but if you're loading your own,
@@ -2606,7 +2606,7 @@ Stay right where you are.
 What's going on?
 
 [02:28:17] Art Bell:  
-Good morning, everybody. What a night it has been! Another one to mark down in the annals of strange talk radio. Anyway, it's good to be here, and we've got another hour to go. I'll tell you a funny story. I'm not big game hunter. I'm concerned more about my little game, my little wild feral cat, and he has been venturing forth in the middle of the night, and I just went out there during this break, and my big 17 pounder, my lump of love, my big 17 pound cat, Abby, came over, and sat on my lap. Not an unusual thing for him to do, and promptly began to purr and beg, getting petted. Well, out comes our little scared, scaredy cat friend, feral cat. He's looking at this, and he's watching. You know, this big cat is his buddy. I mean, he wants to be buddies with my big cat, and so he came strolling out of the bedroom cautiously, tentatively, and he'll back up, and then he'll come forward a little, and back up. You know, scaredy cat. And he looked at the big 17 pounder sitting on my lap, and he had the doggonest expression on his face, like, "Are you out of your mind? You're sitting on a human lap." It was like, really, look at what he's doing. He's sitting on that human's lap. Has he lost his cat mind? And well, maybe I could do well, but I better not. But gee, it looks like it's okay. He's not getting shredded. And so let me get a little closer. And he got so close to me. This cat is coming around slowly but surely. He's coming around. My big seventeen pounder is helping, showing him that humans do not shred little cats that get near humans. He just had a natural inbred fear of human beings, but that's slowly beginning to seep away. And he gets closer and stays out longer. But if you could have seen the expression on this cat's face, it was like, "Have you lost your cat mind? You're actually on a human being. What's matter with you?"
+Good morning, everybody. What a night it has been! Another one to mark down in the annals of strange talk radio. Anyway, it's good to be here, and we've got another hour to go. I'll tell you a funny story. I'm not big game hunter. I'm concerned more about my little game, my little wild feral cat, and he has been venturing forth in the middle of the night, and I just went out there during this break, and my big 17 pounder, my lump of love, my big 17 pound cat, Abby, came over, and sat on my lap. Not an unusual thing for him to do, and promptly began to purr and beg, getting petted. Well, out comes our little scared, scaredy cat friend, feral cat. He's looking at this, and he's watching. You know, this big cat is his buddy. I mean, he wants to be buddies with my big cat, and so he came strolling out of the bedroom cautiously, tentatively, and he'll back up, and then he'll come forward a little, and back up. You know, scaredy cat. And he looked at the big 17 pounder sitting on my lap, and he had the doggonest expression on his face, like, "Are you out of your mind? You're sitting on a human lap." It was like, really, look at what he's doing. He's sitting on that human's lap. Has he lost his cat mind? And well, maybe I could do well, but I better not. But gee, it looks like it's okay. He's not getting shredded. And so let me get a little closer. And he got so close to me. This cat is coming around slowly but surely. He's coming around. My big 17 pounder is helping, showing him that humans do not shred little cats that get near humans. He just had a natural inbred fear of human beings, but that's slowly beginning to seep away. And he gets closer and stays out longer. But if you could have seen the expression on this cat's face, it was like, "Have you lost your cat mind? You're actually on a human being. What's matter with you?"
 
 [02:30:25] Art Bell:  
 West of the Rockies, you're on the air. Hello.

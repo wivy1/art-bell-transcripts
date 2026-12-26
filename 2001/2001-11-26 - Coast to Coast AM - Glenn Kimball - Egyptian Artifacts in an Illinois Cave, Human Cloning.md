@@ -602,7 +602,7 @@ Nine million pounds.
 Yes. For example, to give you some perspective of what that might be, the largest stone in the Khufu Pyramid on the Giza Plateau is the rose quartz stone, rose quartz… rose granite stone, excuse me, yeah, in the burial chamber. That's roughly 360,000 pounds. So when you're talking about a nine million pound stone, you're talking about a very big square rock. There is nothing in Egypt that compares to this rock.
 
 [00:49:18] Art Bell:  
-Well, they can't even explain what happened in Egypt. If you speak with Zahi Hawass over there, he will tell you straight out, "I know how the pyramids were built, or rather, who built them." But when you ask him how the stones were moved, he shrugs his shoulders and he says, "Oh, that is the mystery," you know, and he has no idea. So if he doesn't know how those were moved, nine million pound stone, my God!
+Well, they can't even explain what happened in Egypt. If you speak with Zahi Hawass over there, he will tell you straight out, "I know how the pyramids were built, or rather, who built them." But when you ask him how the stones were moved, he shrugs his shoulders and he says, "Oh, that is the mystery," you know, and he has no idea. So if he doesn't know how those were moved, 9 million pound stone, my God!
 
 [00:49:46] Glenn Kimball:  
 Well, he has the advantage because they have the Nile River right there, and they… at least they had… they could move timber up the Nile and use timber and levering these things or rolling the stones in Egypt. We're talking above the timber line.

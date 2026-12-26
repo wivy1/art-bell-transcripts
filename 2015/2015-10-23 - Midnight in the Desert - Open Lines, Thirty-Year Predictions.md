@@ -114,7 +114,7 @@ He'll pay for the whole-
 Yeah.
 
 [00:19:28] Caller 2:  
-He'll have the Mexicans paying for the lower half. You know, Art. I wanted to say about your situation out there because you got that large piece of land at night. I had two confrontations here with some Rottweilers that came on my land at night, and I was outside, and I thought there were small bear. I thought they were bear cubs. They were about eighty five, ninety pounders, two males, and I could only see their glowing eyes at night. They- Rottweilers are really funny.
+He'll have the Mexicans paying for the lower half. You know, Art. I wanted to say about your situation out there because you got that large piece of land at night. I had two confrontations here with some Rottweilers that came on my land at night, and I was outside, and I thought there were small bear. I thought they were bear cubs. They were about 85, 90 pounders, two males, and I could only see their glowing eyes at night. They- Rottweilers are really funny.
 
 [00:20:01] Art Bell:  
 You didn't hurt them, did you?

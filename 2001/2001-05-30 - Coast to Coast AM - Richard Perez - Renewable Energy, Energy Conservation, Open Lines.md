@@ -3098,7 +3098,7 @@ A five-foot bird. What kind of bird?
 Maybe four and a half feet tall, but they were big and fat too. And then they both flew off together.
 
 [03:09:53] Art Bell:  
-Thank you very much for the call. At least four and a half feet, maybe five feet tall. What bird gets that big? We have really big birds out here in the desert. These are old birds. These are dinosaurs that we have out here, and they're big, but they're not. Well, unless you want to talk about wingspan, I would imagine the wingspan of some of these old guys out here would probably be even greater than that. I mean, they really are monstrous. The birds out here can carry away cats. Maybe not twenty-pound cats, but any anything lesser can become airborne with the birds out here in the desert, these things are really bad. West of the Rockies, you're on the air. Hello.
+Thank you very much for the call. At least four and a half feet, maybe five feet tall. What bird gets that big? We have really big birds out here in the desert. These are old birds. These are dinosaurs that we have out here, and they're big, but they're not. Well, unless you want to talk about wingspan, I would imagine the wingspan of some of these old guys out here would probably be even greater than that. I mean, they really are monstrous. The birds out here can carry away cats. Maybe not 20-pound cats, but any anything lesser can become airborne with the birds out here in the desert, these things are really bad. West of the Rockies, you're on the air. Hello.
 
 [03:10:45] Caller 33 (Mike):  
 Hey, Art. Mike, Longview, Washington.

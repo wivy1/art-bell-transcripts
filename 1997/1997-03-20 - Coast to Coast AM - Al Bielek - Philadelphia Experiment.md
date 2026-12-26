@@ -259,7 +259,7 @@ You said
 Six radians equals, according to mathematics, six radians equals three hundred.
 
 [00:18:49] Art Bell:  
-Okay, three hundred and sixty degrees.
+Okay, 360 degrees.
 
 [00:18:52] Al Bielek:  
 Right, exactly.

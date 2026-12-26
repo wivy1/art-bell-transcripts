@@ -1345,7 +1345,7 @@ Well, what a way to tell you, huh?
 Yeah. Okay.
 
 [01:56:27] Art Bell:  
-What a way, yeah. You're very welcome. What a way to tell you, I've got ear mites. Yeah. Cats are odd creatures. I wake up many, many times in the middle of the night, thinking, "Boy, what a heavy chest," you know. And there's a great big, twelve or thirteen pound black cat sleeping on my chest. And they dream. They definitely dream as well. You can see them. They have little cat dreams. I don't know what it's about, but their little claws are coming out, and their little paws are going back and forth, and sometimes they're even running in their sleep. You know, they're running after something. I suppose a cat would dream of what? Bugs, perhaps mice, or perhaps things we can't begin to understand. Whatever they do, dream. East of the Rockies, you're on the air. Hi.
+What a way, yeah. You're very welcome. What a way to tell you, I've got ear mites. Yeah. Cats are odd creatures. I wake up many, many times in the middle of the night, thinking, "Boy, what a heavy chest," you know. And there's a great big, 12 or 13 pound black cat sleeping on my chest. And they dream. They definitely dream as well. You can see them. They have little cat dreams. I don't know what it's about, but their little claws are coming out, and their little paws are going back and forth, and sometimes they're even running in their sleep. You know, they're running after something. I suppose a cat would dream of what? Bugs, perhaps mice, or perhaps things we can't begin to understand. Whatever they do, dream. East of the Rockies, you're on the air. Hi.
 
 [01:57:16] Caller 20:  
 Hello.

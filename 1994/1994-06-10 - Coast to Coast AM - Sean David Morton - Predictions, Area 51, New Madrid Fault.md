@@ -846,7 +846,7 @@ It was called Operation Shockwave,
 Right?
 
 [01:19:46] Sean David Morton:  
-And Shockwave was going to ignite these bombs, and they were-they said they were relatively small. They were like twenty-five thousand to about sixty thousand pound. What they called cheese cutters, ammonium nitrate bombs.
+And Shockwave was going to ignite these bombs, and they were-they said they were relatively small. They were like 25,000 to about 60,000 pound. What they called cheese cutters, ammonium nitrate bombs.
 
 [01:19:57] Art Bell:  
 Cheese cutters.

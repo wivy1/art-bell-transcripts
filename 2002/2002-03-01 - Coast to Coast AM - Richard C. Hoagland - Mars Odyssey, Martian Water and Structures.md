@@ -3230,7 +3230,7 @@ First, I'd like to give a treatment that I developed. You see, I had the rash on
 Okay.
 
 [03:40:51] Caller 25:  
-Massive doses of beta carotene, up to one million IU a day.
+Massive doses of beta carotene, up to 1 million IU a day.
 
 [03:40:56] Art Bell:  
 Holy mackerel! And turn into a carrot.

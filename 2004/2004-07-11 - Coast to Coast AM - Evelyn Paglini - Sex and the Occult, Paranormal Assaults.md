@@ -510,7 +510,7 @@ That may or may not be correct, but the frequency of it now is telling us an inc
 Right, and the strange thing about it is, my mother-in-law was saying, when the tornado hit, it was cold. Usually, don't you need the warm weather mixed with the cooler air?
 
 [00:41:27] Art Bell:  
-Well, yes, you need a collision, and generally, you have the warm air where you are, and the cold air encroaching. And so, when you have the storm, then it will drop ten, twenty, thirty degrees as the storm progresses. But it usually begins warm, not cold.
+Well, yes, you need a collision, and generally, you have the warm air where you are, and the cold air encroaching. And so, when you have the storm, then it will drop 10, 20, 30 degrees as the storm progresses. But it usually begins warm, not cold.
 
 [00:41:44] Caller 10 (Dave):  
 Right, and they were saying it's been it was very cold when this hit.

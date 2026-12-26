@@ -101,7 +101,7 @@ What? Yeah, that means you're going either in and out of an antenna pattern off 
 There could be additional reflections causing it, but it is a zero to full scale change. When you hear it, Richard, it's quite serious.
 
 [00:16:41] Richard C. Hoagland:  
-In 1960, I'm going to reach back into ancient history here. In 1965 or six, Neil Armstrong was in command of Gemini eight, and they had launched successfully. It was supposed to be the first docking with the Agena spacecraft. The upper stage that would be sent up, you know, a day before on the Atlas, and it was a practice for the ultimate rendezvous and docking en route to the moon in Apollo many years later. Over the Pacific, they successfully tracked and caught up with and docked with the Agena, and then something happened, as you all now know, and the one of the thrusters stuck open on the nose of the Gemini, and the rates built up to something like ten revs per second.
+In 1960, I'm going to reach back into ancient history here. In 1965 or six, Neil Armstrong was in command of Gemini eight, and they had launched successfully. It was supposed to be the first docking with the Agena spacecraft. The upper stage that would be sent up, you know, a day before on the Atlas, and it was a practice for the ultimate rendezvous and docking en route to the moon in Apollo many years later. Over the Pacific, they successfully tracked and caught up with and docked with the Agena, and then something happened, as you all now know, and the one of the thrusters stuck open on the nose of the Gemini, and the rates built up to something like 10 revs per second.
 
 [00:17:27] Art Bell:  
 Oh my goodness!

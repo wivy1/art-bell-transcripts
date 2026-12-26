@@ -419,7 +419,7 @@ Yeah, I, you know, I would want to get like a some sort of motor-driven winch at
 17 or 18 pounds?
 
 [00:19:13] Mel Waters:  
-Yeah, I'm not. You know, I don't have this written down, so I don't. I don't remember exactly, but the combined weight of the weight that I had on there plus the weight of all the line that went into the hole when I had when I took the final you know reading of line was about seventeen, eighteen pounds of line down there, and that's a lot when you think about monofilament fishing line. I mean, you know that stuff when you have like even if you have a spool of it, it's pretty insignificant stuff. But when you got that much out there, it's going to weigh a lot.
+Yeah, I'm not. You know, I don't have this written down, so I don't. I don't remember exactly, but the combined weight of the weight that I had on there plus the weight of all the line that went into the hole when I had when I took the final you know reading of line was about 17, 18 pounds of line down there, and that's a lot when you think about monofilament fishing line. I mean, you know that stuff when you have like even if you have a spool of it, it's pretty insignificant stuff. But when you got that much out there, it's going to weigh a lot.
 
 [00:19:49] Art Bell:  
 Yeah, well, sure. And how much? What was the final total of how much you got down there?

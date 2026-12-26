@@ -116,7 +116,7 @@ Yes.
 Okay.
 
 [00:11:59] Colm Kelleher:  
-And the person right beside me, who had night vision binoculars, activated the night vision binoculars just at the end of this sequence of events when the thing blinked out. Now at the same time, we had a very powerful flashlight. We're talking about three million candle power flashlight, the kind of thing that you can the law enforcement people use for crowd control. So we could light up that field. It's a pretty small field, pretty easily with this piece of equipment, which we did after my partner had scanned the area with the infrared binoculars and had seen nothing. So we flicked on this very powerful, essentially a searchlight, and saw absolutely nothing. So we blinked off the searchlight. I continued taking photographs. My partner then started scanning the area with the infrared binoculars. Actually, they're generation three night vision. They're not actually infrared binoculars. They're light enhancement.
+And the person right beside me, who had night vision binoculars, activated the night vision binoculars just at the end of this sequence of events when the thing blinked out. Now at the same time, we had a very powerful flashlight. We're talking about 3 million candle power flashlight, the kind of thing that you can the law enforcement people use for crowd control. So we could light up that field. It's a pretty small field, pretty easily with this piece of equipment, which we did after my partner had scanned the area with the infrared binoculars and had seen nothing. So we flicked on this very powerful, essentially a searchlight, and saw absolutely nothing. So we blinked off the searchlight. I continued taking photographs. My partner then started scanning the area with the infrared binoculars. Actually, they're generation three night vision. They're not actually infrared binoculars. They're light enhancement.
 
 [00:13:08] Art Bell:  
 Well, infrared is used if you're in a complete dark to assist the night vision.
@@ -125,7 +125,7 @@ Well, infrared is used if you're in a complete dark to assist the night vision.
 Yeah, it dramatically increases the amount of light that's visible. It makes a dark night look like daylight.
 
 [00:13:22] Art Bell:  
-You bet. And by the way, something you might want to check into is I too have one of those three million candle power. In fact, I have a six million candle power, and you can put, I call them, a infrared filter over that.
+You bet. And by the way, something you might want to check into is I too have one of those 3 million candle power. In fact, I have a 6 million candle power, and you can put, I call them, a infrared filter over that.
 
 [00:13:34] Colm Kelleher:  
 Yes, we have one of those.

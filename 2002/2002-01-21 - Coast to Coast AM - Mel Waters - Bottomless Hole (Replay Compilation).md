@@ -1004,7 +1004,7 @@ Yeah, he does. But the weight of the line would keep pulling the line down.
 Yeah, yeah, yeah. But there would be so much line down there by then. But what pound test line is it?
 
 [00:30:21] Mel Waters:  
-I'm using twenty pound. I think.
+I'm using 20 pound. I think.
 
 [00:30:22] Caller 8 (Terry):  
 20 pounds? Do you think you have 20 pounds of line on it already?
@@ -3519,7 +3519,7 @@ But then I guess the light would just flat disappear.
 Yeah, you just run out of light, and I'm not sure if I had one of those huge you know 250,000 candle light power. I don't know how far it would have gone down.
 
 [02:23:18] Art Bell:  
-I've got a six million candle power light.
+I've got a 6 million candle power light.
 
 [02:23:20] Mel Waters:  
 Yeah,

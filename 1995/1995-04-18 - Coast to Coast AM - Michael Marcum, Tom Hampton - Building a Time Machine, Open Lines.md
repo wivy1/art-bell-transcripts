@@ -3670,7 +3670,7 @@ Oh, and you ought to see-I, I never been that close to one of these things, and 
 How big was it actually?
 
 [02:42:22] Caller 32 (John):  
-It- I figured that it would probably dress out about twenty pounds.
+It- I figured that it would probably dress out about 20 pounds.
 
 [02:42:27] Art Bell:  
 Oh, that's big bird.
