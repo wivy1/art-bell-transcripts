@@ -255,10 +255,16 @@ You're exactly right. There's a very, very serious oil spill here, and south of 
 Well, more than a handle, they're trying. I was going to ask you if you see a lot of bald people walking around because what they're doing is they're shaving their heads and trying to use hair. They're putting in. It might sound like a joke, but I read it in the paper. They're putting hair in like 50-pound sacks and putting it out there to absorb the oil.
 
 [00:24:26] Art Bell:  
-Well, they've got lots of raw material here in the Philippines. The gals here in the Philippines tend to grow their hair very long. So if that's really true,
+Well -
+
+[00:24:27] Caller 3 (John):  
+I'm being real, Art.
+
+[00:24:28] Art Bell:  
+They've got lots of raw material here in the Philippines. The gals here in the Philippines tend to grow their hair very long. So if that's really true,
 
 [00:24:35] Caller 3 (John):  
-It is really true. I have something about crop circles. I wanted to ask you what you thought too. Are -
+It is really true. I have something about crop circles. I wanted to ask you what you thought too, Art.
 
 [00:24:39] Art Bell:  
 Yeah, go ahead.
@@ -270,16 +276,22 @@ What do you think is the theory of crop circles, or maybe pattern bursts of plas
 Well, look, I've had two thoughts on that, and one is that crop circles. I can't do it with the hair business. Crop circles might be a testing mechanism for U.S. or who knows whose satellites up there, or as we know, HAARP can bounce very strong RF off the ionosphere, and maybe they're doing it.
 
 [00:25:20] Caller 3 (John):  
-Right here, with the hair though, they did say like 11,000 inmates at some prison, they all shaved their heads. So I was going to ask you if you see any bald women walking around.
+Right.
+
+[00:25:22] Art Bell:  
+Hair, I mean -
+
+[00:25:23] Caller 3 (John):  
+With the hair, though, they did say like 11,000 inmates at some prison, they all shaved their heads. So I was going to ask you if you see any bald women walking around.
 
 [00:25:30] Art Bell:  
 No.
 
 [00:25:30] Caller 3 (John):  
-I'm just kidding, Art.
+I'm just kidding, Art. Thank you.
 
 [00:25:32] Art Bell:  
-Thank you. All right, you're kidding, huh? Okay. Well, very good. I certainly appreciate the call. That's pretty strange. Yeah. The gals here in the Philippines tend to all have - well, I shouldn't say all, but the majority of them have very long hair. It's the norm here, so there'd be a lot of raw material. But I just, I can't see, I can't see doing that unless it's some kind of protest or something. I don't know. Wildcard line, you're on the air. Hello.
+All right, you're kidding, huh? Okay. Well, very good. I certainly appreciate the call. That's pretty strange. Yeah. The gals here in the Philippines tend to all have - well, I shouldn't say all, but the majority of them have very long hair. It's the norm here, so there'd be a lot of raw material. But I just, I can't see, I can't see doing that unless it's some kind of protest or something. I don't know. Wildcard line, you're on the air. Hello.
 
 [00:26:02] Caller 4:  
 Good evening, Art. It's nice to talk to somebody in the very near future.

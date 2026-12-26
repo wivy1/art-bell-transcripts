@@ -2459,7 +2459,13 @@ Yeah. Well, Timothy Leary, of course, would think of this as a you know as a tra
 Well, they don't talk about it because that one's against the law. So, anyway, east of the Rockies, you're on the air with Dr. Morse. Hi.
 
 [02:47:18] Caller 10:  
-Hello. Hello. I just wanted to ask him. I have fallen asleep and missed some of the show. I'm sorry. But how do you predict? How do does he reconcile that people can predict things years ahead? And how can I know what the weather is going to be the next three months or even the next day without listening to the weather?
+Hello.
+
+[02:47:18] Art Bell:  
+Hello.
+
+[02:47:19] Caller 10:  
+I just wanted to ask him. I have fallen asleep and missed some of the show. I'm sorry. But how do you predict - how does he reconcile that people can predict things years ahead? And how can I know what the weather is going to be the next three months or even the next day without listening to the weather?
 
 [02:47:39] Art Bell:  
 All right.

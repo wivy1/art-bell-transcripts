@@ -601,7 +601,19 @@ I am indeed.
 All right, good. West of the Rockies, you're on the air with Peter Davenport on Dreamland.
 
 [00:43:32] Caller 3:  
-Hi, Peter. Good evening. I'm out here in Colorado. No, in San Diego. Uh-huh. I was wondering, in your position, what's your opinion of the Gulf Breeze sightings?
+Hi, Peter.
+
+[00:43:33] Peter Davenport:  
+Good evening.
+
+[00:43:34] Caller 3:  
+I'm out here now in San Diego.
+
+[00:43:36] Peter Davenport:  
+Uh-huh.
+
+[00:43:37] Caller 3:  
+I was wondering, in your position, what's your opinion of the Gulf Breeze sightings?
 
 [00:43:42] Peter Davenport:  
 I have very little experience with Gulf Breeze. I've read a prodigious quantity of material on it. I find it very intriguing.

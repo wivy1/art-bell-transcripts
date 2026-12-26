@@ -1649,19 +1649,25 @@ Won't tell a soul.
 Okay, great.
 
 [01:39:18] Art Bell:  
-It will be number
+All right. It will be number -
 
 [01:39:19] Caller 29:  
-You and me.
+Just between you and me.
 
 [01:39:19] Art Bell:  
-You bet. Number 24.
+All right, you bet. Number 24.
 
 [01:39:21] Caller 29:  
 Number 24.
 
 [01:39:22] Art Bell:  
-Your mouth to my ear. Yeah. Number 24. Cocker spaniel. First dog. It's the first fairly light prediction we've had. West of the Rockies, you're on the air. Good morning. No, huh? East of the Rockies, you're on the air. Top of the morning. Hello. Yes, hello.
+Your mouth to my ear. Yeah. Number 24. Cocker spaniel. First dog. It's the first fairly light prediction we've had. West of the Rockies, you're on the air. Good morning. No, huh? East of the Rockies, you're on the air. Top of the morning. Hello.
+
+[01:39:45] Caller 30:  
+Hello.
+
+[01:39:46] Art Bell:  
+Yes, hello.
 
 [01:39:48] Caller 30:  
 Hello.
@@ -1673,7 +1679,7 @@ Hello again.
 Oh. Hold on, I can't hear you.
 
 [01:39:55] Art Bell:  
-Okay. Well, holding on, I can't do international line. You're on the air. Good morning.
+Okay. Well, holding on, I can't do. International line, you're on the air. Good morning.
 
 [01:40:01] Caller 31:  
 Good morning, Art. I have a prediction for you.

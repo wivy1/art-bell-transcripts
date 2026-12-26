@@ -2012,7 +2012,13 @@ He was. Well, he woke me up. You'll find Ron Scott. You'll find our audience a v
 Okay. Yeah, I believe that too. A lot of portal people reporting portals, disappearances in portals, and there's a lot going on that we don't see.
 
 [02:29:25] Art Bell:  
-I like the word portal, but it's been ruined. All right, next caller on the phone. You're on the air. Hi. Hello. Well, that was a good clearing of the throat.
+I like the word portal, but it's been ruined. All right, next caller on the phone. You're on the air. Hi.
+
+[02:29:33] Caller 12:  
+Hello.
+
+[02:29:34] Art Bell:  
+Well, that was a good clearing of the throat.
 
 [02:29:36] Scott Nelson:  
 I'm sorry. That was me.

@@ -1567,7 +1567,25 @@ Yeah, a lot of people have faith in science, perhaps misplaced. Wildcard line, y
 Hello.
 
 [02:32:08] Art Bell:  
-Yes, sir. Hi. Hello. Hello. Hello. Well, that's you and I, saying hello, Adair. We're trying for a third person here. Hello there, are you there?
+Yes, sir. Hi.
+
+[02:32:09] Adair Butchins:  
+Hello.
+
+[02:32:09] Art Bell:  
+Hello.
+
+[02:32:10] Adair Butchins:  
+Hello.
+
+[02:32:11] Art Bell:  
+Well, that's you and I, saying hello, Adair. We're trying for a third person here.
+
+[02:32:14] Adair Butchins:  
+Oh, sorry.
+
+[02:32:15] Art Bell:  
+Hello there, are you there?
 
 [02:32:16] Caller 8:  
 Yes.
@@ -1585,7 +1603,7 @@ All right, sir, you're on the air.
 By saying parallel universes, aren't you saying extra dimensions also?
 
 [02:32:30] Art Bell:  
-Yeah, that's another way to look at it. Sure.
+Mm-hmm. Yeah, that's another way to look at it. Sure.
 
 [02:32:33] Caller 8:  
 By saying God, you said God doesn't intervene in man's affairs.
