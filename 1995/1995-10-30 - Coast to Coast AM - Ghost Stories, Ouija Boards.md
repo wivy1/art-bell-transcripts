@@ -172,7 +172,7 @@ Yes.
 [00:31:50] Caller 1 (Jeff):  
 And this is in the middle of the game.
 
-[00:31:52] Unknown Speaker 1:  
+[00:31:52] Art Bell:  
 Yeah.
 
 [00:31:54] Caller 1 (Jeff):  
@@ -780,11 +780,17 @@ Oh, no problem. Let's see, where was I? It asked us to turn the lights off, so w
 Bad move.
 
 [01:02:25] Caller 7 (Dennis):  
-Yeah. Well, we found that out the hard way. We continued, you know, speaking with it for about a minute or so. It. Yeah. It. Unbeknownst to us, back behind the group, towards the corner of a room, a light started to form.
+Yeah. Well, we found that out the hard way. We continued, you know, speaking with it for about a minute or so.
+
+[01:02:36] Art Bell:  
+It.
+
+[01:02:37] Caller 7 (Dennis):  
+Yeah, it. Unbeknownst to us, back behind the group, towards the corner of a room, a light started to form.
 
 Just in the middle of the air, it started off real small, but it was real bright. It was actually lighting up the room.
 
-[01:02:58] Unknown Speaker 2:  
+[01:02:58] Art Bell:  
 Right.
 
 [01:02:58] Caller 7 (Dennis):  

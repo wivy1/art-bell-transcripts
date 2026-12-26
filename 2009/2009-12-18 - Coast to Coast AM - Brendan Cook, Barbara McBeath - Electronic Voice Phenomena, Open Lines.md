@@ -1642,7 +1642,7 @@ All right, thank you very much. And again, I'm hoping some of the audience will 
 [02:13:16] Caller 4 (Keith):  
 Yeah, hi, Art. I've been listening to you for you might know as long as I can remember. These two here are my favorite guests.
 
-[02:13:25] Unknown Speaker 24:  
+[02:13:25] Barbara McBeath:  
 Thank you.
 
 [02:13:26] Caller 4 (Keith):  

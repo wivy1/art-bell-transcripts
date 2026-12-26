@@ -677,13 +677,10 @@ Deal. Benedict Gingrich sold us out again. We should have known this was going t
 I did know it was going to happen. I mean, I've been saying it right along.
 
 [01:05:46] Caller 10 (Radio Free America):  
-This is ridiculous. You know, he's the one to blame for that bill, and these people are getting serious. You well know that, and this this one party scam. If they're working in unison, and you know the guns are exactly like.
+This is ridiculous. You know, he's the one to blame for that bill, and these people are getting serious. You well know that, and this this one party scam. If they're working in unison, and you know the guns are exactly like you said. They’re-
 
-[01:06:01] Unknown Speaker 7:  
-Excuse me.
-
-[01:06:02] Art Bell:  
-Is there is there is there an echo in here? These are the things I said for the last hour and a half, and said last night, and I've been saying right along, and you've been seeing the differences. Not me. I'm the one who's seen the parallels right along.
+[01:06:01] Art Bell:  
+Excuse me. Is there is there is there an echo in here? These are the things I said for the last hour and a half, and said last night, and I've been saying right along, and you've been seeing the differences. Not me. I'm the one who's seen the parallels right along.
 
 [01:06:14] Caller 10 (Radio Free America):  
 Well, I saw what Dole would do. He's intentionally blowing the election.
@@ -907,10 +904,16 @@ Pretty ugly, huh?
 Yeah, but the one thing that about six six months ago, they were talking about the ozone layer and the ultraviolet ray getting in and killing the frog eggs.
 
 [01:14:50] Art Bell:  
-The latest on the ozone layer, sir. Yes. Is that it is record sized the ozone hole rather? It's about twice the size of Europe.
+The latest on the ozone layer, sir-
 
-[01:15:00] Unknown Speaker 8:  
-Well,
+[01:14:53] Caller 13 (Scott):  
+Yes.
+
+[01:14:53] Art Bell:  
+Is that it is record sized, the ozone hole, rather. It's about twice the size of Europe.
+
+[01:15:00] Caller 13 (Scott):  
+Whoa.
 
 [01:15:01] Art Bell:  
 Yeah. Now, I'm not saying that the ozone is what's doing this to the frogs, but I think there's a good possibility. And when when when you start understanding that these deformed frogs are from Vermont to Montreal in Canada to Wisconsin, South Dakota, blah blah blah. I mean, they're all over the place. Something is very seriously, very seriously wrong.

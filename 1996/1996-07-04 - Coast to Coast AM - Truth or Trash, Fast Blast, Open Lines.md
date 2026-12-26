@@ -1132,8 +1132,8 @@ Yeah.
 [00:53:43] Caller 25 (Roger):  
 Okay, it's Comparator Systems. Now, if somebody's knowledgeable about trading in the stock market, they'll know what I'm talking about. Okay, so I sank $50,000 in there.
 
-[00:53:53] Unknown Speaker 1:  
-Huh.
+[00:53:53] Art Bell:  
+Uh-huh.
 
 [00:53:53] Caller 25 (Roger):  
 Okay, and the stock at the time I bought it, I bought it for 5¢ a share.

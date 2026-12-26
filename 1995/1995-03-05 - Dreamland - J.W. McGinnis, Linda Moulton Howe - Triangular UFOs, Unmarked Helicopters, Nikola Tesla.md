@@ -1478,8 +1478,11 @@ St. Louis. All right. Go ahead.
 [01:45:24] Caller 8:  
 Am I talking to him now?
 
-[01:45:27] Unknown Speaker 1:  
-Yes. Yes.
+[01:45:27] J.W. McGinnis:  
+Yes, you are.
+
+[01:45:27] Art Bell:  
+Yes.
 
 [01:45:27] Caller 8:  
 Oh, okay. I'm, I'm been curious for quite a while. You were talking earlier about mind control.

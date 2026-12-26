@@ -1906,19 +1906,43 @@ And they lived on Elm Drive, which is about four or five streets due west of me.
 That's true.
 
 [02:21:12] Caller 29:  
-And then I went to the market, and amazingly, the checker knew nothing about it. I said, "Well, I'm sure glad that the Menendez brothers got convicted. He knew nothing about it, and I told him that they had been convicted for a degree of special circumstances. And he said, "Finally, there's some justice in this country." You know, and I.
+And then I went to the market, and amazingly, the checker knew nothing about it. I said, "Well, I'm sure glad that the Menendez brothers got convicted." He knew nothing about it, and I told him that they had been convicted first degree with special circumstances. And he said, "Finally, there's some justice in this country." You know, and I- I don't know.
 
 [02:21:29] Art Bell:  
 Well, I guess that's the way I felt about it when I saw it too. All of us felt that, you know, this business of we were what was it? What was the abuse excuse?
 
-[02:21:42] Unknown Speaker 1:  
-Incest,
+[02:21:42] Caller 29:  
+Mm-hmm.
 
 [02:21:42] Art Bell:  
-Or we were scared, or whatever it was. So we took shotguns and blew a moy in the middle of the night. No way.
+Incest,
+
+[02:21:43] Caller 29:  
+No.
+
+[02:21:43] Art Bell:  
+Or we were scared, or whatever it was. So we took shotguns and blew them away in the middle of the night. No way.
 
 [02:21:48] Caller 29:  
-Oh, I never bought that. I never even made a down payment on that story. But I don't. That's hardly anything worth calling you up about. I'm sure, but I just, you know, I know that you're heard all over, you know, half the world. And I thought, well, I happen to be somebody who just an hour ago was sitting in front of the Menendez.
+Oh, I never bought that. I never even made a down payment on that story.
+
+[02:21:51] Art Bell:  
+Mm-hmm.
+
+[02:21:52] Caller 29:  
+But I don't know. That's hardly anything worth calling you up about, I'm sure, but I just-
+
+[02:21:57] Art Bell:  
+No, I-
+
+[02:21:57] Caller 29:  
+You know, I know that you're heard all over,
+
+[02:21:59] Art Bell:  
+Yeah.
+
+[02:21:59] Caller 29:  
+You know, half the world. And I thought, well, I happen to be somebody who just an hour ago was sitting in front of the Menendez.
 
 [02:22:04] Art Bell:  
 As you point out, you have done something they will not do again.

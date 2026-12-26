@@ -657,28 +657,40 @@ Yeah, but what's that got to do with the free?
 Well, if you want to eat, you have to make a living, don't you? You can't just go out and shoot something in the street.
 
 [00:57:10] Caller 9 (Steve):  
-No, I feel the free men are stealing from me.
+No, I feel the Freemen are stealing from me.
 
 [00:57:13] Caller 8 (Bob):  
 Have they? Have they personally stolen something from you?
 
-[00:57:15] Unknown Speaker 4:  
-What's wrong with making a right?
+[00:57:15] Caller 9 (Steve):  
+Does two wrongs make a right?
 
 [00:57:17] Caller 8 (Bob):  
 Have they stolen something from you?
 
 [00:57:18] Caller 9 (Steve):  
-Yeah, I just said a while ago they're stealing my federal. They're you know my federal government that I pay income taxes and social security into is already bankrupt. It's a deficit. Hang on, let me let me finish. I'll answer you.
+Yeah, I just said a while ago they're stealing my federal. They're you know my federal government that I pay income taxes and social security into is already bankrupt. It's a deficit.
+
+[00:57:32] Caller 8 (Bob):  
+Well, the Freemen didn't steal that.
+
+[00:57:32] Caller 9 (Steve):  
+Hang on, let me let me finish. I'll answer you.
 
 [00:57:34] Caller 8 (Bob):  
-The Freeman didn't steal that. The government did. And let me let me explain something.
+The Freemen didn't steal that. The government did. And-
+
+[00:57:37] Caller 9 (Steve):  
+Well, I don’t think-
+
+[00:57:37] Caller 8 (Bob):  
+Let me try to explain something.
 
 [00:57:38] Caller 9 (Steve):  
-I don't think continuing to steal is going to solve the problem. Now I do feel stolen from because I pay taxes into that general fund, and we don't have funds to waste on some mamby pamby stakeout like they're having there for some crackpot group that decides that they don't want to pay their mortgage or whatever else. What if I say, what if I say I don't want to pay my credit card? I'm just tired of it, so I'm going to say I am a one-man sovereign nation. That's called bankruptcy.
+I don't think continuing to steal is going to solve the problem. Now I do feel stolen from because I pay taxes into that general fund, and we don't have funds to waste on some mamby pamby stakeout like they're having there for some crackpot group that decides that they don't want to pay their mortgage or whatever else. What if I say, what if I say I don't want to pay my credit card? I'm just tired of it, so I'm going to say I am a one-man sovereign nation.
 
-[00:58:06] Caller 8 (Bob):  
-You can file bankruptcy if you don't want to pay it.
+[00:58:04] Caller 8 (Bob):  
+That's called bankruptcy. You can file bankruptcy if you don't want to pay it.
 
 [00:58:08] Caller 9 (Steve):  
 Okay, but obviously these guys have gone through.
@@ -695,11 +707,14 @@ All right, let me try to explain something.
 [00:58:52] Art Bell:  
 Gentlemen, gentlemen, this is a very good debate. If you both would like to hold on, you're both on my nickel, not yours. I'll bring you back after the bottom of the hour break.
 
-[00:59:02] Unknown Speaker 5:  
-Thanks, sir. Okay.
+[00:59:02] Caller 8 (Bob):  
+Thanks, Art.
+
+[00:59:03] Caller 9 (Steve):  
+Okay.
 
 [00:59:04] Art Bell:  
-Bob.
+Bob?
 
 [00:59:04] Caller 8 (Bob):  
 Yes.
@@ -1011,22 +1026,16 @@ Wherever I may be, girlfriend's house or something.
 Oh, I see.
 
 [01:16:39] Caller 11:  
-Think about it. I'm putting priority of you over her.
+Think about it. I'm putting priority of you over her. I've even taken my radio to her house.
 
-[01:16:42] Art Bell:  
-Have you been taking my radio to her house?
+[01:16:44] Art Bell:  
+I have no comment on that. Thank you very very much for the call, and I’ll-
 
-[01:16:44] Caller 11:  
-I have no comment on that.
-
-[01:16:45] Art Bell:  
-Thank you very very much for the call.
-
-[01:16:47] Unknown Speaker 6:  
-I'm taking the wrong way now.
+[01:16:47] Caller 11:  
+Don't take it the wrong way now.
 
 [01:16:48] Art Bell:  
-All right, I don't worry. I'll look forward to getting the videotape. Oh my, East of the Rockies, you're on the air. Hello.
+All right, I- don't worry. I'll look forward to getting the videotape. Oh my, East of the Rockies, you're on the air. Hello.
 
 [01:16:57] Caller 12:  
 Yes.

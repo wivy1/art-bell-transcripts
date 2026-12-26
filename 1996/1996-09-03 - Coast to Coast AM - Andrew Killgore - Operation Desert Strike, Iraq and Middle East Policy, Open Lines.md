@@ -890,13 +890,19 @@ So, you think we're going to go and bomb Baghdad?
 I don't know. I think that what is in the planning stage is a contingency. I think that you are absolutely right about that, and it depends upon what he does. But for going back to the sociological part of this, we blew it with the coalition, and it's going to take us a long time, probably, to rebuild that coalition if we can ever get it done, because we have stepped so far out.
 
 [01:16:37] Art Bell:  
-I don't think we can. I think the answer is we can. So if we're going to proceed, it's going to be, I guess, with John Major and the British, and that's about it.
+I don't think we can. I think the answer is
+
+[01:16:40] Caller 6:  
+Yeah.
+
+[01:16:40] Art Bell:  
+We can't. So if we're going to proceed, it's going to be, I guess, with John Major and the British, and that's about it.
 
 [01:16:47] Caller 6:  
 And that's probably not going to be sufficient for that part of the world, because that part of the world is just going to become angrier and angrier, and he's going to start collecting allies, and pretty soon we're going to have our hands totally full. If we're not real careful.
 
-[01:17:03] Unknown Speaker 1:  
-Huh.
+[01:17:03] Art Bell:  
+Uh-huh.
 
 [01:17:05] Caller 6:  
 Also, another sociological aspect there is that we may be trying to get people there to rise up against him again. That did not work before, and it's probably not going to work this time. But it may be part of the plan or part of the hope.

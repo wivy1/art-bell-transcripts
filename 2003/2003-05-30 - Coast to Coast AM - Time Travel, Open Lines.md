@@ -232,13 +232,25 @@ Ah, yes.
 About intervention.
 
 [00:31:04] Art Bell:  
-Oh, you mean
+Oh, you mean-
 
-[00:31:05] Unknown Speaker 1:  
-Yeah?
+[00:31:05] Caller 2 (Mike):  
+Yeah, about-
 
 [00:31:05] Art Bell:  
-As in, as in God putting His hand down and stopping a car accident, or doing good or bad or whatever.
+As in, as in God
+
+[00:31:06] Caller 2 (Mike):  
+As in God.
+
+[00:31:07] Art Bell:  
+Putting His hand down
+
+[00:31:07] Caller 2 (Mike):  
+Yeah.
+
+[00:31:07] Art Bell:  
+And stopping a car accident, or doing good or bad or whatever.
 
 [00:31:11] Caller 2 (Mike):  
 Yeah.
@@ -380,22 +392,25 @@ Two growths in your brain.
 Yes, they're like white, what they call bright spots, and there's no explanation why they should be there, but they just are.
 
 [00:37:15] Art Bell:  
-You have two bright spots, and after they gave you an MRI, they said they probably put it up on the screen, and they said, "Look at these two bright spots in your brain.
+You have two bright spots, and after they gave you an MRI, they said they probably put it up on the screen, and they said, "Look at these two bright spots in your brain."
 
-[00:37:25] Unknown Speaker 2:  
-Right,
+[00:37:25] Caller 4 (Grace):  
+Right.
 
 [00:37:25] Art Bell:  
-They shouldn't be there. They should. Is that what they said they shouldn't be there, but they are?
+"They shouldn't be there." They should- Is that what they said? They shouldn't be there, but they are?
 
 [00:37:30] Caller 4 (Grace):  
 Yes.
 
 [00:37:30] Art Bell:  
-And what did they say? They not be there.
+And what did they say they-
+
+[00:37:31] Caller 4 (Grace):  
+They should not be there.
 
 [00:37:32] Art Bell:  
-And what did they say? They thought they were.
+And what did they say they thought they were?
 
 [00:37:34] Caller 4 (Grace):  
 They don't know. And before I went and had the MRI done, I was on a ship that had a great big bright light on it, you know, like the.
@@ -1055,9 +1070,18 @@ They just they have a very hard time. I generate so much energy; it's kind of li
 Pop, pop, light bulbs, that kind of thing.
 
 [01:10:13] Caller 10 (Kimberly):  
-No, just it's mainly you know I can't wear watches on my wrist. I can wear them around my neck, and they're fine. But I can't wear watches on my wrist. I can't. I can't be near the stereo. Mm-hmm. It makes the radio stations jump. Mm-hmm.
+No, just it's mainly you know I can't wear watches on my wrist. I can wear them around my neck, and they're fine. But I can't wear watches on my wrist. I can't. I can't be near the stereo.
 
-[01:10:25] Unknown Speaker 3:  
+[01:10:21] Art Bell:  
+Mm-hmm.
+
+[01:10:21] Caller 10 (Kimberly):  
+It makes the radio stations jump.
+
+[01:10:24] Art Bell:  
+Hmm!
+
+[01:10:25] Caller 10 (Kimberly):  
 Mm-hmm.
 
 [01:10:26] Art Bell:  
@@ -2321,22 +2345,28 @@ Now,
 Yes.
 
 [02:16:47] Caller 22:  
-Then we get to the creepy part, and this is the scary part. Supposedly, this doctor that had invited us over, he just bought the house. He'd only been living there for a month. commit suicide in his garage. from some obscure reason.
+Then we get to the creepy part, and this is the scary part. Supposedly, this doctor that had invited us over, he just bought the house. He'd only been living there for a month. Commit suicide in his garage, from some obscure reason.
 
 [02:17:11] Art Bell:  
-This is some time later. How much? This is
+This is some time later. How much?
 
 [02:17:13] Caller 22:  
-Approximately three weeks later.
+This is approximately three weeks later.
 
 [02:17:15] Art Bell:  
-Three weeks later, you find the doctor is now the PhD has committed suicide.
+Three weeks later, you find
+
+[02:17:16] Caller 22:  
+Three, two weeks later.
+
+[02:17:17] Art Bell:  
+The doctor is now- the PhD has committed suicide.
 
 [02:17:21] Caller 22:  
 Yeah.
 
-[02:17:21] Unknown Speaker 4:  
-Huh.
+[02:17:21] Art Bell:  
+Uh-huh.
 
 [02:17:22] Caller 22:  
 And there's nothing on the premises. To his car is gone. His you know and we're all you know again you know we're wondering what happened.

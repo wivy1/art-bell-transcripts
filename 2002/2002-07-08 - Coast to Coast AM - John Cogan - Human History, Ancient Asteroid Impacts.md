@@ -1861,10 +1861,16 @@ Good morning, sir.
 Good morning to your guest.
 
 [02:36:22] Art Bell:  
-Yes, that's John Cogan,
+Yes, that's
+
+[02:36:22] Caller 16:  
+Calling-
+
+[02:36:22] Art Bell:  
+John Cogan.
 
 [02:36:23] Caller 16:  
-Right? Calling from Boulder City, not the one in Colorado, the one a whole lot closer to Art. There.
+Right. Calling from Boulder City, not the one in Colorado, the one a whole lot closer to Art there.
 
 [02:36:30] Art Bell:  
 Yeah, it was a warm day, wasn't it?
@@ -1872,8 +1878,8 @@ Yeah, it was a warm day, wasn't it?
 [02:36:31] Caller 16:  
 Oh, yeah. I tried to get out here on this lake, but boat's not right.
 
-[02:36:37] Unknown Speaker 1:  
-Huh.
+[02:36:37] Art Bell:  
+Uh-huh.
 
 [02:36:38] Caller 16:  
 Didn't have anybody to take me. Anyhow, I want to make a comment first that I'm totally blind, and Art will cue in on why in a minute. A shadow person that I speak to occasionally, who deals with other blind people, tells me that the guest is a little off on the timing. That it's more like 10,800 years, and I wish I had somebody here to look at a map. But if either of you gentlemen have a map, there's supposed to be a small island in the Bahamas referred to as Little San Salvador, not to be confused with the country. I'm told San Salvador,
