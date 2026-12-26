@@ -143,7 +143,7 @@ Correct. And that became a snowball that the National Guard had launched flares.
 All right, let me stop you for one second, and then you can enlarge on that. I just want to tell you my conversation with Richard earlier was that Richard, if you can give me somebody from the National Guard who says I shot, I dropped flares, whatever, I was the pilot, I dropped the flares at such and such a time, then we've got something to talk about. But if we are only going to talk about a press report quoting somebody as saying something, we have nothing. Essentially, we have nothing, and he agreed. I said, so get me that person. If you can find me that person, we'll go on the air and we'll put it on the air.
 
 [00:14:09] Jim Dilettoso:  
-We've asked for that. We've I've communicated with the air force base and the local authorities. I mean, I have an open dialogue with these people. They don't view me as an ambassador or the enemy.
+We've asked for that. We've I've communicated with the Air Force base and the local authorities. I mean, I have an open dialogue with these people. They don't view me as an ambassador or the enemy.
 
 [00:14:22] Art Bell:  
 Right.

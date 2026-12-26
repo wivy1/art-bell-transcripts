@@ -404,7 +404,7 @@ All right. So you went in and you requested they investigate publicly. Requested
 Well, you know, little odds and ends, little snickers and stuff like that. Which I, you know, that I understand that. But you know, it came out that I asked about UFOs, and I never ever said that. What I said was there were these lights that were over Phoenix and traveling very slow. And you know, they're not investigating. We should look into it. Now, I would think, you know, being the city, that at least there would be some concern as to if okay if this was an airplane and it was you know in our airspace over populated area where it shouldn't be something's wrong here we have to look into it.
 
 [00:30:59] Art Bell:  
-I couldn't agree more. Now did they look into it? What did the air force base say? They said is is the article correct? They said we just don't know anything about it. We're not investigating or what?
+I couldn't agree more. Now did they look into it? What did the Air Force base say? They said is is the article correct? They said we just don't know anything about it. We're not investigating or what?
 
 [00:31:14] Frances Emma Barwood:  
 That's true. They issued a press release and said it wasn't anything we had anything to do with and we're not investigating. And you know every department that they called to find out the news media called to find out you know it was the same thing and including the city of Phoenix. But I didn't know that at the time, and I just couldn't understand it because I'm kind of inquisitive by nature.
@@ -416,7 +416,7 @@ Well, I don't understand it now. The Air Force had something called Project Blue
 Well, yeah. How do they know?
 
 [00:32:20] Art Bell:  
-Exactly. What does represent a threat to national security? I mean, I thought the whole idea of the air force was to control, maintain control of our airspace. Now maybe I'm missing something here, and what I may be missing is that this craft or this whatever it was might have been ours.
+Exactly. What does represent a threat to national security? I mean, I thought the whole idea of the Air Force was to control, maintain control of our airspace. Now maybe I'm missing something here, and what I may be missing is that this craft or this whatever it was might have been ours.
 
 [00:32:45] Frances Emma Barwood:  
 It could have been. From all that, when the article appeared in the paper a week ago Saturday, I wasn't even up yet when I started getting phone calls, and people started calling me from all over the state, to the north, all the way from Prescott and Prescott Valley, and to the west and to the east, and it went from Kingman to Mesa, all the way down to Gila Bend.
@@ -931,7 +931,7 @@ Nor were they flares slowly descending.
 Absolutely not. And where I've seen in the sky moving airplanes, things of that sort, where they change position in a matter of seconds, this just appeared to be five stationary lights, moving either upward, downward, sideways, not changing relative position, and that was exactly my first thought. Was was that
 
 [01:07:46] Art Bell:  
-Okay? Well, this is a major sighting. Does it bother you that the mayor of your city, and the air force base adjacent to where you live, don't seem to be interested?
+Okay? Well, this is a major sighting. Does it bother you that the mayor of your city, and the Air Force base adjacent to where you live, don't seem to be interested?
 
 [01:07:56] Caller 4 (Kurt):  
 Well, my feeling on the whole thing was astonishment because I really did not hear any hubbub about it the next day. My work, my colleagues at work, had not heard about it, and then I brought it to their attention after I heard your conversation with Mr. Davenport, and no one at work had heard about this. And then all of a sudden, and I recently wrote my father a letter, and I told him. I said, "It really bugs me that I just did not drive directly towards those lights to find out what the hell they were, because I was actually too far south of the lights. They were not immediately above me."
@@ -1128,7 +1128,7 @@ Yeah, it's just like it.
 Well, do you think it is reasonable that people ask questions about what's above your city?
 
 [01:15:16] Caller 7 (John):  
-Yeah. Well, I mean, the the thing the thing about it is, is I just can't believe that the media and the air force and everybody is in total denial about it.
+Yeah. Well, I mean, the the thing the thing about it is, is I just can't believe that the media and the Air Force and everybody is in total denial about it.
 
 [01:15:26] Art Bell:  
 Exactly.
@@ -3100,7 +3100,7 @@ Mm-hmm. Oh yeah, it's been on.
 Why is this so much of a supposed denial, we'll say?
 
 [03:09:20] Art Bell:  
-I'm not sure it's exactly a denial because they can't deny what's captured on film. What they're saying is, the city is saying we don't have the facilities to investigate that. We don't investigate that kind of thing. We can't do it. They're saying the air force ought to do it. The air force is saying we don't investigate that kind of thing. And I'm sitting here thinking, well, if the city fathers of a city that size don't care that something that big is hovering over them, that nobody knows what it is, then what good are they? And if the air force, who is supposed to be protecting our skies and our national security, isn't concerned about something that big hovering over major U.S. cities airspace, then what? Then what good are they?
+I'm not sure it's exactly a denial because they can't deny what's captured on film. What they're saying is, the city is saying we don't have the facilities to investigate that. We don't investigate that kind of thing. We can't do it. They're saying the air force ought to do it. The Air Force is saying we don't investigate that kind of thing. And I'm sitting here thinking, well, if the city fathers of a city that size don't care that something that big is hovering over them, that nobody knows what it is, then what good are they? And if the Air Force, who is supposed to be protecting our skies and our national security, isn't concerned about something that big hovering over major U.S. cities airspace, then what? Then what good are they?
 
 [03:10:06] Caller 30 (Morris):  
 Well, that depends on what you consider national. Oh, I'm sorry. By the way, I'm calling from Seattle.

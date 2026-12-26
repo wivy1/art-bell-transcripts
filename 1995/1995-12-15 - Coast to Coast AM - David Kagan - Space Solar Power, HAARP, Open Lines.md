@@ -827,7 +827,7 @@ And there is no comparison between ground-based. Would
 We see anything if if if you were near this beam or observing it? Would you actually see anything, or would it be to the eye invisible?
 
 [01:08:27] David Kagan:  
-I'm glad you asked that question, Mr. Bell, because as I mentioned earlier in the show, the solar power satellite microwave beam is basically just radar only. It's souped up Far more intense than normal radar. Now, I've had the exceptional experience of being at Luke Air Force Base, which is located just about 20 miles from here in Tucson, Arizona, and Luke maintains an array of ground-based radar units. Of course, this is a major air force base.
+I'm glad you asked that question, Mr. Bell, because as I mentioned earlier in the show, the solar power satellite microwave beam is basically just radar only. It's souped up Far more intense than normal radar. Now, I've had the exceptional experience of being at Luke Air Force Base, which is located just about 20 miles from here in Tucson, Arizona, and Luke maintains an array of ground-based radar units. Of course, this is a major Air Force base.
 
 [01:08:58] Art Bell:  
 Sure.
@@ -980,7 +980,7 @@ That's correct.
 What is Doom Watch about?
 
 [01:18:19] David Kagan:  
-Doom Watch very basically recounts a five-day crisis that begins when a top-secret government experiment conducted at a restricted air force base-in this case, it's Edwards near Boron, California-it goes awry. Now, let's just talk very briefly about what this experiment is that goes awry.
+Doom Watch very basically recounts a five-day crisis that begins when a top-secret government experiment conducted at a restricted Air Force base-in this case, it's Edwards near Boron, California-it goes awry. Now, let's just talk very briefly about what this experiment is that goes awry.
 
 [01:18:43] Art Bell:  
 All right.

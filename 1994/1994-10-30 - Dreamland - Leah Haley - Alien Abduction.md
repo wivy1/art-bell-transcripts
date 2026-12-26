@@ -20,13 +20,13 @@ Not at that point in time. I knew what the area looked like. It was a deserted a
 How about foliage, trees? Was it tropical, sub-tropical?
 
 [00:03:06] Leah Haley:  
-No, no, it wasn't. It looked like the area around Gulf Breeze, Florida. And I've since - we don't have enough time to go into everything - but I've since had some clues that the crash did occur in the Gulf - you know, near the Gulf Breeze area. And I have since gone down there investigating, and the area did look consistent with what I had remembered about the crash site. There's an air force base down there, Eglin Air Force Base.
+No, no, it wasn't. It looked like the area around Gulf Breeze, Florida. And I've since - we don't have enough time to go into everything - but I've since had some clues that the crash did occur in the Gulf - you know, near the Gulf Breeze area. And I have since gone down there investigating, and the area did look consistent with what I had remembered about the crash site. There's an Air Force base down there, Eglin Air Force Base.
 
 [00:03:39] Art Bell:  
 That's right.
 
 [00:03:40] Leah Haley:  
-Just east of Gulf Breeze. And I and Donald Ware and Bob Reed, who are retired military people, we walked on that air force base, on the southern end of it, 13 miles from Navar Beach to Ft. Walton Beach. And that area did look consistent with the crash site. As we walked on that stretch of beach, we saw a strange piece of equipment that I have taken a photograph of, and I do have that photograph. And we since found out that that device is an electromagnetic pulse beam weapon.
+Just east of Gulf Breeze. And I and Donald Ware and Bob Reed, who are retired military people, we walked on that Air Force base, on the southern end of it, 13 miles from Navar Beach to Ft. Walton Beach. And that area did look consistent with the crash site. As we walked on that stretch of beach, we saw a strange piece of equipment that I have taken a photograph of, and I do have that photograph. And we since found out that that device is an electromagnetic pulse beam weapon.
 
 [00:04:17] Art Bell:  
 Uh. Leah, is there any chance that I could get a copy of that photograph?

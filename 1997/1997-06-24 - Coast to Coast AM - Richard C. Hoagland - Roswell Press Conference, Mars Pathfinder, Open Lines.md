@@ -1103,7 +1103,7 @@ Yes, Art. What I can't understand is why in the heck don't they just produce the
 So it's well. The way I recall it, when Representative Schiff requested the records from 1947, they were all lost or destroyed.
 
 [01:38:48] Caller 16 (Eric):  
-Okay, so if that's the case, then I mean, aren't these guys claiming that they actually have those records and they've reviewed them and decided that there's nothing there? I mean, Colonel Richard Weaver, the guy that did the first report, claims that that he's he had permission from the secretary of the air force to go and read all the documents. You know, he had basically open permission to go and read anything he could get his hands on.
+Okay, so if that's the case, then I mean, aren't these guys claiming that they actually have those records and they've reviewed them and decided that there's nothing there? I mean, Colonel Richard Weaver, the guy that did the first report, claims that that he's he had permission from the secretary of the Air Force to go and read all the documents. You know, he had basically open permission to go and read anything he could get his hands on.
 
 [01:39:09] Art Bell:  
 Yes, sir. But I repeat, most of the documents that were relevant to 1947 are missing.

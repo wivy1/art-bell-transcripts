@@ -529,7 +529,7 @@ Wait a minute, now it's America.
 Oh, yeah, and we live in a funny America.
 
 [00:57:25] Art Bell:  
-And so they took you to an air force base,
+And so they took you to an Air Force base,
 
 [00:57:28] Caller 3 (Woody):  
 Which I am to believe, that was Air Force Andrews Base.
@@ -1165,7 +1165,7 @@ Hello.
 Yes. Do you have anything to do with abducting people?
 
 [01:36:14] Caller 11:  
-I was involved in the past when I was in the air force.
+I was involved in the past when I was in the Air Force.
 
 [01:36:19] Art Bell:  
 Oh my.
@@ -1177,7 +1177,7 @@ Yeah,
 And in what way?
 
 [01:36:24] Caller 11:  
-Well, it's I joined the air. Fortunately, I have a little protection, but I'll just say to make it as brief as possible. I'm calling from a Sedona, Arizona. I joined the air force in 1980, and in '87, you know, long story. I was given special clearance, and basically, I was being recruited to work with a certain type of aliens that we're working with the Air Force and U.S. Army, mainly because I was had abduction, or you won't say abduction, but contact experience with a different race from the ones that we're working with the.
+Well, it's I joined the air. Fortunately, I have a little protection, but I'll just say to make it as brief as possible. I'm calling from a Sedona, Arizona. I joined the Air Force in 1980, and in '87, you know, long story. I was given special clearance, and basically, I was being recruited to work with a certain type of aliens that we're working with the Air Force and U.S. Army, mainly because I was had abduction, or you won't say abduction, but contact experience with a different race from the ones that we're working with the.
 
 [01:37:00] Art Bell:  
 Now, did you tell the Air Force that?
@@ -1216,7 +1216,7 @@ They came to you and said what?
 Well, basically, I was given clearance to two files, and I was interviewing people with sightings and things. But basically, I was being pulled in and to work with the beings that they were working with, and who they are, I don't know. But they were they're taller than your basic gray. They're generally about five to six feet. I mean, they look like your basic, you know, what we call gray, but they're taller than the smaller ones. But they're completely different from. I would like to believe that they were being they were on a benevolent mission, and trying to help us, but you know, I certainly learned through you know the basic genetic experiments they were doing with crossbreeding and mutilations and things like that that they weren't up to no good, and there was something else going on. And oh my! And I left. I quickly left. I left in 1992, and it was a pretty bad.
 
 [01:38:38] Art Bell:  
-And you left the air force. And did they tell you anything when you left? Keep your mouth shut, or else that kind of deal?
+And you left the Air Force. And did they tell you anything when you left? Keep your mouth shut, or else that kind of deal?
 
 [01:38:45] Caller 11:  
 Yes, they did.
@@ -1312,16 +1312,16 @@ Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 This is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
 
 [01:48:27] Art Bell:  
-Well, we've really opened up a can of aliens. Is the night we're doing those of you who believe you have been abducted by aliens. I set aside one line. It was so busy, all the other lines were abductees. So I said to myself, self, maybe we ought to turn it around and let the abductees call on all the other lines, and let the abductors call on the single line area code 702-727-1295, and that is what we're doing. We had an alien on here a little while ago who claimed to be talking through somebody named David, a human named David, in California, and Chris writes David, the unwitting host to the abductor in California, is going to have a rude surprise when he gets his long distance phone bill. Ought to be fun trying to dispute that one, huh? In the meantime, I've got a man on the line who, when he was in the air force, was recruited to help abduct people. Are you still there, sir?
+Well, we've really opened up a can of aliens. Is the night we're doing those of you who believe you have been abducted by aliens. I set aside one line. It was so busy, all the other lines were abductees. So I said to myself, self, maybe we ought to turn it around and let the abductees call on all the other lines, and let the abductors call on the single line area code 702-727-1295, and that is what we're doing. We had an alien on here a little while ago who claimed to be talking through somebody named David, a human named David, in California, and Chris writes David, the unwitting host to the abductor in California, is going to have a rude surprise when he gets his long distance phone bill. Ought to be fun trying to dispute that one, huh? In the meantime, I've got a man on the line who, when he was in the Air Force, was recruited to help abduct people. Are you still there, sir?
 
 [01:50:00] Caller 11:  
 Yes, I am, Mister Bell.
 
 [01:50:01] Art Bell:  
-All right. So you were in the air force, and they, after years, came to you because you had been abducted earlier in your life.
+All right. So you were in the Air Force, and they, after years, came to you because you had been abducted earlier in your life.
 
 [01:50:08] Caller 11:  
-Well, I believe they knew this when I first entered the air force,
+Well, I believe they knew this when I first entered the Air Force,
 
 [01:50:12] Art Bell:  
 And they told you were to assist in the abduction of people, or what?

@@ -1751,7 +1751,7 @@ Well, but I guess you've got to ask yourself whether you'd really be where you a
 I doubt that. I realize that it was a it was my it was like going to the army for some guys. I grew up there. Some people grew up in the army. Yeah. But it was certainly an education. There's a lot to be learned in prison. If a kid or a man or whatever, should need that rehabilitation. There is industrial attitudes a person can take. There's educational there's education available there.
 
 [02:35:30] Art Bell:  
-I that's right. And for some, it was military. I went in the air force, and I remember being down at Lackland Air Force Base in basic training with a first sergeant screaming and yelling in my face. And I remember lying in the bunk in those early days of basic training, saying to myself, "Oh my God, what have I done to myself? Have I lost my mind? I need I got to get out of here." And you grow up quick. You grow up quick.
+I that's right. And for some, it was military. I went in the Air Force, and I remember being down at Lackland Air Force Base in basic training with a first sergeant screaming and yelling in my face. And I remember lying in the bunk in those early days of basic training, saying to myself, "Oh my God, what have I done to myself? Have I lost my mind? I need I got to get out of here." And you grow up quick. You grow up quick.
 
 [02:35:56] Merle Haggard:  
 There's a period from you change from

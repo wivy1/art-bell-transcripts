@@ -1573,7 +1573,7 @@ Not that one specifically, but I've heard similar things. A UFO made an appearan
 Eighty thousand.
 
 [02:06:59] Kevin Randle:  
-80,000 people saw this thing, and so the air force, the air force, and the government would have us believe that UFO sightings are very rare and very few people see them. And the less education you have, the less sophistication you have, the more likely you are to see flying saucers. And the evidence just doesn't bear that out.
+80,000 people saw this thing, and so the Air Force, the Air Force, and the government would have us believe that UFO sightings are very rare and very few people see them. And the less education you have, the less sophistication you have, the more likely you are to see flying saucers. And the evidence just doesn't bear that out.
 
 [02:07:17] Art Bell:  
 Very interesting. You would not imagine, no matter what these things are, that it would relate in any way at all to educational level, except perhaps as the likelihood of reporting it might.

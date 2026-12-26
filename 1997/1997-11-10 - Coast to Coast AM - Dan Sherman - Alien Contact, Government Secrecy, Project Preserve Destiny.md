@@ -89,10 +89,10 @@ Exactly, when I first enlisted. Okay. A lot of people have asked me since the st
 Well, I remember the recruiters. Now the recruiters would, of course, give you a battery of tests and determine that you were qualified to go into the service, and then would give you a battery of tests to determine what you would best be suited for.
 
 [00:10:09] Dan Sherman:  
-Well, actually, my test scores I qualified for every job the Air Force had at the time, and so I was going into another career field, and I really can't remember what that career field was at the time. But I just wanted to go in the military. I didn't care, you know, actually specifically in the Air Force because earlier on in my childhood I knew an SR-71 was really familiar with, and he very much was very encouraging to go into the military or go into the air force. So anyway, ever since I was a child, I wanted to go in the air force. So the paperwork got kind of messed up, and I did actually go into the security police career field. But then there were some influencing factors throughout my security police stay that led me to the electronic intelligence career field, and then it just kind of progressed from there.
+Well, actually, my test scores I qualified for every job the Air Force had at the time, and so I was going into another career field, and I really can't remember what that career field was at the time. But I just wanted to go in the military. I didn't care, you know, actually specifically in the Air Force because earlier on in my childhood I knew an SR-71 was really familiar with, and he very much was very encouraging to go into the military or go into the Air Force. So anyway, ever since I was a child, I wanted to go in the Air Force. So the paperwork got kind of messed up, and I did actually go into the security police career field. But then there were some influencing factors throughout my security police stay that led me to the electronic intelligence career field, and then it just kind of progressed from there.
 
 [00:10:59] Art Bell:  
-Well, that is exactly how it happens. Then when I went in to the air force specifically wanted to go into the air force, had a deep electronics background, and qualified in every way except for little test, they would give you regarding color blindness. I've got a slight bit of color blindness, and that ruled me out for electronics. So I ended up being a medic in the Air Force. So I'm well familiar with how it kind of gets screwed up at the beginning. There, thank you very much.
+Well, that is exactly how it happens. Then when I went in to the Air Force specifically wanted to go into the Air Force, had a deep electronics background, and qualified in every way except for little test, they would give you regarding color blindness. I've got a slight bit of color blindness, and that ruled me out for electronics. So I ended up being a medic in the Air Force. So I'm well familiar with how it kind of gets screwed up at the beginning. There, thank you very much.
 
 [00:11:29] Dan Sherman:  
 Yes, it does.
@@ -242,7 +242,7 @@ Please.
 As it was explained to me, there many thousands of people who were genetically managed for this particular procedure. It's just that only a certain number of those people, obviously, went into the military, and I was just happen to be one of them.
 
 [00:22:01] Art Bell:  
-So, in other words, you had been genetically managed at some point in your life prior to going into the air force. Is that correct?
+So, in other words, you had been genetically managed at some point in your life prior to going into the Air Force. Is that correct?
 
 [00:22:09] Dan Sherman:  
 Oh yeah, actually, let me finish that. I guess the genetic experimentation began in 1960. My mother had been, or that's what he said anyway. He said my mother was abducted in I can't remember the initial abduction. I think it was 61, something like that, and then when the actual genetic manipulation or genetic management phase started in 1963, they actually took my mother again and while I was in the womb, genetically managed my DNA.

@@ -1766,13 +1766,13 @@ The thing, I would do that, but one, one I know he'd clam up, and two, he's been
 I see.
 
 [01:55:56] Caller 19 (Joe):  
-But see, when I talk to him, he's totally clear. He's totally clear. It's almost as if he uses that they told him he was crazy as an excuse to you know do whatever he wants to do or say whatever he wants to say. But when I, the thing is, is I was taken away from my father, my mother, at birth, they didn't know who my father was for sure, and I was adopted by a colonel in the air force. And I, this is a true story. This now it's going to sound far fetched because it's so. Since I started listening to your show, I've been trying to get through to you. I was adopted out of Roswell, New Mexico. Mm-hmm. Is that strange or what?
+But see, when I talk to him, he's totally clear. He's totally clear. It's almost as if he uses that they told him he was crazy as an excuse to you know do whatever he wants to do or say whatever he wants to say. But when I, the thing is, is I was taken away from my father, my mother, at birth, they didn't know who my father was for sure, and I was adopted by a colonel in the Air Force. And I, this is a true story. This now it's going to sound far fetched because it's so. Since I started listening to your show, I've been trying to get through to you. I was adopted out of Roswell, New Mexico. Mm-hmm. Is that strange or what?
 
 [01:56:39] Art Bell:  
 Well, there's lots of normal. You got to remember, there's lots of normal citizens in Roswell.
 
 [01:56:46] Caller 19 (Joe):  
-Oh no! This is why I'm coming to believe. I didn't know that. I thought it was just an air force base because I was adopted on an air force base, and I never even knew that that was actually like a city or anything. And then I heard your term. Somebody Philadelphia Experiment. Have you heard that before?
+Oh no! This is why I'm coming to believe. I didn't know that. I thought it was just an Air Force base because I was adopted on an Air Force base, and I never even knew that that was actually like a city or anything. And then I heard your term. Somebody Philadelphia Experiment. Have you heard that before?
 
 [01:57:04] Art Bell:  
 No. Okay. That probably didn't come from my show. I appreciate the call, but I'm not exactly sure where you're coming from, other than Roswell. Interesting, though. And I have wondered many times: those people that we call crazy, or that we convince institutionally that they are crazy, how many really are? And how many perhaps are not so crazy, just conveniently labeled that way? International line.
