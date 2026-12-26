@@ -92,7 +92,7 @@ But I don't think he has any alternative realistically because once you fire tha
 Well, it's perhaps some people would say it will be consistent with what the rest of his foreign policy has been to this point, what do you hear about before we get your book? I'm very curious. What do you hear about North Korea? What's the inside word?
 
 [00:07:41] David Aikman:  
-Well, it's very very worrying here in Washington within the administration. I think if you listen to what Defense Secretary Perry says, actually this applies to a number of foreign policy issues. You get through reading between the lines a much more realistic notion of what's up and what's down than listening to other administration spokesmen. Starting, of course, with the fellow at the top, and he says in effect that it is extremely critical. As you know, the United Nations has to decide whether or not it's going to call for sanctions.
+Well, it's very, very worrying here in Washington within the administration. I think if you listen to what Defense Secretary Perry says, actually this applies to a number of foreign policy issues. You get through reading between the lines a much more realistic notion of what's up and what's down than listening to other administration spokesmen. Starting, of course, with the fellow at the top, and he says in effect that it is extremely critical. As you know, the United Nations has to decide whether or not it's going to call for sanctions.
 
 [00:08:19] Art Bell:  
 Yes.

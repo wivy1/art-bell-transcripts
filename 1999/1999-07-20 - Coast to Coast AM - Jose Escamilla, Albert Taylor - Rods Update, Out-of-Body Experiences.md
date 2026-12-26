@@ -223,7 +223,7 @@ It has an observation point that we don't have here. I mean, the closest thing w
 Could Mars be terraformed?
 
 [00:37:36] Albert Taylor:  
-With the technology that we have today, I would say no, but yes, with future technologies, capabilities, I would say yes. But see, to terraform Mars probably would take a lot of generations and maybe even thousands of years. Presently, we've got to change the atmosphere. We've got to get chemicals into the atmosphere that are not going to release certain gases. They're going to reflect it back in, and eventually start develop- The atmosphere is very very thin right now, and it would have to double or even triple.
+With the technology that we have today, I would say no, but yes, with future technologies, capabilities, I would say yes. But see, to terraform Mars probably would take a lot of generations and maybe even thousands of years. Presently, we've got to change the atmosphere. We've got to get chemicals into the atmosphere that are not going to release certain gases. They're going to reflect it back in, and eventually start develop- The atmosphere is very, very thin right now, and it would have to double or even triple.
 
 [00:38:11] Art Bell:  
 But there is an indication that at one time Mars had great amounts of surface water and atmosphere.
@@ -637,7 +637,7 @@ Mm-hmm.
 And I reject it every time I've ever had it. But if you're able to master and get past that, then you can travel outside your body. And the question is, how do you do that, Albert?
 
 [01:11:07] Albert Taylor:  
-Well, there's after having done. I've written like five different techniques or so in my book, but the one- there's two that I really think are very very important, and the one that is easy for people who have trouble quieting the mind.
+Well, there's after having done. I've written like five different techniques or so in my book, but the one- there's two that I really think are very, very important, and the one that is easy for people who have trouble quieting the mind.
 
 [01:11:23] Art Bell:  
 Yes.
@@ -655,7 +655,7 @@ Until you start getting tired or sleepy, then go back to bed. Drink water. Do no
 Right.
 
 [01:12:21] Albert Taylor:  
-Go back to bed and then lay perfectly still and in a very very comfortable position. Don't prop your head up very high, that type of thing. And what I like to do is say if you're laying flat on your back, a lot of people have very- a lot of discomfort with that. Put something under your knees to prop up your knees a little bit.
+Go back to bed and then lay perfectly still and in a very, very comfortable position. Don't prop your head up very high, that type of thing. And what I like to do is say if you're laying flat on your back, a lot of people have very- a lot of discomfort with that. Put something under your knees to prop up your knees a little bit.
 
 [01:12:40] Art Bell:  
 Mm-hmm.
@@ -1933,7 +1933,7 @@ Right. Right.
 So what- that's a good question. Yeah. So, what do you say to those people?
 
 [02:19:01] Albert Taylor:  
-Well, pain is a very dominant force when we feel it, but- and this is- you've probably seen this many, many times on different shows and read about this. Something interesting about some particular yogis, and even if you've seen some practices in India where they do body piercing and hang things from the nipples and all kinds of things that would make us cringe over here, but they have trained their minds to ignore the pain and are very very successful at it. I'm not saying that everybody who has an abnormality going on in their physical body can do this, but you know what? It's a great start because I do believe that the mind, the consciousness, soul consciousness dictates to the physical body when it's well trained and not the other way around. So practicing to control your thoughts and your body and in simple experiments like the heart rate. Practice on slowing that down, things like that. The further you train your body, your mind, the more you're going to be able to ignore your five senses and what they're telling you. And I do believe that it still is possible to escape that.
+Well, pain is a very dominant force when we feel it, but- and this is- you've probably seen this many, many times on different shows and read about this. Something interesting about some particular yogis, and even if you've seen some practices in India where they do body piercing and hang things from the nipples and all kinds of things that would make us cringe over here, but they have trained their minds to ignore the pain and are very, very successful at it. I'm not saying that everybody who has an abnormality going on in their physical body can do this, but you know what? It's a great start because I do believe that the mind, the consciousness, soul consciousness dictates to the physical body when it's well trained and not the other way around. So practicing to control your thoughts and your body and in simple experiments like the heart rate. Practice on slowing that down, things like that. The further you train your body, your mind, the more you're going to be able to ignore your five senses and what they're telling you. And I do believe that it still is possible to escape that.
 
 [02:20:10] Art Bell:  
 So in other words, intractable pain is not an intractable problem.

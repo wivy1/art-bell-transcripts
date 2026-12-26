@@ -2576,7 +2576,7 @@ If this agency is not going to take this technology and ask the hard, interestin
 Well, you know what I think I'd do if I were them, Richard. I would go look at all the Scooby Doo's and the close-up stuff without risk first. And after I had examined just about everything I could lay my hands on nearby at low risk, then yes, I would. I would say let's venture out. And if we lose it, we lose it. But let's give it a try.
 
 [03:07:55] Richard C. Hoagland:  
-Well, but wait a minute. Golombek says they've accomplished the mission objectives. That means that you know there's a certain protocol, a certain bureaucratic kind of thing you do in Washington, and they set the bar very very low on this mission. I mean hell, one week and one rock, all right?
+Well, but wait a minute. Golombek says they've accomplished the mission objectives. That means that you know there's a certain protocol, a certain bureaucratic kind of thing you do in Washington, and they set the bar very, very low on this mission. I mean hell, one week and one rock, all right?
 
 [03:08:13] Art Bell:  
 Yeah.

@@ -1989,7 +1989,7 @@ Well, at best. At best. According to everything I've read about the Bible, and i
 Yes.
 
 [02:28:26] Caller 22 (Kiwi):  
-I just find it very very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved.
+I just find it very, very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved.
 
 [02:28:44] Art Bell:  
 All right. Let's let look. Let's have some fun with this. Let's say you were God.

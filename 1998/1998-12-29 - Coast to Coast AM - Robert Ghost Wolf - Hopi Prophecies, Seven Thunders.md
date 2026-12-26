@@ -2055,7 +2055,7 @@ Enjoying your show on KAGO here at 1150.
 Thank you.
 
 [02:58:29] Caller 23 (Mario):  
-And Mister Ghost Wolf, it certainly is a pleasure to hear you speak. Certainly, you've spoken some very very serious biblical truths here tonight. I just happened to be listening, and as I did, as a matter of fact, this week I'm going through. The Holy Spirit is guiding me through the Book of Revelation, and I kind of stopped short of my study today at chapter 9. And when I had turned the page this evening, chapter 10, verse 4 clearly defines the seven thunders. And you said two very interesting things early on in the show. Number one was that this is the time when times should be no longer. Is that correct?
+And Mister Ghost Wolf, it certainly is a pleasure to hear you speak. Certainly, you've spoken some very, very serious biblical truths here tonight. I just happened to be listening, and as I did, as a matter of fact, this week I'm going through. The Holy Spirit is guiding me through the Book of Revelation, and I kind of stopped short of my study today at chapter 9. And when I had turned the page this evening, chapter 10, verse 4 clearly defines the seven thunders. And you said two very interesting things early on in the show. Number one was that this is the time when times should be no longer. Is that correct?
 
 [02:59:13] Robert Ghost Wolf:  
 Yes.

@@ -905,7 +905,7 @@ Ah, so you left from a military base and you arrived into another
 Military base.
 
 [01:09:40] Art Bell:  
-Uh-huh. Very interesting. Very very interesting. How long have you been here, and how long do you expect to remain?
+Uh-huh. Very interesting. Very, very interesting. How long have you been here, and how long do you expect to remain?
 
 [01:09:48] Caller 9 (Ed):  
 I have been here since 1995.

@@ -41,13 +41,13 @@ I was surprised. I also was. I also had a great deal of skepticism, and I still 
 All right. Let's try it from this point of view. If you had been the lead scientist, team leader, who was looking into all of this with the evidence they had, would you have gone public at that time?
 
 [00:08:13] Harold Levison:  
-I think so. I think so. They were very clever in what they did, and they were also very very careful. They wrote a paper, and they submitted it to one of the leading scientific publications in the world, Science magazine. They had it refereed by their peers. They got comments back, and it wasn't until the paper was actually accepted for publication that they held the news conference. I think that's sort of rare in science. When a big news breaks, the people that usually hear about it first are the media.
+I think so. I think so. They were very clever in what they did, and they were also very, very careful. They wrote a paper, and they submitted it to one of the leading scientific publications in the world, Science magazine. They had it refereed by their peers. They got comments back, and it wasn't until the paper was actually accepted for publication that they held the news conference. I think that's sort of rare in science. When a big news breaks, the people that usually hear about it first are the media.
 
 [00:08:46] Art Bell:  
 Sure.
 
 [00:08:46] Harold Levison:  
-In this case, they were very very careful and didn't tell the media until after they had the paper accepted for publication.
+In this case, they were very, very careful and didn't tell the media until after they had the paper accepted for publication.
 
 [00:08:54] Art Bell:  
 So they had peer review.
@@ -580,7 +580,7 @@ Out there, it's automotive, computer science, petroleum storage, alternative oil
 Okay, so how do you personally then fit into this? What does your day-to-day work generally consist of?
 
 [00:49:18] Harold Levison:  
-My day-to-day work consists of sitting in front of a computer terminal and writing computer codes. Remember that the solar system, human beings have only been around for a very short period of time. History is thousands of years, but the solar system itself has been around for four and a half billion years. And in order to try to understand how the solar system formed, which is my primary interest, the way we do that is we run experiments on the computer. We actually write computer code that allows us to form planets or follow the evolution of planets over long periods of time, and then we can look at what comes out of the computer code and compare it to what we see and try to get an understanding for what the physical conditions were back at the time the solar system formed. At least that's one way of trying to figure out how the solar system formed, and that's really my expertise: is following the behavior of objects and the orbits of objects for very very long periods of time.
+My day-to-day work consists of sitting in front of a computer terminal and writing computer codes. Remember that the solar system, human beings have only been around for a very short period of time. History is thousands of years, but the solar system itself has been around for four and a half billion years. And in order to try to understand how the solar system formed, which is my primary interest, the way we do that is we run experiments on the computer. We actually write computer code that allows us to form planets or follow the evolution of planets over long periods of time, and then we can look at what comes out of the computer code and compare it to what we see and try to get an understanding for what the physical conditions were back at the time the solar system formed. At least that's one way of trying to figure out how the solar system formed, and that's really my expertise: is following the behavior of objects and the orbits of objects for very, very long periods of time.
 
 [00:50:21] Art Bell:  
 All right, this may interest you. It just cleared my fax machine for immediate release. It says a press release from Dr. Nadine Barlow. Do you know that name?

@@ -593,7 +593,7 @@ Right.
 And that's quite a ways away.
 
 [00:42:58] Art Bell:  
-Yep. You know, it's probably I know, but it's also a very very large radio station.
+Yep. You know, it's probably I know, but it's also a very, very large radio station.
 
 [00:43:05] Caller 6:  
 Uh huh. Anything in that catalog that could that would that you think would do a better job of pulling it in for me?

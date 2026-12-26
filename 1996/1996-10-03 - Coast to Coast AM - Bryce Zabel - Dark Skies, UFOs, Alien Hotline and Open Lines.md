@@ -4073,7 +4073,7 @@ You may say that.
 And the fractal nature of crop circles. Well, fine. Why not? Why not make it more plain? I mean, can't you guys lay out a little English in some of these fields?
 
 [03:14:29] Caller 51:  
-Well, the answers, Art, are there within the pyramids you you know in Giza, and it's very very distressful to us because many years now your government has not been notifying the public of these very important. And in fact, right now I'm receiving a message, and I must relay it to you.
+Well, the answers, Art, are there within the pyramids you you know in Giza, and it's very, very distressful to us because many years now your government has not been notifying the public of these very important. And in fact, right now I'm receiving a message, and I must relay it to you.
 
 [03:14:48] Art Bell:  
 Go right ahead.

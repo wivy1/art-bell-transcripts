@@ -230,7 +230,7 @@ That's correct.
 What effect will it have on the ionosphere, on the various levels of atmosphere, the weather? Lots of questions.
 
 [00:16:54] David Kagan:  
-We will go into this. I'll take it one point at a time. I'm very very glad you asked this question. The we will take it at one layer of the atmosphere at a time. Let's start with the ionosphere way up there. We're talking about the ionosphere extends as you know to well with over 10,000 miles above the Earth.
+We will go into this. I'll take it one point at a time. I'm very, very glad you asked this question. The we will take it at one layer of the atmosphere at a time. Let's start with the ionosphere way up there. We're talking about the ionosphere extends as you know to well with over 10,000 miles above the Earth.
 
 [00:17:14] Art Bell:  
 This is how radio stations bounce their signals at night. Yes. We bounce it off the ionosphere and back down to Earth, and that's how you can hear long distances at night.

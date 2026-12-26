@@ -1624,7 +1624,7 @@ Right,
 Looking at these dumb spackles, and I would snap myself out of it. But that was not during sleep. It wasn't paral. I wasn't paralyzed, but I began to feel the beginning of an altered state. What was I doing?
 
 [02:42:29] Albert Taylor:  
-Well, you know, basically, our when you begin to meditate and achieve an altered state, what you're doing is you're quieting the mind, and when you quiet the mind, it is helpful to focus in on one specific thing, and as you do, and that's what you were doing. You were looking at this possibly one or two bumps on the ceiling? I tell people that you can also do the same thing and have something manifest where you have an actual experience by focusing on maybe the number one or a triangle or a square or a circle, just something very very simple. Because when, like I said, when you quiet the mind, you do have these altered states or these experiences.
+Well, you know, basically, our when you begin to meditate and achieve an altered state, what you're doing is you're quieting the mind, and when you quiet the mind, it is helpful to focus in on one specific thing, and as you do, and that's what you were doing. You were looking at this possibly one or two bumps on the ceiling? I tell people that you can also do the same thing and have something manifest where you have an actual experience by focusing on maybe the number one or a triangle or a square or a circle, just something very, very simple. Because when, like I said, when you quiet the mind, you do have these altered states or these experiences.
 
 [02:43:05] Art Bell:  
 All right, first-time caller line, you're on the air with Al Taylor. Hi.

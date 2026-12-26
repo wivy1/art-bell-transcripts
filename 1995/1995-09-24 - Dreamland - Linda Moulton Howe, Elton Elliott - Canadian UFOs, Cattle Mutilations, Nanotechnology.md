@@ -587,7 +587,7 @@ The question, the question is, I think, I think it's, I think there are at least
 Yeah.
 
 [00:45:51] Elton Elliott:  
-Now this is this is this is this is very very important. We are the last generation that will be recognizably human.
+Now this is this is this is this is very, very important. We are the last generation that will be recognizably human.
 
 [00:45:59] Art Bell:  
 Oh my!

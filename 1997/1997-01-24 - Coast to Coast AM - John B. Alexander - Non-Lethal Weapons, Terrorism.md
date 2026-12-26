@@ -2285,7 +2285,7 @@ This is Will again in Monroe, Louisiana.
 Yes, Will.
 
 [03:19:18] Caller 25 (Will):  
-Interesting show tonight. Very very excellent. Just want to make a couple of quick comments about the doctor. First of all, he asked how they could be a cover up. I'm a real down to earth guy, Art. I have a military background, communications. Worked. I'm an engineering technician. Worked with lasers, all forms of different forms of electronics. What about the skunk works? That was a pretty good cover up.
+Interesting show tonight. Very, very excellent. Just want to make a couple of quick comments about the doctor. First of all, he asked how they could be a cover up. I'm a real down to earth guy, Art. I have a military background, communications. Worked. I'm an engineering technician. Worked with lasers, all forms of different forms of electronics. What about the skunk works? That was a pretty good cover up.
 
 [03:19:42] Art Bell:  
 Well,

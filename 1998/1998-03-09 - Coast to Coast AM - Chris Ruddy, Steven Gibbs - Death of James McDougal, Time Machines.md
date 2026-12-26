@@ -95,7 +95,7 @@ I have always said Chris, and I have always thought that if there was going to b
 Well, Jim did not like Hillary. In fact, in my last conversation, I interviewed him several times. I interviewed him just before he went to jail, and I think he was the most candid. And he clearly indicated to me that he was not happy with Hillary Clinton. So now here's the thing, Governor Tucker, from what I can see from the dealings that took place, was not dealing or working directly with the Clintons. What he knew about the Clintons, he knew through Jim McDougal. McDougal was sort of the nexus, was the conduit between Tucker, the Clintons, and others involved in this web of scandal. Take McDougal out, and everything Jim Guy Tucker says is just hearsay.
 
 [00:07:31] Art Bell:  
-Hearsay. I've got you. So this is a very very serious blow. The death of McDougal.
+Hearsay. I've got you. So this is a very, very serious blow. The death of McDougal.
 
 [00:07:38] Chris Ruddy:  
 Yeah, I mean, leave aside the issue, and there'll always be conspiracy theorists that'll question that death. It's sort of fortunate for the people that are being investigated here that this has taken place, especially that there's talk that this is coming to a head now after all of this time.

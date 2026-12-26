@@ -695,7 +695,7 @@ Well, he's a private contractor that, in some sense, seems to have gone maverick
 Well, that's out of control. Well,
 
 [01:07:31] Stanley V. McDaniel:  
-His web pages are very very disturbing, and so that partly supports my perception that possibly there's some kind of attempt to hang on to a set of contracts. Now we hope to possibly talk to Dr. Malin about this. I've made initiatives to JPL to see if we can actually get in there and talk to him and see if we can clear up some of these things and possibly get clarification as to why he's still got some of this misinformation on his web page. I don't know how that's going to go. That's only been within the last week that we've made that move. So I hope that happens, and if so, I'd be happy to report what transpires.
+His web pages are very, very disturbing, and so that partly supports my perception that possibly there's some kind of attempt to hang on to a set of contracts. Now we hope to possibly talk to Dr. Malin about this. I've made initiatives to JPL to see if we can actually get in there and talk to him and see if we can clear up some of these things and possibly get clarification as to why he's still got some of this misinformation on his web page. I don't know how that's going to go. That's only been within the last week that we've made that move. So I hope that happens, and if so, I'd be happy to report what transpires.
 
 [01:08:15] Art Bell:  
 I would very much like to have Dr. Malin on the program.
@@ -1580,7 +1580,7 @@ Right. Yeah. Uh huh. It's very fascinating.
 Well, I wonder how you would catch a sprite. I mean that's sort of the reverse of the Ben Franklin experiment. And if you caught a sprite, you might not like it.
 
 [02:14:23] Caller 10:  
-True. Very true. It's very very fascinating. You're going to be very surprised at this letter that I want to send you. It's I almost have proof and almost believe that I know how the pyramids were built. Built.
+True. Very true. It's very, very fascinating. You're going to be very surprised at this letter that I want to send you. It's I almost have proof and almost believe that I know how the pyramids were built. Built.
 
 [02:14:39] Art Bell:  
 Well, I'm not surprised that it's hard to surprise me anymore.

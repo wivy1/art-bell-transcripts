@@ -572,7 +572,7 @@ A lot of people in America for a long time really laughed hard about this, but i
 No.
 
 [00:56:00] Art Bell:  
-They are very very serious about it, and your attitude quickly changes from engaging people about this sort of thing up here, and then engaging them further south of the border, where so much of this has been going on. They get a very very serious tone to their voice and frown on their face, and they don't like to talk about it.
+They are very very serious about it, and your attitude quickly changes from engaging people about this sort of thing up here, and then engaging them further south of the border, where so much of this has been going on. They get a very, very serious tone to their voice and frown on their face, and they don't like to talk about it.
 
 [00:56:20] Sylvia Browne:  
 Right.

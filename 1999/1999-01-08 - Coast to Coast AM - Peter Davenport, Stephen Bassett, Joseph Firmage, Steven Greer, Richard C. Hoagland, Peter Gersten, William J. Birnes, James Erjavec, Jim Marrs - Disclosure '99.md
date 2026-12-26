@@ -771,7 +771,7 @@ One more time.
 [01:36:48] Steven Greer:  
 540-456-8302. And that's for people who are bona fide military witnesses to events or projects dealing with this.
 
-And I want to emphasize very very briefly here how important that is because the whole is greater than the sum of the parts. If you put Colonel Corso out there by himself, it really will only have a limited effect. If you put Gordon Cooper out by himself, it'll have only a certain effect. But if you put several dozen of these type of people together, and you put them on not only in a documentary, but you have a press conference with these people, and it is in Washington, and it has the right people there, and it's been done very very well, it will simply overwhelm the system.
+And I want to emphasize very, very briefly here how important that is because the whole is greater than the sum of the parts. If you put Colonel Corso out there by himself, it really will only have a limited effect. If you put Gordon Cooper out by himself, it'll have only a certain effect. But if you put several dozen of these type of people together, and you put them on not only in a documentary, but you have a press conference with these people, and it is in Washington, and it has the right people there, and it's been done very, very well, it will simply overwhelm the system.
 
 Now we know that this can happen. I mean, I've met with the media people who got Ronald Reagan his second term, who invented the Morning in America theme, and the people at the Rand think tank and others, and I have sat and looked at this, and we know that this can be done.
 

@@ -1502,7 +1502,7 @@ Okay. The mistakes that I made with my team were we were trying to study the tec
 Right.
 
 [01:42:11] Edward A. Dames:  
-And that was childish. It turned out very very childish. For instance, Colm Kelleher mentioned that there was an individual, one of their observers, who had generation three night vision devices.
+And that was childish. It turned out very, very childish. For instance, Colm Kelleher mentioned that there was an individual, one of their observers, who had generation three night vision devices.
 
 [01:42:27] Art Bell:  
 That's correct.

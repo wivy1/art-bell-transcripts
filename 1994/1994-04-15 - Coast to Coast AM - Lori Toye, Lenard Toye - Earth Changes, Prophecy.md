@@ -1654,7 +1654,7 @@ Because what you're saying is, what you're getting, what you're getting. Aren't 
 [01:41:50] Caller 17 (Dino):  
 I think that's a legitimate question. I mean, if someone sends me a letter in the mail telling me that I can make $1 million in a month, and I wish it to be good doesn't necessarily make that so. I'm going to be very skeptical about it. Yeah.
 
-I think when you're talking about the stakes that are as high as what you're talking about, I think it's very very important that you please consider the source and question it.
+I think when you're talking about the stakes that are as high as what you're talking about, I think it's very, very important that you please consider the source and question it.
 
 [01:42:21] Lori Toye:  
 And you know, I think you're bringing up something really good because I do question everything that is received.

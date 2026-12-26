@@ -416,7 +416,7 @@ Now, the interesting thing about that is that the one witness who was quoted fro
 Sure.
 
 [00:39:20] Peter Davenport:  
-And I've run into some very very interesting people who apparently occupy privileged positions with regard to information regarding events like this. And I have what appears to me to be a reliable source to say he has reported to me that yes, there was a military classified operation off the east coast of Florida Saturday night.
+And I've run into some very, very interesting people who apparently occupy privileged positions with regard to information regarding events like this. And I have what appears to me to be a reliable source to say he has reported to me that yes, there was a military classified operation off the east coast of Florida Saturday night.
 
 [00:39:43] Art Bell:  
 Yeah.

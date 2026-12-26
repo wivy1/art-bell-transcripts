@@ -1633,7 +1633,7 @@ Really.
 Really. And you can get some gorgeous pictures that way if you have a bright enough comet.
 
 [01:51:39] Art Bell:  
-Aha! Instead of and see, I went out and bought this camera attachment for my Meade, and I've been so disappointed in what I saw in the Meade that that's a very very good idea. So you say regular thirty-five. What speed film?
+Aha! Instead of and see, I went out and bought this camera attachment for my Meade, and I've been so disappointed in what I saw in the Meade that that's a very, very good idea. So you say regular thirty-five. What speed film?
 
 [01:51:53] Alan Hale:  
 Pretty fast. I've been using four hundred or a thousand.

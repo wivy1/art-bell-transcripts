@@ -2391,7 +2391,7 @@ The guy that was on top of the tower down in Texas had boxes of ammunition and r
 But in the time it takes to reload, you're not able to fire at who would at that time be the good guys, if you will.
 
 [02:06:14] Art Bell:  
-All right, gentlemen, I've got to break in because we have a time restraint. You both did very very well here, though. Thank you, and we'll do another one of those into the next hour. You're listening to Coast to Coast AM and the best in live overnight talk radio. I'm Art Bell. Stay right where you are.
+All right, gentlemen, I've got to break in because we have a time restraint. You both did very, very well here, though. Thank you, and we'll do another one of those into the next hour. You're listening to Coast to Coast AM and the best in live overnight talk radio. I'm Art Bell. Stay right where you are.
 
 Well, good morning. Welcome back to the best talk radio in the night time. And if you're in Eugene, Oregon, surprise, surprise, we're still on the air. KPNW will be carrying us now until 5 o'clock in the morning, from 11 o'clock at night till 5 o'clock in the morning. Thank you, and love to hear from some people up in the Eugene, Oregon area listening to KPNW.
 

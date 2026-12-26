@@ -608,7 +608,7 @@ But they don't seem to be related to the kind of things we're talking about here
 [01:10:26] Greg Long:  
 Well, they very well may be. You know, if when I got into the subject, I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet by two and a half feet in dimensions.
 
-And the United States remarkably is very very heavily faulted. The only area of the United States that is not filled with faults is the upper Midwest portion of the United States. The Appalachians and the Eastern Seaboard are heavily faulted, and I wouldn't be surprised if some of these things that are being observed in those areas are related to earthquakes.
+And the United States remarkably is very, very heavily faulted. The only area of the United States that is not filled with faults is the upper Midwest portion of the United States. The Appalachians and the Eastern Seaboard are heavily faulted, and I wouldn't be surprised if some of these things that are being observed in those areas are related to earthquakes.
 
 [01:11:01] Art Bell:  
 Well, and you know, keep in mind, of course, that much of the seismic activity in the last couple of hundred years, yeah, New Madrid, Charleston, yeah, there have been some major quake faults up in the New England area too, like you say, much of what we see or have seen in recent history has been on the West Coast, but there's been a lot of that kind of activity. There was recent activity in New England. There was recent activity in all of all places in South Dakota.

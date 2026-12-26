@@ -763,7 +763,7 @@ But not an altogether happy Mormon background.
 No, so I think he'd kind of rebut it a little bit.
 
 [00:56:53] Art Bell:  
-All right, well I I would be thank you. I'd be very very interested to pursue that. I'd love to have Orson Scott Card on, not so much for the angle on the Mormon Church, but for the books he has written. Particularly, Speaker for the Dead. God, what a book that was! Ooh, you ever get a chance to read Speaker for the Dead? Do it. West of the Rockies, you're on the air. Hi.
+All right, well I I would be thank you. I'd be very, very interested to pursue that. I'd love to have Orson Scott Card on, not so much for the angle on the Mormon Church, but for the books he has written. Particularly, Speaker for the Dead. God, what a book that was! Ooh, you ever get a chance to read Speaker for the Dead? Do it. West of the Rockies, you're on the air. Hi.
 
 [00:57:19] Caller 9 (Jason):  
 Hi, Art.

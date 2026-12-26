@@ -149,7 +149,7 @@ Now you heard Mel's original story.
 I did.
 
 [00:05:23] Art Bell:  
-Which was a very very dramatic story of the finding of the hole and the taking of the hole and all the rest of it.
+Which was a very, very dramatic story of the finding of the hole and the taking of the hole and all the rest of it.
 
 [00:05:29] Robert McCallum:  
 Right.

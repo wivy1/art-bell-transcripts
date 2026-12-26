@@ -1502,7 +1502,7 @@ I didn't look at it that that precisely. I just looked at it quickly.
 Yeah.
 
 [02:04:47] Caller 9:  
-And it seems very very visible. You know, I'm sure you could sit down and analyze it closer, but it's kind of sloppy. It's to that point.
+And it seems very, very visible. You know, I'm sure you could sit down and analyze it closer, but it's kind of sloppy. It's to that point.
 
 [02:05:01] Art Bell:  
 I see. I didn't see that. I can't see the sloppy part of it. Maybe you're right.

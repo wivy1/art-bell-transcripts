@@ -1008,7 +1008,7 @@ Now Linda was quite shocked, as a matter of fact, when this man, I believe, I do
 Right.
 
 [01:26:12] Michael Lindemann:  
-But I think we have to recognize that the material is viscerally very very agitating. I mean, it's difficult stuff. Even if the agency that is actually causing this is benign, we know so little. We are so new at this, barely out of the cradle on this one.
+But I think we have to recognize that the material is viscerally very, very agitating. I mean, it's difficult stuff. Even if the agency that is actually causing this is benign, we know so little. We are so new at this, barely out of the cradle on this one.
 
 [01:26:37] Art Bell:  
 But if you look at her book carefully and you read the documentation, I understand how he came to that conclusion. There are things that are very difficult for us. Sexual organs removed from animals. I don't need to go through the list. You know what it is, and a lot of it does seem, frankly, very disturbing. I mean, would friends do that?

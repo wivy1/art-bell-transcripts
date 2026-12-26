@@ -156,7 +156,7 @@ Well, the debunkers would have us say that just to be cautious and intellectuall
 Would you say that?
 
 [00:21:15] Larry Arnold:  
-No, we would not. Spontaneous human combustion, just to set up the premise and to define it for those who may not be able to think, just what this entails, is the process and ability whereby the human body will begin to smoke or burst into flame without coming in contact with an external identifiable source of ignition. And mainstream science, not surprisingly, as we've already alluded to, says that this is something that is simply impossible and doesn't even deserve to be thought about. On the other hand, if that's the case, then we've got a very very short program to deal with the next several minutes. You might have better call up Linda Moulton Howe and get her to talk about something.
+No, we would not. Spontaneous human combustion, just to set up the premise and to define it for those who may not be able to think, just what this entails, is the process and ability whereby the human body will begin to smoke or burst into flame without coming in contact with an external identifiable source of ignition. And mainstream science, not surprisingly, as we've already alluded to, says that this is something that is simply impossible and doesn't even deserve to be thought about. On the other hand, if that's the case, then we've got a very, very short program to deal with the next several minutes. You might have better call up Linda Moulton Howe and get her to talk about something.
 
 [00:21:49] Art Bell:  
 Yeah. Well, you know, one almost might dismiss it that way, except for one little thing: all the evidence.

@@ -3252,7 +3252,7 @@ That's right. That's how cats do their thing. It's not unusual, sir. Your cat do
 Well, I'm certainly glad to hear that. I do enjoy your show, and I love it when you tell us about your cat.
 
 [02:09:52] Art Bell:  
-All right, thank you. Now, I was, as some of you know, when I had my cat that I rescued from under my house, I was severely bitten, and I mean severely. My hand was just like a basketball. It was horrible. I had to go to the hospital. So that was more than a little love bite. Since then, though, Comet, who is my wild cat, just gives me little nibbles, not angry bites. Little nibbles occasionally. It's been a long time, actually. Comet is very very docile now, in many ways, and improving all the time. Boy, I could write a book about the taming of a wild animal. It really has been an experience. East of the Rockies, you're on the air. Hi.
+All right, thank you. Now, I was, as some of you know, when I had my cat that I rescued from under my house, I was severely bitten, and I mean severely. My hand was just like a basketball. It was horrible. I had to go to the hospital. So that was more than a little love bite. Since then, though, Comet, who is my wild cat, just gives me little nibbles, not angry bites. Little nibbles occasionally. It's been a long time, actually. Comet is very, very docile now, in many ways, and improving all the time. Boy, I could write a book about the taming of a wild animal. It really has been an experience. East of the Rockies, you're on the air. Hi.
 
 [02:10:41] Caller 48 (Dana):  
 Hi, Art. It's Dana.

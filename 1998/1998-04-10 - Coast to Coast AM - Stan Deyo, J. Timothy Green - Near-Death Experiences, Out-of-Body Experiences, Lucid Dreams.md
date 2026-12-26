@@ -635,7 +635,7 @@ If you are afraid of it, that's going to be the biggest barrier that you have to
 Right.
 
 [01:10:36] J. Timothy Green:  
-If you have had this sleep paralysis, you're very very close to having an out-of-body experience.
+If you have had this sleep paralysis, you're very, very close to having an out-of-body experience.
 
 [01:10:41] Art Bell:  
 I know

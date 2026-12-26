@@ -346,7 +346,7 @@ Add that to the scream from the alien and all that too. Took away from some of h
 All right. So 45 minutes passes, and you don't really, you're not really observing anything. You're in a state of shock.
 
 [00:20:51] Jonathan Reed:  
-Right. And at that point, I started to try to pull myself together, walking away from this scene, to focus on something else, anything else, and again, very very seriously sick and very weak, and at this point, I started to hear something else, like a sound that I had never heard before, almost a harmonic type of vibration sound. And it just barely lifted on the wind, but I first I thought, ah, maybe it's another hiker or a camper.
+Right. And at that point, I started to try to pull myself together, walking away from this scene, to focus on something else, anything else, and again, very, very seriously sick and very weak, and at this point, I started to hear something else, like a sound that I had never heard before, almost a harmonic type of vibration sound. And it just barely lifted on the wind, but I first I thought, ah, maybe it's another hiker or a camper.
 
 [00:21:36] Art Bell:  
 Right.
@@ -751,7 +751,7 @@ That's good because I was going to suggest I don't see how you could get that ki
 Right. The video that was taken the first night after I brought the creature home was actually taken where I duct taped the video camera to the side of a ladder because I did not have a tripod.
 
 [00:45:13] Art Bell:  
-Well, I'll tell you, your whatever else is going on, your story is solid. I've tried a couple times here my cute little way to trip you up, and it's not worked. So Gary was holding the camera for these very very close up photographs, and you can actually see what appears to be - is that the pupil of the eye in the lower-
+Well, I'll tell you, your whatever else is going on, your story is solid. I've tried a couple times here my cute little way to trip you up, and it's not worked. So Gary was holding the camera for these very, very close up photographs, and you can actually see what appears to be - is that the pupil of the eye in the lower-
 
 [00:45:33] Jonathan Reed:  
 Yes, it is.

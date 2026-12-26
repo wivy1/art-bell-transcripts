@@ -3024,7 +3024,7 @@ He was the only one who lived.
 Ah.
 
 [02:10:36] Caller 43:  
-And we raised him from very very little. But we have a cat named Demon.
+And we raised him from very, very little. But we have a cat named Demon.
 
 [02:10:44] Art Bell:  
 Demon.

@@ -624,7 +624,7 @@ All right, but I really, really, really love your fax service. I mean, I get boo
 It.
 
 [00:39:04] Art Bell:  
-All right, Charles. I want to thank you for being here, and we're going to all watch this very very carefully and see where it goes from here, and if it does go from here, we'll have you back on.
+All right, Charles. I want to thank you for being here, and we're going to all watch this very, very carefully and see where it goes from here, and if it does go from here, we'll have you back on.
 
 [00:39:16] Charles Watson:  
 Talk to you the next quake, Art.

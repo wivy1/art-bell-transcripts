@@ -72,7 +72,7 @@ No,
 Not a sound. I mean, what kind of A-12 Avenger? What is that?
 
 [00:09:38] John Lear:  
-We have some very very quiet airplanes, and like I say, I'm not saying what it was, just what I think it was.
+We have some very, very quiet airplanes, and like I say, I'm not saying what it was, just what I think it was.
 
 The A-12 Avenger is the airplane that was canceled. It was the Navy fighter bomber that was canceled. Oh, about a year ago, by the Pentagon because of cost overruns. It was being built by General Dynamics and McDonnell Douglas.
 

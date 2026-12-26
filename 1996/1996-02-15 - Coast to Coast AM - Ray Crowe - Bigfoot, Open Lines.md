@@ -288,7 +288,7 @@ Yes, I have a tremendous amount of reports come in, and they're scattered all ov
 This is one of you know. Being a skeptic, this is one of the reports I report them faithfully, but I always have a lot of doubts about them.
 
 [00:30:22] Art Bell:  
-All right. Well, I've got one for you, Ray. Stand by just a second. I want you to listen to this, Ray. Of somebody that I respect very very much, Linda Moulton Howe, who appears on my Sunday show, Dreamland, got what seems to be a very very credible tape of an alleged Bigfoot scream or yell, actually recorded in the forest, and it was quite a long story that I'm not going to burden you with, right now, Ray. But here is that sound. Now I'd be very much disinclined to run up and grab a hunk of hair of that thing.
+All right. Well, I've got one for you, Ray. Stand by just a second. I want you to listen to this, Ray. Of somebody that I respect very, very much, Linda Moulton Howe, who appears on my Sunday show, Dreamland, got what seems to be a very, very credible tape of an alleged Bigfoot scream or yell, actually recorded in the forest, and it was quite a long story that I'm not going to burden you with, right now, Ray. But here is that sound. Now I'd be very much disinclined to run up and grab a hunk of hair of that thing.
 
 [00:31:26] Ray Crowe:  
 You know, as a matter of fact, I know the fellow who took that tape originally.

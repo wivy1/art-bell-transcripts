@@ -708,7 +708,7 @@ That's good.
 Question for you. Now, I've heard references to Zecharia Sitchin, and he was actually the first time I'd ever read of the Cydonia region and the pyramids and other structures that are on Mars. I was wondering if you knew anything about, say, corresponding theories that Mr. Sitchin might have, along with Mr. Hoagland.
 
 [00:54:05] Art Bell:  
-Well, yes, you'd want to read a book called The Twelfth Planet, sir, by Zecharia Sitchin. Twelfth planet and a full a series of books. We'll have Zecharia Sitchin back on again. He is a very very interesting guest. East of the Rockies, you're on the air. Good morning,
+Well, yes, you'd want to read a book called The Twelfth Planet, sir, by Zecharia Sitchin. Twelfth planet and a full a series of books. We'll have Zecharia Sitchin back on again. He is a very, very interesting guest. East of the Rockies, you're on the air. Good morning,
 
 [00:54:26] Caller 16 (Phil):  
 Mr. Bell.

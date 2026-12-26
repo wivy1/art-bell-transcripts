@@ -76,7 +76,7 @@ So very, very, very linear world kind of a job.
 Sure, real world job, and in that regard, our lives, your life, and my life have so many parallels. It's striking in our early life, but then at some point, and I'm remembering vaguely this story. But you were in the middle of cutting some kind of big business deal, all right? And you were giving an address to a group of businessmen, and that's where it all began, huh?
 
 [00:03:54] Gordon-Michael Scallion:  
-It began at a meeting. I used to work very very hard for short periods of time, trying to put together packages for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
+It began at a meeting. I used to work very, very hard for short periods of time, trying to put together packages for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
 
 And in the process of a presentation, and the deal was a was well over $250,000 of sales, of which a very large percentage would have gone to me.
 
@@ -443,7 +443,7 @@ Sure, a gift. And so that continued, and you saw people, and you helped people, 
 This went through to '91, and then everything changed in 1991.
 
 [00:38:14] Art Bell:  
-Everything Everything changed in 1991. All right, we're very nearly at the top of the hour, and it's a it's we've just managed to cover the right amount of territory in this first hour. Very very necessary for people to hear this, so that they might understand what they are yet to hear. Gordon, a quick question: There are a lot of prophets in this country, or people who would be prophets, and yet you are easily the most highly regarded, the modern-day Edgar Cayce. Why? Why do you think that's true?
+Everything Everything changed in 1991. All right, we're very nearly at the top of the hour, and it's a it's we've just managed to cover the right amount of territory in this first hour. Very, very necessary for people to hear this, so that they might understand what they are yet to hear. Gordon, a quick question: There are a lot of prophets in this country, or people who would be prophets, and yet you are easily the most highly regarded, the modern-day Edgar Cayce. Why? Why do you think that's true?
 
 [00:38:56] Gordon-Michael Scallion:  
 I think that first of all, I believe that there are many highly qualified senses and intuitives out there, and business people in particular just naturally have high level of ESP and intuition. I think that because of the experience that I had, it was so traumatic in my life, and in what I saw, I think I was I I reached a place a point and place in my life where I was willing to risk and put it on the line. I've received literally hundreds if not thousands of letters from other futurists and geologists.

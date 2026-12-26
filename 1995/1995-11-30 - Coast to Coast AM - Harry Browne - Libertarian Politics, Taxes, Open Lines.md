@@ -2068,7 +2068,7 @@ But what I'm calling about the standard Bosnia problem, two two items. We hear a
 Yep.
 
 [03:01:31] Caller 24:  
-But we hear very very little about the troop strength creep, and I do not believe that twenty thousand.
+But we hear very, very little about the troop strength creep, and I do not believe that twenty thousand.
 
 [03:01:39] Art Bell:  
 Well, they

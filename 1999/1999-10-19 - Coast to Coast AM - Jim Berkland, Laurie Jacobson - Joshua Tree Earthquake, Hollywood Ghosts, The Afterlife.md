@@ -1164,7 +1164,7 @@ No.
 And off he went, vowing never to return. Well, you know what was that?
 
 [01:35:39] Art Bell:  
-I don't know. A lot of people don't know that there was really a basis to there was a very very scary movie called The Entity, and there really was a basis to that movie, a real life basis to that movie, wasn't there? And Doctor Taff knows participated in a lot of that, didn't he?
+I don't know. A lot of people don't know that there was really a basis to there was a very, very scary movie called The Entity, and there really was a basis to that movie, a real life basis to that movie, wasn't there? And Doctor Taff knows participated in a lot of that, didn't he?
 
 [01:36:02] Laurie Jacobson:  
 Yes, he was the main investigator on the Entity case. He's investigated thousands of cases, and we had some fascinating experiences.

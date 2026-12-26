@@ -320,7 +320,7 @@ But again, diligently for about 10 years before anything really took place.
 Still, in all though, here you are today, top of the heap, and so when I say, you ever wonder where it comes from? I mean, the talent, the inherent ability, the God's gift, whatever it is you call it. You ever wonder?
 
 [00:26:14] Gordon Lightfoot:  
-The parental. It really was the parental support, without a doubt. In my case, finding out that I was able to carry a tune when I was very very small, and it was all it took to get my mother motivated in that.
+The parental. It really was the parental support, without a doubt. In my case, finding out that I was able to carry a tune when I was very, very small, and it was all it took to get my mother motivated in that.
 
 [00:26:30] Art Bell:  
 But Gordon, there's a lot of people that can carry a tune.

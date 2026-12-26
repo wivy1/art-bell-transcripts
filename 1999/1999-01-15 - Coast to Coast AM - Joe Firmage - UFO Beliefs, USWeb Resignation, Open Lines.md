@@ -1031,7 +1031,7 @@ Yeah, well I can say precisely the same thing, and it's a very similar story. It
 Yes.
 
 [01:56:18] Joe Firmage:  
-With physical effects that you know had my body shaking for several minutes. Ah, I you know a very very dear person in my life has had two out of near death experiences, and you know until you hear someone describe them, whose sanity you are certain of and whose genuineness is unquestionable, until you have someone tell you that yourself, you just don't believe it. And I can understand people being skeptical. I was too.
+With physical effects that you know had my body shaking for several minutes. Ah, I you know a very, very dear person in my life has had two out of near death experiences, and you know until you hear someone describe them, whose sanity you are certain of and whose genuineness is unquestionable, until you have someone tell you that yourself, you just don't believe it. And I can understand people being skeptical. I was too.
 
 [01:56:46] Art Bell:  
 Here's where my skepticism remains. I experienced this. I'm I wouldn't even try to explain it to anybody other than what I just gave you in the audience, but I have not yet determined that what happened to me is not the function of a living human brain. In other words, it does not, for me, document the fact that there is what we call a soul, an existence beyond the physical death. I haven't, I can't make that leap yet.

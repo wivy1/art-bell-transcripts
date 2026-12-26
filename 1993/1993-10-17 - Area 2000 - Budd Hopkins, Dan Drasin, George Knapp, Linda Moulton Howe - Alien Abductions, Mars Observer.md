@@ -124,7 +124,7 @@ All right, I will contact you.
 Great.
 
 [00:11:40] Art Bell:  
-Thank you, George. That's George Knapp, our roving journalist. And this morning he had some pretty serious news. And once again, what he just revealed was that there are Soviet photos, and this is big news, folks. Soviet photos taken of the Groom Lake, Papoose Lake area, precisely where Bob Lazar said there were discs, purporting to show that there is in fact a disc in the photo, and the buses and the roads leading in and out, and the facility itself that is not there now, that would be a very very serious piece of evidence.
+Thank you, George. That's George Knapp, our roving journalist. And this morning he had some pretty serious news. And once again, what he just revealed was that there are Soviet photos, and this is big news, folks. Soviet photos taken of the Groom Lake, Papoose Lake area, precisely where Bob Lazar said there were discs, purporting to show that there is in fact a disc in the photo, and the buses and the roads leading in and out, and the facility itself that is not there now, that would be a very, very serious piece of evidence.
 
 George Knapp, now to Denver, Colorado, or Boulder, Colorado, I guess more accurately, and Linda Moulton Howe this evening, and yet another glimpse into yet another reality, and her guest this morning, Dan Drasin. So, let's go to Boulder, Colorado, and say good evening, folks.
 

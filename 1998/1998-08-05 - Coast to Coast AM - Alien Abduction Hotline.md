@@ -2248,7 +2248,7 @@ And I noticed I had these like scratches on my stomach, which was strange. I did
 Stretch marks.
 
 [02:55:53] Caller 21:  
-Yeah. I had a very very flat stomach. It was strange that you know I had these marks that looked like stretch marks. Well, years later, I came to see what they you know look like to me.
+Yeah. I had a very, very flat stomach. It was strange that you know I had these marks that looked like stretch marks. Well, years later, I came to see what they you know look like to me.
 
 [02:56:08] Art Bell:  
 Do you think you bore a child?

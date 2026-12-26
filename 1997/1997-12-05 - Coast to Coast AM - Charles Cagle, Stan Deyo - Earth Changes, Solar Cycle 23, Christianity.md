@@ -395,7 +395,7 @@ Oh, most certainly, absolutely.
 [00:55:55] Art Bell:  
 All right, both of you hold on. We'll be right back.
 
-Very humorous to observe the responses coming in. Some in complete agreement. Some very very angry at both of you and or me for presenting all of this. And for example, let me read you one here, Art. How can anyone logically love and serve a mass murdering, blood soaked parent God? He sounds more like a devil.
+Very humorous to observe the responses coming in. Some in complete agreement. Some very, very angry at both of you and or me for presenting all of this. And for example, let me read you one here, Art. How can anyone logically love and serve a mass murdering, blood soaked parent God? He sounds more like a devil.
 
 [00:56:26] Stan Deyo:  
 Can I address that?

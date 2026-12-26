@@ -1526,7 +1526,7 @@ There's multiple offshoots of this.
 It's almost beyond imagine- I mean, you just start down the road and you see opportunity everywhere. It's amazing. How do you suppose that the present aerospace establishment is going to greet what you want to do?
 
 [02:17:00] Robert Bigelow:  
-Well, so far it's been positive, Art. I have not. I've been really pleased that so far I haven't stepped on many toes. Space News did a good article on us, and we've been interviewed by some other reporters for newspapers, but so far it's been very very positive. Buzz Aldrin was very positive, and other astronauts that we've talked to and has said so publicly.
+Well, so far it's been positive, Art. I have not. I've been really pleased that so far I haven't stepped on many toes. Space News did a good article on us, and we've been interviewed by some other reporters for newspapers, but so far it's been very, very positive. Buzz Aldrin was very positive, and other astronauts that we've talked to and has said so publicly.
 
 [02:17:30] Art Bell:  
 Now circling back for just one second to our first-hour conversation, if there are things flitting about out there that are not necessarily ours, and as you pointed out, there's been almost no private effort in space. I mean, our American dollars have gone to NASA, and it's been all NASA. So, if there are things out there, I would think that a vacation, as you have described, an opportunity to go around the moon to the moon and round and round and then back- why, you never know what people might see out there, Bob. And have you had any of that? In other words, you told me that aerospace people are talking a lot about this. So if it's out there, your passengers would see it.

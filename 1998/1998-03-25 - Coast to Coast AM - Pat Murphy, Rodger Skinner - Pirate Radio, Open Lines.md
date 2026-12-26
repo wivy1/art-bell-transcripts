@@ -1836,7 +1836,7 @@ Oh God, I had a blast. I really had a blast. Unfortunately, I can't talk about i
 [01:27:42] Pat Murphy:  
 I think what the pirates have found the commercial broadcasters have lost is that they're having a lot of fun doing this, and I think it not only spreads over to the listeners. I enjoy listening to it.
 
-Now, there's other aspects. We're talking about the micro power FM broadcasters, but there are literally hundreds of short wave broadcasters who do probably some of the best production I have ever heard on radio, and they're on for 30, 40, 50 minutes. They're off the air. They're gone. So there's not only the FM, but there's also the short wave group that are very very big. As you point out, there's some TV pirates, but they're very small and localized because TV signals don't get out as well as certainly shortwave or even at that.
+Now, there's other aspects. We're talking about the micro power FM broadcasters, but there are literally hundreds of short wave broadcasters who do probably some of the best production I have ever heard on radio, and they're on for 30, 40, 50 minutes. They're off the air. They're gone. So there's not only the FM, but there's also the short wave group that are very, very big. As you point out, there's some TV pirates, but they're very small and localized because TV signals don't get out as well as certainly shortwave or even at that.
 
 [01:28:32] Art Bell:  
 That's well. There's some things I can't talk about. It can be done. Believe me, it can be done using channel single channel modulators and line amplifiers. And
@@ -2729,7 +2729,7 @@ Four o'clock. That's coming up in 22 minutes. In back east, right?
 Yes.
 
 [02:14:12] Art Bell:  
-All right. Let's very very quickly then go back to Rodger and we were with your second level of proposed operation.
+All right. Let's very, very quickly then go back to Rodger and we were with your second level of proposed operation.
 
 [02:14:22] Rodger Skinner:  
 Yeah, the LPFM-2 as I call it, one watt to fifty watts with a hundred fifty feet maximum height above average terrain antenna. This would give you a one millivolt contour out to 3.6 miles, and that's taken from the FCC rules.

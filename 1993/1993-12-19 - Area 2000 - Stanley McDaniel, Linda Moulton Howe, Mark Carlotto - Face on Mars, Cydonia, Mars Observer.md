@@ -327,7 +327,7 @@ Yes.
 Has anybody taken a look at the objects on Mars for comparison?
 
 [00:33:33] Stanley McDaniel:  
-As an architect, actually, as an architectural designer named Robert Fiertek in Connecticut, has done careful analysis of these objects. He studied them for four years, and especially the pyramidal shapes in the area called the city. And of course, when we say the city, we don't mean there is a city there, but it's referred to in that way as a metaphor. And he came up with the conclusion that the arrangement of the objects and the regularity of the faces that are visible is very very hard to explain other than as an architectural complex of some sort. And in my report, I do a quote from a short paper of his on this topic. So he has found architectural symmetry in this group, and there's even some drawings in my report on this that show some of the measurements.
+As an architect, actually, as an architectural designer named Robert Fiertek in Connecticut, has done careful analysis of these objects. He studied them for four years, and especially the pyramidal shapes in the area called the city. And of course, when we say the city, we don't mean there is a city there, but it's referred to in that way as a metaphor. And he came up with the conclusion that the arrangement of the objects and the regularity of the faces that are visible is very, very hard to explain other than as an architectural complex of some sort. And in my report, I do a quote from a short paper of his on this topic. So he has found architectural symmetry in this group, and there's even some drawings in my report on this that show some of the measurements.
 
 Let me-I'll say the most outstanding one is this.
 

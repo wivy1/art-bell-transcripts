@@ -2170,7 +2170,7 @@ And so we're having an all night party and masquerade and the like Saturday nigh
 How does a man of the cloth rationalize becoming involved in such an event, Praytel?
 
 [01:54:38] J. Gordon Melton:  
-I think it's because I've got an obsessive personality. I both as a minister and as a scholar studying religions tend to get very very involved in my subject matter, and I spend all day doing research and writing and processing data. And I found very early on that in the evening I need to do something that really takes me away from my work. And it just so happened that that I was I like vampires, and so for many years I was just a fan. I liked vampire movies. I read vampire books, fiction books, and then really over the last 10 years I got interested in it as a serious scholarly subject. And I wrote another encyclopedia on vampires several years ago, and just recently done a book on vampire videos.
+I think it's because I've got an obsessive personality. I both as a minister and as a scholar studying religions tend to get very, very involved in my subject matter, and I spend all day doing research and writing and processing data. And I found very early on that in the evening I need to do something that really takes me away from my work. And it just so happened that that I was I like vampires, and so for many years I was just a fan. I liked vampire movies. I read vampire books, fiction books, and then really over the last 10 years I got interested in it as a serious scholarly subject. And I wrote another encyclopedia on vampires several years ago, and just recently done a book on vampire videos.
 
 [01:55:33] Art Bell:  
 Are there vampire cults?

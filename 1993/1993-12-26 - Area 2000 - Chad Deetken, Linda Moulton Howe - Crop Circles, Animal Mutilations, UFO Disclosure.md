@@ -441,7 +441,7 @@ Last year in 1992, there was a sighting near a crop circle by a team of research
 I have, yes.
 
 [00:58:32] Chad Deetken:  
-For at least five witnesses, they all report the same thing. One of the witnesses is a friend of mine, a very very rational person. I believe what he says. It was a three dimensional, captured craft. It followed lights, it went around. Even heard any sound. Shared the lights with me. I'm taking care. That was an unusual sighting.
+For at least five witnesses, they all report the same thing. One of the witnesses is a friend of mine, a very, very rational person. I believe what he says. It was a three dimensional, captured craft. It followed lights, it went around. Even heard any sound. Shared the lights with me. I'm taking care. That was an unusual sighting.
 
 Other than that, we there have been lights reported at night, and a few times in the daytime, and we have this on film. Silvery objects were seen skimming across the tops of wheat fields, and strangely enough, these objects were very small, anywhere from a foot to three feet in diameter. A shiny, silvery object, self-propelled. Evident, obviously, you can see from their motion. But other than that, there were a few other reports of strange lights like Ferris wheels in the sky. But I myself have not seen any of these.
 

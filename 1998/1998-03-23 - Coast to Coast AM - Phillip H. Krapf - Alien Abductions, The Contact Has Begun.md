@@ -554,7 +554,7 @@ They're in. They're down in the San Diego area.
 Well, I have a publisher as well, and I wrote a book. And my experience was, publishers are really neat people, but they lay a lot of pressure on you to go out and do things like book signing, radio interviews, like the one you're doing now, television. It'll go on and on and on and on. And I take it that is what's occurring to you.
 
 [00:42:30] Phillip H. Krapf:  
-They are not putting. They're very good. Hay House is really very very good. They are not putting any pressure on me at all. I feel an obligation. I've taken on the chore. I feel I have an obligation to follow through, to you know as much as I can. There are some things that there's some things that I probably won't do. I've been so far invited to do some speaking. I've never given a speech before, quite frankly. Quite frankly, it scares me. I'd probably.
+They are not putting. They're very good. Hay House is really very, very good. They are not putting any pressure on me at all. I feel an obligation. I've taken on the chore. I feel I have an obligation to follow through, to you know as much as I can. There are some things that there's some things that I probably won't do. I've been so far invited to do some speaking. I've never given a speech before, quite frankly. Quite frankly, it scares me. I'd probably.
 
 [00:43:10] Art Bell:  
 You know what? It scares me too. Scares the hell out of me. As a matter of fact, I'm in my little cubbyhole. I'm in my little world, and for as long as I'm able, you're the only one I'm talking to, Phillip.
@@ -899,7 +899,7 @@ As we would study a lab animal,
 Perhaps. Yes, and so anybody would do. And but they said that that phase is now over, and the
 
 [01:01:08] Art Bell:  
-Well, then this is a very very important question, Phillip. It would be your view then that there are probably world leaders, people in very high places, who have gone through what you have gone through, and they're keeping their mouths shut.
+Well, then this is a very, very important question, Phillip. It would be your view then that there are probably world leaders, people in very high places, who have gone through what you have gone through, and they're keeping their mouths shut.
 
 [01:01:25] Phillip H. Krapf:  
 When we say leaders, we're talking about leaders in particular fields. We're not talking about necessarily about political leaders, government leaders.

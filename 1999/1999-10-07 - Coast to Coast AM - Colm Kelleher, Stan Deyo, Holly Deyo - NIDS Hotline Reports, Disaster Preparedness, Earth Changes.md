@@ -20,7 +20,7 @@ Well, I think it's only been a couple of weeks, maybe three at the max.
 That's right.
 
 [00:04:37] Colm Kelleher:  
-We've had a very very good response, mostly in the probably four days to two weeks after the initial announcement. We've had about 70 cases that have come in by telephone, email, fax, and online reports. It's been really gratifying, and they seem to. There's no pattern across the country, but they're everywhere from New Hampshire, you know, to California.
+We've had a very, very good response, mostly in the probably four days to two weeks after the initial announcement. We've had about 70 cases that have come in by telephone, email, fax, and online reports. It's been really gratifying, and they seem to. There's no pattern across the country, but they're everywhere from New Hampshire, you know, to California.
 
 [00:05:06] Art Bell:  
 Well, if there is no pattern, that in itself is interesting.
