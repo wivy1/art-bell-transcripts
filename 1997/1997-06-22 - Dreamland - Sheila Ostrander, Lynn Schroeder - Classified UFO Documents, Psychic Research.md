@@ -413,7 +413,7 @@ No, not really, but it sort of fits with things that have gone back for 100 year
 All right, let's take some calls. Wildcard line, you're on the air with Sheila Ostrander and Lynn Schroeder.
 
 [00:35:29] Caller 1 (Tony):  
-Good evening, Art. This is Tony in Las Vegas, listening to you on KXNT. Hi Sheila. Hi, Lynn.
+Good evening, Art. This is Tony in Las Vegas, listening to you on KXNT. Hi, Sheila. Hi, Lynn.
 
 [00:35:34] Lynn Schroeder:  
 Hi.

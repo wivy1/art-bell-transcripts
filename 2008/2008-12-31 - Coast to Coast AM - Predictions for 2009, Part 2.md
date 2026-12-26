@@ -2818,7 +2818,7 @@ You know, I do a lot of cruising, and I always worried about rogue waves. You re
 I think it's due. I think it's due. Been watching a lot of that Deadliest Catch type show, and you see what they go through. And a 100-foot wave would tip over an ocean liner, wouldn't it?
 
 [02:13:52] Art Bell:  
-Oh, it absolutely would. Yes, hundred foot wave. My God! I actually the satellites that we have have been reporting that there are more rogue waves than anybody thought. They actually see them on satellites, and so I kind of also wonder, like you, why one of them hasn't hit a big ship and caused a disaster yet.
+Oh, it absolutely would. Yes, hundred-foot wave. My God! I actually the satellites that we have have been reporting that there are more rogue waves than anybody thought. They actually see them on satellites, and so I kind of also wonder, like you, why one of them hasn't hit a big ship and caused a disaster yet.
 
 [02:14:15] Caller 48 (Craig Bond):  
 When you were on the cruise ship, you had a big stateroom.

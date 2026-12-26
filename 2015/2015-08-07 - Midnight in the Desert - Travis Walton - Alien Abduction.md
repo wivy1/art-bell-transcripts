@@ -1391,7 +1391,7 @@ Well, I had the opportunity to speak in Gallup at a film festival there on the N
 All right, Harmony. Very quickly, somewhere in the world, you're on the air with Travis. Hello,
 
 [02:01:25] Caller 13 (Harmony):  
-Hi Travis. Hi, Art.
+Hi, Travis. Hi, Art.
 
 [02:01:27] Caller 13 (Harmony):  
 Can you hear me?

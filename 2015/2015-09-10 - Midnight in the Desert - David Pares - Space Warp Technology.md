@@ -1218,7 +1218,7 @@ Well, you literally have to go. I run into this problem. Omaha has a 40 ohm resi
 Right.
 
 [02:04:08] David Pares:  
-And the air base has suffered from this thing with water tables dropping and stuff. You have to put a hundred foot ground rod, a five eight inch stainless steel compression coupling device. You got to pound it into the ground, literally with a hammer.
+And the air base has suffered from this thing with water tables dropping and stuff. You have to put a hundred-foot ground rod, a five eight inch stainless steel compression coupling device. You got to pound it into the ground, literally with a hammer.
 
 [02:04:26] Art Bell:  
 Well, let me add then. Let me add that I have wire mesh. It cost me a fortune. I have wire mesh about two inches under the ground, all the way around, directly under the antenna. That wire mesh is attached to water wells that go down in excess of 150 feet, right into the water.

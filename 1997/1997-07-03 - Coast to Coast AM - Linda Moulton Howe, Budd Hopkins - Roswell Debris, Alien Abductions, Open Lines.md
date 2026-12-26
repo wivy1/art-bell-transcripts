@@ -2236,4 +2236,4 @@ Well, I think that. Quick answer. Okay, we're in the Age of Aquarius now, and wh
 All right, tell America good night.
 
 [02:54:34] Caller 26 (Brian):  
-Good night, America, and good night in Phoenix. Good night in Roswell, and good night Mars.
+Good night, America, and good night in Phoenix. Good night in Roswell, and good night, Mars.

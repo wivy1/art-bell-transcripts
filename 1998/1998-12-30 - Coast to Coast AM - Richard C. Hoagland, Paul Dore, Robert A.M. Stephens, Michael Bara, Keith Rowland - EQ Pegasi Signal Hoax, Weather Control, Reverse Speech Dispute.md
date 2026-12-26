@@ -2715,7 +2715,7 @@ Oh, I see.
 And you know he accuses us of faking everything which also Mr Stephens did and then he also exactly to us.
 
 [02:06:39] Richard C. Hoagland:  
-Well Michael and Art, there is one commonality that makes me suspicious and I will raise the C-word. I find it remarkably similar that we have two gentlemen from opposite sides of the ocean-one in the wilds of Montana and one in the wilds of the United Kingdom, both of who claim they have not been involved in this and were dragged in against their will, and who have appeared on every place except Donahue and Geraldo to talk about this subject.
+Well, Michael and Art, there is one commonality that makes me suspicious and I will raise the C-word. I find it remarkably similar that we have two gentlemen from opposite sides of the ocean-one in the wilds of Montana and one in the wilds of the United Kingdom, both of who claim they have not been involved in this and were dragged in against their will, and who have appeared on every place except Donahue and Geraldo to talk about this subject.
 
 [02:07:06] Michael Bara:  
 Well, the other interesting thing too is, especially in the case of Mr. Stephens, his proclamations are so nonsensical, they're so bad, they're so easily destroyed that you really wonder-you know-who is setting up these straw men for us to knock over, and it may be the whole purpose, really, just to get us to waste our time doing this.

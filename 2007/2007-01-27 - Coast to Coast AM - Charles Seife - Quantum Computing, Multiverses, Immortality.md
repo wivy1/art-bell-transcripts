@@ -1106,7 +1106,7 @@ I would say if you have an infinite good, you'd have to have an infinite evil to
 Thank you. Yeah, thank you. That answers it. International line, Toronto, Canada. Julia, you're on with Charles. Hi.
 
 [02:08:43] Caller 9 (Julia):  
-Yes, hi Charles. Hi, Art. My question again is about the parallel universe. How do you explain an out-of-body experience in relation to the parallel universe? If we travel out of body, where do we go, and how do we keep in this universe and not overlap into the other universes?
+Yes, hi, Charles. Hi, Art. My question again is about the parallel universe. How do you explain an out-of-body experience in relation to the parallel universe? If we travel out of body, where do we go, and how do we keep in this universe and not overlap into the other universes?
 
 [02:09:02] Art Bell:  
 I can probably, I bet I can answer it for Charles. He doesn't believe in out-of-body experiences, right, Charles?

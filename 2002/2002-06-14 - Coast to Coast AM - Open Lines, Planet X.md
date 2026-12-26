@@ -2409,7 +2409,7 @@ Oh, you didn't see that movie?
 No.
 
 [02:14:54] Art Bell:  
-It was a big, big boat, and it it just you know like a hundred foot wave came along and. Yeah, sure.
+It was a big, big boat, and it it just you know like a hundred-foot wave came along and. Yeah, sure.
 
 [02:15:02] Caller 31:  
 The reason, a main comment I wanted to make was actually I think would be good for Earth if nine out of ten people died.

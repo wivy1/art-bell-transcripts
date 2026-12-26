@@ -1670,7 +1670,7 @@ Yeah. Sure. First of all, if you accept the premise for a moment that a control 
 You can't buy it. All right. What about the all famous or infamous alien autopsy? What do you make of that?
 
 [02:51:39] Jaime Shandera:  
-Well, first of all, you know, I started in business back in around 1964, and I was shooting film on were those three minutes, the hundred foot rolls, and so forth.
+Well, first of all, you know, I started in business back in around 1964, and I was shooting film on were those three minutes, the hundred-foot rolls, and so forth.
 
 [02:51:48] Art Bell:  
 Yes.

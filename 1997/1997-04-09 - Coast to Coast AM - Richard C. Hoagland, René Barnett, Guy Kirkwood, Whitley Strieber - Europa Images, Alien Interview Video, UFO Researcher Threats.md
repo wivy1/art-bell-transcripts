@@ -97,7 +97,7 @@ All right, Richard. One last question: Is it possible that while they predicted 
 Oh, sure. I mean, this is not a point in space. This is a huge, massive electrified material. It's called a plasma. It's protons and electrons primarily. You know, they had some incredible time lapse video on CNN this afternoon, which I'm hoping to get up on our website, and I'm sure that Keith will put it on yours, showing this thing being ejected from the sun, and it caused people, U.S. Naval Observatory and NRL and other places to go, wow, and incredible, and we've never seen anything like this. So there was a reasonable anticipation there be some be some pretty interesting things occurring. It looks like we're not going to get clobbered, but there should be some effects. And as I said, it is a harbinger of things to come. It's like the reason hurricanes are getting more and more severe. The physics is rising. There is a quickening in the reality surrounding us all.
 
 [00:09:54] Art Bell:  
-Richard, long show, five hour type next week. We'll get into all of this. All right.
+Richard, long show, five-hour type next week. We'll get into all of this. All right.
 
 [00:09:59] Richard C. Hoagland:  
 I'll get some rest.

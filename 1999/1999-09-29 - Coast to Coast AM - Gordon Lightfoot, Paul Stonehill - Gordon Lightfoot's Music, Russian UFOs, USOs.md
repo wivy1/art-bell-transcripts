@@ -1767,7 +1767,7 @@ All right, I've got a couple of things I really want to get on the air here. One
 
 Then I've got another article here. The looks like front page, Seattle Post-Intelligencer, and it's entitled "Nuclear Blob Grows at Hanford." That's right, nuclear blob grows at Hanford. So, in a moment, we will get to that report. How would you like to look and feel ten years younger in ten weeks? We already did that. Let's get to the report now.
 
-A giant radioactive-they call it souffle, S-O-U-F-F-L-E, souffle-is rising toward the top of a million-gallon tank of nuclear waste buried near Richland, Washington. Great. Whipped up by unexpectedly an unexpected action, I guess, by a pump that was supposed to instead dissipate pockets of hydrogen gas, the waste has smothered one tube for vapor sampling, threatens other instruments could eventually they say overflow, according to officials of the Department of Energy, and the contractor in charge of that tank. Now that would be a Lockheed Martin Hanford Corporation. They are rushing to pump some of the waste into another tank, possibly within a month. In May, workers stopped the growth at least temporarily by lancing the crust with high-pressure water jets, but the hole they made is beginning to close. This is a fairly worrisome stuff, from my point of view. Very worrisome stuff. A giant bubble. In other words, they put in a pump to ensure this kind of thing wouldn't happen, and instead of relieving it, it actually caused it. So they've got a blob, a nuclear blob, growing at a million gallon tank in at Hanford. You wonder why I have storeable food report advertisements and such here. First-time caller line, you're on the air. Hello.
+A giant radioactive-they call it souffle, S-O-U-F-F-L-E, souffle-is rising toward the top of a million-gallon tank of nuclear waste buried near Richland, Washington. Great. Whipped up by unexpectedly an unexpected action, I guess, by a pump that was supposed to instead dissipate pockets of hydrogen gas, the waste has smothered one tube for vapor sampling, threatens other instruments could eventually they say overflow, according to officials of the Department of Energy, and the contractor in charge of that tank. Now that would be a Lockheed Martin Hanford Corporation. They are rushing to pump some of the waste into another tank, possibly within a month. In May, workers stopped the growth at least temporarily by lancing the crust with high-pressure water jets, but the hole they made is beginning to close. This is a fairly worrisome stuff, from my point of view. Very worrisome stuff. A giant bubble. In other words, they put in a pump to ensure this kind of thing wouldn't happen, and instead of relieving it, it actually caused it. So they've got a blob, a nuclear blob, growing at a million-gallon tank in at Hanford. You wonder why I have storeable food report advertisements and such here. First-time caller line, you're on the air. Hello.
 
 [02:41:52] Caller 9 (Dave):  
 Yes, this is Dave from Orange Cove, California.
@@ -1869,7 +1869,7 @@ Nuclear souffle.
 Yeah, I just had some yesterday.
 
 [02:44:43] Art Bell:  
-Does it worry you a little bit? I mean, to talk about a blob growing in a million gallon tank of nuclear waste is really something to think about if you're up in that area.
+Does it worry you a little bit? I mean, to talk about a blob growing in a million-gallon tank of nuclear waste is really something to think about if you're up in that area.
 
 [02:44:55] Caller 11:  
 Highly irregular, I'd say.
@@ -2402,7 +2402,7 @@ Yeah, but nuclear souffle. Yeah, what do you think about that?
 Well, I just hope that it's not too big of a problem that they can't handle it. But
 
 [03:09:06] Art Bell:  
-Big bubbles in million gallon tanks-that's bad.
+Big bubbles in million-gallon tanks-that's bad.
 
 [03:09:12] Caller 19 (Wayne):  
 That's kind of scary.

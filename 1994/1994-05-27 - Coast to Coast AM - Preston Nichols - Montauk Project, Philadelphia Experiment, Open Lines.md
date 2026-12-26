@@ -283,7 +283,7 @@ Well, let's
 [00:16:38] Preston Nichols:  
 Say able to create an object out of the background ether, because if a person sitting at the input of this could visualize that object in their artificial reality or virtual reality, this equipment had the capability of making it real.
 
-We're talking probably at least a hundred million watts continuous, not pulsed power that they had out there. If the thing was modified to what's known as beam use, which had a hundred megawatt continuous power.
+We're talking probably at least a hundred million watts continuous, not pulsed power that they had out there. If the thing was modified to what's known as beam use, which had a hundred-megawatt continuous power.
 
 [00:17:07] Art Bell:  
 Did it actually create an object, or did it create the vision of an object?

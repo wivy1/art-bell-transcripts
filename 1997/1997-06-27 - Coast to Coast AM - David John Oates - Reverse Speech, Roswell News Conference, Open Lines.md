@@ -1948,7 +1948,7 @@ Now this is kind of weird. Okay, I've been monitoring earthquakes for about mayb
 Yes.
 
 [02:29:25] Caller 5:  
-And you know you usually have quakes under 3.0. Well, there was a 15-day gap between quakes. There was absolutely zero activity, and then there was a Vancouver quake. It was a small one, and a six day gap, and then it returned to rhythm. Rhythm, and then there was you know a series of 4.8 quakes.
+And you know you usually have quakes under 3.0. Well, there was a 15-day gap between quakes. There was absolutely zero activity, and then there was a Vancouver quake. It was a small one, and a six-day gap, and then it returned to rhythm. Rhythm, and then there was you know a series of 4.8 quakes.
 
 [02:29:45] Art Bell:  
 Right.

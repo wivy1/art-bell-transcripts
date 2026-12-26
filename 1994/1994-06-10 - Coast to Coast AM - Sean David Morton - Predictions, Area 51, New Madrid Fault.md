@@ -1200,7 +1200,7 @@ I'm I was stunned when I saw a lot of the stuff myself, because so much of what 
 All right, on the wild card line, you're on the air with Sean Morton. Hello.
 
 [01:50:24] Caller 5 (Gary):  
-Hi, Art. Hi Sean.
+Hi, Art. Hi, Sean.
 
 [01:50:27] Sean David Morton:  
 Hi. Who's this?

@@ -1793,7 +1793,7 @@ Finally, she made him move out. When he moved out, the entity didn't leave. The 
 Okay, I'm going to go to some calls. You actually, this story did a pretty good job on me tonight. Hi there. I think Orleans, Ontario, maybe.
 
 [01:49:46] Caller 1 (Kimmy J):  
-That's right. This is Kimmy J, and I want to send a shout out to all my DM Talk peeps, especially to Michael and Rob. Hi, Art. Hi Debbie.
+That's right. This is Kimmy J, and I want to send a shout out to all my DM Talk peeps, especially to Michael and Rob. Hi, Art. Hi, Debbie.
 
 [01:49:56] Art Bell:  
 Hi.

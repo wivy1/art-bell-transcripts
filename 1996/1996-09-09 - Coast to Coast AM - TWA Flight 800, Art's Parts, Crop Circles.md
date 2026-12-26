@@ -3187,7 +3187,7 @@ All right, I sure do.
 All right, do it.
 
 [02:47:24] Caller 36 (Brian):  
-Good night America.
+Good night, America.
 
 [02:47:25] Art Bell:  
 Wait a minute, where are you calling from?

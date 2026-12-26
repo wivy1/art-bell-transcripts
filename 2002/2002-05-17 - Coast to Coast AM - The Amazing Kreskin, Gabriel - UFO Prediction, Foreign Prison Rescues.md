@@ -3140,7 +3140,7 @@ Well, you can if you're a sniper trained.
 No, listen, you are.
 
 [02:47:28] Caller 7 (Derek):  
-Let's address the 10 mile an hour wind issue, which is very basic, and you're you talk you specifically mentioned that you enjoyed doping the wind, that you enjoyed working with the wind at thousand yard shots. I'm cutting that by 60%. I'm trying to give you an opportunity. Why don't you actually trained in this discipline? Because I am.
+Let's address the 10 mile an hour wind issue, which is very basic, and you're you talk you specifically mentioned that you enjoyed doping the wind, that you enjoyed working with the wind at thousand-yard shots. I'm cutting that by 60%. I'm trying to give you an opportunity. Why don't you actually trained in this discipline? Because I am.
 
 [02:47:49] Gabriel:  
 Slow down, please.

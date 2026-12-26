@@ -146,7 +146,7 @@ Oh.?
 A wonderful dear friend of mine, one of my best friends in all the world and his name if Hank. I think one of your friends, if I read your book properly, was named Hank, well this is my Hank and he's a big, big fan of yours. I heard about 'Hyperspace' through you.
 
 [00:12:45] Art Bell:  
-Hi Hank. Thank you.
+Hi, Hank. Thank you.
 
 [00:12:47] Jon Voight:  
 From Hank listening to you and then he recommended it to me, and it's quite extraordinary.
