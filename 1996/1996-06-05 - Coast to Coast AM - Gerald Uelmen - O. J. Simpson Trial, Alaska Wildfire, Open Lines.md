@@ -3044,85 +3044,103 @@ Goodbye.
 [03:09:07] Art Bell:  
 That's from Nashville. Yeah, maybe we'll send them off to a botanist or something, and he'll probably plant them. West of the Rockies, you're on the air. Hello.
 
-[03:09:17] Caller 45 (Chris in Dawson Creek):  
+[03:09:17] Caller 45 (Chris):  
 Good morning. This is Chris from Dawson Creek calling.
 
 [03:09:20] Art Bell:  
-Dawson Creek. Oh, way up in Dawson Creek. Yes, hi, Chris.
+Dawson Creek. Oh.
 
-[03:09:24] Caller 45 (Chris in Dawson Creek):  
-Hi. What was?
+[03:09:21] Caller 45 (Chris):  
+Yeah.
+
+[03:09:22] Art Bell:  
+Way up in Dawson Creek. Yes, hi, Chris.
+
+[03:09:24] Caller 45 (Chris):  
+Hi. What I was call-
 
 [03:09:26] Art Bell:  
 Turn your radio, Chris. Turn your radio off.
 
-[03:09:28] Caller 45 (Chris in Dawson Creek):  
+[03:09:28] Caller 45 (Chris):  
 Yeah, sorry.
 
 [03:09:28] Art Bell:  
 That's good.
 
-[03:09:30] Caller 45 (Chris in Dawson Creek):  
+[03:09:30] Caller 45 (Chris):  
 What I was calling about is I have a prediction. I would bet you $10 that Bill Clinton will get reelected.
 
 [03:09:39] Art Bell:  
 I wouldn't take that bet.
 
-[03:09:41] Caller 45 (Chris in Dawson Creek):  
-You wouldn't.
+[03:09:41] Caller 45 (Chris):  
+You wouldn't?
 
 [03:09:41] Art Bell:  
 No, I think he probably will.
 
-[03:09:44] Caller 45 (Chris in Dawson Creek):  
-Yeah, because you know what people want to hear, what they want to hear.
+[03:09:44] Caller 45 (Chris):  
+Yeah, because you know what? People want to hear what they want to hear.
 
 [03:09:49] Art Bell:  
-Mm-hmm. That's right. Well, look, look. We've had the convictions in Whitewater, Jim Guy Tucker, the Whitewater's, the Clintons' Whitewater partners, and it hasn't affected Mr. Clinton's standing at all. Not even a point. So the only conclusion that one can reasonably draw from that is people don't care. They don't care. And if they don't care, and if we don't have somebody who's going to run against Clinton and make character an issue, make Whitewater an issue, go for all the vulnerable places that you would go for if you were running against Clinton, who's hard to run against anyway because he's a moving target. Then you don't have a chance. And I'm sorry, and Bob Dole, I, I, I, I really want to interview Bob Dole, and I don't mean this to come out as a negative against Bob Dole, even though it is in a way, Mr. Dole is going to have to be humanized to the American people. He's going to really have to reach out, and he needs to be on a program like this one, not for 15 minutes, but for a few hours. And I'll tell you something. I wrote to the Dole campaign headquarters, and I told them this. They have an opportunity to get him on this show, and you know me. I would give him a fair, good interview, and then maybe, maybe, if Mr. Dole can be humanized to the American people, not in sound bites, but given a good, clear run and opportunity to speak to the American people, then maybe, maybe, and that's what it's going to take. Mr. Dole’s got to sit at home. He, I think, he gets nervous when he gets up on a podium. He gets nervous, and it just doesn't come out right. Mr. Clinton is comfortable at a podium, and it comes out right. So unless all of that is changed, and Bob Dole is able to come to the American people, and I know this sounds trite and old, but describes what he would do for America, what his vision for America is, what he wants for America, what he would drive toward if he became our president, he doesn't stand a chance. And we've got a gigantic forum here, gigantic. And I would give him, as you know, the kind of interview I think he needs-not a contentious interview, a humanizing interview. And so I'm waiting to hear. We'll see. That is what the man needs, and hopefully somebody will recognize that. Somebody will begin running a competent campaign, because right now it isn't. It isn't even close. First-time caller line, you're on the air. Hello.
+Mm-hmm. That's right. Well, look, look. We've had the convictions in Whitewater, Jim Guy Tucker, the Whitewater's, the Clintons' Whitewater partners, and it hasn't affected Mr. Clinton's standing at all. Not even a point. So the only conclusion that one can reasonably draw from that is people don't care. They don't care. And if they don't care, and if we don't have somebody who's going to run against Clinton and make character an issue, make Whitewater an issue, go for all the vulnerable places that you would go for if you were running against Clinton, who's hard to run against anyway because he's a moving target. Then you don't have a chance. And I'm sorry, and Bob Dole, I really want to interview Bob Dole, and I don't mean this to come out as a negative against Bob Dole, even though it is in a way, Mr. Dole is going to have to be humanized to the American people. He's going to really have to reach out, and he needs to be on a program like this one, not for 15 minutes, but for a few hours. And I'll tell you something. I wrote to the Dole campaign headquarters, and I told them this. They have an opportunity to get him on this show, and you know me. I would give him a fair, good interview, and then maybe, maybe, if Mr. Dole can be humanized to the American people, not in sound bites, but given a good, clear run and opportunity to speak to the American people, then maybe, maybe, and that's what it's going to take. Mr. Dole’s got to sit at home. He, I think, he gets nervous when he gets up on a podium. He gets nervous, and it just doesn't come out right. Mr. Clinton is comfortable at a podium, and it comes out right. So unless all of that is changed, and Bob Dole is able to come to the American people, and I know this sounds trite and old, but describes what he would do for America, what his vision for America is, what he wants for America, what he would drive toward if he became our president, he doesn't stand a chance. And we've got a gigantic forum here, gigantic. And I would give him, as you know, the kind of interview I think he needs-not a contentious interview, a humanizing interview. And so I'm waiting to hear. We'll see. That is what the man needs, and hopefully somebody will recognize that. Somebody will begin running a competent campaign, because right now it isn't. It isn't even close. First-time caller line, you're on the air. Hello.
 
-[03:13:04] Caller 46 (Dan in Nashville):  
+[03:13:04] Caller 46 (Dan):  
 Hey, Art.
 
 [03:13:05] Art Bell:  
 Yes.
 
-[03:13:06] Caller 46 (Dan in Nashville):  
-I wish you'd say a good word for our folks up in Detroit at seven six. This is Dan from Nashville.
+[03:13:06] Caller 46 (Dan):  
+I wish you'd say a good word for our folks up in Detroit at seven six- This is Dan from Nashville.
 
 [03:13:12] Art Bell:  
 Yes, Dan.
 
-[03:13:13] Caller 46 (Dan in Nashville):  
-We should say a good word for our folks up in Detroit because I was up east recently and couldn't get your show up in the Maryland area. You only have one station up there. Well, and I could pick it up out of Detroit.
+[03:13:13] Caller 46 (Dan):  
+Wish you'd say a good word for our folks up in Detroit because I was up east recently and couldn't get your show up in the Maryland area. You only have one station up there.
+
+[03:13:23] Art Bell:  
+Well-
+
+[03:13:23] Caller 46 (Dan):  
+And I could pick it up out of Detroit. They-
 
 [03:13:26] Art Bell:  
-Well, yeah, but there's another station now that you can get our show on, which you could have received very well in Maryland. I saw that Richmond station, the Richmond Virginia station. Oh yeah, they go boiling into Maryland. Hey,
+Well, yeah, but there's another station now that you can get our show on, which you could have received very well in Maryland.
 
-[03:13:39] Caller 46 (Dan in Nashville):  
-oh Mary Madeline O'Hare.
+[03:13:33] Caller 46 (Dan):  
+I saw that Richmond station.
+
+[03:13:34] Art Bell:  
+The Richmond, Virginia station. Oh yeah, they go boiling into Maryland. No pro-
+
+[03:13:39] Caller 46 (Dan):  
+Hey, on Mary Madalyn O'Hair?
 
 [03:13:41] Art Bell:  
 Yes.
 
-[03:13:42] Caller 46 (Dan in Nashville):  
-I you know she's been missing.
+[03:13:42] Caller 46 (Dan):  
+I- You know she's been missing?
 
 [03:13:44] Art Bell:  
 I know.
 
-[03:13:44] Caller 46 (Dan in Nashville):  
+[03:13:44] Caller 46 (Dan):  
 Well, I think the proper perspective on that is that just because no one's seen her doesn't mean that she isn't there.
 
 [03:13:52] Art Bell:  
 That's right.
 
-[03:13:54] Caller 46 (Dan in Nashville):  
+[03:13:54] Caller 46 (Dan):  
 Yeah,
 
 [03:13:54] Art Bell:  
 I understand, sir.
 
-[03:13:56] Caller 46 (Dan in Nashville):  
+[03:13:56] Caller 46 (Dan):  
 Okay, love your show.
 
 [03:13:57] Art Bell:  
@@ -3135,10 +3153,10 @@ Hello, Art.
 Yeah, how are you?
 
 [03:14:20] Caller 47:  
-Well, must be Artville tonight. At least eight people here from the Music City. Don't got a hold of you today. Oh,
+Well, must be Artville tonight. At least eight people here from the Music City done got a hold of you today.
 
 [03:14:26] Art Bell:  
-Nashville again? Is it?
+Oh, Nashville again, is it?
 
 [03:14:27] Caller 47:  
 Yes.
