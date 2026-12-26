@@ -2130,7 +2130,7 @@ Well, yeah, I mean, you would do that in war.
 Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll do mass death to achieve it. And so far, I haven't seen us respond in a way I think we ought to. But
 
 [02:02:04] Caller 28 (Natalie):  
-And you know, that's one lesson we haven't learned yet: not to kill other people for just for a grain of sand, or for a mountain, or for a person. I mean. we were given life to live it, and if you take away the living part, then you know you're dead. And basically, the people that are going around killing people are dead already. They're just the Walking Dead, really. They have no soul, I think.
+And you know, that's one lesson we haven't learned yet: not to kill other people for just for a grain of sand, or for a mountain, or for a person. I mean, we were given life to live it, and if you take away the living part, then you know you're dead. And basically, the people that are going around killing people are dead already. They're just the Walking Dead, really. They have no soul, I think.
 
 [02:02:30] Art Bell:  
 Really?

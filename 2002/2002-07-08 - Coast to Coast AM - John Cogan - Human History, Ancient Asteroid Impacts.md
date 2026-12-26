@@ -581,7 +581,7 @@ It's right on because that's what happened. The first thing that solar ultraviol
 Wow. So we have been evolving since then, since essentially 10,500 years ago. A kind of a reset switch got hit.
 
 [01:01:15] John Cogan:  
-Yeah, that's right. And poor man didn't go out, but he got radiated. And it here's what it did to him. It was all bad. He lost a lot of physical. status. I mean, his physically he became smaller, and his brain became smaller.
+Yeah, that's right. And poor man didn't go out, but he got radiated. And it here's what it did to him. It was all bad. He lost a lot of physical status. I mean, his physically he became smaller, and his brain became smaller.
 
 [01:01:36] Art Bell:  
 Really?

@@ -2492,7 +2492,7 @@ And it's really just a great thing to be able to listen and keep your mind focus
 It's very kind. I agree with you. Driving all night is the only way to do it. Music will never cut it. You'll fall asleep eventually. Do you have a question for David?
 
 [02:34:21] Caller 6:  
-Ah well, I'm my my biggest question about aliens, I guess, would be if if they're so. well known by our government, and our government knows, or is believed to know, so much about them. Why are they not more known to the general public?
+Ah well, I'm my my biggest question about aliens, I guess, would be if if they're so well known by our government, and our government knows, or is believed to know, so much about them. Why are they not more known to the general public?
 
 [02:34:41] Art Bell:  
 All right. Well, actually, that's something we only sort of covered a little bit, or maybe didn't cover at all. And that is how much knowledge you think the government might have about aliens. I guess your answer would be none at all, because they aren't here, and they haven't made contact with us or them, meaning the government.

@@ -1145,7 +1145,7 @@ Right, and I've got somebody like you that's buying the farm, going to move out 
 Right.
 
 [01:33:39] Neal Sibley:  
-And this scene that you're seeing was already in the script, which I took from the original haunting. When this thing. manifested itself, you had all this other strange phenomena going on, also. But yet it was, you know, to some extent irrelevant. Based, you know, once this thing started talking, what they called were the flitting lights, and they said these were commonly seen during the hauntings. So, in my script, I used that. There's a scene in a movie where this thing, they look outside the window and they see this thing like a juggler, like these balls of light coming across the field, and they do a dance on John, or like a juggler, you know how we would use three balls to do a little dance or act on John Bell's grave.
+And this scene that you're seeing was already in the script, which I took from the original haunting. When this thing manifested itself, you had all this other strange phenomena going on, also. But yet it was, you know, to some extent irrelevant. Based, you know, once this thing started talking, what they called were the flitting lights, and they said these were commonly seen during the hauntings. So, in my script, I used that. There's a scene in a movie where this thing, they look outside the window and they see this thing like a juggler, like these balls of light coming across the field, and they do a dance on John, or like a juggler, you know how we would use three balls to do a little dance or act on John Bell's grave.
 
 [01:34:25] Art Bell:  
 Ah.
@@ -1994,7 +1994,7 @@ The Bell Witch demonstrates first of all that demon spirits are real.
 The Bell Witch is not gone, is it? The Bell Witch will never be gone.
 
 [02:29:46] Neal Sibley:  
-This is the thing I figured this out. If it didn't act up, then many people you could never make believe this. It would always I don't care how much you dug out of history books it would never be real. but the fact that this thing is acting up, and I suspect when we shoot the movie, it will. Well, I know it will. It will show up, and it will impress some of these actors, and they'll say something like, "I didn't think this was real, but we experienced this and that."
+This is the thing I figured this out. If it didn't act up, then many people you could never make believe this. It would always I don't care how much you dug out of history books it would never be real. But the fact that this thing is acting up, and I suspect when we shoot the movie, it will. Well, I know it will. It will show up, and it will impress some of these actors, and they'll say something like, "I didn't think this was real, but we experienced this and that."
 
 [02:30:14] Art Bell:  
 Yeah, well, obviously it's real. Marcia in Spokane, Washington, asks a pretty good question. You know, there's a lot of molestations that go on around the world. Catholic Church is having its own problems right now, and and she and and Marcia says, "Look, God forgives people.

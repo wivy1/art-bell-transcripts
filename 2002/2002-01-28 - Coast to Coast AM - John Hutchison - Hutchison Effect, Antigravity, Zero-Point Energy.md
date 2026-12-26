@@ -684,7 +684,7 @@ With lightning bolts?
 Yes, that's what I was told by Pezarro.
 
 [00:35:40] Art Bell:  
-That that well, no, that couldn't be because you would you'd have a complete whiteout of the camera taking the pictures. I see no lightning bolts. I for example, one scene in the video, folks, for those of you who can't see it, shows one of those plastic bottles. all collapsed in, crushed in, and then slowly coming out. Now, what did that?
+That that well, no, that couldn't be because you would you'd have a complete whiteout of the camera taking the pictures. I see no lightning bolts. I for example, one scene in the video, folks, for those of you who can't see it, shows one of those plastic bottles, all collapsed in, crushed in, and then slowly coming out. Now, what did that?
 
 [00:36:10] John Hutchison:  
 That was basically the same field. We tried so many different samples over the years.

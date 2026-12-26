@@ -1141,7 +1141,7 @@ You also said you haven't found anything yet.
 On the other hand, I will be the first to admit that governments lie. That's what governments do. That's what they're for. That's why we elect them. So certainly the possibility of cover-ups has occurred to us. One of the advantages that the SETI League has, being an international membership-supported nonprofit with 1,350 members in 62 countries, is if we do have any detections, with the level of cooperation and coordination between our members around the world through the internet and through amateur radio, it would be awfully hard for any one government to stifle our progress.
 
 [01:14:01] Stanton Friedman:  
-I would agree with that. They have stifled the progress with regard to ufology, and that's a key point here. And it's another one of my problems with General SETI, if you will, is that it ignores. the national security aspects of the reality of flying saucers, and there are very serious concerns. I mean, people act as if what we're talking about is a philosophical discussion. Isn't it exciting? There's other life out there. If they're coming here, what about their technology? How can we use it? Will our enemies learn to use their technology, alien technology, against us?
+I would agree with that. They have stifled the progress with regard to ufology, and that's a key point here. And it's another one of my problems with General SETI, if you will, is that it ignores the national security aspects of the reality of flying saucers, and there are very serious concerns. I mean, people act as if what we're talking about is a philosophical discussion. Isn't it exciting? There's other life out there. If they're coming here, what about their technology? How can we use it? Will our enemies learn to use their technology, alien technology, against us?
 
 [01:14:38] Art Bell:  
 Stan,
@@ -2030,7 +2030,7 @@ Yes, that's a true story. I've talked to the guy who, one of the people who was 
 Okay, well, and then what? I believe I saw it was like a 2020 or one of those programs on what happened in the Soviet Union where they actually went into a damn countdown with ICBMs with craft hovering over. I mean, that's serious stuff. Is it possible then that both governments understood that what they were doing had to stop?
 
 [02:17:10] Stanton Friedman:  
-I think it's possible, but whether you convince the guys in the White House and the Kremlin forever. you know, because things change.
+I think it's possible, but whether you convince the guys in the White House and the Kremlin forever, you know, because things change.
 
 [02:17:17] Art Bell:  
 What about you, Doctor Shuch? Are you aware of these stories? Do you put them down as myth, or do you think they might be so?

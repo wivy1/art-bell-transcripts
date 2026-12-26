@@ -521,7 +521,7 @@ Of course it is.
 By measure of say when Christ was here.
 
 [00:50:56] Brad Steiger:  
-Well, I mean we're having the enormous debate right now. the whole out of Africa, and who are we as a species, and when did we become a species? Is Neanderthal one of us, or is he a distant relative, or isn't he? Is he just a hominid? And that's the fascinating thing. Do you remember that movie, *Quest for Fire*, some years ago?
+Well, I mean we're having the enormous debate right now, the whole out of Africa, and who are we as a species, and when did we become a species? Is Neanderthal one of us, or is he a distant relative, or isn't he? Is he just a hominid? And that's the fascinating thing. Do you remember that movie, *Quest for Fire*, some years ago?
 
 [00:51:19] Art Bell:  
 Oh sure.

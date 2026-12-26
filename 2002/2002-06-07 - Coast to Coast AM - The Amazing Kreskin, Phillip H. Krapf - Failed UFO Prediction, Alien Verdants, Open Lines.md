@@ -1815,7 +1815,7 @@ Maybe it was shot down. You think?
 Well, just to be safe, maybe so.
 
 [01:55:18] Art Bell:  
-Okay, well, maybe is right, but I don't think so. I think the most obvious explanation is the one that's probably true. And you know, I've seen the families, I've heard. recounts of the cell phone conversations and all the rest of it, and those passengers obviously intended on taking that plane down as a last resort. They knew damn well where they were headed and what their fate was going to be, and they made a group decision on that airplane. I mean, we all know that from the conversations that occurred. So, to me, the most obvious is probably the truth, and I will consider those people to be heroes until I would learn otherwise, and I don't think I will. Wildcard line, you're on the air. Hello.
+Okay, well, maybe is right, but I don't think so. I think the most obvious explanation is the one that's probably true. And you know, I've seen the families, I've heard recounts of the cell phone conversations and all the rest of it, and those passengers obviously intended on taking that plane down as a last resort. They knew damn well where they were headed and what their fate was going to be, and they made a group decision on that airplane. I mean, we all know that from the conversations that occurred. So, to me, the most obvious is probably the truth, and I will consider those people to be heroes until I would learn otherwise, and I don't think I will. Wildcard line, you're on the air. Hello.
 
 [01:56:06] Caller 16:  
 Hey, Art. Hey yes. I'm in Honolulu, listening on KHVH.

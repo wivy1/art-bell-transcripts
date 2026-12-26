@@ -1482,7 +1482,7 @@ Yes, sir.
 Are the probably the way it will be done, and this stuff hasn't even come out yet. But as far as finding that guy, the Japanese guy that went to Russia and all that, the way they were going about it is not going to work. But they'll come up with a method. They'll be.
 
 [01:22:27] Art Bell:  
-I know the advisability of bringing. into the modern world an ancient animal that really doesn't belong here.
+I know the advisability of bringing into the modern world an ancient animal that really doesn't belong here.
 
 [01:22:36] Caller 2 (Chuck):  
 Well,
@@ -1739,7 +1739,7 @@ Uh huh. And as this comet passes, there are going to be incredible disturbances,
 Yeah, electrical lightning storms. And you want to disconnect your electrical power at the main when it starts.
 
 [01:34:52] Art Bell:  
-Well, thanks for the warning. I'm going to really feel extremely stupid if I don't pay attention to that man, and it happens. Yes, I've got a tower. Another tower here in town, the radio station, and enough electronics to make up my own war room. You know, if I wanted to rewire it all. So. if we are about to have a gigantic comet pass and massive electrical storms in our atmosphere later today, well, I guess this will be my last chat with you if that comes true, huh? Because it's going to fry all my broadcast equipment, my uplink, and all the stuff at the end of the dish, you know, the head that transmits to the satellite, and God knows what it's going to do to the satellite. So, what chance do I have? First-time caller line, you're on the air. Hello.
+Well, thanks for the warning. I'm going to really feel extremely stupid if I don't pay attention to that man, and it happens. Yes, I've got a tower. Another tower here in town, the radio station, and enough electronics to make up my own war room. You know, if I wanted to rewire it all. So, if we are about to have a gigantic comet pass and massive electrical storms in our atmosphere later today, well, I guess this will be my last chat with you if that comes true, huh? Because it's going to fry all my broadcast equipment, my uplink, and all the stuff at the end of the dish, you know, the head that transmits to the satellite, and God knows what it's going to do to the satellite. So, what chance do I have? First-time caller line, you're on the air. Hello.
 
 [01:35:50] Caller 5 (Jason):  
 Art.
@@ -1997,7 +1997,7 @@ I am. I am. So, little it worried me a little bit, of course. And I'd come home 
 Your gun, sure, of course.
 
 [01:44:51] Caller 7 (Doug):  
-Well, yeah, and it was near the sliding glass door, and so I quickly got up, rounded the corner, and grabbed that. you know, because we also bring our own police vehicles home.
+Well, yeah, and it was near the sliding glass door, and so I quickly got up, rounded the corner, and grabbed that, you know, because we also bring our own police vehicles home.
 
 [01:45:03] Art Bell:  
 How long have you been a police officer?
