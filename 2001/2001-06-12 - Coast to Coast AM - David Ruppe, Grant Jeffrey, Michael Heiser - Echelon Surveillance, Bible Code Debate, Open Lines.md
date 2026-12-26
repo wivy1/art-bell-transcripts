@@ -122,7 +122,13 @@ Right, right, exactly. But to keep the document, they don't have to go through a
 Okay, but it's illegal activity. All right, but it's important for me to understand that this would all have to be determined after the fact, after the intercept.
 
 [00:20:26] David Ruppe:  
-Yeah, I guess that's the point I'm trying to make. Is they collect large amounts of information, and then so they have it. They've collected it. They've got you know my phone calls to whoever in France or wherever. Wow. And then you know their computers pick out the documents that they want based upon these you know code words that they or keywords that they punch in, and then you know after that they decide okay do we want to use this? Okay, you know should we remove this guy's name or not? That sort of thing.
+Yeah, I guess that's the point I'm trying to make. Is they collect large amounts of information, and then so they have it. They've collected it. They've got you know my phone calls to whoever in France or wherever.
+
+[00:20:37] Art Bell:  
+Wow.
+
+[00:20:37] David Ruppe:  
+And then you know their computers pick out the documents that they want based upon these you know code words that they or keywords that they punch in, and then you know after that they decide okay do we want to use this? Okay, you know should we remove this guy's name or not? That sort of thing.
 
 [00:20:56] Art Bell:  
 All right. Well, what about keyword Airbus?
@@ -1933,13 +1939,49 @@ They bothered to gobble up those two mountains.
 Haven't you seen the pictures of Area 51? Give me a break. It's active. There are hangars everywhere. There's stuff everywhere. You can see pictures. Russian took pictures and sent them to us.
 
 [03:42:37] Caller 8:  
-Yeah. What I found interesting is is I read it and it made me take a different look at that publication because it certainly, I mean, for the author to say that he drove up there and didn't run into anybody, wrong. I doubt that happened.
+Yeah. What I found interesting is is I read it and it made me take a different look at that publication because it certainly, I mean, for the author to say that he drove up there and didn't run into anybody-
+
+[03:42:49] Art Bell:  
+Mm.
+
+[03:42:50] Caller 8:  
+Um.
+
+[03:42:51] Art Bell:  
+Wrong.
+
+[03:42:51] Caller 8:  
+You know, I doubt that happened.
 
 [03:42:53] Art Bell:  
-Wrong. You go onto the land up there. You know, particularly the area where it says "use of deadly force authorized." Right. And that is what it says on the signs: "use of deadly force authorized." That means something. Yeah. And you will immediately meet somebody who will meet you, and you will either leave immediately, or if you're too far in, you will be under arrest.
+Wrong. You go onto the land up there. You know, particularly the area where it says "use of deadly force authorized."
+
+[03:43:00] Caller 8:  
+Right.
+
+[03:43:01] Art Bell:  
+And that is what it says on the signs: "use of deadly force authorized." That means something.
+
+[03:43:07] Caller 8:  
+Yeah.
+
+[03:43:07] Art Bell:  
+And you will immediately meet somebody who will meet you, and you will either leave immediately, or if you're too far in, you will be under arrest.
 
 [03:43:17] Caller 8:  
-Yeah, it seemed like a pretty weak attempt to try and turn attention away from Area 51. I agree. With the Bible code, can you do this real quick? Yeah, sure. What's? I guess the one question that I can't sort of get through my head is why.
+Yeah, it seemed like a pretty weak attempt to try and turn attention away from Area 51.
+
+[03:43:22] Art Bell:  
+I agree.
+
+[03:43:23] Caller 8:  
+With the Bible code, can I just do this real quick?
+
+[03:43:25] Art Bell:  
+Yeah, sure.
+
+[03:43:26] Caller 8:  
+What's- I guess the one question that I can't sort of get through my head is why.
 
 [03:43:33] Art Bell:  
 Oh, I thought the answer to that was elegant. I really thought it was an elegant answer.
@@ -1948,7 +1990,19 @@ Oh, I thought the answer to that was elegant. I really thought it was an elegant
 Oh, I must have missed it.
 
 [03:43:40] Art Bell:  
-Oh, you must have. I'll give it to you, Grant Jeffrey, who was the Bible code champion, finally answered that with the first good answer I've ever had to the question. Everybody asks, "Well, why would God put a code in there?" Ridiculous. God would want us to just read the words. Well, answer is that by the time two thousand plus years had gone by, man would begin to doubt. Man would get cynical. God would know that man would begin to develop computers and other high tech things that would be godlike. And the only way for modern man to be certain that the Bible was real would be for modern man, with his computers, to discover something that verified the Bible absolutely. Interesting. That being the Bible code, so God would know that we'd become cynical and non-believers as time went on. That was the answer he gave, and I thought it was pretty good.
+Oh, you must have. I'll give it to you, Grant Jeffrey, who was the Bible code champion, finally answered that with the first good answer I've ever had to the question. Everybody asks, "Well, why would God put a code in there?" Ridiculous. God would want us to just read the words. Well, answer is that by the time two thousand plus years had gone by, man would begin to doubt. Man would get cynical. God would know that man would begin to develop computers and other high tech things that would be godlike. And the only way for modern man to be certain that the Bible was real would be for modern man, with his computers, to discover something that verified the Bible absolutely.
+
+[03:44:28] Caller 8:  
+Interesting.
+
+[03:44:28] Art Bell:  
+That being the Bible code, so-
+
+[03:44:30] Caller 8:  
+Very.
+
+[03:44:30] Art Bell:  
+So God would know that we'd become cynical and non-believers as time went on. That was the answer he gave, and I thought it was pretty good.
 
 [03:44:36] Caller 8:  
 Would certainly make it divine, because I know if three of us are in a meeting and we walk out and compare our notes, it's like we weren't even in the same room.
@@ -2815,10 +2869,28 @@ Here's the way I let me tell you how I look at it. All right, believe it or not,
 Sure, sure, because I spent 35 minutes at least trying to call you.
 
 [04:41:07] Art Bell:  
-Yeah, there you go. You bet. Hey, listen. This way. You see, the bottom line is, if you're on one of the non-toll lines, you're not getting charged for ringing, right? At least not yet. That'll probably be next. You watch. The phone companies will start charging people for ringing. I'll have to get a better job, I guess. For sure, we all will have.
+Yeah, there you go. You bet. Hey, listen. This way. You see, the bottom line is, if you're on one of the non-toll lines, you're not getting charged for ringing, right? At least not yet. That'll probably be next. You watch. The phone companies will start charging people for ringing.
+
+[04:41:21] Caller 23 (Dave):  
+I'll have to get a better job, I guess. For sure.
+
+[04:41:24] Art Bell:  
+We all, we all will have to.
 
 [04:41:25] Caller 23 (Dave):  
-Yeah. Hey, listen. The reason I called you before about chaff up in the air, a local newscast. This one was black mold. Black mold. Yeah. Channel five, local station. In Las Vegas, yes.
+Yeah. Hey, listen. The reason I called you- I called you before about chaff up in the air, a local newscast. This one was black mold.
+
+[04:41:34] Art Bell:  
+Black mold?
+
+[04:41:35] Caller 23 (Dave):  
+Yeah. Channel five, local station.
+
+[04:41:39] Art Bell:  
+In Las Vegas, yes.
+
+[04:41:40] Caller 23 (Dave):  
+Yes.
 
 [04:41:40] Art Bell:  
 That's the Fox affiliate.
@@ -2830,7 +2902,31 @@ Yes, it is. They had to move. I believe it was an elderly folks' home, and they 
 Yeah, this thing is no joke. And you know, the answer you get from people when you ask them about black mold is, "Oh, you know, it's been around forever." Well, maybe, but you know what? It hasn't been having buildings evacuated. This is going on throughout the country. It's real serious stuff.
 
 [04:42:07] Caller 23 (Dave):  
-Well, they called it on the news. They called it deadly. Deadly, yeah, is what they called it. Absolutely deadly, and no, but they didn't explain what it was. Other than black mold, I mean, they don't tell you anything. You know, where did it come from? That's right. What it is?
+Well, they called it on the news. They called it deadly.
+
+[04:42:10] Art Bell:  
+Deadly, yeah.
+
+[04:42:11] Caller 23 (Dave):  
+Is what they called it.
+
+[04:42:12] Art Bell:  
+Yep, absolutely deadly.
+
+[04:42:13] Caller 23 (Dave):  
+And no, but they didn't explain what it was.
+
+[04:42:16] Art Bell:  
+That's right.
+
+[04:42:16] Caller 23 (Dave):  
+Other than black mold, I mean, they don't tell you anything. You know, where did it come from?
+
+[04:42:19] Art Bell:  
+That's right.
+
+[04:42:20] Caller 23 (Dave):  
+What it is?
 
 [04:42:21] Art Bell:  
 You're absolutely right. And I don't remember when I was younger a whole lot of black mold stories. Do you?
@@ -2845,7 +2941,7 @@ Well, the problem is that when you consult the experts, they say yes, and they c
 And what is it? And where did it come from? You know, those are real good questions.
 
 [04:43:00] Art Bell:  
-Well, behind your fridge. This is a fairly recent phenomena at this scale. There's absolutely no question about it. I've had I cannot tell you how many emails and faxes people describing buildings that have had to have been literally torn down because of this mold. It's awfully prolific, and I think awfully new. Wildcard line, you're on the air. Hello. Emails. I can't deal with that. First-time caller line. You're on the air. Hello.
+Well, behind your fridge. This is a fairly recent phenomena at this scale. There's absolutely no question about it. I've had I cannot tell you how many emails and faxes people describing buildings that have had to have been literally torn down because of this mold. It's awfully prolific, and I think awfully new. Wildcard line, you're on the air. Hello. Yeah, I can't deal with that. First-time caller line. You're on the air. Hello.
 
 [04:43:33] Caller 24 (Ray):  
 Yes, this is Ray from Indianapolis.
