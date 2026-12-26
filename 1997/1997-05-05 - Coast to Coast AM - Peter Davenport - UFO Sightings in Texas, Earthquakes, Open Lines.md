@@ -907,16 +907,22 @@ Ah, yes, sir. It is an observatory. He's talking about Graham, Mount Graham, whe
 Yeah, I know. I listened to your program, but you know, there's a mountain top, and I'm not sure that's the one. But Shirley MacLaine tried to build a wanted to build a nice house on top of the mountain, and she had all kinds of trouble trying to get a variance. You know, to build a mountain on the mountain top.
 
 [01:02:10] Art Bell:  
-Yes. And
+Yes.
 
 [01:02:10] Caller 17 (Andy):  
-She finally gave up, and that just shows goes to show you that. How
+And she finally gave up, and that just shows- goes to show you that-
 
 [01:02:15] Art Bell:  
-Much power the Vatican has?
+How much power the Vatican has?
 
 [01:02:17] Caller 17 (Andy):  
 Correct.
+
+[01:02:18] Art Bell:  
+That's-
+
+[01:02:18] Caller 17 (Andy):  
+That's, that's it.
 
 [01:02:18] Art Bell:  
 That's it.
@@ -946,7 +952,7 @@ Rochester, New York.
 Rochester, okay.
 
 [01:03:02] Caller 18:  
-The other thing I wanted to mention was you have to help me out with pronunciation here. Is a communist guerrilla back in the '60s, Che Guevara.
+The other thing I wanted to mention was you'll have to help me out with pronunciation here. Is a communist guerrilla back in the '60s, Che Guevara.
 
 [01:03:12] Art Bell:  
 Che Guevara.
@@ -1432,22 +1438,34 @@ Not true.
 Not true. The but but the Fed definitely is private.
 
 [01:25:37] Caller 29:  
-Yeah. And last but not least, you left out one important part of the media here. How would Art Bell cover the end of the world? But I think you already. I would. I can tell you. I think you already did.
+Yeah. And last but not least, you left out one important part of the media here. How would Art Bell cover the end of the world? But I think you already-
+
+[01:25:46] Art Bell:  
+I would- I can tell you.
+
+[01:25:48] Caller 29:  
+I think you already did.
 
 [01:25:49] Art Bell:  
-I would cover it live. The way I do everything else, my wife would be out on the porch with a microphone, you know, and we'd talk that sucker in. I mean, if it was an asteroid, we'd you know do some color and get out there and talk it in. I think it
+I would cover it live. The way I do everything else, my wife would be out on the porch with a microphone, you know, and we'd talk that sucker in. I mean, if it was an asteroid, we'd you know do some color and get out there and talk it in.
 
 [01:26:05] Caller 29:  
-Would be a repeat of a few months ago. Remember when you opened that phone line for God? Yes, yes,
+I think it'd
+
+[01:26:05] Art Bell:  
+On the air.
+
+[01:26:06] Caller 29:  
+Be a repeat of a few months ago. Remember when you opened that phone line for God?
 
 [01:26:11] Art Bell:  
-I I do, and I recall getting an awful lot of calls too. Now, what does that say about the general population?
+Yeah, yes, I I do, and I recall getting an awful lot of calls too. Now, what does that say about the general population?
 
 [01:26:17] Caller 29:  
-Yeah, I guess we have egos,
+Yeah, I guess we have egos, don't we?
 
 [01:26:21] Art Bell:  
-Don't we? And in addition, fifty, what was it, 58% of all men report having had sex with a woman that they actively dislike. Have you ever had sex with a woman you don't like?
+And in addition, fifty, what was it, 58% of all men report having had sex with a woman that they actively dislike. Have you ever had sex with a woman you don't like?
 
 [01:26:32] Caller 29:  
 I don't want to talk about it.
@@ -1914,10 +1932,16 @@ What I've always wondered, and and yes, I do get overwhelmed by technology. You 
 Oh, you mean the argument of the phone companies?
 
 [01:59:44] Caller 36:  
-Yeah, that's there's technology, and then just a lot of other things. But my question about it, and I always think about this when I'm making bread, because making bread is such a primitive thing sometimes. But you know, what has our technology done for us? Like all the time and freedom. How do we use that time and freedom? Do we use it like loving each other more? Well, in a lot of
+Yeah, that's there's technology, and then just a lot of other things. But my question about it, and I always think about this when I'm making bread, because making bread is such a primitive thing sometimes. But you know, what has our technology done for us? Like all the time and freedom. How do we use that time and freedom? Do we use it like loving each other more?
 
 [02:00:03] Art Bell:  
-Ways, no. In a lot of ways, it has put chains around our feet.
+Well, in a lot of ways-
+
+[02:00:04] Caller 36:  
+No, we don't.
+
+[02:00:05] Art Bell:  
+In a lot of ways, it has put chains around our feet.
 
 [02:00:08] Caller 36:  
 Mhm.
@@ -2070,10 +2094,16 @@ Yep.
 You have your radio on. Hang on. For one thing, and for another thing, you're not probably not listening to Philadelphia, which is what I'm holding this line open for.
 
 [02:06:46] Caller 39:  
-Oh no, I wasn't listening. So hey, wait, wait, wait, wait. Hey, earlier you were reading the ratings book thing. Various ratings, yes. And you were number two, some certain city. And I was going to guess what was number
+Oh no, I wasn't listening. So hey, wait, wait, wait, wait. Hey, earlier you were reading the ratings book thing.
 
-[02:07:00] Art Bell:  
-One. What certain city was it?
+[02:06:54] Art Bell:  
+Various ratings, yes.
+
+[02:06:55] Caller 39:  
+And you were number two, some certain city? And I was going to guess what was number one.
+
+[02:07:01] Art Bell:  
+What certain city was it?
 
 [02:07:02] Caller 39:  
 I don't know. I didn't. I don't remember.
@@ -3275,10 +3305,10 @@ Hi, Jay.
 I'm surprised I was listening to you on the other thing from the delay there.
 
 [02:51:59] Art Bell:  
-Right, turn it off. It's
+Right, turn it off.
 
 [02:52:00] Caller 58 (Jay):  
-Off now.
+It's, it's off now.
 
 [02:52:01] Art Bell:  
 There you go.
@@ -3308,13 +3338,13 @@ Right, right.
 Whether they cut across or whatever they do, they go fast.
 
 [02:52:49] Caller 58 (Jay):  
-Yeah, really quick, all the way across the sky. Yeah, this one moving very fast and went away pretty quick. But I was just kind of curious
+Yeah, really quick, all the way across the sky. Yeah, this one moving very fast and went away pretty quick. But I was just kind of curious about-
 
 [02:52:54] Art Bell:  
-About. Well, you saw apparently what a lot of people saw, my friend.
+Well, you saw apparently what a lot of people saw, my friend.
 
 [02:52:59] Caller 58 (Jay):  
-Very interesting. Well, the another thought I had was your little mouse cat food thing is that your people who wouldn't particularly want to get it for their cats because their cats would be bringing it up and leaving it on their doorstep and everything instead of eating it.
+Hmm. Very interesting. Well, the another thought I had was your little mouse cat food thing is that your people who wouldn't particularly want to get it for their cats because their cats would be bringing it up and leaving it on their doorstep and everything instead of eating it.
 
 [02:53:16] Art Bell:  
 Ah, you've got a good point there. Thank you.
@@ -3353,16 +3383,22 @@ Right.
 There's been well water and stuff closed down because of the MTBE. Have you heard of this?
 
 [02:53:40] Art Bell:  
-Not that specifically. It's
+Not that specifically, but-
 
 [02:53:41] Caller 59:  
-Also carcinogenic, and it possibly could be getting into the food chain here, the produce maybe, California.
+It's also carcinogenic,
+
+[02:53:43] Art Bell:  
+Yeah.
+
+[02:53:43] Caller 59:  
+And it possibly could be getting into the food chain here, the produce maybe, California.
 
 [02:53:49] Art Bell:  
-Well, I don't know what to tell you, except that it's happening
+Well, I don't know what to tell you, except that it's happening all over the country.
 
 [02:53:55] Caller 59:  
-All the time. It's a chemical additive.
+Well, it's a chemical additive.
 
 [02:53:57] Art Bell:  
 Yeah.
@@ -3812,10 +3848,10 @@ I did.
 Yeah, I think you had a lady from Buffalo on.
 
 [03:15:28] Art Bell:  
-Oh,
+Oh, and she-
 
 [03:15:28] Caller 65 (Tony):  
-She mentioned that you were coming very soon.
+And mentioned that you were coming very soon.
 
 [03:15:31] Art Bell:  
 I'm not supposed to talk about it.
