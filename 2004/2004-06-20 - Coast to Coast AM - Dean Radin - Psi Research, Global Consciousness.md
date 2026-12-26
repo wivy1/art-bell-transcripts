@@ -1569,7 +1569,7 @@ No, not at all, not at all. I think actually, when we're lucky and we end up wit
 Pretty rare. Most people are going to go running.
 
 [01:43:13] Dean Radin:  
-They well, I think actually they they're very deft. They don't actually have to run anywhere. They just use the mental aikido, like a Jedi master, and they just disappear.
+They well, I think actually they're very deft. They don't actually have to run anywhere. They just use the mental aikido, like a Jedi master, and they just disappear.
 
 [01:43:25] Art Bell:  
 Uh huh. Well, I would think. I mean, you've got to put yourself in such person's shoes, and if you do that, I think very quickly you'd probably not volunteer to go be a lab rat because of the consequences. I mean, if you're for real, then I don't know. You're, you're a lab rat, and I don't know who you could trust not to cut you open ultimately.

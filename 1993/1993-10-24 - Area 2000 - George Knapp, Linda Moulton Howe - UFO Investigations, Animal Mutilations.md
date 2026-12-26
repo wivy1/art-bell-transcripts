@@ -616,7 +616,7 @@ Oh, I don't know. I mean, I don't want to say absolutely because there are a few
 All right. Line one. Good evening. You're on the air with George Knapp.
 
 [01:04:37] Caller 3:  
-Yes. This is very interesting tonight. A couple of things with abductions that are going on. It reminds me of what we do with research, with with animal research. And
+Yes. This is very interesting tonight. A couple of things with abductions that are going on. It reminds me of what we do with research, with animal research. And
 
 [01:04:54] Art Bell:  
 In what sense?
@@ -644,7 +644,7 @@ Is the soul?
 Yeah, yes, yes.
 
 [01:06:47] George Knapp:  
-I think John has picked up tidbits here and there from Bob Lazar and others, and maybe has gone his own way with it. But the discussion of the interest in the soul is not only new with John. It's Whitley Strieber has suggested that he felt the visitors were interested in the soul. Dr. John Mack has said something similar that we have something that they need and they want some sort of an ongoing relationship. Perhaps even they they're hoping that if we're going to kill ourselves, blow ourselves up, or poison our planet, that something human or humanoid, human-like, will survive.
+I think John has picked up tidbits here and there from Bob Lazar and others, and maybe has gone his own way with it. But the discussion of the interest in the soul is not only new with John. It's Whitley Strieber has suggested that he felt the visitors were interested in the soul. Dr. John Mack has said something similar that we have something that they need and they want some sort of an ongoing relationship. Perhaps even they're hoping that if we're going to kill ourselves, blow ourselves up, or poison our planet, that something human or humanoid, human-like, will survive.
 
 [01:07:24] Art Bell:  
 George, we touched on Al Bielek, and that's a kind of an almost a time travel story, and I've always-it's been a personal fascination for me-the possibility of time travel. A- is anybody working on time travel that you know of?

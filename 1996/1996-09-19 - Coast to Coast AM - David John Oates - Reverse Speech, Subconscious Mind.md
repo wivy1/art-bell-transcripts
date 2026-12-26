@@ -2498,7 +2498,7 @@ And was it as he described?
 No, my symptoms were somewhat different. Although I, I did some of them were the same. For instance, the, I do think it has something to do with astro projection. I used to hear a hum and be able to actually feel a vibration at the top base of my spine in my head.
 
 [02:28:37] Art Bell:  
-Now you know a medical doctor might say it's a form of sleep sleep apnea that your your heart is skipping beats, that your blood pressure has undergone a sudden change. That would account for the the humming and the vibration you feel. What do you think?
+Now you know a medical doctor might say it's a form of sleep sleep apnea that your heart is skipping beats, that your blood pressure has undergone a sudden change. That would account for the the humming and the vibration you feel. What do you think?
 
 [02:28:57] Caller 14 (Mike):  
 I don't think so. A couple other different symptoms I had. I wouldn't ever be able to see anything, but I could hear. You know, like if the radio was on, I could you know make out what they were saying and be able to repeat it when I woke up.

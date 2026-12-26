@@ -369,7 +369,7 @@ All right, how does all of this, or even the higher realms of the Freemasons, co
 Well, if we go back to the building of the pyramid, the whole idea of being a Freemason comes from the word Masonic or Mason, and we know that that word is is used in relation to anyone who builds with bricks. And if you go back to Egypt, all of these symbols and emblems that are used in modern-day Masonry go back to Egypt because they were the great builders of temples and pyramids with brick. And of course, there were other great temples before Egypt, but the symbolism is primarily Egyptian today.
 
 [00:37:41] Jordan Maxwell:  
-And they were the great brick builders, and so consequently, today when you go to college or high school and you graduate, you get a degree and you come out with a square mortarboard. Square mortarboard that you wear when you graduate comes from the mortarboard that brick masons or plasterers and brick masons use in building with with plaster and cement and bricks. So that when you were even, you know, using those symbols in education in universities, the symbolism is just profound once you get into it and see how all of these things have come down to us.
+And they were the great brick builders, and so consequently, today when you go to college or high school and you graduate, you get a degree and you come out with a square mortarboard. Square mortarboard that you wear when you graduate comes from the mortarboard that brick masons or plasterers and brick masons use in building with plaster and cement and bricks. So that when you were even, you know, using those symbols in education in universities, the symbolism is just profound once you get into it and see how all of these things have come down to us.
 
 [00:38:18] Art Bell:  
 The presumption being that mankind could not have, with technology at the time, built the pyramids. Hence, it was extraterrestrial technology that gave the otherwise earthly Masons the ability to put all this together. Is that about right?
@@ -834,7 +834,7 @@ Ah, fine.
 Mr. Maxwell, I've been listening to your conversations tonight with great interest. I was wondering, in, in my readings of all this, and I've been reading about this for a number of years, not as many as you. It seems to me, and I've never really been able to put my finger on it, but it seems to be that there's an interlocking between these organizations, not necessarily one all-encompassing organization as Art would like to put his finger on, but that individuals from one group belong to organization, another group belong to another group, and that the ideas and the personnel kind of interlock in a network.
 
 [01:10:02] Jordan Maxwell:  
-Oh yes, yes, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and and we can trace that kind of thing for for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
+Oh yes, yes, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and and we can trace that kind of thing for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
 
 For instance, the CFR, the the Council on Foreign Relations in our country, it's not a secret society as such, but it is a semi-secret order in that we don't know and we're not privy to know all of its all of its workings behind the scenes.
 
@@ -895,7 +895,7 @@ Yeah.
 But if I were Catholic and devout, I'd probably want to hit you on the head.
 
 [01:14:58] Jordan Maxwell:  
-Well, I'll tell you what. If you were of the family of people who were burned at the stake? Their heads were cut off. Hot lead was poured in the face of human beings. Children were - hot lead was poured down their throat. People were beheaded, murdered. Throughout - thousands were murdered at at a time in France and Germany by the church. There's been a lot of a lot of crime committed by churches and religious organizations throughout the world.
+Well, I'll tell you what. If you were of the family of people who were burned at the stake? Their heads were cut off. Hot lead was poured in the face of human beings. Children were - hot lead was poured down their throat. People were beheaded, murdered. Throughout - thousands were murdered at a time in France and Germany by the church. There's been a lot of a lot of crime committed by churches and religious organizations throughout the world.
 
 [01:15:26] Art Bell:  
 Well, indeed, wars have been fought.
@@ -1114,7 +1114,7 @@ Yes, Randy.
 [01:27:37] Caller 16 (Randy):  
 The comment I'd like to make: Jordan was the first person I have heard that had the same concerns I've had. I've got a brother who's an assistant U.S. attorney, and I had an ex-stepbrother who was a federal judge.
 
-And the penal judicial system in America is such a disgrace. All the people that fill the prisons in America are basically there for drugs and for all these minor offenses and so forth. And the few few percentages of hard-core criminals that can't be, you know, conditioned with therapy and released into society, if they cleared out all the people that didn't belong, basically, there'd be so much room for for people that do belong. Plus maybe white-collar crime to me, which is, you know, total total insanity. That's the first time I heard anyone else making those sort of comments. I agree with you 100%. And totally agree. Okay, you- it's funny. My my stepfather, who was a federal judge, would go around, you know, putting drug dealers in jail for 30 years, and then come home and get drunk, you know. And I'd see this and go, it just doesn't make sense to me, you know.
+And the penal judicial system in America is such a disgrace. All the people that fill the prisons in America are basically there for drugs and for all these minor offenses and so forth. And the few few percentages of hard-core criminals that can't be, you know, conditioned with therapy and released into society, if they cleared out all the people that didn't belong, basically, there'd be so much room for people that do belong. Plus maybe white-collar crime to me, which is, you know, total total insanity. That's the first time I heard anyone else making those sort of comments. I agree with you 100%. And totally agree. Okay, you- it's funny. My stepfather, who was a federal judge, would go around, you know, putting drug dealers in jail for 30 years, and then come home and get drunk, you know. And I'd see this and go, it just doesn't make sense to me, you know.
 
 [01:28:41] Jordan Maxwell:  
 Oh, I know.

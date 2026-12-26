@@ -47,7 +47,7 @@ Okay. What rank were you, lieutenant?
 I was lieutenant 1967. I was when I resigned. I was a captain.
 
 [00:02:09] Art Bell:  
-All right. What years were you stationed at at at Malmstrom.
+All right. What years were you stationed at Malmstrom.
 
 [00:02:16] Robert Salas:  
 I was there from about August of 1966 until June of 1969.
@@ -167,7 +167,7 @@ Marilyn. All right.
 Well,
 
 [00:07:41] Art Bell:  
-All right. Very good. So, so there you are, day after day. How long were you stationed? So stationed that every day, and and for for how many hours every day would you be down there?
+All right. Very good. So, so there you are, day after day. How long were you stationed? So stationed that every day, and and for how many hours every day would you be down there?
 
 [00:07:55] Robert Salas:  
 We're down there for a twenty-four hour tour.
@@ -176,7 +176,7 @@ We're down there for a twenty-four hour tour.
 24 hours.
 
 [00:07:59] Robert Salas:  
-Right. So we we take turns with rest, you know, sleeping. But we we'd have to be awake. One of us would have to be awake for a twenty-four hour period.
+Right. So we we take turns with rest, you know, sleeping. But we'd have to be awake. One of us would have to be awake for a twenty-four hour period.
 
 [00:08:13] Art Bell:  
 But what the other could sleep, huh?
@@ -302,7 +302,7 @@ Yeah, a very short period of they they started shutting down sequentially, not n
 Wow. And how reliable generally are those missiles? I mean, in in the in the rest of the time that you were there, how frequently would a missile shut down?
 
 [00:14:35] Robert Salas:  
-That was a very very unusual occurrence that any missile would shut down and go into a no go condition for other than a power loss. And even in the power loss, we had automatic generators at at the launch facilities that would pick up the power right away, and usually they'd come right back up. So, but more than one going down was unheard of. We it just didn't happen. We I never had that happen before since in the three years I was there.
+That was a very very unusual occurrence that any missile would shut down and go into a no go condition for other than a power loss. And even in the power loss, we had automatic generators at the launch facilities that would pick up the power right away, and usually they'd come right back up. So, but more than one going down was unheard of. We it just didn't happen. We I never had that happen before since in the three years I was there.
 
 [00:15:11] Art Bell:  
 So five five going down. There's no way that was a coincidence.
@@ -358,7 +358,7 @@ Wait a minute. This was at another launch site?
 [00:19:30] Robert Salas:  
 Well, I'll get to that, but this was within our our own launch complex. Like I said, we we dispatched a a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
 
-The Echo Flight crew called, and or we called them. I I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of ten missiles at Echo Flight.
+The Echo Flight crew called, and or we called them. I I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of ten missiles at Echo Flight.
 
 [00:20:56] Art Bell:  
 Robert, who who filed this?

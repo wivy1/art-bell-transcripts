@@ -896,7 +896,7 @@ For for for life as for our life, human human human life.
 Yeah, yeah.
 
 [01:06:45] Art Bell:  
-I mean, I I'm accepting so far. I understand that it would be not acceptable for human life, but what if the argument is that life is eternally adaptable, and that there might be life on a planet that would be disagreeably rotating, and some life form could evolve in a complex way, even under such conditions. Who knows what it would look like, but it would be complex.
+I mean, I'm accepting so far. I understand that it would be not acceptable for human life, but what if the argument is that life is eternally adaptable, and that there might be life on a planet that would be disagreeably rotating, and some life form could evolve in a complex way, even under such conditions. Who knows what it would look like, but it would be complex.
 
 [01:07:17] Seth Shostak:  
 Well, I happen to agree with that. Actually, there are two points here. The first point, of course, to finish their argument is is to note that the moon is probably the result of a big accident that that happened here on Earth, you know, on the order of four billion years ago, and I doubt that many of the listeners remember this.
@@ -1325,7 +1325,7 @@ So now you get it.
 Yes, I now I get it. In other words, they're going to be pointed past us toward the center because that's the most interesting, likely place to find a signal.
 
 [01:33:24] Seth Shostak:  
-Well, it's certainly one of the most interesting places to study in our galaxy. You know, for for natural phenomena, and of course, they might pick up our signal. Hey, we're here.
+Well, it's certainly one of the most interesting places to study in our galaxy. You know, for natural phenomena, and of course, they might pick up our signal. Hey, we're here.
 
 [01:33:35] Art Bell:  
 What interesting reasoning! You're absolutely right. Now, is there are there any interesting star systems that we would reach before twenty thousand years doing that.
@@ -2132,7 +2132,7 @@ Did I get the question right?
 Absolutely.
 
 [02:23:50] Seth Shostak:  
-Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if if if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would certainly get my attention, but it hasn't happened so far.
+Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if if if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would certainly get my attention, but it hasn't happened so far.
 
 [02:24:45] Art Bell:  
 You're right in that it has not happened so far. But couldn't you do the math on it and probably come up with some sort of number that would say it's as possible as our getting a signal from a hundred light years away, or or other numbers on your side?
@@ -2225,7 +2225,7 @@ Yes, I can hear you.
 Okay, great. Well, I'm right in the middle of a thunderstorm here, so before I have a Dannion Brinkley experience here, and I'll just say to the gentleman, unless you have ever seen one of those large, black, very quiet, huge things beside you or above you, You will be a believer. You won't know where it's from, but you will definitely believe that it's there, and it's very real.
 
 [02:30:32] Art Bell:  
-All right. Well, listen. I I'll back that up. I I have seen what she's talking about, Seth. 150 feet above me, defying gravity, floating, massive, blotting out the stars and the moon. I saw that, Seth, personally. Along with my wife, we both stood stood there and watched the damn thing float right above us. Now, could it be our own? Of course, it could be. But if it is, that means that we have technology that, by your by your definition, couldn't be kept secret. I mean, we we would have anti-gravitic technology, and I don't see how we could keep that secret.
+All right. Well, listen. I'll back that up. I I have seen what she's talking about, Seth. 150 feet above me, defying gravity, floating, massive, blotting out the stars and the moon. I saw that, Seth, personally. Along with my wife, we both stood stood there and watched the damn thing float right above us. Now, could it be our own? Of course, it could be. But if it is, that means that we have technology that, by your by your definition, couldn't be kept secret. I mean, we we would have anti-gravitic technology, and I don't see how we could keep that secret.
 
 [02:31:16] Seth Shostak:  
 Yeah, well, I don't think you'd want to keep it secret. I mean, something like that-you, you, you'd want to let it loose on as many experts as you could, of course.
@@ -2483,7 +2483,7 @@ Okay. And people with backyard satellite dishes and the ability to build a trans
 That's right.
 
 [02:50:32] Seth Shostak:  
-they would you know I'm sure they would start sending their personal philosophies to these, this, this alien planet, wherever it was. But then what? Well, what would happen is that probably we would start building a very much larger instrument to go back and try and find the message because the message might be very hard to to get with with this kind of a setup that we have here because it's going to be a faint signal and that means that you have to sort of average it over long periods of time in order to just see it
+they would you know I'm sure they would start sending their personal philosophies to these, this, this alien planet, wherever it was. But then what? Well, what would happen is that probably we would start building a very much larger instrument to go back and try and find the message because the message might be very hard to to get with this kind of a setup that we have here because it's going to be a faint signal and that means that you have to sort of average it over long periods of time in order to just see it
 
 [02:51:02] Art Bell:  
 Right.

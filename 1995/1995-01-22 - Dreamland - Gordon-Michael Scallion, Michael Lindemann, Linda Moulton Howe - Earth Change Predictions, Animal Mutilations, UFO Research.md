@@ -135,7 +135,7 @@ And so over the period of the next month, I was seeing all kinds of things that 
 Gordon, you may be more of a student than, than I am, but I seem to recall that Nostradamus and others also suffered severe headaches.
 
 [00:11:22] Gordon-Michael Scallion:  
-I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with with hundreds of clients of mine and and numerous very gifted people, as I said.
+I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with hundreds of clients of mine and and numerous very gifted people, as I said.
 
 [00:11:53] Art Bell:  
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
@@ -220,7 +220,7 @@ Yeah.
 I guess I would like to get into the predictive area now. There are things you would like to warn people about. What's ahead?
 
 [00:21:47] Gordon-Michael Scallion:  
-Okay. Before I begin, I'd like to preface it by by indicating that one of the jobs of a futurist is to present their visions with the understanding that they're not always correct. They're not a hundred percent. I see my role much as a weather person. I see things coming. I can warn. I was a sailor when I was in Florida. I always listened to the, to weather reports because if there was going to be a storm or hurricane blowing or a spout or something, I wanted to know about it so that I could prepare for it.
+Okay. Before I begin, I'd like to preface it by indicating that one of the jobs of a futurist is to present their visions with the understanding that they're not always correct. They're not a hundred percent. I see my role much as a weather person. I see things coming. I can warn. I was a sailor when I was in Florida. I always listened to the, to weather reports because if there was going to be a storm or hurricane blowing or a spout or something, I wanted to know about it so that I could prepare for it.
 
 [00:22:26] Art Bell:  
 Sure.
@@ -266,7 +266,7 @@ The things that are going to happen that people need to know about is that the t
 Yes.
 
 [00:24:48] Gordon-Michael Scallion:  
-These are going to increase significantly. So, so people who, especially in the the Northwest, Oregon, Washington coastal areas, and also Southern California, from, from L.A. down to the San Diego, those areas in particular, weather-wise, are going to go through a constant stress conditions. Rain is the is the keynote that I that I see for 1995 - massive flooding. And instead of when we had the floodings in the Mississippi, we're going to see floodings now throughout the country.
+These are going to increase significantly. So, so people who, especially in the the Northwest, Oregon, Washington coastal areas, and also Southern California, from L.A. down to the San Diego, those areas in particular, weather-wise, are going to go through a constant stress conditions. Rain is the is the keynote that I that I see for 1995 - massive flooding. And instead of when we had the floodings in the Mississippi, we're going to see floodings now throughout the country.
 
 We're also going to move to three seasons in many parts of the country in 1995 instead of having four seasons.
 
@@ -274,7 +274,7 @@ We're also going to move to three seasons in many parts of the country in 1995 i
 Three seasons?
 
 [00:25:36] Gordon-Michael Scallion:  
-Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by by rains, and so we're going to see that. We're going to see that in in the Northeast. We're going to see that in the, the Southeast part of the country as well.
+Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by rains, and so we're going to see that. We're going to see that in in the Northeast. We're going to see that in the, the Southeast part of the country as well.
 
 So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the year of the wind, because all I see visions of are are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the the weather elements are are all going to change, and it's going to be a constant thing rather than a sporadic thing.
 
@@ -366,13 +366,13 @@ I see it this year.
 That that is a nine earthquake. I'm sure I don't need to tell you, but that's of catastrophic proportion.
 
 [00:34:12] Gordon-Michael Scallion:  
-What we also need to know is that with with probably most of your listeners and most of us don't know is that when they publish an actual quake event, like let's say it's a 7.0 quake, the 7.0 quake is usually an average of many sensors over scattered throughout an area.
+What we also need to know is that with probably most of your listeners and most of us don't know is that when they publish an actual quake event, like let's say it's a 7.0 quake, the 7.0 quake is usually an average of many sensors over scattered throughout an area.
 
 [00:34:32] Art Bell:  
 Sure.
 
 [00:34:32] Gordon-Michael Scallion:  
-And and then and so, for example, at Ground Zero, the the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of an impact.
+And and then and so, for example, at Ground Zero, the the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of an impact.
 
 I really believe the we're not talking about the San Andreas fault now flipping. I don't see it as as that at all. What I actually see happening is the the tectonic plate itself bulging, and I think we'll have a few warning signs that people can watch for before that happens.
 
@@ -402,9 +402,9 @@ There's triggers that that there's like three triggers, and the triggers that I 
 Gordon, what's the range of damage? Can you tell us about that at all? The extent range.
 
 [00:38:43] Gordon-Michael Scallion:  
-I'm not sure that I even understand what I see. I can I can only describe what the what the what the the vision that's indelibly marked in my my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
+I'm not sure that I even understand what I see. I can I can only describe what the what the what the the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
 
-So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
+So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
 
 [00:40:07] Art Bell:  
 Glitter.
@@ -478,7 +478,7 @@ I see. I see thirteen colonies, not thirteen states seceding. But I see when I l
 
 This happens and is created because of two factors. One is that the the United States can't, and even now it can't, handle the debt service that it has. Every time one of these natural disasters occurs, it's another ten or twenty billion dollars. You can't get insurance in many places now, in the West Coast, and this is going to just get worse. So I see as part of part of that, and also part of the fact that earthquakes have just caused such a condition that states have to band together and they become colonies.
 
-We still have a a presidential figure, but the colonies are independent, and we move more to a different- there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for for real goods, which is silver, gold, or or commodities of one one form or another.
+We still have a a presidential figure, but the colonies are independent, and we move more to a different- there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for real goods, which is silver, gold, or or commodities of one one form or another.
 
 [00:48:16] Art Bell:  
 Precious metals, yes.
@@ -547,7 +547,7 @@ Ones,
 Yes. Twelve new ones, yes. And I guess there have been a lot of studies with regard to nuclear warfare about the upper atmosphere and what would happen, and the nuclear winter and all the rest of that. Well, it seems to me, mankind, even with all his bombs, is not going to be able to compete with twelve volcanoes going off at once, and the world, it seems to me, would enter a sort of nuclear winter, would it not?
 
 [00:54:26] Gordon-Michael Scallion:  
-Yes, what we're going to see is a Pinatubo itself was responsible for for changing weather more than a half a degree, and so we saw a major change in the amount of usable light just from one volcano.
+Yes, what we're going to see is a Pinatubo itself was responsible for changing weather more than a half a degree, and so we saw a major change in the amount of usable light just from one volcano.
 
 The ones that I see occur around the world. Some of them are smoldering now. That, some defructful eruption. Others will be quiet. The kind of fallout that I see is going to cause. There'll be one particular case. There'll be three days of total darkness, pretty much globally, and then some. Some amazing. It'll it'll be called a miracle. No one will really know what happened. But all of a sudden, the third day, the blackness will go away, and the sun will come out again.
 
@@ -565,9 +565,9 @@ The some of the things that that I'm saying are, you know, people will will hear
 I guess I'm asking, representing that group, and asking.
 
 [00:56:42] Gordon-Michael Scallion:  
-I think that the most important thing that people can do is is pretty much what your show is about. It's learning to to trust that inner part of us that has answers for all these things that is able to sort out truth from from fiction and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
+I think that the most important thing that people can do is is pretty much what your show is about. It's learning to to trust that inner part of us that has answers for all these things that is able to sort out truth from fiction and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
 
-I can tell you things like get get an emergency preparedness kit, which I think everybody should do anyways. Our family, all of our family here, we have one in each of our cars, so we have enough for for three days if we got ourselves isolated. We have a lot of things put away, emergency rations, generators. You can do all of that stuff, and I've done it, and then I then I forgot about it.
+I can tell you things like get get an emergency preparedness kit, which I think everybody should do anyways. Our family, all of our family here, we have one in each of our cars, so we have enough for three days if we got ourselves isolated. We have a lot of things put away, emergency rations, generators. You can do all of that stuff, and I've done it, and then I then I forgot about it.
 
 I did what I could do, but I know that that the possibilities are that when something happens, I might not be in my car, or I might not be in my house where I can have access to this. I might be on the road someplace, and so I know that in the end, it's going to have to be some form of inner spiritual guidance that's going to allow me to to get through these times.
 
@@ -639,7 +639,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 [01:03:46] Art Bell:  
 It certainly is. Good evening. Dreamland underway for a Sunday night. Gordon-Michael Scallion was our first guest. That hour and a half speaks for itself.
 
-We're going to, in sort of a reverse order here, go now to Colorado, where Linda Moulton Howe. You never know where Linda's going to be, and this week it happens to be Colorado. So we're going to go get a quick report from her, and then we're going to proceed west to the Santa Barbara area, and yet another futurist who's been on the program before, who I know that you're going to enjoy, Michael Lindemann. So from from something by the way called the 2020 Group. Right now, though, to Colorado and Linda Moulton Howe. Linda, good evening.
+We're going to, in sort of a reverse order here, go now to Colorado, where Linda Moulton Howe. You never know where Linda's going to be, and this week it happens to be Colorado. So we're going to go get a quick report from her, and then we're going to proceed west to the Santa Barbara area, and yet another futurist who's been on the program before, who I know that you're going to enjoy, Michael Lindemann. So from something by the way called the 2020 Group. Right now, though, to Colorado and Linda Moulton Howe. Linda, good evening.
 
 [01:04:34] Linda Moulton Howe:  
 Hi, Art.
@@ -929,7 +929,7 @@ Very, very hard call. I think the 12-hour time frame is right on the edge of alm
 Now, if there were if there was an 80% or a 90% chance that the earthquake would hit in six hours, I think it would be highly risky to try to pull off an evacuation like that, and if I were in the situation of having to make that call, it would be a very hard day. I don't know if it would make sense.
 
 [01:34:39] Art Bell:  
-So, in other words, you might actually get more people killed by by trying to evacuate in in the short term than you would by just saying nothing. And I think that makes sense, Michael. And I'll bet you if they had such a prediction, they would keep their mouths shut.
+So, in other words, you might actually get more people killed by trying to evacuate in in the short term than you would by just saying nothing. And I think that makes sense, Michael. And I'll bet you if they had such a prediction, they would keep their mouths shut.
 
 [01:34:57] Michael Lindemann:  
 I think that they would. I think the window of six hours or so is too short. If it starts to turn into 24 hours, it's it it becomes a possible evacuation. But you know, we have found that these very sudden high-level movements of people are just horrendously difficult. Right. We don't have any way of coordinating it. All of the civil defense training and everything that we've been through when we were kids, we find out in the aftermath. Right. It was all baloney.

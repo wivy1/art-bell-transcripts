@@ -743,7 +743,7 @@ But all the bones, put them in the basket. But she knew she had done something t
 You mean all the bones were washed away?
 
 [00:56:58] Lloyd Pye:  
-All the bones were gone. But she went looking and she found the two skulls minus the lower jaws. Your lower jaw is not attached to your skull. Your your mandible is not attached by anything. So the mandibles were gone, but she did find the two skulls. She took those back, snuck them into her baggage, told no one, and snuck them back into the into the states. And then didn't tell anybody, but just kept them her whole life.
+All the bones were gone. But she went looking and she found the two skulls minus the lower jaws. Your lower jaw is not attached to your skull. Your mandible is not attached by anything. So the mandibles were gone, but she did find the two skulls. She took those back, snuck them into her baggage, told no one, and snuck them back into the into the states. And then didn't tell anybody, but just kept them her whole life.
 
 [00:57:22] Art Bell:  
 She she immigrated to the U.S.
@@ -1103,7 +1103,7 @@ The human was a female. the Starchild turned out to be a male. Now the strands, 
 Half of what human
 
 [01:18:26] Lloyd Pye:  
-Human that skull weighs half of what the human skull weighs, and they're both approximately the same size. So yes, anyone and there are many I've let I've let literally thousands of people hold the two while I was out on the road talking about it, and and any number of them could call in and tell you that the most startling thing about it is the difference in the weight. It's like holding a gourd. It's amazing how different it is. So anyway, because of that porosity, the acid in the soil was able to leach into the bone at a level that the geneticists had not dealt with. It also let the oils from the hands of the people that had held it, my own included, leach in a lot farther than they were used to. But nonetheless, what they recovered was much more chopped up than than normal by any degree. So all they were able to say is that it was male. The the human specific probe that caught in there was amelogenin, which is one of the most basic ones, only a hundred and something base pairs long. but in saying that it was male, it told the geneticist that you had to have an X chromosome and a Y chromosome to create a male, because a female would have been two Xs. So an X chromosome and a Y chromosome, he has to say, in his view, that it's human, even though he can't see anything about the chromosome. He certainly can't see any of its DNA. But as far as he can see, and as far as his knowledge base allows him to say, it's human. The reality of it is he he's unable to see down to the level where if this is a hybrid, you would see some differences, and he acknowledges that. So what we need to do, and what he has said in his official report to me, is get diagnostic testing, and so that's what we're hoping to do, hoping to raise the money to do the diagnostic testing, because this thing has the possibility of being literally the greatest find in human history.
+Human that skull weighs half of what the human skull weighs, and they're both approximately the same size. So yes, anyone and there are many I've let I've let literally thousands of people hold the two while I was out on the road talking about it, and and any number of them could call in and tell you that the most startling thing about it is the difference in the weight. It's like holding a gourd. It's amazing how different it is. So anyway, because of that porosity, the acid in the soil was able to leach into the bone at a level that the geneticists had not dealt with. It also let the oils from the hands of the people that had held it, my own included, leach in a lot farther than they were used to. But nonetheless, what they recovered was much more chopped up than than normal by any degree. So all they were able to say is that it was male. The the human specific probe that caught in there was amelogenin, which is one of the most basic ones, only a hundred and something base pairs long. but in saying that it was male, it told the geneticist that you had to have an X chromosome and a Y chromosome to create a male, because a female would have been two Xs. So an X chromosome and a Y chromosome, he has to say, in his view, that it's human, even though he can't see anything about the chromosome. He certainly can't see any of its DNA. But as far as he can see, and as far as his knowledge base allows him to say, it's human. The reality of it is he's unable to see down to the level where if this is a hybrid, you would see some differences, and he acknowledges that. So what we need to do, and what he has said in his official report to me, is get diagnostic testing, and so that's what we're hoping to do, hoping to raise the money to do the diagnostic testing, because this thing has the possibility of being literally the greatest find in human history.
 
 [01:20:28] Art Bell:  
 All right, but question: Is the diagnostic testing going to run into the same problem as the forensic? In other words, not having whole DNA strands to work with, and if so, is that going to affect the outcome?
@@ -1361,7 +1361,7 @@ Well, that he had he had never seen anything like it either. Same thing. Anyone 
 Is it possible, Doctor? Since you're a plastic surgeon, to from that skull do a reconstruction of what the face would have looked like?
 
 [01:45:28] Ted Robinson:  
-Well, that's an interesting question because the the gentleman who did the DNA for us is someone that I have known for a number of years. He is quite prominent in the world of forensic pathology. When it comes to DNA for forensic purposes, he's asked to go all over the world to look at, you know, murder victims and try and identify who the the criminal was who performed the act. And he he's a guy that actually, if you saw the movie Gorky Park,
+Well, that's an interesting question because the the gentleman who did the DNA for us is someone that I have known for a number of years. He is quite prominent in the world of forensic pathology. When it comes to DNA for forensic purposes, he's asked to go all over the world to look at, you know, murder victims and try and identify who the the criminal was who performed the act. And he's a guy that actually, if you saw the movie Gorky Park,
 
 [01:46:10] Art Bell:  
 Yep,
@@ -2239,7 +2239,7 @@ So what are you going to do? You going to write another book?
 Absolutely, going to get to work on number two, Origins of Life.
 
 [02:53:52] Art Bell:  
-Well, for all the research you've done and all you've done with with it so far, we thank you, Lloyd, and we'll be following you and the skull.
+Well, for all the research you've done and all you've done with it so far, we thank you, Lloyd, and we'll be following you and the skull.
 
 [02:54:00] Lloyd Pye:  
 Thank you very much, Art. I appreciate it.

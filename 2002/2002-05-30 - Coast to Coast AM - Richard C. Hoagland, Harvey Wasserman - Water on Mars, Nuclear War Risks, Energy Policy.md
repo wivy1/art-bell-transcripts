@@ -1008,7 +1008,7 @@ Yeah, I suppose. But something else. I mean, the problem is you can't duck and c
 I understand. I understand. There are, however, however, there are some things that people could do to prepare, aren't there? I mean, for example, a little bit of iodine, perhaps, or whatever it is. It's good for radiation. Well, that's one. You know,
 
 [00:57:46] Harvey Wasserman:  
-We've seen that now. The Nuclear Regulatory Commission is finally trying to do something about giving people near reactors potassium iodide, which blocks the ingestion of iodine. But you know, that's only iodine. It doesn't deal with strontium, cesium, plutonium isotopes of uranium, all the other stuff. It's just one of the of the many nuclides that come out, and you can get you and your kids slightly protected from iodine one thirty one for a while. But the rest of us forget it. I mean, it's a witch's brew. It's the ultimate devil's poison on this planet, and there's no protecting yourself from it except to prevent it from happening. And they got to figure out Rumsfeld. Somebody's got to figure out how to keep these people from from doing this because it will kill people in the United States. It will threaten every child on this planet.
+We've seen that now. The Nuclear Regulatory Commission is finally trying to do something about giving people near reactors potassium iodide, which blocks the ingestion of iodine. But you know, that's only iodine. It doesn't deal with strontium, cesium, plutonium isotopes of uranium, all the other stuff. It's just one of the of the many nuclides that come out, and you can get you and your kids slightly protected from iodine one thirty one for a while. But the rest of us forget it. I mean, it's a witch's brew. It's the ultimate devil's poison on this planet, and there's no protecting yourself from it except to prevent it from happening. And they got to figure out Rumsfeld. Somebody's got to figure out how to keep these people from doing this because it will kill people in the United States. It will threaten every child on this planet.
 
 [00:58:35] Art Bell:  
 And you really would go so far as to threaten individual assassination. Well,
@@ -1707,7 +1707,7 @@ Right, and others that were price fixing in the California deregulation crisis. 
 Absolutely correct. I mean, and you know, you didn't have to be a crystal ball gazer to to see that. I mean, we didn't know the exact mechanisms that they used, but we knew that the California energy crisis was completely contrived. There was never any point in the entire so-called shortage situation out there where Californians were consuming more electricity than there was in-state capacity to produce electricity. What was happening was that these guys were shutting down the plants for so-called maintenance. They were shipping power out of state and then shipping it back in-state at ten times the price. They were playing all sorts of games. We knew they were doing it. We didn't have the smoking guns. Some of the stuff that they came up with that we found is stuff we couldn't have even dreamed up, like these dummy partnerships that they have. I mean, you really got to be out there to come up with this kind of stuff. But every conspiracy theory that we had about Enron and the manipulation of the California energy market, which has been used to justify the Bush energy plan was fake, false, fraudulent, illegal.
 
 [01:51:05] Art Bell:  
-I got I got a recent statement from my my broker, and I didn't even know I had Enron stock. I lost thousands of dollars in Enron. I'd like to strangle somebody.
+I got I got a recent statement from my broker, and I didn't even know I had Enron stock. I lost thousands of dollars in Enron. I'd like to strangle somebody.
 
 [01:51:15] Harvey Wasserman:  
 Yeah, I'll go. Be my guest. You know, but the the reality is that there was never an energy crisis in California that was real. But the the the good news is that in the wake of the disaster, the economic disaster that occurred in California, they are actually using 15%, one five percent less electricity than they did a couple years ago because they did go to conservation and efficiency, and they're doing great.
@@ -1950,7 +1950,7 @@ The human resistance to radiation hasn't improved.
 No problem. See, that's what I was trying to get at at the beginning of the program. I would like to understand the scale that we're talking about here. I know they have relatively dirty bombs, and I know that they have perhaps a hundred or more between them, and so I don't fully understand the scale of truly how serious it would be for somebody say in Chicago or on the West Coast, how potentially serious it would be. Do we really know? No, we don't.
 
 [02:07:14] Caller 1 (Brian):  
-We really don't. We do have data from from old testing in the 1950s, which had to had to account for the. Let's see. Well, you know that we all receive a natural background radiation. Of
+We really don't. We do have data from old testing in the 1950s, which had to had to account for the. Let's see. Well, you know that we all receive a natural background radiation. Of
 
 [02:07:27] Harvey Wasserman:  
 Course,
@@ -1965,7 +1965,7 @@ Yeah. And anywhere on the planet,
 So-called natural has somehow crept up.
 
 [02:07:31] Caller 1 (Brian):  
-No, that is not somehow. There is natural radioactivity that's coming from from the universe, from cosmic rays,
+No, that is not somehow. There is natural radioactivity that's coming from the universe, from cosmic rays,
 
 [02:07:37] Harvey Wasserman:  
 And from the ground-
@@ -2043,7 +2043,7 @@ You're just wrong about that. And nuclear, nuclear will be the first to go. Nucl
 See now, here's one thing. Here's one thing where you're going to be
 
 [02:09:46] Art Bell:  
-Caller. Caller, he's probably right about that. In other words, I I'll bet too that you don't see another nuclear plant built.
+Caller. Caller, he's probably right about that. In other words, I'll bet too that you don't see another nuclear plant built.
 
 [02:09:54] Caller 1 (Brian):  
 Well, why do you think so much money is being put into into plant life extensions? Well, that's why.
@@ -2244,7 +2244,7 @@ And so, but now we have you know people flying airplanes into into buildings, an
 Well, yes. So that's what I mean. In a way, it's back.
 
 [02:25:25] Harvey Wasserman:  
-It is back in in a way. I mean, we we're not going to have the ICBMs flying against New York and Moscow, but we're having another form of insanity that is seems to be more likely to happen. I mean, I personally never believed that there would be a nuclear war, and many other people didn't believe it either. But now, because I believed ultimately that the U.S. and the Soviet Union would be rational, but we don't have that luxury anymore. We don't have rational people out there playing these games and making these threats, and so it becomes a more, in many ways, a more stable situation.
+It is back in in a way. I mean, we're not going to have the ICBMs flying against New York and Moscow, but we're having another form of insanity that is seems to be more likely to happen. I mean, I personally never believed that there would be a nuclear war, and many other people didn't believe it either. But now, because I believed ultimately that the U.S. and the Soviet Union would be rational, but we don't have that luxury anymore. We don't have rational people out there playing these games and making these threats, and so it becomes a more, in many ways, a more stable situation.
 
 [02:25:56] Art Bell:  
 Well, and also the difference is that in those days, as you point out, wrong as we thought they were, they were rational and not suicidal in the Soviet Union, and that carried us through. But now we've got again. Let me come back to it. People like Saddam Hussein, and we all know the UN inspectors were kicked out, so they could, as quickly as possible, build biological and nuclear weapons to kill us, Harvey. That's going on in Iraq right now. We all know damn well it's going on. Yeah,
@@ -2339,7 +2339,7 @@ Well, you're right about that. In 1957, when the when the Congress wanted privat
 So there you go, Harvey. In a way, you're arguing against yourself. In other words, you're making crushingly important points that argue against the plausibility of what you suggest should occur.
 
 [02:30:37] Harvey Wasserman:  
-Of what? Shutting down a reactor? Shutting down reactors? Well, the point is that they they've you know assembled a nine billion dollar fund to insure against an accident that we now know could cost trillions of dollars. I mean, nine billion dollars would be a drop in the bucket. Nobody, there is no private insurance.
+Of what? Shutting down a reactor? Shutting down reactors? Well, the point is that they've you know assembled a nine billion dollar fund to insure against an accident that we now know could cost trillions of dollars. I mean, nine billion dollars would be a drop in the bucket. Nobody, there is no private insurance.
 
 [02:30:53] Art Bell:  
 I know, but the movement of government and legislation is to do the exact opposite of what you're suggesting ought to be done.

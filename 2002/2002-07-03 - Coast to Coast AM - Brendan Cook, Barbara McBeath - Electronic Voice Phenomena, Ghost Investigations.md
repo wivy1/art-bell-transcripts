@@ -44,7 +44,7 @@ Light and sound from time, yes.
 It struck me that the people that you're going to have on tonight, maybe that's how they get their recording.
 
 [00:22:09] Art Bell:  
-Oh, now that's brilliant, sir. In fact, I I'll tell you what I'll do. I'll ask them specifically about that as we open up the program tonight. That's really interesting, and you could be, of course, you know, I thought, well, it's got to be dead people or it's you know got to be demons, but a voice out of time. Hey, maybe, maybe. Good thought, sir.
+Oh, now that's brilliant, sir. In fact, I'll tell you what I'll do. I'll ask them specifically about that as we open up the program tonight. That's really interesting, and you could be, of course, you know, I thought, well, it's got to be dead people or it's you know got to be demons, but a voice out of time. Hey, maybe, maybe. Good thought, sir.
 
 [00:22:30] Caller 1:  
 All right, thanks.
@@ -98,7 +98,7 @@ Well, you're an atheist. You're kind of like an atheist Spock.
 Well, okay, atheist. But if I, as you said, I'll say atheist. Obviously, I'm an atheist. That he could self-fulfill, not Armageddon, not the rapture, not revelation, not prophecy, but a secular version is some kind of a nuclear war. It could be limited; doesn't have to be the whole planet, or it could be the whole planet, or some version chemical, biological, nuclear, which terrifies me. No one. Do you see my point?
 
 [00:26:11] Art Bell:  
-Well, sure. Here's one way of thinking about it for you, Bill, and that is that. Either way you think about it, whether you think that they really are signs of the end times and that might happen, which I know you don't, or you think that it is because so many believe and so many do believe, Bill. Compared to you, that that it will be a self-fulfilling, a fulfilling prophecy. Either way, your your ass is grass.
+Well, sure. Here's one way of thinking about it for you, Bill, and that is that. Either way you think about it, whether you think that they really are signs of the end times and that might happen, which I know you don't, or you think that it is because so many believe and so many do believe, Bill. Compared to you, that that it will be a self-fulfilling, a fulfilling prophecy. Either way, your ass is grass.
 
 [00:26:33] Caller 2 (Bill):  
 Yeah, and and that's right. And me, as a non-believer, just one more time, take it to one more time, as an atheist, as well as other atheists, speaking for other atheists and agnostics who might end up dying from, let's say, chemical, biological, nuclear, if it should hit our country. When we're not religious and have nothing to do with any of the three so-called so-called great religions of our planet, it's utterly unfair to me or, for that matter, people who are Wicca or other religions, let alone religious people who don't want to die because they're they're liberal religious people. In other words, they could self-fulfill not the religious version of the Bible, but a secular rational version, meaning a nuclear war. We
@@ -542,7 +542,7 @@ Yes.
 But the majority are very soft, and it seems like it. They have to expel a lot of energy just to affect our tapes.
 
 [00:48:14] Art Bell:  
-Mm-hmm. Ah, some of them are really troubling. I agree with with Barbara that the the voice of children, which seems so common in what you do, that's incredibly troubling. I mean, children die. So then, does all this mean when we hear the voice of a child that if you die as a child, you are a child forever after? If you're an adult, you're an adult forever after. If you're a decrepit old person, You're a decrepit old person forever after. I mean,
+Mm-hmm. Ah, some of them are really troubling. I agree with Barbara that the the voice of children, which seems so common in what you do, that's incredibly troubling. I mean, children die. So then, does all this mean when we hear the voice of a child that if you die as a child, you are a child forever after? If you're an adult, you're an adult forever after. If you're a decrepit old person, You're a decrepit old person forever after. I mean,
 
 [00:48:48] Barbara McBeath:  
 Well, it's theory. You know, there's no, there's, there's no sure answer on many of the questions that we get.
@@ -896,7 +896,7 @@ I did. And as in, I did pull down the blanket.
 Yes, and then she'll say, "Did you feel like a tug?" And I say, "No," but she had felt the blanket being pulled down. She looked over at me and asked me.
 
 [01:05:27] Art Bell:  
-Yeah, I've had a lot of stories from my my callers and emailers about blankets being yanked off them. So let's listen to this.
+Yeah, I've had a lot of stories from my callers and emailers about blankets being yanked off them. So let's listen to this.
 
 [01:05:35] Jenny Nielsen (recording):  
 Did you just pull down the blanket?
@@ -1139,7 +1139,7 @@ Maybe, but I've heard some EVPs that are unmistakably, unquestionably children.
 Yes, I'm afraid so.
 
 [01:14:21] Art Bell:  
-All right, you two, hold it right there. The Ghost Investigators Society, an electronic voice phenomena from from where and from what time? I don't know. We don't know.
+All right, you two, hold it right there. The Ghost Investigators Society, an electronic voice phenomena from where and from what time? I don't know. We don't know.
 
 [01:14:39] Art Bell:  
 But either way, it's pretty weird.
@@ -1496,7 +1496,7 @@ Yeah, but you go where you find the EVPs.
 Where the ghost activity takes place.
 
 [01:35:25] Art Bell:  
-That's right. And so again, your your point of view that you don't think ghosts are happy entities at all, huh?
+That's right. And so again, your point of view that you don't think ghosts are happy entities at all, huh?
 
 [01:35:33] Barbara McBeath:  
 No, I don't believe that they're very happy.

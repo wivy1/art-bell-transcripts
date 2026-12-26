@@ -395,7 +395,7 @@ Hello.
 Hi, I'm calling you from Peru.
 
 [00:50:34] Art Bell:  
-Oh, from from right here in Peru.
+Oh, from right here in Peru.
 
 [00:50:36] Caller 8:  
 Right.
@@ -515,7 +515,7 @@ He was talking about how, you know, he was... You know, he didn't agree with tha
 That's correct.
 
 [00:53:54] Caller 9 (Rob):  
-And down, I mean, I can see that. You know, my my father was in the military. I never was, but you know, I grew up around that mentality. I can see where you're coming from there, but there's one thing I have to say about that. One
+And down, I mean, I can see that. You know, my father was in the military. I never was, but you know, I grew up around that mentality. I can see where you're coming from there, but there's one thing I have to say about that. One
 
 [00:54:06] Art Bell:  
 Other thing,
@@ -790,7 +790,7 @@ Ah, that is something to aim for. In fact, it's the best reason to to hang aroun
 I think so too.
 
 [01:12:27] Art Bell:  
-All right, thanks, dear. Without love, why all of this would not be tolerable, would it? Without love, there would not be a great reason to exist, save for existing and moving through your your actions on a daily basis. no love is a very important component in life, huh? Wildcard line, you're on the air.
+All right, thanks, dear. Without love, why all of this would not be tolerable, would it? Without love, there would not be a great reason to exist, save for existing and moving through your actions on a daily basis. no love is a very important component in life, huh? Wildcard line, you're on the air.
 
 [01:12:53] Caller 14:  
 Yes, Art, I disagree with you on this thing about this serviceman who's who's refused to wear any UN decorations and
@@ -1900,7 +1900,7 @@ A heat zone is developing underneath that welling I was telling you about. There
 Okay, Stan. I know I don't have you for a long time. I would like to ask you how can people see what you're seeing.
 
 [02:16:06] Stan Deyo:  
-Well, on my web page is a good place place to start. I I have the addresses on there of the U.S. Naval databases that I use. You can just click on your your web page and it takes you there.
+Well, on my web page is a good place place to start. I I have the addresses on there of the U.S. Naval databases that I use. You can just click on your web page and it takes you there.
 
 [02:16:19] Art Bell:  
 Okay, there's now there's now a link between my web page, I understand, and yours. Correct.
@@ -2341,7 +2341,7 @@ And the thing that surprised me, kind of caused me to think of why a lot of the 
 Yeah.
 
 [02:35:38] Caller 37:  
-And it's not like after a war we can go in resupply something down a country road. So I had to redo my thinking up here in Reno for for what's happening. But I thought I'd let you know. I was able to pick up KOH clear out there in the Pacific.
+And it's not like after a war we can go in resupply something down a country road. So I had to redo my thinking up here in Reno for what's happening. But I thought I'd let you know. I was able to pick up KOH clear out there in the Pacific.
 
 [02:35:51] Art Bell:  
 Did you hear Stan Deyo from Australia?

@@ -682,7 +682,7 @@ What are you hauling? Chips.
 Chips.
 
 [00:59:15] Caller 11:  
-Yeah, from from sawmills to pulp mills. You know what I mean.
+Yeah, from sawmills to pulp mills. You know what I mean.
 
 [00:59:18] Art Bell:  
 Oh, those kind of wood chips, you mean?
@@ -1525,7 +1525,7 @@ In November.
 Yes.
 
 [01:43:56] Art Bell:  
-Okay, give me your your name again slowly.
+Okay, give me your name again slowly.
 
 [01:43:59] Caller 24 (Foon Yen):  
 Okay, Foon. F O O N.
@@ -2790,7 +2790,7 @@ No, I'm.
 So you have to call another number. Thank you. See, no questions. L.A. Only on that number. At 1-800-618-8255. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wild card line, you're on the air. Good morning.
 
 [02:39:05] Caller 41 (Rick):  
-Hi, Art. I'm Rick from from Yucca Valley, California.
+Hi, Art. I'm Rick from Yucca Valley, California.
 
 [02:39:08] Art Bell:  
 Hi. Yes, sir.

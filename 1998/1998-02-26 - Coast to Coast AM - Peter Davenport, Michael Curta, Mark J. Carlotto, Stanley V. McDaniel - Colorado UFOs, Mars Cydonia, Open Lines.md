@@ -2849,7 +2849,7 @@ Well, in spots you can't, but especially through Indiana, you just perfect. You 
 Vortexes.
 
 [03:08:37] Caller 21:  
-Yeah. Anyway, I have noticed, and this is kind of just a, a mundane thing, but I've noticed that these, you know, the U-Haul trucks now that they have like the Kansas and Nebraska, and they got the pictures on the side of them. Yeah. Have you seen the one for Nevada yet?
+Yeah. Anyway, I have noticed, and this is kind of just a mundane thing, but I've noticed that these, you know, the U-Haul trucks now that they have like the Kansas and Nebraska, and they got the pictures on the side of them. Yeah. Have you seen the one for Nevada yet?
 
 [03:08:53] Art Bell:  
 Let me guess.

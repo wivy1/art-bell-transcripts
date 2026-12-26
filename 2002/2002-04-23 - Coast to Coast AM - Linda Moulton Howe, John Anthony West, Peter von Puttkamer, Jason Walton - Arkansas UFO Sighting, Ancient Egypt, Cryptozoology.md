@@ -1086,7 +1086,7 @@ It is indeed. Good morning, everybody. Peter von Puttkamer is here. He's a monst
 I should know better. I lived in parts of New. I lived in Newark, New Jersey. I lived in the urban areas of New Jersey, and so I never really thought about it that much. But Bob and Alan. Bob in Allentown, Pennsylvania, Rob, rather, points out, except for Newark and Camden, it's not the urban jungle you might imagine. New Jersey, of course, is much of it's forested, and a good deal of the area is known as the Pine Barrens, coming inland from the shore, and that's exactly where we were with Peter. Peter, hi, hi,
 
 [01:32:36] Peter von Puttkamer:  
-Yeah, okay. Well, just referring back to the those first two cuts, we heard the folks that live in the Pine Barrens, and second eyewitness Randy Higginbotham. I mean, they they've had more than one encounter with this sound, and he actually what he actually said to me the first time was that it sounded like a woman being torn apart. Is what he said. It sounded like someone being murdered out in the swamps, and it was so loud. He said it shook the walls of the house. It was. They ran out with their guns, and this happened. I mean, night after night, over a period of at least two years.
+Yeah, okay. Well, just referring back to the those first two cuts, we heard the folks that live in the Pine Barrens, and second eyewitness Randy Higginbotham. I mean, they've had more than one encounter with this sound, and he actually what he actually said to me the first time was that it sounded like a woman being torn apart. Is what he said. It sounded like someone being murdered out in the swamps, and it was so loud. He said it shook the walls of the house. It was. They ran out with their guns, and this happened. I mean, night after night, over a period of at least two years.
 
 [01:33:24] Art Bell:  
 Now you see, that's what I'd do. I'd get a gun and I'd run out. If I heard something like that, you're damn right, I'd have a gun. That's the normal reaction.
@@ -1804,7 +1804,7 @@ That we know of that
 We know of. So you know, it's hard to say just on first.
 
 [02:35:12] Art Bell:  
-And of course, if it's behind that building, as it actually would appear to be in the photograph, it's monstrous. Anyway, onward. We we've got what you call or what is called Yowie.
+And of course, if it's behind that building, as it actually would appear to be in the photograph, it's monstrous. Anyway, onward. We've got what you call or what is called Yowie.
 
 [02:35:25] Peter von Puttkamer:  
 Yes.

@@ -1058,7 +1058,7 @@ Where's the link coming from?
 Your personal opinion. Oh, it's coming from Microsoft.
 
 [01:13:17] Kevin Mitnick:  
-I'll give it a shot. I I've heard good things about Windows 10. Actually,
+I'll give it a shot. I've heard good things about Windows 10. Actually,
 
 [01:13:21] Art Bell:  
 I have too.

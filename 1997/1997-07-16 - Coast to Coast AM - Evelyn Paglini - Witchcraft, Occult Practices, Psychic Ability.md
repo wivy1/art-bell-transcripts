@@ -1343,7 +1343,7 @@ I'm in Las Vegas.
 All right.
 
 [02:14:59] Caller 7:  
-I had an experience down in my my living room when I was watching a movie one day, and I have no explanation of what it is, and I was wondering if maybe I can get an opinion on it.
+I had an experience down in my living room when I was watching a movie one day, and I have no explanation of what it is, and I was wondering if maybe I can get an opinion on it.
 
 [02:15:09] Art Bell:  
 Well, fire away.

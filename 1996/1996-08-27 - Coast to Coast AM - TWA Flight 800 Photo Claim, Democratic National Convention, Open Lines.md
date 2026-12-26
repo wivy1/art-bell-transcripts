@@ -79,7 +79,7 @@ All right.
 Hey, all right.
 
 [00:29:37] Art Bell:  
-Thank you very much. And check with you know some stations tape delay it, and which is fine. That's fine as long as you get it. You'll just have to check time-wise and find out when they run it. Yeah, I remember that. Doesn't taste bad. Go ahead, try it. And you can just tell by when you're a child, and and really, I haven't changed greatly from from that point. I my food has got to look right to me. You know what I mean? How many of you are like that? There are a lot of gourmet eaters out there. My wife is one of them. It doesn't matter. Fish, eggs, ducks with faces. You know, anything. To me, food has got to look right. I mean, I want a hamburger to look like a hamburger. I don't want something looking back at me from my soup. I don't like a lot of unrecognizable mixed things. I think that probably had to do with my years in military. They served a lot of unrecognizable mixed things to me, and I didn't like that. So I'm not a great exotic food eater. I like the, you know, the staples, things that I recognize, and and tend to shy away from experimentation with food. So yeah, I remember that one. First time caller line, you're on the air. Hello.
+Thank you very much. And check with you know some stations tape delay it, and which is fine. That's fine as long as you get it. You'll just have to check time-wise and find out when they run it. Yeah, I remember that. Doesn't taste bad. Go ahead, try it. And you can just tell by when you're a child, and and really, I haven't changed greatly from that point. I my food has got to look right to me. You know what I mean? How many of you are like that? There are a lot of gourmet eaters out there. My wife is one of them. It doesn't matter. Fish, eggs, ducks with faces. You know, anything. To me, food has got to look right. I mean, I want a hamburger to look like a hamburger. I don't want something looking back at me from my soup. I don't like a lot of unrecognizable mixed things. I think that probably had to do with my years in military. They served a lot of unrecognizable mixed things to me, and I didn't like that. So I'm not a great exotic food eater. I like the, you know, the staples, things that I recognize, and and tend to shy away from experimentation with food. So yeah, I remember that one. First time caller line, you're on the air. Hello.
 
 [00:31:05] Caller 2:  
 Hi, Art.
@@ -175,7 +175,7 @@ Okay,
 And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out what is the right type of long gun for me to obtain, and what is the right cartridge that should be adopted by the American people when they choose weapons with which to defend themselves. Is it .30-30? Is it maybe the NATO .50-62? Is that it? Which is the equivalent of the .223 Remington? Americans, tell me, what should we choose as the right cartridge based on ammunition availability when we decide to defend ourselves? Since we should all- all the right people should choose the right cartridge. And I want your listeners to start thinking, what should we choose? Maybe we should go back to the M1 Garand and get .308. All right,
 
 [00:38:21] Art Bell:  
-Thank you very much. I think that the the question you ask is kind of a flippant one, in the sense that you would appear to be asking what is the right equipment to stock up for for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're if you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
+Thank you very much. I think that the the question you ask is kind of a flippant one, in the sense that you would appear to be asking what is the right equipment to stock up for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're if you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
 
 [00:39:14] Caller 6:  
 Hey, how you doing?
@@ -1973,7 +1973,7 @@ Yeah, but it was still pretty good, I thought.
 I thought so too. It—
 
 [02:33:17] Caller 38 (Ron):  
-A definite long cylinder there with a light at, at the bottom end of it.
+A definite long cylinder there with a light at the bottom end of it.
 
 [02:33:19] Art Bell:  
 You betcha. You betcha. And the right time, the right place, the right angle can't be ignored. FBI has the pictures.
@@ -2252,7 +2252,7 @@ Hello, Art Bell.
 Yes.
 
 [02:45:32] Caller 41 (Jeff):  
-My my name is Jeff from California.
+My name is Jeff from California.
 
 [02:45:34] Art Bell:  
 Yes, sir.

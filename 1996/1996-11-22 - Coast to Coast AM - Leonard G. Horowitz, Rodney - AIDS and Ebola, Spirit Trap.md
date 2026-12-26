@@ -792,7 +792,7 @@ Absolutely.
 Gene for black predisposition for Ebola infection discovered. Gene for sickle cell anemia in black men discovered. Gene for sarcoma in Jewish men of European descent, discovered. This is what we are now reading every single day in our newspapers.
 
 [01:02:18] Art Bell:  
-All right, that's true. How much research is being done into not just discovery of these genes and the unraveling of the human genome, but into manipulation of them? I guess with with regards to AIDS research, they have begun, and and other research, they have begun actual experimentation now, open experimentation. Have they not into trying to cure diseases with that information?
+All right, that's true. How much research is being done into not just discovery of these genes and the unraveling of the human genome, but into manipulation of them? I guess with regards to AIDS research, they have begun, and and other research, they have begun actual experimentation now, open experimentation. Have they not into trying to cure diseases with that information?
 
 [01:02:44] Leonard G. Horowitz:  
 That's exactly where I was going. Thank you, Art. The that's as a matter of fact, yesterday, the day before yesterday, you saw in the newspaper they actually came out in the newspapers and said AIDS virus is currently being used to... for gene therapy. In other words, they're now going to be using the AIDS virus.
@@ -1140,7 +1140,7 @@ I'm in Oklahoma, listening to a Kansas station.
 All right.
 
 [01:28:21] Caller 5:  
-What I'm wondering about, I'm I've called before. I have lupus, and I'm very interested in what the doctor's been saying, I started having symptoms after I had a baby at forty. I had taken. They came in and asked me if I'd had three-day measles, and they gave me a shot of mild rubella. I can't remember the name. I'm nervous too. Anyway, but since then I came down this horrible disease, the worst, one of the worst kinds. And it's very interesting to me that the things that he he he's saying are so true because I have literature literature here that I can quote about lupus.
+What I'm wondering about, I'm I've called before. I have lupus, and I'm very interested in what the doctor's been saying, I started having symptoms after I had a baby at forty. I had taken. They came in and asked me if I'd had three-day measles, and they gave me a shot of mild rubella. I can't remember the name. I'm nervous too. Anyway, but since then I came down this horrible disease, the worst, one of the worst kinds. And it's very interesting to me that the things that he's saying are so true because I have literature literature here that I can quote about lupus.
 
 [01:29:07] Art Bell:  
 All right. Well, let's ask the doctor, Doctor. What is lupus?
@@ -1576,7 +1576,7 @@ I see.
 I figured it was some strange form of entertainment.
 
 [01:58:54] Art Bell:  
-I frankly have never thought a lot about channelers myself, and I I've got a sister who channels.
+I frankly have never thought a lot about channelers myself, and I've got a sister who channels.
 
 [01:58:58] Rodney:  
 Ah. In this particular night, during a break of the game, I picked up that that little pest controller and pointed it right at him, and what had happened? They both jumped up and screamed at the same time.
@@ -1609,7 +1609,7 @@ It must not have. What we've done, I got to thinking about this much later becau
 You bought five more of them. Uh huh. Do you have to modify them, by the way, for your use, or do you do you leave them stock?
 
 [02:00:13] Rodney:  
-Well, at first we we left them just like they come from from the manufacturer, and what we done was we set it up in a room. We made a platform in a room,
+Well, at first we we left them just like they come from the manufacturer, and what we done was we set it up in a room. We made a platform in a room,
 
 [02:00:22] Art Bell:  
 Yeah,
@@ -1819,7 +1819,7 @@ I put my cat in there. You
 Put your cat in
 
 [02:06:59] Rodney:  
-There, and it it hunched all up and hissed for for about five minutes straight. It wouldn't move. I finally went out and got my fishing net out of the garage, and it's got a handle on it, and I stuck it in there and pulled it out, and I haven't seen the cat since.
+There, and it it hunched all up and hissed for about five minutes straight. It wouldn't move. I finally went out and got my fishing net out of the garage, and it's got a handle on it, and I stuck it in there and pulled it out, and I haven't seen the cat since.
 
 [02:07:11] Art Bell:  
 You you you had to capture your cat with a net,
@@ -2050,7 +2050,7 @@ Set up another room too.
 Right.
 
 [02:12:35] Caller 10 (Fritz):  
-And with the waves coming out this entity from from all sides, wouldn't they be penetrating right through to the center of where the entity was stationed? Oh,
+And with the waves coming out this entity from all sides, wouldn't they be penetrating right through to the center of where the entity was stationed? Oh,
 
 [02:12:46] Rodney:  
 No,
@@ -2403,7 +2403,7 @@ Pass on that for right now, Art.
 All right, that's your answer. He doesn't want more.
 
 [02:24:04] Caller 14 (Dan):  
-Well, I hope we could. I hope Art can interview your your wife before too long. It'd be very interesting to hear well what she has to say too when she comes back.
+Well, I hope we could. I hope Art can interview your wife before too long. It'd be very interesting to hear well what she has to say too when she comes back.
 
 [02:24:12] Art Bell:  
 What do you? That's a good question. You know your wife? I don't. If we had her now on the phone from Tulsa, what would she say?
@@ -2898,7 +2898,7 @@ You'd serve up some sort of eviction notice.
 Yeah.
 
 [02:37:45] Art Bell:  
-All right. Well, thank you. Had you, you really should think about that, Rodney. In other words, Everett really could have jumped into your cat instead of causing your cat to jump. Right. And just well, but maybe not. Maybe your your model three thousand two hundred rid pests are keep. In other words, the spirit could not leave with those ridpes still operative,
+All right. Well, thank you. Had you, you really should think about that, Rodney. In other words, Everett really could have jumped into your cat instead of causing your cat to jump. Right. And just well, but maybe not. Maybe your model three thousand two hundred rid pests are keep. In other words, the spirit could not leave with those ridpes still operative,
 
 [02:38:09] Rodney:  
 Even
@@ -3797,7 +3797,7 @@ Yeah, I thought about that whenever you said something about that picture.
 That that has been brought up before. Well, I'm I've been receiving kind of a sense of affirmation over the last several years about topics like this. And if it were me, I think I would I would just ask for some kind of assistance and guidance and see what happens from there. Maybe it might be a good idea to see if you can summon some positive forces. I'm not sure what to do about it myself, but that's my suggestion.
 
 [03:06:30] Art Bell:  
-Well, you know what? We're about out of time here, and Rodney, I I'm really afraid. I'm not going to give you any advice, because it might be the wrong advice. I really sense that you're between very much a rock and a hard place here. I'm not all sure it would be safe for you to release it, and I'm not sure it's safe for you to keep it.
+Well, you know what? We're about out of time here, and Rodney, I'm really afraid. I'm not going to give you any advice, because it might be the wrong advice. I really sense that you're between very much a rock and a hard place here. I'm not all sure it would be safe for you to release it, and I'm not sure it's safe for you to keep it.
 
 [03:06:49] Rodney:  
 Right.

@@ -1126,7 +1126,7 @@ That's right. Now think about it. With all those cameras, I mean, isn't that an 
 You see it all. You've got a good point. If the cameras were on that part of the crowd, it would be very interesting to examine it frame by frame and see if suddenly in the crowd, past the lines where he should have been, and all the people protecting the president, he he just suddenly sort of pops into a frame. a frame. Yeah, I wonder if anybody's actually gone back and studied that.
 
 [01:19:34] Caller 11 (Tom):  
-That's really cool. Yeah, maybe somebody who has can call in and check it out. Another thing you were talking about is the mirrors and with with crossing over, contacting people.
+That's really cool. Yeah, maybe somebody who has can call in and check it out. Another thing you were talking about is the mirrors and with crossing over, contacting people.
 
 [01:19:46] Art Bell:  
 Yeah, you heard the guy with the video camera angle, right?
@@ -2488,7 +2488,7 @@ No, no, not at all. It was. It was just. It was it was just an event in my life,
 Holy mackerel!
 
 [02:36:56] Caller 28 (Jeremy):  
-So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in a similar vein. It happened to my cousin. I'll make it quick. He he's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, "Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, "Get me out of here! Get me out of here!" And it completely freaked my cousin out.
+So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in a similar vein. It happened to my cousin. I'll make it quick. He's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, "Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, "Get me out of here! Get me out of here!" And it completely freaked my cousin out.
 
 [02:37:58] Art Bell:  
 Yeah, I'm sure it did.
@@ -2686,7 +2686,7 @@ Well, I've been, I've been leaving my body and traveling, and these voices insid
 Well, that's what everybody's. That's what everybody. But I
 
 [02:44:18] Caller 30:  
-Can tell you, sometimes I can control it, and I can tell you what it feels like when I've gone. If I'm like just like awake, I'm not I'm not asleep, but I'm talking to you, and then I'm gone. I don't feel myself leaving, but I feel myself coming back, and it's like being in an elevator, and when the elevator just suddenly drops, and you're like boom, your gravity's taking your your head to your bottom of your feet.
+Can tell you, sometimes I can control it, and I can tell you what it feels like when I've gone. If I'm like just like awake, I'm not I'm not asleep, but I'm talking to you, and then I'm gone. I don't feel myself leaving, but I feel myself coming back, and it's like being in an elevator, and when the elevator just suddenly drops, and you're like boom, your gravity's taking your head to your bottom of your feet.
 
 [02:44:42] Art Bell:  
 We all know what that feels like,
@@ -3015,7 +3015,7 @@ I sir,
 Let me interrupt you and ask you what was your job description in all of this? What were you doing?
 
 [03:05:56] Caller 31 (Mark):  
-My my job description was operate various equipment, mainly computer equipment that stored the information. I was I was trained mainly for the recognition side, and then on the rigging, I did operation of the mechanical side, mechanical arms, and devices that would be manual rigging for inflation recovery that type.
+My job description was operate various equipment, mainly computer equipment that stored the information. I was I was trained mainly for the recognition side, and then on the rigging, I did operation of the mechanical side, mechanical arms, and devices that would be manual rigging for inflation recovery that type.
 
 [03:06:21] Art Bell:  
 Okay, so you you were you were part of the crew and you were part of the analysis.
@@ -3069,7 +3069,7 @@ That. That conversation was going on in the vehicle. Yes.
 It yeah. I thought. And
 
 [03:07:34] Caller 31 (Mark):  
-Not not relayed via radio to the surface for for a number of reasons, but you know we don't want to be immediately brought to the surface for psych evaluation. Intercept of the communication was another concern. You know, just on conversation within the vehicle.
+Not not relayed via radio to the surface for a number of reasons, but you know we don't want to be immediately brought to the surface for psych evaluation. Intercept of the communication was another concern. You know, just on conversation within the vehicle.
 
 [03:07:52] Art Bell:  
 Right.
@@ -3156,7 +3156,7 @@ No,
 Our whole our whole mission, the whole we did things, brought up aircraft that didn't belong to us, brought up things or made dives on things that weren't ours. We pretty much that was an assumption any time we were out. Well, even if it was our vehicle, we weren't allowed to discuss.
 
 [03:16:10] Art Bell:  
-When you got this vehicle up, was it obvious in any way? I mean, was it was it obvious that it was not of this earth, or at at least nothing that you all you you had wonderful records of everything that was, or at least known of at that time,
+When you got this vehicle up, was it obvious in any way? I mean, was it was it obvious that it was not of this earth, or at least nothing that you all you you had wonderful records of everything that was, or at least known of at that time,
 
 [03:16:32] Caller 31 (Mark):  
 Right? There, there would be nothing cataloged as of ninety one. That I would say as of ninety one, and still as of two thousand and one. Being familiar with current aircraft, that that it is even vaguely familiar with. There's not a cockpit to the to the vessel. It was a solid metallic form. When that part was removed from below the mud itself, and finally got to to see, we trailed it as it you know as it ascended. We trailed up to follow the vessel, make sure we didn't lose any equipment in route, and have to do another recovery of the vessel because that happens on occasion. We will lose it,
@@ -3867,7 +3867,7 @@ As forty,
 And then later in the mirror,
 
 [03:48:06] Caller 37:  
-Right? I saw myself. Well, I looked and I recognized the woman from the dream, and it was me. So the strange thing was, as I reached out to touch the mirror, I was so fascinated by by this realization. And when I touched the mirror, I actually saw the younger me.
+Right? I saw myself. Well, I looked and I recognized the woman from the dream, and it was me. So the strange thing was, as I reached out to touch the mirror, I was so fascinated by this realization. And when I touched the mirror, I actually saw the younger me.
 
 [03:48:22] Art Bell:  
 That is so freaky.

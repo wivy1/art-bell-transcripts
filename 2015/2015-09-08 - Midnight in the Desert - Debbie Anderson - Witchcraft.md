@@ -86,7 +86,7 @@ That there's not much chance of that. Quite honestly.
 Okay, well, that's where I'm going next, and that is the fact that you reveal that you're an attorney and reveal that you're a witch surprises me. Should it?
 
 [00:10:45] Debbie Anderson:  
-I think a little bit, but my history is such that I have lived out of the broom closet for a lot of years, and I don't want to go back into the broom closet. For most of the time that my husband and I have been together, we made a living as out witches with with his jewelry business.
+I think a little bit, but my history is such that I have lived out of the broom closet for a lot of years, and I don't want to go back into the broom closet. For most of the time that my husband and I have been together, we made a living as out witches with his jewelry business.
 
 [00:11:09] Art Bell:  
 So, do they honestly call it the broom closet?
@@ -890,7 +890,7 @@ All right. Once again, back to Debbie, and we were talking immortal souls. Seems
 Yes.
 
 [01:04:14] Art Bell:  
-Tell me about your your concept of what an immortal soul is, and whether we do indeed have final destinations, or do witches believe in reincarnation, or are you there?
+Tell me about your concept of what an immortal soul is, and whether we do indeed have final destinations, or do witches believe in reincarnation, or are you there?
 
 [01:04:32] Debbie Anderson:  
 Most of us do believe in reincarnation. One of the ways that we differ in our outlook on reincarnation, say the difference between us and say Buddhists or Hindus, they are trying to get off the wheel of life and death and rebirth.
@@ -1885,7 +1885,7 @@ Yes,
 I wanted to tell you that I saw I saw a video of a kind of a spaceship, and I took it down to Homeland Security.
 
 [01:55:02] Art Bell:  
-Okay, sir. See, we we've got a witch on now, so
+Okay, sir. See, we've got a witch on now, so
 
 [01:55:05] Caller 14:  
 I know, but she sounds like a good.
@@ -2047,7 +2047,7 @@ Yeah, it doesn't. The guilt or innocence does not matter. Does not enter into it
 I know that's a. It's a tough concept for some people to digest. But that is a job of an attorney caller. That's all there is to it.
 
 [02:04:50] Caller 16 (Torch):  
-Well, I'm just saying, like if if they will to say kill your wife or rape your your daughter, I'm sure you'd feel different about it.
+Well, I'm just saying, like if if they will to say kill your wife or rape your daughter, I'm sure you'd feel different about it.
 
 [02:04:59] Art Bell:  
 Well, yes, but what are you trying to say that she doesn't? That it's not a good profession? Is that what you're saying?
@@ -2149,7 +2149,7 @@ Bless your heart, sweetheart. I am. I am so very sorry that you've had such a pa
 Okay, well then I have a question. How do you separate the wheat and the chaff, and how do you find somebody who's real?
 
 [02:10:18] Debbie Anderson:  
-You have to go on your instinct, and you, you know, don't be taken in by the first person who comes down the pike. I understand that your need is great, and that this is a pain that you want to you know put to rest. But use some discrimination. Talk to several people. Something that you might try that might help you that would not involve reaching out is I I'm a Cancer sign, so I'm very involved with water. Get yourself a little dark colored cup of water or a bowl, something that you find particularly appealing. Fill it with water and just kind of try to look into it and see what you find. Don't expect anything particularly. Don't push for anything. Just be very passive and very open to what comes about, and that might bring you some peace if you get some answers that way. But otherwise, I would certainly go and look for somebody at through a metaphysical store.
+You have to go on your instinct, and you, you know, don't be taken in by the first person who comes down the pike. I understand that your need is great, and that this is a pain that you want to you know put to rest. But use some discrimination. Talk to several people. Something that you might try that might help you that would not involve reaching out is I'm a Cancer sign, so I'm very involved with water. Get yourself a little dark colored cup of water or a bowl, something that you find particularly appealing. Fill it with water and just kind of try to look into it and see what you find. Don't expect anything particularly. Don't push for anything. Just be very passive and very open to what comes about, and that might bring you some peace if you get some answers that way. But otherwise, I would certainly go and look for somebody at through a metaphysical store.
 
 [02:11:35] Art Bell:  
 Does that help you?

@@ -294,13 +294,13 @@ They exonerated the pilot of the ship. They said he acted with due care under th
 Yeah, yes,
 
 [00:16:52] Bill Miller:  
-And 25 passengers aboard died along with the bus driver. And many people have what the the original bridge has been knocked down. There's now fishing piers there, and they built a nice big new bridge.
+And 25 passengers aboard died along with the bus driver. And many people have what the original bridge has been knocked down. There's now fishing piers there, and they built a nice big new bridge.
 
 [00:17:03] Art Bell:  
 Wait, wait, wait. You mean they died because they plunged into the water?
 
 [00:17:07] Bill Miller:  
-Yes, the the Greyhound bus plunged over the abyss where the the center span of the bridge was knocked down, and the bus plunged 150 feet to the water, and all aboard were killed. But people have seen the ghost of the Greyhound bus. Fishermen have been fishing out on the Skyway Bridge out there early in the morning. It's foggy. They hear the high-pitched sound of rubber tires, big truck tires, on the pavement, and they turn to look, and they see the bus coming. It's a Greyhound bus, and as it approaches closer, they can see the driver, and he's his hands are gripping the wheel, and he's looking straight ahead, and he looks scared. And then as the bus goes past, they see all the passengers in the bus, and they're sitting in their seats, and they're all staring straight ahead, except for the last window, the last window on the side of the bus. There's a woman looking out, and she's smiling, and she's waving her hand mechanically, and then the bus is gone.
+Yes, the the Greyhound bus plunged over the abyss where the center span of the bridge was knocked down, and the bus plunged 150 feet to the water, and all aboard were killed. But people have seen the ghost of the Greyhound bus. Fishermen have been fishing out on the Skyway Bridge out there early in the morning. It's foggy. They hear the high-pitched sound of rubber tires, big truck tires, on the pavement, and they turn to look, and they see the bus coming. It's a Greyhound bus, and as it approaches closer, they can see the driver, and he's his hands are gripping the wheel, and he's looking straight ahead, and he looks scared. And then as the bus goes past, they see all the passengers in the bus, and they're sitting in their seats, and they're all staring straight ahead, except for the last window, the last window on the side of the bus. There's a woman looking out, and she's smiling, and she's waving her hand mechanically, and then the bus is gone.
 
 [00:18:06] Art Bell:  
 You know, you can't imagine how that freaks me out. I it launches me into a into a discussion about what a ghost is. I mean, we all imagine we have a soul, and that when we die, it you know it moves somewhere else, hopefully in an up direction. But I hear stories like this, and it sounds like it sounds like a place of the damned. You know, having to relive some horrible, horrible end again and again and again,
@@ -327,10 +327,10 @@ Yeah, it's an important question, particularly if you're the family of one of th
 Thank you.
 
 [00:20:17] Art Bell:  
-Ah, again, you know, let's stick on the subject of ghosts for for a few moments, because this has been driving me absolutely crazy. It's frankly one of the reasons that I do this program. In other words, we we look into life after death in lots of different ways, and one of them obviously has got to be ghosts. If you can prove there are ghosts, then I think that you prove that there is an existence beyond the physical. So it's very, very, very important. And there are other examples down within the Tampa Triangle of ghost activity, aren't there?
+Ah, again, you know, let's stick on the subject of ghosts for a few moments, because this has been driving me absolutely crazy. It's frankly one of the reasons that I do this program. In other words, we we look into life after death in lots of different ways, and one of them obviously has got to be ghosts. If you can prove there are ghosts, then I think that you prove that there is an existence beyond the physical. So it's very, very, very important. And there are other examples down within the Tampa Triangle of ghost activity, aren't there?
 
 [00:20:57] Bill Miller:  
-Yes, sir. In fact, right on the Sunshine Skyway Bridge (the same place where the ghost of the Greyhound bus is frequently seen) is the ghost of the blonde hitchhiker. Now, in the folklore of ghost literature, there's many instances of hitchhikers that are ghosts, but we have one on the Sunshine Skyway Bridge that is seen by so many people that it's become regular for for cars with out-of-state plates to pull up to the toll plazas on either side of the bridge and report this ghost. And what they describe is this: they say as they're driving along the road, and usually these are are senior citizens or older people or or professional people, people who would normally not stop for a hitchhiker, and yet they see this young woman standing by the side of the road, and she looks like she's disheveled, or maybe she's just had a fight with her boyfriend or something. Right. Perhaps they're reminded of their own daughter, so they break with their normal rule of not picking up hitchhikers, and they stop and they pick this young woman up.
+Yes, sir. In fact, right on the Sunshine Skyway Bridge (the same place where the ghost of the Greyhound bus is frequently seen) is the ghost of the blonde hitchhiker. Now, in the folklore of ghost literature, there's many instances of hitchhikers that are ghosts, but we have one on the Sunshine Skyway Bridge that is seen by so many people that it's become regular for cars with out-of-state plates to pull up to the toll plazas on either side of the bridge and report this ghost. And what they describe is this: they say as they're driving along the road, and usually these are are senior citizens or older people or or professional people, people who would normally not stop for a hitchhiker, and yet they see this young woman standing by the side of the road, and she looks like she's disheveled, or maybe she's just had a fight with her boyfriend or something. Right. Perhaps they're reminded of their own daughter, so they break with their normal rule of not picking up hitchhikers, and they stop and they pick this young woman up.
 
 [00:21:54] Art Bell:  
 Right.
@@ -801,7 +801,7 @@ Q u a r t e r dot com backslash Tampa Triangle one word Tampa Triangle.
 Wow. All right, what's on there?
 
 [00:57:25] Bill Miller:  
-Well, we we've got some excerpts from the book, a little bit of discussion from me. So there's some interesting things in there. There's also some of the artwork from the cover. We got a killer cover, and you can also order the book through the website.
+Well, we've got some excerpts from the book, a little bit of discussion from me. So there's some interesting things in there. There's also some of the artwork from the cover. We got a killer cover, and you can also order the book through the website.
 
 [00:57:41] Art Bell:  
 All right, is that
@@ -935,10 +935,10 @@ Jupiter.
 All right. Here's another one for you, Captain. You're just not going to believe the the quality of some of what we're getting in here: "Dear Art and Captain Miller. My name is," and I'm going to eliminate it, "and I'm a pilot for a major airline. Having been interested in aviation all my life, I have over the years compiled a nice aviation library. Most professional pilots, like myself, particularly enjoy reading the technical information, like model development, test pilot reports, and so forth. While reading "The Spirit of St. Louis" by Charles Lindbergh, I came across something rather interesting in the log of the Spirit. After Lindbergh completed his historic Atlantic crossing, he and his airplane went on an extended tour of the U.S. and neighboring countries. The entire log of the Spirit of St. Louis is contained in the appendix of the book, and the entry for February 13th is as follows: 'February 13th, Havana to Lambert Field, St. Louis, Missouri, 15 hours 35 minutes. Both compasses malfunctioned over the Florida Strait at night. The Earth inductor needle wobbled back and forth. The liquid compass card rotated without stopping. Could recognize no stars through heavy haze. Located position at daybreak over Bahama Islands, nearly 300 miles off course, liquid compass card kept rotating until the Spirit of St. Louis reached the Florida coast.' The Spirit made two more flights and then was retired to museum for life. I feel this gives a certain amount of credibility to the Triangle legends, and I think it's interesting that none of the authors of the Triangle books have ever, at least to my knowledge, mentioned this in any of their books. Thought you might find it interesting." He gives the name of his airline and his name, which I will withhold. Captain,
 
 [01:03:35] Bill Miller:  
-Sharp guy. He's a good researcher too, and it's fun when when you discover things like this. And certainly he he's on the ball with that.
+Sharp guy. He's a good researcher too, and it's fun when when you discover things like this. And certainly he's on the ball with that.
 
 [01:03:45] Art Bell:  
-Boy, I had never, never heard that, and that is in the log of the Spirit of St. Louis. Anyway, another item, very quick fax, Captain. Maybe these people who spontaneously combust have actually died, and their souls have gone to hell. The the intense heat of hell, if you believe it, would explain how a human body, which is 70% water, could be consumed so quickly. And I think I'll just leave that one alone, and we'll go to the wild card line. You're on the air with Captain Bill Miller. Hi.
+Boy, I had never, never heard that, and that is in the log of the Spirit of St. Louis. Anyway, another item, very quick fax, Captain. Maybe these people who spontaneously combust have actually died, and their souls have gone to hell. The intense heat of hell, if you believe it, would explain how a human body, which is 70% water, could be consumed so quickly. And I think I'll just leave that one alone, and we'll go to the wild card line. You're on the air with Captain Bill Miller. Hi.
 
 [01:04:22] Caller 6 (Tony):  
 Hi, Art. How are you doing? This is Tony in Las Vegas.
@@ -986,7 +986,7 @@ Oh sure. And what an exciting place that is too right now!
 An exciting place to be. Do you? Where is Gulf Breeze, with reference to Tampa, or is it just all of Florida that's weird?
 
 [01:05:27] Bill Miller:  
-Well, when you look at at Florida, Gulf Breeze is up in the in the curve as as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.
+Well, when you look at Florida, Gulf Breeze is up in the in the curve as as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.
 
 [01:05:51] Art Bell:  
 Maybe there's something just generally weird about Florida and the water adjacent to it. Who knows? East of the Rockies, you're on the air with Captain Bill Miller. Hi.
@@ -1013,13 +1013,13 @@ To a certain extent, yes. I was to give you real quick. There's a Bayway Bridge,
 So basically, you verify the story the captain told about the collision, and the bridge, and all the rest of it.
 
 [01:07:40] Caller 7 (Dave):  
-Yeah, I I have friends. I used to work for the Department of Transportation, and the friends that I worked for actually went out there and helped pull in many people who had passed on, and some of the people that were actually survivors that fell off the bridge. There was one incident where the a man was driving a little pickup truck, and it the roadway actually fell down onto the ship that hit the the ship, and he bounced and actually survived.
+Yeah, I I have friends. I used to work for the Department of Transportation, and the friends that I worked for actually went out there and helped pull in many people who had passed on, and some of the people that were actually survivors that fell off the bridge. There was one incident where the a man was driving a little pickup truck, and it the roadway actually fell down onto the ship that hit the ship, and he bounced and actually survived.
 
 [01:08:11] Art Bell:  
 Good heavens! So I guess I guess Captain, a lot of people down there apparently know about this.
 
 [01:08:18] Bill Miller:  
-Yes, the the fellow that he he rode the bridge down when the when the bridge collapsed. He rode the bridge down. He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.
+Yes, the fellow that he he rode the bridge down when the when the bridge collapsed. He rode the bridge down. He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.
 
 [01:08:40] Art Bell:  
 Wow,
@@ -1171,7 +1171,7 @@ Yeah, here in the Big Plains. I had a had a theory on the on a spontaneous human
 Okay, fine. But where do you get that kind of ignition temperature?
 
 [01:14:59] Caller 10 (Brad):  
-Yeah. Well, what the other caller said earlier about the the vibration setting up for you.
+Yeah. Well, what the other caller said earlier about the vibration setting up for you.
 
 [01:15:04] Art Bell:  
 Yeah, it's as good. You're right. I mean, it's as good a guess as any.
@@ -1378,7 +1378,7 @@ Yes, and it it looks quite much more human in person. Like I said, the there are
 Well, you heard, I think, what I said about it earlier. Let me ask you, caller. Why do you think we're having so much of this now? What's your best guess?
 
 [01:23:28] Caller 14:  
-Well, for those who you know, many messages come, or the messages come in many different forms, I suppose, and in that touches a certain segment of the population. And you know, I'm not Catholic, but I, I, you know, consider Mary quite important. And you know, that was something that was pretty interesting to see in person because it's been there for so long, and and it really can't be explained away, as far as I can tell, because it is about three stories tall. And now they say that the the finance building that it is on is going to be turned, you know, into some religious building when it's when they're through it, you know, when the the current documents are done with it.
+Well, for those who you know, many messages come, or the messages come in many different forms, I suppose, and in that touches a certain segment of the population. And you know, I'm not Catholic, but I, I, you know, consider Mary quite important. And you know, that was something that was pretty interesting to see in person because it's been there for so long, and and it really can't be explained away, as far as I can tell, because it is about three stories tall. And now they say that the finance building that it is on is going to be turned, you know, into some religious building when it's when they're through it, you know, when the current documents are done with it.
 
 [01:24:09] Art Bell:  
 Well, I'm, you know, I am not a Catholic. My wife is, but I can feel it. I can feel it, and I think most people can too. We're being sent a message, and obviously, in that case, it was a big one.
@@ -1396,7 +1396,7 @@ Yeah, that's a real good question. I get asked that a lot. I don't think you can
 Yeah.
 
 [01:24:56] Bill Miller:  
-But pretty much the the area of the most intense paranormal activity is centered seems to be centered right around the Sunshine Skyway Bridge, and it extends up north towards Tarpon Springs and Cedar Key, and then as far south as Charlotte Harbor and Fort Myers.
+But pretty much the area of the most intense paranormal activity is centered seems to be centered right around the Sunshine Skyway Bridge, and it extends up north towards Tarpon Springs and Cedar Key, and then as far south as Charlotte Harbor and Fort Myers.
 
 [01:25:15] Art Bell:  
 Huh. For east of the Rockies, actually, you're on the air with Captain Bill Miller. Hi.

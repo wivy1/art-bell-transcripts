@@ -85,7 +85,7 @@ Yeah, what it is is the two that people have been calling Satan and God for year
 Yeah,
 
 [00:08:28] Caller 2:  
-They've been around here. They came here. They've been using us. They've been getting people who will believe in them. They wrote this thing called the Bible to try to get people to buy into their story, and now they they're at the point where they've got people like look at our politics today. They're using that Bible as a reason to be able to totally destroy our own world. They've been taking everything from it. Now that our world is about dead, or close to it, by the time Planet X gets here, it'll be really close to death.
+They've been around here. They came here. They've been using us. They've been getting people who will believe in them. They wrote this thing called the Bible to try to get people to buy into their story, and now they're at the point where they've got people like look at our politics today. They're using that Bible as a reason to be able to totally destroy our own world. They've been taking everything from it. Now that our world is about dead, or close to it, by the time Planet X gets here, it'll be really close to death.
 
 [00:08:58] Art Bell:  
 And how soon do you think Planet X is coming?
@@ -546,7 +546,7 @@ That's not evidence of something coming. That's something already that came.
 I do not have firsthand evidence from an ast you know an astrology point of view where I've looked in a telescope and seen this body moving at me.
 
 [00:35:28] Art Bell:  
-All right, so Michelle, I'm sorry, I can't stop myself. Michelle, listen to me, Ronald. If you have firsthand evidence of anything, or if you don't have it, I I'm sorry to say, if you don't have it, then you should not be packing your car and getting ready to haul your wife. And do you have children?
+All right, so Michelle, I'm sorry, I can't stop myself. Michelle, listen to me, Ronald. If you have firsthand evidence of anything, or if you don't have it, I'm sorry to say, if you don't have it, then you should not be packing your car and getting ready to haul your wife. And do you have children?
 
 [00:35:43] Caller 5 (Ronald):  
 No.
@@ -636,7 +636,7 @@ In other words, you were hedging your bets.
 I guess I didn't hear you correctly. Yeah. Art, so I see. I'm ready. Let's get the other side going.
 
 [00:38:34] Art Bell:  
-Well, I mean, what do you think about Ronald? He he's packed up, ready to go. Twenty-three days, all over.
+Well, I mean, what do you think about Ronald? He's packed up, ready to go. Twenty-three days, all over.
 
 [00:38:40] Caller 8:  
 I think Ronald's crazy. I think it's a bunch of hype.
@@ -765,7 +765,7 @@ Hi, Planet X line.
 Yes, that's right.
 
 [00:42:41] Caller 10 (Cody):  
-Well, I'm here to debate your your person that you've got on there.
+Well, I'm here to debate your person that you've got on there.
 
 [00:42:45] Art Bell:  
 Why you think you think we're about to get hit by Planet X?
@@ -972,7 +972,7 @@ Yeah, but then there are so many other places to go that would be more well prot
 This is true. I saw Mayor ex Mayor Giuliani was interviewed a number of times on CNN today, and he now states that New York is much safer than a lot of other places in the country, cities.
 
 [00:50:07] Caller 11 (Kevin):  
-Well, that may be true, but we've seen what happens when the lights go out in New York, and it's not pretty. I I'm here in Colorado Springs where NORAD is, and I would much rather be here in Colorado Springs.
+Well, that may be true, but we've seen what happens when the lights go out in New York, and it's not pretty. I'm here in Colorado Springs where NORAD is, and I would much rather be here in Colorado Springs.
 
 [00:50:23] Art Bell:  
 Well, you're like at ground. Yeah, you're at like ground zero. Then, right?
@@ -2614,7 +2614,7 @@ What's more complicated, a car or a human?
 A human by a long shot.
 
 [02:08:35] Caller 31 (Jarek):  
-Yes. So, is it possible that a human was made all by by by himself?
+Yes. So, is it possible that a human was made all by himself?
 
 [02:08:41] Art Bell:  
 Well, I don't think it was General Motors.

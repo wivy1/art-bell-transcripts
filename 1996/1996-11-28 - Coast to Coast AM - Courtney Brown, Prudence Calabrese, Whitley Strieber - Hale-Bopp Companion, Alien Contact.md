@@ -820,7 +820,7 @@ So this seems to fit what a lot of other people are coming up with as well.
 All right, are there any observed anomalies with Hale-Bopp itself? If you disregard the behavior of the object with it for just a second, does Hale-Bopp otherwise appear to be the normal, fairly normal comet that it is, or are there anomalies associated with the comet itself?
 
 [01:16:01] Prudence Calabrese:  
-Now that's a good question because that that's a a question that's difficult to answer. Now every comet has its own personality, really, and it's in its own little strange quirks in behavior. And Hale-Bopp has certainly had had plenty of those. People have observed different chunks coming off the nucleus. People have observed the the corona shrinking and then growing. Back in areas before the sun would have been working on on it, so so there's been some some strange anomalies there. There have been some reported anomalies as far as the path of Hale-Bopp, which seems to indicate that there it could be under the gravitational influence of some larger object at certain times. But these are this this all this evidence is is still pretty slim with with what's been released.
+Now that's a good question because that that's a a question that's difficult to answer. Now every comet has its own personality, really, and it's in its own little strange quirks in behavior. And Hale-Bopp has certainly had had plenty of those. People have observed different chunks coming off the nucleus. People have observed the the corona shrinking and then growing. Back in areas before the sun would have been working on on it, so so there's been some some strange anomalies there. There have been some reported anomalies as far as the path of Hale-Bopp, which seems to indicate that there it could be under the gravitational influence of some larger object at certain times. But these are this this all this evidence is is still pretty slim with what's been released.
 
 [01:16:56] Art Bell:  
 Did Hale-Bopp have a corona before it should have? Now comets, I'm not an astronomer, but my understanding is, coronas come from pieces of the comet, literally boiling off as they near the sun. Isn't that?
@@ -916,7 +916,7 @@ That is correct.
 And I'm curious what kind of personal machinations you went through, machinations you went through before you decided to go public.
 
 [01:25:36] Prudence Calabrese:  
-I, well, I talked with with Dr. Brown and with Whitley at length about all this, and with my family because it is information that that is just not typical, and most people, I think, would be afraid to come out, which is why this astronomer is taking his time.
+I, well, I talked with Dr. Brown and with Whitley at length about all this, and with my family because it is information that that is just not typical, and most people, I think, would be afraid to come out, which is why this astronomer is taking his time.
 
 [01:26:00] Art Bell:  
 How did your family advise you?
@@ -979,7 +979,7 @@ Hi.
 Jeff from Tahoe, California. Before we get into scientific explanations of what's going on, everything, I just want to kind of touch on the moral issue of what's going on here. I totally have respect for you guys. Not you guys are obviously sticking your neck out on the line. and I guess what the callers just probably need to hear is is reassurance on that level. obviously if this is a hoax, I'm in I'm being entertained tonight, but I don't believe it is. I believe you're both respect respectable people and and and going on that. So I just
 
 [01:29:39] Art Bell:  
-You know with with as much information callers I have right now, I can only say what I said in the warning at the beginning. That is to the best of my knowledge.
+You know with as much information callers I have right now, I can only say what I said in the warning at the beginning. That is to the best of my knowledge.
 
 [01:29:46] Caller 1 (Jeff):  
 Right.
@@ -994,7 +994,7 @@ Right.
 And there are a number of pretty heavyweight people, including Prudence, including Professor Brown, including Whitley Strieber, who've got their necks out on the line.
 
 [01:29:58] Caller 1 (Jeff):  
-Right. Yeah. yeah, I really have no problem with with that if it's if it's true, just in the sense of a hoax. I mean, you're going back to the the War of the Worlds time with Orson Welles and that kind of stuff. It's a hoax. I mean, it could cause a lot of problems. I and so I understand that you probably went through that dilemma before you came on the show tonight.
+Right. Yeah. yeah, I really have no problem with that if it's if it's true, just in the sense of a hoax. I mean, you're going back to the the War of the Worlds time with Orson Welles and that kind of stuff. It's a hoax. I mean, it could cause a lot of problems. I and so I understand that you probably went through that dilemma before you came on the show tonight.
 
 [01:30:17] Art Bell:  
 You've got that right.
@@ -1003,7 +1003,7 @@ You've got that right.
 In dealing with that, we all did. Yeah, you bet.
 
 [01:30:20] Caller 1 (Jeff):  
-I bet you did. And so I have a lot of respect for you on that level. And I, you know, it's just a matter of reassuring your your listeners on that, I believe. And that's just what I really want to touch base with you guys on.
+I bet you did. And so I have a lot of respect for you on that level. And I, you know, it's just a matter of reassuring your listeners on that, I believe. And that's just what I really want to touch base with you guys on.
 
 [01:30:30] Prudence Calabrese:  
 All right. And Jeff, one thing that I'd like to to bring up is that there have been rumors that other other people also have some type of confirmation that there is an object out there, and we're hoping that that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
@@ -1168,10 +1168,10 @@ All right. In the last program with Professor Brown, he suggested this object is
 Right.
 
 [01:41:00] Art Bell:  
-He was talking about something at, at another level of consciousness, something that a lot of people on this planet are receiving, or could receive, and I wonder how many people out there, indeed, think that they are receiving some sort of message. Is that a reasonable question to ask?
+He was talking about something at another level of consciousness, something that a lot of people on this planet are receiving, or could receive, and I wonder how many people out there, indeed, think that they are receiving some sort of message. Is that a reasonable question to ask?
 
 [01:41:22] Prudence Calabrese:  
-Oh, absolutely. And after the the last show, I received just just myself over 4,000 emails. Most of those from people who have been having all kinds of experiences recently in the past six months, whether it's been experiences with with visitors like what Whitley Strieber is going to be talking about later today.
+Oh, absolutely. And after the the last show, I received just just myself over 4,000 emails. Most of those from people who have been having all kinds of experiences recently in the past six months, whether it's been experiences with visitors like what Whitley Strieber is going to be talking about later today.
 
 [01:41:43] Art Bell:  
 Yes.
@@ -1303,7 +1303,7 @@ Stock market?
 Yeah, in other words, economics, human activity, that sort of thing. Prudence, again, you're not a social scientist; you're not here to comment on that. But
 
 [01:49:49] Prudence Calabrese:  
-Right, well, just my my personal feeling is that that that's one of the main reasons that that our government hasn't come forward and admitted that they have evidence of extraterrestrial life yet. With all the the body of evidence, so many UFO sightings, hard evidence, alleged crashes, the millions of people who have undergone visitor experiences, in our government still denies the existence of extraterrestrial life. And they're
+Right, well, just my personal feeling is that that that's one of the main reasons that that our government hasn't come forward and admitted that they have evidence of extraterrestrial life yet. With all the the body of evidence, so many UFO sightings, hard evidence, alleged crashes, the millions of people who have undergone visitor experiences, in our government still denies the existence of extraterrestrial life. And they're
 
 [01:50:17] Art Bell:  
 Concerned about social disruption. I
@@ -1464,7 +1464,7 @@ It very well could be. Like I mentioned before, I have just been receiving count
 Prudence, is there a way people can email or write to you?
 
 [02:00:35] Prudence Calabrese:  
-Absolutely. You can write to me at my email address is webmaster w e b m a s t e r farsight f a r s i g h t dot org, and if you visit the Farsight Institute website at www dot farsight dot org, then there are plenty of links in there to my my email address. I am the the webmaster for the site as well.
+Absolutely. You can write to me at my email address is webmaster w e b m a s t e r farsight f a r s i g h t dot org, and if you visit the Farsight Institute website at www dot farsight dot org, then there are plenty of links in there to my email address. I am the the webmaster for the site as well.
 
 [02:01:00] Art Bell:  
 All right. Now the next few days, even tomorrow, the next day, the beginning of the week, if the news conference occurs or whether or not it does, if we get information about the radio astronomy signal being received and/or information about it being decoded to the frequency or the nature of the signal, or more photographs confirming this from other astronomers, I presume you'll be in touch with me right away.
@@ -1551,7 +1551,7 @@ I've looked at them.
 Yeah, as do I, and everybody else involved tonight. All right, somebody just sent the following facts. Would it be possible for you to digitally manipulate the photos in order to bring down the resolution, in other words, blur them a bit, so as not to give any indications of which telescope imaged this, thus providing these images to the public while protecting the identity of the astronomer? We talked about this. I asked Prudence about this one day ago, prior to the show, and she said yes, that would be possible. But really, in the end, I think we all concluded it would be worse to do that than to hold on to the high-resolution pictures and allow the astronomer in a press conference to release them fully.
 
 [02:11:34] Whitley Strieber:  
-Well, there has to be a press conference. I think. I think he's morally obligated to do that at this point. All right. I think he's he's made his commitment really by by agreeing to let let us go out on on the air and see and and to see this stuff and to confirm it privately, knowing that we would then go public with it.
+Well, there has to be a press conference. I think. I think he's morally obligated to do that at this point. All right. I think he's he's made his commitment really by agreeing to let let us go out on on the air and see and and to see this stuff and to confirm it privately, knowing that we would then go public with it.
 
 [02:11:55] Art Bell:  
 Well, all right. That's the question. Now, you and I had a conversation early in the day, Whitley. We've all got our necks out a little on this one, or a lot. And if a week goes by, or a week and a half, or two weeks, or whatever, and there's no news conference, and for whatever his reasons he's decided not to go public, will you?
@@ -1608,7 +1608,7 @@ No, I've written about plenty of negative encounters, and I think that I think o
 All right. Well, that's speaking to the great masses out there. What do you think our government's position? And we have the most powerful government on the face of the earth with the most powerful weapons. What do you think our government's reaction to this is, or will be?
 
 [02:20:03] Whitley Strieber:  
-Well, it's very clear that there's been a lot of secrecy. That a whole a whole system of secrecy has evolved around this, supported by a culture of denial that has been been promoted from within by by propaganda experts and so forth, and it's been very very unfortunate. I think the best thing to do is just to try to forget that. That mistake was made. It's a it's a it's a it's a it's a fossil of the Cold War at this point. It still goes on because people are afraid in the government of admitting how much money was spent and how how little came out of that expenditure, and the fact that they lied to the public for years and years. They're afraid to admit all that thing, that kind of thing. But, the same time, it looks like we now got something four or five times the size of the Earth coming into our solar system. I think they should just, we we should go back to the policy drawing boards on this thing.
+Well, it's very clear that there's been a lot of secrecy. That a whole a whole system of secrecy has evolved around this, supported by a culture of denial that has been been promoted from within by propaganda experts and so forth, and it's been very very unfortunate. I think the best thing to do is just to try to forget that. That mistake was made. It's a it's a it's a it's a it's a fossil of the Cold War at this point. It still goes on because people are afraid in the government of admitting how much money was spent and how how little came out of that expenditure, and the fact that they lied to the public for years and years. They're afraid to admit all that thing, that kind of thing. But, the same time, it looks like we now got something four or five times the size of the Earth coming into our solar system. I think they should just, we we should go back to the policy drawing boards on this thing.
 
 [02:21:14] Art Bell:  
 All right. On that note, hold up, relax for a minute, Whitley. We're going to take a break. It's the bottom of the hour. My guest is Whitley Strieber. And there will be more, on this momentous evening. I'm Art Bell, and you're listening to the American CBC Radio Network. Stay right where you are.
@@ -1683,7 +1683,7 @@ That's exactly right.
 Yeah, and but I think they can be lived with. On bottom line, whether or not they will do things or are doing things that are exploitative of us that we don't like is another question. I mean, there's plenty of people, like in our implant project we're working on down here in Texas, the two people who have so far contributed material have both been people who had breeder experiences where they were being compelled to be breeders, a man and a woman in this kind of situation. It's not something we would do to another person without their consent.
 
 [02:31:24] Art Bell:  
-Indeed, with with all your experience, Whitley, what do you think they want with us, or what do they want to do for us, or what is their motivation for contact? I guess is the best question.
+Indeed, with all your experience, Whitley, what do you think they want with us, or what do they want to do for us, or what is their motivation for contact? I guess is the best question.
 
 [02:31:38] Whitley Strieber:  
 Well, let me tell you that that this is going to surprise you. For all of the bravado that I have seen from them, and the posturing, and there's been a lot of that. Bottom line, they find us extremely appealing. They're they are. I think they're fascinated by our minds. We have actually, in my years of relationship with them, as my opinion of human beings has begun to be more and more a reflection of theirs. My estimation of mankind has risen dramatically. I think that we are literally a sleeping giant, and they know it. And I think they're very excited by that. I think they find us extremely exciting and fascinating. And and I think that they've at times been tempted to try to take like genetic material and stuff from us that they should have asked for. Probably would have been given if they had been asked for, if we had been asked for, because we're also a very generous creatures.
@@ -1785,7 +1785,7 @@ Yeah, well, you're, yeah, but that's right. And, well, so then do it an hour, do
 Okay.
 
 [02:45:08] Whitley Strieber:  
-But, do it at some time in that immediate time period. And do this meditation. It's a very simple meditation. Sense your body. Take your attention and place it on your body, so it goes out of your thoughts, into your body. Once you've done that, you've got your attention centered down in your solar plexus, down below your belly button. Then take a what you imagine of yourself, an image of yourself, in whatever it may be, and project it out, imagining you're projecting it into the southwestern sky toward this object, which is where it is. And simply present yourself. Don't ask for anything. Don't say anything. Just present yourself. You're there. You're watching. You are imagining that you are there and you are watching. Present yourself in this way for a few minutes. Your your mind will keep going into your head. Take it back to your body. Go back out again. Leave it after 15 minutes. Do that every night. Let's all do it together every night. I have had it work. What it did was it made the visitors begin to recognize me as a person. and the whole relationship began to refocus because I had control of my side of the relationship, and therefore it wasn't dysfunctional anymore, and it changed everything. I think that we can do this on a mass basis, and if they are out there, and if this object is is has anything to do with us, and we don't even know if it does or not yet, there will be a response, and whether it's a positive response, a negative response, a neutral response, at least it will be a response that recognizes us as as as creatures and recognizes our side of this relationship.
+But, do it at some time in that immediate time period. And do this meditation. It's a very simple meditation. Sense your body. Take your attention and place it on your body, so it goes out of your thoughts, into your body. Once you've done that, you've got your attention centered down in your solar plexus, down below your belly button. Then take a what you imagine of yourself, an image of yourself, in whatever it may be, and project it out, imagining you're projecting it into the southwestern sky toward this object, which is where it is. And simply present yourself. Don't ask for anything. Don't say anything. Just present yourself. You're there. You're watching. You are imagining that you are there and you are watching. Present yourself in this way for a few minutes. Your mind will keep going into your head. Take it back to your body. Go back out again. Leave it after 15 minutes. Do that every night. Let's all do it together every night. I have had it work. What it did was it made the visitors begin to recognize me as a person. and the whole relationship began to refocus because I had control of my side of the relationship, and therefore it wasn't dysfunctional anymore, and it changed everything. I think that we can do this on a mass basis, and if they are out there, and if this object is is has anything to do with us, and we don't even know if it does or not yet, there will be a response, and whether it's a positive response, a negative response, a neutral response, at least it will be a response that recognizes us as as as creatures and recognizes our side of this relationship.
 
 [02:47:11] Art Bell:  
 So that no matter what you believe, kind of like prayer, whatever happens, it sure won't hurt.

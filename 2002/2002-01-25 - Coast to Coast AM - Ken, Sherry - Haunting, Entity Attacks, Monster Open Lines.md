@@ -9,7 +9,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 
 Now the news. Now it's all Enron. Oh man, is it Enron? Boy, I hit that one on the head. So did somebody who predicted at the beginning of the year. First time I saw an Enron story, I said, " Oh man, here it comes." Clifford Baxter, 43, a former Enron Corporation executive who reportedly complained about the company's questionable accounting practices and resigned last May, was found shot to death in a car today. An apparent, underline apparent suicide. Now the House Energy Commerce Committee had asked to visit with Mr. Baxter, and know, obviously, there's going to be speculation that Mr. Baxter didn't want to visit with them much, and so he put a gun to his head. Must be some story here, huh? The White House today ordered a review of 70 million dollars worth of federal contracts with Enron and the Arthur Andersen accounting firm to determine whether the embattled companies are worthy of government business. Also today, the U.S. Comptroller General set new limits on the consulting work that accounting firms can do for any federal agency they audit or for firms receiving federal money. Meanwhile, two lawmakers urged the chief of Congress' investigative arm to take the Bush administration to court for refusing to reveal its contacts with the energy industry. This one seems like it's gigantic, and it seems like it's going all the way to the top, and it seems like it's doing that very, very quickly. So, a gentleman in Bigfork, Montana. I mean, everybody out there is struggling to try and grasp and understand the magnitude of what's happened with Enron here. God, what's happened? Well, we don't obviously have those answers yet, but Buck in Bigfork, Montana, tries to help you out here as he writes: Understanding Enron's problem. In case you were wondering how Enron came to be in so much trouble, here's a brief explanation reputedly given by an Aggie professor to explain the whole thing in terms his students could understand. Capitalism. Simple. You have two cows. You sell one and buy a bull. Your herd multiplies. The economy grows. You sell them and retire on the income. extremely simplified, right? And that doesn't explain Enron. Now, does this explain Enron? This is Enron venture capitalism, according to Buck. You have two cows. You sell three of them to your publicly listed company using letters of credit opened by your brother-in-law at the bank. Then execute a debt-equity swap with an Associated General offer, so you get all four cows back with a tax exemption for five. The milk rights of these six cows are transferred via an intermediary to a Cayman Island company secretly owned by the majority stockholder, who sells the rights to all seven cows back to your listed company. The annual report says the company owns eight cows with an option to buy one more. Now, do you see why a company with $62 billion in assets is declaring bankruptcy? No, I don't. But it was a hell of a story. Let's see what else is going on. The Middle East continues to implode. It looks like President Bush is considering whether he would like to sever ties with Mr. Arafat, there's a big bunch of trouble possibly brewing over there, and the Palestinian Authority is saying that breaking ties with Arafat would be sort of like just setting the whole thing off. You know, using words kind of like that. Meanwhile, the Israeli government sent warplanes to attack Palestinian security installations in the West Bank and Gaza. After a Palestinian suicide bomber wounded 24 in a crowded Tel Aviv pedestrian mall, nothing, nothing ever changes there. But you know, if they exorcise Mr. Arafat from, well, of course the the entire peace joke anyway, peace right over there prospects are going to disappear. I maintain they never really appeared in the first place. There was never peace there, and there may never be peace there. A stem cell has been found, folks, in adults that can turn into every single tissue in the body. This is an amazing discovery.
 
-Until now, only stem cells from early embryos were thought to have such properties. Should the finding be confirmed, it's going to mean cells from your own body could one day be turned into all sorts of perfectly matched replacement tissues and even organs. other words, they've found a stem cell they believe in Adults, adults that will multiply given the right encouragement. Whatever you do to them, into all kinds of replacement stuff for you, cloning would become unnecessary. We wouldn't need to clone if this is true. Princeton University says this work is very exciting. They can apparently differentiate into pretty much everything that an embryonic stem cell can differentiate into. The cells were found in the bone marrow of adults. by a University of Minnesota researcher, and now of course everybody is saying quickly that extraordinary claims require extraordinary proof. And New Scientist is reporting on this, but you know nobody knows for sure whether it's the real deal. You know we can certainly hope that it is the real deal. Way right now they're thinking they really have done it. Can now let's think about that. So any little scraping of you, any scraping of your skin, or perhaps a pulling, a plucking one of your hairs out, would give the scientists all they need to grow you anything you want. Need a liver? Hey, one liver on the way. Need a replacement heart? One that's really you on the way. Of course, you can imagine price tag for this is going to be heavy duty. Need another right leg? Let's brew one up from your own cells, from from your own DNA instructions. One little tiny stem cell can do all of this is what they're saying. Absolutely amazing! An amazing, amazing discovery if true. So on this one, everybody, it would change everything, so you should hold your breath and hope that it is true. And then maybe we're not going to be going down the cloning road we thought we were. Oh, these discoveries-they come very quickly, very quickly, don't they?
+Until now, only stem cells from early embryos were thought to have such properties. Should the finding be confirmed, it's going to mean cells from your own body could one day be turned into all sorts of perfectly matched replacement tissues and even organs. other words, they've found a stem cell they believe in Adults, adults that will multiply given the right encouragement. Whatever you do to them, into all kinds of replacement stuff for you, cloning would become unnecessary. We wouldn't need to clone if this is true. Princeton University says this work is very exciting. They can apparently differentiate into pretty much everything that an embryonic stem cell can differentiate into. The cells were found in the bone marrow of adults. by a University of Minnesota researcher, and now of course everybody is saying quickly that extraordinary claims require extraordinary proof. And New Scientist is reporting on this, but you know nobody knows for sure whether it's the real deal. You know we can certainly hope that it is the real deal. Way right now they're thinking they really have done it. Can now let's think about that. So any little scraping of you, any scraping of your skin, or perhaps a pulling, a plucking one of your hairs out, would give the scientists all they need to grow you anything you want. Need a liver? Hey, one liver on the way. Need a replacement heart? One that's really you on the way. Of course, you can imagine price tag for this is going to be heavy duty. Need another right leg? Let's brew one up from your own cells, from your own DNA instructions. One little tiny stem cell can do all of this is what they're saying. Absolutely amazing! An amazing, amazing discovery if true. So on this one, everybody, it would change everything, so you should hold your breath and hope that it is true. And then maybe we're not going to be going down the cloning road we thought we were. Oh, these discoveries-they come very quickly, very quickly, don't they?
 
 [00:12:42] Art Bell:  
 Let us begin where we left off last night, I the story was getting so interesting that I asked the gentleman last night, that would be Ken, to you know email me and give me some contact information, and he did, and so here is my last caller from last night, Ken. Hello, Ken.
@@ -408,7 +408,7 @@ Well, we kept it quiet. We they're very young, and we didn't want to frighten th
 So they really weren't being affected. Okay, so they weren't being affected particularly.
 
 [00:30:35] Sherry:  
-No, but my my children. My oldest one's 26, and my younger one is 22. Second, 22, and they both had incidents with it too.
+No, but my children. My oldest one's 26, and my younger one is 22. Second, 22, and they both had incidents with it too.
 
 [00:30:48] Art Bell:  
 Oh.
@@ -1150,7 +1150,7 @@ Really highly doubt
 It. Do you think? Do you feel like you should be talking to the people who are going to next rent it and warning them?
 
 [01:01:22] Ken:  
-I very well probably will. You know, we we've discussed this that that could end us in some type of lawsuit or something like that,
+I very well probably will. You know, we've discussed this that that could end us in some type of lawsuit or something like that,
 
 [01:01:31] Art Bell:  
 But you're right.
@@ -1252,7 +1252,7 @@ All right. About seven years ago, I was sleeping alone in bed, and I wake up, an
 Why would you say monks?
 
 [01:10:34] Caller 1 (Doug):  
-Because it looked like they had monks' outfits on. Now this is a two-part story. It just looked that way. I mean, it was about an hour before sunrise, so and my my drapes were closed though.
+Because it looked like they had monks' outfits on. Now this is a two-part story. It just looked that way. I mean, it was about an hour before sunrise, so and my drapes were closed though.
 
 [01:10:48] Art Bell:  
 Okay, they were hooded.
@@ -1553,7 +1553,7 @@ Well, no, but she was jerked backwards. She was running at a full tilt, and some
 Oh my God!
 
 [01:25:40] Caller 2 (Chuck):  
-And and I I honestly believe, like you say, Art, that things are happening at a breakneck pace. My, I mean, we're my wife says she sees these shadow people in her house. My daughter says she sees the same thing. I I've never even thought or heard anything like that. It's just happened with her within the last year. There's something going on.
+And and I I honestly believe, like you say, Art, that things are happening at a breakneck pace. My, I mean, we're my wife says she sees these shadow people in her house. My daughter says she sees the same thing. I've never even thought or heard anything like that. It's just happened with her within the last year. There's something going on.
 
 [01:25:59] Art Bell:  
 There is something going on. Yeah, something's breaking down. And what happened to your daughter? That was clearly a miracle.
@@ -2182,7 +2182,7 @@ So, about I don't know, about 10 minutes later, another car came down this, came
 Oh, that's odd. Yeah, the whole thing is odd. What do you think you hit? Do you?
 
 [01:54:36] Caller 8 (Jay):  
-I have no idea. But I I'm trying to call you. I don't know for past couple months, but now I kind of forgot about calling you, and then you guys were talking about things in the middle of road and all that stuff, so I decided to you know Fast Blast you to see if you could you know get a hold of me or whatever.
+I have no idea. But I'm trying to call you. I don't know for past couple months, but now I kind of forgot about calling you, and then you guys were talking about things in the middle of road and all that stuff, so I decided to you know Fast Blast you to see if you could you know get a hold of me or whatever.
 
 [01:54:51] Art Bell:  
 Well, I did, and I appreciate your story. I don't know, I don't even begin to know how to diagnose what happened to you.
@@ -2636,7 +2636,7 @@ But she she didn't really handle it well. She freaked all the time. The area tha
 Sure
 
 [02:22:42] Caller 13 (Shane):  
-Kind of place. And the more agitated you would get, the the more prolific this thing would get with her. And it got worse and worse and worse. I don't know how many boyfriends she lost because of it. The only time that it didn't seem to have to bother her, or at least as bother as much, was when I was around. And it got to the point where there were times that I would spend weeks at her house because of you know the fact that that was the only way that she got any rest, as if I was in the room with her, sitting in the chair beside her bed. And this went on for for years, on and off. I mean, we it would get really bad, and and then it would slack off, and then it would get bad again.
+Kind of place. And the more agitated you would get, the the more prolific this thing would get with her. And it got worse and worse and worse. I don't know how many boyfriends she lost because of it. The only time that it didn't seem to have to bother her, or at least as bother as much, was when I was around. And it got to the point where there were times that I would spend weeks at her house because of you know the fact that that was the only way that she got any rest, as if I was in the room with her, sitting in the chair beside her bed. And this went on for years, on and off. I mean, we it would get really bad, and and then it would slack off, and then it would get bad again.
 
 [02:23:21] Art Bell:  
 But knives actually through the air
@@ -2952,7 +2952,7 @@ And the funny thing is, when we were going, I mean, everything was still there. 
 Well, you see, people don't like buying houses where there's been a murder for this exact reason.
 
 [02:37:36] Caller 15:  
-And so the way the way it works is my my staircase it goes it goes down it turns and then it goes down again.
+And so the way the way it works is my staircase it goes it goes down it turns and then it goes down again.
 
 [02:37:45] Art Bell:  
 Right.

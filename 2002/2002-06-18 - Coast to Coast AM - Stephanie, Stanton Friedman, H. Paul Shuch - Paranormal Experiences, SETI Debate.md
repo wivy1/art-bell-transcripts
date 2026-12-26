@@ -41,7 +41,7 @@ Huh. And I used to play with it just for fun, and I had that Ouija board in the 
 Yes.
 
 [00:05:03] Stephanie:  
-And the canopy top would start blowing with with all the windows shut. It would just blow. And one incident in particular that scared me to death was I felt a strange presence in my room, and it was very scary. I jumped out of my bed and I put the light on, and I looked at my hands, and on one of my hands was written what looked like ash. In ash, it was written the name of a woman, Anna Briganham. It said.
+And the canopy top would start blowing with all the windows shut. It would just blow. And one incident in particular that scared me to death was I felt a strange presence in my room, and it was very scary. I jumped out of my bed and I put the light on, and I looked at my hands, and on one of my hands was written what looked like ash. In ash, it was written the name of a woman, Anna Briganham. It said.
 
 [00:05:28] Art Bell:  
 Give me that name again, Anna.
@@ -320,7 +320,7 @@ How frequent is all this going on? How frequently?
 An investigator would ask.
 
 [00:15:07] Stephanie:  
-It's a lot in the summer months, you know. My my daughter, I had gotten her two Teletubbies. Was it last summer from a yard sale?
+It's a lot in the summer months, you know. My daughter, I had gotten her two Teletubbies. Was it last summer from a yard sale?
 
 [00:15:16] Art Bell:  
 Yes.
@@ -335,7 +335,7 @@ The Teletubbies started singing.
 By themselves, yeah. We were petrified. We woke up. We were like shaking and scared. I threw them out. You know, I threw them out.
 
 [00:15:32] Art Bell:  
-You know, I'll tell you what I'll do, Stephanie. I've got your phone phone number, your personal phone number. So if any investigator out there feels like pursuing this with cameras or a team, they they're going to need more details, and and I'll I'll sort of screen them, and if they, you know, I'll put you in touch. How's that?
+You know, I'll tell you what I'll do, Stephanie. I've got your phone phone number, your personal phone number. So if any investigator out there feels like pursuing this with cameras or a team, they're going to need more details, and and I'll I'll sort of screen them, and if they, you know, I'll put you in touch. How's that?
 
 [00:15:53] Stephanie:  
 I you know I appreciate it because I would like to you know I mean if there's something here if someone did you know some evil spirit here I definitely wanted to get out of this house.
@@ -844,7 +844,7 @@ I see.
 But anyway, what I wanted to tell you is we listen to Art Bell every night. Uh huh. Faithfully, and we really enjoy you. And I wanted to tell you we've. I've seen pictures on your website of your wife, and I wanted to wish you a happy belated birthday. Take that woman out and have a good vacation, would you please?
 
 [00:39:05] Art Bell:  
-Oh, I hope so. If my back will permit me to walk straight, I'm sort of bowed a little bit right now. My my back knows when I'm about to, you know, want to do something important, whether it's work or vacation. It doesn't matter. My back knows, and it goes. Gotcha.
+Oh, I hope so. If my back will permit me to walk straight, I'm sort of bowed a little bit right now. My back knows when I'm about to, you know, want to do something important, whether it's work or vacation. It doesn't matter. My back knows, and it goes. Gotcha.
 
 [00:39:24] Caller 8:  
 Yeah.
@@ -949,7 +949,7 @@ Well, no, it does in a way because my organization is composed primarily of amat
 Okay.
 
 [00:52:52] H. Paul Shuch:  
-The SETI League is another one of those organizations that sprang up in the wake of the cancellation of NASA SETI, and it is a group of radio amateurs around the world who have said SETI is a science that cannot be allowed to die. This is important research, and it's research that we ordinary SETizens can perform. Now, my my good friends at the SETI Institute say SETI is too complex, too difficult, too challenging, too technological, to be done by amateurs. Whereas I, as a lifelong ham radio operator, as you are, Art, I say SETI is too important to be left to the professionals. That's one of the areas in which we differ, and it does influence our our way of doing things. The professionals have a particular mindset and a particular agenda, which I respect, although I don't always agree with. And the amateurs are much more likely to be the wildcards in research in any field in any endeavor.
+The SETI League is another one of those organizations that sprang up in the wake of the cancellation of NASA SETI, and it is a group of radio amateurs around the world who have said SETI is a science that cannot be allowed to die. This is important research, and it's research that we ordinary SETizens can perform. Now, my good friends at the SETI Institute say SETI is too complex, too difficult, too challenging, too technological, to be done by amateurs. Whereas I, as a lifelong ham radio operator, as you are, Art, I say SETI is too important to be left to the professionals. That's one of the areas in which we differ, and it does influence our our way of doing things. The professionals have a particular mindset and a particular agenda, which I respect, although I don't always agree with. And the amateurs are much more likely to be the wildcards in research in any field in any endeavor.
 
 [00:53:45] Art Bell:  
 Okay, but that's not a giant point of disagreement, really. Not really. I mean, you both have the same goal, but perhaps different ways, as you imagine, to get there. But that's sure.
@@ -1688,7 +1688,7 @@ In how we choose to apply our limited resources. I am schooled as a radio astron
 Stan.
 
 [01:52:47] Stanton Friedman:  
-And my my approach is that my background leads me, having worked on far out advanced technology systems and worked under security, which Paul has too. So he's not ignorant about security, and he doesn't make some of the strange comments that have been made by SETI specialists about national security. I want to look at the evidence that they're here. I want to look in detail. I've been to nineteen archives. Look at some government documents we have, like the Operation Majestic Twelve documents discussed in *Top Secret/Majic*. M A J.
+And my approach is that my background leads me, having worked on far out advanced technology systems and worked under security, which Paul has too. So he's not ignorant about security, and he doesn't make some of the strange comments that have been made by SETI specialists about national security. I want to look at the evidence that they're here. I want to look in detail. I've been to nineteen archives. Look at some government documents we have, like the Operation Majestic Twelve documents discussed in *Top Secret/Majic*. M A J.
 
 [01:53:20] H. Paul Shuch:  
 By the way, I have to compliment you on that very fine book, Stan. Nicely done.
@@ -2024,7 +2024,7 @@ It. But can you confirm the basics of what that caller said? That that in fact o
 Yes, that's a true story. I've talked to the guy who, one of the people who was involved. There's some documentation around about it. Yeah, it happened. It's a scary. It's scary from a government viewpoint because if aliens can do it, maybe our enemies can do it too. And they're here. You know.
 
 [02:16:43] Art Bell:  
-Okay, well, and then what? I believe I saw it was like a 2020 or one of those programs on what happened in the Soviet Union where they actually went into a damn countdown with ICBMs with with craft hovering over. I mean, that's serious stuff. Is it possible then that both governments understood that what they were doing had to stop?
+Okay, well, and then what? I believe I saw it was like a 2020 or one of those programs on what happened in the Soviet Union where they actually went into a damn countdown with ICBMs with craft hovering over. I mean, that's serious stuff. Is it possible then that both governments understood that what they were doing had to stop?
 
 [02:17:10] Stanton Friedman:  
 I think it's possible, but whether you convince the guys in the White House and the Kremlin forever. you know, because things change.
@@ -2201,7 +2201,7 @@ Now I've never been abducted, and I honestly don't know anyone who's been abduct
 Well, I I haven't been abducted either, but I do know people who have been abducted, and it's not the the big difference between contactees, for whom it's a glorious experience where they're being singled out to pass on significant information, almost none of which checks out as being real, and abductee where you're the subject of somebody else's experiment. Apparently, you know, like a a rat in a lab maze. There is a big difference there, and I'm satisfied about abductions. I've checked into a lot of contactee claims, and I can't find any of them that stand up to careful scrutiny. On
 
 [02:33:46] Art Bell:  
-What about? I've had a number of conversations with a very lovely lady named Betty Hill, and she just can't stay up late. She she'll talk to me on the phone during the day and just talk and talk and talk. But trying to get her to stay up late to come on the show, I just can't seem to do it, Stan. I know you know her. Maybe you can. Maybe you can help out.
+What about? I've had a number of conversations with a very lovely lady named Betty Hill, and she just can't stay up late. She'll talk to me on the phone during the day and just talk and talk and talk. But trying to get her to stay up late to come on the show, I just can't seem to do it, Stan. I know you know her. Maybe you can. Maybe you can help out.
 
 [02:34:06] Stanton Friedman:  
 Well, I'll see what I can do. Remember, Betty's in her eighties now.

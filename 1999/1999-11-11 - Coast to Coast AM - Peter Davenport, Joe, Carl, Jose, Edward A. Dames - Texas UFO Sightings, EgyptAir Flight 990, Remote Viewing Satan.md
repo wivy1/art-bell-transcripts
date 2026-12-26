@@ -349,7 +349,7 @@ Yes. Yes. I've heard of too many reports from general aviation pilots, or I gues
 Exactly. and
 
 [00:27:00] Joe:  
-Those are you know fairly high-time jet pilots. They you know they they've seen a lot, and it obviously shook them up. So,
+Those are you know fairly high-time jet pilots. They you know they've seen a lot, and it obviously shook them up. So,
 
 [00:27:08] Art Bell:  
 Joe,
@@ -394,7 +394,7 @@ Is there any way you can judge the relative speed of the object based on what th
 The only- the only report I have to go by is what you played two weeks ago from the pilot that called and I believe he said something to the effect of he was going 550 knots across the ground, and it just blew past him. Well, that's 3,000 knots, I would say.
 
 [00:28:45] Peter Davenport:  
-Yeah, the there's some disagreement among the the actual eyewitnesses, but certainly one you're correct, Joe. Certainly one of the crew members, his impression was was that this object was moving very fast, going from their 10 o'clock to their 11:30 position in a relatively short period of time. But we'll hear more on that subject from the pilots themselves when they come on after the top of the hour. I'm looking forward to that.
+Yeah, the there's some disagreement among the actual eyewitnesses, but certainly one you're correct, Joe. Certainly one of the crew members, his impression was was that this object was moving very fast, going from their 10 o'clock to their 11:30 position in a relatively short period of time. But we'll hear more on that subject from the pilots themselves when they come on after the top of the hour. I'm looking forward to that.
 
 [00:29:11] Art Bell:  
 Joe, I really want to thank you for all you've gone through, both in reporting this and I guess getting the tape to Peter in time and so forth. So
@@ -624,7 +624,7 @@ Let us bring on the gentleman that did the reporting. Let's see if we've got eve
 Yes, sir. Good evening.
 
 [00:45:03] Art Bell:  
-Welcome to the program. Thank you very, very much for coming on. As a matter of fact, this is the first time I've ever had the pleasure of having a a captain of a big airline come on to report something like this. Can you you tell us a little bit about yourself, Captain? You flew, I guess, for the Air Force.
+Welcome to the program. Thank you very, very much for coming on. As a matter of fact, this is the first time I've ever had the pleasure of having a captain of a big airline come on to report something like this. Can you you tell us a little bit about yourself, Captain? You flew, I guess, for the Air Force.
 
 [00:45:24] Captain Carl:  
 Sure. Yeah, I'm retired military. Flew fighters for 25 years and retired from the reserves in '96.
@@ -663,7 +663,7 @@ We were at 37,000 feet that night, and the three lights that we saw appear to be
 Sure. Are you convinced, Captain, that what you saw were three separate aircraft, or is it possible you were seeing one craft of some type?
 
 [00:47:02] Captain Carl:  
-Well, I saw I saw the write up on Mr. Davenport's website, and it it implied that there were that there was one object with three lights on it, a sizable object. That was not my impression. Having done lots of night air refueling and joined up on one or more tankers in formation, who had their lights on, that was my first impression. It appeared to be a flight of three tankers, if you will, air force tankers. And back in the days when I used to do that, we would often approach each other head on at altitude, and the tankers would be a thousand feet higher than we would be, and they would have other lights illuminate, of course, for for visibility to aid us in spotting the tankers for the rejoin, and then at about 9 miles or so, they would be at co-speed, generally in the neighborhood of 250 to 260 knots, and they would start a 180-degree turn, and we would join up behind them. That is again my first impression of what I saw: three large transport category airplanes with landing lights on. However, these lights were, I'd say, 30 to 40% brighter than than what I was normally used to seeing, and that led me to believe that these airplanes, if they were in fact airplanes, were closer and certainly close enough for radar to have picked them up. when they just turned and disappeared at three thirty in the morning my time or three forty in the morning my time, it's something you you have a little time to talk about. So I thought I'd ask the center what they had out there just out of curiosity.
+Well, I saw I saw the write up on Mr. Davenport's website, and it it implied that there were that there was one object with three lights on it, a sizable object. That was not my impression. Having done lots of night air refueling and joined up on one or more tankers in formation, who had their lights on, that was my first impression. It appeared to be a flight of three tankers, if you will, air force tankers. And back in the days when I used to do that, we would often approach each other head on at altitude, and the tankers would be a thousand feet higher than we would be, and they would have other lights illuminate, of course, for visibility to aid us in spotting the tankers for the rejoin, and then at about 9 miles or so, they would be at co-speed, generally in the neighborhood of 250 to 260 knots, and they would start a 180-degree turn, and we would join up behind them. That is again my first impression of what I saw: three large transport category airplanes with landing lights on. However, these lights were, I'd say, 30 to 40% brighter than than what I was normally used to seeing, and that led me to believe that these airplanes, if they were in fact airplanes, were closer and certainly close enough for radar to have picked them up. when they just turned and disappeared at three thirty in the morning my time or three forty in the morning my time, it's something you you have a little time to talk about. So I thought I'd ask the center what they had out there just out of curiosity.
 
 [00:49:01] Art Bell:  
 You said a left turn.
@@ -711,7 +711,7 @@ Or your my impression was they appear to be what I would characterize as as tank
 Except they weren't.
 
 [00:50:19] Captain Carl:  
-Well, who knows what they were? They started they started what appeared to me to be a left turn, and and it was it was just like what I was used to seeing in a rejoin for a refueling operation. And they just the lights just faded from view, consistent with with what I've seen for for years.
+Well, who knows what they were? They started they started what appeared to me to be a left turn, and and it was it was just like what I was used to seeing in a rejoin for a refueling operation. And they just the lights just faded from view, consistent with what I've seen for years.
 
 [00:50:38] Art Bell:  
 Wouldn't these kind of aircraft have a transponder operating in that kind of busy airspace? They
@@ -723,7 +723,7 @@ Certainly would. Sure, of course, if they if they were military airplanes and th
 And if not, then they could be at least painted with radar, regular radar.
 
 [00:51:01] Captain Carl:  
-Well, you'll have to talk to the air traffic control experts about that. Believe it or not, a lot of the data received by the guys at the center is is transmitted by the the transponders themselves, which really enhances the the target imaging.
+Well, you'll have to talk to the air traffic control experts about that. Believe it or not, a lot of the data received by the guys at the center is is transmitted by the transponders themselves, which really enhances the target imaging.
 
 [00:51:20] Jose:  
 Well, they've had to do a lot with the between aircraft. The ATC will not be able to see that.
@@ -1106,7 +1106,7 @@ It was enough time. Our technical remote viewing is a is a pretty good problem s
 Sure.
 
 [01:25:46] Edward A. Dames:  
-So I don't necessarily call this an an unidentified object. I don't assume in my business that that what is there, what meets the eye, is real. It could be an artifact in the brains of the of the observer pilots, for instance, and not an object at all.
+So I don't necessarily call this an unidentified object. I don't assume in my business that that what is there, what meets the eye, is real. It could be an artifact in the brains of the of the observer pilots, for instance, and not an object at all.
 
 [01:26:06] Art Bell:  
 Although
@@ -1187,7 +1187,7 @@ Because it can see everything else, Art. It has no problem avoiding anything. An
 Well, if that's what it was, it's scaring the hell out of flight crews.
 
 [01:30:40] Edward A. Dames:  
-Well, it would. It really will scare the hell out of a potential enemy because in its Bombay, or it's a delivery system for for nuclear weapons. So it's a lot more scarier to a potential enemy. Art.
+Well, it would. It really will scare the hell out of a potential enemy because in its Bombay, or it's a delivery system for nuclear weapons. So it's a lot more scarier to a potential enemy. Art.
 
 [01:30:53] Art Bell:  
 I hear that. All right, we're going to cover a million things tonight, Ed. But you predicted a biological attack in New York. Specifically, you mentioned Shea Stadium. Remember that?
@@ -1262,7 +1262,7 @@ Yes.
 Absolutely. Not just for about viral infections, but bacterial infections too. will ravage us.
 
 [01:35:19] Art Bell:  
-The the environment seems to be producing, getting harsher and harsher. We surely the weather has changed. It's not just changing; it has changed, Ed. And we can talk about why that's happened. The sun is going nuts right now. I just looked at it a few minutes ago. We've got 320 rounded sunspots, and we're just really cranking up toward the peak. CNN has been running Ed a story saying the other Y two K problem, and they've been doing a lot on the sun. It's like
+The environment seems to be producing, getting harsher and harsher. We surely the weather has changed. It's not just changing; it has changed, Ed. And we can talk about why that's happened. The sun is going nuts right now. I just looked at it a few minutes ago. We've got 320 rounded sunspots, and we're just really cranking up toward the peak. CNN has been running Ed a story saying the other Y two K problem, and they've been doing a lot on the sun. It's like
 
 [01:35:52] Edward A. Dames:  
 Oh, they actually said forget Y two K, prepare for the solar maximum. They actually, PsiTech's been saying for two and a half years.
@@ -1321,7 +1321,7 @@ High season.
 All right, here's here's a question for you, and this calls for speculation, unfortunately. If that's what occurred, will they, assuming they recover the cockpit voice recorder, would they release that Ed or not?
 
 [01:43:33] Edward A. Dames:  
-Actually, that's an interesting question. My fiance asked me that yesterday, and I think that the answer is yes because we're dealing with the safety of passengers. If something breaks on an aircraft, the the airline industry needs to know that, and people need to know that so that that that fix is occurs.
+Actually, that's an interesting question. My fiance asked me that yesterday, and I think that the answer is yes because we're dealing with the safety of passengers. If something breaks on an aircraft, the airline industry needs to know that, and people need to know that so that that that fix is occurs.
 
 [01:43:57] Art Bell:  
 Of course,
@@ -1423,7 +1423,7 @@ Yes.
 What is an angel, Ed?
 
 [01:51:19] Edward A. Dames:  
-It appears to be. They appear to be the way the church fathers describe them as individual rational entities without a form. We cannot distinguish, as remote viewers, we cannot distinguish the form of an angel. It appears to be in a dimension, in another dimension, perhaps the sixth dimension. Mind is the fifth. Maybe nominally we can say that dimension six is is populated by by angels. We cannot distinguish the form of an angel, but we know that that there is a discrete intelligence involved, and that these are discrete entities. They appear to have access to our unconscious minds, not necessarily to manipulate, although sometimes they do that. But they're there and they're there constantly. We just did not know how omnipresent they are in our daily life because they are essentially invisible. Indeed, they're not even in our range of vision because they're in another dimension.
+It appears to be. They appear to be the way the church fathers describe them as individual rational entities without a form. We cannot distinguish, as remote viewers, we cannot distinguish the form of an angel. It appears to be in a dimension, in another dimension, perhaps the sixth dimension. Mind is the fifth. Maybe nominally we can say that dimension six is is populated by angels. We cannot distinguish the form of an angel, but we know that that there is a discrete intelligence involved, and that these are discrete entities. They appear to have access to our unconscious minds, not necessarily to manipulate, although sometimes they do that. But they're there and they're there constantly. We just did not know how omnipresent they are in our daily life because they are essentially invisible. Indeed, they're not even in our range of vision because they're in another dimension.
 
 [01:52:24] Art Bell:  
 What can you tell me about their function?
@@ -1474,7 +1474,7 @@ Ah, well, that was going to be my next question, Ed. You see, our governments ha
 Now, those were choices that humans made. It forced people like you and I, as children, to go under our desks at school, have nightmares about mushroom clouds and all of that, and that was important for our character development and to make the political choices that we made to stop this terror. Because the terror exists in our minds.
 
 [01:56:57] Art Bell:  
-Yes. Well, my my real question is, Ed, do you think that our governments now understand that nuclear war will not occur for some of the reasons you just outlined versus mutual assured destruction?
+Yes. Well, my real question is, Ed, do you think that our governments now understand that nuclear war will not occur for some of the reasons you just outlined versus mutual assured destruction?
 
 [01:57:09] Edward A. Dames:  
 Absolutely not.
@@ -1483,7 +1483,7 @@ Absolutely not.
 You don't think they know that?
 
 [01:57:14] Edward A. Dames:  
-No, mad. Either mad or nothing is the way to go. No government would would entertain the existence of, much less the the involvement of angelic beings on this planet, at least not for a while.
+No, mad. Either mad or nothing is the way to go. No government would would entertain the existence of, much less the involvement of angelic beings on this planet, at least not for a while.
 
 [01:57:30] Art Bell:  
 Huh.
@@ -1567,7 +1567,7 @@ That Malachi Martin was trying. He was a voice in the wilderness. He was trying 
 And so you rushed in where other angels feared to tread, and remote viewed Satan. Now, you said he's got an operative here on Earth. Might that be the Antichrist?
 
 [02:06:28] Edward A. Dames:  
-No, no. This was another supernatural being, and the the the puppets were humans, and their minds are the minds are manipulated by by these by this other entity.
+No, no. This was another supernatural being, and the puppets were humans, and their minds are the minds are manipulated by by these by this other entity.
 
 [02:06:40] Art Bell:  
 This discrete entity was aware of you.
@@ -1634,7 +1634,7 @@ It appears to me from my research on myself, using technical remote viewing as a
 Yes.
 
 [02:10:12] Edward A. Dames:  
-Looking inside at all those shadowy pockets and things like that. Yes. It's a it's in terms of epistemology, the the science of knowledge. This is a revelatory tool. It's knowledge by revelation. It it gets you to a point where where you can self realize. You can become self self-realized. You have knowledge of who you are, but that doesn't equal self-actualization because you have to act and choose on that knowledge. You may see true using that remote viewing, but you still have to act, make a choice, and act, and to get you to a new state of being in terms of any destiny potential. So I looked at those things, and I also wanted the perspective instead of looking from this point in my life outward along a timeline to the right, say by convention. I wanted to walk that line all the way to my own physical death, and then look back and have that perspective too to see what it was all about, and what I might have changed. What I and in in terms of a standard, standard being whatever created me or the control system that put me here, however you wish to to call it. What what wasn't what was most important to guide me? If I had it to do over again, what would I have done differently? Which means, what would I do differently now?
+Looking inside at all those shadowy pockets and things like that. Yes. It's a it's in terms of epistemology, the science of knowledge. This is a revelatory tool. It's knowledge by revelation. It it gets you to a point where where you can self realize. You can become self self-realized. You have knowledge of who you are, but that doesn't equal self-actualization because you have to act and choose on that knowledge. You may see true using that remote viewing, but you still have to act, make a choice, and act, and to get you to a new state of being in terms of any destiny potential. So I looked at those things, and I also wanted the perspective instead of looking from this point in my life outward along a timeline to the right, say by convention. I wanted to walk that line all the way to my own physical death, and then look back and have that perspective too to see what it was all about, and what I might have changed. What I and in in terms of a standard, standard being whatever created me or the control system that put me here, however you wish to to call it. What what wasn't what was most important to guide me? If I had it to do over again, what would I have done differently? Which means, what would I do differently now?
 
 [02:11:37] Art Bell:  
 Depending on what you believe, you may do it over again.
@@ -1680,7 +1680,7 @@ To to to discern what what will be my regrets, for instance. Obviously, at this 
 Right.
 
 [02:12:38] Edward A. Dames:  
-I can't change the past from this point on, but I can change the point from this point to my death, and that's the area, the the window of time that I'm most interested in right now. What would I do differently, if anything, in that window?
+I can't change the past from this point on, but I can change the point from this point to my death, and that's the area, the window of time that I'm most interested in right now. What would I do differently, if anything, in that window?
 
 [02:12:53] Art Bell:  
 Right,
@@ -1817,7 +1817,7 @@ Taken off
 And really taken off.
 
 [02:23:49] Edward A. Dames:  
-Yes. Yeah. If you're interested in the in the background and want to know more about what it's like or want to talk real time in our chat rooms, you can visit our website. All that information is is there. The the chat room is busy right now, and you can get to our website via yours, your Keith, Keith Rowland. Yeah,
+Yes. Yeah. If you're interested in the in the background and want to know more about what it's like or want to talk real time in our chat rooms, you can visit our website. All that information is is there. The chat room is busy right now, and you can get to our website via yours, your Keith, Keith Rowland. Yeah,
 
 [02:24:11] Art Bell:  
 We've got a link up. We've got a link.
@@ -2018,7 +2018,7 @@ Team leader.
 Can you discuss the conclusions?
 
 [02:35:59] Edward A. Dames:  
-There is at least one area in North America that is extremely active in terms of a passage point for what we would call vehicles or objects. In other words, we can go to this area and make consistently get consistent sightings and get close enough where we can measure some of the operating parameters of these objects. We had 31 channels of data. Each channel was a different parameter. So, for instance, the electromagnetic field, the the binding force of nature, infrared, ultraviolet. We had all RF. We had all kinds of recording devices set out so that we could capture signals and then put together some type of a pattern to attempt to deduce what we were dealing with.
+There is at least one area in North America that is extremely active in terms of a passage point for what we would call vehicles or objects. In other words, we can go to this area and make consistently get consistent sightings and get close enough where we can measure some of the operating parameters of these objects. We had 31 channels of data. Each channel was a different parameter. So, for instance, the electromagnetic field, the binding force of nature, infrared, ultraviolet. We had all RF. We had all kinds of recording devices set out so that we could capture signals and then put together some type of a pattern to attempt to deduce what we were dealing with.
 
 [02:36:59] Art Bell:  
 Right.
@@ -2176,13 +2176,13 @@ All matter. A chain reaction.
 Yeah. Yeah, but here we're talking about a mini Big Bang, and I have a hard time getting my mind, wrapping my mind around the concept of what a mini Big Bang might be.
 
 [02:49:42] Edward A. Dames:  
-It's a good advanced target because it deals with with physics, and I can present the material to the scientific community, and I like I like that. I mean, if you
+It's a good advanced target because it deals with physics, and I can present the material to the scientific community, and I like I like that. I mean, if you
 
 [02:49:52] Art Bell:  
 Were to see a gigantic spike there, I'd be concerned. If you
 
 [02:49:55] Edward A. Dames:  
-Well, I would wouldn't not be perceiving it, of course, as a spike. Only allegorically, I would be perceiving the actual physicality. Yes. The of the event, what is happening at at both the the atomic cloud level, all the way up to the macrocosmic world in the laboratory itself, or hopefully, it's confined to the laboratory and to whatever they're using, linear accelerator or what, and be able to describe it somewhat, and then relook relook the experiment for the details, describe it in a general fashion, then use more technical remote viewing sessions to go back in and explore each aspect of what I might find.
+Well, I would wouldn't not be perceiving it, of course, as a spike. Only allegorically, I would be perceiving the actual physicality. Yes. The of the event, what is happening at both the the atomic cloud level, all the way up to the macrocosmic world in the laboratory itself, or hopefully, it's confined to the laboratory and to whatever they're using, linear accelerator or what, and be able to describe it somewhat, and then relook relook the experiment for the details, describe it in a general fashion, then use more technical remote viewing sessions to go back in and explore each aspect of what I might find.
 
 [02:50:36] Art Bell:  
 Okay, put it on your list.
@@ -2200,7 +2200,7 @@ Yes, I think it could be done. From some of the research that we've done and som
 What about the paradox problem?
 
 [02:51:50] Edward A. Dames:  
-Yes, the paradox problem is very real, but it appears in technical remote viewing in another sense most often, and that is if I if I remote view where you will eat dinner, for for example, tonight. Say you're going to eat dinner. If you weren't going to eat dinner, it would come out in my remote viewing session that you weren't going to eat dinner tonight. So I would know that. But let's say you had decided to go to a restaurant and you were indeed going to go. If I remote view that, I could describe the restaurant where you will be eating tonight.
+Yes, the paradox problem is very real, but it appears in technical remote viewing in another sense most often, and that is if I if I remote view where you will eat dinner, for example, tonight. Say you're going to eat dinner. If you weren't going to eat dinner, it would come out in my remote viewing session that you weren't going to eat dinner tonight. So I would know that. But let's say you had decided to go to a restaurant and you were indeed going to go. If I remote view that, I could describe the restaurant where you will be eating tonight.
 
 [02:52:23] Art Bell:  
 Yes.
@@ -2218,7 +2218,7 @@ Yes, we're looking at. In fact, the ocean levels are rising now, as you know. Th
 Right.
 
 [02:53:57] Edward A. Dames:  
-They they're losing two of their atolls now. population has actually had to move off the the atolls. The atolls are being inundated, literally. They they're three they're three to six feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
+They're losing two of their atolls now. population has actually had to move off the the atolls. The atolls are being inundated, literally. They they're three they're three to six feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
 
 [02:54:20] Edward A. Dames:  
 Yes. Speed bumps.
@@ -2287,7 +2287,7 @@ Yeah, this is Scott out of Marshall, North Carolina.
 Hello, Scott.
 
 [03:04:27] Caller 1 (Scott):  
-Hey, I started listening to you about a year ago, Major Dames, and on the Art Bell show, I bought a copy of the audio tape there too, so I could get the details out of it. And the main thing that that I perceive about your your predictions and all is that you've been wrong about every major prediction you've made.
+Hey, I started listening to you about a year ago, Major Dames, and on the Art Bell show, I bought a copy of the audio tape there too, so I could get the details out of it. And the main thing that that I perceive about your predictions and all is that you've been wrong about every major prediction you've made.
 
 [03:04:47] Edward A. Dames:  
 The timelines are wrong, but the predictions aren't wrong, especially in terms of the of the sun, in terms of the largest tornado that would hit the United States.
@@ -2568,7 +2568,7 @@ I am not sure. There's no water on the islands anymore. In order to get it, the 
 Well, Ed, we've done it again. It's the end of the program and
 
 [03:18:01] Edward A. Dames:  
-Art. I've been honored to be a guest for the last three years. Your your friendship and your hospitality and your support, I truly treasure. I look forward to talking to you in the next millennium. I won't see you until then. You have an open invitation to to visit us here in Maui. Wai a lot of good aloha.
+Art. I've been honored to be a guest for the last three years. Your friendship and your hospitality and your support, I truly treasure. I look forward to talking to you in the next millennium. I won't see you until then. You have an open invitation to to visit us here in Maui. Wai a lot of good aloha.
 
 [03:18:24] Art Bell:  
 Nighttime we want. Good night.

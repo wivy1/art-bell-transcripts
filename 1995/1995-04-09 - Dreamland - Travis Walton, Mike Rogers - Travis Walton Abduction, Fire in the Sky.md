@@ -584,7 +584,7 @@ The church-going choir boy, right?
 Yeah.
 
 [00:28:37] Mike Rogers:  
-Never told a lie in his life, and that's a very accurate description of Ken Peterson. And he was very adamant about reporting this to the authorities. He he wouldn't take any other thing for for a way of doing it. I mean, he was firm on that entirely.
+Never told a lie in his life, and that's a very accurate description of Ken Peterson. And he was very adamant about reporting this to the authorities. He he wouldn't take any other thing for a way of doing it. I mean, he was firm on that entirely.
 
 And so he's the one that called. And he, and he called. He didn't know who the authorities were, but the the call that he made there in Heber connected him with the Chuck Ellison, who was a local deputy there, Navajo County deputy.
 
@@ -642,7 +642,7 @@ It was like, you know, Ken says, "I'm going to call him, and I'm going to tell h
 Well, you had to know one of the places, places those chips were going to fall was in the murder column. In other words, they were going to suspect this because of the nature of the story. There was no way not to.
 
 [00:31:03] Mike Rogers:  
-At the time, we, you know, I I really didn't have that in mind because we did not know what happened to Travis exactly. We had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I- there was no way I could foresee the future at that point, and I wasn't concerned at that point with with the way it eventually turned out of the accusations of murder and everything. To me, it was just, we shouldn't tell them the whole thing right now because they're never going to believe it. I felt that they wouldn't even come and search for him if if we told them about the UFO.
+At the time, we, you know, I I really didn't have that in mind because we did not know what happened to Travis exactly. We had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I- there was no way I could foresee the future at that point, and I wasn't concerned at that point with the way it eventually turned out of the accusations of murder and everything. To me, it was just, we shouldn't tell them the whole thing right now because they're never going to believe it. I felt that they wouldn't even come and search for him if if we told them about the UFO.
 
 [00:31:37] Art Bell:  
 I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some resentment that Mike and company didn't stay there and try to get you. That they took off. When you hear all of this now from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
@@ -863,7 +863,7 @@ See, and you know, in the movie, they made him look like Mister Friendly, and ev
 [00:42:28] Mike Rogers:  
 He- today he sort of looks like Mister Friendly, you know, 20 years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating.
 
-And there was a-a little conference that went on before they started early in the morning. It was a-a Monday morning, and he-he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We we were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
+And there was a-a little conference that went on before they started early in the morning. It was a-a Monday morning, and he-he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We we were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
 
 [00:43:22] Art Bell:  
 Oh!
@@ -907,7 +907,7 @@ But you know, these lie detector tests, it's not just like they ask you a series
 Oh boy!
 
 [00:45:45] Mike Rogers:  
-So, you know, you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think I think he was like the second one tested. There was one before him, and he he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to to cool the situation down. I knew that we we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way.
+So, you know, you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think I think he was like the second one tested. There was one before him, and he he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to to cool the situation down. I knew that we we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way.
 
 So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
@@ -1237,7 +1237,7 @@ And in just a moment, we will return to our guests, Travis Walton, the abductee,
 All right, back now to my guests, Mike Rogers and Travis Walton. Hi there, you two. We're back again. Travis, I just got a fax from somebody in Washington, and they asked the following: "Though there are many questions I'd like to ask both Mike and Travis, my main question is why the human-type being, the one who showed Travis the star map, was never shown in the movie?"
 
 [01:01:56] Travis Walton:  
-Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this, this being is just kind of like excluded from, from the report. You know, it came off that way from the very start.
+Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this, this being is just kind of like excluded from the report. You know, it came off that way from the very start.
 
 And to me, you know, this- the, the amazing similarity to human is- this could be the key to the whole thing. And you know, for people to just ignore this-
 
@@ -1531,7 +1531,7 @@ And this is one area where where the movie Fire in the Sky actually got real sim
 That's right.
 
 [01:18:30] Mike Rogers:  
-And in reality, this thing was a media circus. There were there were a whole team of doctors and people there, and they had him bound up for for several days before I was able to to ever get a first glance at him.
+And in reality, this thing was a media circus. There were there were a whole team of doctors and people there, and they had him bound up for several days before I was able to to ever get a first glance at him.
 
 [01:18:43] Travis Walton:  
 I couldn't hardly go anywhere. Walking across the parking lot of the hospital: "Hey, there he is! There he is!" That kind of stuff.
@@ -1821,7 +1821,7 @@ Right, but she did have an awful hard time with the community, and she was in a 
 Well, I'm sorry. Are you still in touch with your children?
 
 [01:33:04] Mike Rogers:  
-Oh, yeah. As a matter of fact, eventually I got real close to my family. I've been close to my my children, especially all all along. But it's not like my my family was taken away from me. We we've always lived in the same town.
+Oh, yeah. As a matter of fact, eventually I got real close to my family. I've been close to my children, especially all all along. But it's not like my family was taken away from me. We've always lived in the same town.
 
 [01:33:24] Art Bell:  
 What do what do you both think now? Mike, do you think your family completely buys the story?

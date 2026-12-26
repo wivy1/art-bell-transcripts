@@ -2995,7 +2995,7 @@ KSD, St. Louis.
 In St. Louis. All right, Doug. You've got a story for us, I take it.
 
 [02:33:09] Caller 75 (Doug):  
-Yes, I do. When I was 17, I made a decision to join the service. I went into the Navy. Right. And so I got out of boot camp and get stationed on a ship. And I was in for about two months, and they had some minor problems with with some of my superiors, but nothing really too special, sure. And one day we got up, went to roll call, and they said there was going to be a meeting at ten hundred hours and ten o'clock in the morning for people to.
+Yes, I do. When I was 17, I made a decision to join the service. I went into the Navy. Right. And so I got out of boot camp and get stationed on a ship. And I was in for about two months, and they had some minor problems with some of my superiors, but nothing really too special, sure. And one day we got up, went to roll call, and they said there was going to be a meeting at ten hundred hours and ten o'clock in the morning for people to.
 
 [02:33:51] Art Bell:  
 Good, good touch, sir. Good touch.

@@ -1336,7 +1336,7 @@ I first would like to compliment you on your show. I discovered your show when I
 Oh yes.
 
 [01:38:09] Caller 17 (Chet):  
-For one of our hosts, and have become a devotee, which keeps me awake all night every night. I think you're doing a magnificent job of combining technology that you've been speaking about tonight with the family feeling of the global village. The kind of when you talk about your cats and your your bent thumb and your scratches, and yeah, we feel like we're in your home, and yet we have this incredible technology that's taking us all around the world.
+For one of our hosts, and have become a devotee, which keeps me awake all night every night. I think you're doing a magnificent job of combining technology that you've been speaking about tonight with the family feeling of the global village. The kind of when you talk about your cats and your bent thumb and your scratches, and yeah, we feel like we're in your home, and yet we have this incredible technology that's taking us all around the world.
 
 [01:38:36] Art Bell:  
 It is amazing, isn't it?
@@ -1462,7 +1462,7 @@ Listen to this guy. This is a whole different kind of talk radio, which it is.
 It is that, and I'll see what I can do for you. Thank you very, very much for the call, and I'm-I will see. I'll see what I can do for you. My book. You know, I've really got to organize myself. My book, my book, my book. You ought to see the pile I've got about two thousand pieces of paper in front of me. You can buy actually buy my book on the internet now, on my web page. There's a way you can take a jump from my web page to my book page, or my book part of my web page, or I don't exactly know how it works, but you can go up there and actually buy the book on the web page. Isn't that wild? That really is pretty cool. First time caller line, you're on the air. Hi.
 
 [01:42:49] Caller 18:  
-Yes. I I'm calling in regards to Friday's last Friday show.
+Yes. I'm calling in regards to Friday's last Friday show.
 
 [01:42:55] Art Bell:  
 Yes. Turn your radio off, sir. That's number one. Otherwise, you will sound very confused.

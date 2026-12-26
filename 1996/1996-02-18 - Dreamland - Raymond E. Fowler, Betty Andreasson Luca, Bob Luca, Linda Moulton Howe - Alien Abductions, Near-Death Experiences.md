@@ -591,7 +591,7 @@ Well, there's going to be changes. That's for certain. But there are also people
 We have
 
 [01:14:00] Betty Andreasson Luca:  
-To fight for for the truth.
+To fight for the truth.
 
 [01:14:02] Art Bell:  
 That's a wonderful, cheerful point in which to end it. Even though Bob and I basically agree, I want to thank you both for being with us.

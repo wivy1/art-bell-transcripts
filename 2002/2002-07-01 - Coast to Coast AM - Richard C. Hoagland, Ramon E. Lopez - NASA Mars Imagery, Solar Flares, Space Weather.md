@@ -1514,7 +1514,7 @@ No, because it's still in, you know, doing the basic theoretical analysis. I mea
 Yes,
 
 [02:04:10] Ramon E. Lopez:  
-And and they've flown a couple of spacecraft with with that, including satellites that use electric propulsion rather than chemical propulsion.
+And and they've flown a couple of spacecraft with that, including satellites that use electric propulsion rather than chemical propulsion.
 
 [02:04:20] Art Bell:  
 Wow.
@@ -1946,7 +1946,7 @@ As far as the global warming issue goes, I don't know which is more important. T
 Well, I hate to inject politics, but it's unavoidable. I mean, we are not implementing the Kyoto Treaty. There was a big brouhaha here recently, where the president, he said, bureaucracy released a report saying that indeed man's hand is responsible for what's going on. All the rest of it. The president went berserk, said it came from his own bureaucracy, and he didn't agree with the report at all. And we're not going to really take any action. It looks as though other than what we did for with respect to the ozone, but with respect to global warming, we are not going to implement any change that will affect our economy, which is already highly affected right now anyway. Any comments on all that?
 
 [02:39:45] Ramon E. Lopez:  
-Well, my my personal view is that it would not be a smart thing to impose, essentially hundreds of billions of dollars worth of taxes on our economy to deal with an issue that still, scientifically, we have not worked through completely. I think that that additional study is needed, and eventually we might have to try to do some kind of remediation to deal with.
+Well, my personal view is that it would not be a smart thing to impose, essentially hundreds of billions of dollars worth of taxes on our economy to deal with an issue that still, scientifically, we have not worked through completely. I think that that additional study is needed, and eventually we might have to try to do some kind of remediation to deal with.
 
 [02:40:16] Art Bell:  
 What do you say to the people who say yes, but by the time we conclusively prove it scientifically, it will be too late.
@@ -2102,13 +2102,13 @@ Yeah,
 It would.
 
 [02:47:50] Ramon E. Lopez:  
-We we well, we would have temperatures similar to the the core of the sun in a fusion reactor, and actually, we have achieved those kinds of temperatures already with with fusion devices here on Earth.
+We we well, we would have temperatures similar to the the core of the sun in a fusion reactor, and actually, we have achieved those kinds of temperatures already with fusion devices here on Earth.
 
 [02:48:04] Art Bell:  
 Would there be a similar effect, a corona effect?
 
 [02:48:07] Ramon E. Lopez:  
-No, not not likely. In fact, that's part of the problem is with with fusion reactors is keeping the magnetic field stable, and not having it transmit the energy and and in that way lose the energy and lose the trapping of the plasma. So a fusion reactor would have a very hot plasma that would be contained in some way, and we have made devices like that. What we haven't been able to do is make a device that makes more energy than we have to put into it.
+No, not not likely. In fact, that's part of the problem is with fusion reactors is keeping the magnetic field stable, and not having it transmit the energy and and in that way lose the energy and lose the trapping of the plasma. So a fusion reactor would have a very hot plasma that would be contained in some way, and we have made devices like that. What we haven't been able to do is make a device that makes more energy than we have to put into it.
 
 [02:48:37] Art Bell:  
 Wouldn't we attempt to control it, for example, with a magnetic field?

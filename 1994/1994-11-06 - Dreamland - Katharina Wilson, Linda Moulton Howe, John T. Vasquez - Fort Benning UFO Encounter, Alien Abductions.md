@@ -151,7 +151,7 @@ Great, Linda. Good report. I appreciate it. I'm glad to hear the Vasquez story a
 Next, I'm going to keep on going and have a great show with Katharina.
 
 [00:17:18] Art Bell:  
-Okay, thank you, and we'll talk to you next week from, from Philadelphia again.
+Okay, thank you, and we'll talk to you next week from Philadelphia again.
 
 [00:17:23] Linda Moulton Howe:  
 Next Sunday I will be in Colorado. More mutilations in the South, and we're having meetings with law enforcement and some others, trying to help improve the quality of investigation. The beat goes on out there, and there have been many reports of strange lights, also.
@@ -248,7 +248,7 @@ And I think for me, what happened was I I had so many conscious memories that af
 Kind of like the Vasquez story that Linda told about. Yes, at some point in your life, even though it's perfectly hidden, it seems to start bubbling up many times with kind of dire consequences psychologically.
 
 [00:23:58] Katharina Wilson:  
-Right. Whether, whether, whether it's a spontaneous memory or it comes through nightmares or recurring dreams, eventually the information comes out. I think with with most people, if it if it happens enough, you only have so much space in your mind, and and you eventually have to release it.
+Right. Whether, whether, whether it's a spontaneous memory or it comes through nightmares or recurring dreams, eventually the information comes out. I think with most people, if it if it happens enough, you only have so much space in your mind, and and you eventually have to release it.
 
 [00:24:18] Art Bell:  
 Well, what finally drove you, I guess, is the right word, to Budd Hopkins and any other researchers that you've seen?
@@ -520,7 +520,7 @@ Well, yeah, sometimes. But when you have- when you remember so much, it's kind o
 
 I am pretty confident in the conscious memories I have. I am pretty darn good at just, you know, disseminating what what is a screen memory, what was camouflage, you know, what was the theatrical scenario they were doing, and and a, you know, a straightforward, you know, abduction. You know, this was an experiment. This was a test. This was a screen memory, that kind of thing. I'm, I'm really- I've really learned to discriminate between the different types of experiences, and then of course, when you do get the screen memories, or you know that you've had an experience and you don't remember anything, that is really frustrating. And for, you know, perhaps hypnosis would help there, and perhaps not.
 
-My hypnosis sessions with with Dan Overlade revealed some new information, but not a lot, not very much at all. And we basically rehashed a lot of what I had already written down in my journal because I'd been, you know, I'd been keeping the journal, and it was important for me to document everything I remembered prior to going through hypnosis.
+My hypnosis sessions with Dan Overlade revealed some new information, but not a lot, not very much at all. And we basically rehashed a lot of what I had already written down in my journal because I'd been, you know, I'd been keeping the journal, and it was important for me to document everything I remembered prior to going through hypnosis.
 
 [00:48:40] Art Bell:  
 All right, I know that you've done some very interesting work in one rather sensitive area. I guess if we're going to follow on this this business of genetic experimentation, and I know that aliens have been said to collect ovum and sperm and all the rest of it, and you tried to relate the times when you were abducted, or I suppose when others have been abducted, to your menstrual cycle, didn't you?
@@ -528,7 +528,7 @@ All right, I know that you've done some very interesting work in one rather sens
 [00:49:12] Katharina Wilson:  
 Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of being a female.
 
-And so there was a lot of documentation done, you know, with that for for medical purposes, and and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would would happen.
+And so there was a lot of documentation done, you know, with that for medical purposes, and and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would would happen.
 
 [00:49:52] Art Bell:  
 Okay, what did you discover?
@@ -643,7 +643,7 @@ Okay, so there it is. Two opinions. What about the physical exams?
 [00:58:58] Katharina Wilson:  
 The physical exams, I didn't find anything in the sinus cavity of my with with a CAT scan that was after an experience during you know during which I thought something had been removed from my sinus area, and Dan Overlade thought something had been put in. And the brain CAT scan was normal. There, there was there were no abnormalities with my brain.
 
-And incidentally, I had an MRI done last weekend, last week, last Friday, and I don't have the results back from that yet. But I have pursued some further investigation because of the migraine situation. I mean, I can't go in there for for abductions, but I do have severe migraines, so I am able to to get them to look at my brain. So I'm, you know, hoping to to get the results back from that real soon.
+And incidentally, I had an MRI done last weekend, last week, last Friday, and I don't have the results back from that yet. But I have pursued some further investigation because of the migraine situation. I mean, I can't go in there for abductions, but I do have severe migraines, so I am able to to get them to look at my brain. So I'm, you know, hoping to to get the results back from that real soon.
 
 [00:59:48] Art Bell:  
 So far, though, so good. No, no abnormalities.
@@ -750,7 +750,7 @@ Oh yeah, I'd like to comment on that. That is a theory that is has been stated w
 She has had experiences during which she has seen, for example, seen the life force leave a child and go into another body, and she has been asked or encouraged to practice leaving her body to move into a new body that will be waiting for her when the time is right, and and she's told that when it is time for you to do this, you will know, and you will know how how to move from your old body into your new body.
 
 [01:06:13] Katharina Wilson:  
-And this to me kind of you know, and and infers or implies that maybe there is maybe something will be happening during our lifetime that we will be leaving these bodies and moving into other bodies. I mean, it's not just this one person. I've heard this from other people, but I'm relaying her information because I know her as a person, and I know that she she's a good, honest individual, and she's also an abductee, and she's worked with a clinical psychologist.
+And this to me kind of you know, and and infers or implies that maybe there is maybe something will be happening during our lifetime that we will be leaving these bodies and moving into other bodies. I mean, it's not just this one person. I've heard this from other people, but I'm relaying her information because I know her as a person, and I know that she's a good, honest individual, and she's also an abductee, and she's worked with a clinical psychologist.
 
 So I actually was holding Mary's Message to the World today in a bookstore, and I said I should buy this book, and I didn't buy it. I don't know why. I said, "Oh, I really should."
 
@@ -802,7 +802,7 @@ Well, it was very sad for me. I I felt great sadness during the experience and t
 Well, I guess it occurs to me, wrong way, but if that was a human boy, Katharina, he in effect is now possessed.
 
 [01:09:45] Katharina Wilson:  
-Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For for instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than than perhaps what we were talking about.
+Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than than perhaps what we were talking about.
 
 [01:10:18] Art Bell:  
 Are you are you a believer in reincarnation?
@@ -861,7 +861,7 @@ I don't think any of us, when we were six years old or five years old, said, "Ge
 Well, I'm sure there are some people, Katharina, who listen to this and think, "Oh, how romantic! Oh, it'd be great! Boy, what a story I'd have to tell! I'd be a unique individual if this happened to me." I mean, there are people who, for their own reasons, maybe even self-esteem, Katharina would like to have this happen.
 
 [01:12:56] Katharina Wilson:  
-Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
+Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
 
 It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's the biggest story that you know the the biggest event that that humankind has ever had to look at.
 
@@ -1462,7 +1462,7 @@ You know, I know that you present that in a in a positive way, but again, I find
 Yeah, I don't. I'm not really sure that it's positive. I'm saying I was deeply hurt and depressed the next day. I mean, I was on the phone with my abductee buddy here in Portland, and I was telling her about it.
 
 [01:50:45] Art Bell:  
-I know, but your your emotions were for the gray, as I recall, right? You were sorry for the gray.
+I know, but your emotions were for the gray, as I recall, right? You were sorry for the gray.
 
 [01:50:50] Katharina Wilson:  
 Well, yeah. I mean, the little boy was fine. He went off and started playing.

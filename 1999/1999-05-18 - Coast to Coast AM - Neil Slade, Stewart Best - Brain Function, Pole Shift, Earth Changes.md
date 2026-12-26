@@ -2497,7 +2497,7 @@ Toward the shore, only toward the shore areas where
 there's a melt, just a barely barely a melt.
 
 [02:37:33] Caller 8 (John):  
-Yeah, but the in the scientific literature, the stomachs of these animals over the last 30 years, these have been done. There is no claim in any of this literature of the plants being tropical. The animal, the the plants in the stomach of these animals has been said to be Arctic plants. So I don't like I don't understand why this keeps coming up. You know.
+Yeah, but the in the scientific literature, the stomachs of these animals over the last 30 years, these have been done. There is no claim in any of this literature of the plants being tropical. The animal, the plants in the stomach of these animals has been said to be Arctic plants. So I don't like I don't understand why this keeps coming up. You know.
 
 [02:37:59] Art Bell:  
 Well, it keeps coming up because scientists keep finding it.

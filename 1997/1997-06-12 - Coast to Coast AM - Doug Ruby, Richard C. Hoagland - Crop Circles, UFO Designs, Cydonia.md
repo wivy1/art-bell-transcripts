@@ -2520,7 +2520,7 @@ You know, with all the guests you've had on the last couple days,
 yep.
 
 [03:25:43] Caller 28 (Sean):  
-If someone can get the funding that we needed, with the ideas and the technology, and had Richard Hoagland as the program director, can you imagine the technology and the the instrument we build with supposedly what your guest tonight said that we can build. You imagine how outstanding that would be?
+If someone can get the funding that we needed, with the ideas and the technology, and had Richard Hoagland as the program director, can you imagine the technology and the instrument we build with supposedly what your guest tonight said that we can build. You imagine how outstanding that would be?
 
 [03:26:04] Art Bell:  
 Yes, I can imagine that the ideas together, implemented with somebody who could do the hardware, could begin to shake the earth.
@@ -2538,7 +2538,7 @@ Right.
 I appreciate your call, sir. Thank you. East of the Rockies, you're on the air. Good morning.
 
 [03:26:47] Caller 29:  
-Good morning. Last night you had a woman on who was talking about your your guest the other night, Stan, and you said that theomatics was the same thing as what he was talking about, and it's not. I don't know if I have time to explicate the distinction between them, but he was talking about the what these researchers at the University of Haifa have come up with all the coded messages. In other words, you you go like every forty nine spaces and take a Hebrew letter and you'll come up with the word Hitler or cannibal or
+Good morning. Last night you had a woman on who was talking about your guest the other night, Stan, and you said that theomatics was the same thing as what he was talking about, and it's not. I don't know if I have time to explicate the distinction between them, but he was talking about the what these researchers at the University of Haifa have come up with all the coded messages. In other words, you you go like every forty nine spaces and take a Hebrew letter and you'll come up with the word Hitler or cannibal or
 
 [03:27:23] Art Bell:  
 Right.

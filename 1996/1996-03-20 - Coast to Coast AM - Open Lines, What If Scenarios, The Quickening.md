@@ -297,7 +297,7 @@ I'm really working hard on it,
 Sir. The Wall Street Journal estimated that hemp would generate $500 billion in the economy every year.
 
 [00:39:39] Caller 4 (Daryl):  
-And you know, you know, 400,000 people die from from smoking cigarettes every year, and no one dies from smoking marijuana.
+And you know, you know, 400,000 people die from smoking cigarettes every year, and no one dies from smoking marijuana.
 
 [00:39:49] Art Bell:  
 Well,
@@ -1324,7 +1324,7 @@ The thing is, is that it's it's. I called and talked to you about this some time
 It just blows me away. No, it's true.
 
 [01:49:32] Caller 20 (Jeff):  
-And final, one last final thing: your your music that you have on your bumper music when you went on just your last segment that you left with. I love Chris Isaak. That's a great little piece. I wish you could play some more of him.
+And final, one last final thing: your music that you have on your bumper music when you went on just your last segment that you left with. I love Chris Isaak. That's a great little piece. I wish you could play some more of him.
 
 [01:49:46] Art Bell:  
 It's called “Wicked.” It is my favorite piece by Chris. All right, thank you very much for the call. Technology. Yup. That goes on the list. Very much a double-edged sword, and I'm not fully made up my mind about it yet. However, I do see irreversible trends, and I'll say this again, at the risk of sounding like Newt Gingrich, because I thought he was right at the time, and I'm convinced now more than ever he was right. If you want your children to have a better shot at life, whether or not you understand them, buy your children a computer. It's going to be knowledge they must have. They must be computer literate. If they are not computer literate, they're not going to have much of a chance in the emerging world, in the emerging U.S., in the emerging economy, in the changing technological society that we have. If they are not computer literate, they will not stand a chance. East of the Rockies, you're on the air. Hi.
@@ -1466,7 +1466,7 @@ Yep. And nicotine, as opposed to marijuana, nicotine, or that is tobacco, nicoti
 It's all right. That's all right. And so you're going to say marijuana opens it, right?
 
 [01:58:47] Caller 22 (Sub Boy):  
-Well, no. The cilia are tiny hairs that coat your your esophagus,
+Well, no. The cilia are tiny hairs that coat your esophagus,
 
 [01:58:52] Art Bell:  
 Right?
@@ -3198,7 +3198,7 @@ One of the things I had for your quickening list: the fundamental breakdown of f
 What do you think is doing that?
 
 [03:07:58] Caller 45 (Sandman):  
-The media, society, liberals-lots, lots of different things you can lay blame to. But I basically, I mean, it comes down to parents taking the spending the time with with the kids with the kids. That's perhaps the biggest thing, and setting setting them on the right path, and giving them good good you know a good family, good good home to come from.
+The media, society, liberals-lots, lots of different things you can lay blame to. But I basically, I mean, it comes down to parents taking the spending the time with the kids with the kids. That's perhaps the biggest thing, and setting setting them on the right path, and giving them good good you know a good family, good good home to come from.
 
 [03:08:27] Art Bell:  
 There you are. Well, I absolutely agree with you. I'm afraid.

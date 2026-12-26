@@ -1562,7 +1562,7 @@ Well, again, you're using the term remote viewing. I like to be broader here and
 All right.
 
 [02:18:06] Dale Graff:  
-Maybe it's not connected to that. So it's it's somehow feelings or accessing perceptions from within. Yes, I think it is, but we need to be very careful on the interpretation. And from what I've seen over the looking at the historical nature of mankind, people think they have a good interpretation, and it's not exactly, or it can be bent by by the culture you're living in. I think fundamentally, we can sense aspects of truth. How specific we can get that, how well we can understand that, and put it into contemporary language-that's a challenge. And I think we have problems there, but at least we can try.
+Maybe it's not connected to that. So it's it's somehow feelings or accessing perceptions from within. Yes, I think it is, but we need to be very careful on the interpretation. And from what I've seen over the looking at the historical nature of mankind, people think they have a good interpretation, and it's not exactly, or it can be bent by the culture you're living in. I think fundamentally, we can sense aspects of truth. How specific we can get that, how well we can understand that, and put it into contemporary language-that's a challenge. And I think we have problems there, but at least we can try.
 
 [02:18:48] Art Bell:  
 Well, his question was a good one, and basically, though we play with words, your answer is broadly yes.

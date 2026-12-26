@@ -88,7 +88,7 @@ Well, it's NASA territory here, of course.
 All right. Last night, I'm sure you both had an opportunity to listen. We had two people from NASA here, a rather unusual opportunity to to have NASA present, in the personages of Don Savage and Ray Villard. And I guess I would be interested in your takes on what you heard last night, and that will take us, I suppose, many places. Who would like to begin? Tom, go ahead.
 
 [00:05:17] Tom Van Flandern:  
-Okay. Well, it seems as though NASA has had a a long history of having difficulty dealing with new paradigms. I'm thinking, especially when it was first brought to NASA's attention that there were some unusual landforms that they'd photographed on Mars back in the late 70s, and when DiPietro and Molenaar first brought the so-called face on Mars to the attention of the American Astronomical Society, NASA's first reaction was denial, instead of interest. This is something that is a potential discovery. There is potential there for something to be artificial, to be built by intelligent beings. The evidence was very sketchy, very preliminary, but enough to be interested in following up on. But their their gut reaction was to say it was a trick of light and shadow, and not to research it. It was left to private astronomers and other specialists in other fields to do the researching on it. And that pattern of denial seems to right down to the present. Any number of incidents can be cited. know that Don Savage and Ray Villard are doing their best. They are justifiably proud of what NASA is accomplishing with the massive new instrumentation that we have, bringing in data all the time. And none of the individual thousands of men and women who work for NASA necessarily agree with everything NASA as an agency says is its policy or its its consensus view. Nonetheless, it is strange how the the official pronouncements of NASA always seem to be denial, even where there's a lot of good evidence, that one ought to be looking close, more closely at many of these issues, and I think we'll touch on several of them tonight.
+Okay. Well, it seems as though NASA has had a long history of having difficulty dealing with new paradigms. I'm thinking, especially when it was first brought to NASA's attention that there were some unusual landforms that they'd photographed on Mars back in the late 70s, and when DiPietro and Molenaar first brought the so-called face on Mars to the attention of the American Astronomical Society, NASA's first reaction was denial, instead of interest. This is something that is a potential discovery. There is potential there for something to be artificial, to be built by intelligent beings. The evidence was very sketchy, very preliminary, but enough to be interested in following up on. But their their gut reaction was to say it was a trick of light and shadow, and not to research it. It was left to private astronomers and other specialists in other fields to do the researching on it. And that pattern of denial seems to right down to the present. Any number of incidents can be cited. know that Don Savage and Ray Villard are doing their best. They are justifiably proud of what NASA is accomplishing with the massive new instrumentation that we have, bringing in data all the time. And none of the individual thousands of men and women who work for NASA necessarily agree with everything NASA as an agency says is its policy or its its consensus view. Nonetheless, it is strange how the the official pronouncements of NASA always seem to be denial, even where there's a lot of good evidence, that one ought to be looking close, more closely at many of these issues, and I think we'll touch on several of them tonight.
 
 [00:07:39] Art Bell:  
 All right, I have one question for you. Give us all a little one. Why it's important that we understand the makeup, for example, of comets. What what will comets tell us about our own origins?
@@ -235,7 +235,7 @@ All right. Last night, I did indeed question Mr. Savage and Villard, particularl
 Tom,
 
 [00:22:08] Tom Van Flandern:  
-Well, we've looked at that, Richard especially. Originally, they were saying that they couldn't do it at all, and Richard pointed out that you have this opportunity during the shadow, and as was mentioned last night, they had already tried this once before with Venus. Also, there it is possible, in principle, to even observe the comet while the telescope is in daylight day and put the the cap back over it before it gets the pointing angle gets too close to the sun before the the light floods and damages some of the instrumentation. They don't like to do that because it vibrates the telescope quite a bit and there are other concerns. But there are ways to do this if the will is there and the risk. It's always a question of risk versus reward, but the risk is fairly minimal and the rewards would have been great indeed from our perspective. That is a chance to compare models of what really comets are, a chance to see the nucleus of the largest comet to come by in our lifetime up close, and to see whether the spiral structure originates on the nucleus or through one of the escape points for orbiting material. The chance to to use that spectroscope and see if there's chlorine in the comet or proxine that would prove the case that the the nucleus is really an asteroid and not a dirty snowball. But NASA doesn't see those things as really desirable to see because it would have it would cause the whole agency to change course with the investigations it's been doing and the research it's been funding. So in a way, it was sort of taking a small risk to the for not a reward but something that would make their lives
+Well, we've looked at that, Richard especially. Originally, they were saying that they couldn't do it at all, and Richard pointed out that you have this opportunity during the shadow, and as was mentioned last night, they had already tried this once before with Venus. Also, there it is possible, in principle, to even observe the comet while the telescope is in daylight day and put the cap back over it before it gets the pointing angle gets too close to the sun before the light floods and damages some of the instrumentation. They don't like to do that because it vibrates the telescope quite a bit and there are other concerns. But there are ways to do this if the will is there and the risk. It's always a question of risk versus reward, but the risk is fairly minimal and the rewards would have been great indeed from our perspective. That is a chance to compare models of what really comets are, a chance to see the nucleus of the largest comet to come by in our lifetime up close, and to see whether the spiral structure originates on the nucleus or through one of the escape points for orbiting material. The chance to to use that spectroscope and see if there's chlorine in the comet or proxine that would prove the case that the nucleus is really an asteroid and not a dirty snowball. But NASA doesn't see those things as really desirable to see because it would have it would cause the whole agency to change course with the investigations it's been doing and the research it's been funding. So in a way, it was sort of taking a small risk to the for not a reward but something that would make their lives
 
 [00:24:11] Richard C. Hoagland:  
 Less pleasant. The problem, as I see it, is we have science by committee. And
@@ -276,7 +276,7 @@ Including the rest of the Apollo program, including John Kennedy's dream, includ
 Only the only breathing that the Russians are doing down our back right now is because they're curled up to us, and we are that close to them, and yet we're doing nothing spectacular. The biggest decision we're making is whether to send another American to Mir.
 
 [00:28:18] Richard C. Hoagland:  
-Well, my my point is this, and that's not the only example of NASA really having the cojones to do something that it really should be doing. In this case, Tom worked out, I worked it out. It turns out that we were late on the block. Hal Weaver, who was their designated Hubble comet guy, had also worked it out, and I didn't know. But when when Weaver went to them, they they told him that they'd already tested it. You know, looking from the shadow at Venus close to the sun, the amount of risk versus the benefit would have been minimal, minimal, minimal. And I worked out the numbers. I mean, slewing the telescope, closing that big door-it's a ten-foot door on the front, which can be closed in fraction of a second by computer command. So I mean, the risk was minimal. The real risk, as Tom has correctly pointed out, is if they got the data, both the pictures and the other data, that prove Tom Van Flandern right, then the risk is to the entire table slash NASA community, which has been betting for thirty plus years on the Whipple model. And if it's wrong, then all bets are off. The complacency's all over the solar system that NASA has been putting together as this huge house of cards over the last two or three decades.
+Well, my point is this, and that's not the only example of NASA really having the cojones to do something that it really should be doing. In this case, Tom worked out, I worked it out. It turns out that we were late on the block. Hal Weaver, who was their designated Hubble comet guy, had also worked it out, and I didn't know. But when when Weaver went to them, they they told him that they'd already tested it. You know, looking from the shadow at Venus close to the sun, the amount of risk versus the benefit would have been minimal, minimal, minimal. And I worked out the numbers. I mean, slewing the telescope, closing that big door-it's a ten-foot door on the front, which can be closed in fraction of a second by computer command. So I mean, the risk was minimal. The real risk, as Tom has correctly pointed out, is if they got the data, both the pictures and the other data, that prove Tom Van Flandern right, then the risk is to the entire table slash NASA community, which has been betting for thirty plus years on the Whipple model. And if it's wrong, then all bets are off. The complacency's all over the solar system that NASA has been putting together as this huge house of cards over the last two or three decades.
 
 [00:29:38] Art Bell:  
 Are you suggesting then that NASA has become so bureaucratic, so tied up in its own belief system that it is no longer an organization of science and discovery that it will refuse to discover something new? That's quite a charge.
@@ -294,7 +294,7 @@ But that's for the next several hours. A half. as you
 Well, you can break in here at any moment. You know, I don't want to monopolize.
 
 [00:30:07] Tom Van Flandern:  
-I was just going to amplify what you were saying before we to pick up on Europa. That there is a, it's been an evolving situation, as Richard says, and there is a strong tendency now through several years of tight budgets and highly strong competition for grants and funds of the NSF. But there's a strong tendency to to stay with the standard paradigms. The the challenging models can no longer successfully compete for funds because they can't get enough glowing reviews for something that's challenging to the mainstream to compete with the vastly oversubscribed mainstream research proposals. And when you put in a proposal to NASA, if you get one bad review, somebody trashes it. I had a proposal years ago where somebody said, "Given who wrote this, I'm not even going to waste my time reading it." Really? And there's no opportunity for at all, unlike say with a journal where there's peer review. At least the author can respond, but not with proposals.
+I was just going to amplify what you were saying before we to pick up on Europa. That there is a, it's been an evolving situation, as Richard says, and there is a strong tendency now through several years of tight budgets and highly strong competition for grants and funds of the NSF. But there's a strong tendency to to stay with the standard paradigms. The challenging models can no longer successfully compete for funds because they can't get enough glowing reviews for something that's challenging to the mainstream to compete with the vastly oversubscribed mainstream research proposals. And when you put in a proposal to NASA, if you get one bad review, somebody trashes it. I had a proposal years ago where somebody said, "Given who wrote this, I'm not even going to waste my time reading it." Really? And there's no opportunity for at all, unlike say with a journal where there's peer review. At least the author can respond, but not with proposals.
 
 [00:31:18] Art Bell:  
 In other words, they just say it doesn't make the cut. And it doesn't
@@ -306,13 +306,13 @@ Make the cut, so that means the basic doesn't cut anymore. And you get all this 
 All right, let's try and bring this home to the people a little bit, because a lot of people are going to sit out there and they say, who cares whether it's a solid snowball or a bunch of orbiting pieces? Why should we care? What is it or even in the larger picture, science at all? What what? Why should the American people care.
 
 [00:32:16] Tom Van Flandern:  
-Well, again, the origin of comets tells us something ultimately about our own origins. If if the origin of comet and that would be astronomically recent, not in historic times, but at three million years ago, that's that's quite recently in the history of the solar system, which is billions of years old. We need to to know about the circumstances that led to this. It'll change our whole picture of the history of the solar system. And three million years is very close to the date of the origin of the hominid species here on Earth. We can touch on that later. The whole tie-in with Mars and Cydonia and so on, but there is a a possibility that natural or an artificial process, the the planet blowing up or the object blowing up three million years ago, it may have been not not just by chance, but causally connected somehow with the evolution of the hominid species here on Earth.
+Well, again, the origin of comets tells us something ultimately about our own origins. If if the origin of comet and that would be astronomically recent, not in historic times, but at three million years ago, that's that's quite recently in the history of the solar system, which is billions of years old. We need to to know about the circumstances that led to this. It'll change our whole picture of the history of the solar system. And three million years is very close to the date of the origin of the hominid species here on Earth. We can touch on that later. The whole tie-in with Mars and Cydonia and so on, but there is a possibility that natural or an artificial process, the planet blowing up or the object blowing up three million years ago, it may have been not not just by chance, but causally connected somehow with the evolution of the hominid species here on Earth.
 
 [00:33:24] Art Bell:  
 All right, is there any way to in any model understand where it blew up was when it blew up based on orbits of comets and and so forth?
 
 [00:33:38] Tom Van Flandern:  
-Yes, there is. There is a trace back that that it was published almost 20 years ago now, traceback of comet orbits that shows the the strongest evidence, the dynamical evidence, that comets did originate from the explosion of a body inner near equally to Mars and Jupiter, approximately 3.2 million years ago.
+Yes, there is. There is a trace back that that it was published almost 20 years ago now, traceback of comet orbits that shows the strongest evidence, the dynamical evidence, that comets did originate from the explosion of a body inner near equally to Mars and Jupiter, approximately 3.2 million years ago.
 
 [00:34:04] Art Bell:  
 3.2 million years ago.
@@ -398,7 +398,7 @@ The universe, as as as I see it, is the see it, is the one I described in my own
 Infinite and non-expanding. In other words, it did not originate with Big Bang, but rather was, as we think of it, always there.
 
 [00:40:10] Tom Van Flandern:  
-That's right. And your your listener is asking a question about why we think the universe is expanding.
+That's right. And your listener is asking a question about why we think the universe is expanding.
 
 [00:40:17] Art Bell:  
 The redshift.
@@ -421,7 +421,7 @@ That's that's another explanation of the redshift. The whole point here is that 
 All right, I want to go now to something that, again, Tom, you would be the the one I think first answer, and then Richard also. It was probably the thing that generated more anger last night with the appearance of the data than anything else, and that is, at one time, we got data immediately when a probe went somewhere, when the men went to the moon. We got immediate information. Now, and they explained it very carefully last night. Grants and funding are given to scientists, people like yourself, Tom, and they then make a proposal to NASA, also a taxpayer organization, to send a rocket somewhere or probe somewhere or do something. NASA accepts or rejects it. If they accept it, particular science, a period of time, six months or a year, whatever it may be, to have exclusive proprietary possession of the data collected before the American public, who paid for the whole damn thing, gets to ever. You're a guy who would do that kind of thing. Do you defend that policy, or are you offended by it?
 
 [00:43:01] Tom Van Flandern:  
-More the latter. I've never really understood the policy. The reward, the the incentive for these people to apply for the grants and to build the instruments and design the experiments is that they they get a very comfortable salary from the grant and years of work and in a field doing something that they. And of course, since they're the instrument designers and designers and builders, they net, they have a already a very natural leg up on everybody else. On software to analyze the data, they know the behavior of the instrument. They they basically know everything they need to know right at the outset when the data starts pouring in, and they would, in the natural course of events, be way ahead of everyone else in analyzing and and understanding that data. 
+More the latter. I've never really understood the policy. The reward, the incentive for these people to apply for the grants and to build the instruments and design the experiments is that they they get a very comfortable salary from the grant and years of work and in a field doing something that they. And of course, since they're the instrument designers and designers and builders, they net, they have a already a very natural leg up on everybody else. On software to analyze the data, they know the behavior of the instrument. They they basically know everything they need to know right at the outset when the data starts pouring in, and they would, in the natural course of events, be way ahead of everyone else in analyzing and and understanding that data. 
 
 But the six-month proprietary period gives them an advantage, which is which is just insurmountable, and it's a disincentive for other people to attempt to analyze the same data. And more than that, it's a policy that's become abused. I think.
 
@@ -441,7 +441,7 @@ It does.
 It does provide that opportunity. I'm not saying they're doing it.
 
 [00:45:19] Richard C. Hoagland:  
-No, no. Don and Ray last night misrepresented what's been going on. There has been no change. It's always been this way. It just has not been this nakedly blatant. It's like I'm trying to think of a suitable analogy for people who aren't into space science. And the nearest I can come is the anti-monopoly, antitrust laws that were enacted earlier in this century regarding corporations and newspapers and you know how many TV stations you can own in one town. You know Rupert Murdoch is a classic example, buying up TV stations and networks and and tabloids and whatever. The from the beginning, NASA had a kind of a cozy relationship with its favorite scientists, and it didn't really matter who built the instruments. They made a big deal that we used to have what were called facility instruments, in other words, cameras designed by by NASA.
+No, no. Don and Ray last night misrepresented what's been going on. There has been no change. It's always been this way. It just has not been this nakedly blatant. It's like I'm trying to think of a suitable analogy for people who aren't into space science. And the nearest I can come is the anti-monopoly, antitrust laws that were enacted earlier in this century regarding corporations and newspapers and you know how many TV stations you can own in one town. You know Rupert Murdoch is a classic example, buying up TV stations and networks and and tabloids and whatever. The from the beginning, NASA had a kind of a cozy relationship with its favorite scientists, and it didn't really matter who built the instruments. They made a big deal that we used to have what were called facility instruments, in other words, cameras designed by NASA.
 
 [00:46:20] Art Bell:  
 Yes.
@@ -485,7 +485,7 @@ We hear about it? And they both sort of went silent for a moment, and then said,
 Well, what I thought was interesting, and I want to go back to this proprietary data thing. They they made a very clear case that well, the reason we don't have live data now, the problems of the contracts and this blanket period of exclusivity or monopoly for the pet scientists, notwithstanding, is that the data is now so complex that it just takes a lot longer to analyze it and to create pictures from it, which in their minds is what anybody is really looking for, and to put it out there.
 
 [00:51:56] Art Bell:  
-Yeah, but if if in one of these projects, Richard, one of these awarded projects, grants to a scientist, a piece of data came along of the magnitude I just talked about, right? They admitted it would not make it to the public right away. Now, yes, some of the deep space, really interesting, you know, look at the the suns being born did make it to us.
+Yeah, but if if in one of these projects, Richard, one of these awarded projects, grants to a scientist, a piece of data came along of the magnitude I just talked about, right? They admitted it would not make it to the public right away. Now, yes, some of the deep space, really interesting, you know, look at the suns being born did make it to us.
 
 [00:52:19] Richard C. Hoagland:  
 Oh, as long as it's politically neutral, but ah, yes, are not politically neutral. Now, what I thought was really important is the example they gave. And the earlier in the show last night, they they basically gave you a what we would call Geico answer, garbage in, garbage out. They claim the reason we can't see live data, the politics and the contracts notwithstanding,
@@ -532,7 +532,7 @@ CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamlan
 Art Bell. Or two.
 
 [00:57:31] Tom Van Flandern:  
-I have to say, this is one of the areas where Richard and I have come to different diagnoses. All right. Do science? Compare the opinions of any two scientists, I think they're going to disagree in several key areas, just because you judge data differently. But to me, the the explanation advanced by NASA for what was going on-the light beneath the firing of thrusters and then the turning of the spacecraft, causing the reversing of direction of particles that either were in the shadow of the vehicle or outside of it-that seemed to account for what I was seeing in those pictures. Not just account for it in some stretched way, but it seemed to be a plausible explanation to me. Well,
+I have to say, this is one of the areas where Richard and I have come to different diagnoses. All right. Do science? Compare the opinions of any two scientists, I think they're going to disagree in several key areas, just because you judge data differently. But to me, the explanation advanced by NASA for what was going on-the light beneath the firing of thrusters and then the turning of the spacecraft, causing the reversing of direction of particles that either were in the shadow of the vehicle or outside of it-that seemed to account for what I was seeing in those pictures. Not just account for it in some stretched way, but it seemed to be a plausible explanation to me. Well,
 
 [00:58:20] Richard C. Hoagland:  
 I respect Tom's opinion, and I would say in in the defense of the data that he has not had the time to look at the. the second generation video we got out of Houston. We finally got a much better version of that sequence shot from the shuttle in September of 1991. Then has been on television, has been pervaded around the UFO community, has been actually even available on our on our UN tape. And Tom has not seen this much higher quality version, where there is a lot more interesting things going on, as apparent at casual inspection of the version which has been out there. 
@@ -561,7 +561,7 @@ Well, let me let me tell you what we're doing, and then I'll back up and tell yo
 I was going to say Tom is in that category.
 
 [01:00:41] Richard C. Hoagland:  
-Yep. Except Tom deals with things normally, and these guys design the systems that took astronauts into Earth orbit with Mercury, Gemini. So they're used to the flight dynamics of things where you can change orbits. We have to do it using rockets. All right. The the first blush account from one of the key engineers who's leading this team, who may in fact be listening tonight, when I sent him the earlier tapes prior to are getting the the ultimate version from Houston, was my God, I don't believe what I'm seeing. Now, what I've asked this team to do, which we will put on the web. 
+Yep. Except Tom deals with things normally, and these guys design the systems that took astronauts into Earth orbit with Mercury, Gemini. So they're used to the flight dynamics of things where you can change orbits. We have to do it using rockets. All right. The first blush account from one of the key engineers who's leading this team, who may in fact be listening tonight, when I sent him the earlier tapes prior to are getting the ultimate version from Houston, was my God, I don't believe what I'm seeing. Now, what I've asked this team to do, which we will put on the web. 
 
 By the way, the Enterprise Mission website is `www.enterprisemission.com`. There's a whole range of papers up there, including links to Tom Van Flandern's site, which is metaresearch dot is it org?
 
@@ -575,7 +575,7 @@ You know, expositions on the Van Flandern model, a summary of some of the data w
 Sure.
 
 [01:02:04] Richard C. Hoagland:  
-Which will include a a live frame grabbing animation sequence of the the full video or selection on what's missing, and you'll know what you're all looking at. Now let me back up and explain what's on this tape that most people have not yet seen.
+Which will include a live frame grabbing animation sequence of the full video or selection on what's missing, and you'll know what you're all looking at. Now let me back up and explain what's on this tape that most people have not yet seen.
 
 [01:02:21] Art Bell:  
 Yes, sir. Please.
@@ -661,7 +661,7 @@ And it's even better because you'll see several objects tooling around in the fr
 And that's impossible.
 
 [01:07:32] Richard C. Hoagland:  
-Of course it is. Now what's even more intriguing, and the and the the chief engineer pointed this out.
+Of course it is. Now what's even more intriguing, and the and the chief engineer pointed this out.
 
 [01:07:38] Art Bell:  
 Wait, wait. Let me stop you there and ask Tom. If we were to see that minus the thruster firing, how would you then explain it?
@@ -910,13 +910,13 @@ And then beam this data back to Earth. This is the identical proposal that they 
 All right, Doctor Van Flandern, is there any way that goes to the moons of Mars to do what Richard just described is anywhere nearly as scientifically interesting or compelling as going to Europa and doing it.
 
 [01:22:41] Tom Van Flandern:  
-Well, in view of what we've learned recently, of course the the situation has changed drastically. But I think that if when during the time period when these proposals were being reviewed, that was before the finding that Europa looks as though it really does have an ocean there that could be life-bearing, and it's almost as if that was before its time, before the time was right, and proposing to to do that and proposing to look for life, it looked looked kind of far fetched at that point until the the Voyager spacecraft, sorry, the Galileo spacecraft, changed the the whole the whole equation.
+Well, in view of what we've learned recently, of course the situation has changed drastically. But I think that if when during the time period when these proposals were being reviewed, that was before the finding that Europa looks as though it really does have an ocean there that could be life-bearing, and it's almost as if that was before its time, before the time was right, and proposing to to do that and proposing to look for life, it looked looked kind of far fetched at that point until the the Voyager spacecraft, sorry, the Galileo spacecraft, changed the the whole the whole equation.
 
 [01:23:33] Art Bell:  
 Yes, sir. But at the time they made the decision, that it didn't make the cut, they already knew how exciting Europa was. So again, my question is, is there any way that that you can understand why this didn't make the cut and going to one of Mars' moons is more interesting?
 
 [01:23:51] Tom Van Flandern:  
-Well, I'm sort of saying I don't think that premise is right. That the the reviews were probably in months ago the decision had been made, but simply not announced.
+Well, I'm sort of saying I don't think that premise is right. That the reviews were probably in months ago the decision had been made, but simply not announced.
 
 [01:24:04] Art Bell:  
 Oh, I see. Well, then, are you saying that NASA is such a big bureaucracy, incapable of changing in the face of new information, that they couldn't change their mind?
@@ -925,10 +925,10 @@ Oh, I see. Well, then, are you saying that NASA is such a big bureaucracy, incap
 They had probably by this point already communicated to the winning teams who had won, and it was probably too late in the game to go back and redo it.
 
 [01:24:33] Art Bell:  
-So then we're continuing at the at the the risk of disappointing a couple of guys who thought they had won. I mean, I'm speculating. And
+So then we're continuing at the at the risk of disappointing a couple of guys who thought they had won. I mean, I'm speculating. And
 
 [01:24:40] Richard C. Hoagland:  
-I think you're being very charitable, Tom. You're really bending over backwards to paint the most charitable view of this. Let me tell you the the facts.
+I think you're being very charitable, Tom. You're really bending over backwards to paint the most charitable view of this. Let me tell you the facts.
 
 [01:24:50] Art Bell:  
 I'm a lot more interested in the science than I am in who gets disappointed about their project.
@@ -984,7 +984,7 @@ And somebody in December wanted us to see the secret space program, and it's our
 It's our spaceships. Okay, let's go with that. Paid for with a black project and a set of data that is not normally privy in the astronomical or scientific or engineering community, then you can easily do the kinds of follow-on experiments using one of those things to zip out to Europa, and
 
 [01:28:17] Art Bell:  
-NASA need not apply. Doctor, do you buy the the premise that Richard just put forth? That is, that we have all kinds of capability, anti-gravity craft, craft capable of speeds that we can only imagine or hope for in the far distant future. That we have all that right now, and we're using it. And that the present space program is sort of just a big sham.
+NASA need not apply. Doctor, do you buy the premise that Richard just put forth? That is, that we have all kinds of capability, anti-gravity craft, craft capable of speeds that we can only imagine or hope for in the far distant future. That we have all that right now, and we're using it. And that the present space program is sort of just a big sham.
 
 [01:28:44] Tom Van Flandern:  
 That's all a lot to take in. If the main evidence for that is the STS video, I'm at a disadvantage of not having seen the latest. But well, it it does seem that it's quite a leap of faith to to adopt all of that as more than just a hypothesis.
@@ -993,7 +993,7 @@ That's all a lot to take in. If the main evidence for that is the STS video, I'm
 Well, I'm only proposing it as a hypothesis. But look what it explains. What you have is a public program, funded to the tune of about fifteen billion a year, which basically is funding a whole bunch of cronies and in crowd, you know, and circulating contracts. And outsiders need not apply. It's a make work program for grad students and aerospace people and aerospace companies. One company, Lockheed Martin, has 65% of the total aerospace budget. One company, 65%. That's astonishing monopoly. All right, and these are public figures. If you read Avly, these numbers are available. The fact is, Tom, that if we had a two tier program, where you had a military group behind the scenes developing stunning technology, which you know flies rings around Newton, and you had a public program based on Newton's first and second and third laws, meaning rockets. Never the twain need meet.
 
 [01:30:06] Art Bell:  
-Well, then, then we are risking lives unnecessarily in the rickety old Mir, putting our astronauts in a in a very old space station. For for what reason?
+Well, then, then we are risking lives unnecessarily in the rickety old Mir, putting our astronauts in a in a very old space station. For what reason?
 
 [01:30:15] Richard C. Hoagland:  
 Well, no, because if they really get in trouble, you can go and rescue them quietly with this other technology.
@@ -1043,7 +1043,7 @@ And not other large satellites in orbit.
 Correct.
 
 [01:35:31] Tom Van Flandern:  
-However, he's not appreciating the contrast problems when observing inside the coma of a comet. There is so much light flooding the the whole area that there's very little contrast there, and the camera was tuned into the nucleus of the comet. Now, if you had a satellite, let's see, the nucleus of Halley was about let's say ten kilometers diameter. He had a satellite one kilometer in diameter. be one tenth the diameter of the big big nucleus. 1/100 of the brightness. That's five magnitudes fainter. There's no way in the world that the spacecraft would have been able to see that object in that coma, and that's that's as big as the satellite
+However, he's not appreciating the contrast problems when observing inside the coma of a comet. There is so much light flooding the whole area that there's very little contrast there, and the camera was tuned into the nucleus of the comet. Now, if you had a satellite, let's see, the nucleus of Halley was about let's say ten kilometers diameter. He had a satellite one kilometer in diameter. be one tenth the diameter of the big big nucleus. 1/100 of the brightness. That's five magnitudes fainter. There's no way in the world that the spacecraft would have been able to see that object in that coma, and that's that's as big as the satellite
 
 [01:36:19] Art Bell:  
 Of asteroid Ida.
@@ -1084,7 +1084,7 @@ No, but but on the other hand, just talking about the satellite model, I think I
 No, I was thinking the orbit. But you go on to rotation. Well,
 
 [01:39:06] Tom Van Flandern:  
-Yeah, the the period of rotation, the several different numbers arise from the analysis, and they're talking about all kinds of chaotic motion and precessions and so on. What they're actually seeing, of course, is is a mix of the actual spin of the nucleus and the orbiting of various objects around the nucleus.
+Yeah, the period of rotation, the several different numbers arise from the analysis, and they're talking about all kinds of chaotic motion and precessions and so on. What they're actually seeing, of course, is is a mix of the actual spin of the nucleus and the orbiting of various objects around the nucleus.
 
 [01:39:26] Richard C. Hoagland:  
 The other problem is that with a short period comet, and people probably think the 75 years is a long time. Well, it is for a human lifetime, but for celestial events, it's just an eye blink. All right. That meant that comet Halley, and we know that it that it has been changed in terms of its orbit, had to have interacted at least once with one of the major planets of the solar system, right, Tom? If it did a Shoemaker-Levy nine, if it came close to Jupiter or Saturn on its way in the first time or the second time or the ten thousandth time, then that close approach could have stripped off most, if not all, of the satellites, leaving just one object. In other words, Halley is not a good example, and it's the only one we went to because of the historical politics of the missions, not the true science of the missions.
@@ -1130,7 +1130,7 @@ I don't know.
 No one knows about them. Tell our. Yes,
 
 [01:41:48] Tom Van Flandern:  
-It was a a streak of meteorites that came one after the other over a period of five or ten minutes from northwest Canada Canada down across the the Midwest, the the Northwest U.S. down the Atlantic coast, and they finally plopped into the ocean off the coast of South America. It was one right after the other, and it was a puzzle for a long time how that could be so many synchronized objects. But now that we have the Shoemaker Levy 9 model, it's quite clear that again it was a case of something making a prior pass, breaking apart into a number of objects in a line.
+It was a streak of meteorites that came one after the other over a period of five or ten minutes from northwest Canada Canada down across the the Midwest, the the Northwest U.S. down the Atlantic coast, and they finally plopped into the ocean off the coast of South America. It was one right after the other, and it was a puzzle for a long time how that could be so many synchronized objects. But now that we have the Shoemaker Levy 9 model, it's quite clear that again it was a case of something making a prior pass, breaking apart into a number of objects in a line.
 
 Yeah, in a line. By the way, when I'm using the expression breaking apart loosely,
 
@@ -1197,7 +1197,7 @@ Okay.
 [01:44:01] Richard C. Hoagland:  
 Well, if Hale-Bopp was supposed to be twenty-five miles across, it means that even giving the large numbers, which I can prove are wrong, Hale-Bopp could have imaged the nucleus of of Hubble could have imaged the nucleus of Hale-Bopp and seen it separate from potential satellites. 
 
-What you really need is a realistic model of how the satellites are orbiting the nucleus or the the biggest chunk. And what Tom and I have really had an interesting set of convergences on is that the idea that you have a a a solid lump like a peanut, orbited by other little separate lumps, and you kind of look at them and you see one frozen snapshot of one big guy and a bunch of small guys. Wrong picture. A much better picture is one big guy or a number of big guys together, orbited by a cloud of smaller pieces in a in a lenticular flattened nebula, very similar to the forming solar system, or very similar to photographs of galaxies-a spiral kind of flat plate-like object. All right. and that could have been overwhelmingly photographed by Hubble. In fact, there's some occultation data that was acquired in what March of last year, Tom.
+What you really need is a realistic model of how the satellites are orbiting the nucleus or the the biggest chunk. And what Tom and I have really had an interesting set of convergences on is that the idea that you have a solid lump like a peanut, orbited by other little separate lumps, and you kind of look at them and you see one frozen snapshot of one big guy and a bunch of small guys. Wrong picture. A much better picture is one big guy or a number of big guys together, orbited by a cloud of smaller pieces in a in a lenticular flattened nebula, very similar to the forming solar system, or very similar to photographs of galaxies-a spiral kind of flat plate-like object. All right. and that could have been overwhelmingly photographed by Hubble. In fact, there's some occultation data that was acquired in what March of last year, Tom.
 
 [01:45:21] Tom Van Flandern:  
 Well, yes. Which, which are you thinking of?
@@ -1485,7 +1485,7 @@ Well, that's not where I was going.
 Well, I know it isn't. What I was going to say is, but this is where I'm going. I want to ask Tom, Richard. Hold on a second. I want to ask Tom if he agrees that there is enough scientific validity to the geometry that you have explained, Richard, to make a compelling argument for high-resolution imaging or any other project to go there, do you agree with that, Tom?
 
 [02:03:57] Tom Van Flandern:  
-Yes, I do. I think that the case was available almost from the first time the the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my my last appearance as a guest of yours has influenced this matter considerably. we talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets. Right. And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face, tipped the pole of Mars. Uh huh. 
+Yes, I do. I think that the case was available almost from the first time the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my last appearance as a guest of yours has influenced this matter considerably. we talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets. Right. And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face, tipped the pole of Mars. Uh huh. 
 
 Well, one of your listeners wrote to me through the website and said, " Gee, what about Cydonia on Mars, the face, and so on. He said, " If those things are artificial, then a civilization built them. If a civilization built them, maybe the explosion is what ended that civilization." He said, " With that line of thinking, he asked a very innocent question: Where was the face on Mars before the pole shifted?"
 
@@ -1759,7 +1759,7 @@ Sure.
 But the first thing I would do would be to track down this tape from Houston, and this individual should try to do that. And if they have trouble, they should you know email us or fax us, and we'll put our you know sources on it, and we'll get a copy. But we've got to have a But
 
 [02:22:30] Art Bell:  
-I can well imagine, Richard, that if the the behavior of these objects that you're talking about in the video you have was observed by people, the conversation probably would go about like this, wouldn't it?
+I can well imagine, Richard, that if the behavior of these objects that you're talking about in the video you have was observed by people, the conversation probably would go about like this, wouldn't it?
 
 [02:22:45] Richard C. Hoagland:  
 Well, then of course it is. It's obvious from that. Let's just take the dialogue at face value.
@@ -1887,13 +1887,13 @@ Yes, oh yes, yes there is. Richard, I think we're going to hold on to you for th
 That other point. So tell us what you found out from that other point, Tom. America wants to know.
 
 [02:30:11] Tom Van Flandern:  
-No, I was thinking about the well, that that would open a new issue. Just very briefly, that the the face on Mars, the scenario I just painted with it being on the equator, it also points to a possible purpose for building such a face because it would be visible from the parent planet as a as an object on the moon above in the sky. If we had that technology today, we'd probably build something like that on our moon too.
+No, I was thinking about the well, that that would open a new issue. Just very briefly, that the face on Mars, the scenario I just painted with it being on the equator, it also points to a possible purpose for building such a face because it would be visible from the parent planet as a as an object on the moon above in the sky. If we had that technology today, we'd probably build something like that on our moon too.
 
 [02:30:44] Art Bell:  
 I asked them last night if we were living on Mars and had an object orbiting Earth, you know, a spacecraft orbiting Earth at the same distance that one orbits Mars, and took photographs of Giza. Would we be able to resolve sufficiently to understand that they were artificial objects at Giza? And they said no.
 
 [02:31:11] Tom Van Flandern:  
-Yeah, it would of course depend on the resolution involved. But if you had the the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have two thousand pixels. and that that implies that each pixel will be of the order of a meter.
+Yeah, it would of course depend on the resolution involved. But if you had the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have two thousand pixels. and that that implies that each pixel will be of the order of a meter.
 
 [02:31:41] Art Bell:  
 Uh huh. So it would settle this great question, no question about it, about Cydonia. Dr. Van Flandern, I really want to thank you for being here this morning.
@@ -1982,7 +1982,7 @@ The numbers that Ray and Don were giving out last night are simply incorrect.
 Okay,
 
 [02:36:20] Richard C. Hoagland:  
-At at Hale-Bopp's closest approach, according to published data from the Space Telescope Institute itself, it could have seen something about 10 miles across.
+At Hale-Bopp's closest approach, according to published data from the Space Telescope Institute itself, it could have seen something about 10 miles across.
 
 [02:36:34] Art Bell:  
 Now
@@ -2217,7 +2217,7 @@ Great to talk to both of you. I feel like I won the lottery or something. I don'
 And but you seem to project two theories. One is that it's the it's the humans doing it, and they want to keep it quiet so we don't know they have the technology. And the other one is that they're so there's really aliens, and maybe the aliens are telling us not to, you know, you know they're contacting government, but they don't want the people to know. Now, if it is just a black technology and and we humans are doing it, why would they be so weirded out that we would even test for organic chemicals on Europa? And also, why would there be a conspiracy not to let us look at the core of a comet? How would that fit either of those theories?
 
 [02:46:05] Richard C. Hoagland:  
-All right. Excellent questions. I don't think we have enough time this morning to answer them. But these are really good. These are the the most important questions. All right. And to and to really do service to them would require several minutes. Let me try to give you a broad picture. All right. If we're if if our investigation is accurate, if we're looking at stuff out there, artificial things, artifacts, ruins, ancient cities, and all that, they they were made by somebody. There's only two models if they're made by somebody. It's either other guys or it's our guys.
+All right. Excellent questions. I don't think we have enough time this morning to answer them. But these are really good. These are the most important questions. All right. And to and to really do service to them would require several minutes. Let me try to give you a broad picture. All right. If we're if if our investigation is accurate, if we're looking at stuff out there, artificial things, artifacts, ruins, ancient cities, and all that, they they were made by somebody. There's only two models if they're made by somebody. It's either other guys or it's our guys.
 
 [02:46:37] Art Bell:  
 Or it's us.
@@ -2352,10 +2352,10 @@ I had a question for Richard about I have a video that's called The Mystery of t
 Produced by Bill Cote.
 
 [02:56:16] Caller 7 (Joe):  
-I'm really nervous. Anyway, it went went on with one side of the Sphinx. If you duplicated one side and gave it a mirror image, it looked like a man. And on the other side, a mirror image gave the the image of a of a cat. And then they compared that to the Sphinx being half cat, half man. I just wanted to know what your thoughts were on that.
+I'm really nervous. Anyway, it went went on with one side of the Sphinx. If you duplicated one side and gave it a mirror image, it looked like a man. And on the other side, a mirror image gave the image of a of a cat. And then they compared that to the Sphinx being half cat, half man. I just wanted to know what your thoughts were on that.
 
 [02:56:38] Richard C. Hoagland:  
-Well, since it's our work, I have some interesting thoughts. That is the the part of the mystery of the Sphinx video where Bill and John West, whose work is actually profiled in that video, are using some of my UN presentation a few years ago, where I laid out in the in the Dag Hammarskjöld Auditorium this data we have then just acquired, where if you enhance the right-hand side of the face on Mars, it looks very feline. It looks very lion-like. The left-hand side looks very hominid or ape-like or man-like. That symbology on Mars at Cydonia is the identical symbology, man-lion image of the Sphinx in here on Earth in Egypt. Even more impressive is there's a mathematical linkage between the sighting of the Cydonia complex of face and pyramids and the sighting of the terrestrial complex face, Sphinx and pyramids. And there are other connections. So the bottom line, which was in this video, is look, there's a very important reason for rephotographing Cydonia, not the least of which is it might be pointing directly at some very important recent data points in our own history. And it also accounts for why I like cats.
+Well, since it's our work, I have some interesting thoughts. That is the part of the mystery of the Sphinx video where Bill and John West, whose work is actually profiled in that video, are using some of my UN presentation a few years ago, where I laid out in the in the Dag Hammarskjöld Auditorium this data we have then just acquired, where if you enhance the right-hand side of the face on Mars, it looks very feline. It looks very lion-like. The left-hand side looks very hominid or ape-like or man-like. That symbology on Mars at Cydonia is the identical symbology, man-lion image of the Sphinx in here on Earth in Egypt. Even more impressive is there's a mathematical linkage between the sighting of the Cydonia complex of face and pyramids and the sighting of the terrestrial complex face, Sphinx and pyramids. And there are other connections. So the bottom line, which was in this video, is look, there's a very important reason for rephotographing Cydonia, not the least of which is it might be pointing directly at some very important recent data points in our own history. And it also accounts for why I like cats.
 
 [02:57:56] Art Bell:  
 Wildcard line, you're on the air with Richard C. Hoagland. Hi.
@@ -2524,7 +2524,7 @@ Hello, Richard. This is Dave. And hello, Art in Anchorage, Alaska.
 Yes, sir.
 
 [03:07:15] Caller 13 (Dave):  
-I just want to say, and also, actually, Richard, I just want to say, Richard, you know, for for for the average guy out there, you know, layman's terms, I've been listening to you for years, and I've read your stuff and watched your videos, and I just my hats off to you. You know, you bring this out to the normal guy, you make us, you know. I try to tell other people and just spread the word. You know, we need like a society, the Richard C. Hoagland Society. Well, I just think it's great. I'm wondering as I listen. I remember a year, a couple years ago, you were talking about possibly sending up their own satellite to take your own photos. And I just wondered if you were, you know, into that project.
+I just want to say, and also, actually, Richard, I just want to say, Richard, you know, for the average guy out there, you know, layman's terms, I've been listening to you for years, and I've read your stuff and watched your videos, and I just my hats off to you. You know, you bring this out to the normal guy, you make us, you know. I try to tell other people and just spread the word. You know, we need like a society, the Richard C. Hoagland Society. Well, I just think it's great. I'm wondering as I listen. I remember a year, a couple years ago, you were talking about possibly sending up their own satellite to take your own photos. And I just wondered if you were, you know, into that project.
 
 [03:07:50] Art Bell:  
 Richard, let me expand that question. I I have talked to a number of people who are involved in private efforts to launch rockets and then eventually low Earth orbit and then beyond. How do you view the whole question of private efforts?
@@ -2637,7 +2637,7 @@ I see.
 See. I'm sorry, 15 degrees per hour, which is the which is the rotation rate of the Earth. Okay. So think about that. I mean, that's my first inclination.
 
 [03:12:09] Caller 14:  
-I got some really good views of Hale-Bopp. I've got a 16-inch Dob, and I put a broadband filter on it and checked it out. Boy, I tell you, I even got the the waves off of it. I was.
+I got some really good views of Hale-Bopp. I've got a 16-inch Dob, and I put a broadband filter on it and checked it out. Boy, I tell you, I even got the waves off of it. I was.
 
 [03:12:19] Richard C. Hoagland:  
 What do you think of the waves? Wait till you see the pictures I'm going to publish on the web about the waves and how they relate to Van Flandern's model.

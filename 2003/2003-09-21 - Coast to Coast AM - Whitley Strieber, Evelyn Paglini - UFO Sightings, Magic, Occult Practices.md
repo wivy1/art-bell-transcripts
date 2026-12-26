@@ -170,7 +170,7 @@ As if something had gone, something strange. They couldn't get. It was like so.
 Then that could have been the precursor to what stopped time for them.
 
 [00:16:45] Whitley Strieber:  
-Yes, yes. And then in the car, they both felt like a feeling very familiar to me, like they were covered with static electricity. I know that feeling well. It's a post-abduction feeling that will it persists for thirty, forty minutes after an abduction. If you're awake and aware of it, you will feel it. Every hair on your your body feels like it's got a big electrical charge.
+Yes, yes. And then in the car, they both felt like a feeling very familiar to me, like they were covered with static electricity. I know that feeling well. It's a post-abduction feeling that will it persists for thirty, forty minutes after an abduction. If you're awake and aware of it, you will feel it. Every hair on your body feels like it's got a big electrical charge.
 
 [00:17:13] Art Bell:  
 What about physical manifestations, anything at all?
@@ -366,7 +366,7 @@ Oh yeah.
 In all of this, what are we again to conclude about whether they're benign or whether we should be very afraid?
 
 [00:34:02] Whitley Strieber:  
-Look, who is numero uno in terms of secrecy? Them, they hide, they conceal. On the one hand, on the other hand, you have this theatrical event in England of these crop circles and here UFOs flying around in the sky. But there's certain things that they hide and they do very privately. Cattle mutilations always take place not just in in in where there are a lot of cattle, but where there are cattle, and it's also isolated country. Most abductions take place in rather isolated places, like the ones up in British Columbia. There are a few very good cases from from cities and things.
+Look, who is numero uno in terms of secrecy? Them, they hide, they conceal. On the one hand, on the other hand, you have this theatrical event in England of these crop circles and here UFOs flying around in the sky. But there's certain things that they hide and they do very privately. Cattle mutilations always take place not just in in in where there are a lot of cattle, but where there are cattle, and it's also isolated country. Most abductions take place in rather isolated places, like the ones up in British Columbia. There are a few very good cases from cities and things.
 
 [00:34:46] Art Bell:  
 Yeah, I'm well aware. Right middle of New York City, but that certainly is the exception. It's almost always otherwise in isolated locations. Almost always.
@@ -1815,7 +1815,7 @@ Okay,
 It is on the increase. I will answer that question. It is on the increase.
 
 [02:05:21] Caller 3 (Amber):  
-I may be combining two things into the term shadow walker too, and I want to thank you for for what you're saying, and for implying the cautions. And I, you know, I will back you up on that. If you want to practice, learn first.
+I may be combining two things into the term shadow walker too, and I want to thank you for what you're saying, and for implying the cautions. And I, you know, I will back you up on that. If you want to practice, learn first.
 
 [02:05:40] Evelyn Paglini:  
 Thank you very much. I appreciate that.
@@ -2064,7 +2064,7 @@ We'll see. My home is very active. Like I see the fairies. I get like I'll come 
 Do you have any negativity there also?
 
 [02:20:39] Caller 5 (Tammy):  
-No, see, my my home is very positive. But
+No, see, my home is very positive. But
 
 [02:20:41] Evelyn Paglini:  
 All right, then it's only you.
@@ -2093,7 +2093,7 @@ Very quick. If I'm at my where I work at, it is a very active place spiritually,
 A lot. Rosemary oil, yarrow grass brew, old oles, sprinkle them around. Protection on. Put it around your cubicle, around your domain. If you have problems on a problematic area, use High John the Conqueror to solve problems, but if it's just to remove negativity, I would use Rose Geranium, Rosemary, Verb, Frankincense. Any one of those will put up a shield of protection and will remove negativity and only bring in balance and that which is of the spirit of good.
 
 [02:22:03] Caller 5 (Tammy):  
-Okay, and from from where I work, is that where something could have, like you know, leached
+Okay, and from where I work, is that where something could have, like you know, leached
 
 [02:22:09] Evelyn Paglini:  
 Off? Attach itself to you, absolutely, especially while you're blossoming, while you're opening. Yeah.
@@ -2640,7 +2640,7 @@ In other words, aren't they so much more exposed than the average person that th
 Absolutely.
 
 [02:47:40] Art Bell:  
-Ah. Ah, magic. Well, any final words for for the potentials out there, Evelyn?
+Ah. Ah, magic. Well, any final words for the potentials out there, Evelyn?
 
 [02:47:52] Evelyn Paglini:  
 That for the average person, don't fear it. Get acquainted with it. Use it. stay in balance. It will improve your life. It will open up so many doors, and it will raise your spiritual awakening.

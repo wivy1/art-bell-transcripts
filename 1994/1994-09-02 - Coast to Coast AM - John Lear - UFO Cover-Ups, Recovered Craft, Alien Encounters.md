@@ -2509,7 +2509,7 @@ Hi, John. Yeah. Oh, this is fantastic. John, I'm an old fighter pilot from Korea
 Yeah.
 
 [02:38:45] Caller 31:  
-And the only time I ever got involved with your your company was when I bought my own jet, and it was a Learjet. Anyway, we had a flameout at about 35,000 feet one time coming over Kansas City. No, I think it was Cincinnati. And they came. My pilot came back, and we get up there. We said we had to break it down to 25,000 feet, and we kicked her up again, and she flew like a real trooper. Yeah, interesting. Oh, interesting as hell. Yeah. Anyway, the reason I wanted to call and get my I'm calling from San Diego, the home of the Tailhook Maniacs. Right. Yeah, yeah. We're all a bunch of cowboys out here, but some of us are really curious about things.
+And the only time I ever got involved with your company was when I bought my own jet, and it was a Learjet. Anyway, we had a flameout at about 35,000 feet one time coming over Kansas City. No, I think it was Cincinnati. And they came. My pilot came back, and we get up there. We said we had to break it down to 25,000 feet, and we kicked her up again, and she flew like a real trooper. Yeah, interesting. Oh, interesting as hell. Yeah. Anyway, the reason I wanted to call and get my I'm calling from San Diego, the home of the Tailhook Maniacs. Right. Yeah, yeah. We're all a bunch of cowboys out here, but some of us are really curious about things.
 
 And do you know about Thorne? Kip Thorne.
 
@@ -2517,7 +2517,7 @@ And do you know about Thorne? Kip Thorne.
 No, which one's that?
 
 [02:39:39] Caller 31:  
-Well, he's a physicist, a cosmologist out here, and we were wondering about what the heck is going on. We built the, we're involved in the accelerator up there at, at Stanford. Yeah. Yeah, and we took a whack at things, and oh my God, I got a million things to tell you.
+Well, he's a physicist, a cosmologist out here, and we were wondering about what the heck is going on. We built the, we're involved in the accelerator up there at Stanford. Yeah. Yeah, and we took a whack at things, and oh my God, I got a million things to tell you.
 
 [02:40:04] John Lear:  
 Well, you're right in the middle of the action down there in San Diego because that's where the Navy has a lot of their operations, and I could tell you some real weird stories about stuff that goes on down there. But, but you are right in the center of operations. I doubt if you could ever penetrate it, but if you could, you'd see a lot of real interesting stuff.
@@ -3483,7 +3483,7 @@ You know, it's just kind of like here on Earth. You know, Bosnia. You know, some
 Yeah, I agree with that, and I think your friend was right.
 
 [03:23:14] Caller 50 (Louis):  
-He, he also said though that the ones that you know were you know they kind of kept kept a over an overall picture of the thing. He said that most of the abductions were not being carried out by aliens, but they were being carried out by by the government, and it was for use for later. You know they were they were programming people. They would go out and find people who would be susceptible to this.
+He, he also said though that the ones that you know were you know they kind of kept kept a over an overall picture of the thing. He said that most of the abductions were not being carried out by aliens, but they were being carried out by the government, and it was for use for later. You know they were they were programming people. They would go out and find people who would be susceptible to this.
 
 He said they had special editions of films that were very subliminal, and they would get like a control who would make friends with certain individuals, and they would go over to the guy's house, you know, and show him a special copy of E.T., except the guy's not knowing he's watching a special copy of E.T., and they would program these people up to a point where they would either give them a hypnotic experience, or they would actually - and I thought this kind of amusing - but he said they actually hired dwarfs and would dress them up and have a whole theater set up to be like a ship and give these people a physical experience, so that even if they took them out and they got out to a psychiatrist or a hypnotist who was not even believing in this, when he would put them under, that he would get the reading back from them that they actually believed what they went under.
 

@@ -164,7 +164,7 @@ Yeah, and we have a somewhat remote, nevertheless, pretty good viewers' location
 But first, let's go back. Let's find out how in the world. I mean, you're sort of a desert rat, aren't you?
 
 [00:20:13] Glenn Campbell:  
-I have become one. I'm an Easterner by by birth, and I got interested in the UFO phenomenon several several years ago, and this seemed to be the epicenter of it.
+I have become one. I'm an Easterner by birth, and I got interested in the UFO phenomenon several several years ago, and this seemed to be the epicenter of it.
 
 [00:20:23] Art Bell:  
 Oh, yeah, epicenter.
@@ -188,7 +188,7 @@ As close as I can get, the small town of Rachel, Nevada, is just north of Area 5
 Right.
 
 [00:20:52] Glenn Campbell:  
-This is a small town of mobile homes, and I lived there for for over two years before coming back here to Vegas.
+This is a small town of mobile homes, and I lived there for over two years before coming back here to Vegas.
 
 [00:20:57] Art Bell:  
 So what did you do? You just went out there and bought a mobile home and settled in for the watch.
@@ -223,7 +223,7 @@ And the tools that I use are simply first of all to collect the open information
 Well, I take it when you moved into your trailer and you began to establish you know some sort of relationship with the locals, you would talk to people. Do they talk about it much up there, or are they very closed-mouthed about it?
 
 [00:23:15] Glenn Campbell:  
-Well, the locals there in Rachel, the the vast majority don't have any connection to the base. This this town is only twenty miles from from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
+Well, the locals there in Rachel, the the vast majority don't have any connection to the base. This this town is only twenty miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
 
 [00:23:39] Glenn Campbell:  
 I think that most most of the interest is is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
@@ -232,7 +232,7 @@ I think that most most of the interest is is coming from Las Vegas. Most of the 
 Right, right. But occasionally, I think you will admit things would pop over the hill, and so the locals in Rachel must have been treated to occasional shows of this and that, and there must be a lot of local stories.
 
 [00:24:08] Glenn Campbell:  
-Unfortunately, no. The the majority of the stories that I hear come from, frankly, from outsiders who are looking to the sky. As figure, if you are living in a small town, you go about your daily business, you go to sleep at night, you keep your your eyes down, and you don't notice things.
+Unfortunately, no. The the majority of the stories that I hear come from, frankly, from outsiders who are looking to the sky. As figure, if you are living in a small town, you go about your daily business, you go to sleep at night, you keep your eyes down, and you don't notice things.
 
 [00:24:26] Art Bell:  
 Well, that's true.
@@ -451,7 +451,7 @@ Well, we've absorbed bigger things. I think like like world wars are certainly u
 Yes, but they're not upsetting to religious belief.
 
 [00:43:29] Glenn Campbell:  
-Well, I guess the my analogy would be to a distant an island kingdom that has had no contact with, with white gentle white, white people or with outside culture. And this culture, this this new explorers land on the on the shore of this island. It may be a traumatic experience, but the the islanders do adjust, provided they're not overwhelmed by the the invaders.
+Well, I guess the my analogy would be to a distant an island kingdom that has had no contact with white gentle white, white people or with outside culture. And this culture, this this new explorers land on the on the shore of this island. It may be a traumatic experience, but the the islanders do adjust, provided they're not overwhelmed by the the invaders.
 
 I don't... Nothing I see indicates that the aliens are in are evil in any way, are are out to take us over. They obviously, if they had that that intention, they would have done that long ago. They would have blown us out of the solar system.
 
@@ -523,7 +523,7 @@ Well, this is yeah. I call it a sacred site, a religious site. There is a a mail
 When is a good time to go? I'm sure you get that question all the time.
 
 [00:49:40] Glenn Campbell:  
-Again and again, and I come right back to the the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to to gaze at the stars because you have no light pollution up there, and you can see things for a hundred miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
+Again and again, and I come right back to the the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to to gaze at the stars because you have no light pollution up there, and you can see things for a hundred miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
 
 [00:50:16] Art Bell:  
 What kind of security people? I mean, if if you violated this, went up to Freedom Ridge, had a camera with you, and so forth, and they closed in on you, are these plainclothes people who meet you? Some security service, or what can tell us about that?
@@ -581,7 +581,7 @@ It was the center of the universe.
 The center of the universe. Where do you go from here, Glenn? In other words, in continuing trying to research this, what's next?
 
 [00:53:57] Glenn Campbell:  
-My job, as I see it, is to build a base of information. I do this principally on the internet, building up my my section on the World Wide Web, so that any information that I have that comes into me becomes available to anyone else who wants it.
+My job, as I see it, is to build a base of information. I do this principally on the internet, building up my section on the World Wide Web, so that any information that I have that comes into me becomes available to anyone else who wants it.
 
 [00:54:11] Art Bell:  
 Boy, it is a wonderful resource, isn't it?
@@ -656,7 +656,7 @@ Okay, so it's the total then is 19 bucks.
 How would you sum up the Area 51 Viewer's Guide? Kind of the way I did, as though it it leads you around all the pitfalls and.
 
 [00:58:07] Glenn Campbell:  
-It is it is basically a base of information. This is recording basically the first year of my my stay in Rachel. Basically, I collected geographical information. I collected references, all the printed references that I could find to the area, and those all went into the book.
+It is it is basically a base of information. This is recording basically the first year of my stay in Rachel. Basically, I collected geographical information. I collected references, all the printed references that I could find to the area, and those all went into the book.
 
 It's a bit paradoxical, in fact, because I'm not saying that you're going to find UFOs there. I say this is an interesting place to visit just for its own sake. It's an interesting desert locale and for historical reasons. But the the Viewer's Guide is a little bit more than that. It is a base of information that that may get you started in in your own research into Area 51.
 
@@ -664,7 +664,7 @@ It's a bit paradoxical, in fact, because I'm not saying that you're going to fin
 That's good. All right, I'm going to ask you a question that you really don't have to answer, but I am curious, and then we'll get on to this other question. You've had all these people knock on your door during the time that you were up there a lot and in contact with you. What percentage of the people that you've connected with would you consider to be missing a couple of cards from the deck?
 
 [00:59:10] Glenn Campbell:  
-I, well, there's a whole spectrum. There, there are some. I have been visited by a number of aliens, space aliens, in fact, that that come from that will tell me that they come from all different star systems, from from Draconis, from the Pleiades, from various planets here on in our solar system. And my inclination is to say they've got a screw loose, but I stop short of that. I say that really how I evaluate a person is on their human human skills, and most of these aliens don't have those human skills.
+I, well, there's a whole spectrum. There, there are some. I have been visited by a number of aliens, space aliens, in fact, that that come from that will tell me that they come from all different star systems, from Draconis, from the Pleiades, from various planets here on in our solar system. And my inclination is to say they've got a screw loose, but I stop short of that. I say that really how I evaluate a person is on their human human skills, and most of these aliens don't have those human skills.
 
 But there is a great spectrum. There are very reliable people who I can tell after talking with shortly that what they're saying has great credibility. There's the rest of the majority of people, for example, who report things to me, I have to take with a grain of salt because I don't know them. I don't understand their their mental processes. This is something you have to get involved with as a UFO researcher. You have to understand the people that you are talking to and and how their perception works.
 
@@ -1225,7 +1225,7 @@ Oh, another one, St. Paul. All right, welcome. Now turn your radio off.
 Yeah, let me get it.
 
 [01:26:26] Art Bell:  
-Yeah. Right away. Yeah. Okay. Your your first name?
+Yeah. Right away. Yeah. Okay. Your first name?
 
 [01:26:31] Caller 9 (Bob):  
 Bob.
@@ -1251,7 +1251,7 @@ Townsend. Yeah, that's the one. And he had developed some kind of a capacitor, w
 I mean, you just need a bunch of energy is all it is. It's just basically a capacitor, a positive and a negative plate. And you know this this sounds like one way to simply do this. Now I don't know if you've run into that or not. I guess they-
 
 [01:27:32] Glenn Campbell:  
-Well, this is very similar to the explanations that are given by by Bob Lazar and and my source Jarod.
+Well, this is very similar to the explanations that are given by Bob Lazar and and my source Jarod.
 
 [01:27:39] Caller 9 (Bob):  
 Oh, really?
@@ -1412,7 +1412,7 @@ I just want to say, when one looks at statistically from the the amount of stars
 And I think that as far as the the technological advancements that are going to be made, I think that they are predominantly made by the military. They're predominantly discovered by the military. Unfortunately, ever since the atomic weapons and the public cannot look for will not be able to look forward to total openness on on issues of leading edge technology. That's all I've got to say. Thank you.
 
 [01:38:24] Art Bell:  
-All right. Well, thank you for saying it. I I'd agree with that statement. Would you?
+All right. Well, thank you for saying it. I'd agree with that statement. Would you?
 
 [01:38:28] Glenn Campbell:  
 Well, sure. Everyone says, you know, with all this million million stars, there has to be intelligent life. I don't think anyone in the world has much discomfort about that feeling.

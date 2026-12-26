@@ -24,7 +24,7 @@ I do a five-hour-a-night talk show. I do a sixth night of Dreamland. I'm in the 
 
 And I'm in the, you know, I'm in the very difficult stages of it right now. How many of you have tried to remember your your incidents and things in your early childhood? Can you? Can you remember? I can remember a couple of things from the crib. That's pretty good, huh? From the crib, I can actually remember that. I wonder if that's good or bad. Probably good.
 
-So anyway, there it is, the saga of the cat. And as I say, my my life has a lot going on in it, so I'm very pleased, very pleased, and I'm sure many of you are who probably don't want to hear any more about it. So we got him, or her.
+So anyway, there it is, the saga of the cat. And as I say, my life has a lot going on in it, so I'm very pleased, very pleased, and I'm sure many of you are who probably don't want to hear any more about it. So we got him, or her.
 
 [00:08:29] Art Bell:  
 All right, the Fourth of July. Now, in case you're wondering, we're here live. A lot of other shows, or even most, are issuing repeated versions. I choose not to do that on holidays. I would prefer to be here, and so here I am. 219 and still kicking. The USA indeed turned 219 today. It was marked by the usual parades, fireworks, celebrations, that sort of thing. As a matter of fact, here are-I don't usually do this-but these are some pretty interesting facts about this Fourth of July.
@@ -409,7 +409,7 @@ Yep. And well, I was- I just heard what you were saying about the about how you 
 Well, there's no question about it. He's in there. Yep. Going to going to the vet in the morning.
 
 [00:49:49] Caller 6 (Shannon):  
-Yeah. And my my family has mice living around our house.
+Yeah. And my family has mice living around our house.
 
 [00:49:56] Art Bell:  
 Mice. Mice. Well, then you need a cat living under your house.
@@ -480,7 +480,7 @@ Their tune.
 That's why they call them politicians.
 
 [01:02:54] Caller 7:  
-Yeah, well, have a happy Fourth of July. And and I'm personally, I mean, with with what you were pointing out about China selling weapons and North Korea selling weapons, I think we need to keep our military strong.
+Yeah, well, have a happy Fourth of July. And and I'm personally, I mean, with what you were pointing out about China selling weapons and North Korea selling weapons, I think we need to keep our military strong.
 
 [01:03:08] Art Bell:  
 That's a that's a good point of view. There's a thank you, a good argument that we're going too far with the base closings, and frankly, I think that is a good argument. It is not, however, the president's dilemma.
@@ -742,7 +742,7 @@ No, I didn't.
 I just wanted to confess that. I promise not to do it again.
 
 [01:17:37] Art Bell:  
-Well, that's good. You know, eventually, I I'm pretty good with voices, so I would have caught you eventually.
+Well, that's good. You know, eventually, I'm pretty good with voices, so I would have caught you eventually.
 
 [01:17:43] Caller 11 (Kevin):  
 Yeah, well, I have a goofy little laugh that sometimes sometimes squeezes out of me that you might recognize. But
@@ -787,7 +787,7 @@ I thought maybe you had a a little mouse trap, a non non harming mouse trap that
 No, the ones that are the ones are outside. I don't care. Let them be outside.
 
 [01:18:48] Caller 11 (Kevin):  
-Yeah, my my girlfriend discovered a couple days ago that we have a little fellow running around the bedroom, so trying to figure out how to get rid of him without breaking his spine or anything like that.
+Yeah, my girlfriend discovered a couple days ago that we have a little fellow running around the bedroom, so trying to figure out how to get rid of him without breaking his spine or anything like that.
 
 [01:19:01] Art Bell:  
 It's not- it's not a good place to have one either.
@@ -1465,7 +1465,7 @@ Yeah, that's right. You were. You were. If you ruled the world, I have a feeling
 Right?
 
 [02:15:03] Art Bell:  
-That's right. That's what I thought. All right. Well, thank you very much for the call. But somehow your your solution is pretty distasteful. I mean, yeah, sure. You know, I had somebody like this yesterday who called. You know, basically, the old people ought to be put away. The sickly people ought to be put away. The genetic misfits ought to be eliminated from reproducing. We should consider those who are a drag on society. You know, we're talking chamber here, right? Time to report to the chamber. Your time's up. We've decided you're not really useful anymore. You're lollygagging around all day. Time for the gas. I don't know. I don't know, folks. First-time caller line. You're on the air.
+That's right. That's what I thought. All right. Well, thank you very much for the call. But somehow your solution is pretty distasteful. I mean, yeah, sure. You know, I had somebody like this yesterday who called. You know, basically, the old people ought to be put away. The sickly people ought to be put away. The genetic misfits ought to be eliminated from reproducing. We should consider those who are a drag on society. You know, we're talking chamber here, right? Time to report to the chamber. Your time's up. We've decided you're not really useful anymore. You're lollygagging around all day. Time for the gas. I don't know. I don't know, folks. First-time caller line. You're on the air.
 
 [02:16:10] Caller 21 (Richard):  
 Hello, Art. Hello. This is Richard in Lafayette, Indiana.
@@ -1686,7 +1686,7 @@ Actually, he's not as emaciated as as you might expect, and I think it's from yo
 All right.
 
 [02:36:04] Art Bell:  
-Thank you very much for the call. One can only imagine what kind of diet he he's been subsiding on, subsisting on under the house. Everything I suspect that crawls. But you got to do what you got to do, right? First time caller line, you're on the air.
+Thank you very much for the call. One can only imagine what kind of diet he's been subsiding on, subsisting on under the house. Everything I suspect that crawls. But you got to do what you got to do, right? First time caller line, you're on the air.
 
 [02:36:26] Caller 24 (Chris):  
 Hi. Hello. This is Chris. I'm from Sterling. I'm listening to you on WSDR.
@@ -1893,7 +1893,7 @@ Well, that's exactly right. And so, what you try to do is you hold it, sir. You 
 Well, goodness. I mean, I'm, I'm a rather hawkish dove, a hawkish left winger, but I'm no fan of China. But I, I personally, I'd have withdrawn their most favored nation trading status long ago.
 
 [03:05:15] Art Bell:  
-Well, maybe, maybe, sir, maybe. All right, thank you. Maybe you would have, but there would go your influence. Look, I'm not entirely unsympathetic to this decision by the president, being a difficult one. It is. There's no easy answer here. China is a power. China cannot be ignored. It's a nuclear power. China is soon to be an economic power that would scare the hell out of you if you ever saw it. China does things on a scale that, frankly, for, for most Americans, it's just unimaginable. If you ignore China, you definitely do it at your own peril.
+Well, maybe, maybe, sir, maybe. All right, thank you. Maybe you would have, but there would go your influence. Look, I'm not entirely unsympathetic to this decision by the president, being a difficult one. It is. There's no easy answer here. China is a power. China cannot be ignored. It's a nuclear power. China is soon to be an economic power that would scare the hell out of you if you ever saw it. China does things on a scale that, frankly, for most Americans, it's just unimaginable. If you ignore China, you definitely do it at your own peril.
 
 If you cast off all influence over China, the odds are she's going to react and do things that will very much displease you. On the other hand, if she's going to do things that are going to end up with Iran getting a nuclear missile capable of landing a warhead in the U.S. of A., well, it's a tough call, is what I'm trying to say - a very, very tough call. And while I'm kind of joking about the president's political dilemma domestically, the international one with China is no joke, and I'm not even sure I know what the right answer is. It's going to take a little bit of thought. You don't give up your influence just like that, because that's the only hope you've got. On the other hand, when you have determined that you absolutely can have no influence and what China is doing is directly detrimental to this country's national security, then you do what you have to do.
 
@@ -2155,7 +2155,7 @@ You know, I've never heard you discuss. There's a pill made by DuPont. It's call
 And what does it do?
 
 [03:18:19] Caller 29 (Kurt):  
-What does it do? It's a 50-milligram - it's a 50-milligram pill. Yeah. What it does is it. If you're an alcoholic, I was a heavy drinker, very heavy drinker for, for 12 years.
+What does it do? It's a 50-milligram - it's a 50-milligram pill. Yeah. What it does is it. If you're an alcoholic, I was a heavy drinker, very heavy drinker for 12 years.
 
 [03:18:29] Art Bell:  
 Oh, and it makes you sick.
@@ -2461,7 +2461,7 @@ KFOR is channel four.
 Yeah.
 
 [03:36:32] Caller 32:  
-They they like his time card was handwritten, but the company has been only using punch cards or clock cards for for time cards and on and on and on.
+They they like his time card was handwritten, but the company has been only using punch cards or clock cards for time cards and on and on and on.
 
 [03:36:43] Art Bell:  
 Yeah.

@@ -2828,7 +2828,7 @@ You all say, or more likely, got its use out of you. Yeah.
 Well, it has since been replaced.
 
 [02:59:39] Art Bell:  
-Gee, imagine. You know, you could do the math from from 1963 until when did you replace it?
+Gee, imagine. You know, you could do the math from 1963 until when did you replace it?
 
 [02:59:45] Caller 27:  
 Oh, last fall.
@@ -3278,7 +3278,7 @@ Yes. Oh, yes.
 In what in what direction?
 
 [03:19:34] Caller 35:  
-I believe it's in the in a delayed sense. I don't believe that I've traveled in any direction. Just delayed it. I haven't. I don't know if we can get past that point. We can delay the time, but I maybe at at a point maybe stand still and directional points. we can stop time enough to where we can get from one place to the other. I think minutely.
+I believe it's in the in a delayed sense. I don't believe that I've traveled in any direction. Just delayed it. I haven't. I don't know if we can get past that point. We can delay the time, but I maybe at a point maybe stand still and directional points. we can stop time enough to where we can get from one place to the other. I think minutely.
 
 [03:20:02] Art Bell:  
 Well, how have you done this?
@@ -3296,7 +3296,7 @@ Yeah.
 What if, at the end of it all, God punishes people who use cell phones?
 
 [03:20:47] Caller 35:  
-I'm sincerely sorry, but my my sugar mama provided this for me on my my route. I have no choice.
+I'm sincerely sorry, but my sugar mama provided this for me on my route. I have no choice.
 
 [03:20:56] Art Bell:  
 All right, thank you very much for the call. I mean, like, I want you to all think about this. What if, at the end, there is there is actual demerits for having used a cell phone on Earth constantly? More you use it, the more demerits. West of the Rockies, you're on the air. Hello.

@@ -1514,7 +1514,7 @@ Well, not only two meters. We talked all the way up and all the way back on two 
 Okay.
 
 [01:51:32] Art Bell:  
-At at 31,000 feet in a private craft, it was a lot.
+At 31,000 feet in a private craft, it was a lot.
 
 [01:51:36] Wayne Green:  
 That's a lot of fun.

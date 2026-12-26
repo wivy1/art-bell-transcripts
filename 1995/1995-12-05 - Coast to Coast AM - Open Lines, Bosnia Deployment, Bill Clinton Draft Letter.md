@@ -2301,7 +2301,7 @@ Yeah, I'm sorry.
 I think he just got the wrong station.
 
 [02:19:42] Caller 32 (Judy):  
-Maybe I don't know. I catch you from from San Antonio until three o'clock, and then I go to WKY.
+Maybe I don't know. I catch you from San Antonio until three o'clock, and then I go to WKY.
 
 [02:19:49] Art Bell:  
 I see.

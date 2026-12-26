@@ -86,7 +86,7 @@ It's not. This was a man who was a very, very unique, advanced thinker in terms 
 Yes.
 
 [00:12:41] Whitley Strieber:  
-And and and of course, a lot of people go along with that this without realizing quite what is going on, or quite who is really behind it, and what they ultimately want to do. Because in and of itself, it seems like a good idea. I mean, I have to admit, I try to follow the Ten Commandments, and I see no reason why they shouldn't be up in public places. But when I see who's behind it, I get scared. The and you know we live we're like there's a sword of Damocles hanging over our heads in this in this world. For example, if a great terrorist act were to suddenly destroy the government of the United States, which is something so serious and so of such concern that U.S. Congress has recently been dealing with with institution survival issues and trying to bring out a bring take through a bill that will guide the way to the survival of institutions. Should that happen, so it's a pretty serious threat.
+And and and of course, a lot of people go along with that this without realizing quite what is going on, or quite who is really behind it, and what they ultimately want to do. Because in and of itself, it seems like a good idea. I mean, I have to admit, I try to follow the Ten Commandments, and I see no reason why they shouldn't be up in public places. But when I see who's behind it, I get scared. The and you know we live we're like there's a sword of Damocles hanging over our heads in this in this world. For example, if a great terrorist act were to suddenly destroy the government of the United States, which is something so serious and so of such concern that U.S. Congress has recently been dealing with institution survival issues and trying to bring out a bring take through a bill that will guide the way to the survival of institutions. Should that happen, so it's a pretty serious threat.
 
 [00:13:39] Art Bell:  
 It sure is.
@@ -1396,7 +1396,7 @@ There's some archon interference is always with us.
 Yes. It says here that resistance to, and I thought this was interesting. ET slash archon intrusion was considered by Gnostics to depend on humanity's connection to the wisdom of Goddess Sophia or the Earth. Right.
 
 [02:14:38] John Lash:  
-That's right. That's exactly true. Yeah, they felt that as long as we have a biological, a real physical connection with the Earth, and as long as we are co-evolving with with nature, that the archons have very little chance of intruding on us. You know, it's only when we allow ourselves to become dissociated from from our bodies, that we become very, very vulnerable to intrusion.
+That's right. That's exactly true. Yeah, they felt that as long as we have a biological, a real physical connection with the Earth, and as long as we are co-evolving with nature, that the archons have very little chance of intruding on us. You know, it's only when we allow ourselves to become dissociated from our bodies, that we become very, very vulnerable to intrusion.
 
 [02:15:08] Art Bell:  
 So, if you are about to be abducted, you would be better off saying "Mother Earth, help" than you would making a cross and say "Jesus, make it go away."

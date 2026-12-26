@@ -923,7 +923,7 @@ Well, we will try that.
 All right. Ah, is there anybody you can refer us to, with regard to this object, this comet, that we can follow up on this with? I mean, that's a hell of a thing to say.
 
 [01:00:19] Kathleen A. Keating:  
-It is. There are people at the observatories. I don't have this one particular person wasn't real sure he wanted to go public with this. So for for the time being, I guess I I can't give you a name. I will in the future.
+It is. There are people at the observatories. I don't have this one particular person wasn't real sure he wanted to go public with this. So for the time being, I guess I I can't give you a name. I will in the future.
 
 [01:00:39] Art Bell:  
 There are.
@@ -1993,7 +1993,7 @@ Right.
 And the number six six six. Does it not come out of the Catholic title of the priest? I'm not going to say it right, but maybe you can correct me. [unclear: Victor, Fiadia] or something like that.
 
 [02:02:26] Kathleen A. Keating:  
-It's not. That's the misconception. It's not of God. It is not of the good Catholic Church. You've got people in the Catholic Church now that are really destroying the Church. They are evil, and they are infiltrating with with dissemination of misinformation. It's just terrible. And so I know what you're talking about.
+It's not. That's the misconception. It's not of God. It is not of the good Catholic Church. You've got people in the Catholic Church now that are really destroying the Church. They are evil, and they are infiltrating with dissemination of misinformation. It's just terrible. And so I know what you're talking about.
 
 [02:02:50] Art Bell:  
 When the Antichrist comes, Kathleen, won't almost all follow him?
@@ -3331,7 +3331,7 @@ You have Lucifer's side of the story. You've got you've got Lucifer's side here 
 Okay, I can sort of see where you're going with that, but that sort of goes towards what people will often say when they're trying to dismiss that. When someone says, " Well, wait a minute, we don't know if he really was have our best does have our best interests in heart. How do we know that the person who won, who we know is God, is the one who was truly looking for our best interests in that?
 
 [03:05:52] Kathleen A. Keating:  
-Well, if you don't believe it now, I think you will believe it when in the warning because God's going to make it abundantly clear, and again in the miracle as to who is who and why and why, and so that there will be no doubts. In fact, there will be many, many healings that will occur with the miracle, so that people that have been sick all their lives do do not make a choice for God or the Antichrist because they're encumbered with with an illness. For instance, it's all going to become very apparent.
+Well, if you don't believe it now, I think you will believe it when in the warning because God's going to make it abundantly clear, and again in the miracle as to who is who and why and why, and so that there will be no doubts. In fact, there will be many, many healings that will occur with the miracle, so that people that have been sick all their lives do do not make a choice for God or the Antichrist because they're encumbered with an illness. For instance, it's all going to become very apparent.
 
 [03:06:17] Caller 19:  
 Well, my personally, having been all my life told as a as a Christian of I can't remember which denomination I was taught in when I went to private school when I was younger, taught that you know we were put here to praise God. Maybe it's just my twenty year old defiant side, but if I was created to praise something, I'm not going to go with either of them. I'm not going to go with the Antichrist or Satan, and I'm not going to go with God. The question of is it better to serve in heaven or reign in hell doesn't apply to me because I don't agree with either.
@@ -3382,7 +3382,7 @@ Haven't been to an English mass ever. And
 Well, you're a lot safer than those that
 
 [03:08:52] Caller 20 (Marla):  
-Have. So I I found myself really having a hard time dealing with with aliens. And and when you said okay, they are diabolical." Diabolical. I thought, " Okay, in my heart of hearts, that's what I've always thought." But I thought, " Well, okay, maybe they aren't because I hear these people say that." But it also makes you doubt your religion. It makes you doubt God.
+Have. So I I found myself really having a hard time dealing with aliens. And and when you said okay, they are diabolical." Diabolical. I thought, " Okay, in my heart of hearts, that's what I've always thought." But I thought, " Well, okay, maybe they aren't because I hear these people say that." But it also makes you doubt your religion. It makes you doubt God.
 
 [03:09:17] Kathleen A. Keating:  
 That's the whole idea behind it.

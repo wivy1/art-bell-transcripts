@@ -392,7 +392,7 @@ Well, in a certain way, they burn your eyes, but they don't feel like a pin pric
 No, no, no.
 
 [00:16:18] Sonny Nestor:  
-And this is what happened to my left eye first, and within a matter of seconds, my my left eye, then my right eye, and I was and and it hurt at that time when it when it felt like it pricked my eye.
+And this is what happened to my left eye first, and within a matter of seconds, my left eye, then my right eye, and I was and and it hurt at that time when it when it felt like it pricked my eye.
 
 [00:16:33] Art Bell:  
 Like somebody was putting a pin in your eye.
@@ -590,7 +590,7 @@ In the morning, yeah. And the other one usually shows up about ten o'clock, and 
 Actually, physically poking you in the eyes, kind of like Sonny described, happened to him when he.
 
 [00:29:28] Lawrence Notts:  
-Yeah, that that's a regular occasion for for me.
+Yeah, that that's a regular occasion for me.
 
 [00:29:33] Art Bell:  
 Regular to be poked in the eyes.
@@ -620,7 +620,7 @@ Well, everyone, everyone that talked to around, not everyone, but the majority o
 This is not a yeah. This is not a rude question, but did you ever ask yourself the same question any time during all this?
 
 [00:30:36] Lawrence Notts:  
-Yeah, but when it started to mess with other people, doing things to my daughters and and stuff, and one girl wasn't no relative to us here. Was here one night. She ran her mouth about. I told her this this thing. That's when Taz was still here, before he he'd been cast out. And I said Taz is up and about, and he always pulled the hair above my right ear when he wanted me to know he was around. And I'd went out of state and stuff. And when the sun went down, Taz pulled my hair. I tried three different states and
+Yeah, but when it started to mess with other people, doing things to my daughters and and stuff, and one girl wasn't no relative to us here. Was here one night. She ran her mouth about. I told her this this thing. That's when Taz was still here, before he'd been cast out. And I said Taz is up and about, and he always pulled the hair above my right ear when he wanted me to know he was around. And I'd went out of state and stuff. And when the sun went down, Taz pulled my hair. I tried three different states and
 
 [00:31:16] Art Bell:  
 Pulling your hair.
@@ -941,7 +941,7 @@ What my house plot's on, about eight acres, but I own about seventy-five up on m
 And that's where the graveyard is, and that's where the timber was cut, right?
 
 [00:51:12] Lawrence Notts:  
-Yeah, I I'm pretty sure that they had something to do with it, and and I was out there deer hunting, and something felt like something slapped me. I didn't see nothing there.
+Yeah, I'm pretty sure that they had something to do with it, and and I was out there deer hunting, and something felt like something slapped me. I didn't see nothing there.
 
 [00:51:26] Art Bell:  
 Slapped you?
@@ -1076,7 +1076,7 @@ Yeah, he stays awake with lights, folks. We had some people join at the top of t
 Right.
 
 [00:56:52] Art Bell:  
-And if he allows darkness to occur, they they start in on him. Now, I I'll tell you something, Lawrence. I I was talking to my wife, who knows something about this sort of thing, and she said you're going to have to make peace with these Native Americans, with the spirits. Somehow, she suggested that you do a planting there as a gesture. You know, plant trees. I don't know trees. Something.
+And if he allows darkness to occur, they they start in on him. Now, I'll tell you something, Lawrence. I I was talking to my wife, who knows something about this sort of thing, and she said you're going to have to make peace with these Native Americans, with the spirits. Somehow, she suggested that you do a planting there as a gesture. You know, plant trees. I don't know trees. Something.
 
 [00:57:24] Lawrence Notts:  
 I did that around the graveyard.
@@ -1109,7 +1109,7 @@ Okay then.
 Okay. Good night.
 
 [01:01:28] Art Bell:  
-If you've been with us over the last hour and a half. You've heard a hell of a story of a haunting in West Virginia. You know, you know. Normally, I I'm so interested in this sort of thing that I would have offered to get on an airplane and go experience it. But what's going on there sounds so awful that I wouldn't do that. Despite curiosity, I'm not that curious. And what this man is going through, this hell, this man is going through. I just I don't know what to say. But maybe one of my guests coming up a little late does, and late gracefully because I wanted to get Lawrence's entire story out, and so Dr. Katia Romanoff, we'll call her Dr. Katia, holds a PhD in parapsychology, metaphysics, and world religion. So she, along with Lauri, who would normally be here talking about dreams, and yes, we'll get to that. But since she's got a PhD in parapsychology, why, obviously, she no doubt is going to have something to say about what you just heard over the last hour and a half. Appropriately so. So I think that's the way we'll open up with the ladies in a moment. That's coming up next. Well, all right. We're going to move forward now. That was some one hell of an hour and a half, I would say. I'm talking to a number of people about this man's situation, and I'm going to have somebody call him specifically who may be able to help out Evelyn Paglini, and she's in touch with us, and maybe by now with him as well. But that's I mean that's some story. I don't know that I would stay there. I could that I could have stayed there. On the other hand, I don't know what you do. You build your own house. You have a lot of land there. You inherited the land, and you don't want to leave. Anyway, fortunately, we've got coming up Dr. Katia and Lauri, who ostensibly were here originally to talk about dreams, and we'll get to that because there's some pretty weird stuff going on now in my life that I want to ask about. Actually, that's why I called them, and we set the show up. But they heard at least the last 30 minutes of the last hour and a half.
+If you've been with us over the last hour and a half. You've heard a hell of a story of a haunting in West Virginia. You know, you know. Normally, I'm so interested in this sort of thing that I would have offered to get on an airplane and go experience it. But what's going on there sounds so awful that I wouldn't do that. Despite curiosity, I'm not that curious. And what this man is going through, this hell, this man is going through. I just I don't know what to say. But maybe one of my guests coming up a little late does, and late gracefully because I wanted to get Lawrence's entire story out, and so Dr. Katia Romanoff, we'll call her Dr. Katia, holds a PhD in parapsychology, metaphysics, and world religion. So she, along with Lauri, who would normally be here talking about dreams, and yes, we'll get to that. But since she's got a PhD in parapsychology, why, obviously, she no doubt is going to have something to say about what you just heard over the last hour and a half. Appropriately so. So I think that's the way we'll open up with the ladies in a moment. That's coming up next. Well, all right. We're going to move forward now. That was some one hell of an hour and a half, I would say. I'm talking to a number of people about this man's situation, and I'm going to have somebody call him specifically who may be able to help out Evelyn Paglini, and she's in touch with us, and maybe by now with him as well. But that's I mean that's some story. I don't know that I would stay there. I could that I could have stayed there. On the other hand, I don't know what you do. You build your own house. You have a lot of land there. You inherited the land, and you don't want to leave. Anyway, fortunately, we've got coming up Dr. Katia and Lauri, who ostensibly were here originally to talk about dreams, and we'll get to that because there's some pretty weird stuff going on now in my life that I want to ask about. Actually, that's why I called them, and we set the show up. But they heard at least the last 30 minutes of the last hour and a half.
 
 [01:04:24] Art Bell:  
 And Dr. Katia, welcome to the program.
@@ -1328,7 +1328,7 @@ Right?
 Are these really spirits that are physically dead but fully conscious? I mean, to be slapping and gouging eyes and doing things so specific, raising beds, all the things we see in the movies, throwing stuff around the room, furniture moving. There was a lot you didn't hear. All of that kind of stuff. Does that mean this is really that being, but from the other side, fully conscious as we understand it?
 
 [01:17:07] Katia Romanoff:  
-Well, consciousness. Oh, what a realm that is. We have our unconscious, our subconscious. Consciousness is something that we center around our our minds, our brains, and our skulls. So these are entities with with no brain, but yet they are a form of consciousness that existed at one time.
+Well, consciousness. Oh, what a realm that is. We have our unconscious, our subconscious. Consciousness is something that we center around our our minds, our brains, and our skulls. So these are entities with no brain, but yet they are a form of consciousness that existed at one time.
 
 [01:17:26] Art Bell:  
 Okay, but he was asking this entity questions, and it was answering by slapping him.
@@ -1514,7 +1514,7 @@ You're at a new phase in your life.
 Oh, great.
 
 [01:32:44] Katia Romanoff:  
-As the fortune teller told you, you're entering this new phase, and you the barriers are coming down in your mind. All the doors come open when we sleep in our mind, and you're able to cross over to the other side. you've learned your lessons with with regular, typical dreams. You've accomplished what needed to be accomplished, and now the dream weaver is throwing this at you, saying, "Hey, how about this?" It wants to get your attention, to alert you to the other side again. In your profession, you deal with the paranormal every night.
+As the fortune teller told you, you're entering this new phase, and you the barriers are coming down in your mind. All the doors come open when we sleep in our mind, and you're able to cross over to the other side. you've learned your lessons with regular, typical dreams. You've accomplished what needed to be accomplished, and now the dream weaver is throwing this at you, saying, "Hey, how about this?" It wants to get your attention, to alert you to the other side again. In your profession, you deal with the paranormal every night.
 
 [01:33:19] Art Bell:  
 I'm not happy about this. I'm serious. I'm not happy about this.
@@ -1652,7 +1652,7 @@ Once again, Dr. Katia and Lauri are on the air, and hi there, ladies. All right,
 Right.
 
 [01:42:55] Art Bell:  
-Right. Now, he did thousands and thousands of that series of Peanuts. It was all his adult life, and he died on the eve of his last one. He had announced his retirement, and he died on the eve of his last one. And the gentleman I spoke with last night thought that he regarded his mission as done, or his mission on Earth was done, and so it appropriately occurred to him. Or you know you can imagine a million different things. He brought it on himself mentally. It really was cosmically his time. God took him back at that moment. Think of it the way you will. I don't believe in that many coincidences. Although you know maybe sure it could have been a coincidence, but not very likely one in my opinion. So my my attitude is that you're taken when you're done with what you're supposed to do. That's my attitude on death and dying. That you're kind of taken when you're done with what you're supposed to do, and who knows when that is. as I said to my wife during the break. Until the symbol of the mighty Dodge is bearing down on you, however it is you're going to go, and you might not even have any warning. So I think we have some sort of mission to accomplish in this life, and then when when you're done, you're done.
+Right. Now, he did thousands and thousands of that series of Peanuts. It was all his adult life, and he died on the eve of his last one. He had announced his retirement, and he died on the eve of his last one. And the gentleman I spoke with last night thought that he regarded his mission as done, or his mission on Earth was done, and so it appropriately occurred to him. Or you know you can imagine a million different things. He brought it on himself mentally. It really was cosmically his time. God took him back at that moment. Think of it the way you will. I don't believe in that many coincidences. Although you know maybe sure it could have been a coincidence, but not very likely one in my opinion. So my attitude is that you're taken when you're done with what you're supposed to do. That's my attitude on death and dying. That you're kind of taken when you're done with what you're supposed to do, and who knows when that is. as I said to my wife during the break. Until the symbol of the mighty Dodge is bearing down on you, however it is you're going to go, and you might not even have any warning. So I think we have some sort of mission to accomplish in this life, and then when when you're done, you're done.
 
 [01:44:31] Katia Romanoff:  
 But are you recycled when you're finished?

@@ -6,7 +6,7 @@
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening, good morning. Welcome to Coast to Coast AM, live talk radio throughout the nighttime on the CBC Radio Network. I'm Art Bell. Hi, everybody. It's, it's good to be here. I'm barely here. My dentist did me some damage today. I don't I don't get numb that easily for dental work, and so it took about four shots in the gums. And I don't think it's the dental work that's hurting me. I think it's the shots gums. Oh, man. Anyway, that's out of my life for a couple more weeks, and then I'm back for part two. It's like a rematch or something. Anyway, hello.
 
-We were going to have a guest this evening, but I think I got the date wrong. I called the hotel in in Las Vegas where my guest was supposed to be, and my guest is not even due to check in for a couple of days, so I think my guest is on next week, and it's going to be an interesting appearance. It's on a virtual reality, perhaps even the darker aspect of virtual reality. My guest is going to be next week, I guess, from from Penthouse magazine, and they're doing a really strange thing with virtual reality and computers, and so that'll be next week, next Thursday, I guess, not this Thursday.
+We were going to have a guest this evening, but I think I got the date wrong. I called the hotel in in Las Vegas where my guest was supposed to be, and my guest is not even due to check in for a couple of days, so I think my guest is on next week, and it's going to be an interesting appearance. It's on a virtual reality, perhaps even the darker aspect of virtual reality. My guest is going to be next week, I guess, from Penthouse magazine, and they're doing a really strange thing with virtual reality and computers, and so that'll be next week, next Thursday, I guess, not this Thursday.
 
 Now, tomorrow night we are going to have a guest. Tomorrow night is going to be a fascinating night. If you have been one of those people curious about the new diseases, you're going to not want to miss Lindsey Williams. Lindsey will be here talking about all the bad stuff - stuff you heard about on 48 Hours, 60 Minutes from the CDC, strep A - you know, the bug that eats your face. New diseases that may pop up, like the one that killed so many so quickly in Africa, AIDS, other diseases, new diseases that we don't even know about - that no doubt are coming. So that'll be tomorrow evening at this time, and I guess we'll have our our guest from Penthouse next week. You guys know me-I'm liable to do anything.
 
@@ -37,7 +37,7 @@ Newt Gingrich, the likely new Speaker of the House of Representatives, is upset.
 
 There is a new NBC/Wall Street Journal poll, actually, that asks a number of questions, and I think you'll find it pretty bad news for the prez. Question one was, "Who should take the lead nationally in policy making? President Clinton or Congress?" What do you think the answer to that was? 55% of the people responding said Congress. 30% of the people responding, not 43%, by the way. 30% said President Clinton should take the lead. Now, 56% of the people responding say the reason they elected Republicans to the to the House and Senate is because of their pledge. Get this: to cut taxes and welfare payments. All of this is really, really bad news for the president.
 
-The, by the way, the siege of the tobacco company executives and the tobacco companies by by good old Henry Waxman is now history. The new chairman, Bliley, says he's going to end all this nonsense. Henry Waxman says it's a terrible blow to the health of the American people. He was chairman, I say, was past tense, of the House Subcommittee on Health. Bliley is the new chairman. The tobacco investigations and summoning and grueling will end.
+The, by the way, the siege of the tobacco company executives and the tobacco companies by good old Henry Waxman is now history. The new chairman, Bliley, says he's going to end all this nonsense. Henry Waxman says it's a terrible blow to the health of the American people. He was chairman, I say, was past tense, of the House Subcommittee on Health. Bliley is the new chairman. The tobacco investigations and summoning and grueling will end.
 
 As for the president, he's off to Asia, getting out of the country. Listen to this now. Here's the way NBC put it: quote, "Following the Tuesday election, which according to NBC, brought him such despair, the president was in despair." Now we're all curious what the press is going to do now. Will his agenda change?
 
@@ -1888,10 +1888,10 @@ Yes.
 Huh. Okay, that and there's a report called the Laffey Report. Comes out once a month. He's been on this theme for quite a while. Anyway, the the new bills are all coated with magnetic ink, like the checks are.
 
 [01:55:59] Art Bell:  
-Really? Have you seen the new bills? I I've never been able to talk to anybody who's seen them.
+Really? Have you seen the new bills? I've never been able to talk to anybody who's seen them.
 
 [01:56:03] Caller 32 (Richard):  
-No, he mentions them in his report that he he's seen them. He's gone to the Federal Reserve Bank and got some copies, and they've run them through the reading machines like the they do for bank checks or magnetic readers.
+No, he mentions them in his report that he's seen them. He's gone to the Federal Reserve Bank and got some copies, and they've run them through the reading machines like the they do for bank checks or magnetic readers.
 
 [01:56:22] Art Bell:  
 Yes. Huh.
@@ -1937,7 +1937,7 @@ That's right, right, right. I think what what may see happening is sort of a lik
 It is going to be a very difficult two years.
 
 [01:59:58] Caller 33 (Dennis):  
-It's going to be real tough for for Clinton, and he's he's really going to be so busy trying to.
+It's going to be real tough for Clinton, and he's he's really going to be so busy trying to.
 
 [02:00:04] Art Bell:  
 Well, maybe so, but you know, we have got to ask ourselves: What if we get him? What if one of those committees finds something that will finally cause him to resign ahead of impeachment or something like that? Then then we've got Al Gore,
@@ -2099,7 +2099,7 @@ So.
 Yeah, there's going to be some.
 
 [02:08:33] Caller 36 (Pat):  
-Everybody's got to keep an eye out for for this guy because it'll he he will probably do the same thing that Byrd has done.
+Everybody's got to keep an eye out for this guy because it'll he he will probably do the same thing that Byrd has done.
 
 [02:08:40] Art Bell:  
 Probably. Ah, good point, man. All right, thank you very much for the call. Good point. Of course, you've got to watch, but still, there's a very great deal of hope because remember, the Democrats have had the power now in the House for about 40 years. Forty years, so there's bound to be a good change. Yes, of course. Given enough time, the Republicans would eventually fall into the exact same trap that the Democrats have been in. But finally, we've made our move, and there is a change-a big change in the wind. So have hope. On the toll-free line, you're on the air. Good morning.
@@ -2327,7 +2327,7 @@ look, if we get a Republican president, then you're darn right, we may head in t
 Well, see, that's what the reason I disagree with that is because I don't believe that's the mandate. At least that's not the mandate that I sent with the people I elected to go to Washington to represent me.
 
 [02:21:59] Art Bell:  
-Well, I know that there are going to be a number of people—thank you—who are worried about that. Who are worried about abortion, prayer in school, things that would be considered to be at the center of the far right's agenda. And I think that it would be a mistake if the push is too hard to the far right. That then the Republicans would be. In danger of making the same exact mistake that occurred to the Democrats. See, they were pulled to the left. President Clinton was pulled to the left, or voluntarily walked, and that was just rejected by the voters, by by the American people. Rejected, I might add, soundly. So, if the Republicans would do that, they would be simply making the same mistake the Democrats just made. On the wild card line, you're on the air. Hi.
+Well, I know that there are going to be a number of people—thank you—who are worried about that. Who are worried about abortion, prayer in school, things that would be considered to be at the center of the far right's agenda. And I think that it would be a mistake if the push is too hard to the far right. That then the Republicans would be. In danger of making the same exact mistake that occurred to the Democrats. See, they were pulled to the left. President Clinton was pulled to the left, or voluntarily walked, and that was just rejected by the voters, by the American people. Rejected, I might add, soundly. So, if the Republicans would do that, they would be simply making the same mistake the Democrats just made. On the wild card line, you're on the air. Hi.
 
 [02:22:57] Caller 41 (Wade):  
 Hello, Art. This is Wade in Anchorage, Alaska.
@@ -3490,7 +3490,7 @@ Yeah.
 “The Chase,” the chase theme, the chase music?
 
 [03:03:43] Art Bell:  
-Well, the music I play every, every night at, at eleven o'clock when I come on the air.
+Well, the music I play every, every night at eleven o'clock when I come on the air.
 
 [03:03:47] Caller 56 (Michael):  
 Okay. I guess that's it, then.

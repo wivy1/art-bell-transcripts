@@ -4081,7 +4081,7 @@ Yeah, that that's the missing element for LEDs because you have the reds and the
 That's right.
 
 [03:08:25] Caller 43:  
-But the, the whites are missing.
+But the whites are missing.
 
 [03:08:26] Art Bell:  
 That's right. Well, now we have white.

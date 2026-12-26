@@ -1445,7 +1445,7 @@ Art, am I on?
 You are on the air.
 
 [02:21:48] Caller 11:  
-Okay. I would like to ask your permission for something. I you did ask me what I want to talk about, and I did want to talk about your your guest, and I still would like to, but with your permission and because I didn't mention this before,
+Okay. I would like to ask your permission for something. I you did ask me what I want to talk about, and I did want to talk about your guest, and I still would like to, but with your permission and because I didn't mention this before,
 
 [02:22:02] Art Bell:  
 well, the guest of course is already gone.

@@ -752,7 +752,7 @@ But
 Even if the answer, even if the answer to that is no, which it apparently is, then there's still a moral question based on all kinds of sudden realities that. Oh
 
 [01:07:37] Vernon A. Howard:  
-Yes, oh yes. I mean, let's just assume for for the sake of argument here that we're not talking about immortality, but the conditions which Dr. Klatz referred to earlier of protracted life up to about 100, 120, 150 years.
+Yes, oh yes. I mean, let's just assume for the sake of argument here that we're not talking about immortality, but the conditions which Dr. Klatz referred to earlier of protracted life up to about 100, 120, 150 years.
 
 [01:07:54] Art Bell:  
 All right.
@@ -2021,7 +2021,7 @@ It's a wonderful picture.
 It's so wonderful that it's unrealistic.
 
 [02:54:24] Ronald Klatz:  
-Well, unfortunately, I acknowledge that, but I don't think we'll have a problem filling filling these positions. There's there are enough people who are get off on the adventure and the adrenaline rush that you know that that will always be a pull for for for many people.
+Well, unfortunately, I acknowledge that, but I don't think we'll have a problem filling filling these positions. There's there are enough people who are get off on the adventure and the adrenaline rush that you know that that will always be a pull for many people.
 
 [02:54:48] Art Bell:  
 More more skydiving and bungee jumping and such.
@@ -2305,7 +2305,7 @@ No, I'm not.
 With the philosophy and everything.
 
 [03:14:10] Vernon A. Howard:  
-Right. Well. Well. Thank you for giving me the opportunity for for making that difference clear.
+Right. Well. Well. Thank you for giving me the opportunity for making that difference clear.
 
 [03:14:16] Caller 8:  
 Well, I had no idea there were two of you.

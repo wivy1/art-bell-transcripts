@@ -401,7 +401,7 @@ Well, and the other reason is that it people are not going to believe this. Many
 What about warnings? You hear me issue warnings. I better issue one right now. If you're disturbed by this kind of information, have children in the room. Turn off the radio, folks. Now, what is your warning, Ed, to your audience? When you, because we've talked about this, let me tell
 
 [00:45:26] Ed Dames:  
-You what my warning. I think Father Malachi Martin was right. If you are not dealing with a balanced person, and you put this technology into the hands of someone like that, it's going to take him possibly over the edge. But most people are balanced, and most people are going to take this and use it for for discovery, self-discovery, exploration, and bettering the world.
+You what my warning. I think Father Malachi Martin was right. If you are not dealing with a balanced person, and you put this technology into the hands of someone like that, it's going to take him possibly over the edge. But most people are balanced, and most people are going to take this and use it for discovery, self-discovery, exploration, and bettering the world.
 
 [00:45:47] Art Bell:  
 What about the people who might take it and use it for evil?
@@ -496,7 +496,7 @@ Right.
 Well, I am not saying that Shramek's photograph was a fraud at all, and as a matter of fact, there's quite a bit of evidence that it is what it was. Now, whether it was a star, which astronomers say, or not, I I don't know. I have no way of knowing.
 
 [00:53:08] Ed Dames:  
-Well, it is a piece of cake for for a Psi Tech team. It's just a piece of cake for Psi Tech to to or any of the people that are trained in the home study course, for goodness sake, to to put a circle around a target like that, and and they'll be taught how to properly target and cue in in the home study course, and to stay in technical remote viewing structure. That is to go right by the rules, right by the book, and they'll be able to discern exactly what the nature of that target is. What Courtney did was to take. It's essentially he. It's still a tantism. It would be like discovering an airliner, and using it as a snowblower or a ground taxi, never knowing what he could do or knowing how to fly it.
+Well, it is a piece of cake for a Psi Tech team. It's just a piece of cake for Psi Tech to to or any of the people that are trained in the home study course, for goodness sake, to to put a circle around a target like that, and and they'll be taught how to properly target and cue in in the home study course, and to stay in technical remote viewing structure. That is to go right by the rules, right by the book, and they'll be able to discern exactly what the nature of that target is. What Courtney did was to take. It's essentially he. It's still a tantism. It would be like discovering an airliner, and using it as a snowblower or a ground taxi, never knowing what he could do or knowing how to fly it.
 
 [00:53:55] Art Bell:  
 So, with respect to the remote viewing part of it, Courtney made his error in your view because he abandoned all of the the protocols that you taught. Plain and simple.
@@ -553,7 +553,7 @@ Well, I think that the the damage. I I don't know what good it would do to expos
 Well, the the reason is because they hurt remote viewing. I mean, that that's enough of a reason. I
 
 [00:58:05] Ed Dames:  
-I think though that it would be sort of a vindictive. I I mean, I'm not a vindictive person. The damage has already been done. We'll do it for for interest purposes, but I I know I don't want it to be perceived as a vendetta or or any degree of vindictiveness. It's just another challenge.
+I think though that it would be sort of a vindictive. I I mean, I'm not a vindictive person. The damage has already been done. We'll do it for interest purposes, but I I know I don't want it to be perceived as a vendetta or or any degree of vindictiveness. It's just another challenge.
 
 [00:58:20] Art Bell:  
 I understand, but let's look at it this way: whoever did it, as you pointed out, got away with it and is still to this moment getting away with it. They're liable to do it again, Ed. Some other photograph, some other place, some other person, maybe. But they'll do it again.
@@ -610,7 +610,7 @@ I'll have more to say about that in a moment.
 Now, when obviously, if if food becomes short, the supplies to the rest of the world will be the first to suffer.
 
 [01:04:45] Ed Dames:  
-The lesser developed countries will will starve first, yes. But but I think this sets the stage for for Hale-Bopp.
+The lesser developed countries will will starve first, yes. But but I think this sets the stage for Hale-Bopp.
 
 [01:04:54] Art Bell:  
 Okay.
@@ -622,7 +622,7 @@ So these things are happening down here now, and there's actually a coup de grâ
 Sure.
 
 [01:05:32] Ed Dames:  
-And that's what we usually get, and that's what my my professionals are trained to do, and that's what my students are trained to do too. That's the kind of thing that our our home study course allows you to be capable of doing, gives you the skill to do that. In the case of Hale-Bopp, so it was supposed to be just another training target, but both the professionals and the and the students were describing something that was not quite natural associated with the comet, and when we put when we place that under scrutiny using our our our most skilled viewers, and I took me remember I took the best and the brightest from the military team with me, and I trained people far far better than what the military viewers were would ever were ever capable of doing. So we know what we're doing in this. We there are something awry with Hale-Bopp, and to wit the following: there is not a companion to Hale-Bopp, but there was, and and and may possibly be still something affixed to it, and that something is a cylindrical area of the comet, a cylindrical area that is hollow, and we do not know the scale on this. By the way, Art, we know that it's big, but we don't know how big of this cylindrical region. And in that cylindrical region, that is is a is a space, and in that space is our particles.
+And that's what we usually get, and that's what my professionals are trained to do, and that's what my students are trained to do too. That's the kind of thing that our our home study course allows you to be capable of doing, gives you the skill to do that. In the case of Hale-Bopp, so it was supposed to be just another training target, but both the professionals and the and the students were describing something that was not quite natural associated with the comet, and when we put when we place that under scrutiny using our our our most skilled viewers, and I took me remember I took the best and the brightest from the military team with me, and I trained people far far better than what the military viewers were would ever were ever capable of doing. So we know what we're doing in this. We there are something awry with Hale-Bopp, and to wit the following: there is not a companion to Hale-Bopp, but there was, and and and may possibly be still something affixed to it, and that something is a cylindrical area of the comet, a cylindrical area that is hollow, and we do not know the scale on this. By the way, Art, we know that it's big, but we don't know how big of this cylindrical region. And in that cylindrical region, that is is a is a space, and in that space is our particles.
 
 [01:07:01] Art Bell:  
 Particles.
@@ -748,7 +748,7 @@ Yes, there will be some people survive. So what I, especially in developed count
 What are we talking about?
 
 [01:15:39] Ed Dames:  
-Greenhouses? We're talking about a greenhouse that's protected using filters to filter out probably one micron or better particulate matter like spores or whatever the heck this is that's going to be in the air, so that plants can grow and produce food isolated from the environment. That's not a difficult technology, but we're going to need to start to do that now at at at household level and at village level, so to speak.
+Greenhouses? We're talking about a greenhouse that's protected using filters to filter out probably one micron or better particulate matter like spores or whatever the heck this is that's going to be in the air, so that plants can grow and produce food isolated from the environment. That's not a difficult technology, but we're going to need to start to do that now at household level and at village level, so to speak.
 
 [01:16:09] Art Bell:  
 An engineered
@@ -847,7 +847,7 @@ I think so, particularly the the Catholic Church.
 You really just are going to set a lot of people off here, Ed. What do you? I guess we ought to talk a little bit about what the individual should do to prepare, and I mean really at the individual level, Ed, a lot of us can't go out and and create our own personal greenhouse. We can't move underground easily.
 
 [01:20:24] Ed Dames:  
-I think, Art, my my best guess at this juncture is, especially beginning about a year from now, is to start planning on how to stockpile food, because I think this thing is going to run its course, possibly two or three years. But stockpiling food is not good enough. We're going to have to look at technologies to to isolate food crops. And I think there are corporations that you know that should start getting involved here, or even individuals. If we grow, if we plastic plastic aquarium. Aquaria type of habitats that are sealed to grow crops. That kind of thing will work, but you know, really, it's not going to happen because this is just so bizarre and it is so off the wall. It's going to be hard to be believable until Africa gets hit and acts as a warning, and then technology will scramble to start putting things in place.
+I think, Art, my best guess at this juncture is, especially beginning about a year from now, is to start planning on how to stockpile food, because I think this thing is going to run its course, possibly two or three years. But stockpiling food is not good enough. We're going to have to look at technologies to to isolate food crops. And I think there are corporations that you know that should start getting involved here, or even individuals. If we grow, if we plastic plastic aquarium. Aquaria type of habitats that are sealed to grow crops. That kind of thing will work, but you know, really, it's not going to happen because this is just so bizarre and it is so off the wall. It's going to be hard to be believable until Africa gets hit and acts as a warning, and then technology will scramble to start putting things in place.
 
 [01:21:23] Art Bell:  
 All right, Ed, hold it right there. Major Ed Dames is my guest. This is the CBC network.
@@ -1264,7 +1264,7 @@ All right. He said, "Okay, I'll go and listen." And he tried to trick him becaus
 Right.
 
 [01:57:40] Caller 3:  
-And this medium said that I'll talk to your wife, and she can talk through me to you, and he went ahead and did that, and he went back four times, and they and there was no way that he didn't get the right answers. So he began to believe it. So then he started talking to his wife, asking what it was like after death, and she said, "I live in an unrestricted, time is no problem. I can be in two places almost instantly." She, her image, and everything like that. She could walk through tables or walls or anything she wanted because I got to thinking about that, and I figured that if you believe in mental telepathy, the medium and the dead. There has to be some medium there. There has to be some transmission. And and my my concept was that when we die, our soul dies because that's part of our mind, but our spirit is transmitted.
+And this medium said that I'll talk to your wife, and she can talk through me to you, and he went ahead and did that, and he went back four times, and they and there was no way that he didn't get the right answers. So he began to believe it. So then he started talking to his wife, asking what it was like after death, and she said, "I live in an unrestricted, time is no problem. I can be in two places almost instantly." She, her image, and everything like that. She could walk through tables or walls or anything she wanted because I got to thinking about that, and I figured that if you believe in mental telepathy, the medium and the dead. There has to be some medium there. There has to be some transmission. And and my concept was that when we die, our soul dies because that's part of our mind, but our spirit is transmitted.
 
 [01:58:49] Art Bell:  
 All right. Well, I'm not sure that I...
@@ -1408,7 +1408,7 @@ I think it's a precognitive remote viewing, but it's more like a premonition. Re
 I've had those like for 25 years, and I thought when Halley's Comet was coming that maybe that was it. I don't know if this was going to be it or not. This is the one. But a significant event. Do you think that the the death of human beings or or the or whatever the the eradication of the disease is going to be random or selective? Do we have a better chance of surviving if we emanate the right vibrations?
 
 [02:10:19] Ed Dames:  
-I think that if we're connected enough, if we're if we're connected spiritually, we'll be able to know what where sanctuary is, whether it's something we have to do or someplace we have to go. In my case and my family's case, and for for my family, it's a place where we have to go. And for other people, it's a different it's a different place.
+I think that if we're connected enough, if we're if we're connected spiritually, we'll be able to know what where sanctuary is, whether it's something we have to do or someplace we have to go. In my case and my family's case, and for my family, it's a place where we have to go. And for other people, it's a different it's a different place.
 
 [02:10:40] Art Bell:  
 Is there individual a predestination or predetermination, or can we individually make choices that will affect our own personal futures, irrespective of what's coming? The big one here.
@@ -1546,7 +1546,7 @@ We still there's a lot of there's a lot of folks out there. You'll see a lot mor
 Yes. Yes.
 
 [02:17:01] Ed Dames:  
-It deals with with with technologies that are used by extraterrestrials that are that are moving in and out of the atmosphere. We cannot, as a team, reverse engineer or describe the technology that motivates those vehicles, the ones that are manned, and I use that term loosely. We can't discern the technology; it's too advanced. But there is one thing we have been able-we think we can reconstruct-and the reasons why I'll get into in a moment. There is sort of a-if you're familiar with radar corner reflectors, when a radar, the specific bandwidth and frequency shines out, illuminates forward.
+It deals with technologies that are used by extraterrestrials that are that are moving in and out of the atmosphere. We cannot, as a team, reverse engineer or describe the technology that motivates those vehicles, the ones that are manned, and I use that term loosely. We can't discern the technology; it's too advanced. But there is one thing we have been able-we think we can reconstruct-and the reasons why I'll get into in a moment. There is sort of a-if you're familiar with radar corner reflectors, when a radar, the specific bandwidth and frequency shines out, illuminates forward.
 
 [02:17:42] Art Bell:  
 That's right.
@@ -1618,7 +1618,7 @@ I wanted to know. I was listening to a talk show one time. A caller called in an
 All right. In other words, pre-program your dreams.
 
 [02:20:46] Ed Dames:  
-I I I don't know specifically what the question is, but I think I can give you something that's interesting and that works very well. If you discipline your mind just before you go to sleep, if you push all the, I think I mentioned this before, Art. If you push all the other thoughts out of your mind and you and you frame a question, many of your your listeners know this already. If you frame it just like you would frame a picture,
+I I I don't know specifically what the question is, but I think I can give you something that's interesting and that works very well. If you discipline your mind just before you go to sleep, if you push all the, I think I mentioned this before, Art. If you push all the other thoughts out of your mind and you and you frame a question, many of your listeners know this already. If you frame it just like you would frame a picture,
 
 [02:21:11] Art Bell:  
 Sure.
@@ -1654,7 +1654,7 @@ I'm still awake. I have a couple of administrative notes. One with regard to the
 Yes.
 
 [02:23:07] Ed Dames:  
-What Schnabel fails to mention is his affiliation with the CIA. He worked in engineering at the DDO. the Deputy Director for Operations, for two years, and he he attempted to not only debunk remote viewing, but he's part of the damage control effort that the CIA has as a result of this coming public this 15% accuracy rate, that kind of thing. So I wanted your your listeners to know that although the book is still the history is well written, it's part of a damage control effort. And when Jim took the course with Psi Tech, he did very well as a trainee, and he was very angry that it worked, and because he set out to debunk it, and it was very difficult for him to do that. In fact, he couldn't, and he became quite a good remote viewer, but nevertheless left angry.
+What Schnabel fails to mention is his affiliation with the CIA. He worked in engineering at the DDO. the Deputy Director for Operations, for two years, and he he attempted to not only debunk remote viewing, but he's part of the damage control effort that the CIA has as a result of this coming public this 15% accuracy rate, that kind of thing. So I wanted your listeners to know that although the book is still the history is well written, it's part of a damage control effort. And when Jim took the course with Psi Tech, he did very well as a trainee, and he was very angry that it worked, and because he set out to debunk it, and it was very difficult for him to do that. In fact, he couldn't, and he became quite a good remote viewer, but nevertheless left angry.
 
 [02:24:02] Art Bell:  
 How many of your students come to you as skeptics?
@@ -1996,7 +1996,7 @@ Angels are real, and they can edit information. They can they can shunt you off 
 Could it be very effective at times and other times not effective at all?
 
 [02:39:31] Ed Dames:  
-There was something at work there, but we weren't able to discern what it was. If we use technical remote viewing to remote view the mechanics and/or the dynamics involved in that in radionics, we we could model it, and if you can model it, you could calibrate it, but we haven't had the time to do that. That would be an interesting thing for people to do in advanced training after they they study the modules that my my company is putting out.
+There was something at work there, but we weren't able to discern what it was. If we use technical remote viewing to remote view the mechanics and/or the dynamics involved in that in radionics, we we could model it, and if you can model it, you could calibrate it, but we haven't had the time to do that. That would be an interesting thing for people to do in advanced training after they they study the modules that my company is putting out.
 
 [02:39:56] Caller 15:  
 Well, and you said that after the pathogen takes its course, you expect ETs to play some type of role. Would they? Would that be more open? And what type of role would that be?
@@ -2158,7 +2158,7 @@ There any way I can get the number to Mr. Dames?
 There certainly is. I guess it's time we gave it out again. There's an 800 number now, right, Ed?
 
 [02:47:33] Ed Dames:  
-That's for for description and for people who want to order the home study course.
+That's for description and for people who want to order the home study course.
 
 [02:47:38] Art Bell:  
 All right. What is it?
@@ -2203,7 +2203,7 @@ Okay. What? It's
 A pathogenic disease that is not treatable.
 
 [02:49:30] Art Bell:  
-I'm sorry I'm not a physician I I'm not familiar with it.
+I'm sorry I'm not a physician I'm not familiar with it.
 
 [02:49:37] Caller 19 (Jolene):  
 Well, I am.

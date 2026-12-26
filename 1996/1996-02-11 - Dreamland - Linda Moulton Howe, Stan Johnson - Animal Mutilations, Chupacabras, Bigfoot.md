@@ -1750,7 +1750,7 @@ See, that's why I'm persisting in this because too many people have seen what ap
 Right. Their their necks they're kind of short they're shorter necks real short necks and something he didn't mention their arms are longer like almost down to the knees and very big on top.
 
 [01:24:20] Art Bell:  
-No, it's true. I listen. I have for for what it's worth, I have a photograph of exactly what you just talked about.
+No, it's true. I listen. I have for what it's worth, I have a photograph of exactly what you just talked about.
 
 [01:24:28] Caller 17:  
 Right.

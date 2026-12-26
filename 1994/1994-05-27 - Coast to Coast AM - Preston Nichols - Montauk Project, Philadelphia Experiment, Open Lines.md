@@ -1415,7 +1415,7 @@ It confounds me how how I was so blind until I moved out of Suffolk County until
 You're sitting right in the midst of this emanation.
 
 [01:09:27] Caller 8:  
-Exactly. It just sounds so fantastic, and Art, I can tell by by your voice, by you know the entire conversation you've been having. It just sounds so fantastic. But it makes sense. I don't know.
+Exactly. It just sounds so fantastic, and Art, I can tell by your voice, by you know the entire conversation you've been having. It just sounds so fantastic. But it makes sense. I don't know.
 
 [01:09:40] Art Bell:  
 Well, all right. Thank you.
@@ -2555,7 +2555,7 @@ And if you study and read any books on plate tectonics, you will notice that the
 Oh, I see. So by the various directions that they turn in the strata, you can say, well, this many thousands of years ago, the pole shifted.
 
 [02:05:18] Caller 28 (Marie):  
-Yes, it's happened before. They they're not quite sure what happens, but it has happened, and that may be where you get a lot of movement of the plates. So that could be that too.
+Yes, it's happened before. They're not quite sure what happens, but it has happened, and that may be where you get a lot of movement of the plates. So that could be that too.
 
 But I just kind of had a question that you know how you've been down on Clinton so much, and I have too. Have you ever noticed that the banging on the table starting quite a bit?
 
@@ -2767,7 +2767,7 @@ But anyway, you mentioned that you know, economic wise, we needed to go ahead an
 Economically and politically, in other words, I'm saying that China's eventual ascension economically will occur with or without the United States. The best we could do is probably affect the timeline a little bit, but not the final result.
 
 [02:18:26] Caller 31:  
-Okay, so let's let's talk about sort of a hypothetical thing here with with some country. I don't know what kind of human violations or what kind of conditions the people who make these goods that we're going to enjoy here in this country. I don't know what they're if they're going through any kinds of torture or not to produce items that we're going to enjoy, but let's talk about Nazi Germany. Is there a limit on what kind of human suffering we will allow a trading partner to inflict upon its people before we can say, " Hey, maybe I can do without this nice little item for 10% cheaper than I have to pay if it came from someplace else"?
+Okay, so let's let's talk about sort of a hypothetical thing here with some country. I don't know what kind of human violations or what kind of conditions the people who make these goods that we're going to enjoy here in this country. I don't know what they're if they're going through any kinds of torture or not to produce items that we're going to enjoy, but let's talk about Nazi Germany. Is there a limit on what kind of human suffering we will allow a trading partner to inflict upon its people before we can say, " Hey, maybe I can do without this nice little item for 10% cheaper than I have to pay if it came from someplace else"?
 
 Is there a limit? Is there some? Is there any point that the people of the United States care about humanity and suffering?
 

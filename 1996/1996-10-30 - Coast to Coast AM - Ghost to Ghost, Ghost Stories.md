@@ -1473,7 +1473,7 @@ They said, okay, well, so they went downstairs to look.
 They.
 
 [01:14:44] Caller 16 (Terry):  
-My my grandmother and my grandfather went downstairs to look. Excuse me. And in the dirt and the cellar were hoof prints.
+My grandmother and my grandfather went downstairs to look. Excuse me. And in the dirt and the cellar were hoof prints.
 
 [01:14:56] Art Bell:  
 Really?

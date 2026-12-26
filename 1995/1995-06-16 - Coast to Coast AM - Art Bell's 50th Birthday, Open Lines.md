@@ -1060,7 +1060,7 @@ And what do you have? Happy birthday in twenty one twenty minutes.
 Yes, something like that.
 
 [01:13:59] Caller 14 (Bob):  
-Okay. two items to discuss with you. First of all, I I'm confused about this freedom of speech business. Is it liberals only who have freedom of speech?
+Okay. two items to discuss with you. First of all, I'm confused about this freedom of speech business. Is it liberals only who have freedom of speech?
 
 [01:14:12] Art Bell:  
 Well, one would think so. when one examines the way most conservative statements are met by the left, yes. Uh huh.
@@ -1078,7 +1078,7 @@ The reason I bring this up is I just heard a report on television that Michael J
 Really?
 
 [01:14:36] Caller 14 (Bob):  
-Yes, he he's going to apologize because Steven Spielberg has distanced himself from Michael Jackson, and Army Archerd has said he's not his friend anymore because of the lyrics.
+Yes, he's going to apologize because Steven Spielberg has distanced himself from Michael Jackson, and Army Archerd has said he's not his friend anymore because of the lyrics.
 
 [01:14:48] Art Bell:  
 Wow!

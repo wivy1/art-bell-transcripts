@@ -323,7 +323,7 @@ All right, I had let me tell you, I had Alan Hale on about a week ago, I think, 
 Oh yes, and but I mean, get it all in perspective. I mean, our great great grandparents didn't ever understand, you know, expect anything like microwaves or televisions or the internet either, you know. So that's true. So it's all about perspective, really. But I mean, you look at this time that we're living in right now, and it is clear, you know, things have got to change, change, you know, in a constructive way. And if we have to go through a purification or a destructive part of this in order for us to be better, I mean, I'm willing to do that. I think most people are.
 
 [00:33:35] Lori Toye:  
-But the the prophecies, they are they are frightening. There's there's no two ways about it. And and yet on the other hand, they they hold at the end of them a promise of renewal, renewal for humanity.
+But the prophecies, they are they are frightening. There's there's no two ways about it. And and yet on the other hand, they they hold at the end of them a promise of renewal, renewal for humanity.
 
 [00:33:52] Art Bell:  
 But, you know, the realistic, pragmatic person says renewal, and the phoenix from the ashes, and all the rest of that. But the reality of what's going to occur is going to mean that before that change happens, millions and millions of people are going to die, and a lot of people have a really, or maybe even billions, and a lot of people have a hard time getting past that reality.
@@ -416,7 +416,7 @@ I was a single mom.
 Some kind of decision to make. How old were your children?
 
 [00:43:13] Lori Toye:  
-Let's see, my my youngest was in first grade, and my oldest at that time was in fifth.
+Let's see, my youngest was in first grade, and my oldest at that time was in fifth.
 
 [00:43:19] Art Bell:  
 Holy moly, that's some kind of decision to make, Lori.
@@ -458,7 +458,7 @@ I believe we are too. I, the masters, continue to say that our choices will make
 All right, I think without putting honey over it, I'd like to hear what's coming and your best guess about when.
 
 [00:45:43] Lori Toye:  
-Okay, after in the series of the prophecies I explained earlier about the the meteor asteroid and and the melting of polar caps.
+Okay, after in the series of the prophecies I explained earlier about the meteor asteroid and and the melting of polar caps.
 
 [00:45:55] Art Bell:  
 For those who didn't hear it, an asteroid is going to hit southern Nevada.
@@ -470,7 +470,7 @@ That is the prophecy.
 In the Nevada desert.
 
 [00:46:03] Art Bell:  
-That will be the the beginning of the earth changes.
+That will be the beginning of the earth changes.
 
 [00:46:06] Lori Toye:  
 Yes, and which sets off a series of events: the activation of the Ring of Fire, explosion, volcanic explosions throughout the world, and and through that, subsequently, there's a lot of ash in the air, and also from the meteor strike, which then down they say a two, as long as six-year period of rain. You can imagine that.
@@ -479,7 +479,7 @@ Yes, and which sets off a series of events: the activation of the Ring of Fire, 
 An effective nuclear winter.
 
 [00:46:35] Lori Toye:  
-In effect, in effect, and you can imagine, you know, what that's going to do with with such little sun hitting the planet. Tremendous crop failures. I don't even know how you could grow crops with that type of rain. I would imagine that it will be overall catastrophic, just with two to six years of rain.
+In effect, in effect, and you can imagine, you know, what that's going to do with such little sun hitting the planet. Tremendous crop failures. I don't even know how you could grow crops with that type of rain. I would imagine that it will be overall catastrophic, just with two to six years of rain.
 
 [00:47:01] Art Bell:  
 Let me tell you, Lori. Do you do you have you are you familiar with the term remote viewing?
@@ -491,7 +491,7 @@ I have heard that before. Yes.
 Ed Dames, Major Ed Dames, who was in the military's remote viewing program and who now runs a civilian company, has been on my program doing his version of prophecy, collected in a very different manner, but I must say, with precisely the same predictions. He looks out at about the year 2000, 1998 to 2000, and there comes a point past which he cannot see, and he's saying there is going to be a great spiritual event. He says spiritual, and he doesn't know the nature of the event, but he can't see past it. I wonder if that is when it's going to happen.
 
 [00:47:58] Lori Toye:  
-I don't. I don't know either. Like I said before, I had always thought that that we would start seeing these changes around the year 1992. But according to the teachings, they say we are in the times of changes now, and just depending on you know how quickly these changes happen, we could we could be into changes for up to 600 years. The earth could be going through tremendous change, generations and generations of people born onto this earth, the the remaining population of this earth, all know is is earth changes and and but I I also I also do know from these prophecies that there is also prophecy to be a global spiritual awakening alongside those changes.
+I don't. I don't know either. Like I said before, I had always thought that that we would start seeing these changes around the year 1992. But according to the teachings, they say we are in the times of changes now, and just depending on you know how quickly these changes happen, we could we could be into changes for up to 600 years. The earth could be going through tremendous change, generations and generations of people born onto this earth, the remaining population of this earth, all know is is earth changes and and but I I also I also do know from these prophecies that there is also prophecy to be a global spiritual awakening alongside those changes.
 
 [00:48:48] Art Bell:  
 Do you have any sense of what percentage of the population will be left after the changes?
@@ -536,7 +536,7 @@ Lori, where will be will there be a safe place?
 Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live during the times of changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times of changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be be part of the spiritual awakening that is prophesied during the golden age. So their purpose is is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
 
 [00:52:34] Art Bell:  
-Okay. I I begin to have a hard time grasping why the the people in those areas. Why should those areas be safe? Why are those people of any higher spiritual apparent value?
+Okay. I I begin to have a hard time grasping why the people in those areas. Why should those areas be safe? Why are those people of any higher spiritual apparent value?
 
 [00:52:50] Lori Toye:  
 They're not. They're not. It has to do with as the masters have explained with electromagnetics. You're familiar with the with the chakra system on the on the human body.
@@ -743,7 +743,7 @@ Oh yeah, and also the El Ninos, you know, in California, that that affects what'
 In the Antarctic, the Larsen ice shelf, according to mainstream scientists, is about to break off, float away and melt.
 
 [01:07:11] Lori Toye:  
-Ocean floating glaciers-that's what they said in the prophecies, and that we would we would subsequently see the melting of the of the the polar ice caps. They in the prophecies also they talked about extreme temperatures that we would see. You know, long autumns. You know, summers lasting. You know, almost up to December, and then winters. You know, into April and June. These things are happening.
+Ocean floating glaciers-that's what they said in the prophecies, and that we would we would subsequently see the melting of the of the polar ice caps. They in the prophecies also they talked about extreme temperatures that we would see. You know, long autumns. You know, summers lasting. You know, almost up to December, and then winters. You know, into April and June. These things are happening.
 
 [01:07:40] Art Bell:  
 They are. They're hurricane season by the year now. Every year is getting worse and longer.
@@ -947,7 +947,7 @@ No, we haven't. No, we haven't.
 I have a lot of listeners in Canada. What will happen there? Briefly.
 
 [01:23:28] Lori Toye:  
-Well, we're going to see the melting of the the polar ice cap, which is going to cause significant changes, primarily the widening of the St. Lawrence River. You'll also see a lot of the northern lands of Canada are broken up into islands. In in the Freedom Star map, they can see that with pretty great detail of what is going to happen during the times of changes. There are also five protected areas in Canada.
+Well, we're going to see the melting of the polar ice cap, which is going to cause significant changes, primarily the widening of the St. Lawrence River. You'll also see a lot of the northern lands of Canada are broken up into islands. In in the Freedom Star map, they can see that with pretty great detail of what is going to happen during the times of changes. There are also five protected areas in Canada.
 
 [01:23:58] Art Bell:  
 Well, all right. So if somebody wants to know, call and ask. Listen, I've got a question. One more question. Then I want to ask you about how to get the map. And the question comes from Hawaii. You're being heard in all of the Hawaiian islands. They want to know what's going to occur in Hawaii. Give it to them straight.
@@ -1106,13 +1106,13 @@ Yeah, exactly. I'm curious too.
 About 18 miles from Ketchikan, Alaska.
 
 [01:28:28] Lori Toye:  
-Oh, okay. Okay, yeah. You know, some of that coastline is going to be depleted during the times of changes. But you know, the major prophecies for Alaska was the melting of the northern slope, and so it's reduced in size sizably there. And and I I'm sure you know these prophecies were given in 1988.
+Oh, okay. Okay, yeah. You know, some of that coastline is going to be depleted during the times of changes. But you know, the major prophecies for Alaska was the melting of the northern slope, and so it's reduced in size sizably there. And and I'm sure you know these prophecies were given in 1988.
 
 [01:28:49] Art Bell:  
 By what percentage is Alaska reduced?
 
 [01:28:52] Lori Toye:  
-You'll see the the northern slope gone. Oh, gosh. at least one eighth of it is gone.
+You'll see the northern slope gone. Oh, gosh. at least one eighth of it is gone.
 
 [01:28:59] Art Bell:  
 One eighth gone.
@@ -1163,7 +1163,7 @@ Yeah. I've kind of I don't know what you want to call it seen or known some of t
 You know that it kind of brings up a good question. Here's somebody who feels something, not exactly specific. He says he's recently beginning to understand it. Are there mass understandings out there, Lori? Do you think people who understand that something is coming, but they can't quite put it together.
 
 [01:31:25] Lori Toye:  
-All the time, in fact, that's what kept this office open is people calling and wondering. You know, very much like Mike. You know, they have had these types of visions, these intuitive feelings, but they have been able to all sort of synthesize it and say, "Aha! This is what it is. This is what's going on." But I I feel that that's part of the process that is going on. That's part of the spiritual awakening that is happening alongside these tremendous times. I think that the the times himself are are helping that intuitive knowledge to emerge.
+All the time, in fact, that's what kept this office open is people calling and wondering. You know, very much like Mike. You know, they have had these types of visions, these intuitive feelings, but they have been able to all sort of synthesize it and say, "Aha! This is what it is. This is what's going on." But I I feel that that's part of the process that is going on. That's part of the spiritual awakening that is happening alongside these tremendous times. I think that the times himself are are helping that intuitive knowledge to emerge.
 
 [01:31:59] Art Bell:  
 All right, question from Rancho Mirage by fax, Lori. Is the term " masters" as in ascended masters, a title that you have chosen, or is it one the masters have offered to describe themselves?
@@ -1202,7 +1202,7 @@ Exactly. I have a guest. I mean, I'm sorry. Question for Lori.
 Sure.
 
 [01:33:19] Caller 4:  
-It's an honor to speak with you. I was hoping that you could help me with the location of something. The recent thing that has been shown to me in all my visions was a temple, and I know it was not in the United States. I was shown the blueprint of it. I was shown the the finished product of this temple, the mountains around it, and the bluest, deepest, world deep blue ocean that was near this. And at the end of my vision, I was shown a throne inside of the temple, and the floor was made of a blue marble, and the throne as well, but it was empty.
+It's an honor to speak with you. I was hoping that you could help me with the location of something. The recent thing that has been shown to me in all my visions was a temple, and I know it was not in the United States. I was shown the blueprint of it. I was shown the finished product of this temple, the mountains around it, and the bluest, deepest, world deep blue ocean that was near this. And at the end of my vision, I was shown a throne inside of the temple, and the floor was made of a blue marble, and the throne as well, but it was empty.
 
 [01:34:06] Lori Toye:  
 So this was like a remote viewing situation. You think you saw the future? Well,
@@ -1511,7 +1511,7 @@ And that was just one location. They said that many of those locations will be l
 Okay, that's that was one of my questions, yeah, because I feel different people want to know about an ascension or maybe even a rapture, and then others will probably will be working within these cities of being part of the growth.
 
 [01:53:24] Lori Toye:  
-Well, you know what's sort of interesting about that Ascension Valley. This is just updated information. It's been discovered that there are. Have you heard of the work of David Hudson? Mm-hmm. And subatomic monatomic monatomic elements and its ability to actually accelerate the the body. Mm-hmm. Anyway, they've discovered that Ascension Valley itself. These are people who write into me all the time.
+Well, you know what's sort of interesting about that Ascension Valley. This is just updated information. It's been discovered that there are. Have you heard of the work of David Hudson? Mm-hmm. And subatomic monatomic monatomic elements and its ability to actually accelerate the body. Mm-hmm. Anyway, they've discovered that Ascension Valley itself. These are people who write into me all the time.
 
 [01:53:52] Caller 8 (Albert):  
 I am wearing Dr. Fred Bell's Palladian necklace.
@@ -1955,7 +1955,7 @@ Yes, sir.
 I was wondering if there was going to be a polar shift or a change in the axis tilt of the Earth.
 
 [02:22:22] Lori Toye:  
-Yes, there is. In the prophecies, they said that there would be three shifts of the pole, and and I don't I I don't want to get into the details exactly right now. But the the final resting place is in exactly a 90-degree angle from the existing pole as it is now, and it will exist right off of Baffin Island.
+Yes, there is. In the prophecies, they said that there would be three shifts of the pole, and and I don't I I don't want to get into the details exactly right now. But the final resting place is in exactly a 90-degree angle from the existing pole as it is now, and it will exist right off of Baffin Island.
 
 [02:22:48] Art Bell:  
 Yeah, interesting. I was about to say. Wow.
@@ -2003,7 +2003,7 @@ Seattle. All right.
 Actually, going along with all of the things that you've been talking about from your trip to to the Beijing, I wondered what the Masters had to say about preparing, in ways spiritual, physical, etc.
 
 [02:23:36] Lori Toye:  
-Always, as in these prophecies, the the spiritual teachers have always said that we must prepare inside first. So it's always spiritual preparation is where they always put the emphasis. They never have yet said, you know, to do physical preparation, but that doesn't mean that we can't do that as well. Sometimes I think the act of physical preparation is just as sound as the spiritual preparation. So it's a combination of both.
+Always, as in these prophecies, the spiritual teachers have always said that we must prepare inside first. So it's always spiritual preparation is where they always put the emphasis. They never have yet said, you know, to do physical preparation, but that doesn't mean that we can't do that as well. Sometimes I think the act of physical preparation is just as sound as the spiritual preparation. So it's a combination of both.
 
 [02:24:12] Caller 18:  
 And you don't have specific that you use, especially or have. Oh,
@@ -2279,7 +2279,7 @@ It is what strikes me the hardest about all of this, Lori, is the correlating pr
 So that undeniable truth.
 
 [02:36:37] Art Bell:  
-Yeah, undeniable truth from from traditional religions to Native American to people who remote view to great prophets like yourself, Lori. We're out of time.
+Yeah, undeniable truth from traditional religions to Native American to people who remote view to great prophets like yourself, Lori. We're out of time.
 
 [02:36:46] Lori Toye:  
 Thank you, Art.

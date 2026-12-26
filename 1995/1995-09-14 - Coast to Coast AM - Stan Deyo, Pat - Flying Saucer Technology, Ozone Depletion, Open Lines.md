@@ -31,7 +31,7 @@ Well, all right. Most aircraft have to race down a runway until they can get the
 Oh my God! Can you tell us where this research took place?
 
 [00:13:20] Stan Deyo:  
-Well, what I was doing was in my my own private lab at home. A lot of mathematics and some electronics tests. I never really figured out how they knew exactly what I was doing, but Teller and Maxwell's people from Lawrence Livermore approached me privately and knew everything I was doing. They had been there and done that in the mid fifties, a long time before me. So,
+Well, what I was doing was in my own private lab at home. A lot of mathematics and some electronics tests. I never really figured out how they knew exactly what I was doing, but Teller and Maxwell's people from Lawrence Livermore approached me privately and knew everything I was doing. They had been there and done that in the mid fifties, a long time before me. So,
 
 [00:13:44] Art Bell:  
 All right. How did that? As they approached you, on what basis did they take you way down to Australia?
@@ -160,7 +160,7 @@ All right. What was, Stan, the latest craft that you had anything to do with? Wh
 The ones that I that I actually designed and drew papers up for the aeronautical research group was a an aircraft that superheated air. It was slow starting. It would it would throw the air up out a hole in the middle of the saucer shape like a donut, splash it around the surface down underneath, and recirculate the air as I say, like a bumblebee spinning or like a smoke ring. And we would inject a 6% CO two solution in a nitrogen gas envelope in the center of that, and that's how we would start it and make it an electric plasma, like as in fluorescent lights, and that's why they glow, or those type did. Now that's that's what I was working on because I had not come to the level yet of these pulse magnetic field craft. I was shown the other stuff, and certainly we have craft that fly using technology very similar, as you pointed out, to the Philadelphia radar shield experiment. I have tried these things. I've tried to recreate them in my lab here, and have proceeded to hurt myself, one of my staff, to the point that we are not going to do it for a while until we think we understand a couple of things a little bit better. It produces magnetic fields that just that they they they hurt you.
 
 [00:29:10] Art Bell:  
-I I've talked with so many people about magnetic fields. It has been a lifelong fascination for me. I'm going to jump away ahead here because we're going to have to come back to the technical part. I'm going to jump ahead and ask you about one of the paragraphs you sent me in the email, and it is: I encourage you in your search for the truth in these matters, but I caution you to ask yourself: What do you do when you find out? Will you like the answer? Will you wish you had not found out? Why? Why? What did you mean by that? And please explain.
+I've talked with so many people about magnetic fields. It has been a lifelong fascination for me. I'm going to jump away ahead here because we're going to have to come back to the technical part. I'm going to jump ahead and ask you about one of the paragraphs you sent me in the email, and it is: I encourage you in your search for the truth in these matters, but I caution you to ask yourself: What do you do when you find out? Will you like the answer? Will you wish you had not found out? Why? Why? What did you mean by that? And please explain.
 
 [00:29:43] Stan Deyo:  
 Well, Art, there are some things that I do know about what is happening that are going. Once you find them out, and I I think you will, and a lot of other folks, you are going to find yourself very threatened in your lifestyle. Very threatened. So much so that you may wish you hadn't found out. I mean, you might just rather have lived in blissful ignorance rather than worry about what the implications of it are.
@@ -307,7 +307,7 @@ I've set up a channel called Art Bell, A R T B E L L, and I'm the administrator 
 All the way from Perth, Australia. My God, the world is getting very small.
 
 [00:44:58] Stan Deyo:  
-I know, Art. I I'm old enough that I remember when things weren't this way.
+I know, Art. I'm old enough that I remember when things weren't this way.
 
 [00:45:02] Art Bell:  
 All right, so let us quickly retrench, if you wouldn't mind. There's such a large new audience out there right now. Tell them about the kind of craft we now have in our possession. You you believe, or actually, I pushed you into it, that it began with the Philadelphia experiment, or at least that was the genesis of the technology that you then moved forward with. And before before we even get into that, let me ask you credential-wise. Here is a question from Elaine, who says, " Would you ask your guest how was he able to start independent work immediately after graduating from the Air Force Academy? Most people have a military obligation after graduation,
@@ -391,7 +391,7 @@ Oh yeah, I've seen his tapes.
 All right. Good. Bob Lazar also describes technology somewhat similar to what you are describing. He claims to have worked on, or claims to have been back engineering what he thought. I say again, what he thought were alien spacecraft. Is it possible that what he was working on was an experiment of a craft that is is indeed ours, not theirs?
 
 [00:53:11] Stan Deyo:  
-Possible, but look, I tend to believe that that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the the water tower in that small town and came down. These things would indicate that they they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The the biblical accounts and and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
+Possible, but look, I tend to believe that that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the the water tower in that small town and came down. These things would indicate that they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The the biblical accounts and and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
 
 [00:53:59] Art Bell:  
 Yes. you are you there?
@@ -556,7 +556,7 @@ Okay. All right. Well, look, can I go for it here?
 Go for it.
 
 [01:04:53] Stan Deyo:  
-Okay, Art. Disregarding my history with the government and the flying disc research and all that kind of stuff, if you just start back probably 18 years ago when I started researching why things were being covered up and what was really happening behind the scenes in the world in various areas, I came across some Christian folk and some Jewish folks, some rabbis and things that I studied with, and what has amazed me over the last 18 years is that my my scientific research has shown that it is very probable, almost immediately, that things that these prophecies have been talking about will be happening to our planet. And to give you an example of this, I mean, what I'm going to tell you about, I can see happening from scientific evidence in our next decade sometime. Massive earthquake increases in diverse places all over the planet. A comet hitting the Earth in the oceans and polluting the water and a lot of the the rivers in around the area and killing a lot of sea life and marine travelers at the time. The Earth actually rocking on its axis, possibly shifting its magnetic polar orientation at the moment, the sun actually going dark either from a dark cloud or dust cloud coming in between it and us, or from the sun emitting particles in the solar wind, which is certainly okay at the moment, but could become unstable. All of these things are mentioned in Christian and Nostradamus and various other prophecies. Mother Shipton in England, as you would have seen possibly if you read Nexus magazine in the states.
+Okay, Art. Disregarding my history with the government and the flying disc research and all that kind of stuff, if you just start back probably 18 years ago when I started researching why things were being covered up and what was really happening behind the scenes in the world in various areas, I came across some Christian folk and some Jewish folks, some rabbis and things that I studied with, and what has amazed me over the last 18 years is that my scientific research has shown that it is very probable, almost immediately, that things that these prophecies have been talking about will be happening to our planet. And to give you an example of this, I mean, what I'm going to tell you about, I can see happening from scientific evidence in our next decade sometime. Massive earthquake increases in diverse places all over the planet. A comet hitting the Earth in the oceans and polluting the water and a lot of the the rivers in around the area and killing a lot of sea life and marine travelers at the time. The Earth actually rocking on its axis, possibly shifting its magnetic polar orientation at the moment, the sun actually going dark either from a dark cloud or dust cloud coming in between it and us, or from the sun emitting particles in the solar wind, which is certainly okay at the moment, but could become unstable. All of these things are mentioned in Christian and Nostradamus and various other prophecies. Mother Shipton in England, as you would have seen possibly if you read Nexus magazine in the states.
 
 [01:06:26] Art Bell:  
 Yes, well, what bothers me, what unnerves me terribly, is that I hear it from Gordon Michael Scallion, I hear it from others who would call themselves prophets or visionaries or intuitives or whatever doesn't matter, it's just a name, and then I hear it from people like you, who are basing it not so much on a prophecy or of any sort, biblical or otherwise, but scientific evidence.
@@ -769,7 +769,7 @@ Yeah,
 In Mississippi, yes. Yes. Oh, you mentioned earthquake on the New Madrid fault. Can you tell me how far south that goes?
 
 [01:19:07] Stan Deyo:  
-I don't have the map in front of me, but I would say in Mississippi it would be from what I've seen on the USGS charts. You certainly can get it. It would be north of you, but the damage from the change of the course of the Mississippi may be the problem in the south. I again, I I'm not a prophet. I'm just kind of estimating from where I see fault lines appearing up north of you, there, there's intense activity north of you, probably one state away, as I recall. I, I hesitate to tell people to start packing their bags and moving.
+I don't have the map in front of me, but I would say in Mississippi it would be from what I've seen on the USGS charts. You certainly can get it. It would be north of you, but the damage from the change of the course of the Mississippi may be the problem in the south. I again, I'm not a prophet. I'm just kind of estimating from where I see fault lines appearing up north of you, there, there's intense activity north of you, probably one state away, as I recall. I, I hesitate to tell people to start packing their bags and moving.
 
 [01:19:42] Art Bell:  
 Well, judging from what you've said, thank you in Mississippi. Judging from what you've said, I, I, where would people move to, Stan?
@@ -862,7 +862,7 @@ Without a doubt, it's only going to get bigger.
 What is the best evidence that would suggest that you've learned that CFCs are CFCs are the culprit?
 
 [01:27:48] Pat:  
-Well, the way they do it is it takes 10 to 15 years for them to get up there. That's even the scariest part because we don't even know what's going to happen in 10 to 15 years from what's already been vented before. We had to not do it at all, although there are people doing it. But anyway, the carbon atoms once they reach ultraviolet rays are broken away from from the freon, from the chlorofluoromethane, and they become singular. And what they do is steal an oxygen atom away from ozone, which is O three, turning it into oxygen. And then they let that oxygen atom go, and they grab another, and then another, and one atom can destroy millions of ozone atoms.
+Well, the way they do it is it takes 10 to 15 years for them to get up there. That's even the scariest part because we don't even know what's going to happen in 10 to 15 years from what's already been vented before. We had to not do it at all, although there are people doing it. But anyway, the carbon atoms once they reach ultraviolet rays are broken away from the freon, from the chlorofluoromethane, and they become singular. And what they do is steal an oxygen atom away from ozone, which is O three, turning it into oxygen. And then they let that oxygen atom go, and they grab another, and then another, and one atom can destroy millions of ozone atoms.
 
 [01:28:34] Art Bell:  
 One carbon atom can destroy millions of millions of ozone atoms. Well, what creates or what created, or maybe I'm beyond your scope here. But are the ozone layer now that shields us from some of the harmful radiation from the sun? How is that maintained? Lightning. I know when we have a lightning strike that creates ozone.
@@ -1066,7 +1066,7 @@ My question is this: Is there anything that will correct the fact that the the o
 That's a tough question for a guy in the air conditioning business. You want go go ahead, Pat.
 
 [01:38:31] Pat:  
-If we all stopped today and not another pound was vented into the atmosphere, 10 or 15 years down the road, what we had left might start building back up. But from from all evidence I've seen, we're definitely not. As United States citizens and well, the United States companies will stop, but the second and third world countries won't. They'll grow from it, and we'll die.
+If we all stopped today and not another pound was vented into the atmosphere, 10 or 15 years down the road, what we had left might start building back up. But from all evidence I've seen, we're definitely not. As United States citizens and well, the United States companies will stop, but the second and third world countries won't. They'll grow from it, and we'll die.
 
 [01:38:56] Art Bell:  
 Suppose. What did they tell you, Pat, the complete loss of our ozone layer. Suppose we were to actually lose our ozone layer, depleted and went away. Could we survive?
@@ -1598,7 +1598,7 @@ Ah, whatever. I mean, that's you should have stopped and asked him to give you o
 Well, he didn't talk much about global warming. He the most he said, as I recall, is that he thought there might be a connection. I know a lot of people dispute that, but there are others with more scientific prowess than I've got, and maybe even you, who think there is a connection. So I'm darned if I know.
 
 [02:26:17] Caller 21:  
-Well, the bottom line is if you raise the I think I think if you raise the the global degree by by one, if you raise you know raise it by even one degree, the flooding would be so you know millions would die. I mean it's it's
+Well, the bottom line is if you raise the I think I think if you raise the the global degree by one, if you raise you know raise it by even one degree, the flooding would be so you know millions would die. I mean it's it's
 
 [02:26:31] Art Bell:  
 Well, so it's important. In other words, if there is actually a warming going on, it's not it's a non trivial matter, correct?
@@ -1622,7 +1622,7 @@ Well, I mean, no, but this is a guy that's in the know.
 And maybe, maybe the guy you know who's in the know is absolutely right. Maybe it is a bunch of bunk.
 
 [02:27:28] Caller 21:  
-Well, I'm beginning to believe it is, and you know, there's too much, there's too much scaring of the masses, and then profiting from from that.
+Well, I'm beginning to believe it is, and you know, there's too much, there's too much scaring of the masses, and then profiting from that.
 
 [02:27:39] Art Bell:  
 All right, all right, sir. I've got to leave it there. We're at the bottom of the hour. I appreciate your call and don't necessarily disagree with you. I'm just not sure. We'll be right back.
@@ -1733,7 +1733,7 @@ Yeah, it's absolutely foolish. It's going to be a quagmire.
 Oh yeah.
 
 [02:35:42] Caller 23:  
-And not only are we looking at American kids dying over there for for people who are bound and determined to decimate each other and have been for centuries.
+And not only are we looking at American kids dying over there for people who are bound and determined to decimate each other and have been for centuries.
 
 [02:35:51] Art Bell:  
 You know what, sir? I've got a I do have a heart, and I'm subject to seeing, know the the mortar round landing in the middle of the shopping area in Sarajevo and saying, God, this is awful. Of course. And so I feel it like everybody else does. But I guess a couple of weeks ago I began to think of this step back from it a little bit, and I began to consider what we're doing. We're we're taking these people who are bound and determined to kill each other, genocide, and we're bombing them to submission. We can do that. We have that power, and we may be on the verge of having done it. And then we're going to have to go in there, and enforce this ethnic geographic separation, for as long as we want the fighting to stop. And the minute we leave, it will begin again.

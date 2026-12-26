@@ -23,7 +23,7 @@ Have you lived there all your life, Father?
 Yes, I have. I came over here in January 1965, and I've lived on the Upper East Side ever since then. At the present moment, it's cloaked in darkness and quiet. It's a mild atmosphere. It's been a lovely spring day, really, and everything is quiet. No sirens. Everything is in peace, seemingly.
 
 [00:06:35] Art Bell:  
-In peace. Maybe those are the moments to watch out for when everything is seemingly in peace. The the old expression of the calm before the storm. Who knows?
+In peace. Maybe those are the moments to watch out for when everything is seemingly in peace. The old expression of the calm before the storm. Who knows?
 
 [00:06:47] Malachi Martin:  
 Yes, and besides that, it's the general public peace. It's very well kept from the point of view of police work and very clean enough for a city that's reputable as dirty. But there are rooms and halls and basement chapels and small little dark corners where human agonies are lived out.
@@ -248,7 +248,7 @@ Yes.
 How much longer are you going to continue to actively do what you do?
 
 [00:24:21] Malachi Martin:  
-As long as the good Lord gives me the strength, and there's work to be done, and people to be helped, and people to be counselled and consoled and strengthened. And I'll tell you, the the particular avocation that I follow, the need for ministration in these matters has only increased. For instance, I've been working in the field of exorcism in the northeast corner since since 1970 in Britain. I came over in 1965, but by 1970 I was hard at work. These occurrences and happenings, people needing help, needing ministration, counseling, needing exorcism, the number-these mere numbers alone-the number has increased by about 800%. Art, 800%.
+As long as the good Lord gives me the strength, and there's work to be done, and people to be helped, and people to be counselled and consoled and strengthened. And I'll tell you, the particular avocation that I follow, the need for ministration in these matters has only increased. For instance, I've been working in the field of exorcism in the northeast corner since since 1970 in Britain. I came over in 1965, but by 1970 I was hard at work. These occurrences and happenings, people needing help, needing ministration, counseling, needing exorcism, the number-these mere numbers alone-the number has increased by about 800%. Art, 800%.
 
 [00:25:13] Art Bell:  
 In what period of time, Father?
@@ -413,7 +413,7 @@ Once upon a time, it was it was the premier monolithic organization, which withs
 Such a fast fall, such a quick change.
 
 [00:37:52] Malachi Martin:  
-It took nearly 30 years, ostensibly since 1965, for this disruption to take place. But now we know that the the rot, the change, started way back at least 100 years ago. A real rot.
+It took nearly 30 years, ostensibly since 1965, for this disruption to take place. But now we know that the rot, the change, started way back at least 100 years ago. A real rot.
 
 [00:38:09] Art Bell:  
 Is there a marker? Is there a point, or was there an occurrence that marked that change.
@@ -449,7 +449,7 @@ It is, and the psychologists who brought that around have written it up recently
 That implies that their motivation was not pure; that they were just doing this as a test to see if they could destroy their faith.
 
 [00:40:48] Malachi Martin:  
-That's right. That's right. It does. It does say that these psychologists are very repentant now. They say we destroyed an entire school system. We destroyed an entire way of life, religious way of life, which produced saints and zealous people that did an awful lot of good. So many families, Catholic and non-Catholic, and we didn't know what we were doing. We were experimenting with the human, what they call the the human potential. Their their arguments was none was you must you must fulfill your total potential, and fulfilling that total potential meant that they laid aside their religious habit and they got married or had dates,
+That's right. That's right. It does. It does say that these psychologists are very repentant now. They say we destroyed an entire school system. We destroyed an entire way of life, religious way of life, which produced saints and zealous people that did an awful lot of good. So many families, Catholic and non-Catholic, and we didn't know what we were doing. We were experimenting with the human, what they call the human potential. Their their arguments was none was you must you must fulfill your total potential, and fulfilling that total potential meant that they laid aside their religious habit and they got married or had dates,
 
 [00:41:27] Art Bell:  
 Sure,
@@ -521,7 +521,7 @@ A year and a half in relays, we did it.
 Where is the subject during this year and a half? I mean,
 
 [00:49:10] Malachi Martin:  
-Well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
+Well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
 
 [00:50:00] Art Bell:  
 Their function.
@@ -575,7 +575,7 @@ That's right. That's right.
 That's the kind of thing you see.
 
 [00:52:17] Malachi Martin:  
-They endeavour to to demonstrate that on the silver screen is very difficult because it's the look taking a typical passage from that particular exorcism, which would never forget. The the demon again asserts himself and is right. You have established his name, the name he wants to be called by, or it wants to be called by. We always say he because that's a general pronoun in English, which means anything, he she or it.
+They endeavour to to demonstrate that on the silver screen is very difficult because it's the look taking a typical passage from that particular exorcism, which would never forget. The demon again asserts himself and is right. You have established his name, the name he wants to be called by, or it wants to be called by. We always say he because that's a general pronoun in English, which means anything, he she or it.
 
 [00:52:55] Art Bell:  
 Yes.
@@ -590,10 +590,10 @@ Yes.
 As such, but the idea was that well, he has become an instrument of real degradation for physical love and for the love of his parents and and the love of his his brothers.
 
 [00:53:30] Art Bell:  
-Father, how would a psychiatrist delineate between and I certainly understand what you're saying about what the the symptoms this man had between a a true psychological difficulty and something that goes a step beyond that that required that you be called in.
+Father, how would a psychiatrist delineate between and I certainly understand what you're saying about what the symptoms this man had between a true psychological difficulty and something that goes a step beyond that that required that you be called in.
 
 [00:53:52] Malachi Martin:  
-Yes, and this is where the the good psychiatrists, whether they're Christian or Jewish or believers or unbelievers, where they they send patients to us. We get them every week. Letters from a psychiatrist in Illinois, in wherever, saying I have such and such a patient, and he or she wants to come and see you because. And then what they always find is this: that there is a normal pattern for various mental afflictions, mental mental troubles, that are listed in the diagnostic book published by the American Psychiatric Association.
+Yes, and this is where the good psychiatrists, whether they're Christian or Jewish or believers or unbelievers, where they they send patients to us. We get them every week. Letters from a psychiatrist in Illinois, in wherever, saying I have such and such a patient, and he or she wants to come and see you because. And then what they always find is this: that there is a normal pattern for various mental afflictions, mental mental troubles, that are listed in the diagnostic book published by the American Psychiatric Association.
 
 [00:54:31] Art Bell:  
 Sure.
@@ -611,7 +611,7 @@ The person suddenly has the power of levitation.
 Have you seen that with your own eyes?
 
 [00:54:50] Malachi Martin:  
-Oh yes, I've seen levitation, and I've heard the foreign language. Some of them I understood, and some of them I didn't understand. Or else they find the the patient saints. The doctor, you've been sleeping with another woman, and she's not your wife. They have a knowledge which has nothing to do with psychology at all.
+Oh yes, I've seen levitation, and I've heard the foreign language. Some of them I understood, and some of them I didn't understand. Or else they find the patient saints. The doctor, you've been sleeping with another woman, and she's not your wife. They have a knowledge which has nothing to do with psychology at all.
 
 [00:55:11] Art Bell:  
 Which generally is true or not?
@@ -695,7 +695,7 @@ Unfortunately, nearly on a daily basis. All right.
 Well, and so have I in the last 76 years. That and you finally got to get away and talk to your friends and clean your mind out and get back peace and quiet because they've invaded you. You see, anybody you talk to, anybody you talk to or touch in this life, they modify you morally. Yes. What does that mean? It means they have some influence on your will and your mind. And people often say, "Give me a drink. I want to get rid of all this garbage collected from talking to that man or that woman." You know, it's a common human experience that we we modify each other by our language. That's why you say about certain people. No, I don't want to meet him. I don't want to meet her. You know, I don't know why. I just don't like him.
 
 [01:00:05] Art Bell:  
-During the course of an exorcism of the kind you talked about, is it is it directly encountering this evil demon, or is it half that and half psychology and half sort of a a brainwashing of the the victim of this evil entity? Or how do you approach it?
+During the course of an exorcism of the kind you talked about, is it is it directly encountering this evil demon, or is it half that and half psychology and half sort of a brainwashing of the victim of this evil entity? Or how do you approach it?
 
 [01:00:26] Malachi Martin:  
 The essence is this: you are the possessing demon. I make you give me your name. I am now going to command you to get out. And the battle, the squabble, the fight, the struggle, is precisely in getting it to relinquish its hold. and to go. That's it's confrontation. And I often hear about people doing exorcism in the sense that they they say healing prayers over somebody, and they pray a whole group of people with hands joined around somebody who's behaving in a way that suggests demonic obsession or possession. That's fine. I have nothing against prayer, healing prayer, healing prayers, a great idea. But an exorcism is a confrontation. It's a confrontation between the exorcist and the possessing demon.
@@ -914,10 +914,10 @@ No,
 But they've made they've made a deal and they know it, don't they?
 
 [01:18:59] Malachi Martin:  
-Sure, they know it. Then you see, odd, the terrible thing about it, that if you make the deal and live up to it, here's the the thing that gives a chill to my spine, and probably is what you're talking about in your case. If you are totally faithful, put it like that, to your agreement, if you're totally faithful to it, you will be helped by the demon to a certain degree or a great degree. He will ferment you. It will ferment you. It will help you. It will enlighten you. You will get light. You will get solutions, and you suffer. Now your end may be miserable.
+Sure, they know it. Then you see, odd, the terrible thing about it, that if you make the deal and live up to it, here's the thing that gives a chill to my spine, and probably is what you're talking about in your case. If you are totally faithful, put it like that, to your agreement, if you're totally faithful to it, you will be helped by the demon to a certain degree or a great degree. He will ferment you. It will ferment you. It will help you. It will enlighten you. You will get light. You will get solutions, and you suffer. Now your end may be miserable.
 
 [01:20:14] Art Bell:  
-Well, Father, there's a lot of people out there right now who are probably quaking as they listen to this because they're doing well one way or the other, and I'm sure at some point in their life they they've said to themselves they thought, you know, I'd just about do anything to have the following.
+Well, Father, there's a lot of people out there right now who are probably quaking as they listen to this because they're doing well one way or the other, and I'm sure at some point in their life they've said to themselves they thought, you know, I'd just about do anything to have the following.
 
 [01:20:30] Malachi Martin:  
 That's right, that's right, and they did, and they got it, and now they are. And by the way, there are degrees of that too, but we call that perfect possession. You see, the normal person that comes to us, or the person that comes to us normally, is somebody tortured, and his psychologist or his psychiatrist or his parents or somebody says, look, you better go and consult a priest about this because it's something to do with medicine, and he does, and he is imperfectly possessed. He or she is imperfectly possessed, but the perfectly possessed person is utterly calm. they are very confident. They eschew all reference to being helped. They don't want help. They're quite happy. And you you learn to recognize them, and when you recognize them, you run like a rabbit.
@@ -1160,13 +1160,13 @@ And I have thought, and actually said to myself, that if she went, so would I. N
 You would go willingly.
 
 [01:39:28] Art Bell:  
-Yes. And and she said no, and we had hours of very serious conversation about this. And my wife's view is that we are meant to live out, not to mask with with drugs, even in the final moments, but to live out our life as it has been dealt to us, or as God or our Creator intends for us to live it out, and if that means suffering, then that's what must be, and we must allow that to occur, and we must not stop it short, or we have sinned. My wife...
+Yes. And and she said no, and we had hours of very serious conversation about this. And my wife's view is that we are meant to live out, not to mask with drugs, even in the final moments, but to live out our life as it has been dealt to us, or as God or our Creator intends for us to live it out, and if that means suffering, then that's what must be, and we must allow that to occur, and we must not stop it short, or we have sinned. My wife...
 
 [01:40:00] Malachi Martin:  
 She is very godly.
 
 [01:40:01] Art Bell:  
-My wife is a Catholic, Father. She's very godly, and she finally convinced me of this. But I have a duality, a kind of schizoid view on suicide, and it is as follows: In other words, I would not. I believe her, and I believe that is correct. That we should play out this hand we're dealt. But, but, my my political view, Father, is that of a libertarian. In other words, it seems to me that the government, the church aside for a second, the government has no right to make laws that would would get between a person and their decision about their own life. Hard question. Do you have an answer?
+My wife is a Catholic, Father. She's very godly, and she finally convinced me of this. But I have a duality, a kind of schizoid view on suicide, and it is as follows: In other words, I would not. I believe her, and I believe that is correct. That we should play out this hand we're dealt. But, but, my political view, Father, is that of a libertarian. In other words, it seems to me that the government, the church aside for a second, the government has no right to make laws that would would get between a person and their decision about their own life. Hard question. Do you have an answer?
 
 [01:40:43] Malachi Martin:  
 Yes, I have the answer. I also share this view. I do not believe that human governments have anything to say to the inner decisions of a man or woman. Those decisions must be made in the light of their religious education,
@@ -1268,7 +1268,7 @@ We do.
 And there's no doubt about it. Between you and me and the Holy Spirit, we invoke that saying again. That in this world, as adults, we finally know, it's either Christ or Lucifer. By the way, I use the word Lucifer, the name Lucifer, much more than Satan. Satan is a general term, by the way. It means in Hebrew, it means adversary. That's all it means. Whereas when you do exorcisms, you find out that there are two demons. There are many other demons, but there are two demons. One who responds to the name of Lucifer, and he's the big huncher. He's the big banana. And there's another one who's not as big, but very important, called Satan. They're distinct demons, and they're very distinct difference. And you know their touch. Lucifer. His symbol, by the way, is the scorpion. It kills. The symbol of Satan is the snake.
 
 [02:01:01] Art Bell:  
-All right. Let us then move back to the question that that that is begged, and that is: Why is God so apparently tolerant of these wars, of these evil beings, if he has this power? Why why the the tolerance?
+All right. Let us then move back to the question that that that is begged, and that is: Why is God so apparently tolerant of these wars, of these evil beings, if he has this power? Why why the tolerance?
 
 [02:01:17] Malachi Martin:  
 This has been studied and argued over since about the third century A.D. That's about almost fifteen, seventeen hundred years. And as far as you can find out from reading all the the people have written about it and meditated about it, and saints and theologians and the churches, the various churches. The idea is this: sure, God could create a race of beings who would never commit sin, who would never revolt, who would be His completely. But apparently, God likes certain things above other things. He likes to exercise mercy. And number two, he wants to be chosen freely.
@@ -1286,10 +1286,10 @@ So then,
 Our our God, he values that utterly free choice.
 
 [02:02:43] Art Bell:  
-So then, our God may have ego, may wish to be worshipped in that manner, but we may not, and certainly you, as a Catholic priest, may not. For for that would be a sin.
+So then, our God may have ego, may wish to be worshipped in that manner, but we may not, and certainly you, as a Catholic priest, may not. For that would be a sin.
 
 [02:02:54] Malachi Martin:  
-That would be a sin on my part. But you see, the the the awful truth, A W E, not A W F U L, but A W E full. The awful truth, the awesome truth, is that God owes nothing to nobody. And by the way, He has pets. He has. There's a French writer, Paul Claudel, who wrote a a thing about a play about Christopher Columbus. And there's one phrase he used: "Dieu a des chouchous." God has pets. By the way, Art, so so do I. I have favorites. There's certain people I want to be with, other people I don't want to be with.
+That would be a sin on my part. But you see, the awful truth, A W E, not A W F U L, but A W E full. The awful truth, the awesome truth, is that God owes nothing to nobody. And by the way, He has pets. He has. There's a French writer, Paul Claudel, who wrote a thing about a play about Christopher Columbus. And there's one phrase he used: "Dieu a des chouchous." God has pets. By the way, Art, so so do I. I have favorites. There's certain people I want to be with, other people I don't want to be with.
 
 [02:03:30] Art Bell:  
 Sure.
@@ -1346,7 +1346,7 @@ People killing people, suicides, children tossing children out of windows, and a
 Every time that happens, I get a fax from a fellow named Mark, who declares himself to be an atheist, and he will inevitably say, " If God is so great and so powerful. Why in the world would He allow Hitler, for example, to murder over six million innocent people? And you just answered that question, didn't you?
 
 [02:06:54] Malachi Martin:  
-Yes, I did. And the the point is, it's God's choice. I wouldn't have chosen it. Chosen it? I would not. But this is God's choice, and He is supreme. You know, there's a one scene in the death of Christ and the life and death of Christ when He was on His way to be crucified, and crucifixion was a nasty thing. But He met some women from Jerusalem along the way. They were crying because they knew He had cured their children and consoled them and spoken the words of wisdom. And He said, " Listen, don't cry for me. I'm the greenwood. You're the dry. And if they do this to me, what are they going to do to you? I mean, it's a frightening thing for the gentle Christ to say that, and it's the truth. There are things that happen. We deplore them. I deplore the the whole Shoah, the the Holocaust. I deplore there's a little boy, Dayton Bennett, who was just beaten and starved by his mother progressively until finally she went to the hospital with a dead body. Now she's up and she's being hauled in, accused allegedly of murder, and it does seem to be that. Why did God allow that? And you know what a priest like me has to do in a case like that? What I say to Christ, please unite Dayton's, and I did. Dayton's sufferings with your sufferings to save souls.
+Yes, I did. And the point is, it's God's choice. I wouldn't have chosen it. Chosen it? I would not. But this is God's choice, and He is supreme. You know, there's a one scene in the death of Christ and the life and death of Christ when He was on His way to be crucified, and crucifixion was a nasty thing. But He met some women from Jerusalem along the way. They were crying because they knew He had cured their children and consoled them and spoken the words of wisdom. And He said, " Listen, don't cry for me. I'm the greenwood. You're the dry. And if they do this to me, what are they going to do to you? I mean, it's a frightening thing for the gentle Christ to say that, and it's the truth. There are things that happen. We deplore them. I deplore the the whole Shoah, the the Holocaust. I deplore there's a little boy, Dayton Bennett, who was just beaten and starved by his mother progressively until finally she went to the hospital with a dead body. Now she's up and she's being hauled in, accused allegedly of murder, and it does seem to be that. Why did God allow that? And you know what a priest like me has to do in a case like that? What I say to Christ, please unite Dayton's, and I did. Dayton's sufferings with your sufferings to save souls.
 
 [02:08:19] Art Bell:  
 All right, Father, hold it right there. I want to remind everybody out there to get a copy of this program. You can call 1-800-917-4278. That's 1-800-917-4278. It will be a five hour program. I'm Art Bell. This is CBC.
@@ -1637,7 +1637,7 @@ And and the the angel Azazel, and how
 Azazel.
 
 [02:27:30] Caller 3:  
-Yes, in the newly released transcripts of the Dead Sea Scrolls, it goes into how this particular angel mis basically corrupted all species. The angel Now, would that not be a a answer for for things like dinosaurs?
+Yes, in the newly released transcripts of the Dead Sea Scrolls, it goes into how this particular angel mis basically corrupted all species. The angel Now, would that not be a a answer for things like dinosaurs?
 
 [02:27:56] Malachi Martin:  
 That's right.
@@ -1703,7 +1703,7 @@ That's a big question.
 Yes, it is,
 
 [02:30:07] Malachi Martin:  
-Chief. I'll tell you something, Arthur. I'm sure you can echo this. I had a very good father and mother. There were nine children, by the way, and of course they taught us our Catholic. Some of we were taught by the nuns and taught by the the fathers and taught by the teachers in the school in Ireland. This was in rural Ireland in the 1920s and 30s. Okay, they taught us formal religion, but all I really learned about virtue and religion, I learned from watching my father and mother. I didn't know I was watching. I didn't know I was learning, but I was learning.
+Chief. I'll tell you something, Arthur. I'm sure you can echo this. I had a very good father and mother. There were nine children, by the way, and of course they taught us our Catholic. Some of we were taught by the nuns and taught by the fathers and taught by the teachers in the school in Ireland. This was in rural Ireland in the 1920s and 30s. Okay, they taught us formal religion, but all I really learned about virtue and religion, I learned from watching my father and mother. I didn't know I was watching. I didn't know I was learning, but I was learning.
 
 [02:30:39] Art Bell:  
 Sure.
@@ -2075,7 +2075,7 @@ Yes, pick your seminary very carefully. Not all seminaries are good. Not all sem
 Wow. How? How?
 
 [02:52:03] Malachi Martin:  
-You go and talk to them. You go and talk to. Find out with the professors. Talk to the professors and find out. Do you like them? Are they saying what they should say? Are they giving traditional doctrine, or are they inventing things? And then when you when you go for your usually in the seminaries today, Art, but you won't believe this. I know you won't, with your tender soul. But in most seminaries today that I know of, in this area and elsewhere, you have three committees face. First of all, there's the academic committee, wants to find out have you got your exams, you know, are you capable of doing the rest of the studies, philosophy and theology in preparation for priesthood. Number two, then you have the, and they they find out about your health, you know, are you capable of sustaining the the pressures, normally good health. And thirdly, then there's the spiritual committee, usually headed by a nun, and a
+You go and talk to them. You go and talk to. Find out with the professors. Talk to the professors and find out. Do you like them? Are they saying what they should say? Are they giving traditional doctrine, or are they inventing things? And then when you when you go for your usually in the seminaries today, Art, but you won't believe this. I know you won't, with your tender soul. But in most seminaries today that I know of, in this area and elsewhere, you have three committees face. First of all, there's the academic committee, wants to find out have you got your exams, you know, are you capable of doing the rest of the studies, philosophy and theology in preparation for priesthood. Number two, then you have the, and they they find out about your health, you know, are you capable of sustaining the pressures, normally good health. And thirdly, then there's the spiritual committee, usually headed by a nun, and a
 
 [02:52:54] Art Bell:  
 Nun,
@@ -2129,7 +2129,7 @@ Mr. Bell. If you will allow me, I've got three important questions I'd like to a
 Ask.
 
 [02:54:14] Caller 9 (Robert):  
-First of all, Father, I I've listened to Mr. Bell for a long time.
+First of all, Father, I've listened to Mr. Bell for a long time.
 
 [02:54:18] Malachi Martin:  
 Yes.
@@ -2141,7 +2141,7 @@ And he goes through a great deal of responsibility. He is such a good heart.
 That's right.
 
 [02:54:26] Caller 9 (Robert):  
-And I, if there can be a private consultation with you and Art, I I wish that for for he and Mrs. Bell, because he has so many battles to fight, sir.
+And I, if there can be a private consultation with you and Art, I I wish that for he and Mrs. Bell, because he has so many battles to fight, sir.
 
 [02:54:38] Malachi Martin:  
 I know he has. I know he has.
@@ -2180,7 +2180,7 @@ And if people want to look to see what good is in her, she is such a beloved chi
 She does represent the good.
 
 [02:55:17] Caller 9 (Robert):  
-She sure does. And the third one, sir, for all to know, I I'm aware. But just for them to hear, can you please expand and tell them why Lucifer could never win over God,
+She sure does. And the third one, sir, for all to know, I'm aware. But just for them to hear, can you please expand and tell them why Lucifer could never win over God,
 
 [02:55:31] Malachi Martin:  
 Because first of all, he is now a prisoner of God. Secondly, he only knows what God allows him know, and thirdly, he only does what God allows him do.
@@ -2243,13 +2243,13 @@ I have two questions for you, Malachi. First, let me say I am an atheist and pro
 Yes.
 
 [02:59:22] Caller 10 (Bill):  
-Question number one. Let me form a question. I have a second question. I'll ask them both at the same time. Yes. Question number one. When you said, if I can paraphrase you, sort of paraphrase you, something like something like that, God does not want people to be robots, but to but to with free will accept Him or reject Him, free will to be good or be bad, et cetera, et cetera. That sounds to me like a good rationalization for someone who believes in, of course, as you do, in a God and a devil, et cetera, et cetera. In other words, what I'm trying to say, I'll form a question. Question number one: Isn't that a rationalized way of saying what I would say as a non-believing atheist, that it's just a natural world where there is good and evil. People are good. People are evil. Some people, some are good. Some are evil. Some are in between. That's question number one. So, in other words, when you say that God gave us free will to be good or bad, it's taking the natural world as I see it as an atheist and trying to bend it into your your theology. You know, explaining it away with your theology.
+Question number one. Let me form a question. I have a second question. I'll ask them both at the same time. Yes. Question number one. When you said, if I can paraphrase you, sort of paraphrase you, something like something like that, God does not want people to be robots, but to but to with free will accept Him or reject Him, free will to be good or be bad, et cetera, et cetera. That sounds to me like a good rationalization for someone who believes in, of course, as you do, in a God and a devil, et cetera, et cetera. In other words, what I'm trying to say, I'll form a question. Question number one: Isn't that a rationalized way of saying what I would say as a non-believing atheist, that it's just a natural world where there is good and evil. People are good. People are evil. Some people, some are good. Some are evil. Some are in between. That's question number one. So, in other words, when you say that God gave us free will to be good or bad, it's taking the natural world as I see it as an atheist and trying to bend it into your theology. You know, explaining it away with your theology.
 
 [03:00:20] Art Bell:  
 All right, all right. Number two. No, no, no. Hold up for number one. One at a time.
 
 [03:00:24] Malachi Martin:  
-Well, number the the answer to number one is this. My my comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your your right to to not follow him and not be persecuted for it, but we followed. We we give that interpretation because that was the interpretation Jesus gave.
+Well, number the the answer to number one is this. My comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your right to to not follow him and not be persecuted for it, but we followed. We we give that interpretation because that was the interpretation Jesus gave.
 
 [03:00:52] Caller 10 (Bill):  
 Okay, I would say I'll give you question number two in one second. I would just say that that theology that what what Jesus said came from human beings. So my...
@@ -2312,10 +2312,10 @@ All right.
 It demonstrates to me scientifically.
 
 [03:03:00] Caller 10 (Bill):  
-Okay, say for the sake of argument that the universe is pretty much teeming with with life, intelligent life, different forms of intelligent life.
+Okay, say for the sake of argument that the universe is pretty much teeming with life, intelligent life, different forms of intelligent life.
 
 [03:03:07] Caller 10 (Bill):  
-Okay, my my point is, then that would show that the Earth is not special. Even assuming that is true.
+Okay, my point is, then that would show that the Earth is not special. Even assuming that is true.
 
 [03:03:14] Malachi Martin:  
 I know if we knew that, but we don't know it scientifically.
@@ -2417,7 +2417,7 @@ I'm
 Sorry, please.
 
 [03:05:21] Malachi Martin:  
-No, the the nature of Antichrist is such that he will he does know he will know he does know completely who he is, who he comes from, and what he's supposed to do.
+No, the nature of Antichrist is such that he will he does know he will know he does know completely who he is, who he comes from, and what he's supposed to do.
 
 [03:05:37] Art Bell:  
 How would he be aware? The caller asked. He would simply be aware. It would be something he would just simply know.
@@ -2525,7 +2525,7 @@ Hello. Yes, my name is Shane, and I'm calling from Minneapolis.
 All right, Shane.
 
 [03:12:08] Caller 13 (Shane):  
-And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the the later ones in the 80s with the Cork and Dublin? Well, that's something else.
+And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the later ones in the 80s with the Cork and Dublin? Well, that's something else.
 
 [03:13:07] Malachi Martin:  
 I the Church has not spoken on that, Shane.
@@ -2645,7 +2645,7 @@ Yes
 Has demonic origins?
 
 [03:15:34] Malachi Martin:  
-Well, you know, I don't know the the details of all that. I know it was invented way back in the last century, by the way, the Xerox machine, although we didn't commercialize it until this century. I don't know about the the demonic origin of it.
+Well, you know, I don't know the details of all that. I know it was invented way back in the last century, by the way, the Xerox machine, although we didn't commercialize it until this century. I don't know about the demonic origin of it.
 
 [03:15:49] Caller 14 (Mitch, the Magic Christian):  
 Yeah, he claims that a disembodied voice gave the inventor-I can't remember his name right now-word for word plans, and not only that, he said that the Xerox Corporation founded and is funding in perpetuity the parapsychology department of Duke University.
@@ -2732,7 +2732,7 @@ And so it starts off. It was from a weekly, or you know, like a weekly paper, en
 Well, that sounds just like the Heaven's Gate stuff.
 
 [03:17:44] Malachi Martin:  
-That's just like what they used to say. I tell you, Mike, my my reaction always is: I'm saying prayers daily for their souls.
+That's just like what they used to say. I tell you, Mike, my reaction always is: I'm saying prayers daily for their souls.
 
 [03:17:52] Art Bell:  
 Does that help you?
@@ -2825,7 +2825,7 @@ See,
 They were the biggest animals they knew: rhinoceros and elephants.
 
 [03:22:20] Caller 16:  
-The other thing I would I'd like to point out is I get a kick how scientists tend to downplay biblical biblical things in the the Bible, and then and then later come to be found to be true, like the Noah's Ark, and like they found the parting of the Red Sea to be actually a a probable event.
+The other thing I would I'd like to point out is I get a kick how scientists tend to downplay biblical biblical things in the the Bible, and then and then later come to be found to be true, like the Noah's Ark, and like they found the parting of the Red Sea to be actually a probable event.
 
 [03:22:43] Art Bell:  
 All right, I've got one to ask you about, Father. About sort of in that same spirit, and it is the following: We have now cloned a sheep.
@@ -2855,7 +2855,7 @@ She has the DNA of an old sheep.
 Right.
 
 [03:23:35] Malachi Martin:  
-And therefore, cloning a human being, if I say, oh, I want to clone, I want to clone me, so that that somebody like me, they they're going to get seventy-six years of DNA, and as you know, DNA decreases with age. But that they're cloning and are going to clone, I am certain.
+And therefore, cloning a human being, if I say, oh, I want to clone, I want to clone me, so that that somebody like me, they're going to get seventy-six years of DNA, and as you know, DNA decreases with age. But that they're cloning and are going to clone, I am certain.
 
 [03:23:58] Art Bell:  
 I am certain too. Is this is this? is this something that man? I mean, is there some line, any line, anywhere that we should not be crossing? And if there is, is this one of them?
@@ -2864,7 +2864,7 @@ I am certain too. Is this is this? is this something that man? I mean, is there 
 Well, I'll tell you the my immediate answer. I haven't really considered it deeply, but I've given a certain amount of consideration. It's this: if I can get cloning another human being without violating the rules of morality, then in principle, I cannot see what's against this. It's like once upon a time, for instance, in the 19th century, when people proposed lessening the pains of travail in birth, they were told brusquely by the fundamentalists, hey, is she supposed to bring forth her children in pain?
 
 [03:24:49] Art Bell:  
-But is is not the the purpose of sex reproduction? And if reproduction is ultimately achieved without the sex act,
+But is is not the purpose of sex reproduction? And if reproduction is ultimately achieved without the sex act,
 
 [03:25:01] Malachi Martin:  
 Yes, I know, I know, I see all the difficulties, and of course, you, we come to the state that it must be regulated by teaching, by moral teaching. It won't be, just as in vitro fertilization is not.

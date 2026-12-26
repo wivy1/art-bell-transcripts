@@ -125,7 +125,7 @@ We have since hence continued to do surveillance on number two as of today, or n
 I'm sure that would be true. Yes.
 
 [00:15:24] Mike:  
-I I'd like to correct a couple little things you you mentioned in in your brief little summary here at the beginning.
+I'd like to correct a couple little things you you mentioned in in your brief little summary here at the beginning.
 
 [00:15:30] Art Bell:  
 Okay.
@@ -515,7 +515,7 @@ Basically where we're going. Just something that, that needs to be- I need to, t
 So you've got videotape even of these witnesses doing the-
 
 [00:38:56] Mike:  
-Oh, yes, sir. Yes, sir. And we did not talk to these witnesses off camera to ensure credibility, to ensure the, the stability of the photo lineup. Say okay, and we taped it from the beginning to we left. Once, once they identified them, we even taped stowing the pictures, putting the pictures away completely from, from beginning to out the door, the camera was running full time, and that is being turned over to the FBI too. As to there's no question of a tainted witness, a possibility of a tainted witness, and most of ours that I, that I probably didn't tell you.
+Oh, yes, sir. Yes, sir. And we did not talk to these witnesses off camera to ensure credibility, to ensure the, the stability of the photo lineup. Say okay, and we taped it from the beginning to we left. Once, once they identified them, we even taped stowing the pictures, putting the pictures away completely from beginning to out the door, the camera was running full time, and that is being turned over to the FBI too. As to there's no question of a tainted witness, a possibility of a tainted witness, and most of ours that I, that I probably didn't tell you.
 
 I know I told you we double sourced it, but our Jayna and I triple sourced it. You know, you know, sometimes four and five times we would source something to make sure we're, we're on track.
 
@@ -1358,7 +1358,7 @@ Yes, sir. We we do everything as a team. She does her news her news end of it, p
 She knows this is one case where the right hand definitely knows what the left hand's doing. If I'm doing my investigations on my own, she knows where I'm at, what I'm doing. I know where she's at, what she's doing. We coordinate everything. We do everything together as a team. You know, when possible, we interview everybody together. There's never a question, and there's always a third party, like a cameraman or another individual there to witness, and it's always on film.
 
 [01:44:10] Art Bell:  
-All right, Mike. For for the late audience, I need to ask again. I know that you obviously communicate frequently with Jayna. What is her attitude about your doing this this morning?
+All right, Mike. For the late audience, I need to ask again. I know that you obviously communicate frequently with Jayna. What is her attitude about your doing this this morning?
 
 [01:44:20] Mike:  
 Didn't ask her, Art, and you're assuming I've talked to her since.
@@ -1518,7 +1518,7 @@ And it is, it is, it is, Mike, in its own way, every bit as big. Now, I'm going 
 We're aware of that. Correct. That hasn't crossed our mind.
 
 [01:55:18] Art Bell:  
-Would that end up being a million for Jayna and a million for for Mike?
+Would that end up being a million for Jayna and a million for Mike?
 
 [01:55:22] Mike:  
 Actually, I I wouldn't even fantasize. My luck never goes that way. But I would tell you, Art, we have discussed you know if that possibility? And we've already if we would get anything out of it, we've already decided that we would split it evenly amongst the witnesses that came forward. Period, and that would be that.
@@ -1539,7 +1539,7 @@ Oh, I tell you what. I take that back. We made one witness-
 One witness.
 
 [01:55:53] Mike:  
-Aware. We've gotten real close with one witness and one of the primary witnesses that just put us on the road to this direction, and and we we've made that person aware that, look, you know, if this breaks, it's here. The other ones, they have no idea. And to be honest, I'd rather keep them out of that knowledge.
+Aware. We've gotten real close with one witness and one of the primary witnesses that just put us on the road to this direction, and and we've made that person aware that, look, you know, if this breaks, it's here. The other ones, they have no idea. And to be honest, I'd rather keep them out of that knowledge.
 
 [01:56:08] Art Bell:  
 Well, you just you want to try to be sure, I suppose, that you don't have a monetary consideration for testimony.
@@ -2710,7 +2710,7 @@ Now, now, here's the point that people are making to me, which I think makes som
 Put in a nutshell, yeah. Put in a nutshell, you are supporting isolationism.
 
 [03:01:55] Caller 32 (Mike):  
-Well, okay. For, for purposes of this discussion right now, I'm going to say yes, I am. Okay. Well, I think it's fair. I'd like to modify that sometime, but we probably don't have the time.
+Well, okay. For purposes of this discussion right now, I'm going to say yes, I am. Okay. Well, I think it's fair. I'd like to modify that sometime, but we probably don't have the time.
 
 But, but I agree with the basic principle that if you've got a one-factory town and you move that factory into, into Indonesia, you're going to have social problems in that town in no time, and that's the point Buchanan makes.
 

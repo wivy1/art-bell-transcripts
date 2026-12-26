@@ -437,7 +437,7 @@ Oh.
 And I remember that because in my mind I think that he waited for me to come home before he let go.
 
 [00:35:09] Art Bell:  
-Clearly, yeah. I I'll tell you our pets. It's the toughest part of this whole thing. Everything else is just stuff, as I said a little earlier. It's just stuff, but my cats have been part of my life as children, so I'm trying to do the right thing. And in the case of my wild guy, Comet, he would not stand up. It looks like there may be a thirty-day quarantine. He wouldn't stand up to that. It, he just wouldn't. It would be so wrong to try and take him. And Dusty, you know, I think I'm at a kind of a limit. I'm going to take my. I'm two two of my cats. That would be about the best I can do in the kind of setting I'm going to be in, but Yeti and Abby doze have no idea what's coming up for them. Perhaps quarantine, perhaps not. As I said, research on the web shows about half the time there is no quarantine. The other half of the time, it looks like there is quarantine. And I have their shot records all set and ready to go. We'll see. That's about in the condo kind of environment I'm going to be in. That's about the most I can manage is two wild card line. You're on the air.
+Clearly, yeah. I'll tell you our pets. It's the toughest part of this whole thing. Everything else is just stuff, as I said a little earlier. It's just stuff, but my cats have been part of my life as children, so I'm trying to do the right thing. And in the case of my wild guy, Comet, he would not stand up. It looks like there may be a thirty-day quarantine. He wouldn't stand up to that. It, he just wouldn't. It would be so wrong to try and take him. And Dusty, you know, I think I'm at a kind of a limit. I'm going to take my. I'm two two of my cats. That would be about the best I can do in the kind of setting I'm going to be in, but Yeti and Abby doze have no idea what's coming up for them. Perhaps quarantine, perhaps not. As I said, research on the web shows about half the time there is no quarantine. The other half of the time, it looks like there is quarantine. And I have their shot records all set and ready to go. We'll see. That's about in the condo kind of environment I'm going to be in. That's about the most I can manage is two wild card line. You're on the air.
 
 [00:36:26] Caller 9:  
 Hi. Hello, Art.
@@ -548,19 +548,19 @@ A tremendous breakthrough. One that I'm ecstatic about. This search problem that
 Yes,
 
 [00:44:06] Edward A. Dames:  
-A terrible failure. We we've had very very few successes on that, and that that's my my my my favorite project, of course, as you know. But last week I flew into Ann Arbor and sat down with my partner Brent Miller to try to really work work the search problem over and over again. We had a good method that we developed called a geofix method, but it just became unwieldy. We wanted something that was much more streamlined and effective. So we sat down for a week, and we came up with a breakthrough that is, it's profound. It's pro it is totally profound. We can now locate a target, any target, person, place, thing, a treasure, a fugitive, a missing child, to GPS precision every single time. We field tested this this breakthrough. Brent Miller had someone hide a cigarette case within a 40-square-mile area of Las Vegas, Nevada, and he was able by himself, without my backup or anybody else on the team's backup, to walk up to that cigarette to the rock under that the cigarette case was was hidden at and and find it.
+A terrible failure. We've had very very few successes on that, and that that's my my my my favorite project, of course, as you know. But last week I flew into Ann Arbor and sat down with my partner Brent Miller to try to really work work the search problem over and over again. We had a good method that we developed called a geofix method, but it just became unwieldy. We wanted something that was much more streamlined and effective. So we sat down for a week, and we came up with a breakthrough that is, it's profound. It's pro it is totally profound. We can now locate a target, any target, person, place, thing, a treasure, a fugitive, a missing child, to GPS precision every single time. We field tested this this breakthrough. Brent Miller had someone hide a cigarette case within a 40-square-mile area of Las Vegas, Nevada, and he was able by himself, without my backup or anybody else on the team's backup, to walk up to that cigarette to the rock under that the cigarette case was was hidden at and and find it.
 
 [00:45:20] Art Bell:  
 Dare I ask how
 
 [00:45:24] Edward A. Dames:  
-We are able to? We looked at what was working in terms of the the search problem. What we didn't have in the military unit. I mean, this would have been a dream in the military unit days 25 years ago to have something like this, and we didn't. It took all this time to develop it. We use a terrain index reference system that's still it's still proprietary, but we we and we have to teach our students, of course, how to find things, and it's technical in nature. But the breakthrough is very very elegant and simple, and it takes us an individual probably about a professional two days minimally to to precisely within a few meters locate a target. But without without understanding remote viewing and how and how it works, it would be difficult to explain to you how we actually do it. We run through a series of about oh eighty sixty to eighty remote viewing sessions that last not your your regular forty five minute to two hour sessions, but perhaps 15 minutes, and we compile the information and we use some some mathematical some mathematics techniques, and out from that falls pinpoint locations. And we used it this week to to actually locate a child.
+We are able to? We looked at what was working in terms of the the search problem. What we didn't have in the military unit. I mean, this would have been a dream in the military unit days 25 years ago to have something like this, and we didn't. It took all this time to develop it. We use a terrain index reference system that's still it's still proprietary, but we we and we have to teach our students, of course, how to find things, and it's technical in nature. But the breakthrough is very very elegant and simple, and it takes us an individual probably about a professional two days minimally to to precisely within a few meters locate a target. But without without understanding remote viewing and how and how it works, it would be difficult to explain to you how we actually do it. We run through a series of about oh eighty sixty to eighty remote viewing sessions that last not your regular forty five minute to two hour sessions, but perhaps 15 minutes, and we compile the information and we use some some mathematical some mathematics techniques, and out from that falls pinpoint locations. And we used it this week to to actually locate a child.
 
 [00:46:43] Art Bell:  
 Well, it's wonderful to hear that. I guess remote viewing really would you call it a science?
 
 [00:46:51] Edward A. Dames:  
-Well, I would now. In fact, right now with this technique, with with this Geofix technique, we we can outperform any technology based system. Outperform every time. We can tell you where a threat submarine is parked, where Osama bin Laden is. I mean, I'm like a kid in the candy store. What do you go after? Noah's Ark, Osama bin Laden, Atlantis?
+Well, I would now. In fact, right now with this technique, with this Geofix technique, we we can outperform any technology based system. Outperform every time. We can tell you where a threat submarine is parked, where Osama bin Laden is. I mean, I'm like a kid in the candy store. What do you go after? Noah's Ark, Osama bin Laden, Atlantis?
 
 [00:47:10] Art Bell:  
 Well, that's a serious, very very serious improvement. If you've really done this, I would think the military would be most immediately interested in such an increase in capability. I mean, it is an emerging and changing. We've not heard the last word on remote viewing. Obviously, it's morphing, right?
@@ -872,7 +872,7 @@ The gold actually, the gold search is scheduled for the first week in June.
 No kidding.
 
 [01:09:02] Edward A. Dames:  
-Yeah, that's when our team is going in. We don't have access to the area until Memorial Day, and so we can't get in there until then. So we we we're scheduled the first week of June to go in.
+Yeah, that's when our team is going in. We don't have access to the area until Memorial Day, and so we can't get in there until then. So we're scheduled the first week of June to go in.
 
 [01:09:14] Art Bell:  
 All right. Where to now? We've got so much to talk about.
@@ -1691,7 +1691,7 @@ That's not going to happen. It's well.
 How do you know?
 
 [01:56:31] Edward A. Dames:  
-Because once, once the FAA came to me and their security chief and asked me for help in in determining where Abu Nidal would strike next, what what kind of device he would make to put on an aircraft, and what they should look for in those kinds of things. Yes. But the problem with with working directly for a responsible government agency, responsible to the citizens of the United States, is it. The directors would be fired if they work for me because we're still mixed up with a lot of. They're
+Because once, once the FAA came to me and their security chief and asked me for help in in determining where Abu Nidal would strike next, what what kind of device he would make to put on an aircraft, and what they should look for in those kinds of things. Yes. But the problem with working directly for a responsible government agency, responsible to the citizens of the United States, is it. The directors would be fired if they work for me because we're still mixed up with a lot of. They're
 
 [01:57:02] Art Bell:  
 Not ready. They're not ready for you anyway. Until you hit a few of the ones you've talked about tonight.
@@ -1940,7 +1940,7 @@ Yes, sir.
 My question for Ed is: Have you ever tried to remote view the Kennedy assassination?
 
 [02:07:26] Edward A. Dames:  
-Oh yes, yes, absolutely. Years ago, unfortunately. I did not believe at the time. I absolutely did not buy into the idea that there was a conspiracy. And I had Mel Riley, one of the team members, when I hired him after I retired from the military. I hired Mel Riley as one one of my employees. I had him remote view the Kennedy assassination, thinking that it's just going to be you know some some wild card with with a high caliber weapon.
+Oh yes, yes, absolutely. Years ago, unfortunately. I did not believe at the time. I absolutely did not buy into the idea that there was a conspiracy. And I had Mel Riley, one of the team members, when I hired him after I retired from the military. I hired Mel Riley as one one of my employees. I had him remote view the Kennedy assassination, thinking that it's just going to be you know some some wild card with a high caliber weapon.
 
 [02:07:52] Art Bell:  
 Yes,
@@ -2086,7 +2086,7 @@ Special Forces was in that underground bunker complex two weeks later because th
 And to be fair, look, remote viewers are not like psychics. They don't just have things arbitrarily come to them. And so yes, you do have to target, which is what Ed started to say. You do have to target something specific, like an airplane or an act, or somebody would have something to do with what was about to happen. It's not a psychic kind of epiphany thing that Ed does. Is that fair, Ed?
 
 [02:15:29] Edward A. Dames:  
-You have to tune your your mental radio to a specific station. You have to know which the next catastrophe or next catastrophic terrorist attack with massive loss of life, let's say in Indonesia or something like that. You have to actually focus on a specific area or topic, a information, a pattern of information, and then pull pull that out. We're not psychics that stick our antenna up in the air and receive a zillion different radio signals at once and pick.
+You have to tune your mental radio to a specific station. You have to know which the next catastrophe or next catastrophic terrorist attack with massive loss of life, let's say in Indonesia or something like that. You have to actually focus on a specific area or topic, a information, a pattern of information, and then pull pull that out. We're not psychics that stick our antenna up in the air and receive a zillion different radio signals at once and pick.
 
 [02:15:56] Art Bell:  
 Yes, but a lot of people confuse you with psychics.

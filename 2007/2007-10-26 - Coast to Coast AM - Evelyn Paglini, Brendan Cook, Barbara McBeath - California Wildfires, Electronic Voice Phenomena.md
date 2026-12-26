@@ -2218,7 +2218,7 @@ Yeah, and we're more than happy to point people in directions of other groups. Y
 I notice another thing. I'm sure that a lot of people send you EVPs that they have captured, but you really don't include those, do you?
 
 [02:07:02] Brendan Cook:  
-No, we you know we we've done that in a couple of shows with you, one or two.
+No, we you know we've done that in a couple of shows with you, one or two.
 
 [02:07:06] Art Bell:  
 Very rare, though.

@@ -122,7 +122,7 @@ Over at KSMA.
 Yeah. The way it goes is a guy that used to work there. Yeah. Sorry, I'm very nervous.
 
 [00:30:14] Art Bell:  
-Just relax. No, I I've never heard this. And since you're one of my affiliates, gee, I'm surprised. Maybe had you thought maybe they don't want this out.
+Just relax. No, I've never heard this. And since you're one of my affiliates, gee, I'm surprised. Maybe had you thought maybe they don't want this out.
 
 [00:30:25] Caller 1 (Jeff):  
 No, I asked my dad really, and at first, my sister said that maybe he wanted us to know about this stuff, but he said it was okay.
@@ -1244,7 +1244,7 @@ And all of a sudden, I felt a arm around me, and it was like I heard a, "Hey, br
 Well,
 
 [01:34:18] Caller 13:  
-All of a sudden, the next night, I got a call from my mother that my my brother had committed suicide, and he had died two days earlier on the sixth.
+All of a sudden, the next night, I got a call from my mother that my brother had committed suicide, and he had died two days earlier on the sixth.
 
 [01:34:28] Art Bell:  
 Oh boy. Any other visits, or was that it?
@@ -2213,7 +2213,7 @@ Yeah, we got it in us. But since that day, every time I look at my daughter, and
 I understand.
 
 [02:25:12] Caller 22 (Cameron):  
-Every time I look in her eyes, there's somebody I I've known for years in there. It, but I don't know. I just thought I'd tell you about that one because it's my favorite.
+Every time I look in her eyes, there's somebody I've known for years in there. It, but I don't know. I just thought I'd tell you about that one because it's my favorite.
 
 [02:25:21] Art Bell:  
 I appreciate it, sir, and I appreciate your call. Thank you. I, of course I know what you mean. And to look into your daughter's eyes and to see him. Well, that is one way we live on, isn't it?

@@ -382,7 +382,7 @@ It's very similar to one.
 Yeah, that's very impressive. That you would get those readings. You remember the old Ghostbusters movie? huh. They were able to trap entities. Now, if you're able to measure a magnetic anomaly, you're proving obviously something is really going on. Something is really happening. It's a good backup to the photographic evidence. But might it be possible to, in effect, someday? Do you think actually trap an entity?
 
 [00:28:22] Dave Oester:  
-I don't think so at this point, and that's because these entities that I can find, because the monitor will jump up to three, four point zero, five point zero, from, from a background like 0.1, 0.2, and it's there for a while, and all of a sudden it just vanishes. It's gone. They, they
+I don't think so at this point, and that's because these entities that I can find, because the monitor will jump up to three, four point zero, five point zero, from a background like 0.1, 0.2, and it's there for a while, and all of a sudden it just vanishes. It's gone. They, they
 
 [00:28:45] Sharon Gill:  
 Move very quickly.
@@ -747,7 +747,7 @@ Well, there are many stories. I too, thank you very much, was in Vietnam, and th
 Yes, they do. Well, our example. When we say hauntings, now these people like the story you have in the book about the Vietnam vet and his fallen comrades, and when each one after a firefight, each one, each one of them came back and made, he made him promise to fulfill some obligation, and at time he didn't realize they were dead, because they looked just like, you know, you and I did, and when he discovered they were dead, it took him 25 years to fulfill his commitment of his promises to them. There are times when these entities will appear in human form, just like they did in real life, and there are other times where you simply don't see them. They're a mist or a cloud or simply a feeling you get, sensation.
 
 [01:02:40] Art Bell:  
-That it's very confusing, and it, it makes you wonder whether you're dealing with, with sort of a remnant of a soul or remnant of something, a person, or you're actually dealing with their soul which is trapped here on Earth, or maybe a little bit of both. The whole area is fascinating and confusing, and let's take a few phone calls. West of the Rockies, you're on the air with Dave and Sharon. Hello.
+That it's very confusing, and it, it makes you wonder whether you're dealing with sort of a remnant of a soul or remnant of something, a person, or you're actually dealing with their soul which is trapped here on Earth, or maybe a little bit of both. The whole area is fascinating and confusing, and let's take a few phone calls. West of the Rockies, you're on the air with Dave and Sharon. Hello.
 
 [01:03:06] Caller 1:  
 Hello.

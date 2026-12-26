@@ -1461,7 +1461,7 @@ Yes.
 Okay, God. In the beginning, God created the heavens and the earth.
 
 [02:01:54] Art Bell:  
-Right. You need the earth. I I've read this.
+Right. You need the earth. I've read this.
 
 [02:01:57] Caller 12:  
 Okay. Let there be light. The light was good.
@@ -1608,7 +1608,7 @@ Do you have any any plans on bringing him on the show in the near future?
 Well, I can certainly put him down if you like.
 
 [02:08:33] Caller 14:  
-I'd like to. I've read everything. Well, I read *James the Brother of Jesus*, what he just wrote recently, and I've also read *The Dead Sea Scrolls Deception* by Michael Baigent, and the the what they've gone into and how what their theory is about him being from the royal line of David, and that he was married, and that his offspring, along with Mary, of course, ended up in the south of France, and that's where all the Masonic ideas come from. How they went back to Jerusalem later on and and and excavated under the the the temple and found evidence of all this, and that's what it all is. I was just wondering if how much credence you put on that.
+I'd like to. I've read everything. Well, I read *James the Brother of Jesus*, what he just wrote recently, and I've also read *The Dead Sea Scrolls Deception* by Michael Baigent, and the the what they've gone into and how what their theory is about him being from the royal line of David, and that he was married, and that his offspring, along with Mary, of course, ended up in the south of France, and that's where all the Masonic ideas come from. How they went back to Jerusalem later on and and and excavated under the temple and found evidence of all this, and that's what it all is. I was just wondering if how much credence you put on that.
 
 [02:09:18] Art Bell:  
 Huh. You could have asked me almost any question but that. I have a lot of hesitation about almost everything. I am, despite what people think, such a horrible skeptic that unless I have experienced it or I can prove it to myself or put my hand on it, I, to use a Stan Friedmanism, put it in a gray basket and sort of don't. So I can't I can't give you a comment. I'm sorry.
@@ -2139,7 +2139,7 @@ Hey, Art. How you doing?
 Hey, I'm all right.
 
 [02:37:22] Caller 22:  
-I was just you're talking about the the thing that they said, the answer they gave to.
+I was just you're talking about the thing that they said, the answer they gave to.
 
 [02:37:31] Art Bell:  
 How are you doing? You sound a little out of it there.

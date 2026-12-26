@@ -1094,7 +1094,7 @@ So earlier this year, well, I ended up with like $55,000 after they they took ou
 Sounds about right.
 
 [00:53:22] Caller 25 (Roger):  
-So I had to pay off a few bills, so I held back like like $6,000, and I called my broker up, and there's this this penny stock that I've been looking at for for a number of years, and I did a little research on it, and I sank $50,000 into this penny stock. Now, can I give the name of the company?
+So I had to pay off a few bills, so I held back like like $6,000, and I called my broker up, and there's this this penny stock that I've been looking at for a number of years, and I did a little research on it, and I sank $50,000 into this penny stock. Now, can I give the name of the company?
 
 [00:53:43] Art Bell:  
 Yeah.
@@ -1860,7 +1860,7 @@ Tinkle,
 Tinkle, tinkle! I want to. Yeah. All right.
 
 [01:26:38] Caller 50 (Cindy):  
-Okay, so I opened up my truck door, but I was afraid to step out on the ground, and I didn't know why. I thought, well, maybe there's a snake under there. Maybe I'm kind of getting some kind of, you know, feeling about that. So I closed my my truck door and I laid down on my seat and I thought, well, I'll just have to hold it for a few minutes till he gets here.
+Okay, so I opened up my truck door, but I was afraid to step out on the ground, and I didn't know why. I thought, well, maybe there's a snake under there. Maybe I'm kind of getting some kind of, you know, feeling about that. So I closed my truck door and I laid down on my seat and I thought, well, I'll just have to hold it for a few minutes till he gets here.
 
 [01:26:55] Art Bell:  
 I know how that goes.
@@ -3073,7 +3073,7 @@ Yes. Well, I have to relay a story that I had, and you know, I was born in Japan
 Yes.
 
 [02:10:35] Caller 85 (Ron):  
-As a Japanese American, and my father was an army civilian, so he had access to all these homes in Japan. And so, anyway, what happened was, you know, we got a place for ourselves, our family. But you know, it was kind of weird. Well, I thought from the beginning, you know, we have four rooms, and you know, it was a big house and whatever. But anyway, you know, it just seemed somewhat awkward to me, and you know, I had a lot of nightmares at that time. Meaning, like I, you know, I kept seeing an old man that that came that came upon my my body, and so you know, I didn't know you know what the hell is going on. And you know, I used to tell my mother that the ceiling of her room, the master bedroom, was very very weird. I mean, it had a shape of a dog's. What do you call those? It seemed like there was a dog's pattern on the ceiling.
+As a Japanese American, and my father was an army civilian, so he had access to all these homes in Japan. And so, anyway, what happened was, you know, we got a place for ourselves, our family. But you know, it was kind of weird. Well, I thought from the beginning, you know, we have four rooms, and you know, it was a big house and whatever. But anyway, you know, it just seemed somewhat awkward to me, and you know, I had a lot of nightmares at that time. Meaning, like I, you know, I kept seeing an old man that that came that came upon my body, and so you know, I didn't know you know what the hell is going on. And you know, I used to tell my mother that the ceiling of her room, the master bedroom, was very very weird. I mean, it had a shape of a dog's. What do you call those? It seemed like there was a dog's pattern on the ceiling.
 
 [02:11:43] Art Bell:  
 Okay, where are we going with this, Ron?
@@ -3361,7 +3361,7 @@ Because the cars were just total accordions.
 Right.
 
 [02:19:56] Caller 92 (Martin):  
-And so she was unconscious for for a full month, and I was really sick. I was in hospital for the whole month, and the nurses were really concerned. You know, they didn't know if she would live. You know, and so it was quite a bit of talk about her. But that news story just flashed and was gone. But you know, it was a news to me because the nurses were talking about her all the time. Well, on Easter Sunday, after being unconscious for a full month, the little girl started waking up and started talking. And so they they called they called the parents in, and the doctors came in, and the grand the grandfather was taking care of everything. The father was in too much shock and stuff. And so they said the grandfather, " Well, she's only five years old. You know, we got to go real careful with her telling about her mother and her brother. That was her little brother that died in the back seat.
+And so she was unconscious for a full month, and I was really sick. I was in hospital for the whole month, and the nurses were really concerned. You know, they didn't know if she would live. You know, and so it was quite a bit of talk about her. But that news story just flashed and was gone. But you know, it was a news to me because the nurses were talking about her all the time. Well, on Easter Sunday, after being unconscious for a full month, the little girl started waking up and started talking. And so they they called they called the parents in, and the doctors came in, and the grand the grandfather was taking care of everything. The father was in too much shock and stuff. And so they said the grandfather, " Well, she's only five years old. You know, we got to go real careful with her telling about her mother and her brother. That was her little brother that died in the back seat.
 
 [02:20:48] Art Bell:  
 Yes.

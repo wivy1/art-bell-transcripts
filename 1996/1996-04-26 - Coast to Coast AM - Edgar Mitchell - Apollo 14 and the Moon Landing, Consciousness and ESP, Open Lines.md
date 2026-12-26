@@ -1308,7 +1308,7 @@ Okay, sir. That is definitely the worry. Now we've got to break it off there. He
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:28:00] Art Bell:  
-It is indeed. Good morning, everybody. Doctor Edgar Mitchell, Apollo fourteen astronaut, with us in a moment.  One correction to the Associated Press article I had: the baby, the baby that is now in critical condition, was beaten by the six-year-old. is in. Was not at, at home alone. As a matter of fact, there was a babysitter there, according to late news. Not the best supervision, but not left alone. All right. Now we go to Florida, and that's where Dr. Edgar Mitchell is. Dr. Mitchell, welcome to the program.
+It is indeed. Good morning, everybody. Doctor Edgar Mitchell, Apollo fourteen astronaut, with us in a moment.  One correction to the Associated Press article I had: the baby, the baby that is now in critical condition, was beaten by the six-year-old. is in. Was not at home alone. As a matter of fact, there was a babysitter there, according to late news. Not the best supervision, but not left alone. All right. Now we go to Florida, and that's where Dr. Edgar Mitchell is. Dr. Mitchell, welcome to the program.
 
 [01:29:58] Edgar Mitchell:  
 Well, good morning, Art.
@@ -1443,7 +1443,7 @@ Not too many, a little over four. The the liftoff is really relatively light. It
 What is human endurance for g's roughly?
 
 [01:38:01] Edgar Mitchell:  
-Depends on how you're taking it. Transverse g's through the body, like we were taking it, you're going to start to black out above sixteen if you if you sustain it too long. Well, you can take a jerk or short impulses higher than that. You may tear a few blood vessels, but you'll survive it. I don't really know what the absolute limit is? They tested that out in the White Sands by Colonel Harold Stapp tested out in the White Sands back in the sixties with with rocket sleds that he brought to a screeching halt up to twenty or thirty g's, as I recall.
+Depends on how you're taking it. Transverse g's through the body, like we were taking it, you're going to start to black out above sixteen if you if you sustain it too long. Well, you can take a jerk or short impulses higher than that. You may tear a few blood vessels, but you'll survive it. I don't really know what the absolute limit is? They tested that out in the White Sands by Colonel Harold Stapp tested out in the White Sands back in the sixties with rocket sleds that he brought to a screeching halt up to twenty or thirty g's, as I recall.
 
 [01:38:42] Art Bell:  
 Wow!
@@ -2121,7 +2121,7 @@ Oh well, it was. We'd hope that that wouldn't happen. It did cause a few difficu
 You're not unhappy you did it.
 
 [02:45:27] Edgar Mitchell:  
-Oh, good heavens, no, because it did indeed show us that what we were experiencing works exactly the same way in space as it does here. And subsequent subsequent experiments in the laboratory have shown us that we don't have a space we don't have a inverse squared effect like we do with with other electro with electromagnetic effects. That it is truly a non-local effect we're dealing with.
+Oh, good heavens, no, because it did indeed show us that what we were experiencing works exactly the same way in space as it does here. And subsequent subsequent experiments in the laboratory have shown us that we don't have a space we don't have a inverse squared effect like we do with other electro with electromagnetic effects. That it is truly a non-local effect we're dealing with.
 
 [02:45:57] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Edgar Mitchell. Where are you, please?

@@ -370,7 +370,7 @@ The tree is only forty or sixty thousand years old. Oh, forty or sixty thousand 
 Oh, it is. I thought you said million. I'm sorry.
 
 [00:35:15] Caller 2 (Eric):  
-Well, the the the dinosaurs, the rhinoceros fossils were 45 million years old, and that of the alligators and some other type of creatures that are normally found in swampland. They're 45 million years old. Gotcha. But the but the trees are much more recent in relative terms, so they must have been clipped off
+Well, the dinosaurs, the rhinoceros fossils were 45 million years old, and that of the alligators and some other type of creatures that are normally found in swampland. They're 45 million years old. Gotcha. But the but the trees are much more recent in relative terms, so they must have been clipped off
 
 [00:35:34] Art Bell:  
 By icebergs or something, glaciers, and just the stumps were left behind. So when a big shift occurs, I wonder who is going to be the new Arctic? I have
@@ -382,7 +382,7 @@ No idea. Should be interesting to find out.
 Probably Pahrump, Nevada. He's gone. So do you? That obviously obviously means that some past point there was a gigantic shift in the earth.
 
 [00:35:55] Caller 2 (Eric):  
-It could very well be yes, or or the the circulation or the temperature been radically different from what it is now.
+It could very well be yes, or or the circulation or the temperature been radically different from what it is now.
 
 [00:36:02] Art Bell:  
 Very, very, very different. Oh
@@ -415,7 +415,7 @@ Oh oh no! Listen, I'm look. I'm closer to Los Angeles than just about anything e
 And I'm. So I, I think that part is probably rising because of plate tectonics, but. I know the perfect
 
 [00:37:09] Art Bell:  
-Way to comment. Well, okay, in that case, I'd be a a brand new mountain here.
+Way to comment. Well, okay, in that case, I'd be a brand new mountain here.
 
 [00:37:14] Art Bell:  
 Is what I'd be.

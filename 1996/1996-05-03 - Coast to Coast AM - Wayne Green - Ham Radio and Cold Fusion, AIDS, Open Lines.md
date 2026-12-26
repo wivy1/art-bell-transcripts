@@ -638,7 +638,7 @@ There is no constituency for progress.
 How do we poke a hole in that? I mean, well,
 
 [00:50:15] Wayne Green:  
-My my suggestion is very simple, and it's NRA, and that doesn't stand for National Rifle Association. That stands for Never Reelect Anyone, and flush that stuff out of Congress down there, and just keep turning them over, so that they can't be bribed by the lobbyists to stop progress.
+My suggestion is very simple, and it's NRA, and that doesn't stand for National Rifle Association. That stands for Never Reelect Anyone, and flush that stuff out of Congress down there, and just keep turning them over, so that they can't be bribed by the lobbyists to stop progress.
 
 [00:50:39] Art Bell:  
 What about getting a go to
@@ -647,7 +647,7 @@ What about getting a go to
 The heart of it? Right.
 
 [00:50:42] Art Bell:  
-What about getting a larger scale demonstration at at some point or in some place? Something that they cannot ignore.
+What about getting a larger scale demonstration at some point or in some place? Something that they cannot ignore.
 
 [00:50:51] Wayne Green:  
 Well, that takes money. Now, up until fairly recently, the Navy was investing in some research on this and making very good progress. The pressure from Congress has stopped this, and the Navy has now cut off their funds for research. That was the only branch of the government that was doing any research. The Department of Energy has made sure that no university in the country will do any research on this. And because if they do any research on cold fusion, they will not get money for any other project, whatever. And of course, almost every university in the country that does any research is getting money from the government.
@@ -1067,7 +1067,7 @@ Changed polarity back and forth, yeah. And I put this in a booklet and sent out 
 It have any? Does it have any side effects? Negative side effects?
 
 [01:12:59] Wayne Green:  
-None have been reported from anybody. Presumably, if you were dumb enough to pass the current from from one arm to the other,
+None have been reported from anybody. Presumably, if you were dumb enough to pass the current from one arm to the other,
 
 [01:13:08] Art Bell:  
 Yeah,
@@ -1700,7 +1700,7 @@ Where are you calling from, sir?
 I'm calling from Tacoma, Washington.
 
 [01:39:23] Art Bell:  
-Tacoma. All right, thank you. Remarkable stuff out there, Wayne. I I've got to wonder how all this stuff can be out there, existing, provable, and yet totally ignored.
+Tacoma. All right, thank you. Remarkable stuff out there, Wayne. I've got to wonder how all this stuff can be out there, existing, provable, and yet totally ignored.
 
 [01:39:36] Wayne Green:  
 Well, the government is pretty good at keeping secrets. At times, I know that I'm on the inside as far as the Amelia Earhart case is concerned, and knew her and knew what her trip was and so forth, and they still kept that secret after 60 years.
@@ -2953,7 +2953,7 @@ Yeah, and so it kind of acts as if you remember, like if you have a glass table 
 Why would you hate to tell me that?
 
 [02:23:09] Caller 15:  
-Well, I I'm a little reticent to say what I know about it. like I've been listening to you for months and months, Art on Hoagland, and I guarantee you, there's nothing on the moon.
+Well, I'm a little reticent to say what I know about it. like I've been listening to you for months and months, Art on Hoagland, and I guarantee you, there's nothing on the moon.
 
 [02:23:22] Art Bell:  
 All right. Well, what are your qualifications? You're an expert.
@@ -3880,7 +3880,7 @@ Yes.
 Four years. Okay. Now that what is the
 
 [02:57:40] Art Bell:  
-Not not necessarily up there in Manitoba, though the FDA does not approve or disapprove things for for Canada?
+Not not necessarily up there in Manitoba, though the FDA does not approve or disapprove things for Canada?
 
 [02:57:48] Caller 31 (Val):  
 Yes. Well, it'll be it'll be here. And what what is the name of that bill, please?
@@ -4081,7 +4081,7 @@ Oh, I do.
 Oh, come on. He didn't. He he shrugged the deficit. Ronald Reagan increased it. He had no major, you know, foreign policy problems. The man is a great president.
 
 [03:08:18] Art Bell:  
-Well, I I'll give you this, Charlie. He has not yet had any serious problems. What he has endeavored to do in the foreign policy arena has pretty much worked. The economy right now is going pretty well. Unemployment's down. Gas taxes are going to be repealed. That one will go for the Republicans. And minimum wage may go up. All of that's good. And generally, when the economy is good, presidents get reelected.
+Well, I'll give you this, Charlie. He has not yet had any serious problems. What he has endeavored to do in the foreign policy arena has pretty much worked. The economy right now is going pretty well. Unemployment's down. Gas taxes are going to be repealed. That one will go for the Republicans. And minimum wage may go up. All of that's good. And generally, when the economy is good, presidents get reelected.
 
 [03:08:41] Caller 35 (Charlie):  
 Yeah, but here's the bottom line. On every single thing that you rate a great president on, whether it's the ability to deal with Congress, whether it's his communication skills with the American people, whether it's political skills, Bill Clinton scores high on every single one of those. That's not true, as Ronald Reagan. Ronald Reagan had good communication skills. He had a little bit of problems with Congress, but basically the man made some mistakes in there, which Bill Clinton hasn't made yet. Bill Clinton. Well,

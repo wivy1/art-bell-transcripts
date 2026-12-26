@@ -43,7 +43,7 @@ All right.
 And put in all kinds of protections specifically, so because they understood that the government could get out of control.
 
 [00:01:02] Caller 1:  
-Well, it could, and it might, and it would. It is not out of control. Our government is a great and beautiful thing, and people like you who try to tear it down and who try to to rip down the foundations of our nation by by supporting Bigfoot. I mean, I can't believe you, Bigfoot. You're a grown man, and you're taking hysteria.
+Well, it could, and it might, and it would. It is not out of control. Our government is a great and beautiful thing, and people like you who try to tear it down and who try to to rip down the foundations of our nation by supporting Bigfoot. I mean, I can't believe you, Bigfoot. You're a grown man, and you're taking hysteria.
 
 [00:01:22] Art Bell:  
 I love.

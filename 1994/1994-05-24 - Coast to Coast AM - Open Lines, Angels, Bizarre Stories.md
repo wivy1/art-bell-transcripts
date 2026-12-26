@@ -808,7 +808,7 @@ Oh, she said she was.
 Who had? Yeah, but who had first offered you food stamps and and proven that she was willing to commit a crime? I mean, I mean, you kind of walked into that one.
 
 [00:59:20] Caller 9:  
-Well, maybe I did, but see, I just I feel sorry for people, and I I've learned my lesson not to help anyone.
+Well, maybe I did, but see, I just I feel sorry for people, and I've learned my lesson not to help anyone.
 
 [00:59:24] Art Bell:  
 You know what? You know what? Let me tell you. Same thing happened to me. I was at a little Seven Eleven in Las Vegas. This lady came to me with this terrible story with a child. Said she needed to get back to California. Oh, please, please, would you help me? Give me some money. I'll send it back to you. I said okay. I think I gave her $35, and I expected she was with her child on the way to California. Next night, went back to the same place. There she was, hustling somebody with the exact same story.
@@ -2298,7 +2298,7 @@ I got the strong impression from the gentleman that he, although he agreed with 
 Yes.
 
 [02:13:49] Caller 27:  
-That right away Linda would not. I mean, she she'd freeze up. You know, she would accuse these people of being CIA plants or being government sympathizers. People people all the way up to like Bo Gritz, who has, I guess, applauded her work. But whenever he. Yeah,
+That right away Linda would not. I mean, she'd freeze up. You know, she would accuse these people of being CIA plants or being government sympathizers. People people all the way up to like Bo Gritz, who has, I guess, applauded her work. But whenever he. Yeah,
 
 [02:14:08] Art Bell:  
 They've had a feud going for a while now.
@@ -2811,7 +2811,7 @@ Who who wait a minute who verified you died?
 Myself and a few of my friends just said that I was flopping around on the floor like in convulsions, and I would say it was death because at that point I I stopped all human thought.
 
 [02:37:30] Art Bell:  
-All right, sir. All right. Well, I've really got to run along, but I I'm beginning to see some holes in this story. You see a few holes there. Flopping around on the floor. There was no doctor in attendance. I'm not saying people don't flop after they're dead, but for the most part they don't. The most part they're dead. So it it may it may have been that you did not clinically expire. It may be that in your own mind you died. And I'm not fully disputing your story. I'm just saying that as it went on there, I began to see a few holes developing. On the wild card line, you're on the air. Hello.
+All right, sir. All right. Well, I've really got to run along, but I'm beginning to see some holes in this story. You see a few holes there. Flopping around on the floor. There was no doctor in attendance. I'm not saying people don't flop after they're dead, but for the most part they don't. The most part they're dead. So it it may it may have been that you did not clinically expire. It may be that in your own mind you died. And I'm not fully disputing your story. I'm just saying that as it went on there, I began to see a few holes developing. On the wild card line, you're on the air. Hello.
 
 [02:38:15] Caller 33 (Dave):  
 Hello.

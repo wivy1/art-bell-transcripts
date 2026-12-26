@@ -1361,7 +1361,7 @@ Oh, I do very well. Yes.
 [01:41:48] Caller 23 (Joyce Button):  
 Okay. I was married in 1977 to a man that. Well, they have a long, a long book. I guess it dates back years and years ago, and really wasn't paying a whole lot of attention to what was going on in his life. But being an Indian woman, there's a lot of spirituality in my own family line. But I thought was really strange is how both of us kind of came together and a lot of really weird things were happening in our life. Of course, we're not married anymore, thank God. But at the time, I didn't really understand what was going on with him.
 
-But looking back on it, I I'm kind of scared that if I ever see him again, it'll be right before I die. Because that fellow said, " Well, I got to go see Uncle Joe." Everywhere he went, and I know that his family they were older, but he would go like to see. You know, he'd want to go see his aunt or his uncle or whatever, and right before he got there, they'd already be gone. And same thing happened with the teacher.
+But looking back on it, I'm kind of scared that if I ever see him again, it'll be right before I die. Because that fellow said, " Well, I got to go see Uncle Joe." Everywhere he went, and I know that his family they were older, but he would go like to see. You know, he'd want to go see his aunt or his uncle or whatever, and right before he got there, they'd already be gone. And same thing happened with the teacher.
 
 [01:42:53] Art Bell:  
 That it would be just a sudden impulse. He didn't have these frequently, right? But when he did have them, somebody actually died.
@@ -1525,7 +1525,7 @@ I know. What about your parents?
 That as far as I know, they never have any. Nobody's. He always told me to not tell anybody, so I don't. I've never heard anybody else say anything about it, so I don't know. I just know that he talks to me every April tenth on my birthday.
 
 [01:55:20] Art Bell:  
-That's incredible. I I'll tell you. I sure I'm honored that you decided to tell us.
+That's incredible. I'll tell you. I sure I'm honored that you decided to tell us.
 
 [01:55:25] Caller 25:  
 Well, like I say, I wouldn't tell you if you could know who I am, because he told me not to tell anybody, but like this, where you can't know who I am, it's okay.

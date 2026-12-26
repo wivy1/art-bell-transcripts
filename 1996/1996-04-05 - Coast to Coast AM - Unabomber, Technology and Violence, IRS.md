@@ -44,7 +44,7 @@ There's a difference.
 [00:25:09] Caller 1:  
 Yeah, but not Much.
 
-But my my question is is do you think that the Aryan or or the Freemen will give up freely?
+But my question is is do you think that the Aryan or or the Freemen will give up freely?
 
 [00:25:25] Art Bell:  
 Will give up freely?
@@ -370,7 +370,7 @@ Dan in the U District.
 You can do it, Dan. How you doing?
 
 [00:36:59] Caller 7 (Dan):  
-Good. I never get tired of these updates on on the cats. I I'm a huge animal lover, and I and I'm really glad that Comet is starting to come around. And and I was wondering if have you tried holding food out to him to see if he'll come to or eat out of your hand or anything yet?
+Good. I never get tired of these updates on on the cats. I'm a huge animal lover, and I and I'm really glad that Comet is starting to come around. And and I was wondering if have you tried holding food out to him to see if he'll come to or eat out of your hand or anything yet?
 
 [00:37:16] Art Bell:  
 Did you say fruit?
@@ -816,7 +816,7 @@ And practice, and at first you're hitting all the wrong notes, and then slowly y
 No, that's that's a very very good analogy. I I just wonder if one who is particularly gifted or adept, one who could play in front of a gigantic audience in New York, you know, at a major something or another, if that level of player might be able to affect the thinking of another.
 
 [01:04:06] Caller 13:  
-I will tell you that I've that I've discussed it with people. I've heard that that has been tried and in some cases has been effective. I can't tell you from a personal experience that. I can tell you that from from my experience, I was about as psychic as a stone before I tried this. But I'm a very curious person, and I'm just a normal person, you know.
+I will tell you that I've that I've discussed it with people. I've heard that that has been tried and in some cases has been effective. I can't tell you from a personal experience that. I can tell you that from my experience, I was about as psychic as a stone before I tried this. But I'm a very curious person, and I'm just a normal person, you know.
 
 [01:04:30] Art Bell:  
 Sure.

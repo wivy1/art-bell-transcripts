@@ -515,7 +515,7 @@ Yes, I like to know. I like to know the opinion on faith healing.
 Faith healing-that's a good question.
 
 [00:57:07] Heber Jentzsch:  
-Well, you know, I I've seen faith healing work tremendously. I've seen people do it. It is something which exists in the society, and it's something which should not be put down. Religions do it. I've experienced and watched that sort of thing in Utah when I grew up.
+Well, you know, I've seen faith healing work tremendously. I've seen people do it. It is something which exists in the society, and it's something which should not be put down. Religions do it. I've experienced and watched that sort of thing in Utah when I grew up.
 
 [00:57:28] Art Bell:  
 Are there power? Are there people, Reverend, with the power to heal with their hands or with some power that comes from within?
@@ -2984,7 +2984,7 @@ Mm mm mm.
 And believe it or not, you can get staph infection in your kidneys from giving hickies.
 
 [03:00:29] Art Bell:  
-Wow. From from giving hickies.
+Wow. From giving hickies.
 
 [03:00:31] Caller 38 (Marie):  
 Yes, my son got some, but you have to be very careful with staph infections. That's why it's a good idea to wash your hands.

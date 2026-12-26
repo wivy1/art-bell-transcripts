@@ -416,7 +416,7 @@ And everybody, Lee is referring to Jaime Maussan, who is was the 60 Minutes anch
 Well, Jaime is an investigative journalist. He's won major awards for his investigative efforts in all over the world. But he interviewed the doctor who was still in shock about what she had seen. The animals were seen. They seemed to live 12 hours after the blood had been drained from their bodies, and he was in shock over this. Now, this is just one story,
 
 [00:44:05] Art Bell:  
-But excuse me, no, let's slow up and go back to that one. Nothing, as far as I know, can live for any hours after all the the blood is drained from its body.
+But excuse me, no, let's slow up and go back to that one. Nothing, as far as I know, can live for any hours after all the blood is drained from its body.
 
 [00:44:15] Brit Elders:  
 That was her feeling, Art. But she had actually seen the animals after they had been brought into the office about an hour after the attack, and the animal was literally still alive. Yet it had no blood. So this she can't explain. It's got her completely baffled, and she's very, very shook up over. And she is a veterinarian.
@@ -449,7 +449,7 @@ It has capability to fly, perhaps not long distances, perhaps like our flying sq
 How about on the ground? I've heard reports that whatever this is can move very, very quickly on the ground. Is that true?
 
 [00:46:13] Lee Elders:  
-As we understand it, yes. They have taken small dogs, medium-sized dogs, goats, of course. Chupacabra, the the translation of that word in English is goat sucker.
+As we understand it, yes. They have taken small dogs, medium-sized dogs, goats, of course. Chupacabra, the translation of that word in English is goat sucker.
 
 [00:46:27] Art Bell:  
 Goat sucker, right?
@@ -524,7 +524,7 @@ In other words, something that came up out of the ground.
 Something like, sort of like Loch Ness. It it escaped. It had an escaped avenue. It came out. It multiplies apparently very quickly.
 
 [00:49:29] Art Bell:  
-All right, I'll tell you a little story that Linda Moulton Howe told. Email that just came in with respect to the Bro photograph we've got on the website right now. Art, I've seen a lot of UFO photos, and I must tell you that John Bro’s photographs are a bit scary. I've not a clue what's really going on with UFOs, but one thing is certain: our government is trying very hard to cover this up, hush it up, make it all seem like sci-fi or weather balloons. What's going on? So, if you get an opportunity, please go up and take a look at that photograph and give me some feedback. Michael, who is the Colorado MUFON director, took a look, and he he's not so sure about the photograph, but he is sure about photographing in the corona of the sun. He stood there and I witnessed it back in September of '95. He said, in fact, we were standing right next to Mr. James Peters when he made one of his first tapes, and we were able to see with a naked eye what he was filming in the viewfinder. So there's something definitely going on, and and I think our job now is to try to get to the bottom of whatever in the world it is. And I wonder if we ever are going to get to the bottom of it, or if this is just going to remain like the Chupacabra, some kind of untouchable mystery. I also have one other word, you two, and that is the following from Gary up in Washington. Thursday night at 7:30 p.m., CBS will apparently run a special program in which the government will explain why they will not investigate the recent Arizona sightings. That should be interesting.
+All right, I'll tell you a little story that Linda Moulton Howe told. Email that just came in with respect to the Bro photograph we've got on the website right now. Art, I've seen a lot of UFO photos, and I must tell you that John Bro’s photographs are a bit scary. I've not a clue what's really going on with UFOs, but one thing is certain: our government is trying very hard to cover this up, hush it up, make it all seem like sci-fi or weather balloons. What's going on? So, if you get an opportunity, please go up and take a look at that photograph and give me some feedback. Michael, who is the Colorado MUFON director, took a look, and he's not so sure about the photograph, but he is sure about photographing in the corona of the sun. He stood there and I witnessed it back in September of '95. He said, in fact, we were standing right next to Mr. James Peters when he made one of his first tapes, and we were able to see with a naked eye what he was filming in the viewfinder. So there's something definitely going on, and and I think our job now is to try to get to the bottom of whatever in the world it is. And I wonder if we ever are going to get to the bottom of it, or if this is just going to remain like the Chupacabra, some kind of untouchable mystery. I also have one other word, you two, and that is the following from Gary up in Washington. Thursday night at 7:30 p.m., CBS will apparently run a special program in which the government will explain why they will not investigate the recent Arizona sightings. That should be interesting.
 
 [00:51:08] Lee Elders:  
 Yes, very interesting.
@@ -608,7 +608,7 @@ Yeah, makes a lot of sense.
 Oh, definitely, absolutely.
 
 [00:59:49] Lee Elders:  
-It's, I mean, what a better way to monitor human life than to monitor the food chain that we're involved with, or water or air, at one time we felt Mexico City the the height of the flap in that area was primarily because you have such a desperate situation there for living conditions because of this valley you're in because of the bad air water etc that perhaps they were just monitoring that situation but then it expanded from there to volcanoes to solar eclipses we also have seven video clips showing unknown activity near television and radio towers in the near field so to speak.
+It's, I mean, what a better way to monitor human life than to monitor the food chain that we're involved with, or water or air, at one time we felt Mexico City the height of the flap in that area was primarily because you have such a desperate situation there for living conditions because of this valley you're in because of the bad air water etc that perhaps they were just monitoring that situation but then it expanded from there to volcanoes to solar eclipses we also have seven video clips showing unknown activity near television and radio towers in the near field so to speak.
 
 [01:00:34] Art Bell:  
 Near field.
@@ -1613,4 +1613,4 @@ Because of my ears, my hearing.
 Oh, I see.
 
 [01:55:30] Caller 11 (Charlotte King):  
-And so the first thing, you know, when I was in the ship, the first thing I did was feel, you know, intense fear. And they, I got the message. You know, I guess it must have been telepathically. You know, are you okay? And I said, I'm frightened. You know, and they said, What are you feeling? And and I said, Well, all I'm feeling is a slight circular motion. You know, like just a very slight motion and then a vibration. They said, That's the most you're going to feel. And I relaxed at that point. But anyway, finally, after the the meeting or whatever, they gave us something to drink in these tall glasses. It was like water, but obviously it wasn't because I have no memory of the trip.
+And so the first thing, you know, when I was in the ship, the first thing I did was feel, you know, intense fear. And they, I got the message. You know, I guess it must have been telepathically. You know, are you okay? And I said, I'm frightened. You know, and they said, What are you feeling? And and I said, Well, all I'm feeling is a slight circular motion. You know, like just a very slight motion and then a vibration. They said, That's the most you're going to feel. And I relaxed at that point. But anyway, finally, after the meeting or whatever, they gave us something to drink in these tall glasses. It was like water, but obviously it wasn't because I have no memory of the trip.

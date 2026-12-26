@@ -2551,7 +2551,7 @@ I also see Bob Dole growing in his campaign and in his in his persona.
 Well, he's got nothing but the upside to get to.
 
 [02:26:29] Caller 47:  
-Well, yeah, yeah, but I'm just saying, you know, I mean, he's he stumbled and fell a little bit with the interview, but you know, he he'll pick himself up and he'll get right back going again, and I think we'll have a Republican in the office here coming into the next century. So I'm not really that worried about it and everything. I, you know, yeah, I mean, it's something, you know, but I mean, the press has been looking for something to focus on Bob Dole about trying to just trying to find something that they can trip him up with and everything. but
+Well, yeah, yeah, but I'm just saying, you know, I mean, he's he stumbled and fell a little bit with the interview, but you know, he'll pick himself up and he'll get right back going again, and I think we'll have a Republican in the office here coming into the next century. So I'm not really that worried about it and everything. I, you know, yeah, I mean, it's something, you know, but I mean, the press has been looking for something to focus on Bob Dole about trying to just trying to find something that they can trip him up with and everything. but
 
 [02:27:00] Art Bell:  
 Well, they sure found it.

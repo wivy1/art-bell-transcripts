@@ -1507,7 +1507,7 @@ it's chapter eight. Chapter. It was. It's very. Mark's being very candid. It was
 Thank you. Thank you. Where Alien Encounters? I understand it's very popular right now. Where can people get it?
 
 [02:09:59] Chuck Missler:  
-Well, if they go to any bookstore, you'll find it probably in the New Age section or any Christian bookstore. But we have an offer for your your listeners that they can't refuse.
+Well, if they go to any bookstore, you'll find it probably in the New Age section or any Christian bookstore. But we have an offer for your listeners that they can't refuse.
 
 [02:10:07] Art Bell:  
 All right.

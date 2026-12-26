@@ -15,7 +15,7 @@ There are thousands of Muslim refugees on the run. The UN has all but so far giv
 
 Anyway, here's a fax on the subject, dear Art. until recently, I was of the belief that America could not and should not be the the world's policeman. But now I'm not so sure. Seeing on a nightly basis the horrible things that are going on in Bosnia has forced me to ask the question: Where do we draw the line? The film clips on TV seem to get worse each night. Which atrocity captured on film will be the one that finally pushes public opinion to the side of the U.S. involvement in Bosnia? I grew up thinking that America was more than just another country. That as a nation we were strong enough, honorable enough, and determined enough to do things in the world that other countries could not do. We have the power and will to get the, get to the moon, but we cannot seem to muster the will to keep genocide from happening. Just a few thousand miles from our own border, it seems our country has become a nation of individuals. We become so busy in our own lives that we have little time for our own children. We don't even know the names of our next door neighbors. But does this mean we shouldn't get involved when evil forces are torturing people by the tens of thousands?
 
-So, it is an argument. I know. But I think the argument is stronger on the side of non-involvement. At least that's my my assessment, and I am not an isolationist. But this is their war, and they're bound and determined to fight it, one way or the other, with or without weapons. If we have any culpability, it seems to me it is this arms embargo. How cruel, how unusual, how immoral to keep guns out of the hands of those who are otherwise being mowed down. And that's what happens when you don't have guns, and the other guy does. There's no great mystery. Except, why is it in our apparent national interest, he asks again, to allow this to go on.
+So, it is an argument. I know. But I think the argument is stronger on the side of non-involvement. At least that's my assessment, and I am not an isolationist. But this is their war, and they're bound and determined to fight it, one way or the other, with or without weapons. If we have any culpability, it seems to me it is this arms embargo. How cruel, how unusual, how immoral to keep guns out of the hands of those who are otherwise being mowed down. And that's what happens when you don't have guns, and the other guy does. There's no great mystery. Except, why is it in our apparent national interest, he asks again, to allow this to go on.
 
 A little bit of good news: William Barloon and David Daliberti, who stumbled across the Iraqi border, have been set free, courtesy of the office of Congressman Bill Richardson, who went over there. Apparently, he's been negotiating with the Iraqis for months. First, they wanted the end of sanctions, UN sanctions, a letter from President Clinton, and unfreezing Iraqi money internationally. Eventually, we are told they settled for nothing and just let them go. Now, I wonder how many of you believe that that there was not some behind-the-scenes deal. It is an obvious question to at least pose.
 
@@ -1019,7 +1019,7 @@ my myself, I've had some strange occurrences, and I'm not gonna go out and say I
 Yes.
 
 [01:12:29] Caller 15:  
-But I've had some occurrences where, for instance, I had a former girlfriend, and I'd go and see her at at her house, and it got it got to the to the point that I couldn't even go over there at night because just to walk down the street that she lived on was just totally bizarre, and you know it was. It you could feel it. It was. It was weird. Maybe there was something there.
+But I've had some occurrences where, for instance, I had a former girlfriend, and I'd go and see her at her house, and it got it got to the to the point that I couldn't even go over there at night because just to walk down the street that she lived on was just totally bizarre, and you know it was. It you could feel it. It was. It was weird. Maybe there was something there.
 
 [01:12:56] Art Bell:  
 Maybe you were feeling guilty.
@@ -1390,7 +1390,7 @@ Hi, Rick.
 [01:31:44] Caller 20 (Rick):  
 I wanted to comment on three things real quickly.
 
-One, I agree with that gentleman that I think technology and your body has a lot to do with with the way you feel.
+One, I agree with that gentleman that I think technology and your body has a lot to do with the way you feel.
 
 [01:31:54] Art Bell:  
 Sure.
@@ -2497,7 +2497,7 @@ Never seen a UFO or a ghost in my
 So when I first saw the stills, Ray, I was shocked, and I was-I guess-I was very impressed because, frankly, it is my idea. You know, you hear of the little Greys, and you hear the the light people, and the big beings, and the Nordics, and all the rest of it. And this is sort of almost human, but to me, obviously not human. And I thought it was all the more impressive because of that.
 
 [02:28:51] Ray Santilli:  
-Yeah, maybe. I mean, you know, it's an interesting thing because you know you look at these creatures, and they are obviously very, very muscly. I mean, they've got very well-developed muscle tone. And you know, if these creatures are out there abducting people or whatever, you can-you'd understand why people wouldn't be able to move once they they're in the grip of one of these people. I mean, you know, it's a very, it's just a very curious looking creature. Yeah, I don't know. I mean, there are many descriptions about what these creatures should look like, and I just don't know where this sits amongst them all because I'm not an expert on the subject. It's just a, it just is a very strange piece of film.
+Yeah, maybe. I mean, you know, it's an interesting thing because you know you look at these creatures, and they are obviously very, very muscly. I mean, they've got very well-developed muscle tone. And you know, if these creatures are out there abducting people or whatever, you can-you'd understand why people wouldn't be able to move once they're in the grip of one of these people. I mean, you know, it's a very, it's just a very curious looking creature. Yeah, I don't know. I mean, there are many descriptions about what these creatures should look like, and I just don't know where this sits amongst them all because I'm not an expert on the subject. It's just a, it just is a very strange piece of film.
 
 [02:29:27] Art Bell:  
 All right, what about the clock in the film? There were questions, I believe, about the clock as well.
@@ -2541,7 +2541,7 @@ That's right. So there there are many things about the creature that are strange
 Yes,
 
 [02:32:15] Ray Santilli:  
-And it doesn't help, you know, because what's been happening in in each instance, every time, you know, we we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, 47, or 67. Unfortunately, they they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on on one frame to you know to pinpoint the year. But
+And it doesn't help, you know, because what's been happening in in each instance, every time, you know, we we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, 47, or 67. Unfortunately, they they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on on one frame to you know to pinpoint the year. But
 
 [02:32:58] Art Bell:  
 Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in 27, 47, or 60. Yeah,
@@ -3451,7 +3451,7 @@ Arlen Specter, yeah.
 With Pat Buchanan.
 
 [03:17:11] Caller 47 (Dave):  
-There we go. That's it. My my mind went blank. And the more I listened to those two talk, the more I thought the they both both one's supposed to be they're both Republicans, right? Republicans.
+There we go. That's it. My mind went blank. And the more I listened to those two talk, the more I thought the they both both one's supposed to be they're both Republicans, right? Republicans.
 
 [03:17:22] Art Bell:  
 Well, so-called, yes. Oh. They're really at opposite ends of what anybody could call Republican. Pat Buchanan at one end. I would say Arlen Specter, along with Pete Wilson, at the other end.

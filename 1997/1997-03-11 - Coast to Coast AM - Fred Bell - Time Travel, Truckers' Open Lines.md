@@ -248,7 +248,7 @@ Yeah, you got to have encounters, you know, to keep to react to these encounters
 Well, then usually you have a war.
 
 [00:15:21] Fred Bell:  
-Yeah, you usually have a war, but it's true. I mean, if you think about what's wrong with the earth, you know, well, one of the things of the earth right now, it's got literally billions of people on it, and these billions of people, their summing, summing aura field, the the summation aura frequency of all of them, is in direct conflict with nature. That's why we we have all this violence and all this stuff. Until we start addressing these racial situations, we're not going to be able to balance the energy properly on this planet. You know.
+Yeah, you usually have a war, but it's true. I mean, if you think about what's wrong with the earth, you know, well, one of the things of the earth right now, it's got literally billions of people on it, and these billions of people, their summing, summing aura field, the summation aura frequency of all of them, is in direct conflict with nature. That's why we we have all this violence and all this stuff. Until we start addressing these racial situations, we're not going to be able to balance the energy properly on this planet. You know.
 
 [00:15:49] Art Bell:  
 All right. Well. Right. So
@@ -296,7 +296,7 @@ Well, they were big on on respecting the human body because the Egyptians knew. 
 Right.
 
 [00:17:29] Fred Bell:  
-So we need to have the physical plane. But the belief systems that are established on the physical plane become a reality in the hereafter, not forever, not for eternity, but for a time period, which is another time period, another another series of times that interrelated with the time here. But if we were looking at it, it would be a much longer time period than we have here, and that becomes the astral plane. And then, of course, the next plane is a plane beyond that. If you were to go into physics, you would go into atomic particles, you know, atoms. Then you go into subatomic particles, and you go into like sub-subatomic particles. We'd go from, you know, we'd be going from electrons and protons into hadrons, into quarks, into omega's, and on and on and on as a physicist. This, this is just the the particle standpoint of how the progression goes. Okay, so when we would deal with the astral plane, we would be dealing with the hereafter and the area of the human soul going through that lesson of incarnating and going to the astral plane and incarnating. In other words, the doctrine of reincarnation takes place until the soul realizes that journey isn't necessary any longer, and the person goes into a transcendental higher, more inner spot.
+So we need to have the physical plane. But the belief systems that are established on the physical plane become a reality in the hereafter, not forever, not for eternity, but for a time period, which is another time period, another another series of times that interrelated with the time here. But if we were looking at it, it would be a much longer time period than we have here, and that becomes the astral plane. And then, of course, the next plane is a plane beyond that. If you were to go into physics, you would go into atomic particles, you know, atoms. Then you go into subatomic particles, and you go into like sub-subatomic particles. We'd go from, you know, we'd be going from electrons and protons into hadrons, into quarks, into omega's, and on and on and on as a physicist. This, this is just the particle standpoint of how the progression goes. Okay, so when we would deal with the astral plane, we would be dealing with the hereafter and the area of the human soul going through that lesson of incarnating and going to the astral plane and incarnating. In other words, the doctrine of reincarnation takes place until the soul realizes that journey isn't necessary any longer, and the person goes into a transcendental higher, more inner spot.
 
 [00:18:44] Art Bell:  
 All right, we're
@@ -310,13 +310,13 @@ I don't know how far out you want to go with this.
 Not very. What I really want to know about is is time travel.
 
 [00:18:52] Fred Bell:  
-Yeah. Well, we're working on it here, you know. Now, now, if you were to, for example, get into a Pleiadian spaceship, and I'm sure you your listeners are probably familiar with some of the Pleiadian photos that have been taken by Billy Meier and and the talk about Pleiadian ships, and you were to go into one of some ship that's capable of going the fastest speed of light and beyond. Basically, what would happen as you accelerate up toward the the speed of light and beyond?
+Yeah. Well, we're working on it here, you know. Now, now, if you were to, for example, get into a Pleiadian spaceship, and I'm sure you your listeners are probably familiar with some of the Pleiadian photos that have been taken by Billy Meier and and the talk about Pleiadian ships, and you were to go into one of some ship that's capable of going the fastest speed of light and beyond. Basically, what would happen as you accelerate up toward the speed of light and beyond?
 
 [00:19:23] Art Bell:  
 Yes.
 
 [00:19:23] Fred Bell:  
-Size relative to this, your your physical size and relative to the physical plane becomes very small until you become atomic in size. You follow me?
+Size relative to this, your physical size and relative to the physical plane becomes very small until you become atomic in size. You follow me?
 
 [00:19:32] Art Bell:  
 Yes.
@@ -474,7 +474,7 @@ We're talking here about close to a million volts.
 A million volts.
 
 [00:28:24] Fred Bell:  
-Yeah. By the way, I want to just tell everybody, I'm writing a book on this now called "The Secret Promise." So I've got this book is available pretty soon. But anyway, so now on each, now we got to go to the next phase of it. On each one of these, we've got eight surfaces we're looking at. Now forget the the spinning part in the middle. We've got eight surfaces. Okay.
+Yeah. By the way, I want to just tell everybody, I'm writing a book on this now called "The Secret Promise." So I've got this book is available pretty soon. But anyway, so now on each, now we got to go to the next phase of it. On each one of these, we've got eight surfaces we're looking at. Now forget the spinning part in the middle. We've got eight surfaces. Okay.
 
 [00:28:43] Art Bell:  
 Okay.
@@ -486,13 +486,13 @@ We have on the eight surfaces, we have a large capacitor shaped like a triangle.
 Boy, I wish I had a photograph of this.
 
 [00:29:02] Fred Bell:  
-Well, yeah, I'm just drawing. I'm kind of like drawing this. Just imagine that that we're looking at this pyramid on the top, and on each side of the pyramid are seven capacitors that are shaped like the the pyramid itself, but each one is a little bit smaller.
+Well, yeah, I'm just drawing. I'm kind of like drawing this. Just imagine that that we're looking at this pyramid on the top, and on each side of the pyramid are seven capacitors that are shaped like the pyramid itself, but each one is a little bit smaller.
 
 [00:29:17] Art Bell:  
 Okay.
 
 [00:29:18] Fred Bell:  
-So we end up with maybe the the seventh triangle is one tenth the size of the original triangle, which is below it.
+So we end up with maybe the seventh triangle is one tenth the size of the original triangle, which is below it.
 
 [00:29:25] Art Bell:  
 Gotcha.
@@ -528,7 +528,7 @@ And I'm going to be applying that million volts, you know, at not at random, but
 Okay.
 
 [00:31:16] Fred Bell:  
-And the reason I'm creating that field is I'm entering the human bio systems, the meridians you've heard of the the chi meridians and all the different energy fields in the body. I'm getting the attention of that field to such a degree that the human field itself, the aura field itself, is now being drawn and controlled by this outside force. Okay, now that's step one, and basically you could call it shaking the tree or getting getting the electrons and the protons of the person inside this vehicle kind of loosened up. You follow me?
+And the reason I'm creating that field is I'm entering the human bio systems, the meridians you've heard of the chi meridians and all the different energy fields in the body. I'm getting the attention of that field to such a degree that the human field itself, the aura field itself, is now being drawn and controlled by this outside force. Okay, now that's step one, and basically you could call it shaking the tree or getting getting the electrons and the protons of the person inside this vehicle kind of loosened up. You follow me?
 
 [00:31:49] Art Bell:  
 Okay.
@@ -588,7 +588,7 @@ Yeah, the at the moment all this energy concentrated with all these different fr
 Do you have any way to control which direction it goes?
 
 [00:34:15] Fred Bell:  
-Yeah, we we the way I did it, the way I worked with it, I only knew how to go forward. That's the only thing I could do. I all the the whole idea of the experiment was to break out of. All
+Yeah, we we the way I did it, the way I worked with it, I only knew how to go forward. That's the only thing I could do. I all the whole idea of the experiment was to break out of. All
 
 [00:34:26] Art Bell:  
 Right. How do you know? How do you know that you went anywhere? What you told me.
@@ -600,7 +600,7 @@ Well, it's real simple because in one of these capacitors, in one of these, the 
 Huh.
 
 [00:34:43] Fred Bell:  
-And the first time we turned this thing on and collapsed the field, it was real interesting. The the device went into a state where you could see out. I suppose I didn't have anybody standing outside because we did it at night, but you could see out, and there was a car going up the street.
+And the first time we turned this thing on and collapsed the field, it was real interesting. The device went into a state where you could see out. I suppose I didn't have anybody standing outside because we did it at night, but you could see out, and there was a car going up the street.
 
 [00:34:59] Art Bell:  
 Sure.
@@ -612,7 +612,7 @@ Because we're they on a hill.
 Sure.
 
 [00:35:01] Fred Bell:  
-The car wasn't moving. The car had stopped. It had two headlights, and and one of the headlights, the photon beam coming out of the headlights were a little bitty spot. In other words, it wasn't a solid beam like you would see coming out of a car headlight because we were moving up in in higher energy. We were moving up towards the speed of light in energy now, not traveling physically, but in energy. So the the photon beam we were matching its speed, so you could see speckle lines. And the left side of the headlight it was like a bunch of white spots hitting the street, and the right side of the headlight hadn't even hit the street yet. That was the interesting thing that happened.
+The car wasn't moving. The car had stopped. It had two headlights, and and one of the headlights, the photon beam coming out of the headlights were a little bitty spot. In other words, it wasn't a solid beam like you would see coming out of a car headlight because we were moving up in in higher energy. We were moving up towards the speed of light in energy now, not traveling physically, but in energy. So the photon beam we were matching its speed, so you could see speckle lines. And the left side of the headlight it was like a bunch of white spots hitting the street, and the right side of the headlight hadn't even hit the street yet. That was the interesting thing that happened.
 
 [00:35:41] Art Bell:  
 Wow!
@@ -624,7 +624,7 @@ Yeah, that was the first experiment. In the second experiment, we we we got it g
 Nothing.
 
 [00:35:50] Fred Bell:  
-And I could only do this for a short period of time because I was using batteries, and and I didn't have the next time I would do something like this. I'm going to use a a turbine like we use in a helicopter, to create more power. You know, I needed about I needed about four or five hundred horsepower to really do what I wanted, and I had to be you know disconnected from the electricity of the power lines and that because it wouldn't work that way. So this this was the experiment that we were able to do based on all my research.
+And I could only do this for a short period of time because I was using batteries, and and I didn't have the next time I would do something like this. I'm going to use a turbine like we use in a helicopter, to create more power. You know, I needed about I needed about four or five hundred horsepower to really do what I wanted, and I had to be you know disconnected from the electricity of the power lines and that because it wouldn't work that way. So this this was the experiment that we were able to do based on all my research.
 
 [00:36:17] Art Bell:  
 All right. So what happened with the city of Laguna Beach?
@@ -666,7 +666,7 @@ You know, after those experiences, you know, first of all, during this time, we 
 I remember
 
 [00:37:52] Fred Bell:  
-This was during that time. Those those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was it was very disorienting for me. My my intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it it really caused me to space out and behave in a strange way for a while.
+This was during that time. Those those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it it really caused me to space out and behave in a strange way for a while.
 
 [00:38:20] Art Bell:  
 Well, now as you know, in the Philadelphia experiment,
@@ -693,7 +693,7 @@ Well, that's the next thing we're going to talk about. I presume. I was going to
 Okay, I presume that it was an effort of the military. I mean, obviously we're at war, and German submarines are sinking our ships, and we were not real happy about that. So we wanted a way to virtually be invisible. I think it began as a radar invisibility project.
 
 [00:40:05] Fred Bell:  
-Right, right. And what happened was, you see, that down at the Bermuda Triangle, the Bermuda Triangle is a negative energy vortex that was set up by a previous race, probably Atlantis, that created some pretty negative things, what we call negative scalar waves, that were very, very hostile to the planet's environment. And so, if the last, the capital of Poseidon of Atlantis was destroyed, about where the Bermuda Triangle is about 12,000 years ago, leaving this vortex. And what happened was, see, they were mine sweepers are pretty much a wooden ship because if they weren't, they'd set off the mine. But a mine sweeper, even with it's got metal on it, and when it sails around the South Pacific in different places where they go, it gets magnetized by the Earth's magnetic field, just like you would if you were to take a a nail and put a magnet to it and rub it up and down. Pretty soon, the nail's magnetized.
+Right, right. And what happened was, you see, that down at the Bermuda Triangle, the Bermuda Triangle is a negative energy vortex that was set up by a previous race, probably Atlantis, that created some pretty negative things, what we call negative scalar waves, that were very, very hostile to the planet's environment. And so, if the last, the capital of Poseidon of Atlantis was destroyed, about where the Bermuda Triangle is about 12,000 years ago, leaving this vortex. And what happened was, see, they were mine sweepers are pretty much a wooden ship because if they weren't, they'd set off the mine. But a mine sweeper, even with it's got metal on it, and when it sails around the South Pacific in different places where they go, it gets magnetized by the Earth's magnetic field, just like you would if you were to take a nail and put a magnet to it and rub it up and down. Pretty soon, the nail's magnetized.
 
 [00:40:56] Art Bell:  
 Absolutely, Doctor. Hold it right there. We'll be back to you, and when we do come back, we will talk about the Philadelphia experiment and what you know about it. Gee, I wish I'd seen that machine in Long Beach before he had to tear it down. You're listening to the American CBC Radio Network. I'm Art Bell.
@@ -735,7 +735,7 @@ There's nothing. Trust me, I've been there.
 All right. Look, during the Second World War, we tried to make a ship invisible. What do you know about that?
 
 [00:44:10] Fred Bell:  
-Okay. Well, what happened was when they were coming in from different areas in the South Pacific, they go through the Bermuda Triangle in the Atlantic, and they and they notice. See the the weather conditions on the Atlantic down there. A lot of times there's fog. There's all kinds of different you know mist, and the ships try to keep a certain distance from one another. And they noticed that when they went through the Bermuda Triangle, some of these minesweepers that were apart from each other became invisible on the radar. And usually during the Bermuda Triangle area, that area they become invisible on the radar. So that's where they got the idea from. They start they started to explore that phenomenon.
+Okay. Well, what happened was when they were coming in from different areas in the South Pacific, they go through the Bermuda Triangle in the Atlantic, and they and they notice. See the weather conditions on the Atlantic down there. A lot of times there's fog. There's all kinds of different you know mist, and the ships try to keep a certain distance from one another. And they noticed that when they went through the Bermuda Triangle, some of these minesweepers that were apart from each other became invisible on the radar. And usually during the Bermuda Triangle area, that area they become invisible on the radar. So that's where they got the idea from. They start they started to explore that phenomenon.
 
 [00:44:47] Art Bell:  
 In other words, if ships under any conditions became invisible to radar.
@@ -810,7 +810,7 @@ When was this?
 This was in 1955, 1956, 1954.
 
 [00:47:32] Art Bell:  
-Was this? May I ask, Doctor, the genesis of your idea that that turned into the the thing you built at Laguna Beach?
+Was this? May I ask, Doctor, the genesis of your idea that that turned into the thing you built at Laguna Beach?
 
 [00:47:41] Fred Bell:  
 Yes, that was totally the genesis.
@@ -873,7 +873,7 @@ Yeah. Well, I became radioactive a few times, and that's how I learned about you
 You became radioactive.
 
 [00:50:52] Fred Bell:  
-Yeah, I was overexposed to radiation several times, and I had I had the the proper genetics to be able to. of this, and I was very young when all this was going on, and and you got to realize when I was 16 years old when I was doing some of this stuff, and immediately when I was age of going in the service, they immediately put me in the Air Force and continued my education. So I started when I was 14 years old doing these kinds of things, and my career in the government lasted until I was almost 30. So I mean I had this whole track, this whole time of taking these ideas and going further and further and further and further.
+Yeah, I was overexposed to radiation several times, and I had I had the proper genetics to be able to. of this, and I was very young when all this was going on, and and you got to realize when I was 16 years old when I was doing some of this stuff, and immediately when I was age of going in the service, they immediately put me in the Air Force and continued my education. So I started when I was 14 years old doing these kinds of things, and my career in the government lasted until I was almost 30. So I mean I had this whole track, this whole time of taking these ideas and going further and further and further and further.
 
 [00:51:30] Art Bell:  
 What did you do for NASA?
@@ -885,7 +885,7 @@ I was a spacecraft. The final job that I had was spacecraft checkout engineer, m
 What are you trying to do now? I mean, what is your current?
 
 [00:52:40] Fred Bell:  
-My current thing now is to I'm involved with several things. Number one, reverse the aging process in DNA, get rid of the effects of radiation in the human body. I formulate super nutritional vitamin formulas for I've done them for over seventy five different companies. I'm and making a and work and making the world a better place to live in. I'm not a full throttle right now on time travel and and and and hyperspace travel because we need to take care of our planet right now. So I'm using my my expertise in environmental issues. I I spent 15 years with the National Health Federation lecturing all over the country on the environment, and I helped start some of the big rainforest things that are going on. I do fundraisers for charities sometimes. I do all kinds of stuff, you know. I produce music, you know. We use what's called Pleiadian sound technology, where we change consciousness with music. For example, you know how there's all these lawsuits going on. These bands go out and they create a music sound, and a kid hears the sound and goes out and kills somebody. You've heard of that, right?
+My current thing now is to I'm involved with several things. Number one, reverse the aging process in DNA, get rid of the effects of radiation in the human body. I formulate super nutritional vitamin formulas for I've done them for over seventy five different companies. I'm and making a and work and making the world a better place to live in. I'm not a full throttle right now on time travel and and and and hyperspace travel because we need to take care of our planet right now. So I'm using my expertise in environmental issues. I I spent 15 years with the National Health Federation lecturing all over the country on the environment, and I helped start some of the big rainforest things that are going on. I do fundraisers for charities sometimes. I do all kinds of stuff, you know. I produce music, you know. We use what's called Pleiadian sound technology, where we change consciousness with music. For example, you know how there's all these lawsuits going on. These bands go out and they create a music sound, and a kid hears the sound and goes out and kills somebody. You've heard of that, right?
 
 [00:53:46] Art Bell:  
 Yes.
@@ -975,7 +975,7 @@ And then he bought all the land around it and created a site six became Havasu C
 He bought the wrong bridge.
 
 [00:58:46] Fred Bell:  
-Yeah, it was it was a big joke to the people in Britain. He thought he was he thought he was buying the the bridge that was in London Bridge that's falling down, you know.
+Yeah, it was it was a big joke to the people in Britain. He thought he was he thought he was buying the bridge that was in London Bridge that's falling down, you know.
 
 [00:58:53] Art Bell:  
 And it wasn't.
@@ -1053,7 +1053,7 @@ Well, they're freedom to say whatever they want.
 That's right. However, however, some of what you have said makes sense to me. Moreover, I have a soft spot in my heart, but without a doubt, for people who have been doing the kinds of things that you have done, and you're out on the cutting edge. A lot of times, people like you get cut. Yeah.
 
 [01:03:27] Fred Bell:  
-Well, at least we got the the wherewithal to get there. You know, I'm pretty the person that can't go anywhere. You know.
+Well, at least we got the wherewithal to get there. You know, I'm pretty the person that can't go anywhere. You know.
 
 [01:03:33] Art Bell:  
 Well,
@@ -1290,7 +1290,7 @@ I had always kind of understood too that that consciousness is created by the ma
 All right, or or how are they seeing it? Might be a better way to put it. Well,
 
 [01:15:01] Fred Bell:  
-There's there's a variety of ways it's done. You know, American Indians did it with ginseng weed. That's how they, you know, they could you could have like the Apaches because I used to work with the Apaches, especially at Dulce. You know, they had they had half of the Western United States covered, and then and what happened was the the seer would go out after he went through this ginseng weed thing, and don't try this at home because it'll kill you. But they'd go out by a cactus plant basically, and they'd go out of body and they'd fly around like an eagle and actually see other tribes coming in hundreds of miles away, and then they could dispatch warriors. So they Indians had it down to a science how to how how it worked.
+There's there's a variety of ways it's done. You know, American Indians did it with ginseng weed. That's how they, you know, they could you could have like the Apaches because I used to work with the Apaches, especially at Dulce. You know, they had they had half of the Western United States covered, and then and what happened was the seer would go out after he went through this ginseng weed thing, and don't try this at home because it'll kill you. But they'd go out by a cactus plant basically, and they'd go out of body and they'd fly around like an eagle and actually see other tribes coming in hundreds of miles away, and then they could dispatch warriors. So they Indians had it down to a science how to how how it worked.
 
 [01:15:39] Art Bell:  
 Native American remote viewing for battle purposes.
@@ -2794,7 +2794,7 @@ Okay.
 You got to get this guy, John Zajac. The Egyptologist. You got to get him back on here sometime.
 
 [02:29:24] Art Bell:  
-Oh, you mean the the fellow I had on Dreamland Sunday?
+Oh, you mean the fellow I had on Dreamland Sunday?
 
 [02:29:27] Caller 24:  
 Uh huh.
@@ -3187,7 +3187,7 @@ Two or three years, right?
 And yeah, I've never listened to the trucking shows. And I like your programs, like what you're doing. And one thing is, I missed the show on the update on the Kramer case.
 
 [02:38:54] Art Bell:  
-On the Kramer case. Well. well, the update was that Philip Taylor Kramer is dead, and the the rest of the information is going to the police in Ventura County. And when that part of it is resolved, believe me, we'll get the update on the air. West of the Rockies, you're on the air. Hi.
+On the Kramer case. Well. well, the update was that Philip Taylor Kramer is dead, and the rest of the information is going to the police in Ventura County. And when that part of it is resolved, believe me, we'll get the update on the air. West of the Rockies, you're on the air. Hi.
 
 [02:39:14] Caller 37 (Steve):  
 Hello. Hello.
@@ -3211,7 +3211,7 @@ Okay, and you can post it on your website if you want. I don't care. I mean, I w
 I understand. It's not easy to get.
 
 [02:39:35] Caller 37 (Steve):  
-Yeah. Just wanted to say too that the trucker networks are always so boring. It's you know road conditions and trucker stuff. You know like motors and transmissions. Who cares? You know I just want to drive my truck and listen to you. You know, I can keep my my mind going.
+Yeah. Just wanted to say too that the trucker networks are always so boring. It's you know road conditions and trucker stuff. You know like motors and transmissions. Who cares? You know I just want to drive my truck and listen to you. You know, I can keep my mind going.
 
 [02:39:48] Art Bell:  
 All right, my friend, I I appreciate the support. Thank you very much. First time caller line, you're on the air.
@@ -3337,7 +3337,7 @@ How you doing, Art?
 I'm all right. Where are you?
 
 [02:42:11] Caller 41:  
-I'm almost in Charlotte, North Carolina. I got to deliver loads this morning. Yeah. We, you know, I came from all the way from Seattle with this load, and I'm here in Charlotte, and I've listened to you every night, you know, the whole trip. And the the trucking shows that they're talking about.
+I'm almost in Charlotte, North Carolina. I got to deliver loads this morning. Yeah. We, you know, I came from all the way from Seattle with this load, and I'm here in Charlotte, and I've listened to you every night, you know, the whole trip. And the trucking shows that they're talking about.
 
 [02:42:28] Art Bell:  
 Yes.
@@ -3463,7 +3463,7 @@ Ah, yeah, but it's there's something about this. I think you might want to hear.
 Nineteen hundred and ninety one.
 
 [02:52:02] Caller 43 (Clay):  
-Yeah, so she's a few years off. But it's interesting this idea of old world shall die and new be born. The the copy of Mother Shipton I've got carries through, and it predicts it predicts things like the Civil War, Disraeli becoming prime minister in Britain.
+Yeah, so she's a few years off. But it's interesting this idea of old world shall die and new be born. The copy of Mother Shipton I've got carries through, and it predicts it predicts things like the Civil War, Disraeli becoming prime minister in Britain.
 
 [02:52:19] Art Bell:  
 Yep.
@@ -3898,7 +3898,7 @@ I'm haole.
 Why did you bring your wife to the desert? She's got allergies or asthma, doesn't she?
 
 [03:04:02] Art Bell:  
-The the very dry air of the desert is good for her.
+The very dry air of the desert is good for her.
 
 [03:04:06] Caller 51:  
 Well, you know what I've heard that the ocean air is a lot better for you.
@@ -3961,7 +3961,7 @@ Absolutely, this summer in the southern third of the bottom third of the country
 Right,
 
 [03:08:35] Caller 52 (Mark):  
-Straight straight across over towards Sydney, which would include Adelaide and Melbourne. We've had really hot, hot, hot spells. Of course, we're in Celsius, so I'll change this for you. But there have been days when there's been four or five days that reached thirty-nine, forty, forty-one, forty-two, which is thirty-nine Celsius is just a little over a hundred Fahrenheit. so it's just been extremely hot, ongoing here throughout the the summer, and you know there's been really freaky things weatherwise going on down here as well.
+Straight straight across over towards Sydney, which would include Adelaide and Melbourne. We've had really hot, hot, hot spells. Of course, we're in Celsius, so I'll change this for you. But there have been days when there's been four or five days that reached thirty-nine, forty, forty-one, forty-two, which is thirty-nine Celsius is just a little over a hundred Fahrenheit. so it's just been extremely hot, ongoing here throughout the summer, and you know there's been really freaky things weatherwise going on down here as well.
 
 [03:09:13] Art Bell:  
 Well, join the crowd. I think it's worldwide. How do you manage to hear us? I take it you listen on the internet.
@@ -4102,10 +4102,10 @@ I've got you.
 You said the other day that someone asked you if you were going to buy the tapes, but I didn't hear your answer.
 
 [03:14:39] Art Bell:  
-The answer is, I'm thinking about it. I don't know if I want to remote view. I I probably wouldn't even have to buy them. I'm sure Ed would send them if I asked. I I'm thinking about it. That's my answer.
+The answer is, I'm thinking about it. I don't know if I want to remote view. I I probably wouldn't even have to buy them. I'm sure Ed would send them if I asked. I'm thinking about it. That's my answer.
 
 [03:14:52] Caller 56 (Rob):  
-I mean, you can immediately prove to your your best friend who says it's not true. My buddy Dirk, he says that you know it's not true. There's no way. It's just a just a gimmick. And I'm thinking, well, I'll get the tape for 250. You know, 300, 350 Canadian, whatever exchange is.
+I mean, you can immediately prove to your best friend who says it's not true. My buddy Dirk, he says that you know it's not true. There's no way. It's just a just a gimmick. And I'm thinking, well, I'll get the tape for 250. You know, 300, 350 Canadian, whatever exchange is.
 
 [03:15:08] Art Bell:  
 That's right. You guys have to pay a lot of lot of extra money for tax, huh?

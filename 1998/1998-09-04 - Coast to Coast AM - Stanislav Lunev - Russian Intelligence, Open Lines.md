@@ -2057,7 +2057,7 @@ Yeah, that's right.
 Washington. So why would they be so late in doing this?
 
 [03:05:59] Art Bell:  
-Well, I think that look, if you look at at what what Stan was saying, very carefully, he was saying that under the wrong conditions, there could easily still be a war, and that they know it, and that they are preparing for it,
+Well, I think that look, if you look at what what Stan was saying, very carefully, he was saying that under the wrong conditions, there could easily still be a war, and that they know it, and that they are preparing for it,
 
 [03:06:17] Caller 16:  
 right?
@@ -2108,7 +2108,7 @@ Now you see that's that's what I didn't gather. What I kind of saw it as what he
 Well, you know that the leaders, sure, the people, the leaders are going to be the first to be taken care of, but they're also preparing for massive numbers. They have massive civil defense programs roaring away over there.
 
 [03:07:15] Caller 16:  
-That makes my paranoia much worse. I mean that that conversation did nothing for for the way I look at things. And when you say that, I didn't catch that from what he said.
+That makes my paranoia much worse. I mean that that conversation did nothing for the way I look at things. And when you say that, I didn't catch that from what he said.
 
 [03:07:25] Art Bell:  
 Well, what I gathered from the questions I asked him, and I gave him plenty of leading questions where he could have, if he was nothing but sort of a propaganda arm of the right wing in this country, or the military-industrial complex.

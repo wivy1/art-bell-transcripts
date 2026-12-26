@@ -778,7 +778,7 @@ And I hope you are.
 You know that sort of thing. And I'm sure that's what all hope. But listening to what people are about to hear, it's not the angelic future we all or most of us expect. If that's so, I mean,
 
 [00:55:28] Barbara McBeath:  
-I think it's very different than I think we look at, at it. The normal people look at it almost childlike.
+I think it's very different than I think we look at it. The normal people look at it almost childlike.
 
 [00:55:38] Brendan Cook:  
 Well, and people have so many preconceived notions that you know this is Hollywood. This is, you know, what I've seen on certain Hollywood movies, and
@@ -2812,7 +2812,7 @@ Well, and that's definitely the case. I, I mean, children don't seem to have thi
 Do you believe that you have to understand you're dead before you move on?
 
 [02:26:25] Caller 20 (Sophia):  
-Yeah, definitely. Well, yeah, I do. I think so, and I think that a lot of that a big reason that they are still remaining in this in between place is that they don't realize that they're dead. They they're confused.
+Yeah, definitely. Well, yeah, I do. I think so, and I think that a lot of that a big reason that they are still remaining in this in between place is that they don't realize that they're dead. They're confused.
 
 [02:26:42] Art Bell:  
 Well, it's still. I'm sorry. Thank you very much for the call. I'm sorry we're out of show. It's still very troubling to hear the voices of young children, particularly young children in distress. I mean, that one you had was just over the top, guys. Really, over the top. Those those get to me like no other. Listen, as always, what a pleasure to have you on. Thank you.

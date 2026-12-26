@@ -50,7 +50,7 @@ Right? And there is a kind of civil war between more or less equally balanced in
 May I stop you for a moment, Ambassador? I understand that one is close to Iran, the other then felt forced to go to Saddam to get some heavy assistance. But what I want to know is why is it, Mr. Ambassador, that these two factions, which probably ought to be making common cause if they ever want to see Kurdistan ever the Kurdistan of their dreams, they ought to be making common cause. Instead, they are fighting with each other. Why?
 
 [00:11:09] Andrew Killgore:  
-Well, these are ancient rivalries inside the Kurdish movement. One account I read said that the thing came to a head now because of a kind of tax that's been levied against Iraqi and other trucks taking Iraqi fuel, gasoline and benzene into Turkey. Somehow one side is is getting all the money now, and the other side is not getting any. In other words, there's a big traffic up there, back and forth across the border in in trucks, and that that's what brought it to a head. Another thing that helped bring it to a head is apparently, and I'm not positive of this, is a rather increased aid for the Talabani faction coming from the Iranians, and there is a this deep ancient ancient rivalry and hatred between the Iranians on the one side and the and the Arabs on the other, and so don't forget the Iraqis and the Iranians fought an 8-year war, very bloody between 1980 1988, in which six seven hundred thousand men were killed. So I think it's the Iranian factor that's come into it, and a division of the tax effectively tax on the Iraqi fuel that's moving into Turkey, that's brought it to a head now. Also, I think a third factor here is Saddam Hussein. I think he's, despite the fact his his timing is just terrible as far as Iraq is concerned, he's always wrong. Is a thought on his part that it would be difficult for the coalition to move against him at this time. First place to get in physically on the ground with with forces is just about impossible. Also, the Kurdish enclave is unpopular with the with the Turks. They don't like it. They see it as a possible nucleus of some hoped for or feared Kurdish state. And don't forget the Turks have million Kurds themselves, and are fighting a low-level war with them, and have been for years. So all the factors combined, I think, have brought it to a head now.
+Well, these are ancient rivalries inside the Kurdish movement. One account I read said that the thing came to a head now because of a kind of tax that's been levied against Iraqi and other trucks taking Iraqi fuel, gasoline and benzene into Turkey. Somehow one side is is getting all the money now, and the other side is not getting any. In other words, there's a big traffic up there, back and forth across the border in in trucks, and that that's what brought it to a head. Another thing that helped bring it to a head is apparently, and I'm not positive of this, is a rather increased aid for the Talabani faction coming from the Iranians, and there is a this deep ancient ancient rivalry and hatred between the Iranians on the one side and the and the Arabs on the other, and so don't forget the Iraqis and the Iranians fought an 8-year war, very bloody between 1980 1988, in which six seven hundred thousand men were killed. So I think it's the Iranian factor that's come into it, and a division of the tax effectively tax on the Iraqi fuel that's moving into Turkey, that's brought it to a head now. Also, I think a third factor here is Saddam Hussein. I think he's, despite the fact his his timing is just terrible as far as Iraq is concerned, he's always wrong. Is a thought on his part that it would be difficult for the coalition to move against him at this time. First place to get in physically on the ground with forces is just about impossible. Also, the Kurdish enclave is unpopular with the with the Turks. They don't like it. They see it as a possible nucleus of some hoped for or feared Kurdish state. And don't forget the Turks have million Kurds themselves, and are fighting a low-level war with them, and have been for years. So all the factors combined, I think, have brought it to a head now.
 
 [00:13:41] Art Bell:  
 All right. In our justification of the action, we talk about a clear and present danger posed by Baghdad to other Gulf states and the flow of oil. Somehow, there we missed any mention of the Kurds.
@@ -173,7 +173,7 @@ And they're tough.
 The mountains.
 
 [00:23:23] Andrew Killgore:  
-They're delightful. I like the Kurds. So Saddam Hussein agreed to divide the Shatt al-Arab River. That's the that's the common border between the from just below Basra, which is Iraq's southern city, and Iran, going on down to the head of the Persian Gulf, to divide that river right right down the right down the middle, right down the line. The thalweg, I think, is called in old German word, which which meant that Iraq's basically its only outlet to the sea essentially was traveling through its own territory and and Iranian territory to get from Basra, their port, on down to the sea, on down to the head of the Gulf. This was a very painful decision on on the part of Saddam Hussein, and he didn't intend to accept it if he could. And then when you had the revolution in 1978-79 that overthrew the Shah, and Iran went into basically into chaos, and Saddam again wrongly felt that the Iranian army and military capability had had evaporated in this in this chaos attacked attacked Iran and the and the 8-year war ensued, which probably, as I say, six seven hundred thousand men died. Now, in effect, the outside world was meddling in northern Iraq for for its own purposes. You could say, well, it was nice to help the Kurds, but where's the end game? Basically, no one is going to support, and no one is going to grant the Kurds any independence.
+They're delightful. I like the Kurds. So Saddam Hussein agreed to divide the Shatt al-Arab River. That's the that's the common border between the from just below Basra, which is Iraq's southern city, and Iran, going on down to the head of the Persian Gulf, to divide that river right right down the right down the middle, right down the line. The thalweg, I think, is called in old German word, which which meant that Iraq's basically its only outlet to the sea essentially was traveling through its own territory and and Iranian territory to get from Basra, their port, on down to the sea, on down to the head of the Gulf. This was a very painful decision on on the part of Saddam Hussein, and he didn't intend to accept it if he could. And then when you had the revolution in 1978-79 that overthrew the Shah, and Iran went into basically into chaos, and Saddam again wrongly felt that the Iranian army and military capability had had evaporated in this in this chaos attacked attacked Iran and the and the 8-year war ensued, which probably, as I say, six seven hundred thousand men died. Now, in effect, the outside world was meddling in northern Iraq for its own purposes. You could say, well, it was nice to help the Kurds, but where's the end game? Basically, no one is going to support, and no one is going to grant the Kurds any independence.
 
 [00:25:20] Art Bell:  
 Right.
@@ -251,7 +251,7 @@ No, the manpower involved with the the president and the the Defense Department,
 All right, well, but let me stop you for a second. As you know, a bomb went off and killed a lot of Americans in Saudi Arabia. They have been conspicuously silent this time, not saying a word. Saudi Arabia probably is the prime example of what you just discussed-a nation that fears Western ways, polluting their otherwise pure society. In fact, that is probably their greatest fear, and one of the reasons the Americans died over there. And is that why they kept their mouths shut through all of this thus far?
 
 [00:34:44] Andrew Killgore:  
-Yes, I don't think I don't think we would ought we would get support from really from from any Arab country. It's possible that King Hussein of Jordan would say something, but I haven't seen anything yet that he not yet,
+Yes, I don't think I don't think we would ought we would get support from really from any Arab country. It's possible that King Hussein of Jordan would say something, but I haven't seen anything yet that he not yet,
 
 [00:34:58] Art Bell:  
 Not yet.
@@ -317,7 +317,7 @@ Yeah. Also, I think probably in Jordan, particularly, you remember the the you h
 Yes, sir,
 
 [00:38:29] Andrew Killgore:  
-Refugees from from Palestine. Of course, they have been in there since forty eight, forty nine. That first Arab-Israel war. They tended to support Saddam and the King Hussein in the beginning of this invasion and action against Kuwait by the Iraqis. The King Hussein seemed to be favoring the Iraqis. He claimed now that he was trying to get them out diplomatically. but he has a he has a domestic political situation. In other words, there will be a lingering kind of support in the street among some Jordanians, particularly, I would guess, among the Palestinians. I think the the the in Egypt there will be some support for him, and in certainly among a good good sized factions in Lebanon and and Syria, despite the fact there have been ancient rivalries between Damascus and Baghdad, as you know. But it's a it's a tricky situation. We it's not if we push it very far, we aren't going to have any. Well, maybe John Major, Prime Minister Britain, will support us and give us good verbal support. But I think that's going to sort of leave us more or less by ourselves. I think we will perhaps be looking for some way, some diplomatic way of sort of space-saving way of easing out. Unless there's something going on that I don't understand, it's possible that some sort of a surgical strike or something at Saddam Hussein himself is contemplated.
+Refugees from Palestine. Of course, they have been in there since forty eight, forty nine. That first Arab-Israel war. They tended to support Saddam and the King Hussein in the beginning of this invasion and action against Kuwait by the Iraqis. The King Hussein seemed to be favoring the Iraqis. He claimed now that he was trying to get them out diplomatically. but he has a he has a domestic political situation. In other words, there will be a lingering kind of support in the street among some Jordanians, particularly, I would guess, among the Palestinians. I think the the the in Egypt there will be some support for him, and in certainly among a good good sized factions in Lebanon and and Syria, despite the fact there have been ancient rivalries between Damascus and Baghdad, as you know. But it's a it's a tricky situation. We it's not if we push it very far, we aren't going to have any. Well, maybe John Major, Prime Minister Britain, will support us and give us good verbal support. But I think that's going to sort of leave us more or less by ourselves. I think we will perhaps be looking for some way, some diplomatic way of sort of space-saving way of easing out. Unless there's something going on that I don't understand, it's possible that some sort of a surgical strike or something at Saddam Hussein himself is contemplated.
 
 [00:40:18] Art Bell:  
 Now, now there is an interesting, interesting point. If, with what you know of the situation right now in Iraq, let's say we did it, let's say one of our satellites or whatever identified where the man himself, not one of the doubles, was, and we dropped a bunker buster or whatever we had to do, and took care of business and knocked out Saddam. What would you expect with what you know of the internal political situation in Iraq? In other words, what would be the result if we killed him?
@@ -434,13 +434,13 @@ You think it would have been a large scale occupation, or couldn't we have done 
 Well, yes. I mean, there was that moment when that could have been done politically in every other way. It could have been done, I guess. I don't know what the back channel communications were from other Arab countries toward the end of the war, maybe you could help with that, Mr. Ambassador. Were the other Arab countries saying, "You've got to stop now. That's it. Stop there," or was that our decision?
 
 [00:49:43] Andrew Killgore:  
-Well, I think the coalition, which was put together by by President Bush on the telephone to everybody, was was had one one thing in mind. That's getting the Iraqi army out of Kuwait, expelling them from there.
+Well, I think the coalition, which was put together by President Bush on the telephone to everybody, was was had one one thing in mind. That's getting the Iraqi army out of Kuwait, expelling them from there.
 
 [00:50:00] Art Bell:  
 Right.
 
 [00:50:01] Andrew Killgore:  
-That was and that was the UN resolution. That was the limit. It it it didn't go beyond expelling, freeing Kuwait from from Iraqi domination. Now, when the Iraqi army was fleeing for its life, and it set all the oil wells in Kuwait on fire, and a fantastic kind of a holocaust. It was an incredible thing. That was the option. People, some people said at the time, "Well, we stopped too soon. We should have kept going." I don't think we would have had anyone with us. The gentleman from Lubbock, Texas, we wouldn't have had the Allies with us. We wouldn't have had the Arabs with us. I don't think. And Iraq is a big country. I lived. I lived a couple of years at the U.S. Embassy in the mid 1960s.
+That was and that was the UN resolution. That was the limit. It it it didn't go beyond expelling, freeing Kuwait from Iraqi domination. Now, when the Iraqi army was fleeing for its life, and it set all the oil wells in Kuwait on fire, and a fantastic kind of a holocaust. It was an incredible thing. That was the option. People, some people said at the time, "Well, we stopped too soon. We should have kept going." I don't think we would have had anyone with us. The gentleman from Lubbock, Texas, we wouldn't have had the Allies with us. We wouldn't have had the Arabs with us. I don't think. And Iraq is a big country. I lived. I lived a couple of years at the U.S. Embassy in the mid 1960s.
 
 [00:50:48] Art Bell:  
 Oh,
@@ -533,7 +533,7 @@ Yes.
 So a person of incredible ruthlessness.
 
 [00:55:30] Andrew Killgore:  
-A a a kind of madman, really. Although with a certain obviously ability to surround himself with with this kind of security, where he has dominated a nation of twenty million people now for how many years has he been there? Well, he's been more or less a dominant force for 25 years.
+A a a kind of madman, really. Although with a certain obviously ability to surround himself with this kind of security, where he has dominated a nation of twenty million people now for how many years has he been there? Well, he's been more or less a dominant force for 25 years.
 
 [00:55:50] Art Bell:  
 Well, sure, lots of U.S. presidents have gone gone, and Saddam's remained in place west of the Rockies. You're on the air with Ambassador Andrew Killgore. Hi, where are you?
@@ -551,7 +551,7 @@ And I have a question for you, sir. Seems like oh God, I don't know how long the
 All right. Well, yeah, that's one question, and again, the other is there. They are about equally divided when they've got common cause, and they're not they're not coming together for that. So I think the answer to the question would be not in our lifetimes.
 
 [00:57:15] Andrew Killgore:  
-I think I agree with you, Art. As the caller said, they are a sort of a uniquely malevolent kind of star. It's a they're divided among all these countries out there. Neither kind, not a single one of those countries with with any considerable Kurdish population is going to agree to an independent Kurdistan because that would mean they lose part of their country. No, it's and they are divided and rivalries of other rivalries get get for example Arab-Iranian rivalry is involved in this very situation that's happening in northern Iraq now. No, it's a sad show for them. And the Kurds are very attractive people, tough mountain people. I used to know a lot of them when I was in in Baghdad. I like them, and of course, hundreds of thousands of Kurds live in Baghdad.
+I think I agree with you, Art. As the caller said, they are a sort of a uniquely malevolent kind of star. It's a they're divided among all these countries out there. Neither kind, not a single one of those countries with any considerable Kurdish population is going to agree to an independent Kurdistan because that would mean they lose part of their country. No, it's and they are divided and rivalries of other rivalries get get for example Arab-Iranian rivalry is involved in this very situation that's happening in northern Iraq now. No, it's a sad show for them. And the Kurds are very attractive people, tough mountain people. I used to know a lot of them when I was in in Baghdad. I like them, and of course, hundreds of thousands of Kurds live in Baghdad.
 
 [00:58:10] Art Bell:  
 Well, I would say that the the Syrians will have had the Golan Heights back for years and years, if not generations, before the Kurds get their homeland.
@@ -764,7 +764,7 @@ Oh yes.
 And you know, it goes back to several of these scholars, etc. That is an area I don't think the United States really wants to get involved too much in.
 
 [01:11:48] Art Bell:  
-Well, then, for for a country that doesn't want to get involved, we're making all the wrong moves.
+Well, then, for a country that doesn't want to get involved, we're making all the wrong moves.
 
 [01:11:53] Caller 5 (Mark):  
 Ah, that's very true. Ah, second thing I wanted to touch on. I received as a gift one of the Sangean radios with the tape drive.
@@ -1067,7 +1067,7 @@ Okay, Steve, KFMB, of course. Get into that phone and yell at us because you're 
 Okay, I am very disappointed at the fact that you aren't being broadcast out here in the weekends.
 
 [01:42:38] Art Bell:  
-Well, that will change. There are two things that will change with with KFMB. One is that they will begin the weekend broadcasts, uh huh. Probably by the end of the month, and the other is that they will begin carrying Dreamland at the end of the month. So
+Well, that will change. There are two things that will change with KFMB. One is that they will begin the weekend broadcasts, uh huh. Probably by the end of the month, and the other is that they will begin carrying Dreamland at the end of the month. So
 
 [01:42:53] Caller 10 (Steve):  
 Very well. One comment on this Iraqi thing.
@@ -1421,7 +1421,7 @@ That's what I was saying. As far as possibly, that might be the the means by whi
 That would require, of course, a Congress and the Senate, and a declaration of war.
 
 [02:03:56] Caller 15 (Dan):  
-Sure, if it was provoked by by Hussein, though, I think don't you think that would be
+Sure, if it was provoked by Hussein, though, I think don't you think that would be
 
 [02:04:02] Art Bell:  
 Well? Even even yeah, but look, when we had when when he invaded Kuwait and we went at him full tilt with a half million troops plus, even then we didn't declare war. So how are you going to get a declaration now? That seems unlikely.
@@ -1739,7 +1739,7 @@ That's pretty good.
 Yeah, I thought so too.
 
 [02:16:47] Caller 19 (Doctor Independent):  
-Well, you know, I want to tell you how like it is. First of all, my my handle is Doctor Independent because I can't stand Doctor Democrat.
+Well, you know, I want to tell you how like it is. First of all, my handle is Doctor Independent because I can't stand Doctor Democrat.
 
 [02:16:56] Art Bell:  
 Okay.
@@ -1763,7 +1763,7 @@ Now is yesterday. Tomorrow is tomorrow.
 Two hours and twenty some odd minutes.
 
 [02:17:35] Caller 19 (Doctor Independent):  
-Anyway, basically, it's this. I'll tell you what's going on, at least from from my point of view. Now, I was never an officer. I was enlisted man of service. But if I'm going to get in a fight with somebody, I'm going to break his nose or bloody it so he can't breathe. I'm going to cut his eyebrows so he can't... The blood will blind him so he can't see me. Then I'm going to take out one or both of his kneecaps so he can't stand to fight me. Then he's mine.
+Anyway, basically, it's this. I'll tell you what's going on, at least from my point of view. Now, I was never an officer. I was enlisted man of service. But if I'm going to get in a fight with somebody, I'm going to break his nose or bloody it so he can't breathe. I'm going to cut his eyebrows so he can't... The blood will blind him so he can't see me. Then I'm going to take out one or both of his kneecaps so he can't stand to fight me. Then he's mine.
 
 [02:18:01] Art Bell:  
 And if all that doesn't work, then there's always torture.
@@ -2225,7 +2225,7 @@ Then why did we stop them now, or why are we?
 Well, that's yeah, that's what I'm trying to figure out all night tonight. Not so much why he did it, because I think he had to do it, but where we go with it from here?
 
 [02:38:36] Caller 25 (Ed):  
-Well, I'm just saying that we're dealing with showbiz here, the whole the whole scheme. He he's known about this. Let let me give you an example. Tonight here in California, the land of 54 electoral votes, Hard Copy came on at seven o'clock on Channel Two, which is our CBS outlet. They started showing the kissy face business out on the balcony with Mr. Morris, and all of a sudden, bulletin CBS had to report the second strike of those missiles over there in Iraq.
+Well, I'm just saying that we're dealing with showbiz here, the whole the whole scheme. He's known about this. Let let me give you an example. Tonight here in California, the land of 54 electoral votes, Hard Copy came on at seven o'clock on Channel Two, which is our CBS outlet. They started showing the kissy face business out on the balcony with Mr. Morris, and all of a sudden, bulletin CBS had to report the second strike of those missiles over there in Iraq.
 
 [02:39:13] Art Bell:  
 All right. Well, so

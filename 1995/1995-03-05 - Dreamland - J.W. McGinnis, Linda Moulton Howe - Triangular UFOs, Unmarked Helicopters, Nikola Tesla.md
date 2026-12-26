@@ -291,7 +291,7 @@ In a narrow beam. In a narrow beam. From what?
 From the Earth ionosphere itself. The Earth ionosphere.
 
 [00:28:50] Art Bell:  
-Okay, how do how do you do that? I I've got to understand one before I can understand the other.
+Okay, how do how do you do that? I've got to understand one before I can understand the other.
 
 [00:28:54] J.W. McGinnis:  
 Okay, well, “how did he do it?” is still a mystery to all of us because this is one of the items that was seized by the FBI in 1943, and we haven't seen it since.
@@ -339,13 +339,13 @@ And then what?
 Well, it completes a circuit. We, we have a negative charge coming from the from the ground plane, and we have a positive charge coming from outer space.
 
 [00:30:50] Art Bell:  
-From from a ground plane, you mean the Earth, or do you mean right? Simply the Earth or a ground?
+From a ground plane, you mean the Earth, or do you mean right? Simply the Earth or a ground?
 
 [00:30:58] J.W. McGinnis:  
 No, simply the Earth is is what would be used under his original concept. He was to have one of these magnifying transmitters, variously at about every 50 miles. They would be effective in a 25-mile radius.
 
 [00:31:13] Art Bell:  
-Okay, but but again, you you say from from the Earth now? Did he have some sort of ground ground plane, ground wires running here to establish a ground, or how did he do that?
+Okay, but but again, you you say from the Earth now? Did he have some sort of ground ground plane, ground wires running here to establish a ground, or how did he do that?
 
 [00:31:26] J.W. McGinnis:  
 The Earth is acting as a capacitor. The Earth is charged now. It has all of this juice in it, and now we're going to bring a corresponding charge down to it, and that will complete the circuit, and there will be light. And that is what he demonstrated here in Colorado in 1900. And this is something that has never been repeated by nobody. Unfortunately, the very craft in which he developed with this here is just amongst a lot of other papers that were seized by the FBI upon his death in 1943. And I feel it gives rise to a lot of people that will speculate out of hand and maybe out of heart. They won't have the real information, if you know what I mean.
@@ -360,7 +360,7 @@ Well, this is what is strange about it, Art. I've been working on a book, and I 
 Back to Mr. J.W. McGinnis, president of the International Tesla Society. So, Mr. McGinnis, let me ask you. You've studied this more thoroughly than any of us have. Do you do you believe that he did this?
 
 [00:32:57] J.W. McGinnis:  
-Oh, transmitted electricity with, with no wires?
+Oh, transmitted electricity with no wires?
 
 [00:33:00] Art Bell:  
 Yes.
@@ -694,7 +694,7 @@ Well, this was the whole body from top to bottom was just resonating like you co
 I'm sure.
 
 [00:58:15] J.W. McGinnis:  
-And then these sensations, they declined very slowly, but, you know, after about 15 minutes, my my lips were still numb. They were still.
+And then these sensations, they declined very slowly, but, you know, after about 15 minutes, my lips were still numb. They were still.
 
 [00:58:22] Art Bell:  
 Oh, that's, that's weird. I'm sure you had a few choice words for this.
@@ -824,7 +824,7 @@ Yes, I am.
 Great book, and I've read it a couple of times. In that book, it says that Tesla believed he had contacted people from not on this Earth, so to speak.
 
 [01:05:40] J.W. McGinnis:  
-No, he felt he had contacted or had contact with with people from Mars, and it's a very interesting story about Mars because Tesla was sure that he had received some signal from Mars, and of late there seems to be an extraordinary amount of information about Mars, but in researching the whole topic and going back to when Tesla was first talking about making communication with intelligent life, you know, on a different planet, there was this French astronomical society. These here were all of these people that, you know, focused on nothing but the heavens themselves, and they put up a $100,000 reward for the first person, or 100,000-franc reward, for the first person to contact somebody from another planet that had intelligent life, or intelligent life. Now there were a series of scientists that had all picked out different planets, and no planet was picked or selected outside of Mars except by Tesla himself, and that planet was deliberately eliminated from the competition. In other words, you could make intelligent life connection with anybody in the- except Mars. But if it came from Mars, you wouldn't get the money.
+No, he felt he had contacted or had contact with people from Mars, and it's a very interesting story about Mars because Tesla was sure that he had received some signal from Mars, and of late there seems to be an extraordinary amount of information about Mars, but in researching the whole topic and going back to when Tesla was first talking about making communication with intelligent life, you know, on a different planet, there was this French astronomical society. These here were all of these people that, you know, focused on nothing but the heavens themselves, and they put up a $100,000 reward for the first person, or 100,000-franc reward, for the first person to contact somebody from another planet that had intelligent life, or intelligent life. Now there were a series of scientists that had all picked out different planets, and no planet was picked or selected outside of Mars except by Tesla himself, and that planet was deliberately eliminated from the competition. In other words, you could make intelligent life connection with anybody in the- except Mars. But if it came from Mars, you wouldn't get the money.
 
 [01:06:54] Art Bell:  
 Now, how could they? Now, how could they except Mars?
@@ -850,7 +850,7 @@ But do you have any information as well on the moon? There's really something in
 For a decade, we've been more or less disinterested in the moon, and now all of a sudden, we're sending probes to the moon. There's just a new moon probe announced. We're sending up space shuttles that are focusing telescopes on the moon. What the hell's going on on the moon?
 
 [01:08:30] J.W. McGinnis:  
-Well, there's there's quite a few things that are going on there, Art, but from from several different angles. First off, some of the early photography that was released from the different vehicles that circumvented or went around the moon and so forth.
+Well, there's there's quite a few things that are going on there, Art, but from several different angles. First off, some of the early photography that was released from the different vehicles that circumvented or went around the moon and so forth.
 
 [01:08:43] Art Bell:  
 Yes.
@@ -1248,7 +1248,7 @@ At- perhaps so. J.W., we've got a break here at the bottom of the hour.
 Okay.
 
 [01:31:21] Art Bell:  
-Did Tesla have anything to do with, with weather changes?
+Did Tesla have anything to do with weather changes?
 
 [01:31:25] J.W. McGinnis:  
 Well, that's what HAARP is destined

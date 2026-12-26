@@ -1925,7 +1925,7 @@ Yeah. Oh yeah. Really. Oh wow. Really, really, really, really much though. Okay.
 On your own show, the with Whitley Strieber, there was something he said that that struck me so so singularly that I wrote it down. As a matter of fact, I have it here on a scrap of paper. He said, "This is the face that mankind is turning to this other world." And I suppose, to some extent, that was my motive for attempting to place this before the public.
 
 [02:32:09] David John Oates:  
-Two two reversals here, not in complete context, what he's saying for. So this one says, "Got a new building. It's a wuff." I I'm sorry I didn't get far enough. Cannot be harmed by your way. The other be looking at the wolf. The other be looking at the wolf. I think he's talking about the new facility. He's not too impressed with it actually. Yes. And then he says they defend this scene in it. Yep. Okay. Now we're getting to some very significant reversals. This one here I will have to explain. This also gets as a metaphoric statement, nature reverse speech, but it's such an important reversal. I definitely want to play this. Okay, he's talking about how people who've been taken by aliens are left wandering in the wilderness.
+Two two reversals here, not in complete context, what he's saying for. So this one says, "Got a new building. It's a wuff." I'm sorry I didn't get far enough. Cannot be harmed by your way. The other be looking at the wolf. The other be looking at the wolf. I think he's talking about the new facility. He's not too impressed with it actually. Yes. And then he says they defend this scene in it. Yep. Okay. Now we're getting to some very significant reversals. This one here I will have to explain. This also gets as a metaphoric statement, nature reverse speech, but it's such an important reversal. I definitely want to play this. Okay, he's talking about how people who've been taken by aliens are left wandering in the wilderness.
 
 [02:33:04] Victor (recording):  
 They have appeared in an incomprehensible panoply of circumstances in front of five individuals who have been left metaphorically speaking wandering in the wilderness.
@@ -2495,7 +2495,7 @@ Oh sure, I you know, and I think I said it's only one reversal. You know, we don
 I think that this experience with Victor has convinced me more than anything else about the cover-up of Area 51 S-4, S-5, Groom Lake, whatever you want to call these places out there. Right. Certainly, we have seen that. Many books have been written about it. Of course, Whitley Strieber has been quite a conversationalist when it comes to this, and so I have become more of a believer. And then to listen to your reports concerning the NASA people, I listened to that program, and I can only say that there is an incredible cover-up. There has to be. There has to be.
 
 [03:11:57] Art Bell:  
-I I've got to agree. I don't see how anybody could come away from listening to those without being marked. Yeah. And
+I've got to agree. I don't see how anybody could come away from listening to those without being marked. Yeah. And
 
 [03:12:09] David John Oates:  
 You know I hope this tape of this program gets distributed as far and as wide as possible. It's time for truth. We just can't we can't do this anymore. And they can't call themselves a public agency with the cover up that's going on. It must change.

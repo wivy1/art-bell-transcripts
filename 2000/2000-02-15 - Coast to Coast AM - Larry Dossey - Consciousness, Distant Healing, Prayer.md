@@ -75,7 +75,7 @@ I I think that it it may well mediate those kinds of experiences, but there's mu
 Are you familiar? You say you say you are with the research they're doing now on that part of the brain, which would seem I've heard rumors that with the proper stimulation of that part of the brain, people have what they describe as an out-of-body experience, an epiphany, a near-death experience, whatever. How much have they really done? Is that really true? That
 
 [00:09:56] Larry Dossey:  
-Very is true. One of the key players, Art, in this field is Doctor Michael Persinger, who is at Laurentian University in Canada, and he has developed gadgets that you can put on the head, and they deliver a little microburst of electromagnetic stimulation to an area in the temporal lobe of the brain. Right. Looking at your brain from the outside, that would be just sort of above one of your ears. So they can stimulate this area of the brain, and people can have wonderful experiences. They can feel as if they're out of the body. That they sometimes have ecstatic experiences of union with with the Almighty, and so on. And so these researchers take this information and they say, "Aha! That proves, therefore, that all of this is just inside your head."
+Very is true. One of the key players, Art, in this field is Doctor Michael Persinger, who is at Laurentian University in Canada, and he has developed gadgets that you can put on the head, and they deliver a little microburst of electromagnetic stimulation to an area in the temporal lobe of the brain. Right. Looking at your brain from the outside, that would be just sort of above one of your ears. So they can stimulate this area of the brain, and people can have wonderful experiences. They can feel as if they're out of the body. That they sometimes have ecstatic experiences of union with the Almighty, and so on. And so these researchers take this information and they say, "Aha! That proves, therefore, that all of this is just inside your head."
 
 [00:10:44] Art Bell:  
 But aha! It does not necessarily. In other words, suppose let's let's say it's given. They can do this in the lab. They can stimulate this and make it happen. How do they know the experience is not real?
@@ -870,7 +870,7 @@ Yes, I think that there's a very strong possibility that that's a factor in in s
 I was not aware. No,
 
 [01:30:11] Larry Dossey:  
-There have been published studies, several of them by now, that have been done by the researchers who pursue transcendental meditation research. And so, this has passed peer review evaluation, has been published in some outstanding scientific journals. This is indirect evidence, I think, that that what the caller suggests may, in fact, be going on. If you take that away from a culture, the question then becomes: Are you damaging it? Are you inserting chaos into that community or that region? So, I think for all these reasons, we need to go back and see what we've done by eliminating prayer. This is a touchy issue. You know, caller, as you can tell, my my response now is just about as confused as it was when you first heard it in Richmond.
+There have been published studies, several of them by now, that have been done by the researchers who pursue transcendental meditation research. And so, this has passed peer review evaluation, has been published in some outstanding scientific journals. This is indirect evidence, I think, that that what the caller suggests may, in fact, be going on. If you take that away from a culture, the question then becomes: Are you damaging it? Are you inserting chaos into that community or that region? So, I think for all these reasons, we need to go back and see what we've done by eliminating prayer. This is a touchy issue. You know, caller, as you can tell, my response now is just about as confused as it was when you first heard it in Richmond.
 
 [01:31:04] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Larry Dossey. Hi.
@@ -2006,7 +2006,7 @@ Yeah, I've always wondered about that.
 They said, "You made it." I was almost to heaven.
 
 [02:31:59] Art Bell:  
-I've got you. I I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about.
+I've got you. I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about.
 
 First time callers, area code 775-727-1222. First time caller line, you're on the air.
 

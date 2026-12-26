@@ -98,7 +98,7 @@ Oh, brother.
 And as a matter of fact, we if you want to look at social economic system paradigm, we are shifting even now as we speak away from a hard asset based commodity driven system.
 
 [00:12:00] Art Bell:  
-Doesn't that drive us toward a a single consciousness, though, that will make us to use Star Trekism Borg like?
+Doesn't that drive us toward a single consciousness, though, that will make us to use Star Trekism Borg like?
 
 [00:12:09] Charles Ostman:  
 In a sense, that is one of the possible options, and that's why this is a test. Every time the human species, and I think this has happened many times, many other worlds throughout the known universe. I think this was a very common rote series of processes that any organism would go through, intelligent organism. So here we climb this ladder, as we get to these rungs which are ever more closely spaced. By the way, the risk gain ratio, volume of that rung, provides us the potential of traumatic failure or the potential of spectacular growth, and each one has to increment larger than the one before. I mean, we've already survived global warfare, global nuclear warfare. The coin is still being flipped as to whether or not we suppress the biosphere's capacity to support life beyond what it is now, and I think you know the bet is still off on that one. But racing at the longest is the essence that we have the potential of utilizing this experiential conveyance engine as a method as a methodology for enhancing one's educational potential. And let me see if I can communicate what I'm trying to say here. I first saw the most compelling version of virtual reality quite a few years ago, not with goggles and gloves and trying to shoot at something like you've seen in an arcade. No, that's that's stupid as well. What I saw was the following: a friend of mine who unfortunately passed away, his dream was to capture the great archaeological sites throughout the world, especially ones which are trapped in politically difficult circumstances, like Al-Abbas in Iraq or Angkor Wat in Cambodia. Sure, and or many of the sites that are now crumbling away because of an explosion of pollution. That sort of thing. The point is that by capturing these things and making these very elaborate virtual models, you can then not only preserve them, but allow the community around the world to visit the same site and have the same experience. But more importantly, the efficiency by which that experience is conveyed cannot be matched by any other medium. And here's the first: I went to Brazil as part of a international virtual reality consortium demonstration. This was about five, six years ago, actually, and Harry was on stage in downtown Rio, this fellow had dragged along his ever-innovative supercomputer, this huge, enormous box. He was sitting down in this place with what we call a lead helmet, and we had people coming up on stage from all walks of life, all genders, young kids, old folks, people who drove cars for a living, college professors, Indians, many of whom didn't speak English at all. They could put on that helmet, and suddenly they were inside a five-thousand-year-old African city called Buhen, which at that time was the capital of the Nubian Empire, which is now the Sudan. In other words, unless you were a professional archaeologist to go to some obscure library and find the right book and read about it, you would never even know this place existed, let alone have a sense for who these people were, the culture, the spectacular beauty of the buildings, and the complexity of the sociology and so on. And yet, you've got all of that stuff almost instantaneously in a matter of seconds.
@@ -119,7 +119,7 @@ And that's around. It's being done now, but you're stepping ahead. So we're gett
 All right.
 
 [00:15:41] Charles Ostman:  
-But we've gotten to the point of experiential conveyance. We have a knowledge engine, you might say, and we now have things called autonomous agents. These are smart entities that represent your interest. They are sentient. They fly the the fabric of the net, if you will, looking for things of interest, looking for things that they have learned about because they know your behaviors and how you respond. It becomes an extension of yourself because of the ever more rapid rates of change and the ever more increasing scale of complexity.
+But we've gotten to the point of experiential conveyance. We have a knowledge engine, you might say, and we now have things called autonomous agents. These are smart entities that represent your interest. They are sentient. They fly the fabric of the net, if you will, looking for things of interest, looking for things that they have learned about because they know your behaviors and how you respond. It becomes an extension of yourself because of the ever more rapid rates of change and the ever more increasing scale of complexity.
 
 [00:16:15] Art Bell:  
 All right, I've got to stop you now for a second. Now you said you have these entities, these sentient entities traveling the internet.
@@ -191,7 +191,7 @@ That's exactly right. If one at TortaShe Reed, Gartner Group, or all the profess
 Talk about a rough business.
 
 [00:22:49] Charles Ostman:  
-It's a very rough business. So the way to accommodate that requirement, I mean, the the business, the house of cards is going to collapse on itself. So the the answer is to have machines that evolve, that are soft, that are in a sense gelware, as opposed to being hardware and/or software. They are gelware. You have a gel.
+It's a very rough business. So the way to accommodate that requirement, I mean, the business, the house of cards is going to collapse on itself. So the the answer is to have machines that evolve, that are soft, that are in a sense gelware, as opposed to being hardware and/or software. They are gelware. You have a gel.
 
 [00:23:09] Art Bell:  
 Wait a minute, stop. Gelware.
@@ -436,7 +436,7 @@ Okay, and actually you define that quite well because it's not going to be makin
 Commerce. In other words, five times the speed of the 200 megahertz.
 
 [00:46:12] Charles Ostman:  
-And a little bit smaller, but yes, the the problem with silicon and any of its derivative alloys that are used to make the chips now. And I guess we can get into nanotech now, but I just wanted to.
+And a little bit smaller, but yes, the problem with silicon and any of its derivative alloys that are used to make the chips now. And I guess we can get into nanotech now, but I just wanted to.
 
 [00:46:23] Art Bell:  
 All right, we will. But yeah, let us do it. You get. Let's say you get past a million. What you said, things beginning begin to get strange. What do you mean by that?
@@ -739,7 +739,7 @@ When the virus happens to run into the cell that it's designed to mate with, it 
 AIDS AIDS virus is a good
 
 [01:12:42] Charles Ostman:  
-Example. Exactly. Goes to the cytoplasm, finds those ribosomes, and what the ribosomes do is they they're like the chemical foundry for the cell. They spit out more RNA and they sort of maintain a metabolic process engine of sorts. And in fact, most all diseases, including aging itself, is the result of those metabolisms failing for some reason. They they cannot supply some missing ingredient as part of the chemical stew that keeps that cell functioning.
+Example. Exactly. Goes to the cytoplasm, finds those ribosomes, and what the ribosomes do is they're like the chemical foundry for the cell. They spit out more RNA and they sort of maintain a metabolic process engine of sorts. And in fact, most all diseases, including aging itself, is the result of those metabolisms failing for some reason. They they cannot supply some missing ingredient as part of the chemical stew that keeps that cell functioning.
 
 [01:13:10] Art Bell:  
 So then, for example, you might suggest nanotechnology developed eventually could reverse or stop the aging process.
@@ -1402,7 +1402,7 @@ Yeah, and and Dr. Ostman, I I really don't find I'm not a scientist at all, but 
 Thank you. That's my intent to bring two prophets. I'm sorry. Thank you. I mean, I appreciate that because that's what I try to do.
 
 [01:50:09] Caller 9 (JC):  
-Yeah. The the thing is, the two things really struck me about this discussion tonight. The first one is that how quickly the excitement of discovery overwhelms the very great need for reflection about what all this means and what its implication is for us, for the race.
+Yeah. The thing is, the two things really struck me about this discussion tonight. The first one is that how quickly the excitement of discovery overwhelms the very great need for reflection about what all this means and what its implication is for us, for the race.
 
 [01:50:27] Art Bell:  
 Yeah.
@@ -1834,7 +1834,7 @@ Well, I call them belief barriers and different types of belief barriers are dri
 All right, you're drifting away from the phone again.
 
 [02:18:44] Charles Ostman:  
-I'm sorry, but the the general idea is that certain types of cues can get your attention or enwrap you in some way so that you abandon other. Here's, gosh, I'm trying to cram a very complicated answer into a couple sentences. Reality as you see it to be is like an ear that wraps around you. You look with your eyes or hear with your ears. You have other sensory inputs that collectively says this is the stuff I believe to be here.
+I'm sorry, but the general idea is that certain types of cues can get your attention or enwrap you in some way so that you abandon other. Here's, gosh, I'm trying to cram a very complicated answer into a couple sentences. Reality as you see it to be is like an ear that wraps around you. You look with your eyes or hear with your ears. You have other sensory inputs that collectively says this is the stuff I believe to be here.
 
 [02:19:15] Art Bell:  
 Here's where I am. Here's what's going on.
@@ -1867,7 +1867,7 @@ Well, glad you're enjoying.
 It is just phenomenal. I I want I want to ask your Dr.
 
 [02:22:16] Caller 13:  
-Osgood, what do you think the timeline is before these? I'm sure many of these things are already occurring clandestinely. What does he think the timeline is on something like the the ability to spray one's roof with a substance that would be a photovoltaic cell, and and what would happen to the to the power structure of the power companies, et cetera, the amount of the horrible amount of they would be absolutely against this. The oil companies, and I'm just wondering if the way to do it would be to put it out on the net like you have Microsoft Word. You download it, you pay a certain amount, and that way we cut these buggers out of the picture.
+Osgood, what do you think the timeline is before these? I'm sure many of these things are already occurring clandestinely. What does he think the timeline is on something like the ability to spray one's roof with a substance that would be a photovoltaic cell, and and what would happen to the to the power structure of the power companies, et cetera, the amount of the horrible amount of they would be absolutely against this. The oil companies, and I'm just wondering if the way to do it would be to put it out on the net like you have Microsoft Word. You download it, you pay a certain amount, and that way we cut these buggers out of the picture.
 
 [02:23:03] Art Bell:  
 All right. The first question, one thing at a time here. The timeline to something like you described that. Well, that
@@ -1948,7 +1948,7 @@ Is that possible, Charles?
 Well, this is what Storrs Hall's thing was all about. Storrs Hall, I'm sorry. He he has this thing called the foglet theory, and he has this whole paradigm. These little nano mechanical gadgets are like dust particles themselves. They just drift around, and they're designed to sort of like encounter something and neutralize it. It could be microbes, it could be dust particles, it could be any number of things. That these foglets are sort of designed to encounter and then in some way make them less harmful than they currently are. He also, of course, has gone into quite a bit of theoretical concepts about how to have foglets that assemble on cue to a macro object that can sort of, you know, in a benign way do something neutralize something else that's undesirable. Nobody has done this yet, but at least the thinking has gone in that direction.
 
 [02:28:54] Art Bell:  
-The only problem with that, of course, and the the thing that worries me is, here it is, ladies and gentlemen, the rug that eats food that gets spilled, little particles and dust and all the rest of it. But then somehow, 10 years later, something horribly goes wrong with the rug and it kills every living thing on it.
+The only problem with that, of course, and the thing that worries me is, here it is, ladies and gentlemen, the rug that eats food that gets spilled, little particles and dust and all the rest of it. But then somehow, 10 years later, something horribly goes wrong with the rug and it kills every living thing on it.
 
 [02:29:13] Charles Ostman:  
 Well, this is the whole point, and I mean that might be kind of a comical example, but I can see where things like and I've had people come to me with all kinds of ideas. They want to have clothes where the cloth changes color like a chameleon, and the nanoworld sure why not? What the heck? You could have shape changing dinnerware that you know instead of a cup it becomes a saucer or something. Well, I don't know. I mean it's just completely ridiculous, but you cross a certain threshold and it's like well anything goes. But as I said at the very beginning of the program, every time you encounter another increment, just remember there's always a risk value, and the size of the gain uses matched rather exactly by the size of the risk.
@@ -2101,7 +2101,7 @@ I really can't respond to any of this.
 Yeah, sex orgies went too far.
 
 [02:36:40] Charles Ostman:  
-Yeah, but you know, I can sense the frustration. I know how it is when people are sort of in an isolated world, and they just see this huge plethora. Suddenly, they kind of go like they can't grapple on. They had no even point of reference. And the the thing I might want to share, just to respond in the best way possible.
+Yeah, but you know, I can sense the frustration. I know how it is when people are sort of in an isolated world, and they just see this huge plethora. Suddenly, they kind of go like they can't grapple on. They had no even point of reference. And the thing I might want to share, just to respond in the best way possible.
 
 [02:36:53] Art Bell:  
 Well, she she look, she went off the deep end. But the one comment that I really thought was a relevant question, and one that you probably ought to think about yourself, was whether you are in fact the cancer, the virus.
@@ -2140,7 +2140,7 @@ All right, all right. Charles Ostman is my guest, and we're talking about nanote
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:39:14] Art Bell:  
-All right, we're now going back to Charles Ostman on the part of that lady. Again, Charles, is there? Do you acknowledge the possibility that the the route you've been talking about, the science route, the one she complained bitterly about and finally lost it altogether, might be the wrong route, and that the right route, the one we're supposed to be on, is not a scientific route. It's not one that leads to molecular manipulation, but one that is spiritual instead.
+All right, we're now going back to Charles Ostman on the part of that lady. Again, Charles, is there? Do you acknowledge the possibility that the route you've been talking about, the science route, the one she complained bitterly about and finally lost it altogether, might be the wrong route, and that the right route, the one we're supposed to be on, is not a scientific route. It's not one that leads to molecular manipulation, but one that is spiritual instead.
 
 [02:39:46] Charles Ostman:  
 I think it should be both, and that's I think where that woman's failure point was. She was so completely overwhelmed and just absolutely everything was this horrible thing. That's nothing's an absolute. Things are always taken in balance, and I think that if you try to go down one path to the extreme exclusion of another, that in itself is a flaw, that's like a design flaw, if you will, and that's the failure point they were going to.
@@ -2299,7 +2299,7 @@ Yeah, this is Andrew calling from Fresno, California. I would just like to comme
 And sorry, what kind of a device?
 
 [02:48:37] Caller 19 (Andrew):  
-The the intelligent molecular interdimensional machine.
+The intelligent molecular interdimensional machine.
 
 [02:48:41] Charles Ostman:  
 I I couldn't really say.
@@ -2704,7 +2704,7 @@ Art. This is Jamie. I'm calling from Lake Tahoe.
 Yes, sir.
 
 [03:13:44] Caller 27 (Jamie):  
-My hats off to you. I've listened to your show for years and made a difference in my life. My compliments to the the guests tonight, Charles. You've attracted quite a few interesting callers. Some very interesting people.
+My hats off to you. I've listened to your show for years and made a difference in my life. My compliments to the guests tonight, Charles. You've attracted quite a few interesting callers. Some very interesting people.
 
 [03:13:58] Charles Ostman:  
 Yes, it has been a very diverse collection of folks. I must say,
@@ -2731,10 +2731,10 @@ Precisely. Okay, so then, so then, no, you haven't taken a stand then.
 Well, I do have certain what I would call ethical or moral criteria that I think should be rules that everyone would want to abide by. But to the extent that a lot of folks, I mean, for instance, a lot of the folks that I work with or you know run into at various symposiums, like don't know that I write for magazines like Mondo and so forth. And if they did, they'd be horrified. So I really have to kind of play this rather careful, yeah, delicate game where I I don't want to lie to anybody. I never want to misrepresent anything, but I might be careful about how I reveal what I'm doing, just because it's the only way I can get access to the world that they are embedded in.
 
 [03:15:25] Caller 27 (Jamie):  
-I understand. I am in the somewhat in the same realm where I deal in construction and law and technology, and very comfortable. I feel I understand the protocol that you're talking about. But as I get older, I'm now 41. I realize that the technology I don't have to worry about because I can. If you sneeze today, the technology passes you by. But it doesn't take more than you know a few weeks to catch up on every week lost. It's pretty simple that way if anybody's willing to study enough. Right. So I don't worry about that. But I know one thing that the the moral, ethical, spiritual questions sit there silently, and they will wait there until I'm done with my folly to address the real issue.
+I understand. I am in the somewhat in the same realm where I deal in construction and law and technology, and very comfortable. I feel I understand the protocol that you're talking about. But as I get older, I'm now 41. I realize that the technology I don't have to worry about because I can. If you sneeze today, the technology passes you by. But it doesn't take more than you know a few weeks to catch up on every week lost. It's pretty simple that way if anybody's willing to study enough. Right. So I don't worry about that. But I know one thing that the moral, ethical, spiritual questions sit there silently, and they will wait there until I'm done with my folly to address the real issue.
 
 [03:16:04] Charles Ostman:  
-And this is perhaps part of the test that we're about to be tried by, I. E. And if you want to go into the religion, you know, one thing I will say about the prophecy and all this thing, I I'm not a religious person by nature per se. I mean, I have my own personal internal spiritual belief system.
+And this is perhaps part of the test that we're about to be tried by, I. E. And if you want to go into the religion, you know, one thing I will say about the prophecy and all this thing, I'm not a religious person by nature per se. I mean, I have my own personal internal spiritual belief system.
 
 [03:16:20] Art Bell:  
 Does generally come through.

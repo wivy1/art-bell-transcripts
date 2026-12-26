@@ -261,7 +261,7 @@ Yeah, I am.
 All right.
 
 [00:30:14] Caller 5:  
-Last night, someone came in underneath your your screen name.
+Last night, someone came in underneath your screen name.
 
 [00:30:19] Art Bell:  
 No, they didn't.

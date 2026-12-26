@@ -1946,7 +1946,7 @@ We all do, but I seem to have less than the average person. So, to me, I, I, let
 Reincarnation.
 
 [01:55:14] Caroline Davies:  
-Yes, and so a lot of the things that I do in life, with with that, you know, deeply embedded in my subconscious as deeply as that, I think that you can start letting go of a lot of fears because what is there to be afraid of?
+Yes, and so a lot of the things that I do in life, with that, you know, deeply embedded in my subconscious as deeply as that, I think that you can start letting go of a lot of fears because what is there to be afraid of?
 
 [01:55:32] Art Bell:  
 Well, certainly, if reincarnation is a fact, you're absolutely correct.

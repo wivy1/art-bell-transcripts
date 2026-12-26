@@ -361,7 +361,7 @@ A few thousand feet, perhaps at the most, but you know, most people going about 
 That was my next question. What are you seeing?
 
 [00:39:58] Ed Sherwood:  
-Well, we're seeing all kinds of things. We have been witnessing spheres, for example, that appear almost on cue to certain things that we've been doing, holding stationary positions for up to fifteen minutes. We've had a large, white, opaque white worm-looking thing in the sky, or tubular object, very large. The one we filmed on the ninth, September tenth, looked more than 100 feet long. Imagine a large white maggot in the sky, scalloped-edged, round ball on each end, moving against the wind. And I filmed this for 30 minutes and filmed it clearly flying against the wind. You can see the palm trees all going in one direction, and this thing is going in the opposite direction. And after about 20 minutes of filming it, it dissolved down into a much smaller object, but with many bright spheres below it, which just popped on like stars in daytime. And then the whole lot flew away in formation, maintaining their formation at speed. So it was like I'm calling this a UFO sphere container. We've now seen several of these, and they've been seen in Mexico, filmed as well in Mexico and a further parts of the world. And oftentimes, they are seen in conjunction with multiple spheres. And we we've now filmed the apparent process of a long, white, opaque object that you can't see through becoming a UFO fleet. What is called a UFO fleet and flying away, and we filmed it.
+Well, we're seeing all kinds of things. We have been witnessing spheres, for example, that appear almost on cue to certain things that we've been doing, holding stationary positions for up to fifteen minutes. We've had a large, white, opaque white worm-looking thing in the sky, or tubular object, very large. The one we filmed on the ninth, September tenth, looked more than 100 feet long. Imagine a large white maggot in the sky, scalloped-edged, round ball on each end, moving against the wind. And I filmed this for 30 minutes and filmed it clearly flying against the wind. You can see the palm trees all going in one direction, and this thing is going in the opposite direction. And after about 20 minutes of filming it, it dissolved down into a much smaller object, but with many bright spheres below it, which just popped on like stars in daytime. And then the whole lot flew away in formation, maintaining their formation at speed. So it was like I'm calling this a UFO sphere container. We've now seen several of these, and they've been seen in Mexico, filmed as well in Mexico and a further parts of the world. And oftentimes, they are seen in conjunction with multiple spheres. And we've now filmed the apparent process of a long, white, opaque object that you can't see through becoming a UFO fleet. What is called a UFO fleet and flying away, and we filmed it.
 
 [00:41:50] Art Bell:  
 God, all right. It's hard to even know where to begin. Again, this is a very heavily populated area. You know, it's a very heavily populated area, and there should be other eyewitnesses.
@@ -931,7 +931,7 @@ I've been watching plants very carefully for a long time now, and I have develop
 Oh,
 
 [02:02:11] Caller 12 (Gerald):  
-One of them I've developed. Anyone with with modest skills, could build for about twenty five dollars. Get the Backster effect. Notice when you admire plants, how plants respond to you. When you water a plant, you can get the plant's response to watering it, and it's just a joy to use.
+One of them I've developed. Anyone with modest skills, could build for about twenty five dollars. Get the Backster effect. Notice when you admire plants, how plants respond to you. When you water a plant, you can get the plant's response to watering it, and it's just a joy to use.
 
 [02:02:30] Art Bell:  
 Well, what is it?
@@ -961,7 +961,7 @@ Yeah, you're always insultated.
 Yes, Mister.
 
 [02:03:55] Art Bell:  
-Your your entire life is an insultation.
+Your entire life is an insultation.
 
 [02:03:57] Caller 13 (J.C.):  
 Well, you had that man on earlier that was claiming to be one of my disciples was not one of my disciples. He was a liar, a Canadian operative, and he was just trying to discredit me. Let me tell you that all of my disciples are well and accounted for, except for Edna, who has been taken away from me by pornography. And that people are talking about talking to plants. That sounds actually, I thought it was a

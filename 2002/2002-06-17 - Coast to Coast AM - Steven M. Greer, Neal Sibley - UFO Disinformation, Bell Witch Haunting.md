@@ -265,7 +265,7 @@ Okay, this this event started first began in 1818, and the on the frontier in Mi
 Of course.
 
 [00:49:21] Neal Sibley:  
-And this animal looked like a dog, but evidently it was not a dog. Well, he fired his flintlock rifle at at the animal, and when he did, it simply disappeared into thin air.
+And this animal looked like a dog, but evidently it was not a dog. Well, he fired his flintlock rifle at the animal, and when he did, it simply disappeared into thin air.
 
 [00:49:33] Art Bell:  
 Uh huh. So. Okay. How old was Mr. Bell at that point?
@@ -1955,7 +1955,7 @@ You were told it had to be that way.
 Excuse me.
 
 [02:28:01] Art Bell:  
-You were told it had to be that way at at every turn when you tried to change it. Things didn't work out at all.
+You were told it had to be that way at every turn when you tried to change it. Things didn't work out at all.
 
 [02:28:08] Neal Sibley:  
 Right, right. You could not compromise the biblical elements. You can see that that is inherent to this story, and it cannot. Obviously, this thing was set up by God to reveal something to today's generation. Now, to make a long story short, the problem, and I heard this from an intellectual preacher, and at first it didn't make sense. He said, "The problem today is it's not that people stop believing in God, and this isn't going to make sense at first. But he said they stop believing in demons, Satan, and hell.

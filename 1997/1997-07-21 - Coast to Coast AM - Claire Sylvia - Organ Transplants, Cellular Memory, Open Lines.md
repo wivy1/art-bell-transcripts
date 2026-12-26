@@ -967,7 +967,7 @@ Well,
 that's the best I could say.
 
 [01:02:20] Art Bell:  
-Well, tomorrow night I'm going to have Leonard Nimoy on again. I'll say, and I remember that there was nearly always a a message, not necessarily political, but in latter episodes, I would say it began to be so. In Star Trek, delivered delivered in about the same way. Do you remember that?
+Well, tomorrow night I'm going to have Leonard Nimoy on again. I'll say, and I remember that there was nearly always a message, not necessarily political, but in latter episodes, I would say it began to be so. In Star Trek, delivered delivered in about the same way. Do you remember that?
 
 [01:02:39] Caller 18 (Tim):  
 Yes, I do.

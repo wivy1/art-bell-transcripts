@@ -49,7 +49,7 @@ Is this?
 I don't know. Oh, okay, Art. Okay.
 
 [00:05:20] Nick Begich:  
-Okay, here we go. What originally occurred with, you know, with with the HAARP technologies? First of all, APTI was formed in 1986, '85, '86, and it was formed around the ideas of Bernard Eastlund. What happened is Arco Atlantic Richfield Corporation formed the subsidiary basically to develop these patents, which are essentially a ground-based Star Wars system. The only way you can describe it.
+Okay, here we go. What originally occurred with, you know, with the HAARP technologies? First of all, APTI was formed in 1986, '85, '86, and it was formed around the ideas of Bernard Eastlund. What happened is Arco Atlantic Richfield Corporation formed the subsidiary basically to develop these patents, which are essentially a ground-based Star Wars system. The only way you can describe it.
 
 [00:05:49] Linda Moulton Howe:  
 And APTI stood for?

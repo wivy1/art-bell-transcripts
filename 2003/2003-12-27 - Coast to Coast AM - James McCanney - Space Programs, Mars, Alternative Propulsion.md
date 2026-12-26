@@ -1793,7 +1793,7 @@ Hello, Art and the professor. I think you both are very brilliant men. I actuall
 Please have him speak up a bit.
 
 [02:22:07] Art Bell:  
-All right, he he's telling us that a flag had somebody's name sewn into it secretly.
+All right, he's telling us that a flag had somebody's name sewn into it secretly.
 
 [02:22:18] Caller 14:  
 Right before it was launched.

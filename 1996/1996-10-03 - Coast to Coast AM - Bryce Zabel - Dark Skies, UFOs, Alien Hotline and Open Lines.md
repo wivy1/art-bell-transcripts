@@ -275,7 +275,7 @@ Even if I was a big baseball fan, I'd have to change now. I guess.
 Well, I'm going to tell you what to hope for. I too am not a big baseball fan, though I'm on many stations that, for example, ABC in Los Angeles carry the Dodgers, so they probably don't want to hear this. But, but you know, it preempts me from time to time, and frankly, I'm hoping the Umps go out on strike and stay out, ending the season forever. Anyway, so you'll be back in two weeks. I don't suppose you want to tell us anything about what is coming.
 
 [00:27:51] Bryce Zabel:  
-Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We have enough paranoia in our show that we don't need to have it in our in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
+Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We have enough paranoia in our show that we don't need to have it in our in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
 
 [00:28:48] Art Bell:  
 All right, we did get a fax from the guy who sent this. Said it was a joke. Ha ha ha, not funny. So not funny.
@@ -671,7 +671,7 @@ Now, of course, if I were to use that on the show, it would probably not rise to
 Is that really take the scene or some of the scenes with the ganglions very, very expensive to do?
 
 [00:51:36] Bryce Zabel:  
-Well, they're very time consuming because the the ganglion scene that's in the the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in in doing these effects is that if you have to hold it together with chewing gum and baling wire for for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
+Well, they're very time consuming because the the ganglion scene that's in the the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
 
 [00:52:21] Art Bell:  
 That's right.
@@ -911,7 +911,7 @@ It's a it's a shocking amount that they develop every every year. First of all, 
 See, that's good. You just stopped a bunch of 18-year-olds from packing from your earlier statement.
 
 [01:08:06] Bryce Zabel:  
-Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in in television especially our television can we can't afford to take too many chances.
+Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in in television especially our television can we can't afford to take too many chances.
 
 [01:08:35] Art Bell:  
 Yeah, can we ask about that?
@@ -935,7 +935,7 @@ Sure,
 Does your budget go up?
 
 [01:09:20] Bryce Zabel:  
-Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And and let's face it, success is the best thing that that you can have going. I I've talked to some people who are on successful shows, and and basically they'll tell you off the record. Well, basically, there is no budget. We we write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And and you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
+Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And and let's face it, success is the best thing that that you can have going. I've talked to some people who are on successful shows, and and basically they'll tell you off the record. Well, basically, there is no budget. We we write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And and you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
 
 [01:10:02] Art Bell:  
 Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
@@ -1013,7 +1013,7 @@ Yes, she was a very well-known journalist at the time.
 And I would love to. I don't know what happened to the manuscript of the book that she was working on. It never got out.
 
 [01:13:21] Caller 7 (Pat):  
-Yeah, but she was. She had indeed reported in one of her columns at one point. This was in Britain. A rumor that she had heard from someone in British top brass about about the British military having inspected a crashed saucer, and that was as early as the early fifties. And very few people have have attempted to tie that together or wondered about the possible connection with with Jack Ruby. But it's good to know that you're going to be going in that direction.
+Yeah, but she was. She had indeed reported in one of her columns at one point. This was in Britain. A rumor that she had heard from someone in British top brass about about the British military having inspected a crashed saucer, and that was as early as the early fifties. And very few people have have attempted to tie that together or wondered about the possible connection with Jack Ruby. But it's good to know that you're going to be going in that direction.
 
 [01:13:51] Bryce Zabel:  
 You know what happens is that when you start to you know develop one episode after another and characters that work come back, or for example, you cast a particularly terrific actor and you want to use him more. So, for example, a year ago, I probably wouldn't have told you that Jack Ruby was going to become the main character that he's becoming. But not only have we found so many interesting connections for the guy, but we also love the actor that plays him, and we'll be using the entire Jack Ruby storyline. And it's fascinating. I mean, he tried to kill himself in prison. He was killed mysteriously in prison.
@@ -1718,7 +1718,7 @@ Going back to the original sin, I think it's entirely consistent. The cover up. 
 That's right.
 
 [01:51:12] Bryce Zabel:  
-Now you're facing a cold war that, if it gets hot, could lead to nuclear Armageddon. And in the middle of this little stew, a flying saucer crashes in the New Mexico desert, and you don't know how it got there, and you don't know what it's capable of, and you don't have a lot of answers. You're probably going to keep that to yourself. So I understand why they they went down the road of cover up. Now, your question about if I was on Majestic Twelve now, would I tell Clinton? I guess the answer is I guess I I'm not the kind of guy they'd put on Majestic Twelve. But
+Now you're facing a cold war that, if it gets hot, could lead to nuclear Armageddon. And in the middle of this little stew, a flying saucer crashes in the New Mexico desert, and you don't know how it got there, and you don't know what it's capable of, and you don't have a lot of answers. You're probably going to keep that to yourself. So I understand why they they went down the road of cover up. Now, your question about if I was on Majestic Twelve now, would I tell Clinton? I guess the answer is I guess I'm not the kind of guy they'd put on Majestic Twelve. But
 
 [01:51:44] Art Bell:  
 That's an evasion.
@@ -3836,7 +3836,7 @@ It was found in the Antarctic.
 That's correct. Yes.
 
 [03:10:56] Caller 50:  
-It was proven to be from Mars because of the mass of impact fragments from from Mars. In other words, that wasn't the only rock that was.
+It was proven to be from Mars because of the mass of impact fragments from Mars. In other words, that wasn't the only rock that was.
 
 [03:11:09] Art Bell:  
 No, that that is not how they proved it was from Mars. They proved it was from Mars because of the chemical composition, as compared to samples that they had from Mars during our earlier missions,
@@ -3986,7 +3986,7 @@ I'm doing fine. I got a a green light story for you, but it's a twenty year old 
 Twenty year old one?
 
 [03:16:53] Caller 52 (Nisa):  
-Mm-hmm. When I I've given you those stories about the Integratron, and I just faxed you, that area is called Landers.
+Mm-hmm. When I've given you those stories about the Integratron, and I just faxed you, that area is called Landers.
 
 [03:17:00] Art Bell:  
 Yeah. As a matter of fact, we just, as you know, mentioned that, so I'm sure that that got you going.

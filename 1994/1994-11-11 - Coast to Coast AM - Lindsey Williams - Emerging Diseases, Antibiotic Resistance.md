@@ -910,7 +910,7 @@ New Orleans. All right. What do you have
 To do if you have to have mandatory vaccination for schools, and also my husband's epileptic and he can't do without his medication? And I'll hang up and listen.
 
 [01:22:52] Art Bell:  
-All right, thank you. A lot of people like that, Lindsey. They take medication for this or that, and they they've got to take it for their condition, or they think they do. What would you say? Well, they're going down the wrong track?
+All right, thank you. A lot of people like that, Lindsey. They take medication for this or that, and they've got to take it for their condition, or they think they do. What would you say? Well, they're going down the wrong track?
 
 [01:23:03] Lindsey Williams:  
 Definitely do what your physician says. Don't stop your medication. At the same time, start looking for alternative methods of things that don't necessarily hurt the body that would help that immune system.
@@ -1522,7 +1522,7 @@ Well, actually, I'm not picking a specific because if you pick up U.S. -
 Well, then then your, your criticism is diminished if you can't give us a specific instance.
 
 [02:01:33] Caller 16 (Craig):  
-Well, the problem is I haven't heard true specifics from, from your guest.
+Well, the problem is I haven't heard true specifics from your guest.
 
 [02:01:37] Art Bell:  
 Okay, then demand one now.

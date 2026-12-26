@@ -1371,7 +1371,7 @@ Oh, he does. Good.
 Yeah.
 
 [02:28:05] Caller 4 (Quinton):  
-Yes, it's fascinating to me. My my comment is that in my view, cosmic rays or cosmic energy is is all part of the cosmic consciousness. And from my perspective, seeing a wave like this advance towards us can only mean a change in our consciousness as well as physical. And I don't personally see that as threatening.
+Yes, it's fascinating to me. My comment is that in my view, cosmic rays or cosmic energy is is all part of the cosmic consciousness. And from my perspective, seeing a wave like this advance towards us can only mean a change in our consciousness as well as physical. And I don't personally see that as threatening.
 
 [02:28:32] Art Bell:  
 Well, that's that's subjective. Sure.
@@ -1611,7 +1611,7 @@ well
 possible.
 
 [02:45:29] Paul LaViolette:  
-You can approach the conclusion of a higher dimension in a in an existence that goes beyond the physical by studying the physical. That that's the approach. If you take the approach of systems theory, studying the structure of existence. You come to inevitable conclusion that there must that we are a manifestation of a, a beyond, and that there is an eternality, to life. So it's not it's not just figment of our imagination. Through logic, you can come to the same conclusion.
+You can approach the conclusion of a higher dimension in a in an existence that goes beyond the physical by studying the physical. That that's the approach. If you take the approach of systems theory, studying the structure of existence. You come to inevitable conclusion that there must that we are a manifestation of a beyond, and that there is an eternality, to life. So it's not it's not just figment of our imagination. Through logic, you can come to the same conclusion.
 
 [02:46:05] Art Bell:  
 You can. It is interesting that if you go into the jungles of Brazil and you encounter a tribe that has never before touched been touched by civilization, they inevitably worship something. And have some sort of belief in an afterlife. Inevitably, they do. And so I suppose your conclusion would be as good as Matthew Alper's. All right, first time caller line. You're on the air with Doctor LaViolette. Hi.

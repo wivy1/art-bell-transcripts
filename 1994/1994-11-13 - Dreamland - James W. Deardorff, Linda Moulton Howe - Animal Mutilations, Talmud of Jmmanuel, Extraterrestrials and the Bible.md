@@ -357,7 +357,7 @@ They don't have that word.
 Right, a bright star in the sky, or seemingly a star, but, of course, moved. And so traditionally, if that were seen today, it would certainly, certainly be called a UFO.
 
 [00:29:37] James W. Deardorff:  
-Yes, and you have to figure out some way that the wise men, the Magi, could have been informed back in their own home country to the east, wherever that was, to drop everything and start going to the west in the direction that this object in the sky led them. But still, they had to know that it had to do something with, with the birth of a marvelous child. So this is something a UFO and its occupants can do: talk through mental telepathy, you know.
+Yes, and you have to figure out some way that the wise men, the Magi, could have been informed back in their own home country to the east, wherever that was, to drop everything and start going to the west in the direction that this object in the sky led them. But still, they had to know that it had to do something with the birth of a marvelous child. So this is something a UFO and its occupants can do: talk through mental telepathy, you know.
 
 [00:30:10] Art Bell:  
 That is certainly true.
@@ -827,7 +827,7 @@ Good evening, Art. Good evening, Professor.
 Good evening.
 
 [01:01:59] Caller 3:  
-I find some of your your explanations for Christ interesting. It would, as a matter of fact, explain Immaculate Conception, Resurrection, and most of the miracles that he performed in front of people, and I was wondering if you had any ideas on, on- you said that he lived his life out in India.
+I find some of your explanations for Christ interesting. It would, as a matter of fact, explain Immaculate Conception, Resurrection, and most of the miracles that he performed in front of people, and I was wondering if you had any ideas on, on- you said that he lived his life out in India.
 
 [01:02:29] James W. Deardorff:  
 Yes, although traveling around quite a lot, so northern India, Kashmir, and perhaps other places a little farther away.
@@ -1449,7 +1449,7 @@ They would get forwarded to me, and you could even ask them to purchase a teleph
 All right, very good. On the first-time caller line, you're on the air with Professor Deardorff. Hi.
 
 [01:45:47] Caller 17:  
-Hi. I've been listening to the show with with much interest. About 1980, I met Bill Jenkins, who was the talk show host of Open Line on KABC.
+Hi. I've been listening to the show with much interest. About 1980, I met Bill Jenkins, who was the talk show host of Open Line on KABC.
 
 [01:45:58] Art Bell:  
 Yes.
@@ -1463,7 +1463,7 @@ And I've got it packed somewhere, and I don't know where. If I had it at hand, I
 Well, the Talmud of Jmmanuel doesn't say anything definite about how Mary was impregnated. Presumably, it was some sort of Immaculate Conception in some technical ET way we wouldn't begin begin to understand. But perhaps she was abducted to do it. I don't know.
 
 [01:47:12] Caller 17:  
-Well, this was just what what as I I'm remembering, of course, this was back in 1980, which was several years ago that I read it.
+Well, this was just what what as I'm remembering, of course, this was back in 1980, which was several years ago that I read it.
 
 [01:47:19] James W. Deardorff:  
 This was an automatic writing with it.

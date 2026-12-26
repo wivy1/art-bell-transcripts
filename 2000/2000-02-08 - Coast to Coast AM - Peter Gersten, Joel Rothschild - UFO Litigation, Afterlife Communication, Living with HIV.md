@@ -38,7 +38,7 @@ Thank you very much, my friend.
 You're very welcome. Now, now for those who were not standing in there, standing room only courtroom. What was it like? Can you give us, you know, a sense of how it came down, and and you know, the expression on people's faces, the tone of their voices, the things that we all can't get from the story.
 
 [00:06:25] Peter Gersten:  
-Well, first of all, the energy was great. I had asked my my membership to send me positive energy starting at 10 o'clock Arizona time, and the energy was terrific. It was really positive, and the courtroom was packed, and I had some of my closest friends there as supporters. Ted Loman, the deputy director of CAUS, came all the way up, and you know he's legally blind. Came all the way up from from Tucson to sit at the table next to me. We had Jim Dilettoso there. We had some of my other friends who showed up, members, of course. And then we had some people that that came in. It's interesting because after I was on your show the other night, before I even hung up, I got a call from an individual who wanted to know if I wanted him to bring his friends down to federal court in order to be rowdy. So I suggested that this is federal court, and I don't think that's in his best interest.
+Well, first of all, the energy was great. I had asked my membership to send me positive energy starting at 10 o'clock Arizona time, and the energy was terrific. It was really positive, and the courtroom was packed, and I had some of my closest friends there as supporters. Ted Loman, the deputy director of CAUS, came all the way up, and you know he's legally blind. Came all the way up from Tucson to sit at the table next to me. We had Jim Dilettoso there. We had some of my other friends who showed up, members, of course. And then we had some people that that came in. It's interesting because after I was on your show the other night, before I even hung up, I got a call from an individual who wanted to know if I wanted him to bring his friends down to federal court in order to be rowdy. So I suggested that this is federal court, and I don't think that's in his best interest.
 
 [00:07:16] Art Bell:  
 Not a good idea.
@@ -283,7 +283,7 @@ Well, you know,
 Are they going to let you be the guy who removes his finger from the dike and starts a flood? Do you think they might let you be that guy?
 
 [00:25:34] Peter Gersten:  
-Well, I would think so. I would in choreographing this script before I came into this 3D reality. I would think that that would be part of the script I would do for myself. In auditioning for the role of the UFO lawyer, I think that was one of the you know things I had to audition for. So with with my creativity and imagination, sure, I would program that into my cosmic computer program when I came down here and became the UFO lawyer. Why not?
+Well, I would think so. I would in choreographing this script before I came into this 3D reality. I would think that that would be part of the script I would do for myself. In auditioning for the role of the UFO lawyer, I think that was one of the you know things I had to audition for. So with my creativity and imagination, sure, I would program that into my cosmic computer program when I came down here and became the UFO lawyer. Why not?
 
 Why not? To me, and you're part of it. If it wasn't for you, Cause wouldn't be where it is today, and we wouldn't have those people in the courtroom. Because it was in January of 1998, after being on your program, that I resurrected Cause and made it an internet organization with a website that is now you know, with the same web wizard Keith Rowland. It's unbelievable, and you are a main co-conspirator in this whole
 
@@ -297,7 +297,7 @@ As you mentioned, there's plenty evidence out there that the object exists-relia
 Sure.
 
 [00:26:57] Peter Gersten:  
-But that's not the issue. The issue is, separate and aside from whether the object exists, is whether a reasonable search. That's the law. All they have to do is a reasonable search, not an exhaustive search. A reasonable search. So the question is, and they have to accept. The judge has to accept the affidavits from the DOD in good at face value. In other words, unless I can raise an issue of bad faith, then they're presumed to have good faith, and the lawsuit's dismissed. So I'm hoping that that this SD Form 472, as well as the other arguments I made about the predisposition of the DOD prior to prior to any appeal on my part, they they they ignored my my initial appeal. They saw Citizens Against UFO Secrecy, and that was enough to send me a denial without even doing a search. So hopefully my arguments were persuasive, and if they were, then the then the court can do several things. And it wasn't until I suggested that they not rule that the judge not rule on the motion until 90 days and allow me to assist the agency in in trying to find the documents. And if I can't get any closer in 90 days, come in and dismiss it. What's the sense? They say they can't find it. I don't can't tell them where to look. Dismiss it. He started making notes. He started writing a little bit for the first time. So I don't know. I'm very hopeful. He was very receptive.
+But that's not the issue. The issue is, separate and aside from whether the object exists, is whether a reasonable search. That's the law. All they have to do is a reasonable search, not an exhaustive search. A reasonable search. So the question is, and they have to accept. The judge has to accept the affidavits from the DOD in good at face value. In other words, unless I can raise an issue of bad faith, then they're presumed to have good faith, and the lawsuit's dismissed. So I'm hoping that that this SD Form 472, as well as the other arguments I made about the predisposition of the DOD prior to prior to any appeal on my part, they they they ignored my initial appeal. They saw Citizens Against UFO Secrecy, and that was enough to send me a denial without even doing a search. So hopefully my arguments were persuasive, and if they were, then the then the court can do several things. And it wasn't until I suggested that they not rule that the judge not rule on the motion until 90 days and allow me to assist the agency in in trying to find the documents. And if I can't get any closer in 90 days, come in and dismiss it. What's the sense? They say they can't find it. I don't can't tell them where to look. Dismiss it. He started making notes. He started writing a little bit for the first time. So I don't know. I'm very hopeful. He was very receptive.
 
 [00:28:24] Art Bell:  
 So you gave him what you really did was give him an
@@ -587,7 +587,7 @@ Nothing. Nothing. Why do you think?
 Well,
 
 [00:56:03] Art Bell:  
-And I'm sure you've thought about this a million times. That with, with health, when he had not yet begun to deteriorate, why did he do it? Yeah, sure.
+And I'm sure you've thought about this a million times. That with health, when he had not yet begun to deteriorate, why did he do it? Yeah, sure.
 
 [00:56:13] Joel Rothschild:  
 Well, there were a lot of issues, you know, and there were a lot going on with his life. All of our friends were dying. He really couldn't bear to see me get sick, and that was a big part of it. But here's the first signal. I this is the first time I had held a dead body. I was I was. On one hand, I was crying. I was devastated. On the other hand, I was angry that he had taken his own life. So angry, I was shaking his body.
@@ -1038,7 +1038,7 @@ I do,
 And he wrote a book that sort of gives. He's an MD, and he he wrote a book about reincarnation. Gives as accurate documentation, I think, as an evidence of reincarnation as you could probably to probably give Many Lives, Many Masters. But I don't know, and I don't know. For me, I don't know if it's important to know what was important in all of this. For me, at the very core of this is the realization that all of life matters. That the good, the bad, the happy, the sad. When you're suffering, you're still working things out. I mean, we all want to be happy. We all want to have good health, but that there's there's meaning and purpose even in those periods that don't feel so good. I don't know if that makes sense.
 
 [01:31:48] Art Bell:  
-My my wife years ago, and I know my audience may have heard this several times from me. She told me something. I always thought, you know, if I had a fatal disease of any kind that was going to be a very painful, prolonged death, then I would seek that out. You know, read Final Exit, go to Mexico, get whatever you need, and check out rather than going through a long, painful death. And my wife told me that. No, no, no. She said, "You're supposed to play out the hand you're dealt." and I don't know if that's true or not. I've given it a lot of thought, and I think now more than not, it's probably true. You're supposed to play out the hand you're dealt because your friend took his own life before he was even ill. You were ill at the time. You're playing out your hand. I don't know. On the other hand, maybe it was his hand to take his life, but it seems an unsatisfactory conclusion.
+My wife years ago, and I know my audience may have heard this several times from me. She told me something. I always thought, you know, if I had a fatal disease of any kind that was going to be a very painful, prolonged death, then I would seek that out. You know, read Final Exit, go to Mexico, get whatever you need, and check out rather than going through a long, painful death. And my wife told me that. No, no, no. She said, "You're supposed to play out the hand you're dealt." and I don't know if that's true or not. I've given it a lot of thought, and I think now more than not, it's probably true. You're supposed to play out the hand you're dealt because your friend took his own life before he was even ill. You were ill at the time. You're playing out your hand. I don't know. On the other hand, maybe it was his hand to take his life, but it seems an unsatisfactory conclusion.
 
 [01:32:50] Joel Rothschild:  
 Well, I think you all have to you have to go with what you know at the time. I mean, I I got the drugs. I had decided that I would do it. You know, up until 1994, 95, I was ready to take my own life to not have to suffer. My feeling now is, after going through these experiences, that those moments of suffering serve some sort of purpose that I can't understand.
@@ -1095,7 +1095,7 @@ Well, I well I've been on them since they weren't you know in study experimental
 What is your prognosis now? By the way, the doctors who gave you not very long to live so long ago, what do they say now?
 
 [01:37:00] Joel Rothschild:  
-They don't know. You know, the immune system-they're discovering now that the immune system does bounce back, but the longer, the the quicker. There's not a lot of people like me left, so they they really don't know what they what they're finding now is that people that seroconvert or come down with AIDS now that get on the medicine, the immune system really bounces back very quickly. They can get the virus to a level of undetectable in the system, and and their system bounces back. But what they found with with me is that it won't bounce back to anywhere near a normal level, so I'm functioning as an AIDS patient, but a healthy AIDS patient. If that makes sense, it's
+They don't know. You know, the immune system-they're discovering now that the immune system does bounce back, but the longer, the the quicker. There's not a lot of people like me left, so they they really don't know what they what they're finding now is that people that seroconvert or come down with AIDS now that get on the medicine, the immune system really bounces back very quickly. They can get the virus to a level of undetectable in the system, and and their system bounces back. But what they found with me is that it won't bounce back to anywhere near a normal level, so I'm functioning as an AIDS patient, but a healthy AIDS patient. If that makes sense, it's
 
 [01:37:43] Art Bell:  
 Not killing you.
@@ -1146,7 +1146,7 @@ Then,
 And there, there, there was a desire to signal out of that loyalty, out of that friendship. I think, I think he has a great point. But in this, in in my particular case, there was, you know, there was a friendship like brothers, better than brothers. I mean, just best, best, best friends.
 
 [01:44:39] Art Bell:  
-Well, that must have been a rather interesting conversation. When you, although you know something during the break, I went in. My wife said, you know, if I go first, do you want me to try to signal you? I thought about it and I said yes. What kind of conversation did you have with with Albert?
+Well, that must have been a rather interesting conversation. When you, although you know something during the break, I went in. My wife said, you know, if I go first, do you want me to try to signal you? I thought about it and I said yes. What kind of conversation did you have with Albert?
 
 [01:44:55] Joel Rothschild:  
 What kind of conversation?
@@ -1164,7 +1164,7 @@ Died, that's right.
 Ah, that was a good point. It was during a card game with a group of friends that had AIDS, he brought up the idea and he said, " You know, why don't he he posed it to the whole gang? You know, the whole everybody in the card game, and everyone in the game pretty much laughed at the idea and scoffed at it and thought it was a silly thing. And since I I respected him so much and I cared about him, I almost was patronizing as I went along with it. And I kind of jokingly said, " You know, Albert, if I go first and I'll probably be the one that goes first, I'll signal you. I'll flick a light in your room." And and then over the course of the following year, we talked about it twenty, thirty times. He kept saying to me, " Well, if you go first, you're going to signal me, aren't you? " And I said, " Yeah, I'll flick a light in your room. I'll try something. " And he goes, " Well, I promise you, you know, with my heart and soul, that I'll signal you if I can." We talked about it, you know, twenty, thirty times, but it was more his, his, his. It was totally his idea, and and I kind of was patronizing, going along with it. You know, I mean, I didn't want to say, how can you say no to somebody's hope?
 
 [01:46:13] Art Bell:  
-Well, you know, while a lot of people in my audience I know don't agree with your your lifestyle, it is my view, Joel, that love is the strongest binding force in the universe. Period. Strongest binding force. You agree with that?
+Well, you know, while a lot of people in my audience I know don't agree with your lifestyle, it is my view, Joel, that love is the strongest binding force in the universe. Period. Strongest binding force. You agree with that?
 
 [01:46:32] Joel Rothschild:  
 100%. Absolutely.
@@ -1550,13 +1550,13 @@ Okay, I'm sorry. This is Chris in Seminole, Florida.
 Okay, Seminole, Florida. All right, go ahead, Chris.
 
 [02:09:15] Caller 6 (Chris):  
-Well, first, you're very fortunate. Just crossed my mind to say to to have seen to seen your your lover's light after you've died or after he's died. In any case, I want to preface what I wanted to say here with you know that we need to understand the mechanics of of how of how creation works. I know you said there's some things that it's not important to know. Well, sometimes it is, but not maybe just not right now. I wanted to remark about my brother who committed suicide about 10 years ago.
+Well, first, you're very fortunate. Just crossed my mind to say to to have seen to seen your lover's light after you've died or after he's died. In any case, I want to preface what I wanted to say here with you know that we need to understand the mechanics of of how of how creation works. I know you said there's some things that it's not important to know. Well, sometimes it is, but not maybe just not right now. I wanted to remark about my brother who committed suicide about 10 years ago.
 
 [02:09:45] Art Bell:  
 Yes.
 
 [02:09:45] Caller 6 (Chris):  
-And apparently he felt obligated to to signal back. My mother and I, especially, and other members of my family saw lights, a sequence of lights of different colors going through different periods of time. And because the dead apparently can can see into the future, we we found that Bardo Thodol later on, and it says the the Tibetan Book of the Dead that Joel mentioned that he read earlier. And by the way, that means after death hearing, which you know implies the need to listen after you're dead to you know to progress spiritually. But in any case, we found that these the sequence of lights that we saw matched exactly the the phases in the Tibetan Book of the Dead. And the Tibetan Book of the Dead also says that I believe this to be true. That during the first seven days or days, not literal days, but the days after death, that we go through meeting relatives and having a good time is basically having what we want, being able to create what we want, and then we go through. It transits into a period of seven days of meeting our conscience, which are in the form of wrathful and terrifying deities. They call them or demons or whatever. And it's important. The Tibetan Book of the Dead says, and I feel this to be true, to to tell the dead to bless these and to recognize that they're reflections of our own soul as as soon as possible after death, and that's the whole purpose of the book is is to to coach the dead into into into the light, so to speak. And you know, I just wanted to make the point, and Joel can can respond to this that you know, find communicate telepathically with your dead. But I'm just I just don't think it's good to ask for the deceased to expend any extra energy, you know, for for any any special any special things. And you know, what
+And apparently he felt obligated to to signal back. My mother and I, especially, and other members of my family saw lights, a sequence of lights of different colors going through different periods of time. And because the dead apparently can can see into the future, we we found that Bardo Thodol later on, and it says the the Tibetan Book of the Dead that Joel mentioned that he read earlier. And by the way, that means after death hearing, which you know implies the need to listen after you're dead to you know to progress spiritually. But in any case, we found that these the sequence of lights that we saw matched exactly the the phases in the Tibetan Book of the Dead. And the Tibetan Book of the Dead also says that I believe this to be true. That during the first seven days or days, not literal days, but the days after death, that we go through meeting relatives and having a good time is basically having what we want, being able to create what we want, and then we go through. It transits into a period of seven days of meeting our conscience, which are in the form of wrathful and terrifying deities. They call them or demons or whatever. And it's important. The Tibetan Book of the Dead says, and I feel this to be true, to to tell the dead to bless these and to recognize that they're reflections of our own soul as as soon as possible after death, and that's the whole purpose of the book is is to to coach the dead into into into the light, so to speak. And you know, I just wanted to make the point, and Joel can can respond to this that you know, find communicate telepathically with your dead. But I'm just I just don't think it's good to ask for the deceased to expend any extra energy, you know, for any any special any special things. And you know, what
 
 [02:11:47] Art Bell:  
 About what about making a pact though prior to death?
@@ -1727,7 +1727,7 @@ Yes, sir.
 I had a dream. I had them when I was younger about my grandfather. When we were children, we were really close, and when he passed away, I had dreams that he would come to me and ask me if I wanted to go to heaven with him. And then, and of course, I'd say yes, and he would come, and you know, we'd he'd take my hand and we'd walk into the light and we'd go into heaven. And I'm just wondering if this is sort of the same thing because of the close bond that we had when I was a child.
 
 [02:18:42] Joel Rothschild:  
-Well, I I'd say yes, wouldn't you?
+Well, I'd say yes, wouldn't you?
 
 [02:18:44] Art Bell:  
 I would, but you know, I don't know. I mean, we're off into I don't know, caller. You experienced it. You tell us. I think we lost him. He was.
@@ -1885,7 +1885,7 @@ Yeah, how you doing tonight?
 Fine.
 
 [02:34:56] Caller 13:  
-You guys are having a great show tonight. I really have enjoyed listening to you. I just like to say, I really, I believe that there's something to the the strong bond of love that makes you maybe see something that other people don't see, or feel something that other people don't feel. The best thing I can relate it to is my my dog Max died of throat cancer, and Max was just the greatest dog. I mean, I loved him to death. To this day, I just still can't get over his passing away. But every night for about a week, Max would come to the foot of my bed, and he would just sit there. And I would wake up, very peaceful, warm feeling, and I'd look at him, and he would just vanish after a few moments.
+You guys are having a great show tonight. I really have enjoyed listening to you. I just like to say, I really, I believe that there's something to the the strong bond of love that makes you maybe see something that other people don't see, or feel something that other people don't feel. The best thing I can relate it to is my dog Max died of throat cancer, and Max was just the greatest dog. I mean, I loved him to death. To this day, I just still can't get over his passing away. But every night for about a week, Max would come to the foot of my bed, and he would just sit there. And I would wake up, very peaceful, warm feeling, and I'd look at him, and he would just vanish after a few moments.
 
 [02:35:42] Art Bell:  
 Yeah, I know. A lot of people scoff at this, but I had a cat that died, and I went through that with my cat. I still do. it's you know, I people who have not experienced it, I'm afraid, are going to be scoffing and scoffing and scoffing. But that's all right. I felt it. I know. I I know what you have felt and seen, and and and it's true. I mean, it's true. Whatever you want to say, it's true. I appreciate it. First-time caller line, you're on the air with Joel Rothschild. Hi.
@@ -2006,7 +2006,7 @@ Well, no, I mean, I didn't keep it as a secret, but it's not something that you 
 I have, yes.
 
 [02:41:27] Joel Rothschild:  
-It's a brilliant book, and I thought if you know he spoke so honestly and candid about that horror, well, I certainly can talk about my my little tragedies.
+It's a brilliant book, and I thought if you know he spoke so honestly and candid about that horror, well, I certainly can talk about my little tragedies.
 
 [02:41:39] Art Bell:  
 Little tragedies, not. I think not. Without
@@ -2183,7 +2183,7 @@ All right, you got it. Email or fax me, and we'll set it up.
 Great.
 
 [02:56:09] Art Bell:  
-Thank you. Take care, and well, we'll talk about it. Those are the kinds of calls that you get every now and then that you really have to take at at face value, at least at the beginning. We'll see. We'll see. I'll let you know. East of the Rockies, you're on the air. Hi.
+Thank you. Take care, and well, we'll talk about it. Those are the kinds of calls that you get every now and then that you really have to take at face value, at least at the beginning. We'll see. We'll see. I'll let you know. East of the Rockies, you're on the air. Hi.
 
 [02:56:32] Caller 20 (Tyrone):  
 Yeah, I was calling. You were talking about. Oh, this is Tyrone from St. Louis.

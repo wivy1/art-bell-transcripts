@@ -766,7 +766,7 @@ Ah, okay. All right. All right.
 I think I know what he's talking about now. Is that probably the solar powered thing? Maybe not.
 
 [01:06:27] Stan Deyo:  
-Could be. Could be. Staying in the air. I mean, you could if you can replenish your your thermal contents there. You could put a hot air balloon in the air for that long. While I've got you on the phone, Portland. No,
+Could be. Could be. Staying in the air. I mean, you could if you can replenish your thermal contents there. You could put a hot air balloon in the air for that long. While I've got you on the phone, Portland. No,
 
 [01:06:42] Caller 10:  
 No, you don't. You don't have me on the phone anymore.
@@ -838,7 +838,7 @@ Ah, well, to begin with, what you-the first question-I think was something to do
 Yes. Yes.
 
 [01:09:59] Stan Deyo:  
-Certainly, I know they used hypnosis on us as teenagers when they were training us at the academy, and after that. So yes, I suppose it's possible. I have used the technique you're talking about as well for a number of years as I go to sleep, and possibly that's that's what keeps it going. I don't know. The magnetic field things-hard for me to say. The crop circle photos that Art has on his on the web page there-the recent ones over at Stonehenge, and the one that looks like a double DNA thing, looks, in my opinion, more like the double DNA thing, like a wave interaction between two nuclear or celestial bodies. It looks more like atoms with waves, probably ninety degrees out of phase or so. Using wave theory, I think that there's a lot more that we can learn from from the universe that we're in, a lot more effects and new techniques that we can we can discover. So, unfortunately, I haven't I haven't I haven't done what you're speaking of, so I don't know whether it will work or what will happen. Art, can we?
+Certainly, I know they used hypnosis on us as teenagers when they were training us at the academy, and after that. So yes, I suppose it's possible. I have used the technique you're talking about as well for a number of years as I go to sleep, and possibly that's that's what keeps it going. I don't know. The magnetic field things-hard for me to say. The crop circle photos that Art has on his on the web page there-the recent ones over at Stonehenge, and the one that looks like a double DNA thing, looks, in my opinion, more like the double DNA thing, like a wave interaction between two nuclear or celestial bodies. It looks more like atoms with waves, probably ninety degrees out of phase or so. Using wave theory, I think that there's a lot more that we can learn from the universe that we're in, a lot more effects and new techniques that we can we can discover. So, unfortunately, I haven't I haven't I haven't done what you're speaking of, so I don't know whether it will work or what will happen. Art, can we?
 
 [01:11:09] Art Bell:  
 All right, wait before we go on. I just received a fax from somebody named Jan in French Polynesia, believe it or not, Stan. It says hi, Art. I've got a question for Stan in Australia. Good grief! This is Tahiti, he says, and several of our outer islands of French Polynesia suffered serious damage this last weekend when four to six meter waves swept through the territory. These high seas came from the Roaring Forties, south of the Austral Islands. Does he know if there were any recent earthquakes in the area that would have caused this reaction? He's been trying to call in and hasn't made it yet.
@@ -1293,7 +1293,7 @@ I have heard it mentioned. The whether I, well, I don't know. It's something out
 In theory, it's sort of like a. They think it might be like a cosmic reset switch.
 
 [01:32:54] Stan Deyo:  
-Yeah, that. How can I argue the point? I don't know. I don't have information to counter that. All I can say is I I've listened to it, and I've wondered myself. Certainly, there are ancient writing that do speak of changes that will occur in time. Even as we get closer to the end of this age, things will appear to be quick quicker. I mean, just like art says, the quickening. Even the biblical account says it's like a woman in childbirth getting toward the end. Things go faster and faster. And some of the Aboriginal dances and the American Indian dances of prophecy get faster and faster tempos toward the end of the dance for this time, indicating the speeding up of things, the quickening. Right,
+Yeah, that. How can I argue the point? I don't know. I don't have information to counter that. All I can say is I've listened to it, and I've wondered myself. Certainly, there are ancient writing that do speak of changes that will occur in time. Even as we get closer to the end of this age, things will appear to be quick quicker. I mean, just like art says, the quickening. Even the biblical account says it's like a woman in childbirth getting toward the end. Things go faster and faster. And some of the Aboriginal dances and the American Indian dances of prophecy get faster and faster tempos toward the end of the dance for this time, indicating the speeding up of things, the quickening. Right,
 
 [01:33:35] Caller 19 (Jim):  
 And it just seems that those that are doomed to, those that don't remember their history are doomed to repeat it. And it just seems like history seems to be rewriting itself in different ways.
@@ -2118,7 +2118,7 @@ It's true.
 So if just everyone could pay just a little more attention to the road, and I thank you very much.
 
 [02:10:39] Art Bell:  
-All right, I thank you. I want to bring something to the audience's attention that I'm questioning. Now, as you know, I'm going to Europe in about nine days, going on a seven forty seven, flight eight six six. Thank you very much. Leaving out about eight p.m. from Kennedy for Copenhagen. Gee, but when I'm coming back, I'm coming back according to my ticket. It says TWA and on a seven seven seven, which is a brand new aircraft, and I got a fax here from Janet in Federal Way, Washington. She says there is no such thing. I talked to my husband. She said regarding 777. I swear to you, one simply does not exist for this carrier, meaning TWA. She said you can't be coming back on a 777. But I'm telling you, my ticket says TWA 777. So would somebody from TWA, the much beleaguered airline, no doubt at the moment, be willing to call in, please, and tell me is it possible? My ticket says I'm coming back on a 777. In fact, got it right here, right here, a 777 aircraft is what it says, right on the ticket itself, From from London's Heathrow to Washington D.C. Oh, it's not TWA. God, I'm wrong. I'm so sorry, Janet. You're right, Janet. You're right. Forget it, TWA. It's United Airlines. I'm coming back on United. Well, I didn't know that. So sorry. That's how I'm going to do it on a seven seven seven. I'll be doggoneed, United Airlines. Sorry about that, Janet. You're right on that score. It was TWA Vegas to St. Louis, St. Louis to New York, New York to Copenhagen. But on the way back from London Heathrow to D.C., it's going to be United Airlines seven seven seven. So TWA people, you can rest. You're right. I'll be coming back on United. Friendly skies all the way. I hope. East of the Rockies, you're on the air. Hi. Hi there.
+All right, I thank you. I want to bring something to the audience's attention that I'm questioning. Now, as you know, I'm going to Europe in about nine days, going on a seven forty seven, flight eight six six. Thank you very much. Leaving out about eight p.m. from Kennedy for Copenhagen. Gee, but when I'm coming back, I'm coming back according to my ticket. It says TWA and on a seven seven seven, which is a brand new aircraft, and I got a fax here from Janet in Federal Way, Washington. She says there is no such thing. I talked to my husband. She said regarding 777. I swear to you, one simply does not exist for this carrier, meaning TWA. She said you can't be coming back on a 777. But I'm telling you, my ticket says TWA 777. So would somebody from TWA, the much beleaguered airline, no doubt at the moment, be willing to call in, please, and tell me is it possible? My ticket says I'm coming back on a 777. In fact, got it right here, right here, a 777 aircraft is what it says, right on the ticket itself, From London's Heathrow to Washington D.C. Oh, it's not TWA. God, I'm wrong. I'm so sorry, Janet. You're right, Janet. You're right. Forget it, TWA. It's United Airlines. I'm coming back on United. Well, I didn't know that. So sorry. That's how I'm going to do it on a seven seven seven. I'll be doggoneed, United Airlines. Sorry about that, Janet. You're right on that score. It was TWA Vegas to St. Louis, St. Louis to New York, New York to Copenhagen. But on the way back from London Heathrow to D.C., it's going to be United Airlines seven seven seven. So TWA people, you can rest. You're right. I'll be coming back on United. Friendly skies all the way. I hope. East of the Rockies, you're on the air. Hi. Hi there.
 
 [02:12:59] Caller 32:  
 Hello. I'm reaching for my radio as I speak. This is good. I tried to call you last night when we were discussing this Flight 800 thing. Yes. Yes. There was a book written, and I buy books at the secondhand stores, and just read it about a month and a half ago. So it's an old book written during the time of the Nicaraguan problem.
@@ -2874,7 +2874,7 @@ Wow.
 That's a lot of work for Doug and Dave.
 
 [02:42:16] Caller 43:  
-Exactly. And I've heard other explanations, but it's still it's quite a mystery. And I'm wondering, I'm wondering when are you going to get my my favorite author on your show?
+Exactly. And I've heard other explanations, but it's still it's quite a mystery. And I'm wondering, I'm wondering when are you going to get my favorite author on your show?
 
 [02:42:30] Art Bell:  
 Who would that be?
@@ -2949,7 +2949,7 @@ Oh yes, uh huh.
 There was. I just wanted to let you know there was a war that was fought. Japanese invaded the Aleutian chain of Alaska back during World War II.
 
 [02:44:26] Art Bell:  
-Okay, but the spirit of my my statement, sir, was that there have not been major wars fought on our soil.
+Okay, but the spirit of my statement, sir, was that there have not been major wars fought on our soil.
 
 [02:44:35] Caller 44 (Dennis):  
 No.
@@ -3060,7 +3060,7 @@ Oh, okay. I had a comment about some of the terror acts that have been going on.
 Yes.
 
 [02:49:15] Caller 46:  
-And I listened to an interview with with the new Israeli prime minister a couple weeks ago, and I felt that he stated it best that terrorism, the problem of terrorism in the Middle East and the United States, is essentially the same. That is, in order for it to be effective, it has to be supported by an outside sovereign state.
+And I listened to an interview with the new Israeli prime minister a couple weeks ago, and I felt that he stated it best that terrorism, the problem of terrorism in the Middle East and the United States, is essentially the same. That is, in order for it to be effective, it has to be supported by an outside sovereign state.
 
 [02:49:33] Art Bell:  
 I agree.
@@ -3597,7 +3597,7 @@ Peace.
 Peace. Are we civilized?
 
 [03:07:25] Caller 55:  
-I think we're showing signs of getting more and more barbaric. I the way I see it, with with the rich getting richer and greedier and greedier, and more people getting poorer and poorer, I see that as more barbaric.
+I think we're showing signs of getting more and more barbaric. I the way I see it, with the rich getting richer and greedier and greedier, and more people getting poorer and poorer, I see that as more barbaric.
 
 [03:07:40] Art Bell:  
 You do.
@@ -3954,7 +3954,7 @@ He's not really even liberal enough for you, is he?
 I don't know where he's at. He's got such a tough job. If I had to make the dis, I mean, gosh, he's got to call these things. It's really hard. I feel there is this imbalance in of wealth distribution in this country. If you don't agree that if you think it's different, I, I,
 
 [03:16:16] Caller 56 (Annie):  
-I think your your terminology is probably what's what's getting art off base.
+I think your terminology is probably what's what's getting art off base.
 
 [03:16:20] Art Bell:  
 Well, no, art only got upset.

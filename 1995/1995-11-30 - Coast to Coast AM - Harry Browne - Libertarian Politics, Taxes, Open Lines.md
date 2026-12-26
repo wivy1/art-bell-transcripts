@@ -104,7 +104,7 @@ We are going to put $1 trillion back into the hands of private individuals, $1 t
 Well, I'll tell you, bones have been picked a little clean over recent years, and charity and giving has kind of slackened a bit. Oh
 
 [00:15:15] Harry Browne:  
-Well, of course. But if we put $1 trillion a year back in the hands of the American people to spend as they see fit, can you imagine? Back in the 1950s, we had situations like you talk about, except that they were very, very rare. But when they happened, churches took care of these people, service clubs took care of them. There were homes for for mothers who did not have husbands but had children. There were all kinds of things available. But when the federal government moves in, the first thing it does is bankrupt everybody, so that nobody can take care of himself anymore, and then it says, "See, you can't take care of this only if the government does it." But where does the government get the money in the first place? The government has no money that gets from heaven that comes raining down. That if it isn't spent by the government, it'll never be spent at all. That money is being taken from us, and if it's given back to us, then we can decide for ourselves who is needy and who isn't.
+Well, of course. But if we put $1 trillion a year back in the hands of the American people to spend as they see fit, can you imagine? Back in the 1950s, we had situations like you talk about, except that they were very, very rare. But when they happened, churches took care of these people, service clubs took care of them. There were homes for mothers who did not have husbands but had children. There were all kinds of things available. But when the federal government moves in, the first thing it does is bankrupt everybody, so that nobody can take care of himself anymore, and then it says, "See, you can't take care of this only if the government does it." But where does the government get the money in the first place? The government has no money that gets from heaven that comes raining down. That if it isn't spent by the government, it'll never be spent at all. That money is being taken from us, and if it's given back to us, then we can decide for ourselves who is needy and who isn't.
 
 [00:16:07] Art Bell:  
 All right. Well, I've got a little Harry Browne hot topic sheet that you sent, and hot indeed. You would cut federal spending by fifty percent the first year and end personal income tax the first year.
@@ -164,7 +164,7 @@ It's true, and I find it a profound, very profound argument, Harry. But I hear s
 I would never have said that strong, but I once got quite a thrill out of smoking. But I quit one day, and and it didn't ruin my life. Well,
 
 [00:27:22] Art Bell:  
-But my my question was going to culminate in this: if drugs were readily and readily available, and certainly a lot cheaper than they are now in the black market, what would you expect in this wide open, wild west, get drugs right here atmosphere? How many more addicts would we have?
+But my question was going to culminate in this: if drugs were readily and readily available, and certainly a lot cheaper than they are now in the black market, what would you expect in this wide open, wild west, get drugs right here atmosphere? How many more addicts would we have?
 
 [00:27:40] Harry Browne:  
 I would say that on the one hand, you would have some more addicts because it would be they would no longer be put off by the danger involved, and they might want to try it. But on the other hand, you would have far fewer addicts because nobody would be pushing the drugs on them anymore. Nobody would be saying at a party, "Here, you ought to be taking this." Nobody would be stock stopping on a street corner or on a schoolyard or other places. So you would have a trade-off. Which way it would go, I don't know. All I know is it couldn't be worse than it is today. Today we have streets that are unlivable. It wasn't this way in the 1950s. I used to.
@@ -242,7 +242,7 @@ True,
 And that's all that's going on. And when the Republicans are running like Phil Graham and and Robert Dole and Pat Buchanan today, they run, they campaign as though they were libertarians. But once they are elected, they govern as though they're Democrats, and there is not, as you said, a dime's worth of difference between them, as George Wallace said.
 
 [00:37:34] Art Bell:  
-Well, there may be about a dime's worth of difference when you're talking about Buchanan. He seems pretty ideologically grounded, and while I may not agree with his isolationist tendencies or yours, I think that he is a sincere individual and would be, in another world, a pretty pretty rough running mate for for Clinton.
+Well, there may be about a dime's worth of difference when you're talking about Buchanan. He seems pretty ideologically grounded, and while I may not agree with his isolationist tendencies or yours, I think that he is a sincere individual and would be, in another world, a pretty pretty rough running mate for Clinton.
 
 [00:37:57] Harry Browne:  
 Well, I'll tell you, he's been down in Florida before that straw poll, telling all those senior citizens there that the Republicans were much too harsh on their Medicare cuts,
@@ -593,7 +593,7 @@ This is Tom, and I was one. I had two quick questions for Mr. Browne. The first 
 He was a libertarian candidate in 1992.
 
 [01:16:02] Caller 3 (Tom):  
-Yeah, what I was wondering was his his thinking about the FDA was to fold it up and return power to private citizens and doctors. And I was wondering whether your your ideas would mesh with that.
+Yeah, what I was wondering was his his thinking about the FDA was to fold it up and return power to private citizens and doctors. And I was wondering whether your ideas would mesh with that.
 
 [01:16:19] Harry Browne:  
 Oh, I would definitely get rid of the FDA because of the enormous cost in human lives that occurs every year by the drugs that the FDA holds off the market. We have numerous sources available to us that we can choose ourselves who we want to be our regulators. But when the federal government does it, everybody is forced to abide by the one regulator, the FDA. We can rely on our doctors. Our doctors can rely on all kinds of sources like insurance companies, magazines, laboratories, investigators, scientists. All kinds of people are going to be offering advice as to to which drugs are safe and which aren't. And if there's ever a problem with drugs, what's going to happen is that nobody will be able to sell a drug then unless it can guarantee the safety and back it up by an insurance policy or something else. So we have nothing to fear from the free market. The free market will do everything possible to make things safe for us. We have everything in the world to fear from the FDA.
@@ -689,7 +689,7 @@ We all need regulation in some form or another. The question is, should the gove
 Harry, suppose I'm making widgets and I've got a widget factory, and I decide that I'm going to hire a bunch of 12 and 15 year olds, and I'm going to pay them 75¢ an hour to make my widgets. In Harry Browne's world, I could do that, couldn't I?
 
 [01:28:00] Harry Browne:  
-If their parents would let them work there, and if their parents would let them work there, then we ought to inquire why is it that the parents would be willing to do so. What kind of conditions exist that that lead the parents to to want to do that? The reason that there were children working in the 18th century and the 19th century was because technology had not reached the point where it was possible to have people who were not working. Everybody had to work who was old enough to do anything just to keep everybody alive. but as technology has developed, the need for for child labor, the need for old age labor, has has abated tremendously. Now people can retire at 60 or 65 years old. Before they worked up until almost the day they drop dead, and all of these things are the result of increasing technology, not because government has outlawed child labor or outlawed elderly labor.
+If their parents would let them work there, and if their parents would let them work there, then we ought to inquire why is it that the parents would be willing to do so. What kind of conditions exist that that lead the parents to to want to do that? The reason that there were children working in the 18th century and the 19th century was because technology had not reached the point where it was possible to have people who were not working. Everybody had to work who was old enough to do anything just to keep everybody alive. but as technology has developed, the need for child labor, the need for old age labor, has has abated tremendously. Now people can retire at 60 or 65 years old. Before they worked up until almost the day they drop dead, and all of these things are the result of increasing technology, not because government has outlawed child labor or outlawed elderly labor.
 
 [01:28:52] Art Bell:  
 All right, I have not really asked this directly of you yet. There are three other competitors for your position. Where is your campaign? How likely is it, in your opinion, that you will be the candidate?
@@ -959,7 +959,7 @@ Well, maybe you don't know my answer. I think until science can prove otherwise,
 Harry, I asked you a little while ago where there was a delta between you and the general platform. This has got to be one of those areas.
 
 [01:50:03] Harry Browne:  
-Well, there are a lot of libertarians in the party who are pro-life, and a lot of them who are pro-choice. I don't like those terms very well. The fact is that government doesn't work, and if I want to get rid of abortion, then there are a lot of things that can be done that have nothing to do with government. One of them would be to get rid of the restrictive laws that prevent people from from making adoptions easily, and have made it them so difficult that abortion becomes too strong of a choice for many, many young women. I applaud all the efforts that are going on by people who are trying to fund advertising to to celebrate those people who were not aborted, the children who were not aborted, all the other private efforts that are taking place. But I do not want the government trying to solve social problems, and the things that I want in this world, the last place I will turn to get those solutions are to the government because the the government is the kiss of death to whatever it is you want.
+Well, there are a lot of libertarians in the party who are pro-life, and a lot of them who are pro-choice. I don't like those terms very well. The fact is that government doesn't work, and if I want to get rid of abortion, then there are a lot of things that can be done that have nothing to do with government. One of them would be to get rid of the restrictive laws that prevent people from making adoptions easily, and have made it them so difficult that abortion becomes too strong of a choice for many, many young women. I applaud all the efforts that are going on by people who are trying to fund advertising to to celebrate those people who were not aborted, the children who were not aborted, all the other private efforts that are taking place. But I do not want the government trying to solve social problems, and the things that I want in this world, the last place I will turn to get those solutions are to the government because the the government is the kiss of death to whatever it is you want.
 
 [01:50:59] Art Bell:  
 Well, then, would you turn the government toward preventing abortion?
@@ -980,7 +980,7 @@ You wouldn't?
 No, because I don't believe that people elect presidents to to be their how should I put it their Sunday school teacher. I don't think that that is the purpose of the president. The president can do far more for family values in this country by repealing the income tax, by getting the federal government out of education, by getting the federal government out of welfare and doing things that are really positive instead of just going around blowing smoke at people.
 
 [01:51:51] Art Bell:  
-All right. At least you seem very, very true to your your values. First time caller line, you're on the air with Harry Browne. Hello.
+All right. At least you seem very, very true to your values. First time caller line, you're on the air with Harry Browne. Hello.
 
 [01:51:59] Caller 8 (Rock):  
 Hello. This is Rock from San Diego.
@@ -1172,7 +1172,7 @@ As a
 Supreme Court.
 
 [02:12:55] Art Bell:  
-Well, you know, I I've got to say this. Maybe Bob Dole, you know, really believes that this should be done, and so I guess I will just say he has missed an incredible political opportunity. If he wanted to beat President Clinton, he could have taken this and run with it, and so maybe this is what he believes, and it is very revealing of what he believes, and it really does make Mr. Browne's argument. There's damn little difference.
+Well, you know, I've got to say this. Maybe Bob Dole, you know, really believes that this should be done, and so I guess I will just say he has missed an incredible political opportunity. If he wanted to beat President Clinton, he could have taken this and run with it, and so maybe this is what he believes, and it is very revealing of what he believes, and it really does make Mr. Browne's argument. There's damn little difference.
 
 [02:13:24] Caller 11:  
 It's going to start World War III, maybe. God forbid! I hope it doesn't. But getting back to Nicaragua, you can never compare Nicaragua to the Iraq War either. That was an
@@ -2164,7 +2164,7 @@ Good morning, Art. KEX, Portland. What a pleasure to get through.
 Yes, sir. Boy, I haven't heard your voice in a while.
 
 [03:04:03] Caller 25:  
-Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any event, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I could vote for President Bush again, I don't think I'd pull the handle for him. And I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
+Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any event, it was a very fine show you had with him. My main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I could vote for President Bush again, I don't think I'd pull the handle for him. And I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
 
 [03:05:25] Art Bell:  
 I know, I feel the same.
@@ -2284,7 +2284,7 @@ And I've been. I'm. I'm still probably don't have very much time, but I wanted t
 Yes.
 
 [03:11:20] Caller 27 (Christie):  
-I'm currently on disability, and this is on the subject of listening to your your guest, and he had a very good point in saying taking the government out of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people-
+I'm currently on disability, and this is on the subject of listening to your guest, and he had a very good point in saying taking the government out of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people-
 
 [03:11:48] Art Bell:  
 You mean you make too much money by virtue of the Social Security you get

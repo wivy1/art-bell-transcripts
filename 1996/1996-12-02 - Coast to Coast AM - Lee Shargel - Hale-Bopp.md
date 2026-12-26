@@ -44,7 +44,7 @@ All right. Very good. So you you worked for NASA. You worked for the government,
 1993\.
 
 [00:03:46] Art Bell:  
-1993\. Oh, so your your employment at NASA and the government's fairly recent then?
+1993\. Oh, so your employment at NASA and the government's fairly recent then?
 
 [00:03:50] Lee Shargel:  
 Yes.
@@ -247,7 +247,7 @@ Yes, they do. They show a definite object in the tail.
 Can you make estimates, Doctor, of how large this companion is?
 
 [00:12:10] Lee Shargel:  
-At at this time, right now, I I have not myself, nor have my colleagues, completed an analysis to determine exactly how big it is.
+At this time, right now, I I have not myself, nor have my colleagues, completed an analysis to determine exactly how big it is.
 
 [00:12:18] Art Bell:  
 Well, one thing is clear, Doctor, and that is that astronomical circles are absolutely buzzing. I mean, absolutely buzzing, but all below the surface. In other words, nobody's willing to come forward so far, with the exception of yourself.
@@ -289,7 +289,7 @@ It's carrying a message and a warning. It's a message of greeting to us and obvi
 Doctor, hardly anybody else is willing to stick their neck out, but you are. Why?
 
 [00:14:05] Lee Shargel:  
-Because I want people to know. I think it's important for for people to understand this, and not not for it to be a secret. I'm just myself, and my colleagues are so tired of us living under this so-called threat of secrecy, and that we are the only intelligence in the entire universe. This is not true. We are not. We need to. We need to reach out to whoever is out there because they're reaching out to us. But we have to do it without fear.
+Because I want people to know. I think it's important for people to understand this, and not not for it to be a secret. I'm just myself, and my colleagues are so tired of us living under this so-called threat of secrecy, and that we are the only intelligence in the entire universe. This is not true. We are not. We need to. We need to reach out to whoever is out there because they're reaching out to us. But we have to do it without fear.
 
 [00:14:37] Art Bell:  
 Well, that brings me to another topic. Whatever this is headed our way, I don't think that our military community, which is a big portion of the government, is going to react to it the way we would hope they would. I'm afraid they're going to react to it in the wrong way. Is that is that a reasonable fear?

@@ -1217,7 +1217,7 @@ Oh, I was doing backflips out in the street. This is Todd from Milwaukee, Art, a
 Todd, I would ask you the same question I'm asking everybody else, and that is, today's verdict, pleasant as it is to contemplate, does not really mitigate the the legal verdict that much, does it? In other words, if you're asking the question, is justice served? I don't think this suddenly creates justice for two murders.
 
 [01:13:19] Caller 15 (Todd):  
-That's correct. But if I may be completely truthful, Art, my and this is this may sound hateful, but my truth is, I mean, my my feeling is that I really
+That's correct. But if I may be completely truthful, Art, my and this is this may sound hateful, but my truth is, I mean, my feeling is that I really
 
 [01:13:30] Unknown Speaker 2 (recording):  
 Call the wild card line area 702-727-1295.
@@ -1235,7 +1235,7 @@ Well, I actually I can't even let you say that. Sorry. We'll modify that and may
 I apologize. That's what I feel because he did it.
 
 [01:13:52] Art Bell:  
-I understand. I understand, sir. All right, thank you. Well, that also would not be justice. You do not create justice with another injustice. You don't correct one murder with with another. I don't think it works that way, anyway. All right, east of the Rockies, you're on the air with Art and Ma Bell. Hi.
+I understand. I understand, sir. All right, thank you. Well, that also would not be justice. You do not create justice with another injustice. You don't correct one murder with another. I don't think it works that way, anyway. All right, east of the Rockies, you're on the air with Art and Ma Bell. Hi.
 
 [01:14:11] Caller 16:  
 Good morning, Art. Good morning, Ma Bell.

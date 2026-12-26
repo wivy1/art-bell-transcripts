@@ -118,7 +118,7 @@ Buzz? Have you gone to look at this yet?
 No, I haven't, but I will as soon as the rush dies down. Probably about four a.m.
 
 [00:28:21] Art Bell:  
-I see. Well, I would appreciate sincerely your your input. Now, it may be some sort of commercial venture. It may be a big hoax. Whatever it is, it's done very, very well.
+I see. Well, I would appreciate sincerely your input. Now, it may be some sort of commercial venture. It may be a big hoax. Whatever it is, it's done very, very well.
 
 [00:28:32] Caller 2 (Buzz the Radio Spy):  
 And I like looking at well done pages. It gives me my creative because I like you know the creative input on how to write a good page.
@@ -1929,7 +1929,7 @@ And so, I just think you have a basic, basic Wrong.
 Well, well, where my understanding lies is they might be created equal in a sense that they're created equal in their country. My great-grandfathers and everybody created this one, and I don't see where it's right for everybody to come over here and take the advantage of their creation and run with it. Why can't they do that in their own countries?
 
 [01:56:52] Caller 29 (Shirley):  
-Because because this is their country. They were born here. Many people of other races were born here. And what about you? What about my my ancestor who met the boat? This was her country.
+Because because this is their country. They were born here. Many people of other races were born here. And what about you? What about my ancestor who met the boat? This was her country.
 
 [01:57:09] Caller 28 (Dale):  
 Okay. So.
@@ -2378,7 +2378,7 @@ You know, what makes America great is we've got the best of all of this, all of 
 Yeah, but the last good example of that was World War II, and arguably, it's been getting worse, not better. And I, I puzzle at that.
 
 [02:21:08] Caller 35 (Leonard):  
-Well, Art, you know, there are people out there that make big bucks when they find people that just choose to follow for no good reason, you know, and and spend their money and devote their time for for no good reason. I mean, you know, it's money. It's money.
+Well, Art, you know, there are people out there that make big bucks when they find people that just choose to follow for no good reason, you know, and and spend their money and devote their time for no good reason. I mean, you know, it's money. It's money.
 
 [02:21:36] Art Bell:  
 Maybe it's money. I don't know. It's hatred, and it's building. And I just maybe it is money. Maybe it seems like money is at the bottom of most stuff, but

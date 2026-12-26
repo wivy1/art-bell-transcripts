@@ -2346,7 +2346,7 @@ Yes, sir.
 I think most people are right to go ahead and trust that the jury realizes what important decision they have to make. I don't know if I'll ever know exactly what's going on, and I feel like you like there's something I'm missing, but the jury probably isn't. They've got as complete a story as anybody. That's right. They say he's guilty. I say kill him.
 
 [03:00:25] Art Bell:  
-I I'm with you, friend. Thank you.
+I'm with you, friend. Thank you.
 
 [03:00:28] Caller 23 (Marty):  
 You're welcome.

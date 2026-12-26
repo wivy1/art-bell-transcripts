@@ -245,7 +245,7 @@ So I down there. The people got to my car first, before because we were the furt
 That's right. You had said you'd be the farthest away.
 
 [00:18:08] Walt Umenhofer:  
-The guy from the everybody come up. This jeep arrived with with all these hard hat officials. Oh my God, whose car is this? Well, it's mine, you SOB.
+The guy from the everybody come up. This jeep arrived with all these hard hat officials. Oh my God, whose car is this? Well, it's mine, you SOB.
 
 [00:18:18] Art Bell:  
 Yeah.
@@ -1733,7 +1733,7 @@ But also Vince Foster, who killed him? Clinton killed him. Harvey Oswald shot hi
 Look, wouldn't you say? Obviously, you know, you're you're reacting the way very much the way Charlie did, right? Wouldn't you say this is evidence that is so strong that it demands that the the press, the media, and investigative agencies pursue it. You you really would tell me it doesn't demand that? Well, I
 
 [02:18:16] Caller 19:  
-Mean it should be on the news. I agree with you on that. But I mean you know that all these cover-ups and things. I mean with with UFOs and things too. I mean why would the government want to hide UFOs from us if they found a flying saucer? Why not tell us? I mean your show is based on conspiracy all the time. I mean you know it makes me nervous.
+Mean it should be on the news. I agree with you on that. But I mean you know that all these cover-ups and things. I mean with UFOs and things too. I mean why would the government want to hide UFOs from us if they found a flying saucer? Why not tell us? I mean your show is based on conspiracy all the time. I mean you know it makes me nervous.
 
 [02:18:35] Art Bell:  
 No, it's not.

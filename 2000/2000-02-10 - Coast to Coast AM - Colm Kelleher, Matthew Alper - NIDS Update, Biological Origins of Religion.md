@@ -73,7 +73,7 @@ So from just loafing along at not a speed that aerodynamically would keep anythi
 That's that's right, and there was no no discernible increase or decrease in the lights, no no afterburn, no sound, nothing. It just, according to the police officer, it it appeared to be right beside him at one stage, and then the next time, next seconds, as he was talking on the on the walkie-talkie, it it was right across the sky. So he was just in mid-conversation when when they picked it up at the next. Oh
 
 [00:08:30] Art Bell:  
-Well, this is interesting because there is a kind of a mythology growing on the internet and everywhere about these triangular objects. I had my beautiful sighting, my almost third degree close encounter with with mine. So I know they're up there. I have no question in my mind. I saw it. It was there. I could have thrown a rock at the damn thing. We've got them in our skies. People are saying, well, it's a blimp. You know that it's some sort of military blimp, but a blimp would not accelerate from floating speed to thousands of miles per hour instantly. Not any blimp I know of, anyway.
+Well, this is interesting because there is a kind of a mythology growing on the internet and everywhere about these triangular objects. I had my beautiful sighting, my almost third degree close encounter with mine. So I know they're up there. I have no question in my mind. I saw it. It was there. I could have thrown a rock at the damn thing. We've got them in our skies. People are saying, well, it's a blimp. You know that it's some sort of military blimp, but a blimp would not accelerate from floating speed to thousands of miles per hour instantly. Not any blimp I know of, anyway.
 
 [00:09:08] Colm Kelleher:  
 Well, yeah, we do have to remember these figures are approximate. A couple of several miles in a few seconds.
@@ -88,7 +88,7 @@ Yeah. Either way, it's very very fast. The other thing that that seems to be puz
 Our military wouldn't do that. I mean, if it's a stealth aircraft and you're flying over populated areas of the U.S., albeit some of them sparsely, you wouldn't put blinding lights on the craft, would you?
 
 [00:09:58] Colm Kelleher:  
-Well, we have a problem with with with that. There's there really doesn't seem to be any logic if you're trying to keep a program secret to to have that sort of thing. And that is that has been a consistent feature of this of of these sightings. We have this this flight path that this object was in the air for we think about nine hours on that night, and the lights were, as I said, blazing. That that does seem to be inconsistent with with some secret program. Now, the interesting thing about this was when the when the media got a hold of it, we think it was an unusually objective series of reportings that happened. We had a lot of reports in the local St. Louis, Missouri area on Fox TV. It showed reports on three consecutive nights. All those reports were just matter of fact reporting it, like any other news item. Then the L.A. Times did a story on it, which was objective.
+Well, we have a problem with that. There's there really doesn't seem to be any logic if you're trying to keep a program secret to to have that sort of thing. And that is that has been a consistent feature of this of of these sightings. We have this this flight path that this object was in the air for we think about nine hours on that night, and the lights were, as I said, blazing. That that does seem to be inconsistent with some secret program. Now, the interesting thing about this was when the when the media got a hold of it, we think it was an unusually objective series of reportings that happened. We had a lot of reports in the local St. Louis, Missouri area on Fox TV. It showed reports on three consecutive nights. All those reports were just matter of fact reporting it, like any other news item. Then the L.A. Times did a story on it, which was objective.
 
 [00:11:00] Art Bell:  
 I understand. Even the Chicago Sun Times did one.
@@ -130,7 +130,7 @@ Well, we have concluded number one that the that those officers did see an objec
 Would it be your view, Colm, that you know? I understand that we have secret programs. I we all live near Area 51 here, where they do a lot of the secret stuff. So I understand that. I mean, we have reasons to have ongoing black budget programs. I'm sure I'm comfortable with that. If the government would come back and say, "Yes, we understand the sightings of these objects, but it's a matter of national security," that might be all right. But they're saying, "Oh no, we've never seen, nor do we know anything about, or have any object of this sort in our arsenal." Period. End of story.
 
 [00:16:28] Colm Kelleher:  
-Yeah. well, it it there does seem to be a an inconsistency there with with the way this the numbers of reports that we've got for for the last several weeks seems to mitigate against a a military program in that the the craft is taking these enormous risks in crashing. Yeah,
+Yeah. well, it it there does seem to be a an inconsistency there with the way this the numbers of reports that we've got for the last several weeks seems to mitigate against a a military program in that the the craft is taking these enormous risks in crashing. Yeah,
 
 [00:16:52] Art Bell:  
 I mean, if they do have it, they're flying it like idiots.

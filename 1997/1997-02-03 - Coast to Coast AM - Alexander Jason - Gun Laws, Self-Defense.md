@@ -32,7 +32,7 @@ Well, they hire me just for that time, but I don't testify. And they may find so
 Is yeah, but your science is not quite as clear as, say, DNA work or blood work, is it? In other words, there's a little bit more wiggle room in in trying to present a case for self defense, or at least many times you would think there would be not quite as exact a science.
 
 [00:06:17] Alexander Jason:  
-Well, I'm surprised to hear you say that, Art, but you're quite right. You're very perceptive. Most people don't understand to that to that level, but yes, you are right. There is more, as you say, wiggle room. There's more room for for adjustment, you might say, for presenting things in different ways. And it's very difficult, and it's a constant struggle to remain objective. I don't want to be someone for hire. I really try to maintain my integrity, and sometimes it's very difficult, and sometimes you get clients who say, "I don't want you to say that." When we're into trial, and they say, "Well, they might ask me, ' What if the other side asks you this or that?'" I say, "Well, I'll say this or this." So I don't want you to say that. I said, "Well, then you better hope he doesn't ask me the question." Doesn't ask me the question because I'm going to have to answer it that way. But that it's very difficult. But that's that's how I approach it.
+Well, I'm surprised to hear you say that, Art, but you're quite right. You're very perceptive. Most people don't understand to that to that level, but yes, you are right. There is more, as you say, wiggle room. There's more room for adjustment, you might say, for presenting things in different ways. And it's very difficult, and it's a constant struggle to remain objective. I don't want to be someone for hire. I really try to maintain my integrity, and sometimes it's very difficult, and sometimes you get clients who say, "I don't want you to say that." When we're into trial, and they say, "Well, they might ask me, ' What if the other side asks you this or that?'" I say, "Well, I'll say this or this." So I don't want you to say that. I said, "Well, then you better hope he doesn't ask me the question." Doesn't ask me the question because I'm going to have to answer it that way. But that it's very difficult. But that's that's how I approach it.
 
 [00:07:04] Art Bell:  
 So a constant ethical fight, and I'm sure you're fighting constantly to take the high ground as best you can.
@@ -137,7 +137,7 @@ No, it's okay. No, I wasn't. No, the the kind of thing I see is that people, so 
 Right?
 
 [00:13:41] Alexander Jason:  
-And they're not really clear about when they can shoot them. Like for for example, one of the things you hear about is they say, well, if you shoot them outside, drag them back inside. Now, if anybody out there listening thinks that that is a viable tactic to use, they're going to get in big, big, big trouble. That is an absolutely fallacious argument, a fallacious concept.
+And they're not really clear about when they can shoot them. Like for example, one of the things you hear about is they say, well, if you shoot them outside, drag them back inside. Now, if anybody out there listening thinks that that is a viable tactic to use, they're going to get in big, big, big trouble. That is an absolutely fallacious argument, a fallacious concept.
 
 [00:14:01] Art Bell:  
 Do not drag the body.
@@ -437,7 +437,7 @@ Well, we call them drop guns.
 Yeah.
 
 [00:38:48] Alexander Jason:  
-Listen, everything's changed. You know, in the old days, that that there were things like that. These days, it's just very uncommon. And with with all the forensic science work that's been done, For example, if you're going to try to shoot somebody outside and drag them back inside, the physical evidence component available to the police is so great that it's very, very difficult to do things like that. There was a case just a few years ago where a policeman apparently did drop a gun. He shot somebody. The guy had not been armed. He had a gun. The extra gun with him dropped it.
+Listen, everything's changed. You know, in the old days, that that there were things like that. These days, it's just very uncommon. And with all the forensic science work that's been done, For example, if you're going to try to shoot somebody outside and drag them back inside, the physical evidence component available to the police is so great that it's very, very difficult to do things like that. There was a case just a few years ago where a policeman apparently did drop a gun. He shot somebody. The guy had not been armed. He had a gun. The extra gun with him dropped it.
 
 [00:39:20] Alexander Jason:  
 He just dropped the gun. So that's the gun the guy had. Well, they looked at it and they found it had fibers on it, and when they looked at his clothing, the fibers matched his clothing, which matched the rug in his house and that sort of thing. So, I mean, you better be a super duper master criminal if you're going to try to pull stuff like that nowadays.
@@ -494,7 +494,7 @@ What What should he have done? He he went out. He found the guy. What should he 
 He should not have taken his gun with him to confront the shoplifter because there's no legal justification for using it. It could only get him into trouble. He might want to take the gun with him and go drive around looking for the guy just in case the the fellow attacked him or something. But to confront him with a gun and force him into the car, he's now guilty of kidnapping. So he was tried for kidnapping and murder, and he was found. guilty of a manslaughter charge. I forget what what type, but he lost everything, and now he's being sued civilly by the family.
 
 [00:46:39] Art Bell:  
-Oh, brother! All right, here's another case, a very interesting case. Shop owners getting hit again and again and again and again, and he's getting real sick of it as they do. So he he's constantly got these little thugs coming through a skylight into his shop. So he erects a little cage below the skylight where the bad guy jumps in. Sure enough, bad guy comes through the skylight, jumps down into the cage, and is promptly electrocuted. Traps are they legal?
+Oh, brother! All right, here's another case, a very interesting case. Shop owners getting hit again and again and again and again, and he's getting real sick of it as they do. So he's constantly got these little thugs coming through a skylight into his shop. So he erects a little cage below the skylight where the bad guy jumps in. Sure enough, bad guy comes through the skylight, jumps down into the cage, and is promptly electrocuted. Traps are they legal?
 
 [00:47:18] Alexander Jason:  
 No. If you design a trap that is designed to kill someone or inflict serious injury, that in many states is a felony in and of itself. The fact that you constructed one, whether or not it's used, you cannot do that. Now, if you, if if someone climbed in as many as many criminals do, they'll climb down a chimney or one of these ducts in a in a ceiling of a restaurant, for example, where the hot air comes out over the grill, and they get stuck in there and they die. Well, that that's a different thing. But if you if you design something intentionally to kill someone, it's a very bad idea. Not only because of the liability that you face, but also because firemen have to get in sometimes, or police, or other things can happen. So it's a very bad idea, and it'll get you into big trouble. Now there's been cases where people have got away with it, and so on. And you may get lucky if you do something like that, and someone will be sympathetic. But I wouldn't count on it.
@@ -548,7 +548,7 @@ Is that a reasonable attitude? Is it a reasonable conclusion? I, the police do a
 Right.
 
 [00:54:46] Alexander Jason:  
-Your protection, your your defense of your family and yourself is up to you. The police are not required to defend you. They you can call them like people did in the L.A. riots and say there's people out here trying to beat down my door, and they say, well, do the best you can. Sorry, and you can't even sue them for that. That they've had court cases where they they've been held that they're not individually responsible to anyone.
+Your protection, your defense of your family and yourself is up to you. The police are not required to defend you. They you can call them like people did in the L.A. riots and say there's people out here trying to beat down my door, and they say, well, do the best you can. Sorry, and you can't even sue them for that. That they've had court cases where they've been held that they're not individually responsible to anyone.
 
 [00:55:06] Art Bell:  
 Do the best you can. In other words, in a riot or in civil unrest, they're liable to tell you that they're busy. Do the best you can. See you later.
@@ -707,7 +707,7 @@ Well, is a distinction in terms of legal use. You really shouldn't count on thin
 You'd rather have a gun.
 
 [01:08:18] Alexander Jason:  
-I would rather have a gun. I'd rather have my my grandmother who can't swing a baseball bat for her to have a gun. It is a great equalizer. She can just sit there and she has the power to pull the trigger. She can order the guy out.
+I would rather have a gun. I'd rather have my grandmother who can't swing a baseball bat for her to have a gun. It is a great equalizer. She can just sit there and she has the power to pull the trigger. She can order the guy out.
 
 [01:08:29] Art Bell:  
 All right, here here's a very interesting use of gun question. Please ask your guest. I see a crime in progress. Am I justified in using a 357 Smith and Wesson to stop the car by shooting the engine to limit their means of flight?
@@ -1001,7 +1001,7 @@ Yes, hello, Mr. Jason, and hello, Mr. Bell.
 Hi, where are you, sir?
 
 [01:29:27] Caller 5 (Ethan):  
-My name is Ethan, and I live in Van Nuys, California. All right. My my question isn't exciting as yours, Mr. Bell, but I just have a question for Mr. Jason. That this is just a curious question: Is there any laws regarding blowing out an attacker's kneecap?
+My name is Ethan, and I live in Van Nuys, California. All right. My question isn't exciting as yours, Mr. Bell, but I just have a question for Mr. Jason. That this is just a curious question: Is there any laws regarding blowing out an attacker's kneecap?
 
 [01:29:45] Alexander Jason:  
 Well, okay, what you're saying is, can I shoot to wound?
@@ -1393,7 +1393,7 @@ Seven six two seven two three three eight hundred seven six two seven two three 
 And there I have another tape I just mentioned because we have so many law enforcement listeners. We have another tape that we don't generally market, but it's called forensic firearms evidence, and that is for police departments. It's a whole training course. The tapes I mentioned cost $29.95. The other one, this forensic firearms evidence, costs $295. It's a training course with two tapes and a book and an exam. A lot of police departments use that for training in terms of how to utilize evidence from shooting incidents for forensic use, to what to look for, how to preserve the, how to collect the evidence, how to recognize it, how to preserve it, and how to use it in court, and that's been real popular. It's very important thing in what I do with using this type of evidence. So those tapes are available. I'll tell you again, you can call any time eight hundred seven six two seven two three three.
 
 [02:01:02] Art Bell:  
-Good. Here's somebody who is a martial arts teacher, and he asks what he has to do before he gets involved physically with somebody. In other words, is it true we've always heard that your your hands are deadly weapons when you're trained as a martial artist?
+Good. Here's somebody who is a martial arts teacher, and he asks what he has to do before he gets involved physically with somebody. In other words, is it true we've always heard that your hands are deadly weapons when you're trained as a martial artist?
 
 [02:01:21] Alexander Jason:  
 No, generally that's that's just a bunch of bull. Really, it's it just matters if your life is threatened. Now, if you if you if you're fighting or about to fight somebody of your own size and he's unarmed and you pull a gun out and shoot him, you have you're going to have to demonstrate to the police and maybe to a jury why you felt your life was threatened and try to convince them that they would feel the same way if they were in that situation. So whether or not you're a karate expert makes you a little bit more a little bit more difficult to define yourself as a helpless victim, but slightly. But now let's say you're being attacked by a guy who's a karate expert. Well, how do you know that he's a karate expert? He told you that. If you've seen him twist the heads off three other people on his way towards you, yes, you could probably you could get away with that and say that he's threatening my life. I really felt the fear of my life.
@@ -1486,7 +1486,7 @@ I don't know to give you a specific answer to that specific question. It depends
 Sure, sure,
 
 [02:08:00] Alexander Jason:  
-That's one thing. If it's your your ex wife's boyfriend, whoever it was, it's going to look like they're going to look to make sure this is not some kind of a jealousy dispute or a three way triangle kind of thing. So it's going to be looked at very differently. So that's what I meant. If it's a clean situation in terms of you're minding your own business, you're at home, someone breaks into your house has no right to be there for criminal intent. That will be much easier to explain to the police and have them accept than if it's someone who is related to you. So if you shot that person, yeah, there'd be you'd be going downtown for discussion.
+That's one thing. If it's your ex wife's boyfriend, whoever it was, it's going to look like they're going to look to make sure this is not some kind of a jealousy dispute or a three way triangle kind of thing. So it's going to be looked at very differently. So that's what I meant. If it's a clean situation in terms of you're minding your own business, you're at home, someone breaks into your house has no right to be there for criminal intent. That will be much easier to explain to the police and have them accept than if it's someone who is related to you. So if you shot that person, yeah, there'd be you'd be going downtown for discussion.
 
 [02:08:37] Art Bell:  
 All right. Well, what about the classic? You come home, you walk in the house, and there is your wife with another man in bed, and you pull out a gun and shoot him.
@@ -1516,7 +1516,7 @@ Yeah, or I I'm just mad at that guy.
 All right, here's another one. Besides the Kennedy assassination, and you're right, it's religion. We'll leave it alone. And this one comes close to being religion as well, but it's forensics, and it's interesting, and it's Vince Foster.
 
 [02:09:40] Alexander Jason:  
-Oh, I don't really know, to tell you the truth. I people ask me about that. I've never got into it because see, when I when I have to give an answer to this these kind of questions I have to really research it and like I found an old army buddy of mine I knew years ago and he he's a JFK nut so he gives me peppers me with all these questions like I said I don't have time I just can't give you the answer I have to do a whole research project to to answer these questions specifically so I'm very cautious about what I will comment upon unless I really know the case the Vince Foster I I don't know I just haven't delved into it I've got enough work to do that I need to do then get involved in something like that it's an interesting case but I don't know
+Oh, I don't really know, to tell you the truth. I people ask me about that. I've never got into it because see, when I when I have to give an answer to this these kind of questions I have to really research it and like I found an old army buddy of mine I knew years ago and he's a JFK nut so he gives me peppers me with all these questions like I said I don't have time I just can't give you the answer I have to do a whole research project to to answer these questions specifically so I'm very cautious about what I will comment upon unless I really know the case the Vince Foster I I don't know I just haven't delved into it I've got enough work to do that I need to do then get involved in something like that it's an interesting case but I don't know
 
 [02:10:16] Art Bell:  
 All right Art every time a gun is fired we evolve less as a culture guns are reactive measures against something in other words revolution even with only faith not in the religious sense as my only measure against evil in society, so he's against guns sort of as a religion, saying that we evolve or devolve every time a gun is fired. How do you react to that kind of argument?

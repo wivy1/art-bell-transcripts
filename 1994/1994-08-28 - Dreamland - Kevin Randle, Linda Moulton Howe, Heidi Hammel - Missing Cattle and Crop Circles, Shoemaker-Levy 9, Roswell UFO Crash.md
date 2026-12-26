@@ -306,7 +306,7 @@ The, the crash site being- the impact site being much closer to Roswell, not the
 Sure.
 
 [00:25:49] Kevin Randle:  
-But we found corroborative testimony. Lewis Rickett, the NCOIC of the Counterintelligence Officer- Office at Roswell, corroborated the shape of the craft using the same words almost that it was heel-shaped. That the drive they made from Roswell, he and a man that he identified as Sheridan Cavitt, made from, from the base at Roswell, was about 45 minutes to the impact site, not the two and a half to three hours it takes to get out to the debris field. So it's much closer to Roswell.
+But we found corroborative testimony. Lewis Rickett, the NCOIC of the Counterintelligence Officer- Office at Roswell, corroborated the shape of the craft using the same words almost that it was heel-shaped. That the drive they made from Roswell, he and a man that he identified as Sheridan Cavitt, made from the base at Roswell, was about 45 minutes to the impact site, not the two and a half to three hours it takes to get out to the debris field. So it's much closer to Roswell.
 
 [00:26:16] Art Bell:  
 Well, let me understand the impact site versus the debris field. How much distance between the two?
@@ -364,7 +364,7 @@ As you know, what, 90% of the state of Nevada is government territory.
 Oh, we well know that.
 
 [00:29:40] Kevin Randle:  
-Yeah, and our understanding is that there was a special facility created in central Nevada in the mountains for, for the preservation of the bodies and, and a great deal of the debris recovered at, at Roswell.
+Yeah, and our understanding is that there was a special facility created in central Nevada in the mountains for the preservation of the bodies and, and a great deal of the debris recovered at Roswell.
 
 [00:29:57] Art Bell:  
 Gee, I feel honored. In the same state with the bodies, huh? Is- would that be some- I'm always looking for some way, Kevin. Rather than reviewing what occurred all those years ago, fascinating as that is, to approach it today and try and prove it today. I mean, everybody wants to do that. That would be one way.
@@ -372,10 +372,10 @@ Gee, I feel honored. In the same state with the bodies, huh? Is- would that be s
 [00:30:20] Kevin Randle:  
 That certainly would be one way. I think one of the other things we need to do is, and I think Don Schmitt and I have done a fairly good job. And to give credit where credit was due- is due. I think that Stanton Friedman, I think that Bill Moore have pretty well explored what happened at Roswell back in 1947.
 
-What we need to do now is find out what happened at Wright-Patterson Air Force Base in 1947. Some of that work has been done, but there's a great deal more to be done, and learn what was going on in the UFO phenomenon from, from that point forward, and that may provide us the clues to get to where we want to go today. But we need to take the investigation out of New Mexico and move it into Ohio and other locations.
+What we need to do now is find out what happened at Wright-Patterson Air Force Base in 1947. Some of that work has been done, but there's a great deal more to be done, and learn what was going on in the UFO phenomenon from that point forward, and that may provide us the clues to get to where we want to go today. But we need to take the investigation out of New Mexico and move it into Ohio and other locations.
 
 [00:31:03] Art Bell:  
-Well, as there were witnesses with regard to what occurred in New Mexico, you would think there would also be witnesses, although probably more carefully warned from, from Ohio that you could interview and kind of track what's happened to these bodies and what happened in Ohio.
+Well, as there were witnesses with regard to what occurred in New Mexico, you would think there would also be witnesses, although probably more carefully warned from Ohio that you could interview and kind of track what's happened to these bodies and what happened in Ohio.
 
 [00:31:22] Kevin Randle:  
 And that's right. Again, General Exon told us that he was at the base when this happened, July of 1947. Later, he became the base commander at Wright-Patterson in the mid-1960s. But he told us that one of the bodies had been taken to Denver because the Army's Mortuary Service was housed at Lowry Army Airfield at the time.
@@ -802,7 +802,7 @@ Again, we just don't-
 He was asking you about the possibility of another craft or a small-
 
 [01:03:11] Kevin Randle:  
-Yes, yes, I know, and the thing is, we just don't have enough information. We've got a field of metallic debris. We've got a an area, an impact site where where craft and bodies were found. We don't know what else we picked up there. We we're basing it on the eyewitness testimony of the people who were involved, and until we can get better better data, it's very hard to guess exactly why we had such a large field of metallic debris.
+Yes, yes, I know, and the thing is, we just don't have enough information. We've got a field of metallic debris. We've got a an area, an impact site where where craft and bodies were found. We don't know what else we picked up there. We're basing it on the eyewitness testimony of the people who were involved, and until we can get better better data, it's very hard to guess exactly why we had such a large field of metallic debris.
 
 [01:03:34] Unknown Speaker 6:  
 Mm-hmm.
@@ -1378,7 +1378,7 @@ Good evening, everybody. Talking about the truth with regard to the UFO crash at
 All right. Here's yet another fax from St. Louis County. I've wondered for some time about the involvement of Secretary James Forrestal in the Roswell crash and investigation. Of course, Mr. Forrestal was the one in the movie who received the mental message from the one living alien through the glass. I recall that he saw, according to the movie, that more were coming. Mr. Forrestal went from sanity to reportedly uncontrollably paranoid behavior. That somebody was out to get him. In the movie, the twelve men sitting around the table discussed the plans of whether or not to tell the people. Mr. Forrestal seemed to express the feeling that we should all be told the truth. Is that roughly accurate?
 
 [01:43:16] Kevin Randle:  
-What we know clearly is in July of 1947, the War Department and the Navy Department were combined into the Department of Defense, and Forrestal, who had been the Secretary of Navy, became the first Secretary of Defense. He was in a position to know everything. In 1947, he would have been told. We don't know how much how much LT may have known from from that point.
+What we know clearly is in July of 1947, the War Department and the Navy Department were combined into the Department of Defense, and Forrestal, who had been the Secretary of Navy, became the first Secretary of Defense. He was in a position to know everything. In 1947, he would have been told. We don't know how much how much LT may have known from that point.
 
 So again, if you remember in the movie, this was Townsend telling Marcel what was going on, and then Townsend said to Marcel, "Well, then none of it's true. Well, maybe some of it's true." So what we're what we're getting there is the idea that the disinformation has been fed into the public. Remember the general sitting around saying, "Well, we can tell them the real story from less than credible sources. We can plant stories." So they're showing that that all of this is going on. So we just don't know exactly what Forrestal's involvement was or how much he knew. But clearly, he was one of the people at the top who should have known. And General Nixon, I think, even identified him as one of the people who knew.
 
@@ -1445,7 +1445,7 @@ My personal opinion is there was no crash on the Plains of San Agustin.
 [01:45:53] Kevin Randle:  
 That story came about because of the Barney Barnett testimonies offered from his friends, and that they may have understood what he was talking about. Our opinion is that Barney Barnett came in contact with the archaeologist led by Curry Holden. Barnett, in his capacity as a soil conservation engineer, would have been dealing with the archaeological and the anthropological communities, and at some point he ran into this story, and it has been inadvertently changed into a story he heard from people into one that he was a participant in.
 
-The evidence from the diary, for example, that his wife kept, puts him outside of the realm of being plausible that he was directly involved. We don't believe there was an event on the Plains of San Agustin, and we believe that was a mistake, an inadvertent mistake, not a conscious mistake, made by by the original investigators.
+The evidence from the diary, for example, that his wife kept, puts him outside of the realm of being plausible that he was directly involved. We don't believe there was an event on the Plains of San Agustin, and we believe that was a mistake, an inadvertent mistake, not a conscious mistake, made by the original investigators.
 
 [01:46:50] Art Bell:  
 All right, on the toll free line, you're on the air with Kevin Randle, top of the evening. Hello. Hello there, sir. Yes. Yes, you're on the air. Where are you calling from?
@@ -1538,7 +1538,7 @@ And and LeMay, of course, was a four star general and and told him he wasn't ent
 Uh huh. Okay, I was aware of that.
 
 [01:50:32] Kevin Randle:  
-Carter, Carter was not told he couldn't have the information. I believe Carter was convinced that he shouldn't talk about the information, and and that was why there was nothing more that came from from Carter. But as the president, you have the power to get anywhere you want in the government.
+Carter, Carter was not told he couldn't have the information. I believe Carter was convinced that he shouldn't talk about the information, and and that was why there was nothing more that came from Carter. But as the president, you have the power to get anywhere you want in the government.
 
 [01:50:50] Caller 22:  
 That was my understanding. That's why I was wondering it when you mentioned, well, the government. You know, who exactly are we talking about here that that's withholding this information? If someone as high up as the president is trying to gain access,

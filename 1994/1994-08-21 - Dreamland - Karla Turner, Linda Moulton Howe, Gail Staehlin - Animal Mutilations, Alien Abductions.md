@@ -475,7 +475,7 @@ I would not rule it out, honestly. And although six years ago I would have absol
 Something that's been going on for a long, long time.
 
 [00:34:32] Karla Turner:  
-Right. We may be coming to new perceptive, and just for, for metaphorical terms, a tricameralism of the psyche. We are a bicameral psyche right now in, in a number of ways. We may be developing a new set of perceptive abilities that will take us to another stage of-
+Right. We may be coming to new perceptive, and just for metaphorical terms, a tricameralism of the psyche. We are a bicameral psyche right now in, in a number of ways. We may be developing a new set of perceptive abilities that will take us to another stage of-
 
 [00:34:49] Art Bell:  
 Is that, is that some sort of process of evolution, do you think?
@@ -513,7 +513,7 @@ Good. All right. So perhaps we are some sort of transitional generation, and we'
 [00:36:27] Karla Turner:  
 Yes, there is. This is part of a lot of people's awareness as they've studied this in the last few years. You know, I think I had a real advantage not knowing anything about the entire field or history of ufology when we were thrust right into the middle of it and being able, having been trained through my academic work, to assess and gather data, to analyze trends and historical perspective and context in different areas of activity, I was able to take in rather quickly, through a great deal of work, the, the history that, at least, that was in print, of all the different studies and approaches to this field in a fairly short amount of time. So I was able to get an overview.
 
-And one of the things that stood out was this acceleration of change after a certain point in the modern time. There seemed to have been sort of a status quo for centuries. If you look at the work of Jacques Vallée and others who, who've delved into the legends, the myths, the religious lore, the historical records, in fact, from, from ages before ours, and see that there were these intermittent accounts that fall within the realm of the UFO phenomena.
+And one of the things that stood out was this acceleration of change after a certain point in the modern time. There seemed to have been sort of a status quo for centuries. If you look at the work of Jacques Vallée and others who, who've delved into the legends, the myths, the religious lore, the historical records, in fact, from ages before ours, and see that there were these intermittent accounts that fall within the realm of the UFO phenomena.
 
 It was fairly static as far as the acceleration of activity until the modern age, and then we see certain kinds of activity beginning and then beginning massively, and then those becoming more and more complex, leading up to the massive numbers of people who I believe are telling the honest truth about what they think has happened to them, reporting honestly on events as they've perceived them, and the numbers are staggering.
 
@@ -1145,7 +1145,7 @@ I won't say damaging, but I think frustrating. As far as being, she said, Now, i
 Well, I'm remembering Close Encounters of the Third Kind when it began make mounds of potatoes and became obsessed with it. Then
 
 [01:20:30] Karla Turner:  
-You really don't have a choice. That's what I was telling her. If it, if it reaches a point where something internal pushes her hard enough, she will make a breakthrough in some way, whether it's spontaneously or by by feeling compelled to seek out an investigator or a hypnotist or whatever to try to get more information. Yeah, then that will happen because she has to do it.
+You really don't have a choice. That's what I was telling her. If it, if it reaches a point where something internal pushes her hard enough, she will make a breakthrough in some way, whether it's spontaneously or by feeling compelled to seek out an investigator or a hypnotist or whatever to try to get more information. Yeah, then that will happen because she has to do it.
 
 [01:20:53] Art Bell:  
 All right, Doctor Turner, stand by. We'll come back to you. Break time. You're listening to Dreamland, kind of a disturbing one on the CBC Radio Network.
@@ -1249,7 +1249,7 @@ Oh yeah, it's probably been found out with all your research that Earth has a hi
 I can't say that that's been the finding of my research. No.
 
 [01:24:26] Caller 7 (Sparky):  
-Well, with with what I hear that, well, you're kind of getting the idea. I haven't been able to listen to the radio, so I'm not really. It don't really come into it. Okay, so I'm lost that we're.
+Well, with what I hear that, well, you're kind of getting the idea. I haven't been able to listen to the radio, so I'm not really. It don't really come into it. Okay, so I'm lost that we're.
 
 [01:24:42] Karla Turner:  
 All right. Well, perhaps I misrepresented it. For our capabilities, for our natural capabilities, I think we are a fairly spiritual species.
@@ -1348,7 +1348,7 @@ I understand. I have felt it myself, and I don't know anyone involved in this, e
 That it does. That it does. Just as anger will also accomplish that. On-
 
 [01:32:05] Karla Turner:  
-However, anger is a positively motivating emotion compared to fear. If you have to put an intense emotion into one or the other, I suggest anger. It helps you focus. It does help even your your logic focusing, unless you're just in a rage.
+However, anger is a positively motivating emotion compared to fear. If you have to put an intense emotion into one or the other, I suggest anger. It helps you focus. It does help even your logic focusing, unless you're just in a rage.
 
 [01:32:18] Art Bell:  
 Well-

@@ -1579,7 +1579,7 @@ Okay.
 Very good question. They have to be very precisely put in a geometric patterns.
 
 [01:23:05] Art Bell:  
-Yeah, is there a way you can describe distances or or the exact patterns they they're in or how far apart they are?
+Yeah, is there a way you can describe distances or or the exact patterns they're in or how far apart they are?
 
 [01:23:14] John Hutchison:  
 Actually within... Okay, how far apart they would be? Perhaps maximum three feet.

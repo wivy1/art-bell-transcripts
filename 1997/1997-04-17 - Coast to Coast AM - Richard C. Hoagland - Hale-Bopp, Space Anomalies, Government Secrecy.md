@@ -227,7 +227,7 @@ Okay. Well, a code is only valuable if the people who are not privy to it don't 
 Sure.
 
 [00:29:43] Richard C. Hoagland:  
-So I was not surprised that the the faxes and the phone calls and other messages coming in were mixed, because I expected that if you're going to bury a secret organization designed to do something interesting under the cover of a regular, normal, everyday clothing outlet, there would be some stores, maybe even most stores, that would be doing exactly that-they'd be selling clothes. But there'd be some that would be doing that plus something else. And what I found really remarkably intriguing was that most of the reports I got back were that the people, the stores approached by folks who let us know, did not know anything about the sale. There were no shirts marked down from $19.50, $19.50 to $16.50. Right?
+So I was not surprised that the faxes and the phone calls and other messages coming in were mixed, because I expected that if you're going to bury a secret organization designed to do something interesting under the cover of a regular, normal, everyday clothing outlet, there would be some stores, maybe even most stores, that would be doing exactly that-they'd be selling clothes. But there'd be some that would be doing that plus something else. And what I found really remarkably intriguing was that most of the reports I got back were that the people, the stores approached by folks who let us know, did not know anything about the sale. There were no shirts marked down from $19.50, $19.50 to $16.50. Right?
 
 [00:30:35] Art Bell:  
 Yes.
@@ -371,7 +371,7 @@ No, that's what it comes down to. I use the comparison with the old Man from U.N
 Yep,
 
 [00:48:24] Richard C. Hoagland:  
-And you'd pull the third coat hanger from the left, and you'd go down in the secret elevator, and there you were with with control and Mister whatever his name was, I forget, Napoleon Solo's boss. All right, it is turning out from reports we got in from all over the country and reports you got that we tripped over, we uncovered the tip of an iceberg here that is frankly much richer than I would have imagined. Because it turned out there were honest Old Navy stores that didn't have a darn idea what the heck anybody was talking about. Right. And then there were the other kind.
+And you'd pull the third coat hanger from the left, and you'd go down in the secret elevator, and there you were with control and Mister whatever his name was, I forget, Napoleon Solo's boss. All right, it is turning out from reports we got in from all over the country and reports you got that we tripped over, we uncovered the tip of an iceberg here that is frankly much richer than I would have imagined. Because it turned out there were honest Old Navy stores that didn't have a darn idea what the heck anybody was talking about. Right. And then there were the other kind.
 
 [00:48:59] Art Bell:  
 Who probably would have liked to have strangled Richard C. Hoagland if they could have found him.
@@ -383,7 +383,7 @@ Well, but it's my intention to let them know we know because what's happening no
 Yeah, really? Who cares? I've got a loan from Bob Dole. You know, on the Heaven's Gate business, my complaint that I've been voicing very loudly for a long time was if you read their suicide note, which the media has not bothered to show, they won't show it. In fact, at least the first half of it, the very first sentence says whether or not Comet Hale-Bopp has a companion is irrelevant. And further down, it says the marker for what we're going to do, or something. I'm paraphrasing now. Is the comet itself? Well, for some reason, the media decided that it was not going to listen to that, Richard, and they wanted to talk about UFOs because that was the hook to the story. They wanted the UFO angle, and so God help anybody who would get in their way with actual evidence to the contrary. And they grabbed that UFO thing and they ran with it. And I suspect that's what you're talking about.
 
 [00:51:28] Richard C. Hoagland:  
-Well, you can look at this two ways. You can say that the the mainstream media, all right, are innately quite conservative. Their job, as some friends of mine in television used to say, is not to investigate; it is to coronate. You know, television, most television exists not to break new ground, but to basically celebrate familiar ground.
+Well, you can look at this two ways. You can say that the mainstream media, all right, are innately quite conservative. Their job, as some friends of mine in television used to say, is not to investigate; it is to coronate. You know, television, most television exists not to break new ground, but to basically celebrate familiar ground.
 
 [00:51:51] Art Bell:  
 Right.
@@ -734,7 +734,7 @@ And it is quite possible, not at all beyond their own possibility, that one of t
 Oh, absolutely! I don't.
 
 [01:24:19] Richard C. Hoagland:  
-Because you had put so much on the ground in terms of the discussion around what was or what not hiding behind the the comet. In in in terms of that on the on the website, you could interpret that in a somewhat different way. If I know there are spacecraft, all right, and they're not from here, and it's not a theory, it's not a rumor. I know that because I know there's seven forty sevens. All right. It doesn't matter whether there's one behind that cloud or one sitting at Laguardia or whatever. Right. There will be one along when I am told it will be there. So I would interpret from their perspective, and I'm again taking them at their word from 20 years of documentation, which my source has provided me some interesting perspectives on. They really believed, developing over this two decade period, that there would come a time when physically, you know, those in this class would be physically removed.
+Because you had put so much on the ground in terms of the discussion around what was or what not hiding behind the comet. In in in terms of that on the on the website, you could interpret that in a somewhat different way. If I know there are spacecraft, all right, and they're not from here, and it's not a theory, it's not a rumor. I know that because I know there's seven forty sevens. All right. It doesn't matter whether there's one behind that cloud or one sitting at Laguardia or whatever. Right. There will be one along when I am told it will be there. So I would interpret from their perspective, and I'm again taking them at their word from 20 years of documentation, which my source has provided me some interesting perspectives on. They really believed, developing over this two decade period, that there would come a time when physically, you know, those in this class would be physically removed.
 
 [01:25:23] Art Bell:  
 Yeah, but where was it written that they had to extinguish physical lives? That that does a job.
@@ -1091,7 +1091,7 @@ Exactly. It
 It it fourth edition. Okay, we even have an eight hundred number.
 
 [01:48:08] Art Bell:  
-We'll get so it's rumored. We'll get it on. Richard, it documents a lot of crap that's going wrong on Earth right now, socially, in the economy, with the weather, with Earth changes, with every single aspect of human endeavor. It documents things going south at a fast rate and an ever increasing rate. And I've got a feeling that what this human race is headed toward, in what I call the quickening, ties in in some way with with what's beginning to go on at a faster and faster rate that you've been talking about tonight, it all ties in somehow. Now I'm just a talk show host, and I documented what's going on. I think quite well in that book, but I would like to know if you think it ties in to this headlong race. We're headed toward an event, Richard, of some sort.
+We'll get so it's rumored. We'll get it on. Richard, it documents a lot of crap that's going wrong on Earth right now, socially, in the economy, with the weather, with Earth changes, with every single aspect of human endeavor. It documents things going south at a fast rate and an ever increasing rate. And I've got a feeling that what this human race is headed toward, in what I call the quickening, ties in in some way with what's beginning to go on at a faster and faster rate that you've been talking about tonight, it all ties in somehow. Now I'm just a talk show host, and I documented what's going on. I think quite well in that book, but I would like to know if you think it ties in to this headlong race. We're headed toward an event, Richard, of some sort.
 
 [01:49:07] Richard C. Hoagland:  
 Well, you want the long or the short answer? And for me, that's something.
@@ -1328,7 +1328,7 @@ Okay. Well, that's an illusion created by two rhythmic processes occurring at di
 All right.
 
 [02:06:50] Richard C. Hoagland:  
-When there's no relative motion of the camera and the the phosphor relative to the object out in front.
+When there's no relative motion of the camera and the phosphor relative to the object out in front.
 
 [02:06:56] Art Bell:  
 No, I understand the reasoning.
@@ -1421,7 +1421,7 @@ Well,
 Today,
 
 [02:17:38] Richard C. Hoagland:  
-In concrete terms, two things happen because this world was shattered, and I say was because the evidence now is pretty compelling that he's right, that Tom is right. Because this world was shattered, the physics of the solar system took a tragic turn. They took a left-hand turn. We are not living in the appropriate hyper-dimensional environment that we should be living in. Things have gotten weird. I mean, just look at history. You really think same people do this to each other on a developing planet elsewhere than here? We now have a possible reason why life on Earth is basically quite strange, and that's a whole other discussion which I can't get into right now. But we should probably spend some time discussing it some night when we know a little more. All right. The other important thing is you have to ask the question: What would cause a planet to blow up? Well, we had in last 30 years a bunch of guys, generals, you know, who basically crafted a policy called MAD, Mutual Assured Destruction. Right. Where we threatened a counterpart on the other side of the planet, a a people with reasonably high technology and cultural values and history and and all the human qualities that we have. Sure. We threatened them with annihilation, as well as the rest of the world, just by casual, you know, side effect, if they launched a nuclear strike against us.
+In concrete terms, two things happen because this world was shattered, and I say was because the evidence now is pretty compelling that he's right, that Tom is right. Because this world was shattered, the physics of the solar system took a tragic turn. They took a left-hand turn. We are not living in the appropriate hyper-dimensional environment that we should be living in. Things have gotten weird. I mean, just look at history. You really think same people do this to each other on a developing planet elsewhere than here? We now have a possible reason why life on Earth is basically quite strange, and that's a whole other discussion which I can't get into right now. But we should probably spend some time discussing it some night when we know a little more. All right. The other important thing is you have to ask the question: What would cause a planet to blow up? Well, we had in last 30 years a bunch of guys, generals, you know, who basically crafted a policy called MAD, Mutual Assured Destruction. Right. Where we threatened a counterpart on the other side of the planet, a people with reasonably high technology and cultural values and history and and all the human qualities that we have. Sure. We threatened them with annihilation, as well as the rest of the world, just by casual, you know, side effect, if they launched a nuclear strike against us.
 
 [02:19:23] Art Bell:  
 Right.
@@ -1463,7 +1463,7 @@ Of course. Imagine the power to destroy a world in the hands of someone like Cur
 I would like to argue with you a little bit on your statement of insanity of General LeMay. I served under him. You those were different times. I mean, it was his job to consider what would happen or what what might happen if we were attacked and how we would respond. And I, you know, nuclear war, of course, is in itself insane. But I'm not sure General LeMay was actually insane. It was his job to consider the unthinkable.
 
 [02:22:07] Richard C. Hoagland:  
-Well, during the Cuban Missile Crisis, and I don't want to get into it, you know, a shouting match over Curtis LeMay. He's gone. But during the the crisis, when Kennedy was trying every way to keep from annihilating all of us, sure, LeMay was pushing the envelope, and he wanted a war with the Russians. He did everything but push the button, and that to me is evidence of congenital insanity, because LeMay at that time, this was now in 1962.
+Well, during the Cuban Missile Crisis, and I don't want to get into it, you know, a shouting match over Curtis LeMay. He's gone. But during the crisis, when Kennedy was trying every way to keep from annihilating all of us, sure, LeMay was pushing the envelope, and he wanted a war with the Russians. He did everything but push the button, and that to me is evidence of congenital insanity, because LeMay at that time, this was now in 1962.
 
 [02:22:41] Richard C. Hoagland:  
 All right. Yes. We knew enough. We had enough tests. Enough islands had been vaporized and blown away. Enough of the in crowd had seen what this technology was doing to the hyperdimensional physics, and that's another long discussion. All right. Remember, it was Curtis LeMay that told Senator Barry Goldwater to take a long walk off a short pier.

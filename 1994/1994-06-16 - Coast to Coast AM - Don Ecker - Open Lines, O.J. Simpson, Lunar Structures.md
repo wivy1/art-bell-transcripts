@@ -1233,7 +1233,7 @@ It's great at night, but also there's one intelligence report that came out from
 [01:09:34] Art Bell:  
 Well, that would make sense. All right, thank you. See, I, I mean, so what? The more stealthy you can make any aircraft that is a military aircraft, the better it is. If flat black is better than camouflage, typical camouflage green, then I don't understand what the big deal is here. Honest to God, I don't understand what the big deal is here. Black helicopters, they probably are very stealthy at night. Maybe the paint does have some stealth, stealth characteristics with regard to radar. I don't know, but I don't know. I guess I feel like, so what?
 
-Now, if we begin to get reports of black helicopters strafing suburban neighborhoods, mowing down moms and dads and kids and tricycles, or anybody else for that matter, it'd be an entirely different situation. But flying around with, with black color is not, is not all that together menacing to me.
+Now, if we begin to get reports of black helicopters strafing suburban neighborhoods, mowing down moms and dads and kids and tricycles, or anybody else for that matter, it'd be an entirely different situation. But flying around with black color is not, is not all that together menacing to me.
 
 On the what? First-time callers, area 702-727-1222.
 
@@ -2083,7 +2083,7 @@ Yes.
 So, is he getting fair treatment?
 
 [01:48:29] Caller 24 (Marilyn):  
-I think he's getting above fair treatment because if there was a poor little guy out there that didn't have a dime, who was not in the news, who was not a hero, a sports hero, they wouldn't get the same recognition. He has a lot of money; he can pay these attorneys, and they're—excuse my expression—they're leeches. My my opinion of attorneys are they're no more than used car salesmen.
+I think he's getting above fair treatment because if there was a poor little guy out there that didn't have a dime, who was not in the news, who was not a hero, a sports hero, they wouldn't get the same recognition. He has a lot of money; he can pay these attorneys, and they're—excuse my expression—they're leeches. My opinion of attorneys are they're no more than used car salesmen.
 
 [01:48:56] Art Bell:  
 Well, I'll tell you what I think. That's my opinion. I understand. I think that if Court TV can get the rights to broadcast this, their ratings will go through the roof.
@@ -4188,6 +4188,6 @@ Because Jimmy- Jimmy Carter has more rapport with North Korea than- but let me- 
 But let me just say that it's amazing you guys can talk about foreign policy being out of control because we're- under Ronald Reagan, if you'll remember, you had a guy named Poindexter and North who ran foreign policy without the president's knowledge, unless Ronald Reagan's a liar, which I assume he's not. And you guys had no problem with that, but why do you have a problem with this?
 
 [03:21:05] Art Bell:  
-All right, well, we are going to have to leave it there. That's the last word. Thanks, Charles. And I'm sorry, but we're out of time. I could use another good two hours this morning. situation in Reno, the situation in America. Good luck in Reno, everybody. I hope you find her. And we'll be here Sunday at seven o'clock with with another Dreamland, and I'll be back Monday night, Tuesday morning, with a regular program. I'm going to take a day off. Don't forget tonight; it'll be Richard Hoagland. That's one that everybody wants to hear repeated. Richard Hoagland and the story of what's on the moon tonight at eleven o'clock, right here on Coast to Coast AM.
+All right, well, we are going to have to leave it there. That's the last word. Thanks, Charles. And I'm sorry, but we're out of time. I could use another good two hours this morning. situation in Reno, the situation in America. Good luck in Reno, everybody. I hope you find her. And we'll be here Sunday at seven o'clock with another Dreamland, and I'll be back Monday night, Tuesday morning, with a regular program. I'm going to take a day off. Don't forget tonight; it'll be Richard Hoagland. That's one that everybody wants to hear repeated. Richard Hoagland and the story of what's on the moon tonight at eleven o'clock, right here on Coast to Coast AM.
 
 So, from the birthday boy, good night.

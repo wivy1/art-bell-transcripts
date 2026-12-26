@@ -41,7 +41,7 @@ Well, it was close enough to create the impression that we were seeing everythin
 Right.
 
 [00:06:32] Gerald Uelmen:  
-And lots of little things like that, that nuances that you just can't pick up from from watching the case on television.
+And lots of little things like that, that nuances that you just can't pick up from watching the case on television.
 
 [00:06:41] Art Bell:  
 Were you were you surprised at all at the verdict, the speed of the verdict, and then the verdict itself?
@@ -95,7 +95,7 @@ Every issue that that we talk about in courses in criminal law, criminal procedu
 Toward that end, was there any precedent, legal precedent established, do you think, in that trial?
 
 [00:12:26] Gerald Uelmen:  
-Well, you know, precedent is established when an appellate court writes an opinion that will be followed by by future courts. So, from the you know the standpoint of the technical meaning of precedent, no. But from the the standpoint of how this case will affect the behavior of participants in the criminal justice system in the future. I think it's going to have enormous impact, and some of the impact will will truly be positive. I mean, we have seen a real increase in the number of police laboratories seeking accreditation. I think police are going to do a better job of training their personnel, and especially as we're kind of on the verge of this this new technology of DNA that's going to really have tremendous impact on on the future of criminal justice. So it was really good, I think, for everyone to get a wake up call and and realize if you're going to use this technology, you've got to gear up so that you can do it right.
+Well, you know, precedent is established when an appellate court writes an opinion that will be followed by future courts. So, from the you know the standpoint of the technical meaning of precedent, no. But from the the standpoint of how this case will affect the behavior of participants in the criminal justice system in the future. I think it's going to have enormous impact, and some of the impact will will truly be positive. I mean, we have seen a real increase in the number of police laboratories seeking accreditation. I think police are going to do a better job of training their personnel, and especially as we're kind of on the verge of this this new technology of DNA that's going to really have tremendous impact on on the future of criminal justice. So it was really good, I think, for everyone to get a wake up call and and realize if you're going to use this technology, you've got to gear up so that you can do it right.
 
 [00:13:31] Art Bell:  
 Can you discuss? Well, are you representing O.J. Simpson in any way in the civil matter that's presently underway, wrongful death suit?
@@ -199,13 +199,13 @@ Well, I think the the whole thing has been overemphasized from the perspective o
 Oh, that was your line.
 
 [00:27:08] Gerald Uelmen:  
-Yes. Yeah. Actually, Cochran's closing argument was was a wonderful, like a symphony, pulling together a lot of suggestions from from all of the the lawyers, and that's the way Johnnie works. And and he's very good about acknowledging the the help that other people have given. That that line came to me more from the jury instructions than from the glove experiment. Although I thought it was a wonderful way to kind of reprise the the glove experiment as well. But but the the real gist of it is that the most important instruction the jury was given on circumstantial evidence told them that they have to put all the pieces of the circumstantial evidence together, and if it points to either guilt or innocence, they must go with the interpretation that points to innocence. In other words, if if it doesn't fit, you must acquit, and it really summed up the the whole approach that we took in the in the closing argument in terms of the circumstantial evidence.
+Yes. Yeah. Actually, Cochran's closing argument was was a wonderful, like a symphony, pulling together a lot of suggestions from all of the the lawyers, and that's the way Johnnie works. And and he's very good about acknowledging the the help that other people have given. That that line came to me more from the jury instructions than from the glove experiment. Although I thought it was a wonderful way to kind of reprise the the glove experiment as well. But but the the real gist of it is that the most important instruction the jury was given on circumstantial evidence told them that they have to put all the pieces of the circumstantial evidence together, and if it points to either guilt or innocence, they must go with the interpretation that points to innocence. In other words, if if it doesn't fit, you must acquit, and it really summed up the the whole approach that we took in the in the closing argument in terms of the circumstantial evidence.
 
 [00:28:24] Art Bell:  
 The attorneys on your side were so very different. You took a very quiet academic approach, Shapiro, Bailey, very different. Barry Scheck, different again. Johnnie Cochran, yet different again. It is amazing to me that the defense team, with such differences in style, held together so well, seemingly.
 
 [00:28:47] Gerald Uelmen:  
-Well, you know that the difference in style, in part, reflected the the different roles that that were assigned to to everyone. I never addressed the jury. My my role entirely was to to write the the motions and argue the motions with respect to what evidence would be admitted and kept out, and and to prepare the jury instructions and and argue those. So you know the the approach I took was the one that I believe would be most persuasive with with the judge, whereas Cochran and Scheck had the task of persuading the jurors and and getting them to come to together to be of one mind. And I thought the the coordination of their closing argument was really the the high point in terms of the team working together. I thought that between the two of them, they really captured the hearts and minds of the jurors. I think I thought we won the case in the closing argument.
+Well, you know that the difference in style, in part, reflected the the different roles that that were assigned to to everyone. I never addressed the jury. My role entirely was to to write the the motions and argue the motions with respect to what evidence would be admitted and kept out, and and to prepare the jury instructions and and argue those. So you know the the approach I took was the one that I believe would be most persuasive with the judge, whereas Cochran and Scheck had the task of persuading the jurors and and getting them to come to together to be of one mind. And I thought the the coordination of their closing argument was really the the high point in terms of the team working together. I thought that between the two of them, they really captured the hearts and minds of the jurors. I think I thought we won the case in the closing argument.
 
 [00:29:57] Art Bell:  
 All right. Well, again, the motion, though, to dismiss: were you surprised that did not succeed on the on the Fourth Amendment violation grounds?
@@ -331,7 +331,7 @@ Yeah, there's there's no question but that the the resources that he had gave hi
 Was he, in effect, able to purchase reasonable doubt? Is that unfair?
 
 [00:37:49] Gerald Uelmen:  
-Yeah, I think it's unfair. I think we we would have had the same outcome, but it just would have taken a lot longer to get there. What what worries me is that if we if we have to admit that that money makes a difference, and I think we do, then we have to admit that lack of money makes a difference, and I I'm more concerned about the injustice that occurs when we don't provide a defendant with the necessary resources. Within weeks after this verdict came down, Congress voted to defund 20 death penalty resource centers throughout the country. And these centers were just doing marvelous work of raising the level of competence of representation for indigents who were on trial for their life. And in effect, Congress is saying we don't want to spend the money that it takes to ensure that that those on trial for their life are well represented. And to me, that's just incongruous when when everybody says, "Oh, look at the the difference that money made in this case."
+Yeah, I think it's unfair. I think we we would have had the same outcome, but it just would have taken a lot longer to get there. What what worries me is that if we if we have to admit that that money makes a difference, and I think we do, then we have to admit that lack of money makes a difference, and I'm more concerned about the injustice that occurs when we don't provide a defendant with the necessary resources. Within weeks after this verdict came down, Congress voted to defund 20 death penalty resource centers throughout the country. And these centers were just doing marvelous work of raising the level of competence of representation for indigents who were on trial for their life. And in effect, Congress is saying we don't want to spend the money that it takes to ensure that that those on trial for their life are well represented. And to me, that's just incongruous when when everybody says, "Oh, look at the the difference that money made in this case."
 
 [00:39:07] Art Bell:  
 Professor, while we're going down this road, there is presently a death row inmate, and I'm sure you're up on this, who has been, I think, appealing since about 1986 or seven. And of course, the president, as part of the anti-terrorism bill, signed a new law limiting appeals to one, and then a quick review by a three-judge panel to stop frivolous appeals. After that, he is challenging that whole thing, claiming it's unconstitutional to limit appeals, and it's going to go to the U.S. Supreme Court, where there is going to be possibly a constitutional crisis? In I guess the issue is, can the U.S. Supreme Court be told by Congress what cases it can and cannot hear? Is this going to be a crisis?
@@ -355,7 +355,7 @@ Ah, it should be in the bookstores. Ask for it if you don't see it. It's publish
 Certainly does. How long did it take you to write this?
 
 [00:42:02] Gerald Uelmen:  
-Actually, I didn't decide to even do a book until after the verdict came in. So I started writing it in November, and it took about three months of writing. When when the verdict came down, I was in the midst of writing a play, and I'm equally excited about my my play. It's going to open in Omaha on June 13th. It's a one man play on the life of William Jennings Bryan.
+Actually, I didn't decide to even do a book until after the verdict came in. So I started writing it in November, and it took about three months of writing. When when the verdict came down, I was in the midst of writing a play, and I'm equally excited about my play. It's going to open in Omaha on June 13th. It's a one man play on the life of William Jennings Bryan.
 
 [00:42:28] Art Bell:  
 Wow! Oh, wow! I had no idea you were doing that.
@@ -373,7 +373,7 @@ Well, I like to write, and and this was a great opportunity to to put it to what
 Was the O.J. Simpson case, Professor, your the highlight of your career?
 
 [00:42:56] Gerald Uelmen:  
-Well, from from the standpoint of being a law professor, the opportunity to be right in the middle of a case that we're going to talk about for the next 25 years
+Well, from the standpoint of being a law professor, the opportunity to be right in the middle of a case that we're going to talk about for the next 25 years
 
 [00:43:06] Art Bell:  
 Just about has to be, I guess, huh? Yeah,
@@ -822,7 +822,7 @@ Oh.
 Okay, because GMX doesn't, you know, doesn't filter anything, does it?
 
 [01:35:06] Art Bell:  
-No, it doesn't filter anything. That's not what it does. That's not how it conditions. It simply fixes the minerals so that they they're changed and they don't stick to things as they otherwise normally do. and if you doubt that, as I say in the commercial, you know, go look at your showerhead or wash your car and look at the white spots.
+No, it doesn't filter anything. That's not what it does. That's not how it conditions. It simply fixes the minerals so that they're changed and they don't stick to things as they otherwise normally do. and if you doubt that, as I say in the commercial, you know, go look at your showerhead or wash your car and look at the white spots.
 
 [01:35:26] Caller 10 (Dan):  
 I was just wondering if that filters. No,
@@ -1737,7 +1737,7 @@ You bet.
 Yeah, I think the fires are an unfortunate thing up in northern Alaska, and it's a real shame. And it's going to put a toll on the tourist season up there.
 
 [02:17:06] Art Bell:  
-It's going to do that, and maybe more. I I'm beginning to wonder, with the forecast the way it is for the next, well, I'll tell you, if this thing keeps raging out of control for two more days, there's going to be tragedy.
+It's going to do that, and maybe more. I'm beginning to wonder, with the forecast the way it is for the next, well, I'll tell you, if this thing keeps raging out of control for two more days, there's going to be tragedy.
 
 [02:17:19] Caller 26:  
 Oh yeah, I mean, there's already people losing houses. Yep. Yep. And it's a shame.
@@ -2475,7 +2475,7 @@ I know. Isn't that the most evil-sounding thing you've ever heard?
 On this end, you can't believe it. It's the first couple times I heard it stood hair up on my
 
 [02:50:28] Art Bell:  
-Arm. Well, that's exactly what I intended. You see, I try to become what people keep telling me I am. They told me I was CIA, so I told them I'm CIA. They would say I'm in the Trilateral Commission, so I admit to that. Then they would tell me that I I'm an internationalist and I love the Fed, so I tell them I worship at the Fed. Then they started saying I'm the devil, so I thought, Why not become the devil? You know what I mean?
+Arm. Well, that's exactly what I intended. You see, I try to become what people keep telling me I am. They told me I was CIA, so I told them I'm CIA. They would say I'm in the Trilateral Commission, so I admit to that. Then they would tell me that I'm an internationalist and I love the Fed, so I tell them I worship at the Fed. Then they started saying I'm the devil, so I thought, Why not become the devil? You know what I mean?
 
 [02:50:53] Caller 38 (Tim):  
 Ooh, it's very very eerie on this end.

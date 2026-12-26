@@ -352,7 +352,7 @@ Yes.
 [00:29:03] Michael Cremo:  
 Now, from what we can see, my co-author and I, Richard Thompson, and drawing on some of our sources in these ancient Sanskrit writings, we're going to be taking elements from all three of those ideas and making a new synthesis. We think there's something Darwin had a little bit right - that there's some kind of descent with modification. But from what we can see, the descent is from higher beings, not on this planet. In other words, not starting out with a one-cell creature, but starting out with some very powerful human-like creatures in this cosmic hierarchy. And there is some kind of process of descent with modification going on.
 
-Now, from, from that creationist account, which is the second main explanation, we would put a - some kind of God or supreme intelligence and designer at the top of the whole system, but he's not popping everything into existence at once. He's using a process, which may involve extraterrestrial contacts as part of it, and the whole thing has been going on for hundreds of millions of years. So that if we want to untangle our history, we may have to be dealing with all three of these.
+Now, from that creationist account, which is the second main explanation, we would put a - some kind of God or supreme intelligence and designer at the top of the whole system, but he's not popping everything into existence at once. He's using a process, which may involve extraterrestrial contacts as part of it, and the whole thing has been going on for hundreds of millions of years. So that if we want to untangle our history, we may have to be dealing with all three of these.
 
 [00:30:29] Art Bell:  
 Isn't there some danger, though, in drawing from each one of the separate hypotheses that you will almost surely then get some part of it wrong?
@@ -502,7 +502,7 @@ Well, it does, it does happen, and it's still happening today. We shouldn't be s
 Well, you know, I know that's true, Michael, but the origins of the human being, it's such an important question that you would think that even scientists with egos regarding previously established theories would not be blind to really significant evidence like a skeleton in coal. Now, how are they able to just dismiss? And how can they call themselves scientists if they do?
 
 [00:48:22] Michael Cremo:  
-Well, I just gave you the example of this William Holmes of the Smithsonian Institution, just saying, just bluntly dismissing a huge body of evidence: human skeletons, tools, all kinds of things, you know, from, from California, just because it went against the idea of human evolution.
+Well, I just gave you the example of this William Holmes of the Smithsonian Institution, just saying, just bluntly dismissing a huge body of evidence: human skeletons, tools, all kinds of things, you know, from California, just because it went against the idea of human evolution.
 
 [00:48:46] Art Bell:  
 Well, he's but one scientist.
@@ -1505,7 +1505,7 @@ And it's a pleasure to call you. Art, I listen in every now and then whenever I 
 Sure.
 
 [01:53:11] Caller 17 (Joe):  
-And the electrode being the spirit, the android, the movement, the device that moves around, is the chemical. Who knows where it goes and stores? Maybe in the ozone layer or whatever. But you could see how things could be, spirits could be implanted, or beings could come into us through something like that. It's a very tangible and logical way. And I wondered if Mr. Cremo had had any experience in dealing with with it in that logic.
+And the electrode being the spirit, the android, the movement, the device that moves around, is the chemical. Who knows where it goes and stores? Maybe in the ozone layer or whatever. But you could see how things could be, spirits could be implanted, or beings could come into us through something like that. It's a very tangible and logical way. And I wondered if Mr. Cremo had had any experience in dealing with it in that logic.
 
 [01:53:38] Art Bell:  
 All right, it may be the last answer we have time for. Go ahead, Michael.

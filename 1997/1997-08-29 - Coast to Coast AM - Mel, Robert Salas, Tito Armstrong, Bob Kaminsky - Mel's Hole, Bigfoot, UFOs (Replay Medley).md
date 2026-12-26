@@ -1094,7 +1094,7 @@ The story is the guy was out hunting and he saw his dog, and he knew it was his 
 Oh man, does anybody have any theories about what properties would be in the hole to resurrect a canine?
 
 [00:40:51] Mel Waters:  
-Gosh, I I'd like to think that this is something like really benign. Like, I mean, cows have gone down there. I mean, I haven't heard any cows coming back, and or at least that you would know. But I don't. Boy,
+Gosh, I'd like to think that this is something like really benign. Like, I mean, cows have gone down there. I mean, I haven't heard any cows coming back, and or at least that you would know. But I don't. Boy,
 
 [00:41:09] Art Bell:  
 Well, it's not the creator. Well, look, we're out of time, Mel. You get the honors from near the hole in Washington State. Tell him

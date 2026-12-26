@@ -266,7 +266,7 @@ An evolutionary peak.
 Yep, I think we're evolving spiritually outside of Christianity, outside of the Muslim thinking, more on a grander scale than what those two can even come up with.
 
 [00:27:38] Art Bell:  
-Well, you know, I would like to think you're right that we're evolving, but I I'm not sure. Frankly, I mean, we're evolving technologically. There's no question about that. Nobody would argue that we're evolving very quickly, technologically. But are we evolving spiritually? Are we if not really? I mean, from an taking a look as an alien would at our planet, are we at war any less frequently? Are we killing each other any less frequently? I'm not so sure that an alien could make any sort of positive judgment from looking down. International line, you're on the air. Good morning.
+Well, you know, I would like to think you're right that we're evolving, but I'm not sure. Frankly, I mean, we're evolving technologically. There's no question about that. Nobody would argue that we're evolving very quickly, technologically. But are we evolving spiritually? Are we if not really? I mean, from an taking a look as an alien would at our planet, are we at war any less frequently? Are we killing each other any less frequently? I'm not so sure that an alien could make any sort of positive judgment from looking down. International line, you're on the air. Good morning.
 
 [00:28:30] Caller 6 (Commander Ashtar):  
 Good morning, Mister Art Bell.
@@ -1031,7 +1031,7 @@ I've I've spoken to a few people who've said that, but I have to point something
 Yes,
 
 [01:30:58] Sam Parnia:  
-Can't say for everybody, obviously. Where we we've had accounts given by people who suggest that they've had negative near-death experiences, so they've described, for example, maybe coming across demon-like figures, maybe coming across rats, snakes, things like that.
+Can't say for everybody, obviously. Where we've had accounts given by people who suggest that they've had negative near-death experiences, so they've described, for example, maybe coming across demon-like figures, maybe coming across rats, snakes, things like that.
 
 [01:31:15] Art Bell:  
 Yes,

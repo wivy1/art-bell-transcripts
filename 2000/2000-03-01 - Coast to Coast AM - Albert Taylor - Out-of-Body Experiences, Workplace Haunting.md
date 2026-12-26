@@ -164,7 +164,7 @@ Well, see, the other day I was listening to your show and you was doing ghost to
 That was live.
 
 [00:26:44] Caller 1:  
-And I was trying to get a hold of you then to tell you about my ghost because this has not yet happened. But it's just something that you know I've been hearing things and I like I'll be looking into the screen of my my computer or my machine,
+And I was trying to get a hold of you then to tell you about my ghost because this has not yet happened. But it's just something that you know I've been hearing things and I like I'll be looking into the screen of my computer or my machine,
 
 [00:26:55] Art Bell:  
 Right?
@@ -182,7 +182,7 @@ And it reminds me so much of like something out of a Stephen King movie. I just 
 So in other words, you're out of there. You're quitting. I I don't blame you for a minute. What What have you seen, you know, on a computer screen that that shouldn't be there?
 
 [00:27:20] Caller 1:  
-It's a because it's a black screen with with green writing on it. It reflects everything that's behind me.
+It's a because it's a black screen with green writing on it. It reflects everything that's behind me.
 
 [00:27:24] Art Bell:  
 Right.
@@ -856,7 +856,7 @@ Yes,
 that's it.
 
 [00:59:12] Albert Taylor:  
-And the flying was in me since I've been five years old because I've been flying in my dreams since then. So it was all the flying was in me long before my my career in aerospace, long before. So I left the B one bomber program and I entered the black program which was the SDI program.
+And the flying was in me since I've been five years old because I've been flying in my dreams since then. So it was all the flying was in me long before my career in aerospace, long before. So I left the B one bomber program and I entered the black program which was the SDI program.
 
 [00:59:34] Art Bell:  
 You were in SDI.
@@ -1033,7 +1033,7 @@ You have a drawing of one of these.
 Oh yeah. Oh yeah. Definitely. And I'm going to fax it to you. I got to dig through my stuff though, but I'll definitely.
 
 [01:06:54] Art Bell:  
-Is this your your drawing?
+Is this your drawing?
 
 [01:06:56] Albert Taylor:  
 No, no, it's not my drawing.
@@ -1575,7 +1575,7 @@ An angel, as defined in the Bible.
 Oh, yeah. I mean, there may be other places that angels defined, but that's one. Yeah.
 
 [01:37:23] Art Bell:  
-No, you're. I mean, you're using that word angel. Right. Now maybe you shouldn't be word using the word angel. If you really think it's an angel, then you've got to accept the possibility that these are, like I said, not the in crowd. I mean, cast off from, you know, from from God. And...
+No, you're. I mean, you're using that word angel. Right. Now maybe you shouldn't be word using the word angel. If you really think it's an angel, then you've got to accept the possibility that these are, like I said, not the in crowd. I mean, cast off from, you know, from God. And...
 
 [01:37:40] Albert Taylor:  
 One of the reasons that I use the word angel in this particular context because we because I don't want to say higher self right now because we haven't even touched on that area. Well, see, see. But that's where people can kind of still understand where I'm headed and what what kind of being or entity I'm kind of talking about. I can go into further and really tell you what I really feel this thing is, but I think angel for the amount of the description that I've given thus far in this conversation here, kind of still, people are still following me, so we can explore that a little more, and we can go back into what I really feel is this angelic-like thing, but not necessarily the angel type of thing that you would see in a lot of religions, the way they describe it. But it still, to me, a rose by any other name, still itself smells of sweet. So it doesn't matter what you call this thing; it still has its particular function, and it's independent of what you believe.
@@ -1626,7 +1626,7 @@ Time spent with this.
 But again,
 
 [01:40:14] Albert Taylor:  
-Like for for instance, when Dannion had his near death experience,
+Like for instance, when Dannion had his near death experience,
 
 [01:40:17] Art Bell:  
 Yes,
@@ -1830,7 +1830,7 @@ Well, I don't want to imply that I'm painting with a broad brush, because that p
 So then you are backing off a little.
 
 [01:54:28] Albert Taylor:  
-But I no, but I can't say this that there are a lot of experiences that you can misinterpret, especially if you've only done it once or been there once, that you would definitely think were negative and real, but it doesn't mean that it's real. It's taken me, and this is why I say this, because here it is, all these years later, that I haven't had any more negative experiences once I understood how to control it. So if there was something negative to experience, I still should be having them, but that doesn't happen anymore. And I and I talk to a lot of people who have had out of body experiences. Bill Buhlman is one of my my dear friends,
+But I no, but I can't say this that there are a lot of experiences that you can misinterpret, especially if you've only done it once or been there once, that you would definitely think were negative and real, but it doesn't mean that it's real. It's taken me, and this is why I say this, because here it is, all these years later, that I haven't had any more negative experiences once I understood how to control it. So if there was something negative to experience, I still should be having them, but that doesn't happen anymore. And I and I talk to a lot of people who have had out of body experiences. Bill Buhlman is one of my dear friends,
 
 [01:55:04] Art Bell:  
 Right?
@@ -1932,7 +1932,7 @@ Guided.
 Yeah.
 
 [02:02:37] Albert Taylor:  
-Well, if it were if it were not guided, then that probably would be something that I would have found out a long time ago. Especially with all the trials and horrors and and the head little the hell that my life has I've gone through the last three years. Believe me, I was looking for for my guide, for this being that's around me, to tell me what was around the corner before I got there, because I really wanted to know. But he didn't do that because I needed to go through these experiences to to flex my own particular faith muscles. I can tell you this: as a result of all these negative things that have happened to me, I am truly a better and stronger person, physically and mentally and spiritually. So those things had to happen so that I could get to this state, and I wouldn't trade this state for anything in the world.
+Well, if it were if it were not guided, then that probably would be something that I would have found out a long time ago. Especially with all the trials and horrors and and the head little the hell that my life has I've gone through the last three years. Believe me, I was looking for my guide, for this being that's around me, to tell me what was around the corner before I got there, because I really wanted to know. But he didn't do that because I needed to go through these experiences to to flex my own particular faith muscles. I can tell you this: as a result of all these negative things that have happened to me, I am truly a better and stronger person, physically and mentally and spiritually. So those things had to happen so that I could get to this state, and I wouldn't trade this state for anything in the world.
 
 [02:03:26] Art Bell:  
 Okay, well, so you're absolutely sure then that you're now better physical and
@@ -2214,7 +2214,7 @@ I said I never believed in you. I didn't come looking for you. You came looking 
 Yeah, I see it coming.
 
 [02:21:27] Albert Taylor:  
-And then yeah, you see it coming. So, I mean, I went to bed and I got up the next morning and I went to my my computer and I opened my email and I'm just scanning through the email because I knew America Online was going to cut it off in about a week. There was one email in there from an individual, and the email said, "My name is Art Bell. Call me." I opened up the email and there was a phone number. I thought it was a joke. I called this phone number and there was a guy answering the phone who sounded just like you, Art. I was convinced it was you. You and that was less than 24 hours after this prayer. That and I said to you, you told me that you got a fax. I later found out that that woman in Fresno that got up and interrupted my lecture that one time was the woman that sent you a fax. I spent my last few pennies on going on that tour. I happened and I'm glad I did because I never would have met that woman. She never would have faxed you. You never would have IM'd me, or I mean, I emailed me. I never would have called you. That day, you said you asked me to be on your show, and I said, "How long?" You said, "You said an hour." We ended up doing the whole five-hour show.
+And then yeah, you see it coming. So, I mean, I went to bed and I got up the next morning and I went to my computer and I opened my email and I'm just scanning through the email because I knew America Online was going to cut it off in about a week. There was one email in there from an individual, and the email said, "My name is Art Bell. Call me." I opened up the email and there was a phone number. I thought it was a joke. I called this phone number and there was a guy answering the phone who sounded just like you, Art. I was convinced it was you. You and that was less than 24 hours after this prayer. That and I said to you, you told me that you got a fax. I later found out that that woman in Fresno that got up and interrupted my lecture that one time was the woman that sent you a fax. I spent my last few pennies on going on that tour. I happened and I'm glad I did because I never would have met that woman. She never would have faxed you. You never would have IM'd me, or I mean, I emailed me. I never would have called you. That day, you said you asked me to be on your show, and I said, "How long?" You said, "You said an hour." We ended up doing the whole five-hour show.
 
 [02:22:39] Art Bell:  
 That's right.
@@ -2597,7 +2597,7 @@ Pretty good.
 [02:41:57] Caller 9:  
 It's been an interesting show as usual, Art.
 
-You guys have been touching on a lot of stuff that directly impacts my ever-changing worldview. Well, actually, in fact, the truth behind the entire paranormal field and the, you know, the truth behind the ET UFO phenomenon is also crucial to my worldview. But astral projection and the things that you're talking about tonight are kind of interesting to me because I've had several people close to me tell me about some things that I'm fairly skeptical of, and in particular, I've also talked to some remote viewers who ultimately didn't convince me. But you know, they said some really interesting things, but I still remain skeptical of the whole thing. but instead of getting to all that, and instead of like debating a lot of, I'm next. I come from a an ex-Protestant background, so I really I enjoyed your your joke art about how do you know you don't you're not being bamboozled by by an entity. But instead of getting into oh,
+You guys have been touching on a lot of stuff that directly impacts my ever-changing worldview. Well, actually, in fact, the truth behind the entire paranormal field and the, you know, the truth behind the ET UFO phenomenon is also crucial to my worldview. But astral projection and the things that you're talking about tonight are kind of interesting to me because I've had several people close to me tell me about some things that I'm fairly skeptical of, and in particular, I've also talked to some remote viewers who ultimately didn't convince me. But you know, they said some really interesting things, but I still remain skeptical of the whole thing. but instead of getting to all that, and instead of like debating a lot of, I'm next. I come from a an ex-Protestant background, so I really I enjoyed your joke art about how do you know you don't you're not being bamboozled by an entity. But instead of getting into oh,
 
 [02:43:04] Art Bell:  
 I was not totally joking about that at all. I oh no,
@@ -3145,7 +3145,7 @@ I got to comment a little bit on this.
 Go ahead.
 
 [03:20:03] Albert Taylor:  
-Because, and and I really do believe that there has been some some abductions from things we can't explain, possibly extraterrestrials or whatever. I do believe that there are some cases like that. I also do believe that some people confuse some of their out of body experiences and visitations with with like abductions. So what you experience, I'm not saying putting it in either category, but it does sound like something that Whitley would talk about. But because of the fact that you said you went to bed and then you realized that you hadn't gone to bed, that sounds like a classic out-of-body experience. Where you, when you're in your astral body, it really feels like you're in your physical body, and you'll walk around and you'll even sometimes go into the bathroom as if you're going to use the bathroom. But and then all of a sudden you find that you never did any of those things. So yours is borderline, and I would have to like know a little bit more about it to really understand it.
+Because, and and I really do believe that there has been some some abductions from things we can't explain, possibly extraterrestrials or whatever. I do believe that there are some cases like that. I also do believe that some people confuse some of their out of body experiences and visitations with like abductions. So what you experience, I'm not saying putting it in either category, but it does sound like something that Whitley would talk about. But because of the fact that you said you went to bed and then you realized that you hadn't gone to bed, that sounds like a classic out-of-body experience. Where you, when you're in your astral body, it really feels like you're in your physical body, and you'll walk around and you'll even sometimes go into the bathroom as if you're going to use the bathroom. But and then all of a sudden you find that you never did any of those things. So yours is borderline, and I would have to like know a little bit more about it to really understand it.
 
 [03:21:01] Art Bell:  
 All right, west of the Rockies, you're on the air with Dr. Albert Taylor. Cheerio.

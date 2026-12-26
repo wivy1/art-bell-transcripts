@@ -188,7 +188,7 @@ Oh, thank you.
 And it should it shows Travis being struck, his arms outstretched, with this beam of whatever it was, and you actually and others actually saw Travis fly through the air.
 
 [00:09:48] Mike Rogers:  
-Yeah, as I turned my my glance back back towards him, he I caught him like just right, barely after this thing hit him because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion that gone off in front of him, and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air there. I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
+Yeah, as I turned my glance back back towards him, he I caught him like just right, barely after this thing hit him because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion that gone off in front of him, and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air there. I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
 
 [00:10:27] Art Bell:  
 All right. Well, at this point, you've probably got the engine going and you're ready to get the hell out of there, I assume.
@@ -812,7 +812,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [00:58:22] Mike Rogers:  
-That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
+That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -1307,7 +1307,7 @@ All right. Please ask Travis and Mike if their book is going to be available in 
 Well, I've been interested in doing that. There's nothing solid yet, but I'd like to see that happen.
 
 [01:30:40] Art Bell:  
-All right. As both of you reflect on all the years now that have passed and the wonderful book you've written, boy, it really is a good book. I mean, I I've been talking to people who have read the book, and the reviews are just absolutely spectacular. Was it a lot of work? How did you decide to write the book? I mean, after the movie, what got you guys to the point where you wanted to put all this down on paper?
+All right. As both of you reflect on all the years now that have passed and the wonderful book you've written, boy, it really is a good book. I mean, I've been talking to people who have read the book, and the reviews are just absolutely spectacular. Was it a lot of work? How did you decide to write the book? I mean, after the movie, what got you guys to the point where you wanted to put all this down on paper?
 
 [01:31:06] Travis Walton:  
 Well, I think one of the major motivating factor was the movie itself. A lot of misconceptions were created. Here, you know, the whole reason I finally agreed to do a movie, and for years I, you know, declined these kind of offers.

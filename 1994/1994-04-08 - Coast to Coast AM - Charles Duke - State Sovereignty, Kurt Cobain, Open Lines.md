@@ -126,7 +126,7 @@ Very. I see that in our state of Missouri, and you know, all we're doing is gett
 And so, you think he'll be reelected?
 
 [00:26:03] Caller 1:  
-Well, I don't know. This liberalism seems to be really catching fire. You know, I'm a conservative like you are, and I I've always voted a straight Republican ticket. I'm a conservative person, you know, but who knows? You know, if the country elects somebody with only 43% of the electoral votes, you know, I guess you know anything can happen, don't you agree? Or
+Well, I don't know. This liberalism seems to be really catching fire. You know, I'm a conservative like you are, and I've always voted a straight Republican ticket. I'm a conservative person, you know, but who knows? You know, if the country elects somebody with only 43% of the electoral votes, you know, I guess you know anything can happen, don't you agree? Or
 
 [00:26:25] Art Bell:  
 Anything can happen is exactly right. All right, I've got to take off. Thanks a million for the call.
@@ -526,7 +526,7 @@ Well, I believe it would. What this resolution is designed to do is to restore, 
 What about what about federal lands? Would there be any effect there? I know that here in Nevada, which is where I am, a great deal of our state, most of our state, is owned by the federal government. What about Colorado? And would your measure touch on any of that?
 
 [00:50:40] Charles Duke:  
-Well, we have a similar situation to Nevada, although I don't think it's quite as pronounced as Nevada. We have a number of wilderness areas, as you know, and they the the feds want to meddle in. They're they're trying to establish something at this point known as federal water rights, I would think we need to fight that tooth and nail. There is no such thing as federal water rights, just as there's no such thing as federal money. And so, you know, I I'm trying to find a way.
+Well, we have a similar situation to Nevada, although I don't think it's quite as pronounced as Nevada. We have a number of wilderness areas, as you know, and they the the feds want to meddle in. They're they're trying to establish something at this point known as federal water rights, I would think we need to fight that tooth and nail. There is no such thing as federal water rights, just as there's no such thing as federal money. And so, you know, I'm trying to find a way.
 
 All over the West, counties are reclaiming. In fact, in your own Nevada, you're you're well aware, I'm sure, of
 
@@ -1163,7 +1163,7 @@ If this measure. Oh yes, that. I'm sorry, I kind of lost that point there. It wi
 
 There is additional legislation that is needed in your states to cause the redirection of the federal funds through your state legislature, and that doesn't give them any control because those funds are obligated to the federal government. But it does. You must pass the legislation to make that happen, and it is not enough for a state to simply do this and then sit on their hands, they have to be prepared to back it up with more self-sufficiency.
 
-You know, with with sovereignty comes some responsibility. Responsibility. Sure. And you've got to be willing to take these problems on your own and do them yourself, rather than looking to the great god in the East.
+You know, with sovereignty comes some responsibility. Responsibility. Sure. And you've got to be willing to take these problems on your own and do them yourself, rather than looking to the great god in the East.
 
 [01:35:38] Art Bell:  
 Let us imagine the worst for a moment. Suppose Colorado, in effect, got into a big spitting contest with the federal government, and whatever the issue finally was, push came to shove, and the federal government was unwilling to push with military or something awful like that. But basically, Colorado became, in effect, isolated Economically isolated, how much could you all take there? Just a question.
@@ -1254,7 +1254,7 @@ Yes. Go ahead.
 [01:42:41] Caller 15:  
 Okay. Thanks. I'm calling from Sacramento. I'm a law student. and I've been listening with a lot of interest to what the representative from Colorado has been saying. The state representative, Mr. Duke, right? Is that right? Okay.
 
-Well, I was thinking. You know, I think that what you're saying is very interesting. I think that that it's very positive in the sense that we've all we've all got to get back to to local power as opposed to being reliant too heavily on federal power. You know, for for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
+Well, I was thinking. You know, I think that what you're saying is very interesting. I think that that it's very positive in the sense that we've all we've all got to get back to to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
 
 And I wanted to make a suggestion.
 
@@ -1273,7 +1273,7 @@ Well, in that regard, it seems to me that it would be a lot easier just to call 
 [01:43:48] Charles Duke:  
 Well, you know, there are those that that feel that that's just the ticket for what we need. I'm not one of those.
 
-I we are under a situation here in Colorado where if the governor calls a special session, if he calls us back into session for for any reason, he must specify the reason for the call when he sends that out to us, and we are not by constitution, we are not allowed to deviate from that call and introduce other bills. But you find in practice, in implementation, you find that the leadership takes such an, in my opinion, an erroneous broad interpretation of that call that, for all intents and purposes, the call, the limitation to the call, is useless. I think that same effect would happen if we were to call a constitutional convention that before you could stop it, the damage would have already been done.
+I we are under a situation here in Colorado where if the governor calls a special session, if he calls us back into session for any reason, he must specify the reason for the call when he sends that out to us, and we are not by constitution, we are not allowed to deviate from that call and introduce other bills. But you find in practice, in implementation, you find that the leadership takes such an, in my opinion, an erroneous broad interpretation of that call that, for all intents and purposes, the call, the limitation to the call, is useless. I think that same effect would happen if we were to call a constitutional convention that before you could stop it, the damage would have already been done.
 
 [01:44:50] Art Bell:  
 Again, I agree. With a couple of minutes before the bottom of the hour, sir, let's try a couple more calls as we can. On our first-time caller line, you're on the air. Good morning. Good morning. I can barely hear you, sir. Where are you? Do the wild thing. It's 702-727-1295. Go ahead.
@@ -1981,7 +1981,7 @@ I know. So that's
 That would be a pretty good reason, I would think.
 
 [02:24:20] Art Bell:  
-Well, I wouldn't. I mean, life goes on with with a school lesser than Yale or Princeton or something.
+Well, I wouldn't. I mean, life goes on with a school lesser than Yale or Princeton or something.
 
 [02:24:28] Caller 28 (George):  
 Yeah, that's true. But you know, if you get your heart set on one of the two the two biggies, you know, they're the two biggies for law.
@@ -2635,7 +2635,7 @@ No, I've not heard of it. What is it?
 [02:52:30] Caller 37:  
 It's where they're taking a laser beam and a microchip, and they're they're inserting it in the earlobe of customers, if that's what you want to call them. And what they're doing is they're you well, they only gave three logos: Pepsi Cola, Apple Computer, and IBM. And you, this laser and chip is put into your earlobe with the logo. When you go to a various store for a purchase, you get 10% off the off the retail price if you have this logo.
 
-Now, my question is, well, first of all, that's kind of scary to me, but I don't understand why they have to put a computer chip in there. They could just put a tattoo on there. I guess it's the scanning device that they're going to use on your your earlobe.
+Now, my question is, well, first of all, that's kind of scary to me, but I don't understand why they have to put a computer chip in there. They could just put a tattoo on there. I guess it's the scanning device that they're going to use on your earlobe.
 
 [02:53:15] Art Bell:  
 Now they put they put a chip in your earlobe, and if you've got the chip in your earlobe, you get 10% off. Is that about right?
@@ -2753,7 +2753,7 @@ Maybe it would work, and and you would support that right here in good old Ameri
 Right now.
 
 [02:56:47] Art Bell:  
-Right now. All right. Well, I think you're not alone. Thank you very much for the call. There's a lot of people out there who are ready for for a little bit of a little bit of that kind of punishment right here across this country, and they think that it would work, and they think it because of the situation there. And I can't blame you. I join you in that feeling. Real immediate punishment for real crimes. Somehow it would work, wouldn't it?
+Right now. All right. Well, I think you're not alone. Thank you very much for the call. There's a lot of people out there who are ready for a little bit of a little bit of that kind of punishment right here across this country, and they think that it would work, and they think it because of the situation there. And I can't blame you. I join you in that feeling. Real immediate punishment for real crimes. Somehow it would work, wouldn't it?
 
 On our toll-free line, you're on the air. Good morning.
 
@@ -2961,7 +2961,7 @@ I don't screen calls here. I just let people get it on, get on the radio, and sa
 
 But you're not going to tell me what to dwell on. You're not going to order me to talk about anything, I'm not. In in fact, if anything, you're going to cause exactly the opposite by telling me what I ought to be doing. So as far as I'm concerned, you can go jump in a big, big damn lake and have a good day, sir.
 
-We're going to pause here at the bottom of the hour, for for local stations, and we'll be back with more. Don't forget, we're reserving the toll-free line for Ohio.
+We're going to pause here at the bottom of the hour, for local stations, and we'll be back with more. Don't forget, we're reserving the toll-free line for Ohio.
 
 [03:06:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
@@ -3153,7 +3153,7 @@ On the toll-free line, you're on the air. Hello, where are you calling from, ple
 I'm calling from Yelm, Washington. And good morning to you.
 
 [03:15:40] Art Bell:  
-Well, good morning to you. But we're holding this open for for Ohio.
+Well, good morning to you. But we're holding this open for Ohio.
 
 [03:15:45] Caller 48:  
 Oh, I'm sorry.

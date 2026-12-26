@@ -1041,7 +1041,7 @@ You were talking about the night shift and trying to give somebody some hints wh
 That's right.
 
 [01:12:24] Caller 18 (Chris):  
-I've worked nights for 12 years, and what I've learned is that if you work in very bright light at night and keep your your room as dark as you can get it during the day, you can change your biological clock around and change your your rhythm. But you are absolutely correct when you say do not try and sleep at night on your days off. It will just throw you all out of kilter.
+I've worked nights for 12 years, and what I've learned is that if you work in very bright light at night and keep your room as dark as you can get it during the day, you can change your biological clock around and change your rhythm. But you are absolutely correct when you say do not try and sleep at night on your days off. It will just throw you all out of kilter.
 
 [01:12:45] Art Bell:  
 I know. I'm paying for it tonight.
@@ -1532,7 +1532,7 @@ And I got a question or some information to the to all your listeners. there's s
 It's THC. It's THC.
 
 [01:34:05] Caller 26 (Rick):  
-Yeah. Uh huh. Here in Lexington, this Friday they've got a bunch of industrialists who are going to learn about it and stuff like that. And I just want your viewpoint on, like, I think this is what my viewpoint is. I think that the government is really conservative, which they should be, because personally, our society is not ready for for legalization of marijuana, but there to me, there's no reason not to use this industrial hemp.
+Yeah. Uh huh. Here in Lexington, this Friday they've got a bunch of industrialists who are going to learn about it and stuff like that. And I just want your viewpoint on, like, I think this is what my viewpoint is. I think that the government is really conservative, which they should be, because personally, our society is not ready for legalization of marijuana, but there to me, there's no reason not to use this industrial hemp.
 
 [01:34:37] Art Bell:  
 Well, I couldn't agree more, and I reference frequently a Wall Street Journal article about three or four years ago that concluded after a study that the legalization of hemp would add about $0.5 trillion to the U.S. economy per year. That's a lot of money. That's $500 billion. That's a lot of money. East of the Rockies, you're on the air. Good morning.
@@ -1646,7 +1646,7 @@ You know they got a couple of his buddies now.
 Yes.
 
 [01:36:38] Caller 28 (David):  
-Maybe he'll have the guts to step down. Face his punishment. No, he has. He has all this stuff following him around. He's at at the very least tarnished. The guy shouldn't be president to begin with, having draft, having a dodged the draft, and all.
+Maybe he'll have the guts to step down. Face his punishment. No, he has. He has all this stuff following him around. He's at the very least tarnished. The guy shouldn't be president to begin with, having draft, having a dodged the draft, and all.
 
 [01:36:54] Art Bell:  
 Well, he was elected, and you don't sound very liberal.
@@ -1670,7 +1670,7 @@ Well, I guess that makes you liberal too.
 No, it doesn't.
 
 [01:37:09] Caller 28 (David):  
-I mean, what you have with with liberalism here? You have these people who call themselves liberal.
+I mean, what you have with liberalism here? You have these people who call themselves liberal.
 
 [01:37:14] Art Bell:  
 Give me an example. Give me all right. Oh, wait. Give me an example of a liberal you admire.
@@ -2661,7 +2661,7 @@ And that, well, you talk about the chupacabra.
 Yeah.
 
 [02:20:08] Caller 42:  
-And my son dates a Spanish gal, and I came home and she came out today, and I told her about it, and you can just see the stress. She said that she she's from way down in the Panhandle area,
+And my son dates a Spanish gal, and I came home and she came out today, and I told her about it, and you can just see the stress. She said that she's from way down in the Panhandle area,
 
 [02:20:23] Art Bell:  
 Right?

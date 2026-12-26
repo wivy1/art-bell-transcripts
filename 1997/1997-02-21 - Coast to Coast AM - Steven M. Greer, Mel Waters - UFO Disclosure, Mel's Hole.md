@@ -620,7 +620,7 @@ All right.
 All right.
 
 [01:19:19] Steven M. Greer:  
-I should say that there there are members of our team, close members of our team, who do know Representative Schiff, and and we we have there are about 60 members of Congress who are personal friends of various people in the CSETI network, and we have an extensive network of people, and those we've been doing these backdoor briefings and meetings with with quite a few of these. I mean, I have personally met with senators and congressmen from Democratic and Republican aisles in the last year, and I do believe, of course, Representative Schiff is one of the people we'll be inviting to this briefing in Washington. As far as you know, does Majestic 12 exist? Yes, it does. I don't know that it's called that right now. The last known acronym for this entity that I know was PI 40. I don't know what it stands for, but the letters P and I, and then the number forty. But it really doesn't matter what it's called. The fact of matter, we know it exists, and we've developed some pretty good contacts into it. It's not what people think it is, though. I can tell you that most of it is in the private sector. If you really want to know where the balance of power is on this issue in terms of policy making and what have you, it's not even in the government. It's in the private sector.
+I should say that there there are members of our team, close members of our team, who do know Representative Schiff, and and we we have there are about 60 members of Congress who are personal friends of various people in the CSETI network, and we have an extensive network of people, and those we've been doing these backdoor briefings and meetings with quite a few of these. I mean, I have personally met with senators and congressmen from Democratic and Republican aisles in the last year, and I do believe, of course, Representative Schiff is one of the people we'll be inviting to this briefing in Washington. As far as you know, does Majestic 12 exist? Yes, it does. I don't know that it's called that right now. The last known acronym for this entity that I know was PI 40. I don't know what it stands for, but the letters P and I, and then the number forty. But it really doesn't matter what it's called. The fact of matter, we know it exists, and we've developed some pretty good contacts into it. It's not what people think it is, though. I can tell you that most of it is in the private sector. If you really want to know where the balance of power is on this issue in terms of policy making and what have you, it's not even in the government. It's in the private sector.
 
 [01:20:33] Art Bell:  
 All right. I know that it's getting very late back east.
@@ -1783,7 +1783,7 @@ They can be wonderful, wonderful companions when you're ill.
 Cats are very sensitive that way.
 
 [02:18:45] Caller 17 (Ed):  
-And I hope you'll get your cat page coming up soon on the web, because I I'd love to send you some of our family, of our fortune.
+And I hope you'll get your cat page coming up soon on the web, because I'd love to send you some of our family, of our fortune.
 
 [02:18:53] Art Bell:  
 We'll probably do that. We'll probably put up a cat page. I think we will. That's a great idea. Thanks for reminding me.

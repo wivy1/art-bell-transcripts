@@ -216,7 +216,7 @@ Yes. By the way, only two blocks from the Wheel of Fortune Space Needle.
 Is the Wheel of Fortune still on it?
 
 [00:41:09] Caller 4 (Nikki):  
-Well, you can't see it. I know. I think. Well, actually, Vanna White was on top of the Space Needle for photos, and I'm sure it's probably already gone by now. I'm calling about well, this time I I'm interested in studying maps, and I found Montserrat Island.
+Well, you can't see it. I know. I think. Well, actually, Vanna White was on top of the Space Needle for photos, and I'm sure it's probably already gone by now. I'm calling about well, this time I'm interested in studying maps, and I found Montserrat Island.
 
 [00:41:37] Art Bell:  
 A Montserrat, yes.
@@ -424,7 +424,7 @@ Well, that's well. Then then do what I do. Go on radio, not television. All righ
 That's not that's not why I called.
 
 [01:03:10] Caller 7 (Crystal):  
-My my understanding is that that you you were not for this women's conference in China.
+My understanding is that that you you were not for this women's conference in China.
 
 [01:03:15] Art Bell:  
 No, not only no, but hell no. China has about as much regard for women's rights.
@@ -1243,7 +1243,7 @@ The Republican actually they haven't carried out a lot of what they said they we
 Yes, they have.
 
 [01:43:51] Caller 17 (Charlie):  
-Maybe well, name a couple of things. I mean, they started out with with the trying to get a couple of budget things through. They basically haven't gotten a lot through. That's why that's why you're basically going to see a logjam in October when Bill Clinton vetoes a lot of this stuff.
+Maybe well, name a couple of things. I mean, they started out with the trying to get a couple of budget things through. They basically haven't gotten a lot through. That's why that's why you're basically going to see a logjam in October when Bill Clinton vetoes a lot of this stuff.
 
 [01:44:05] Art Bell:  
 Oh well, I didn't say the president wouldn't veto it. I said they have kept their promise and they have.
@@ -1651,7 +1651,7 @@ Yeah.
 He runs and hides under the bed and makes these noises that I have never heard come out of him before.
 
 [02:01:34] Art Bell:  
-I know. I know. So does mine. It's and also, I I'm telling you, my big cat is so angry at me.
+I know. I know. So does mine. It's and also, I'm telling you, my big cat is so angry at me.
 
 [02:01:42] Caller 22:  
 Oh, does he have like attitude?
@@ -1696,7 +1696,7 @@ I have no idea.
 Oh. Okay.
 
 [02:05:04] Art Bell:  
-I mean, it's an interesting theory, but you know, I have no idea. I mean, I I'm not sure what answer you expected. It's an interesting theory. Mm-hmm. and as good as anybody else's.
+I mean, it's an interesting theory, but you know, I have no idea. I mean, I'm not sure what answer you expected. It's an interesting theory. Mm-hmm. and as good as anybody else's.
 
 [02:05:18] Caller 23:  
 Okay. One other thing.

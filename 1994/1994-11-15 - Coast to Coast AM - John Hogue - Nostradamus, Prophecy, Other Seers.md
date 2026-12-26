@@ -594,11 +594,11 @@ Yes, I was in an auto accident, and actually, it's the start of this new Millenn
 Yes, would you be willing to describe that for us?
 
 [01:02:04] John Hogue:  
-Well, basically, I had had a very- It was back in 1981 on Ash Wednesday in March of '81. I had just come back from India from a meditation retreat, and I had- was hovering at the door to- I was going to go visit my girlfriend, Thyme, who was about a two-hour drive down from from Palos Verdes to Long Beach. She was going to fix me dinner, and I just called her up and said, "I'm coming." Right. So that's preamble.
+Well, basically, I had had a very- It was back in 1981 on Ash Wednesday in March of '81. I had just come back from India from a meditation retreat, and I had- was hovering at the door to- I was going to go visit my girlfriend, Thyme, who was about a two-hour drive down from Palos Verdes to Long Beach. She was going to fix me dinner, and I just called her up and said, "I'm coming." Right. So that's preamble.
 
 Then I was at the door, and I couldn't go any farther. I had this immense feeling that something, like you were saying before, big was going to happen, something momentous. It felt like a little ant that was going to be crushed by something I couldn't even see. And I said to my mother, I said, "Why, why can't I get out of here? What is happening?" And then I just just hovered and waited there at the door, and then something kind of just pushed me out. Got in the car.
 
-20 minutes later, I was going through an intersection in Long Beach, and someone ran the red light at 55 miles an hour and hit me in the driver's door of my my little two-door Maverick. And I mean, it was quite an amazing experience to see the force of that collision. I was wearing my seat belt, that's why I'm still here. It was almost like steel and metal, plastic started ripping away from me like garments, like sheets being ripped. It was amazing to see the fluidity of things in that one shattering moment. And at that moment, I was propelled into a-
+20 minutes later, I was going through an intersection in Long Beach, and someone ran the red light at 55 miles an hour and hit me in the driver's door of my little two-door Maverick. And I mean, it was quite an amazing experience to see the force of that collision. I was wearing my seat belt, that's why I'm still here. It was almost like steel and metal, plastic started ripping away from me like garments, like sheets being ripped. It was amazing to see the fluidity of things in that one shattering moment. And at that moment, I was propelled into a-
 
 All I can explain is a golden void. It was vast, like the sky. It was everything and nothing at the same time. Very paradoxical experience.
 
@@ -1108,7 +1108,7 @@ Back now to John Hogue. From Denver, Colorado: Could you please ask Mr. Hogue th
 [01:47:24] John Hogue:  
 Yes. Well, that there is. I love that quote, actually, because there is some truth to that. We are- I would say we- You always hear about Generation X, the youngest generation, the baby busters, the boomers, as having no future.
 
-Well, frankly, I I've not yet found anybody to support that any generation has had a future. I don't think we've had a future. We've been always repeating the past and calling it the future, because I feel we program our generations to follow the same mindsets that we followed into wars and waves of extreme left or right leaning and what have you. I mean, it's the pattern that is almost all too predictable without any sense of clairvoyance. So that was the first half. That it isn't the future. I agree. We're repeating the past.
+Well, frankly, I've not yet found anybody to support that any generation has had a future. I don't think we've had a future. We've been always repeating the past and calling it the future, because I feel we program our generations to follow the same mindsets that we followed into wars and waves of extreme left or right leaning and what have you. I mean, it's the pattern that is almost all too predictable without any sense of clairvoyance. So that was the first half. That it isn't the future. I agree. We're repeating the past.
 
 [01:48:26] Art Bell:  
 And let's see, what was the other part? Oh, yes, the quantum of futures.
@@ -1564,7 +1564,7 @@ Well, how convenient!
 Broad is the road to destruction, and narrow is the way to life. That's what that's what the Bible says.
 
 [02:18:24] John Hogue:  
-Okay, but the Hindu priest, with as much sincerity as you, has said exactly the same thing about your your side of your point of view, and the Muslims have the same about the other, and vice versa, and all this name-calling, condemning in the name of God, has given us about 5,000 wars in the last 3,000 years. Is this something we can continue with?
+Okay, but the Hindu priest, with as much sincerity as you, has said exactly the same thing about your side of your point of view, and the Muslims have the same about the other, and vice versa, and all this name-calling, condemning in the name of God, has given us about 5,000 wars in the last 3,000 years. Is this something we can continue with?
 
 [02:18:47] Art Bell:  
 It's so much anger. There's so much anger out there, isn't it?

@@ -1842,7 +1842,7 @@ I know.
 Stop giving them the variables and give them the straight stuff.
 
 [01:51:01] Wayne Green:  
-Okay. The, the big secret is the ZIP code. 03458.
+Okay. The big secret is the ZIP code. 03458.
 
 [01:51:07] Art Bell:  
 Well, now, now give the address in its entirety.
@@ -2099,7 +2099,7 @@ Right?
 How these what look to us like ice ages can suddenly happen, and you recall that we have mammoths frozen solid, standing up with tropical food in their stomach.
 
 [02:05:42] Art Bell:  
-I yeah. By by the way, while we're on the sub subject, the Japanese are presently in the process of bringing the woolly mammoth back, did you know that?
+I yeah. By the way, while we're on the sub subject, the Japanese are presently in the process of bringing the woolly mammoth back, did you know that?
 
 [02:05:52] Wayne Green:  
 I've heard about that. Yeah.
@@ -2858,7 +2858,7 @@ That's right. Anyway, those viruses don't live once temperatures get above, say,
 Well, you're all set out there in the desert.
 
 [02:31:33] Art Bell:  
-Well, it's too arid. I I've heard various schemes as as you pointed out earlier, Wayne, they have taken the blood from people, subjected it to ultraviolet. They've heated the blood and then cooled it and removed it, and there has been some. There has been some degree of success. I've read in a number of books, varying degrees. Doctor
+Well, it's too arid. I've heard various schemes as as you pointed out earlier, Wayne, they have taken the blood from people, subjected it to ultraviolet. They've heated the blood and then cooled it and removed it, and there has been some. There has been some degree of success. I've read in a number of books, varying degrees. Doctor
 
 [02:31:57] Wayne Green:  
 Douglas has a wonderful book on that.

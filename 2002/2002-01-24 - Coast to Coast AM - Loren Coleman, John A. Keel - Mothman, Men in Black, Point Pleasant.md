@@ -2060,7 +2060,7 @@ Yeah, I certainly agree with that.
 Do you? Have you given a lot of thought to?
 
 [02:39:35] John A. Keel:  
-I I've written books about time and prophecy, because if we can predict the future, that means the future already exists in some form,
+I've written books about time and prophecy, because if we can predict the future, that means the future already exists in some form,
 
 [02:39:47] Art Bell:  
 Right?

@@ -124,7 +124,7 @@ It okay for them to send donations there?
 Oh, sure, it is. Okay, well, I mean, we can't get the money, but I mean,
 
 [00:07:56] Art Bell:  
-They're welcome to donate to that entity. All right, I'll tell you what. I won't even give an address. I'll give an eight hundred number that they gave me here. Is that okay? And I'll provide you with an address for the station. All right, it's 1-800-460-7849. Again, 1-800-460-7849. That's separate entity, and it cares for for birds, right?
+They're welcome to donate to that entity. All right, I'll tell you what. I won't even give an address. I'll give an eight hundred number that they gave me here. Is that okay? And I'll provide you with an address for the station. All right, it's 1-800-460-7849. Again, 1-800-460-7849. That's separate entity, and it cares for birds, right?
 
 [00:08:20] Ken Goddard:  
 Yep.
@@ -316,7 +316,7 @@ Oh, sure.
 People could just go into a lab and design their kids. How far along do you see that down the road? Or or
 
 [00:14:52] Ken Goddard:  
-Do we want to to open that kind of Pandora's box at all? Looking at at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic. Is it
+Do we want to to open that kind of Pandora's box at all? Looking at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic. Is it
 
 [00:15:06] Art Bell:  
 Really?
@@ -328,7 +328,7 @@ Yeah, I'm not sure that we want to do that.
 I'm not sure we want to do that either. Kind of like you go down to a place, down to a sitting room outside a lab, and there's a little a little catalog, and you just sort of check off each thing. Well, blue eyes,
 
 [00:15:22] Ken Goddard:  
-And I think maybe this goes back to Christmas present stuff. My my granddaughter, I've got a picture of her. She's an absolutely gorgeous little child, but she and she, but she was a surprise how she turned out. Or you know, and that was wonderful that she was. I don't know. I certainly, if I had a choice, I wouldn't want her to have any diseases. I mean, I'd be what greedy in that sense that I want to protect her from everything.
+And I think maybe this goes back to Christmas present stuff. My granddaughter, I've got a picture of her. She's an absolutely gorgeous little child, but she and she, but she was a surprise how she turned out. Or you know, and that was wonderful that she was. I don't know. I certainly, if I had a choice, I wouldn't want her to have any diseases. I mean, I'd be what greedy in that sense that I want to protect her from everything.
 
 [00:15:46] Art Bell:  
 Yeah, wouldn't
@@ -384,7 +384,7 @@ Well, the rumors are concerning. Now, I guess the occult, so to speak.
 What about it?
 
 [00:18:27] Caller 6 (Jeff):  
-Well, when I was when I was in Scottsdale, Scottsdale, Arizona, before about a year ago, I met a lady at at a cafe, and I started talking to her, and she was telling me about how she had been just basically run out of Ashland, Oregon, because she had gotten to mysticism, and she got into it deeply.
+Well, when I was when I was in Scottsdale, Scottsdale, Arizona, before about a year ago, I met a lady at a cafe, and I started talking to her, and she was telling me about how she had been just basically run out of Ashland, Oregon, because she had gotten to mysticism, and she got into it deeply.
 
 [00:18:48] Art Bell:  
 Where are you going?
@@ -1187,7 +1187,7 @@ Mine,
 Yeah. So
 
 [01:08:35] Art Bell:  
-Your your answer is sort of yes. Yeah,
+Your answer is sort of yes. Yeah,
 
 [01:08:37] Ken Goddard:  
 Yeah, and you're right. It's a sort of answer. Whether the owl itself is crucial, whether a hybrid, you know, barred owl, spotted owl is really a better owl to have out there. You know, that's that's more of a philosophical biology splitter-joiner question. But I don't think there's any question at all that we're causing damage to our habitat, and that's something we have to worry about as humans, because that's our fishbowl. That's where we live.
@@ -1301,7 +1301,7 @@ Know.
 You can
 
 [01:13:34] Ken Goddard:  
-Say they're exempt. The sense I have, and this is strictly my my own sense or opinion, is that the complexity is probably beyond us.
+Say they're exempt. The sense I have, and this is strictly my own sense or opinion, is that the complexity is probably beyond us.
 
 [01:13:47] Art Bell:  
 I was going to ask you earlier when you made that same statement. Have we ever? Is it a true statement to say we have never cured the virus? I actually never cured a virus. I don't. I can cure it. Even the even the common cold. Well,

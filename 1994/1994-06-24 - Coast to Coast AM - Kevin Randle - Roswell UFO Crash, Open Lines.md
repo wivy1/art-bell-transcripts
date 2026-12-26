@@ -346,7 +346,7 @@ Oh, absolutely, absolutely. I'm just saying we have to keep in mind it is possib
 Our own experimentation with our aircraft?
 
 [00:30:53] Kevin Randle:  
-With our aircraft, well, yes, but it may be- But it may be, as has been alleged, that it's experimentation with something that was captured from, from the aliens or experimentation of an alien-type craft based on, on the technology recovered at Roswell, among other places.
+With our aircraft, well, yes, but it may be- But it may be, as has been alleged, that it's experimentation with something that was captured from the aliens or experimentation of an alien-type craft based on, on the technology recovered at Roswell, among other places.
 
 [00:31:09] Art Bell:  
 That's right.
@@ -929,7 +929,7 @@ The information we have now is the craft, the bodies are located in a special fa
 We can trace the stuff in '47 to the bases in Ohio, and we've got evidence it was there for a period after that, and then, then we, we have other things that tell us where it may have gone or where it may be still. But of course, you don't dispose of unique samples, so they're somewhere.
 
 [01:07:49] Art Bell:  
-So the best guess is it's here in Nevada. Nearly anything anybody can't explain seems to end up in Nevada. All right, caller, thank you very much. We are the repository, in some cases the suppository, for, for a great deal of the nation's ills.
+So the best guess is it's here in Nevada. Nearly anything anybody can't explain seems to end up in Nevada. All right, caller, thank you very much. We are the repository, in some cases the suppository, for a great deal of the nation's ills.
 
 On the toll-free line, you're on the air with Kevin Randle. Hello.
 
@@ -982,7 +982,7 @@ And I think that the exchange of knowledge. It would seem that if they had volun
 Well, what would your what do you what? All right, all right. What do you think, Kevin?
 
 [01:09:41] Kevin Randle:  
-I - the problem is we we're forced to speculate what an alien mind would be thinking, and we we just don't have a basis for that kind of a speculation.
+I - the problem is we're forced to speculate what an alien mind would be thinking, and we we just don't have a basis for that kind of a speculation.
 
 And I'm not sure that there is any kind of agreement between our government and the aliens to allow the abductions to go on. It may be something they've just decided to do, but I don't think it's nearly as widespread as we're being led to believe. I think it's a much more limited phenomenon than than is being reported.
 
@@ -1068,7 +1068,7 @@ Yeah, that really is true. People have - I've had one UFO sighting, Kevin. I had
 [01:14:04] Kevin Randle:  
 Yeah, I think people also overlooked that if you're trying to photograph an object that is fairly small in the sky that you can make out with your eye, but when you try to photograph it, you lose an awful lot of detail. There's a lot of variables involved.
 
-There have been some very good photographic evidence, but even if we had outstanding photographs taken tomorrow, that's not going to prove it because with with the technology available today, you can fake things so many different ways, and it's impossible to to detect.
+There have been some very good photographic evidence, but even if we had outstanding photographs taken tomorrow, that's not going to prove it because with the technology available today, you can fake things so many different ways, and it's impossible to to detect.
 
 [01:14:30] Art Bell:  
 It's absolutely true, and so photographic evidence or the value of it is diminishing as we begin to deal with each pixel.
@@ -2055,7 +2055,7 @@ Yeah, and you know the thing of it is as well. They talked about the people on T
 I know.
 
 [02:21:57] Caller 29 (Val):  
-So you know, it goes both ways, and I think the people that are telling me that I have to be really tolerant of everybody else and all their ideas and whatever they are, you know, they're not trying to be very tolerant of me and my my religious views or my views on anything. So, you know, I think they both need to go and have their heads examined or something. I don't know.
+So you know, it goes both ways, and I think the people that are telling me that I have to be really tolerant of everybody else and all their ideas and whatever they are, you know, they're not trying to be very tolerant of me and my religious views or my views on anything. So, you know, I think they both need to go and have their heads examined or something. I don't know.
 
 [02:22:16] Art Bell:  
 Well, I think there's going to be regulation or legislation, and I suspect regulation because they can do that very quickly with regard to shows like Rush Limbaugh.
@@ -2163,7 +2163,7 @@ But they'd have to have his current blood to compare.
 Well, that's absolutely correct. Maybe maybe they didn't take that, sir, until after he was charged.
 
 [02:27:58] Caller 30 (Jeff):  
-But what I'm saying is that's self-incriminating. If if I left a fingerprint, I mean I don't want to give criminals any more advantage. But if I leave a fingerprint at the scene of a crime, and the way they find out it was me is by taking my fingerprint, didn't I self-incriminate myself by by allowing? You know, they got to take my fingerprints. Isn't that self-incrimination?
+But what I'm saying is that's self-incriminating. If if I left a fingerprint, I mean I don't want to give criminals any more advantage. But if I leave a fingerprint at the scene of a crime, and the way they find out it was me is by taking my fingerprint, didn't I self-incriminate myself by allowing? You know, they got to take my fingerprints. Isn't that self-incrimination?
 
 [02:28:17] Art Bell:  
 I doubt that would pass legal muster.
@@ -3379,7 +3379,7 @@ Bill.
 Yes.
 
 [03:18:39] Caller 45:  
-Let's see. I was listening to your your commercial.
+Let's see. I was listening to your commercial.
 
 [03:18:44] Art Bell:  
 Yeah.

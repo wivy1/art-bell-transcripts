@@ -301,7 +301,7 @@ Has it occurred to you, as it certainly has to me, listening to this, that she m
 Yes, it has. It absolutely has.
 
 [00:23:39] Art Bell:  
-In other words, that there was a curse that, whatever it is, some entity, some something, had entered that boy and was with the, the rest of the family. I mean, the story you just told is one of. Certainly, of evil, isn't it?
+In other words, that there was a curse that, whatever it is, some entity, some something, had entered that boy and was with the rest of the family. I mean, the story you just told is one of. Certainly, of evil, isn't it?
 
 [00:23:58] Caller 1:  
 Oh, absolutely. Absolutely.
@@ -430,7 +430,7 @@ And I didn't like that, but I still didn't. You know, I was still holding on. Ed
 Right.
 
 [00:29:14] Caller 2 (Ed):  
-And and I we thought nothing of this, and later it comes into play. So the the type of events kept going on, probably I would say for several months.
+And and I we thought nothing of this, and later it comes into play. So the type of events kept going on, probably I would say for several months.
 
 [00:29:23] Art Bell:  
 Poltergeist-like stuff.
@@ -451,7 +451,7 @@ Huh.
 I picked it up and I could see it because it was clear that you could see the mechanism. The coil spring was wound up and the key was just turning, you know, around pretty fast. And I put it down, and that that shook me up really well.
 
 [00:30:08] Art Bell:  
-Yeah, that'd do it for me too. That'd do it for me too. One word of caution for an entity in your house, I would think calling it the old hag might not be your your best option.
+Yeah, that'd do it for me too. That'd do it for me too. One word of caution for an entity in your house, I would think calling it the old hag might not be your best option.
 
 [00:30:23] Caller 2 (Ed):  
 Yeah, I think that kind of stopped after that. In fact, I started things of this nature started to happen. I had read a book by Ed and Lorraine Warren, the famous ghost hunters.

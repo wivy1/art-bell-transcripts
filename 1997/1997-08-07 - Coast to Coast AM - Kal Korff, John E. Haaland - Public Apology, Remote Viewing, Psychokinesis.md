@@ -1844,7 +1844,7 @@ All right. Let me let me. All right. Explain that to the good doctor. Doctor, ha
 No.
 
 [02:35:35] Art Bell:  
-Well, then this is going to be difficult. It seems this may amaze you, and I'm not sure it relates to what we're talking about, but you can take anybody's speech and reverse it, just the same speed. Take a tape recorder and run it backwards, and about every thirty seconds or so, there will be an intelligible… Actually, a couple of words or even a sentence, a full sentence, will be intelligible, that apparently seems, to be totally congruent, if the person is telling the truth, with what they're saying, forwards. However, if they are lying or in a particular emotional state, what is derived in reverse and intelligible, contradicts what they're saying, in the forward direction, but still is consistent with what they're saying, from from a material point of view, it's just an amazing thing.
+Well, then this is going to be difficult. It seems this may amaze you, and I'm not sure it relates to what we're talking about, but you can take anybody's speech and reverse it, just the same speed. Take a tape recorder and run it backwards, and about every thirty seconds or so, there will be an intelligible… Actually, a couple of words or even a sentence, a full sentence, will be intelligible, that apparently seems, to be totally congruent, if the person is telling the truth, with what they're saying, forwards. However, if they are lying or in a particular emotional state, what is derived in reverse and intelligible, contradicts what they're saying, in the forward direction, but still is consistent with what they're saying, from a material point of view, it's just an amazing thing.
 
 [02:36:45] John E. Haaland:  
 Hmm. … I'm not familiar with that.

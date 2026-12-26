@@ -1025,7 +1025,7 @@ What would occur is the taxing authority would pass from the Congress to the bai
 Right?
 
 [01:44:24] Andrew Gause:  
-In order to get that bailout, so we would be forced to do the same thing. We we're forced to funnel all of our tax revenues, say, through the World Bank or through the International Bank of Settlements or something on that order.
+In order to get that bailout, so we would be forced to do the same thing. We're forced to funnel all of our tax revenues, say, through the World Bank or through the International Bank of Settlements or something on that order.
 
 [01:44:35] Art Bell:  
 One giant leap, in other words, toward the one world consolidation.

@@ -1882,7 +1882,7 @@ Tell me as much as you're able, anyway, please.
 Well, it's just a special TV group there that I'm supposed to be the team member, and my knowledge of old technology is very welcome to them for me to do a replication of it.
 
 [02:00:11] Art Bell:  
-You're trying to replicate the energy aspect of the Ark of the Covenant. I can only imagine they're making a model of the Ark of the Covenant for whatever reason. Maybe we're not going to know. And your your part in this is to try and provide what you believe was the energy in the Ark of the Covenant. Is that fairly accurate?
+You're trying to replicate the energy aspect of the Ark of the Covenant. I can only imagine they're making a model of the Ark of the Covenant for whatever reason. Maybe we're not going to know. And your part in this is to try and provide what you believe was the energy in the Ark of the Covenant. Is that fairly accurate?
 
 [02:00:35] John Hutchison:  
 That's fairly accurate. Using the old Egyptian technology, batteries and this kind of stuff, and perhaps Leyden jars, which Ben Franklin used. that principle, or the again the sort of the shake and bake method of power sourcing. If there is Egyptian batteries around, I tend to believe they are. I've seen them when I was in Egypt.
@@ -2158,7 +2158,7 @@ Okay,
 Yeah,
 
 [02:14:48] Caller 1:  
-Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and and he's you know basically responsible for for all of our lighting and electrical current to our homes and whatnot today. He was he was working on on a lot of the same types of items that you're working on.
+Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today. He was he was working on on a lot of the same types of items that you're working on.
 
 [02:15:07] Art Bell:  
 He was ridiculed the same way too,
@@ -2356,7 +2356,7 @@ More or less, yes.
 That's a pretty big hangup. Yeah, that poof.
 
 [02:20:46] Caller 2:  
-Yeah, exactly. And I was just curious with your your melting metals. Did you happen to notice any energy discharges within or outside of the building where you're doing the experiment?
+Yeah, exactly. And I was just curious with your melting metals. Did you happen to notice any energy discharges within or outside of the building where you're doing the experiment?
 
 [02:21:00] Art Bell:  
 Very good question.
@@ -2838,7 +2838,7 @@ Well, I mean you're very busy, Art, and so it's understandable why you can't rev
 Nobody's that busy. I mean, if John had sent me the tapes, I'd be looking at them. Well, am I going to get interested enough to pony up a hundred bucks? I don't know. I'm being honest with you. I don't know. I have, I have reservations about all of this, but I also have deep interest. So I'm, I'm, I guess I'm still out there on the fence somewhere.
 
 [02:43:45] Caller 8 (Michael):  
-Yeah, yeah. Well, you know, he's touched on a lot of areas. He he's talked about the Ark of the Covenant. Like so many of your guests, there's these crossover effects to what they're doing.
+Yeah, yeah. Well, you know, he's touched on a lot of areas. He's talked about the Ark of the Covenant. Like so many of your guests, there's these crossover effects to what they're doing.
 
 [02:44:00] Art Bell:  
 Yeah.
@@ -2850,7 +2850,7 @@ There'd be no problem in an experienced fundraiser in blowing this thing right o
 All right. Well, I'm certainly not against such an idea, nor would I be the organizer for it. So the idea is out there now. Somebody wants to glom onto it, but yeah, there ought there ought to be a fund. It seems to me for investigating and then funding people like yourself, John, who are doing things and just making claims that would, you know, change the world we live in. If it's true, that should be enough to get somebody looking and and coming to somebody like you and getting you funded. So this can move forward despite what the giants out there think. What do you think?
 
 [02:44:50] John Hutchison:  
-Interesting. It is interesting because there has been actually major billionaire funders that funded other people to duplicate my my work. an area I don't want to really get into because it's very political. But I think that that's an intriguing idea.
+Interesting. It is interesting because there has been actually major billionaire funders that funded other people to duplicate my work. an area I don't want to really get into because it's very political. But I think that that's an intriguing idea.
 
 [02:45:08] Art Bell:  
 Yeah. No doubt about it. West of the Rockies. You're on the air with John Hutchison. Hello.

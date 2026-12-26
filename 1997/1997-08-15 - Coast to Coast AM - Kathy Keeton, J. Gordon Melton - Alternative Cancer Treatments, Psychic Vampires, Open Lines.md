@@ -1804,7 +1804,7 @@ You know. Why not? But I will. But I will send you some information on it. But I
 Why would you refuse to share that with my audience? I mean, if people could actually move those kind of incredible stones, one person could do it.
 
 [01:24:43] Caller 22:  
-Why? Yeah, I mean, I, I, I, you know, the, the idea that you know it takes five or six hundred people to move, or a thousand people to pull a you know 20, 30, or 40 ton stone.
+Why? Yeah, I mean, I, I, I, you know, the idea that you know it takes five or six hundred people to move, or a thousand people to pull a you know 20, 30, or 40 ton stone.
 
 [01:24:54] Art Bell:  
 Well, with regard to the Coral Castle, obviously he did it by himself. The question is, how did he do it?
@@ -2698,7 +2698,7 @@ Drone mother?
 Yep.
 
 [02:18:29] Art Bell:  
-And she she's attacked you?
+And she's attacked you?
 
 [02:18:32] Caller 25 (Tim):  
 No. Well, it's I guess I'm a victim, but every time anybody inside and outside of the family spends time at my parents' house, she exhausts them.

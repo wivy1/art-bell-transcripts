@@ -319,7 +319,7 @@ Okay, there's there's a series of anime that I like to point out to you called C
 No, you're exactly right. Human beings are not designed for interstellar space travel at all. We simply couldn't do it.
 
 [00:26:02] Caller 4 (Robert):  
-But what what's interesting about this series is they claim that they were manipulated from from the original Earth people. This is fast forward, maybe eight, nine, ten thousand years down the line, where you have several different factions, these people are called the Abh, the genetically manipulated people. But you can actually become an Abh because they're like a state. And then you've got the Empire, mankind, and then you've got all the little independents. And the two of them are trying to gobble up control of all these different factions.
+But what what's interesting about this series is they claim that they were manipulated from the original Earth people. This is fast forward, maybe eight, nine, ten thousand years down the line, where you have several different factions, these people are called the Abh, the genetically manipulated people. But you can actually become an Abh because they're like a state. And then you've got the Empire, mankind, and then you've got all the little independents. And the two of them are trying to gobble up control of all these different factions.
 
 [00:26:41] Art Bell:  
 Where do you see this, sir?

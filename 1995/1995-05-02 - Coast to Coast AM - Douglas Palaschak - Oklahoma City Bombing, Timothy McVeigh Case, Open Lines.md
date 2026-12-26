@@ -691,7 +691,7 @@ Okay, the the civil war that you talk about is is it is it not greater in scope 
 [00:44:11] Douglas Palaschak:  
 Well, the difference I see between Waco is when you shoot somebody in an abortion clinic-that's maybe one person-but in Waco, we're talking tens of people, and in Oklahoma City, we're talking hundreds. So that's more of a magnitude, and it certainly grabs people's attention. People's attention.
 
-Yeah, I think there's a lot of problems with the federal government- the things that Art talks about every night: high taxes, invasion of your your rights, and trying to shut down talk radio, trying to shut down speech. A president that just wants to completely ignore Waco and pretend it didn't happen. Yeah, there's some real problems. I think the biggest problem is this big channel of money that is going from each of us to the government in the forms of in the form of income taxes. Yeah, there's there's a lot of problems. Yeah, but when you talk in terms of war, though, that really didn't look like a war until you had a big explosion like that.
+Yeah, I think there's a lot of problems with the federal government- the things that Art talks about every night: high taxes, invasion of your rights, and trying to shut down talk radio, trying to shut down speech. A president that just wants to completely ignore Waco and pretend it didn't happen. Yeah, there's some real problems. I think the biggest problem is this big channel of money that is going from each of us to the government in the forms of in the form of income taxes. Yeah, there's there's a lot of problems. Yeah, but when you talk in terms of war, though, that really didn't look like a war until you had a big explosion like that.
 
 [00:44:58] Caller 9:  
 And did he not say in court the other day that he considered himself a prisoner of war?
@@ -1455,7 +1455,7 @@ Thank you, Nick. All right, Douglas, we're at a choice point here. I'll give you
 I I would love it. I enjoy this, Art. I think this is really interesting.
 
 [01:19:12] Art Bell:  
-Interesting, I would agree with that. All right, Douglas, stand by. My my guest is Douglas Palaschak, and he is an attorney at law in California, and he would like to defend Timothy McVeigh, accused of the Oklahoma City bombing. We will continue. We will do one more hour of some pretty serious talk radio. But I am convinced, until they stop us, this is what we are here to do. We'll be back.
+Interesting, I would agree with that. All right, Douglas, stand by. My guest is Douglas Palaschak, and he is an attorney at law in California, and he would like to defend Timothy McVeigh, accused of the Oklahoma City bombing. We will continue. We will do one more hour of some pretty serious talk radio. But I am convinced, until they stop us, this is what we are here to do. We'll be back.
 
 [01:20:23] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -1493,7 +1493,7 @@ What about the license plates?
 License plates is another form of taxation.
 
 [01:22:37] Art Bell:  
-Yeah, I see. All right. Well, I'm going to tell you straight to your face, Douglas. I think you're dangerous. I think McVeigh is dangerous. I think the people around this country who are taking these sorts of attitudes are dangerous, and it's going to rip this country to shreds. And I I'll just tell you that straight to your face. And if you want to respond, you go right ahead. But I think you're dangerous as hell.
+Yeah, I see. All right. Well, I'm going to tell you straight to your face, Douglas. I think you're dangerous. I think McVeigh is dangerous. I think the people around this country who are taking these sorts of attitudes are dangerous, and it's going to rip this country to shreds. And I'll just tell you that straight to your face. And if you want to respond, you go right ahead. But I think you're dangerous as hell.
 
 [01:23:00] Douglas Palaschak:  
 Well, I don't understand why you think I'm dangerous because I think we're overtaxed.
@@ -1891,9 +1891,9 @@ Okay. First of all, I'd like to say that as far as the subject of war was concer
 All right. So you're on the air. Let's have it.
 
 [01:43:02] Caller 31 (Lynn):  
-All right. There's three points here that I have. The first one, you know, I I'd like to tell Mr. Douglas, I guess, that that as far as his his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than than I do Simpson's lawyers. He, he apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
+All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than than I do Simpson's lawyers. He, he apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
 
-Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your your uneasiness about attorneys and the way they do certain things. I- yeah, yes, yeah, yes, yes, yes.
+Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things. I- yeah, yes, yeah, yes, yes, yes.
 
 Okay, there's another point here though that really has been bothering me for some time here as I've heard this case, and I really wanted to get through on this thing. This issue of the well, not only the Waco and the kids there, but McVeigh. It seems to me that when he when he went to the place there and and and bombed it and so forth. I don't think that he knew that there were kids involved. Now this is an issue that I don't think has really been raised or addressed. But if you stop and think about it, first of all, I've been to a lot of federal buildings. I know.
 
@@ -2012,7 +2012,7 @@ Anything else, Leilani?
 [01:50:37] Caller 33 (Leilani):  
 Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a a lot of heavy psychology on the society that that we have today, and so I'm still curious where he stands on that that whole issue.
 
-Because, you know, we are in so much conflict nowadays between the the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and and get so frustrated and angry at the system, and and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
+Because, you know, we are in so much conflict nowadays between the the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and and get so frustrated and angry at the system, and and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
 
 [01:51:36] Art Bell:  
 Yeah, he made in the beginning maybe he'll want to go back on that one too, an argument that there was a morality to what was done.
@@ -2553,7 +2553,7 @@ Hi.
 How are you tonight?
 
 [02:33:03] Art Bell:  
-I I'd be a lot better if you'd hang up the the portable phone and pick up a real one.
+I'd be a lot better if you'd hang up the the portable phone and pick up a real one.
 
 [02:33:08] Caller 45:  
 Yeah, that's what I'm heading for.
@@ -2769,7 +2769,7 @@ As a citizen, what I'm going to do tomorrow morning is, and I don't know what el
 Yeah.
 
 [02:55:17] Caller 48 (Dave):  
-Thanks. Thanks for for listening. Okay.
+Thanks. Thanks for listening. Okay.
 
 [02:55:19] Art Bell:  
 I appreciate your call. Thank you. On the wild card line, you're on the air.

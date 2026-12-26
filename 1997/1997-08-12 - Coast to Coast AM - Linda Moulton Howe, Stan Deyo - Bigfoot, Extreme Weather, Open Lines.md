@@ -653,7 +653,7 @@ Okay, I just want to know what you think because, as I said, I did some reversal
 Well, the reversals would be congruent as long as he really believed what he was saying.
 
 [01:03:09] Caller 7 (Ken):  
-Yeah, he believed it, and I I've done a few. I do reversals here and there, and he believed. And the funny thing, the guy from Grumman was believed in what he was saying. He was trying to.
+Yeah, he believed it, and I've done a few. I do reversals here and there, and he believed. And the funny thing, the guy from Grumman was believed in what he was saying. He was trying to.
 
 [01:03:22] Art Bell:  
 It's no difference, sir, than a lie detector. If you take a lie detector test and you genuinely believe something, even though it be untrue, you're going to pass because you believe it. It's that simple. It only detects a lie, an intentional misstatement of truth. It does not detect something that may be untrue but yet is believed.

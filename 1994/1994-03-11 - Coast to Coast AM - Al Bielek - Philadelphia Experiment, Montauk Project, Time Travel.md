@@ -71,7 +71,7 @@ Right?
 And what what would you do as president?
 
 [00:16:16] Caller 1:  
-I guess my my thought in that case would be would be to tell them definitely oversee a complete election to find out if that's what the majority of the people wanted, and if so, then as one of your callers last night, let them go.
+I guess my thought in that case would be would be to tell them definitely oversee a complete election to find out if that's what the majority of the people wanted, and if so, then as one of your callers last night, let them go.
 
 [00:16:35] Art Bell:  
 Just let them go peacefully and quietly,

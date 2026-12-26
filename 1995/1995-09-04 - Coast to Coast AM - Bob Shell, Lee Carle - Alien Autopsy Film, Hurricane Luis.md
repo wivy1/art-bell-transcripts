@@ -695,7 +695,7 @@ Yeah.
 So.
 
 [00:36:49] Art Bell:  
-Well, I frequently said, Bob, that if somebody suddenly came forward with a film of some guy on the grassy knoll with a rifle and showing the trigger being squeezed and then a slow-mo of the bullet leaving the gun and hitting President Kennedy from, from the grassy knoll, people wouldn't believe it. I mean, there are some things that have received- there's so much information out there that if somebody stood on a podium, short of the president, and said it is real, it's just one more piece of information.
+Well, I frequently said, Bob, that if somebody suddenly came forward with a film of some guy on the grassy knoll with a rifle and showing the trigger being squeezed and then a slow-mo of the bullet leaving the gun and hitting President Kennedy from the grassy knoll, people wouldn't believe it. I mean, there are some things that have received- there's so much information out there that if somebody stood on a podium, short of the president, and said it is real, it's just one more piece of information.
 
 [00:37:23] Bob Shell:  
 Right. My big hope about this film is that it will bring out a lot more eyewitnesses before they all die off, because there's still a lot of people out there who have not come forward.
@@ -921,7 +921,7 @@ Claimed that the creatures they saw had clear, colorless fluid in their bodies a
 You know what I'm hearing, though, Bob, and maybe you know enough about the cameraman to know this. I've heard that he's made a statement that this was a crash on the Plains of San Agustin, near Socorro somewhere, not Roswell. Have you heard that?
 
 [00:53:41] Bob Shell:  
-Well, I can tell you with, with some authority that, that this film and this crash that the cameraman is talking about has absolutely nothing whatsoever to do with the Roswell incident.
+Well, I can tell you with some authority that, that this film and this crash that the cameraman is talking about has absolutely nothing whatsoever to do with the Roswell incident.
 
 [00:53:52] Art Bell:  
 That's what I thought.
@@ -951,7 +951,7 @@ Yeah. Debris, wreckage, whatever. When, when, when the thing came down, first of
 Oh, stop there. The, the, the very large wound on the leg, which was the only very serious wound that I've discerned, and they, they talked about in Fox. They said that that might have been some sort of a missile or projectile or something that would produce that kind of wound. So that would be consistent then with perhaps having shot it down.
 
 [00:55:41] Bob Shell:  
-Well, the wound, the wound appears to be from, from the creature standing too close to an explosion of some sort. The wound goes all the way through the leg. It's a penetrating wound. There's an entry wound about three inches long and about two and a half inches tall on the outer side of the leg. Then there's this enormous chunk of flesh torn out from the inner side of the leg, which suggests an exit wound, possibly a shrapnel piece from an explosion caused this wound.
+Well, the wound, the wound appears to be from the creature standing too close to an explosion of some sort. The wound goes all the way through the leg. It's a penetrating wound. There's an entry wound about three inches long and about two and a half inches tall on the outer side of the leg. Then there's this enormous chunk of flesh torn out from the inner side of the leg, which suggests an exit wound, possibly a shrapnel piece from an explosion caused this wound.
 
 [00:56:11] Art Bell:  
 So we may have shot the damn thing down.
@@ -969,7 +969,7 @@ And there's there's a fair amount of reason to believe that that's what they tho
 Well, I've always thought, with regard to Major Marcel, Army Air Corps experienced career guy, to not be able to tell the difference between a flying saucer or disc, as he called it, and a weather balloon would be absolutely impossible.
 
 [00:57:01] Bob Shell:  
-That's ridiculous from, from the start. He would have known a weather balloon.
+That's ridiculous from the start. He would have known a weather balloon.
 
 [00:57:05] Art Bell:  
 Sure.
@@ -2943,7 +2943,7 @@ And it was interesting to hear Lee Carle. I know Lee Carle.
 Oh, you do.
 
 [02:54:32] Caller 24 (Diana):  
-Yeah, And, um, I was living in St. Thomas when Hurricane Hugo went by, and I'm sure glad I'm not there now. Except I do have a lot of family there. So my mother was, was removed from her home, and not because she had to be, but my brother wanted her to be with, with him. And so I spoke to him about 11:30 last night, I guess.
+Yeah, And, um, I was living in St. Thomas when Hurricane Hugo went by, and I'm sure glad I'm not there now. Except I do have a lot of family there. So my mother was, was removed from her home, and not because she had to be, but my brother wanted her to be with him. And so I spoke to him about 11:30 last night, I guess.
 
 [02:54:54] Art Bell:  
 Yes.

@@ -598,7 +598,7 @@ Right?
 What is that called? What kind of water is that?
 
 [01:01:52] Eugene Mallove:  
-That's ordinary. That's that's what we call that. You'd normally say that's ordinary water, but it has in it a tiny amount of heavy water. All water has heavy water in it. One sixty-seven hundredth, one over sixty-seven hundred, approximately. That fraction of water is heavy water, and it has that heavy hydrogen in it. And when you fuse that hydrogen in cold fusion. You get helium, and that helium, when you produce that, that's a non-toxic pollutant. It's the same kind of, of you wouldn't call it a pollutant. It's a non-toxic product. That helium is the same type of helium that you have in a kid's balloon. So the process produces a product which is of no negative consequence, and that amount of heavy water in that ordinary one gallon of gasoline, one gallon of water, pardon me, from from your brook pond or ocean, has enough heavy hydrogen in it such that when you fuse it to helium, you do get 300 gallons of gasoline energy equivalent in terms of heat, not radiation.
+That's ordinary. That's that's what we call that. You'd normally say that's ordinary water, but it has in it a tiny amount of heavy water. All water has heavy water in it. One sixty-seven hundredth, one over sixty-seven hundred, approximately. That fraction of water is heavy water, and it has that heavy hydrogen in it. And when you fuse that hydrogen in cold fusion. You get helium, and that helium, when you produce that, that's a non-toxic pollutant. It's the same kind of, of you wouldn't call it a pollutant. It's a non-toxic product. That helium is the same type of helium that you have in a kid's balloon. So the process produces a product which is of no negative consequence, and that amount of heavy water in that ordinary one gallon of gasoline, one gallon of water, pardon me, from your brook pond or ocean, has enough heavy hydrogen in it such that when you fuse it to helium, you do get 300 gallons of gasoline energy equivalent in terms of heat, not radiation.
 
 [01:03:02] George Noory:  
 That's incredible.
@@ -2113,7 +2113,7 @@ But that's yeah, they left you hanging though, and they never explained how he d
 The movie was based on this real event,
 
 [03:25:23] Caller 26 (Rick):  
-Right? Now they were looking at at the water, trying to see what might he might have done to the water to try to get it to burn.
+Right? Now they were looking at the water, trying to see what might he might have done to the water to try to get it to burn.
 
 [03:25:30] Eugene Mallove:  
 We wrote a story about a fellow in India a few years ago who claimed to be able to have a. He took some weed of some kind and he took it with water.

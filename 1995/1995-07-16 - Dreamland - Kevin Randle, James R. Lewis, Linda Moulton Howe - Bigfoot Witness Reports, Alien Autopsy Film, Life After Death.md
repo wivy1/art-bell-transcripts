@@ -269,7 +269,7 @@ Well, we must have the photographer so that we can establish the provenance of t
 Okay, Kevin, that difficulty for a second aside, then your view of the film.
 
 [00:14:59] Kevin Randle:  
-The film I found intriguing in, in one respect. The, the shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from, from what we've been told. The, the hands have too many digits on them. Clearly there are six digits on the hands, and, and they're very long, slender digits. And I think the the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
+The film I found intriguing in, in one respect. The, the shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from what we've been told. The, the hands have too many digits on them. Clearly there are six digits on the hands, and, and they're very long, slender digits. And I think the the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
 
 Now, I'm not a pathologist, so the autopsy, when they they showed the creature laid open on the on the slab, the internal organs didn't look human. But I saw I saw no intestines. I saw no stomach. But that only means that those organs may have been already removed, so that I didn't see them. And the organs I saw, I don't recognize. It could be gallbladders and spleens and kidneys.
 
@@ -277,7 +277,7 @@ Now, I'm not a pathologist, so the autopsy, when they they showed the creature l
 That may be. Dr. Milroy, the pathologist who viewed the film, suggested when he saw the skull apart that he did see a brain, though blurry. It clearly did not seem to be, he said, a human brain.
 
 [00:16:18] Kevin Randle:  
-Well, the the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at at an autopsy. The instrumentation should be different. There was no scale hanging down. The, the table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've we've got it. We've got to look at it with a skeptical eye.
+Well, the the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The, the table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've we've got it. We've got to look at it with a skeptical eye.
 
 [00:16:56] Art Bell:  
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
@@ -289,7 +289,7 @@ What I would like to do, I think what's critical is we get a number of experts i
 But I mean, any other questions for Ray Santilli?
 
 [00:17:20] Kevin Randle:  
-I think we we need to establish the precise date, the precise location of the crash, as identified from from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's he's on the debris field. Is he in fact in the film?
+I think we we need to establish the precise date, the precise location of the crash, as identified from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's he's on the debris field. Is he in fact in the film?
 
 [00:17:43] Art Bell:  
 All right, we'll ask.
@@ -392,7 +392,7 @@ Now, in your studies of various religions, no doubt you've run into a lot of bel
 Yes.
 
 [00:25:04] Art Bell:  
-But the way I I'm troubled by the my understanding of reincarnation, that souls are reincarnated, that people can be regressed hypnotically into past lives, or, many claim, even future lives.
+But the way I'm troubled by the my understanding of reincarnation, that souls are reincarnated, that people can be regressed hypnotically into past lives, or, many claim, even future lives.
 
 [00:25:16] James R. Lewis:  
 Yeah.
@@ -641,7 +641,7 @@ Yeah,
 Within this week. In fact she's listening right now. Yeah, and I'm going to fold this into a question about communicating. Is it possible, doctor, to communicate with those who have passed on?
 
 [00:43:50] James R. Lewis:  
-Well, again, certainly worldwide, that has been a belief that has crossed all cultural boundaries, all boundaries of area, all all boundaries of religion, and very frequently people report talking to the deceased immediately after they they're dead or shortly thereafter.
+Well, again, certainly worldwide, that has been a belief that has crossed all cultural boundaries, all boundaries of area, all all boundaries of religion, and very frequently people report talking to the deceased immediately after they're dead or shortly thereafter.
 
 [00:44:15] Art Bell:  
 Yes, that's right.
@@ -964,7 +964,7 @@ I have a question. How do people get possessed? I mean, are they open to it in s
 Okay, it's a good question. I mean, can she put on some metal helmet or something and not not be possessed? Or, or even more to the point, would an irrational fear of being possessed possibly be more likely to lead to it?
 
 [01:10:00] James R. Lewis:  
-I think what I have seen in the among contemporary psychologists who give possession some degree of serious attention, what they say is that the people who are most likely to be possessed are people who are very negative, who you know, right off from from the get go, don't feel very positive about this life, or people who are involved in some other kind of escapism like drugs, in some ways they have already taken a step back from this life, and that that allows a space, so to speak, a vacuum, right, for another spirit, entity, soul, whatever, to step into that vacuum.
+I think what I have seen in the among contemporary psychologists who give possession some degree of serious attention, what they say is that the people who are most likely to be possessed are people who are very negative, who you know, right off from the get go, don't feel very positive about this life, or people who are involved in some other kind of escapism like drugs, in some ways they have already taken a step back from this life, and that that allows a space, so to speak, a vacuum, right, for another spirit, entity, soul, whatever, to step into that vacuum.
 
 [01:10:49] Art Bell:  
 You know what? That might sell better than just say no. Doctor, stay right there. We'll be right back to you. You're listening to Dreamland. I'm Art Bell, North American.

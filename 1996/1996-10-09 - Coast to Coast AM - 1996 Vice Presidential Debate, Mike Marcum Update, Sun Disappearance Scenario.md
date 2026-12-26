@@ -408,7 +408,7 @@ By who?
 And well, by my understanding, in their committee meeting,
 
 [00:54:21] Art Bell:  
-My my understanding is Newt Gingrich took them into nice, well, probably not smoke filled room anymore, whatever filled room, and told them they will vote for it.
+My understanding is Newt Gingrich took them into nice, well, probably not smoke filled room anymore, whatever filled room, and told them they will vote for it.
 
 [00:54:32] Caller 7 (Kim):  
 Well, you know, I I wouldn't doubt that. I would not doubt that at all.
@@ -1577,7 +1577,7 @@ You're great.
 [01:49:32] Art Bell:  
 All right, thank you. Take care. All right, let me update you since we're past the one o'clock hour. And a lot of stations that join us probably don't know what we're talking about. I'm going to read you. There was a CNN piece earlier today about deformed frogs. I'm sorry to say that I've got an Associated Press article here that goes way beyond that. And a lady called me and said, " Art, you know these deformed frogs are because of the Mississippi flooding, and that's why we've got them." I thought, " Well, there's a good explanation, but it's not, and that will become apparent to you as you listen to this." Associated Press, not me making it up. AP. Bruce Nelson was catching frogs for catfish bait last year, when he realized something was horribly wrong. Some of the frogs had stumps for legs. Others had as many as four tangled hind legs. Tangled. "You see deformed things all the time in nature," he said, "but nothing like this." All across Minnesota, into neighboring Wisconsin, South Dakota, as far away as Quebec in Canada and Vermont in the U.S., scientists and locals are seeing the same kind of grotesquely misshapen limbs, along with frogs with tails, missing or shrunken eyes, and smaller sex organs. In fact, scientists have had a hard time finding wetlands in Minnesota with no deformed frogs. Judy Helgen, a research scientist with the Minnesota Pollution Control Agency, said, "It scares me. I'm at different levels of getting a chill down my spine."
 
-So there you are, and I I've got a big new report on the ozone hole here that I'm going to try and digest. It is not a simple read-it kind of deal. It's several pages of a technical explanation of what they have found. Regarding Madman Marcum, I'm almost to the point of trying to figure out a memorial for the poor guy. I don't know for sure that he's gone, but the signs are bad. There's an article in the St. Joe Press indicating that Madman sent a cat a block away through his machine, and it turned up a block away. A Madman is missing, according to this article. Quoting friends, say they have not seen him in two weeks, and they speculate he may have been ahead of schedule with regard to his T-minus 30 days and counting. So, madman may be gone, or if he's not gone, he may be changed. Art, my wife Jackie brought this to my attention for a possible documentary we might do. I thought you, I thought about it when you talked about the frogs, Jerry in L.A. We never miss a night, and thank the Masons for bringing Dreamland, K A B C. Thank the Masons. Art, hi. We are faxing you to ask a quick question. Are you planning to have another board op night any time soon? And if so, when? You know, you are absolutely right. This is Sean and Phil, your faithful board ops at 780 KOH Reno. I do that every now and then. I did it once before. I had a board op board op night. I think the first in the nation, where we take calls from all the board operators around the country. And you're absolutely right. It has been too long, and I will do another, and I will do it soon. How about that? UFOs over Nashville. WWTN last night gave a report during their hourly news regarding a UFO sighting in Franklin, Tennessee, about 15 miles south of Nashville, seemed citizens as well as sheriff's deputies witnessed the UFO hovering over a field for about an hour. However, there has been no more news about it. Would you ask your listeners for any details? Okay, anybody out there have any details? UFOs over Tennessee.
+So there you are, and I've got a big new report on the ozone hole here that I'm going to try and digest. It is not a simple read-it kind of deal. It's several pages of a technical explanation of what they have found. Regarding Madman Marcum, I'm almost to the point of trying to figure out a memorial for the poor guy. I don't know for sure that he's gone, but the signs are bad. There's an article in the St. Joe Press indicating that Madman sent a cat a block away through his machine, and it turned up a block away. A Madman is missing, according to this article. Quoting friends, say they have not seen him in two weeks, and they speculate he may have been ahead of schedule with regard to his T-minus 30 days and counting. So, madman may be gone, or if he's not gone, he may be changed. Art, my wife Jackie brought this to my attention for a possible documentary we might do. I thought you, I thought about it when you talked about the frogs, Jerry in L.A. We never miss a night, and thank the Masons for bringing Dreamland, K A B C. Thank the Masons. Art, hi. We are faxing you to ask a quick question. Are you planning to have another board op night any time soon? And if so, when? You know, you are absolutely right. This is Sean and Phil, your faithful board ops at 780 KOH Reno. I do that every now and then. I did it once before. I had a board op board op night. I think the first in the nation, where we take calls from all the board operators around the country. And you're absolutely right. It has been too long, and I will do another, and I will do it soon. How about that? UFOs over Nashville. WWTN last night gave a report during their hourly news regarding a UFO sighting in Franklin, Tennessee, about 15 miles south of Nashville, seemed citizens as well as sheriff's deputies witnessed the UFO hovering over a field for about an hour. However, there has been no more news about it. Would you ask your listeners for any details? Okay, anybody out there have any details? UFOs over Tennessee.
 
 [01:54:06] Art Bell:  
 West of the Rockies, you're on the air. Hi.
@@ -1775,7 +1775,7 @@ Limbaugh.
 Rush.
 
 [01:59:03] Caller 24:  
-Yeah, he fired a sportscaster for for ridiculing him.
+Yeah, he fired a sportscaster for ridiculing him.
 
 [01:59:06] Art Bell:  
 Why?
@@ -2128,7 +2128,7 @@ Well,
 I wonder. We we searched everywhere. We tore that whole thing apart, including the shelves and everything, and it really was gone.
 
 [02:26:19] Art Bell:  
-Well, you're just verifying what Madman said. Now, I I'm afraid Madman might be gone.
+Well, you're just verifying what Madman said. Now, I'm afraid Madman might be gone.
 
 [02:26:24] Caller 30:  
 Well, I don't know. Could have been like sleight of hand or something, but it really was pretty peculiar. Those kind of transformers are really weird. If there's too big a load appears across of them,

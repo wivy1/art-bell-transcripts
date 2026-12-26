@@ -56,7 +56,7 @@ Think it's going to really be that close?
 It's going to be a good game.
 
 [00:15:26] Art Bell:  
-Oh, I'm really looking forward to it. You know, so many times those Super Bowls are kind of disappointments, and your your prediction is not this time, huh?
+Oh, I'm really looking forward to it. You know, so many times those Super Bowls are kind of disappointments, and your prediction is not this time, huh?
 
 [00:15:36] Caller 1 (Travis):  
 No, it is going to be wild. It's going to. We're going to have fumbles. We're going to have interceptions. Look for like a thirty to twenty-seven, real exciting stuff.
@@ -138,10 +138,10 @@ Because I've had dreams like that myself.
 Have you really?
 
 [00:24:55] Art Bell:  
-I mean, with with absolutely no reference to your current life whatsoever.
+I mean, with absolutely no reference to your current life whatsoever.
 
 [00:25:00] Caller 2:  
-Well, I I've had dreams that I I was places that I'd never been before. Right. And I was more or less myself, or at least.
+Well, I've had dreams that I I was places that I'd never been before. Right. And I was more or less myself, or at least.
 
 [00:25:10] Art Bell:  
 I guess.
@@ -560,7 +560,7 @@ All right. Yeah. Thank you very much for the call. I'm Art Bell. This is Coast t
 Good morning from the High Desert, Ed Dames, Major Ed Dames, PSI TECH Ed Dames. Coming up next.
 
 [00:40:23] Art Bell:  
-Yes, indeed, that's the place, and we almost did not connect with him in time, but I've got Ed know who Ed Dames is, don't you? Affectionately known as Doctor Doom by his counterparts, while he was in the military, he was in the military remote viewing program for years and years, and he's the most popular, loved, hated guest that I've got. No question about it, loved and hated at the same time. So I've got him parked, ready to come on the air. A couple of things: we have got an awfully good alien photograph, and it was the website is back up again? I guess I blew the website off the off the web when I first set it. But if you go to my website now at `www.artbell.com`, go to the links part of the website, and it'll be the first link you see, taking you over to `setlab.org`. It in the photo gallery, you will see a photograph of an alien, and all we know about it is it was submitted by a 44-year-old woman who said that her close friend took the picture on board a U.S. naval vessel. This is vaguely resembling the burrito alien photo-it's been come to known, and that's how some people know it now. You take a look, and you let me know. It's an awfully, awfully good photograph, and it is available for viewing now. So you can give me your your comments.
+Yes, indeed, that's the place, and we almost did not connect with him in time, but I've got Ed know who Ed Dames is, don't you? Affectionately known as Doctor Doom by his counterparts, while he was in the military, he was in the military remote viewing program for years and years, and he's the most popular, loved, hated guest that I've got. No question about it, loved and hated at the same time. So I've got him parked, ready to come on the air. A couple of things: we have got an awfully good alien photograph, and it was the website is back up again? I guess I blew the website off the off the web when I first set it. But if you go to my website now at `www.artbell.com`, go to the links part of the website, and it'll be the first link you see, taking you over to `setlab.org`. It in the photo gallery, you will see a photograph of an alien, and all we know about it is it was submitted by a 44-year-old woman who said that her close friend took the picture on board a U.S. naval vessel. This is vaguely resembling the burrito alien photo-it's been come to known, and that's how some people know it now. You take a look, and you let me know. It's an awfully, awfully good photograph, and it is available for viewing now. So you can give me your comments.
 
 Other than that, there's a lot of really bad weather news. A lot of bad weather news. A lot of bad weather out there right now. There is a storm cranking up and basically heading toward the site of the Super Bowl in Atlanta. A really bad storm, and another one that caught everybody pretty much by surprise. The weather forecasters have been not having a lot of luck lately. They've been missing them left and right, and they say, " Well, it's a computer, or it's the input to the computer, or you know, who the hell knows what it is." But they've been blowing it big time out here too in the desert. By the way, even from one day to the next, they've been getting it all wrong. Wonder what's going on. Maybe it's not them. Maybe it's the weather. Has that occurred to you?
 
@@ -614,7 +614,7 @@ All right. Here's here's here's the request, and this I would think would really
 If it was not, if the event itself was not apocryphal, if it was real, yes, it would be. But as a remote viewer, there might be very little that I could report as an observer about the event because it might be the elements that that initiated it might be beyond our ken. We might not be able to deal with it intellectually, if you know what I mean. Except in very general metaphysical terms. Would would you physical descriptions? Yes.
 
 [00:48:18] Art Bell:  
-Maybe not, but would you be able to actually determine whether or not Jesus did return to life? Because we we've talked about how you see people who are dead. You know, you've done searches for people who are no longer alive. So wouldn't a return to life be a big event in the chain of things?
+Maybe not, but would you be able to actually determine whether or not Jesus did return to life? Because we've talked about how you see people who are dead. You know, you've done searches for people who are no longer alive. So wouldn't a return to life be a big event in the chain of things?
 
 [00:48:40] Edward A. Dames:  
 It would be art, but we we have not succeeded in in remote viewing and in maintaining chain of custody when someone dies, we cannot track a person's essence after they die.
@@ -676,7 +676,7 @@ Yeah, I mean, if you think about your own life and what you've gone through sinc
 [00:53:53] Edward A. Dames:  
 Well, I am. I think there was one thing that that did change, and that was if you look around the world, if I look around the world as an individual and see the amount of suffering, I begin to question whether there really is a loving God. I like to look at it as a control system. Whatever that control system is out there, we would generally agree that love is pretty important. Why? Because love gets positive feedback. People who have been deeply connected with the idea of love generally are surrounded by miracles in history. So that's positive feedback. And yet, why is the suffering here? I think it's time to call the Creator to task and say, you know, how can you allow this to happen? Now, the pat answer would be, well, there's a grand plan, and us as as minor players, or who cares about the ideas of people? I mean, you and I would both agree that in the grand scheme of things, we're about as important as a sparrow, and that I what we think and our ideas are about the same importance. And yet, why is this? Why would a loving creator allow this kind of suffering? I think because what we're looking at, and this is what I I derived out of a lot of work.
 
-Last last program we talked about remote viewing, the Ark of the Covenant, and some of what I'm about to say is a result of that work. I think that the the supreme act of love in the distant past was that the Creator gave man the keys to the kingdom. It's like a good analogy would be a father and a son. When a teenage son asks a loving father for the keys to the car, and the father, with a little bit of worry but a lot of love, says, " Okay," crosses the fingers. That kind of faith in the son is what we're talking about here. And yet, if the son were to go out and commit mayhem with the vehicle, then the keys to the kingdom should be taken away. In our case, I think that we have to ask. We have to have the the moral turpitude to turn around back to the Father, to the Creator, and say, " Take the keys back." We have to ask for the keys to be taken back because we've we have created this tremendous amount of suffering. And man, by by virtue of having received this tremendous gift, the keys to the kingdom, we need to give the keys back. So what I'm thinking is about intervention by by invitation.
+Last last program we talked about remote viewing, the Ark of the Covenant, and some of what I'm about to say is a result of that work. I think that the the supreme act of love in the distant past was that the Creator gave man the keys to the kingdom. It's like a good analogy would be a father and a son. When a teenage son asks a loving father for the keys to the car, and the father, with a little bit of worry but a lot of love, says, " Okay," crosses the fingers. That kind of faith in the son is what we're talking about here. And yet, if the son were to go out and commit mayhem with the vehicle, then the keys to the kingdom should be taken away. In our case, I think that we have to ask. We have to have the the moral turpitude to turn around back to the Father, to the Creator, and say, " Take the keys back." We have to ask for the keys to be taken back because we've we have created this tremendous amount of suffering. And man, by virtue of having received this tremendous gift, the keys to the kingdom, we need to give the keys back. So what I'm thinking is about intervention by invitation.
 
 [00:56:43] Art Bell:  
 Yeah, is it? Oh, that's very interesting. That's very interesting. In other words, we need to give back some aspects of freedom. Read free will. Read right.
@@ -711,7 +711,7 @@ But it would be eclipsed by something else. That the idea of Y2K wasn't there, b
 Really?
 
 [01:02:30] Edward A. Dames:  
-Yes. Take a look at at that when you get a chance.
+Yes. Take a look at that when you get a chance.
 
 [01:02:34] Art Bell:  
 I will.
@@ -723,7 +723,7 @@ So there is there is a linkage between the sun, the the sun's behavior, and the 
 We just had four C-class flares.
 
 [01:03:01] Edward A. Dames:  
-Well, again, look at the solar one today, and you'll see what I mean. That is almost unprecedented, and more than that, the the magnetic field measurements at as measured by by GOES satellites went right off the scale.
+Well, again, look at the solar one today, and you'll see what I mean. That is almost unprecedented, and more than that, the the magnetic field measurements at as measured by GOES satellites went right off the scale.
 
 [01:03:16] Art Bell:  
 What's going on?
@@ -755,7 +755,7 @@ And the lieutenant that is by that entity's side. I'll call the lieutenant for l
 Come on in and check out my map.
 
 [01:05:54] Edward A. Dames:  
-That's right. So feel free, because there's nothing you can do to stop stop this from happening, and that's the way. That's the way it feels when you're in Satan's war room, so to speak. Now I've been inside of Saddam Hussein's real war room as a remote viewer in the psi-spy unit, and as a contractor for for other companies years ago, who worked as a subcontractor, and it felt nothing like that. It's just cut and dry. Here's the plans. Here are the baselines and boundaries of the of the battle, and here's what we expect to do. Here's our hidden logistics points. Totally different feeling when you're looking at a human.
+That's right. So feel free, because there's nothing you can do to stop stop this from happening, and that's the way. That's the way it feels when you're in Satan's war room, so to speak. Now I've been inside of Saddam Hussein's real war room as a remote viewer in the psi-spy unit, and as a contractor for other companies years ago, who worked as a subcontractor, and it felt nothing like that. It's just cut and dry. Here's the plans. Here are the baselines and boundaries of the of the battle, and here's what we expect to do. Here's our hidden logistics points. Totally different feeling when you're looking at a human.
 
 [01:06:37] Art Bell:  
 Do you think what we are experiencing now on Earth with all of the changes and and they're real, and all of the bad weather, and it's as real as can be, and the worsening storms. Is that is that coming from that war room, Ed?
@@ -854,7 +854,7 @@ You can see they they really don't do that. It's more like give those damn keys 
 Actually, that appears to be the best analogy. That one right there.
 
 [01:14:53] Edward A. Dames:  
-All right. There's a couple things I'd like to say here before we we go on with with this. First of all, as I'm speaking to you from Maui, my vice president is in Beverly Hills right now at a birthday party. Her aunt is 100 years old today.
+All right. There's a couple things I'd like to say here before we we go on with this. First of all, as I'm speaking to you from Maui, my vice president is in Beverly Hills right now at a birthday party. Her aunt is 100 years old today.
 
 [01:15:12] Art Bell:  
 100 years old.
@@ -884,7 +884,7 @@ No, oh no! In fact, she was so good, I hired her. In fact, she worked the O.J. S
 She didn't say a word.
 
 [01:16:13] Edward A. Dames:  
-She she is superb, and one of the reasons she was such a good remote viewer is because she is so educated and she's so disciplined. I've found that college professors. She's a professor emerita at UCLA. They, people who have been grading papers and burning the midnight oil for for years or decades, they're very disciplined, self-disciplined, and that kind of discipline really pays off in remote viewing. In addition to her knowledge base, because when she remote views something conceptually, the concepts and ideas can find immediate connection in a left brain sense with things that she knows about because she knows so much, and so she can sketch and describe any number of details at a target site, a murder scene or something like that that that you and I would miss.
+She she is superb, and one of the reasons she was such a good remote viewer is because she is so educated and she's so disciplined. I've found that college professors. She's a professor emerita at UCLA. They, people who have been grading papers and burning the midnight oil for years or decades, they're very disciplined, self-disciplined, and that kind of discipline really pays off in remote viewing. In addition to her knowledge base, because when she remote views something conceptually, the concepts and ideas can find immediate connection in a left brain sense with things that she knows about because she knows so much, and so she can sketch and describe any number of details at a target site, a murder scene or something like that that that you and I would miss.
 
 [01:17:08] Art Bell:  
 Then Ed, it must be true that a lot of the graduates and the really stellar performers that have come through PSI TECH's training course don't make that information public. In other words, they generally just use it privately to complement their work and or their life or whatever. They just they're not very public about it. They just use it.
@@ -931,7 +931,7 @@ It's not a company. It is an institute, and it's the Technical Remote Viewing In
 Wow, so you're taking applications for personal training?
 
 [01:22:44] Edward A. Dames:  
-Yes, for for professionals in the hard sciences and medical sciences only.
+Yes, for professionals in the hard sciences and medical sciences only.
 
 [01:22:49] Art Bell:  
 All right. Let's talk a little bit about medicine then. I have a very good friend, or we have a mutual friend, I guess would be a better way to put it, John Alexander, who works for NIGS for Bob Bigelow.
@@ -1389,13 +1389,13 @@ No, I don't think I would open it because I I I think it's just a matter of resp
 But it would be ethical to to show the world where it is.
 
 [01:53:56] Edward A. Dames:  
-It appears to be art because I I'm locking on to a location, and I would not be able to do that if if it were not if it were not the arc itself, or the original arc. So I would just get I would be off in in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this this scenario of you laying in the crypt in the in the tomb on the Giza plateau.
+It appears to be art because I'm locking on to a location, and I would not be able to do that if if it were not if it were not the arc itself, or the original arc. So I would just get I would be off in in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this this scenario of you laying in the crypt in the in the tomb on the Giza plateau.
 
 [01:54:30] Art Bell:  
 I remember, yes.
 
 [01:54:31] Edward A. Dames:  
-And my my data as a professional was solid, rock solid, but that had nothing to do with the reason that you left the air. However, it was not ethical to look into your conscious mind in the first place, as we know, there were there was not ethical in the least, and so I was led to a place and parked somewhere, figuratively speaking, that had nothing to do with the real reason why you left the air.
+And my data as a professional was solid, rock solid, but that had nothing to do with the reason that you left the air. However, it was not ethical to look into your conscious mind in the first place, as we know, there were there was not ethical in the least, and so I was led to a place and parked somewhere, figuratively speaking, that had nothing to do with the real reason why you left the air.
 
 [01:54:57] Art Bell:  
 Although it was a gigantic and recent event in my life, a profound event in my life, there's no question. Yes, correct.
@@ -1459,7 +1459,7 @@ Okay, well you can go to my website, folks, and take a look for yourself. It's o
 [02:01:09] Edward A. Dames:  
 Well, unfortunately, I have not been out of the the military and the military intelligence for that many years, and so I have a connection with some of those some atmospheric testing of some types that's classified. So I can't talk about it for that reason.
 
-But I invite any trained remote viewers, and and we've sold thousands and thousands of tapes, and for for two years now, there's a lot of people out there who can do this well. To take a look at this, that the origin, actually the the purpose of those chemtrails. Do it the right way, the way you've been taught. Take a photograph of one of the the trails. Don't don't just subject it to a topical search. The chemtrails in general. You need a photograph of one specific pattern, and then look at explore that using technical remote viewing. Look at the purpose. Look at what's there. Those kinds of things. Do it the right way, and you'll have the answer. You have an answer that I.
+But I invite any trained remote viewers, and and we've sold thousands and thousands of tapes, and for two years now, there's a lot of people out there who can do this well. To take a look at this, that the origin, actually the the purpose of those chemtrails. Do it the right way, the way you've been taught. Take a photograph of one of the the trails. Don't don't just subject it to a topical search. The chemtrails in general. You need a photograph of one specific pattern, and then look at explore that using technical remote viewing. Look at the purpose. Look at what's there. Those kinds of things. Do it the right way, and you'll have the answer. You have an answer that I.
 
 [02:02:14] Art Bell:  
 Bottom line is you are you're not allowed to talk about this. Simple as that.
@@ -1647,7 +1647,7 @@ My name is Gwendolyn, and I'm calling from Ogden, Utah.
 All right.
 
 [02:15:41] Caller 10 (Gwendolyn):  
-I I just want to let you know, Ed, my son just barely purchased your tapes, and we're really excited to get started on. Because I have had some experiences as far as remote viewing in a little different way. It's been more on a spiritual nature to where it just kind of came to me. To you know, I I was just curious to see if you've had anyone that you know to where your your spirit goes places and people talk to you, you know, and let you know specific information.
+I I just want to let you know, Ed, my son just barely purchased your tapes, and we're really excited to get started on. Because I have had some experiences as far as remote viewing in a little different way. It's been more on a spiritual nature to where it just kind of came to me. To you know, I I was just curious to see if you've had anyone that you know to where your spirit goes places and people talk to you, you know, and let you know specific information.
 
 [02:16:15] Edward A. Dames:  
 That that's something else. And and don't don't obfuscate the training methods with the with with that kind of natural I call it talent. It would be good if you train with your son together, but don't interject any of that into the training process at all, because you can't control it. And remote viewing is a controlled process. It's robotic. It's a skill. And what you're talking about is not a skill. It's an innate ability. It's a natural ability that some people have. And if your son doesn't have that, he gains nothing by you adulterating the training process with that kind of thing.
@@ -1800,7 +1800,7 @@ Can you maybe between now and the break or whatever make it to my website and th
 Oh, it wouldn't. I'm there now, so it's coming up. So no, it wouldn't. It wouldn't take too long to find out some basics about it.
 
 [02:27:33] Art Bell:  
-We don't come across photographs, even if it is a total somehow fraud or something. We don't come across photographs this graphic very frequently. So, I I sort of agree with with the caller. I'd love to have you take a look at that. At any rate, at your leisure. And right now, east of the Rockies, you're on the air with Major Ed Dames.
+We don't come across photographs, even if it is a total somehow fraud or something. We don't come across photographs this graphic very frequently. So, I I sort of agree with the caller. I'd love to have you take a look at that. At any rate, at your leisure. And right now, east of the Rockies, you're on the air with Major Ed Dames.
 
 [02:27:53] Caller 13 (Steve):  
 Hello.
@@ -1827,7 +1827,7 @@ This is Steve calling from Clearwater, Florida.
 Okay, Steve.
 
 [02:28:05] Caller 13 (Steve):  
-And my my question is, for Ed Dames, when you remote view the things that that are happening out out here, why do they talk so much about greenhouse? Because I mean, I'm here in Florida and I'm freezing. And what are they talking about? It getting warmer.
+And my question is, for Ed Dames, when you remote view the things that that are happening out out here, why do they talk so much about greenhouse? Because I mean, I'm here in Florida and I'm freezing. And what are they talking about? It getting warmer.
 
 [02:28:24] Art Bell:  
 All right. He's another one who does not exactly understand how the greenhouse effect, so-called, or the warming of the atmosphere-however you want to think about it-would eventually produce the opposite effect: cold. Now, I could probably answer that without having to remote view.
@@ -1988,7 +1988,7 @@ And you know, Ed, as you know, I have a full set of the tapes. I watched the fir
 Well, how does Ramona and your and or your son feel about that?
 
 [02:36:41] Art Bell:  
-I don't. I I've not tempted them with it, so I I don't know.
+I don't. I've not tempted them with it, so I I don't know.
 
 [02:36:46] Edward A. Dames:  
 I was just curious.
@@ -2003,7 +2003,7 @@ No, no, it's not. And I I agree with you. There are there are instances in my li
 So once you have learned the discipline, Ed, I mean there are things that you said you would never do with remote viewing that you've done. You said you would never remote view your own death. You did that. Is that generally is that true of most people? In other words, once you have the ability, you you lose the resistance to go where you said you wouldn't go.
 
 [02:38:15] Edward A. Dames:  
-No, I don't think that your your basic character or ethics changes. Your morality doesn't change.
+No, I don't think that your basic character or ethics changes. Your morality doesn't change.
 
 [02:38:22] Art Bell:  
 Maybe maybe your curiosity increases.

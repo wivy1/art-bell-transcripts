@@ -266,7 +266,7 @@ Right.
 You know what?
 
 [00:38:41] Gordon-Michael Scallion:  
-Technology has been. You know, my my sources tell me that technology is better he discovered and it's been in use now for thirty, forty years.
+Technology has been. You know, my sources tell me that technology is better he discovered and it's been in use now for thirty, forty years.
 
 [00:38:51] Art Bell:  
 Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, " Oh, baloney! Who built the pyramids? Well, the built pyramids, and he will demonstrate how that was done. But then, when you get you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
@@ -499,7 +499,7 @@ That is my belief. There is there is currently no scientific evidence to support
 Right.
 
 [01:09:00] Gordon-Michael Scallion:  
-Which for the past 50 years has been, and when it gets to that point, it's at at that point where it snaps, and and the and the magnetic field adjusts itself. It's like the Earth is a spinning gyroscope, and it wants to remains remains stable.
+Which for the past 50 years has been, and when it gets to that point, it's at that point where it snaps, and and the and the magnetic field adjusts itself. It's like the Earth is a spinning gyroscope, and it wants to remains remains stable.
 
 [01:09:20] Art Bell:  
 The star track equivalent of shields down.
@@ -679,7 +679,7 @@ Yeah.
 So, oh, by the way, Gordon, I I meant to mention, it it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it it scared me, but good.
 
 [01:29:59] Gordon-Michael Scallion:  
-Yeah, I. What one of the things I had said for for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
+Yeah, I. What one of the things I had said for for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
 
 [01:30:30] Art Bell:  
 Oh.
@@ -718,7 +718,7 @@ Right.
 You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than than the earthquakes, and it it deals with massive amounts of water moving around and fire, volcanoes. The fire and water is is what
 
 [01:32:48] Art Bell:  
-I see for for 2000. Boy, I hate to say this, but what you're saying now coincides with what a lot of other intuitives have said, particularly particularly about the sun, and about the current weather changes.
+I see for 2000. Boy, I hate to say this, but what you're saying now coincides with what a lot of other intuitives have said, particularly particularly about the sun, and about the current weather changes.
 
 [01:33:00] Gordon-Michael Scallion:  
 Yeah, as we get as you get closer to an event, you can get a roomful of intuitives, and and you can talk about it, and they may, you know, unanimously agree on a particular event. And then when you start to look for the date of that event, it can vary from you know months, weeks, years, decades. But as you get closer to an event, it seems like the the psychic strength of the of the event gets stronger, and more people begin to see it. So you know somebody might see something 20 years out, you know a visionary like H. G. Wells or somebody see something, and everybody else says you know you're crazy, and then all of a sudden, as you get closer to that event, other people start getting the same idea. So it's depends on the training of the of the intuitive, of how far off they can see that event.
@@ -756,7 +756,7 @@ It's done. I'm ready, and yeah, I've done what I can do.
 Right.
 
 [01:36:55] Gordon-Michael Scallion:  
-And then what I do is I I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for for your next guidance. So you know, it's the the final clue is that you have to you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
+And then what I do is I I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the the final clue is that you have to you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
 
 [01:37:40] Art Bell:  
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?
@@ -987,7 +987,7 @@ And and I understand that even that class is going to be discontinued.
 Ah, that's right. It's all done by fellow hams now. Yeah. So things are rapidly changing, and they're trying to do this to draw people back into ham radio. And I hope they do it because we need a technical base in this country. People who know how to do things beyond pulling out one black box and putting in another black box to fix what's wrong. That's not a real technician. Right.
 
 [02:03:39] Gordon-Michael Scallion:  
-Well, although any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for for 30 years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our
+Well, although any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for 30 years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our
 
 [02:04:05] Art Bell:  
 Town if they need it. That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon Michael Scallion here tonight.
@@ -1055,7 +1055,7 @@ No, it's remained the same. The some of the of the of the windows of things happ
 Right, and the people. She's right. You mentioned they look a bit different. Any further clarification on that?
 
 [02:12:08] Gordon-Michael Scallion:  
-Yes. Let me go back to the map for a second. In my book, I do describe the kind of changes that'll be going on. So there's a there's a dialogue in there that you can see it, and if you go to my website, you can there's a map there that you can click on by by continent, and it'll give you a general idea of what the changes are like. And that website is matrixinstitute.com.
+Yes. Let me go back to the map for a second. In my book, I do describe the kind of changes that'll be going on. So there's a there's a dialogue in there that you can see it, and if you go to my website, you can there's a map there that you can click on by continent, and it'll give you a general idea of what the changes are like. And that website is matrixinstitute.com.
 
 [02:12:35] Unknown Speaker 12:  
 Okay.
@@ -1172,7 +1172,7 @@ I believe so. All right. Thank you very much.
 Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We we think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code six zero three three six three four one six four. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the the Midwest time zone in a few moments. Anything you want to tell everybody?
 
 [02:25:11] Gordon-Michael Scallion:  
-I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the the potential for for personal growth will be greater than it's ever been in our lifetime.
+I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the the potential for personal growth will be greater than it's ever been in our lifetime.
 
 [02:25:58] Art Bell:  
 So in other words, there is more than just a date change.
@@ -1319,7 +1319,7 @@ And the Negev Desert, the southern half of the country.
 All right.
 
 [02:43:35] Caller 4:  
-My my climate here is like yours in Peru.
+My climate here is like yours in Peru.
 
 [02:43:38] Art Bell:  
 We're both in the desert.
@@ -2119,7 +2119,7 @@ Correct. And Bernard Shaw, I think that's his name.
 Yes, yes, Bernard Shaw.
 
 [03:26:49] Caller 11:  
-Who's who's on the CNN, asked the reporter from the Pentagon, "Don't you think it's rather odd for this sort of thing to appear?" And they couldn't give any response. But I just wanted to warn you to let you know that that just happened right now. They didn't specify what was going on, but Bernard, do that. It's strange that this is happening tonight, and given last night with with our President Yeltsin resigning, coincidentally, and now this strange report.
+Who's who's on the CNN, asked the reporter from the Pentagon, "Don't you think it's rather odd for this sort of thing to appear?" And they couldn't give any response. But I just wanted to warn you to let you know that that just happened right now. They didn't specify what was going on, but Bernard, do that. It's strange that this is happening tonight, and given last night with our President Yeltsin resigning, coincidentally, and now this strange report.
 
 [03:27:12] Art Bell:  
 Yeah.
@@ -3282,7 +3282,7 @@ All right. Great. This is Chris from Orlando, Florida. WDBO five eighty.
 Hi, Chris.
 
 [04:16:05] Caller 26 (Chris):  
-Hi. How are you? Okay. Let's see. My prediction is that Ramona will have a spiritual experience this year that will be life changing. In my opinion. That's what I think. And I love your your show. And here's a Y2K update from Central Florida. All right. Our crossing arms for the trains here in DeBary.
+Hi. How are you? Okay. Let's see. My prediction is that Ramona will have a spiritual experience this year that will be life changing. In my opinion. That's what I think. And I love your show. And here's a Y2K update from Central Florida. All right. Our crossing arms for the trains here in DeBary.
 
 [04:16:26] Art Bell:  
 Yes.
@@ -3375,7 +3375,7 @@ Prevent a train wreck, anyhow.
 Yeah. No trains are not going to wreck. But anyhow, I thought you'd like to know that as precautionary measure, they just shut the line off.
 
 [04:18:28] Art Bell:  
-Yeah, you're right. I mean, a lot of things have actually shut down. A lot of transportation. I know the airlines are operating between 20 and 35% below averages. They they've shut down some communication. They've shut down some computer systems and blah blah blah. A lot of things are shut down.
+Yeah, you're right. I mean, a lot of things have actually shut down. A lot of transportation. I know the airlines are operating between 20 and 35% below averages. They've shut down some communication. They've shut down some computer systems and blah blah blah. A lot of things are shut down.
 
 [04:18:47] Caller 27:  
 Usually, about every fifteen twenty minutes, we've got a mile long freight either going east or west through here, blowing their whistles with great vigor.
@@ -3432,7 +3432,7 @@ Yeah, but at the same time it says if you see clouds coming out of the west, you
 Okay.
 
 [04:20:13] Art Bell:  
-All right. That's not a base. No Messiah in two thousand. I got you, sir. Good to talk to you. And you, and the trains are not not running. Yeah, I think they've done that actually with with quite a number of systems that they were concerned about. They simply shut them down. Now, will there be problems over the next few days? Yes, I I suspect so. But you have to admit the early going with regard to the millennium has been damn good. I mean, you've got a whole world to worry about out there, and there are going to be some sporadic problems, and we're having a few of them, but nothing too serious yet. West of the Rockies, you're on the air. Hi.
+All right. That's not a base. No Messiah in two thousand. I got you, sir. Good to talk to you. And you, and the trains are not not running. Yeah, I think they've done that actually with quite a number of systems that they were concerned about. They simply shut them down. Now, will there be problems over the next few days? Yes, I I suspect so. But you have to admit the early going with regard to the millennium has been damn good. I mean, you've got a whole world to worry about out there, and there are going to be some sporadic problems, and we're having a few of them, but nothing too serious yet. West of the Rockies, you're on the air. Hi.
 
 [04:20:56] Caller 28:  
 Hello.
@@ -5829,7 +5829,7 @@ Oh yes.
 As as to you living in the desert, she assumed that you had like dunebuggies and stuff.
 
 [05:52:46] Caller 50:  
-She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and and he was going to send this guy home.
+She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and and he was going to send this guy home.
 
 [05:53:10] Art Bell:  
 And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, and I either catch up here, or they they send somebody to get me. So let me take care of it.
@@ -6174,7 +6174,7 @@ Well, it did. You're right, but in a way, it also it scared the hell out of me. 
 Well, I think that he was resigned because they need to win that war in Chechnya and get those oil fields. And if if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, we're not going to have a new world order.
 
 [06:13:11] Art Bell:  
-Well, I hope not. I think you're right about Chechnya, but I don't think you're right about the new world order. Well, thank you very much for. Nevertheless, your your prediction is registered number seventy-eight.
+Well, I hope not. I think you're right about Chechnya, but I don't think you're right about the new world order. Well, thank you very much for. Nevertheless, your prediction is registered number seventy-eight.
 
 [06:13:25] Caller 57 (Olan):  
 Oh, good.

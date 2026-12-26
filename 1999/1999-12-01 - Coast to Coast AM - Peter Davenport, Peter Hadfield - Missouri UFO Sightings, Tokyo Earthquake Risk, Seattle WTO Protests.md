@@ -47,7 +47,7 @@ Yes, indeed. So here we go to Columbia, Missouri, and to our guest, or actually 
 Yes, I am.
 
 [00:23:33] Art Bell:  
-You are. Okay, you're going to have to get really close to your phone and yell at us a little bit, sort of project your voice so that we can all hear you. Your your name is Martha.
+You are. Okay, you're going to have to get really close to your phone and yell at us a little bit, sort of project your voice so that we can all hear you. Your name is Martha.
 
 [00:23:43] Martha George:  
 Yes, it is.
@@ -512,7 +512,7 @@ Absolutely,
 Actually unimaginable.
 
 [00:44:21] Peter Hadfield:  
-Yeah, it's going to be as you say. I mean, these earthquakes are really scary when they hit, and you can think you're as safe as anything when you don't feel one. But when it hits and everything is moving around, then then you think the whole world is going to collapse. So this is going to be quite a big one. Now the question is, what will be the threat to the capital? I'm actually more interested in the damage that that will do to the industrial belt west of Tokyo, because we're talking about upwards of a trillion dollars worth of damage, and this has been calculated by by a bank, and it's a very rough estimate. A trillion dollars.
+Yeah, it's going to be as you say. I mean, these earthquakes are really scary when they hit, and you can think you're as safe as anything when you don't feel one. But when it hits and everything is moving around, then then you think the whole world is going to collapse. So this is going to be quite a big one. Now the question is, what will be the threat to the capital? I'm actually more interested in the damage that that will do to the industrial belt west of Tokyo, because we're talking about upwards of a trillion dollars worth of damage, and this has been calculated by a bank, and it's a very rough estimate. A trillion dollars.
 
 [00:44:56] Art Bell:  
 A trillion dollars.
@@ -812,7 +812,7 @@ But then Tokyo will be next, and it'll be very interesting to see, you know, wha
 Well, let me try and understand something. Although they they use dates, as you suggested, by the length of the last emperor's reign or whatever, actually their PCs aren't any different than ours, really, are they? In other words, they still keep dates in PCs the way we do.
 
 [01:26:44] Peter Hadfield:  
-That's right, absolutely. They they do, and in fact, up until a few years ago, NEC, which is the largest computer company here, had a real lock on the market, had its own software system, and it was not compatible with PCs in the States. They've come around now to to making that compatible. So virtually they're indistinguishable. I actually run off a Japanese computer because it's useful for me because you can print out Japanese writing on it. But it's yeah, they're now lock in step with with the U.S. system.
+That's right, absolutely. They they do, and in fact, up until a few years ago, NEC, which is the largest computer company here, had a real lock on the market, had its own software system, and it was not compatible with PCs in the States. They've come around now to to making that compatible. So virtually they're indistinguishable. I actually run off a Japanese computer because it's useful for me because you can print out Japanese writing on it. But it's yeah, they're now lock in step with the U.S. system.
 
 [01:27:16] Art Bell:  
 That's absolutely fascinating. You you can you can print katakana or kanji or. Well,
@@ -1195,7 +1195,7 @@ See, people were committing that. What's funny is, or what's bizarre is, the peo
 Right.
 
 [02:16:14] Caller 5:  
-Were not arrested. For for hours last night, they let 200 people run rampant in downtown. You know how you see the Starbucks windows being smashed in, and so on and so forth. Yeah. And they show it over and over again. Right. That was an act committed by 200 people, and the police were standing across the street watching.
+Were not arrested. For hours last night, they let 200 people run rampant in downtown. You know how you see the Starbucks windows being smashed in, and so on and so forth. Yeah. And they show it over and over again. Right. That was an act committed by 200 people, and the police were standing across the street watching.
 
 [02:16:30] Art Bell:  
 Well, you see, that's what I was complaining about, in essence, with regard to the coverage. Again and again, all they show is the violence, the tear gas, the looting, that whatever, the breaking, the vandalism, all of that. That's all they show, and they ignore the issues behind the gazillions of people who protested peacefully, who really want a voice in what's going on, and that's the real issue. And they're just sliding right by that, and they're feeding us this violence again and again and again.
@@ -1252,7 +1252,7 @@ And all I can say about Seattle, and I don't want to sound too glib, but okay, i
 Well, what do you mean by that?
 
 [02:20:15] Caller 6 (Bruce):  
-Well, I mean by that that I think it's about time we had a little bit of kicking out the jams in regards to all of the crap that's going down. And I know it's not quite your your dailies.
+Well, I mean by that that I think it's about time we had a little bit of kicking out the jams in regards to all of the crap that's going down. And I know it's not quite your dailies.
 
 [02:20:31] Art Bell:  
 I see what you're saying.
@@ -1468,7 +1468,7 @@ I had something very similar happen to me about five years ago.
 Oh.
 
 [02:30:35] Caller 9:  
-I had something on my chin, a rash on my chin. It was misdiagnosed as being impetigo. Finally, was determined that it was cancer, and my whole chin was covered with this cancer. Had to have general surgery. They slit my my chin open from ear to ear. And before the surgery started, it was general surgery, of course. Before the surgery started, I there were three people in the room: a surgical nurse, the surgeon, and an anesthesiologist. During the surgery, I woke up. I looked up. That's a
+I had something on my chin, a rash on my chin. It was misdiagnosed as being impetigo. Finally, was determined that it was cancer, and my whole chin was covered with this cancer. Had to have general surgery. They slit my chin open from ear to ear. And before the surgery started, it was general surgery, of course. Before the surgery started, I there were three people in the room: a surgical nurse, the surgeon, and an anesthesiologist. During the surgery, I woke up. I looked up. That's a
 
 [02:31:12] Art Bell:  
 Horror!
@@ -1845,7 +1845,7 @@ Anybody out there remember this? The man who did it was C. W. McCall, and I thou
 All right, back to my caller here in Pahrump of all things, right here in my own little town. Hi, sir.
 
 [02:58:05] Caller 16 (Rudy):  
-Hi, this is Rudy in Pahrump. Right. The the thing that I wanted to bring up for for people to think about, and I'll digress just a few minutes. All my wife and I's family both lives up there. My wife takes care of you guys's prescriptions here. Leslie says hi to Ramona. And it is that you
+Hi, this is Rudy in Pahrump. Right. The the thing that I wanted to bring up for people to think about, and I'll digress just a few minutes. All my wife and I's family both lives up there. My wife takes care of you guys's prescriptions here. Leslie says hi to Ramona. And it is that you
 
 [02:58:29] Art Bell:  
 Can tell we're a small town.
@@ -2121,7 +2121,7 @@ I haven't I haven't heard anybody talk about it, but have you been following the
 Oh yes, yes indeed. In fact, tomorrow night in the first hour, Linda Moulton Howe is going to be talking about that because it'll be happening.
 
 [03:09:10] Caller 21 (Anthony):  
-Oh okay. And then my my second question was, you mentioned again that you that you were going to have a follow up from that doctor who had his dog killed by an alien.
+Oh okay. And then my second question was, you mentioned again that you that you were going to have a follow up from that doctor who had his dog killed by an alien.
 
 [03:09:20] Art Bell:  
 December ninth.

@@ -241,7 +241,7 @@ Well, I was interested in experimental aircraft and space travel as a teenager b
 It sounds as though, though, if I had to guess, that your own sighting did it for you.
 
 [00:27:22] Raymond Fowler:  
-Yes, and when I look back in retrospect, and after I did the Andreasson Affair investigation, some other abduction reports, and recognized what had happened in my early childhood, also might have been involved with these experiences. I think that perhaps my my interest might have been subconsciously influenced by that. That's just sheer speculation on my part, but there has been a burning interest as soon as they, you know, appeared in a 1947 way.
+Yes, and when I look back in retrospect, and after I did the Andreasson Affair investigation, some other abduction reports, and recognized what had happened in my early childhood, also might have been involved with these experiences. I think that perhaps my interest might have been subconsciously influenced by that. That's just sheer speculation on my part, but there has been a burning interest as soon as they, you know, appeared in a 1947 way.
 
 [00:27:56] Art Bell:  
 Can you tell us about the Andreasson case?

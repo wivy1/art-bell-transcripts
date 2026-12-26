@@ -179,7 +179,7 @@ He
 Has written a paper about it. It has appeared in the Journal of the American Medical Association. This does mimic AIDS. Thus, the pictures that I have seen of many of the Gulf War veterans that are dying look like an AIDS-related disease. There is weight loss, night sweats, headaches, rash, joint pain, lymph node swelling. Yes, they do mimic AIDS, but we are talking about death here. Art, I'm not talking about just some lymph node swelling and some rashes. I'm talking about the deaths of approximately fifteen thousand War veterans, of which the Department of Defense now admits to 6,500 deaths. We are talking about deaths of Gulf War veterans.
 
 [00:18:55] Art Bell:  
-What do all these death certificates say, Joyce? Hold on. We we've got a break here at the bottom of the hour. All right, and we'll be right back to you. My guest is Joyce Riley. She's the she's an RN. She treated Gulf War vets. And I would suggest you actually turn the volume on your radio up a little bit and listen just a little more closely, because what might have been thousands of miles away and not affecting you is now at home, here, and may indeed affect us. I'm Art Bell, and this is CBC. now to Houston and Joyce Riley.
+What do all these death certificates say, Joyce? Hold on. We've got a break here at the bottom of the hour. All right, and we'll be right back to you. My guest is Joyce Riley. She's the she's an RN. She treated Gulf War vets. And I would suggest you actually turn the volume on your radio up a little bit and listen just a little more closely, because what might have been thousands of miles away and not affecting you is now at home, here, and may indeed affect us. I'm Art Bell, and this is CBC. now to Houston and Joyce Riley.
 
 [00:19:41] Joyce Riley:  
 Joyce, yes, sir.
@@ -266,7 +266,7 @@ We're talking about men's lives. We're talking about their future. We're talking
 Right.
 
 [00:32:03] Joyce Riley:  
-So just so you take your suit off and your your mask off, doesn't mean the biologicals have gone away. They're in the equipment. They're in your tents. They they were in the scud missiles, so they're exploded everywhere. They're in the sand, and we now know that the silica binds to the the biologicals bind to the silica in the sand for at least ten years. Ten years, and be up to forty years.
+So just so you take your suit off and your mask off, doesn't mean the biologicals have gone away. They're in the equipment. They're in your tents. They they were in the scud missiles, so they're exploded everywhere. They're in the sand, and we now know that the silica binds to the the biologicals bind to the silica in the sand for at least ten years. Ten years, and be up to forty years.
 
 [00:32:28] Art Bell:  
 Really?
@@ -599,7 +599,7 @@ Excellent, excellent.
 This is the end of side one. This is CBC.
 
 [01:02:05] Art Bell:  
-All right, let's take a few questions from the audience west of the Rockies. You're on the air with Joyce Riley and do the wild thing at 702-727-1295. No, no, no. We can't take your last name, dear. Okay. It's one thing you're not allowed to do. So your your name is
+All right, let's take a few questions from the audience west of the Rockies. You're on the air with Joyce Riley and do the wild thing at 702-727-1295. No, no, no. We can't take your last name, dear. Okay. It's one thing you're not allowed to do. So your name is
 
 [01:02:22] Caller 1 (Sheila):  
 Sheila.
@@ -1022,7 +1022,7 @@ Yeah, this is Joe calling you from East Los Angeles from KABC AM Radio.
 Yes, hi Joe.
 
 [01:33:29] Caller 7 (Joe):  
-Yes, hi there, Riley. I'm kind of shaking up, so please forgive my my voice here. But could you please give us more information on Peter Kowaja's investigation update on on Ishan Barduti International with the joint venture with the U with with the United States of America. Could you please give us an update on that, Mr.
+Yes, hi there, Riley. I'm kind of shaking up, so please forgive my voice here. But could you please give us more information on Peter Kowaja's investigation update on on Ishan Barduti International with the joint venture with the U with with the United States of America. Could you please give us an update on that, Mr.
 
 [01:33:51] Art Bell:  
 Do you know what he's talking about, Joyce?
@@ -1352,7 +1352,7 @@ Yes, it is.
 All right. Here's the deal, folks. As I understand it, that videotape is available to Gulf War vets free of charge. You can also get that videotape for what, Joyce? A donation, a specific amount? What's the deal?
 
 [01:53:14] Joyce Riley:  
-Well, we we'd like to get $20 to pay for all the shipping and everything of the video. If you would if you would care to donate $20, like I said, it's free to Gulf War veterans. So you can write that address: Gulf War thirty five oh six Highway six South number one one seven Sugar Land, Texas seven seven four seven eight dash four four zero one.
+Well, we'd like to get $20 to pay for all the shipping and everything of the video. If you would if you would care to donate $20, like I said, it's free to Gulf War veterans. So you can write that address: Gulf War thirty five oh six Highway six South number one one seven Sugar Land, Texas seven seven four seven eight dash four four zero one.
 
 [01:53:40] Art Bell:  
 One more one more time, please. Experience tells me do it

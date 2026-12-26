@@ -3259,7 +3259,7 @@ It's Jeff, your Alberta trucker friend up here.
 Yes.
 
 [03:09:03] Caller 17 (Jeff):  
-And my my comments coming from Alberta beef country. That if a person takes away my snakeskin boots, my leather jacket, and my Big Mac, they better start reaching for my gun, too.
+And my comments coming from Alberta beef country. That if a person takes away my snakeskin boots, my leather jacket, and my Big Mac, they better start reaching for my gun, too.
 
 [03:09:16] Art Bell:  
 We didn't even cover the that aspect of it. Thank you, thank you very much. I mean, you're right. You might as well take away everything. We wear things that are made from animal skins, right? Is that wrong? No, I don't think so. It was done from the time that man, as a caveman, could go out and kill an animal and gain from it sustenance and warmth. And it was one of the very first civilized actions that we took. Wasn't it? Had to be. Animal skins have kept man warm since the very, very beginning. First time caller line, you're on the air. Hello.

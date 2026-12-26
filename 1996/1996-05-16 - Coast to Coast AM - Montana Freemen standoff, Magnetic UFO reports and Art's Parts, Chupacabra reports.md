@@ -2387,7 +2387,7 @@ Well, they are a bunch of bad guys.
 How do you know that?
 
 [02:48:43] Caller 40 (Matt):  
-Just look at their actions. I mean, I you know I will I'll grant you, it's one thing to believe in in the the right to bear arms, it's one thing to believe against gun control, but when you take such actions as to go to the extreme, you know, if these guys really were innocent, they wouldn't have been unwilling to talk to anybody. They wouldn't have been so unwilling to to make contact with with representatives of the United States government for 54 days. Now would they?
+Just look at their actions. I mean, I you know I will I'll grant you, it's one thing to believe in in the the right to bear arms, it's one thing to believe against gun control, but when you take such actions as to go to the extreme, you know, if these guys really were innocent, they wouldn't have been unwilling to talk to anybody. They wouldn't have been so unwilling to to make contact with representatives of the United States government for 54 days. Now would they?
 
 [02:49:18] Caller 39 (Kevin):  
 How do you know they they didn't want to make contact?

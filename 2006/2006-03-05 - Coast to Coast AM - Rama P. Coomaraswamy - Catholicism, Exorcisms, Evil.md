@@ -434,7 +434,7 @@ I would imagine.
 Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the as the most likely perpetrators of this hit.
 
 [00:32:56] Art Bell:  
-All right. Well, I I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without without any recourse as you would have here in America. So check into the laws of wherever you go. It it can be dangerous. Welcome to the Rockies. You're on the air. Hi.
+All right. Well, I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without without any recourse as you would have here in America. So check into the laws of wherever you go. It it can be dangerous. Welcome to the Rockies. You're on the air. Hi.
 
 [00:34:04] Caller 9 (Thomas):  
 Good morning, Art. Or, well, actually, it's not morning there, is it yet?
@@ -836,7 +836,7 @@ You do.
 I think all this pedophilia and homosexuality that we're seeing is all part and parcel of that.
 
 [00:54:04] Art Bell:  
-Certainly, pedophilia is, to me, clearly evil. Clearly evil. I I haven't. I'm not so sure about homosexuality. I I'm honestly not. There may be a genetic reason that people become homosexual. It seems to me that homosexual people are able to experience what they call real love. And while it's certainly not my cup of tea, I don't feel the same Evil, connected with that as I do with with pedophilia.
+Certainly, pedophilia is, to me, clearly evil. Clearly evil. I I haven't. I'm not so sure about homosexuality. I'm honestly not. There may be a genetic reason that people become homosexual. It seems to me that homosexual people are able to experience what they call real love. And while it's certainly not my cup of tea, I don't feel the same Evil, connected with that as I do with pedophilia.
 
 [00:54:50] Rama P. Coomaraswamy:  
 Well, let me comment about the genetic origins of homosexuality.
@@ -1217,7 +1217,7 @@ I I do too. I, pedophilia is the destruction of innocence. I I think that's cert
 Yes.
 
 [01:23:49] Art Bell:  
-How frequently, Father, do you think that schizophrenia is misdiagnosed? How frequently, and I I've asked others this. I I have an intense curiosity about it. I mean, what do we know? We're in quotes, normal people, and we look at these people who are talking to somebody, or others, or listening to voices, or all of the rest of it, and we automatically label them, of course, as schizophrenics or crazy. But but, how many do you suppose might be misdiagnosed and actually might be possessed?
+How frequently, Father, do you think that schizophrenia is misdiagnosed? How frequently, and I've asked others this. I I have an intense curiosity about it. I mean, what do we know? We're in quotes, normal people, and we look at these people who are talking to somebody, or others, or listening to voices, or all of the rest of it, and we automatically label them, of course, as schizophrenics or crazy. But but, how many do you suppose might be misdiagnosed and actually might be possessed?
 
 [01:24:27] Rama P. Coomaraswamy:  
 Well, I can say this: that we know that probably 1% of the population has schizophrenia. This seems to be true across all nations. But the question of distinguishing schizophrenia from a given possessed person can be very tricky, and there is a certain amount of writing in the literature about that. If such a person gets an exorcism, no one is going to be harmed by an exorcism. The idea that it's going to give people trauma is just a an old wives' tale. So that if one cannot actually and with certainty distinguish, one would certainly say in charity that one should try an exorcism. But at the same time, it used to be true in psychiatric hospitals, that when a priest would come in, carrying the blessed sacrament, and walk through a ward, maybe to give someone the last rites.
@@ -1649,7 +1649,7 @@ Yeah, he did. He did that that experiment with monkeys for about 20 or 30 years.
 And
 
 [01:49:31] Caller 15 (Michael):  
-Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of kind of looked at him and and you know kind of just gave him a look to my uncle and.
+Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of kind of looked at him and and you know kind of just gave him a look to my uncle and.
 
 [01:50:03] Art Bell:  
 Which Pope?
@@ -2051,7 +2051,7 @@ Yes. Twice.
 Twice. All right. Do you remain homosexual?
 
 [02:07:18] Caller 22:  
-No, no, no. I I've got a low voice. I'm a 75-year-old old lady.
+No, no, no. I've got a low voice. I'm a 75-year-old old lady.
 
 [02:07:23] Art Bell:  
 Oh, I'm sorry. I thought I thought you said you were. I see. Okay.

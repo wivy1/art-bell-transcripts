@@ -872,7 +872,7 @@ Okay, but at 2300, you see a very controlled life, but you you do see a life, an
 Yes,
 
 [01:07:14] Art Bell:  
-With with more of them gone than here.
+With more of them gone than here.
 
 [01:07:19] Elaine Stevens:  
 It's hard to tell sometimes exactly where they are. The technology is so incredibly advanced. The capabilities, you know, that have been developed are so advanced, and some of them are here. It's very, very different than what we can even conceive of now.
@@ -1019,7 +1019,7 @@ Oh, we do.
 Yeah, you mentioned your computer. I mean, when you're involved, as I am, in so much information and computers and things that are keeping your mind going, you're not in an intuitive mood.
 
 [01:14:37] Elaine Stevens:  
-No, you're not. But that's one one of the values of hypnosis is to provide ourselves, to gift ourselves with with that that opportunity on a daily basis.
+No, you're not. But that's one one of the values of hypnosis is to provide ourselves, to gift ourselves with that that opportunity on a daily basis.
 
 [01:14:50] Art Bell:  
 Oh, now that makes sense.

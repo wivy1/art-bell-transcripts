@@ -556,7 +556,7 @@ The Matrix.
 Yes. Are you going to have Richard back on soon to address that, or?
 
 [00:54:32] Art Bell:  
-Well, he did address it, and he said the seventh was only the beginning of a a window. Huh. Now, originally, the internet rumors, and I, you know, I've said a million times, that's all they are.
+Well, he did address it, and he said the seventh was only the beginning of a window. Huh. Now, originally, the internet rumors, and I, you know, I've said a million times, that's all they are.
 
 [00:54:46] Caller 5 (Quincy):  
 Yeah.
@@ -565,7 +565,7 @@ Yeah.
 That something would happen on the seventh. Okay. So I was pulling your leg,
 
 [00:54:50] Caller 5 (Quincy):  
-But I was on your chat channel, and they have for the the topic it's countdown to splat, and it says zero plus three days, so we're three days overdue.
+But I was on your chat channel, and they have for the topic it's countdown to splat, and it says zero plus three days, so we're three days overdue.
 
 [00:55:00] Art Bell:  
 That's what I think. Zero plus three days means Y2K plus about three days. Okay. That's what I think.
@@ -1126,7 +1126,7 @@ I can't believe that there's a man in the sky keeping score, who watches everyth
 Yeah. The fear God thing-I don't buy into that.
 
 [01:29:16] George Carlin:  
-Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and and that relieves you of responsibility. I I don't believe that.
+Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and and that relieves you of responsibility. I I don't believe that.
 
 [01:29:44] Art Bell:  
 But you think there is something. In other words, there is some sort of order, and that means there has to be something, right?
@@ -1225,7 +1225,7 @@ And I will cop out to that. I'm sure there's some flame burning dimly in me that
 Now you see, I had callers just before you came on who were talking about this. They're in great fear of it. They talk about the new world order. They're talking about UN troops coming in and taking over the U.S. and the world and all, all of that.
 
 [01:35:45] George Carlin:  
-Well, you know something? When you're stuck in local time, that is when your when your mind, your thoughts, your parameters are stuck in local time. You see things on a small level, on on a limited basis. And but I think that if if there is ever to be a golden age of this species, a a true golden age, it will not include borders and 168 countries in 2,000 or 5,000 languages, whatever the real count is these days. It will not include those things. This is a very young, primitive species. The fact that our technology has raced eons ahead of us is interesting, and it gives us a lot of toys and things. But we're still very close to who we were 10,000 years ago. It's a drop in the bucket of time.
+Well, you know something? When you're stuck in local time, that is when your when your mind, your thoughts, your parameters are stuck in local time. You see things on a small level, on on a limited basis. And but I think that if if there is ever to be a golden age of this species, a true golden age, it will not include borders and 168 countries in 2,000 or 5,000 languages, whatever the real count is these days. It will not include those things. This is a very young, primitive species. The fact that our technology has raced eons ahead of us is interesting, and it gives us a lot of toys and things. But we're still very close to who we were 10,000 years ago. It's a drop in the bucket of time.
 
 [01:36:34] Art Bell:  
 So in other words, you look at current social behavior and it's not that much above caveman level.
@@ -1384,7 +1384,7 @@ Absolutely, but but I think let me just try and make a pass at the positive thin
 Are you not though somewhat in contradiction with yourself though? Because you you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.
 
 [01:46:47] George Carlin:  
-Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a we're a chemical accident, and I don't think there's any hope for us. The other thing, the the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
+Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a we're a chemical accident, and I don't think there's any hope for us. The other thing, the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
 
 [01:47:37] Art Bell:  
 A chemical accident. We crawled, in other words, way back when, out of some mud puddle or the ocean to become what we are now.
@@ -1432,7 +1432,7 @@ Yeah.
 Microbial life, everything.
 
 [01:49:42] George Carlin:  
-Would would this allow for for a good fossil record to be to be left? Because I I don't know how the fossil record that we have matches that scenario as well as it might match the one.
+Would would this allow for a good fossil record to be to be left? Because I I don't know how the fossil record that we have matches that scenario as well as it might match the one.
 
 [01:49:52] Art Bell:  
 Well, we we might be future fuel.
@@ -1480,7 +1480,7 @@ That's not bad.
 No,
 
 [01:50:32] George Carlin:  
-I just think it's, it's stimulating to, to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
+I just think it's, it's stimulating to, to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
 
 [01:51:11] Art Bell:  
 Well, then you're about to be really happy, a happy camper, because I think between now and the spring of 2000,
@@ -1498,7 +1498,7 @@ All right, now now let me let me ask you to clarify. But first, let me tell you 
 Oh, I don't know about that.
 
 [01:51:32] George Carlin:  
-Well, I have a smattering of information and speculation from people who have have agendas. You know, my feeling is that that probably a lot of the the larger major systems, at least in this country, have been that the correction will take, or they will have fairly simple corrections to come down the line. But I think there would be a lot of random, you know, like the like the sewers will back up in in one place, and the power will go out in another place, and this will overflow there, and that will go out here, and it'll be randomized checkerboard pattern.
+Well, I have a smattering of information and speculation from people who have have agendas. You know, my feeling is that that probably a lot of the larger major systems, at least in this country, have been that the correction will take, or they will have fairly simple corrections to come down the line. But I think there would be a lot of random, you know, like the like the sewers will back up in in one place, and the power will go out in another place, and this will overflow there, and that will go out here, and it'll be randomized checkerboard pattern.
 
 [01:52:05] Art Bell:  
 That's right.
@@ -1534,7 +1534,7 @@ Right.
 then, at some point, irreversible things would begin to happen.
 
 [01:52:45] George Carlin:  
-Well, sure. Yeah. Embedded. Now, I understand the the idea because there are embedded chips in cars and coffee makers, et cetera, et cetera. You're talking about major systems.
+Well, sure. Yeah. Embedded. Now, I understand the idea because there are embedded chips in cars and coffee makers, et cetera, et cetera. You're talking about major systems.
 
 [01:52:56] Art Bell:  
 Yes, switching systems. Power company things.
@@ -1636,13 +1636,13 @@ Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, an
 Well, you get sixty-five miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
 
 [01:56:44] George Carlin:  
-Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and and take a good look. I do know about the about the the names of about sixty five stars. I I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
+Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and and take a good look. I do know about the about the names of about sixty five stars. I I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
 
 [01:57:28] Art Bell:  
 Have you ever seen anything in that great sky that you cannot explain?
 
 [01:57:32] George Carlin:  
-No, you know, I'm a little disappointed in in what we'll call the the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and and you know, repeatable scientific experiments.
+No, you know, I'm a little disappointed in in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and and you know, repeatable scientific experiments.
 
 [01:58:06] Art Bell:  
 Are you really open to these things, though, or, or are you more of a control freak?
@@ -1678,7 +1678,7 @@ Yes, that's right.
 And that planet will come back, and you have to wonder what those who created with us would. I mean, look at California for example. Now this may be a little lighthearted, but when I was young, it was the coolest thing to go to California, and I did. I got up and I left and I went to California, and it was great. Today, when I go to California, I am appalled. I am absolutely appalled. I mean, what has happened to that golden state, that once great place to go to? It is regulated to death, taxed to death. It's a disaster. It's a social disaster. I mean, you can go and spend a little time in a lot of cities in California, and you can count the muzzle flashes. You know.
 
 [02:00:45] George Carlin:  
-Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just it's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me something, fine. I'll pay whatever price it is.
+Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just it's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me something, fine. I'll pay whatever price it is.
 
 [02:02:49] Art Bell:  
 Well, you're rich. I mean, you could quit now and never work another day in your life, right?
@@ -1897,7 +1897,7 @@ Well, that sounds as if as if he doesn't get much joy from the process that he's
 Yes.
 
 [02:22:29] George Carlin:  
-I get to have, even though I was a kind of a lonesome kid, and I love my lonership, and I love being alone in the world, and Sally and I love being a little small unit separated from the rest. But you know something? When I go into an airport or a restaurant or a hotel lobby, I have people who say nice things to me, who say, "I saw you in 1971. I saw you in 1965. Oh, my sister used to. She loved you. She's she passed away last year, and she just had your book next to her." All of these strange stories about how you touched people's lives, and I think of it as an extended family, for whom I don't have to buy Christmas gifts. They like me. I like them one at the time as I meet them. But but it's a wonderful gift to have, and it's part of that paradox. Like I say, the the cynic is really a disappointed idealist. Well, the loner is longing to belong to something. Somewhere in him there's the need to belong and be accepted. At least in my case, and I get a little of that. I get a lot of it.
+I get to have, even though I was a kind of a lonesome kid, and I love my lonership, and I love being alone in the world, and Sally and I love being a little small unit separated from the rest. But you know something? When I go into an airport or a restaurant or a hotel lobby, I have people who say nice things to me, who say, "I saw you in 1971. I saw you in 1965. Oh, my sister used to. She loved you. She's she passed away last year, and she just had your book next to her." All of these strange stories about how you touched people's lives, and I think of it as an extended family, for whom I don't have to buy Christmas gifts. They like me. I like them one at the time as I meet them. But but it's a wonderful gift to have, and it's part of that paradox. Like I say, the cynic is really a disappointed idealist. Well, the loner is longing to belong to something. Somewhere in him there's the need to belong and be accepted. At least in my case, and I get a little of that. I get a lot of it.
 
 [02:23:30] Art Bell:  
 But kind of afraid too at the same time, right?
@@ -1927,7 +1927,7 @@ Have
 Shot you a long time ago.
 
 [02:23:58] George Carlin:  
-Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to, to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
+Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to, to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
 
 [02:25:04] Art Bell:  
 George, they lie their asses off.
@@ -2047,7 +2047,7 @@ Yeah, and so the album-it's just my box set. You know, they don't have to know t
 Yeah, right. All right. So these are available, like in record stores, or is there an eight hundred number or something?
 
 [02:31:59] George Carlin:  
-No, they're available. Atlantic Records has been my my distributor forever. My my label is called Eardrum, but I'm distributed by Atlantic Records, and this is in all the stores.
+No, they're available. Atlantic Records has been my distributor forever. My label is called Eardrum, but I'm distributed by Atlantic Records, and this is in all the stores.
 
 [02:32:08] Art Bell:  
 All right, so it's there now?
@@ -2071,13 +2071,13 @@ That's right. When I was 11 years old in fifth grade, they they said we wrote li
 Is that what you did?
 
 [02:32:57] George Carlin:  
-You mean I followed the the plan?
+You mean I followed the plan?
 
 [02:32:59] Art Bell:  
 Yeah. In other words, did you become a disc jockey?
 
 [02:33:00] George Carlin:  
-Yes. I I got into disc jockeying when I was nineteen. I was in the the air force down in Shreveport, Louisiana. I was on the number one station in a nine station market. I had a fifty two share, Art.
+Yes. I I got into disc jockeying when I was nineteen. I was in the air force down in Shreveport, Louisiana. I was on the number one station in a nine station market. I had a fifty two share, Art.
 
 [02:33:11] Art Bell:  
 Fifty two share?
@@ -2221,7 +2221,7 @@ Yeah. Well, the question is, have you read? I know you're talking about we being
 You mean the combination of punctuated equilibrium and natural selection is not viable? The whole Darwinian combination.
 
 [02:37:49] Caller 10 (Zan):  
-Well, yeah. The idea of the the process of it being accidental.
+Well, yeah. The idea of the process of it being accidental.
 
 [02:37:53] George Carlin:  
 Oh. Well, no, sir. Obviously, I haven't read it, and I admit to being poorly read. I'm usually wasting my time writing rather than reading. But I will have a tape of this show, and I will have a reference. I can write it down at another time and look for it. I do enjoy that sort of reading.
@@ -2266,7 +2266,7 @@ Yeah, how you doing?
 Pretty good.
 
 [02:38:42] Caller 11 (Joe):  
-Yeah, I figured I'd call in and ask you what you thought about all the basically the horrors in U.S. history, blue laws, everything that restricts personal liberty, the government killing people-basically, the the bad side of U.S. history-that's never really exposed to a great deal to the mass public.
+Yeah, I figured I'd call in and ask you what you thought about all the basically the horrors in U.S. history, blue laws, everything that restricts personal liberty, the government killing people-basically, the bad side of U.S. history-that's never really exposed to a great deal to the mass public.
 
 [02:39:03] George Carlin:  
 Well, I'm sympathetic to what you're saying, and my own knowledge of it goes so far as maybe to have read some Howard Zinn and to to read some of that part of history. I've often said when they talk about, you know, there are people who say that we've had a loss of civility in this country, that there's been this breakdown in manners and civility. And I say, well, what civility would that be? Would that be the genocide of the Indians? Would that be slavery? Would that be the Hiroshima or the Nagasaki civility? Which civility do we mean? I think this country has a lot to answer for. A lot to answer for.
@@ -2455,7 +2455,7 @@ Good night, my friend.
 Bye bye.
 
 [02:48:33] Art Bell:  
-That's that's George Carlin, as promised. Great guy from Bally's. Now I guess he can kind of wind down a little bit. You do that after a performance, you know the the adrenaline is flowing, and there's no way that you're gonna go directly to sleep. So it's kind of like a racehorse. You've got to kind of walk it off, and that's what he just did. He kind of walked it off. Now maybe he'll get some sleep. Good night, George. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
+That's that's George Carlin, as promised. Great guy from Bally's. Now I guess he can kind of wind down a little bit. You do that after a performance, you know the adrenaline is flowing, and there's no way that you're gonna go directly to sleep. So it's kind of like a racehorse. You've got to kind of walk it off, and that's what he just did. He kind of walked it off. Now maybe he'll get some sleep. Good night, George. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [02:49:55] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2524,7 +2524,7 @@ Well, that's because we have good desert areas where you can test.
 Exactly.
 
 [02:55:46] Art Bell:  
-Of course, what they're testing. I mean, who knows? But what what was the the mandate, the mission of Griffith Force One?
+Of course, what they're testing. I mean, who knows? But what what was the mandate, the mission of Griffith Force One?
 
 [02:55:54] Caller 14:  
 To to become available during rapid for rapid assistance, for the most part, I really wasn't the brains of the group. A lot of times, I wasn't even told what we were doing.
@@ -2557,13 +2557,13 @@ Security.
 Say in the southern tier of the U.S., while the other would take care of the northern tier.
 
 [02:56:40] Caller 14:  
-No, it's pretty regional to the the west side of Lake Tahoe, up to Modoc County area, up to Siskiyou, and then it stretches across probably to northern parts of Idaho. But the base is mostly in Nevada.
+No, it's pretty regional to the west side of Lake Tahoe, up to Modoc County area, up to Siskiyou, and then it stretches across probably to northern parts of Idaho. But the base is mostly in Nevada.
 
 [02:56:55] Art Bell:  
 Are you for? Yeah, we're full of bases. Are you for any reason disenchanted? I mean, why did you leave the force?
 
 [02:57:03] Caller 14:  
-Well, some threats were made against against people of my family, which I don't really have much of. I was taken because of basically my detachment to my family. I never really brought it up, but some things came about during a certain time. We had a a we did mostly of the perimeter security. We had a problem where some people were attempting to come on. The ammonia sensors were alerted about 50 miles from the the south southern part of the base, and what we had to do was go out and provide assistance to a team that was basically having problems keeping security. There, when we arrived for the for the incident, all we saw was just basically the the whole group, probably about 12 men, every one of them a specialist. They were all extremely dehydrated and bleeding from the eyes on both sides of their eyes, and some of them had hemorrhaged and they were bleeding out of their ears and their mouth and out of their other orifices.
+Well, some threats were made against against people of my family, which I don't really have much of. I was taken because of basically my detachment to my family. I never really brought it up, but some things came about during a certain time. We had a a we did mostly of the perimeter security. We had a problem where some people were attempting to come on. The ammonia sensors were alerted about 50 miles from the south southern part of the base, and what we had to do was go out and provide assistance to a team that was basically having problems keeping security. There, when we arrived for the for the incident, all we saw was just basically the whole group, probably about 12 men, every one of them a specialist. They were all extremely dehydrated and bleeding from the eyes on both sides of their eyes, and some of them had hemorrhaged and they were bleeding out of their ears and their mouth and out of their other orifices.
 
 [02:58:15] Art Bell:  
 Due to what?
@@ -2599,7 +2599,7 @@ Well, around the south side of Area 51, which I was really not allowed inside in
 Okay, yeah, that's where I was going next. And you said your family was threatened. Why?
 
 [03:00:01] Caller 14:  
-Because I took something from the the female of the group. She, I was wearing a very large gold chain with a very large ankh that I that I had received as a as a heirloom passed down to me.
+Because I took something from the female of the group. She, I was wearing a very large gold chain with a very large ankh that I that I had received as a as a heirloom passed down to me.
 
 [03:00:15] Art Bell:  
 Right.
@@ -2629,7 +2629,7 @@ Very exotic.
 I've got you. All right. So you took something from the female. You said.
 
 [03:01:10] Caller 14:  
-Well, she took my Onk. She took my necklace from me. Just by it, it flew right through my my shirt and almost took off my vest. I ripped open my vest and the and the it landed on the ground.
+Well, she took my Onk. She took my necklace from me. Just by it, it flew right through my shirt and almost took off my vest. I ripped open my vest and the and the it landed on the ground.
 
 [03:01:26] Art Bell:  
 Yes.

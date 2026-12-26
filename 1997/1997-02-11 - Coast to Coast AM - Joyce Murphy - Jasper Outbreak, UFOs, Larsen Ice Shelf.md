@@ -392,7 +392,7 @@ And the clinic got so full that they were putting them on buses, taking them ove
 Two paramedics went down.
 
 [00:23:12] Caller 2 (Patty):  
-From from dealing with the kids, an emergency room personnel got symptoms. One one paramedic was in ICU, and one was released.
+From dealing with the kids, an emergency room personnel got symptoms. One one paramedic was in ICU, and one was released.
 
 [00:23:24] Art Bell:  
 Huh. Was how many children do you have?

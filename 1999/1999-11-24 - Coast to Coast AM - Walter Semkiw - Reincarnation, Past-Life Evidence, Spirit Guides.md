@@ -686,7 +686,7 @@ I don't so much. I don't deal so much in emergency medicine where where people a
 Sure.
 
 [00:54:37] Walter Semkiw:  
-So now my my information really comes from a totally different source, and it really has nothing to do with my my medical career.
+So now my information really comes from a totally different source, and it really has nothing to do with my medical career.
 
 [00:54:47] Art Bell:  
 But in a way it does. In other words, you're dealing with people's physical bodies, and yet you believe in reincarnation, which the implication of which is you obviously believe in the presence of a soul separate from or included with the physical body.
@@ -844,7 +844,7 @@ Yeah. Well, that's a very good question, and you know, it really goes to the who
 Well, that's because we all watch television and we see the guy with the cool car gets the cool girl.
 
 [01:13:12] Walter Semkiw:  
-Right, but that's that's what I would say is in the first half of evolution. And in the same way, we identify with our ethnic background or our religious background. We identify with these what makes us separate. And in the book, I use this analogy that you can look at at all of life as a big web, and this is actually an old Hindu concept, but Christ also talks about it. And you can think of all of existence as made up of a big web, and all the knots that make up the web or the net are individual people. But each person is interconnected in this web by all the the cords of the web. Well, in the beginning, when we're just trying to form our egos, it's like we're trying to develop a stronger or bigger knot. You know, the the crosslink between the cords, and and thinking about the whole web is too confusing, and that's when people kind of focus on separateness. You know, how am I different and how am I better than other people?
+Right, but that's that's what I would say is in the first half of evolution. And in the same way, we identify with our ethnic background or our religious background. We identify with these what makes us separate. And in the book, I use this analogy that you can look at all of life as a big web, and this is actually an old Hindu concept, but Christ also talks about it. And you can think of all of existence as made up of a big web, and all the knots that make up the web or the net are individual people. But each person is interconnected in this web by all the the cords of the web. Well, in the beginning, when we're just trying to form our egos, it's like we're trying to develop a stronger or bigger knot. You know, the the crosslink between the cords, and and thinking about the whole web is too confusing, and that's when people kind of focus on separateness. You know, how am I different and how am I better than other people?
 
 [01:14:20] Art Bell:  
 Can I try something out on you?
@@ -960,7 +960,7 @@ I know.
 You you just connect with the person, and there's no logical reason why it should happen the way it did.
 
 [01:24:34] Art Bell:  
-And you know instantly. Right. There, there. It really, it's not one of those slow building things that happened to me with my my current wife, Ramona. That we knew we we looked into each other's eyes at the moment we met, and within days we knew beyond any shadow of any doubt this was it. Period.
+And you know instantly. Right. There, there. It really, it's not one of those slow building things that happened to me with my current wife, Ramona. That we knew we we looked into each other's eyes at the moment we met, and within days we knew beyond any shadow of any doubt this was it. Period.
 
 [01:24:56] Walter Semkiw:  
 And and by the way, one thing I'd like to mention too is that's where the Buddhists I think have it a little wrong, where they say that to be happy you have to get rid of desire. Really, desire is what leads you along your karmic path, and falling in love with people you fall in love with people because you're supposed to fall in love with them because you're supposed to spend time with them.
@@ -1059,7 +1059,7 @@ And has come up, doctor, with actual facts that he has gone and checked out in d
 That'd be great.
 
 [01:35:59] Art Bell:  
-And so I I'm kind of a believer in all of this, but I am curious about the process, which of course, as you said, would call for speculation. I I thought perhaps, since you've tracked one life to the next, that you you might lean toward a conclusion based on your evidence that there is a span of time that passes between incarnations, or perhaps not. Perhaps after all, what would account, for example, for children that are here for a very short span of time? What would account for aborted children? What would account for the four-year-old that dies of cancer? Maybe these spans of time are in that arena, or maybe there's a kind of a staging area?
+And so I'm kind of a believer in all of this, but I am curious about the process, which of course, as you said, would call for speculation. I I thought perhaps, since you've tracked one life to the next, that you you might lean toward a conclusion based on your evidence that there is a span of time that passes between incarnations, or perhaps not. Perhaps after all, what would account, for example, for children that are here for a very short span of time? What would account for aborted children? What would account for the four-year-old that dies of cancer? Maybe these spans of time are in that arena, or maybe there's a kind of a staging area?
 
 [01:36:49] Walter Semkiw:  
 Yeah, I really don't know. You know, I don't know the specifics. I have my own personal intuitions on how it works, but one thing you know, I do really want to do is kind of separate what I know based on evidence and what speculation. Fair
@@ -1178,7 +1178,7 @@ Sure.
 And then Jesus's disciples believed in reincarnation, and and in the New Testament there's a there's a passage where Jesus says, "Who do men say I am?" And the disciples reply, "Some say that thou art John the Baptist, some Elias, others Jeremiah, or one of the prophets." So the disciples were trying to figure out who Jesus was. You know, he must have been one of the prophets before. You know, who is this guy? And Herod, who's the one who had John the Baptist beheaded, he also was trying to figure out who Jesus was. And then there's another passage where it says, "The scribes say Elias must come first," and then Jesus replies that Elias is come already, and they knew him not. And the disciples understood that he spake unto him of John the Baptist. And then he goes on, among them that were born of women, there hath not risen a greater than John the Baptist. And if ye will receive it, this is Elias. He that has ears to hear, let him hear.
 
 [01:44:34] Art Bell:  
-All right, but for for all of that.
+All right, but for all of that.
 
 [01:44:37] Walter Semkiw:  
 Jesus is specifically saying that John the Baptist was the reincarnation of Elias.
@@ -1366,7 +1366,7 @@ Well, I- there's in the in the book I have kind of an analogy which I think is r
 What some call the collective consciousness.
 
 [01:59:52] Walter Semkiw:  
-Yeah, that's a you can use that term, and when we're building our egos, we're focusing on the knot, you know, making the knot bigger and stronger. Or we can, we can, in the book, I call it knot consciousness. Or you can think of it as ego consciousness. On the other hand, if you start looking at yourself, if you try to identify instead with the whole web, then you start developing what people would call Christ consciousness, where you see yourself as all interconnected with everything. And and I think a real useful tool is to always think: Am I thinking in ego consciousness, where I'm thinking of myself, or am I thinking in web consciousness, where I see myself as interconnected with with everybody else?
+Yeah, that's a you can use that term, and when we're building our egos, we're focusing on the knot, you know, making the knot bigger and stronger. Or we can, we can, in the book, I call it knot consciousness. Or you can think of it as ego consciousness. On the other hand, if you start looking at yourself, if you try to identify instead with the whole web, then you start developing what people would call Christ consciousness, where you see yourself as all interconnected with everything. And and I think a real useful tool is to always think: Am I thinking in ego consciousness, where I'm thinking of myself, or am I thinking in web consciousness, where I see myself as interconnected with everybody else?
 
 [02:00:43] Art Bell:  
 All right, then try this one as we try and think about how people are thinking. He winds up with an appropriate question. We appear to be destroying our Earth with the immaturity of our souls. Does the doctor have any insight on how we can reverse this trend?

@@ -263,7 +263,7 @@ But there are little things that fly around in space. I mean, little debris and 
 Well, yeah, but if they're going to emulate a rod shape, I mean, I don't think NASA would spend hundreds of millions of our dollars to come up with bogus cameras.
 
 [00:26:07] Art Bell:  
-Okay, how do we how do we settle this? How do we? What they've done here is pretty convincing. What you've done, what you've done is convincing. How do we settle it? Do we get we finally somehow find this mysterious Brian Bessent and get him together with you and have you have both do photography at at different speeds and different times of day? Or how do we settle it?
+Okay, how do we how do we settle this? How do we? What they've done here is pretty convincing. What you've done, what you've done is convincing. How do we settle it? Do we get we finally somehow find this mysterious Brian Bessent and get him together with you and have you have both do photography at different speeds and different times of day? Or how do we settle it?
 
 [00:26:28] Jose Escamilla:  
 That's fine with me. Let's do it. But you know, let's not just go over there and do what I already did back in '94. And you know what, Art? I kind of maybe should have put in, should have would have could. I should have put in. Okay, these are the insect tests and everything else. Okay, here's an insect, and and I did that actually. I did that since 1994. I showed people, if you do this, this is what an insect looks like. As a matter of fact, I got a clip on my website under proof.html. You know, insect theories. You'll see exactly what I'm talking about. We got rods coming in and out of the oceans. we've got rods coming in and out of space.
@@ -365,13 +365,13 @@ All right, all right.
 I welcome these guys. Let's do it.
 
 [00:31:14] Art Bell:  
-Okay, Jose. All right. Listen, I want to thank you for for coming on tonight. I really, really appreciated it. I, you know, wanted to get your your words on it. We'll follow up from here. Okay.
+Okay, Jose. All right. Listen, I want to thank you for coming on tonight. I really, really appreciated it. I, you know, wanted to get your words on it. We'll follow up from here. Okay.
 
 [00:31:24] Jose Escamilla:  
 Let's do it.
 
 [00:31:25] Art Bell:  
-All right, my my friend, take care.
+All right, my friend, take care.
 
 [00:31:26] Jose Escamilla:  
 Thank you, Art.
@@ -413,7 +413,7 @@ Okay. Well, this is a book where I look into issues of UFO invisibility, of the 
 So you're suggesting these beings are living among us now. Well, that was one of the first things on Dr. Jacobs' list. That our question are the hybrids living among us now? What brings you two to these conclusions? I presume you agree, Doctor Jacobs.
 
 [00:48:51] David Jacobs:  
-Well, I think that Budd has more information about it than than I do. I know that they can certainly be here for for periods of time, but Budd has investigated them over extended periods of time. I think.
+Well, I think that Budd has more information about it than than I do. I know that they can certainly be here for periods of time, but Budd has investigated them over extended periods of time. I think.
 
 [00:49:04] Art Bell:  
 But nevertheless, you you would seem to be leaning toward thinking they are among us.
@@ -566,7 +566,7 @@ Well, her her her she was very very strange person and who didn't know certain b
 Yes
 
 [01:08:47] David Jacobs:  
-And my own research has has led to to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by by the hybrids and not necessarily by by the aliens, but but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
+And my own research has has led to to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
 
 [01:09:15] Art Bell:  
 But they would they would be serving... Wouldn't it be logical to presume they would be serving the aliens' purpose, whatever that might be?
@@ -961,7 +961,7 @@ And that is that first of all, aliens have no genitals, so having sex with them 
 Yeah.
 
 [01:44:42] David Jacobs:  
-That's a tough one. But hybrids, late stage hybrids, do. And late stage hybrids are are pretty much human. Now, the the cycle of taking eggs and and and inserting fetuses and then taking out the fetuses, this goes on and on and on. But you know, with with an adult hybrid, you can do the same thing, but bypassing a couple of procedures. You can go. What happens is, if I may backtrack a little bit, if you take an egg and a sperm, and then you you you fertilize them, so to say, you put them together, and then you take that gamete and you or zygote, and you and you in some way introduce alien DNA. Let's just say, let's for the purpose of argument, say that that's what's happening. And I'm not exactly sure. Then you have to take that that fertilized egg with the DNA in it and put it back into the female. You know, and ten weeks later, you you remove it and then it's gestated in this
+That's a tough one. But hybrids, late stage hybrids, do. And late stage hybrids are are pretty much human. Now, the the cycle of taking eggs and and and inserting fetuses and then taking out the fetuses, this goes on and on and on. But you know, with an adult hybrid, you can do the same thing, but bypassing a couple of procedures. You can go. What happens is, if I may backtrack a little bit, if you take an egg and a sperm, and then you you you fertilize them, so to say, you put them together, and then you take that gamete and you or zygote, and you and you in some way introduce alien DNA. Let's just say, let's for the purpose of argument, say that that's what's happening. And I'm not exactly sure. Then you have to take that that fertilized egg with the DNA in it and put it back into the female. You know, and ten weeks later, you you remove it and then it's gestated in this
 
 [01:45:42] Art Bell:  
 Kind of container,
@@ -1045,7 +1045,7 @@ They would, but but they wouldn't necessarily get married to a you know an oppos
 Obviously.
 
 [01:52:24] David Jacobs:  
-But I think that it mirrors the society. I think that that the phenomenon is so large that that it mirrors just virtually everything, pretty much, in the numbers that we ought to see, ethnically and religiously, and in terms of sexual preference and all that. But here's the point I'm saying: if this phenomenon started back in biblical times, then by by the year you know 300 A.D. or so, or 200 A.D., everybody would be an would have been an abductee, and everybody would be thereafter. And if it started in the year 1100, well, by the year 1300 or so, everybody would be an abductee. And if it started in the year 1400, by the 17th century, everybody would be an abductee. It takes about seven or eight generations for this to happen, and we know that only a small percentage of the people are abductees. So when we when we trace the numbers back that way, it seems to start around the 1880s, 1890s.
+But I think that it mirrors the society. I think that that the phenomenon is so large that that it mirrors just virtually everything, pretty much, in the numbers that we ought to see, ethnically and religiously, and in terms of sexual preference and all that. But here's the point I'm saying: if this phenomenon started back in biblical times, then by the year you know 300 A.D. or so, or 200 A.D., everybody would be an would have been an abductee, and everybody would be thereafter. And if it started in the year 1100, well, by the year 1300 or so, everybody would be an abductee. And if it started in the year 1400, by the 17th century, everybody would be an abductee. It takes about seven or eight generations for this to happen, and we know that only a small percentage of the people are abductees. So when we when we trace the numbers back that way, it seems to start around the 1880s, 1890s.
 
 [01:53:24] Art Bell:  
 Oh. Okay. That means it's pretty well a lot far along then by now, right?
@@ -1117,7 +1117,7 @@ About three hundred million, and growing.
 And that would be about the size of the population of the U.S.
 
 [02:00:09] David Jacobs:  
-Yeah, now supposing that I'm wrong by a factor of you know 50% or so, you're still dealing with with tremendous numbers of people, and as I said, growing all the time, which means that they have invested a tremendous amount of energy and and resources into this phenomenon. So so this is this is a a very very very important event for them, and certainly obviously for us. And this and the abduction phenomenon continues night and day, day after day, you know, year after year, and and doesn't seem to be abated, and Art, I've already forgotten the first part of your question.
+Yeah, now supposing that I'm wrong by a factor of you know 50% or so, you're still dealing with tremendous numbers of people, and as I said, growing all the time, which means that they have invested a tremendous amount of energy and and resources into this phenomenon. So so this is this is a a very very very important event for them, and certainly obviously for us. And this and the abduction phenomenon continues night and day, day after day, you know, year after year, and and doesn't seem to be abated, and Art, I've already forgotten the first part of your question.
 
 [02:00:48] Art Bell:  
 Do you do you do you think our military is aware of this ongoing process?
@@ -1144,7 +1144,7 @@ Well, if somebody comes to you, doctor, and they say, "Look, I've been getting a
 Well, if they lived in the in the area that I live in, the in the Philadelphia East Coast area, and they could get to me, I would, you know, I would have them fill out a questionnaire first, and I would have them, and I would decide whether or not they were, you know, compatible to going forward with me and all that, and and whether they had some mental illness and or something.
 
 [02:03:21] Art Bell:  
-Yeah, but my my larger question is, I guess, is there a way to stop abduction?
+Yeah, but my larger question is, I guess, is there a way to stop abduction?
 
 [02:03:25] David Jacobs:  
 And then I would tell them that what will work for is emotional and intellectual control of this situation, so you can get on the control, you can know what's going on, you can know how it's affected your life, and eventually get to the point of stop stopping thinking about it, stopping obsessing on it, and just go on and lead a normal life. But physical control, I cannot give them. I can't stop this phenomenon from happening. And the problem is this. And now I remember my train of thought. The phenomenon is so large, and yet it is clandestine. And most people, maybe 99% of abductees, do not know that they're abductees. So you can't stop it on a worldwide basis. You don't even know where to stop it starting at.
@@ -1249,7 +1249,7 @@ Right?
 I would think though that the name would imply that they'd be objectively looking at abductions and taking care of those who have experienced them, that sort of thing.
 
 [02:13:50] David Jacobs:  
-The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
+The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
 
 [02:14:39] Art Bell:  
 What do you think might come of such a large scale investigation? What do you think? What kind of conclusions do you think they might come to?
@@ -1453,7 +1453,7 @@ No.
 Have you ever considered going to somebody like Dr. Jacobs and being regressed with hypnosis to really find out. Do you want to know what happened to you?
 
 [02:34:33] Caller 1 (Peggy):  
-Yeah, I have thought about that, but I'm not anywhere near a place where I can do that. You know, and it's you know one of the things in my mind. But I do have a memory of something that happened. I'm sure it was aboard an alien craft. In this particular instance, I woke up in in a place that looked like my bedroom. Apparently, they had tried to recreate my my bedroom in my apartment.
+Yeah, I have thought about that, but I'm not anywhere near a place where I can do that. You know, and it's you know one of the things in my mind. But I do have a memory of something that happened. I'm sure it was aboard an alien craft. In this particular instance, I woke up in in a place that looked like my bedroom. Apparently, they had tried to recreate my bedroom in my apartment.
 
 [02:35:01] Art Bell:  
 And how did you know it wasn't your bedroom?
@@ -1801,7 +1801,7 @@ And we we go to scripture. we
 Got to go to scripture. We clearly understand that you do. That's
 
 [02:47:19] Caller 2 (Mary):  
-That's, and we look we look for what the saints in the past have have brought forth on on how to deal with with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
+That's, and we look we look for what the saints in the past have have brought forth on on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
 
 [02:47:35] Art Bell:  
 So in the end, though, it's just

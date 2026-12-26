@@ -3703,7 +3703,7 @@ Yeah.
 So you swear now this is true?
 
 [02:44:13] Caller 32 (John):  
-Oh, I I'm telling you, and it's bothered me ever since then. I mean, I'm prepared for earthquake. I lived in in Butte County, California, for 15 years before I moved here seven years ago, and I think in those 15 years, I probably experienced maybe four or five earthquakes. In the last year here in Carson City, I know there's been at least 10 of them.
+Oh, I'm telling you, and it's bothered me ever since then. I mean, I'm prepared for earthquake. I lived in in Butte County, California, for 15 years before I moved here seven years ago, and I think in those 15 years, I probably experienced maybe four or five earthquakes. In the last year here in Carson City, I know there's been at least 10 of them.
 
 [02:44:34] Art Bell:  
 I know they're on the increase. All right, sir, I've got to go. Thank you very much for the story. That is a remarkable story. That is a remarkable story.

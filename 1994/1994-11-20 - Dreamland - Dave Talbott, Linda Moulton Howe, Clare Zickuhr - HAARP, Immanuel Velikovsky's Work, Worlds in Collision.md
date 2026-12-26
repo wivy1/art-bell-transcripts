@@ -377,7 +377,7 @@ Therefore, the tradition of the ancient central sun, the superior sun, the best 
 
 These forms behaving in very specific ways, and the history of that sun god, including the birth of the great comet Venus, which was mythically that central animating star appearing in the center of Venus, that its going forth as the great comet Venus was the exhalation or the departure of the sun god's own heart soul as a great comet, as the great fiery serpent dragon, and then there follows a period of incredible catastrophe, remembered as Cosmic Night, the wars of the gods, tremendous upheavals, and then a regeneration of the sky in a in a substantially transformed order. 
 
-And this great comet Venus is just raging across the sky as this as this mother goddess figure with with flaming disheveled hair, or as a a flaming serpent battling other powers in the sky. But that cometary figure was before this episode, the star Venus, seen in the center of the sun and worshipped around the the world as the Great Mother. And that was the original identity of the planet Venus as the central luminous heart soul of the original universal monarch.
+And this great comet Venus is just raging across the sky as this as this mother goddess figure with flaming disheveled hair, or as a a flaming serpent battling other powers in the sky. But that cometary figure was before this episode, the star Venus, seen in the center of the sun and worshipped around the the world as the Great Mother. And that was the original identity of the planet Venus as the central luminous heart soul of the original universal monarch.
 
 [00:49:48] Art Bell:  
 All right. If that was the order of things, is there any suggestion what mixed up the order of things, turned it into a comet, realigned everything? Is there any suggestion in Velikovsky about?
@@ -399,7 +399,7 @@ And there was a yearning to return. For example, to Saturn's paradisal age, the 
 What would Earth have been like, Dave, with Saturn in that position?
 
 [00:52:12] Dave Talbott:  
-Well, I I'm not able to address myself the dynamic issues or the meteorological issues from any scientific vantage point. I can only talk about the apparent themes of a collective recollection. Now, the recollection is it was an age before seasons. It was an age before cosmic cycles. There was no clear distinction of day and night. 
+Well, I'm not able to address myself the dynamic issues or the meteorological issues from any scientific vantage point. I can only talk about the apparent themes of a collective recollection. Now, the recollection is it was an age before seasons. It was an age before cosmic cycles. There was no clear distinction of day and night. 
 
 So I have supposed that we were part of a primitive planetary system in which we were moving through some diffused gaseous envelope, perhaps extending out from Saturn, and so that we were not experiencing the normal cosmic cycles. There was more of a greenhouse effect, perhaps, and and that general diffusion of light tended to subdue the normal clear distinction between day and night. But in a subsequent period, that that idyllic setting on planet Earth is is ruptured.
 
@@ -824,7 +824,7 @@ Well, I guess as Art himself was emphasizing, if it happened once, why couldn't 
 Okay, I had one other question that's sort of related. There was an abduction in Pascagoula, in Mississippi, on October 11, 1973. I don't hear much about that abduction. Was it- did they find it was fraudulent, or-
 
 [01:19:12] Art Bell:  
-Okay, well that that would be out of the scope of my my guest, right, Dave? Or do you have something to add?
+Okay, well that that would be out of the scope of my guest, right, Dave? Or do you have something to add?
 
 [01:19:17] Dave Talbott:  
 No, I would not have anything I could say on that.

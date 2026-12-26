@@ -263,7 +263,7 @@ No? No, it was a staff member.
 A staff member.
 
 [00:23:09] Frances Emma Barwood:  
-And it's because I ask questions that, and I I've done things that get me in a lot of trouble from time to time, but I think that they're the right things.
+And it's because I ask questions that, and I've done things that get me in a lot of trouble from time to time, but I think that they're the right things.
 
 [00:23:20] Art Bell:  
 Yeah, me too.
@@ -515,7 +515,7 @@ My guest is Phoenix Councilwoman Frances Barwood. She had the guts to ask a few 
 Yeah, that's true.
 
 [00:42:56] Art Bell:  
-Now you mentioned to me before the program something about air traffic controllers. I had heard that there was no radar acquisition of these at at at all. What do you know about that?
+Now you mentioned to me before the program something about air traffic controllers. I had heard that there was no radar acquisition of these at all. What do you know about that?
 
 [00:43:09] Frances Emma Barwood:  
 That's true. And when Extra did its follow-up story on our Channel 12 out here, they had two flight controllers that were on duty that night, and they asked them, you know, if they picked up anything on radar, and they said no, absolutely nothing, but they saw it visually.
@@ -656,7 +656,7 @@ Yeah, sure.
 Go ahead.
 
 [00:48:51] Frances Emma Barwood:  
-Could could I ask you? My my phone number is in the phone book. Could you give me a call?
+Could could I ask you? My phone number is in the phone book. Could you give me a call?
 
 [00:48:56] Caller 1:  
 Sure.
@@ -686,7 +686,7 @@ Oh, absolutely.
 Ah, you're going to get a lot of calls, Frances.
 
 [00:49:15] Frances Emma Barwood:  
-I have gotten a lot of calls, but that's okay because I I really feel that for one thing, people are relieved to talk about it, and it's kind of they've been afraid to say anything to anybody, and I would say most of my calls when they call, they say you know we didn't say anything to anybody because we're just so afraid that somebody would laugh at us and think we're crazy. So just by talking about it, that's one thing. But you know, it helps to get everybody where they were at the time and the angle they saw it at. And the the group skywatchers is doing like kind of a big map where they're marking all where the people were and where they saw it. And
+I have gotten a lot of calls, but that's okay because I I really feel that for one thing, people are relieved to talk about it, and it's kind of they've been afraid to say anything to anybody, and I would say most of my calls when they call, they say you know we didn't say anything to anybody because we're just so afraid that somebody would laugh at us and think we're crazy. So just by talking about it, that's one thing. But you know, it helps to get everybody where they were at the time and the angle they saw it at. And the group skywatchers is doing like kind of a big map where they're marking all where the people were and where they saw it. And
 
 [00:49:58] Art Bell:  
 You should know you're not alone, Frances. There's a congressman named Schiff in New Mexico, who has run into some brick walls trying to ask questions about what occurred at Roswell. So many brick walls that you know he was just doing a casual a request for information, and the brick wall was so hard and so thick that he became suspicious and began digging deeper. And lo and behold, the records of the time in question, unfortunately, were destroyed. Ah, in total, it was an amazing story. So you're not the only one, but you are a very brave one because not too many people in government at any level are willing to even open their mouths and ask a question like this.
@@ -737,7 +737,7 @@ And they were being kind of obvious,
 Right? That seems strange, but I watched it for a good five minutes. Fly third to the north and directly straight line to the south towards Tucson until it went out of the horizon. I would have thought I'd grab my video camera, you know. I, but I didn't even think, you know, didn't even.
 
 [00:54:11] Art Bell:  
-Well, apparently, lots of people, or at least enough people, did grab video cameras, and there's plenty for footage circulating around. Although I must say, after the initial running of the footage, it's like you didn't see it again. And this is one of the more massive sightings anywhere in a long time. And suddenly, the the footage kind of disappeared from the radar scopes. No pun intended.
+Well, apparently, lots of people, or at least enough people, did grab video cameras, and there's plenty for footage circulating around. Although I must say, after the initial running of the footage, it's like you didn't see it again. And this is one of the more massive sightings anywhere in a long time. And suddenly, the footage kind of disappeared from the radar scopes. No pun intended.
 
 [00:54:35] Caller 2:  
 Yeah, and I never saw any of the video myself to compare to what I saw. I wish I could have seen some of it.
@@ -881,7 +881,7 @@ All right, thank you very much, caller. Frances, hold on, we'll be right back. F
 Good morning, everybody. I'm Art Bell. My guest is Phoenix Councilwoman Frances Barwood, who had the nerve to simply ask that this massive, massive, whatever in the hell it was above Phoenix, be investigated. And she more or less hit a political brick wall. Are you surprised? We're sort of holding our lines open as we're able for Phoenix people to call in. So if you saw it, if you're in Phoenix, please pick one of the any of the numbers that you're able to get through on, and give us a call. We'll get back to Frances Barwood for another 30 minutes in a moment. All right, back now to Councilwoman Frances Barwood, Councilwoman for the City of Phoenix, and I'm curious, Frances, how how's the rest of the media, other than the Republic, treated you? I mean, have you done radio interviews? Have you talked to people? What's the deal?
 
 [01:03:51] Frances Emma Barwood:  
-I've done a few. When anybody asks me, I I'll talk to anybody. So it's kind of it's been interesting. When I'm not on a show, I I got blasted. Our attorney general seems to enjoy poking fun, and he has a talk show on Friday afternoons. And he really blasted me. His name is Grant Woods, and he gives out what he calls Woody's to whatever he feels, you know, like he feels like making fun of. And I was nominated by him, and it was interesting.
+I've done a few. When anybody asks me, I'll talk to anybody. So it's kind of it's been interesting. When I'm not on a show, I I got blasted. Our attorney general seems to enjoy poking fun, and he has a talk show on Friday afternoons. And he really blasted me. His name is Grant Woods, and he gives out what he calls Woody's to whatever he feels, you know, like he feels like making fun of. And I was nominated by him, and it was interesting.
 
 [01:04:29] Art Bell:  
 It's such an easy, cheap shot to make. I take them all the time, but I I think, Frances, that for example, Gallup polls taken recently show that the greater percentage of the American public happens to be on your side. Now you're being very conservative in the way you're approaching this request for an investigation, and I must tell you, and whatever his name is, should take this into consideration, that more Americans than not believe something real is going on, and they're not chuckling, and it's showing up in every Gallup poll. So you know, some of your colleagues perhaps would be wise to read the polls, which politicians normally do, before acting and opening mouth and engaging. You know.
@@ -934,7 +934,7 @@ Absolutely not. And where I've seen in the sky moving airplanes, things of that 
 Okay? Well, this is a major sighting. Does it bother you that the mayor of your city, and the air force base adjacent to where you live, don't seem to be interested?
 
 [01:07:56] Caller 4 (Kurt):  
-Well, my my feeling on the whole thing was was astonishment because I really did not hear any hubbub about it the next day. My work, my colleagues at work, had not heard about it, and then I brought it to their attention after I heard your your conversation with Mr. Davenport, and no one at work had heard about this. And then all of a sudden, and I recently wrote my father a letter, and I told him. I said, "It really bugs me that I just did not drive directly towards those lights to find out what the hell they were, because I was actually too far south of the lights. They were not immediately above me."
+Well, my feeling on the whole thing was was astonishment because I really did not hear any hubbub about it the next day. My work, my colleagues at work, had not heard about it, and then I brought it to their attention after I heard your conversation with Mr. Davenport, and no one at work had heard about this. And then all of a sudden, and I recently wrote my father a letter, and I told him. I said, "It really bugs me that I just did not drive directly towards those lights to find out what the hell they were, because I was actually too far south of the lights. They were not immediately above me."
 
 [01:08:33] Art Bell:  
 Well, do us all a favor and contact Frances Barwood. She's in the Phoenix directory.
@@ -1167,7 +1167,7 @@ Of course, of course.
 Sure, could be. Sure, could be. And if so, what? How does how would this affect the civilian population and its idea of freedoms or what have you in this country to have such firepower flying above our skies, especially above our major cities. Correct.
 
 [01:16:46] Art Bell:  
-I think that's a damn good question, and maybe that is the answer, Frances. But then the the next question that is provoked is, if we do have something like that, and we may, then why in heaven's name fly it directly above a major population center? That makes zero sense to me.
+I think that's a damn good question, and maybe that is the answer, Frances. But then the next question that is provoked is, if we do have something like that, and we may, then why in heaven's name fly it directly above a major population center? That makes zero sense to me.
 
 [01:17:07] Frances Emma Barwood:  
 That's the puzzling part. Is that it? Obviously, was trying to be extremely obvious because of the path it took. It never deviated away from heavy populated areas. Now, if I could, I'd like to read you just two sentences from the report that was given.
@@ -1488,7 +1488,7 @@ In Shreveport.
 Right.
 
 [01:51:03] Caller 13 (Scott):  
-And man, you know, you really had to. You looked up to these people, the the bomber alert crews when they were on alert.
+And man, you know, you really had to. You looked up to these people, the bomber alert crews when they were on alert.
 
 [01:51:09] Art Bell:  
 Sure.
@@ -2255,7 +2255,7 @@ I am, I am.
 I am listening to you every night, and I know what goes on over there.
 
 [02:25:53] Art Bell:  
-Not only no, but hell no. I'm not like that. Haven't you all learned that about me yet? I did say that we were going to try a second experiment to try and call down UFOs. Almost everybody you talk to on the subject is inclined to believe that they communicate telepathically, and if that is the case, if that is the case, there is very good reason to imagine that a mass telepathic attempt to contact them and have them show themselves would be successful. In fact, within two weeks of the last attempt, it was in Phoenix. So yeah, we're going to try it again. Of course, we're going to try it again. Am I scared away from that because of Rosenthal? Hell no. Hell no. Rosenthal, the the editorial Associated Press writer Benson, the cartoonist. Do you really believe these people scare me? No. Do you really think I could do my job if I had to adjust what I do based on what the people in the press or even my colleagues in talk radio said? Again, not only no, but hell no. I will continue to do exactly what I do, which is spontaneous, and you know sometimes. When I say I'm going to do something, and we get very crowded, I don't do it, but I'll get to it. Don't you worry; it's not a dead issue. We're going to be back on that one soon.
+Not only no, but hell no. I'm not like that. Haven't you all learned that about me yet? I did say that we were going to try a second experiment to try and call down UFOs. Almost everybody you talk to on the subject is inclined to believe that they communicate telepathically, and if that is the case, if that is the case, there is very good reason to imagine that a mass telepathic attempt to contact them and have them show themselves would be successful. In fact, within two weeks of the last attempt, it was in Phoenix. So yeah, we're going to try it again. Of course, we're going to try it again. Am I scared away from that because of Rosenthal? Hell no. Hell no. Rosenthal, the editorial Associated Press writer Benson, the cartoonist. Do you really believe these people scare me? No. Do you really think I could do my job if I had to adjust what I do based on what the people in the press or even my colleagues in talk radio said? Again, not only no, but hell no. I will continue to do exactly what I do, which is spontaneous, and you know sometimes. When I say I'm going to do something, and we get very crowded, I don't do it, but I'll get to it. Don't you worry; it's not a dead issue. We're going to be back on that one soon.
 
 [02:27:32] Art Bell:  
 West of the Rockies, you're on the air. Hi.
@@ -2498,10 +2498,10 @@ I said, what do you say about a man who gets away with it?
 Gets away with what?
 
 [02:41:29] Art Bell:  
-Gets away with adultery and the the good old boys club.
+Gets away with adultery and the good old boys club.
 
 [02:41:32] Caller 25 (J.C.):  
-This is burning hell. This is how this is how the whole New World Order. What this is all about is breaking down our military with with immoral, evil people.
+This is burning hell. This is how this is how the whole New World Order. What this is all about is breaking down our military with immoral, evil people.
 
 [02:41:41] Art Bell:  
 Not least, you're consistent there.
@@ -2531,7 +2531,7 @@ When they're the devil's when they're the devil's animals, it's okay to eviscera
 You really do love me, don't you?
 
 [02:42:24] Caller 25 (J.C.):  
-Well, as far as all your deals of diseases being made up by the government and and and roosted upon the the population. That's just such that that's such idiotic. You you
+Well, as far as all your deals of diseases being made up by the government and and and roosted upon the population. That's just such that that's such idiotic. You you
 
 [02:42:36] Art Bell:  
 Embrace every word I say. You hang on every phrase, don't you?
@@ -2663,7 +2663,7 @@ Well, John's John's a pretty good guy, but he gets a little carried away sometim
 Oh, you know, I really, really wanted to get a copy of that.
 
 [02:45:48] Caller 26 (Don):  
-Well, I'll tell you what I'll do, Art. I'll get a a copy. Matter of fact, this entire section, and I'll wrap it up and send it to you.
+Well, I'll tell you what I'll do, Art. I'll get a copy. Matter of fact, this entire section, and I'll wrap it up and send it to you.
 
 [02:45:55] Art Bell:  
 Oh, bless your heart. Tell everybody basically what this appeared in your Nashville paper, huh?
@@ -2917,7 +2917,7 @@ So they ran a TV thing on me there in Sacramento. What was the angle?
 Really, they just kind of talked about you, you know, how you like to take callers and explore, you know, the unknown, you know, Bigfoot and UFOs and stuff. When they also interviewed your wife.
 
 [02:59:37] Art Bell:  
-I know. See, I wasn't around for that. See, I was in here doing the program, and the the guy with the camera and the the producer went into the other room, and I had no idea they were they were doing that. So, what did my wife have to say?
+I know. See, I wasn't around for that. See, I was in here doing the program, and the guy with the camera and the producer went into the other room, and I had no idea they were they were doing that. So, what did my wife have to say?
 
 [02:59:53] Caller 28 (Bob):  
 She was just saying that she wishes that you could take a little more time off to relax a little bit, you know, to take a break.
@@ -3270,7 +3270,7 @@ Right.
 Since I was a little girl, I've always been able to see, especially if I go up to the like on a horizon, you can see the aura of the planet.
 
 [03:16:38] Art Bell:  
-I I've not been aware of that, but I would imagine it could be so.
+I've not been aware of that, but I would imagine it could be so.
 
 [03:16:42] Caller 31:  
 Well, it's all it's always been. My father told me that it's just part of the gift we have in our family.
@@ -3285,7 +3285,7 @@ No.
 No.
 
 [03:16:56] Caller 31:  
-No. No. I was what I couldn't. What I can't understand is all my life I was born in 1940. I'm 50. I'm going on 57, and what I couldn't understand is the the wave of the aura is becoming more jagged. And I was wondering if any of your people that you have on have said anything about it.
+No. No. I was what I couldn't. What I can't understand is all my life I was born in 1940. I'm 50. I'm going on 57, and what I couldn't understand is the wave of the aura is becoming more jagged. And I was wondering if any of your people that you have on have said anything about it.
 
 [03:17:22] Art Bell:  
 No, you're the first one. but I would imagine if the planet had an aura, which I wasn't aware of, that it would be at the very least right now getting a bit jagged.

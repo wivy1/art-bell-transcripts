@@ -1273,7 +1273,7 @@ Yeah, the hooded beings. Is Dave still on?
 No.
 
 [01:33:32] Brad Steiger:  
-Oh, I didn't. I thought I sent Dave material. I I'm sorry. He said I hadn't sent him anything. I thought I had.
+Oh, I didn't. I thought I sent Dave material. I'm sorry. He said I hadn't sent him anything. I thought I had.
 
 [01:33:40] Art Bell:  
 There is so much on the subject.

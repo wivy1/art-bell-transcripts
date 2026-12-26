@@ -28,7 +28,7 @@ Grapevine, Texas. My name is Dean, and I just thank you so much for giving a voi
 Sure.
 
 [00:23:01] Caller 1 (Dean):  
-This is really the first time I'll ever be able to really have ever really told the whole thing, and it started out really when I was four years old. And I've kind of, in the sense, I've had that sixth sense about you know thinking I've seen things that maybe be a tricks of light or shadow like that, and shadow. But as I get older, and as I get a clarity now, I see things for what they truly were. And when I was four years old, let me just take you back quickly to a-I was in Key West, Florida, and it was a time where I didn't have a television or even saw a movie until I was six years old. So I didn't have-I didn't have that whole environment blinding my my mind.
+This is really the first time I'll ever be able to really have ever really told the whole thing, and it started out really when I was four years old. And I've kind of, in the sense, I've had that sixth sense about you know thinking I've seen things that maybe be a tricks of light or shadow like that, and shadow. But as I get older, and as I get a clarity now, I see things for what they truly were. And when I was four years old, let me just take you back quickly to a-I was in Key West, Florida, and it was a time where I didn't have a television or even saw a movie until I was six years old. So I didn't have-I didn't have that whole environment blinding my mind.
 
 [00:23:34] Art Bell:  
 Sure.
@@ -1002,7 +1002,7 @@ You know, because
 I mean. No, I wouldn't tell her that either. Had she been very close to her grandma?
 
 [01:05:40] Caller 7 (Ken):  
-Yes, she was very close to her grandmother. Last two years, her grandma was alive. She was living with with my ex wife. She was very sick, and my daughter helped take care of her.
+Yes, she was very close to her grandmother. Last two years, her grandma was alive. She was living with my ex wife. She was very sick, and my daughter helped take care of her.
 
 [01:05:53] Art Bell:  
 Huh.
@@ -1101,7 +1101,7 @@ We had just left the house. Nobody could have gone in behind it. We were maybe t
 Well, my response would be that the seances brought something through.
 
 [01:09:30] Caller 8:  
-Yeah. Well, there was this was this place had history. There was it was it had been like a roadhouse, a bar, and there were people. Yeah. Where there, I believe art that you know I I'm a Christian. I believe that I don't know what they are. I know they're there. There's other dimensions.
+Yeah. Well, there was this was this place had history. There was it was it had been like a roadhouse, a bar, and there were people. Yeah. Where there, I believe art that you know I'm a Christian. I believe that I don't know what they are. I know they're there. There's other dimensions.
 
 [01:09:47] Art Bell:  
 Oh, it's real, sir.
@@ -1748,7 +1748,7 @@ I find that, and I say, " Oh, you know, we used to have these on our van uniform
 My!
 
 [01:39:12] Caller 14:  
-So I think, oh dear, I don't want to embarrass him again. So I'm just gonna go ahead and walk with him, and he he's walking. You know, I can feel steps, steps, steps. I don't hear anything hitting the floor, but I can feel the motion of like somebody would be walking.
+So I think, oh dear, I don't want to embarrass him again. So I'm just gonna go ahead and walk with him, and he's walking. You know, I can feel steps, steps, steps. I don't hear anything hitting the floor, but I can feel the motion of like somebody would be walking.
 
 [01:39:25] Art Bell:  
 Oh, man!

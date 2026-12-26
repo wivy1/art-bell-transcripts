@@ -182,7 +182,7 @@ Oh, Coast to Coast.
 Oh, oh, the show, yes.
 
 [00:19:13] Caller 2 (Richard):  
-Yeah, it's very interesting. I I've been a fan for a few, almost a year, and.
+Yeah, it's very interesting. I've been a fan for a few, almost a year, and.
 
 [00:19:19] Art Bell:  
 Okay, Well, I I think the answer is because we're running out of time. That clearly, if something happens to you, so out of the ordinary, a craft is 150 feet above your head, or you have an experience of precognition, or you have an out of body experience, or something like that happens to
@@ -494,7 +494,7 @@ First of all, we differ from the Satanists. Satan is a concept; it's not an actu
 All right. So, Lucifer. And by the way, you agree with Ed Dames on that, with regard to the entity aspect of it. Ed Dames remote viewed Lucifer and also referred to him as an entity. That's interesting. Why does Ed? By the way, why does Ed think you're crazy?
 
 [00:41:21] Aaron C. Donahue:  
-Well, you know, often the genius is perceived as crazy. Our ideas are perceived as crazy simply because they don't understand us. That's as simple as as I can explain it. Ed is simply not a genius. He doesn't understand. He often employs the genius, but when we get someone who's way out there, such as I am, well, this is a convenient label when I make him look bad because my work is better than any of his, any of his students' work, or any work that he could do. I'm the very best in the world at what I do, and I would like to change that. I would like to have students who are better than me. My my philosophy is that as a good teacher, I'll have people that outdo me, and so we have young lions coming up that'll eventually take over, and I'll step aside. Ed Dames hasn't stepped aside for the young lion, the young lion.
+Well, you know, often the genius is perceived as crazy. Our ideas are perceived as crazy simply because they don't understand us. That's as simple as as I can explain it. Ed is simply not a genius. He doesn't understand. He often employs the genius, but when we get someone who's way out there, such as I am, well, this is a convenient label when I make him look bad because my work is better than any of his, any of his students' work, or any work that he could do. I'm the very best in the world at what I do, and I would like to change that. I would like to have students who are better than me. My philosophy is that as a good teacher, I'll have people that outdo me, and so we have young lions coming up that'll eventually take over, and I'll step aside. Ed Dames hasn't stepped aside for the young lion, the young lion.
 
 [00:42:09] Art Bell:  
 No, that's true. And I guess that would be the hope of every master that he could teach so successfully to have somebody surpass him. Of course.
@@ -665,7 +665,7 @@ Largely. So I'm using their vernacular, the language to to communicate this. But
 And that was
 
 [00:55:25] Aaron C. Donahue:  
-I was in the process of being initiated. My my mentor, who came all the way from he's Scottish. Right, this is somebody from from England. Now, the England side of Freemasonry is the occult side of Freemasonry. The American side, the United States here in the West, we're we're sort of a country club for business people making connections and so on, which is okay. But on the other side, you see, I was in the process of being initiated. I had to make a choice between love or the world. You see,
+I was in the process of being initiated. My mentor, who came all the way from he's Scottish. Right, this is somebody from England. Now, the England side of Freemasonry is the occult side of Freemasonry. The American side, the United States here in the West, we're we're sort of a country club for business people making connections and so on, which is okay. But on the other side, you see, I was in the process of being initiated. I had to make a choice between love or the world. You see,
 
 [00:55:56] Art Bell:  
 Love or the world.
@@ -1001,7 +1001,7 @@ Aren't you afraid you'll have child services on your butt?
 I don't think so because this is a government facility which is guarded by nuclear weapons. It's that important to whatever country that has it.
 
 [01:20:38] Art Bell:  
-Oh. All right. Well, since they don't have it yet, how do you know they're going to regard it with with that much importance?
+Oh. All right. Well, since they don't have it yet, how do you know they're going to regard it with that much importance?
 
 [01:20:46] Aaron C. Donahue:  
 This is what contact is about. Contact is about two fathers. There's two fathers to these children: one, the entity; two, the prophet.
@@ -2150,7 +2150,7 @@ It's a wonderful question. And by the way, when you die, it's there are many man
 All right, we're toward the end of the program, and I want to be sure there's not something that you really wanted to get in tonight. That you haven't.
 
 [02:26:45] Aaron C. Donahue:  
-There is, and that has to do the fact that when you go back in time and you look at at these grassy fields during the time when mankind was early there, the the children, as we see that were born with a third eye open, the large children. It was said that the daughters of men mated with with the angels. Right. When actually it wasn't the angels. It was Lucifer. What happened is a technology used to reintroduce us here now in this timeline in the past where we were into young women, early humans, and you see it's this this path that we learn everything here that's reintroduced as part of a vast information system, we are all systems of information. We're the eyes and ears of the universe to record this and to learn and to grow.
+There is, and that has to do the fact that when you go back in time and you look at these grassy fields during the time when mankind was early there, the the children, as we see that were born with a third eye open, the large children. It was said that the daughters of men mated with the angels. Right. When actually it wasn't the angels. It was Lucifer. What happened is a technology used to reintroduce us here now in this timeline in the past where we were into young women, early humans, and you see it's this this path that we learn everything here that's reintroduced as part of a vast information system, we are all systems of information. We're the eyes and ears of the universe to record this and to learn and to grow.
 
 [02:27:37] Art Bell:  
 All right.

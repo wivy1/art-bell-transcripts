@@ -62,7 +62,7 @@ Oh, okay. Because we're getting a delay on the radio.
 That's why. That's why we tell everybody turn your radio off.
 
 [00:27:18] Caller 2 (Cat):  
-Well, no, it was. We were still getting your your advertisement.
+Well, no, it was. We were still getting your advertisement.
 
 [00:27:22] Art Bell:  
 That's because we. That's because we have a delay, dear. That's why you're supposed to turn your radio off.
@@ -2483,7 +2483,7 @@ And I'm twin psychics.
 Yes.
 
 [02:21:43] Caller 32 (Mick):  
-I have twins in our family, and they're they're. It is true that they they're very close. They know when something's when persons, because one lives in Maine and the other one lives in Seattle. And when one's upset, you know they all.
+I have twins in our family, and they're they're. It is true that they're very close. They know when something's when persons, because one lives in Maine and the other one lives in Seattle. And when one's upset, you know they all.
 
 [02:21:56] Art Bell:  
 Now are these tell me something? Are these twins sisters of yours?
@@ -2615,7 +2615,7 @@ Yeah. It used to be a lot higher, and also along with that, we you now that that
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
-Yeah, and so I told this this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
+Yeah, and so I told this this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
 
 [02:27:34] Art Bell:  
 Sure.
@@ -2738,7 +2738,7 @@ You're going to get one.
 All right. Oh, great.
 
 [02:32:22] Art Bell:  
-Because the the people involved have contacted me.
+Because the people involved have contacted me.
 
 [02:32:27] Caller 36 (Craig):  
 Wonderful.
@@ -3023,7 +3023,7 @@ Right. And even the lobster beds in Maine
 By the millions, sir. Actually,
 
 [02:47:54] Caller 42 (Olin):  
-Yeah. Well, the rivers empty out, and the the warm currents from the Gulf of Mexico go up the East Coast and carry the river effluence up to Maine, and I made the connection between the chemtrails being sprayed by the White United Nations cargo planes, and I was I'm beginning to think that that mixture of germs and viruses that they're spraying all over the country is beginning to kill off all of the wildlife in the air, on the land, and in the sea.
+Yeah. Well, the rivers empty out, and the warm currents from the Gulf of Mexico go up the East Coast and carry the river effluence up to Maine, and I made the connection between the chemtrails being sprayed by the White United Nations cargo planes, and I was I'm beginning to think that that mixture of germs and viruses that they're spraying all over the country is beginning to kill off all of the wildlife in the air, on the land, and in the sea.
 
 [02:48:37] Art Bell:  
 Why would you think they would be doing
@@ -3095,7 +3095,7 @@ Right. I was running a store. I was helping people build a business up.
 Yes.
 
 [02:53:15] Caller 43:  
-And the store got busted into around two in the morning or so. I figure. Anyway, the the people didn't wake me up when they broke into the store. I constantly told the owners to come at night time, take the money, and put it in the night deposit. Either that or make arrangements with the local police department. So
+And the store got busted into around two in the morning or so. I figure. Anyway, the people didn't wake me up when they broke into the store. I constantly told the owners to come at night time, take the money, and put it in the night deposit. Either that or make arrangements with the local police department. So
 
 [02:53:39] Art Bell:  
 They tried to hang this on you.

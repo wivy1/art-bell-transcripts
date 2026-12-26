@@ -860,7 +860,7 @@ Or
 Don't open this. Or if you see, and you know, again, I think you know they're trying to they're trying to damage a company's reputation there.
 
 [00:55:01] Art Bell:  
-Or they'll have little things like, "Don't open Party Hardy" or " Don't open Happy Days." Or actually, Happy Days was one. I'm not sure, but how I know was Happy99.exe, which is a stupid little virus. So there are stupid little viruses out there, but 99% of the warnings are all complete and total BS. Richard, we're at the bottom of this hour, so hold on. We'll be right back. There's a million of them out there. Richard Roeper is my guest, and we're discussing urban legends. Every now and then there is a little bit truth behind some of these. So it's not 100% untrue, and they they're interesting to listen to. Imagine waking up in the ice. Call 911.
+Or they'll have little things like, "Don't open Party Hardy" or " Don't open Happy Days." Or actually, Happy Days was one. I'm not sure, but how I know was Happy99.exe, which is a stupid little virus. So there are stupid little viruses out there, but 99% of the warnings are all complete and total BS. Richard, we're at the bottom of this hour, so hold on. We'll be right back. There's a million of them out there. Richard Roeper is my guest, and we're discussing urban legends. Every now and then there is a little bit truth behind some of these. So it's not 100% untrue, and they're interesting to listen to. Imagine waking up in the ice. Call 911.
 
 [00:56:19] Ross Mitchell (recording):  
 Take a ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1022,7 +1022,7 @@ Really?
 Yeah. And all this is buoyed, of course, by Scream One, Scream, Scream One, Scream Two, Scream Three, Scream Ten, whatever it is, slasher movies. And so everybody's going to be ready to believe it. They
 
 [01:10:11] Richard Roeper:  
-Really do, and you know the story. That's a pretty good little cautionary tale, the one about the the supposed killer, because according to the urban legend, the killer will be dressed as Little Bo Peep, very innocent outfit, and will be in this costume. And because it's Halloween, all kinds of people will be wearing costumes, so no one's going to even look twice at somebody dressed as Little Bo Peep. So sort of like again, like scream movies, where there's even a disguise involved. Now the reality is, of course, even if Oprah does not, Oprah does some wacky shows, but she does not usually have psychics come on there and do predictions. And even if a psychic did go on and predict something as wild as that, you'd think that they have the sense to say, let's not run this because we're going to create a panic. So, you know, for for all the wrong reasons, Oprah Winfrey has been tagged, you know, unfairly as the person who has kind of created this urban legend. Just got nothing to do with it.
+Really do, and you know the story. That's a pretty good little cautionary tale, the one about the the supposed killer, because according to the urban legend, the killer will be dressed as Little Bo Peep, very innocent outfit, and will be in this costume. And because it's Halloween, all kinds of people will be wearing costumes, so no one's going to even look twice at somebody dressed as Little Bo Peep. So sort of like again, like scream movies, where there's even a disguise involved. Now the reality is, of course, even if Oprah does not, Oprah does some wacky shows, but she does not usually have psychics come on there and do predictions. And even if a psychic did go on and predict something as wild as that, you'd think that they have the sense to say, let's not run this because we're going to create a panic. So, you know, for all the wrong reasons, Oprah Winfrey has been tagged, you know, unfairly as the person who has kind of created this urban legend. Just got nothing to do with it.
 
 [01:11:01] Art Bell:  
 I wonder why Oprah, why they picked Oprah, just because she has some manner of credibility. If it's on Oprah, it's got to be true.
@@ -1652,7 +1652,7 @@ One thing that they mentioned on there regarding the KFC thing is that actually 
 I have not heard that, but I'd have a hard time believing they'd be able to enforce such a regulation. Sounds like an urban legend in the making to me.
 
 [01:49:56] Caller 6 (Mike):  
-It does. It does, and it's on Snopes. So that and two like urban legends, and then I'll let you go. The whole the first was I think theater seat cushions with with infected oh yeah needles, and then the new one, the one that I've received a couple times is be careful of these using a payphone. Right needles in the coin return, and then some sort of spray or something that's put on the receivers themselves.
+It does. It does, and it's on Snopes. So that and two like urban legends, and then I'll let you go. The whole the first was I think theater seat cushions with infected oh yeah needles, and then the new one, the one that I've received a couple times is be careful of these using a payphone. Right needles in the coin return, and then some sort of spray or something that's put on the receivers themselves.
 
 [01:50:27] Art Bell:  
 Oh my God!
@@ -2406,7 +2406,7 @@ Yeah, so I took the phone off the hook, and I get in my van, and I'm just I can'
 Actually, I tell people across this country that where I live, you can look and you can see the Milky Way literally from one horizon all the way to the other horizon.
 
 [02:23:16] Chad Martin:  
-Yes, I know. I I've seen it. Right. It's incredible. So I'm enjoying the view, and God, I hope I can describe this right. It's the entrance. I need to get right on this. At the, I see a a pinpoint of light. At the second, at the second I see the pinpoint of light. It burst out to the sides. I would say like a a lighthouse beacon. Yeah. You know the light got wider as it went out.
+Yes, I know. I've seen it. Right. It's incredible. So I'm enjoying the view, and God, I hope I can describe this right. It's the entrance. I need to get right on this. At the, I see a a pinpoint of light. At the second, at the second I see the pinpoint of light. It burst out to the sides. I would say like a a lighthouse beacon. Yeah. You know the light got wider as it went out.
 
 [02:23:42] Art Bell:  
 Right.
@@ -2445,7 +2445,7 @@ Yes, I have a journal of just my adventures out there in the desert. But I touch
 So it was more than a light. You actually saw a.
 
 [02:24:55] Chad Martin:  
-It was close enough. Oh my! It was zigzagging toward me, and I I'd like to go into more detail about what was in my mind and all that.
+It was close enough. Oh my! It was zigzagging toward me, and I'd like to go into more detail about what was in my mind and all that.
 
 [02:25:04] Art Bell:  
 Well, yeah. Here, let me imagine what might be in your mind. I mean, you're 24 miles or whatever from anything.
@@ -2562,7 +2562,7 @@ Do you have a family?
 I have a family, but I rarely see them. I just have a couple sisters that live about 60 miles away from me, and I just live with some friends.
 
 [02:30:45] Art Bell:  
-So your your parents are not alive.
+So your parents are not alive.
 
 [02:30:47] Chad Martin:  
 No, neither one.
@@ -2855,7 +2855,7 @@ Oh yeah.
 And so they're fun to have on the air. I mean, they're just you know they there's some about country people. You know, they they lead the the hard life.
 
 [02:49:20] Caller 12 (Ray):  
-Huh. Oh, and one more thing here. Can you give me that web page for for Desert Chad?
+Huh. Oh, and one more thing here. Can you give me that web page for Desert Chad?
 
 [02:49:27] Art Bell:  
 It's on mine. Just simply go to my website www.artbell.com and you'll see the link right there.
@@ -3473,7 +3473,7 @@ No, this is well known.
 Well, I didn't know it.
 
 [03:06:54] Caller 18 (Adam):  
-I I've heard it from somebody else. It's in there.
+I've heard it from somebody else. It's in there.
 
 [03:06:56] Art Bell:  
 Maybe it's only well known among animators and people on the inside like yourself.

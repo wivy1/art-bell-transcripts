@@ -20,7 +20,7 @@ Yeah.
 And before we went on the air, she said, " Well, the way you two guys feel about women, you ought to have you ought to hit it off just fine. Anyway, it's great to have you. And I guess what I would like to know, Willie, is about you. You know, I I've achieved some success. I'm 51 years old now. Later in life, and people always think you know that it comes right away. When did it come to you?
 
 [00:01:57] Willie Nelson:  
-Honestly, when I first made a little money playing music, I felt like that I was successful. I I've been doing a lot of hard work, like picking cotton, corn, and baling hay for a little money. When I first went out, and made eight dollars playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
+Honestly, when I first made a little money playing music, I felt like that I was successful. I've been doing a lot of hard work, like picking cotton, corn, and baling hay for a little money. When I first went out, and made eight dollars playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
 
 [00:02:25] Art Bell:  
 Ah, so, so in other words, whenever you were working, as far as you're concerned, you were a star.
@@ -77,7 +77,7 @@ Sure.
 And so he got us all to listening to you, and now we're all big fans.
 
 [00:05:56] Art Bell:  
-I I've got a email here I'd like to read. It says, "Art, it's early Friday morning, sitting in my office, listening to Highwaymen. The road goes on forever, and deep in reflection, ask Willie about playing at the Ferguson Unit, Texas Department of Corrections in 1974. Due to a bout with juvenile insanity, I remember that myself. I found myself there at at Christmas time that particular year. Willie and his sister Bobby played a concert there that made my situation tolerable. Many years later, I got the opportunity to thank Bobby, but never did get a chance to thank Willie, because he got off the stage quick in Mexia, Texas. Art, Willie has given a lot of his time and money just to brighten up those whose lives are, at least for the moment, somewhat less than positive. Thanks, Willie." From Tim. Do you remember doing that?
+I've got a email here I'd like to read. It says, "Art, it's early Friday morning, sitting in my office, listening to Highwaymen. The road goes on forever, and deep in reflection, ask Willie about playing at the Ferguson Unit, Texas Department of Corrections in 1974. Due to a bout with juvenile insanity, I remember that myself. I found myself there at at Christmas time that particular year. Willie and his sister Bobby played a concert there that made my situation tolerable. Many years later, I got the opportunity to thank Bobby, but never did get a chance to thank Willie, because he got off the stage quick in Mexia, Texas. Art, Willie has given a lot of his time and money just to brighten up those whose lives are, at least for the moment, somewhat less than positive. Thanks, Willie." From Tim. Do you remember doing that?
 
 [00:06:47] Willie Nelson:  
 Yeah, I sure do. We went down there. It was a friend of ours that was serving some time down there. A guy named Sam Coleman. We went down there to do a show for him and you know the other inmates down there.
@@ -284,7 +284,7 @@ I I for years, I've said I thought pot ought to be decriminalized, legalized,
 Right.
 
 [00:21:50] Art Bell:  
-And this fits right in with with a small farmer because there's a lot of farmers right now down through, well, actually all over America, but in the mountains in the east especially, that are growing pot. I think it's number one cash crop in California. you know, I think it was, I think it was the Wall Street Journal a couple years ago ran an article and said that if we were to legalize pot in all its forms, hemp for use commercially and and pot, that the government would derive about five hundred billion dollars a year Just from allowing that to occur, how do you feel about that?
+And this fits right in with a small farmer because there's a lot of farmers right now down through, well, actually all over America, but in the mountains in the east especially, that are growing pot. I think it's number one cash crop in California. you know, I think it was, I think it was the Wall Street Journal a couple years ago ran an article and said that if we were to legalize pot in all its forms, hemp for use commercially and and pot, that the government would derive about five hundred billion dollars a year Just from allowing that to occur, how do you feel about that?
 
 [00:22:33] Willie Nelson:  
 We could balance the budget in 20 minutes if we, if you, if you just pass the law where everyone could grow, and every business that was hemp-related could go ahead. At one time, the American government encouraged our farmers to grow hemp, even after they made it illegal back in 1937 by throwing it in with a lot of hard drugs like heroin and cocaine.
@@ -298,7 +298,7 @@ Even when they did that, they made it illegal, and then nobody could use it. The
 Is that right?
 
 [00:24:23] Willie Nelson:  
-Yeah, the the paper that the Declaration of the Independence was written on was made out of hemp paper.
+Yeah, the paper that the Declaration of the Independence was written on was made out of hemp paper.
 
 [00:24:29] Art Bell:  
 Yep, that one I knew about.
@@ -358,7 +358,7 @@ And it's being really dishonest. But so what's new?
 Yeah, that is in fact that's that's almost worth asking about too. I used to talk about politics, you know, a lot, and I was very involved and very much an activist. And it seems like in the last several years, maybe two or three years. All of a sudden, everything they're talking about in Washington, or most of what they're talking about in Washington, isn't or arguing about in Washington isn't even relevant to our lives. I mean, they're academic, I'm right, you're right, left, right arguments that just aren't relevant to our immediate lives anymore. And so, I kind of stopped talking about politics as much as I used to. It just is not important. I mean, it is important if they ever really did anything important.
 
 [00:30:34] Willie Nelson:  
-Yeah, if if the government acted and worked the way that we all thought it was was doing, well, then it would be a good thing. But the way it is working is that it's working for its own selfish interests and has doesn't have the people's interests at heart, and it doesn't take a a real smart guy to figure that one out.
+Yeah, if if the government acted and worked the way that we all thought it was was doing, well, then it would be a good thing. But the way it is working is that it's working for its own selfish interests and has doesn't have the people's interests at heart, and it doesn't take a real smart guy to figure that one out.
 
 [00:30:56] Art Bell:  
 Tell me something. This place you live in, this bus. Yeah. What's it like? I mean, it's home. It's home most of the year, right?
@@ -406,7 +406,7 @@ Yeah,
 And I figure you do did too.
 
 [00:32:34] Willie Nelson:  
-Yeah, I did too. And I didn't start out, you know, trying to kid myself into thinking that I could do this different than anybody else has ever done it. I mean, if when you're trying to balance a a job on the road and a home a thousand miles away, you're going to have some problems.
+Yeah, I did too. And I didn't start out, you know, trying to kid myself into thinking that I could do this different than anybody else has ever done it. I mean, if when you're trying to balance a job on the road and a home a thousand miles away, you're going to have some problems.
 
 [00:32:52] Art Bell:  
 Are you married now?
@@ -1275,7 +1275,7 @@ The bottom fall out?
 What do you mean?
 
 [01:09:40] Willie Nelson:  
-Well, I don't know. I think the bottom would fall out of the the black market end of it. Once they legalized it, I mean, those guys would have to figure out something else to sell.
+Well, I don't know. I think the bottom would fall out of the black market end of it. Once they legalized it, I mean, those guys would have to figure out something else to sell.
 
 [01:09:52] Art Bell:  
 What about the liquor industry? You were a drinker once, weren't you?
@@ -1518,7 +1518,7 @@ Have you ever read a book? Have you ever read a book called Mother Mary's Messag
 Mary's message to the world. I've interviewed the author.
 
 [01:16:56] Willie Nelson:  
-It's a very interesting book because it talks about the the weather changes and why and when and it's very interesting.
+It's a very interesting book because it talks about the weather changes and why and when and it's very interesting.
 
 [01:17:06] Art Bell:  
 Well, here's what I think. I we agree the change is going on, but I don't know if it's natural. I think you know whether it's like a creator, God, or nature, and they may be like one and the same. That this earth is beginning to react to what we're doing. So I'm.
@@ -1820,7 +1820,7 @@ Well, I had the opportunity, Willie, and Art. I just wanted to say may the God a
 Yes, sir. Thank you.
 
 [01:29:18] Caller 14 (Marcus):  
-That was a brilliant piece of down-to-earth leavening that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
+That was a brilliant piece of down-to-earth leavening that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
 
 [01:30:18] Willie Nelson:  
 Thank you very much.
@@ -2017,7 +2017,7 @@ Yeah. Okay. Yeah. It was just I have a little book here. I was just looking at. 
 Great.
 
 [01:40:47] Caller 18 (Jeff):  
-Yeah, it was just fantastic. It was a fantastic show from beginning to end. I'm not a big country fan, but I like some of the the bands that some of the country and western bands that were playing there. It was pretty cool. I have a strange Willie Nelson story to tell you real quick. When I first got here to Milwaukee back in '85, and I had already moved here by the time you guys came to Indianapolis. I was didn't have a place to live. Went to a mission. I was wearing a Willie Nelson T-shirt, and it just was a black T-shirt. This guy just had a drawing of your face on the front of it. And I needed a place to stay, and the pastors, as well, you know, I gotta blah blah blah. I gotta, you know, stay, you know, listen to the sermon and all this, you know, and all, you know, and you gotta be up by six o'clock in the morning, you know. And he looks at my shirt. He says, " But you gotta do that. So you gotta change your shirt because Willie Nelson doesn't do the work of the Lord." And it just struck me kind of strange. And it was like, " Cause
+Yeah, it was just fantastic. It was a fantastic show from beginning to end. I'm not a big country fan, but I like some of the bands that some of the country and western bands that were playing there. It was pretty cool. I have a strange Willie Nelson story to tell you real quick. When I first got here to Milwaukee back in '85, and I had already moved here by the time you guys came to Indianapolis. I was didn't have a place to live. Went to a mission. I was wearing a Willie Nelson T-shirt, and it just was a black T-shirt. This guy just had a drawing of your face on the front of it. And I needed a place to stay, and the pastors, as well, you know, I gotta blah blah blah. I gotta, you know, stay, you know, listen to the sermon and all this, you know, and all, you know, and you gotta be up by six o'clock in the morning, you know. And he looks at my shirt. He says, " But you gotta do that. So you gotta change your shirt because Willie Nelson doesn't do the work of the Lord." And it just struck me kind of strange. And it was like, " Cause
 
 [01:41:49] Art Bell:  
 Willie Nelson doesn't do the work of the Lord."
@@ -2212,7 +2212,7 @@ Yeah, I know that. Yeah, I know that. But but so kind of like Larry Flint stood 
 Yeah, you can't, you can't tell people what to hear and what not to listen to. That's not what we do. Everyone should be able to listen to what they want to listen to, like what they like. That's why they put knobs on the radio so you can turn the dial.
 
 [01:49:13] Art Bell:  
-You've got that right. And yet, let me tell you something. There are a lot of people out there who hate my guts. At least some. You know, if you're not if you're not hated by some, you're probably not doing anything at all. And yet they they're glued to listen to to remind themselves how much they hate me.
+You've got that right. And yet, let me tell you something. There are a lot of people out there who hate my guts. At least some. You know, if you're not if you're not hated by some, you're probably not doing anything at all. And yet they're glued to listen to to remind themselves how much they hate me.
 
 [01:49:32] Willie Nelson:  
 Well, they feed on that.
@@ -2473,7 +2473,7 @@ Sure.
 If you're not a legend in your own time, how come they named a highway after you down there in Texas? Which one was it?
 
 [01:57:35] Willie Nelson:  
-Oh, there was a. It's the highway that runs through Abbott, Texas. Really, it's the the highway is closed now. They moved that highway, and now there's an interstate out the edge of town.
+Oh, there was a. It's the highway that runs through Abbott, Texas. Really, it's the highway is closed now. They moved that highway, and now there's an interstate out the edge of town.
 
 [01:57:48] Caller 25 (Don):  
 Oh, there is.
@@ -2664,7 +2664,7 @@ A big hug to both of you, and a warm smile.
 Thank you.
 
 [02:02:17] Caller 27:  
-Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and and I was really glad to to know you from from that.
+Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and and I was really glad to to know you from that.
 
 [02:02:38] Art Bell:  
 Yeah, you know, this caller is saying something really important, and they don't necessarily have to be a fan of your music to be a fan of your soul. And there is something about you, Willie, and and I don't know what it is, but it's like people can feel your soul. People can feel your realness. that's a big part of it. And it's not just music.

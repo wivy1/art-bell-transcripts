@@ -1190,7 +1190,7 @@ Right. They knew their own planet was demise was coming, and so they sent yes a 
 Mm-hmm. All right. I suppose, Doctor, if you can imagine one, you can imagine the other.
 
 [02:28:14] Tom Van Flandern:  
-Yes, sir. Certainly, if these structures, uh, at Cydonia turn out to be artificial, I think, uh, uh, there would hardly be a, a member of the planet, uh, with the possible exception of some of those you mentioned earlier, Art, that that wouldn't want a follow-up mission to land there and be in those structures.
+Yes, sir. Certainly, if these structures, uh, at Cydonia turn out to be artificial, I think, uh, uh, there would hardly be a member of the planet, uh, with the possible exception of some of those you mentioned earlier, Art, that that wouldn't want a follow-up mission to land there and be in those structures.
 
 [02:28:39] Art Bell:  
 Oh my yes, but it would be it'd be a wild time on the old planet before we came to terms with it. I guarantee you. First time caller line, you're on the air with Doctor Tom Van Flandern. Hello, where are you? Hello.

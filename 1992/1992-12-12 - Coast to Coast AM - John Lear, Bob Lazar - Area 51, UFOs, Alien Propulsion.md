@@ -2148,7 +2148,7 @@ It's well. You can take any element for that matter and in involve it in a nucle
 There are some stars that use a carbon nitrogen cycle that involve carbon and nitrogen and helium and other form of nuclear reaction, but these things take tremendous amounts of power to initiate. Even the easiest one to start, I believe, you have to hold at 10 million degrees Celsius for several seconds just to initiate it. And we've been trying to do that for about 70 years now, and you know we just can't we can't produce that much temperature and contain it in a small area
 
 [03:06:55] Art Bell:  
-and sustain it. I think they they've produced some pretty high temperatures instantaneously, haven't they?
+and sustain it. I think they've produced some pretty high temperatures instantaneously, haven't they?
 
 [03:07:01] Bob Lazar:  
 Yeah, they have. They've had some recent English experiments in there and different technologies, lasers or trying laser fusion and the tokamak reactors, but no one's been able to hold it long enough because if you do hold it long enough, the reaction becomes self-sustaining as soon as long as it's fed hydrogen.
@@ -2743,7 +2743,7 @@ I understand, John. I've seen black helicopters, no markings. We've talked about
 I don't know. There's plenty of them around. Apparently, there's a lot of UFO incidents in which black helicopters appear with men dressed in black jumpsuits. Whether they're ours or theirs, I don't know. There's also appearances of helicopters that are that are absolutely noiseless, like they were just images, like they weren't really helicopters at all.
 
 [03:34:20] Art Bell:  
-Well, exactly. The ones that I've heard are not quite silent, but not far from it. And you don't hear them very long. The moment they they're gone a little bit, they are silent.
+Well, exactly. The ones that I've heard are not quite silent, but not far from it. And you don't hear them very long. The moment they're gone a little bit, they are silent.
 
 [03:34:33] John Lear:  
 I've heard of some of our helicopters that are very very quiet.

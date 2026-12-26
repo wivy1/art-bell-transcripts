@@ -32,7 +32,7 @@ I'm glad to have you. And I know it's a particular stress because I know you're 
 All right, Congressman. Let's go back a little bit before we get to what's happened. And one of the reasons I want to have you on: How in the world did you get involved in the beginning in all of this? In other words, why call for an investigation into what happened in Roswell? What piqued your interest?
 
 [00:03:42] Steven Schiff:  
-Well, first I just want to, Art, get in one thing, and hope we we can get to it at some point, but this is just for listeners in New Mexico. There was a article in the in the Albuquerque Journal Saturday morning, written by a gentleman named Richard Parker, who's the Albuquerque Journal's Washington correspondent, about the General Accounting Report that I released, received Friday and released Friday, that states my conclusion that this was a balloon, and I have never stated any conclusion. So, to say the least, this article is way off. So, at at the appropriate time, I'd like to go back and -
+Well, first I just want to, Art, get in one thing, and hope we we can get to it at some point, but this is just for listeners in New Mexico. There was a article in the in the Albuquerque Journal Saturday morning, written by a gentleman named Richard Parker, who's the Albuquerque Journal's Washington correspondent, about the General Accounting Report that I released, received Friday and released Friday, that states my conclusion that this was a balloon, and I have never stated any conclusion. So, to say the least, this article is way off. So, at the appropriate time, I'd like to go back and -
 
 [00:04:19] Art Bell:  
 Oh, we, we absolutely will.
@@ -44,7 +44,7 @@ But but starting at the beginning, as you asked, I must say I've never asked for
 Why? Why did - why were you curious? Was it a constituent?
 
 [00:04:44] Steven Schiff:  
-Well, I received - this goes back now to the end of 1993, and I started receiving letters from from inside of New Mexico, and some from outside about the Roswell incident. Now, I've lived - I'm, I'm originally from Chicago, but I've lived in New Mexico and Albuquerque for for over 26 years, so I've heard of the Roswell incident.
+Well, I received - this goes back now to the end of 1993, and I started receiving letters from inside of New Mexico, and some from outside about the Roswell incident. Now, I've lived - I'm, I'm originally from Chicago, but I've lived in New Mexico and Albuquerque for over 26 years, so I've heard of the Roswell incident.
 
 And again, as you said, for listeners who might not be familiar with it, the Roswell incident was 1947, and there, there is, there are two things that are not in dispute about it. Maybe only two things. The first is something crashed in 1947 near Roswell, and Roswell is located in southeast New Mexico.
 
@@ -156,7 +156,7 @@ I said there ought to be records of all of this, and so I asked the General Acco
 They, they were receptive to the idea?
 
 [00:13:47] Steven Schiff:  
-Oh, I imagine there was, you know, a little bit of hesitation just because the subject matter was again unusual from from a government point of view.
+Oh, I imagine there was, you know, a little bit of hesitation just because the subject matter was again unusual from a government point of view.
 
 [00:13:55] Art Bell:  
 Sure.
@@ -174,7 +174,7 @@ You know, you're subject to ridicule.
 That's right.
 
 [00:14:14] Steven Schiff:  
-And a little bit has occurred, but frankly, there's a lot - there's a different issue here, and the different issue is people have a right in a free country to information about what their government is doing at all times, save only when there's an immediate security need for for classification. I think most of us would agree with that.
+And a little bit has occurred, but frankly, there's a lot - there's a different issue here, and the different issue is people have a right in a free country to information about what their government is doing at all times, save only when there's an immediate security need for classification. I think most of us would agree with that.
 
 And it doesn't matter what the subject is. In other words, nobody in government has the right to arbitrarily say, "That's such an unimportant or off-the-wall subject. I'm not going to provide the information." I mean, not in this country. I wouldn't think -
 
@@ -184,7 +184,7 @@ It should not be.
 [00:14:45] Steven Schiff:  
 Exactly. And the GAO agreed with that, and so the GAO went went off to see what they could find. Although I have to tell you, because this was now late, still late 1993, the reason for the delay - we're now a year and a half later - is that this this is a 50-year-old incident, and that by itself means you've got to look in some nooks and crannies.
 
-And I told them I cannot ask you to drop what you're doing to look for records in Roswell. You might have more current requests pending for for information from other members of Congress. So what I ask you to do is look for it as you have time. And so to a great extent, that explains the the time frame here. I didn't press them to just drop everything
+And I told them I cannot ask you to drop what you're doing to look for records in Roswell. You might have more current requests pending for information from other members of Congress. So what I ask you to do is look for it as you have time. And so to a great extent, that explains the the time frame here. I didn't press them to just drop everything
 
 [00:15:28] Art Bell:  
 Sure.
@@ -236,7 +236,7 @@ I don't even know. I don't even know if you reuse them. You don't do - Right.
 [00:18:00] Steven Schiff:  
 I wouldn't know, but I don't think you have the number of people who said security was stopping people on the roads going towards the crash site, and that doesn't happen for weather balloon, and so that part of it didn't surprise me.
 
-What the Air Force said the crashed vehicle was was still a balloon, but a much different balloon than a weather balloon, as they describe it. They described it as a then classified military project to determine if the Soviets were exploding nuclear weapons in the atmosphere, and as they described it, this balloon is is greatly larger than a weather balloon because it's intended for for high altitude flight, higher than weather balloons go, and it carried equipment different than a radar tracking device, simply which is what a weather balloon would carry.
+What the Air Force said the crashed vehicle was was still a balloon, but a much different balloon than a weather balloon, as they describe it. They described it as a then classified military project to determine if the Soviets were exploding nuclear weapons in the atmosphere, and as they described it, this balloon is is greatly larger than a weather balloon because it's intended for high altitude flight, higher than weather balloons go, and it carried equipment different than a radar tracking device, simply which is what a weather balloon would carry.
 
 Again, as I understand it, and and in September of 1994, the Air Force said, you know, this is what it was. It was not a weather balloon, and and just to just to again briefly state this, because I know many of your listeners are not from New Mexico.
 
@@ -568,7 +568,7 @@ Well, that's what that's what originally it's supposed to have been, according t
 Understand? He's in his eighties now.
 
 [00:42:43] Steven Schiff:  
-Well, would be would presumably have to be, and he he's given an explanation that he, particularly at his present age, is not interested in having a great deal of the expected publicity. I don't,
+Well, would be would presumably have to be, and he's given an explanation that he, particularly at his present age, is not interested in having a great deal of the expected publicity. I don't,
 
 [00:42:54] Art Bell:  
 I don't, I don't blame him.
@@ -586,7 +586,7 @@ So once again, it's there. It is, and people make up their own mind.
 So you found it intriguing.
 
 [00:43:09] Steven Schiff:  
-I did, yes, to the extent that it was not, it was not an obvious Ed Wood movie, you know, with with a paper plate going by, and that's a flying saucer.
+I did, yes, to the extent that it was not, it was not an obvious Ed Wood movie, you know, with a paper plate going by, and that's a flying saucer.
 
 [00:43:18] Art Bell:  
 All right, Congressman. Congressman, we're at the top of the hour. I'm going to call in my chit. You said I could. I'm going to hold you over a little. We haven't even touched on Waco.
@@ -626,7 +626,7 @@ With respect to Bill Zeliff's conclusion, I've listened. I've listened to Bill, 
 Very.
 
 [00:46:03] Steven Schiff:  
-And I don't know if they're all talking about the same thing. I think what maybe they are, but but the most that Bill has said, Bill Zeliff from New Hampshire, co-chairman of these hearings, is that he believes that the the that the this was such an important matter at the time, such a touchy matter for for legitimate reasons. Janet Reno was brand new as attorney general of the United States, that the president would would want to be involved in some way in in the final decision.
+And I don't know if they're all talking about the same thing. I think what maybe they are, but but the most that Bill has said, Bill Zeliff from New Hampshire, co-chairman of these hearings, is that he believes that the the that the this was such an important matter at the time, such a touchy matter for legitimate reasons. Janet Reno was brand new as attorney general of the United States, that the president would would want to be involved in some way in in the final decision.
 
 [00:46:33] Art Bell:  
 Hard to imagine he wouldn't be.
@@ -774,7 +774,7 @@ But this is all one government, and at the very least, what Secretary Bentsen sh
 Janet Reno, shortly after the Waco incident tragedy, offered to resign. In retrospect, knowing what we now know, and maybe it's a little ahead of time since she'll be on the stand tomorrow, in effect, in front of you, should should the president have accept- you know, with regrets or whatever, accepted that resignation?
 
 [00:59:13] Steven Schiff:  
-Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the government had an an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for for such a resignation.
+Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the government had an an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for such a resignation.
 
 Now we'll we'll all hear from the attorney general tomorrow. I want to say again that I think the crux of the attorney general's decision was what information were you given that it was based upon?
 
@@ -844,7 +844,7 @@ Good morning. My guest, my honored guest, is Congressman Steven Schiff. Up now a
 We've discussed Roswell, and now we're going to, in just a moment, get the telephone lines open back right away to Congressman Schiff. You're back on the air again, sir. And you were kind of summarizing two two aspects of Waco.
 
 [01:05:24] Steven Schiff:  
-I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of potential illegal firearms activity at the at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
+I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of potential illegal firearms activity at the at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
 
 And just one example that demonstrates that is that they got military-type training from the military for their agents for this for this raid by telling the military unit they went to that this was a drug raid, and the reason they had to do that was, this military unit had a this was a special had special operations troops available, but only for training dealing with anti-drug activities.
 
@@ -892,7 +892,7 @@ Well, I think that helps promote the idea that there are only two views. One is 
 Yes, I'm afraid of that. All right, let's go to the phones. I promise they'll lynch me if I don't do it. West of the Rockies, you're on the air with Congress. First time callers, area 702-727-1222. Okay, John, we're gonna have to. We don't allow last names on the air, so I took that out. Let's begin again. This is John from Seattle.
 
 [01:11:50] Caller 1 (John):  
-Question for for Mr. Zeliff, then.
+Question for Mr. Zeliff, then.
 
 [01:11:53] Art Bell:  
 That's Congressman Schiff we have here.
@@ -901,7 +901,7 @@ That's Congressman Schiff we have here.
 Tell him, please, not to hit me. The original fire investigator for the BATF, who said the fire was set from the inside, was in fact someone who had done work for the BF before, and in fact had shared offices with the BF, BATF somewhere in Texas. Is this the same guy that that testified before your committee?
 
 [01:12:31] Steven Schiff:  
-Well, the person I think you're referring to now with the Houston Fire Department apparently, at some past time, had some kind of association with with the BATF. However, there were also other individuals who've looked at the, investigated the fire, and combined with videos that were shown at the hearing, which suggested that the fire started inside the compound at about three different locations simultaneously.
+Well, the person I think you're referring to now with the Houston Fire Department apparently, at some past time, had some kind of association with the BATF. However, there were also other individuals who've looked at the, investigated the fire, and combined with videos that were shown at the hearing, which suggested that the fire started inside the compound at about three different locations simultaneously.
 
 [01:13:03] Art Bell:  
 All right, east of the Rockies, you're on the air with Congressman Schiff. Hi.
@@ -1105,7 +1105,7 @@ So now you're about to learn what our program really is. Interviews are rare. We
 
 Now, one other announcement. This is a big one. This is an important one. Listen to me very carefully, please. We, by special permission of Ray Santilli, the man who possesses the alleged Roswell film, we are in possession of five very special photographs. They are to be published in the newsletter. I told you the deadline for ordering to get the issue with the Roswell photographs was coming. I got the following memo from the network today: "We are so swamped with newsletter orders that we need to cut off the September issue very soon in order to get it out on time." I know you've been warning the people about this. The final cutoff for Visa or Mastercard orders will be 6 a.m. West Coast time Wednesday morning when your tape replays go off the air. That's it. When you go off the air around the country, the deadline is passed for getting the September issue. So, which goes out, of course, in early August. So that's it, folks. That's the deadline. If you want to order our newsletter, and we've got all five of these photographs. And by the way, I was told earlier today they're going to devote four of them, the four best photographs, a half page each in the newsletter. This is going to be a collectible, you know. In the end, whether this turns out as the congressman suggested, he said, "Well, it's a hoax. It's best one I've ever seen," and I absolutely agree with that. It's going to be a giant story, either way. If it's a hoax, it's the biggest and best ever done. If it's not, these are pictures of an alien being. If you would like our newsletter, oh by the way, next month I'm going to stick in a picture of Max the Crystal Skull. You're not going to want to miss that. And my, well, I think I'll put a picture of my studio in there. I've been mulling that over. I think I will do it the next month.
 
- So we are, our newsletter is getting bigger, better at a very rapid pace. To order our newsletter, it is now too late to order it by tell or by by mail. So you must call, and I recommend you do it beginning now. It's $29.95 a year. That's all. It comes to you every month. The number to call to order even now at this hour is 1-800-917-4278, 1-800-917-4278. We've got the deadline. It's tomorrow morning. Dog got it. I knew it was coming up. I just didn't know it was coming up this quickly. So, if you've been procrastinating, I suggest you get on the phone right now. 1-800-917-4278. 
+ So we are, our newsletter is getting bigger, better at a very rapid pace. To order our newsletter, it is now too late to order it by tell or by mail. So you must call, and I recommend you do it beginning now. It's $29.95 a year. That's all. It comes to you every month. The number to call to order even now at this hour is 1-800-917-4278, 1-800-917-4278. We've got the deadline. It's tomorrow morning. Dog got it. I knew it was coming up. I just didn't know it was coming up this quickly. So, if you've been procrastinating, I suggest you get on the phone right now. 1-800-917-4278. 
 
 All right. A little bit of the news. Hurricane Erin. Seems strange. That would be A, B, C, D, E, the fifth hurricane of the year already. Arguably, just a category one hurricane. Very wet. Ten inches of rain. Seventy-five-mile-an-hour winds. All of that may increase. It is headed straight for the Florida Keys. Tens of thousands of people are evacuating. It will hit as late, perhaps as midnight tomorrow. Actually, the sooner the better, frankly, since the more time it spends over warm water, the more energy it's going to be able to collect. I've got a feeling this is going to be an awful hurricane season, and this is only the beginning. I'm sorry to say, I believe that our weather is in the process of a change. Wonder how many of the rest of you believe that.
 
@@ -1244,7 +1244,7 @@ Yeah, Art Bell.
 Yes.
 
 [01:54:50] Caller 7:  
-Yes, I'm calling to say that your your format is getting too plain. In my region, I don't get the your after night. You know your your other show, and you don't talk more about adverse things like aliens and stuff like that. You're getting too political, like Rush Limbaugh.
+Yes, I'm calling to say that your format is getting too plain. In my region, I don't get the your after night. You know your your other show, and you don't talk more about adverse things like aliens and stuff like that. You're getting too political, like Rush Limbaugh.
 
 [01:55:10] Art Bell:  
 Well, it's a different thing every night, sir. And
@@ -1953,7 +1953,7 @@ Right.
 What do you think?
 
 [02:30:53] Caller 18 (Libertarian Nationalist):  
-As I understand it, though, in this in this hearing, can't the the Republicans circumvent that? Isn't there another procedure for for calling for a special prosecutor?
+As I understand it, though, in this in this hearing, can't the the Republicans circumvent that? Isn't there another procedure for calling for a special prosecutor?
 
 [02:31:07] Art Bell:  
 Well, I suppose there could be. If you'll recall back to the Nixon years, that was done. But I I doubt that it's going to come to that. I think, though, you're going to see some going for the jugular today in the hearing. So don't miss it. They beginning, I think, at seven o'clock Pacific time.

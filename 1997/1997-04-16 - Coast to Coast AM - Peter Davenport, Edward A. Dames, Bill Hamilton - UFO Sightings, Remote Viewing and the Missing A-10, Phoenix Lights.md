@@ -77,7 +77,7 @@ And we have got both of those pictures up on my website right now. And what the 
 Yeah, I agree with your assessment. NORAD and the Space Command at Peterson Air Force Base and in Cheyenne Mountain, they wouldn't be in the least concerned about an A-10. If they were, they would just place fighters around there and keep an enhanced radar lookout, and they could protect anything in that area. Even if the A-10 were to fly directly into the side of the mountain, they wouldn't even know it inside. I'm reasonably certain of that.
 
 [00:14:26] Art Bell:  
-I would certainly hope so. Otherwise, we're far more vulnerable than I thought. Now, the the concrete barriers. You might imagine that they're on the lookout for somebody who's going to try to drive a truck up and blow something up. But again, it seems very unlikely unless they, as a general rule, leave Cheyenne open and somebody could just drive right in. It's really hard to imagine. And NORAD concerns itself with strategic matters and with things in space. Now, we're not saying that the reason for the alert might be these photographs, but it might. Is that is that possible, Peter?
+I would certainly hope so. Otherwise, we're far more vulnerable than I thought. Now, the concrete barriers. You might imagine that they're on the lookout for somebody who's going to try to drive a truck up and blow something up. But again, it seems very unlikely unless they, as a general rule, leave Cheyenne open and somebody could just drive right in. It's really hard to imagine. And NORAD concerns itself with strategic matters and with things in space. Now, we're not saying that the reason for the alert might be these photographs, but it might. Is that is that possible, Peter?
 
 [00:15:11] Peter Davenport:  
 It's certainly intriguing to think about. I think right now, I feel as though I don't have enough fact to start reaching any kind of conclusion, I think we're at the stage of, principally, wanting to alert the American people, wanting to alert the listenership to the fact that something appears to be going on. And in this case, I would focus on the fact-no pun intended-I would focus on the fact that we have this photograph that appears to be anomalous. The one thing this gentleman who called me this afternoon pointed out is that the photo, the object that was photographed from the satellite, is visible by all. I believe he said five cameras that are aboard the GOES-9 satellite.
@@ -110,7 +110,7 @@ Yes.
 And and so we've got these photographs. We'll let people go look at them again, folks. When you see them, they're pixelated, of course, as anything taken from this altitude would be, but if you've been listening to Peter, this object actually then casts a shadow, be a way to put it, on the Earth.
 
 [00:17:44] Peter Davenport:  
-Yes. The the other thing that he apprised me of, he gave me some technical information about satellites. I really know very little about satellites, but he said that the typical scan time, that is the exposure time of a photograph like this, is about a thousandth of a second.
+Yes. The other thing that he apprised me of, he gave me some technical information about satellites. I really know very little about satellites, but he said that the typical scan time, that is the exposure time of a photograph like this, is about a thousandth of a second.
 
 [00:18:02] Art Bell:  
 Right.
@@ -131,7 +131,7 @@ Yes,
 Was not aware of the photograph at that time.
 
 [00:18:49] Art Bell:  
-All right, and everybody should know these photographs. We have pulled off in one case a Navy military satellite that has those nine images, and in the other case, a Washington educational. website apparently both of these taken that was the infrared and the first one is the the optical so I'm beginning to be reminded of the Chuck Shramek program a little bit in that all we're saying is and I want to make this very clear here are some photographs that we have that we don't understand that don't make sense and it's worth discussing in view of the the alert at NORAD A and B the fact that five cameras all sense the same object and we had a pilot reporting I wish we had the opportunity to interview that pilot. and ask him exactly what it was he saw, but I guess all you know is whatever in the hell it was, it was big. Is that is that an accurate characterization?
+All right, and everybody should know these photographs. We have pulled off in one case a Navy military satellite that has those nine images, and in the other case, a Washington educational. website apparently both of these taken that was the infrared and the first one is the the optical so I'm beginning to be reminded of the Chuck Shramek program a little bit in that all we're saying is and I want to make this very clear here are some photographs that we have that we don't understand that don't make sense and it's worth discussing in view of the alert at NORAD A and B the fact that five cameras all sense the same object and we had a pilot reporting I wish we had the opportunity to interview that pilot. and ask him exactly what it was he saw, but I guess all you know is whatever in the hell it was, it was big. Is that is that an accurate characterization?
 
 [00:20:00] Peter Davenport:  
 That is a tentative assessment of what the pilot had to report this morning. That's correct. We've not heard from him yet. We would love to talk to him or any other pilot who may have seen something last night or any other night for that matter.
@@ -164,10 +164,10 @@ Really,
 The lights on the leading edge of the object changed colors. Just all sorts of reports was seen by doctors, by pilots, by professional people, by engineers.
 
 [00:25:34] Art Bell:  
-Peter, did anybody observe any substance to the the space in between the lights? Yeah,
+Peter, did anybody observe any substance to the space in between the lights? Yeah,
 
 [00:25:45] Peter Davenport:  
-You know that's curious. Art. Some people said that you could see stars between the individual lights. Other people said that you could not. You could make out the the outline of the object and that it was solid. People, we got many very very good drawings. We invariably ask for three things: a written brief written account of what people experienced, a drawing, and a map that will allow them to show where they were at the time of their sighting. The interesting thing is that almost everybody describes it as being the same shape. Until it gets down to Tucson, we have a few reports from Tucson from people who claim that the lights broke up and they arranged themselves in a nose to tail fashion. Seven, somewhere between seven and nine lights, and then they went streaking off nose to tail, I believe they said to the south, probably towards Mexico. So it is one of the most mysterious objects that we have ever had to handle on the hotline. To this day, I don't know what it was. One report, interestingly, came from five people who were driving on the interstate from Tucson northwest up to Phoenix. They believe they were driving directly under it at 80 miles an hour for approximately five minutes before they got out from under it. That's how large it was.
+You know that's curious. Art. Some people said that you could see stars between the individual lights. Other people said that you could not. You could make out the outline of the object and that it was solid. People, we got many very very good drawings. We invariably ask for three things: a written brief written account of what people experienced, a drawing, and a map that will allow them to show where they were at the time of their sighting. The interesting thing is that almost everybody describes it as being the same shape. Until it gets down to Tucson, we have a few reports from Tucson from people who claim that the lights broke up and they arranged themselves in a nose to tail fashion. Seven, somewhere between seven and nine lights, and then they went streaking off nose to tail, I believe they said to the south, probably towards Mexico. So it is one of the most mysterious objects that we have ever had to handle on the hotline. To this day, I don't know what it was. One report, interestingly, came from five people who were driving on the interstate from Tucson northwest up to Phoenix. They believe they were driving directly under it at 80 miles an hour for approximately five minutes before they got out from under it. That's how large it was.
 
 [00:27:05] Art Bell:  
 Wow.
@@ -422,7 +422,7 @@ All right, and you called his facility back to be sure that you weren't getting 
 That is correct, and I had to work my way through their mechanical voicemail, and I'm quite satisfied that this individual is very sincere. He he sounded very technically skilled when he first called, and he knew what he was talking about.
 
 [00:47:31] Art Bell:  
-All right, these images, you will see two of them, ladies and gentlemen, on my website, it's in the newest items, and just click on that. And the left-hand image is the the optical image taken, and the right-hand image is the infrared picture taken of the same object. Now, there were five cameras or sensors, including radar, on the spacecraft. And Peter, you told me earlier that all five of them recorded the object. Is that correct?
+All right, these images, you will see two of them, ladies and gentlemen, on my website, it's in the newest items, and just click on that. And the left-hand image is the optical image taken, and the right-hand image is the infrared picture taken of the same object. Now, there were five cameras or sensors, including radar, on the spacecraft. And Peter, you told me earlier that all five of them recorded the object. Is that correct?
 
 [00:48:06] Peter Davenport:  
 That is correct. That's my understanding. That's what was reported to me by this individual this afternoon.
@@ -479,7 +479,7 @@ The West Coast. I'd rather not say exactly where, due to the nature of my call.
 All right.
 
 [00:50:13] Caller 4:  
-I have a friend who is affiliated with NORAD through the military, an ex-air force buddy of mine. I'm no longer in. He still is, and we regularly talk about different things that are going on in the the world and the the U.S. And we just had a conversation this evening. I asked him what his speculation was on the A10 situation, and he said he doesn't know either way, and he hasn't been briefed either way, intelligence-wise. But what did come up is, and this is what prompted my call. He says that he had heard that Cheyenne was on a heightened state of alert because of a bomb threat, and I said, well, that's what they're telling you. That it's the same hype we're hearing in the media, and even their inside people that that are located in in remote locations, not at Cheyenne Mountain, but their their their outside locations are being told that that's why the heightened state of alert. I don't know if I believe it personally, but that's what even their controllers are being told.
+I have a friend who is affiliated with NORAD through the military, an ex-air force buddy of mine. I'm no longer in. He still is, and we regularly talk about different things that are going on in the world and the the U.S. And we just had a conversation this evening. I asked him what his speculation was on the A10 situation, and he said he doesn't know either way, and he hasn't been briefed either way, intelligence-wise. But what did come up is, and this is what prompted my call. He says that he had heard that Cheyenne was on a heightened state of alert because of a bomb threat, and I said, well, that's what they're telling you. That it's the same hype we're hearing in the media, and even their inside people that that are located in in remote locations, not at Cheyenne Mountain, but their their their outside locations are being told that that's why the heightened state of alert. I don't know if I believe it personally, but that's what even their controllers are being told.
 
 [00:51:13] Art Bell:  
 Well, I'm certainly not sure I believe it either. And CNN did report that the FBI had passed on some sort of bomb threat, but after all, Cheyenne Mountain, as I keep saying, is hardened against nuclear attack. For heaven's sake!
@@ -518,7 +518,7 @@ Yeah, I bet that's a good guess.
 During the tours, though, they do state that when they built the facility, they put it on the equivalent of gigantic shock absorbers that are supposed to withstand up to a five megaton nuclear blast.
 
 [00:52:36] Art Bell:  
-Substantially less than, say, even an A ten crashing into it or dropping five hundred pound bombs, or the best terrorist bomb, short of nuclear, that a a terrorist could possibly even cook up.
+Substantially less than, say, even an A ten crashing into it or dropping five hundred pound bombs, or the best terrorist bomb, short of nuclear, that a terrorist could possibly even cook up.
 
 [00:52:48] Caller 5:  
 Exactly. Peterson Air Force Base itself is the actual headquarters of U.S. Space Command, and they work hand in hand with NORAD as far as air defense that type of thing. And I find it interesting that nothing's being said whatsoever about Peterson. And if there's the big scare at the federal facilities about a two-year anniversary bombing, why isn't Peterson also being put on alert? Because it seems like it'd be much more accessible.
@@ -536,7 +536,7 @@ Would you think that's a BS thing then?
 Yes I do. Especially since a year ago at the 1-year anniversary, there was no no change in the status whatsoever.
 
 [00:53:43] Art Bell:  
-I I appreciate that's a very good point by the way, and I appreciate your call. I I've got to agree with him, Peter. That you know what's going on just does not make any sense that I can fathom.
+I I appreciate that's a very good point by the way, and I appreciate your call. I've got to agree with him, Peter. That you know what's going on just does not make any sense that I can fathom.
 
 [00:53:57] Peter Davenport:  
 That's my read on it too, Art. I am not a specialist in these matters, so all I can do is conjecture. But as this gentleman was just speaking, he he stimulated a thought in my mind, and that is, it makes me wonder whether something might be going on inside the mountain already, something that would cause them to lock it down until they get that that situation resolved inside the mountain. In view of this unfortunate situation with the A10, I don't think we know enough about what may be going on to really pass judgment.
@@ -707,7 +707,7 @@ Right,
 All right, please. But
 
 [01:06:55] Caller 8 (Bryan Smeathers):  
-For brevity here, the the theory is right now that the security increase, which now prohibits all civilian and military tours and visits to Cheyenne Mountain and Peterson Air Force Base, Space Command, requires 100% photo ID personal verification to staff identity before entry. May be due to recognition that Button, referring to the pilot of the A10, might have dropped his bombs to lighten the A10 and extend its range into southern Wyoming or eastern Utah, where he had some quote prearranged and quote landing spot set up. This from today's Denver Post, and that's from Bill Settlemyer over via
+For brevity here, the theory is right now that the security increase, which now prohibits all civilian and military tours and visits to Cheyenne Mountain and Peterson Air Force Base, Space Command, requires 100% photo ID personal verification to staff identity before entry. May be due to recognition that Button, referring to the pilot of the A10, might have dropped his bombs to lighten the A10 and extend its range into southern Wyoming or eastern Utah, where he had some quote prearranged and quote landing spot set up. This from today's Denver Post, and that's from Bill Settlemyer over via
 
 [01:07:45] Art Bell:  
 Bill Settlemyer is at NSN, which is the company that uplinks My Signal. by the way, folks. So, he's a credible source. Boy, I really want to thank you, and I'll look forward to that email being forwarded.
@@ -1118,7 +1118,7 @@ Good evening, Art.
 Is there anything that you can tell us about? Well, let me begin and cast away everything else we've been talking about for a few moments. And when we first talked earlier today, you said something about the A10 that you might have some information on the A10.
 
 [01:26:26] Edward A. Dames:  
-All right, we broke away from a couple of our operations. We're running in-house operations to take a look at the A10. We thought it would be a good break in the action, so we ran four professional remote viewing sessions against it. And our initial take is that the pilot is dead, the airplane crashed, his aircraft. It is not in Colorado. It looks like it's in the our best cut right now. In terms of an interim report, is that the the pilot's body and the aircraft, with the aircraft wreckage, are in a snowy high mountain area in northeastern Arizona, not Colorado.
+All right, we broke away from a couple of our operations. We're running in-house operations to take a look at the A10. We thought it would be a good break in the action, so we ran four professional remote viewing sessions against it. And our initial take is that the pilot is dead, the airplane crashed, his aircraft. It is not in Colorado. It looks like it's in the our best cut right now. In terms of an interim report, is that the pilot's body and the aircraft, with the aircraft wreckage, are in a snowy high mountain area in northeastern Arizona, not Colorado.
 
 [01:27:13] Art Bell:  
 A snowy high mountain area in in northeast Arizona.
@@ -1136,7 +1136,7 @@ And the pilot's dead.
 And the pilot is dead. And how much?
 
 [01:27:24] Edward A. Dames:  
-It looks like he may have ejected, but if he did, it was very low. We it's difficult for us to separate the the the idea of a parachute or an ejection seat from this. So his body's in bad shape. We know that.
+It looks like he may have ejected, but if he did, it was very low. We it's difficult for us to separate the idea of a parachute or an ejection seat from this. So his body's in bad shape. We know that.
 
 [01:27:40] Art Bell:  
 How much information would you, or not information? How much weight would you give to the report as you have given it so far?
@@ -1196,7 +1196,7 @@ Other things out there.
 Now there have been reports over the last several days of a lot of active work going on in Russia digging very deep bunkers. I mean that that work is still going on actively right now, despite their financial hardships. And you've got to scratch your head about that one a little bit too. Why would they be spending precious money, rubles, on digging hardened bunkers when all the war is supposed to be over?
 
 [01:32:35] Edward A. Dames:  
-Well, it's still a very very dangerous world. It's more dangerous than it was during the mutually assured destruction period in in many ways. And for continuity of government purposes, you'd still, in order to have a country left after a a possible war, you'd have to have a command structure, command control, communications, computers, and intelligence. All of those things are in very deep bunkers, similar to Cheyenne Mountain. We have ours, and the Cold War is over.
+Well, it's still a very very dangerous world. It's more dangerous than it was during the mutually assured destruction period in in many ways. And for continuity of government purposes, you'd still, in order to have a country left after a possible war, you'd have to have a command structure, command control, communications, computers, and intelligence. All of those things are in very deep bunkers, similar to Cheyenne Mountain. We have ours, and the Cold War is over.
 
 [01:33:07] Art Bell:  
 We do, but they're still digging like crazy, and you've got to wonder, scratch your head about that a little bit. All right, we have also a rash, and I mean a rash, of sightings that began in March, about mid-March. Certainly, the Phoenix sightings were extraordinary. There were no flares, and we seem to be in a period of very, very heightened sightings of all kinds of things crossing our skies that don't make sense. So, as a general question, do you make anything out of that?
@@ -1241,7 +1241,7 @@ Absolutely not.
 Absolutely not.
 
 [01:35:20] Edward A. Dames:  
-No, absolutely not. There would be no reason for NORAD to close its doors unless it was undergoing an exercise or the real thing. A terrorist attack would have minimal effect on NORAD, and NORAD is not in the business of dealing with with terrorist attacks.
+No, absolutely not. There would be no reason for NORAD to close its doors unless it was undergoing an exercise or the real thing. A terrorist attack would have minimal effect on NORAD, and NORAD is not in the business of dealing with terrorist attacks.
 
 [01:35:36] Art Bell:  
 I'm going to ask you the same question that I asked Peter Davenport, and that is, if something really was going on, whatever the hell it would be, that would cause this alert, would the American public be told the truth?
@@ -1804,7 +1804,7 @@ Why do you think? Why do you think it is this weekend?
 Because on the 23rd of March, I heard these words when I was waking up. I heard my I heard myself telling this woman in 27 days she was going to die, and I didn't think a whole lot about it. And my husband's sick, and he didn't think about it either. But on the I just found this note, and I didn't even realize this because we had been sick. But on the 26th, I heard, and we let this thing fall on us, and so then we figured out what 27 days was, and it is this weekend. I you know I don't know if you should count that day or the next day or how you should do it.
 
 [02:17:01] Art Bell:  
-Well, I have a young man, thank you, that predicts earthquakes by the the amount of radon coming from a well, and we're dead center in the middle of that prediction right now, and he's calling for a central California earthquake in mid six range. So we'll monitor that. These are strange times. They really are totally abnormal. And and I know that you can feel it. And yes, yes, we're building toward something. I don't know that it will be this weekend, or next, or next month, or next year. But I know that soon something is going to change, and again and again and again. That's why I wrote that book. It's very important to me that you get an opportunity to read this book called The Quickening. It is proof. It is documented. It is painstakingly documented to show you that in every single area of human activity, things are speeding up. It's not an artifact of the media. It's not simply because we have mass communication, but things are changing at a very radical pace, and that process is going to continue until an event occurs-spiritual, geophysical. I don't know. That's the part I can't call. I'm not not a prophet, but something's going to happen. Mark my words. First time caller line, you are on the air. Good morning.
+Well, I have a young man, thank you, that predicts earthquakes by the amount of radon coming from a well, and we're dead center in the middle of that prediction right now, and he's calling for a central California earthquake in mid six range. So we'll monitor that. These are strange times. They really are totally abnormal. And and I know that you can feel it. And yes, yes, we're building toward something. I don't know that it will be this weekend, or next, or next month, or next year. But I know that soon something is going to change, and again and again and again. That's why I wrote that book. It's very important to me that you get an opportunity to read this book called The Quickening. It is proof. It is documented. It is painstakingly documented to show you that in every single area of human activity, things are speeding up. It's not an artifact of the media. It's not simply because we have mass communication, but things are changing at a very radical pace, and that process is going to continue until an event occurs-spiritual, geophysical. I don't know. That's the part I can't call. I'm not not a prophet, but something's going to happen. Mark my words. First time caller line, you are on the air. Good morning.
 
 [02:18:51] Caller 22 (Susan):  
 Well, you're home, Art.
@@ -2014,7 +2014,7 @@ Maybe you're right. Somebody else will definitely come up with it.
 Okay, I'll be listening.
 
 [02:26:34] Art Bell:  
-Right. Thank you. Take care. I'm sorry. I wish I could help you out. And again, I'm getting so many faxes. I'm not reading them on the air because I just don't want to keep having to repeat this. But if you order my book now, The Quickening, you will definitely, I promise you, you will get a signed copy, a signed first edition copy. But man, I'll tell you this, they are down to the last 25% of the first edition. After that, it's going to be about a month wait before we get the second printing. That's how fast they have gone. All I can promise you is you will get a signed first edition copy if you order now, within the week, even less than they're going to be gone, and I'm gonna I'll tell you when they're gone, and that'll be that for a while. Sorry. So, if you want a first edition, definitely signed copy, autographed copy, you would want to call quickly. 1-800-864-7991. You have my promise that you will get a signed copy. 1-800-864-7991. And that even goes for those of you who send it in the mail, and we are now watching the the volume of incoming calls and the mail very carefully for the cutoff point.
+Right. Thank you. Take care. I'm sorry. I wish I could help you out. And again, I'm getting so many faxes. I'm not reading them on the air because I just don't want to keep having to repeat this. But if you order my book now, The Quickening, you will definitely, I promise you, you will get a signed copy, a signed first edition copy. But man, I'll tell you this, they are down to the last 25% of the first edition. After that, it's going to be about a month wait before we get the second printing. That's how fast they have gone. All I can promise you is you will get a signed first edition copy if you order now, within the week, even less than they're going to be gone, and I'm gonna I'll tell you when they're gone, and that'll be that for a while. Sorry. So, if you want a first edition, definitely signed copy, autographed copy, you would want to call quickly. 1-800-864-7991. You have my promise that you will get a signed copy. 1-800-864-7991. And that even goes for those of you who send it in the mail, and we are now watching the volume of incoming calls and the mail very carefully for the cutoff point.
 
 [02:28:10] Art Bell:  
 Are you making too many trips to the bathroom? Loss of sex drive. Two symptoms generally associated with an enlarged prostate, not good. Now, there, of course, is a surgical remedy for that. Even some rather high-tech remedies they've been exploring of late. But before you go to those, you might want to try Dr. Michael Toplinsky's formula for an enlarged prostate. He is a medical doctor and has developed this formula over the years for his own patients in his practice. And it's made up of all natural things that have been shown clinically to reduce the size of a prostate. Now, the deal is simple, very straightforward. It is you buy two bottles, you get a third free. Got a three-month supply now. If your symptoms are not relieved in three months, you get your money back. That's it. It is distributed, sold by Physician's Choice, and the number to call is 1-800-249-6060. That's 1-800-249-6060.
@@ -2200,7 +2200,7 @@ I don't know what to conclude from the higher status in terms of shutting down N
 Think so.
 
 [02:36:42] Caller 28 (Carol):  
-Because of, I mean, it's a mile into the mountain. It's reinforced with a mesh of steel webbing, plating, and the the buildings in there. There's no glass. Nothing. There's no glass in NORAD. The buildings actually sit on huge. They're springs. They're literally springs. And I was 10 years old, but those springs looked about as tall as I was at the time, three-ton springs. So any assault on NORAD is not going to hurt that. Maybe a truck bomb pulling up to the front of NORAD might be able to dislodge rock around and rock around the entrance and wreak havoc in you know traffic in and out of the. Well,
+Because of, I mean, it's a mile into the mountain. It's reinforced with a mesh of steel webbing, plating, and the buildings in there. There's no glass. Nothing. There's no glass in NORAD. The buildings actually sit on huge. They're springs. They're literally springs. And I was 10 years old, but those springs looked about as tall as I was at the time, three-ton springs. So any assault on NORAD is not going to hurt that. Maybe a truck bomb pulling up to the front of NORAD might be able to dislodge rock around and rock around the entrance and wreak havoc in you know traffic in and out of the. Well,
 
 [02:37:27] Art Bell:  
 I suppose in a sense, even an attack, futile though it might be in terms of actually causing damage, would be symbolically important.

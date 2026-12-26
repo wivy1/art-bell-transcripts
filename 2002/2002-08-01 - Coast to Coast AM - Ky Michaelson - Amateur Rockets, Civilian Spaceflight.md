@@ -449,7 +449,7 @@ Wasn't there some mention about lots of strange things in the sky prior to that 
 Well, we shouldn't we shouldn't be afraid of it. I mean, we gotta we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. so I think UFOs would be everywhere.
 
 [00:41:17] Art Bell:  
-Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And and why wouldn't you want to just wait a little bit longer for for all of that to to come down? It's drastic.
+Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And and why wouldn't you want to just wait a little bit longer for all of that to to come down? It's drastic.
 
 [00:41:34] Caller 4 (Walter):  
 You talk to any religious people.
@@ -1458,7 +1458,7 @@ Hold on, Ky. Ky, hold on. We've got to take a break. Be right back.
 Ky Michaelson is my guest, an internationally known stuntman, rocket builder. He's the guy who built most of the rockets for *October Sky*, which was one of the best movies I've ever seen. He's really something. He's people jumping off buildings and building rockets on wheelchairs and bicycles and you name it. He's built a lot of rockets. Now he's building one that's going space and coming back. We'll get right back to him.
 
 [01:51:30] Art Bell:  
-Now I have no idea whether it was Ky Michaelson's company or some other company, but I was contacted some time ago. It has not come to fruition yet, but a company was going to launch some stuff into space, and they contacted me, and they wanted me to be the spokesperson for their commercials. And they said we would be willing to launch something for you into space, you know, for doing this. And my wife and I talked about it. We're going to have our first, the first gold wedding bands, simple gold wedding bands that we got when we got married. We're going to have those put together, one inside the other, into the eternity symbol, and launch those. In fact, we we've done that. They're ready. And I was just wondering if you know, are there others working on? Oh
+Now I have no idea whether it was Ky Michaelson's company or some other company, but I was contacted some time ago. It has not come to fruition yet, but a company was going to launch some stuff into space, and they contacted me, and they wanted me to be the spokesperson for their commercials. And they said we would be willing to launch something for you into space, you know, for doing this. And my wife and I talked about it. We're going to have our first, the first gold wedding bands, simple gold wedding bands that we got when we got married. We're going to have those put together, one inside the other, into the eternity symbol, and launch those. In fact, we've done that. They're ready. And I was just wondering if you know, are there others working on? Oh
 
 [01:52:14] Ky Michaelson:  
 Yes, there's a there's a number of people, and you know, but most of them have been discouraged, like I say, in the licensing process. And as a matter of fact, you know, Art, the you can be my guest and come out when we launch.
@@ -1698,7 +1698,7 @@ Yes,
 I'll tell you what, they, those are the guys. Those are real men.
 
 [02:01:54] Art Bell:  
-Yeah. All right. Well, here we are back to this for a second, and this is I draw you over the edge here a little bit, but you know, with with Boeing working on anti gravity propulsion and with all of the UFO sightings that we have, I just wonder what your view is. Whether you think there are things in our skies. Now, I live out here in Pahrump, Nevada, near not far from Area 51, we see things in the sky here all the time that are totally, completely inexplicable. And if we've got Jane's headlines that Boeing is working on anti-gravity, then what's the government been doing out there, you know, in the desert here?
+Yeah. All right. Well, here we are back to this for a second, and this is I draw you over the edge here a little bit, but you know, with Boeing working on anti gravity propulsion and with all of the UFO sightings that we have, I just wonder what your view is. Whether you think there are things in our skies. Now, I live out here in Pahrump, Nevada, near not far from Area 51, we see things in the sky here all the time that are totally, completely inexplicable. And if we've got Jane's headlines that Boeing is working on anti-gravity, then what's the government been doing out there, you know, in the desert here?
 
 [02:02:27] Ky Michaelson:  
 They've probably been doing a lot of things. I mean, why can't we have somebody from space come here? Why, you know, I mean, why not? I mean, it's-I don't. It sounds something very manageable and very likable that it can happen. The flying saucers or whatever, or people from other planets.
@@ -2601,7 +2601,7 @@ Oh yeah, yeah.
 I understand that.
 
 [02:48:06] Ky Michaelson:  
-That's you know to enjoy life. You work hard for it. You go out and do it. My my theory on the perfect life is like this: you spend all the money you make. Yep. You walk over the gumball machine, drop your quarter in, pull it, and catch it as you hit the ground. Now you had a perfect life.
+That's you know to enjoy life. You work hard for it. You go out and do it. My theory on the perfect life is like this: you spend all the money you make. Yep. You walk over the gumball machine, drop your quarter in, pull it, and catch it as you hit the ground. Now you had a perfect life.
 
 [02:48:21] Art Bell:  
 Well, what you've got there is a stunt man's life. Yep. Yeah.

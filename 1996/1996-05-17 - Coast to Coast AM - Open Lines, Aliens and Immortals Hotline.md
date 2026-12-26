@@ -610,7 +610,7 @@ About the Freemen.
 What are you going to tell me?
 
 [00:43:30] Caller 10:  
-I think that either the United States should either recognize them as an independent country and build a wall around them, and then tell them that they can't leave, and if they do, that they they're going to be arrested for treason.
+I think that either the United States should either recognize them as an independent country and build a wall around them, and then tell them that they can't leave, and if they do, that they're going to be arrested for treason.
 
 [00:43:43] Art Bell:  
 Well, if they're an independent country, then it would not be treasonous for them to be within it, would it?
@@ -832,7 +832,7 @@ Yeah, that's why all these little supremacist groups are wrong.
 Oh, that's right. They're wrong. They're absolutely wrong. Period.
 
 [00:50:38] Caller 12:  
-Yeah, and as far as guns go, if they take away all our guns, then they're not going to be able to take them away from from the criminals.
+Yeah, and as far as guns go, if they take away all our guns, then they're not going to be able to take them away from the criminals.
 
 [00:50:49] Art Bell:  
 Well, that's been said for a long time. Look, look, we have the Second Amendment. I don't care to change that. I wouldn't give up my guns. I doubt you would give up yours. Certainly not. You're right. Even if you don't own a gun, as an American, you know you have the right to. You're not going to give that up, and shouldn't. You know, you'd be out of your mind. Don't give up your guns. But also, don't think of your guns as the first solution. That's what I was complaining about last hour. America is more than the guns that we would need if we need to someday overthrow the government or something like that. America is what it is because of who we are. Because of who we are, we are America. And if we change to the degree that we're not the people we once were-the aggressive, entrepreneur, independent fighters that we are-if we change, then we'll lose America, and then the guns won't help anyway, because it'll just bring on a great change. You know, we'll be a police state, or else we'll turn into so many thieftums and kingdoms and all that. That wasn't the idea, was it? So, if it gets to the point where we've got to use the guns, then, for the most part, the battle's over. That's like the last thing you want to have to do. But on the other hand, you don't want to give up that option either. East of the Rockies, you're on the air. Hi.

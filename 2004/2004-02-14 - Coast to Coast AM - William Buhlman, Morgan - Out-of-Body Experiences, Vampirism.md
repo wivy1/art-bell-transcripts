@@ -2444,7 +2444,7 @@ Most people, they have a lightness or heaviness sensation will come over them, a
 Yes,
 
 [01:56:40] William Buhlman:  
-Then roll, roll sideways, because you have to break the energy mold. One of the problems here at the beginning of people having OBEs is that they forget. It's almost like a, for lack of a better word, it's like a gelatin mold. There is an energetic connection between your your physical and your nonphysical body, and that has to be disrupted a little bit in order to have the full experience. And you do that by rolling, or directing. This is very important. You surrender to the sensation of floating, and you direct your energy body to the door. I use door or window because there's always a door somewhere.
+Then roll, roll sideways, because you have to break the energy mold. One of the problems here at the beginning of people having OBEs is that they forget. It's almost like a, for lack of a better word, it's like a gelatin mold. There is an energetic connection between your physical and your nonphysical body, and that has to be disrupted a little bit in order to have the full experience. And you do that by rolling, or directing. This is very important. You surrender to the sensation of floating, and you direct your energy body to the door. I use door or window because there's always a door somewhere.
 
 [01:57:18] Art Bell:  
 Sure.

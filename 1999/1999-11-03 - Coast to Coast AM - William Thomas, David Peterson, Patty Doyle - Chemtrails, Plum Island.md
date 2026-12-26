@@ -97,7 +97,7 @@ All right, William, hold on. Now there is about the worst scenario I've heard ye
 Did you hear that? Fax I read from Doctor Bogosian.
 
 [00:13:39] William Thomas:  
-I did, yes, and I I've been tracking this, both the Plum Island, as you mentioned, and this this new virus. Yep.
+I did, yes, and I've been tracking this, both the Plum Island, as you mentioned, and this this new virus. Yep.
 
 [00:13:47] Art Bell:  
 Well, I don't know a damn thing about Plum Island, so we'll have to talk about that. And there's some, yeah, there's a new virus, some horrendous new flu virus. They're saying is out there, and it's apparently killed some people in Hong Kong. And
@@ -380,7 +380,7 @@ Yeah, I mean, my intention here in Aspen, since we're getting sprayed so heavily
 I guess so. Now your communication with this pilot has now ceased.
 
 [00:43:07] David Peterson:  
-Yes, I I've honored his request to go away and leave him alone.
+Yes, I've honored his request to go away and leave him alone.
 
 [00:43:17] Art Bell:  
 Did you try an appeal to his? I don't know, patriotic nature, I guess.
@@ -632,7 +632,7 @@ Yeah, yeah, indeed. All right. Well, again, back to Plum Island, and Patty. Why 
 Patty, could you talk about some of the safety violations and citations this lab has come under fire for in the recent years?
 
 [01:09:39] Patty Doyle:  
-Okay. Well, we'll do recent years. 1993. They were cited for leaving ten infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have ten dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And where
+Okay. Well, we'll do recent years. 1993. They were cited for leaving ten infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have ten dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And where
 
 [01:10:41] Art Bell:  
 Where where is this information coming from, Patty?
@@ -671,7 +671,7 @@ That's right. I've been corresponding with some fishermen out in the sound. In f
 I do. By the and actually, over a million is what I've heard.
 
 [01:14:13] Patty Doyle:  
-Yes, and also since July, there are certain fish that are non-existent in the sound, in the the north shore of Long Island.
+Yes, and also since July, there are certain fish that are non-existent in the sound, in the north shore of Long Island.
 
 [01:14:23] Art Bell:  
 You mean fish that have been indigenous to the area that are now non-existent?
@@ -1028,7 +1028,7 @@ Hi. This is Joy from Santa Cruz.
 Hi there.
 
 [01:48:01] Caller 5 (Joy):  
-I, William Thomas, thank you so much for for doing this show, and thank you Art for bringing him on.
+I, William Thomas, thank you so much for doing this show, and thank you Art for bringing him on.
 
 [01:48:07] Art Bell:  
 Sure.
@@ -1283,7 +1283,7 @@ I'm from Toronto.
 Toronto. All right.
 
 [02:03:32] Caller 10 (Gord):  
-Yes. Name's Gord. I'm from Toronto. I'm a scientist. I'm retired now. I work in metallurgy, geology, and mineralogy. From my my career, but I the the thing I really wanted to mention was I I've been on top of this West Nile thing since September third. I saw it as a something really fishy, and I started investigating it. And I thought I was the only one was on it until I heard Will tonight.
+Yes. Name's Gord. I'm from Toronto. I'm a scientist. I'm retired now. I work in metallurgy, geology, and mineralogy. From my my career, but I the the thing I really wanted to mention was I've been on top of this West Nile thing since September third. I saw it as a something really fishy, and I started investigating it. And I thought I was the only one was on it until I heard Will tonight.
 
 [02:04:00] Art Bell:  
 Right.
@@ -1337,7 +1337,7 @@ Right, sir. My name is Blair. I'm in Little Rock, Arkansas.
 Yes, sir. And
 
 [02:09:52] Caller 12 (Blair):  
-State my made to earlier. The possible reasoning behind the contrails is that we haven't had a good war in a long time, and it could be the United States or the the government, not the United States, but the government's way of controlling population.
+State my made to earlier. The possible reasoning behind the contrails is that we haven't had a good war in a long time, and it could be the United States or the government, not the United States, but the government's way of controlling population.
 
 [02:10:09] Art Bell:  
 Well, I think that's what Williams been saying.
@@ -1361,7 +1361,7 @@ I have a question for William. I have CFIDS, and we have a telephone tree going.
 I haven't heard of it in relation to your illness. No, I haven't.
 
 [02:11:23] Caller 13 (Cordelia):  
-But I mean, in relation to the the chemtrails.
+But I mean, in relation to the chemtrails.
 
 [02:11:26] William Thomas:  
 Oh, absolutely. And I would suggest to you and to many others to get checked out for mycoplasma, and if tested positive, doxycycline treatments, again pioneered by Dr. Garth Nicolson, right, right, can be effective in about 95% of cases. But you must be checked positive before you take antibiotics of that dosage and that duration.

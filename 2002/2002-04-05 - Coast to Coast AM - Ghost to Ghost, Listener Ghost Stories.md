@@ -1615,7 +1615,7 @@ Yes, we've. I mean, any local resident on the island has basically learned to li
 Did you hear a lady call earlier from Guam with that exact problem?
 
 [02:33:53] Caller 15:  
-I I've never heard of anybody actually being sexually assaulted by a duende.
+I've never heard of anybody actually being sexually assaulted by a duende.
 
 [02:34:00] Art Bell:  
 Uh-huh.

@@ -26,7 +26,7 @@ You know, it's interesting because most of the breaking news on our investigatio
 Yeah, I bet it did.
 
 [00:07:58] Richard C. Hoagland:  
-And we spent a lot of time checking this out. We call science and whatever, but but the the heads up came from England, from the BBC. The same thing happened a couple three days ago. The phone rang and they faxed it to us from from England. It was moving on the and that's how we got our notice that another shot across the bow had taken place.
+And we spent a lot of time checking this out. We call science and whatever, but but the heads up came from England, from the BBC. The same thing happened a couple three days ago. The phone rang and they faxed it to us from England. It was moving on the and that's how we got our notice that another shot across the bow had taken place.
 
 [00:08:21] Art Bell:  
 I I just I find it a little strange, indeed, more than a little strange, Richard, that you would be notified of these things by the BBC. Now, what kind of pipeline do they have, either to NASA or to the American press that CNN, ABC, CBS, NBC would not have?
@@ -213,7 +213,7 @@ The only problem I see with you is it seems you're not asleep. But and that was 
 All right, mind control. Well, if 90% of the American people sit down and watch the evening news, and they get an agenda instead of the truth, their minds are being controlled. So to that degree, we have mind control. Is would that be right, Richard?
 
 [00:31:08] Richard C. Hoagland:  
-Well, let me give you an example of what I call inadvertent mind control on the Heaven's Gate thing. You know, since obviously I've been now linked to it, what I did was on our show raise the question, which I had not heard anyone else in any media coverage in any interview situation raise, which is how do we really know these people committed suicide? and I did that because I just wanted to inject a note of questioning into a set of assumptions. Everyone covering the story assumed that these people would do what they did in the ways that they did it, and yet when I was looking at the interviews with with members of this group, and I I don't even want to call it a cult because I think that's a very pejorative. These people had sincerely held beliefs. Nichelle Nichols, who was a friend of mine, her brother died in this scenario, and we you know need to respect those people for being people first and foremost.
+Well, let me give you an example of what I call inadvertent mind control on the Heaven's Gate thing. You know, since obviously I've been now linked to it, what I did was on our show raise the question, which I had not heard anyone else in any media coverage in any interview situation raise, which is how do we really know these people committed suicide? and I did that because I just wanted to inject a note of questioning into a set of assumptions. Everyone covering the story assumed that these people would do what they did in the ways that they did it, and yet when I was looking at the interviews with members of this group, and I I don't even want to call it a cult because I think that's a very pejorative. These people had sincerely held beliefs. Nichelle Nichols, who was a friend of mine, her brother died in this scenario, and we you know need to respect those people for being people first and foremost.
 
 [00:32:06] Art Bell:  
 Richard,
@@ -336,7 +336,7 @@ As a result of the way the media has really been yanking us around, and when you
 Sure.
 
 [00:41:09] Caller 4 (Mike):  
-And and what I feel is that is that not only does Santa Claus exist, but he's really not such a nice guy, and doesn't really care about the boys and girls, and he's he's got like this little group of shadow elves that are ready to ruin your life if you try to say that he really doesn't exist. But I certainly appreciate the work that both of you are doing and causing us to think and use our minds, and it's just really a pleasure to hear you every night and and and run these ideas around in our heads. It can get so tedious with the working with the sleepers and the the normals that we all work around every day and that we live around, and it's just really a pleasure to to have.
+And and what I feel is that is that not only does Santa Claus exist, but he's really not such a nice guy, and doesn't really care about the boys and girls, and he's he's got like this little group of shadow elves that are ready to ruin your life if you try to say that he really doesn't exist. But I certainly appreciate the work that both of you are doing and causing us to think and use our minds, and it's just really a pleasure to hear you every night and and and run these ideas around in our heads. It can get so tedious with the working with the sleepers and the normals that we all work around every day and that we live around, and it's just really a pleasure to to have.
 
 [00:41:51] Richard C. Hoagland:  
 Well, remember what my motto is.
@@ -939,7 +939,7 @@ We don't want venom. We don't want vitriol.
 That's right.
 
 [01:29:37] Richard C. Hoagland:  
-Emotion is not going to carry the day. What will carry the day is if the the colleagues around Harry Rosenthal see fax paper coming out by the mile of that fax machine, with thoughtful Americans expressing their First Amendment right to get the story straight. Because the reason this is important to me, Art, and I presume to you, is because we depend in a democracy on a free and responsible press.
+Emotion is not going to carry the day. What will carry the day is if the colleagues around Harry Rosenthal see fax paper coming out by the mile of that fax machine, with thoughtful Americans expressing their First Amendment right to get the story straight. Because the reason this is important to me, Art, and I presume to you, is because we depend in a democracy on a free and responsible press.
 
 [01:30:07] Art Bell:  
 Yes.
@@ -1100,7 +1100,7 @@ Based on this clock. Well, but what that is is an incredible indictment of a pla
 All right, but that's anecdotal, Richard. I mean, well,
 
 [01:49:26] Richard C. Hoagland:  
-It's anecdotal because you haven't sat down and looked at the evidence. So let me start listing some of the interesting correlative evidence. So with this as a heads up, you know this needs to be looked at again. I started combing the literature, my sources, you know libraries, whatever, for all the information on the Apollo fire and the analysis. Okay. What I found was that during the analysis by the Borman committee, when they took apart that spacecraft literally down to the washers and nuts and dissected the the metal and and x-rayed everything and did the incredible technical job NASA can do when it really wants to, they could not come up with an answer. They do not know to this day on the record what caused the fire. The closest they came was a series of analyses focusing on something called the IMU. inertial measurement unit. The spacecraft was literally alive that night in a full up test prior to launch. Meaning, all the electronics were powered up. They were on a pressurized oxygen system. They were in their suits. They were on the com channels. They were downrange. Everything was as it would have been, except they never lit the rocket. There was no fuel in the rocket underneath them. Thank God, or the thing would have blown, and we would have had anything to analyze. All right. One of the things that was powered up was this thing called the IMU, which is an inertial measuring unit, which basically is a set of gyros and a set of accelerometers that consents to very high precision the motions of the spacecraft in space.
+It's anecdotal because you haven't sat down and looked at the evidence. So let me start listing some of the interesting correlative evidence. So with this as a heads up, you know this needs to be looked at again. I started combing the literature, my sources, you know libraries, whatever, for all the information on the Apollo fire and the analysis. Okay. What I found was that during the analysis by the Borman committee, when they took apart that spacecraft literally down to the washers and nuts and dissected the metal and and x-rayed everything and did the incredible technical job NASA can do when it really wants to, they could not come up with an answer. They do not know to this day on the record what caused the fire. The closest they came was a series of analyses focusing on something called the IMU. inertial measurement unit. The spacecraft was literally alive that night in a full up test prior to launch. Meaning, all the electronics were powered up. They were on a pressurized oxygen system. They were in their suits. They were on the com channels. They were downrange. Everything was as it would have been, except they never lit the rocket. There was no fuel in the rocket underneath them. Thank God, or the thing would have blown, and we would have had anything to analyze. All right. One of the things that was powered up was this thing called the IMU, which is an inertial measuring unit, which basically is a set of gyros and a set of accelerometers that consents to very high precision the motions of the spacecraft in space.
 
 [01:51:01] Art Bell:  
 Gotcha.
@@ -1112,7 +1112,7 @@ It's kind of like a seismograph.
 Understood. Yes.
 
 [01:51:04] Richard C. Hoagland:  
-What they were looking for, what the analysis team was looking for, were any indications on those readouts that were being relayed to Houston via the communications links, the the wires, the cables plugged into the spacecraft. Right. Of events happening right at the instant of the fire.
+What they were looking for, what the analysis team was looking for, were any indications on those readouts that were being relayed to Houston via the communications links, the wires, the cables plugged into the spacecraft. Right. Of events happening right at the instant of the fire.
 
 [01:51:23] Art Bell:  
 Right.
@@ -1220,7 +1220,7 @@ He literally changed professions the day after the fire. He quit the space progr
 Really?
 
 [01:55:06] Richard C. Hoagland:  
-Yes. Now here's what's interesting, because he did not report the instrument, the mass spectrometer, the the gas chromatograph as missing. It was his job to check out the instrumentation in the spacecraft. His recollection was that that instrument was still there.
+Yes. Now here's what's interesting, because he did not report the instrument, the mass spectrometer, the gas chromatograph as missing. It was his job to check out the instrumentation in the spacecraft. His recollection was that that instrument was still there.
 
 [01:55:27] Art Bell:  
 My God.
@@ -1337,10 +1337,10 @@ Hold it, folks, one at a time. Caller,
 Yeah.
 
 [02:04:34] Art Bell:  
-And Richard, I, I, to some degree, agree with the the caller. I don't know what Betty was referring to, and you can say, well, what else could she be referring to? But surely she didn't really say that. She, but so in in some ways, Richard, I kind of agree. It's a jump to murder, one I can't make. However, what you've told us about these wires and about this instrument that was removed with pure oxygen, but murder is a pretty big leap, Richard.
+And Richard, I, I, to some degree, agree with the caller. I don't know what Betty was referring to, and you can say, well, what else could she be referring to? But surely she didn't really say that. She, but so in in some ways, Richard, I kind of agree. It's a jump to murder, one I can't make. However, what you've told us about these wires and about this instrument that was removed with pure oxygen, but murder is a pretty big leap, Richard.
 
 [02:05:14] Richard C. Hoagland:  
-But by the process of elimination, since the reports were incredibly exhaustive as to all of the blame, and there was enough to go around to Rockwell, NASA, the design, the change to a a pure gas from the you know the change of the hatch design, everybody got tarred. Nobody was left untouched.
+But by the process of elimination, since the reports were incredibly exhaustive as to all of the blame, and there was enough to go around to Rockwell, NASA, the design, the change to a pure gas from the you know the change of the hatch design, everybody got tarred. Nobody was left untouched.
 
 [02:05:33] Art Bell:  
 I hear that.
@@ -1415,7 +1415,7 @@ Well, I have not investigated Challenger, and you know, I mean, if I were to eve
 Yes.
 
 [02:09:36] Richard C. Hoagland:  
-Showing that when they tried to launch at 32 degrees with O-rings that under cold temperatures don't expand and fill those joints that they were just begging for for for trouble. From everything I've seen at a cursory level, meaning I have not looked at the at this intensively, the Challenger appears to be an accident. Appears to be an incredible, horrible accident of mismanagement of NASA attempting to satisfy a presidential need or or desire. I recall that. Do the State of the Union that night with Christa McAuliffe.
+Showing that when they tried to launch at 32 degrees with O-rings that under cold temperatures don't expand and fill those joints that they were just begging for trouble. From everything I've seen at a cursory level, meaning I have not looked at the at this intensively, the Challenger appears to be an accident. Appears to be an incredible, horrible accident of mismanagement of NASA attempting to satisfy a presidential need or or desire. I recall that. Do the State of the Union that night with Christa McAuliffe.
 
 [02:10:11] Art Bell:  
 I recall that.
@@ -1562,7 +1562,7 @@ You know, I've been kind of scratching my head here tonight. I have a feeling th
 Well, you made him somebody
 
 [02:17:24] Richard C. Hoagland:  
-Now. I am going to go through the library and I'm going to look and see if he is in fact a a veteran. You know, I I didn't ask him. I didn't even think to ask him the other day. And
+Now. I am going to go through the library and I'm going to look and see if he is in fact a veteran. You know, I I didn't ask him. I didn't even think to ask him the other day. And
 
 [02:17:32] Caller 8 (John):  
 Don't you think NASA has also sacrificed him?
@@ -1601,7 +1601,7 @@ Yeah, his wife would be. They've been married 40 years.
 Yes, probably so. I mean, turn right around without any justification, without any higher up sources, turn right around and and and come off with all these facts. Now, on this other subject you're coming up with, I'm I am having a little difficulty following you.
 
 [02:18:59] Art Bell:  
-Well, all right, I I understand, caller. I I have difficulty with that as well. But let's stick with the Rosenthal business for a second. Why would Mr. Rosenthal be willing to accept faxes sent to NASA without names and addresses or phone numbers, so that he could pick up the the phone and say, Mister and Misses so and so or whoever, did you send this fax? Is this an accurate rendition of what you said? To be sure that NASA didn't plant faxes. Well, I
+Well, all right, I I understand, caller. I I have difficulty with that as well. But let's stick with the Rosenthal business for a second. Why would Mr. Rosenthal be willing to accept faxes sent to NASA without names and addresses or phone numbers, so that he could pick up the phone and say, Mister and Misses so and so or whoever, did you send this fax? Is this an accurate rendition of what you said? To be sure that NASA didn't plant faxes. Well, I
 
 [02:19:34] Richard C. Hoagland:  
 Think when Mr. Tackett was was reporting earlier in the evening, he said that the attitude was this really doesn't matter, which gets into another area of journalism. Those issues that are of importance to society, and those areas where reporters basically can exercise you know kind of free fire zone because it doesn't matter. Now the problem is that their opinion as to what doesn't matter, in fact, matters. The reason that I have put 15 years into this investigation is because I think this matters enormously. If we're going to change the direction, the downward slide, the downward spiral of civilization. We need confirmation of some big events, big enough to capture everyone's attention and to refocus our direction and give us a dream once again. And that's why the possibility of extraterrestrial intelligence and us part of a larger framework, a larger stage, on which maybe the human race has done incredible things in the past and can do them again, is worthy, I think, of our attention and our asking the appropriate questions.
@@ -1640,7 +1640,7 @@ I know this is a very controversial discussion we're having regarding the Apollo
 It is, yes.
 
 [02:21:58] Richard C. Hoagland:  
-But what I what we need to do is to back up and look at the big picture. What is it that our 15 years has uncovered? It's uncovered elements, bits and pieces, circumstantial data indicating an extraordinary reality out there. The space program that the American taxpayers have bought and paid for have taken to their heart, their bosom, have cherished as the most remarkable example of government gone somehow has gone radically wrong. That to a first order, when we found the remarkable things that we thought that NASA was being formed to find, namely evidence of the human race is not alone. Yes, they hit it, and they hit it according to the timid dictates of a document we've now uncovered, the Brookings Report, which basically prophesized that if you find it, you should probably not tell them. They're not grown up enough to handle it. Now, if you really take that seriously, if you really consider that as a model of reality, with the evidence we put forth, the people that have come forward, the people on your show, and all that, as a building layer of credible evidence that something is really rotten in Denmark here, then you have to ask yourself what would be the response of those inside this agency, or maybe in other parts of government, that knows that this is true, and is desperately afraid that a critical mass of Americans will get the message and begin to ask hard questions. At at what point do you have to kill the messenger, and how desperate will you be? This is not just about a comet art. You know, come on, let's be grownups here. This kind of response, this hatchet propagandistic attitude, exemplified in Rosenthal's article, for whatever his own personal biases was egged on was instigated by people who are really determined to stop this investigation dead in the water.
+But what I what we need to do is to back up and look at the big picture. What is it that our 15 years has uncovered? It's uncovered elements, bits and pieces, circumstantial data indicating an extraordinary reality out there. The space program that the American taxpayers have bought and paid for have taken to their heart, their bosom, have cherished as the most remarkable example of government gone somehow has gone radically wrong. That to a first order, when we found the remarkable things that we thought that NASA was being formed to find, namely evidence of the human race is not alone. Yes, they hit it, and they hit it according to the timid dictates of a document we've now uncovered, the Brookings Report, which basically prophesized that if you find it, you should probably not tell them. They're not grown up enough to handle it. Now, if you really take that seriously, if you really consider that as a model of reality, with the evidence we put forth, the people that have come forward, the people on your show, and all that, as a building layer of credible evidence that something is really rotten in Denmark here, then you have to ask yourself what would be the response of those inside this agency, or maybe in other parts of government, that knows that this is true, and is desperately afraid that a critical mass of Americans will get the message and begin to ask hard questions. At what point do you have to kill the messenger, and how desperate will you be? This is not just about a comet art. You know, come on, let's be grownups here. This kind of response, this hatchet propagandistic attitude, exemplified in Rosenthal's article, for whatever his own personal biases was egged on was instigated by people who are really determined to stop this investigation dead in the water.
 
 [02:24:09] Art Bell:  
 No, I think that's clear. No one will pay attention to what we find out in future.
@@ -1714,7 +1714,7 @@ Well, if people want to know,
 And even even if McVeigh is convicted, there are going to be people like yourself asking these questions for generations to come.
 
 [02:30:29] Richard C. Hoagland:  
-Well, I hope that we could short circuit that time factor. The the the point I'm trying to make. I
+Well, I hope that we could short circuit that time factor. The point I'm trying to make. I
 
 [02:30:34] Art Bell:  
 Would hope so too. Look how long has been going on with Kennedy.
@@ -1726,7 +1726,7 @@ The problem with Kennedy is that the murder of John Kennedy, and it was murder, 
 By somebody.
 
 [02:30:44] Richard C. Hoagland:  
-Took place in a totally different era, when when authority said, when the FBI said, when the Warren Commission said, this is the way it is. Most Americans simply accepted it. There were a few, you know, the the guys who wrote the books and the and the I I know a couple of the researchers and have had long discussions. I remember because he's dead now. I can I can tell the story. I stayed one weekend with Carl Sagan when he and Linda were were together. I was it was an extraordinarily interesting weekend. I remember that our weekend parted on a severe note of dissension. This is back in the early seventies because I believe the Warren Commission. Look how far we've come.
+Took place in a totally different era, when when authority said, when the FBI said, when the Warren Commission said, this is the way it is. Most Americans simply accepted it. There were a few, you know, the guys who wrote the books and the and the I I know a couple of the researchers and have had long discussions. I remember because he's dead now. I can I can tell the story. I stayed one weekend with Carl Sagan when he and Linda were were together. I was it was an extraordinarily interesting weekend. I remember that our weekend parted on a severe note of dissension. This is back in the early seventies because I believe the Warren Commission. Look how far we've come.
 
 [02:31:32] Art Bell:  
 And
@@ -1804,7 +1804,7 @@ Again, I have not done my homework on this. I have not investigated the Martin L
 Nor have I. I'm simply astounded that they are just now getting around to testing.
 
 [02:36:07] Richard C. Hoagland:  
-Well, no, no, no. What I what I recall is that the the claim at the time was because the bullets were so shattered that they could not do meaningful ballistics on the bullets that came out of King's body. They could not compare them against bullets fired from this gun. And the claim now from Ray's attorney, again this is second hand, is that the science of ballistic forensics has come that far has come far enough that we're now able to, like with these images from NASA, pull information and data out of the noise that was unavailable to technology.
+Well, no, no, no. What I what I recall is that the claim at the time was because the bullets were so shattered that they could not do meaningful ballistics on the bullets that came out of King's body. They could not compare them against bullets fired from this gun. And the claim now from Ray's attorney, again this is second hand, is that the science of ballistic forensics has come that far has come far enough that we're now able to, like with these images from NASA, pull information and data out of the noise that was unavailable to technology.
 
 [02:36:45] Art Bell:  
 Well, it certainly it is certainly true in other areas. There are rapists convicted in jail that are now on a regular basis getting set free because of DNA analysis that we can now do. First time caller line, you're on the air with Richard C. Hoagland.
@@ -1816,7 +1816,7 @@ Hello. Hi, my name is Rick from Long Beach.
 Hi, Rick. How are you doing tonight?
 
 [02:37:08] Caller 10 (Rick):  
-Okay. All right. Yeah, I just wanted to I wanted to comment on on some stuff that Richard had said earlier pertaining to is you know ideas that those people on the Apollo craft were murdered. I thought, you know, Richard, you know, the way you you present yourself on the radio and from a few of the things I've read about you, you're very discreet about the you, you know, that you, you let out, you know, especially on the air, I've noticed that you're very concise and you don't normally say things unless you can absolutely back it up. And I can remember on a number of occasions, you know, when when you actually stated that that you didn't have the material yet for solid proof, and that's why tonight, you know, I was kind of disappointed, you know, when I heard you actually say, you know, that you these people were murdered, and there's a couple of reasons for it. you know, I was listening the night that you were talking about the the 39 people that committed suicide, you know, supposedly, and I remember using the word " hypothetically" when you first started that conversation out, and so, you know, this guy with the AP that had a field day with and that had happened once before with another group. You see, I understand what you guys are talking about with that. Okay, where that was misrepresentation. It was just phantasmagoria. It's just you know media hype. And tonight, I I get the impression that that you may just set yourself up for that again. The reason I say that is because you use the term circumstantial evidence and things like that, and it's just it's kind of disappointing because the way you present yourself normally, I can listen to what you say, and I can buy a lot of that. You know, I don't understand a lot of physics or anything, but I I can entertain your ideas with an open mind and actually go over them. And tonight, the way you presented yourself with with this this murder, you know, accusation or whatever. You didn't use any hypothetical sense or anything, and I think maybe that might have that might hurt you. I know that. I found it to be a disappointment. And all.
+Okay. All right. Yeah, I just wanted to I wanted to comment on on some stuff that Richard had said earlier pertaining to is you know ideas that those people on the Apollo craft were murdered. I thought, you know, Richard, you know, the way you you present yourself on the radio and from a few of the things I've read about you, you're very discreet about the you, you know, that you, you let out, you know, especially on the air, I've noticed that you're very concise and you don't normally say things unless you can absolutely back it up. And I can remember on a number of occasions, you know, when when you actually stated that that you didn't have the material yet for solid proof, and that's why tonight, you know, I was kind of disappointed, you know, when I heard you actually say, you know, that you these people were murdered, and there's a couple of reasons for it. you know, I was listening the night that you were talking about the the 39 people that committed suicide, you know, supposedly, and I remember using the word " hypothetically" when you first started that conversation out, and so, you know, this guy with the AP that had a field day with and that had happened once before with another group. You see, I understand what you guys are talking about with that. Okay, where that was misrepresentation. It was just phantasmagoria. It's just you know media hype. And tonight, I I get the impression that that you may just set yourself up for that again. The reason I say that is because you use the term circumstantial evidence and things like that, and it's just it's kind of disappointing because the way you present yourself normally, I can listen to what you say, and I can buy a lot of that. You know, I don't understand a lot of physics or anything, but I I can entertain your ideas with an open mind and actually go over them. And tonight, the way you presented yourself with this this murder, you know, accusation or whatever. You didn't use any hypothetical sense or anything, and I think maybe that might have that might hurt you. I know that. I found it to be a disappointment. And all.
 
 [02:39:12] Richard C. Hoagland:  
 Well, I'm sorry you're disappointed, but when you're dealing with something as serious as this, you have to call the spade a spade. If the deaths were not accidental, they were murder. It's very binary. All right. Either either they died inadvertently or they died because someone wanted them to die.

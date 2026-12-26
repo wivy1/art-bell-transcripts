@@ -2990,7 +2990,7 @@ I see. It's interesting that you mentioned something about the Phoenix program.
 He'll be talking about that.
 
 [02:47:21] Caller 30 (Tom):  
-Okay, because I have an interesting story relating to my father. He was stationed in Chau Doc Province in Vietnam, which is on the border of Vietnam and Cambodia, at I think between 1967 and 1969. This is a really difficult thing to talk about because of the nature of what exactly happened. But he was working for the USA, which I understand is a a wing of the CIA, and had control over a cash box, which was used to run operations. He was working for the Courts Four program, which I'm sure you may have heard before. And on numerous occasions, I've asked various people involved with the CIA that have come out. Most notably, I'm not sure. Have you interviewed either David Marks or Martin Lee?
+Okay, because I have an interesting story relating to my father. He was stationed in Chau Doc Province in Vietnam, which is on the border of Vietnam and Cambodia, at I think between 1967 and 1969. This is a really difficult thing to talk about because of the nature of what exactly happened. But he was working for the USA, which I understand is a wing of the CIA, and had control over a cash box, which was used to run operations. He was working for the Courts Four program, which I'm sure you may have heard before. And on numerous occasions, I've asked various people involved with the CIA that have come out. Most notably, I'm not sure. Have you interviewed either David Marks or Martin Lee?
 
 [02:48:16] Art Bell:  
 No.

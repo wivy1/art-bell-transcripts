@@ -119,7 +119,7 @@ Yeah, I can't. I'm not sure which. What do you think the government would think?
 Okay. The government would definitely not tell us. They would wait until there was actually something in the sky, something concrete. Of course, with the technology and the way our media these days is, we I'm sure we'd probably break it before before long, and they would come out with it.
 
 [00:29:39] Art Bell:  
-But the bottom line, sir, is this would be one they couldn't do anything about. I mean, if it really was a planet, we might break apart a little a little rock, you know, a mile or two, whatever. We might do that with with the nukes, but something the size of a planet, we are utterly as a human race, we're absolutely helpless. There is nothing we could do that I'm aware of.
+But the bottom line, sir, is this would be one they couldn't do anything about. I mean, if it really was a planet, we might break apart a little a little rock, you know, a mile or two, whatever. We might do that with the nukes, but something the size of a planet, we are utterly as a human race, we're absolutely helpless. There is nothing we could do that I'm aware of.
 
 [00:29:58] Caller 2:  
 Well, you're very correct, sir. I'll end it by saying that as the bunker doors close, like the one caller said, I'm sure they'll wave at us, and those who will find God, perhaps maybe they will. You know, this will be the great, the end times, as they call it.
@@ -1631,7 +1631,7 @@ The it was a 4.4.
 That's right.
 
 [01:38:50] Caller 24 (David):  
-But right before that earthquake, earlier in the day, there were five or six other earthquakes that came in at at one. But if you look at the information from the government geological survey,
+But right before that earthquake, earlier in the day, there were five or six other earthquakes that came in at one. But if you look at the information from the government geological survey,
 
 [01:39:04] Art Bell:  
 Yes,
@@ -1672,10 +1672,10 @@ Well, there might be another message here.
 Yeah.
 
 [01:40:44] Caller 24 (David):  
-This was very interesting, and I didn't think about this until tonight, which might have something to do with Planet X. Who knows? That is that if says, well, look, you know, we just we realize that there's some earthquake activity here, and we really can't use this quake or the the cave anymore. So, in the great words of Kreskin, folks, the show is all over. You can all go home now. So, okay, the the press and the media excuse the cave. So the government says we're not going to use this. Forget the whole thing. now what are you going to do with the cave? Well, is there another reason for for building a cave? Maybe it's a bunker.
+This was very interesting, and I didn't think about this until tonight, which might have something to do with Planet X. Who knows? That is that if says, well, look, you know, we just we realize that there's some earthquake activity here, and we really can't use this quake or the the cave anymore. So, in the great words of Kreskin, folks, the show is all over. You can all go home now. So, okay, the the press and the media excuse the cave. So the government says we're not going to use this. Forget the whole thing. now what are you going to do with the cave? Well, is there another reason for building a cave? Maybe it's a bunker.
 
 [01:41:21] Art Bell:  
-Maybe it's bunker, yeah. And and maybe maybe they're they're blowing things up up there, making new bunkers. Remember, I told you, and I told the audience, not only is there hum in Kokomo and Taos, but there's been hum here in the valley I live in, which felt that 4.4 earthquake on the west side this morning or yesterday morning now, supposedly at at Yucca Mountain. So, yeah, I mean, who the hell knows what they're doing up there?
+Maybe it's bunker, yeah. And and maybe maybe they're they're blowing things up up there, making new bunkers. Remember, I told you, and I told the audience, not only is there hum in Kokomo and Taos, but there's been hum here in the valley I live in, which felt that 4.4 earthquake on the west side this morning or yesterday morning now, supposedly at Yucca Mountain. So, yeah, I mean, who the hell knows what they're doing up there?
 
 [01:41:47] Caller 24 (David):  
 Well, that that could be the bunker they'll be waving from. But I think if the if the government really wasn't going to tell us, they wouldn't be going into a bunker. They'd be getting on one of their spacecraft that they've made and they'd just be taking off.
@@ -2142,7 +2142,7 @@ Yes.
 You know, you would think that one out of ten people somehow would band together and try to do something good, but no, they'd all have guns. They'd be shooting at each other, and and
 
 [02:03:49] Caller 28 (Natalie):  
-In the last days is when you're supposed to be proving your your worth as having the soul that God supposedly gave us. How how better else to prove that you have what it takes to go to heaven than to help your neighbor, help you know your friend, your your family.
+In the last days is when you're supposed to be proving your worth as having the soul that God supposedly gave us. How how better else to prove that you have what it takes to go to heaven than to help your neighbor, help you know your friend, your family.
 
 [02:04:06] Art Bell:  
 Oh, that's true. If you believe in heaven, right?
@@ -2277,7 +2277,7 @@ You know, I just signed up for that that through video.
 Yeah, we're talking about okay. We're talking about Planet X. That's this sun or planet or whatever it is that a lot of people are now starting to say is going to sweep by in the year two thousand and three, tilt the Earth on its axis, and more or less kill nine out of ten people.
 
 [02:11:27] Caller 30 (Paul):  
-Well, I follow some of the predictions that a lot of your guests have been making. Yeah, you know, I signed up for that streaming video, so I heard like the very beginning, but then I couldn't call for a couple hours, and but I knew that you're talking about Planet. I heard the interview with with Mr. Hazlewood.
+Well, I follow some of the predictions that a lot of your guests have been making. Yeah, you know, I signed up for that streaming video, so I heard like the very beginning, but then I couldn't call for a couple hours, and but I knew that you're talking about Planet. I heard the interview with Mr. Hazlewood.
 
 [02:11:51] Art Bell:  
 And of course, Nancy Lieder in the last few days. So we've had a number of guests on this subject. How do you think Bangkok would fare?
@@ -2774,7 +2774,7 @@ Yeah, from coast to coast.
 And do you recall the reason for that?
 
 [02:34:36] Art Bell:  
-Oh God, I you know I I've really got to dig in my memory. Okay,
+Oh God, I you know I've really got to dig in my memory. Okay,
 
 [02:34:44] Caller 37:  
 Me too. But two years later, Russia fell. Okay, well.

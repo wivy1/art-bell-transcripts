@@ -564,7 +564,7 @@ That was the title, and a lot of possible reasons is because the mainstream medi
 Intellectual elite is what you're trying to say.
 
 [00:30:37] Caller 7 (Ken):  
-Intellectual elite, ivory tower. And my my question to you, since you're also you know you're a major member of the media, do you think the man the media elite, the Washington type media, you know the major networks. Do you think the media elite are out of touch with the needs, with the concerns of the people? In other words,
+Intellectual elite, ivory tower. And my question to you, since you're also you know you're a major member of the media, do you think the man the media elite, the Washington type media, you know the major networks. Do you think the media elite are out of touch with the needs, with the concerns of the people? In other words,
 
 [00:31:04] Art Bell:  
 No, I don't think it is the job of the media to be in touch with the needs of the people. That is the job of our politicians. They are definitely out of touch. The media is hated for many reasons. I don't hate the media. I don't necessarily praise the media, but I think they do an okay job, for the most part. I watch most of the major media, read most major newspapers, and I think they do a pretty good job. Myself, I think a lot of this so-called hatred comes from the fact that a lot of the people disagree with whatever is being said in whatever major media. They disagree with it, so they hate it. First-time caller line, you're on the air. Hello.
@@ -594,7 +594,7 @@ South Carolina.
 South Carolina. Well, I'm out here in the middle of the desert.
 
 [00:32:08] Caller 8:  
-I'm just curious. I don't believe I've heard a talk show host with with such arrogance and such patronizing rudeness to callers who are just kind of innocent callers and calling? What what is your problem?
+I'm just curious. I don't believe I've heard a talk show host with such arrogance and such patronizing rudeness to callers who are just kind of innocent callers and calling? What what is your problem?
 
 [00:32:25] Art Bell:  
 Who are you referring to?
@@ -912,7 +912,7 @@ Not good.
 I don't know if that's true or not, but that's what I heard. Another thing, right here in Portland, somebody has come up with the idea because of the drugs and the young folks, they ought to drug test the young folks when they go in for a driver's license, and that's okay. That's that's fine. But why not test everybody if they're going to test just the young folks?
 
 [00:43:56] Art Bell:  
-Well, I I'll tell you why. I I think why. It's probably because of the Fourth Amendment. In other words, they probably figure constitutionally they can get away with it when it's a minor, but constitutionally they probably cannot get away with it when it's a somebody who's you know become twenty-one age of consent.
+Well, I'll tell you why. I I think why. It's probably because of the Fourth Amendment. In other words, they probably figure constitutionally they can get away with it when it's a minor, but constitutionally they probably cannot get away with it when it's a somebody who's you know become twenty-one age of consent.
 
 [00:44:17] Caller 12:  
 Is that so?
@@ -993,7 +993,7 @@ Guess we can only hope that nothing hitches a ride that develops a taste for hum
 Well, see, that's why I'm a little concerned about the plans in Australia to let loose a virus to kill all the cats. Now, fine if it's just Australia, it's their country. I guess they can do what they want, but what makes us think it will stay in Australia?
 
 [00:46:44] Caller 13:  
-Yeah, it's you get messing around with with things, and you never know where it's going to backfire. Can I tell you a funny kitty story? Sure, a little lighter note after that kind of cranky guy there a couple minutes ago rang. Oh, right. Although I will say you handle it pretty well, you know. Well, anyway, I I got these two beautiful cats. One's a big old chubby male, and one's this sleek, beautiful Angora, all white and fluffy.
+Yeah, it's you get messing around with things, and you never know where it's going to backfire. Can I tell you a funny kitty story? Sure, a little lighter note after that kind of cranky guy there a couple minutes ago rang. Oh, right. Although I will say you handle it pretty well, you know. Well, anyway, I I got these two beautiful cats. One's a big old chubby male, and one's this sleek, beautiful Angora, all white and fluffy.
 
 [00:47:17] Art Bell:  
 Oh yes.
@@ -1464,7 +1464,7 @@ Listening from KKOH.
 Oh, Reno! It's got a big signal going north.
 
 [01:06:14] Caller 21 (Al):  
-I get a much better signal from from that than the local KOMO because of the skip zone.
+I get a much better signal from that than the local KOMO because of the skip zone.
 
 [01:06:21] Art Bell:  
 That's exactly right. There is a skip zone.
@@ -1566,7 +1566,7 @@ Oh, I sure did.
 Yeah, and and you have to wonder about Newt Gingrich too.
 
 [01:10:46] Art Bell:  
-Well, sir, I'm wondering of late about both parties, and I'm not too happy with either one. But I I'm a practical person, and I have concluded Bill Clinton is indeed going to be reelected, so I'm voting a Republican Congress.
+Well, sir, I'm wondering of late about both parties, and I'm not too happy with either one. But I'm a practical person, and I have concluded Bill Clinton is indeed going to be reelected, so I'm voting a Republican Congress.
 
 [01:10:58] Caller 23 (Brett):  
 Yeah, yeah,
@@ -2397,7 +2397,7 @@ And worry is just misplaced thought. It doesn't accomplish anything. We just nee
 Well, I'm not one to put my head in the sand. In other words, I will listen to what's going on, but I won't let it overwhelm me.
 
 [01:49:41] Caller 37:  
-That's right. Don't, yeah. Be prepared. Do what you can if you know something's going to happen, which we all think there probably is going to be. You start packing up your your canned goods and get your medications together and get your car in order and in case you have to leave the cities and we're thinking of maybe heading up to Montana and getting up into the mountains and the snow and we'll take it if it comes and we're watching for signs and I'm sure we'll see them.
+That's right. Don't, yeah. Be prepared. Do what you can if you know something's going to happen, which we all think there probably is going to be. You start packing up your canned goods and get your medications together and get your car in order and in case you have to leave the cities and we're thinking of maybe heading up to Montana and getting up into the mountains and the snow and we'll take it if it comes and we're watching for signs and I'm sure we'll see them.
 
 [01:50:11] Art Bell:  
 That's right. I I agree with you. Thank you. If there is going to be a real problem, societal, or otherwise, you're going to be able to see it coming. You're going to be able to see it building, and as the lady said, all you can do is prepare, and do what you can. And I feel the very same thing. And there are times when I do shows and I listen to what some of the guests say, when it kind of gets to me. But I there's a process, a personal process for me, of resetting and going on. Life goes on, doesn't it? And if that is your attitude, you'll get through every day because you're taking it one day at a time. West of the Rockies, you're on the air.
@@ -2724,7 +2724,7 @@ Well, I I can. You do. And
 I do.
 
 [02:03:03] Caller 41:  
-And you certainly do. I I'm amazed, and especially listening to some of the you know the, I mean the the variety of things that you've played the the back backwards talking that that was just
+And you certainly do. I'm amazed, and especially listening to some of the you know the, I mean the the variety of things that you've played the the back backwards talking that that was just
 
 [02:03:17] Art Bell:  
 Well sir man does not live by politics alone at least I don't and talk radio across America right now is almost you know unless you're doctor so and so helping people out with their emotional problems otherwise talk radio is all politics all the time it's either going to have to change or as the leading format in America it's going to die out
@@ -2832,7 +2832,7 @@ Okay, I was thinking they they were trying to do that.
 Yeah, they like designer viruses down there.
 
 [02:06:45] Caller 42 (Kevin):  
-I see. There's one thing that the person has to remember about voting for for Dole or Clinton this year.
+I see. There's one thing that the person has to remember about voting for Dole or Clinton this year.
 
 [02:06:54] Art Bell:  
 What's that?
@@ -3252,7 +3252,7 @@ What?
 Kiss him. I can. I can put my I I can actually go up and go on on his side you know on the fur. Believe me, there was a day when I would have lost half my face for trying that. So that is serious progress.
 
 [02:19:58] Caller 46 (Roberta):  
-Well, my my cat spot kisses me all the time, and you know you tell people about that who don't necessarily like cats, and they say ooh, you know, but it's nice.
+Well, my cat spot kisses me all the time, and you know you tell people about that who don't necessarily like cats, and they say ooh, you know, but it's nice.
 
 [02:20:08] Art Bell:  
 Well, these are people who don't matter.
@@ -3306,7 +3306,7 @@ Absolutely. That's that's the thing I'm hoping for. That at least if Clinton is 
 Realist, and I I do believe he is going to be reelected. I'm not here to be a cheerleader. I'm reading the tea leaves the way I think they're dropping, and so I my feeling now is to concentrate on keeping the checks and the balances in place.
 
 [02:22:17] Caller 46 (Roberta):  
-Absolutely. I I would be interested in in people you know commenting if they have heard anything about these particular treaties. I I've been trying to you know get more information on them myself, but when you delve into them and find out what they really say, you know they're going to take the sovereignty of the United States completely away.
+Absolutely. I I would be interested in in people you know commenting if they have heard anything about these particular treaties. I've been trying to you know get more information on them myself, but when you delve into them and find out what they really say, you know they're going to take the sovereignty of the United States completely away.
 
 [02:22:44] Art Bell:  
 All right. Well, let's see what we can find out from the audience. All right.
@@ -3561,7 +3561,7 @@ I think he's very very interesting, and or him or any any guest who would give t
 Do you think he does not believe in it?
 
 [02:34:56] Caller 50:  
-I I'm not sure, but I think he does not.
+I'm not sure, but I think he does not.
 
 [02:34:58] Art Bell:  
 Would it surprise you if you found out he did?

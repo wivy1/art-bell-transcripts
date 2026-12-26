@@ -482,7 +482,7 @@ I hear you. You're right. Everything
 In fact.
 
 [01:18:52] Art Bell:  
-You're right, but why I'm hearing it from you on this show, and why it hasn't been headline news everywhere yet, I I'm not sure.
+You're right, but why I'm hearing it from you on this show, and why it hasn't been headline news everywhere yet, I'm not sure.
 
 [01:19:00] William Louis McDonald:  
 It has been in the headline news. It's been
@@ -861,7 +861,7 @@ Yeah, and my guess would be he saw it because he mentioned Mars was closest, so 
 [02:13:42] Caller 8 (Dennis):  
 Greetings, Art and Bill. Been listening to you, Art, for about 15 years now.
 
-One of the things I'm curious about it. I mean, we've heard about how sugar gets exposed to different societies, and you start seeing an onset of diabetes. You start seeing onsets of obesity. What about for the newer cases that are coming along with with this? That what about dietary changes in not only the parents but the children, such as we're now eating a lot more fast food versus home cooked meals. you know, breastfeeding versus the formulas, and then also, what about say electricals, the electrical status of the house? I mean, you know, you're talking about
+One of the things I'm curious about it. I mean, we've heard about how sugar gets exposed to different societies, and you start seeing an onset of diabetes. You start seeing onsets of obesity. What about for the newer cases that are coming along with this? That what about dietary changes in not only the parents but the children, such as we're now eating a lot more fast food versus home cooked meals. you know, breastfeeding versus the formulas, and then also, what about say electricals, the electrical status of the house? I mean, you know, you're talking about
 
 [02:14:29] Art Bell:  
 All of that's reasonable. Yeah, all all of that's reasonable. Sure,
@@ -1068,7 +1068,7 @@ Never heard of it.
 It deals with healing, working with the spirit, and also dealing with intuitive levels, mental energy, and all.
 
 [02:35:54] William Louis McDonald:  
-Oh, we have a lot of people on the spiritual side of things that have been attempting to help us, and some of them are very well-known coast guests, and they have in the past made major attempts to help us. Evelyn Paglini is one of them who has attempted to help us in the past, and we are grateful. There's there's a lot of spirit healers that Laurie and I have encountered over the years with in our travels, and and even staying home, just being in contact with people on the internet. We have people in West India and in Punjab who are trying to help us through the Sikh community. We have explored a lot of alternative healing and alternative medicines. There was a healer one time by the name of Sai Baba. I don't know if he's still with us, but I wish I had the opportunity to travel my family to India and meet him. He he's not a fake. He's for real, and I don't know if he's still alive or whether
+Oh, we have a lot of people on the spiritual side of things that have been attempting to help us, and some of them are very well-known coast guests, and they have in the past made major attempts to help us. Evelyn Paglini is one of them who has attempted to help us in the past, and we are grateful. There's there's a lot of spirit healers that Laurie and I have encountered over the years with in our travels, and and even staying home, just being in contact with people on the internet. We have people in West India and in Punjab who are trying to help us through the Sikh community. We have explored a lot of alternative healing and alternative medicines. There was a healer one time by the name of Sai Baba. I don't know if he's still with us, but I wish I had the opportunity to travel my family to India and meet him. He's not a fake. He's for real, and I don't know if he's still alive or whether
 
 [02:36:57] Art Bell:  
 Situation like that. You try everything.

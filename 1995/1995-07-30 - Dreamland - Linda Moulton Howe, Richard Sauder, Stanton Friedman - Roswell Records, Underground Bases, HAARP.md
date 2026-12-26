@@ -13,7 +13,7 @@ Whether you've heard or not, the GAO report on Roswell is out. Released first in
 
 Then comes Richard Sauder, and Richard is going to be talking about underground tunnels and bases and more.
 
-Actually, I've got a very interesting fact here, suggesting that there are reports coming in that Chile was just hit by a 7.8 earthquake at about 11 a.m. Eastern Time. Now this would seem to be fulfilling the cycle of quakes that Gordon Michael Scallion talked about. That would be seven-point-plus quakes, very worrisome. And I've also got a call in to Gordon Michael Scallion, so we'll try and get information for for you on that. And I believe that Mr. Sauder, tonight's guest, will have some news on that as well.
+Actually, I've got a very interesting fact here, suggesting that there are reports coming in that Chile was just hit by a 7.8 earthquake at about 11 a.m. Eastern Time. Now this would seem to be fulfilling the cycle of quakes that Gordon Michael Scallion talked about. That would be seven-point-plus quakes, very worrisome. And I've also got a call in to Gordon Michael Scallion, so we'll try and get information for you on that. And I believe that Mr. Sauder, tonight's guest, will have some news on that as well.
 
 So that's kind of an outline of where we're going. In a moment, we go there. If you all the way to Philadelphia, and she's got a special report, and it concerns Roswell. Linda, it's all yours.
 
@@ -299,7 +299,7 @@ All right, let's let's leave the UFO aspect of it at that. Even if the audience 
 It has two stated scientific objectives that I am aware of. One is to a irradiate the ionosphere for a really an unstated purpose, perhaps to see if they can actually affect the ionosphere with tremendous amounts of radiation. That's one. Two is to look for previously unmapped or unknown or secret, take your choice, underground tunnels and/or bases. In other words, to focus in on the earth. Is is that your understanding?
 
 [00:39:28] Richard Sauder:  
-Yes, as a matter of fact, I am. As a third purpose, which I'll briefly touch on too, but I'm holding a little clipping here from Aviation Week & Space Technology, the September 26, 1994 issue. On page 11, they had a little one-paragraph entry with the heading of "Weird Science," and it deals with precisely this, Project HAARP, and they say that it would provide earth-penetrating tomography over most of the northern hemisphere. Such a capability would permit the detection and precise location of tunnels, shelters, and underground hardened military facilities. So here's verification from from a very mainstream establishment journal that indeed that is exactly one of the purposes.
+Yes, as a matter of fact, I am. As a third purpose, which I'll briefly touch on too, but I'm holding a little clipping here from Aviation Week & Space Technology, the September 26, 1994 issue. On page 11, they had a little one-paragraph entry with the heading of "Weird Science," and it deals with precisely this, Project HAARP, and they say that it would provide earth-penetrating tomography over most of the northern hemisphere. Such a capability would permit the detection and precise location of tunnels, shelters, and underground hardened military facilities. So here's verification from a very mainstream establishment journal that indeed that is exactly one of the purposes.
 
 Now I want to come back to that in a minute, but I want to touch on the on the third purpose, which I have heard discussed and bandied about in some other circles, which appears to be. to be in the process of charging up the the ionosphere with this incredible amount of radio frequency electromagnetic energy. The intent seems to be to repel a layer of radioactively charged particles that is slowly settling closer and closer to the Earth's surface. This layer, as I understand it, occurred in the 1950s and 1960s when there was high-altitude nuclear testing by the United States. In particular, I'm not sure if the Soviets did.
 
@@ -386,7 +386,7 @@ Now, if I understand, the Air Force and the Army are the agencies behind the Pro
 That's my understanding. Yes.
 
 [00:49:11] Richard Sauder:  
-Okay. This leaves the Navy conspicuously out of the equation. Why? Presumably, the Navy might have some interest in this information as well. I have heard the scuttlebutt is that you will hear in the corridors at at New Age and UFO conventions and other places that the Navy is actually a very major player in the UFO field and also in the underground excavation and construction business. Albeit they keep a very low profile and are not identified in the public eye with such activity.
+Okay. This leaves the Navy conspicuously out of the equation. Why? Presumably, the Navy might have some interest in this information as well. I have heard the scuttlebutt is that you will hear in the corridors at New Age and UFO conventions and other places that the Navy is actually a very major player in the UFO field and also in the underground excavation and construction business. Albeit they keep a very low profile and are not identified in the public eye with such activity.
 
 If there's any truth at all to that, then it may be that the Air Force and the Army feels that the Navy has a secret or two that it is keeping from them that they would like to find out.
 

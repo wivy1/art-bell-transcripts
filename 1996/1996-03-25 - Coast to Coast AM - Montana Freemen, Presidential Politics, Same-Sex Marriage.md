@@ -386,7 +386,7 @@ Hello. Hello. This is Art Bell?
 That's me.
 
 [00:51:13] Caller 7:  
-Yeah. What is your your east or west of the Rockies line?
+Yeah. What is your east or west of the Rockies line?
 
 [00:51:18] Art Bell:  
 It's 1-800-618-8255.
@@ -572,7 +572,7 @@ Hi, Art Bell.
 Hello.
 
 [01:04:00] Caller 10 (Mike):  
-This is Mike over in Lynnwood, Washington, and I've been listening to you off and on for the past couple of years due to my schedule. But the Richard C. Hoagland, there were some interesting topics, and we got on the subject of ruins, or you did, I should state, and so forth. But my my question is the the chaoticness, what it would bring to the people here. What if their beliefs were on oh on the well they are they're on the spirit side but what if the Bible tells us straight out about how God created us and in while His words are let us make man in our image so He's referring more to one
+This is Mike over in Lynnwood, Washington, and I've been listening to you off and on for the past couple of years due to my schedule. But the Richard C. Hoagland, there were some interesting topics, and we got on the subject of ruins, or you did, I should state, and so forth. But my question is the the chaoticness, what it would bring to the people here. What if their beliefs were on oh on the well they are they're on the spirit side but what if the Bible tells us straight out about how God created us and in while His words are let us make man in our image so He's referring more to one
 
 [01:04:50] Art Bell:  
 I don't think there was the plural
@@ -1705,7 +1705,7 @@ You made the mistake of letting the mother-in-law move in with you before you gu
 Well, it's too bad he didn't give you that advice before you tied the knot.
 
 [01:55:11] Caller 20 (Scott):  
-Yeah, before we tied the knot would have been perfect. I got the advice all about a year after we tied the knot, and by that time mother-in-law pretty much controlled the household, and I put up with it for for two years there, and after that I just said, you know, this isn't working out.
+Yeah, before we tied the knot would have been perfect. I got the advice all about a year after we tied the knot, and by that time mother-in-law pretty much controlled the household, and I put up with it for two years there, and after that I just said, you know, this isn't working out.
 
 [01:55:26] Art Bell:  
 Maybe you ought to file suit against him for not telling you. Listen, sir, I honestly don't have the answer. I think you're on the right course, though. I would develop your career. I'd hire lawyers, and it's going to be expensive. You know, like most things in life are. I wish I had more advice for you than that. I don't. Once a child is taken to a different state, the laws of that state are the ones that count. And if you're going to try litigation, it's going to have to be in that state. All right. We're going to break here at the top of the hour. Those of you who leave us at this hour, take care. For everybody else, we'll be back in about five.
@@ -1954,7 +1954,7 @@ I understand that.
 You do. Yes. But you don't care.
 
 [02:06:32] Caller 23 (Mitch):  
-Well, it's not that I don't care. I mean, I am a caring individual. We're as Christians to love all men. Just hate the sin. No, I'm talking about things like you know anal sex for for one thing. I'd be willing for there to be laws allowing insurance companies to deny policies to people who have been proven to practice anal sex, whether it be heterosexual or homosexual. But as, of course, as we well know, it's practiced far more frequently in the homosexual community. Yes, but it is a medically
+Well, it's not that I don't care. I mean, I am a caring individual. We're as Christians to love all men. Just hate the sin. No, I'm talking about things like you know anal sex for one thing. I'd be willing for there to be laws allowing insurance companies to deny policies to people who have been proven to practice anal sex, whether it be heterosexual or homosexual. But as, of course, as we well know, it's practiced far more frequently in the homosexual community. Yes, but it is a medically
 
 [02:07:02] Art Bell:  
 Well. I would think that an insurance, yeah, an insurance company would be well within its rights to to take that risk as it assesses other risks when it insures.

@@ -551,7 +551,7 @@ Is is is what? Where does Richard Hoagland get these Masonic conspiracies? Like 
 From people just like you.
 
 [00:48:35] Caller 5 (Colin):  
-Oh, yeah. I know. I I'm the evil one. I know. Like honestly, like a lot of the stuff that Richard talks about, like, it's interesting to say the least.
+Oh, yeah. I know. I'm the evil one. I know. Like honestly, like a lot of the stuff that Richard talks about, like, it's interesting to say the least.
 
 [00:48:48] Art Bell:  
 And I'm not sure of it myself. And to be honest with you, you said you're a 32nd degree Mason.

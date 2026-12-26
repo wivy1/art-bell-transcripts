@@ -229,7 +229,7 @@ Well, you heard me say, I'm sure, a little while ago, I've had a lot of guest in
 [00:23:22] John Rhodes:  
 That fits in. They've either purposely been erased, in my opinion, or else they've been erased due to natural geological changes, including being sunken into the earth underground. And I think most recently we started as human beings being aware of the actuality of these civilizations, not only by seeing things above the surface, such as the great pyramids and the unexplained pyramids of Mexico and Central America, South America, all the beautiful pieces of architecture left behind that that really we sit here in awe with, even with today's engineering skills.
 
-But when we started, I think getting into looking underground as far as geological exploration for oil, and also subsurface use of space for, for storage, for oil fields and gasoline and and food, et cetera, that we started finding a lot of things underground that left even more of a mystery.
+But when we started, I think getting into looking underground as far as geological exploration for oil, and also subsurface use of space for storage, for oil fields and gasoline and and food, et cetera, that we started finding a lot of things underground that left even more of a mystery.
 
 [00:24:19] Art Bell:  
 Again, again, I've got to stop you for a second, John. It's really interesting that you should be saying that because there is a project ongoing now in Alaska called HAARP.
@@ -718,7 +718,7 @@ I'm calling from Oklahoma City.
 Okay.
 
 [01:06:10] Caller 1:  
-I I've been listening to your show, and I just caught in on the latter part of your show this evening. One of the things I had in question when we were talking about reptilian, is I have a large amount of paperwork and work that's been gathered for the past 10 years from a friend of mine who believes she's an alien or a part alien, and she has given me her work, and it has hundreds of drawings and cryptic writing, and I'd like to know whom I can get in touch with to show this work to.
+I've been listening to your show, and I just caught in on the latter part of your show this evening. One of the things I had in question when we were talking about reptilian, is I have a large amount of paperwork and work that's been gathered for the past 10 years from a friend of mine who believes she's an alien or a part alien, and she has given me her work, and it has hundreds of drawings and cryptic writing, and I'd like to know whom I can get in touch with to show this work to.
 
 [01:06:45] Art Bell:  
 Well, cryptic writings, aliens. Does it seem to relate to some sort of reptilian connection?
@@ -865,7 +865,7 @@ And I will only say this is that all you have to do is look at the reptilian in 
 
 In other words, they were cast underground. There wasn't-
 
-There are many ancient religions that talk about these reptilians being underground. Only one of them is the Hopi religion, where they talk about their ancestors not being human but being snakes or reptilian, and they call them the Snake People. And like we we're coming full circle now from like the beginning of the show, the Ant People, the Snake People. They believe, according to their legends, that at the end of each great cycle, when these devastations happen, they're taken underground to safety by the Ant People, and this area that they lived in was the underworld, and they finally came up after the devastation through a hole in the ceiling of this great underground cave or this underworld called the Sipapuni. Nobody has ever known where the Sipapuni is, and they've always thought of it as lit- a legend and myth.
+There are many ancient religions that talk about these reptilians being underground. Only one of them is the Hopi religion, where they talk about their ancestors not being human but being snakes or reptilian, and they call them the Snake People. And like we're coming full circle now from like the beginning of the show, the Ant People, the Snake People. They believe, according to their legends, that at the end of each great cycle, when these devastations happen, they're taken underground to safety by the Ant People, and this area that they lived in was the underworld, and they finally came up after the devastation through a hole in the ceiling of this great underground cave or this underworld called the Sipapuni. Nobody has ever known where the Sipapuni is, and they've always thought of it as lit- a legend and myth.
 
 [01:19:16] Art Bell:  
 Okay, in that case, John, this question may answer itself. It's from John up in Seattle, Washington. "Given their underground status as of now, how did they survive the catastrophe that wiped out all other higher reptile life forms millions of years ago?" And that kind of answers itself, I guess.

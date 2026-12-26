@@ -3001,7 +3001,7 @@ Oh, just about 60 degrees north near the Alberta Northwest Territories border.
 Yes, sir.
 
 [02:42:21] Caller 51:  
-I I'm in total withdrawal. I've been stuck up here a little bit too far out of range of most of your stations down there for a while, and I'm going crazy. You're the best thing that's happened to this part of the internet in a long time, man.
+I'm in total withdrawal. I've been stuck up here a little bit too far out of range of most of your stations down there for a while, and I'm going crazy. You're the best thing that's happened to this part of the internet in a long time, man.
 
 [02:42:35] Art Bell:  
 Oh, are you hearing it on the internet?

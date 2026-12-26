@@ -674,7 +674,7 @@ So, how how sure, John, is this prophecy?
 It's an understandable question, but perhaps not the right question. The question is how how willfully are we to self fulfill this potential prophecy by not being aware of things we're doing to step into this abyss, and what is incumbent upon people who see the future to make us aware of how we're stepping into a place we don't need to go.
 
 [01:31:40] Art Bell:  
-But I'm asking how sure prophecy is in general. I mean, even if you want to move away from from this Iran question, how how sure is prophecy?
+But I'm asking how sure prophecy is in general. I mean, even if you want to move away from this Iran question, how how sure is prophecy?
 
 [01:31:53] John Hogue:  
 Well, first off, prophecy is not written in stone.
@@ -683,7 +683,7 @@ Well, first off, prophecy is not written in stone.
 Okay.
 
 [01:31:58] John Hogue:  
-But people are very stony in the way they repeat things, and and it appears often that prophecy is written in stone because people we are essentially it's a subject of conditioning. People are born into certain societies to accept certain ideas of religion, social, moral concepts, and interspersed with that conditioning regimen of identifying with the society, your name, your your background, your god, and the way you look at it, are a number of habits that are got more noble names like traditions that that are kind of pre-programming people en masse to do things that precipitate predictable events.
+But people are very stony in the way they repeat things, and and it appears often that prophecy is written in stone because people we are essentially it's a subject of conditioning. People are born into certain societies to accept certain ideas of religion, social, moral concepts, and interspersed with that conditioning regimen of identifying with the society, your name, your background, your god, and the way you look at it, are a number of habits that are got more noble names like traditions that that are kind of pre-programming people en masse to do things that precipitate predictable events.
 
 [01:32:58] Art Bell:  
 Okay, John, do you believe that Iran is currently that the leadership of Iran is willing to make that nation a martyr to tip off a wider war between Islam and the West?
@@ -833,7 +833,7 @@ It must have been an interesting time for the U.S. Navy to had all those assets 
 Maybe the administration. Do you think the administration feels it cannot succeed in Iraq ultimately without dealing with Iran?
 
 [01:55:37] John Hogue:  
-Exactly. It's like I said before. Since 1992, this has been in the neoconservative manifesto a two-act regime change plan. They've gone forward with Act One. They have 18 months to go forward with Act Two, which is Iran. It is a as this administration becomes more a lame duck administration, it is generating a much more feverish pace of planning in Israel in a Plan B, which is if America before America leaves the region or is withdrawn by a Democrat president and a Democrat Congress in 2008, they're running out of time to hit Iran and hit them hard and prevent them for years to recover a nuclear program. So there are there are deadlines and openings for for certain aggressive action that has to happen between now and the sometime at very latest next year before a new regime is in America.
+Exactly. It's like I said before. Since 1992, this has been in the neoconservative manifesto a two-act regime change plan. They've gone forward with Act One. They have 18 months to go forward with Act Two, which is Iran. It is a as this administration becomes more a lame duck administration, it is generating a much more feverish pace of planning in Israel in a Plan B, which is if America before America leaves the region or is withdrawn by a Democrat president and a Democrat Congress in 2008, they're running out of time to hit Iran and hit them hard and prevent them for years to recover a nuclear program. So there are there are deadlines and openings for certain aggressive action that has to happen between now and the sometime at very latest next year before a new regime is in America.
 
 [01:56:49] Art Bell:  
 I don't necessarily disagree with what you're saying, but I think I disagree that hitting Iran, no matter who does it, Israel or the U.S. or both, would would necessarily provoke a essentially Armageddon, a war between Islam and and the West. I don't know that I buy that.
@@ -1055,7 +1055,7 @@ Well, no, there's not really anything in Nostradamus. There may be a misreading 
 All right.
 
 [02:20:38] John Hogue:  
-Now, now, there's something I wanted to finish from from before the ad. It's a real remarkable thing that I think might have a solution. It's a riddle. Anybody who's read Nostradamus over the last 400 years has been trying to figure out who this true serpent who will invade Persia or Iran is, and sometimes the riddle is not obvious until it's nearly to be fulfilled, and the time is coming very soon where it may be. The true serpent is a symbol, and it could very well stand for the U.S. Navy, because since 9/11, all U.S. naval ships, a year after 9/11, were ordered by our president to hoist the Navy Jack, which is a red and white flag of thirteen red and white stripes that just so happens to have a rattlesnake coiled across it. It's the old American Revolution flag called with the title "Don't Tread on Me." Every flag of the U.S. Navy will keep that jack hoisted until the war on terror is over. So, not only is it unique in that it's just now in the last few years that, since as a symbol of the war on terror, you have a an attack that is happening in Persia by a true serpent. That's so classic Nostradamus symbolism, and it could very well be that the true serpent that will invade is the U.S. Navy.
+Now, now, there's something I wanted to finish from before the ad. It's a real remarkable thing that I think might have a solution. It's a riddle. Anybody who's read Nostradamus over the last 400 years has been trying to figure out who this true serpent who will invade Persia or Iran is, and sometimes the riddle is not obvious until it's nearly to be fulfilled, and the time is coming very soon where it may be. The true serpent is a symbol, and it could very well stand for the U.S. Navy, because since 9/11, all U.S. naval ships, a year after 9/11, were ordered by our president to hoist the Navy Jack, which is a red and white flag of thirteen red and white stripes that just so happens to have a rattlesnake coiled across it. It's the old American Revolution flag called with the title "Don't Tread on Me." Every flag of the U.S. Navy will keep that jack hoisted until the war on terror is over. So, not only is it unique in that it's just now in the last few years that, since as a symbol of the war on terror, you have a an attack that is happening in Persia by a true serpent. That's so classic Nostradamus symbolism, and it could very well be that the true serpent that will invade is the U.S. Navy.
 
 [02:22:22] Art Bell:  
 All right, all the way across the ocean to Norway, John. You're on with John.

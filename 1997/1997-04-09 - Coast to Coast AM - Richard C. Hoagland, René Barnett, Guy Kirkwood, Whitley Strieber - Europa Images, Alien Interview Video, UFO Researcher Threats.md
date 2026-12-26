@@ -88,7 +88,7 @@ So there's been a lot of hype around this for obvious reasons. I mean, if it rea
 Oh, thank you.
 
 [00:08:06] Richard C. Hoagland:  
-And it is it is what's fueling all of this the the social, the consciousness, the change in in spiritual terms, the change in geophysical activity, what we're seeing in terms of the center of the solar system, the sun, all of this in this model is predicated on a rise and fall of this background hyperdimensional link to higher invisible state spaces, and we're on the increase and will be for centuries to come. So, as everyone has been saying, you know, fasten your seatbelt. It's going to be a very interesting, if somewhat bumpy, flight.
+And it is it is what's fueling all of this the social, the consciousness, the change in in spiritual terms, the change in geophysical activity, what we're seeing in terms of the center of the solar system, the sun, all of this in this model is predicated on a rise and fall of this background hyperdimensional link to higher invisible state spaces, and we're on the increase and will be for centuries to come. So, as everyone has been saying, you know, fasten your seatbelt. It's going to be a very interesting, if somewhat bumpy, flight.
 
 [00:08:43] Art Bell:  
 All right, Richard. One last question: Is it possible that while they predicted it would hit us, and now they're saying it's going to miss us or is missing us? You know, it's a twenty-four hour event. So, could they still be wrong? Could there still be effects that we will feel in the next 24 hours?
@@ -121,7 +121,7 @@ Fine. Welcome to the program. René is a segment researcher. Is that correct? An
 Producer and director of research.
 
 [00:10:52] Art Bell:  
-Okay. So, how did you get onto the the fact of this film's existence?
+Okay. So, how did you get onto the fact of this film's existence?
 
 [00:11:00] René Barnett:  
 You know, there's been rumors flying around for a few months about this. About this. It's a it's a piece of videotape, actually. that was, as you said, allegedly smuggled out of Area 51 by someone who works there,
@@ -148,7 +148,7 @@ Rocket Pictures in Beverly
 Hills. Pictures. All
 
 [00:12:21] René Barnett:  
-Right. Right, and was able to contact a representative there, and has been in conversations with him over the last several months. The the story was that they were contacted by this gentleman who they didn't take seriously in the beginning, but he called back, I think, a couple of times, and they began to become intrigued by his story, and I guess it had some ring of authenticity to it. They ended up meeting with him, saw the video, and thought it was quite remarkable. And what they've decided to do is to create a documentary for release on the home video market, which is coming out, I believe, sometime this summer.
+Right. Right, and was able to contact a representative there, and has been in conversations with him over the last several months. The story was that they were contacted by this gentleman who they didn't take seriously in the beginning, but he called back, I think, a couple of times, and they began to become intrigued by his story, and I guess it had some ring of authenticity to it. They ended up meeting with him, saw the video, and thought it was quite remarkable. And what they've decided to do is to create a documentary for release on the home video market, which is coming out, I believe, sometime this summer.
 
 [00:13:11] Art Bell:  
 How long is the actual footage?
@@ -316,7 +316,7 @@ No, I won't be in it. I'm a behind the scenes kind
 Of person. Behind the scenes, huh? How do you? I would like to get one more impression from you, and that is, of course, the trail of where this came from is almost as important, maybe not quite as important, but almost as important, at least as the video itself. To know the origin of it, and is that origin, in your opinion, strong or weak? The trail, in other words, how much we know about where it came from.
 
 [00:22:18] René Barnett:  
-Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on on Strange Universe on Monday. We see the gentleman that brought this video to to Rocket Films, and although we see him in shadow and his his voice has been manipulated somewhat, it's almost as though you know you can kind of see the the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
+Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on on Strange Universe on Monday. We see the gentleman that brought this video to to Rocket Films, and although we see him in shadow and his his voice has been manipulated somewhat, it's almost as though you know you can kind of see the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
 
 [00:23:19] Art Bell:  
 Okay, René, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so and so?
@@ -367,7 +367,7 @@ All right, René. Thank you.
 And you.
 
 [00:25:03] Art Bell:  
-And take care and good luck. I hope the the ratings are very high Monday. I'm sure they will be.
+And take care and good luck. I hope the ratings are very high Monday. I'm sure they will be.
 
 [00:25:08] René Barnett:  
 Thank you very much.
@@ -400,7 +400,7 @@ A few, yeah. But before we get into that, I'd like-I think-to back up a little b
 Oh.
 
 [00:25:44] Whitley Strieber:  
-And that is that some months ago, the Jeff Broadstreet, I think his name is, from Rocket Pictures, telephoned me and tried to get me to come out and view the the video and give my comments about it. I was unable to do so for because of, I believe, time reasons. I'm.
+And that is that some months ago, the Jeff Broadstreet, I think his name is, from Rocket Pictures, telephoned me and tried to get me to come out and view the video and give my comments about it. I was unable to do so for because of, I believe, time reasons. I'm.
 
 [00:26:05] Art Bell:  
 I I kind of remember you're telling me you were going to go to California to see this strange film
@@ -463,7 +463,7 @@ I know. Yes.
 It's anything but a conductor.
 
 [00:28:33] Whitley Strieber:  
-I know. It's a remarkable object. We've studied it twice, in fact, and looked at it quite carefully under a number of different instruments. And at the present time, there is absolutely no idea of why it might be a conductor. There's some thought that the the cobbling on the surface of this of this object, which is when you look at it under the electron microscope, its surface has a very unusual structure, not very much like ordinary glass. And that something about the surface of the thing may make it a conductor, but what that would be, we just don't know. In any case, Long is a remarkable man because he's had this object taken out of him, and it has been studied and proved to be, at the moment at least, a true scientific anomaly. He's had extensive close encounter experiences.
+I know. It's a remarkable object. We've studied it twice, in fact, and looked at it quite carefully under a number of different instruments. And at the present time, there is absolutely no idea of why it might be a conductor. There's some thought that the cobbling on the surface of this of this object, which is when you look at it under the electron microscope, its surface has a very unusual structure, not very much like ordinary glass. And that something about the surface of the thing may make it a conductor, but what that would be, we just don't know. In any case, Long is a remarkable man because he's had this object taken out of him, and it has been studied and proved to be, at the moment at least, a true scientific anomaly. He's had extensive close encounter experiences.
 
 [00:29:31] Art Bell:  
 Can you relate, in in a nutshell, some of his experiences?
@@ -475,7 +475,7 @@ Well, I won't speak for Jesse. He could certainly speak, I think, very eloquentl
 Sure.
 
 [00:29:44] Whitley Strieber:  
-But I will say that that he has had experiences over about I believe a 30-year period, which have involved exposure to numerous children that he thought that he thinks has something to do with with him. been a very disturbing and difficult experience for him. Whether or not his memories accurately reflect what really has happened to him, as in my case and every other witness case, we cannot know, and that has to be remembered. But nevertheless, it's a compelling and interesting story, and one that's that's supported by this unusual physical evidence.
+But I will say that that he has had experiences over about I believe a 30-year period, which have involved exposure to numerous children that he thought that he thinks has something to do with him. been a very disturbing and difficult experience for him. Whether or not his memories accurately reflect what really has happened to him, as in my case and every other witness case, we cannot know, and that has to be remembered. But nevertheless, it's a compelling and interesting story, and one that's that's supported by this unusual physical evidence.
 
 [00:30:26] Art Bell:  
 Okay.
@@ -493,7 +493,7 @@ And that implant was studied through the auspices of the National Institute for 
 No scar where something entered.
 
 [00:31:32] Whitley Strieber:  
-No, and no no point of entry visible. And the object showed up on X-ray and was subsequently removed by Doctor Leir. So the the mystery there is the fact that the object existed.
+No, and no no point of entry visible. And the object showed up on X-ray and was subsequently removed by Doctor Leir. So the mystery there is the fact that the object existed.
 
 [00:31:44] Art Bell:  
 What was I presume you've had conversations with Doctor Leir? Doctor Leir is not somebody I know other than a phone conversation earlier tonight. Maybe you can tell me a little bit about Doctor Leir.
@@ -550,7 +550,7 @@ All right, Whitley, hold tight. We're at the top of the hour. We'll be right bac
 Yes.
 
 [00:35:30] Art Bell:  
-Whitley, we're going to take a little detour and come back to the the video that'll be shown Monday. But I've got something that I want you to listen to, Whitley, so that you can react to it. Okay. This is really serious stuff. Here it is, folks. Here's what happened. David John Oates got burned out. His house was burned to the ground. He was warned. He got calls. He had people who were supposedly trying to make deliveries, trying to get his address. He finally, unfortunately, gave his address to one person. His house, within hours, was burned to the ground. He escaped with his life and smoke damaged some equipment. He's living in a hotel. He doesn't have a house. Fortunately, it was a rented home, and it is was drastically uninsured. But that does not lessen the impact of what was done to David John Oates. He was burned out, folks, for what he's doing. And I think tonight we've got proof of that fact because I'm now. How many of you know Steven Greer, Doctor Steven Greer? Raise your hands. Thank you, Doctor Greer, is in Washington. I suspect now was at the Pentagon. Doctor Greer came on this program, and as you know, he was gathering together a group of experts, military people, other people, to prove conclusively in testimony in Washington that there really are visitors. They really are here. That UFOs are real, not the figment of somebody's imagination. One of the people that was due to go back to Washington and testify is a man named Guy Kirkwood, and I've got Guy on the line. I think Guy, are you there?
+Whitley, we're going to take a little detour and come back to the video that'll be shown Monday. But I've got something that I want you to listen to, Whitley, so that you can react to it. Okay. This is really serious stuff. Here it is, folks. Here's what happened. David John Oates got burned out. His house was burned to the ground. He was warned. He got calls. He had people who were supposedly trying to make deliveries, trying to get his address. He finally, unfortunately, gave his address to one person. His house, within hours, was burned to the ground. He escaped with his life and smoke damaged some equipment. He's living in a hotel. He doesn't have a house. Fortunately, it was a rented home, and it is was drastically uninsured. But that does not lessen the impact of what was done to David John Oates. He was burned out, folks, for what he's doing. And I think tonight we've got proof of that fact because I'm now. How many of you know Steven Greer, Doctor Steven Greer? Raise your hands. Thank you, Doctor Greer, is in Washington. I suspect now was at the Pentagon. Doctor Greer came on this program, and as you know, he was gathering together a group of experts, military people, other people, to prove conclusively in testimony in Washington that there really are visitors. They really are here. That UFOs are real, not the figment of somebody's imagination. One of the people that was due to go back to Washington and testify is a man named Guy Kirkwood, and I've got Guy on the line. I think Guy, are you there?
 
 [00:37:25] Guy Kirkwood:  
 Yes, I am.
@@ -625,7 +625,7 @@ I spent some time with them the following morning on on Monday.
 Mm-hmm.
 
 [00:40:12] Guy Kirkwood:  
-Now, of course, it is not established as at this point in time that it is a a federal matter, so they do not have official jurisdiction, but they are are have a file, working to for follow up purposes.
+Now, of course, it is not established as at this point in time that it is a federal matter, so they do not have official jurisdiction, but they are are have a file, working to for follow up purposes.
 
 [00:40:27] Art Bell:  
 Did you recognize the voice?
@@ -745,7 +745,7 @@ Guy, is there anything else that you would like to say? I really appreciate you 
 Well, there's an old saying in the Air Force: the flak is heaviest over the target, and is an indicator that you're getting you're getting close to the the action source when when you see such things coming about, they apparently are are very tolerant of revealing of data and sharing data with groups of thirty, forty, fifty, a hundred people at a time at the lower level, knowing that there is not going to be any kind of organized threat to their activities. But when when you elicit this type of a reaction now, you know you're starting to hit home.
 
 [00:48:27] Art Bell:  
-That's a good point. I don't want you to reveal anything. You just heard what Whitley said about the government within one. you think that's a reasonable possibility? I mean, after all, I'm afraid this is a tragic truth. Tragic truth. the reason I say that is because here you are dealing with the FBI, which is the government, the government we see. But obviously, whoever threatened you had to have had motivation that that would have been as Whitley described. So, as the FBI pointed out, they said this is probably one of the most difficult, if not impossible, charges to prove and get a conviction in a in a in a court. They said even when they have voice tapes, it becomes very very difficult to convince the jury that the that the suspect is the the actual perpetrator. And they said, irrespective of that, they said normally what they do is when they even when they've ID as such a caller, they'll send agents out to the address and show ID and then read the statute, the violation and the penalties. Said normally this will scare them straight. However, he said you have to understand when it gets to this magnitude that these are only employees. These are people who were only contract people who were carrying out the orders of their their so-called bosses, if you will.
+That's a good point. I don't want you to reveal anything. You just heard what Whitley said about the government within one. you think that's a reasonable possibility? I mean, after all, I'm afraid this is a tragic truth. Tragic truth. the reason I say that is because here you are dealing with the FBI, which is the government, the government we see. But obviously, whoever threatened you had to have had motivation that that would have been as Whitley described. So, as the FBI pointed out, they said this is probably one of the most difficult, if not impossible, charges to prove and get a conviction in a in a in a court. They said even when they have voice tapes, it becomes very very difficult to convince the jury that the that the suspect is the actual perpetrator. And they said, irrespective of that, they said normally what they do is when they even when they've ID as such a caller, they'll send agents out to the address and show ID and then read the statute, the violation and the penalties. Said normally this will scare them straight. However, he said you have to understand when it gets to this magnitude that these are only employees. These are people who were only contract people who were carrying out the orders of their their so-called bosses, if you will.
 
 [00:49:48] Art Bell:  
 Guy, when you saw this disc that you got the photograph of, was there any doubt in your mind about what you were seeing?
@@ -862,7 +862,7 @@ Yeah, absolutely. And I sold it a second time to another publisher who published
 That's called shelving it. They do that with radio programs sometimes. For example, in a market where they don't where where they don't want the competitive edge, my program, the Art Bell program, is acquired by somebody. They sign a contract and they never run the show. They just put it up on the shelf so that nobody else can get it in the market.
 
 [00:58:23] Whitley Strieber:  
-Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was it was unrelated persecution. but there's there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
+Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was it was unrelated persecution. but there's there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
 
 [00:58:53] Art Bell:  
 Yeah, well, the gasoline and what we've heard so far tonight. This is really it sounds.
@@ -907,7 +907,7 @@ Yeah,
 But I do I do think there's a possibility that they will continue to act out of out of fear and desperation.
 
 [01:00:52] Art Bell:  
-All right, let us leave this horrible little topic for a moment and come back to the the video. Finally, yes, there's going to be this video, folks. For those of you who just joined us on a strange universe, Monday the fourteenth, it is a video that supposedly came smuggled from Area 51. The interrogation is that the right word, Whitley?
+All right, let us leave this horrible little topic for a moment and come back to the video. Finally, yes, there's going to be this video, folks. For those of you who just joined us on a strange universe, Monday the fourteenth, it is a video that supposedly came smuggled from Area 51. The interrogation is that the right word, Whitley?
 
 [01:01:14] Whitley Strieber:  
 Well, let me. In a way, it is. It it looks like an attempt at an interrogation.
@@ -955,7 +955,7 @@ All right,
 It was the saddest things I've ever seen.
 
 [01:03:28] Art Bell:  
-Whitley, you remember the the photograph that we had up of the alien being, the one in which you said if it's not the real thing, it might as well be. If it's fake, it's so good that that you might as well use it as an example of what the real thing is. Yes. Well, all right. That photograph compares pretty favorably, particularly in the eyes, to this photograph. I look at this photograph and I see these large, shiny.
+Whitley, you remember the photograph that we had up of the alien being, the one in which you said if it's not the real thing, it might as well be. If it's fake, it's so good that that you might as well use it as an example of what the real thing is. Yes. Well, all right. That photograph compares pretty favorably, particularly in the eyes, to this photograph. I look at this photograph and I see these large, shiny.
 
 [01:03:55] Whitley Strieber:  
 Yes, both large eyes are characteristic of this whole experience. large shiny eyes. The one in the video, or ones in the video, are round. I have seen those beings with eyes like that once or twice. I wish that Raven Dana, who came face to face with one of these beings in my cabin a few years ago, could have seen the video because she could give an assessment because the one that she came face to face with had round eyes.
@@ -1060,7 +1060,7 @@ Well, that's possible. I would agree that that it's possible, but I just conside
 Unlikely. Yeah,
 
 [01:11:41] Whitley Strieber:  
-Their motives have to be hard to fathom right now. I mean, things like the the description of what happened to Jesse Long, for example, or some of my own experiences would suggest that they're certainly part of this. That it's really malign. I would agree with that.
+Their motives have to be hard to fathom right now. I mean, things like the description of what happened to Jesse Long, for example, or some of my own experiences would suggest that they're certainly part of this. That it's really malign. I would agree with that.
 
 [01:12:01] Art Bell:  
 I guess I'm tired tired of hearing people come on and saying absolutely these are gentle beings to help us. You know,
@@ -1078,7 +1078,7 @@ Well, you'd think if they were malevolent, the last thing the government would w
 I agree.
 
 [01:13:12] Whitley Strieber:  
-It may be that the the government itself is is is under some kind of a restraint. I don't know, but I do know this: that no matter what the visitors are, the situation is terribly complex,
+It may be that the government itself is is is under some kind of a restraint. I don't know, but I do know this: that no matter what the visitors are, the situation is terribly complex,
 
 [01:13:26] Art Bell:  
 And
@@ -1090,7 +1090,7 @@ That gets to the to the possibility that the film may be a hoax.
 All right, and what what points did you see that would lead you to believe it might be a hoax?
 
 [01:13:34] Whitley Strieber:  
-Well, there were a couple of things. The first one was the way the creature moved as it collapsed. Is Steve Neill, who is the was the the special effects man who was there, said it looked like a badly controlled puppet. There was also around the creature's mouth a a lack of I would say of a sense of life about the face, the part of the area around the mouth that would suggest that it was a rubber mask of some kind. On the contrary, the eyes were incredibly. They were riveted. They really looked incredible. I just extraordinary. The most telling things to suggest a hoax were actually the statements that were made by the anonymous individual who we saw in. René described as René described sort of saw him in shadow and heard his voice altered.
+Well, there were a couple of things. The first one was the way the creature moved as it collapsed. Is Steve Neill, who is the was the special effects man who was there, said it looked like a badly controlled puppet. There was also around the creature's mouth a lack of I would say of a sense of life about the face, the part of the area around the mouth that would suggest that it was a rubber mask of some kind. On the contrary, the eyes were incredibly. They were riveted. They really looked incredible. I just extraordinary. The most telling things to suggest a hoax were actually the statements that were made by the anonymous individual who we saw in. René described as René described sort of saw him in shadow and heard his voice altered.
 
 [01:14:40] Art Bell:  
 Was that supposed

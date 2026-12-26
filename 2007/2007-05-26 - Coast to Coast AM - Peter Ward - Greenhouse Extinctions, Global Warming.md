@@ -239,7 +239,7 @@ Yeah, I would just my comment was it looks odd, but terrestrial odd, not extrate
 Looks odd, terrestrial to me too. It looks. You also, I when I go into Photoshop, I've taken it into Photoshop. You try to match the color and the reflectivity off the metal with the colors of the light. You know, the tone of the day, and this guy did a good job. If it's fake, if it's fake, I'm not saying I know it's fake, but the lighting tones match really well, like in reflectivity. So he's done a really good job. If that if it's fake, but my initial reaction is it's got to be fake, you know, because it's so sharp and it's just. Well,
 
 [00:25:44] Art Bell:  
-That's, that's. Well, thank you very much, David. That's a problem, you know. Most times, people inevitably complain. Oh, it's another foggy UFO photograph. But if it's too clear, then it you know it can't be real. I don't know. I I've seen this photograph now in a number of settings. You know, near the power lines, near the trees, out on its own. It's something, but it seems like a terrestrial something to me, and I, I hope we find out what it is. West of the Rockies, you're on the air.
+That's, that's. Well, thank you very much, David. That's a problem, you know. Most times, people inevitably complain. Oh, it's another foggy UFO photograph. But if it's too clear, then it you know it can't be real. I don't know. I've seen this photograph now in a number of settings. You know, near the power lines, near the trees, out on its own. It's something, but it seems like a terrestrial something to me, and I, I hope we find out what it is. West of the Rockies, you're on the air.
 
 [00:26:21] Caller 7:  
 Hello, hello.

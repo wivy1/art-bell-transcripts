@@ -89,7 +89,7 @@ Art,
 Yes, sir. All right. You know,
 
 [00:21:49] Courtney Brown:  
-I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our our own modernized version of that. I'm an academic, and and all academics improve and and change things. My graduate students, if they're any good, and if I'm if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
+I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our our own modernized version of that. I'm an academic, and and all academics improve and and change things. My graduate students, if they're any good, and if I'm if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
 
 [00:23:13] Art Bell:  
 How how far how far, Professor, have you modified the protocols from the original military protocols?
@@ -173,7 +173,7 @@ Takes about six days, and they take you literally through using a mechanical sou
 Right.
 
 [00:35:23] Courtney Brown:  
-That can that can actually duplicate the brainwave patterns of a seer, someone who is in an altered state, someone who's been, say, in the Himalayas for for decades.
+That can that can actually duplicate the brainwave patterns of a seer, someone who is in an altered state, someone who's been, say, in the Himalayas for decades.
 
 [00:35:31] Art Bell:  
 Yes.
@@ -689,7 +689,7 @@ Yes, of course, yes, yes. It takes the death experience to say, "Oh my lord, wha
 Yes, by all means.
 
 [01:11:11] Courtney Brown:  
-Some organization, and he puts down the government. he's suspecting his government has taken pictures of the object. Now remember, art. This person wasn't told anything but a couple random numbers, nothing else. Some organization, and he and he suspects the government has been has taken pictures of the object and is distributing to sources who may endanger the project. As a result, the decoding must occur. It is essential. The language is subspace, as we call it, but it is actually thought form, and it must occur to unlock the keys. Now and he goes on. Secrets are being kept, but the message to the government by by the assisting beings is to reveal the secrets. It is crucial for the leadership to wake up and listen. This uncanny stuff. This is this is why we love doing this. This is remote viewing is fun. Art.
+Some organization, and he puts down the government. he's suspecting his government has taken pictures of the object. Now remember, art. This person wasn't told anything but a couple random numbers, nothing else. Some organization, and he and he suspects the government has been has taken pictures of the object and is distributing to sources who may endanger the project. As a result, the decoding must occur. It is essential. The language is subspace, as we call it, but it is actually thought form, and it must occur to unlock the keys. Now and he goes on. Secrets are being kept, but the message to the government by the assisting beings is to reveal the secrets. It is crucial for the leadership to wake up and listen. This uncanny stuff. This is this is why we love doing this. This is remote viewing is fun. Art.
 
 [01:12:10] Art Bell:  
 Oh yeah. Well.

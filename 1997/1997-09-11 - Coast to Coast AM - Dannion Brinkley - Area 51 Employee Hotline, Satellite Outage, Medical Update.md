@@ -1211,7 +1211,7 @@ Yes.
 All right.
 
 [01:13:52] Caller 4 (Boris):  
-Yeah, I I'm a first time caller, and I finally got through.
+Yeah, I'm a first time caller, and I finally got through.
 
 [01:13:57] Art Bell:  
 Sound like you're out of breath.

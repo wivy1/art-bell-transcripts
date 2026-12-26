@@ -422,7 +422,7 @@ Yeah, I think you hit the nail on the head, and it just goes back to what I said
 How many? This is just asking for a guess here, but how many people do you suppose are running around who are implanted, who a may not have the faintest idea themselves they've been implanted, and b nobody else knows as well. In other words, how many are out there that we don't know about versus the ones that have come and complained?
 
 [00:35:32] Roger Leir:  
-Well, let's look at the few figures that we have from the Roper poll, for example, in relation to the amount of abductees of 2%, and we're talking about quite a few million people if we multiply this on a worldwide basis. And it would seem to me that, in my experience, which is small and brief, that there's about 15% that might be have objects in them for some reason, and this kind of goes along. Think about it. You know, what do we do with with our implanting? You know, lesser life forms.
+Well, let's look at the few figures that we have from the Roper poll, for example, in relation to the amount of abductees of 2%, and we're talking about quite a few million people if we multiply this on a worldwide basis. And it would seem to me that, in my experience, which is small and brief, that there's about 15% that might be have objects in them for some reason, and this kind of goes along. Think about it. You know, what do we do with our implanting? You know, lesser life forms.
 
 [00:36:11] Art Bell:  
 Yes,
@@ -776,7 +776,7 @@ You think we're looking at something that is 99 plus reflectivity?
 I've actually got a numerical, quantitative measurement further down in the paper. What we've done is we have taken.
 
 [00:56:52] Art Bell:  
-Give me the reflectivity figures for some other. I don't know for for wood or for iron or. Oh, all right.
+Give me the reflectivity figures for some other. I don't know for wood or for iron or. Oh, all right.
 
 [00:56:59] Richard C. Hoagland:  
 Well, let's let's do Mars. The average reflectivity of Martian stuff, mesas, ground, canyons,
@@ -1598,7 +1598,7 @@ Right. Well, here, here, like I've always come on the on the show and called mys
 Me too.
 
 [01:34:50] Michael Heiser:  
-Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with with the the need for packaging, even even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they they don't really read very far into it and actually think very broadly,
+Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the the need for packaging, even even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they they don't really read very far into it and actually think very broadly,
 
 [01:35:15] Art Bell:  
 But we're not talking about how well you wish they were educated. We have to talk about what they do know,
@@ -1766,7 +1766,7 @@ One of my most interesting and surprising results, data folks, real data, is whe
 Yeah.
 
 [01:42:54] Richard C. Hoagland:  
-The other thing that happened is that I got called before you and I hitched up art. I got called by Christian radio networks, including one very bright guy out there in Southern California. And what astonished me, I had been on Good Morning America. I've been on what's the one on ABC? Not South. Good Morning America. I've been on with with with Charlie. I've been on.
+The other thing that happened is that I got called before you and I hitched up art. I got called by Christian radio networks, including one very bright guy out there in Southern California. And what astonished me, I had been on Good Morning America. I've been on what's the one on ABC? Not South. Good Morning America. I've been on with Charlie. I've been on.
 
 [01:43:19] Art Bell:  
 Yes,
@@ -2024,7 +2024,7 @@ And how is this any different than the Saganites, those people who think we're u
 Or anybody, or anybody who just would oppose even looking.
 
 [01:59:03] Richard C. Hoagland:  
-I have found that the most religious, dogmatic, knee-jerk reaction, to use the common cliches, have come not from religious people, but from sectarians, from from so called scientists,
+I have found that the most religious, dogmatic, knee-jerk reaction, to use the common cliches, have come not from religious people, but from sectarians, from so called scientists,
 
 [01:59:16] Michael Heiser:  
 I would agree with that. By the way,
@@ -2341,7 +2341,7 @@ We're not marginalizing; we're talking to them.
 Well, but but but by your very statements about how small their numbers are, and I'm not even sure you're right about that.
 
 [02:18:15] Michael Heiser:  
-Well, I'm quite confident in in that. I mean, that is the environment I initially, religiously speaking, came from. When I when I use the word marginalized, I I'm referring to their numbers. I'm not referring to them as as people or anything like that. I mean, my my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out into reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
+Well, I'm quite confident in in that. I mean, that is the environment I initially, religiously speaking, came from. When I when I use the word marginalized, I'm referring to their numbers. I'm not referring to them as as people or anything like that. I mean, my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out into reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
 
 [02:19:45] Art Bell:  
 Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, " Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well.

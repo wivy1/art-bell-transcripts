@@ -527,10 +527,10 @@ I know, but see, they use all these flowery words. Gordon does it. Other visiona
 Do the math. That's a lot of dead people. Now, now you can say, well, yes, but they're going on to a better spiritual existence, and maybe they are. If that should occur, but it's still a lot of dead people, and I think serving it up with these words of, but it'll be a good change, and we should all want it. I don't know if I'm in that place. See,
 
 [00:32:01] Caller 5:  
-Well, that's what surprises me. Right? Are are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I I'm excited too.
+Well, that's what surprises me. Right? Are are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I'm excited too.
 
 [00:32:15] Art Bell:  
-Well, I don't know what you mean by excited. I I'm not in a hurry to move on spiritually. I like I kind of enjoy my life here on Earth at the moment, and so if you ask me, would I like it to occur tomorrow? My answer is no.
+Well, I don't know what you mean by excited. I'm not in a hurry to move on spiritually. I like I kind of enjoy my life here on Earth at the moment, and so if you ask me, would I like it to occur tomorrow? My answer is no.
 
 [00:32:32] Caller 5:  
 Yeah.
@@ -688,7 +688,7 @@ Ah, listen. Marvin Hier said that God wouldn't talk to such a fool as Yigal Amir
 Isn't a little arrogant for any human to decide who God would or wouldn't talk to?
 
 [00:41:01] Caller 7:  
-Well, yeah, because it actually says that that the wise men of Zion will be confounded by by the fools and the foolish things.
+Well, yeah, because it actually says that that the wise men of Zion will be confounded by the fools and the foolish things.
 
 [00:41:09] Art Bell:  
 Well,
@@ -853,7 +853,7 @@ A final note: if you live in a high risk area, it is better to be prepared. If t
 All right, now, Dorian, you are caught up. There it was-a sort of a fast bulletin from Scallion. And what I would like to do is find out generally whether you agree with that assessment.
 
 [00:58:36] Dorian Weisel:  
-Well, that's that's hard to place. My my business really is not in the in the futuristic, but in trying to articulate what information about currently what's going on and let individuals draw their own conclusions.
+Well, that's that's hard to place. My business really is not in the in the futuristic, but in trying to articulate what information about currently what's going on and let individuals draw their own conclusions.
 
 [00:58:51] Art Bell:  
 All right.
@@ -2037,7 +2037,7 @@ I was curious: is how they are formed, volcanoes. Is any mountain capable of bec
 Yeah, that's a that's a good question. Really, it is a good question. Could a volcano, Dorian, begin to form anywhere? Literally, is any mountain suspect of becoming a volcano, or is a volcano just as likely to erupt on the old flat ground somewhere?
 
 [02:24:35] Dorian Weisel:  
-No, volcanoes are associated with with some access through the crust of the Earth for that hot material to vent. So you have to have something that that is conducive or not. An area like the Himalayas would not be. They're caused by the compression of the Asian continent, as as India, the subcontinent of India, rammed into the continent and and pushed that rock together. So you can imagine very dense material that's very thick as it's been compressed and piled up and compressed. Whereas Hawaii is in the middle of the Pacific Ocean, where the crust is very thin under a big load of the ocean and and stretched very thin. So you have we have the ability for the magma to come out through the crust here. It's got a path of least resistance. Part of the equation involved.
+No, volcanoes are associated with some access through the crust of the Earth for that hot material to vent. So you have to have something that that is conducive or not. An area like the Himalayas would not be. They're caused by the compression of the Asian continent, as as India, the subcontinent of India, rammed into the continent and and pushed that rock together. So you can imagine very dense material that's very thick as it's been compressed and piled up and compressed. Whereas Hawaii is in the middle of the Pacific Ocean, where the crust is very thin under a big load of the ocean and and stretched very thin. So you have we have the ability for the magma to come out through the crust here. It's got a path of least resistance. Part of the equation involved.
 
 [02:25:30] Art Bell:  
 All right, Dorian, hold on. We'll be right back to you. I'm Art Bell. This is Coast to Coast AM.
@@ -2112,7 +2112,7 @@ Yes.
 Yes. Okay,
 
 [02:30:39] Dorian Weisel:  
-I got another one for you. If some information came to you and you said this is good part of it, and you wanted to say that bad part of it. Would you really be able to hang your your hat on the on your belief in the good part of it? I mean, if it's like take everything, Gordon is saying.
+I got another one for you. If some information came to you and you said this is good part of it, and you wanted to say that bad part of it. Would you really be able to hang your hat on the on your belief in the good part of it? I mean, if it's like take everything, Gordon is saying.
 
 [02:31:00] Art Bell:  
 Well, I'm right now though. I'm taking what you're saying.
@@ -2229,7 +2229,7 @@ Oh, absolutely. We are 100% dependent on our coral reefs. They produce some some
 Oh, my God.
 
 [02:42:56] Dorian Weisel:  
-... and then harvesting the stung fish and selling them for for eating in China and killing reefs by the day.
+... and then harvesting the stung fish and selling them for eating in China and killing reefs by the day.
 
 [02:43:04] Art Bell:  
 Oh, good. Yes, sure. Serve me up some nice cyanide fish. Yum yum. He is right up there next to the crater, quarter mile, one quarter mile from the crater. That means that you could just like walk to the crater for a little exercise.
@@ -2434,7 +2434,7 @@ Yes, sir.
 Hey, listen, I'm trying to figure out why. We got to turn this into a question. Why does everybody think that just because man has learned to build fires that that evolution has stopped? You know. Hey, right on. You know, it's like I'm not surprised that you know part of the Antarctic has fallen into the ocean. I mean, that's just what the Earth does. You know, it's part of God's plan.
 
 [02:52:29] Dorian Weisel:  
-Yeah, all we're actually all I would say I was trying to do by by sitting here talking on the phone with all of you is is just to you know help people understand what is happening. It's not a matter of our significance in it. It's just a matter, and we all you know we all have to iron that out ourselves. It really is a matter of the fact that the Earth is an alive thing, and we are living in concert with it. You know, and we can all reconcile whether or not we're participating in its undoing or not. But the fact is, it is an alive thing, and to build a house somewhere, that's a good building it on an alive thing.
+Yeah, all we're actually all I would say I was trying to do by sitting here talking on the phone with all of you is is just to you know help people understand what is happening. It's not a matter of our significance in it. It's just a matter, and we all you know we all have to iron that out ourselves. It really is a matter of the fact that the Earth is an alive thing, and we are living in concert with it. You know, and we can all reconcile whether or not we're participating in its undoing or not. But the fact is, it is an alive thing, and to build a house somewhere, that's a good building it on an alive thing.
 
 [02:53:05] Art Bell:  
 Right. All right. Well, that's you mean kind of like where you live?

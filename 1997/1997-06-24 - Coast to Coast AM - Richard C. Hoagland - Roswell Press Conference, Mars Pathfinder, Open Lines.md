@@ -2778,7 +2778,7 @@ I know.
 You know.
 
 [02:55:18] Art Bell:  
-I know, and you know they weren't even good representative crash dummies. I mean, they looked like, you know, the car crash dummies more than they did the little aliens that were described at at Roswell.
+I know, and you know they weren't even good representative crash dummies. I mean, they looked like, you know, the car crash dummies more than they did the little aliens that were described at Roswell.
 
 [02:55:29] Caller 42 (Tom):  
 I think Steven Spielberg could have came up with a better looking crash dummy than what those wahoos at the Pentagon are trying to feed us.
@@ -3609,7 +3609,7 @@ The headline in Kansas City Star today was "Space Invaders." Air Force releases 
 Really.
 
 [03:28:02] Caller 56 (Brian):  
-And I thought this was kind of humorous. There was a gentleman by the name of Oh, what was his name? He's an ex pilot, I guess. They said that that the reason why they rushed out to get the the so-called parachutes out was because they were afraid that the cows would eat them and die.
+And I thought this was kind of humorous. There was a gentleman by the name of Oh, what was his name? He's an ex pilot, I guess. They said that that the reason why they rushed out to get the so-called parachutes out was because they were afraid that the cows would eat them and die.
 
 [03:28:24] Art Bell:  
 Eat the dummies?

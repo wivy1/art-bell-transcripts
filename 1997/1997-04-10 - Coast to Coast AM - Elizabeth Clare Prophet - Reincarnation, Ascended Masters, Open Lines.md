@@ -59,10 +59,10 @@ I believe that is absolutely correct. Yes. Why was it taken out? Was it a fear?
 It was a control factor as they recrafted Christianity and stripped out everything that was wonderful about Jesus Christ and the saints. They wound up with the theory of reincarnation that was kind of a leftover. And what happened was they realized that they would never be able to control their followers if they retained reincarnation. So they threw it out. They absolutely threw it out because they wanted people to know that they only had one life, one chance to make it. They'd either go to heaven or hell. And if they had left the people to reincarnation, they can say, "Well, we won't go to church in this life. We'll go in our next life."
 
 [00:08:11] Art Bell:  
-Would also affect the the fear of death itself, I suppose, and as you point out, control.
+Would also affect the fear of death itself, I suppose, and as you point out, control.
 
 [00:08:17] Elizabeth Clare Prophet:  
-Absolutely, control. Constantine thought it would be a good idea to consolidate Christianity, and he was convinced by everyone else that reincarnation could not be left in because then you could not control the people. So their theory was the the way you get to heaven is through the church. When in reality, what Jesus taught us, we get to heaven through the flame, the eternal flame of God that burns on the altar of our individual heart.
+Absolutely, control. Constantine thought it would be a good idea to consolidate Christianity, and he was convinced by everyone else that reincarnation could not be left in because then you could not control the people. So their theory was the way you get to heaven is through the church. When in reality, what Jesus taught us, we get to heaven through the flame, the eternal flame of God that burns on the altar of our individual heart.
 
 [00:08:49] Art Bell:  
 So you in no way deny Jesus. You simply deny the accuracy of his teachings. Well, I think it was no, that's wrong. I'm sorry. The way they were passed on.
@@ -83,7 +83,7 @@ Well, I believe that.
 No, I think that when we are ready, we don't even need to have hypnotic regression because God comes and tells us about our mission.
 
 [00:10:22] Art Bell:  
-There has been, though, impressive evidence rendered by a lot of studies, you know, done by clinicians with with regressive therapy and taking people back into prior lives.
+There has been, though, impressive evidence rendered by a lot of studies, you know, done by clinicians with regressive therapy and taking people back into prior lives.
 
 [00:10:33] Elizabeth Clare Prophet:  
 That's that's true, and I'm sure that a lot of it is accurate, and some of it may not be accurate. But people are trying because people want to know what is the continuity of life.
@@ -263,7 +263,7 @@ So
 A kind of
 
 [00:30:12] Elizabeth Clare Prophet:  
-What we're saying here is, is the soul is sealed in the seat of the soul chakra, and that soul must move to gain her immortality. These individuals need to have their loved ones and all of us pray for them to get out of this level where they are stuck and into a realm of the heaven world where they can learn what went wrong, why it went wrong, and how not to do it again. The next time you have an an opportunity to once again be born through a mother and have life again.
+What we're saying here is, is the soul is sealed in the seat of the soul chakra, and that soul must move to gain her immortality. These individuals need to have their loved ones and all of us pray for them to get out of this level where they are stuck and into a realm of the heaven world where they can learn what went wrong, why it went wrong, and how not to do it again. The next time you have an opportunity to once again be born through a mother and have life again.
 
 [00:30:47] Art Bell:  
 When you received news of the cult suicide at Rancho Santa Fe, how did you react?
@@ -470,7 +470,7 @@ On the contrary, if you if you just look at the chart of the I Am Presence that 
 Can people right now, organized religion, except perhaps at the at the edges, is shrinking in size rapidly, and so it is reasonable then to ask whether it's possible for people to get back to God without returning to organized religion.
 
 [00:50:17] Elizabeth Clare Prophet:  
-Well, you know, organized religion is kind of takes in the the whole waterfront.
+Well, you know, organized religion is kind of takes in the whole waterfront.
 
 [00:50:23] Art Bell:  
 Sure.
@@ -611,7 +611,7 @@ Written my book.
 And suddenly you're very public again. What changed? Why did you decide to do that?
 
 [01:00:37] Elizabeth Clare Prophet:  
-Because I feel that we have a window of opportunity for of three years or less to give people a real spiritual dimension and a Holy Spirit centered life, where no matter what happens happens to them, whether we go into a golden age or whether we see a period of great darkness, that the people I talk to that I give that empowerment to of the the science of the spoken word that they will have something to hang on to, no matter what happens in this world, in the United States, in the whole planet.
+Because I feel that we have a window of opportunity for of three years or less to give people a real spiritual dimension and a Holy Spirit centered life, where no matter what happens happens to them, whether we go into a golden age or whether we see a period of great darkness, that the people I talk to that I give that empowerment to of the science of the spoken word that they will have something to hang on to, no matter what happens in this world, in the United States, in the whole planet.
 
 [01:01:13] Art Bell:  
 Do you think, in fact, life will go on? I I visualize a change, and I don't I don't know what it is. Whether it is a gigantic spiritual event, a physical event like a war, I have no idea. I just know we're racing towards something, and it seems to me there will be something on the other side of that. It's not the end of the world, but there's going to be a big change, isn't there?
@@ -626,7 +626,7 @@ All right, Elizabeth, stand by. We're at the bottom of the hour. We'll be right 
 It is indeed, and I'm not sure we're ever going back where we came from. But I guess that's the eternal struggle, isn't it? Once again, back to Elizabeth Clare Prophet. And Elizabeth, I would like to ask you kind of an off-the-wall question. I am very definitely married to my soulmate. It's not something that I had to consider. I knew it instantly, and I've known it ever since. How do people find that person out there that really is their soulmate? There's a lot of people on the planet right now. How do you go about searching out that person who is right for you?
 
 [01:04:23] Elizabeth Clare Prophet:  
-I think if you clear your aura and the the the aura of the etheric the etheric mental physical, and desire body. If you make yourself a clear transparency, it's almost like you're a lighthouse. You have the light going out from you, and your soulmate may recognize it from the other side of the world. It's almost almost like when looking for one's soulmate, you almost have to be a sleuth because there's so many millions of people in the world. But truly, what God does is He brings together those whom He desires to bring together, and many many people have married a soulmate.
+I think if you clear your aura and the aura of the etheric the etheric mental physical, and desire body. If you make yourself a clear transparency, it's almost like you're a lighthouse. You have the light going out from you, and your soulmate may recognize it from the other side of the world. It's almost almost like when looking for one's soulmate, you almost have to be a sleuth because there's so many millions of people in the world. But truly, what God does is He brings together those whom He desires to bring together, and many many people have married a soulmate.
 
 [01:05:03] Art Bell:  
 So, so then it's something you have to do. It's not like going out and just searching and searching and searching or bar hopping or whatever it is people do to try to find a mate. But it's something that comes from you and is then recognized, and it just happens.
@@ -650,7 +650,7 @@ I think that if we all recognize that we are facing major challenges in our home
 Ah, in Montana, do your neighbors understand you for the most part, or misunderstand your message and what you're saying for the most part?
 
 [01:08:13] Elizabeth Clare Prophet:  
-Well, we we've had the Royal Teton Ranch since 1981 when we purchased it, and it's now 1997. So our neighbors, the people in Montana, the people in the in the capital, and so forth, they've gotten to know us, and we get along very well with the people of Montana, for the most part.
+Well, we've had the Royal Teton Ranch since 1981 when we purchased it, and it's now 1997. So our neighbors, the people in Montana, the people in the in the capital, and so forth, they've gotten to know us, and we get along very well with the people of Montana, for the most part.
 
 [01:08:35] Art Bell:  
 All right, I'd like to let a few in the audience ask you questions, if you would not mind.
@@ -698,7 +698,7 @@ Hasn't incarnated before, versus someone who's been here thousands of years?
 Yeah, sure. Have I been around a lot of times previously, or am I relatively new at all this? What? How would you know?
 
 [01:09:46] Elizabeth Clare Prophet:  
-Well there are certain indicators that you see. First of all, the first root races, as they are called, never did sin, so they were on the planet fourteen thousand years each, each a series of fourteen thousand years, and they fulfilled their reason for being on planet Earth, and they moved on. Then came the fourth and fifth and sixth root races, and they got embired with the fallen angels, and the war that happened between Mars and Maldek, and the planet Earth, and these individuals have occupied Earth since that time, and this is why we have good and evil, because the the bad intentions of many visitors who have come to planet have played themselves out over many centuries, and therefore we are in the grips of fallen angels and aliens who move against our children, who who are tools for drugs for tearing civilization down, for causing the burdens in people's bodies that have to do with why they're mentally ill, while that while why they are physically ill.
+Well there are certain indicators that you see. First of all, the first root races, as they are called, never did sin, so they were on the planet fourteen thousand years each, each a series of fourteen thousand years, and they fulfilled their reason for being on planet Earth, and they moved on. Then came the fourth and fifth and sixth root races, and they got embired with the fallen angels, and the war that happened between Mars and Maldek, and the planet Earth, and these individuals have occupied Earth since that time, and this is why we have good and evil, because the bad intentions of many visitors who have come to planet have played themselves out over many centuries, and therefore we are in the grips of fallen angels and aliens who move against our children, who who are tools for drugs for tearing civilization down, for causing the burdens in people's bodies that have to do with why they're mentally ill, while that while why they are physically ill.
 
 [01:10:57] Art Bell:  
 Mm-hmm. Ah, but again, an individual-is there a way that a listener, for example, can discern whether they're a newbie or whether they've been around for a long time? Is there some way to discern that individually?
@@ -710,7 +710,7 @@ Well, if you look at a sixth root race, it's the most recent root race to have e
 Huh.
 
 [01:11:54] Elizabeth Clare Prophet:  
-So they have less experience, and their life is more simple. They see things more simply rather than so complex, and for for many Christians, the goal is to attain union with Jesus Christ, to be saved by Him, and to enter the heaven world. And of course, according to what they've been taught, reincarnation does not exist for them.
+So they have less experience, and their life is more simple. They see things more simply rather than so complex, and for many Christians, the goal is to attain union with Jesus Christ, to be saved by Him, and to enter the heaven world. And of course, according to what they've been taught, reincarnation does not exist for them.
 
 [01:12:19] Art Bell:  
 All right, Wildcard Line, you're on the air with Elizabeth Clare Prophet. Good morning.
@@ -746,7 +746,7 @@ All right, we talked, Elizabeth, about cloning, and you said that a clone may we
 True.
 
 [01:13:38] Art Bell:  
-Therefore, is is science a blessing as well as a a great danger for us? Is there a danger in in the path we're on right now, scientifically?
+Therefore, is is science a blessing as well as a great danger for us? Is there a danger in in the path we're on right now, scientifically?
 
 [01:13:51] Elizabeth Clare Prophet:  
 Well, for one thing, we don't know. But what scientists of Atlantis were already cloning before Atlantis sank.
@@ -758,7 +758,7 @@ That's true.
 And the products of these clones could have gone off of Atlantis to other areas, such as Greece and the Mediterranean areas. And for all we know, we may be walking around and rubbing elbows with people who were created by Atlantean scientists and have come down the chain of evolution and are here on Earth, and we call them soulless ones.
 
 [01:14:27] Art Bell:  
-You said something that I I would like to try and understand. You said that a lot of the new souls would be the the pure people. They're
+You said something that I I would like to try and understand. You said that a lot of the new souls would be the pure people. They're
 
 [01:14:35] Elizabeth Clare Prophet:  
 Younger souls.
@@ -770,7 +770,7 @@ Younger souls.
 They haven't had as much time to make negative karma as people have been here longer.
 
 [01:14:42] Art Bell:  
-Right. My traditional understanding of reincarnation was that you get it better, or you're supposed to be trying to get it better each time. But the way you've explained it seems to suggest that the older souls are the the the more evil of the souls, they have had time to learn the evil the evil ways, or is it is there a great curve where a soul becomes more evil and then begins to correct for that with karma?
+Right. My traditional understanding of reincarnation was that you get it better, or you're supposed to be trying to get it better each time. But the way you've explained it seems to suggest that the older souls are the more evil of the souls, they have had time to learn the evil the evil ways, or is it is there a great curve where a soul becomes more evil and then begins to correct for that with karma?
 
 [01:15:14] Elizabeth Clare Prophet:  
 I I don't distinguish quantities of karma between those of who have been on the earth longer as opposed to those who have been on the earth at a lesser length of time. What I'm saying here is that if you come in as as a younger soul because you have reincarnated reincarnated for the first time in the Piscean age, that gives you two thousand years period of having been on Earth. If you were began to be born during this Piscean Age, so what we're saying here is souls are younger; they may have less experience, they may have less development in certain areas. It's not a question of good and bad so much as it is what is their momentum of service to God and what is their momentum to service to life. So,
@@ -797,7 +797,7 @@ Oh yes.
 Which speaks to me that she must have something going for herself to take this much flak, you know.
 
 [01:17:01] Art Bell:  
-Well, sir, as you well know, I've been in that bucket here recently too, and there's something I've noticed, and that is, and I wonder if you have Elizabeth, that the the media, for the most part, decides what the story is going to be, and then most times they don't let the facts get in their way of telling that story the way they want it to be. If they have decided that Elizabeth Clare Prophet or anybody else is a cult leader, by gosh, they're going to tell that story no matter what. Do you see that?
+Well, sir, as you well know, I've been in that bucket here recently too, and there's something I've noticed, and that is, and I wonder if you have Elizabeth, that the media, for the most part, decides what the story is going to be, and then most times they don't let the facts get in their way of telling that story the way they want it to be. If they have decided that Elizabeth Clare Prophet or anybody else is a cult leader, by gosh, they're going to tell that story no matter what. Do you see that?
 
 [01:17:41] Elizabeth Clare Prophet:  
 Do I see that? I've seen it for years.
@@ -1181,7 +1181,7 @@ Okay, all right, best shot. All right, but in the Bible, you know, I notice that
 All right. We will tackle again reincarnation and the Bible when we get back. My guest is Elizabeth Clare Prophet, and we're at the bottom of the hour. If you have a question, we've got the phone lines. I think that's how it works. This is Talk Radio. I'm Art Bell.
 
 [01:45:26] Art Bell:  
-Indeed, it is. And I wonder if you've been listening. If Elizabeth Clare Prophet is what you thought she would be? Does she fit into the the mold that the media has been serving up to you for years, or not? First time caller line, you're on the air with Elizabeth Clare Prophet. Good morning. Where are you, please?
+Indeed, it is. And I wonder if you've been listening. If Elizabeth Clare Prophet is what you thought she would be? Does she fit into the mold that the media has been serving up to you for years, or not? First time caller line, you're on the air with Elizabeth Clare Prophet. Good morning. Where are you, please?
 
 [01:45:48] Caller 8:  
 Good morning. Calling from Minneapolis.
@@ -1400,10 +1400,10 @@ Yes, how are you doing, Art?
 Fine, sir.
 
 [01:55:32] Caller 13:  
-Elizabeth, I had a question as far as in Hebrews it talks about it's the point that to man once to die and then the judgment. As far as your your beliefs in reincarnation, how you take that scripture?
+Elizabeth, I had a question as far as in Hebrews it talks about it's the point that to man once to die and then the judgment. As far as your beliefs in reincarnation, how you take that scripture?
 
 [01:55:46] Elizabeth Clare Prophet:  
-I take that scripture to mean that we are given once to live and we are given many times to live. And when we are called home, we go through the resurrection. You see, this goes along with with canceling out the Council of Nicaea. You come to the place here; it is given man once to die. Well, we know that it is it is not given to man once to die, because we know the law of reincarnation.
+I take that scripture to mean that we are given once to live and we are given many times to live. And when we are called home, we go through the resurrection. You see, this goes along with canceling out the Council of Nicaea. You come to the place here; it is given man once to die. Well, we know that it is it is not given to man once to die, because we know the law of reincarnation.
 
 [01:56:20] Caller 13:  
 But you, so you say that scripture is untrue then, right?
@@ -1463,7 +1463,7 @@ Thank you.
 I was, I enjoyed hearing Elizabeth's comments. I wondered if the next time you have her on, if you could ask her what her connections are to the original Saint Germain Foundation in Mount Shasta, California.
 
 [02:00:19] Art Bell:  
-Well, that would have been a good question. What I'm curious about, sir, is what I just asked about. There's a popular conception of her foisted on the American people by the the press. You know, the ranch, the guns, the cult, that sort of thing.
+Well, that would have been a good question. What I'm curious about, sir, is what I just asked about. There's a popular conception of her foisted on the American people by the press. You know, the ranch, the guns, the cult, that sort of thing.
 
 [02:00:35] Caller 14 (Sherman):  
 Well, where she comes from, if if she's connected to the original ones, they're a very patriotic group and have been around for quite a long while.
@@ -1688,7 +1688,7 @@ Man, it's great to talk to you. Let me let me tell you, I I agree with this prop
 Maybe so.
 
 [02:18:07] Caller 19:  
-And you tell me if I'm wrong. I see it as I grew up Southern Baptist from South Carolina, and I see it as I have questioned it. And I went through a struggle, but being Baptist alone is enough to make you question. And so, as as I went through about six years of heavy debating, even thinking that maybe I was agnostic at some point, I finally have come to the conclusion. I see it as a pie. As we have Christianity, we have Buddhism, we have a number of religions. You add all of them into this piece of the pie, and we've kind of broken our own pieces of the pie into Christianity. And this is what I believe. Well, I think if we're willing to see, just like Miss Prophet has done, she has her pieces of the pie, and and who knows if we'll ever see that whole picture or eat the whole pie, if you will. But if we'll just look beyond those walls, we'll see the connectedness, and that the the it's one big pie. It's not separate from one another. All these pieces come together, and if we look outside of it, we'll see the connectedness of it. But I think it's the the the things that we're taught keeps us limited into that little piece.
+And you tell me if I'm wrong. I see it as I grew up Southern Baptist from South Carolina, and I see it as I have questioned it. And I went through a struggle, but being Baptist alone is enough to make you question. And so, as as I went through about six years of heavy debating, even thinking that maybe I was agnostic at some point, I finally have come to the conclusion. I see it as a pie. As we have Christianity, we have Buddhism, we have a number of religions. You add all of them into this piece of the pie, and we've kind of broken our own pieces of the pie into Christianity. And this is what I believe. Well, I think if we're willing to see, just like Miss Prophet has done, she has her pieces of the pie, and and who knows if we'll ever see that whole picture or eat the whole pie, if you will. But if we'll just look beyond those walls, we'll see the connectedness, and that the the it's one big pie. It's not separate from one another. All these pieces come together, and if we look outside of it, we'll see the connectedness of it. But I think it's the things that we're taught keeps us limited into that little piece.
 
 [02:19:13] Art Bell:  
 Well, I thought I thought a key thing that she said, and you may have heard me ask her, a key thing she said was that there are many possible paths to the same answers, and not not not just hers. She does not hold hers out as the only true path, the only true answer,
@@ -1697,7 +1697,7 @@ Well, I thought I thought a key thing that she said, and you may have heard me a
 And what what a stress reliever that is when when you know I find the openness to people when when when you can see that connectedness and they say okay you know let's say they're Buddhist the connectedness I mean there's not a stress that you don't feel withdrawn from them because you know that you're a part of them.
 
 [02:19:49] Art Bell:  
-Well, I I appreciate that, sir. Thank you. You're right. I I'm leery of people and leaders who say I am the only way. I am the only path. You must follow me, and any other path is going to send you down to shovel and coal into the fire. If you follow me, I'm not so sure there's any single path. I think there are many paths For a person to become spiritual on their own, does that make sense to you? It does to me, and I know a lot of you are sitting out there saying blasphemy. There's only one true path. Well, I'm sorry, I'm not that sure. So burn me. Well, sure, we'd love to. West of the Rockies, you're on the air. Hello,
+Well, I I appreciate that, sir. Thank you. You're right. I'm leery of people and leaders who say I am the only way. I am the only path. You must follow me, and any other path is going to send you down to shovel and coal into the fire. If you follow me, I'm not so sure there's any single path. I think there are many paths For a person to become spiritual on their own, does that make sense to you? It does to me, and I know a lot of you are sitting out there saying blasphemy. There's only one true path. Well, I'm sorry, I'm not that sure. So burn me. Well, sure, we'd love to. West of the Rockies, you're on the air. Hello,
 
 [02:20:38] Caller 20 (William):  
 Art.
@@ -1742,7 +1742,7 @@ Right.
 And and they paint her the same way every time.
 
 [02:21:27] Caller 20 (William):  
-Well, I'll tell you, I have a a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can you can see through it.
+Well, I'll tell you, I have a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can you can see through it.
 
 [02:21:47] Caller 20 (William):  
 Yeah.
@@ -1883,7 +1883,7 @@ Well, there's a lot of people that moved from California out to my state and Mon
 This is what occurred, and we saw the locals bankrupt at least a dozen businesses of people that came and moved from California and set up businesses there who were not associated with her, but the locals got became so paranoid that they felt that anybody from California.
 
 [02:31:17] Art Bell:  
-Well, yeah, but you know what? The fault of the you know why? It's because of the media. I I'll tell you something. I've learned a big lesson in the last few weeks about our media. I sincerely mean this, and a lot of you who are regular listeners to my program, I suspect, have learned this lesson along with me. And I, I mean this from the bottom of my, and it's one of the reasons I had Elizabeth Clare Prophet on because I wanted you to really hear her, what she believed. And I found that generally, when the media, whether it's print media, and they're a little better, television is the worst offender of all. When they come to visit you, ostensibly to get the truth or a story, very, very, very few of them, in 1997, Really care at all about getting the story. There are some exceptions, and I could name them, but I won't. I I just simply learned over this last several weeks that the media makes up their mind about who you are and what you are, or a story. And you know, I don't want to go back into the whole hillbub thing, but that's the origins of it, and then the suicides and all the rest of it. And once the media has decided they're going to tell a story a certain way, by God, they're going to tell it that way, and don't let the facts get in the way. They don't want to hear about the facts, particularly if it's going to ruin the angle of their story. And so, some time ago, the media decided that Elizabeth Clare Prophet was leading a cult. and they talk about the weapons, and they talk about the bunkers, and they talk about bunker mentality, and all the rest of that, and nobody ever really sits down and listens to what her belief system is. Now, did she sound to you like David Koresh? Did she sound to you like somebody who was or is trying to instigate her own Armageddon? Not even close. Not if you listened. Now, you may certainly disagree with her spiritual philosophy, and that's fine. But the point of the interview, the real point of the interview was that you understand what her philosophy is. That you may disagree with it, but that you understand it, so that you understand it is not what ABC's 20/20 portrayed it to be, or what so many other news organizations who are bent on telling the story the the way they want the angle to be. Instead, we had three hours and we laid it out. So I know a lot of you disagree with her view of spirituality. All right, biblically, religiously, you disagree. But one thing I think you should have gathered from that interview is that this is a woman who believes in life, not death. Who believes that if there is prophecy, there is hope to try and change it, not to make it self-fulfilling. That should have come through crystal clear. If it did, then we did a service. I hope. East of the Rockies, you're on the air. Hi.
+Well, yeah, but you know what? The fault of the you know why? It's because of the media. I'll tell you something. I've learned a big lesson in the last few weeks about our media. I sincerely mean this, and a lot of you who are regular listeners to my program, I suspect, have learned this lesson along with me. And I, I mean this from the bottom of my, and it's one of the reasons I had Elizabeth Clare Prophet on because I wanted you to really hear her, what she believed. And I found that generally, when the media, whether it's print media, and they're a little better, television is the worst offender of all. When they come to visit you, ostensibly to get the truth or a story, very, very, very few of them, in 1997, Really care at all about getting the story. There are some exceptions, and I could name them, but I won't. I I just simply learned over this last several weeks that the media makes up their mind about who you are and what you are, or a story. And you know, I don't want to go back into the whole hillbub thing, but that's the origins of it, and then the suicides and all the rest of it. And once the media has decided they're going to tell a story a certain way, by God, they're going to tell it that way, and don't let the facts get in the way. They don't want to hear about the facts, particularly if it's going to ruin the angle of their story. And so, some time ago, the media decided that Elizabeth Clare Prophet was leading a cult. and they talk about the weapons, and they talk about the bunkers, and they talk about bunker mentality, and all the rest of that, and nobody ever really sits down and listens to what her belief system is. Now, did she sound to you like David Koresh? Did she sound to you like somebody who was or is trying to instigate her own Armageddon? Not even close. Not if you listened. Now, you may certainly disagree with her spiritual philosophy, and that's fine. But the point of the interview, the real point of the interview was that you understand what her philosophy is. That you may disagree with it, but that you understand it, so that you understand it is not what ABC's 20/20 portrayed it to be, or what so many other news organizations who are bent on telling the story the the way they want the angle to be. Instead, we had three hours and we laid it out. So I know a lot of you disagree with her view of spirituality. All right, biblically, religiously, you disagree. But one thing I think you should have gathered from that interview is that this is a woman who believes in life, not death. Who believes that if there is prophecy, there is hope to try and change it, not to make it self-fulfilling. That should have come through crystal clear. If it did, then we did a service. I hope. East of the Rockies, you're on the air. Hi.
 
 [02:34:52] Caller 23 (Rick):  
 Oh, good morning, Art. I very much enjoy your show, and I'm so glad I got through. My name's Rick. I'm calling from the south side of Chicago in Flossmoor.
@@ -2021,7 +2021,7 @@ Republican Protestant of the Mother Nature variation. That's a new one.
 I think the First Lady has a crush on you, aren't?
 
 [02:44:28] Art Bell:  
-Goodbye, sir. Thank you for the call. Her her remarks are somewhat startling, aren't they? And the the president's response, I thought, was very interesting. And he said, in essence, if I disagreed with her, I sure as hell wouldn't say so in public. Now, I didn't hear the president say that. Maybe some of you did. So I would ask you: Was there a big, broad smile on his face when he said that, and a laugh, or did you did you detect an underlying fear, as though were he to publicly disagree with her, there would be real hell to pay in the private part of the White House that night. West of the Rockies, you're on the air. Hi.
+Goodbye, sir. Thank you for the call. Her her remarks are somewhat startling, aren't they? And the president's response, I thought, was very interesting. And he said, in essence, if I disagreed with her, I sure as hell wouldn't say so in public. Now, I didn't hear the president say that. Maybe some of you did. So I would ask you: Was there a big, broad smile on his face when he said that, and a laugh, or did you did you detect an underlying fear, as though were he to publicly disagree with her, there would be real hell to pay in the private part of the White House that night. West of the Rockies, you're on the air. Hi.
 
 [02:45:28] Caller 26:  
 Good morning, Art Bell.

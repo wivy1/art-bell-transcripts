@@ -226,7 +226,7 @@ Right, and threw me in the air, suspended me in the air, and slammed me down on 
 You you caught fire, right?
 
 [00:15:46] Dannion Brinkley:  
-Well, they estimated that it was one hundred and eighty thousand volts that had passed through that line. The ampage they couldn't tell, but a strike of bolt of lightning can go from from one volt to fifty thousand volts with a hundred thousand amperes in one point two seconds.
+Well, they estimated that it was one hundred and eighty thousand volts that had passed through that line. The ampage they couldn't tell, but a strike of bolt of lightning can go from one volt to fifty thousand volts with a hundred thousand amperes in one point two seconds.
 
 [00:16:05] Art Bell:  
 Well, there were enough amperes. If it welded after going through your body, if it welded nails to the floor nails or to the floor,
@@ -1623,7 +1623,7 @@ Yes.
 People feeling the loss of me, Tommy and Mom and Daddy and all the friends and the people who had heard about it and their feeling of loss. And it began to what thicken me. It it took the it like being constricted and then I'm back in that body and I'm not breathing, but I'm in it, and I can feel that it's cold or you know it's not it's not rigid, but it's something that I don't want to be bothered with trying to make moves. I just didn't want to. And then a breath came into my lungs like that, and I'm back and I'm on fire and I'm burning and I hurt so bad. And I, the next couple two or three days, all I could do was hold on. That's all I could do.
 
 [01:50:05] Art Bell:  
-And from from that point until you were, I don't know, at least ambulatory, was how long?
+And from that point until you were, I don't know, at least ambulatory, was how long?
 
 [01:50:16] Dannion Brinkley:  
 Oh, I couldn't move. I was paralyzed six days, and it took seven months before I could really. You know, I'd fall against the wall or pass out in the yard. Or the biggest moments I had some days, Art, was to get to the bathroom. Man, if I could make it to the bathroom and not black out and knock a hole in my head or wet my pants, and those fifteen steps to that bathroom, I thought that was monumental. And I couldn't. Then I could begin to think the near death experience, but for those first fifteen, twenty days, man, I don't. You can't. And sometimes I didn't know where I was, and I would drift into worlds that I'm not sure. Some of them had to be hallucinatory, but some of them were real, and I've worked on those for years. that's the stuff that bothers me about it. You don't just stop there, you know. I, you know, here I go. After that, I'm back. I start. I become a hospice volunteer, and I go to building these damn centers. I mean, I go to start.
@@ -2727,7 +2727,7 @@ And they've discovered it already. It's been discovered. It's when it's like tha
 It's in one of those kind of modes. But nonetheless, and I listen to Art about a lot of this. I ease it out a little at a time. That's what `dannion.com` is about.
 
 [03:11:36] Dannion Brinkley:  
-And you know something I wanted to mention about Canada, Art, and I I'm trying not to make a prediction, but the destiny of what's going to happen in America in the next eight years is being decided in Quebec City today.
+And you know something I wanted to mention about Canada, Art, and I'm trying not to make a prediction, but the destiny of what's going to happen in America in the next eight years is being decided in Quebec City today.
 
 [03:11:49] Art Bell:  
 Oh, Quebec City.

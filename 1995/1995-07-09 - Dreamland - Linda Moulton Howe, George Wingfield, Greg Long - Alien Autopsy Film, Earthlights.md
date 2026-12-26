@@ -230,7 +230,7 @@ Thank you both, and good night.
 Thank you. Thank you, Art.
 
 [00:28:30] Art Bell:  
-All right, there you've got it. There is the update from from the big MUFON conference going on up in Seattle, armed with new footage. Now listen, all you web crawlers out there, if somebody manages to get any of these photographs on the web, do one of two things, please. Either upload them to our bulletin board system, or send them to me. My email address. You can attach them to email and I'll get them to the board. My email address is Art Bell at aol dot com. That's Art Bell at aol dot com. Put no space between the art and the bell. If you're elsewhere on the network rather than on AOL.
+All right, there you've got it. There is the update from the big MUFON conference going on up in Seattle, armed with new footage. Now listen, all you web crawlers out there, if somebody manages to get any of these photographs on the web, do one of two things, please. Either upload them to our bulletin board system, or send them to me. My email address. You can attach them to email and I'll get them to the board. My email address is Art Bell at aol dot com. That's Art Bell at aol dot com. Put no space between the art and the bell. If you're elsewhere on the network rather than on AOL.
 
 All right, in a moment, Greg Long. Now here's a man who has investigated, researched, and written about the UFO phenomenon for 19 years. He is in fact a field investigator for the Mutual UFO Network, or MUFON, and the J. Allen Hynek Center for UFO Studies. Like many people of his generation, he grew up with the subject of UFOs throughout the 50s, 60s. UFOs were a regular staple of newspaper, TV, and radio accounts. Frequently joked about.
 
@@ -289,7 +289,7 @@ And so I went up and met Bill Vogel and began looking into his reports and looki
 In other words, he was like-he was kind of up on top of a hill or a mountain, overlooking a large area of forest and looking for fires. I mean, that's why he was there, right?
 
 [00:38:02] Greg Long:  
-Well, that's right. What he had is he had a network of observers. Actually, he was based down in Toppenish, which is down there in the in the middle of the reservation. But his fire lookouts would travel up to a number of peaks, three-thousand-, four-thousand-, five-thousand-foot-high peaks, and these peaks overlook the Indian lands there. Much of the Indian reservation is heavily forested, and of course during the summer there's the tendency for for fires in the Pacific Northwest to the timber and forest up here.
+Well, that's right. What he had is he had a network of observers. Actually, he was based down in Toppenish, which is down there in the in the middle of the reservation. But his fire lookouts would travel up to a number of peaks, three-thousand-, four-thousand-, five-thousand-foot-high peaks, and these peaks overlook the Indian lands there. Much of the Indian reservation is heavily forested, and of course during the summer there's the tendency for fires in the Pacific Northwest to the timber and forest up here.
 
 [00:38:31] Art Bell:  
 Sure, and you've got a photograph of one of the stations. Is it Sopelia?
@@ -301,7 +301,7 @@ Yeah, Sopelia. Yeah, Sopelia Lookout Station. Yeah.
 Right. So it was that kind of station where these photographs were taken.
 
 [00:38:45] Greg Long:  
-Well, one of the photographs was taken by a fire lookout from from Satus Peak Lookout Station. It was a daylight photograph. I think you can see that in the book.
+Well, one of the photographs was taken by a fire lookout from Satus Peak Lookout Station. It was a daylight photograph. I think you can see that in the book.
 
 [00:38:52] Art Bell:  
 Yes.
@@ -340,7 +340,7 @@ Well, the the activity on the reservation that was recorded by Bill Vogel and hi
 
 The-the amount of documentation that Bill Vogel has, which was substantial, doesn't come to reflect the number of sightings that were there. When I went up to the reservation studying this year after year, I had so many leads to follow I could never possibly pursue all of them. In fact, I once thought what I really needed was about a half a dozen researchers and a few a few full time secretaries to keep track of it.
 
-There's something very unique, something very special about this this place in Washington State, the connection between Arnold's sighting and these sightings, I'm not certain what it is beyond the fact that they were both very close in geographic space, but where we are today is activity still continues to go on there. I'm in contact with with an investigator there now who's looking into some current sightings, but it's not as intense as it was. Now the question is why was it so intense and why has it tapered off?
+There's something very unique, something very special about this this place in Washington State, the connection between Arnold's sighting and these sightings, I'm not certain what it is beyond the fact that they were both very close in geographic space, but where we are today is activity still continues to go on there. I'm in contact with an investigator there now who's looking into some current sightings, but it's not as intense as it was. Now the question is why was it so intense and why has it tapered off?
 
 What I tried to do after amassing all this evidence was try to find patterns and try to find some kind of theory, some kind of hypothesis that we could test with the data as well as with physics to try to determine exactly what was going on.
 
@@ -488,7 +488,7 @@ Bigfoot was also heavily reported in Pennsylvania in the 1970s, and that Bigfoot
 You like sounds, Greg? I'll tell you, Linda Moulton Howe. Did you happen to hear? I think it was two weeks ago. She had the sound of something that sounded horrible. I mean, it raised the hair on the back of your neck. We're gonna we're gonna hear it again next week, and it it was-it certainly could have been like the creature you just described. It sounded awful.
 
 [01:02:19] Greg Long:  
-No, I'd love to hear that. You know, I have a recording as well that I might send you. Art, I'll just send it to you later. It's also a Bigfoot cry up in Snohomish, Washington. Snohomish has historically been a very active area for for Bigfoot.
+No, I'd love to hear that. You know, I have a recording as well that I might send you. Art, I'll just send it to you later. It's also a Bigfoot cry up in Snohomish, Washington. Snohomish has historically been a very active area for Bigfoot.
 
 But the answer to your caller's question about whether Bigfoot is or whether we are what a successful genetic experiment-I guess you might say-sure, I really don't know how to answer that. Grover Krantz is someone you might want to invite here on your show. He's been studying Bigfoot for 20 years. He is an anthropologist at Washington State University.
 
@@ -623,7 +623,7 @@ Yes. So there is. Thank you. There's all kinds of earthquake activity going on, 
 Well, you know, there are a lot of precursors to earthquakes, and I'm sure you're familiar with what the Chinese are doing, using animals, fish in aquaria, and birds and small animals, in which the Chinese have small armies, if you will, of people who do nothing but watch these animals' behavior. And often before major earthquakes, these animals will become frightened and frenzied and run around their cages and squawk and scream and everything else. And it's not beyond comprehension that people have some sensitivity to changes in electromagnetic fields and vibrations in the earth and that kind of thing.
 
 [01:12:33] Art Bell:  
-You're darn right. I happen to believe that for one. It is interesting. The balls of light appear, seemingly appear after an earthquake and not before, so they they're not of much predictive value, apparently.
+You're darn right. I happen to believe that for one. It is interesting. The balls of light appear, seemingly appear after an earthquake and not before, so they're not of much predictive value, apparently.
 
 [01:12:47] Greg Long:  
 Well, you know, the tectonic strain theory does call for the appearance of these before and after earthquakes.
@@ -711,9 +711,9 @@ But objects that are hovering and then shooting off at high speed or in some dir
 All right, back again for a second to the earthquakes because I have a question. How deep is your database of information to suggest a correlation between the two?
 
 [01:18:21] Greg Long:  
-Well, it's deep in the respect that there are many cases where these balls of light or other lights. Again, the balls of light are really the the signature that you're looking for in correlating lights with with earthquakes. But in some cases, I have flashes of light and sparkles and bursts of light and that kind of thing.
+Well, it's deep in the respect that there are many cases where these balls of light or other lights. Again, the balls of light are really the the signature that you're looking for in correlating lights with earthquakes. But in some cases, I have flashes of light and sparkles and bursts of light and that kind of thing.
 
-But there is an interesting pattern where many of these balls of light are seen around mountains, and you know mountains are caused by the up thrusting of rock from from the earth, and that up thrusting is caused by plates that are moving one against the other one. So if you look at particular geographic areas and look at the landscape, look at the topography, and look at what is being observed there, there is on the face of it at least a correlation.
+But there is an interesting pattern where many of these balls of light are seen around mountains, and you know mountains are caused by the up thrusting of rock from the earth, and that up thrusting is caused by plates that are moving one against the other one. So if you look at particular geographic areas and look at the landscape, look at the topography, and look at what is being observed there, there is on the face of it at least a correlation.
 
 But the work has to be done in terms of going into the seismic database and looking at actual earthquake activity and looking at the appearance of the lights and when they happen. That hasn't been done yet.
 
@@ -799,7 +799,7 @@ But they didn't know if what they did was ball lightning. Is it blue? This had f
 [01:28:39] Greg Long:  
 Well, there is a problem with something following an automobile. Typically, ball lightning appears to be attracted to some metallic objects when they enter homes, and they they usually explode with a very loud report. In fact, they've been known to kill people when they explode.
 
-There are accounts in the UFO literature of balls that do follow automobiles for miles and miles. We've we've got a problem here though with with the weather. Certainly, it's possible for ball lightning to enter into an automobile if there is some kind of crack between the window and the door or that kind of thing. So it has to be researched more.
+There are accounts in the UFO literature of balls that do follow automobiles for miles and miles. We've we've got a problem here though with the weather. Certainly, it's possible for ball lightning to enter into an automobile if there is some kind of crack between the window and the door or that kind of thing. So it has to be researched more.
 
 The the loss of time that fits the missing time phenomenon in with abductions. At the same time, perhaps there's the automobile. Although if they were driving and lost consciousness for 30 minutes, I would tend to think they would have driven off the road. So
 
@@ -894,7 +894,7 @@ Have you been tempted, Greg, in your years of investigation, or maybe it's happe
 [01:39:29] Greg Long:  
 Yeah, I know what you're saying because they they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
 
-You know, in my study, I did uncover sightings that these fire lookouts had of some silver shaped cigars and disc shaped objects, and so you have to ask yourself whether these are definitely two distinct phenomena. One of them natural, and one of them that is manufactured. You know, either on this planet or from from another one. And it's very frustrating because when I hear of sightings such as yourself and others others have of boomerangs and triangles and this kind of thing, you tend to want to think. Well, they must be manned by someone. They must be from some other planet.
+You know, in my study, I did uncover sightings that these fire lookouts had of some silver shaped cigars and disc shaped objects, and so you have to ask yourself whether these are definitely two distinct phenomena. One of them natural, and one of them that is manufactured. You know, either on this planet or from another one. And it's very frustrating because when I hear of sightings such as yourself and others others have of boomerangs and triangles and this kind of thing, you tend to want to think. Well, they must be manned by someone. They must be from some other planet.
 
 But if we're dealing with a phenomenon that at its source is energy, and there is the capability of disguise itself too, and that's the kind of latest thinking that Whitley Strieber has. You know, we have a phenomenon that is vastly more complex and much more frustrating, maybe impossible to be explained. So,
 

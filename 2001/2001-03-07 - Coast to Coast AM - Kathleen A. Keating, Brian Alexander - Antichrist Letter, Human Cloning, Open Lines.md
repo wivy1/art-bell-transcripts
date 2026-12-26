@@ -3566,7 +3566,7 @@ Yeah. Or like, is your idea that you have like a time travel machine? You go bac
 Yes. In answer to all of those, yes, a machine that would take you forward in time or back in time. And I think that if it does not now exist, it will exist, which is another way to say it exists right now. Because if there are time travelers, they are here now. They would, they would have to be. Oh, at least occasionally.
 
 [02:55:41] Caller 34:  
-So my my question is, do you have to have a machine?
+So my question is, do you have to have a machine?
 
 [02:55:46] Art Bell:  
 I don't know. If you talk to a physicist like Michio Kaku, Dr. Kaku, he would tell you yes, and you have to have an amount of power that would be equal to the output of a sun.
@@ -3896,7 +3896,7 @@ So I thought it was wonderful.
 So they actually-they didn't use any foreign stem cells. These were your own,
 
 [03:10:07] Caller 37 (Donna):  
-right? Because my my tumor was located in my lung and not actually in the lymph nodes, and nothing was in the bone marrow. My immune system was clear except for what would not leave.
+right? Because my tumor was located in my lung and not actually in the lymph nodes, and nothing was in the bone marrow. My immune system was clear except for what would not leave.
 
 [03:10:18] Art Bell:  
 So they actually destroyed your entire immune system and rebuilt it.
@@ -3941,7 +3941,7 @@ Initially, I did. I couldn't get through at all, but then I persevered and final
 What did you have to do, just so the people in New Zealand listening know? How did you finally have to get through?
 
 [03:15:11] Caller 38:  
-I just used your cell phone numbers, your call numbers on your your line.
+I just used your cell phone numbers, your call numbers on your line.
 
 [03:15:17] Art Bell:  
 You mean to say you directly dialed it?

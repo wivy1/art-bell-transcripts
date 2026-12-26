@@ -175,7 +175,7 @@ Okay. One case or the other.
 I beg your pardon.
 
 [00:24:37] Caller 3:  
-One case or the other. We we've had a case in St. Louis where a black man was killed by a Mexican man.
+One case or the other. We've had a case in St. Louis where a black man was killed by a Mexican man.
 
 [00:24:42] Art Bell:  
 What does this have to do with St. Petersburg, though?
@@ -1575,7 +1575,7 @@ Well, I think a lot of times new products come out all at once, and there's prob
 Well, you could be right, and then of course you'd be speculating. Thank you. They're protecting some sort of industry or something. We've got a break here at the top of the hour.
 
 [01:27:54] Art Bell:  
-Night of the Living Dead. We were trying to think of a movie. That's the name of it. It was horrible. Do any of you remember Night of the Living Dead? Are you old enough? I remember even the advertisements for it on the radio way back when. I'm talking about the original version now. Scared you to death. That was it, Night of the Living Dead, and I mean people came up out of their crypts, out of their graves, and they just like zombies began to walk, and they were all in deteriorated condition, as you would imagine. People would be in graves for a while, right? Various levels of deterioration with flaps of skin falling off them, and they went after the living. And all God was terrible. It was just absolutely frightening. Great Halloween movie. Maybe one of the movie channels will replay the original for for Halloween. It's horrible. Anyway, east of the Rockies, you are on the air. Good morning.
+Night of the Living Dead. We were trying to think of a movie. That's the name of it. It was horrible. Do any of you remember Night of the Living Dead? Are you old enough? I remember even the advertisements for it on the radio way back when. I'm talking about the original version now. Scared you to death. That was it, Night of the Living Dead, and I mean people came up out of their crypts, out of their graves, and they just like zombies began to walk, and they were all in deteriorated condition, as you would imagine. People would be in graves for a while, right? Various levels of deterioration with flaps of skin falling off them, and they went after the living. And all God was terrible. It was just absolutely frightening. Great Halloween movie. Maybe one of the movie channels will replay the original for Halloween. It's horrible. Anyway, east of the Rockies, you are on the air. Good morning.
 
 [01:28:53] Caller 25 (Terry):  
 Wow. Hi, Art. This is Terry over in Memphis, Tennessee.
@@ -1584,7 +1584,7 @@ Wow. Hi, Art. This is Terry over in Memphis, Tennessee.
 Yes, sir.
 
 [01:28:58] Caller 25 (Terry):  
-Ah, well, let's see. My my head kind of wants to talk about the paranormal, but my heart is just bursting to discuss last night's topic.
+Ah, well, let's see. My head kind of wants to talk about the paranormal, but my heart is just bursting to discuss last night's topic.
 
 [01:29:10] Art Bell:  
 All right. Well, look, it's your head and your heart. You do what you want.
@@ -2336,7 +2336,7 @@ Well, a couple things actually. Have you thought about having reverse speech don
 Well, it's public domain stuff. I mean, Ed Dames' interviews have gone for hours and hours and hours on this program, so you could get a tape and do it easily.
 
 [02:01:08] Caller 34 (Tracy):  
-Right. I I'm not sure how to how I would set up the the tape recorder, though. I was wondering if you had. What's the gentleman's name who studies the reverse speech?
+Right. I'm not sure how to how I would set up the the tape recorder, though. I was wondering if you had. What's the gentleman's name who studies the reverse speech?
 
 [02:01:16] Art Bell:  
 David.
@@ -2741,7 +2741,7 @@ Hi,
 Jack here. Another libertarian who's not going to let you off the hook.
 
 [02:21:56] Art Bell:  
-Well, sir, my my life is not dependent on whether or not you let me off the hook. I'm
+Well, sir, my life is not dependent on whether or not you let me off the hook. I'm
 
 [02:22:02] Art Bell:  
 Going to
@@ -2968,7 +2968,7 @@ Right in there. I'm calling from Anchorage, Alaska.
 Anchorage, way up north.
 
 [02:27:37] Caller 44 (Nate):  
-Yeah, yeah. This is Nate, and I just wanted to put my my two cents in on the the whole thing going down in Florida.
+Yeah, yeah. This is Nate, and I just wanted to put my two cents in on the the whole thing going down in Florida.
 
 [02:27:43] Art Bell:  
 Okay.
@@ -3594,7 +3594,7 @@ Okay. Thanks.
 This one is unknowable.
 
 [02:48:39] Art Bell:  
-All right. Well, unknowable. Well, your your answer to a lot of things you don't know is that it is unknowable, and with that course, no doubt something is going to shortly crash into our planet because it was unknowable that it was headed toward us. Oh my! West of the Rockies, you're on the air.
+All right. Well, unknowable. Well, your answer to a lot of things you don't know is that it is unknowable, and with that course, no doubt something is going to shortly crash into our planet because it was unknowable that it was headed toward us. Oh my! West of the Rockies, you're on the air.
 
 [02:49:00] Caller 50 (Raleigh):  
 Yeah, hi, Art. Raleigh calling from near Windsor.

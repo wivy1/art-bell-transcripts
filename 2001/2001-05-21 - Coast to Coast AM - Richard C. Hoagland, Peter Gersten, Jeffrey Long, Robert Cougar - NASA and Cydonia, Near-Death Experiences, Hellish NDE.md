@@ -1669,7 +1669,7 @@ Good morning, Art. This is Michael in Phoenix.
 Hi, Michael.
 
 [02:24:01] Caller 2 (Michael):  
-Yeah, I've got a couple of quick questions about your your interview past hour.
+Yeah, I've got a couple of quick questions about your interview past hour.
 
 [02:24:06] Art Bell:  
 Yes,

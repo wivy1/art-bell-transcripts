@@ -769,7 +769,7 @@ I know, I know. I see it every week of my life.
 So then, how does that fit in?
 
 [00:51:11] Malachi Martin:  
-Well, it fits in the sense that each one is different. Each person is different, and I I've never found two patients are reacting in the same way. But it's always a question of how they will take it as the will of God or as simply an affliction, and they count it as a curse. And they can though they can count it as a hidden blessing.
+Well, it fits in the sense that each one is different. Each person is different, and I've never found two patients are reacting in the same way. But it's always a question of how they will take it as the will of God or as simply an affliction, and they count it as a curse. And they can though they can count it as a hidden blessing.
 
 [00:51:37] Art Bell:  
 Father, we are once again at the bottom of the hour. So Jessica, we'll be right. Oh, boy! Jessica flies by. That has is Coast to Coast. Hey, yeah. Anybody have a sense of humor out there?

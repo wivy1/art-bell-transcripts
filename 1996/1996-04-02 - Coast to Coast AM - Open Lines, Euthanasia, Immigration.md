@@ -309,7 +309,7 @@ In the chest of you know where my clothes are. Yes, sir.
 Yes.
 
 [00:35:28] Caller 4:  
-Somehow I get in behind and get in the drawer from from behind somehow.
+Somehow I get in behind and get in the drawer from behind somehow.
 
 [00:35:32] Art Bell:  
 Yes, sir. Behind, behind. 2020 hindsight, psychic vision. Should have told me last night. Sheesh! I almost had a heart attack. Well, today Comet is beginning to slowly come forth. It's really funny to listen to. He's having this little internal fight with himself. He's living in the bathroom, and that's his safe place. And you'll hear this meow meow meow like this, and he's what? What he's doing is he's fighting with himself. It's like “I want to come out. I'm lonely. I really want friends, but you know, I'm scared to death of you.” And so that's exactly where it is. And he's venturing out now. He'll steal out from his room and walk around the living room a little bit, and then suddenly get spooked and go running back to his bathroom. And then you'll hear him meow, and he'll fight with himself for a while, and he'll come out again. And he'll look around. It really is pretty cool, actually. We're watching a completely wild animal discover a civilized world, and he's not banging into walls anymore, anything like that, he's walking. So things are a changing, and it's really, really fun to watch. But man, if you could have seen that cat gum shooting out of that door, heart attack time! East of the Rockies, you're on the air. Hello.
@@ -1325,7 +1325,7 @@ Against the law to desecrate the flag.
 Yeah, and I wish that would have passed.
 
 [01:32:48] Art Bell:  
-Well, I appreciate your call. It's a-it's down in Arizona, and that's something else we can talk about, as if we didn't already have enough. But yeah, I saw it. Sucks. You know, they've got-they call it art. They call it art, and the American flag is in a toilet, and it's supposed to represent the protest years with regard to Vietnam. But I'm sorry I saw it. I'm sorry I saw it. Now, I-I don't know about-I don't really necessarily support a constitutional amendment against flag desecration because I, you know, to me, my protest is to just stay away. I wouldn't go to see that. I'm sorry, I saw it on my television, and it just causes my blood pressure to rise, and I get really angry. But I've thought about it, you know, a constitutional amendment. Now, these are fools-just absolute fools. Anybody would do that. It's just disgusting. So, you want to know what I think about it? That's what I think about it. It's really disgusting, and it raises your blood pressure. And I guess that's exactly what it's designed to do. So, my my way to protest it is, I wouldn't go in there. They couldn't pay me to go in there. First time caller line, you're on the air.
+Well, I appreciate your call. It's a-it's down in Arizona, and that's something else we can talk about, as if we didn't already have enough. But yeah, I saw it. Sucks. You know, they've got-they call it art. They call it art, and the American flag is in a toilet, and it's supposed to represent the protest years with regard to Vietnam. But I'm sorry I saw it. I'm sorry I saw it. Now, I-I don't know about-I don't really necessarily support a constitutional amendment against flag desecration because I, you know, to me, my protest is to just stay away. I wouldn't go to see that. I'm sorry, I saw it on my television, and it just causes my blood pressure to rise, and I get really angry. But I've thought about it, you know, a constitutional amendment. Now, these are fools-just absolute fools. Anybody would do that. It's just disgusting. So, you want to know what I think about it? That's what I think about it. It's really disgusting, and it raises your blood pressure. And I guess that's exactly what it's designed to do. So, my way to protest it is, I wouldn't go in there. They couldn't pay me to go in there. First time caller line, you're on the air.
 
 [01:34:25] Caller 18:  
 I just had a comment to make about aliens coming to Earth.
@@ -1430,7 +1430,7 @@ Yeah. Well, I think that was a very, you know, very good program.
 Happy, happy, joy, joy. She was, she was very much enjoying her experience.
 
 [01:38:20] Caller 19:  
-Yeah, yeah. She she's a very articulate person. Hey, and
+Yeah, yeah. She's a very articulate person. Hey, and
 
 [01:38:25] Art Bell:  
 There was-it was very interesting. There was more reaction to that on both sides, and of course, I get a lot of follow up after any guest on Dreamland or even here, but on Dreamland, it's very intense. And I noticed that it was broken in half. The reaction: half the people like you absolutely loved her, and the other half thought she was a total fruitcake. Well,
@@ -1552,7 +1552,7 @@ I'm the mother of six, grandmother of twelve, great-grandmother four.
 Wow.
 
 [01:44:28] Caller 21 (Laura):  
-And revere life. I never wanted to be anything but a mother, and I I've had a real struggle with the abortion thing because although I don't believe in abortion personally, I have been involved with it a couple times, and I vowed that I would not be involved again.
+And revere life. I never wanted to be anything but a mother, and I've had a real struggle with the abortion thing because although I don't believe in abortion personally, I have been involved with it a couple times, and I vowed that I would not be involved again.
 
 [01:44:47] Art Bell:  
 All right. But all right, hold hold it right there. We're at we're at a break point, and I will keep you on hold if you wish to be through the break. All right.
@@ -1660,7 +1660,7 @@ Okay. I believe that no one gave life, and according to my religious beliefs, I 
 Well, I respect your belief, and I also respect that it is your religious belief, and it is entirely your right to have that belief and to live your life accordingly. However, I am a citizen of the United States, which Constitution assures me that no person's religious belief shall interfere with my rights, and that the religious beliefs of any group, whether it be a minority or a majority, should not dictate the law of this land.
 
 [01:55:23] Caller 22 (Dave):  
-Well, if everybody was like Doctor Kevorkian and could just make decisions on putting somebody out of their misery and terminating their life, everybody would be up. He would be up on murder charges, and everybody else would see. There's, there's no basis for for taking your own life or or taking someone else's life under any circumstances, as far as I'm concerned. And anyone does that, according to what the Bible says to me, that's committing murder.
+Well, if everybody was like Doctor Kevorkian and could just make decisions on putting somebody out of their misery and terminating their life, everybody would be up. He would be up on murder charges, and everybody else would see. There's, there's no basis for taking your own life or or taking someone else's life under any circumstances, as far as I'm concerned. And anyone does that, according to what the Bible says to me, that's committing murder.
 
 [01:55:49] Caller 23 (John):  
 Again, you're quoting the Bible, and you're citing as your authority and your source for your belief the Bible. It was not the intention of the founders of this country to anchor the Constitution of this country upon any religion, whether it be Bible-based or any other basis.
@@ -1755,7 +1755,7 @@ I but I do not, I do not, I do not relish the idea of living in a nation that is
 Well, let's get away from the religious factor. But murder is murder. In this country, if you murder somebody, wash it away from it. There's people sitting on death row who have murdered people who are going to be executed. Yet this individual can go around and say, Yeah, I'll help you. You want to die? Let's get the gas going here from the car. Let's go ahead and get some medicine injected into you. I'll set it up. I'll purchase it. I'll make the machine and I'll do it. And he's one. He's an executioner. Is what he is. And there's no other way around it. He executes and kills these people, and he aids and abets it. And anybody else that does such things are just as guilty as he is. And there's no other way around it. Murder is murder.
 
 [02:01:34] Caller 23 (John):  
-Well, and you aren't quite satisfied with with the veracity of that last statement. I just don't actually happen to agree with it.
+Well, and you aren't quite satisfied with the veracity of that last statement. I just don't actually happen to agree with it.
 
 [02:01:40] Caller 22 (Dave):  
 Well, you might not agree with it, but then you're disagreeing with the laws and the Constitution of our United States.
@@ -1864,7 +1864,7 @@ Hello. Yes. Hello, Mr. Bell.
 Hello.
 
 [02:11:43] Caller 24:  
-You know, I I've never called a radio program before. I'm just an ordinary guy. I don't belong to anything. I'm just a grandfather. I try to make ends meet and play with my grandkids when I can, and and all that.
+You know, I've never called a radio program before. I'm just an ordinary guy. I don't belong to anything. I'm just a grandfather. I try to make ends meet and play with my grandkids when I can, and and all that.
 
 [02:12:00] Art Bell:  
 Sure.
@@ -2066,7 +2066,7 @@ I heard something that has become extremely common today. And you know, you aske
 Yes.
 
 [02:19:02] Caller 25 (Andy):  
-When we have a culture where the dissemination of information is exploding, and and you know, at at a moment's glance, you might think, well, this should allow us to be more educated and enlightened. And what I see over and over again, and especially with this last caller, is that a lot of people today seem to be extremely committed to their current opinions, even though they seem to be unable to substantiate them.
+When we have a culture where the dissemination of information is exploding, and and you know, at a moment's glance, you might think, well, this should allow us to be more educated and enlightened. And what I see over and over again, and especially with this last caller, is that a lot of people today seem to be extremely committed to their current opinions, even though they seem to be unable to substantiate them.
 
 [02:19:30] Art Bell:  
 Yeah, it doesn't matter. It doesn't matter, and they will throw back general arguments like, "Well, if you understood about our founding fathers, if you understood about our Constitution, if you understood about common law, if you understood that the Sixteenth Amendment was never ratified, I could really go on with a list. If you understood about the Federal Reserve, about our fiat money, I could make you a whole list. Then you would understand what the free men are doing."
@@ -2828,7 +2828,7 @@ Well, it's a good attempt. I know that some people want to stay ignorant. I know
 It is, however, revealing. And if they stay on the line long enough to reveal what they're really all about, then you know, Dan, I don't have to do anything. I just have to draw them out, and what they're about is obvious to even a casual observer.
 
 [03:08:01] Caller 36 (Dan):  
-Yeah, yeah, and the same with these, you know, people who go off the deep end with the with the religious stuff. It's really anyway. You're you're doing good, and I and I hope you don't lose your your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you did you know that the Roswell Daily Record ran a couple stories on that metal sample?
+Yeah, yeah, and the same with these, you know, people who go off the deep end with the with the religious stuff. It's really anyway. You're you're doing good, and I and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you did you know that the Roswell Daily Record ran a couple stories on that metal sample?
 
 [03:08:26] Art Bell:  
 I have both.

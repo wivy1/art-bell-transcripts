@@ -131,7 +131,7 @@ I know, I know, but you can get too much of a good thing in seven days a week, s
 I love it.
 
 [00:35:03] Art Bell:  
-But I like your title, sir. Bell, Book and Candle, and you know, I I'm going to do something on witchcraft, but I want I want a witch, I want a witch. I just got. I've got a bulletin here, and we will hold this until the top of the hour. Yes, we'll hold this to the top of the hour. Should I promo it? No. We'll just hold it. I think I've got a surprise coming for you at the top of the hour. We'll see.
+But I like your title, sir. Bell, Book and Candle, and you know, I'm going to do something on witchcraft, but I want I want a witch, I want a witch. I just got. I've got a bulletin here, and we will hold this until the top of the hour. Yes, we'll hold this to the top of the hour. Should I promo it? No. We'll just hold it. I think I've got a surprise coming for you at the top of the hour. We'll see.
 
 [00:37:35] Art Bell:  
 West of the Rockies, you're on the air. Hello.
@@ -468,7 +468,7 @@ But you are attempting fraud if you go there, you know, putting something in tha
 Well, go back even a step further. What were you doing? Were you having fun?
 
 [00:54:41] Patrick Combs:  
-Yeah, I was having fun. You know, my my problem is I do things to make myself laugh. For inst, I'll give you another. For instance, when I went to get my driver's license picture, I wore a wig in.
+Yeah, I was having fun. You know, my problem is I do things to make myself laugh. For inst, I'll give you another. For instance, when I went to get my driver's license picture, I wore a wig in.
 
 [00:54:54] Art Bell:  
 Really?
@@ -900,7 +900,7 @@ Can I say something here?
 Yeah. Go ahead.
 
 [01:18:28] Patrick Combs:  
-Yeah. It it begs two questions. My my instant response is it's not my money because I didn't earn it at the value and consideration level. I didn't earn the money. It's not mine. But but it also begs a very serious question, which is then what is the law for? You know, are you? Why do we have? Why? Why? Why is there? Why are there tomes and and court cases on what entitles a person legally to money? And you know, if it's not if if if a bank is supposed to dishonor a check by a certain amount of time in order to save people from hardship, and none and we don't follow the rules when it's in our favor, but the bank wants us to follow it when it's in their favor, then you know what are we talking about?
+Yeah. It it begs two questions. My instant response is it's not my money because I didn't earn it at the value and consideration level. I didn't earn the money. It's not mine. But but it also begs a very serious question, which is then what is the law for? You know, are you? Why do we have? Why? Why? Why is there? Why are there tomes and and court cases on what entitles a person legally to money? And you know, if it's not if if if a bank is supposed to dishonor a check by a certain amount of time in order to save people from hardship, and none and we don't follow the rules when it's in our favor, but the bank wants us to follow it when it's in their favor, then you know what are we talking about?
 
 [01:19:12] Art Bell:  
 Yeah, isn't there a Monopoly card that says bank error in your favor, collect two hundred dollars?
@@ -1339,7 +1339,7 @@ I do 40 speaking engagements a year around the country. I'm self-employed. My fi
 I've done a few dumb things in my life as well. I'm sympathetic at that level, and I suppose that his accusation about you're going through a period of rationalization is probably to some degree accurate. I mean, it's a process of thinking about it as all this has gone on, and it's not as though the bank has contributed to it by being Mr. Nice Guy, or has in fact contributed to a change in attitude. So, so you know, on the other hand, I do feel sorry for that poor bank teller who may not have a job.
 
 [01:40:58] Patrick Combs:  
-Well, you know, and that did come up earlier. I went into the bank on on Saturday, yeah, on Saturday, and on Saturday, I spoke with with three of the tellers there, and the teller that I'd actually spoken with before, and their no tellers have been fired. And she smiled and gave me a big handshake and said, "So you're the guy that did that?" She goes, "No, no, don't worry about it. None of us are getting in trouble, and none of us will get in trouble."
+Well, you know, and that did come up earlier. I went into the bank on on Saturday, yeah, on Saturday, and on Saturday, I spoke with three of the tellers there, and the teller that I'd actually spoken with before, and their no tellers have been fired. And she smiled and gave me a big handshake and said, "So you're the guy that did that?" She goes, "No, no, don't worry about it. None of us are getting in trouble, and none of us will get in trouble."
 
 [01:41:27] Art Bell:  
 All right, Patrick. We'll try and get to the bottom line when we get back in just a moment.

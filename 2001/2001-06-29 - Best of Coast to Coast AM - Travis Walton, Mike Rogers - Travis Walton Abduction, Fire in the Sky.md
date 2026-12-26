@@ -547,7 +547,7 @@ In reality, this stick to it is you know. Let's not have contention among us her
 Well, you had to know one of the places places those chips were gonna fall was in the murder column. In other words, they were gonna suspect this because of the nature of the story. There was no way not to.
 
 [00:32:09] Mike Rogers:  
-At the time. We you know I I really didn't have that in mind because we did not know what happened to Travis exactly, we had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I there was no way I could foresee the future at that point, and I wasn't concerned at that point with with the way it eventually turned out, the accusations of murder and everything. To me, it was just we shouldn't tell them the whole thing right now because they'd never believe it. I felt that they wouldn't even come and search for him if we told them about the U.F.O.
+At the time. We you know I I really didn't have that in mind because we did not know what happened to Travis exactly, we had our own feelings about it, but we certainly didn't know that he was going to be gone, or you know, especially for as long as he was. I there was no way I could foresee the future at that point, and I wasn't concerned at that point with the way it eventually turned out, the accusations of murder and everything. To me, it was just we shouldn't tell them the whole thing right now because they'd never believe it. I felt that they wouldn't even come and search for him if we told them about the U.F.O.
 
 [00:32:45] Art Bell:  
 I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some some resentment that Mike and company didn't come, didn't stay there and and try to get you. That they took off. When you hear all of this now, from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
@@ -784,7 +784,7 @@ Right. He-he was really on the spot, and he was concerned about being in that po
 Oh boy.
 
 [00:48:25] Mike Rogers:  
-So you know you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think he was like the second one tested. There was one before him and he he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to to cool a situation down. I knew that we we couldn't just all get up and walk out, but but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way. So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn straws among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
+So you know you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think he was like the second one tested. There was one before him and he he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to to cool a situation down. I knew that we we couldn't just all get up and walk out, but but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way. So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn straws among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
 
 [00:50:18] Art Bell:  
 He was going to give you an honest test.
@@ -862,7 +862,7 @@ Sure,
 He you know he'd be lying on the test, and that would show up. And if he admitted it, then they then they would just fuel the suspicions that were directed towards him. And so I think that kind of added to his anxiety.
 
 [00:52:57] Art Bell:  
-All right, I I'd kind of like to, Travis, try and ask you about what you can remember. The movie. The movie, Travis showed, of course, very specific things. The movie showed that you were in a cocoon-like area, almost like a beehive or something. Did they take this from your description, Travis?
+All right, I'd kind of like to, Travis, try and ask you about what you can remember. The movie. The movie, Travis showed, of course, very specific things. The movie showed that you were in a cocoon-like area, almost like a beehive or something. Did they take this from your description, Travis?
 
 [00:53:21] Travis Walton:  
 No, they just-you know-as a matter of fact, the script that I was given didn't have that sequence aboard the craft in it at all. It was totally missing from the copy I was.
@@ -913,7 +913,7 @@ It was it was just such a shock. It was just you know combined with the pain and
 Were they just standing around you, or were they communicating among themselves, can you recall?
 
 [00:56:18] Travis Walton:  
-Well, they were, you know, kind of standing over me. At least one of them was closer than the others. And when I saw him, I just involuntarily sort of lashed out at him. And I, I was just so weak that it was just more of a push than anything. And my my arm hit him in the chest and knocked him back into to the other one.
+Well, they were, you know, kind of standing over me. At least one of them was closer than the others. And when I saw him, I just involuntarily sort of lashed out at him. And I, I was just so weak that it was just more of a push than anything. And my arm hit him in the chest and knocked him back into to the other one.
 
 [00:56:41] Art Bell:  
 Did he feel? I've never talked to anybody who's hit an alien before. Did he go over easily?
@@ -1086,7 +1086,7 @@ All right, that's where we're going to have to break it off. You two take it eas
 It absolutely is. I make no guarantees about getting to the telephone. We're going to let this story unwind as it needs to unwind. And in just a moment, we will return to our guests, Travis Walton, the abductee, Mike Rogers, the crew chief in the group in which Mr. Walton was present when he was abducted. We'll get back to them in just a moment. right, back now to my guests, Mike Rogers and Travis Walton. Hi there, you two. We're back again. Travis, I just got a fax from somebody in Washington, and they ask the following. Though there are many questions I'd like to ask both Mike and Travis, my main question is why the human type being, the one who showed Travis the star map, was never shown in the movie.
 
 [01:06:27] Travis Walton:  
-Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this this being is just kind of like excluded from from the report. It's you know it came off that way from the very start, and to me, you know, this the the the amazing similarity to human is this could be the key to the whole thing, and you know, for people to just ignore this,
+Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this this being is just kind of like excluded from the report. It's you know it came off that way from the very start, and to me, you know, this the the the amazing similarity to human is this could be the key to the whole thing, and you know, for people to just ignore this,
 
 [01:06:54] Art Bell:  
 Maybe maybe maybe Travis, the movie makers thought, gee, how pedestrian or how common to show somebody who looks like a human, and they wanted to just show aliens or alien-looking beings. Could that be?
@@ -1646,7 +1646,7 @@ Right, but she did have an awful hard time with the community, and she was in a 
 Well, I'm sorry. Are you still in touch with your children?
 
 [01:38:26] Mike Rogers:  
-Oh yeah. As a matter of fact, eventually I got real close to my family. I've been close to my my children, especially all all along. But it's not like my my family was taken away from me. We we've always lived in the same town.
+Oh yeah. As a matter of fact, eventually I got real close to my family. I've been close to my children, especially all all along. But it's not like my family was taken away from me. We've always lived in the same town.
 
 [01:38:46] Art Bell:  
 What do, what do you both think now, Mike? Do you think your family completely buys the story?
@@ -1676,7 +1676,7 @@ Yeah.
 The movie did a lot for it too.
 
 [01:39:26] Travis Walton:  
-And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the in the movie, you know, said the same sorts of things.
+And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the in the movie, you know, said the same sorts of things.
 
 [01:39:42] Art Bell:  
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the the tabloid newspaper that never happened. All the rest of it. When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you were you amused, upset, angry?
@@ -1918,7 +1918,7 @@ Oh, thank you.
 And it should it shows Travis being struck, his arms outstretched with this beam of whatever it was, and you actually and others actually saw Travis fly through the air.
 
 [01:55:14] Mike Rogers:  
-Yeah, as I turned my my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
+Yeah, as I turned my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
 
 [01:55:53] Art Bell:  
 All right. Well, at this point, you've probably got the engine going, and you're ready to get the hell out of there, I assume.
@@ -1954,7 +1954,7 @@ Well, that is a very accurate scene of all the things that they did in the film 
 How far do you think you got before you stopped?
 
 [01:58:10] Mike Rogers:  
-Not very far, really, especially at the speed I was going. We we'd only covered a quarter of a mile at best, maybe not even that far from where the object was to where I stopped the truck. And where I stopped the truck was partly due to because there was a great big pile of dirt, and I couldn't go over it the way I headed at it. I had to go around it usually at a slow rate of speed, and I knew I was just going to nose the truck right into it. And so I braked, and that's where I stopped. But we'd already put enough distance between us and it. In fact, also we'd made a left-hand turn in the road, which put the object to my left and out my window, where I could look back that way. And once I was in that position, once the truck was stopped, you know, where it was, and I looked over there, I could see that it wasn't following us, and you could still see a little of the glow through the trees, even though there was a lot of dense foliage between us and it at that time.
+Not very far, really, especially at the speed I was going. We'd only covered a quarter of a mile at best, maybe not even that far from where the object was to where I stopped the truck. And where I stopped the truck was partly due to because there was a great big pile of dirt, and I couldn't go over it the way I headed at it. I had to go around it usually at a slow rate of speed, and I knew I was just going to nose the truck right into it. And so I braked, and that's where I stopped. But we'd already put enough distance between us and it. In fact, also we'd made a left-hand turn in the road, which put the object to my left and out my window, where I could look back that way. And once I was in that position, once the truck was stopped, you know, where it was, and I looked over there, I could see that it wasn't following us, and you could still see a little of the glow through the trees, even though there was a lot of dense foliage between us and it at that time.
 
 [01:59:01] Art Bell:  
 Wow.
@@ -2563,7 +2563,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 So the well, this is very interesting. so he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [02:43:51] Mike Rogers:  
-That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
+That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
 
 [02:44:20] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.

@@ -275,7 +275,7 @@ It reminds me of the ozone thing. I mean, you've got measurements by NASA and by
 Well, you're right because we're talking about climate change as having an impact on this. I mean, a lot of sort of new and mysterious, you know, phenomena is going to be occurring as a result of the changes we're bringing to our environment, plus climatical changes that we have absolutely no control over.
 
 [00:28:06] Art Bell:  
-I've got a very great deal on them on the changing climate, and again, it's part of my, very much a part of my book, The Quickening. But, I well, I'll get back to that. I just this has my mind blown. I would like to hear from from some people in North Carolina. We can do that. We're heard extensively in North Carolina, and I'm sure as a lot of people listen to this in North Carolina this morning, they're going. Oh my God! Or would you say they already know about it?
+I've got a very great deal on them on the changing climate, and again, it's part of my, very much a part of my book, The Quickening. But, I well, I'll get back to that. I just this has my mind blown. I would like to hear from some people in North Carolina. We can do that. We're heard extensively in North Carolina, and I'm sure as a lot of people listen to this in North Carolina this morning, they're going. Oh my God! Or would you say they already know about it?
 
 [00:28:38] Rodney Barker:  
 I just finished a week of touring in North Carolina, and it was on all the media. I was on TV and radio and print. I think a lot of them are familiar with it. I certainly will be glad to hear from any of the listeners to there. I mean, that state is in shock because from around the country, they've been getting calls from people who were planning their vacations there, who have friends who retired there, or they wanted to retire there, or they were sending their kids to camp, and they want to know if it's safe. Now, clearly, not all of North Carolina faces this problem, but there are definitely sick rivers and estuaries and sounds there that are unhealthy places for people, particularly spring, summer, and fall.
@@ -665,7 +665,7 @@ And I guess my question is: Well, I guess first of all, I've heard the ABC repor
 That that may or may not have any relationship.
 
 [01:03:19] Caller 3 (Alex):  
-Well, that's what I was saying. I didn't I didn't hear them say North Carolina in particular. They they didn't mention that in the the ABC news report that I heard. But in any way, my question with with the hepatitis outbreak that you know that everybody's hearing about with the strawberries and that kind of deal, you know, that came from Mexico, right?
+Well, that's what I was saying. I didn't I didn't hear them say North Carolina in particular. They they didn't mention that in the the ABC news report that I heard. But in any way, my question with the hepatitis outbreak that you know that everybody's hearing about with the strawberries and that kind of deal, you know, that came from Mexico, right?
 
 [01:03:38] Art Bell:  
 Right.
@@ -755,7 +755,7 @@ I've suffered with the neurotoxin degrees bacterially for over 20 years, and it 
 All right, but let me ask you: Have you seen a lot of publicity about it there in North Carolina?
 
 [01:11:12] Rodney Barker:  
-Well, it's been like his book when it came out. There's been a two-minute snitch on the local news, TV, and things like that. But the articles have been in the paper about the. He's right about the hog farming, and one of our big senators has a huge hog interest, and his lagoons broke and polluted, and they find him, you know, a slap on the wrist. But basically, the the news, you know, has been kind of spotty. But if you really have been aware of it, I mean, I've been aware of it for for quite a few years, and they are getting sores, and and they and the the brain symptoms are the first three I go to, the short-term memory loss being the second most prominent symptom, and you know you go to sleep and you wake up the next morning and see the leaves on the trees and you wonder if you're going crazy because you thought you went to sleep in the winter.
+Well, it's been like his book when it came out. There's been a two-minute snitch on the local news, TV, and things like that. But the articles have been in the paper about the. He's right about the hog farming, and one of our big senators has a huge hog interest, and his lagoons broke and polluted, and they find him, you know, a slap on the wrist. But basically, the news, you know, has been kind of spotty. But if you really have been aware of it, I mean, I've been aware of it for quite a few years, and they are getting sores, and and they and the brain symptoms are the first three I go to, the short-term memory loss being the second most prominent symptom, and you know you go to sleep and you wake up the next morning and see the leaves on the trees and you wonder if you're going crazy because you thought you went to sleep in the winter.
 
 [01:12:06] Art Bell:  
 All right, sir, I appreciate the call.
@@ -917,7 +917,7 @@ Yeah, birds are falling out of the air.
 Yes, sir. I was just wondering if you knew much about that and what the cause is.
 
 [01:24:47] Rodney Barker:  
-Yeah, well, I know that it's been linked to what is called the fertilization of the coastal waters, which is causing various microorganism cells to turn toxic, and then it works its way up the food chain. And you've had that problem here. You had a die-off in '91 of pelicans that were feeding on anchovies that had then were feeding on toxic diatoms, and so California has had its bouts, as well as the whole Pacific Coast has, with these marine organisms turning toxic, and in this case, as we said, working its way up the the food chain.
+Yeah, well, I know that it's been linked to what is called the fertilization of the coastal waters, which is causing various microorganism cells to turn toxic, and then it works its way up the food chain. And you've had that problem here. You had a die-off in '91 of pelicans that were feeding on anchovies that had then were feeding on toxic diatoms, and so California has had its bouts, as well as the whole Pacific Coast has, with these marine organisms turning toxic, and in this case, as we said, working its way up the food chain.
 
 [01:25:22] Art Bell:  
 All right, I've got two reports here. One from MSNBC. Let me read it. At a conference in Brussels, insurance company scientists warn not only that climate is changing, but that resulting storms and other erratic weather could actually bankrupt the industry. A quote: " It is feared that climate change will produce in nearly all regions of the world new extreme values of many insurance-relevant parameters that will lead to natural disasters of unprecedented severity and frequency." And now from CNN, McGinty, Clinton's point person on environmental issues, largely steered clear of the blame, commenting, focusing instead on the consequences of doing nothing. McGinty said, " Quote: As we see increasingly severe storms, we begin to get a glimpse of what a post climate change world would look like. But I'm beginning to wonder if we're going to make it that far.
@@ -926,7 +926,7 @@ All right, I've got two reports here. One from MSNBC. Let me read it. At a confe
 You know, when it comes to the environment, art we have relied on other species to be our early warning systems. That's why miners took canaries into the into the mines with them. When they stopped singing, they knew they had air problems. But the assumption is, is when the environment reaches a point where it can no longer support wildlife, that we will recognize that, we'll pay attention to it, and we will react to it. And boy, some of the stories we've heard tonight-you hear about the frogs up in Minnesota and Wisconsin having growing legs out of different parts of their body.
 
 [01:26:59] Art Bell:  
-Let me give you one that you might not know about. Okay, I live out here in the desert, Rodney, and Lake Mead is the the big drinking water supply for Las Vegas. And there were front page headlines about two months ago that said that the carp in Lake Mead were showing gross deformities. Now, bear in mind, this is in the drinking water of Las Vegas.
+Let me give you one that you might not know about. Okay, I live out here in the desert, Rodney, and Lake Mead is the big drinking water supply for Las Vegas. And there were front page headlines about two months ago that said that the carp in Lake Mead were showing gross deformities. Now, bear in mind, this is in the drinking water of Las Vegas.
 
 [01:27:27] Rodney Barker:  
 Well, you know, and there are those who say, you know, it's not fair to extrapolate from other species to human health. And I think that's that's the case. I make in this book is basically the line between us and them, between other species and people, has been crossed. The same things we're doing to the environment that are causing an organism to emerge is killing fish.
@@ -959,7 +959,7 @@ Is airborne?
 It is airborne. All right. Being that I'm just about two minutes away from the ocean, and a few minutes away from several branches of off the Cape Fear River, is it possible that I could be affected? And if so, should I be in the thought of moving someplace else?
 
 [01:28:49] Rodney Barker:  
-Oh no, I wouldn't alarm there. First of all, yeah, we're talking about blooms of this organism. That's when you have concerns. When it blooms in the water, then and apologies, like a red tide, you don't get the discoloration. That's when the toxin aerosolizes. In terms of the ocean side, even though it has a salinity tolerance for the ocean, the churning of the waves, the turning over makes it so that it's inhospitable for it. So on the exterior parts of the oceans, you don't need to worry. It has been found in the Cape Fear, yes. I would keep my, you know, attuned to the the newspaper there. The Wilmington Star News is very good on this kind of thing. I was just in Wilmington last week, and you have a riverkeeper there who is monitoring this kind of situation. And I had a long conversation with him, so there will be those kind of alerts posting. He's going to be looking for it too. So I would not consider moving at this time. No.
+Oh no, I wouldn't alarm there. First of all, yeah, we're talking about blooms of this organism. That's when you have concerns. When it blooms in the water, then and apologies, like a red tide, you don't get the discoloration. That's when the toxin aerosolizes. In terms of the ocean side, even though it has a salinity tolerance for the ocean, the churning of the waves, the turning over makes it so that it's inhospitable for it. So on the exterior parts of the oceans, you don't need to worry. It has been found in the Cape Fear, yes. I would keep my, you know, attuned to the newspaper there. The Wilmington Star News is very good on this kind of thing. I was just in Wilmington last week, and you have a riverkeeper there who is monitoring this kind of situation. And I had a long conversation with him, so there will be those kind of alerts posting. He's going to be looking for it too. So I would not consider moving at this time. No.
 
 [01:29:40] Caller 6 (Steve):  
 Okay.
@@ -1007,7 +1007,7 @@ Interesting
 Research. Yeah, there are. I mean, if you could look in my book, it refers to a Nature article, a scientific, prestigious journal out of out of Britain, when it was first published about this. I cannot refer you to any information in terms of the state officials in North Carolina. There are a couple of environmental groups, foundations that are clearinghouses for information. Perhaps if you wanted to call Art's producer back, Art back at later time, I could give him those numbers. You could call them.
 
 [01:32:04] Art Bell:  
-All right. In the meantime, we've got a related article now on our website, caller. So if you have a computer, it's `www.artbell.com`. All right, Rodney, sit tight. We'll be back to you in a moment. His book and the waters turned to blood. This is a a very strange organism we are discussing, that unfortunately, well, is now affecting the fish, but also is beginning to affect human beings. Now you might want to stick around and listen. I'm Art Bell, and this is CBC.
+All right. In the meantime, we've got a related article now on our website, caller. So if you have a computer, it's `www.artbell.com`. All right, Rodney, sit tight. We'll be back to you in a moment. His book and the waters turned to blood. This is a very strange organism we are discussing, that unfortunately, well, is now affecting the fish, but also is beginning to affect human beings. Now you might want to stick around and listen. I'm Art Bell, and this is CBC.
 
 [01:32:48] Art Bell:  
 Evolution more than I am this horrible little bug.
@@ -1031,7 +1031,7 @@ Catfish, and I started. You know, I drove by one on the way home from work, so I
 Well, these are symptoms typical of what Rodney has described. That doesn't mean that's what this is, though. Although it does sound eerily familiar, doesn't it, Rodney?
 
 [01:34:29] Rodney Barker:  
-Yeah. Again, as we said, Archie, when you start writing about this kind of thing, you become-I mean-you hear all kinds of stories about people who are suffering from similar complaints. You know, I-I did a little research on the internet with the CDC, and they have a site there talking about new and emerging infectious diseases. And under that is a paper that talks about how poorly equipped public health departments are to be able to discern these new waterborne diseases from all different sources, and that they-they just don't have the the sophistication of the to detect them. They don't test for them, and they really are crisis oriented, and they wait till just there's ongoing health problems before they'll finally react to a situation.
+Yeah. Again, as we said, Archie, when you start writing about this kind of thing, you become-I mean-you hear all kinds of stories about people who are suffering from similar complaints. You know, I-I did a little research on the internet with the CDC, and they have a site there talking about new and emerging infectious diseases. And under that is a paper that talks about how poorly equipped public health departments are to be able to discern these new waterborne diseases from all different sources, and that they-they just don't have the sophistication of the to detect them. They don't test for them, and they really are crisis oriented, and they wait till just there's ongoing health problems before they'll finally react to a situation.
 
 [01:35:13] Art Bell:  
 I know. Well, you're not a doctor, but what would you say to this fellow?
@@ -1139,7 +1139,7 @@ Hi, I couldn't believe what Mr. Barker, is that correct?
 Yes.
 
 [01:39:50] Caller 10 (Ellen):  
-Was saying I was just driving home. It's almost the same here in Arizona. The the denial until there were actual dead bodies in this case, and overwhelmingly so. There was a circuit board manufacturer that blew up in a minority neighborhood, which, of course, the neighborhood wasn't aware of aware of what was being done in there. It created a massive fire four years ago. We now have about 40 people dead on the same street that was downwind from the fire,
+Was saying I was just driving home. It's almost the same here in Arizona. The denial until there were actual dead bodies in this case, and overwhelmingly so. There was a circuit board manufacturer that blew up in a minority neighborhood, which, of course, the neighborhood wasn't aware of aware of what was being done in there. It created a massive fire four years ago. We now have about 40 people dead on the same street that was downwind from the fire,
 
 [01:40:23] Rodney Barker:  
 And

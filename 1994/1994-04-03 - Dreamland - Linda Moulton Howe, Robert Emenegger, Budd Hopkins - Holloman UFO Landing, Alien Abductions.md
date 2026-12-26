@@ -753,7 +753,7 @@ Well, there is, of course, an amazing amount of interference. Lives are being in
 Budd, that was a remarkable call. Would you like that person to contact you privately?
 
 [01:03:08] Budd Hopkins:  
-Well, I would like to hear more. Yes, absolutely. And he could that address could be given. I would like to talk to him about it. As I say, the theory has been around for a long, long time. The question is whether or not there's some kind of official statement coming from you know from from a research scientist.
+Well, I would like to hear more. Yes, absolutely. And he could that address could be given. I would like to talk to him about it. As I say, the theory has been around for a long, long time. The question is whether or not there's some kind of official statement coming from you know from a research scientist.
 
 [01:03:28] Art Bell:  
 Absolutely.

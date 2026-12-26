@@ -297,7 +297,7 @@ Are you now?
 Yes.
 
 [00:29:25] Art Bell:  
-My my impression was that most of the new members who went there with so many good intentions found out awfully quickly that they had to become part of the system, or they were going nowhere.
+My impression was that most of the new members who went there with so many good intentions found out awfully quickly that they had to become part of the system, or they were going nowhere.
 
 [00:29:39] Caller 4:  
 Well, I heard Mr. Heineman debating gun control with Schumer not too long ago.
@@ -1894,7 +1894,7 @@ Probably a lot less lawsuits.
 Oh yeah, there wouldn't be any.
 
 [01:31:43] Caller 23 (Susan):  
-Yeah, especially with, with, you know, just, you know things like you know men get targeted with with this cuteness thing, you know.
+Yeah, especially with, with, you know, just, you know things like you know men get targeted with this cuteness thing, you know.
 
 [01:31:51] Art Bell:  
 There would be what would be called the cyber settlement.
@@ -3853,7 +3853,7 @@ Oh, I'm sorry. Well, you're going to have to ask him about it, maybe.
 All right, I will. Hard rock. Maybe hard rock somehow correlates to Hale-Bopp, although he didn't know about Hale-Bopp at that time. That's the only possible connection I heard there. First-time caller line or alien line? You're on the air.
 
 [02:56:51] Caller 47 (Aaron):  
-Yeah. Hi, this is Aaron from, from Olympia, and I had a question about the other day. You were talking about your cat getting mad about another cat.
+Yeah. Hi, this is Aaron from Olympia, and I had a question about the other day. You were talking about your cat getting mad about another cat.
 
 [02:57:05] Art Bell:  
 Well, angry is the correct word.

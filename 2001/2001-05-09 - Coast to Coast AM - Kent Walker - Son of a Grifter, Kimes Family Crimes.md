@@ -2570,7 +2570,7 @@ He's a suspense writer who writes from the criminal's point of view.
 Oh.
 
 [02:59:13] Caller 17:  
-Yeah, and he addresses the criminal. So what I'm saying is the confidence factor and the challenge of the con man to do a con, and or before that, the stepping ladder, the step down would probably be your your confident people. And I want to bring up a very shocking, heavy example of that. I had I was on the tramp for a while.
+Yeah, and he addresses the criminal. So what I'm saying is the confidence factor and the challenge of the con man to do a con, and or before that, the stepping ladder, the step down would probably be your confident people. And I want to bring up a very shocking, heavy example of that. I had I was on the tramp for a while.
 
 [02:59:42] Art Bell:  
 You were on the what?
@@ -2633,7 +2633,7 @@ Hamburgers. Yeah, me too. How bad would it hurt the hamburger industry?
 Yes, sir.
 
 [03:01:42] Art Bell:  
-How bad would it hurt the beef industry? It would destroy it. What do you think? If people began to die because of the meat they were eating in America, as is now publicized in Europe, what kind of question is that? It would destroy it. Who's going to go buy beef if they thought they're going to die for eating it-steaks, hamburgers, or any other form of beef? It would destroy it, clean and simple. So you want to talk about? In fact, look what's going on in Europe right now. I saw a story the other day indicating that you know what's getting real popular in Europe right now. Horse meat. Horse meat is what they're turning to. So, what would it do to the beef industry? Look to Europe. Look what it's doing there. Pray that it doesn't happen here. And I know there are a lot of people saying, "Look, it's already here." And I guess I've got my head in the sand about that because I love beef. I make no apology for it. I love beef in every form you can imagine, and if it goes away, my my quality of life will be diminished, severely diminished. So I'm watching that story very carefully. West of the Rockies, you're on the air. Hello.
+How bad would it hurt the beef industry? It would destroy it. What do you think? If people began to die because of the meat they were eating in America, as is now publicized in Europe, what kind of question is that? It would destroy it. Who's going to go buy beef if they thought they're going to die for eating it-steaks, hamburgers, or any other form of beef? It would destroy it, clean and simple. So you want to talk about? In fact, look what's going on in Europe right now. I saw a story the other day indicating that you know what's getting real popular in Europe right now. Horse meat. Horse meat is what they're turning to. So, what would it do to the beef industry? Look to Europe. Look what it's doing there. Pray that it doesn't happen here. And I know there are a lot of people saying, "Look, it's already here." And I guess I've got my head in the sand about that because I love beef. I make no apology for it. I love beef in every form you can imagine, and if it goes away, my quality of life will be diminished, severely diminished. So I'm watching that story very carefully. West of the Rockies, you're on the air. Hello.
 
 [03:03:13] Caller 19:  
 Hey, Art, I'm watching that story too. I had a double whopper this morning for breakfast. What about you?
@@ -2717,7 +2717,7 @@ And we found it very appropriate to be called Yeti. And then I told about your s
 I see. Well, she should be honored, not upset.
 
 [03:07:13] Caller 20 (Bernard):  
-I know it. The other question I have for you, real fast, is around the Louisville area, betwee-, before, uh, beside eight, eight four zero, is there any other station because they cut you off at at five o'clock?
+I know it. The other question I have for you, real fast, is around the Louisville area, betwee-, before, uh, beside eight, eight four zero, is there any other station because they cut you off at five o'clock?
 
 [03:07:28] Art Bell:  
 Well, they have they have a morning show to do, right?

@@ -322,7 +322,7 @@ What other animals are thrown into this process? I mean, horses?
 Horses, the four D animals: the dead, diseased, dying, and disabled cattle. The ones that die in the field, the condemned and contaminated material from slaughterhouse facilities, roadkill, zoo animals. they're all disposed of in the. So
 
 [00:24:02] Art Bell:  
-In other words, a lot of times, of course, when an animal dies on the road, a pet type animal, the the animal shelter locally comes and picks it up, right? And that's the last we ever think about it. But the fact is, that animal, along with the ones that they euthanize, all go into the same pile.
+In other words, a lot of times, of course, when an animal dies on the road, a pet type animal, the animal shelter locally comes and picks it up, right? And that's the last we ever think about it. But the fact is, that animal, along with the ones that they euthanize, all go into the same pile.
 
 [00:24:20] Ann N. Martin:  
 Oh yes, yes. Animals that say a deer or anything, any type of animal that is too large to be buried at the side of the road, they are sent to rendering too.
@@ -361,7 +361,7 @@ I really had no plans on writing a book, but in doing seminars and so on, people
 Count me in, yeah.
 
 [00:27:35] Ann N. Martin:  
-That it seemed, other than the articles I've written for publications in the U.S. and that, it seemed the only way to make people aware, not only of the companion animals in the pet food, but everything else they're feeding their pets that that is in the the commercial products. And the fact that, despite what vets say and despite what the industry says, we can feed our pets human food, and and they survive a lot longer. They're a lot healthier. I often point out that if these people, as if they're not old enough, ask their mother, ask their grandmother, when they were children, they had pets. Those pets were, and I can remember my own mother after dinner, put any leftovers in the dog's bowl. bowl-that's what they ate. You can't remember taking a pet to a vet because it was-it had cancer, it had allergies. Those pets died of old age or were killed by a car.
+That it seemed, other than the articles I've written for publications in the U.S. and that, it seemed the only way to make people aware, not only of the companion animals in the pet food, but everything else they're feeding their pets that that is in the commercial products. And the fact that, despite what vets say and despite what the industry says, we can feed our pets human food, and and they survive a lot longer. They're a lot healthier. I often point out that if these people, as if they're not old enough, ask their mother, ask their grandmother, when they were children, they had pets. Those pets were, and I can remember my own mother after dinner, put any leftovers in the dog's bowl. bowl-that's what they ate. You can't remember taking a pet to a vet because it was-it had cancer, it had allergies. Those pets died of old age or were killed by a car.
 
 [00:28:46] Art Bell:  
 I am a particular cat lover, as I said at the beginning of the program.
@@ -526,7 +526,7 @@ Cats have died of mad cow disease.
 Oh yes. Oh yes, oh yes. In England, and I think there have been cases in, I believe it's not Denmark. There are other countries that cats have developed this disease. None reported in the U.S. or Canada that we know of.
 
 [00:37:09] Art Bell:  
-Let me tell you a little story, Ann, because I think it relates. Linda Moulton Howe on this program reported last week on a strange, stupid little microorganism that's half plant and half animal, if you can imagine that, that lurks in a a hibernated, I guess it'd be the best way to put it, state either at the bottom of fresh or salt water, when enough pollutants and runoff from pig farming and all the other things going on on the Carolina coast finally reach these little dormant organisms, they suddenly spring to life like little time bombs.
+Let me tell you a little story, Ann, because I think it relates. Linda Moulton Howe on this program reported last week on a strange, stupid little microorganism that's half plant and half animal, if you can imagine that, that lurks in a hibernated, I guess it'd be the best way to put it, state either at the bottom of fresh or salt water, when enough pollutants and runoff from pig farming and all the other things going on on the Carolina coast finally reach these little dormant organisms, they suddenly spring to life like little time bombs.
 
 [00:37:49] Ann N. Martin:  
 Right.
@@ -550,7 +550,7 @@ So this is recent. Is it actual mad cow or is it a variation of mad cow?
 It's the feline and canine form affecting the animals in the same way as it does the cows. I have asked doctors in the U.S. in fact, because the symptoms are so similar, if dogs in the U.S. and Canada could be dying of this disease and it has gone more or less undetected, undiagnosed, or diagnosed as a neurological disease in dogs.
 
 [00:39:21] Art Bell:  
-Yeah, well, generally when you take an animal into a vet, they don't go through the the expense and trouble of doing detailed autopsies.
+Yeah, well, generally when you take an animal into a vet, they don't go through the expense and trouble of doing detailed autopsies.
 
 [00:39:29] Ann N. Martin:  
 No, no, no.
@@ -685,7 +685,7 @@ Well, I realize that, but you've got to understand the rendering process. I'll b
 Yes,
 
 [00:49:11] Caller 1 (Ruel):  
-Are also sent to to the renderer. Those are classified in different classifications than roadkill, than dogs and cats. The in the process, the it is not heated for 20 minutes. It's usually from four to eight hours. The temperatures-it's a boiler that's there, and it's like in a pressure cooker. So the temperatures are probably four and five hundred degrees to kill bacteria. The the products are to be real truthful. They are they they are very concerned about keeping a good product. The reason they're behind fences and that is because of environmental concerns and laws that that have been passed. They don't come at night to do it, or if they do, it's just simply because that's when you know the pickup times are.
+Are also sent to to the renderer. Those are classified in different classifications than roadkill, than dogs and cats. The in the process, the it is not heated for 20 minutes. It's usually from four to eight hours. The temperatures-it's a boiler that's there, and it's like in a pressure cooker. So the temperatures are probably four and five hundred degrees to kill bacteria. The products are to be real truthful. They are they they are very concerned about keeping a good product. The reason they're behind fences and that is because of environmental concerns and laws that that have been passed. They don't come at night to do it, or if they do, it's just simply because that's when you know the pickup times are.
 
 [00:50:08] Art Bell:  
 All right, sir, but stop for a second.
@@ -859,7 +859,7 @@ It was published in 1982, and the chapter that says number two is what's really 
 Yes.
 
 [00:56:36] Caller 3:  
-All right. Absolutely. This is a a terrible situation, isn't it? It is.
+All right. Absolutely. This is a terrible situation, isn't it? It is.
 
 [00:56:41] Ann N. Martin:  
 Yes.
@@ -991,7 +991,7 @@ Oh, yeah. But see, that wasn't our choice, though.
 I know. No, nobody's blaming you, sir.
 
 [01:00:14] Caller 4:  
-No, that wasn't the renderers. We we were just trying to discourage that process because the pet food companies got wind of it after a while. They they they wouldn't accept our product, so we had to discontinue taking the the dogs and the cats.
+No, that wasn't the renderers. We we were just trying to discourage that process because the pet food companies got wind of it after a while. They they they wouldn't accept our product, so we had to discontinue taking the dogs and the cats.
 
 [01:00:33] Art Bell:  
 All right. I I appreciate the call, and Ann. Hold on for a moment. We'll do another half hour of calls. Did any of you know this was going on? Apparently, those like this gentleman who have worked in such plants, no. I sure didn't. I won't sleep as well. I wonder what we can do about it. And again, I ask, if anybody out there in the press with the proper body parts would contact Ann Martin. It sounds to me like you'd have quite a story.
@@ -1039,7 +1039,7 @@ Ann, can you hear me, Ann?
 Yes.
 
 [01:05:59] Caller 5 (Robert):  
-First of all, God bless you for coming forward for for us people like Mr. Bell who never knew, and this hurts more than I can express. I have three things I'd like to tell you, and then make a recommendation, if I may, Mr. Bell.
+First of all, God bless you for coming forward for us people like Mr. Bell who never knew, and this hurts more than I can express. I have three things I'd like to tell you, and then make a recommendation, if I may, Mr. Bell.
 
 [01:06:15] Art Bell:  
 Go ahead.
@@ -1578,7 +1578,7 @@ Hi, Art. This is Carl from Port Clinton, Ohio.
 Yes, sir.
 
 [01:47:53] Caller 13 (Carl):  
-I'm a first time caller, and I just had some comments on the the situation with the cats and dogs. And dogs. Well, I grew up with cats. I grew up on a farm, and I witnessed probably several generations of cats, and my problem or my solution to euthanizing cats simply to bury my own cat in the backyard, which I've done.
+I'm a first time caller, and I just had some comments on the situation with the cats and dogs. And dogs. Well, I grew up with cats. I grew up on a farm, and I witnessed probably several generations of cats, and my problem or my solution to euthanizing cats simply to bury my own cat in the backyard, which I've done.
 
 [01:48:18] Art Bell:  
 Yeah.
@@ -2023,7 +2023,7 @@ Ah, I've been listening to you for a few years, and finally, really touched my b
 Thank you.
 
 [02:12:55] Caller 21 (Joe):  
-And I want to thank Regina. I guess it was for that great fax that really hit home with me. I think when I first heard about BSE, was the first time I, you know, reports about that was when I realized that ruminant feed was given to the the livestock that everyone depends on so much.
+And I want to thank Regina. I guess it was for that great fax that really hit home with me. I think when I first heard about BSE, was the first time I, you know, reports about that was when I realized that ruminant feed was given to the livestock that everyone depends on so much.
 
 [02:13:17] Art Bell:  
 Yeah.
@@ -2332,7 +2332,7 @@ Well, it was. It usually it's so quick. It happens so fast that
 I understand
 
 [02:29:26] Caller 25 (Matthew):  
-They they've got to make a decision.
+They've got to make a decision.
 
 [02:29:28] Art Bell:  
 No, and I I understand that that can happen too, sir. Thank you. That there would be, I'm sure. See, that's what I'm trying to say. That there's no absolute in this whole argument. There is no absolute, and there may be situations in which a doctor, who has pledged above all to do no harm and to try to save lives, has got to make a decision without the luxury of time to ask anybody about anything. So there's no absolute here, and it's going to be very, very difficult to legislate under these conditions. Still, I believe that reasonable people, given some time, can come up with at least guidelines. Very hard to come up with a law, but guidelines that reasonable people can live with. I don't know how else to put this. East of the Rockies, you're on the air. Good morning.
@@ -2569,7 +2569,7 @@ No, in other words, I had no idea.
 Oh, you let the vet take care of it?
 
 [02:39:10] Art Bell:  
-Yeah, the vet said, "I will take care of it for you." Oh my God! And that's how you leave it, and and you assume that, and you know what happens when you assume broken down on a blackboard. So I I've done it. I've taken several animals in and had them put to sleep.
+Yeah, the vet said, "I will take care of it for you." Oh my God! And that's how you leave it, and and you assume that, and you know what happens when you assume broken down on a blackboard. So I've done it. I've taken several animals in and had them put to sleep.
 
 [02:39:27] Caller 28:  
 And like I said, my grandmother was an old Sioux Indian, and she didn't go with the cremation like the Apaches and all them people did with people. But my grandfather had a pet chicken, and she actually buried it with a walnut. Back in you know a nice meadow.
@@ -2650,7 +2650,7 @@ Right, and the thing about cancer is that it is shielded in a sheath of fat, so 
 Right.
 
 [02:42:47] Caller 29 (Chris):  
-So that's that's exactly what what they'll expect, and also the from yes the the pure food campaign they put out a list of products as you may know that the dairy products that are sold the government federal government does not allow to be advertised as free of this hormone. However, Pure Food Campaign puts out a list of companies that are committed to not using dairy products with cows that that take the hormone. Would you like me to fax that to you?
+So that's that's exactly what what they'll expect, and also the from yes the pure food campaign they put out a list of products as you may know that the dairy products that are sold the government federal government does not allow to be advertised as free of this hormone. However, Pure Food Campaign puts out a list of companies that are committed to not using dairy products with cows that that take the hormone. Would you like me to fax that to you?
 
 [02:43:20] Art Bell:  
 I would. How long is it?
@@ -2665,7 +2665,7 @@ I'd love it. I would love that. Yes, please do. My, do you have my fax number?
 Yes.
 
 [02:43:30] Art Bell:  
-Okay, good. I I'll look forward to it, sir.
+Okay, good. I'll look forward to it, sir.
 
 [02:43:32] Caller 29 (Chris):  
 Okay, thank you very much.

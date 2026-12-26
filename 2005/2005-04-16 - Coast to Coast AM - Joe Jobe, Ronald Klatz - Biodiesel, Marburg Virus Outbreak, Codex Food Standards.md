@@ -521,7 +521,7 @@ Just and there's a long recovery to this as well. I mean, it affects. It really 
 If you if you're lucky enough to be among the 1 or 2 or 5% that doesn't die, and that that's your odds are horrible. I mean, it's so if it does kill you, laying it right out on the table, what happens to your body? What does it do?
 
 [00:55:14] Ronald Klatz:  
-Well, it's these are hemorrhagic fevers. These viruses get into the bloodstream, and they they cause a consumption of the coagulating factors in the blood, the platelets, the things that keep you from from bleeding to death, and in fact, you do bleed to death. The organs start to bleed within themselves, and people will actually bleed through the you know the eyes, the rectum, through their skin. I mean, it's not a pretty sight.
+Well, it's these are hemorrhagic fevers. These viruses get into the bloodstream, and they they cause a consumption of the coagulating factors in the blood, the platelets, the things that keep you from bleeding to death, and in fact, you do bleed to death. The organs start to bleed within themselves, and people will actually bleed through the you know the eyes, the rectum, through their skin. I mean, it's not a pretty sight.
 
 [00:55:42] Art Bell:  
 God, so you're saying that's what it does is take away the clotting factor in your blood? Is is that the extent of it?
@@ -569,7 +569,7 @@ It would not be pretty. It seems to be this new this new strain, and one again w
 Anybody have any thoughts like you?
 
 [00:58:27] Ronald Klatz:  
-Well, it it it would seem to be a a very you know a very good candidate for biological weapon, as you suggest. Now, maybe someone is playing around with it. As a matter of fact, chances are very good that you know many someone's are playing around with these sort of things. And certainly, it's been suggested in some circles that you know many of these infections that we're seeing now, including West Nile virus, and you know you know even AIDS, was you know was in one way or another due to some either research or weapon research or biological experiments that got out of hand. Now, again, I'm I just want to make it real clear for your listeners that you know my my background is in biotechnology and biomedical research, and I am not a specialist in infectious disease. And you know, I'm happy to have this conversation, but I don't want to mislead anyone to say that I'm giving you any deep inside information. I know as much as other physicians know who read medical websites and who are plugged into CDC and the World Health Organization, other groups like that.
+Well, it it it would seem to be a a very you know a very good candidate for biological weapon, as you suggest. Now, maybe someone is playing around with it. As a matter of fact, chances are very good that you know many someone's are playing around with these sort of things. And certainly, it's been suggested in some circles that you know many of these infections that we're seeing now, including West Nile virus, and you know you know even AIDS, was you know was in one way or another due to some either research or weapon research or biological experiments that got out of hand. Now, again, I'm I just want to make it real clear for your listeners that you know my background is in biotechnology and biomedical research, and I am not a specialist in infectious disease. And you know, I'm happy to have this conversation, but I don't want to mislead anyone to say that I'm giving you any deep inside information. I know as much as other physicians know who read medical websites and who are plugged into CDC and the World Health Organization, other groups like that.
 
 [00:59:41] Art Bell:  
 Huh. When I spoke to you the other day on the phone, I heard what is usually a very optimistic, forward-looking guy sounding kind of depressed. Would you say that's a fair assessment? Okay,
@@ -593,7 +593,7 @@ No. They never send pathological viruses as part of their test. These are innocu
 Yes,
 
 [01:02:16] Ronald Klatz:  
-But supposedly these these not only did they send this previously killer virus out, but it was mislabeled as something else entirely, and it was only by accident that it was discovered at all. If it wasn't for a laboratory in Canada in British Columbia that had contaminated the lab with with some material, including this material, it never would have been found out. It was total serendipity that this was even discovered.
+But supposedly these these not only did they send this previously killer virus out, but it was mislabeled as something else entirely, and it was only by accident that it was discovered at all. If it wasn't for a laboratory in Canada in British Columbia that had contaminated the lab with some material, including this material, it never would have been found out. It was total serendipity that this was even discovered.
 
 [01:02:51] Art Bell:  
 And if it hadn't been discovered,
@@ -945,7 +945,7 @@ Vectoring martyrs. Now that would only be a concerning thing, of course, if you 
 Certainly, certainly, some of these people are willing to die for their cause. Yes,
 
 [01:33:40] Art Bell:  
-Vectoring martyrs. That's a terrible phrase and a terrible thought. So, you know, with that with those things in mind, and I don't see how you cannot have them in mind. Shouldn't there be United Nations forces surrounding this area, preventing people from from getting in?
+Vectoring martyrs. That's a terrible phrase and a terrible thought. So, you know, with that with those things in mind, and I don't see how you cannot have them in mind. Shouldn't there be United Nations forces surrounding this area, preventing people from getting in?
 
 [01:34:04] Ronald Klatz:  
 Well, I don't know that you really can prevent people because they don't know where the viruses is. It would be nice if if if the virus was confined to a nice, clean, small area, but it's already around in several countries. It's in Angola and in several surrounding countries as well. So it's not that nice and neat a deal, and that's that's really the problem.
@@ -1392,7 +1392,7 @@ Okay, I wonder why, you know, why things seem so straightforward or not so strai
 Yes,
 
 [02:02:10] Ronald Klatz:  
-You know, with with with the act of intercourse.
+You know, with the act of intercourse.
 
 [02:02:13] Art Bell:  
 Really?
@@ -1500,7 +1500,7 @@ Are far, far ahead of us on clinical studies.
 Really?
 
 [02:09:48] Ronald Klatz:  
-Yeah, because it's so difficult. It's so we have a health system, in my opinion, that is broken. That is broken and may be broken beyond repair. You, it is so incredibly expensive, incredibly difficult, and incredibly time consuming to conduct clinical research, even even in cases where people are doomed. And you know, for well, the example that I was talking about with with the lubricant for for for HIV.
+Yeah, because it's so difficult. It's so we have a health system, in my opinion, that is broken. That is broken and may be broken beyond repair. You, it is so incredibly expensive, incredibly difficult, and incredibly time consuming to conduct clinical research, even even in cases where people are doomed. And you know, for well, the example that I was talking about with the lubricant for HIV.
 
 [02:10:18] Art Bell:  
 Right. Right. Exactly. Right.
@@ -1643,7 +1643,7 @@ Well, you have to talk to the right people that that know the inside story. What
 Well, there are of course some people who believe Dr. Klatz that Alzheimer's is really BSE, you know, mad cow.
 
 [02:23:01] Ronald Klatz:  
-Well, there is an awful lot to be concerned about with with mad cow disease, prion disease, and the prion particles suspiciously like the neurotangles that can occur, that that that do occur, and are pathognomonic of the lesions for Alzheimer's disease. And that connection has not been disproven as of yet. And so there are people who are concerned about that, and there are people who are concerned that the United States is not really testing its cattle for prion disease. In the only the only beef that I would eat today would be beef from Japan because 100 of their cattle is tested for prion disease.
+Well, there is an awful lot to be concerned about with mad cow disease, prion disease, and the prion particles suspiciously like the neurotangles that can occur, that that that do occur, and are pathognomonic of the lesions for Alzheimer's disease. And that connection has not been disproven as of yet. And so there are people who are concerned about that, and there are people who are concerned that the United States is not really testing its cattle for prion disease. In the only the only beef that I would eat today would be beef from Japan because 100 of their cattle is tested for prion disease.
 
 [02:23:46] Art Bell:  
 You don't eat beef,
@@ -1978,7 +1978,7 @@ Well, it's all it's throughout people. It's the article she's referring to is th
 Clouds now. How is
 
 [02:47:20] Ronald Klatz:  
-Nano? But this is a natural bug. It just goes as called nano bacteria. It's not something that somebody cooked up in the laboratory. This has been in the environment for for forever. I see. We've just discovered it in the last oh fifteen years or so,
+Nano? But this is a natural bug. It just goes as called nano bacteria. It's not something that somebody cooked up in the laboratory. This has been in the environment for forever. I see. We've just discovered it in the last oh fifteen years or so,
 
 [02:47:34] Art Bell:  
 And we're sure that what we've discovered is only natural.
@@ -2071,7 +2071,7 @@ Oh, excellent, excellent.
 Hold on a second. If there's a cure for cancer, let's hear it.
 
 [02:51:27] Ronald Klatz:  
-Well, I mean, there's there's there's there's things that work right now. I mean, there are, you know, we talked about the stem cells and with with leukemia. There's experimental things that are working right now. There are people who get cured of cancer every day. 90% of all stage one cancers are in fact curable. Stage one cancer is when you've caught it about the size of a pea or smaller. You can cut that out, or burn it out, or freeze it out, and eliminate it, and it'll never, you know, it'll never develop into anything else, you know. But do people? How many people go through the kind of cancer screening that would allow them to find cancer at stage one?
+Well, I mean, there's there's there's there's things that work right now. I mean, there are, you know, we talked about the stem cells and with leukemia. There's experimental things that are working right now. There are people who get cured of cancer every day. 90% of all stage one cancers are in fact curable. Stage one cancer is when you've caught it about the size of a pea or smaller. You can cut that out, or burn it out, or freeze it out, and eliminate it, and it'll never, you know, it'll never develop into anything else, you know. But do people? How many people go through the kind of cancer screening that would allow them to find cancer at stage one?
 
 [02:52:00] Art Bell:  
 Almost none.

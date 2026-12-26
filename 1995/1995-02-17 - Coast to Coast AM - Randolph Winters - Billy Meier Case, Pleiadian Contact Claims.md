@@ -108,7 +108,7 @@ It absolutely is. Good morning, everybody. A hard turn out of the news and curre
 
 Imagine a remote area of Switzerland. A farmer is contacted by extraterrestrials from a cluster of stars called the Pleiades. Their mission is to raise the consciousness of the people of Earth through the understanding of our role in creation. Now, Randolph Winters, my guest, went to Switzerland - a story we're about to tell - and spent time with Billy Meier. So far, we've heard the story of his childhood, the first contact, the manner in which the alleged ships traverse all of this space through dimensional portals, I guess you would say, or dimensional travel. Really, travel through time as well. We've heard about the childhood of Billy Meier, and then amazingly, and the thing that I think makes this story worth hearing, all the photographs that Billy Meier took, many, many photographs, as many as 1,200 photographs, clear, good images of flying saucers. There are new photographs. I have some of them here. This morning, in a moment, the story continues. Who is in California near Yorba Linda, I guess? And we will continue now with the story. And some are going to consider it far-fetched, and it certainly sounds that way until you begin to put your hands on and see the photographs taken by Billy Meier. Now back to Randolph Winters.
 
-Randolph, I guess at this point in the story we've we've gone through his childhood. He's in his mid 30s now. He's taking photographs like crazy and having a lot of interaction with with these aliens. What I want to do now is, I guess, find out how in the world you managed to get in on all this, how you managed to make contact with Billy Meier. How did you do that?
+Randolph, I guess at this point in the story we've we've gone through his childhood. He's in his mid 30s now. He's taking photographs like crazy and having a lot of interaction with these aliens. What I want to do now is, I guess, find out how in the world you managed to get in on all this, how you managed to make contact with Billy Meier. How did you do that?
 
 [00:09:24] Randolph Winters:  
 Well, actually, I came. I started seeing the photos myself about 1979 when they found their way to America. Billy first published his photos in newspapers and magazines around Europe. He lives in Switzerland, so they started appearing in periodicals around there, and people, scientists, UFO investigators in the European area started, you know, looking into the case. People by the thousands around Europe were flocking to his home, and we knew nothing about it here in America.
@@ -1271,7 +1271,7 @@ They're so incredible, they're, they're unreal.
 Uh Huh.
 
 [01:39:40] Caller 12:  
-You know, and, uh, I was just wondering, um, how - a why he doesn't like - take them on the ground, or with, with an entrance to go in it, open.
+You know, and, uh, I was just wondering, um, how - a why he doesn't like - take them on the ground, or with an entrance to go in it, open.
 
 [01:39:53] Randolph Winters:  
 Well, you know, Billy did. Uh, he shot several pictures of the craft on the ground, but - because he was so public with his photos, that - after a period of time many of the photos started disappearing in the mail.

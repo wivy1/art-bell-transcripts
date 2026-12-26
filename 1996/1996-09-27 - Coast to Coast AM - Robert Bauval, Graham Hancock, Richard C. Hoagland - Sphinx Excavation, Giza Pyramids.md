@@ -197,7 +197,7 @@ What I urged him not to do was to take a position that would cause a confrontati
 John he took on Joe Schor after this personal thing with Zahi Hawass. The point is that you know I cannot agree with what John did, but I can totally support his investigation, his right to history, and his right to be acknowledged as a leader in opening this whole situation. So that we can have this discussion.
 
 [00:29:01] Robert Bauval:  
-Richard, can I can I just say this? I mean, what you said about Doctor Hawass's attitude towards John West is absolutely correct. But he's not the only one who has suffered from this almost paranoid attitude that Hawass has demonstrated concerning all these affairs, we've had the same thing with the German robotic engineer Rudolf Gantenbrink, who has been very much abused by by Dr. Hawass in certain statements.
+Richard, can I can I just say this? I mean, what you said about Doctor Hawass's attitude towards John West is absolutely correct. But he's not the only one who has suffered from this almost paranoid attitude that Hawass has demonstrated concerning all these affairs, we've had the same thing with the German robotic engineer Rudolf Gantenbrink, who has been very much abused by Dr. Hawass in certain statements.
 
 [00:29:28] Richard C. Hoagland:  
 Well, see, I don't know Gantenbrink. I do know John West.
@@ -218,7 +218,7 @@ You're then arguing for realpolitik on this, are you?
 No, what I'm arguing for is, I for some reason, and I am quite mesmerized by this, have been tendered an invitation to be present when something important may go down.
 
 [00:30:46] Graham Hancock:  
-Well, if that accords with with your conscience and your feeling that it is good, then we suggest that you should go. But personally, I will not go under those circumstances.
+Well, if that accords with your conscience and your feeling that it is good, then we suggest that you should go. But personally, I will not go under those circumstances.
 
 [00:30:55] Richard C. Hoagland:  
 Well, but the circumstances are there are no fetters.

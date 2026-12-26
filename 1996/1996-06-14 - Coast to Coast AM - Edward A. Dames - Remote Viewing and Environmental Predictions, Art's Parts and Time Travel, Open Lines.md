@@ -101,7 +101,7 @@ I know that you also did so that the audience understands because they will not 
 My company did actually.
 
 [00:17:02] Art Bell:  
-Your company? Well, that's right. I'm jumping you ahead, perhaps when I shouldn't, but it's important they understand what has been done. Now, what I saw in the Seattle television news story was that a you looked at at Iraq and you looked at Baghdad prior to the beginning of the war for chemical weapons, nuclear weapons, strategic terrible stuff.
+Your company? Well, that's right. I'm jumping you ahead, perhaps when I shouldn't, but it's important they understand what has been done. Now, what I saw in the Seattle television news story was that a you looked at Iraq and you looked at Baghdad prior to the beginning of the war for chemical weapons, nuclear weapons, strategic terrible stuff.
 
 [00:17:28] Edward A. Dames:  
 Weapons, stay behind weapons of mass destruction.
@@ -280,7 +280,7 @@ No, we absolutely do not. In the early days, we did work for corporations like t
 You think it's unethical?
 
 [00:33:47] Edward A. Dames:  
-Absolutely, absolutely. Although I am asked constantly by my students, you know, what what would happen if some you trained someone and he went off and did that? And I said, well, you know, I'm not responsible for for what students do with this technology once they take it away.
+Absolutely, absolutely. Although I am asked constantly by my students, you know, what what would happen if some you trained someone and he went off and did that? And I said, well, you know, I'm not responsible for what students do with this technology once they take it away.
 
 [00:34:04] Art Bell:  
 In other words, you're like a gun manufacturer.
@@ -578,7 +578,7 @@ Yes, I'm talking about a lot of scattered shotgun, quilt work, patchwork type of
 Are we going to be able to continue to live above ground, or are we going to have to abandon above ground life?
 
 [01:09:14] Edward A. Dames:  
-Above ground structures will will have to be made. This is why research like Biosphere Two is important in those kinds of hermetically sealed units. We need, first of all, first and foremost, some type of a habitat to grow crops in a very large habitat. My company has actually sketched these kinds of habitats that we use to grow crops. That these crops will be protected by high winds and will have enough light so that food can be produced by humans, and eventually these these habitats for for plants will become templates for cities, similar to biosphere two. It's important that we start these kinds of projects now, so that the technologies can mature, so that we work the bugs out. By the time we really need to migrate into these, the low ground structures and above ground structures they're going are are going to be necessary.
+Above ground structures will will have to be made. This is why research like Biosphere Two is important in those kinds of hermetically sealed units. We need, first of all, first and foremost, some type of a habitat to grow crops in a very large habitat. My company has actually sketched these kinds of habitats that we use to grow crops. That these crops will be protected by high winds and will have enough light so that food can be produced by humans, and eventually these these habitats for plants will become templates for cities, similar to biosphere two. It's important that we start these kinds of projects now, so that the technologies can mature, so that we work the bugs out. By the time we really need to migrate into these, the low ground structures and above ground structures they're going are are going to be necessary.
 
 [01:10:09] Art Bell:  
 But let's talk about numbers. I can understand you could do such a thing, grow crops even under those conditions, harsh as they would be. But numbers, major you even under the best of conditions with a crash program right now, America feeds itself and a good part of the world. Oh, we
@@ -587,7 +587,7 @@ But let's talk about numbers. I can understand you could do such a thing, grow c
 Used to up until this year,
 
 [01:10:30] Art Bell:  
-Yeah. With without our farm belt, a major, and with with what you envision, the numbers of people that could be fed would be astonishingly smaller at best.
+Yeah. With without our farm belt, a major, and with what you envision, the numbers of people that could be fed would be astonishingly smaller at best.
 
 [01:10:43] Edward A. Dames:  
 That's right. I used to be called Doctor Doom at the White House for other reasons, and I don't want to perpetrate necessarily that appellation. So I'm not going to get into numbers right now. I am saying that there'll be despeciation at rapid rates.
@@ -602,7 +602,7 @@ You
 You think that it's in some ways better off that people don't know all of or how the scale of this?
 
 [01:11:12] Edward A. Dames:  
-I think it's difficult for for the everyday person now, enough. I'm without me prophesying, if you will, these the kind of numbers that we see in house.
+I think it's difficult for the everyday person now, enough. I'm without me prophesying, if you will, these the kind of numbers that we see in house.
 
 [01:11:25] Art Bell:  
 All right, here's something from our last interview. After you had said most of what you've said now, not all of what we just heard, you said I said well, what about you? There you are in, where are you? You're in
@@ -798,7 +798,7 @@ Again, disposed of effectively.
 Again, there's there's something there because there is a lawsuit underway right now, by a number of people who have worked at Area 51.
 
 [01:29:59] Edward A. Dames:  
-Yes, my my vice president Jonina Dourif has has informed me of that a couple weeks ago.
+Yes, my vice president Jonina Dourif has has informed me of that a couple weeks ago.
 
 [01:30:05] Art Bell:  
 So it's underway, and that they claim they were toxically poisoned.
@@ -852,7 +852,7 @@ Now there have been very very enigmatic things happen at U.S. bases, but they re
 Well, let me tell you a little story about Gordon Cooper, the astronaut, he said that he was at Edwards Air Force Base when a military film team was filming something or another, regular duty, and they were out on a flight line and they saw a craft come down, three legs extend, the damn thing landed on the ground, they kept rolling, they had film of it. This is this is Gordon Cooper now, and they started moving toward this craft. It rose into the air, the three landing wheels or whatever it was extended into the craft, and it just shot straight up. Well, they had all this on film. They sent it to Washington, according to Cooper, where it disappeared for all time.
 
 [01:35:58] Edward A. Dames:  
-Well, that sounds like one of ours. We we had we've had things like that for many years. Why do you think the the I mean really we retired the SR-71? What do you think we replaced that with? We've been testing little objects like that with tripod landing gears for for quite a while. What aliens use are are something very very different on, and it doesn't look like that.
+Well, that sounds like one of ours. We we had we've had things like that for many years. Why do you think the the I mean really we retired the SR-71? What do you think we replaced that with? We've been testing little objects like that with tripod landing gears for quite a while. What aliens use are are something very very different on, and it doesn't look like that.
 
 [01:36:19] Art Bell:  
 Doesn't look. It's a good point, and after all, it did come down at Edwards, which is an Air Force base.
@@ -891,7 +891,7 @@ Yes, about eight light years or a little bit away. We've
 Begun to take a look at that, and that's kind of an easy target for us. So we're beginning to sketch the planets around it. There are three planets. One is a gas giant. Two other small ones have their own moons. One five, another seven moons, and we're beginning to explore the the surfaces of each one of those planets. The two small ones planets we call them Planet Enoch and Planet Aaron. Planet Enoch appears have organic matter. We'll take a look at that and describe it for exobiologists, exogeologists. Planet Piona, we call the gas giant. That'll be the last one that we survey.
 
 [01:38:27] Art Bell:  
-With all you have to say about what has occurred to Earth and the insult to Earth, shouldn't we be expanding our space program to look toward other planets possibly that could be inhabited by by humans who don't really want to live underground?
+With all you have to say about what has occurred to Earth and the insult to Earth, shouldn't we be expanding our space program to look toward other planets possibly that could be inhabited by humans who don't really want to live underground?
 
 [01:38:48] Edward A. Dames:  
 Well, if one if one thinks that there might be a federation out there, I'm not so sure that the Federation would allow us to go out and trash another planet, aren't? Maybe we might have to take care of our own business here.
@@ -1497,7 +1497,7 @@ The FBI. Well, now the FBI said they were victimized. Well,
 The thing is, is that
 
 [02:16:28] Art Bell:  
-Victimized by by whom?
+Victimized by whom?
 
 [02:16:31] Caller 3 (Charlie):  
 Well, I think the thing is, they're personal attacks, and that's what it's all about-is to attack the Clinton. There's

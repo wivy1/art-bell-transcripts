@@ -398,7 +398,7 @@ Mm.
 Everybody knew it wouldn't pass.
 
 [00:38:39] Caller 9 (David):  
-Well, okay, that was just an example. Maybe it wasn't a very good one or not, but I just kind of tend to think that the people who, you know, the the small group of families with with the most money are kind of controlling what's going on, and that they control the Senate, they control the White House, and and who gets in there and so forth. You know that's just an opinion, but
+Well, okay, that was just an example. Maybe it wasn't a very good one or not, but I just kind of tend to think that the people who, you know, the the small group of families with the most money are kind of controlling what's going on, and that they control the Senate, they control the White House, and and who gets in there and so forth. You know that's just an opinion, but
 
 [00:39:04] Art Bell:  
 Will this keep you from voting?

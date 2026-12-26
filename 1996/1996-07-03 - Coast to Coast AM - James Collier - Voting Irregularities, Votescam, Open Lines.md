@@ -461,7 +461,7 @@ And they're not dumb. I mean, this is Palm Beach.
 You're on. You're on the air there right now. They're listening.
 
 [00:29:40] James Collier:  
-Okay. Yeah. Great. And and they they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and and the polls showed they couldn't possibly win, and it won. They became a city.
+Okay. Yeah. Great. And and they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and and the polls showed they couldn't possibly win, and it won. They became a city.
 
 [00:30:09] Art Bell:  
 James, you you've reasonably documented what happened in Florida. How do you know this is going on everywhere?
@@ -970,7 +970,7 @@ Well, it's growing. That this show today is a water watershed show.
 Wildcard line, you're on the air with James Collier. Hi,
 
 [01:04:05] Caller 3 (Elizabeth):  
-Mr. Collier. This is Elizabeth in Vancouver, and I just wanted to corroborate your your thesis, your premise. I ran a couple of campaigns for a very ethical conservative Republican woman who campaigned on her intention to do an audit, in your words, to find out how much had been stolen by the guys who had been there ahead of her. If you know what I mean.
+Mr. Collier. This is Elizabeth in Vancouver, and I just wanted to corroborate your thesis, your premise. I ran a couple of campaigns for a very ethical conservative Republican woman who campaigned on her intention to do an audit, in your words, to find out how much had been stolen by the guys who had been there ahead of her. If you know what I mean.
 
 [01:04:25] James Collier:  
 Yes.
@@ -3316,7 +3316,7 @@ I'm calling from Saint Paul, Minnesota.
 All right.
 
 [02:47:18] Caller 36:  
-And I'd like to state to you that many of the things that you stand for, that you believed in, and now that you've got your kingdom of people listening to you, I want you to consider for a minute, minute of the many, many people who have felt like you all their lives have been institutionalized, looked down with raised eyebrows, called queers, nerds, and you everything else, and never have been able to get the belief system that you have got now. That is just remarkable, and we're all in awe of the ability that you've had to become come to your pinnacle, where we all are still the submerged people. Probably some of those that don't vote, because see with your your program tonight about fixed voting and all that. Many of us don't vote because we believed a long time ago that the system was a fake. You see, so many of us who do not take part of the general activity of people in the United States have already lost faith.
+And I'd like to state to you that many of the things that you stand for, that you believed in, and now that you've got your kingdom of people listening to you, I want you to consider for a minute, minute of the many, many people who have felt like you all their lives have been institutionalized, looked down with raised eyebrows, called queers, nerds, and you everything else, and never have been able to get the belief system that you have got now. That is just remarkable, and we're all in awe of the ability that you've had to become come to your pinnacle, where we all are still the submerged people. Probably some of those that don't vote, because see with your program tonight about fixed voting and all that. Many of us don't vote because we believed a long time ago that the system was a fake. You see, so many of us who do not take part of the general activity of people in the United States have already lost faith.
 
 [02:48:20] Art Bell:  
 Well, yeah, but you might you might want to vote just so you can make it harder for him to fix it. So they got to work harder.

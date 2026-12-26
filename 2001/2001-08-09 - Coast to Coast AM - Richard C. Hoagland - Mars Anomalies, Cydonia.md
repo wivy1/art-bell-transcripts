@@ -122,7 +122,7 @@ And they had big full page spreads with him. They had an article in them, you kn
 You know, it's something I'd be tempted. I actually would love to try it myself. You figure it would take about twenty weather balloons, huh?
 
 [00:10:47] Caller 1:  
-Well, he's I don't remember not twenty years. So, and the thing of it is now I I'd love to know whatever happened to the guy. He'd be a guy in his seventies probably now. And the Albany papers would have a story on it, or the Schenectady papers, New York, and probably
+Well, he's I don't remember not twenty years. So, and the thing of it is now I'd love to know whatever happened to the guy. He'd be a guy in his seventies probably now. And the Albany papers would have a story on it, or the Schenectady papers, New York, and probably
 
 [00:11:05] Art Bell:  
 In microfiche archives.

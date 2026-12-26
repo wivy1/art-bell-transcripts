@@ -140,7 +140,7 @@ Hold that story,
 Richard. Hold the story. We're at the bottom of the hour. We've got a break right here, and we'll be right back. My guests are Richard C. Hoagland and Ken Johnston, and they'll be back in a moment. And we'll learn what really happened at the Cape when Richard talked about the First Amendment. Said I'm not taking this down. That should be interesting. Coming up next, we'll be right back.
 
 [00:18:43] Richard C. Hoagland:  
-Well, what was really interesting is this person was obviously not from NASA, from the Cape Canaveral area. She was from out of town, and she was working. I learned later. I didn't know this at the time because I didn't really know her from from Eve. But but she was definitely of a different mindset than the other NASA people that we had dealt with. Who I want to say and I want to stress had bent over backward to be terribly, terribly helpful to the rally of a demonstration the previous day. This person had an imperious air, which I realized later was part of where she was from, which was Southern California, from JPL, the Jet Propulsion Laboratory, which is the the source of a lot of the problems on the Viking data for many, many, many years, and on the lunar data as well.
+Well, what was really interesting is this person was obviously not from NASA, from the Cape Canaveral area. She was from out of town, and she was working. I learned later. I didn't know this at the time because I didn't really know her from Eve. But but she was definitely of a different mindset than the other NASA people that we had dealt with. Who I want to say and I want to stress had bent over backward to be terribly, terribly helpful to the rally of a demonstration the previous day. This person had an imperious air, which I realized later was part of where she was from, which was Southern California, from JPL, the Jet Propulsion Laboratory, which is the the source of a lot of the problems on the Viking data for many, many, many years, and on the lunar data as well.
 
 [00:19:32] Art Bell:  
 And so the audience understands what you were protesting, Richard. You wanted to be damn sure that the data that comes from this new probe is honest data, not substituted data.
@@ -250,7 +250,7 @@ Well, I think so because the questions were being posed by people who had never 
 Sure.
 
 [00:31:20] Richard C. Hoagland:  
-And there's one of them who's here right now at Enterprise here, having come up from Washington with with her friend Nick. Her name is Dana Balaban. I'd like to introduce Dana Art Bell.
+And there's one of them who's here right now at Enterprise here, having come up from Washington with her friend Nick. Her name is Dana Balaban. I'd like to introduce Dana Art Bell.
 
 [00:31:31] Art Bell:  
 Okay, hi Dana.
@@ -298,7 +298,7 @@ Well, actually, we went down there, not really having any idea what we were goin
 What was the launch like, Dana?
 
 [00:33:19] Dana:  
-It it was incredible. I at first when we got there, you know, the press was all setting up, and it seemed like everyone was pretty much just there doing their job. They weren't even really realizing, you know, the magnitude of it and that they were going back to Mars and what you know they could find will find and and even you know just the information that was there. They were just kind of standing around, and I think the more that, as they were waiting for launch to happen, looking at at the poster, was giving them something to actually think about. That this is something that's up there, or at least the possibility they're now starting to entertain. And by the time the launch was over, they were just lining up to talk to Richard. And and I actually saw people seem to change. Like they saw it leave the ground, and then they connected it with the possibilities.
+It it was incredible. I at first when we got there, you know, the press was all setting up, and it seemed like everyone was pretty much just there doing their job. They weren't even really realizing, you know, the magnitude of it and that they were going back to Mars and what you know they could find will find and and even you know just the information that was there. They were just kind of standing around, and I think the more that, as they were waiting for launch to happen, looking at the poster, was giving them something to actually think about. That this is something that's up there, or at least the possibility they're now starting to entertain. And by the time the launch was over, they were just lining up to talk to Richard. And and I actually saw people seem to change. Like they saw it leave the ground, and then they connected it with the possibilities.
 
 [00:34:23] Art Bell:  
 You bet.
@@ -955,7 +955,7 @@ If you if you read the Egyptian texts, you know this stuff is written down. Scho
 The missions?
 
 [01:48:00] Caller 3:  
-But I see all of that. The problem I have is that, according to the Bible, the Egyptian processes and the Egyptian mythology is all an apostate version of the original priesthood as it was presented by God. Now I can see that that's been perverted by some people, by a few who are trying to gain power. I don't know what the direction is with that, but I can see that either way that knowledge can be detrimental. Uh huh. If it if it's hidden from from the populace, yeah, because that knowledge which
+But I see all of that. The problem I have is that, according to the Bible, the Egyptian processes and the Egyptian mythology is all an apostate version of the original priesthood as it was presented by God. Now I can see that that's been perverted by some people, by a few who are trying to gain power. I don't know what the direction is with that, but I can see that either way that knowledge can be detrimental. Uh huh. If it if it's hidden from the populace, yeah, because that knowledge which
 
 [01:48:40] Richard C. Hoagland:  
 Is hidden can then be used or misused in secrecy. but and I think that's what what we are what we are backtracking. Now, when people say we don't have proof, what we're finding in these documents, in these mission plans, the latitudes, longitudes, locations, the times of the landing, is this incredible ritualistic refrain of Isis, Osiris, and L. The fact that we flew there under that banner, with that patch as the emblem of the mission, the fact that the the brotherhood in our midst, the fraternity that preserves this knowledge in its most pristine form, has identifiable members who were appointed to run and control and manage and direct every facet of the American space program, I'm not quite sure why people say we don't have proof. We have we have enough proof here to get a get a grand jury indictment if I were to present this in a in a in a court of law, because you have means, motive, and opportunity.

@@ -529,7 +529,7 @@ Well, and and some other experiences. Individuals who feel presences around them
 And can't it also solve a lot of problems that people go with which people go to psychiatrists and psychologists?
 
 [00:47:06] Edward A. Dames:  
-It can indeed. In fact, I listened to part of one of your programs on Art Show, and I thought if I would if I would be with Father Martin during one of his exorcisms. I could assist greatly by by using these methods and techniques, especially employed as a team because we do medical diagnostics to determine whether or not you would you would of course endorse these is another question, endorse these techniques, but to determine what we are dealing with, whether it's a psychological trauma, the source of that trauma was it a multiple trauma, was it trauma over over a long period of time, or are we dealing with an attachment or attachmentment, and what are the what is the nature of that? How affixed are they, and at what point do they depart? These are things that you already are know. You can recognize those, I'm sure.
+It can indeed. In fact, I listened to part of one of your programs on Art Show, and I thought if I would if I would be with Father Martin during one of his exorcisms. I could assist greatly by using these methods and techniques, especially employed as a team because we do medical diagnostics to determine whether or not you would you would of course endorse these is another question, endorse these techniques, but to determine what we are dealing with, whether it's a psychological trauma, the source of that trauma was it a multiple trauma, was it trauma over over a long period of time, or are we dealing with an attachment or attachmentment, and what are the what is the nature of that? How affixed are they, and at what point do they depart? These are things that you already are know. You can recognize those, I'm sure.
 
 [00:47:58] Malachi Martin:  
 Of course, that that would be a very interesting collaboration, Ed. It really would, a marvelous collaboration. It really would. Well, itself, objectively, just without considering anything else, because there are other implications also. But anyway, the Penetration Club should go on, please.
@@ -565,7 +565,7 @@ Can be angelic, and then you add in a sense of not even catch, and and not demon
 Yeah.
 
 [00:51:30] Edward A. Dames:  
-But that what I wanted also to say is the connection with with God does not go away during the process of remote viewing. One soul is not lost. It's if your soul is already lost or saved, regardless of using these techniques, the connection is still there, and you take it with you when you go into this. Almost, it used to be an altered state. That was quite a different modality. But here, one simply turns their attention to some to to an idea. I'll use that roughly. So one one's attention is half focused upon writing down information on a piece of paper, and half focused on something that is in, for lack of a better word, one's collective unconscious. There are technical. Yes, yes. Let's stipulate we can use that phrase. It it has to be defined
+But that what I wanted also to say is the connection with God does not go away during the process of remote viewing. One soul is not lost. It's if your soul is already lost or saved, regardless of using these techniques, the connection is still there, and you take it with you when you go into this. Almost, it used to be an altered state. That was quite a different modality. But here, one simply turns their attention to some to to an idea. I'll use that roughly. So one one's attention is half focused upon writing down information on a piece of paper, and half focused on something that is in, for lack of a better word, one's collective unconscious. There are technical. Yes, yes. Let's stipulate we can use that phrase. It it has to be defined
 
 [00:52:24] Malachi Martin:  
 Further, ultimately.
@@ -607,7 +607,7 @@ Channeling. There are of the more that we have found, one gives up one's own ide
 That's important.
 
 [01:01:46] Edward A. Dames:  
-It is when we looked at at at the phenomenon of channeling. I already mentioned some of the characteristics that I behavioral characteristics that I observed. It became very evident to me operationally that channelers never took responsibility for their work, or their lack of success, or their lack of detail. It was always well, it was somebody else, Manny, Mo, or Jack, that did that, and it's not my fault that the information is incorrect. That was an interesting thing. Another, the most interesting aspect was, of course, that the channeler gives up one's own identity, turns their their their identity over to something unknown, something that has convinced them that it's benign in most cases.
+It is when we looked at the phenomenon of channeling. I already mentioned some of the characteristics that I behavioral characteristics that I observed. It became very evident to me operationally that channelers never took responsibility for their work, or their lack of success, or their lack of detail. It was always well, it was somebody else, Manny, Mo, or Jack, that did that, and it's not my fault that the information is incorrect. That was an interesting thing. Another, the most interesting aspect was, of course, that the channeler gives up one's own identity, turns their their their identity over to something unknown, something that has convinced them that it's benign in most cases.
 
 [01:02:32] Malachi Martin:  
 That is very very very important. That's where the nitroglycerin aspect comes in,
@@ -718,7 +718,7 @@ Out of me.
 Thank God you are.
 
 [01:09:46] Edward A. Dames:  
-Yes, but but I I I'm not afraid that they will harm me because of my connection with God and with angels.
+Yes, but but I'm not afraid that they will harm me because of my connection with God and with angels.
 
 [01:09:57] Malachi Martin:  
 Yes,
@@ -907,7 +907,7 @@ And euthanasia, exactly, to deal with what some of the demographers who are hear
 That's right, useless eaters. Yeah. Yes,
 
 [01:26:52] Malachi Martin:  
-Useless eaters, little babies and old guys like me. But I say that is a joke. They, the last sentence, the last phrase. Now, of course, the present Pope is absolutely adamant. I mean, you mention abortion, contraception, sterilisation, measure, and he he's airborne with the indignation. So they say, but we all right, you can you can cavil about abortion, but anyway, contraception. Can't we lighten up on that to some degree? Because even the officially blessed form of family limitation by Roman Catholic is called natural family planning, implies a certain contraceptive mentality.
+Useless eaters, little babies and old guys like me. But I say that is a joke. They, the last sentence, the last phrase. Now, of course, the present Pope is absolutely adamant. I mean, you mention abortion, contraception, sterilisation, measure, and he's airborne with the indignation. So they say, but we all right, you can you can cavil about abortion, but anyway, contraception. Can't we lighten up on that to some degree? Because even the officially blessed form of family limitation by Roman Catholic is called natural family planning, implies a certain contraceptive mentality.
 
 [01:27:30] Art Bell:  
 Certainly.
@@ -1093,7 +1093,7 @@ Oh.
 Yeah, it's not educational. And then, if you turn to the you know Catholic couples today, most dioceses in America must go through what they call Cana conferences. They're called Cana because Cana was the marriage feast at which Jesus functioned at the beginning of his preaching in the Gospels. And the Cana conferences are supposed to enlighten the the the the the the the the fiancés, the engaged couples, as to their obligations. But again, it has taken in this country to a large extent a sexual turn, and it doesn't educate, because I think that the one faculty we have, the sexual power, the faculty, requires great education, especially today when we've passed through the swinging seventies and the swinging eighties, and the AIDS ridden nineties. We need education, so I would change all that. I'd make sure we had another sex ed attitude completely, and would not ask children to experiment with bananas and carrots,
 
 [01:42:44] Art Bell:  
-Which they do. So your your attitude is basically boils down to just don't do it.
+Which they do. So your attitude is basically boils down to just don't do it.
 
 [01:42:50] Malachi Martin:  
 Just don't do it. To educate the human being to know that you haven't got to do it all the time, and when you do it, it must be done within a reasoned existence. You must be able to afford the child, and you must be able to afford the education, and all the other human considerations that make a responsible citizen.
@@ -1826,7 +1826,7 @@ I'll tell you what I think. Unless you, I'm sorry, I've interrupted you.
 Oh no, I was just also going to ask you about Adam and some of the other Marian apparitions as well. Yes.
 
 [02:23:16] Malachi Martin:  
-Well, let me tell you about Father Gobbi, as I call him, Gobie or Gobie. Look, the Virgin Mary, from the Gospels and from what we know of her, is a woman of very little words. She is a woman of a lot of actions, but very little words. And there is no, there is no way on the face of God's earth that she could have said all those words that Father Gobbi puts on her lips in his books. And I guess if if Father Gobbi was asked, I'm sure he would say to you, he were asked, no. What I've done is I have clothed her thoughts in human words to make them more intelligible. You understand me? So that not everything is is ipse semper verbis they say in Latin, the very words of Our Lady. You know, I don't. She it would take a lifetime for her to say all that to Father Gobbi. For him to copy it down, you know, from from her lips. Number one, number two, as regards Fatima, he is very sound on Fatima, and the Fatima prediction is being worked out at the present moment to our cost. But in the end, in the end, as she said herself to the children, my say, my Immaculate Heart will triumph.
+Well, let me tell you about Father Gobbi, as I call him, Gobie or Gobie. Look, the Virgin Mary, from the Gospels and from what we know of her, is a woman of very little words. She is a woman of a lot of actions, but very little words. And there is no, there is no way on the face of God's earth that she could have said all those words that Father Gobbi puts on her lips in his books. And I guess if if Father Gobbi was asked, I'm sure he would say to you, he were asked, no. What I've done is I have clothed her thoughts in human words to make them more intelligible. You understand me? So that not everything is is ipse semper verbis they say in Latin, the very words of Our Lady. You know, I don't. She it would take a lifetime for her to say all that to Father Gobbi. For him to copy it down, you know, from her lips. Number one, number two, as regards Fatima, he is very sound on Fatima, and the Fatima prediction is being worked out at the present moment to our cost. But in the end, in the end, as she said herself to the children, my say, my Immaculate Heart will triumph.
 
 [02:24:20] Caller 5:  
 Now I understand that too. I believe his name is Father Fox. He's he's very close to Fatima. I saw him on a program recently, and he was saying that he got a message to go to Sister Lucy's convent,
@@ -2250,7 +2250,7 @@ Yes.
 Oh,
 
 [02:37:16] Caller 10:  
-But this was after. I'm a handicap person, and this happened after I was 21. Well, I'm calling from Albuquerque, New Mexico, and they just recently had a thing for people to call in that needed help, and a friend of mine, he he's a pathological liar and and I don't know he steals and then he's just really confusing. And when I told him about my problem, we used to live together and then he kicked me out. And he went to the the church and his law his lover is a lawyer, and they went and sued and won. And he told me he goes, well, I already know like I'm gonna go to hell, so it don't matter anyway. And when I tried to convince the sister case who's looking over the case about my situation, she said, well, because you're over 21, when it happened, there's nothing we could do. Oh yeah, my friend.
+But this was after. I'm a handicap person, and this happened after I was 21. Well, I'm calling from Albuquerque, New Mexico, and they just recently had a thing for people to call in that needed help, and a friend of mine, he's a pathological liar and and I don't know he steals and then he's just really confusing. And when I told him about my problem, we used to live together and then he kicked me out. And he went to the the church and his law his lover is a lawyer, and they went and sued and won. And he told me he goes, well, I already know like I'm gonna go to hell, so it don't matter anyway. And when I tried to convince the sister case who's looking over the case about my situation, she said, well, because you're over 21, when it happened, there's nothing we could do. Oh yeah, my friend.
 
 [02:38:19] Malachi Martin:  
 She's not correct. You can, by the way, try and contact Father John Fitzgerald at the Queen of Heaven Church, on Claremont Avenue.
@@ -2391,7 +2391,7 @@ With I
 Don't get familiar with what?
 
 [02:41:27] Caller 12:  
-Are you familiar with with First Timothy?
+Are you familiar with First Timothy?
 
 [02:41:31] Malachi Martin:  
 First Timothy, yes, yes.

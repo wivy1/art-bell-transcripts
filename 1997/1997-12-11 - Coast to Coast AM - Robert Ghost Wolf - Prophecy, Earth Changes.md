@@ -1631,7 +1631,7 @@ They can call either at 509-465-1606 or they can call 800-905-8367. For those wh
 Oh, you are. Hastings is that a bookstore?
 
 [02:46:15] Robert Ghost Wolf:  
-Yeah, they they're all over the country. But I'm going to be signing them in here in Spokane, and then on the 20th of December.
+Yeah, they're all over the country. But I'm going to be signing them in here in Spokane, and then on the 20th of December.
 
 [02:46:21] Art Bell:  
 Well, is there wait a minute? Is there only one in Spokane?

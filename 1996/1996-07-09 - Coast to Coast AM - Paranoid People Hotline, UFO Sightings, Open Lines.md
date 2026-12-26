@@ -177,7 +177,7 @@ Well, it's quite derivative of that, but it's still very enjoyable.
 That's what everybody says, and here's one guy saying I should risk my job and livelihood and everything else, and it doesn't matter. Just go see it.
 
 [00:29:00] Caller 2 (Mark):  
-Well, I wouldn't risk your job. We value your your airtime too much.
+Well, I wouldn't risk your job. We value your airtime too much.
 
 [00:29:06] Art Bell:  
 Uh huh. Then you probably have some woman psychologist on here telling you about what's wrong with you. Either that,
@@ -1204,7 +1204,7 @@ It's a terrible idea. Why? Gold, because gold, for example, needs to be stored. 
 Yes, but yes, but the stock market has been going up, and when that is the case, and everything is relatively hunky-dory. That's right. Gold either hangs around just below $400, or even drops. But let a hint of trouble come along, and believe me, sir, you look down a road a few years, and it's a common.
 
 [01:08:29] Caller 17:  
-I disagree with you completely. Even if it is, gold is an inappropriate investment for for the individual investor. It's just there's just so many things out there that are better.
+I disagree with you completely. Even if it is, gold is an inappropriate investment for the individual investor. It's just there's just so many things out there that are better.
 
 [01:08:42] Art Bell:  
 It is inappropriate to put all of your money in, but so is any investment.
@@ -3785,7 +3785,7 @@ It is not. It's meant to go up and help build the space station. It's not meant 
 My friend that works it.
 
 [02:41:01] Art Bell:  
-Well, then I have now lost all confidence in your friend. It's not meant to evacuate mankind from from the Earth. Where does he get this kind of thing? It's meant to provide easy reusable access to relatively low Earth orbit and to service the space station. I don't know where people get these things. West of the Rockies, you're on the air.
+Well, then I have now lost all confidence in your friend. It's not meant to evacuate mankind from the Earth. Where does he get this kind of thing? It's meant to provide easy reusable access to relatively low Earth orbit and to service the space station. I don't know where people get these things. West of the Rockies, you're on the air.
 
 [02:41:25] Caller 49 (John):  
 Yeah, Art. This is John in Petaluma, California.
@@ -3800,7 +3800,7 @@ I've been listening to you since around November. My ex-wife's husband turned me
 Your ex-wife's husband?
 
 [02:41:37] Caller 49 (John):  
-Yeah. We get along great. I mean, you know, it's still family. My my son lives with them. He's about the same age as yours. But main reason I tried I'm at work. Main reason I tried to get a hold of you is you're quickening. Have you ever noticed the on the beginning of *Highlander*? It has you know like a screen with writing, and it mentions the quickening.
+Yeah. We get along great. I mean, you know, it's still family. My son lives with them. He's about the same age as yours. But main reason I tried I'm at work. Main reason I tried to get a hold of you is you're quickening. Have you ever noticed the on the beginning of *Highlander*? It has you know like a screen with writing, and it mentions the quickening.
 
 [02:42:04] Art Bell:  
 I never did watch *Highlander*.
@@ -4169,7 +4169,7 @@ Yeah.
 But I guess I it could be. I mean, but but it's kind of like They they must have said something terrible to the agent to cause him to get that picky.
 
 [02:54:07] Caller 54 (Valerie):  
-That that's a very good possibility. He he's also a slightly paranoid person to begin with. So just maybe his his.
+That that's a very good possibility. He's also a slightly paranoid person to begin with. So just maybe his his.
 
 [02:54:15] Art Bell:  
 So you're calling my reaction around it.

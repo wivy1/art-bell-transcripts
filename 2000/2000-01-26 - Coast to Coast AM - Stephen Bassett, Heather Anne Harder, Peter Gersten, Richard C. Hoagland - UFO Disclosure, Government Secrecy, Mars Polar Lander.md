@@ -330,7 +330,7 @@ I think it was already bad before that point, but we pretended everything was ok
 Boy, I would just dearly love to see you become president. You have no idea how much I would love to see that. You or anybody else who would go and grab everything back in and shake it until you know all the penny secrets came loose. Turn it upside down and shake it. I'd love to see that. I just wish I saw that it was possible.
 
 [00:38:27] Stephen Bassett:  
-Well, can I mention here that that while that would be an interesting thing, and we need some new ideas in this country, it would also be pretty amazing if Dr. Harder was able to take the stage with the other two candidates for the Democratic primary and have her positions, which are a unique set of positions, which I invite people to look at, up there taking questions. Because when you're in that position and you're given questions, candidates have to respond too, and that would be unprecedented. That's a non-trivial thing too, and that's very doable. Modest support from from people in about 20 states is an excellent possibility that Dr. Harder would be able to participate in these debates.
+Well, can I mention here that that while that would be an interesting thing, and we need some new ideas in this country, it would also be pretty amazing if Dr. Harder was able to take the stage with the other two candidates for the Democratic primary and have her positions, which are a unique set of positions, which I invite people to look at, up there taking questions. Because when you're in that position and you're given questions, candidates have to respond too, and that would be unprecedented. That's a non-trivial thing too, and that's very doable. Modest support from people in about 20 states is an excellent possibility that Dr. Harder would be able to participate in these debates.
 
 [00:39:10] Art Bell:  
 If she actually were to get up on the debate stage with the other two, with Bradley and Gore, and she were to bring up the subject of UFOs, don't you think they would use that as an opportunity to try and suggest this is why smaller, less lesser candidates should not be allowed in the debates? Because here, look at this. Look at what she's talking about: secrecy and UFOs. Ha ha ha ha ha.
@@ -381,7 +381,7 @@ I think I'd say something. Well, I don't know a lot about it, but then, but then
 I think it's also important to note that many of the debates, particularly at the state, house, and senate level, are in fact more like town hall meetings. And people in the audience are asking questions and can get command of the microphone. There will actually be some town hall meetings with respect to the presidential and vice presidential debates. So it's not as if the media is is always in between the audience and the candidates. There will be plenty of opportunities to ask these questions if people are willing to do it. And the point is, I think Arnold is fair to say that if a candidate was up on the stage with Al Gore and and Bill Bradley with a stated, open position on the UFO ET question, you know that some of the media, even if we're talking about a media debate, are going to ask her about that issue. And if she is asked, that means the other candidates must respond as well.
 
 [00:45:22] Heather Anne Harder:  
-Correct, and especially the listening audiences here in New Hampshire, because I think New Hampshire has the most contact with with candidates up front. You have town hall meetings, you have high school gatherings where there is nothing between you and the candidate, and this is a place where you can really pin people down to hear how they feel about issues, even if they don't like it.
+Correct, and especially the listening audiences here in New Hampshire, because I think New Hampshire has the most contact with candidates up front. You have town hall meetings, you have high school gatherings where there is nothing between you and the candidate, and this is a place where you can really pin people down to hear how they feel about issues, even if they don't like it.
 
 [00:45:42] Art Bell:  
 What kind of campaigning are you doing up there now? Are you door to door? Are you addressing groups, that sort of thing?
@@ -527,7 +527,7 @@ And here is another example. And this is these are the two strongest questions, 
 If enough ordinary folks, the people who got the pictures of Mars, you know, through the activities of this program, if they were to stand up these town meetings in the next six days and ask every one of the candidates, particularly John McCain, and I'll get to why John McCain is a critical part of this strategy in a couple of minutes, you would see a remarkable set of things happen in the entire election. People would be forced to address both internally and externally, the concept of the national security state-that major players, both in the intelligence community, the defense community, the astronaut community-are making extraordinarily serious, documented accusations, and nothing is being done.
 
 [01:02:31] Richard C. Hoagland:  
-That's right. Let's focus now on McCain. Senator McCain is especially vulnerable for for two reasons, and this is why. If you all went to McCain's and asked these questions, I guarantee you, you will get explosive, positive results. I mean, this is a minimalist effort with a maximum, you know, effect for very few dollars. I mean, you know, what what what's a tenth of a tank of gas to go and go to a town meeting in the next few days?
+That's right. Let's focus now on McCain. Senator McCain is especially vulnerable for two reasons, and this is why. If you all went to McCain's and asked these questions, I guarantee you, you will get explosive, positive results. I mean, this is a minimalist effort with a maximum, you know, effect for very few dollars. I mean, you know, what what what's a tenth of a tank of gas to go and go to a town meeting in the next few days?
 
 [01:02:55] Art Bell:  
 I can guess. I know what it is. Okay.
@@ -686,7 +686,7 @@ Where we have had extraordinary success is in appealing through this program, co
 [01:17:14] Stephen Bassett:  
 One other thing is that that you know Peter and and Richard and myself are so busy that sometimes we forget to keep each other kind of abreast of what we're doing. And the fact is is that that for the last two months I have been gearing up to make this campaign the the focus of X-PPAC, and the Get Out the Questions campaign 2000 is in fact going to be X-PPAC's chief program.
 
-And I've already sent. I'm in the process of sending a fax to every single office of the House and Senate members, including their home district offices, which number approximately 1500, as well as the 535 offices in Warren's 2000, telling them. I actually sent these questions to them, telling them to expect to be asked these questions. There is already a site up on the X-PPAC site about this. There's going to be a lot more. It's going to be talked about in the radio. So, in fact, there is going to be, and is starting right now, an effort to try to organize this into a cohesive concept that people can can get involved. But I also want to point out that a number of organizations that are high on a single issue, in fact, do hire people to stalk candidates. They they follow them around and they they ask them certain questions, and that could be done here if the money was there. But yet, there's something about this issue I think really requires that people, without being part of say a specific organization and certainly being paid, go and get up on and take these microphones and finally put these issues to the candidates, which who have not had to respond for for virtually the last 50 years.
+And I've already sent. I'm in the process of sending a fax to every single office of the House and Senate members, including their home district offices, which number approximately 1500, as well as the 535 offices in Warren's 2000, telling them. I actually sent these questions to them, telling them to expect to be asked these questions. There is already a site up on the X-PPAC site about this. There's going to be a lot more. It's going to be talked about in the radio. So, in fact, there is going to be, and is starting right now, an effort to try to organize this into a cohesive concept that people can can get involved. But I also want to point out that a number of organizations that are high on a single issue, in fact, do hire people to stalk candidates. They they follow them around and they they ask them certain questions, and that could be done here if the money was there. But yet, there's something about this issue I think really requires that people, without being part of say a specific organization and certainly being paid, go and get up on and take these microphones and finally put these issues to the candidates, which who have not had to respond for virtually the last 50 years.
 
 [01:18:44] Richard C. Hoagland:  
 Well, given that Art has 500 affiliates all over the country, well represented now east of the Mississippi, big stations out of Boston and New York and Springfield and you know where I used to hang my hat, and given the the commitment of the Bell audience to asking good questions, I have no doubt that in the next seven days, six days, a lot of people are going to go to these town meetings. You're going to see by simply watching NBC, CBS, or ABC or CNN, you're going to see some very baffled reporters as to why questions are suddenly being aimed at important things like secrecy, national security, the military-industrial complex, leveling with the American people on major sightings. Whereas Harder said a few minutes ago, more people in a Gallup poll think that UFOs exist than think they're going to get a social security check.
@@ -783,7 +783,7 @@ Well, they they talk about political questions the same as as suing the governme
 Well then, Peter, do you think your approach is going to continue to meet with brick walls? And the better idea right now is to try to inject this whole issue into the political campaign ongoing.
 
 [01:26:50] Peter Gersten:  
-Well, my my position on disclosure has been consistent. It's a practical impossibility. It's never going to happen. If you if you step back and think about it for any length of time, you realize that it's not going to happen. No one in authority is going to going to admit that the American people have been lied to for 50 years, because if they did, it would create a media frenzy. It would make the OJ trial and the impeachment hearings look like a minor diversion.
+Well, my position on disclosure has been consistent. It's a practical impossibility. It's never going to happen. If you if you step back and think about it for any length of time, you realize that it's not going to happen. No one in authority is going to going to admit that the American people have been lied to for 50 years, because if they did, it would create a media frenzy. It would make the OJ trial and the impeachment hearings look like a minor diversion.
 
 [01:27:14] Art Bell:  
 Okay, then here is my question. Remember earlier, Stephen, you said that Monica Lewinsky came and everything else stopped. Maybe I could phrase that in a better way.
@@ -1014,7 +1014,7 @@ And and possibly, and this is where it gets interesting. If it's possible to use
 Well, NASA, go ahead, Peter.
 
 [01:47:25] Peter Gersten:  
-Richard's idea last year to take a look at NASA was was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with with all these missions to Mars that are failing?
+Richard's idea last year to take a look at NASA was was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with all these missions to Mars that are failing?
 
 [01:47:57] Art Bell:  
 All right, listen, you guys, hold it, hold it, hold it. Top of the hour. Who's staying? Who's going?
@@ -1332,7 +1332,7 @@ That the secret group in NASA didn't want found.
 Yeah, exactly.
 
 [02:06:01] Richard C. Hoagland:  
-And it was a very working of the Stanford Dish, according to my sources that do not, by the way, come directly from from the West Coast.
+And it was a very working of the Stanford Dish, according to my sources that do not, by the way, come directly from the West Coast.
 
 [02:06:07] Art Bell:  
 All right, hold on, Richard. We'll be right back.
@@ -1487,7 +1487,7 @@ First of all, we don't know anything about how UHF would duct or propagate on Ma
 No,
 
 [02:14:36] Art Bell:  
-I never do. No, no, no, no. But wouldn't they make the assumption with with a lander lost that it might have come down at some or any other site with an atmospheric problem? It could have literally come down anywhere. So, wouldn't they be testing and and commanding and listening?
+I never do. No, no, no, no. But wouldn't they make the assumption with a lander lost that it might have come down at some or any other site with an atmospheric problem? It could have literally come down anywhere. So, wouldn't they be testing and and commanding and listening?
 
 [02:14:53] Richard C. Hoagland:  
 No, no, no, because of that red corridor. In other words, the Newton's laws being what they are, and the trajectory calculations being what they were that morning, they had a very narrow ellipse of where they knew it came down. In other words, if it was following the stated mission flight plan, it had to be within that very narrow ellipse that was marked on all the maps that we've seen all over television.
@@ -1793,7 +1793,7 @@ Yeah,
 Because he's now figured out that somebody is lying big time, and that of course is like finding out that your mother or your father- I mean, these people believe in the NASA family. If I had a dollar for every time I was told not to make waves and keep it in the NASA family, I'd be able to fund Enterprise on those things alone. So you've got a real psychological hurdle here. A lot of people who are participating in this, who are analyzing data or who are looking at this on the web or talking to each other, are probably going through one hell of a psychological trauma because this now would prove to them that, and they're going to be very disturbed as to what they do next.
 
 [02:33:25] Caller 2 (Missing Learjet Tim):  
-Well, my my question, you know, dealing with NASA, we've got actually we've got here up in Cold Lake, Air Force Base here in Alberta, we've got two teams of NASA astronauts coming in tomorrow night for cold weather survival, winter survival out in our practice range.
+Well, my question, you know, dealing with NASA, we've got actually we've got here up in Cold Lake, Air Force Base here in Alberta, we've got two teams of NASA astronauts coming in tomorrow night for cold weather survival, winter survival out in our practice range.
 
 [02:33:40] Art Bell:  
 Oh yes,
@@ -1880,7 +1880,7 @@ Did you ever see Jurassic Park?
 Yeah, I did.
 
 [02:35:36] Richard C. Hoagland:  
-My favorite model is the computer guy in Jurassic Park, who loused up everything for for for a dollar. I mean, we're not talking to these people who are doing this for dollars, but basically one guy, the key position in a technical system, with nobody suspecting, can run rings around everybody else. Particularly if no one suspects that they're being run rings around. And the NASA mantra is everything's open, everything's open. Everything's open. Everything's open. Well, it's not.
+My favorite model is the computer guy in Jurassic Park, who loused up everything for a dollar. I mean, we're not talking to these people who are doing this for dollars, but basically one guy, the key position in a technical system, with nobody suspecting, can run rings around everybody else. Particularly if no one suspects that they're being run rings around. And the NASA mantra is everything's open, everything's open. Everything's open. Everything's open. Well, it's not.
 
 [02:36:02] Art Bell:  
 No, it's not. As a matter of fact, NASA actually has a mandate for some time now to have been privatizing, and they have not done it at all. I mean, just a tiny percentage of what Congress mandated them to do have they done? They're keeping it all in house.
@@ -1959,7 +1959,7 @@ Mars, although it is, in the words of Elton John, not the kind of place to try t
 I'm also told in a generation or two, probably Mars, if we wanted could be terraformed.
 
 [02:40:31] Richard C. Hoagland:  
-Yes. More like four or five. I mean, it would take a hundred or so years, even with some of the best ideas that I've seen. But yes, you could you could produce a Mars much more Earth like with with current ideas and technology.
+Yes. More like four or five. I mean, it would take a hundred or so years, even with some of the best ideas that I've seen. But yes, you could you could produce a Mars much more Earth like with current ideas and technology.
 
 [02:40:44] Art Bell:  
 Fascinating. All right, west of the Rockies, you're on the air with Richard C. Hoagland.
@@ -2126,7 +2126,7 @@ The actual means by which we think they have got the data home is to send the da
 No, okay, I'm already with you on that.
 
 [02:49:34] Richard C. Hoagland:  
-Then how do they get it from the surveyor back to Earth? This is where this guy absolutely knocked me over with with a feather tonight because he had come up with data that he had no way of knowing unless he's onto something. He said the second piece of weird information coming out of today's test was that somehow the Hubble Space Telescope has been involved. He said, could they see it? I said, of course not. But there was and is a laser on board the Surveyor spacecraft.
+Then how do they get it from the surveyor back to Earth? This is where this guy absolutely knocked me over with a feather tonight because he had come up with data that he had no way of knowing unless he's onto something. He said the second piece of weird information coming out of today's test was that somehow the Hubble Space Telescope has been involved. He said, could they see it? I said, of course not. But there was and is a laser on board the Surveyor spacecraft.
 
 [02:50:03] Art Bell:  
 And there's one on Hubble, is it?

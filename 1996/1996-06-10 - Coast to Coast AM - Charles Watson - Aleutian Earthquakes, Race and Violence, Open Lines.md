@@ -54,7 +54,7 @@ Now.
 What, what has happened, and over what period of time?
 
 [00:06:10] Charles Watson:  
-Well, the quake happened last night, Alaska Standard Time or Aleutian Standard Time, about eight hundred eight hundred four eight hundred three p.m. And it initially began at the eastern portion, excuse me, the western portion of the Andreanof Islands. There's a the way they they've kind of grouped these islands, little clusters of them occur.
+Well, the quake happened last night, Alaska Standard Time or Aleutian Standard Time, about eight hundred eight hundred four eight hundred three p.m. And it initially began at the eastern portion, excuse me, the western portion of the Andreanof Islands. There's a the way they've kind of grouped these islands, little clusters of them occur.
 
 [00:06:35] Art Bell:  
 Right.
@@ -2063,7 +2063,7 @@ Well, this the church burning thing.
 Yes.
 
 [02:01:59] Caller 21:  
-You, you know what I think about the the the well. I agree completely about what you were saying about the people that combine this alleged love for for God and and this hate
+You, you know what I think about the the the well. I agree completely about what you were saying about the people that combine this alleged love for God and and this hate
 
 [02:02:15] Art Bell:  
 And
@@ -2126,7 +2126,7 @@ You know, it's you know, you see it at the grocery store. You see it when you're
 Ah, I have to absolutely agree with you. I guess it's learned. and I just, what I really want to know is what has changed. What? Why is it increasing? We really need to find out about that.
 
 [02:05:02] Caller 21:  
-Yeah, that's boy. That's that's a that's a really good question. I really loved your your first hour guest. I'd like to be on one of those eight number eight earthquakes with him.
+Yeah, that's boy. That's that's a that's a really good question. I really loved your first hour guest. I'd like to be on one of those eight number eight earthquakes with him.
 
 [02:05:16] Art Bell:  
 Number eight. Oh, you mean you'd go stand there too?
@@ -3446,7 +3446,7 @@ Other hand,
 [03:04:46] Art Bell:  
 There there are degrees of dignity, and I I guess I don't want to go too far with this, but dying with a diaper on, not in control of any of your own bodily processes. That's not much dignity either. 
 
-So, my my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
+So, my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
 
 But as a general rule, I believe that it is our life, your life, my life, and I don't want anybody, not the government, not anybody else, telling me what to do with it. And when the pain and suffering has gone on and the the hospital expense long enough.
 
@@ -3496,7 +3496,7 @@ Yeah.
 I I know of where I speak. You know, as a as a child, I. fired automatic weapons that were being manufactured for the KKK. I mean, this is how radical some of the people that I saw. But I knew it was wrong then. But these these guys are not very well organized yet. What we see and what we constantly hear about now is is more organized, as if it's being agitated a lot.
 
 [03:13:38] Art Bell:  
-I I think your point. Look, I really take your point to heart, sir, and hope everybody else listening does too. I tend to agree. This is not your your granddad's racism. This is something new. What do I mean by that? Racism is racism. Well, not exactly. This is born of some new center. This is born of some new. This is not the old Southern racism, segregation. This is something new. This this is a new kind of hatred, and it's hard to even, frankly, put into words. Because I don't know where it comes from. Maybe some of you can help. But whatever it is, there is a new source for it. 
+I I think your point. Look, I really take your point to heart, sir, and hope everybody else listening does too. I tend to agree. This is not your granddad's racism. This is something new. What do I mean by that? Racism is racism. Well, not exactly. This is born of some new center. This is born of some new. This is not the old Southern racism, segregation. This is something new. This this is a new kind of hatred, and it's hard to even, frankly, put into words. Because I don't know where it comes from. Maybe some of you can help. But whatever it is, there is a new source for it. 
 
 Here's a fax I just got too. Cyber snobbery. Hi, Art. It's been quite a while since I put in my two cents worth, and I thought this would be a good time to do it. I started out on AOL and was with them for three or four months before switching to a direct internet provider. Most of the people I know also began on AOL or one of the other online providers. I found that while AOL was very user friendly, especially for a beginner, it and the other line online providers are very cost prohibitive. I'll get it. If you have more than just a passing interest in the internet, they tend to be quite slow comparatively, and that clock is always ticking. However, I was really amazed at the near hatred for AOLers expressed by those on the internet who are such so much more quote cool end quote end quote. With it. End quote. Because they have a direct provider. Granted, AOLers are lacking in net etiquette and common courtesy, but they sure don't have any corner on that market. It seems to me that it'd be a lot more helpful and beneficial to all of us that enjoy cyberspace if a little more of welcome aboard attitude was expressed by those with more experience, instead of this holier than thou attitude that seems to be prevalent. Besides, as you know, many people simply do not have the option of going with a direct provider because of their geographical location or other reasons. At any rate, I agree with you. It is snobbery at its worst. Larry in Medford, Oregon. Dead on the money, Larry. First time caller line. You're on the air. Hi. Hello.
 

@@ -256,7 +256,7 @@ Uh-huh.
 And I think that's a very pertinent subject for today. One thing that I haven't heard mentioned on any talk show, and I listened to an awful lot of during the day, is circumcision. And I'd like to know your feelings about that. And here are some callers and what they think about the needless amputation of a body part on infant males, you know, without their approval, or, you know, what do you think about what you called? Think about it.
 
 [00:34:31] Art Bell:  
-Well, I don't know if I care. In other words, a lot of people consider it a medical procedure that that is performed for cleanliness throughout life, and I don't think it constitutes abuse. So, so I don't, you know, from from an abuse point of view, my answer would be I don't, I don't think I care. No, it's up to the parents, huh?
+Well, I don't know if I care. In other words, a lot of people consider it a medical procedure that that is performed for cleanliness throughout life, and I don't think it constitutes abuse. So, so I don't, you know, from an abuse point of view, my answer would be I don't, I don't think I care. No, it's up to the parents, huh?
 
 [00:35:04] Caller 4 (Mark):  
 Well, I just think. Well, I disagree with that. Do you think that amputation of a body part should be up to parents?
@@ -352,7 +352,7 @@ Right.
 But anything that he had before he married her, she's not entitled to. Only money's gained after they were married.
 
 [00:38:34] Art Bell:  
-Bearing in mind he he's a billionaire, was a billionaire. That could still be a lot.
+Bearing in mind he's a billionaire, was a billionaire. That could still be a lot.
 
 [00:38:38] Caller 6:  
 You can imagine the money that's been a you know that's just in interest in investments that he gained since he's been married to her. So she is entitled to half of that.
@@ -525,7 +525,7 @@ I think you do have a good format from a from a call.
 I'm just kidding. Go ahead with your usual bashing.
 
 [00:52:03] Caller 7:  
-No, I'm not going to bash you. I am going to praise your your setup here from a caller's point of view. We can get through. You don't screen us. And that
+No, I'm not going to bash you. I am going to praise your setup here from a caller's point of view. We can get through. You don't screen us. And that
 
 [00:52:15] Art Bell:  
 is true.
@@ -561,7 +561,7 @@ Right, right, and and you mentioned you you said it, humanity. I I don't want to
 I didn't say that. I don't know. That may or may not be true. I'll find out about that. I said I had the highest ratings at KCMO.
 
 [00:53:21] Caller 7:  
-Yeah. Why is it that talk radio is dominated by by the right wing?
+Yeah. Why is it that talk radio is dominated by the right wing?
 
 [00:53:28] Art Bell:  
 Well, think of it like a vote. In other words, what is it the American people are listening to? It is conservative radio that's dominating. There's absolutely no question about it. And so, what does that tell you? Now, now, reach for this, sir. What does that tell you?
@@ -777,7 +777,7 @@ right. It
 certainly is,
 
 [01:03:22] Caller 10:  
-and we're getting a good season. It's really fun, actually, but it can be dangerous. But you know your your thing with the nicotine patches.
+and we're getting a good season. It's really fun, actually, but it can be dangerous. But you know your thing with the nicotine patches.
 
 [01:03:31] Art Bell:  
 Yes.

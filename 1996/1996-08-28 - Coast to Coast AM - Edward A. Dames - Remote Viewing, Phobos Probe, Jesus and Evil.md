@@ -77,7 +77,7 @@ Oh, that is so much better.
 Okay.
 
 [00:03:57] Art Bell:  
-All right. So we were talking about protocols for for doing this remote viewing,
+All right. So we were talking about protocols for doing this remote viewing,
 
 [00:04:02] Edward A. Dames:  
 And by protocols, I mean that the discovery availed itself of the natural process by which unconscious communicates with conscious awareness, and this became a set of instructions, a recipe, if you will, that if followed rigorously, just like grammar is followed in language, allowed us to hold on to a target at a distance, information, details, specific details a target. Hold on to the target and continue to produce details, while at the same time recognizing, allowing us to recognize when our imagination was entering into the picture, or our personal analysis, our biased opinions about the data, was starting to overlay the information. So this technique became extremely valuable as a military intelligence tool, and I've mentioned this in earlier programs.
@@ -92,7 +92,7 @@ It was used. The team, the team existed from 1977 in the army to 1986 as an army
 Okay, and until recently, nobody in America knew that all of that had been going on. All the news is fairly recent about remote viewing that they did in fact do it. They seem to suggest they are ending the program, but to me, if the program worked, I would rather imagine that right now, secretly, it would still be going on. What do you imagine?
 
 [00:05:53] Edward A. Dames:  
-I don't have to imagine for that. Of course, having been a senior intelligence officer and plugged in at celestial levels of intelligence, I generally have old cronies of mine that are still there, and it's not going on because I took all of the best and the brightest with me to form my my company, PSI TECH, and that technology, those that technology resides with my company at present. That no long, it's no longer within the the Defense Intelligence Agency or DOD or CIA, and those are for reasons that we've discussed in the past. It has just become such a political liability and white elephant that a hot potato that it it was taken off the hands of all those agencies.
+I don't have to imagine for that. Of course, having been a senior intelligence officer and plugged in at celestial levels of intelligence, I generally have old cronies of mine that are still there, and it's not going on because I took all of the best and the brightest with me to form my company, PSI TECH, and that technology, those that technology resides with my company at present. That no long, it's no longer within the the Defense Intelligence Agency or DOD or CIA, and those are for reasons that we've discussed in the past. It has just become such a political liability and white elephant that a hot potato that it it was taken off the hands of all those agencies.
 
 [00:06:44] Art Bell:  
 All right, the last time you were on the program, you clearly said before any of the news broke, and we replayed the program while I was on vacation. You said, "Watch Mars."
@@ -206,7 +206,7 @@ Well, I can only judge by the behavior and. and use our our own analytical terms
 No, I understand. In other words, you do specific jobs, and you were commissioned by the Russians to find out what happened.
 
 [00:17:36] Edward A. Dames:  
-Yeah, we were commissioned by the Russians initially, and then we the company picked this up as an in house project and and looked at it more circumspectly. What we can say about the the machine that arose from the Martian surface, and we have a lot to say about that in our report, is that it seems to have a type of ascension, something that goes beyond the idea of artificial, advanced artificial intelligence. It has characteristics that are like a friendly, loyal guard dog, but it has behavior, some behaviors that mimic what, in anthropomorphic terms, what one would see in a Saint Bernard or a dolphin that would respond to a to evolved intelligences, a human, an injured human, or a stranded human. So there's something about this that is like an escort vehicle or a rescue vehicle, but it's not designed for for a NASA spacecraft. It's designed for someone else's conveyance. It comes up to meet. It's designed to meet somebody else's conveyance. Now, who that somebody else is is the subject of a future report that PSI TECH will have, and we're studying that now. Having said that, there is a control element that is a command and control element beneath the Martian surface that does appear to have associated with it biological life forms.
+Yeah, we were commissioned by the Russians initially, and then we the company picked this up as an in house project and and looked at it more circumspectly. What we can say about the the machine that arose from the Martian surface, and we have a lot to say about that in our report, is that it seems to have a type of ascension, something that goes beyond the idea of artificial, advanced artificial intelligence. It has characteristics that are like a friendly, loyal guard dog, but it has behavior, some behaviors that mimic what, in anthropomorphic terms, what one would see in a Saint Bernard or a dolphin that would respond to a to evolved intelligences, a human, an injured human, or a stranded human. So there's something about this that is like an escort vehicle or a rescue vehicle, but it's not designed for a NASA spacecraft. It's designed for someone else's conveyance. It comes up to meet. It's designed to meet somebody else's conveyance. Now, who that somebody else is is the subject of a future report that PSI TECH will have, and we're studying that now. Having said that, there is a control element that is a command and control element beneath the Martian surface that does appear to have associated with it biological life forms.
 
 [00:19:02] Art Bell:  
 Oh,
@@ -218,7 +218,7 @@ Now we don't know how biological they are. We don't know very much about them no
 I believe that we still have. I'm sure we do a link to your web page from my web page, and you're suggesting this full report is available now on your web page.
 
 [00:19:59] Edward A. Dames:  
-We make these reports available to the public now for for a nominal price, and that it is available through through our international office, our website.
+We make these reports available to the public now for a nominal price, and that it is available through through our international office, our website.
 
 [00:20:09] Art Bell:  
 I see. All right. Just very briefly, because it is so important and You said to me during a previous interview that during your military years, you began as sort of a side look to pick up images of many babies dying and the jet stream coming down to the surface. And these were things that you just picked up during the military years and did not really concentrate on because they were not your assignment. So you you sort of dismissed them, which is understandable. You had a specific job to do. It must have been a disturbing vision to get then. Is that is there anything new on that? Have you looked further into that since we last talked? We
@@ -260,7 +260,7 @@ I think it will come when we either lose the the three spacecraft that are that 
 All right, we're going to get the phone shortly. But when we talked earlier on the phone, you told me about one other thing your company doesn't do. And stop me if you don't want to discuss this. But it was with regard to the drug cartels.
 
 [00:26:35] Edward A. Dames:  
-Okay, I'll comment on the rest of that, Art. There are certain there are certain missions that my remote viewing team perform as part of their military duties, as part of our military mission. When the Cold War ended, for instance, we needed a new enemy. We needed a new job. We turned our assets towards the the drug war. My company does not do that. We do not prosecute that mission in house at PSI TECH. We do other things now. That's that's a no win proposition for us for a couple of reasons. One is just it is unwinnable for for reasons that we believe to be true, and two, it's suicidal.
+Okay, I'll comment on the rest of that, Art. There are certain there are certain missions that my remote viewing team perform as part of their military duties, as part of our military mission. When the Cold War ended, for instance, we needed a new enemy. We needed a new job. We turned our assets towards the the drug war. My company does not do that. We do not prosecute that mission in house at PSI TECH. We do other things now. That's that's a no win proposition for us for a couple of reasons. One is just it is unwinnable for reasons that we believe to be true, and two, it's suicidal.
 
 [00:27:21] Art Bell:  
 In other words,
@@ -326,7 +326,7 @@ We we choose random numbers that are associated with a target folder, and that's
 That's right.
 
 [00:32:05] Edward A. Dames:  
-Well, we would take something like that as a target. For instance, if I were to do that and provide that kind of a target to one of my employees, that would be called a double blind. I, as the teacher, would not know what the target is, nor would my student. But by using the protocols that we have, it would it would be an easy task for us to sketch the object to describe it. Those kinds of things, its production, whatever you wanted to to know about it. And but most of the time we work blind, where we'll choose, for for instance, an individual or an event, and depending upon what day that we are talking about in the training program, the level of difficulty will vary within those days. For instance, if any of you have seen Courtney Brown's website, you'll see that the kinds of things that he's putting up there, the sketches, that's what we call a stage three sketch. In day three of our training, our trainees are expected to produce those very primitive, elementary drawings, just like that.
+Well, we would take something like that as a target. For instance, if I were to do that and provide that kind of a target to one of my employees, that would be called a double blind. I, as the teacher, would not know what the target is, nor would my student. But by using the protocols that we have, it would it would be an easy task for us to sketch the object to describe it. Those kinds of things, its production, whatever you wanted to to know about it. And but most of the time we work blind, where we'll choose, for instance, an individual or an event, and depending upon what day that we are talking about in the training program, the level of difficulty will vary within those days. For instance, if any of you have seen Courtney Brown's website, you'll see that the kinds of things that he's putting up there, the sketches, that's what we call a stage three sketch. In day three of our training, our trainees are expected to produce those very primitive, elementary drawings, just like that.
 
 [00:33:07] Art Bell:  
 I take you regard Courtney as an advanced student.
@@ -338,7 +338,7 @@ Courtney is not an advanced student. He did not complete the one year product es
 That's true.
 
 [00:34:05] Edward A. Dames:  
-So that these rigorous protocols, when they they've been abandoned in many cases, or altered to the point where the information, the the accuracy rates are starting to fall off tremendously.
+So that these rigorous protocols, when they've been abandoned in many cases, or altered to the point where the information, the the accuracy rates are starting to fall off tremendously.
 
 [00:34:17] Art Bell:  
 All right. Regarding targets, how detailed information can be gathered? What sort of detail
@@ -410,7 +410,7 @@ We would subject it to further study. We're not going to put anything on. My com
 I understand you've got to maintain the reputation of the company because that is everything that you are, and so when you say something, you've got to be very certain of it. Would you care to comment on anything that you knew about beforehand, but were hesitant or not sure enough to announce publicly, and then did occur?
 
 [00:41:48] Edward A. Dames:  
-I think there would be one instance where that might be the case, and that was with with regard to an event that was in the Four Corners area. Do you remember the hantavirus? Oh yes,
+I think there would be one instance where that might be the case, and that was with regard to an event that was in the Four Corners area. Do you remember the hantavirus? Oh yes,
 
 [00:42:02] Art Bell:  
 Oh of course.
@@ -554,7 +554,7 @@ Not certain of that. I I I just don't know, Art. But I don't think I'd want to b
 Maybe. Oh yeah, maybe the second one. That's right. Europa also looks as though it may possibly harbor life. There is talk that there's ice on Europa and below a liquid ocean. And we already know that a new species of life, a third species, even here on Earth, lives without sunlight, any at all, near volcanic vents beneath our ocean. And they feature the same may be occurring even with more advanced life on Europa. Anything on that?
 
 [00:50:03] Edward A. Dames:  
-We have not studied Europa, but for many years, Titan, the largest moon of Saturn, yes, the only, in fact, the only other body in its solar system that has an atmosphere similar to Earth, has been a constant training target in the early stages for our trainees, and we've done a lot of advanced work. In fact, our our KGB counterpart, the psychic unit that the KGB had after the Cold War was over, PSI TECH, and that that group of officers were going to do a joint project to look through this cloud enshrouded moon to see if there was any life below. And so the company has studied that particular moon for for a number of years, and it does appear to be some type of a saprophytic or fungi in a in a liquid environment. But we found no other life form on Titan, Europa, we haven't looked at it yet.
+We have not studied Europa, but for many years, Titan, the largest moon of Saturn, yes, the only, in fact, the only other body in its solar system that has an atmosphere similar to Earth, has been a constant training target in the early stages for our trainees, and we've done a lot of advanced work. In fact, our our KGB counterpart, the psychic unit that the KGB had after the Cold War was over, PSI TECH, and that that group of officers were going to do a joint project to look through this cloud enshrouded moon to see if there was any life below. And so the company has studied that particular moon for a number of years, and it does appear to be some type of a saprophytic or fungi in a in a liquid environment. But we found no other life form on Titan, Europa, we haven't looked at it yet.
 
 [00:51:02] Art Bell:  
 All right, Major. The Russians really are enamored of the sort of thing that you do. They have their own project. What do you know of the ongoing project in Russia? Are they still doing it, or has it also privatized in Russia? What's going on there?
@@ -614,7 +614,7 @@ All I can say is that we used the the event of Calvary as a as a training target
 All right, then let us go the other way, and then we'll go back to the phones. Having looked at that event, have you ever a faxer wants to know used looked at the devil as a target, the devil of the Bible as a target, and if not, the faxer says I can certainly understand why not.
 
 [00:58:23] Edward A. Dames:  
-We we've used the cue, and this is like a library search where you're searching what we call the matrix sort of the collective unconscious stores information the way we think a library stores it. In fact, I think that our libraries are set up based upon the way the collective unconscious stores it archetypically and primally. But I'm not certain. At any rate, one of the search terms we use is Satan. When we use that search term, not all remote viewers come up. In fact, very, very few individuals come up with the same personages. But they do come up with most, most of the time, contemporary instances of pure, unadulterated evil, particularly having to do with children. So, if we work the remote, we use technical remote viewing against the cue Satan. Remote viewers will come up across the board with individuals that are abusing or keeping children captive, torturing or killing children. Why that is, I can only speculate. But that's what we get when we run that particular search term.
+We've used the cue, and this is like a library search where you're searching what we call the matrix sort of the collective unconscious stores information the way we think a library stores it. In fact, I think that our libraries are set up based upon the way the collective unconscious stores it archetypically and primally. But I'm not certain. At any rate, one of the search terms we use is Satan. When we use that search term, not all remote viewers come up. In fact, very, very few individuals come up with the same personages. But they do come up with most, most of the time, contemporary instances of pure, unadulterated evil, particularly having to do with children. So, if we work the remote, we use technical remote viewing against the cue Satan. Remote viewers will come up across the board with individuals that are abusing or keeping children captive, torturing or killing children. Why that is, I can only speculate. But that's what we get when we run that particular search term.
 
 [00:59:33] Art Bell:  
 Oh, that's fascinating! All right, it's
@@ -689,10 +689,10 @@ Ah, what do you think happened with Flight 800? In view of the fact that 200 peo
 When we use our techniques to investigate an event, we go into the problem absolutely unbiased. We did this with the Lockerbie Scotland accident, and our team was the one that that actually tracked down culprits in that in that event. What we we do not assume anything. We are totally objective, and that's the way we go into the problem. We let the unconscious sort out the problem for us. So I may have my own biases. For you, not it's pretty difficult not to have a bias when you see the kinds of photos that are up on, let's say, Art's website. But nevertheless, when we go into the problem as professional remote viewers, we we do not go in with a but with with any biases whatsoever about what may have happened. Could have been an altercation in the cabin. It could have been any number of things. Wind shear. We we have no preconceived concepts.
 
 [01:04:26] Art Bell:  
-They they're dangerous. They detract from what you do and how you do it, of course. So I can imagine you wouldn't want any preconceptions.
+They're dangerous. They detract from what you do and how you do it, of course. So I can imagine you wouldn't want any preconceptions.
 
 [01:04:33] Edward A. Dames:  
-Oh, that's particularly the case if you're dealing with something that's totally outside your reins of experience, or one of the Tsars. I'll borrow my my Russian counterpart's term, because there, your your mind wants to to try to fill in the blanks, and their one's personal analysis and imagination will fill in the blanks for you if you're not careful. Our professionals are taught not to do that.
+Oh, that's particularly the case if you're dealing with something that's totally outside your reins of experience, or one of the Tsars. I'll borrow my my Russian counterpart's term, because there, your mind wants to to try to fill in the blanks, and their one's personal analysis and imagination will fill in the blanks for you if you're not careful. Our professionals are taught not to do that.
 
 [01:04:56] Art Bell:  
 All right, here's a good one for you. You were part of the government. Now you're private sector, and I wonder, in your various targets, do you ever major run into competition? Do
@@ -782,7 +782,7 @@ So, in other words, this decoy does not it it it stays the progression of the di
 Do. To the weather for a moment. The hurricanes right now are lined up like so many soldiers, all the way from Africa to the Caribbean and beyond. The weather seems to be worsening. The hurricanes are strong. This one, the present one, had 140 mile an hour, 145 mile an hour winds, and it looks as though there's going to be a long march and many more hurricanes than they had forecasted for the year. What's going to happen with our weather?
 
 [01:11:48] Edward A. Dames:  
-Well, as I mentioned before, the the first major earth changes are happening now, and that is weather. What will that result in in terms of ecological and economic damage, food supplies, mentioned before, there is just we're just not going to be able to grow food crops the way we've done before, and we're going to feel the effects of that post haste. The the next thing that will follow on the heels of the weather changes and be concomitant with it will be these microbiological mutations, and we're going to be we're going to be ravaged, particularly the lesser developed country, by by pandemics, not viral but bacteriological in nature, bacteriological toxins. So, and we have other things to come.
+Well, as I mentioned before, the the first major earth changes are happening now, and that is weather. What will that result in in terms of ecological and economic damage, food supplies, mentioned before, there is just we're just not going to be able to grow food crops the way we've done before, and we're going to feel the effects of that post haste. The the next thing that will follow on the heels of the weather changes and be concomitant with it will be these microbiological mutations, and we're going to be we're going to be ravaged, particularly the lesser developed country, by pandemics, not viral but bacteriological in nature, bacteriological toxins. So, and we have other things to come.
 
 [01:12:37] Art Bell:  
 If you if you were giving out advice to people, would you say store food, or is that just a useless short term thing to do in the larger scheme.

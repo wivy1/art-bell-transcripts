@@ -436,7 +436,7 @@ No, but she's more fragile, and I think that that's a that's a whole different
 Situation. Yeah, I I do too. But but the three of us we can speak out without without great fear. Now, if you're inside, if you're an astronomer, and you speak out, you're risking everything.
 
 [00:26:42] Whitley Strieber:  
-You're risking your your career, and a man who has been trained in astronomy, what is he going to do with his life if he can't do astronomy? The answer is he's going to flip hamburgers. I mean, it's really it's a it's a tough call because those guys have a long way to fall if they're pushed out of the nest. Really do they? Really do
+You're risking your career, and a man who has been trained in astronomy, what is he going to do with his life if he can't do astronomy? The answer is he's going to flip hamburgers. I mean, it's really it's a it's a tough call because those guys have a long way to fall if they're pushed out of the nest. Really do they? Really do
 
 [00:27:04] Art Bell:  
 So they're careful.
@@ -958,7 +958,7 @@ History is replete with scientific jumps with discoveries. Yeah, that have been 
 Yes. Yeah. You're right. That's correct. It's a very mixed bag, and it appears that the communities is right now a lot of different areas of the scientific community are up against data that fundamentally challenge their their their paradigms as Einstein's data, to a degree, did challenge some very fundamental paradigms at that time, but not as completely as as some of this some of the natural observations that appear to be being made now. So it's a it's a slightly different picture right now than it was then.
 
 [01:07:04] Caller 12:  
-All right, caller. I I am. I also I think like this information is like very important for for just like you know the regular people out there to to at least be exposed to. Pretty much, I mean, we should know what's going on. I really hate to hear all these things about scientists like kind of keeping it down low and you know you're not. Well, it's not ready to be released to the public.
+All right, caller. I I am. I also I think like this information is like very important for just like you know the regular people out there to to at least be exposed to. Pretty much, I mean, we should know what's going on. I really hate to hear all these things about scientists like kind of keeping it down low and you know you're not. Well, it's not ready to be released to the public.
 
 [01:07:34] Art Bell:  
 All right. Well, I don't. I don't think that they're doing this in some great conspiratorial way.
@@ -1081,7 +1081,7 @@ Let's hope so.
 Yeah.
 
 [01:16:39] Art Bell:  
-Well, all right. So that's where we are, and I I'm glad you came on the air tonight, Whitley, because I wanted to update everybody on where we are, where the astronomer is, why there was no news conference, the fact that it's probably coming up very shortly, and that we are going to, I guess, be patient.
+Well, all right. So that's where we are, and I'm glad you came on the air tonight, Whitley, because I wanted to update everybody on where we are, where the astronomer is, why there was no news conference, the fact that it's probably coming up very shortly, and that we are going to, I guess, be patient.
 
 [01:16:58] Whitley Strieber:  
 Yes, and the next step, as far as I'm concerned, is to get some other competent amateurs looking at Chuck's data.

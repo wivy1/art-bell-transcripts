@@ -812,7 +812,7 @@ Yes, yes, and is do you suppose again I come back to this that that is the maste
 [01:16:01] Leo Sprinkle:  
 I think you're right. I think that it would be there's a book coming out by Royal and Priest about Preparing for Contact,
 
-and their view is that along with going out and watching, like CSETI groups, the Center for Study of Extraterrestrial Intelligence out of North Carolina, Dr. Steven Greer, these groups of people will go out and attempt through lights and chanting and consciousness exercises to make contact. It may well be that both physical contact and mental contact will become more and more significant over the next few years, so that people will prepare both by meditation and by by joining groups and encouraging governmental release of secret documents.
+and their view is that along with going out and watching, like CSETI groups, the Center for Study of Extraterrestrial Intelligence out of North Carolina, Dr. Steven Greer, these groups of people will go out and attempt through lights and chanting and consciousness exercises to make contact. It may well be that both physical contact and mental contact will become more and more significant over the next few years, so that people will prepare both by meditation and by joining groups and encouraging governmental release of secret documents.
 
 [01:16:54] Art Bell:  
 Would it be your view that it would be the mission of Dr. Carl Sagan to regulate the rate of realization?
@@ -1138,7 +1138,7 @@ Yes. Yeah.
 Good evening, on the first-time caller line, you're on the air with Doctor Sprinkle.
 
 [01:40:37] Caller 5:  
-Yes, Doctor Sprinkle. You've mentioned a lot of information, and you've mentioned Royal Priest. They've written a couple books, and much of their information is channeled information. What's your your opinion about channeled information?
+Yes, Doctor Sprinkle. You've mentioned a lot of information, and you've mentioned Royal Priest. They've written a couple books, and much of their information is channeled information. What's your opinion about channeled information?
 
 [01:40:53] Art Bell:  
 All right, that's a good question. Channeling and channeled information.
@@ -1180,7 +1180,7 @@ However, it's puzzling to me when I talk with a person like Ida Kannenberg. She'
 
 So I find the people who claim that the German rockets and the other World War II events are what caused people to socially and culturally become influenced into thinking that flying saucers and UFOs are extraterrestrial.
 
-And I just have my my doubts about it because, according to my memory of a 1940 experience when I was 10 years old, that happened before I really felt that I was influenced by World War II stories of German rockets or so.
+And I just have my doubts about it because, according to my memory of a 1940 experience when I was 10 years old, that happened before I really felt that I was influenced by World War II stories of German rockets or so.
 
 So maybe the Frenchman knows what he's saying, but on the other hand, I suspect that UFOs have been around longer than World War II.
 

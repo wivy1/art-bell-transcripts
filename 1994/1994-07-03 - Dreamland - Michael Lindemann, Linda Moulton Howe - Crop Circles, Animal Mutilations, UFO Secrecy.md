@@ -604,7 +604,7 @@ All this being collected now, and after Omni presents it, and after it's present
 Okay, who's doing this, Michael? Who's behind it?
 
 [01:02:53] Michael Lindemann:  
-Well, it began with the initiative of a single individual named Kent Jeffrey, and this man really deserves a huge round of applause because he took this on by himself. He wrote the declaration by himself with, with the help of other people, but including the Mutual UFO Network, the Center for UFO Studies, and the Fund for UFO Research, they are now all co-signers of the declaration.
+Well, it began with the initiative of a single individual named Kent Jeffrey, and this man really deserves a huge round of applause because he took this on by himself. He wrote the declaration by himself with the help of other people, but including the Mutual UFO Network, the Center for UFO Studies, and the Fund for UFO Research, they are now all co-signers of the declaration.
 
 [01:03:20] Art Bell:  
 This is, this is really a good idea. Now give the address again, please.
@@ -730,7 +730,7 @@ But the point would be that we would begin to have a concentrated online informa
 
 Now, this project has been in development for more than six months. It is still not ready for public disclosure. I have to be rather reticent about it, and we are not at all ready to start, you know, telling people how to subscribe.
 
-But I will say this: I am now, after recent developments, I am now confident that this project is going to come to fruition, that it will involve a more or less astounding array of high-quality researchers when it comes online. And I'm very happy to have played a role in causing this thing to occur. And I would love to tell all your your listeners right now how they can just sign up and do it.
+But I will say this: I am now, after recent developments, I am now confident that this project is going to come to fruition, that it will involve a more or less astounding array of high-quality researchers when it comes online. And I'm very happy to have played a role in causing this thing to occur. And I would love to tell all your listeners right now how they can just sign up and do it.
 
 [01:10:20] Art Bell:  
 Well, since you -
@@ -824,7 +824,7 @@ All,
 [01:14:06] Michael Lindemann:  
 And I can't honestly, I really can't satisfy the caller's inquiry directly because I really have to confess ignorance as to the the real details of the red mercury problem.
 
-But I will say, generally speaking, that we have to be very careful when we when we congratulate ourselves on getting past the Cold War. We're not anywhere near out of the woods yet, and I think this is really what the red mercury scare is about: that there is a great deal of illicit nuclear material floating around, a lot of it missing from from the former Soviet states, and even a lot of it missing from our own nuclear situation.
+But I will say, generally speaking, that we have to be very careful when we when we congratulate ourselves on getting past the Cold War. We're not anywhere near out of the woods yet, and I think this is really what the red mercury scare is about: that there is a great deal of illicit nuclear material floating around, a lot of it missing from the former Soviet states, and even a lot of it missing from our own nuclear situation.
 
 And of course, one of the big scares today is that nuclear material can get into the hands of terrorism. The single most likely way that we would still have nuclear detonations on this planet of a war of a war type would be in the hands of terrorists.
 
@@ -1129,7 +1129,7 @@ Yes, it was. They were all talking about this on the air, and because I remember
 All right, by holding your thumb up, I guess. Michael, there have been a lot of sightings like this, like the one she talked about in Milwaukee, where massive numbers of people have seen something. Is that part of the great body of evidence that leads us toward the inescapable conclusion that they are here?
 
 [01:37:24] Michael Lindemann:  
-Well, Art, I would have to say it is. You know, it's very interesting. First of all, for, for this caller to just to know, I was born and raised in Milwaukee, Wisconsin. Sad to say, I left in 1970, in '67, and didn't hear about the great Milwaukee UFO sighting of 1972. So, if she has any newspaper clips, I'd love to have them.
+Well, Art, I would have to say it is. You know, it's very interesting. First of all, for this caller to just to know, I was born and raised in Milwaukee, Wisconsin. Sad to say, I left in 1970, in '67, and didn't hear about the great Milwaukee UFO sighting of 1972. So, if she has any newspaper clips, I'd love to have them.
 
 But I would like to point out that that period, 1972-1973, was an absolute peak period for UFO and alien contact experiences all over the country, and some very classic cases occurred roughly between '72 and '75. For example, the fantastic abduction case of in Pascagoula, Mississippi, which occurred in, I believe, 1973. The Travis Walton abduction, which occurred in 1975. Lots and lots of other events, which occurred all around the country. Of course, Linda Moulton Howe would point out that that period of time was a, was a very hot time for abductions around the country. The mid-seventies is one of the peak periods for that. So yes, we see this is one of the aggravating things about the phenomenon that it seems to come in waves, and we've seen some classic waves, and that was part of one of those waves.
 
@@ -1453,7 +1453,7 @@ Yes, this is Tom from San Diego, KOGO.
 Hi, Tom.
 
 [01:53:02] Caller 13 (Tom):  
-Hi. I am an ESP researcher, and of course, I like to have a couple questions with, with Mr. Lindemann.
+Hi. I am an ESP researcher, and of course, I like to have a couple questions with Mr. Lindemann.
 
 Edgar Cayce speaks of the future contact with UFOs and ESP research indicates that there is going to be sizable Earth activity in the near future. How does this coincide with your 2020 predictions of what we are going to be living through in the next five years with the rings of fire that are very active right now?
 
@@ -1473,7 +1473,7 @@ I am not in any position to say these people are right or wrong. What I will say
 Which is, of course, what they're predicting.
 
 [01:54:13] Michael Lindemann:  
-That is exactly what they're predicting. I have to work from, from known information, known trends, and I would have to say that, in my view, the likelihood of Earth changes on that scale is extremely small.
+That is exactly what they're predicting. I have to work from known information, known trends, and I would have to say that, in my view, the likelihood of Earth changes on that scale is extremely small.
 
 On the other hand, we know that the West Coast is a sitting duck for major earthquakes. No question. I live in Santa Barbara. I'm going to move. I tell you, I think this area is in for serious seismic activity.
 

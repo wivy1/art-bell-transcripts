@@ -299,7 +299,7 @@ Yes, he did. He gave a lot on Atlantis, and prophesied more or less when it woul
 Okay, ah, what did he say about Atlantis?
 
 [00:22:04] Wendy Lockwood:  
-Well, he said Atlantis is going to rise, and the first thing that will appear will be the the pyramid and the and the main islands, and that they should rise. He he, I believe, as far as I recall, he extended a little farther into the future, of which is possible. I I do know that the beginning is now. Now is the beginning, and it has to rise because it's part of the the great confrontation that is going to be going to take place toward the end of this century. While we're getting very close to it now, in 1999, 2000, there's going to be a confrontation between a con-confrontation. Too many syllables there. Between two great forces in this world, which have been at odds against each other since time began.
+Well, he said Atlantis is going to rise, and the first thing that will appear will be the pyramid and the and the main islands, and that they should rise. He he, I believe, as far as I recall, he extended a little farther into the future, of which is possible. I I do know that the beginning is now. Now is the beginning, and it has to rise because it's part of the great confrontation that is going to be going to take place toward the end of this century. While we're getting very close to it now, in 1999, 2000, there's going to be a confrontation between a con-confrontation. Too many syllables there. Between two great forces in this world, which have been at odds against each other since time began.
 
 [00:23:03] Art Bell:  
 Okay, we know there are pyramids in Egypt.
@@ -377,7 +377,7 @@ Well, yes, you want to call them that. We just, we won't be—
 Or do we just—
 
 [00:28:23] Wendy Lockwood:  
-We won't be hampered by by these dark forces that we want to call them dark forces. It's all science, really, that are here to constantly cut us off at the pass all the time. We don't have a chance to advance, or we've seen this. We see we see the aliens coming in with very high technology, and they're not letting us have a bit of it. They're holding on to it like with white knuckles because it's a power thing; it's all part of the same great agenda, so to speak.
+We won't be hampered by these dark forces that we want to call them dark forces. It's all science, really, that are here to constantly cut us off at the pass all the time. We don't have a chance to advance, or we've seen this. We see we see the aliens coming in with very high technology, and they're not letting us have a bit of it. They're holding on to it like with white knuckles because it's a power thing; it's all part of the same great agenda, so to speak.
 
 [00:28:59] Art Bell:  
 You are as well a prophet. You have you have seen what is coming.
@@ -461,7 +461,7 @@ Oh yes. The, of course, the reptoids, the draconians, are Lemurian, and then the
 You said a planet that exploded, didn't you?
 
 [00:36:01] Wendy Lockwood:  
-Yes, the planet. Well, it actually was exploded through atomic power because they had taken over the planet so much. The serpent race eats people, eats human flesh. Great. They were eating up the people, and the Chinese people, the Chinese race, lived there. And they decided the only way they could get rid of these almost immortal reptoids was to explode the planet and then leave on their. They had a cigar ship too, and they they went to the area of China, and there that's where the the legends of the dragon came from the cigar ship. And but the thing is, still they didn't kill all the serpents. Some of them are on those asteroids that are approaching us right now. They hibernate.
+Yes, the planet. Well, it actually was exploded through atomic power because they had taken over the planet so much. The serpent race eats people, eats human flesh. Great. They were eating up the people, and the Chinese people, the Chinese race, lived there. And they decided the only way they could get rid of these almost immortal reptoids was to explode the planet and then leave on their. They had a cigar ship too, and they they went to the area of China, and there that's where the legends of the dragon came from the cigar ship. And but the thing is, still they didn't kill all the serpents. Some of them are on those asteroids that are approaching us right now. They hibernate.
 
 [00:36:48] Art Bell:  
 What do you know about those asteroids?
@@ -482,7 +482,7 @@ All right, you will. All right, good. Stand by. This should be interesting. I do
 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:18] Art Bell:  
-It is. And my guest is Dr. Wendy Lockwood. She earned her PhD and minister's degree in Western Shambala, located at 7,000 feet in the Colorado Rockies, an ashram and seminary college, and lived there for 11 years. She's here talking about Atlantis and oh, many things, including the, the inner Earth. Well, the faxes are very, very interesting thus far on Dr. Lockwood, and they're running about half and half. Some say this is a truckload of geologic, biological garbage. Others say that there's a whole lot to this. Somebody is saying that T H O T H is pronounced Tahote in the ancient tongue, and so she knows what she's talking about. Somebody else says bunk. Somebody else affirms the interesting relationship to the pyramids, which are located. Indeed, we're finding now all over the world. Others are talking about whether or not there is another dimension. Just a whole boatload of varying faxes, some of them very angry, some of them disbelieving, and some of them absolutely agreeing with you, Doctor. Does that surprise you?
+It is. And my guest is Dr. Wendy Lockwood. She earned her PhD and minister's degree in Western Shambala, located at 7,000 feet in the Colorado Rockies, an ashram and seminary college, and lived there for 11 years. She's here talking about Atlantis and oh, many things, including the inner Earth. Well, the faxes are very, very interesting thus far on Dr. Lockwood, and they're running about half and half. Some say this is a truckload of geologic, biological garbage. Others say that there's a whole lot to this. Somebody is saying that T H O T H is pronounced Tahote in the ancient tongue, and so she knows what she's talking about. Somebody else says bunk. Somebody else affirms the interesting relationship to the pyramids, which are located. Indeed, we're finding now all over the world. Others are talking about whether or not there is another dimension. Just a whole boatload of varying faxes, some of them very angry, some of them disbelieving, and some of them absolutely agreeing with you, Doctor. Does that surprise you?
 
 [00:42:52] Wendy Lockwood:  
 Not a bit.
@@ -533,7 +533,7 @@ Hi. This is Bruce near Denver.
 Hi, Bruce.
 
 [00:44:47] Caller 2 (Bruce):  
-Hi, Art. I'm quite intrigued by by listening to Dr. Lockwood and the aspect of this experience with Atlantis that that is really hits home to me is the past life connection. People, I believe, who read books about Atlantis and they suddenly feel drawn to it and they get to dwelling upon it for a long time, I feel, have had past life experiences in Atlantis. Do you are you familiar with this, Dr. Lockwood?
+Hi, Art. I'm quite intrigued by listening to Dr. Lockwood and the aspect of this experience with Atlantis that that is really hits home to me is the past life connection. People, I believe, who read books about Atlantis and they suddenly feel drawn to it and they get to dwelling upon it for a long time, I feel, have had past life experiences in Atlantis. Do you are you familiar with this, Dr. Lockwood?
 
 [00:45:25] Wendy Lockwood:  
 Oh yes, oh yes, that's very much part of my life too.
@@ -833,7 +833,7 @@ Yes, it went.
 And there's this mystic mystery that is about Atlantis, and there's a lot of people that put a lot of different things in regards to Atlantis, but all it really is is just a geological thing that happened to Atlantis.
 
 [00:56:40] Wendy Lockwood:  
-Yes, the geological thing seems like a lot of people focus on, but the purpose of Atlantis and the the legacy that Atlantis left the world is a lot of it's actually recorded in the the biblical teachings in the Old Testament. Melchizedek, for instance, was was an Atlantean. He brought the Kabbalah to the Jewish people, and so we find an awfully lot of it referred to. But the Bible has been so censored, and so depleted, and so deleted, that we really, we really do not have the essence of what was originally there. Not here, but in in the great archives of the of the, the secret cities of the world and so forth. There are seven secret cities in the world.
+Yes, the geological thing seems like a lot of people focus on, but the purpose of Atlantis and the legacy that Atlantis left the world is a lot of it's actually recorded in the biblical teachings in the Old Testament. Melchizedek, for instance, was was an Atlantean. He brought the Kabbalah to the Jewish people, and so we find an awfully lot of it referred to. But the Bible has been so censored, and so depleted, and so deleted, that we really, we really do not have the essence of what was originally there. Not here, but in in the great archives of the of the secret cities of the world and so forth. There are seven secret cities in the world.
 
 [00:57:24] Art Bell:  
 All right, it's it's a strange thing, Doctor. As I listen to you, one side of me says, "Boy, a lot of this is crazy as hell," and the other side of me says, "I'm I'm hearing something that I am convinced that you believe, and that could be true."

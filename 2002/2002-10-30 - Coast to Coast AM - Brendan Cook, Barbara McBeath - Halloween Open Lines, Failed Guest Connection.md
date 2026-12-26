@@ -177,7 +177,7 @@ But, I mean, look at what's happening. I mean, who's going to run instead? Monda
 Well-
 
 [00:29:52] Art Bell:  
-It wasn't. So, so I mean, they they've replaced a very liberal with a very liberal.
+It wasn't. So, so I mean, they've replaced a very liberal with a very liberal.
 
 [00:29:56] Caller 3:  
 Yeah. Well, I mean, but it's about winning and losing, I think, and he was running in a very tight race because he opposed the Iraqi resolution, and that's why he was in trouble. And you know, see.

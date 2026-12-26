@@ -355,7 +355,7 @@ Well, yeah, space is not a precise science, and accidents will happen. Covers a 
 And the way that they do it is most of that information, or all that information is downlinked to an area near Fresno, and it goes through four or five different stations before it ever gets to JPL or Houston.
 
 [00:37:40] Art Bell:  
-So your your claim is they're they're receiving nice high resolution pictures of Mars right this minute.
+So your claim is they're they're receiving nice high resolution pictures of Mars right this minute.
 
 [00:37:45] John Lear:  
 No question about it. But the people at JPL and Houston honestly believe that they're not getting information because they are not part of the subterfuge, and they cannot be part of the subterfuge so that they can give completely honest information as far as they know.
@@ -1697,7 +1697,7 @@ D's. D model. Okay. They were Pratt & Whitney and we do the Rolls-Royce engine.
 Yeah.
 
 [01:53:02] Caller 24:  
-And the only time I ever got involved with your your company was when I bought my own jet, and that was a Learjet.
+And the only time I ever got involved with your company was when I bought my own jet, and that was a Learjet.
 
 Anyway, we had a flameout at about 35,000 feet one time coming over Kansas City. No, I think it was Cincinnati. And they came. My pilot came back, and we get up there. We said we had to break it down to 25,000 feet, and we kicked her up again, and she flew like a real trooper.
 

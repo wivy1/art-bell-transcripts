@@ -44,7 +44,7 @@ Yeah, as as far as we know, we don't have the official reports from the Los Ange
 Okay, and these were remains that were found near the site, I guess, where he made his 911 call.
 
 [00:07:07] Kathy Kramer:  
-Yes, huh. In the the area within about I'd say 3 or 4 miles.
+Yes, huh. In the area within about I'd say 3 or 4 miles.
 
 [00:07:14] Art Bell:  
 Of that, well then I can imagine why you would think that that might have been it. But anyway, that turned up to be a dead end.
@@ -106,10 +106,10 @@ There are six to eight team members. I have about 30 individuals that work for t
 All right, it is possible, Ed, to remote view an object or a person or an event in current time, in our present timeline, or in the future or in the past. And obviously, it's possible then to remote view the location of what was a person, somebody who has now passed away. Is that correct?
 
 [00:14:49] Edward A. Dames:  
-That's correct. Well, the the the search terms that we use, and this is very much like searching a database or or the internet, very very similar. The terms that we use and words are ideas, concepts are ideas. They have a meaning all their own. We go after patterns of information as they exist in a collective unconscious. So we will look for someone like Philip Taylor Kramer, and then we will append that idea. If we just look at a person, or just remote viewing a person, we the viewer can come in onto that person's life at any time. But if conscious attention and unconscious attention is directed toward qualifying that term, for instance, present location, then we're going to go to the person's present location. If that person is deceased, we'll go to a gravesite. And in the case of things like Jimmy Hoffa, where we think that we're dealing with an acid bath, or there is no site at all, we simply get the bottom of a pond or something like that. And but we know that that's the location because of the way that we train and the consistency of the data.
+That's correct. Well, the search terms that we use, and this is very much like searching a database or or the internet, very very similar. The terms that we use and words are ideas, concepts are ideas. They have a meaning all their own. We go after patterns of information as they exist in a collective unconscious. So we will look for someone like Philip Taylor Kramer, and then we will append that idea. If we just look at a person, or just remote viewing a person, we the viewer can come in onto that person's life at any time. But if conscious attention and unconscious attention is directed toward qualifying that term, for instance, present location, then we're going to go to the person's present location. If that person is deceased, we'll go to a gravesite. And in the case of things like Jimmy Hoffa, where we think that we're dealing with an acid bath, or there is no site at all, we simply get the bottom of a pond or something like that. And but we know that that's the location because of the way that we train and the consistency of the data.
 
 [00:15:58] Art Bell:  
-All right. When you undertook the the job of looking for Philip Taylor Kramer, what assets did you apply to the task?
+All right. When you undertook the job of looking for Philip Taylor Kramer, what assets did you apply to the task?
 
 [00:16:06] Edward A. Dames:  
 Our assets are our tools. Our tools are our remote viewers, our trained remote viewers, and well, I Guess
@@ -118,7 +118,7 @@ Our assets are our tools. Our tools are our remote viewers, our trained remote v
 I'm asking, how much of a project was it?
 
 [00:16:16] Edward A. Dames:  
-Well, it's ongoing. What we do first is ascertain whether or not the the target is dead or alive. That's the first thing we're after, and very quickly, within a matter of 20 minutes on the part of each viewer, we were able to determine that the the target's deceased. That Miss Kramer's brother is dead.
+Well, it's ongoing. What we do first is ascertain whether or not the target is dead or alive. That's the first thing we're after, and very quickly, within a matter of 20 minutes on the part of each viewer, we were able to determine that the target's deceased. That Miss Kramer's brother is dead.
 
 [00:16:37] Art Bell:  
 All right, I take it then. The details beyond that get significantly more difficult because you're looking and trying to identify a physical area.
@@ -217,7 +217,7 @@ Details of the relationship of the individuals to Mr. Kramer and why the relatio
 And Did you anything? Do you think it was from the technology or
 
 [00:24:44] Edward A. Dames:  
-No, no, no. It was not. It does not appear to do have anything to do with technology. As I say, I don't want to get into too many details because well, we may blow the investigation. We're still going to find your brother's body, but we don't. What we want to bring, we want law enforcement authorities to bring the the murderers to justice. And I don't. I will jeopardize the case if we talk about specifics.
+No, no, no. It was not. It does not appear to do have anything to do with technology. As I say, I don't want to get into too many details because well, we may blow the investigation. We're still going to find your brother's body, but we don't. What we want to bring, we want law enforcement authorities to bring the murderers to justice. And I don't. I will jeopardize the case if we talk about specifics.
 
 [00:25:09] Art Bell:  
 Yeah, if we talk about motivation, that that would begin to identify. Certainly,
@@ -229,7 +229,7 @@ And there are some other things too that may be embarrassing to the family, and 
 Okay, I can accept that. You mentioned something to me, Ed, about the location of the body-that it is, you thought or you think it is near a body of water.
 
 [00:25:36] Edward A. Dames:  
-It's-it's not that we think. We know that it's next to. And I-I hope I hope that the murderers are listening right now. It's next to a a small river, a forested area, a small river in Montana. And if they go back and attempt to retrieve the body, I don't think anyone would do that in the state that it's in right now. We know that it's very decomposed because the river has risen periodically and flooded the area where the body is. They did bury the body, and the body's badly decomposed. But if they did attempt to retrieve it, we'd be surveilling it using the techniques that we have, and that would give us a much easier access to the murderers.
+It's-it's not that we think. We know that it's next to. And I-I hope I hope that the murderers are listening right now. It's next to a small river, a forested area, a small river in Montana. And if they go back and attempt to retrieve the body, I don't think anyone would do that in the state that it's in right now. We know that it's very decomposed because the river has risen periodically and flooded the area where the body is. They did bury the body, and the body's badly decomposed. But if they did attempt to retrieve it, we'd be surveilling it using the techniques that we have, and that would give us a much easier access to the murderers.
 
 [00:26:17] Art Bell:  
 Okay.
@@ -307,7 +307,7 @@ That makes sense, Kathy.
 In in in a in a logical way, it does. But the last you know, each response we get from them, they change their story. And and my brother, I don't know. See, I don't know. There's so many ways that this can go. That's one of the things that's so tormenting about it, because of my brother's involvement in different things, because of the reference to O.J. Simpson and the 911 call, because of being in Iron Butterfly, because of the number of business involvements that he had, and and because of his behavior the last few weeks before he disappeared, was it mental illness? It's enough to drive you crazy. And so, you know, what you're saying, I I just it's a curious thing to me that that you know the level of clearance that he had is irrelevant. I worked over right near LAX, and you could go to lounges over there and hear people talking about this stuff.
 
 [00:31:31] Edward A. Dames:  
-Well, let's get back to the basics. The basics are that that your brother was involved in a a relationship. He knew the people he knew. He knew the people that were in the van with him, and one of those people pulled the trigger on him in his own car, transported the body to Montana. That is what we stand. My company stands by. We have other information, but the information will have to pass to you as and and law enforcement officials privately.
+Well, let's get back to the basics. The basics are that that your brother was involved in a relationship. He knew the people he knew. He knew the people that were in the van with him, and one of those people pulled the trigger on him in his own car, transported the body to Montana. That is what we stand. My company stands by. We have other information, but the information will have to pass to you as and and law enforcement officials privately.
 
 [00:32:02] Art Bell:  
 All right, Ed. How should the chronology of that go? In other words, should you speak first with law enforcement or concurrently with Kathy and law enforcement concurrently? Concurrently. When will your company or you be ready to do that?
@@ -373,7 +373,7 @@ Well, thank you so much.
 Thank you, Kathy, and Ed. Stand by just a second. We'll be right back to you, and and I'm sure the audience understands that to go further into the specific details than we just did would be to endanger any any investigative result that might come from this. So we gave you absolutely as much as we could or should give you. We've got lots of other business to do with Major Ed Dames, so we'll get to that shortly. It has become tiresome reporting to you the horrendous, the horrible weather across America. you know what's going on with the Ohio River. Thousands are getting their first look at flood damage in Kentucky, where 24 counties have been declared disaster areas. The National Guard is on the way into sandbag. Louisville lies in the path of the rising waters. Next, five dead in Ohio. 16 counties in Ohio declared disaster areas. More rain coming to compound the situation this weekend. And then some news on CNN this last night that I found somewhat jarring. In view of Ed Dames' past predictions, the northeast part of the country, not generally subject to high winds, had 70 mile per hour plus winds in parts of Massachusetts, and 60 miles per hour plus in New York City. New York City. That's incredible. 200 trees down. The winds along the west coast of America, particularly the northwest, have been astounding and awful this year. With local weathermen and national, at times, suggesting that indeed the jet stream seems to be either coming down on deck or getting very close to the ground, producing these freak and extremely strong winds. Ed, we've only got a moment or two before the top of the hour, but there is no question about in my mind in what's going on with our weather. It's changing and not for the better, and it is quickening. Any comments?
 
 [00:37:12] Edward A. Dames:  
-No, same old, same old stuff. The weather, the weather's first. The the ecology, the ecological collapse will precede an economic collapse. And having said all that, food is still going to be the problem. I want to talk about food and survival tonight.
+No, same old, same old stuff. The weather, the weather's first. The ecology, the ecological collapse will precede an economic collapse. And having said all that, food is still going to be the problem. I want to talk about food and survival tonight.
 
 [00:37:30] Art Bell:  
 Oh, we will indeed do that. But you expect, you know, I mean, we watch the weather after all on a daily basis, and you would say you would not be surprised if we just continually, you know, the next hurricane season is a little worse and so forth and so on.
@@ -421,7 +421,7 @@ I'd love to respond. In fact, I've been trying to get a hold of Mr. Amazing Rand
 And a lot of money. It's a lot of money.
 
 [00:45:08] Edward A. Dames:  
-Well, yeah, it's a lot of money, but I mean, you know, very frankly, we we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have a hundred years left. So we we do it for the fun and for the the validation. So I would love to talk with Mr. Randi. Can you call him up right now and and we'll talk with him?
+Well, yeah, it's a lot of money, but I mean, you know, very frankly, we we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have a hundred years left. So we we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and and we'll talk with him?
 
 [00:45:48] Art Bell:  
 Well, does he want to do that? No, he doesn't want to do that, Ed. He's he's in I think he's in Florida.
@@ -436,7 +436,7 @@ All right, let me go further, Ed, and I don't think this is a good idea. He sent
 Oh, by the way, we had representatives of our company call Mr. Randi, and when our name was mentioned, PSI TECH was mentioned. Mr. Randi hung the phone up. On the phone. So he's a difficult man to get a hold of in person.
 
 [00:47:21] Art Bell:  
-All right. James Randi has a series of numbers that he sent me in a email that he claims is in his safe, and I don't, I am not comfortable with this as a challenge, and so I'm not even going to present it to you because, number one, it's his safe, he's in control of these numbers, and I don't think that would be an objective test. So, if you're willing to meet him head on, I will again contact James Randi, and if necessary, on the air, we will come up with mutually agreeable terms for a a test.
+All right. James Randi has a series of numbers that he sent me in a email that he claims is in his safe, and I don't, I am not comfortable with this as a challenge, and so I'm not even going to present it to you because, number one, it's his safe, he's in control of these numbers, and I don't think that would be an objective test. So, if you're willing to meet him head on, I will again contact James Randi, and if necessary, on the air, we will come up with mutually agreeable terms for a test.
 
 [00:48:07] Edward A. Dames:  
 Perfect.
@@ -448,7 +448,7 @@ Because I don't think this would be. I I wouldn't even like it.
 No, that's perfect. Your suggestion is perfect. Because, yeah.
 
 [00:48:16] Art Bell:  
-All right, we'll do exactly that. I wanted to handle the the question of James, and you know he's he's hot out there saying why you're lying and all the rest of it, and so I think it's. Well,
+All right, we'll do exactly that. I wanted to handle the question of James, and you know he's he's hot out there saying why you're lying and all the rest of it, and so I think it's. Well,
 
 [00:48:28] Edward A. Dames:  
 Everybody has to meet the Waterloo, and I think Mr. Randi’s is coming.
@@ -469,13 +469,13 @@ Talking about mostly frogs and things that are a lot of sessile things. Insects 
 Huh.
 
 [00:50:33] Edward A. Dames:  
-So that's a little thing, and remember that intelligence and this technical remote viewing was developed. I developed it as an intelligence collection tool. Intelligence has to be predictive to be useful. So that's what we do commercially. We predict. Now on the very big things, I mentioned the the jet stream dropping.
+So that's a little thing, and remember that intelligence and this technical remote viewing was developed. I developed it as an intelligence collection tool. Intelligence has to be predictive to be useful. So that's what we do commercially. We predict. Now on the very big things, I mentioned the jet stream dropping.
 
 [00:50:55] Art Bell:  
 Yes.
 
 [00:50:55] Edward A. Dames:  
-But on the very big things like this little special delivery package that is associated with Hale-Bopp and that will eventuate in the formation and or the delivery of a a plant pathogen, something that will kill plants very quickly.
+But on the very big things like this little special delivery package that is associated with Hale-Bopp and that will eventuate in the formation and or the delivery of a plant pathogen, something that will kill plants very quickly.
 
 [00:51:14] Art Bell:  
 We better run over this a little more carefully. This is too big. There are new listeners.
@@ -505,19 +505,19 @@ That's correct. Spreading rapidly. All right. Now, luckily, yes, that's the kind
 Okay, but but let me stop you and ask you. Everybody pounds on me, and I know on you on the website and all the rest of it for timelines. What is your best guess with regard to when we will begin to observe the first effects in Africa?
 
 [00:52:47] Edward A. Dames:  
-The we know that we're facing the beginning of a global economic collapse because of disease, not just plant diseases, in summer of next year. So we expect to see dying plants by by this time summer.
+The we know that we're facing the beginning of a global economic collapse because of disease, not just plant diseases, in summer of next year. So we expect to see dying plants by this time summer.
 
 [00:53:04] Art Bell:  
 Summer of ninety
 
 [00:53:05] Edward A. Dames:  
-Eight. Yes, but we could possibly see the we could possibly pick up the the entry. It might look like a boloid. The entry of this, let's call it a device, into Earth's atmosphere over Africa, it will be probably an anomaly.
+Eight. Yes, but we could possibly see the we could possibly pick up the entry. It might look like a boloid. The entry of this, let's call it a device, into Earth's atmosphere over Africa, it will be probably an anomaly.
 
 [00:53:23] Art Bell:  
 But it'll probably be reported as a meteorite or a small asteroid or something of that sort. I would imagine.
 
 [00:53:32] Edward A. Dames:  
-I would expect. And I, you know, I'm really not the company, although it stands by the day that we really don't expect this kind of sci-fi prediction to be believable or believed by by much of anyone. Understand. But what we want to do is to put the information on the street, say that we stand by it. So when these effects occur, then we can the additional information, subsequent information, modifying information that we can put out will then the the credibility level be higher, and we'll be able to provide survival information for people.
+I would expect. And I, you know, I'm really not the company, although it stands by the day that we really don't expect this kind of sci-fi prediction to be believable or believed by much of anyone. Understand. But what we want to do is to put the information on the street, say that we stand by it. So when these effects occur, then we can the additional information, subsequent information, modifying information that we can put out will then the credibility level be higher, and we'll be able to provide survival information for people.
 
 [00:54:08] Art Bell:  
 Boy, it's a hell of a way to have to establish credibility.
@@ -547,7 +547,7 @@ Microbial attack by virtue of many people dying, and because the immune systems 
 Another very good question, I thought, connected with this: if all of this begins to occur with Africa and then the rest of the world, the question would be: Will seeds survive. That's a very good question because if we are ultimately to survive, some of us, we will eventually need plants, and for that you need seeds. So it's a good question.
 
 [00:57:10] Edward A. Dames:  
-Seeds will survive as long as in the next several years they're protected from the environment. Because what we're seeing are something like spores that are airborne. These plant pathogens produce something like let's call it a spore. This is an airborne problem, and so if you're raising something from seeds, no matter how many seeds you have, it'll still be decimated by by this pathogen. And we're still going to be we're still going to be stricken with this what these weather problems that will not allow us to grow food the way that we traditionally grow food, food crops. So that you have that problem, and a degrading atmosphere that's allowing increased levels of ozone. So we're the the the ecology essentially is collapsing around us.
+Seeds will survive as long as in the next several years they're protected from the environment. Because what we're seeing are something like spores that are airborne. These plant pathogens produce something like let's call it a spore. This is an airborne problem, and so if you're raising something from seeds, no matter how many seeds you have, it'll still be decimated by this pathogen. And we're still going to be we're still going to be stricken with this what these weather problems that will not allow us to grow food the way that we traditionally grow food, food crops. So that you have that problem, and a degrading atmosphere that's allowing increased levels of ozone. So we're the ecology essentially is collapsing around us.
 
 [00:58:02] Art Bell:  
 How quickly will the weather continue to deteriorate? Because I mean, we're already talking about events that are producing hundreds of millions of dollars of damage, lost lives, entire areas, thousands of people without homes, that kind of thing. That's with us now. That's not a prediction. Well, it was. It is. It is today's reality. The question is, how much faster is it going to begin to? How much worse is it going to get, Ed?
@@ -604,7 +604,7 @@ I think about October fifteenth sticks in my name. I have to go to sticks in my 
 Okay.
 
 [01:09:21] Edward A. Dames:  
-But as you know, they're still putting Humpty Dumpty back together again in a warehouse, and it's that kind. We we think that they'll do that. They the NTSB has requested an additional seventeen million from Congress, which I think they got, and they're going to put the the aircraft back together again. And I'm sure the results will will reflect our our own results.
+But as you know, they're still putting Humpty Dumpty back together again in a warehouse, and it's that kind. We we think that they'll do that. They the NTSB has requested an additional seventeen million from Congress, which I think they got, and they're going to put the aircraft back together again. And I'm sure the results will will reflect our our own results.
 
 [01:09:45] Art Bell:  
 So you believe there will be some sort of relatively definitive answer from the NTSB about what actually did occur?
@@ -646,7 +646,7 @@ And and we haven't actually slipped this in to see who it is. I think it would b
 I can understand the priority is not so high as the rather immediate fate of the world by quite a long shot. All right, this is out of left field, Ed, and it's just a suggestion. I don't know that it's even worth doing, but over the last couple of weeks, we have been inundated with news of cloning, not in vitro fertilization, but cloning. Most recently, of monkeys. Now, that's very close to human beings, within a less than a percentage point difference in the DNA, and so you know, it's quite clear to a lot of people, the cloning of human beings is either already been done or immediately on the horizon. It would be fun, using your words, to know where cloning is going to go, if anywhere at all. Is that an interesting target?
 
 [01:13:50] Edward A. Dames:  
-I think this well, this is falls under the the rubric of a topical search. It's where we actually go in with a very general search term, look in the collective unconscious, and see what the near term, mid term, and far term holds in terms of those kinds of ideas. I'm not saying technologies, ideas. It would be fun, but I don't think we're going to have a chance to do much cloning at all. I will tell you in a little while where genetic engineering and biotechnology can best be applied. By the way, that medical session is on our website in case anyone's interested.
+I think this well, this is falls under the rubric of a topical search. It's where we actually go in with a very general search term, look in the collective unconscious, and see what the near term, mid term, and far term holds in terms of those kinds of ideas. I'm not saying technologies, ideas. It would be fun, but I don't think we're going to have a chance to do much cloning at all. I will tell you in a little while where genetic engineering and biotechnology can best be applied. By the way, that medical session is on our website in case anyone's interested.
 
 [01:14:29] Art Bell:  
 So they can read about that as well.
@@ -658,7 +658,7 @@ Yes.
 All right. If you make enough money from these tapes to retire and to go to a safe spot, which, by the way, I think is the one you won't name. We'll talk about that here in a bit. That is the unabashed, truthful goal of what you're doing. In other words,
 
 [01:14:53] Edward A. Dames:  
-That's not the the goal. Is I can retire now, but we can't we can't really do it responsibly until until we're sure that everything that we know is in the hands of everyone out there, and then we expect them to share results on the internet very quickly. And I think this will spread like wildfire. Even I don't know what the next step in the evolution of this very powerful consciousness tool is, but I think that young people will take this faster and farther than I could even have imagined. What do you have a lot of time?
+That's not the goal. Is I can retire now, but we can't we can't really do it responsibly until until we're sure that everything that we know is in the hands of everyone out there, and then we expect them to share results on the internet very quickly. And I think this will spread like wildfire. Even I don't know what the next step in the evolution of this very powerful consciousness tool is, but I think that young people will take this faster and farther than I could even have imagined. What do you have a lot of time?
 
 [01:15:30] Art Bell:  
 Yeah, I understand. What do you anticipate the results will be, or can it not be anticipated? Of so many people suddenly being able to do what you're able to do, is there any consequence to that, Ed?
@@ -703,16 +703,16 @@ You ask me what's going wrong? Why don't you ask me? Don't say that
 Just.
 
 [01:20:47] Art Bell:  
-All right, in one more moment, back to Ed Dames, and we are going to ask some very specific questions about timeline. All right, back now to Major Ed Dames. PSI TECH, Ed Dames. And as we go back, let me tell you, if you're just joining us, in the first hour, we had together Kathy Kramer and Major Ed Dames. He gave as many details as he could publicly about what he sees as the murder of Philip, a Taylor Kramer. And that information was not given brutally on the air. We had spoken with Kathy Kramer, of course, prior to going on the air, and it was her wish to be on the air, and I want you to know that. And I personally informed her of the initial information from Ed Dames a good week prior to the broadcast. Obviously, we're not going to bring somebody on the air and level that kind of brutal information publicly on them. So she already knew most of the serious news. Picked up some more of the specifics. It will now continue with the Ventura Police and Sheriff and Kathy Kramer and Ed Dames in private. You will hear about the results when they occur. In the second hour, we've been talking specifically about the plant pathogen that is due to come to a continent here on Earth near you soon, and there is some good news. All hope is not lost. We're going to get good news. Ed has got some good news for us, but we've had so many requests for specific timelines. Let me read this. Art, if I was making an investment, I would want to know how the product works now, not in 1998. Please push Ed to commit to a current timeline. Well, I think that's a little unfair. 1998 is next year. That's pretty current stuff. Otherwise, he goes on. He may just be a con man who makes his money for one or two years and then disappears? Actually, that is what Ed is doing unabashedly. There's nothing wrong. He's got a company. It's called SciTech. It's a private company. It's not . dot org. In other words, it's not a tax free organization. Ed has a company. Years and years and years retired from the military, and he now has a company. It is a regular company, like any other that makes money. He is providing videotapes that will teach you how to remote view at an intermediate and then eventually a a higher level. We'll talk about that as well, and he charges for those videotapes, there is no question about it, and there is no shame in it. And actually, it is several thousands of dollars less than the courses that he otherwise had jam packed full. So, if you want to look at motivations, yes, he's a comedy. Yes, he's making money, and yes, in a year or two, he plans to more or less disappear, and for a very good reason. We are discussing that reason this morning, and so let's begin by talking a little bit about timelines, Ed, and how it is you determine when something is going to happen in remote viewing. How do you do that?
+All right, in one more moment, back to Ed Dames, and we are going to ask some very specific questions about timeline. All right, back now to Major Ed Dames. PSI TECH, Ed Dames. And as we go back, let me tell you, if you're just joining us, in the first hour, we had together Kathy Kramer and Major Ed Dames. He gave as many details as he could publicly about what he sees as the murder of Philip, a Taylor Kramer. And that information was not given brutally on the air. We had spoken with Kathy Kramer, of course, prior to going on the air, and it was her wish to be on the air, and I want you to know that. And I personally informed her of the initial information from Ed Dames a good week prior to the broadcast. Obviously, we're not going to bring somebody on the air and level that kind of brutal information publicly on them. So she already knew most of the serious news. Picked up some more of the specifics. It will now continue with the Ventura Police and Sheriff and Kathy Kramer and Ed Dames in private. You will hear about the results when they occur. In the second hour, we've been talking specifically about the plant pathogen that is due to come to a continent here on Earth near you soon, and there is some good news. All hope is not lost. We're going to get good news. Ed has got some good news for us, but we've had so many requests for specific timelines. Let me read this. Art, if I was making an investment, I would want to know how the product works now, not in 1998. Please push Ed to commit to a current timeline. Well, I think that's a little unfair. 1998 is next year. That's pretty current stuff. Otherwise, he goes on. He may just be a con man who makes his money for one or two years and then disappears? Actually, that is what Ed is doing unabashedly. There's nothing wrong. He's got a company. It's called SciTech. It's a private company. It's not . dot org. In other words, it's not a tax free organization. Ed has a company. Years and years and years retired from the military, and he now has a company. It is a regular company, like any other that makes money. He is providing videotapes that will teach you how to remote view at an intermediate and then eventually a higher level. We'll talk about that as well, and he charges for those videotapes, there is no question about it, and there is no shame in it. And actually, it is several thousands of dollars less than the courses that he otherwise had jam packed full. So, if you want to look at motivations, yes, he's a comedy. Yes, he's making money, and yes, in a year or two, he plans to more or less disappear, and for a very good reason. We are discussing that reason this morning, and so let's begin by talking a little bit about timelines, Ed, and how it is you determine when something is going to happen in remote viewing. How do you do that?
 
 [01:24:41] Edward A. Dames:  
-Well, we first target the the specific event or the class of event that we're looking at. Let's use the next major LA earthquake as an example.
+Well, we first target the specific event or the class of event that we're looking at. Let's use the next major LA earthquake as an example.
 
 [01:24:52] Art Bell:  
 Right.
 
 [01:24:53] Edward A. Dames:  
-So this we're setting up a problem, and the problem deals with Los Angeles as a a geographical location, and the problem set is further modified with the idea of a geophysical event. In this case, an earthquake, not a storm or high winds or hail.
+So this we're setting up a problem, and the problem deals with Los Angeles as a geographical location, and the problem set is further modified with the idea of a geophysical event. In this case, an earthquake, not a storm or high winds or hail.
 
 [01:25:10] Art Bell:  
 Right.
@@ -730,7 +730,7 @@ So we have to qualify the search term. Our intent must be: what do we mean by ma
 Actually, if you go to the internet and say go to Yahoo or one of the big search engines and enter a word, it will give you a listing of responses in confidence levels. In other words, 98% says this is your response, and then on down in probability from there. So kind of like that. In
 
 [01:26:03] Edward A. Dames:  
-A similar fashion, and remember the that started the the internet was started by in in the old days when when I was there was a Department of Defense tool. So way that it's set up now very much mirrors its original structure. You search from the general to the specific.
+A similar fashion, and remember the that started the internet was started by in in the old days when when I was there was a Department of Defense tool. So way that it's set up now very much mirrors its original structure. You search from the general to the specific.
 
 [01:26:21] Art Bell:  
 Right.
@@ -778,7 +778,7 @@ In the in the lesser developed countries, African continent particularly, yes.
 What about this, fax? Is there a way that we can mitigate death here? Selfishly, let's ask about good old industrialized USA.
 
 [01:32:15] Edward A. Dames:  
-The the deaths in the lesser developed countries will be primarily microbial and and disease. They won't be the plant pathogens directly. It will be disease. But to get back to subject at hand, we've finally got some extremely valuable, very good news vis-a-vis the the food problem. As I've mentioned so often, food is going to become an extremely serious problem.
+The deaths in the lesser developed countries will be primarily microbial and and disease. They won't be the plant pathogens directly. It will be disease. But to get back to subject at hand, we've finally got some extremely valuable, very good news vis-a-vis the food problem. As I've mentioned so often, food is going to become an extremely serious problem.
 
 [01:32:47] Art Bell:  
 Yes.
@@ -979,7 +979,7 @@ David Morehouse was was with the remote viewing unit for about a year, little ov
 Okay.
 
 [01:46:48] Edward A. Dames:  
-And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been been in trouble both in the military and and and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could could make would be simply to to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
+And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been been in trouble both in the military and and and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could could make would be simply to to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
 
 [01:47:50] Art Bell:  
 All right, Buchanan, Courtney Brown, others, remote viewers are all at each other's throats.
@@ -1015,7 +1015,7 @@ Internecine warfare.
 That's right.
 
 [01:49:45] Edward A. Dames:  
-And my my my comment. I really rather just lay it to rest by saying that people can talk about history, they can write about history, but in terms of the the present and the future, delivering the goods, only PSI TECH can do that. We're the only ones with the expertise. No one else, as you can see, or any of your listeners, is willing to go online out and stick their neck and their corporation online and this is how Philip Taylor Kramer died, or this is how TWA Flight 800 broke on and on and on. And we do that because the confidence factors are extremely high. In fact, they're 100.
+And my my my comment. I really rather just lay it to rest by saying that people can talk about history, they can write about history, but in terms of the present and the future, delivering the goods, only PSI TECH can do that. We're the only ones with the expertise. No one else, as you can see, or any of your listeners, is willing to go online out and stick their neck and their corporation online and this is how Philip Taylor Kramer died, or this is how TWA Flight 800 broke on and on and on. And we do that because the confidence factors are extremely high. In fact, they're 100.
 
 [01:50:28] Art Bell:  
 Can you tell me the date when you're going to shut the doors, close PSI TECH, and head west?
@@ -1033,7 +1033,7 @@ I'll be I'll be on the web and on this phone, probably talking to you. All right
 All right. This may be too political, but it is an obvious question: if the world is going to face the kind of food shortages that you're talking about, and soon, then there are considerations with regard to Red China, what used to be the Soviet Union, all the remaining nuclear weapons. One good reason to have a big war, Ed, has always been, other than religion, food. And what will happen geopolitically? Do you you think once this catastrophe begins to unfold?
 
 [01:51:36] Edward A. Dames:  
-Keep your head down. I think that this is not based upon remote viewing, but based upon my my work and the intelligence field, I think you're going to see a a terrorist situation with certain portions of rocket forces in certain foreign countries who command the keys and the locks for nuclear weapons and have the weapons themselves. Why shouldn't I? If I were a Ukrainian commander and my family was hungry and my troops were hungry and I had access to nuclear weapons, I think I think what I would do is I would point one of the weapons at at the People's Republic of China
+Keep your head down. I think that this is not based upon remote viewing, but based upon my work and the intelligence field, I think you're going to see a terrorist situation with certain portions of rocket forces in certain foreign countries who command the keys and the locks for nuclear weapons and have the weapons themselves. Why shouldn't I? If I were a Ukrainian commander and my family was hungry and my troops were hungry and I had access to nuclear weapons, I think I think what I would do is I would point one of the weapons at the People's Republic of China
 
 [01:52:20] Art Bell:  
 And
@@ -1069,13 +1069,13 @@ Yes.
 Why? Hale-Bopp, and who is behind it? What do you know about that?
 
 [01:54:04] Edward A. Dames:  
-The the agencies that are behind that particular special delivery package are are not don't appear to be necessarily human or humanoid. That's all I want to say about that because it just gets it gets too
+The agencies that are behind that particular special delivery package are are not don't appear to be necessarily human or humanoid. That's all I want to say about that because it just gets it gets too
 
 [01:54:19] Art Bell:  
 Strange,
 
 [01:54:19] Edward A. Dames:  
-Far far beyond strange. And I think that it's I'm not sure about the rest of the agenda. Comments are harbingers, historically harbingers of things to come and change. And this is a big comments, a big change. All those kinds of things. It reminds me in certain ways of tactical situations in a in a nice tactic, a way to to. to infiltrate special forces into a battlefield is to fly them above a bomb drop and drop and have the the parachutes exit the aircraft while the bombs are in front of them. The bombs hit the ground, the paratroopers land, and they can virtually pack up and leave. And people are so shook up they they don't they can't see and their heads are still rattling. And by the time they can see straight, the paratroopers have infiltrated into the the woodwork. Well, this reminds me of this thing hitching a ride on the back or on the on on the the comet itself. There are certain analogies there that are similar to that tactical situation.
+Far far beyond strange. And I think that it's I'm not sure about the rest of the agenda. Comments are harbingers, historically harbingers of things to come and change. And this is a big comments, a big change. All those kinds of things. It reminds me in certain ways of tactical situations in a in a nice tactic, a way to to. to infiltrate special forces into a battlefield is to fly them above a bomb drop and drop and have the parachutes exit the aircraft while the bombs are in front of them. The bombs hit the ground, the paratroopers land, and they can virtually pack up and leave. And people are so shook up they they don't they can't see and their heads are still rattling. And by the time they can see straight, the paratroopers have infiltrated into the woodwork. Well, this reminds me of this thing hitching a ride on the back or on the on on the comet itself. There are certain analogies there that are similar to that tactical situation.
 
 [01:55:29] Art Bell:  
 Ed.
@@ -1096,7 +1096,7 @@ How to phrase this? Well, we certainly can get to that. But this again, this obj
 The
 
 [01:56:03] Art Bell:  
-Antidote. And that this is the well, the antidote or the the penicillin for Mother Earth.
+Antidote. And that this is the well, the antidote or the penicillin for Mother Earth.
 
 [01:56:11] Edward A. Dames:  
 Yes, we're very anthropocentric. We're very human-oriented thinking that we're on the top of the food chain, and that we can destroy the very the very ground that we stand on that gives us life. And this is an antidote for Earth. That's our perspective in house, an antibiotic, antibio, and is going to have a very great curative effect. It's going to take away the food supply for the disease.
@@ -1129,10 +1129,10 @@ That's correct. Witness arts part.
 Yeah, Art's Parts. All right, Ed. What I would like to do is take about an hour, if you're willing, and I think we've covered an awful lot of territory, and allow the audience to begin asking you some questions. Would you be up for that?
 
 [01:59:14] Edward A. Dames:  
-I'd be glad to, as long as before your your show is finished, I can have about ten minutes to to really I specifically tell your listeners exactly which what survival food that I'm talking
+I'd be glad to, as long as before your show is finished, I can have about ten minutes to to really I specifically tell your listeners exactly which what survival food that I'm talking
 
 [01:59:30] Art Bell:  
-About. Would you like it at the beginning of this next hour or at the end of the the session? Your choice.
+About. Would you like it at the beginning of this next hour or at the end of the session? Your choice.
 
 [01:59:40] Edward A. Dames:  
 We can do it at the end.
@@ -1162,7 +1162,7 @@ Ho hum. It's what can I say? Is it what can how can I comment on something like 
 Have you ever looked at the Philadelphia Experiment?
 
 [02:03:58] Edward A. Dames:  
-I I have I think I've talked about that particular experiment on your show before. I mentioned it wasn't that covered earlier in an earlier show. That it was an experiment in radar invisibility, and it did not open a space-time continuum or close one. But what it did was set a precedent for for burning out nervous systems in human beings, short of a lightning stroke. So when the people walked off, when the sailors and other civilians walked off that ship. They were the walking dead. They were essentially burned out nervous systems, and before they died, they did not know what time it was, what day it was, and where they were. And that led their families to suspect that all kinds of things, all kinds of conspiracies, grew as a result of that. Particularly, particularly surrounding the idea that these people did not know what day it was and what time it was.
+I I have I think I've talked about that particular experiment on your show before. I mentioned it wasn't that covered earlier in an earlier show. That it was an experiment in radar invisibility, and it did not open a space-time continuum or close one. But what it did was set a precedent for burning out nervous systems in human beings, short of a lightning stroke. So when the people walked off, when the sailors and other civilians walked off that ship. They were the walking dead. They were essentially burned out nervous systems, and before they died, they did not know what time it was, what day it was, and where they were. And that led their families to suspect that all kinds of things, all kinds of conspiracies, grew as a result of that. Particularly, particularly surrounding the idea that these people did not know what day it was and what time it was.
 
 [02:04:59] Art Bell:  
 All right, wildcard line. You're on the air with Major Ed Dames. Hello.
@@ -1189,7 +1189,7 @@ In what sense?
 Well, on another show, he said that about 80% of us were going to be wiped out because of weather changes and 300 mile an hour winds. Now it's something from Hale-Bopp. And also on another show, he said this global economic crash was going to be by the end of 1997. Now he says summer '98. And also, if 80% of us are going to be wiped out, what's the point of him being on internet to teach all these young people remote viewing?
 
 [02:05:52] Art Bell:  
-All right, all right, all right. Pause, pause now for your answer, Ed. To the degree that she suggested, you first talked about the winds, the the jet stream coming down on deck, and a lot of people dead. You also talked about babies dying. These were in early shows some time ago, and the plant pathogen was as of your last appearance on this program. Is is there a problem there, or does it all?
+All right, all right, all right. Pause, pause now for your answer, Ed. To the degree that she suggested, you first talked about the winds, the jet stream coming down on deck, and a lot of people dead. You also talked about babies dying. These were in early shows some time ago, and the plant pathogen was as of your last appearance on this program. Is is there a problem there, or does it all?
 
 [02:06:22] Edward A. Dames:  
 No, just re-listen To the tapes, and it's kind of mixing and matching. I guess I've been on a little bit too much, and there's too much. There's a lot of mixing and matching there, there also. But I would like to say one thing with regard to to this, and that is, yes, I am. I am. I'll be on the internet in '98 Because all bets are off in mid '98, and especially at the end of '98, we just don't know what's going to happen, and we don't have any real timelines after the end of '98.
@@ -1249,19 +1249,19 @@ It's a crapshoot. We're going to have to. We're taking. We're taking chances, an
 So there there is going to be some negative result to it, but on balance, it's better to let this out to the world than not.
 
 [02:10:54] Edward A. Dames:  
-I think so. In fact, I think it would be it would be less Than altruistic not to. I would have given anything to learn this at the time I learned it. I was lucky enough to learn it, and I don't think I would want to deny that this kind of technology should not lie in the hand of a government or a group or a corporation, and when you look at the the cost of the tapes and what people are getting, the kind of skill that's not a lot of money.
+I think so. In fact, I think it would be it would be less Than altruistic not to. I would have given anything to learn this at the time I learned it. I was lucky enough to learn it, and I don't think I would want to deny that this kind of technology should not lie in the hand of a government or a group or a corporation, and when you look at the cost of the tapes and what people are getting, the kind of skill that's not a lot of money.
 
 [02:11:25] Art Bell:  
 I know. As a matter of fact, just from the financial end of it, for a second, what kind of reaction has there been among the other remote viewers who give training courses for thousands of dollars, which has been the standard previous to your release of these tapes? What kind of reaction has there been? Probably not very good.
 
 [02:11:46] Edward A. Dames:  
-The the jigs up for them. It'll put them out of business, completely out of business, because these are far superior techniques to what they are teaching. They don't have effective techniques, and the the intermediate course alone, not to mention the advanced courses that are coming, are enough to put these people out of business. They'll want to have these tapes to learn it themselves because they don't have that that level of expertise.
+The jigs up for them. It'll put them out of business, completely out of business, because these are far superior techniques to what they are teaching. They don't have effective techniques, and the intermediate course alone, not to mention the advanced courses that are coming, are enough to put these people out of business. They'll want to have these tapes to learn it themselves because they don't have that that level of expertise.
 
 [02:12:08] Art Bell:  
 So, PSI TECH is becoming the Walmart of remote viewing.
 
 [02:12:12] Edward A. Dames:  
-We're becoming the the lingua franca, the Walmart, and the standard for Remote viewing.
+We're becoming the lingua franca, the Walmart, and the standard for Remote viewing.
 
 [02:12:20] Art Bell:  
 West of the Rockies, you're on the air with Major Ed Dames. Hello.
@@ -1375,7 +1375,7 @@ No, you're thinking of altered states. Okay. In remote, in using technical remot
 Okay, I got one other thing. I'm reading a book now called Meditative States in Tibetan Buddhism, and it talks about formless absorption. And if you can hone that discipline, would that help me in your discipline?
 
 [02:16:51] Edward A. Dames:  
-No, it wouldn't. It helps your body. It helps your health state. I was a a student of Zen in my younger days. It helps your it helps you to become more healthy, but it doesn't do anything to to help your remote viewing other than give you a healthy body, and that helps.
+No, it wouldn't. It helps your body. It helps your health state. I was a student of Zen in my younger days. It helps your it helps you to become more healthy, but it doesn't do anything to to help your remote viewing other than give you a healthy body, and that helps.
 
 [02:17:06] Art Bell:  
 Mm-hmm. and an interesting a point. Drugs hurt, don't they?
@@ -1435,13 +1435,13 @@ That's correct.
 Wildcard line, you're on the air with Major Ed Dames. Hello.
 
 [02:18:31] Caller 8:  
-Hi, I'm calling from L.A. I just wanted to say that I think what Ed is saying is right on the money. I've been taking blue-green algae now for quite a while as a food supplement, but I really do believe is a food and not a supplement. Your your guest Wayne Green was on a while ago, and he recommended some books, and I did pick up one of them called Secrets of the Soil. And I was wondering if Dames, if you were familiar with, I believe his name is Coleman, Daryl Coleman.
+Hi, I'm calling from L.A. I just wanted to say that I think what Ed is saying is right on the money. I've been taking blue-green algae now for quite a while as a food supplement, but I really do believe is a food and not a supplement. Your guest Wayne Green was on a while ago, and he recommended some books, and I did pick up one of them called Secrets of the Soil. And I was wondering if Dames, if you were familiar with, I believe his name is Coleman, Daryl Coleman.
 
 [02:19:04] Edward A. Dames:  
 No,
 
 [02:19:05] Caller 8:  
-He he I think is one who discovered the the resource of a blue green algae located in Klamath Falls in Oregon. Klamath Falls. It's not blue green algae that is going to be
+He he I think is one who discovered the resource of a blue green algae located in Klamath Falls in Oregon. Klamath Falls. It's not blue green algae that is going to be
 
 [02:19:18] Edward A. Dames:  
 The staple. It's green algae and specifically chlorella.
@@ -1525,13 +1525,13 @@ Yes.
 If Ed Ed excuse me, contention becomes a fact that Africa is showered with plant pathogens, I believe those pathogens pathogens won't be coming from non humans, but rather man made and dropped on us. There's another plague like the others. Or would you do some reverse speech of this show? That's one.
 
 [02:24:16] Art Bell:  
-Well, I don't do reverse speech. That's the the purview of a guest that I have on from time to time, as you well know. So
+Well, I don't do reverse speech. That's the purview of a guest that I have on from time to time, as you well know. So
 
 [02:24:23] Caller 10:  
 I do, and you had offered previously do reverse speech. Have David John Oates do some reverse speech on someone else that appeared on your show. So I'm asking you. And yeah,
 
 [02:24:34] Art Bell:  
-I absolutely. I mean, look, anybody who appears on my show is subject to the recording of and the the reverse speech tactics of Mr. Oates. So yes.
+I absolutely. I mean, look, anybody who appears on my show is subject to the recording of and the reverse speech tactics of Mr. Oates. So yes.
 
 [02:24:44] Caller 10:  
 Okay.
@@ -1651,7 +1651,7 @@ Okay.
 No, I don't know how. I don't know how you would put a guarantee.
 
 [02:29:27] Edward A. Dames:  
-Well, the the techniques are really pretty fascinating, Art. They're just it is the language for how the syntax and the grammar for how unconscious communicates with conscious awareness, and it's cut and dried. You just stick you you follow the the tapes and the lectures and you do it and it happens. But still, there's going to be people who who give it, you know, who buy them just to have it sit on the shelf and they really don't attend to the lectures and sure it won't work for them.
+Well, the techniques are really pretty fascinating, Art. They're just it is the language for how the syntax and the grammar for how unconscious communicates with conscious awareness, and it's cut and dried. You just stick you you follow the tapes and the lectures and you do it and it happens. But still, there's going to be people who who give it, you know, who buy them just to have it sit on the shelf and they really don't attend to the lectures and sure it won't work for them.
 
 [02:29:54] Art Bell:  
 All right, I want you to listen to this. I think it's quite serious, Ed, and then we'll probably launch you into what you want to say. And then, if we have time at the end, we'll take another caller or two. Art, hello. I am a Ph.D. scientist who has grown and studied algae since the late 1970s. I currently work at a major U.S. university. UC. Well, he says, please don't give that out, sir. You've got to be very careful when you don't want me to give out university names. The Chlorella, which Major Dames mentions, is one of the easiest algae to grow. It is, or one of its close relatives, often forms green scum on aquariums. In the lab, we grow it with little more than a few inorganic salts. Basically, a very dilute fertilizer solution. It also grows well in what amounts to sterilized mud water, or " quote soil water medium" end quote, as it is called by biologists. The required apparatus to grow them is also exceedingly simple. I used to grow them with nothing more than a jar of soil water medium, whose mouth was stopped with a cotton plug, set on a window pane for light. Larger quantities can easily be grown in five-gallon water jugs. Nutritional analyses that I've seen show chlorella to be a very good food source. It could be considered as something similar to spinach leaves, which have been run through a blender. Incidentally, other microscopic algae are also currently being used for food. An example would be the blue-green algae, spirulina, I believe it is, which is available now from health food stores. And the professor gives his name and his university, but does not wish it on the air. Sound about right, Ed?
@@ -1665,7 +1665,7 @@ Okay.
 [02:32:05] Edward A. Dames:  
 But I wanted to talk to you about them. Again, when we're when we're looking at the survivors on barren wasteland, they have these vats full of chlorella. Chlorella is an algae, and I mentioned that this this plant pathogen that's going to spread like wildfire and sweep through continents, taking out land plants, green plants. Luckily, based upon our work, it is not going to affect plants in the sea, most of which are algae, brown, blue-green, blue and green. We're very lucky because they make up majority of the phytoplankton, the first 200 feet generally of the of the ocean that produce a great deal of the oxygen that we breathe. So we're quite lucky in that regard. But what do we do for food? Well, in these tanks, the substance of which people were eating is chlorella. Chlorella is an algae. It's been around on Earth for about two and a half billion years. It was here when the ozone layer was little or nothing. That means it loves UV. It thrives in high sun, high a lot of sunlight and high levels of ultraviolet radiation, And it Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if You don't clean it.
 
-And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this this algae will be become our our food. It'll become green algae cakes. Will become the the money of the future, the lingua franca, because you can't eat gold.
+And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this this algae will be become our our food. It'll become green algae cakes. Will become the money of the future, the lingua franca, because you can't eat gold.
 
 [02:35:02] Art Bell:  
 No, you can't eat gold.
@@ -1677,7 +1677,7 @@ And another another interesting thing about this particular species of algae, it
 And
 
 [02:35:39] Edward A. Dames:  
-Change it, perhaps make it taste better or increase the the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to to eat 10 grams a day, which is generally an average to sustain a human being, and that's that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
+Change it, perhaps make it taste better or increase the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to to eat 10 grams a day, which is generally an average to sustain a human being, and that's that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
 
 [02:36:07] Art Bell:  
 Would we be healthier people if that's all we were eating? In other words, it would sustain us with enough nutrition. Would it actually make us healthier?

@@ -781,7 +781,7 @@ Your imagination and your ego can't be in a remote viewing session, or you will 
 Can you really can you really turn ego on and off like that, Ed? Can you really?
 
 [00:54:12] Edward A. Dames:  
-Yeah, you can because your your brain is is capacity constrained. If you think of a central processing unit in your computer, it can only handle so much at one time. And when you're remote viewing, your attention is so highly, precisely, knife-edged focused on the target. There is no room to to call into play emotions and ego and imagination. At the end of the session, bam, it drops out, and you can re-attend to those other things that brain can process. Then.
+Yeah, you can because your brain is is capacity constrained. If you think of a central processing unit in your computer, it can only handle so much at one time. And when you're remote viewing, your attention is so highly, precisely, knife-edged focused on the target. There is no room to to call into play emotions and ego and imagination. At the end of the session, bam, it drops out, and you can re-attend to those other things that brain can process. Then.
 
 [00:54:43] Art Bell:  
 All right. Now, with regard to your percentage of hits, this is to some degree controlled by the level of remote viewing. In other words, is it not? If you have several remote viewers independently assigned the same project and they come up with the same result, numerically at some point the same result from x number of people indicates a 100% probability of this being accurate. Is that correct?
@@ -897,13 +897,13 @@ No, it was my job to go point to point: the vice president, the secretary of def
 Oh, you got to those kind of levels, Ed.
 
 [01:02:27] Edward A. Dames:  
-I think you have a couple of my awards there, where it says that I personally changed U.S. policy, and and you'll see on one of them it says that the president of the United States actually changed U.S. policy based upon one of my my conclusions.
+I think you have a couple of my awards there, where it says that I personally changed U.S. policy, and and you'll see on one of them it says that the president of the United States actually changed U.S. policy based upon one of my conclusions.
 
 [01:02:45] Art Bell:  
 With the kind of thing that you say on this program, or sort of things you say on this program, a lot of people get angry, and I'm wondering if any of the people at the higher levels of government, when you told them, I mean, you weren't giving good news, Ed, did they ever respond with anger?
 
 [01:03:00] Edward A. Dames:  
-The the generals did generals predominantly and some did but for a reason it might be surprising to you the reason was that when you when you present based upon your intelligence work these conclusions that a threat country has now developed something that you have to when you're confronted with the information there's a responsibility now that you have to defend against or or help prevent that type of threat from from killing your own force
+The the generals did generals predominantly and some did but for a reason it might be surprising to you the reason was that when you when you present based upon your intelligence work these conclusions that a threat country has now developed something that you have to when you're confronted with the information there's a responsibility now that you have to defend against or or help prevent that type of threat from killing your own force
 
 [01:03:33] Art Bell:  
 And so their anger then was from
@@ -954,7 +954,7 @@ Well, once we know they're real, that we want the next thing. We want contact. L
 What do you mean we, Tonto? I thought this one over, and maybe, and maybe not, because I'm not so sure they're friendly. But that's a that's another topic. We'll get to that topic. Right now, let's stick with what we've got here. Right now, information on us has been gathered for thousands of years. I presume that these sightings that we have in our skies are part of that process.
 
 [01:10:22] Edward A. Dames:  
-I'm not information material. I'm not considering the agency out there, which I think are our progenitors, actually, but I'm wondering why they monkey with us. I think we really are the planet of the apes, and and that we are dealing, as far as my team is concerned, with with an intelligence that's far superior to us. You know, hundreds of thousands, if not millions, of years ahead technologically speaking.
+I'm not information material. I'm not considering the agency out there, which I think are our progenitors, actually, but I'm wondering why they monkey with us. I think we really are the planet of the apes, and and that we are dealing, as far as my team is concerned, with an intelligence that's far superior to us. You know, hundreds of thousands, if not millions, of years ahead technologically speaking.
 
 [01:10:47] Art Bell:  
 It would make sense.
@@ -972,7 +972,7 @@ No landing. Plan B: take a scientific team back to the same place and attempt to
 Well, give me a little.
 
 [01:11:29] Edward A. Dames:  
-Yeah, we set up 31 different types of instruments into recorders, 12 channel recorders, and these instruments were anything from from electromagnetic to ultraviolet to infrared, you name it. We had all kinds of sensors out, all kinds of transducers, and so our our our assignment was to gather ground truth to prove that the phenomenon was real. I'm not talking about UFOs that are Air Force or or somebody else's Air Force. I'm talking about stuff that we just can't explain. It appears to be connected with an intelligence. So we did that. We we got some of the nice IR photographs and nice the kinds of wave waveforms that look like artifacts of something out there.
+Yeah, we set up 31 different types of instruments into recorders, 12 channel recorders, and these instruments were anything from electromagnetic to ultraviolet to infrared, you name it. We had all kinds of sensors out, all kinds of transducers, and so our our our assignment was to gather ground truth to prove that the phenomenon was real. I'm not talking about UFOs that are Air Force or or somebody else's Air Force. I'm talking about stuff that we just can't explain. It appears to be connected with an intelligence. So we did that. We we got some of the nice IR photographs and nice the kinds of wave waveforms that look like artifacts of something out there.
 
 [01:12:19] Art Bell:  
 Okay, so I presume then, with your discipline, you take that evidence and you use it as a focal point to remote view about what the hell's going on, right?
@@ -1044,13 +1044,13 @@ You assemble it, but you got to have something to assemble with, and that's what
 They're taking our oil.
 
 [01:16:52] Edward A. Dames:  
-Yeah, we're focusing on North America because my team is going to go in and and monkey with with their primary collection point. We're not going to go in with guns.
+Yeah, we're focusing on North America because my team is going to go in and and monkey with their primary collection point. We're not going to go in with guns.
 
 [01:17:01] Art Bell:  
 No wonder we're paying a buck eighty nine a gallon now.
 
 [01:17:05] Edward A. Dames:  
-Well, no, they're not actually. Well, they're taking it from from places that are not developed. They're not they're not dipping into our pipelines or anything else like that.
+Well, no, they're not actually. Well, they're taking it from places that are not developed. They're not they're not dipping into our pipelines or anything else like that.
 
 [01:17:16] Art Bell:  
 Still, our strategic reserve, though.
@@ -1092,7 +1092,7 @@ Yeah, they disappear and don't come back in like 20 minutes. Then I'll this will
 No doubt, young students. But
 
 [01:19:38] Edward A. Dames:  
-We're really going to do this, and it does. If you think about it, it does represent a whole new game plan for for them. What are they going to do now?
+We're really going to do this, and it does. If you think about it, it does represent a whole new game plan for them. What are they going to do now?
 
 [01:19:47] Art Bell:  
 Yeah. What is your best estimate of their intentions toward us? Are they friend or are they foe? This is a very important question for all of us.
@@ -1104,7 +1104,7 @@ I I don't think I have to remain neutral on this one. I think that there's defin
 Yeah, being screwed with. Maybe you can answer this, Ed. This is a. I actually read it to last night's guest. I think it's very interesting. Art, I've followed the UFO phenomena for 33 years. I'm troubled by the fact that certain subjects can't or won't be discussed publicly, even by UFO researchers and advocates who acknowledge them among themselves. Here it is. Many UFO researchers have noted that UFOs have changed their appearance over the years. It's not just the viewer's interpretation. Like in the 1970s, they were typically saucer-shaped metallic craft. Not so today. Indeed, it turns out that UFOs do indeed seem to change with the times and appear. The important part here appear as we expect them to. In the older days, when they were depicted only as silver saucers, we got silver saucers. Today, we get other, we get triangles, we get all kinds of different things that people expect. They seem to be fulfilling our expectations as times and the phenomena changes.
 
 [01:22:06] Edward A. Dames:  
-I can say I can say two things about that, and of course I'm familiar with with this this phenomenon, this epiphenomenon in this case. Number one is that as experimental psychologists know, and Madison Avenue and Hollywood, novelty acts as a stimulus. If UFOs still presented as the saucers that they did in 1957-47, nobody would look up anymore. Oh, it's just that stuff again.
+I can say I can say two things about that, and of course I'm familiar with this this phenomenon, this epiphenomenon in this case. Number one is that as experimental psychologists know, and Madison Avenue and Hollywood, novelty acts as a stimulus. If UFOs still presented as the saucers that they did in 1957-47, nobody would look up anymore. Oh, it's just that stuff again.
 
 [01:22:32] Art Bell:  
 Oh, I don't know.
@@ -1116,7 +1116,7 @@ Really, really, there wouldn't be that. Oh, it's just that again. The novelty, t
 All right, Ed, I'm still not sure that you answered my question fully. You you talk to me about the gathering of materials and that you've monitored that, but how do you project that it's an extraterrestrial agency that's absolutely responsible for doing the collecting. How do you know that part?
 
 [01:23:18] Edward A. Dames:  
-Here's what we know. They are capable of at least transdimensional movement. They can move into another dimension. I won't get into all the technicalities that allow us to know that, but they can move into another dimension, in and out that way. That could be time. It could be a space dimension, but they can do that. Number two, the agency is directly connected, directly connected with an underground area on the planet Mars, and that underground area is a real operation center that has been responsible for an untold number of so-called UFO close encounters of the second kind and sometimes third kind, and we know a lot about that underground post. There's most of the things that are moving around in there and are creating these spheres that cut crop circles and project other things down here in terra firma are sentient machines. They are not carbon-based life forms. They they're machines that are extremely intelligent.
+Here's what we know. They are capable of at least transdimensional movement. They can move into another dimension. I won't get into all the technicalities that allow us to know that, but they can move into another dimension, in and out that way. That could be time. It could be a space dimension, but they can do that. Number two, the agency is directly connected, directly connected with an underground area on the planet Mars, and that underground area is a real operation center that has been responsible for an untold number of so-called UFO close encounters of the second kind and sometimes third kind, and we know a lot about that underground post. There's most of the things that are moving around in there and are creating these spheres that cut crop circles and project other things down here in terra firma are sentient machines. They are not carbon-based life forms. They're machines that are extremely intelligent.
 
 [01:24:27] Art Bell:  
 I remember a number of years ago, Ed, when you said one night something is alive, or something is coming alive,
@@ -1206,7 +1206,7 @@ We do have other programs that are very secret, and you will live and die and an
 I.
 
 [01:33:15] Edward A. Dames:  
-That's that's the way it's supposed to be. But that's not to say we'll ever use them. For for instance, we may not. So what I'm getting to here is, and I'll slow down a little bit because these kinds of these points are important. The American public is not educated in terms of what its military does at the office of Secretary of Defense levels.
+That's that's the way it's supposed to be. But that's not to say we'll ever use them. For instance, we may not. So what I'm getting to here is, and I'll slow down a little bit because these kinds of these points are important. The American public is not educated in terms of what its military does at the office of Secretary of Defense levels.
 
 [01:33:34] Art Bell:  
 Right.
@@ -1608,7 +1608,7 @@ Well, there's another word that you'll see happen too. There's something else in
 Well, let's stick with the sun for a second. Is there any preceding event that we can look for? I mean, time-wise, I know it's tough, but when we're talking about something as serious as our sun going on a rampage against us, it'd be nice to have some idea of when.
 
 [02:02:39] Edward A. Dames:  
-Yeah, that's the topic of my second colloquium called Timeline. Right now, we're working those out. Some of the things that we'll see, for for instance, this this grand cataclysm, this will end World War III. World War III, in terms of the global mind, started when the U.S. during the first Gulf War, 1991, 1990. That that started World War Three. When you look at that search term, that idea, how the global mind adjudicates that particular idea, it starts during the first Gulf War, and it ends when all the warring forces lose interest in fighting because something else interrupts.
+Yeah, that's the topic of my second colloquium called Timeline. Right now, we're working those out. Some of the things that we'll see, for instance, this this grand cataclysm, this will end World War III. World War III, in terms of the global mind, started when the U.S. during the first Gulf War, 1991, 1990. That that started World War Three. When you look at that search term, that idea, how the global mind adjudicates that particular idea, it starts during the first Gulf War, and it ends when all the warring forces lose interest in fighting because something else interrupts.
 
 [02:03:22] Art Bell:  
 Something bigger. Something bigger comes along.
@@ -1797,7 +1797,7 @@ Well, we do good things too. I told you on the last show that we we saved the li
 Yes.
 
 [02:14:51] Edward A. Dames:  
-It is true. By looking at at intractable illnesses and their cures and treatment.
+It is true. By looking at intractable illnesses and their cures and treatment.
 
 [02:14:56] Art Bell:  
 Anyway, I say these things ahead of putting you on the phone with some folks out here, which is what I'm about to do. So no guarantees on what's coming, Ed.
@@ -1893,7 +1893,7 @@ You know, it's interesting. Geophysical events are just as easy as pie. For inst
 Our own government has exactly the same difficulty. I mean, they they have called potential certainly warnings of potential strikes by terrorists that have not come to pass. Well, did they prevent something that was about to occur by exposing the fact that they knew and were ready for it, or did it just not happen? Well, who knows?
 
 [02:20:53] Edward A. Dames:  
-Yeah, and we've had instances in the in in the past where we've looked ahead at at at events that looked pretty solid and did involve an individual, and in some cases an assassination attempt, but they weren't that they weren't solid enough to hang our hats on. This has been a real learning experience.
+Yeah, and we've had instances in the in in the past where we've looked ahead at events that looked pretty solid and did involve an individual, and in some cases an assassination attempt, but they weren't that they weren't solid enough to hang our hats on. This has been a real learning experience.
 
 [02:21:20] Art Bell:  
 Well, let me let me extend the. Of course, Slee will like it. Then let me extend the the question just a bit more, and that is, if you were able to determine there was going to be an assassination, could you act to change the outcome of that event? Would it? I'm asking if you can change the future.

@@ -686,7 +686,7 @@ I'm not quite discerning your question properly. Reverse speech is an inadverten
 What I'm trying to do to discern is: is this actually legitimate science? Because I have a discussion with a friend of mine constantly, and
 
 [01:33:37] Art Bell:  
-It would appear to be. I look. I'm like everybody else. I I'm kind of skeptical of things, but in the months now that I've been interviewing David Oates and having him do reverse speech clips for us, they're consistently congruent to use his word words with his word with what's being said in forward, and that seems to prove the science. I mean, it's repeatable again and again. If it's people talking, if it's NASA employees, then the subject is space or spaceships. If the subject is a murder trial, then the reversals appear to have to do with the murder and so forth and so on, and that seems to me to be repeatable and scientific.
+It would appear to be. I look. I'm like everybody else. I'm kind of skeptical of things, but in the months now that I've been interviewing David Oates and having him do reverse speech clips for us, they're consistently congruent to use his word words with his word with what's being said in forward, and that seems to prove the science. I mean, it's repeatable again and again. If it's people talking, if it's NASA employees, then the subject is space or spaceships. If the subject is a murder trial, then the reversals appear to have to do with the murder and so forth and so on, and that seems to me to be repeatable and scientific.
 
 [01:34:36] Caller 1 (Ed):  
 Well, okay, except for example, I enjoy your show a lot. And how would I know, or how would you know, that that is actually true if you were to put it in reverse speech?

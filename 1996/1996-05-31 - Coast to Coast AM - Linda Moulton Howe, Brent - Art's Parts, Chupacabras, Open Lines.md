@@ -161,7 +161,7 @@ All right.
 And we know that we have a weight and a density anomaly that we've got to explain here.
 
 [00:16:38] Art Bell:  
-Okay, that's that's better than the way I I'm hearing it. One and a half times, what it ought to be.
+Okay, that's that's better than the way I'm hearing it. One and a half times, what it ought to be.
 
 [00:16:44] Linda Moulton Howe:  
 One point six.
@@ -623,7 +623,7 @@ Yes, yes.
 In your work as a nuclear engineer, have you ever come across a description of layering bismuth and magnesium that way?
 
 [01:11:34] Brent:  
-Not, not in that particular application. I did some work for NASA a few years back with ultra lightweight ceramic materials for micrometeoroid protection of spacecraft, and the other application was a radiator for it, and in that we used composites, ceramic fibers with with metals Layered much similarly, we'd in order to get a metal to stick to the ceramic fiber like glass, you'd have to coat it with a copper or a nickel plating first, and then you could put on a different metal. But it sounds like a vapor deposition process.
+Not, not in that particular application. I did some work for NASA a few years back with ultra lightweight ceramic materials for micrometeoroid protection of spacecraft, and the other application was a radiator for it, and in that we used composites, ceramic fibers with metals Layered much similarly, we'd in order to get a metal to stick to the ceramic fiber like glass, you'd have to coat it with a copper or a nickel plating first, and then you could put on a different metal. But it sounds like a vapor deposition process.
 
 [01:12:18] Linda Moulton Howe:  
 Well, how difficult do you think it would be to lay down 1 to 2 microns film of bismuth, and then two hundred to three hundred or one hundred to two hundred? It's millimeters of. Get my notes here. I get the the microns. I don't want to get it just mixed up or off. But the the layers are very small. Each one, 1 to 2 microns, is so small.
@@ -1000,7 +1000,7 @@ It is true.
 So any other advanced civilization would presumably be further down the road than us.
 
 [01:37:05] Art Bell:  
-So again, your your guess is that it is of elsewhere,
+So again, your guess is that it is of elsewhere,
 
 [01:37:10] Caller 7:  
 Obviously.
@@ -1426,7 +1426,7 @@ They may have forgotten it, but Israel has not. I assure you,
 That's true. And the other thought I had when you were talking about your aluminum last night was in one of the Star Trek movies, they're blasted into the past, back into the '60s, and Scotty the engineer, they're trying to construct something, and he's talking to an engineer from the '60s, and he says, "What do you mean you've never heard of transparent aluminum before?" And I think that Technology is all relevant, and I'm really curious to see what what this turns out to be, as I'm sure all the listeners are.
 
 [02:15:08] Art Bell:  
-I am now going to be besieged. It is sufficiently now anomalous, truly scientifically, which we've just documented very carefully, that I'm going to be besieged, and I I'm just not sure how I'm going to handle it.
+I am now going to be besieged. It is sufficiently now anomalous, truly scientifically, which we've just documented very carefully, that I'm going to be besieged, and I'm just not sure how I'm going to handle it.
 
 [02:15:19] Caller 18:  
 Yeah. The other thought I had, you were talking about the quickening, and I believe strongly in the power of prayer and our ability to contact God, and and I think that I think we should all prepare for the worst and pray for the best, and I hope that you will balance, you know, the fear with you know us praying and hoping that the best will work out because you're a very powerful man. You reach a lot of people, and I think we also need to pray that the best will work out. You know, the the new world order is out there, and and the chupacabra and the quickening is there. But I think we need to pray that these things don't happen, and that we can
@@ -1651,7 +1651,7 @@ If you get in contact with it, kill you on the spot. So anything, anything in an
 Well, that's presumptive.
 
 [02:29:48] Caller 23 (Charlie Liberal):  
-So my my conclusion, though, would be if they if they got a hold of a space an alien spacecraft, it would be the fuel that would be the most highly guarded thing.
+So my conclusion, though, would be if they if they got a hold of a space an alien spacecraft, it would be the fuel that would be the most highly guarded thing.
 
 [02:29:59] Art Bell:  
 I would think that would be true.
@@ -1800,7 +1800,7 @@ I interviewed him, ma'am.
 Yeah, I know you do. Did, but he has a research center, and he mentioned aluminum pieces coming out of special military stuff, new stuff.
 
 [02:41:08] Art Bell:  
-No, I have not yet spoken with him, but that's a good idea. Thank you. We'll, I'm sure we'll consult him, as as you just heard, if you listen to the interview, Stanton Friedman, the nuclear physicist in Canada, is now engaged with these materials and with these reports. So we will probably interview Stanton as well. Incidentally, I had a communication from Stanton earlier today, not regarding these particular parts. In fact, I just learned of the conversation between Linda and Stanton earlier, but rather with respect to we were setting up or trying to set up a debate between Stanton Friedman and another very notable scientist, who is now ill. Many of you will know of the person that I I'm speaking about. And because of his illness, that will be delayed, and we will hope that he gets better. And we will hope that that debate can take place. But Stanton was ready for his part of that debate. Can anybody guess who the other half of it would be? East of the Rockies, you're on the air.
+No, I have not yet spoken with him, but that's a good idea. Thank you. We'll, I'm sure we'll consult him, as as you just heard, if you listen to the interview, Stanton Friedman, the nuclear physicist in Canada, is now engaged with these materials and with these reports. So we will probably interview Stanton as well. Incidentally, I had a communication from Stanton earlier today, not regarding these particular parts. In fact, I just learned of the conversation between Linda and Stanton earlier, but rather with respect to we were setting up or trying to set up a debate between Stanton Friedman and another very notable scientist, who is now ill. Many of you will know of the person that I'm speaking about. And because of his illness, that will be delayed, and we will hope that he gets better. And we will hope that that debate can take place. But Stanton was ready for his part of that debate. Can anybody guess who the other half of it would be? East of the Rockies, you're on the air.
 
 [02:42:36] Caller 27:  
 All right, all right,
@@ -2168,7 +2168,7 @@ Hello. My name is Michael in California.
 Hi, Michael.
 
 [02:57:14] Caller 35 (Michael):  
-How do you? One thing, first of all, I'd like to just give my respects to Tim Leary. I think he'll be noted in history for having been rather courageous at some point, if we have that history. And then, then quickly about UFOs, I was once told that they're one of their reason for perhaps being here is to take elements out of the ocean water that they that there's you know a large cache of there to be had, and that may explain something to do with your your pieces of art that could be made in a different way, but actually contain elements present on this planet, and that that layering, I believe, might be folding like is done in samurai sword making. And one other quick thing is that I don't know of anything that flies well when left and right wings are in conflict with one another and don't last long up up in the air.
+How do you? One thing, first of all, I'd like to just give my respects to Tim Leary. I think he'll be noted in history for having been rather courageous at some point, if we have that history. And then, then quickly about UFOs, I was once told that they're one of their reason for perhaps being here is to take elements out of the ocean water that they that there's you know a large cache of there to be had, and that may explain something to do with your pieces of art that could be made in a different way, but actually contain elements present on this planet, and that that layering, I believe, might be folding like is done in samurai sword making. And one other quick thing is that I don't know of anything that flies well when left and right wings are in conflict with one another and don't last long up up in the air.
 
 [02:58:11] Art Bell:  
 That was a political comment.

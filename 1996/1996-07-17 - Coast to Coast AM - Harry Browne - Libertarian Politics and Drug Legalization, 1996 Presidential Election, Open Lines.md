@@ -370,7 +370,7 @@ Now is this little guy going to go marching over to McDonald's and say, "Boy, I 
 Not all of them will. Some will look for other criminal enterprises, but a great many of them will because the drug market is such an easy, simple way to get into this. And you know, some gangs, for instance, that are being financed now with drug money, may turn to numbers or prostitution or something of that sort, but there are already people in those businesses and they're going to have a tough time muscling into those.
 
 [01:10:36] Art Bell:  
-I live in a place where prostitution is legal, Harry. My my little town has a couple brothels,
+I live in a place where prostitution is legal, Harry. My little town has a couple brothels,
 
 [01:10:43] Harry Browne:  
 Mm-hmm.

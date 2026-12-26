@@ -274,7 +274,7 @@ Yes, they do. Yes.
 Oh well, please.
 
 [00:36:09] Edward A. Dames:  
-I I only have some some tangential information about it, and it it won't be. I I'll construe it the wrong way if I talk about it. It's something about. I hope this is right. I should check with Brent Miller, my colleague, but and I think it has something to do with the galactic plane, but but I don't know, Art. I'm not sure.
+I I only have some some tangential information about it, and it it won't be. I'll construe it the wrong way if I talk about it. It's something about. I hope this is right. I should check with Brent Miller, my colleague, but and I think it has something to do with the galactic plane, but but I don't know, Art. I'm not sure.
 
 [00:36:33] Art Bell:  
 Galactic plane. All right, isn't this something, Ed, that you should make an immediate remote viewing project to try and narrow down or see what they're seeing?
@@ -417,7 +417,7 @@ They're just super sensitive. I guess they just they're they have amazing sensor
 How do you train a bee?
 
 [00:57:53] Caller 3 (David):  
-Yeah, they're able to train a bee, and that's that's what always blew me away about it is that they could actually train the bees to do this. So, but actually, I called for a different reason. I wanted to call for quite some time. It was actually my first call in. It's pretty exciting to be on your show. You know, I'm wondering if I'm the only Coast to Coast listener that is making a connection between all of the underground bases that have been been being built for the last what 50 plus years, and and these changes that are going on. And if you think about a place that might offer some level of protection, at least from the sun, you think it might be underground, and then you mix that in with with secret government and and talk of aliens wandering in these complexes. It makes you kind of wonder.
+Yeah, they're able to train a bee, and that's that's what always blew me away about it is that they could actually train the bees to do this. So, but actually, I called for a different reason. I wanted to call for quite some time. It was actually my first call in. It's pretty exciting to be on your show. You know, I'm wondering if I'm the only Coast to Coast listener that is making a connection between all of the underground bases that have been been being built for the last what 50 plus years, and and these changes that are going on. And if you think about a place that might offer some level of protection, at least from the sun, you think it might be underground, and then you mix that in with secret government and and talk of aliens wandering in these complexes. It makes you kind of wonder.
 
 [00:58:39] Art Bell:  
 Clearly, the answer to anything that would happen from the sun, or at least within certain limits, would be to be underground. There's there's no question about it. Now, could the government know something that we don't know? Could it be that scientists have told the government something that they have not yet bothered to tell us? I think the answer to that is yes. Would the government tell us if something catastrophic, something evil, comes this way or is going to happen? And I think the answer to that is no. I would like to have more faith in my own government than that, but I think that if it was inevitable, whatever it was, an ELE as it were, they would not tell us.
@@ -488,7 +488,7 @@ Well, in the past, thank you. In the past, people could be unhappy without going
 Hello, Art. My cat, sweetie, gives his sympathies to Dolly for her shots.
 
 [01:10:31] Art Bell:  
-Well, Dolly's probably reasonably happy. Dolly's with with Airyn on the way to the vet. It's Abby here who's going nuts. I thought I heard what was going on out there, and I thought a right leg got ripped off or something.
+Well, Dolly's probably reasonably happy. Dolly's with Airyn on the way to the vet. It's Abby here who's going nuts. I thought I heard what was going on out there, and I thought a right leg got ripped off or something.
 
 [01:10:45] Caller 5 (Tom):  
 Yeah, I heard that. Oh, I wanted to talk to you about last Sunday. I was holding on wild card line two when time ran out, and I wanted to talk to Sean Carroll about or about a trip I had to Zeta Reticuli. I've been abducted four times. I've had thirty visits by these five foot high gray aliens to my home, and they're nuts about my home built jet that I'm building and all the model airplanes in my shop.
@@ -638,7 +638,7 @@ And but I was going to tell you about my. So I'm stuck there at the house in the
 Why would you have an expectation to have a good star viewing situation while it's raining and a typhoon is around?
 
 [01:22:33] Caller 8 (Joseph):  
-Well, that well, it got quiet. I I've been reading my book, and so this is like one thirty in the morning. So I done reading the book, and I figured I'm gonna look out there and see if the clouds had cleared out because it quit raining.
+Well, that well, it got quiet. I've been reading my book, and so this is like one thirty in the morning. So I done reading the book, and I figured I'm gonna look out there and see if the clouds had cleared out because it quit raining.
 
 [01:22:46] Art Bell:  
 I see.
@@ -740,7 +740,7 @@ Psychological oral boards for police exams and so forth, and I'm in law enforcem
 What is a what is a biometric jail?
 
 [01:30:43] Caller 10 (John):  
-Well, what it is is it's going to be some way to biologically do like bio keys for for officers to get in and out of jails to ten you know guard.
+Well, what it is is it's going to be some way to biologically do like bio keys for officers to get in and out of jails to ten you know guard.
 
 [01:30:53] Art Bell:  
 Oh oh oh! You mean so that for example it would look at your irises in your eye or whatever, and that would be the key.
@@ -882,7 +882,7 @@ Hello, Art. It's good to finally talk to you.
 Good to have you.
 
 [01:48:23] Caller 15 (Carl):  
-I want to thank you for you know for your great programs and what I wanted to discuss is I I don't dispute the parts about some of the callers before they mentioned having the connection to the earth, but above the earth we have social engineering going on. We have, you know, people removal of you know Ten Commandments from from buildings, which which are kind of rules which are not bad, and I don't see what what harm they do. But obviously bothers some people. But I
+I want to thank you for you know for your great programs and what I wanted to discuss is I I don't dispute the parts about some of the callers before they mentioned having the connection to the earth, but above the earth we have social engineering going on. We have, you know, people removal of you know Ten Commandments from buildings, which which are kind of rules which are not bad, and I don't see what what harm they do. But obviously bothers some people. But I
 
 [01:49:03] Art Bell:  
 It obviously does bother a lot of people. And there's a war. There's a literal war underway in the United States to separate completely and without any reservation, religion and and and government to have them so totally separate. And we've just gone too damn far with it. That's all there is to it. We've gone too far with it. And removing this much religion is beginning to have telling effects, and if it isn't that, then it's some other, it's something else that I've missed. It's the only thing you can really point to that's that's a possible answer for what's happening. I I don't, I'm at a loss here, buddy. How about you?
@@ -1002,7 +1002,7 @@ Hey, I can't agree with you more with what you just said there. I was just lucky
 No there's no way around it. It's a life. You make all kinds of legal arguments and crap.
 
 [02:06:40] Caller 20 (Ted):  
-Sure, you can spin all the fancy words you want, but you're not going to convince me otherwise. Which anyway, a little bit off topic because otherwise, you know, I'm a liberal, godless atheist, and I was tongue in cheek, of course. But I was just calling to interject a little bit of a healthy skepticism in. Been listening to you for over a decade, man. I'm a huge fan, and you are just you're the best. However, I just wanted to I just wanted to throw out a little bit of you know from from the peanut gallery about 2012 and Major Ed Dames. I just think odds are I I've got a good feeling that I'm going to be celebrating my little boy's seventh birthday in 2013, just fine. I think that you know, hopefully, computer technology and the internet will get a little bit better, and we'll have a few other improvements. I'd sure love to see some flying cars, but I'm really not anticipating a cataclysm in 2012, and I'm not too worried about the kill shot.
+Sure, you can spin all the fancy words you want, but you're not going to convince me otherwise. Which anyway, a little bit off topic because otherwise, you know, I'm a liberal, godless atheist, and I was tongue in cheek, of course. But I was just calling to interject a little bit of a healthy skepticism in. Been listening to you for over a decade, man. I'm a huge fan, and you are just you're the best. However, I just wanted to I just wanted to throw out a little bit of you know from the peanut gallery about 2012 and Major Ed Dames. I just think odds are I I've got a good feeling that I'm going to be celebrating my little boy's seventh birthday in 2013, just fine. I think that you know, hopefully, computer technology and the internet will get a little bit better, and we'll have a few other improvements. I'd sure love to see some flying cars, but I'm really not anticipating a cataclysm in 2012, and I'm not too worried about the kill shot.
 
 [02:07:52] Art Bell:  
 No, no, I'm not anticipating anything particular.

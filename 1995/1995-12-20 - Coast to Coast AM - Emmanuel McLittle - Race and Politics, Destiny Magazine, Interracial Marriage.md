@@ -254,7 +254,7 @@ No, I'm married to a very, very attractive black woman, and culture has no real 
 All right, but what's wrong with the mixed marriage?
 
 [00:31:31] Emmanuel McLittle:  
-I don't think anything is wrong with a mixed marriage for blacks in a perfect world. But for blacks, in my view, and I understand this from sort of like my my psychology background, where I worked with my people for many many years, 12 years, and you'd have to be blind and a fool to not see that rather than racism, there are some deep pathological problems inside the black community that emanate not in corporate America but within the confines of the homes where young black men and women grow up, and that there is such emotional destruction that that is really the genesis for some of the crime, really the genesis for some of the violence that we see in 20% of the young men who are in prison now. And there is a need for some extensive repair, and the repair must include a father and a mother. Usually, it will be much more. It will be. Let me finish this. It will be much more healthy for young black children to see their mother and their father work through their own destinies and work through a life that is transcendent of hostility and hate and anger and failure, and I believe that in order to do so, that has to include both members of what it takes to be a family-a black man and a black woman. This is not anti-white. This is not anti-interracial marriage. It is pro the kind of building blocks that's needed to create an organism, a race of health.
+I don't think anything is wrong with a mixed marriage for blacks in a perfect world. But for blacks, in my view, and I understand this from sort of like my psychology background, where I worked with my people for many many years, 12 years, and you'd have to be blind and a fool to not see that rather than racism, there are some deep pathological problems inside the black community that emanate not in corporate America but within the confines of the homes where young black men and women grow up, and that there is such emotional destruction that that is really the genesis for some of the crime, really the genesis for some of the violence that we see in 20% of the young men who are in prison now. And there is a need for some extensive repair, and the repair must include a father and a mother. Usually, it will be much more. It will be. Let me finish this. It will be much more healthy for young black children to see their mother and their father work through their own destinies and work through a life that is transcendent of hostility and hate and anger and failure, and I believe that in order to do so, that has to include both members of what it takes to be a family-a black man and a black woman. This is not anti-white. This is not anti-interracial marriage. It is pro the kind of building blocks that's needed to create an organism, a race of health.
 
 [00:33:33] Art Bell:  
 I think I disagree with you. I think that ultimately in our society, the only hope is that the color differences eventually disappear, and and actually that is occurring. And you probably consider that to be
@@ -266,7 +266,7 @@ Pathological. Yes,
 That's
 
 [00:33:50] Emmanuel McLittle:  
-And I also consider it quite arrogant for individual for human beings who did not create the color differences, which I believe to be rather beautiful from from a panoramic point of view.
+And I also consider it quite arrogant for individual for human beings who did not create the color differences, which I believe to be rather beautiful from a panoramic point of view.
 
 [00:34:03] Art Bell:  
 Actually, I do too,
@@ -434,7 +434,7 @@ You misinterpreted what I've said.
 I don't think so.
 
 [00:51:29] Art Bell:  
-Yes, yes, you have. I'm not saying that there's a thing wrong with what you've done. In fact, as I told you earlier, I used to drive through the Bronx, and my my attitude would be when I'd see those tenements, you know, that run alongside the railroad. You go through those areas. So why the hell don't those people get out of there? But
+Yes, yes, you have. I'm not saying that there's a thing wrong with what you've done. In fact, as I told you earlier, I used to drive through the Bronx, and my attitude would be when I'd see those tenements, you know, that run alongside the railroad. You go through those areas. So why the hell don't those people get out of there? But
 
 [00:51:45] Emmanuel McLittle:  
 If you were speaking, but if you were speaking as you have to white guests who live in remote areas, this question would never have formed in your mind.
@@ -781,7 +781,7 @@ I think that's what I said.
 Well, I want to introduce you to millions and millions of Black Americans who have transcended that thinking, who read my magazine, who call and write my office on a daily basis.
 
 [01:15:22] Art Bell:  
-Well, all right, let's try this. Are you are you concerned about hearing from people from from Detroit? And so why?
+Well, all right, let's try this. Are you are you concerned about hearing from people from Detroit? And so why?
 
 [01:15:29] Emmanuel McLittle:  
 I'm concerned about your seeking for it.
@@ -1006,7 +1006,7 @@ Uh huh. Southern. Yes. Yes, it's beautiful down there.
 Yes,
 
 [01:21:10] Caller 4:  
-It is. I have a question, sir. I respect everything you've done, and I commend you for for making something of yourself. My my question is, I am involved in an interracial marriage. My husband is 45. I'm 37 and Caucasian.
+It is. I have a question, sir. I respect everything you've done, and I commend you for making something of yourself. My question is, I am involved in an interracial marriage. My husband is 45. I'm 37 and Caucasian.
 
 [01:21:27] Caller 4:  
 Yeah. We it is our second marriage. I was 25 when we were married. I was pregnant at the time. We had been seeing each other a couple of years, and I find what you're saying about the naturalness of non interracial marriages, I don't get the naturalness of it.
@@ -1672,7 +1672,7 @@ It's not a culture.
 No, I don't think. Culture is what people eat and the way they think and the way they dress and where they go to church and what that's culture. This tendency towards indoctrinating people to believe, and I think I'm not trying to take all of the responsibility for where blacks are in the world today, but there was a lot of it that came from manipulating liberals, and liberals is a nice word for what these people who cannot live without controlling other people have done to this group, and there's one thing that might be a little bit different in terms of my way of speaking. That what I don't see, and I'm happy that I don't see it amongst my people, is we do commit serious crimes against each other and whites, but we are not committing the biggest crimes. We're not in any of those planning sessions that take place behind closed doors in the UN and Switzerland and The Hague and on some of those submarines where more meetings are held than you can shake a stick at, and we are not amongst those people who want to manipulate an entire world and to a form that is politically expedient for a very few people. We are not committing the largest of the crimes.
 
 [02:03:56] Art Bell:  
-You are suggesting there is a kind of a cabal of high-powered people in high-powered places that are setting the agenda for the world and much of our agenda and and for for blacks along with everybody else. Blacks,
+You are suggesting there is a kind of a cabal of high-powered people in high-powered places that are setting the agenda for the world and much of our agenda and and for blacks along with everybody else. Blacks,
 
 [02:04:16] Emmanuel McLittle:  
 Yes, and blacks is merely a tool to make it happen in the United States. And our instability is no coincidence. Nobody that loves his country will allow just in the area of TV alone, to have transmitted those messages that have been transmitted to the minds, especially baby boomers like you and I, are in our child. Nobody could allow that to happen unless they had bad designs on the country.
@@ -2412,7 +2412,7 @@ People would call what number? Say it twice at least.
 All right, east of the Rockies, you're on the air with Emmanuel McLittle. Hi.
 
 [02:49:44] Caller 20:  
-Hi, I was from from Seattle.
+Hi, I was from Seattle.
 
 [02:49:46] Art Bell:  
 Yes. Oh, you're on the wrong line, ma'am.

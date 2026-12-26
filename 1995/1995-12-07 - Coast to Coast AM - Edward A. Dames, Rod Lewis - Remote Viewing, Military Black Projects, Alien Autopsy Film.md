@@ -101,7 +101,7 @@ Yeah, hi, Art. It's Gib in Long Beach.
 How you doing?
 
 [00:24:32] Caller 2 (Gib):  
-Real good. I'm thinking about your your thoughts on the quickening.
+Real good. I'm thinking about your thoughts on the quickening.
 
 [00:24:37] Art Bell:  
 Yes.
@@ -131,7 +131,7 @@ As long as those were the values that that were prevailing.
 Yeah, and as long as they do, there will not be a one world government, so you don't have anything to worry about. But as I said, if there is, I want a high position.
 
 [00:26:03] Caller 2 (Gib):  
-Where do you think the quickening? I mean, when you when you talk about all of these things like the quickening, what what is your your thoughts as to where it's leading?
+Where do you think the quickening? I mean, when you when you talk about all of these things like the quickening, what what is your thoughts as to where it's leading?
 
 [00:26:10] Art Bell:  
 Or you know, that's that's a very good question. And the honest answer is, I have no idea. I am I am an observer. I am not a prophet. I am not a religious. I don't come at it from a religious angle. I don't think God's about to come down and rapture us all, or part of it. I don't. I have no idea, sir. What are you saying? I leave that to all of you. I simply observe the news, close in, close up, day in and day out for years and years and years, and I clearly see there is an acceleration.
@@ -164,7 +164,7 @@ You're wel-
 Enjoy your program.
 
 [00:28:06] Art Bell:  
-Thank you. Militarily, we won the Cold War, and now we are doing what? We're going to have troops in Bosnia, the Golan Heights next. Maybe we could go insert some troops. In fact, why don't we? It's logical between the Cambodian people and the Khmer Rouge. I'm sure there's a zillion other hot spots we could get into if we wanted You look at the news, you look at social behavior in this country, and if you don't see a quickening, as it were, then you're blind. So, I'm just an observer. You know, I'm just a talk show host. I don't pretend to be more. I'm not more. If I have expertise, it is because I concentrate so heavily every day on international and national news, and I've been watching events over many, many years. And there is no question about it. It is quickening. What is it? Where is it headed? I I'm not a philosopher. I'm not a religious icon of any sort. I don't have those answers? About as close as I can come to giving you a sense of where I feel we are is my old airplane analogy. You know, the aircraft going across the Pacific Ocean in the old days of the reciprocal engine aircraft, and you can only carry so much fuel. And there was a little red light in the cockpit that comes on and simply says " point of no return." Now, that doesn't mean the plane is going to crash. What it does mean is you now have only enough fuel to go on to your destination. You can't turn around now and go home. You'll go into the water if you do that and crash for sure. So I think humanity's little red light came on some time ago, in the cockpit of the ship of state. How's that? And we are now headed to whatever is going to come next. I don't know what that is going to be. I just know that is where we're going. I know it is insufficient, and I'm giving you a feeling more than I am facts. I can document the speed and acceleration of events, but beyond that, it is speculation regarding where we're going. West of the Rockies, you're on the air.
+Thank you. Militarily, we won the Cold War, and now we are doing what? We're going to have troops in Bosnia, the Golan Heights next. Maybe we could go insert some troops. In fact, why don't we? It's logical between the Cambodian people and the Khmer Rouge. I'm sure there's a zillion other hot spots we could get into if we wanted You look at the news, you look at social behavior in this country, and if you don't see a quickening, as it were, then you're blind. So, I'm just an observer. You know, I'm just a talk show host. I don't pretend to be more. I'm not more. If I have expertise, it is because I concentrate so heavily every day on international and national news, and I've been watching events over many, many years. And there is no question about it. It is quickening. What is it? Where is it headed? I'm not a philosopher. I'm not a religious icon of any sort. I don't have those answers? About as close as I can come to giving you a sense of where I feel we are is my old airplane analogy. You know, the aircraft going across the Pacific Ocean in the old days of the reciprocal engine aircraft, and you can only carry so much fuel. And there was a little red light in the cockpit that comes on and simply says " point of no return." Now, that doesn't mean the plane is going to crash. What it does mean is you now have only enough fuel to go on to your destination. You can't turn around now and go home. You'll go into the water if you do that and crash for sure. So I think humanity's little red light came on some time ago, in the cockpit of the ship of state. How's that? And we are now headed to whatever is going to come next. I don't know what that is going to be. I just know that is where we're going. I know it is insufficient, and I'm giving you a feeling more than I am facts. I can document the speed and acceleration of events, but beyond that, it is speculation regarding where we're going. West of the Rockies, you're on the air.
 
 [00:30:40] Caller 3:  
 Hi, yeah, I had a question. I missed last night's show, and I would really like to hear the facts sent to you by Gordon Michael Scallion in entirety. If you could do it.
@@ -434,7 +434,7 @@ A number of things, not the least of which is that the taxpayers spent a lot of 
 Did we waste our money?
 
 [00:50:35] Edward A. Dames:  
-No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to how to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we we're downloading from collective unconscious raw perceptual information in a very structured way, and when
+No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to how to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we're downloading from collective unconscious raw perceptual information in a very structured way, and when
 
 [00:51:51] Art Bell:  
 You say target, you mean a specific individual.
@@ -683,7 +683,7 @@ Yes, sir, we do.
 Can you tell me anything about what you found? In
 
 [01:15:19] Edward A. Dames:  
-A journal fashion, yes, in a journal way. It appears that over the years, we we've looked at these just as an experiment as a military team and compiled results.
+A journal fashion, yes, in a journal way. It appears that over the years, we've looked at these just as an experiment as a military team and compiled results.
 
 We were able. We were. We perceived massive global weather changes that that preclude growing crops. The vicissitudes of these weather changes will preclude growing crops the way we normally do. Will no longer be in North America, at least. The crops will have to be grown in habitats that are controlled.
 
@@ -699,7 +699,7 @@ That also will transmit this bovine AIDS that will not affect adults as much as 
 Grimmer. All right, I am not as sensitive any more than anybody else, but I watch the news. I've done this show, you know, news-oriented program for 11 years now. This particular program. So every day, I do homework and I watch the news, and I have come to coin or use a word called the quickening. I call it that. Whether it's economic, political, social, in every single area of human endeavor, events appear to be accelerating toward I don't know what, but I can just feel it, and so I've called it the quickening, and it kind of gone on. Do you feel what I feel? To me, it's just the hair stands up on the back of my neck, the other shoe about to fall kind of feeling, the acceleration of events. Is there anything to that?
 
 [01:17:45] Edward A. Dames:  
-I think we're in for a lot of character building opportunities as as corporately, world body. One of my best remote viewers. I took the best and the brightest from the military team and and employed them in my my company. One of them is still on active duty with the Defense Intelligence Agency. He he has an explanation. Well, actually, he has a good description of what he and those of us on the team feel is happening. The Wankel engine, as you know, needs a governor on it. It's a rotary engine.
+I think we're in for a lot of character building opportunities as as corporately, world body. One of my best remote viewers. I took the best and the brightest from the military team and and employed them in my company. One of them is still on active duty with the Defense Intelligence Agency. He he has an explanation. Well, actually, he has a good description of what he and those of us on the team feel is happening. The Wankel engine, as you know, needs a governor on it. It's a rotary engine.
 
 [01:18:21] Art Bell:  
 Yeah. Oh, yes, I have one.
@@ -837,7 +837,7 @@ And, uh, what Mr. Dames has been involved in, we had been tracking for the last 
 Right,
 
 [01:28:43] Dr. Rod Lewis:  
-And we did get some attention. It wasn't widely recognized and published as it is now, but Tokyo Broadcasting did a complete series. They were doing a television show based loosely on Howard Blum's book out there, which he referred to a group of people called the Aviary, and oddly enough, Dale Graf being one of them. But to make a long story short, we picked up on this story and developed it and learned some very interesting things. And generally, what's being said, how this project Stargate is being characterized, is fairly accurate. Although there were many things that, for for obvious reasons, Mr. Dames had left out that we have knowledge of.
+And we did get some attention. It wasn't widely recognized and published as it is now, but Tokyo Broadcasting did a complete series. They were doing a television show based loosely on Howard Blum's book out there, which he referred to a group of people called the Aviary, and oddly enough, Dale Graf being one of them. But to make a long story short, we picked up on this story and developed it and learned some very interesting things. And generally, what's being said, how this project Stargate is being characterized, is fairly accurate. Although there were many things that, for obvious reasons, Mr. Dames had left out that we have knowledge of.
 
 [01:29:31] Art Bell:  
 That you know about.
@@ -978,7 +978,7 @@ As a matter of fact, it is interesting you would bring that up. I'm hearing stor
 Exactly.
 
 [01:41:05] Art Bell:  
-I'm hearing stories about a new disease that is jumping from horses to humans in Australia. All kinds of weird building information in these areas, and I guess that goes back to your your theory of Earth and us human beings as leeches.
+I'm hearing stories about a new disease that is jumping from horses to humans in Australia. All kinds of weird building information in these areas, and I guess that goes back to your theory of Earth and us human beings as leeches.
 
 [01:41:26] Dr. Rod Lewis:  
 Well, I said parasite.
@@ -1092,7 +1092,7 @@ Well, it never has, and unfortunately, we pay a very high price for for that typ
 Mm-hmm.
 
 [01:49:03] Dr. Rod Lewis:  
-Received from two workers at Los Alamos National Laboratories, that's working on this psychotronics research, and it has to do with with SciTech remote viewing and the the rest of this. He says divulging this information was the result of a moral dilemma when these two two individuals, both Christians, became alarmed at the course of their research efforts into psychotronic weapons was taking under the direction of their unnamed supervisors. They described an obsessive effort to contact and attempt to control what they referred to as non-human intelligences or NHIs, and to harness these NHIs for military and intelligence purposes.
+Received from two workers at Los Alamos National Laboratories, that's working on this psychotronics research, and it has to do with SciTech remote viewing and the the rest of this. He says divulging this information was the result of a moral dilemma when these two two individuals, both Christians, became alarmed at the course of their research efforts into psychotronic weapons was taking under the direction of their unnamed supervisors. They described an obsessive effort to contact and attempt to control what they referred to as non-human intelligences or NHIs, and to harness these NHIs for military and intelligence purposes.
 
 [01:49:45] Art Bell:  
 Figures. Figures. Every every science fiction movie that one can ever see of this sort always is in that realm. In other words, they've always got the the dark colonel who is trying to take some sort of new science and apply it to a weapons system. And I guess it's the nature of the military to do that kind of thing. So whether it's a movie or real life, it does happen.
@@ -1206,7 +1206,7 @@ Well, no, not really, because I'm not really affiliated any longer with any acad
 No, well, colleagues colleagues can level some pretty vicious criticism.
 
 [01:55:33] Dr. Rod Lewis:  
-Sure, and I'm always happy to discuss the matter with them, and and I don't I don't have all the answers, right? That's for sure. I'm I consider myself a relative newcomer to the field and sort of a novice at all this, but I certainly think there's a lot of things that we don't understand, and certainly science does have a habit of changing rather drastically. Opinions about how things work. One being, for for a number of years I can remember as a as an elementary school student and a junior high school student being told that the dinosaurs died because of climate changes, and this happened very slowly and over millions and millions of years. And now we hear about the KT event, which they think that perhaps what happened was a large impactor hit somewhere around the Yucatan Peninsula,
+Sure, and I'm always happy to discuss the matter with them, and and I don't I don't have all the answers, right? That's for sure. I'm I consider myself a relative newcomer to the field and sort of a novice at all this, but I certainly think there's a lot of things that we don't understand, and certainly science does have a habit of changing rather drastically. Opinions about how things work. One being, for a number of years I can remember as a as an elementary school student and a junior high school student being told that the dinosaurs died because of climate changes, and this happened very slowly and over millions and millions of years. And now we hear about the KT event, which they think that perhaps what happened was a large impactor hit somewhere around the Yucatan Peninsula,
 
 [01:56:21] Art Bell:  
 Mm-hmm.
@@ -1533,7 +1533,7 @@ Hi, and and I have I have a degree at UCSD in cognitive science. We study the th
 Right. So- excuse me, where are you going with this?
 
 [02:18:36] Caller 12 (Steve):  
-Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at at data that could support in terms in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well.
+Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well.
 
 [02:19:13] Art Bell:  
 All right. Well, I'll let you answer it, Doctor.
@@ -2433,7 +2433,7 @@ Yes, sir.
 And when these things start to pass, you're going to be right on top of the ball, obviously.
 
 [03:01:43] Art Bell:  
-Well, I've taken a lot of hits. You know, if my my body's like a pin cushion, but that's what you do when you explore in areas that other people either because they're scared of it or scared of how it will affect them or their career. Me, I don't care. I just I'm willing to go down whatever road opens up and see what's there.
+Well, I've taken a lot of hits. You know, if my body's like a pin cushion, but that's what you do when you explore in areas that other people either because they're scared of it or scared of how it will affect them or their career. Me, I don't care. I just I'm willing to go down whatever road opens up and see what's there.
 
 [03:02:06] Caller 27 (Clayton):  
 Well, let me ask you: Have you ever heard of the author Howard Blum?

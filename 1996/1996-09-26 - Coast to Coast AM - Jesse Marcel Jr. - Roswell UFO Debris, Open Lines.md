@@ -284,7 +284,7 @@ If we go back to when it first occurred, when your dad brought all the boxes hom
 Yeah.
 
 [00:17:04] Art Bell:  
-What were your your father's qualifications? In other words, would he have known what he was saying?
+What were your father's qualifications? In other words, would he have known what he was saying?
 
 [00:17:12] Jesse Marcel Jr.:  
 Well, you know, he was a base intelligence officer, so I assume he would know what he was talking about. You know, now he was, you know, in on aircraft accidents investigations, and certainly flew enough during the war to know what what radar targets and things like that would have been. And as a matter of fact, he went to radar school to to learn about different types of radar targets and kites and so forth. So he knew, you know, he had training to delineate the difference between what we saw and and what the Air Force says we saw.
@@ -323,7 +323,7 @@ No, I think it had been pretty well buried by that time.
 Buried by that time. When when did the interest or the rush of interest come back, and people began trying to interview your father in the press? You know, trying to get as much as they could from your father.
 
 [00:18:57] Jesse Marcel Jr.:  
-Well, you know, not for for years. No, as a matter of fact, the first interview I know that my dad officially gave to was Stan Friedman, and that was in 1978, I believe.
+Well, you know, not for years. No, as a matter of fact, the first interview I know that my dad officially gave to was Stan Friedman, and that was in 1978, I believe.
 
 [00:19:13] Art Bell:  
 Stan is a good friend. Oh yeah, he's a very very nice guy. Very nice guy. Of course, nobody thought to take photographs or anything like that at one thirty or two o'clock in the morning.
@@ -458,7 +458,7 @@ Well, you know, it wouldn't be under because the slab was laid before this happe
 Oh, okay.
 
 [00:26:40] Jesse Marcel Jr.:  
-And you know, right now they they've built an addition to the house over where the slab was, so that's pretty well under under building right now.
+And you know, right now they've built an addition to the house over where the slab was, so that's pretty well under under building right now.
 
 [00:26:52] Art Bell:  
 Is there anything about all of this that you recollect that you have never told anybody from the press?
@@ -830,7 +830,7 @@ And number two, the caller that had just called in and talked about the man in F
 And so, how did they determine he moved the stones?
 
 [01:00:15] Caller 2 (Jason):  
-They cannot be moved at at this day. They're so heavy; no mechanical device can lift them at this day.
+They cannot be moved at this day. They're so heavy; no mechanical device can lift them at this day.
 
 [01:00:23] Caller 2 (Jason):  
 Yet they are in really nice, coordinated, like clockwork positions where people that are only like 20 or 40 pounds, little kids can push them and they'll turn. You have to see it for yourself. It's called something Garden in Florida.
@@ -893,7 +893,7 @@ Hi, I'm Mallory Cross in Missoula, Montana.
 Well, hi.
 
 [01:07:27] Caller 4 (Mallory Cross):  
-Shall I give you my my phone number? Is this Art Bell program?
+Shall I give you my phone number? Is this Art Bell program?
 
 [01:07:31] Art Bell:  
 Ah, this is Art Bell. No, don't, don't, don't, don't give us your phone number.
@@ -2343,13 +2343,13 @@ What?
 They've done a good job. I'm hooked.
 
 [02:04:45] Caller 21 (Mark):  
-Yeah, but I mean, it could not be. It's possible that it's not from you know some flying saucer from from outer space.
+Yeah, but I mean, it could not be. It's possible that it's not from you know some flying saucer from outer space.
 
 [02:04:53] Art Bell:  
 Of course, it's possible. But either way, sir, it's a big story because either they have created this or did create it sometime in the past, in their work in trying to get a lifting body or a saucer or whatever you want to call it, our own government, or it's from elsewhere. Either way, it's a pretty big story, wouldn't you say?
 
 [02:05:15] Caller 21 (Mark):  
-Yes, sir. And I like your open-mindedness and your your carefree attitude. You know that you have to your show and everything.
+Yes, sir. And I like your open-mindedness and your carefree attitude. You know that you have to your show and everything.
 
 [02:05:24] Art Bell:  
 It's an attitude about life, not just my show, sir. It just it is manifested in the program that I do. Thank you. I am pretty much open to anything. Why not? If you close your mind, then you're very likely going to miss something important eventually, aren't you? Now, an open mind will no doubt attract things that are without meaning. On occasion, we see plenty of that here. But then, also on occasion, you will stumble into things that, with a closed mind, would have passed you by in the night, unnoticed. East of the Rockies, you're on the air. Hello. Hello,
@@ -3099,7 +3099,7 @@ All right, my friend. Thank you.
 Okay.
 
 [02:44:44] Art Bell:  
-Thank you so much. And I would love to interview that man. That sounds like he he's really been put through it. Perhaps he would like an opportunity to tell his story without scorn, and I would certainly provide that. Something definitely happened there, east of the Rockies. You're on the air. Hi.
+Thank you so much. And I would love to interview that man. That sounds like he's really been put through it. Perhaps he would like an opportunity to tell his story without scorn, and I would certainly provide that. Something definitely happened there, east of the Rockies. You're on the air. Hi.
 
 [02:45:03] Caller 32:  
 Hi, Art. Good morning.

@@ -1689,7 +1689,7 @@ What's that?
 If you start us on the Schiavo case, I'm doomed.
 
 [01:53:15] Caller 20:  
-No, no, no, no, no, no! I'm not. This isn't what I did happen to hear last evening. I don't listen to the program all the time, but I did happen to hear some of the things you were speaking about, and it has absolutely nothing to do with where I'm going. The reason that I bring that up is that, like I say, with with power comes tremendous responsibility, and like I say, outsiders looking into the United States are frustrated because we don't feel that there is enough being done, you know, in terms of the citizenry. If you look at where we are now, like I say, essentially the United States is Babylon. That's that's where we are. And when I bring up the Schiavo case, I only reference it because the precedent is being set the euthanasia precedent is-is-I mean, this is, you know, new world order. We're we're progressing down that, you know, down that path, and that's exactly what this is. And aside from three or four protesters outside of that of her of that hospital, there's nothing. Yet when O.J. Simpson is, you know, convicted, let off a murder, there there are riots. And I realize they're two entirely different things, but that illustrates exactly what is going on and how far, you know, citizens are are completely.
+No, no, no, no, no, no! I'm not. This isn't what I did happen to hear last evening. I don't listen to the program all the time, but I did happen to hear some of the things you were speaking about, and it has absolutely nothing to do with where I'm going. The reason that I bring that up is that, like I say, with power comes tremendous responsibility, and like I say, outsiders looking into the United States are frustrated because we don't feel that there is enough being done, you know, in terms of the citizenry. If you look at where we are now, like I say, essentially the United States is Babylon. That's that's where we are. And when I bring up the Schiavo case, I only reference it because the precedent is being set the euthanasia precedent is-is-I mean, this is, you know, new world order. We're we're progressing down that, you know, down that path, and that's exactly what this is. And aside from three or four protesters outside of that of her of that hospital, there's nothing. Yet when O.J. Simpson is, you know, convicted, let off a murder, there there are riots. And I realize they're two entirely different things, but that illustrates exactly what is going on and how far, you know, citizens are are completely.
 
 [01:54:29] Art Bell:  
 In other words, something like this could never happen anywhere but the U.S., huh?
@@ -1896,7 +1896,7 @@ Oh no, I've had to write a check or two tonight, but steal and kill. People are 
 But, but
 
 [02:03:52] Caller 22:  
-It will be. It will get worse. And support the war. We we've gone to Iraq twice.
+It will be. It will get worse. And support the war. We've gone to Iraq twice.
 
 [02:03:59] Art Bell:  
 Yeah.
@@ -2239,7 +2239,7 @@ Well, I mean, the honest answer is, you know, yeah. You know, no one likes to th
 That's right. That's why countries go to war.
 
 [02:22:24] Caller 25 (Sean):  
-And the thing is now that you know, thanks in part to the power that we gain from oil, you know, we've got the ability with with weapons that can completely destroy the planet. And if we do hit that pinch and we don't find a way out of it, those weapons are they're going to be used. And you know, God help us if it gets to that.
+And the thing is now that you know, thanks in part to the power that we gain from oil, you know, we've got the ability with weapons that can completely destroy the planet. And if we do hit that pinch and we don't find a way out of it, those weapons are they're going to be used. And you know, God help us if it gets to that.
 
 [02:22:53] Art Bell:  
 Yeah, that would be the name in use. All right. Thank you very much for the call.

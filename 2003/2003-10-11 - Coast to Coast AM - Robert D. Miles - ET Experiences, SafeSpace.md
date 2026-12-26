@@ -31,7 +31,7 @@ Where are you?
 Right outside of Salem, Oregon.
 
 [00:26:29] Art Bell:  
-Right outside of Salem, Oregon. All right. It caught my attention because the the email that you sent me, not a fax, email you sent me, said something about giant globs of gelatin gelatin like material forming in your yard, not dropped from from wherever, but forming in your yard. Is that? I mean, fill us in.
+Right outside of Salem, Oregon. All right. It caught my attention because the the email that you sent me, not a fax, email you sent me, said something about giant globs of gelatin gelatin like material forming in your yard, not dropped from wherever, but forming in your yard. Is that? I mean, fill us in.
 
 [00:26:52] Caller 1 (Brent):  
 Yeah. As far as we can tell, it looks like it might be dropping, but we don't know for sure.
@@ -1242,7 +1242,7 @@ Well, as I recall, it was you know it had the the saucer shape. It had the porta
 Robert, I want to read you something that somebody somebody named Roger sent me, who says, Hey Art, I've been following the UFO phenomena for 33 years, and I'm troubled by the fact that certain subjects can't or won't be discussed publicly, even by the UFO researchers or advocates who acknowledge them among themselves. And boy, what an example he gives! He says many UFO researchers have noted that UFOs have changed their appearance over the years. Now, it's not just the viewer's interpretation. Like in the 1970s, they were typically saucer-shaped metallic craft. Not so today. Indeed, it turns out that UFOs do indeed seem to change with the times and appear. Key line coming up here and appear as we expect them to. They appear as we expect them to. Now, that's interesting. So, could it be that your vision of what it looked like was filled by your own expectation or predisposition of what you thought it ought to be?
 
 [01:31:23] Robert D. Miles:  
-You know, it's possible. If I hadn't have had the rest of the experience, and you know, and I'm certainly not the person to judge whether or not you know my my mind was filling in the lines, the images.
+You know, it's possible. If I hadn't have had the rest of the experience, and you know, and I'm certainly not the person to judge whether or not you know my mind was filling in the lines, the images.
 
 [01:31:38] Art Bell:  
 Yeah, yeah.
@@ -2569,7 +2569,7 @@ That's right. But anyway, I met him in San Diego, and I was living on a boat. I'
 Well, he is. That is what he does. He gives visions of hope, and he's he's a very positive person. A whole lot more positive than I am.
 
 [02:48:54] Caller 13 (Bruce):  
-Okay, right. I I got that from your your comments, and it kind of reminded me of the the Pay It Forward movie, and it actually changed my life to the extent that I became more or less cynical, and have been more positive in my approach to to society, and maybe that little bit of influence is what he's talking about with his changing of the world.
+Okay, right. I I got that from your comments, and it kind of reminded me of the the Pay It Forward movie, and it actually changed my life to the extent that I became more or less cynical, and have been more positive in my approach to to society, and maybe that little bit of influence is what he's talking about with his changing of the world.
 
 [02:49:27] Art Bell:  
 Maybe. Well, there you have it. A virtual testimonial for you, Robert.

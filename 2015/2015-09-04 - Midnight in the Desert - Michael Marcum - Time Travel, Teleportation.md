@@ -2238,7 +2238,7 @@ It's fine.
 Yeah, yeah, that was going to be my question because you guys went to break, and why didn't he end up in space? And you guys forgot to answer that question. So that that was my question. I was going to be reminding you to ask that.
 
 [02:26:24] Art Bell:  
-So your your whole call is now useless. Or do you have a do you have another question?
+So your whole call is now useless. Or do you have a do you have another question?
 
 [02:26:33] Caller 12 (Kenny):  
 I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the all the times JC called you and put it on as a as a tribute? Because that guy was was awesome. I

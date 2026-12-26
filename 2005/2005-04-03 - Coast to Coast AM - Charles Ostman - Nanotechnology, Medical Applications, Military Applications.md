@@ -738,7 +738,7 @@ Sure. Now-
 The private sector can make money, so they have incentive to do it.
 
 [01:01:03] Charles Ostman:  
-Indeed, so no, I can guess where you're going though, and I I'm going to be a little psychic here. I do know that there is a long-standing practice of people buying up patents and then putting the patents on the shelf to prevent them from getting into the public arena.
+Indeed, so no, I can guess where you're going though, and I'm going to be a little psychic here. I do know that there is a long-standing practice of people buying up patents and then putting the patents on the shelf to prevent them from getting into the public arena.
 
 [01:01:15] Art Bell:  
 No. That happens?
@@ -819,7 +819,7 @@ And they would be
 Well. And for instance, it's not just the consumption of fuel; it's also the efficiency of how the fuel is used, and you can approach both sides.
 
 [01:09:05] Art Bell:  
-Give me an example how you increase the efficiency with with nanotechnology.
+Give me an example how you increase the efficiency with nanotechnology.
 
 [01:09:10] Charles Ostman:  
 Well, for instance, the simplest answer would be something like, say, carbon nanofibers, which is a spectacular invention. Really, it really revolutionizes the whole concept of strength to weight ratio and how things can be manufactured. And we're not going to see carbon nanotubes in a car tomorrow, although there are tennis rackets made with them now. I should point out.
@@ -984,7 +984,7 @@ Oh yeah, but but she's also working on on couture gowns and things that will cha
 Well, since we're going that far, why don't we have it change pink for a girl and blue for a boy?
 
 [01:17:12] Charles Ostman:  
-I'm sure it could be worked out, but but the basic concept of smart fibers has been around for several years. In fact, there was a company called Molecular Geodesics, which was doing some work for DARPA, and their interest was in a smart fabric that could filter out certain kinds of microbes or viruses, and then actually tell the soldier that he was being attacked by the microbe in question, by response from from the cloth.
+I'm sure it could be worked out, but but the basic concept of smart fibers has been around for several years. In fact, there was a company called Molecular Geodesics, which was doing some work for DARPA, and their interest was in a smart fabric that could filter out certain kinds of microbes or viruses, and then actually tell the soldier that he was being attacked by the microbe in question, by response from the cloth.
 
 [01:17:36] Art Bell:  
 Wow!
@@ -1182,7 +1182,7 @@ Yeah. He talked about gray goo, and he talked about sort of a complete collapse 
 Yes,
 
 [01:32:00] Charles Ostman:  
-And yet he he also recognized that this is a two-edged sword as with all technologies. And I might just offer a little caveat before I mention the ones that I'm most afraid of. I tend to view evolution as a kind of a trauma-induced process, and that sounds a little weird. But my my explanation is that, given that the periodicity and amplitude of the trauma cycles don't exceed the system's capacity to respond, it will come back more robust. And it happens in human experience. It happens throughout all of nature.
+And yet he he also recognized that this is a two-edged sword as with all technologies. And I might just offer a little caveat before I mention the ones that I'm most afraid of. I tend to view evolution as a kind of a trauma-induced process, and that sounds a little weird. But my explanation is that, given that the periodicity and amplitude of the trauma cycles don't exceed the system's capacity to respond, it will come back more robust. And it happens in human experience. It happens throughout all of nature.
 
 [01:32:28] Art Bell:  
 Wait, wait, wait! I think what you're saying to me right now is, look, if something awful happens, it just might be a wonderful evolutionary leap, even though it kills millions of people.
@@ -1452,7 +1452,7 @@ Yeah, sure, exactly.
 How quickly could it work?
 
 [01:45:24] Charles Ostman:  
-Depends on the delivery mechanism. But if it was an airborne solution that was extremely virulent, it could be weeks or a month or two. I mean, it could be pretty quick. And here's here's one of the other. If you look at epidemiological trends in today's world, there was a woman named Laurie Garrett who wrote a very good book about this a few years ago, and she went into exhaustive detail to map up precisely the acceleration of epidemic trends as we see them, and it's a combination of changing climate, changing population densities, people traveling much more than they used to in times past. In other words, in a previous era, if something broke out, it would sort of stay in that one area for for a length of time. Nowadays, it could be overnight because somebody could be on a plane that wouldn't even know that they had the thing in question.
+Depends on the delivery mechanism. But if it was an airborne solution that was extremely virulent, it could be weeks or a month or two. I mean, it could be pretty quick. And here's here's one of the other. If you look at epidemiological trends in today's world, there was a woman named Laurie Garrett who wrote a very good book about this a few years ago, and she went into exhaustive detail to map up precisely the acceleration of epidemic trends as we see them, and it's a combination of changing climate, changing population densities, people traveling much more than they used to in times past. In other words, in a previous era, if something broke out, it would sort of stay in that one area for a length of time. Nowadays, it could be overnight because somebody could be on a plane that wouldn't even know that they had the thing in question.
 
 [01:46:06] Art Bell:  
 That's right.
@@ -1467,7 +1467,7 @@ Well, that's what I was concerned about. Yeah, that's
 That's the question mark that nobody has an answer for.
 
 [01:46:29] Art Bell:  
-And and how do you? I understand that you want to build protections against these things, but they're going to be so specific, specifically technologically detailed that it's going to be all over by the time we come up with with the defense. Or is there some sort of general antibiotic for this sort of thing?
+And and how do you? I understand that you want to build protections against these things, but they're going to be so specific, specifically technologically detailed that it's going to be all over by the time we come up with the defense. Or is there some sort of general antibiotic for this sort of thing?
 
 [01:46:51] Charles Ostman:  
 No, there is not that I know of. Look, I'm not a specialist, by the way, in biopathogens from this perspective. That's not my background. But I will say this much: one thing that might be interesting to your audience, and in fact, George Noory has made this point several times. I find it extremely interesting that over the past couple three years, a number of microbiologists and people who specialize in precisely this area of science have all been killed in kind of strange ways.
@@ -1536,7 +1536,7 @@ That's a wonderful question. I'll say this much: the weapons that I know of, I'l
 Are these weapons you can you can talk of or know of, or or or can talk of can't. How many? How much classified stuff do you know?
 
 [01:53:54] Charles Ostman:  
-Oh, some areas. I I've spoken at some DARPA conferences. I have signed some papers from time to time, non-disclosure agreements, this kind of thing. I used to carry a clearance, but I haven't carried a clearance for quite a few years. I still have friends in certain areas that we talk, but I, you know, but I want to make a point really clear. For the most part, the stuff that I know of is basically defensive. That is, most of the research that I have seen, some examples of, are ways to counteract something horrible happening. That's not to say, however, that elsewhere in the world the opposite is being sort of the primary objective.
+Oh, some areas. I've spoken at some DARPA conferences. I have signed some papers from time to time, non-disclosure agreements, this kind of thing. I used to carry a clearance, but I haven't carried a clearance for quite a few years. I still have friends in certain areas that we talk, but I, you know, but I want to make a point really clear. For the most part, the stuff that I know of is basically defensive. That is, most of the research that I have seen, some examples of, are ways to counteract something horrible happening. That's not to say, however, that elsewhere in the world the opposite is being sort of the primary objective.
 
 [01:54:27] Art Bell:  
 How could we not be working on offensive weapons in this field? How could we not be? That's what I kind of started to ask you earlier.

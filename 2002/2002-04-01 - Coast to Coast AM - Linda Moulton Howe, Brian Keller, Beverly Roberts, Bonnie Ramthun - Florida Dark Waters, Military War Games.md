@@ -1478,7 +1478,7 @@ That is exactly the image I had. They got a big puff of cotton over there, and e
 Yeah.
 
 [01:50:46] Bonnie Ramthun:  
-I I'm not sure what would happen. I think that the entire intent is to keep things from going nuclear. It would be so easy to put a couple of nukes on Saddam Hussein's biological, chemical, and nuclear weapons facilities over there, or just get a good-sized nuke in a general area. And if they say, Oh, we didn't have anything there, say, Well, look at that big crater. Who knows? I mean, that's an easy solution, isn't it? We're not doing that. What we're trying to do is come up with bombs like the thermobaric, thermobaric, my new favorite bomb, that does not require nuclear weapons to destroy these facilities. So we're really putting forth a great effort here to keep the nukes away, and for good reason.
+I'm not sure what would happen. I think that the entire intent is to keep things from going nuclear. It would be so easy to put a couple of nukes on Saddam Hussein's biological, chemical, and nuclear weapons facilities over there, or just get a good-sized nuke in a general area. And if they say, Oh, we didn't have anything there, say, Well, look at that big crater. Who knows? I mean, that's an easy solution, isn't it? We're not doing that. What we're trying to do is come up with bombs like the thermobaric, thermobaric, my new favorite bomb, that does not require nuclear weapons to destroy these facilities. So we're really putting forth a great effort here to keep the nukes away, and for good reason.
 
 [01:51:33] Art Bell:  
 By the way, they're using these daisy cutters and thermobaric bombs in Afghanistan, and it may be completely unrelated. But there sure have been a lot of earthquakes over there lately. Were you noticing that?

@@ -176,7 +176,7 @@ Ah, well, thank you very much.
 My goodness, you've been busy.
 
 [00:20:06] David John Oates:  
-Extremely busy. My phone line hasn't stopped ringing. It's just been going nonstop. I I've been waiting 13 thirteen thirteen years for this, you know. I've been working very very very hard. I put in probably a hundred hours every week on this, and and it's a great joy for me to finally see my technology getting getting getting out there. My my book is in the printers now, so it's on its final print. So it'll be out in two two weeks, and my technology is being launched.
+Extremely busy. My phone line hasn't stopped ringing. It's just been going nonstop. I I've been waiting 13 thirteen thirteen years for this, you know. I've been working very very very hard. I put in probably a hundred hours every week on this, and and it's a great joy for me to finally see my technology getting getting getting out there. My book is in the printers now, so it's on its final print. So it'll be out in two two weeks, and my technology is being launched.
 
 [00:20:43] Art Bell:  
 All right, the audience ought to know the following, and that is that all reverse speech is not necessarily easy for the average person to hear. And the analogy I gave last time was I worked as a nine one one operator in Monterey County for about a year, which was a an incredible job, and one was required for a period of weeks, to simply sit, not do the job, just listen, so that you could learn how to hear things simultaneously. It was really a hard thing to do for me, and for anybody who tries it. And so you hear reverse speech that we don't. After the last program, I asked you to sit down with some people, who had the common ear, correct, and the untrained ear, and sort of note those reverse speech items which lit the light bulb for the average person, correct, which is what we would use here on the air,
@@ -361,7 +361,7 @@ Okay. Well, we'll start off with the favorite one that you liked last time.
 It stood my hair on end.
 
 [00:30:25] David John Oates:  
-Yeah. Right. This is when they're seven months of age, and I'm running around the room with a tape player and going, you know, talk backwards to Daddy, talk backwards to Daddy. And my daughter suddenly sees this tape player in my in my hand, and she reaches out for it with with interest. She wants to know what this is, and so I'm going. I'll play forwards first that particular cry. So here we go. That's quite a simple baby sound.
+Yeah. Right. This is when they're seven months of age, and I'm running around the room with a tape player and going, you know, talk backwards to Daddy, talk backwards to Daddy. And my daughter suddenly sees this tape player in my in my hand, and she reaches out for it with interest. She wants to know what this is, and so I'm going. I'll play forwards first that particular cry. So here we go. That's quite a simple baby sound.
 
 [00:30:58] Art Bell:  
 Typical gibberish, right?
@@ -628,7 +628,7 @@ Yeah. Yeah. Very well. You know, kids' children's reversals are are extremely cl
 I hate to ask you to do this, but very quickly, if you would please go back for this new audience who joined us at one o'clock Pacific time and play that one of your child going from one room to another.
 
 [00:47:15] David John Oates:  
-Oh, okay. Let me just cue that up on the computer, and while I'm cueing it up, I'll just set it up again. I just moved my child from one room to another for the purpose of taping. I just set up the table with with my microphones. I was going, I was looking for speech speech reversals. So I'll run it forwards first, and you will hear a typical baby sound forward. So here we go. So forward, she says me my my dot. That's the pronunciation. It's just typical sound. And backwards at three speeds, it says I now come here.
+Oh, okay. Let me just cue that up on the computer, and while I'm cueing it up, I'll just set it up again. I just moved my child from one room to another for the purpose of taping. I just set up the table with my microphones. I was going, I was looking for speech speech reversals. So I'll run it forwards first, and you will hear a typical baby sound forward. So here we go. So forward, she says me my my dot. That's the pronunciation. It's just typical sound. And backwards at three speeds, it says I now come here.
 
 [00:48:12] Art Bell:  
 That's eerie, and I wanted them to hear that sort of ethereal, weird sound. Right. All right, all right.
@@ -1789,7 +1789,7 @@ Yeah, what was your thought as you heard that?
 Being stripped bare.
 
 [01:31:03] David John Oates:  
-Right. Yeah, that's a very common feedback because that's what that is what reverse speech does. And one of the one of the great testers of reverse speech is for people to hear their own reversals because what you're hearing is the voice of your heart speaking, and it goes straight to your heart, and it it creates the it creates a very interesting effects. one of the I've worked with a couple of attorneys in depositions with with reverse speech, and one of the and when I have someone speech reversals, I've developed a technique called reversal speech feedback, where I build into the conversation people's speech reversals, and if I want to break someone down, all I need to do is say their reversals back to them, and if I can do it in such a way to build it in their conversation into my speech, then that has a powerful effect. And there was the one case I worked on with an attorney, and we were trying to break someone down, and she just did three minutes of reversal feedback, saying the own guy's reversals back to him, and he absolutely freaked out. He got totally angry, angry and upset. So in other words, tore the microphone off and stormed out of the interrogation.
+Right. Yeah, that's a very common feedback because that's what that is what reverse speech does. And one of the one of the great testers of reverse speech is for people to hear their own reversals because what you're hearing is the voice of your heart speaking, and it goes straight to your heart, and it it creates the it creates a very interesting effects. one of the I've worked with a couple of attorneys in depositions with reverse speech, and one of the and when I have someone speech reversals, I've developed a technique called reversal speech feedback, where I build into the conversation people's speech reversals, and if I want to break someone down, all I need to do is say their reversals back to them, and if I can do it in such a way to build it in their conversation into my speech, then that has a powerful effect. And there was the one case I worked on with an attorney, and we were trying to break someone down, and she just did three minutes of reversal feedback, saying the own guy's reversals back to him, and he absolutely freaked out. He got totally angry, angry and upset. So in other words, tore the microphone off and stormed out of the interrogation.
 
 [01:32:28] Art Bell:  
 Oh, I can believe it. So you could end up being a consultant to really either side in a court case.
@@ -1807,7 +1807,7 @@ This is a way to break anyone down.
 I can see that clearly, and you were very kind to me. All right, brother, stay right where you are. We'll be back to you in a moment. This is CBC.
 
 [01:32:59] David John Oates:  
-Clear, quite clear. And let me run it backwards again. And this time, I've actually spliced the soundtrack and inserted the speech reversal. And you'll actually hear me finish my uncompleted sentence. And your R before I had a chance to complete it, she chips in and responds because she she's actually responding to the speech reversal. Okay. Here we go. How
+Clear, quite clear. And let me run it backwards again. And this time, I've actually spliced the soundtrack and inserted the speech reversal. And you'll actually hear me finish my uncompleted sentence. And your R before I had a chance to complete it, she chips in and responds because she's actually responding to the speech reversal. Okay. Here we go. How
 
 [01:33:24] Unknown Speaker 9:  
 Long have you been since I

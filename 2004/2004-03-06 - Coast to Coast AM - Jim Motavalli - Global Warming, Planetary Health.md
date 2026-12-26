@@ -421,7 +421,7 @@ Then you should go to a public library where they have computers you can use.
 And that's the only way to get to it.
 
 [00:41:25] Art Bell:  
-Well, that'd be my best suggestion, miss. Pankau. Maybe you can call a bookstore and simply inquire about that book by reciting his last name, Pankau. That would be my my best guess for you right now. Wildcard line, you're on the air.
+Well, that'd be my best suggestion, miss. Pankau. Maybe you can call a bookstore and simply inquire about that book by reciting his last name, Pankau. That would be my best guess for you right now. Wildcard line, you're on the air.
 
 [00:41:44] Caller 9:  
 Hi. Hi, Art. Say, in regard to this antenna of yours,
@@ -664,7 +664,7 @@ Well, I'm not saying that it's not possible technically or scientifically, becau
 Oh, I would agree with you there. It's not looking all that positive on the political front.
 
 [01:01:52] Art Bell:  
-Right. So if the world, the United States, and the world continues to move the way they're moving, which is to burn the last drop of oil before it's all over, at at what point does the real switch get thrown? I mean, I've heard a lot of scientists say, look, rapid climate change could be like throwing a switch. Yeah, you might see a little bit of lead up to it, but at some point, click, and when that happens, everything virtually changes from a weather perspective overnight.
+Right. So if the world, the United States, and the world continues to move the way they're moving, which is to burn the last drop of oil before it's all over, at what point does the real switch get thrown? I mean, I've heard a lot of scientists say, look, rapid climate change could be like throwing a switch. Yeah, you might see a little bit of lead up to it, but at some point, click, and when that happens, everything virtually changes from a weather perspective overnight.
 
 [01:02:25] Jim Motavalli:  
 Well, I'm not sure if there's really a point where it's like flicking a switch. Right now, we're at the point where I think that small island nations in the Pacific or in the Caribbean face total annihilation. I mean, for their world, it's like already a switch, right? It's catastrophic for them.
@@ -1095,7 +1095,7 @@ Well, we have a chapter in our book, "Feeling the Heat," on New York City. I wro
 Yes.
 
 [01:32:30] Jim Motavalli:  
-With with a man who conducts sea kayak voyages, and he showed me where the water level had risen against a sign on the on the dock there, and that's the kind of thing that some people would dismiss as anecdotal. They would say it doesn't prove anything, and indeed it doesn't. It's just that what we show in our book is these things are cumulative, and we cite a very effective study of New York City, that shows some of the effects that global warming could cause, and these include flooding of many low-lying areas, including the New York City airports.
+With a man who conducts sea kayak voyages, and he showed me where the water level had risen against a sign on the on the dock there, and that's the kind of thing that some people would dismiss as anecdotal. They would say it doesn't prove anything, and indeed it doesn't. It's just that what we show in our book is these things are cumulative, and we cite a very effective study of New York City, that shows some of the effects that global warming could cause, and these include flooding of many low-lying areas, including the New York City airports.
 
 [01:33:11] Art Bell:  
 That would do it.
@@ -1541,7 +1541,7 @@ It's not like it's not like I am not part of that. I'm a consumer. I'm a very en
 Me too. The sacred American life, the way of American life, is true.
 
 [02:07:48] Jim Motavalli:  
-It's grilling on the on the grill in the in your your apron in the summer and
+It's grilling on the on the grill in the in your apron in the summer and
 
 [02:07:53] Art Bell:  
 Yeah, that's it. All right.
@@ -1708,7 +1708,7 @@ Oh yes, all right. East of the Rockies, you're on the air with Jim Motavalli. He
 Hello. Hi. Hi.
 
 [02:22:21] Caller 12 (David):  
-This is David from Connecticut. I'm just a layman, and I can I can even understand that the fossil fuels are dying out. We must have the knowledge and technology to build something better, and the question that I do have is that there's been ice ages over the millennium, surging back and forth, hot and cold, and then mini ice ages like in Britain. Do you know? Do you know if we are in a recession from from an ice age?
+This is David from Connecticut. I'm just a layman, and I can I can even understand that the fossil fuels are dying out. We must have the knowledge and technology to build something better, and the question that I do have is that there's been ice ages over the millennium, surging back and forth, hot and cold, and then mini ice ages like in Britain. Do you know? Do you know if we are in a recession from an ice age?
 
 [02:22:53] Jim Motavalli:  
 Well, yes, we are in one. For the last ten thousand years, we've been in a recession from an ice age, and we could trigger another one. We were talking about that earlier. That some of the effects we're talking about could actually affect the climate in Western Europe, where it would plunge ten degrees. It doesn't take a very large temperature change to affect an ice age.

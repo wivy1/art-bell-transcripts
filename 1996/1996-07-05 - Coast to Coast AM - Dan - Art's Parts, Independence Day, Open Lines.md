@@ -1000,7 +1000,7 @@ I think we'd see some change right now.
 Well, I would say that is correct. And this, I heard Harry earlier saying, look, the big two parties could not have done us a bigger favor this year. We've got two inside career politicians. It's our best chance yet. I saw that interview on CNN, and he is correct. the The only thing I would say is, darn it all, if the libertarians would only modify a little bit of their ideology, a lot of Americans, a lot of particularly conservatives, would embrace it that otherwise are hesitant to.
 
 [01:19:27] Caller 8 (Tim):  
-Yeah, you know, I've heard that, and I I'm not real knowledgeable on their on all their platforms, but I didn't see anything during that during that televised convention that that sounded so out there, you know, and none no none of it. It sounded exactly like what everybody that calls their show and says they wish would happen. That's what they're saying.
+Yeah, you know, I've heard that, and I'm not real knowledgeable on their on all their platforms, but I didn't see anything during that during that televised convention that that sounded so out there, you know, and none no none of it. It sounded exactly like what everybody that calls their show and says they wish would happen. That's what they're saying.
 
 [01:19:48] Art Bell:  
 I quite agree. I quite agree. The only sticking points for me are, for example, in the area of drugs, but we have talked about that many times. At any rate, I'm in touch with the Harry Browne people. They called me prior to the convention. I said, let's see if he gets nominated. If he does, call us back. We'll have him on the air, and so it shall be.
@@ -1263,7 +1263,7 @@ Well, it's hard to get a fix on what the movie's about.
 I mean, what are you gonna do? I mean, if saucers are coming down and blowing up the White House, I know that much, and a lot more. Cities are melting. You know, what? You're gonna go out in a blaze of love.
 
 [01:37:04] Caller 12 (Dave):  
-Well, trying to get a fix on the movie, really. Be honest with you, it just bounces around from from being exciting.
+Well, trying to get a fix on the movie, really. Be honest with you, it just bounces around from being exciting.
 
 [01:37:11] Art Bell:  
 Well, now, now, I don't want to give away the movie because a lot of people have yet to enjoy it or be disgusted by it, whatever the case is. But I guess I'm going to have to go see it soon. I can't hold out much longer.
@@ -1308,7 +1308,7 @@ I can tell you this: earlier tonight, I saw on television that ID4 has now surpa
 That's true. That's very true, especially repeated viewing. Okay, well, you have a good night. Thank you very much.
 
 [01:39:43] Art Bell:  
-All right, thank you for the call, and have a good morning. That's one test. I'm not a person who, you know, generally watches a movie more than once. Ramona does. She she'll do that all the time. Occasionally, though, if a movie is really really good, I will watch it more than once. And I've had quite a few people in their personal review of ID4 say they're going back tomorrow. So when you start to hear that, you know it's got to be something. Anyway, we're going to break here at the bottom of the hour. I'm Art Bell, and you are listening to the most unpredictable radio program on the air. It's called Coast to Coast AM. Day to day, never the same, and that's exactly the way I like it, and apparently it's the way you like it too. Glad you're here. We'll be right back.
+All right, thank you for the call, and have a good morning. That's one test. I'm not a person who, you know, generally watches a movie more than once. Ramona does. She'll do that all the time. Occasionally, though, if a movie is really really good, I will watch it more than once. And I've had quite a few people in their personal review of ID4 say they're going back tomorrow. So when you start to hear that, you know it's got to be something. Anyway, we're going to break here at the bottom of the hour. I'm Art Bell, and you are listening to the most unpredictable radio program on the air. It's called Coast to Coast AM. Day to day, never the same, and that's exactly the way I like it, and apparently it's the way you like it too. Glad you're here. We'll be right back.
 
 [01:41:22] Art Bell:  
 Well, everybody, are you having a nice weekend, a holiday, a good long holiday weekend? We're here live, in case any of you are wondering. This is not a repeat. We're here live, and we will, by the way, be here live Sunday with Dreamland as well. Coming this Sunday should be interesting. Curt Sutherly, author of *Strange Encounters: UFOs, Aliens and Monsters Among Us*. Ah, that'll be fun. I like monsters. I really like monsters. Anyway, here is a fax typical of that which I've received regarding the second hour interview this morning. It's really typical from Dick in Hawaii. Who do you consider the best actor of our time? Robert De Niro, Sean Penn, Nicolas Cage-they're all great. I doubt any of them could call you as an act and have the same underlying quiver of fear that I heard in your caller Dan tonight. Dan came across as totally legit. The guy was scared to death, and I don't know any any actor who can fake that tone of absolute fear. That was not some guy calling Art Bell to put over a hoax. I believe the guy, and I wish him luck. Typical. Thank you. That's that's Dick in Hawaii. Anyway, back to the lines. First-time caller line, you're on the air. Good morning. Hello. Hello.
@@ -1464,7 +1464,7 @@ Star Wars was not meant to be believable.
 Well, I mean, let's say the giving the genre the the
 
 [01:48:24] Art Bell:  
-For for that matter, ID four is not meant to be believable. It's just meant to be entertainment.
+For that matter, ID four is not meant to be believable. It's just meant to be entertainment.
 
 [01:48:29] Caller 17 (Pat):  
 Yeah, I know, but when you'll see what I mean. All right. Well, you'll see the the acting, especially on the male characters. The the female characters acted pretty well. Okay, but the male characters they're just a little too hokey for the for the for the.
@@ -1662,7 +1662,7 @@ Oh, it's beautiful this morning. Sun's just coming up. It's great. a couple of t
 Oh yes.
 
 [01:55:16] Caller 21 (Clint):  
-Yeah. Remember your your caller? He called in a couple days ago. He said the aliens abducted him once a month.
+Yeah. Remember your caller? He called in a couple days ago. He said the aliens abducted him once a month.
 
 [01:55:22] Art Bell:  
 I recall. Yes.
@@ -1999,7 +1999,7 @@ Man, this guy-he's-he's not metal. And it took guts to do that.
 Yeah.
 
 [02:12:34] Caller 26 (Bruce):  
-Incidentally, you are familiar with with the capital of the Kingdom of Nye, are you not?
+Incidentally, you are familiar with the capital of the Kingdom of Nye, are you not?
 
 [02:12:40] Art Bell:  
 Of course.
@@ -2142,7 +2142,7 @@ Well, that's that's more of the same kind of stuff we've been hearing. Are you s
 Yeah, I'm still here.
 
 [02:19:14] Art Bell:  
-Listen, my friend, though, I I'm going to have to go.
+Listen, my friend, though, I'm going to have to go.
 
 [02:19:18] Caller 28:  
 Okay.
@@ -2306,7 +2306,7 @@ Well, there's still coercion going on. Witness the Defense Intelligence Agency a
 Yes,
 
 [02:26:02] Caller 30 (Dave):  
-Yeah, I well, Art, I grew up at at Corona, a ranch about just out of Corona.
+Yeah, I well, Art, I grew up at Corona, a ranch about just out of Corona.
 
 [02:26:09] Art Bell:  
 Yes, sir.
@@ -2708,7 +2708,7 @@ But we're talking about people becoming aware of something that's being hidden f
 Yeah, but what's coming will be a big enough change that if you talk to those who predict and prophesize and see. and you really pin them to the wall. They will tell you, millions will not make it through the change.
 
 [02:39:52] Caller 35 (Mike):  
-Well, that's that may be. I hope my my grandchildren or or some that do and and see a brighter tomorrow.
+Well, that's that may be. I hope my grandchildren or or some that do and and see a brighter tomorrow.
 
 [02:40:01] Art Bell:  
 Exactly. That's exactly

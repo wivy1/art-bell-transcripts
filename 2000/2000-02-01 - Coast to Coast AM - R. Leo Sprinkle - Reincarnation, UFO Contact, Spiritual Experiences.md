@@ -92,7 +92,7 @@ You lean toward that
 Para governmental group. I think so because it seems as if there are many people who are astronauts, who are governmental officials, and who seem to be honest persons, and they say they don't have this kind of information. And yet, obviously, if anybody were to study and talk with people who have had sightings and read the material like Dan Sherman's book or Stone's book or Corso or or Andrews, there are so many ex-military people who seem to have information that they are beginning to release. Michael, Dr. Michael Wolfe, others. There's just a whole batch of information that, if people would sit down and read the government documents themselves or the earlier military documents, they'd say, "Well, of course." Earlier, the 1949 Project Grudge, Project Blue Book, all kinds of information from government sources indicate the cover-up. And so, some people are saying the cover-up and the uncover-up is going on simultaneously.
 
 [00:13:23] Art Bell:  
-I I've been very fortunate in having interviewed several U.S. astronauts, those who went to the moon, some who did not, and I'm here. I want to compare notes with you here for a second. I have talked, and for this reason, I'm not going to name them. I've talked to some of these men off the air and privately, and boy, boy, oh boy, do they have some stories to tell!
+I've been very fortunate in having interviewed several U.S. astronauts, those who went to the moon, some who did not, and I'm here. I want to compare notes with you here for a second. I have talked, and for this reason, I'm not going to name them. I've talked to some of these men off the air and privately, and boy, boy, oh boy, do they have some stories to tell!
 
 [00:13:53] R. Leo Sprinkle:  
 Yeah.
@@ -218,13 +218,13 @@ Ida Kannenberg, in her book, she said some people call them SB space beings, som
 Let me try this question out on you. With all of the research that you've done and people you've interviewed and so forth and so on, if you were to remove the sightings that you had personally, and you were to rely only on the research and the evidence you've gathered, would the threshold of belief for you be passed as it obviously is now for you, or would you be reserving?
 
 [00:28:23] R. Leo Sprinkle:  
-Yes, it would have taken me longer to accept what I gradually had to accept not only about UFOs but about reincarnation, ESP, and so on, the spiritual implications. But yes, the evidence I've gathered from thousands of people in individual sessions and in workshops and in surveys and in talking with other researchers and what they've found, I would still hold a tentative conclusion because that's the way scientists talk. But but still, I would still conclude that not only does ESP exist and there are a dozen lines of evidence, not only does reincarnation exist and there are a dozen lines of evidence, but also UFOs exist and horrors of horrors. There seems to be a connection between our past history as humanity, not only in terms of our origin, but also in terms of our ultimate mission, having I think from hearing from so many UFO experiencers that they are told by their ET mentors that our task is to engage in space-time travel and also to communicate with many levels of consciousness. So we we've got a lot of work to do.
+Yes, it would have taken me longer to accept what I gradually had to accept not only about UFOs but about reincarnation, ESP, and so on, the spiritual implications. But yes, the evidence I've gathered from thousands of people in individual sessions and in workshops and in surveys and in talking with other researchers and what they've found, I would still hold a tentative conclusion because that's the way scientists talk. But but still, I would still conclude that not only does ESP exist and there are a dozen lines of evidence, not only does reincarnation exist and there are a dozen lines of evidence, but also UFOs exist and horrors of horrors. There seems to be a connection between our past history as humanity, not only in terms of our origin, but also in terms of our ultimate mission, having I think from hearing from so many UFO experiencers that they are told by their ET mentors that our task is to engage in space-time travel and also to communicate with many levels of consciousness. So we've got a lot of work to do.
 
 [00:29:45] Art Bell:  
 When you talk to conventional physicists like Dr. Michio Kaku, who I interview frequently, he says that yes, you know, space and and time itself can be conquered. However, from his point of view, it's going to take so much energy that we will have to virtually harness the energy of a star, or be of that class before we could move through time and space. And that's conventional.
 
 [00:30:16] R. Leo Sprinkle:  
-Yes, although there are also conventional physicists like Dr. Hal Puthoff and others who are working with him who are recognizing the possibility. I don't understand the theory, but the Casimir effect of energy at subatomic levels is so vast that they think if it can be engineered, that the energy is there for for space time travel. And those
+Yes, although there are also conventional physicists like Dr. Hal Puthoff and others who are working with him who are recognizing the possibility. I don't understand the theory, but the Casimir effect of energy at subatomic levels is so vast that they think if it can be engineered, that the energy is there for space time travel. And those
 
 [00:30:45] Art Bell:  
 Would that be like a quantum computer? Development of a quantum computer, something along those lines.
@@ -386,7 +386,7 @@ Enjoy your own funeral.
 Obviously, it's suggesting you can, in effect, attend attend and actually be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going. I always hated
 
 [00:45:48] R. Leo Sprinkle:  
-That a little bit. Yeah, it's a it's a good book, both from an evidential standpoint as well as personal information that he gathered from other people who were in communication with him about their experiences. It's a Galde Press out of Minnesota, and shows some photographs that indicate the personality, or the ghost, or whatever you want to call the spirit of a dead person, could be seen. His wife, for example, could be seen at at her funeral.
+That a little bit. Yeah, it's a it's a good book, both from an evidential standpoint as well as personal information that he gathered from other people who were in communication with him about their experiences. It's a Galde Press out of Minnesota, and shows some photographs that indicate the personality, or the ghost, or whatever you want to call the spirit of a dead person, could be seen. His wife, for example, could be seen at her funeral.
 
 [00:46:20] Art Bell:  
 I frequently do shows in which I simply invite the audience to call and tell real ghost stories.
@@ -446,7 +446,7 @@ Yes. Well, that alluded, of course, at the end to the concept of a federation of
 And wasn't it marvelous that the scientist came back only with her experience, and she didn't have any physical evidence?
 
 [00:51:04] Art Bell:  
-That's that's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from from getting a seat on the first trip.
+That's that's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from getting a seat on the first trip.
 
 [00:51:18] R. Leo Sprinkle:  
 That's incredible. Absolutely. And this is this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
@@ -885,7 +885,7 @@ Listen, my dad was a colonel in the Air Force, retired out of Bergstrom Air Forc
 Yes.
 
 [01:30:29] Caller 3 (Jeff Waller):  
-And my my comment is, a couple of times, I actually had an occasion to speak with him. On occasion, actually, only one time, actually, he actually divulges these these this information to me. But in one occasion, he was as a fighter pilot instructor, he was observing his squadron on the deck at of at a Nevada Nellis Air Force Base, I believe, and he observed an object come upon his wingtip. And these are things he told me. And only after I asked him, after knowledge of, I actually had to ask him under these questions, he he told me that he saw these things come upon his wingtip one time, and it followed him for five to seven minutes. He was on the deck in a T-33. This thing took off at a 45 degree angle, accelerated at a speed that he estimated in in excess of 10,000 miles an hour, made a right angle turn in the atmosphere at that rate of speed, of course, he did everything he could as he told me to keep him flying into a mountain, and landed it and went immediately to ops. He told me he was debriefed. He made no bones about it. The fact that the they recorded the information, it was a an instructional flight, and and all the information was sent on to the powers that be. And on another occasion, after this, of course, I was born in '60, and this was late '50s, and I was born in '60, and he was he was on at the Pentagon, and he had an occasion to to to get to know one of the women in Project Blue Book at the Pentagon, at the actual office in the Pentagon, which and was quite alarming to to understand that there were only five or eight or nine people involved in that actual project directly,
+And my comment is, a couple of times, I actually had an occasion to speak with him. On occasion, actually, only one time, actually, he actually divulges these these this information to me. But in one occasion, he was as a fighter pilot instructor, he was observing his squadron on the deck at of at a Nevada Nellis Air Force Base, I believe, and he observed an object come upon his wingtip. And these are things he told me. And only after I asked him, after knowledge of, I actually had to ask him under these questions, he he told me that he saw these things come upon his wingtip one time, and it followed him for five to seven minutes. He was on the deck in a T-33. This thing took off at a 45 degree angle, accelerated at a speed that he estimated in in excess of 10,000 miles an hour, made a right angle turn in the atmosphere at that rate of speed, of course, he did everything he could as he told me to keep him flying into a mountain, and landed it and went immediately to ops. He told me he was debriefed. He made no bones about it. The fact that the they recorded the information, it was a an instructional flight, and and all the information was sent on to the powers that be. And on another occasion, after this, of course, I was born in '60, and this was late '50s, and I was born in '60, and he was he was on at the Pentagon, and he had an occasion to to to get to know one of the women in Project Blue Book at the Pentagon, at the actual office in the Pentagon, which and was quite alarming to to understand that there were only five or eight or nine people involved in that actual project directly,
 
 [01:32:24] Caller 3 (Jeff Waller):  
 And one of the people was a woman who was the secretary, and he kind of humorously took her out on occasion and on occasion got her kind of tipsy at the officers' club, and the only time I ever saw my dad's goosebumps raise on his arms was when he told me what he what she said after after she got a little bit drunk, and she told him, Bob, all I do is shred papers, and you would freak out if I told you what I read and shred.
@@ -1083,7 +1083,7 @@ Yes. this may go along with what you had said earlier. about why can't we rememb
 Yes.
 
 [01:48:13] Caller 5:  
-And it really has to do with with with making an analogy with children. If children understood why, as you put it, if you don't get math in first grade, you're gonna get it in third grade. You're gonna get it in seventh grade. these are life experiences, and if you already knew all the things that you have to know in a lifetime, then it would really do you no good to live that life. What does Dr. Sprinkle think about that?
+And it really has to do with making an analogy with children. If children understood why, as you put it, if you don't get math in first grade, you're gonna get it in third grade. You're gonna get it in seventh grade. these are life experiences, and if you already knew all the things that you have to know in a lifetime, then it would really do you no good to live that life. What does Dr. Sprinkle think about that?
 
 [01:48:54] R. Leo Sprinkle:  
 Yeah, I can hear the breathlessness.
@@ -1278,7 +1278,7 @@ Yeah.
 Shame on you.
 
 [02:03:43] Caller 7 (Rob):  
-Really. Yeah. Was originally Hollywoodland. Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the twenties the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that was so long ago. Wow. So it's open lines right now, right? Yep. Okay. Well, anyway, your your guess was real interesting there.
+Really. Yeah. Was originally Hollywoodland. Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the twenties the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that was so long ago. Wow. So it's open lines right now, right? Yep. Okay. Well, anyway, your guess was real interesting there.
 
 [02:04:03] Art Bell:  
 Yes, he was.
@@ -1371,7 +1371,7 @@ And I don't know if you've read it. His name is Bruce Moen.
 I know we have the book. I have not yet read it.
 
 [02:07:39] Caller 9 (Sandy):  
-Ah, well, we thought you'd be very interested in it. I know you have a fascination with, that you know, with ghosts, and he deals with with those folks. He says that ghosts or or souls have gotten stuck. They've kind of not understood that they've died and are ready to make that transition.
+Ah, well, we thought you'd be very interested in it. I know you have a fascination with, that you know, with ghosts, and he deals with those folks. He says that ghosts or or souls have gotten stuck. They've kind of not understood that they've died and are ready to make that transition.
 
 [02:07:59] Art Bell:  
 I've got you. Well, ghosts are very important. Ghosts are the reason that I solicit ghost stories all the time. The reasons why I do more and more shows on ghosts is because obviously, if ghost stories are real. there are so many of them. If ghost stories are real, then there is a life that there is an existence of some sort that follows this one. It's simply another path to proof of life after this one. A very important it's a very important path to follow. So, I'm sure I'll get to the book, and and that's my answer. That yes, I bore in on this subject for that exact reason. It's important. If ghosts are real, then the rest of all this stuff we talk about has a distinct possibility of being real. Doesn't like existence after this one. Probability of it. Wild card line, you're on the air, hi.
@@ -1680,7 +1680,7 @@ No, I didn't see that.
 Boy, it was in the news everywhere.
 
 [02:20:48] Caller 15 (Dave):  
-No, but I I'm just new to the island from London, Ontario.
+No, but I'm just new to the island from London, Ontario.
 
 [02:20:52] Art Bell:  
 Oh, I see.
@@ -1779,7 +1779,7 @@ With what year two thousand problem? What did you expect from it?
 I had no expectations other than what I was told. You know that there were a lot of embedded chips that there couldn't be anything done about, but it got here and nothing happened.
 
 [02:25:26] Caller 17:  
-Huh. Yeah, I didn't think much of much of what happened with with that, but I've heard that the Pentagon is not complying.
+Huh. Yeah, I didn't think much of much of what happened with that, but I've heard that the Pentagon is not complying.
 
 [02:25:38] Art Bell:  
 Do you know if there's any truth to that?
@@ -1875,7 +1875,7 @@ Well, a lot of it is rehash, which would have to be. In other words, if you've g
 Well, I remember him saying that a few years ago that he wasn't even interested in writing a book, and you know, as far as teaching, that was going to be out of the question. And Y2K was going to be a non-event because of solar flares that were going to be hitting in the spring of last year.
 
 [02:30:26] Art Bell:  
-Well, times are very hard to pin down. He did say you realize that he did say Y2K would be a non-event. He did say that, and that it would be eclipsed by an event from the sun. Now, our sun is presently doing backflips, so with with that in mind, and with the fact that a time is very difficult to call with regard to remote viewing, and he'd be the first one to tell you that, I don't think I'd relax just yet.
+Well, times are very hard to pin down. He did say you realize that he did say Y2K would be a non-event. He did say that, and that it would be eclipsed by an event from the sun. Now, our sun is presently doing backflips, so with that in mind, and with the fact that a time is very difficult to call with regard to remote viewing, and he'd be the first one to tell you that, I don't think I'd relax just yet.
 
 [02:30:59] Caller 20:  
 Oh, I'm not, but just I don't know. I'm a little less excited about remote viewing these days. I was really thinking about ordering the tapes. Always seems to be followed by a, yeah, you can do this for remote viewing, but did you hear my guest tonight? When he was doing on the Super Bowl, a month ago he said that, you know, for sure he got a Florida team.
@@ -1920,7 +1920,7 @@ Well then you should be able to remote view the winner of the Super Bowl right n
 Remote view the Super Bowl, the winner of the Super Bowl, like right now.
 
 [02:32:50] Art Bell:  
-Which one for for next year?
+Which one for next year?
 
 [02:32:52] Caller 20:  
 No, no, no, this last one. The the yeah.
@@ -2037,7 +2037,7 @@ Like a backfeed from it, or
 Something like that.
 
 [02:35:24] Caller 21 (Stan):  
-Well, I've been-I'm kind of a miner myself, and I've been in the caves really. I mean, talking deep in the earth, and there is kind of a that you can feel kind of a remnants from from the center of the earth.
+Well, I've been-I'm kind of a miner myself, and I've been in the caves really. I mean, talking deep in the earth, and there is kind of a that you can feel kind of a remnants from the center of the earth.
 
 [02:35:36] Art Bell:  
 I don't know about the center, but by the way, that reminds me. Thank you. I'm going to have Bonnie Crystal on again. She's a caver, and there is some some proprietary information that she has, and she wants to tell you about it. She's trying to figure a way to do it. Some amazing information, and I guess I can't say more than that. She'll have to figure out how to tell you. So that what she has discovered is remains a secret for a while. It must. A wild card line, you're on the air. Hello.

@@ -59,13 +59,13 @@ Would have been about somewhere between eleven and eleven thirty, in the evening
 So somebody tried to murder you. I mean, at eleven thirty at night, Robert, dead, dead dark, no headlights, not stopping after the accident. Somebody tried to murder you. I don't see how else anybody could add that one up.
 
 [00:07:50] Robert Morning Sky:  
-I I'd like to you know to say that it was I think because we haven't had a chance to talk about it, I think it had to do with the newest research I think it had to do with some papers that we sent to Europe. Yeah. I think I don't know. I want to just maybe describe it as a warning, as opposed to a deliberate attempt, I, you know, I'm very familiar. If I'm sure many many of your listeners are, when when there is a professional who is out there who is trying to do something, they seldom miss. I mean, they
+I'd like to you know to say that it was I think because we haven't had a chance to talk about it, I think it had to do with the newest research I think it had to do with some papers that we sent to Europe. Yeah. I think I don't know. I want to just maybe describe it as a warning, as opposed to a deliberate attempt, I, you know, I'm very familiar. If I'm sure many many of your listeners are, when when there is a professional who is out there who is trying to do something, they seldom miss. I mean, they
 
 [00:08:28] Art Bell:  
 Just do it. That's true. That's true. But you, that jump may have saved your life, and you really can't afford to take a chance that that that your assessment is right. That if they really wanted to kill you, they would have killed you. Obviously, you can't afford to take that chance. So, what? Let's take this in steps. What injuries did you suffer?
 
 [00:08:50] Robert Morning Sky:  
-I suffered a cracked thumb, two cracked ribs, and a torn ligament in my right leg. It was my my right leg that took, I believe, that took the brunt of the collision. Okay. And I tore ligament.
+I suffered a cracked thumb, two cracked ribs, and a torn ligament in my right leg. It was my right leg that took, I believe, that took the brunt of the collision. Okay. And I tore ligament.
 
 [00:09:05] Art Bell:  
 And you tore ligament. So so you've been for some time. How long ago was this, Robert?
@@ -233,7 +233,7 @@ Well, I'll tell you what happened, Art. With the greatest of respect for everyon
 Arrive. All right. Let's talk for a second about Hale-Bopp and what sort of harbinger that is. Hale-Bopp will be closest to us, most visible. In fact, maybe even covering, I'm told, a quarter of the sky by, I think, next March or April. Isn't that about right?
 
 [00:30:32] Robert Morning Sky:  
-Yes. My understanding is April the 1st of 1997. It'll be in its brightest and most dramatic point. And my my understanding is that the estimation is from one third to one half of the sky that it will cover, and it should.
+Yes. My understanding is April the 1st of 1997. It'll be in its brightest and most dramatic point. And my understanding is that the estimation is from one third to one half of the sky that it will cover, and it should.
 
 [00:30:48] Art Bell:  
 I've heard that much. That's right. I've heard that much too. It's going to be a magnificent event. What do you believe it to be? What is Hale Bopp? Is Hale Bopp? I've heard it called the Blue Kachina. Is it?
@@ -403,7 +403,7 @@ All right, what I want to understand about you, Robert, is I have all my life do
 How did I do that, sir?
 
 [00:49:08] Art Bell:  
-Well, I mean, your your very words have told me that that you embrace what it is that you are telling us. You have researched that you believe it. In other words, and that is that's I guess a faith, isn't it? Or am I am I wrong?
+Well, I mean, your very words have told me that that you embrace what it is that you are telling us. You have researched that you believe it. In other words, and that is that's I guess a faith, isn't it? Or am I am I wrong?
 
 [00:49:25] Robert Morning Sky:  
 I'm not sure that I that I understand what I'm expressing as my faith. Well,
@@ -619,7 +619,7 @@ It. Can I understand the position?
 And so I'm
 
 [01:01:28] Caller 6 (Richard):  
-Not offended by by their position.
+Not offended by their position.
 
 [01:01:29] Art Bell:  
 All right. All right. West of the Rockies, you're on the air with Robert Morning Sky. Hello.
@@ -880,7 +880,7 @@ Is. Mister Morning Sky, I'm a Christian man. This is Joe in Conroe, Texas, by th
 Yes, sir.
 
 [01:21:22] Caller 11 (Joe):  
-And I am am trying very valiantly to practice Christian tolerance here of your your views and your research. And I would have to say that even though I know you said it in the context of what your reply would be if you were asked to renounce your belief under torture,
+And I am am trying very valiantly to practice Christian tolerance here of your views and your research. And I would have to say that even though I know you said it in the context of what your reply would be if you were asked to renounce your belief under torture,
 
 [01:21:41] Art Bell:  
 I believe I believe I was extracting his intestines.
@@ -907,7 +907,7 @@ It would be easier for us to be tolerant if you didn't have to say things like C
 Well, that would be at a very extreme moment of stress.
 
 [01:22:06] Caller 11 (Joe):  
-Well, that's why I preceded that with a statement that I made. The other thing that I that I'd like to say, maybe it's just my misunderstanding, but I'm unclear as to exactly what this ancient family that you continue to refer to as the family actually is, according to your belief and your your research.
+Well, that's why I preceded that with a statement that I made. The other thing that I that I'd like to say, maybe it's just my misunderstanding, but I'm unclear as to exactly what this ancient family that you continue to refer to as the family actually is, according to your belief and your research.
 
 [01:22:29] Art Bell:  
 Right. In a nutshell, that family which believes it is descendant from Christ. But
@@ -1044,7 +1044,7 @@ Well, the question that was posed, you know, why didn't we address that? Number 
 All right, that's that's a fair answer. And then this art, those so-called religious persons who would censor or obliterate? There's a word for you, as close to liquidate, I guess. Obliterate your guess are really betraying the weakness of their own faith. Real faith can stand firm in the winds of deception. Doesn't need to try to silence them. Your guesswork is not correct, but neither is Christendom. The truth is a little of both. There really was a Christ, a real person, but the one presented by Christendom has has been so watered down, effeminated, and politically corrected that he no longer represents the true Son of God. If you want to know what the real Christ was and is like, he's right there in the Bible, not in the churches. That's from Alhambra. I take it you disagree with that.
 
 [01:36:49] Robert Morning Sky:  
-I don't disagree that the true image of the the teacher that appeared at that time has been completely distorted. I don't disagree with that at all. again, you know, I simply offer my my research and, you know, I think you need to sit down with the radical writings of Morning Sky, the Bible, the Koran, and all of these books, and every individual has to weigh them for themselves.
+I don't disagree that the true image of the the teacher that appeared at that time has been completely distorted. I don't disagree with that at all. again, you know, I simply offer my research and, you know, I think you need to sit down with the radical writings of Morning Sky, the Bible, the Koran, and all of these books, and every individual has to weigh them for themselves.
 
 [01:37:16] Art Bell:  
 All right, back we go east of the Rockies. You're on the air with Robert Morning Sky. Hello.
@@ -1233,7 +1233,7 @@ And my first question was, since the nearest star system we know of is 4.3 light
 All right, the old speed of light question, Robert. Care to comment?
 
 [01:51:42] Robert Morning Sky:  
-All right, simple question. My my very quick response is that obviously the speed of light and the technology that that we deem to be appropriate to the universe is all based on on earthly physics and and earthly observations. I would simply suggest that the rules which we believe apply to the universe are very very narrow and the perspective is inaccurate and the speed of light can be exceeded whether one calls it time warp.
+All right, simple question. My very quick response is that obviously the speed of light and the technology that that we deem to be appropriate to the universe is all based on on earthly physics and and earthly observations. I would simply suggest that the rules which we believe apply to the universe are very very narrow and the perspective is inaccurate and the speed of light can be exceeded whether one calls it time warp.
 
 [01:52:15] Art Bell:  
 You're suggesting that the rules may be localized.
@@ -1272,7 +1272,7 @@ All right. The interpretation that has led to such, I believe, confusion is agai
 All right, I am going to read something and take a quick break, which I have to do, and I want you to think about it, Robert. Art ask Robert if he or anyone is willing to die for a lie. For example, did Sitting Bull win the war against the whites? You say no, we let you live. If you say yes, we'll boil you in oil and crucify you upside down, and then feed you to the lions. All of which happened to the original twelve disciples and thousands of Christians. If the disciples had not actually seen Jesus resurrected, they would never have died for a lie. Because it was true, they were not only willing to be martyrs, but happy about it. Ken from Arkansas. In a moment, Robert's response. Now to Robert Morning Sky. Robert, you heard that fax. Dying for a lie. Why would the disciples? Why would so many Christians have been willing to die for a lie? Let's not talk of the later ones, but the early ones, the disciples, the ones who ostensibly are said to have witnessed all of this. It's a good question.
 
 [01:55:39] Robert Morning Sky:  
-Well, I think it's a very good question. I don't. I'm not sure that this is. How do I ask it? If he's asking for my opinion, I would suggest that the disciples, as well as numerous, you know, hundreds of thousands of people throughout our history, have been willing to accept guilt and or blame in order to save someone. For example, and I'm not saying that this is true, but in the example, excuse me, in the movie Spartacus, at the very end, the the hundreds of slaves stand up and claim to be Spartacus in an effort to spare Spartacus his life, and so in the sense that they assumed the lie, "I am Spartacus," they went to their death for the cause they believed in. So one could say they died for a lie; they died pretending they were Spartacus. However, I think that if people die for a cause, they die because they believe in it. That the problem with that is sometimes what people believe in is not accurate. So I guess my my position is is the semantics. I don't believe anybody dies for a lie. I believe that they die for causes which may be inaccurate.
+Well, I think it's a very good question. I don't. I'm not sure that this is. How do I ask it? If he's asking for my opinion, I would suggest that the disciples, as well as numerous, you know, hundreds of thousands of people throughout our history, have been willing to accept guilt and or blame in order to save someone. For example, and I'm not saying that this is true, but in the example, excuse me, in the movie Spartacus, at the very end, the the hundreds of slaves stand up and claim to be Spartacus in an effort to spare Spartacus his life, and so in the sense that they assumed the lie, "I am Spartacus," they went to their death for the cause they believed in. So one could say they died for a lie; they died pretending they were Spartacus. However, I think that if people die for a cause, they die because they believe in it. That the problem with that is sometimes what people believe in is not accurate. So I guess my position is is the semantics. I don't believe anybody dies for a lie. I believe that they die for causes which may be inaccurate.
 
 [01:56:57] Art Bell:  
 Very gently done. All right, West of the Rockies, you're on the air with Robert Morning Sky. Hello.
@@ -1628,7 +1628,7 @@ I well, Miss Bell.
 Yes.
 
 [02:17:53] Caller 30:  
-I I'm experiencing some somewhat of a spiritual crisis here. Hello.
+I'm experiencing some somewhat of a spiritual crisis here. Hello.
 
 [02:17:59] Art Bell:  
 Yes. Please go ahead.

@@ -1105,7 +1105,7 @@ Oh my God.
 That we know now. You're any good scientists out there are saying there's many ways this could have been. This kid might have picked this up. They may have seen it on TV. I don't know. So that case doesn't count. That's just a warm-up case for tonight.
 
 [01:20:54] Art Bell:  
-Well, no, it certainly counts for me. Oh my God. So she remembered her death and suffering nightmares from from her death.
+Well, no, it certainly counts for me. Oh my God. So she remembered her death and suffering nightmares from her death.
 
 [01:21:05] Paul Pearsall:  
 And she could see it just as clear. She could, you know, what you do with kids. I said, "Draw it for me, honey." She drew this.
@@ -1237,7 +1237,7 @@ Oh my God!
 Oh, lots of other explanations for this, but everybody around is just stunned. So this woman,
 
 [01:31:17] Art Bell:  
-Excuse me, how old was this boy at at this point?
+Excuse me, how old was this boy at this point?
 
 [01:31:20] Paul Pearsall:  
 Was about I'd say seven or eight.
@@ -1276,7 +1276,7 @@ And it just - it is very difficult. And every time the BBC or Germany television
 Yes,
 
 [01:33:13] Paul Pearsall:  
-And so many people pay a horrendous price, Art, for for doing this. I know. I've had to guard their confidence so so carefully, and you have to remember, I'm a clinical neuropsychologist. I was trained to just worship this brain as the as the be-all and end-all, but I have learned now that all these metaphors, everything we've said about the heart, is literally true. It thinks, it connects with other hearts. If we, you know, the brain's had its turn for a few decades, maybe it's time to look at the heart.
+And so many people pay a horrendous price, Art, for doing this. I know. I've had to guard their confidence so so carefully, and you have to remember, I'm a clinical neuropsychologist. I was trained to just worship this brain as the as the be-all and end-all, but I have learned now that all these metaphors, everything we've said about the heart, is literally true. It thinks, it connects with other hearts. If we, you know, the brain's had its turn for a few decades, maybe it's time to look at the heart.
 
 [01:33:45] Art Bell:  
 But that's a that's that's a transference of some kind of consciousness we're talking about here, doctor. You know, I thought I did a show a few days ago on the subject of reincarnation, and reincarnation is interesting. During the break, my wife said, "Gee, what you're talking about sounds just like reincarnation." Well, not quite. With reincarnation, unless you search for these these memories of some other life, they're not conscious memories, and if they're affecting you, it is subconsciously more than likely. So, this is not like reincarnation in the sense that, my God, it appears some part of consciousness is being transferred along with the organ, and that should be. We should now start to wonder about the nature of consciousness itself, not just memory, but that's that that that approaches consciousness. I mean, that's a contemporary. How is and so and so?
@@ -1483,7 +1483,7 @@ Wow, a direct interview.
 That was right off the tape. I don't know how many more you want me to give you. I've got.
 
 [01:52:44] Art Bell:  
-I I'll take as many as you can give me. That's incredible. I mean, I yes, I'll take any you have.
+I'll take as many as you can give me. That's incredible. I mean, I yes, I'll take any you have.
 
 [01:52:52] Paul Pearsall:  
 I should finish the tape part because the recipient's father. Then remember, I tried to interview somebody as many people as I could. For the recipient's father of Danielle was a college chemistry professor, and and here's what he said. I'm reading right off the tape a manuscript. Until she got sick, Danielle was what you might call a real hell-raiser. She had been hyperactive all through school until she got really really sick. But after her transplant, she became much quieter and calmer than she ever was before. She said she felt like she had fallen in love with her donor. She had lots of energy, but she was more reflective and introspective somehow. She wanted to get guitar lessons and begin writing songs. That was really not at all like her. She would have made fun of that. When we saw the pictures of her donor, I saw my daughter grab her chest with both hands, smile, and break into tears. It was like she was greeting someone she had known forever. I know this is all weird and stupid stuff. Probably just a real strange string of remarkable coincidences. Coincidences, but it is pretty interesting stuff, isn't it? He asked.
@@ -2180,7 +2180,7 @@ I think you're right, and I hope I'm not embarrassing Art here, but I do believe
 Oh, wonderful!
 
 [02:39:41] Paul Pearsall:  
-And he's a very careful researcher who has identified what you're talking about in terms of when we fully really concentrate. You know, I always tell my my patients that you know you're healthy if you can stop thinking without falling asleep. You know what I mean by that. Yes. And when you do that, the areas of the brain that make you selfish, separate you from other people, shut down, and you feel at one with everything. And I'm sure Art’s show will be will be doing
+And he's a very careful researcher who has identified what you're talking about in terms of when we fully really concentrate. You know, I always tell my patients that you know you're healthy if you can stop thinking without falling asleep. You know what I mean by that. Yes. And when you do that, the areas of the brain that make you selfish, separate you from other people, shut down, and you feel at one with everything. And I'm sure Art’s show will be will be doing
 
 [02:40:06] Caller 3 (Susan):  
 With that

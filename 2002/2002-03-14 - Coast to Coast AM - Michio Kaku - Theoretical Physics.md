@@ -170,7 +170,7 @@ But he made a very strong push for me to go to perhaps MIT or or mainly the Live
 That must have been some hard decision for you.
 
 [00:14:54] Michio Kaku:  
-That's a lot of hard decisions because the scholarship that I was on at Harvard was the Hertz Engineering Scholarship, which is the Star Wars scholarship, as the New York Times has now dubbed it, and it was the scholarship that propelled a whole generation of physicists like myself into Livermore and into Los Alamos to design the Star Wars program. So my my whole career, basically up to that point, was basically funded by other physicists who wanted me and people like me to join the weapons laboratories.
+That's a lot of hard decisions because the scholarship that I was on at Harvard was the Hertz Engineering Scholarship, which is the Star Wars scholarship, as the New York Times has now dubbed it, and it was the scholarship that propelled a whole generation of physicists like myself into Livermore and into Los Alamos to design the Star Wars program. So my whole career, basically up to that point, was basically funded by other physicists who wanted me and people like me to join the weapons laboratories.
 
 [00:15:27] Art Bell:  
 All right, tonight I had asked you. I've had I've been hearing all these stories about quantum entanglement, and and you wrote back that quantum entanglement is not at all an easy concept to explain to the public. Some aspects, you say, are quite difficult and mind blowing, but I'd love to make a try. Maybe we ought to start down and and just discuss. When you say quantum, what does that mean?
@@ -806,7 +806,7 @@ Oh, send me email then, and just...
 I would be glad to do that. But I mean, you must admit that's very interesting when you're talking about a non-locality, non-local universe that there could be an anticipatory rise prior to an event of that sort. Would suggest all kinds of interesting things about time and.
 
 [00:54:00] Michio Kaku:  
-Right. Well, you see, at the quantum level, things like this are commonplace. At at our level, at the macroscopic level, we know we're big, quite compared to atoms. It's quite rare. It's probabilistically extremely small. But at the atomic level, things like this happen all the time. Like you really don't know the state of an electron until you look at it.
+Right. Well, you see, at the quantum level, things like this are commonplace. At our level, at the macroscopic level, we know we're big, quite compared to atoms. It's quite rare. It's probabilistically extremely small. But at the atomic level, things like this happen all the time. Like you really don't know the state of an electron until you look at it.
 
 [00:54:21] Art Bell:  
 I'll tell you what. Let's make this easy. I know that you have a public email address that you give out, right?
@@ -848,7 +848,7 @@ Well, the the spinal cord is a million times worse than that. These are microsco
 Yes.
 
 [00:57:24] Michio Kaku:  
-The problem is our bone structure is very weak, and if you try to lift a car, if you try to lift a car with these mechanical arms, your mechanical arms will do just fine, except your your spinal break. So you have to have an exoskeleton. So when we go into outer space, and when we have to do dangerous missions on the asteroid belt or things like that, Then we may want to, you know, enhance our mechanical capabilities, and then we'll have to have an exoskeleton.
+The problem is our bone structure is very weak, and if you try to lift a car, if you try to lift a car with these mechanical arms, your mechanical arms will do just fine, except your spinal break. So you have to have an exoskeleton. So when we go into outer space, and when we have to do dangerous missions on the asteroid belt or things like that, Then we may want to, you know, enhance our mechanical capabilities, and then we'll have to have an exoskeleton.
 
 [00:57:52] Art Bell:  
 Okay.
@@ -1470,7 +1470,7 @@ Well, the human race as a race is probably not evolving at all anymore. Anyone c
 You really think so?
 
 [01:36:57] Michio Kaku:  
-Einstein was not a prodigy. I just finished writing a biography of Einstein. It'll come out next year. But I did a lot of research into Einstein's early life. He was not a prodigy by any means. He had the ability, this this horse sense, to be able to zero in on simple physical pictures, pictures that a child could understand, that would unravel the paradoxes of light and Newtonian mechanics. And so I think he had a keen physical instinct, which can be learned. I think it can be learned. So I think that it's not all genes. Okay. Einstein's children were not necessarily exceptionally gifted. One was in fact schizophrenic. The other one became an engineer. So I don't think it's genetic. I think you can learn this by by having you know a lot of mentors when you were a child, a lot of interest, a lot of encouragement as a child, and a lot, of course, a lot of what is called butt power. I mean, you're looking to sit on your butt for hours at a time, contemplating equations in the universe.
+Einstein was not a prodigy. I just finished writing a biography of Einstein. It'll come out next year. But I did a lot of research into Einstein's early life. He was not a prodigy by any means. He had the ability, this this horse sense, to be able to zero in on simple physical pictures, pictures that a child could understand, that would unravel the paradoxes of light and Newtonian mechanics. And so I think he had a keen physical instinct, which can be learned. I think it can be learned. So I think that it's not all genes. Okay. Einstein's children were not necessarily exceptionally gifted. One was in fact schizophrenic. The other one became an engineer. So I don't think it's genetic. I think you can learn this by having you know a lot of mentors when you were a child, a lot of interest, a lot of encouragement as a child, and a lot, of course, a lot of what is called butt power. I mean, you're looking to sit on your butt for hours at a time, contemplating equations in the universe.
 
 [01:37:59] Art Bell:  
 Does do you believe that the process of natural selection drove the? Was that the engine that drove evolution?

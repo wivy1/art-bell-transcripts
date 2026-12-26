@@ -94,7 +94,7 @@ Oh, of course not.
 But you could, you could perhaps-no pun intended-give us some idea of what element disappointed you.
 
 [00:16:37] Caller 1 (Mark):  
-Oh, geez. The the plot line, the story development, the character development, things like that.
+Oh, geez. The plot line, the story development, the character development, things like that.
 
 [00:16:46] Art Bell:  
 Huh.
@@ -121,7 +121,7 @@ Uh huh.
 You know, one through six or whatever they're up to. Star Wars series, you know, stuff on that scale.
 
 [00:17:21] Art Bell:  
-Okay, well, if that's true, then that renders more kind of underscores your opinion of the Fifth Element. I, you know, the the leaders on TV are absolutely incredible.
+Okay, well, if that's true, then that renders more kind of underscores your opinion of the Fifth Element. I, you know, the leaders on TV are absolutely incredible.
 
 [00:17:33] Caller 1 (Mark):  
 Yes. Oh, it's got very spectacular special effects and you know scenes, but you kind of don't get enough of it.
@@ -280,7 +280,7 @@ Right.
 And I was just, you know, thinking it was amazing that it was on TV.
 
 [00:27:57] Art Bell:  
-Well, let me take it a little farther. Ah, yes, power lines, RF energy of the sort that I have near me. I'm a ham operator. I have a lot of it near me. Is pretty well documented now to have effects on the human body. Now, carry it a step further. If there is a coming Earth change, and the magnetic influence of the Earth is beginning to change in some way, it's absolutely possible that either in specific areas, or even in wide areas, or maybe even worldwide, we would all be affected. I mean, you're dead right. You could be dead right. So, I appreciate the the thought. What do you think about this 20/20 piece? You heard me talk about that.
+Well, let me take it a little farther. Ah, yes, power lines, RF energy of the sort that I have near me. I'm a ham operator. I have a lot of it near me. Is pretty well documented now to have effects on the human body. Now, carry it a step further. If there is a coming Earth change, and the magnetic influence of the Earth is beginning to change in some way, it's absolutely possible that either in specific areas, or even in wide areas, or maybe even worldwide, we would all be affected. I mean, you're dead right. You could be dead right. So, I appreciate the thought. What do you think about this 20/20 piece? You heard me talk about that.
 
 [00:28:44] Caller 4:  
 I heard. I've heard something like that. There was a man. He may have been in England, but it may have been here. He received the heart of a teenager who had died in a drunk driving accident.
@@ -487,7 +487,7 @@ Okay. But I won't. I won't push you on that.
 Okay.
 
 [00:37:00] Caller 6 (Wes):  
-But basically, from from what a lot of these stuff that I've read, at least, and I am no expert, each of our cells basically is its own unit, has its own chemistry in a way, and what we eat, and particularly in the case of say, particularly powerful narcotics or drugs, and general alcohol included, by constantly having those in our body, they change the individual chemistry of those cells. And according to what these people claim, they they claim that say, for example, a fasting, a juice fast, for example, by so thoroughly cleansing each cell of your body, as as you would do in say a ten or a ten day or fourteen day fast, you're changing the the chemistry of each cell, and that because of that, your cravings, for example, say for it could be even for a food or it could be even say for a drug, particularly, is caused by those chemical imbalances. You're creating a chemical environment in which I guess I suppose that chemical becomes part of part of the actual process or the metabolizing process of that cell. I'm no scientist.
+But basically, from what a lot of these stuff that I've read, at least, and I am no expert, each of our cells basically is its own unit, has its own chemistry in a way, and what we eat, and particularly in the case of say, particularly powerful narcotics or drugs, and general alcohol included, by constantly having those in our body, they change the individual chemistry of those cells. And according to what these people claim, they they claim that say, for example, a fasting, a juice fast, for example, by so thoroughly cleansing each cell of your body, as as you would do in say a ten or a ten day or fourteen day fast, you're changing the chemistry of each cell, and that because of that, your cravings, for example, say for it could be even for a food or it could be even say for a drug, particularly, is caused by those chemical imbalances. You're creating a chemical environment in which I guess I suppose that chemical becomes part of part of the actual process or the metabolizing process of that cell. I'm no scientist.
 
 [00:38:03] Art Bell:  
 No, what what you're saying generally sounds correct. Yeah, I believe it.
@@ -588,7 +588,7 @@ Okay, can you hear me? Okay, now.
 Yes, I can.
 
 [00:52:35] Caller 8:  
-Okay, I had a a question and a comment.
+Okay, I had a question and a comment.
 
 [00:52:37] Art Bell:  
 Okay.
@@ -630,7 +630,7 @@ I'm also a pilot, and I remember recently there was a gentleman who called in. A
 Yep.
 
 [00:53:39] Caller 8:  
-And I was. It it just seemed a little odd the the mindset, you know, that enabled him to talk in the mannerisms he was talking in. I mean, because I know that if I've ever gotten into anything that was, excuse me, quite unusual while I was flying, I was not able to maintain a real gentle tone in my voice.
+And I was. It it just seemed a little odd the mindset, you know, that enabled him to talk in the mannerisms he was talking in. I mean, because I know that if I've ever gotten into anything that was, excuse me, quite unusual while I was flying, I was not able to maintain a real gentle tone in my voice.
 
 [00:54:02] Art Bell:  
 Well, I'm not sure I heard a gentle tone in his voice. He wasn't cussing and swearing like you'd expect a pilot who'd be going in to do. That's true. I make no representations at all about whether about what that was because I don't know. I mean, I just look, sir. I've got open lines. When I answered the phone when you rang a few moments ago,
@@ -1011,7 +1011,7 @@ I'm calling from Yakima, Washington.
 Okay, welcome.
 
 [01:10:38] Caller 14:  
-Hi, Fay, you're talking about the the heart-lung transplant.
+Hi, Fay, you're talking about the heart-lung transplant.
 
 [01:10:44] Art Bell:  
 You bet.
@@ -1323,7 +1323,7 @@ I'm sure she is. But you know, we could use some updates on Hanford too, huh?
 I gotta go.
 
 [01:22:54] Art Bell:  
-I suspect love is probably the most important, powerful force in the universe. you ever wonder about that? The most powerful force in the universe-it's probably love. Well, anyway, onward. Open lines tonight, all night long. You're certainly welcome to join in. Oh, I know what I want to get in. I know what I want to get in. I promised you that every time we got an opening on one of our cruises, that I would let you know. We have, I think, one opening in Egypt. We're going to Egypt, actually Rome. We're going all over the place. October first, and I think there is one opening there, and I think there is one opening, or maybe two openings left in Alaska. That's it, folks. And so every now and then, when I get some openings in the cruises, I'll let you know. Stan Deyo is going to be here Monday. People have been requesting the return of Stan Deyo for a long time, and we've got it arranged. He will be our guest Monday night at the beginning of the program. Stan Deyo from Australia. As I said, my my network truly loves it when I when I have guests from Australia and England Moscow and Stan is an expatriate living in Perth, Australia. Stan, I don't want to say was exiled to Australia. I'll let him explain that himself. And he's got a lot of new stuff. I understand his web page has some dire warnings on it, and so we're going to inquire what that's all about and talk of many things with Stan Deyo. He's a very unusual person, and all I can say is you're not going to want to miss it. That's this coming Monday night, beginning of the week.
+I suspect love is probably the most important, powerful force in the universe. you ever wonder about that? The most powerful force in the universe-it's probably love. Well, anyway, onward. Open lines tonight, all night long. You're certainly welcome to join in. Oh, I know what I want to get in. I know what I want to get in. I promised you that every time we got an opening on one of our cruises, that I would let you know. We have, I think, one opening in Egypt. We're going to Egypt, actually Rome. We're going all over the place. October first, and I think there is one opening there, and I think there is one opening, or maybe two openings left in Alaska. That's it, folks. And so every now and then, when I get some openings in the cruises, I'll let you know. Stan Deyo is going to be here Monday. People have been requesting the return of Stan Deyo for a long time, and we've got it arranged. He will be our guest Monday night at the beginning of the program. Stan Deyo from Australia. As I said, my network truly loves it when I when I have guests from Australia and England Moscow and Stan is an expatriate living in Perth, Australia. Stan, I don't want to say was exiled to Australia. I'll let him explain that himself. And he's got a lot of new stuff. I understand his web page has some dire warnings on it, and so we're going to inquire what that's all about and talk of many things with Stan Deyo. He's a very unusual person, and all I can say is you're not going to want to miss it. That's this coming Monday night, beginning of the week.
 
 [01:25:12] Art Bell:  
 We are talking most of the calls thus far. Though we have several topics on the table, have been about the 20/20 story, fascinating, absolutely fascinating. A 57-year-old woman, who received a heart-lung transplant from a teenage boy, developed suddenly the cravings of a teenage boy. As a matter of fact, she had a dream about the donor's name. Now, when you begin to consider the implications of what they are saying here, and ABC did say, in effect, the heart may be more than just a pump. What does that mean about who we are and what we are and what our soul is and all the rest of it? Somebody just sent me a quick fax. Says, “How does a chicken know how to run after its head is cut off?” I don't think it's quite the same thing at all. Ah, here's another one: “Art, I am intrigued by the mid-fifties woman who now owns the heart and lungs of a teenage boy. You are reporting that she now has cravings that a teenage boy would have. What would those cravings be? Baseball cards, opening night tickets to Lost World, pork rinds, and RC Cola. By the way, if we assume that she is fifty-five years old, and the heart, lungs came out of a fifteen-year-old boy. Can she now say she is on average forty-seven?” I don't think so, Edward. Unless you replace all of the associated organs, I don't think you could change the physiological age. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Good morning.
@@ -2181,10 +2181,10 @@ Yeah.
 But you know, I always sort of discounted those stories.
 
 [02:11:36] Art Bell:  
-Well, I have. I so I I'm not so sure now.
+Well, I have. I so I'm not so sure now.
 
 [02:11:40] Caller 27 (Juanita):  
-Yeah, I wonder. Do you know anybody who had a a pig valve or porcine valve replacement or?
+Yeah, I wonder. Do you know anybody who had a pig valve or porcine valve replacement or?
 
 [02:11:47] Art Bell:  
 Not personally, no.
@@ -2268,7 +2268,7 @@ No, I don't think I would.
 No, you wouldn't. All right, all right. Well, I hear you. Thank you very much for the call. We got a break here at the bottom of the hour. I'm Art Bell.
 
 [02:15:32] Art Bell:  
-You know what you're listening to here, don't you? This is a group called Cusco, and I'm in tight with Cusco, and I can tell you That beginning in July, I'm going to be able to begin playing the the third part of the trilogy called Return to Native America. And I can't begin to tell you how excited I am and how I can't wait to do it. It's absolutely killing me. I know a lot more than I can say. Anyway, park that in the back of your head. The third part of the trilogy, the important one I've been waiting for, is now. I just I can't talk anymore about it. But I can tell you that much. It's on the way. All right. I have on my website now the second photograph, a worldwide exclusive of the alleged interview with an interview interrogation of an alien creature at Area 51. It was sent to me this afternoon and placed on the website about an hour prior to broadcast time tonight. It is a remarkable photograph, and here is a fax: “Art, I have printed that photo on your website and have looked at it as carefully as possible under gross magnification. The size of the alien's cranium is amazing. This is not the configuration that one would see in a human. Of course, the eyes are not only large, but note the significant symmetrical light reflex, the dot-like shine in each eye in response to the photo lighting source. The doctor, in quotes, appears to be demonstrating features of the mouth. If you look at the posture of both his hands and their position, it has a truly professional feel, in quotes, as well. If we could see the physician's face, particularly his eyes, I think we could get even more information. I don't know for sure, Art. Given the limitations of this photo, but it looks real to me. Wow, what a picture!” Yes, I know. And next week, Saturday-more, actually, Saturday at midnight Pacific. Victor, using a voice-changing device, is going to be here, and we're going to find out as much as we can. So we are actually privy now to two worldwide exclusives. One, of course, being the photograph that we have up there for you to look at now, and the other being the opportunity, even with a voice changer, to question Victor about what really happened in that interrogation room, about details, it's going to be absolutely fascinating, and I appreciate the opportunity to be doing this. And I'm trying to put together in my head exactly how I want to do it. I will treat Victor as I do all my guests, and I will allow Victor to tell his story as he wishes to tell it, and then you may be the judge of the veracity of what you hear. But I'm looking forward to that opportunity. West of the Rockies, you're on the air. Good morning.
+You know what you're listening to here, don't you? This is a group called Cusco, and I'm in tight with Cusco, and I can tell you That beginning in July, I'm going to be able to begin playing the third part of the trilogy called Return to Native America. And I can't begin to tell you how excited I am and how I can't wait to do it. It's absolutely killing me. I know a lot more than I can say. Anyway, park that in the back of your head. The third part of the trilogy, the important one I've been waiting for, is now. I just I can't talk anymore about it. But I can tell you that much. It's on the way. All right. I have on my website now the second photograph, a worldwide exclusive of the alleged interview with an interview interrogation of an alien creature at Area 51. It was sent to me this afternoon and placed on the website about an hour prior to broadcast time tonight. It is a remarkable photograph, and here is a fax: “Art, I have printed that photo on your website and have looked at it as carefully as possible under gross magnification. The size of the alien's cranium is amazing. This is not the configuration that one would see in a human. Of course, the eyes are not only large, but note the significant symmetrical light reflex, the dot-like shine in each eye in response to the photo lighting source. The doctor, in quotes, appears to be demonstrating features of the mouth. If you look at the posture of both his hands and their position, it has a truly professional feel, in quotes, as well. If we could see the physician's face, particularly his eyes, I think we could get even more information. I don't know for sure, Art. Given the limitations of this photo, but it looks real to me. Wow, what a picture!” Yes, I know. And next week, Saturday-more, actually, Saturday at midnight Pacific. Victor, using a voice-changing device, is going to be here, and we're going to find out as much as we can. So we are actually privy now to two worldwide exclusives. One, of course, being the photograph that we have up there for you to look at now, and the other being the opportunity, even with a voice changer, to question Victor about what really happened in that interrogation room, about details, it's going to be absolutely fascinating, and I appreciate the opportunity to be doing this. And I'm trying to put together in my head exactly how I want to do it. I will treat Victor as I do all my guests, and I will allow Victor to tell his story as he wishes to tell it, and then you may be the judge of the veracity of what you hear. But I'm looking forward to that opportunity. West of the Rockies, you're on the air. Good morning.
 
 [02:19:27] Caller 28:  
 Yeah, Art. Hello. This partial birth abortion stuff.
@@ -2903,7 +2903,7 @@ Oh, it's just great.
 Good.
 
 [02:43:21] Caller 32 (Phil):  
-We in the Christian world kind of consider you a a new age voice crying into wilderness, where all the the subjects that you talk about and everything are things that.
+We in the Christian world kind of consider you a new age voice crying into wilderness, where all the subjects that you talk about and everything are things that.
 
 [02:43:34] Art Bell:  
 Actually, sir, you probably consider me to be the antichrist.
@@ -3047,13 +3047,13 @@ Oh well,
 Yeah. Flowers for the neighbors, flowers for people at work.
 
 [02:47:26] Art Bell:  
-It really is the the deal.
+It really is the deal.
 
 [02:47:29] Caller 33 (Cindy):  
 Okay, well, I'll talk to you some other time. Thanks for taking my call.
 
 [02:47:33] Art Bell:  
-Thanks for calling. Take care. I I don't want to think about how big the show is getting. Hello, Art Bell. This is Dean from Venice. Are you familiar with the program content of ABC Nightline for Friday night? Yes, I am actually, Dean. This fax is to inform you of the topic. For those of you that did not see it, I believe you'll find it interesting, and hope you'll discuss it on your show. They covered alien life forms, mainly of microbiological and bacterial origin, they stated that a probe was sent to the moon before the Apollo mission. In that probe was a solar panel that an installation technician sneezed on. The bacteria left on the panel was launched to the moon. The probe stayed on the moon for two years in a zero oxygen, highly radioactive environment. When the Apollo NASA mission retrieved the probe, they discovered the bacteria to be alive and active. Scientists are concerned that bringing soil samples back from Mars could contain microbial life forms that are not killed by the harsh environment of space. They spoke about the very real possibility that these life forms could have serious negative impact on Earth. If you have seen this Nightline segment, I would like to hear your opinion and ask you to open the topic for discussion. Yeah, sure. Dean, by the way, thank you for the the fax, Dean. I think that's pretty good evidence that such a thing is indeed possible, and that if we bring back material objects, rocks, whatever, such a thing could occur. However, bear in mind that the Earth is constantly being bombarded by meteorites of various size, many of which do not burn up in the atmosphere. One of which we now know contains microbial life from Mars. So, if that danger was real, then we should have already been infected by, and perhaps are infected by, and one day will be infected by something from somewhere else that doesn't quite burn up completely in the atmosphere. So, I would think the risk of bringing back something from Mars would be no bigger than we we experience as a general basis as meteorites reenter and make it. Just my thought. West of the Rockies, you're on the air. Hi.
+Thanks for calling. Take care. I I don't want to think about how big the show is getting. Hello, Art Bell. This is Dean from Venice. Are you familiar with the program content of ABC Nightline for Friday night? Yes, I am actually, Dean. This fax is to inform you of the topic. For those of you that did not see it, I believe you'll find it interesting, and hope you'll discuss it on your show. They covered alien life forms, mainly of microbiological and bacterial origin, they stated that a probe was sent to the moon before the Apollo mission. In that probe was a solar panel that an installation technician sneezed on. The bacteria left on the panel was launched to the moon. The probe stayed on the moon for two years in a zero oxygen, highly radioactive environment. When the Apollo NASA mission retrieved the probe, they discovered the bacteria to be alive and active. Scientists are concerned that bringing soil samples back from Mars could contain microbial life forms that are not killed by the harsh environment of space. They spoke about the very real possibility that these life forms could have serious negative impact on Earth. If you have seen this Nightline segment, I would like to hear your opinion and ask you to open the topic for discussion. Yeah, sure. Dean, by the way, thank you for the fax, Dean. I think that's pretty good evidence that such a thing is indeed possible, and that if we bring back material objects, rocks, whatever, such a thing could occur. However, bear in mind that the Earth is constantly being bombarded by meteorites of various size, many of which do not burn up in the atmosphere. One of which we now know contains microbial life from Mars. So, if that danger was real, then we should have already been infected by, and perhaps are infected by, and one day will be infected by something from somewhere else that doesn't quite burn up completely in the atmosphere. So, I would think the risk of bringing back something from Mars would be no bigger than we we experience as a general basis as meteorites reenter and make it. Just my thought. West of the Rockies, you're on the air. Hi.
 
 [02:50:26] Caller 34 (Joe):  
 Hey, Mel.
@@ -3074,7 +3074,7 @@ Yeah, well, you know Mel's Hole, right?
 Of course.
 
 [02:50:37] Caller 34 (Joe):  
-I was the guy that called you about the the hose reel. Remember trying to reel up the fishing line.
+I was the guy that called you about the hose reel. Remember trying to reel up the fishing line.
 
 [02:50:43] Art Bell:  
 Ah, the 80,000 feet. Yeah,
@@ -3280,7 +3280,7 @@ How the
 Yes, yeah, the first actually that's one definition of the quickening is the first feeling or flutter of life.
 
 [02:55:08] Caller 35 (Brian):  
-Very much so. You have the the pain becomes greater.
+Very much so. You have the pain becomes greater.
 
 [02:55:13] Art Bell:  
 Yep.
@@ -3538,10 +3538,10 @@ Cases, and and we've got two criteria. I don't know if it's different in other s
 Well, there was a 60 Minutes piece several weeks ago, in which there was no doubt about it, ma'am. Before some of the things you just talked about occurred, They were harvesting organs.
 
 [03:06:46] Caller 39:  
-Mm-hmm. Yeah. Yeah. I think it depends on the nature of the the injury of the patient. If there's pretty much no brain functioning other than just baseline, they usually won't.
+Mm-hmm. Yeah. Yeah. I think it depends on the nature of the injury of the patient. If there's pretty much no brain functioning other than just baseline, they usually won't.
 
 [03:07:01] Art Bell:  
-Okay. Well, I I appreciate your call, but I I'm not going to hold you on the line because you're just drifting away from your phone. When you call, you've got to stay right into the phone, and pretty soon we're not hearing you. Some people have a habit of doing that. They'll make a call, and the phone, as they're talking, will slowly drop down further and further until it's finally laying on their chest. You can't do that. You got to talk right into the phone. East of the Rockies, you're on the air. Hello.
+Okay. Well, I I appreciate your call, but I'm not going to hold you on the line because you're just drifting away from your phone. When you call, you've got to stay right into the phone, and pretty soon we're not hearing you. Some people have a habit of doing that. They'll make a call, and the phone, as they're talking, will slowly drop down further and further until it's finally laying on their chest. You can't do that. You got to talk right into the phone. East of the Rockies, you're on the air. Hello.
 
 [03:07:25] Caller 40 (Josie):  
 Hello, Art. This is Josie from Richmond.
@@ -3709,7 +3709,7 @@ Oh, I'd love to. He'd be a blast to have on, sure.
 Okay. Well, thank you very much, sir.
 
 [03:12:53] Art Bell:  
-Thank you. I will have anybody on if you haven't figured that out yet. Virtually from any discipline. At all, anybody who is interesting, I'll have on. Happy to. I don't. You know, to me, there are no limits. Why would anybody want to set limits for what they would do, with regard to, say, a program like this, talk radio? Why would you want to set limits? Foolish. And yet, the entire industry does it. One day, they'll figure it out. Like The old liners in talk radio have this vision that talk radio must be-it must be political. It must discuss things like the budget, the budget, the balanced budget. Newt Gingrich’s fine. The president's latest malady or problem with with some lady who's going to sue him, you know, whatever. It's like they have an idea that that is what talk radio must be, and they have this narrow vision of it. One of these days, they'll open their eyes. Hopefully, before their pocketbook evaporates, west of the Rockies. You're on the air.
+Thank you. I will have anybody on if you haven't figured that out yet. Virtually from any discipline. At all, anybody who is interesting, I'll have on. Happy to. I don't. You know, to me, there are no limits. Why would anybody want to set limits for what they would do, with regard to, say, a program like this, talk radio? Why would you want to set limits? Foolish. And yet, the entire industry does it. One day, they'll figure it out. Like The old liners in talk radio have this vision that talk radio must be-it must be political. It must discuss things like the budget, the budget, the balanced budget. Newt Gingrich’s fine. The president's latest malady or problem with some lady who's going to sue him, you know, whatever. It's like they have an idea that that is what talk radio must be, and they have this narrow vision of it. One of these days, they'll open their eyes. Hopefully, before their pocketbook evaporates, west of the Rockies. You're on the air.
 
 [03:14:17] Caller 42 (Fred):  
 Hi, Art. This is Fred up in Tacoma.
@@ -3820,7 +3820,7 @@ Yeah. Listen, I know you're almost out of time, and I wanted to let you know, al
 Yes.
 
 [03:16:31] Caller 43:  
-For the what the president? About two or three nights ago, I heard on one of the other local stations. I think it was the national news feed. They said that in the night, I think 1961 or 1962, the government sprayed some kind of a a thing like with a crop duster. Anyway, it was a cancerous agent. And where, where over the Dallas-Fort Worth Metroplex, also Waco and Denton.
+For the what the president? About two or three nights ago, I heard on one of the other local stations. I think it was the national news feed. They said that in the night, I think 1961 or 1962, the government sprayed some kind of a thing like with a crop duster. Anyway, it was a cancerous agent. And where, where over the Dallas-Fort Worth Metroplex, also Waco and Denton.
 
 [03:17:05] Art Bell:  
 Oh my God! Listen, maybe fortunately the program is now over. Only time for you to get the honors. Do it. Go ahead, do it.

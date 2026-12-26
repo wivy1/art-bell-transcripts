@@ -107,7 +107,7 @@ Cast that out.
 Pretty scary.
 
 [00:11:29] Art Bell:  
-These days, I have no name to give you to send you to get get that devil taken out. I I so I I'll tell you what. You get in touch with me by email, and I'll see who I can put you in touch with. All right.
+These days, I have no name to give you to send you to get get that devil taken out. I I so I'll tell you what. You get in touch with me by email, and I'll see who I can put you in touch with. All right.
 
 [00:11:42] Caller 1 (Joseph):  
 All right, cool.
@@ -452,7 +452,7 @@ I think I was pushing away something.
 Okay.
 
 [00:30:05] Caller 7:  
-And what I was hoping is that you might be able to give me some ideas, or that your listeners might be able to help me, because I'm still suffering from this. My my muscle is totally pulled.
+And what I was hoping is that you might be able to give me some ideas, or that your listeners might be able to help me, because I'm still suffering from this. My muscle is totally pulled.
 
 [00:30:17] Art Bell:  
 Well, you need a dream interpreter.
@@ -554,7 +554,7 @@ Well, I hope he's got a black eye.
 Exactly what I mean.
 
 [00:32:31] Caller 7:  
-After all, I did was throwing my my darn shoulder out of whack.
+After all, I did was throwing my darn shoulder out of whack.
 
 [00:32:37] Art Bell:  
 That's that's really wild.
@@ -989,7 +989,7 @@ Correct.
 We'll call it, and it would do a lot of searching on the web and come to conclusions, Clif.
 
 [00:52:33] Clif High:  
-No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
+No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
 Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
@@ -1667,7 +1667,7 @@ Correct.
 These weren't like so they weren't like I'm sorry, like denial service attacks or anything like that.
 
 [01:41:32] Clif High:  
-Oh, correct. There was nothing at all like that. They were attempting to probe and get in on specific IP ports. And see, I run for for a time. I was interested in doing security work, and I made a honeypot out of Prolog. And a honeypot is a thing that monitors your ports and pretends to be a particular operating system to sort of invite them in to see what they're going to attempt to do. So I could sit there and watch some of their attacks initially until I got bored with it.
+Oh, correct. There was nothing at all like that. They were attempting to probe and get in on specific IP ports. And see, I run for a time. I was interested in doing security work, and I made a honeypot out of Prolog. And a honeypot is a thing that monitors your ports and pretends to be a particular operating system to sort of invite them in to see what they're going to attempt to do. So I could sit there and watch some of their attacks initially until I got bored with it.
 
 [01:41:54] Art Bell:  
 Well, what did their attacks? So their attacks told you that it was all an attempt to crack.
@@ -1856,7 +1856,7 @@ Yeah.
 Wow.
 
 [01:54:37] George Ure:  
-And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from from Fort Lewis, of the particular army group. I mean, we we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And and for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
+And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from Fort Lewis, of the particular army group. I mean, we we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And and for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
 
 [01:55:36] Art Bell:  
 Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to to begin to see these other these other things.
@@ -1904,7 +1904,7 @@ Sounds like you're saying. Well, it sounds like. Well, what do you mean, "it cer
 In terms of the total number of hosts, potential internet server hosts. Now, bear in mind, it's a distributed system. So, the more servers, make the whole system that much more robust. And if a company, an internet company in Seattle, goes out of business and takes 1,200 servers offline.
 
 [01:59:16] Art Bell:  
-Yeah, that's a big deal. All right, but I mean, in general, the internet seems like it's growing in popularity for for the people using it.
+Yeah, that's a big deal. All right, but I mean, in general, the internet seems like it's growing in popularity for the people using it.
 
 [01:59:25] Clif High:  
 It seems to be concentrating, sir. I don't want to dispute you because you're correct in in specific areas. The popularity is increasing, and for my line of work, so to speak, it's very good because the part of the popularity that's increasing are the discussion boards, the human to human interaction that I want to try and capture.

@@ -2465,7 +2465,7 @@ Flares. We kind of because we were making a lot of noise and it was about eleven
 The Phoenix of the North.
 
 [02:19:38] Caller 28:  
-That's right. So we we took off. We didn't want to look stupid. But remember the the guy called in earlier from he said he doesn't believe in UFOs and stuff.
+That's right. So we we took off. We didn't want to look stupid. But remember the guy called in earlier from he said he doesn't believe in UFOs and stuff.
 
 [02:19:48] Art Bell:  
 Yeah.
@@ -2915,7 +2915,7 @@ Yes, there is.
 Well, I'll be darned. I thought the last arm I heard about was Japanese.
 
 [02:42:12] Caller 32:  
-Well, I think the Japanese are developing a new one, a better one, for for a different purpose.
+Well, I think the Japanese are developing a new one, a better one, for a different purpose.
 
 [02:42:18] Art Bell:  
 They're always doing that.

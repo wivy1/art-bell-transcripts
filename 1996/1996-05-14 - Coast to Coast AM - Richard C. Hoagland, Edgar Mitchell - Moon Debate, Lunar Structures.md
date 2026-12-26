@@ -365,7 +365,7 @@ You're pushing that too far, Richard. Let let's let our audience know that most 
 Yep.
 
 [00:44:51] Edgar Mitchell:  
-So any any structure it doesn't have to be consistent with with your dome above the surface theory. Any structure.
+So any any structure it doesn't have to be consistent with your dome above the surface theory. Any structure.
 
 [00:45:00] Richard C. Hoagland:  
 Well, no way. It is consistent with the moon. It doesn't have to be explained by it, but it is consistent with it. And the thing that makes the lunar data so anomalous.

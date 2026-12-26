@@ -2411,7 +2411,7 @@ But anyway, that time when okay, just before that, that helicopter had blew up w
 Well, I remember a number of incidents.
 
 [03:20:41] Caller 26 (Pete):  
-Yeah, well, my my mom and my sister were coming back from Tucson at that time.
+Yeah, well, my mom and my sister were coming back from Tucson at that time.
 
 [03:20:45] Art Bell:  
 But why do you connect one with the other? What does that have to do with it?

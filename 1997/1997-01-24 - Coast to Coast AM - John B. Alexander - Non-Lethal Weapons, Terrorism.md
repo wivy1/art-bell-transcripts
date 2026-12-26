@@ -315,7 +315,7 @@ Yeah, most people think we just knocked down a building and shook up, you know, 
 Do you think that the communications was one of the targets? In other words, that they understood what they would disrupt with that bomb, short of bringing the World Trade Center down?
 
 [00:35:51] John B. Alexander:  
-No, my my estimation is that this was strictly a political gesture, and that the real damage was was purely secondary. It was designed to demonstrate, and it certainly did effectively, that terrorism was no longer something that happened over there; it was something that did happen in the United States.
+No, my estimation is that this was strictly a political gesture, and that the real damage was was purely secondary. It was designed to demonstrate, and it certainly did effectively, that terrorism was no longer something that happened over there; it was something that did happen in the United States.
 
 [00:36:14] Art Bell:  
 Do you expect us to suffer more at the hands of the terrorists in in the next number of years?
@@ -904,7 +904,7 @@ That's right. I was also, Doctor, in Moscow and did some travel in Russia, St. P
 Right?
 
 [01:53:36] Art Bell:  
-And they are a basket case with nuclear devices that they they're not very well in control of, frankly.
+And they are a basket case with nuclear devices that they're not very well in control of, frankly.
 
 [01:53:44] John B. Alexander:  
 That's correct. And when I talked before about the potential for you know conventional threats that are out there, a rearmed Russia or subset of the former Soviet Union is not out of the question.
@@ -931,7 +931,7 @@ This time last year, I was in the United States Army, stationed in Haiti with Op
 Oh.
 
 [01:54:27] Caller 5:  
-I was a shotgunner at that time, and we used the non-lethal ammunition. But the biggest problem I saw with it was the fact that there were plenty times when we could have used it. Devices such as the flashbang, which is just a crowd control device, it doesn't even actually affect any one person. But it seemed that our chain of command was unwilling to let us use these. And with the graduated response system, it seems like by the time that we could have actually used any of these ammunitions, that it'd been more time for for lethal ammunition than that. It might actually do more harm than good.
+I was a shotgunner at that time, and we used the non-lethal ammunition. But the biggest problem I saw with it was the fact that there were plenty times when we could have used it. Devices such as the flashbang, which is just a crowd control device, it doesn't even actually affect any one person. But it seemed that our chain of command was unwilling to let us use these. And with the graduated response system, it seems like by the time that we could have actually used any of these ammunitions, that it'd been more time for lethal ammunition than that. It might actually do more harm than good.
 
 [01:55:07] Art Bell:  
 All right, it's a good point, Doctor. He says that they had them, but the chain of command was reluctant to use them. Is that a problem with non-lethal weapons?

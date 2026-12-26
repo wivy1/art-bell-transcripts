@@ -139,7 +139,7 @@ That's true,
 And consequently, it does not show the true field.
 
 [00:11:43] Art Bell:  
-All right, so I understand a magnetic field; it's a magnet. A gravity field, though, how would you create for for laboratory purposes a gravity field?
+All right, so I understand a magnetic field; it's a magnet. A gravity field, though, how would you create for laboratory purposes a gravity field?
 
 [00:11:55] Al Bielek:  
 That is not easily done. A gravity field is something which is a matter, which is shall we say, the field is dependent upon matter coalescing. At the same time, the matter will not coalesce without a gravity field. Precisely what produces the gravity field in the first place, I couldn't tell you, and I don't know if any physicists could.
@@ -304,7 +304,7 @@ Yes.
 They did somehow or another, they started up all these electronics. I guess they got the ship what out a little ways. They
 
 [00:23:08] Al Bielek:  
-No, in the case of the 1940 test, the ship was dockside, actually not immediately dockside, but in an area of the Brooklyn Navy Yard where the water was fairly deep, and they ran long cables from two adjacent ships, which had the rest of the heavy equipment on them, and the coils and the antenna, which provided the rotating magnetic and electric fields, were on the ship, which was the test vehicle, namely the the small tender.
+No, in the case of the 1940 test, the ship was dockside, actually not immediately dockside, but in an area of the Brooklyn Navy Yard where the water was fairly deep, and they ran long cables from two adjacent ships, which had the rest of the heavy equipment on them, and the coils and the antenna, which provided the rotating magnetic and electric fields, were on the ship, which was the test vehicle, namely the small tender.
 
 [00:23:34] Art Bell:  
 Was the power source for all that also on the ship?
@@ -490,7 +490,7 @@ Yeah, well, they were fully involved then. Everybody was still fully involved. I
 They thought that they had proven you can make an object invisible. You can make a ship invisible. Therefore, it's only a matter of scaling the equipment to make a large ship of the fleet invisible, such as a battleship, which is what Roosevelt gave Tesla next.
 
 [00:32:12] Art Bell:  
-Okay, so they they didn't surmise there was any time travel or any that baloney going on. They saw the the ocean disappeared as well. So the object they surmised was still there in that time frame, simply invisible.
+Okay, so they they didn't surmise there was any time travel or any that baloney going on. They saw the ocean disappeared as well. So the object they surmised was still there in that time frame, simply invisible.
 
 [00:32:26] Al Bielek:  
 Correct.
@@ -931,7 +931,7 @@ And the Navy probably said we don't have time, buddy. Our ships are going down.
 They didn't say that initially. In fact, von Neumann had already anticipated this problem because Duncan and I kept telling von Neumann that Tesla insisted there was going to be a personnel problem. He didn't want to hear about it around March of 1943, but by June of 43, he had already considered the problem and tried to institute a change in the structure of the field, hoping that it would prevent personnel problems and the additional generator he had installed never worked properly.
 
 [01:01:34] Art Bell:  
-All right, we're at the bottom of the hour. I want to ask you about the the condition of those sailors and how they were, and whether they were treated, and a lot more about it. So hold on, my guest is Al Bielek. The subject: the Philadelphia Experiment.
+All right, we're at the bottom of the hour. I want to ask you about the condition of those sailors and how they were, and whether they were treated, and a lot more about it. So hold on, my guest is Al Bielek. The subject: the Philadelphia Experiment.
 
 [01:02:24] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
@@ -1371,7 +1371,7 @@ That's about all. Yeah.
 Right.
 
 [01:32:55] Art Bell:  
-All right. So for for some reason, though, it had to be you that went back. So, so
+All right. So for some reason, though, it had to be you that went back. So, so
 
 [01:33:03] Al Bielek:  
 Then sent us back to the Eldridge, and we found some axes and with heavy insulated gloves on because.
@@ -1769,7 +1769,7 @@ All right. Are you referring to the first when he jumped the ship?
 Well, see, what I'm kind of thinking is. is that could somebody from a different time intercept that transmission because it was so great?
 
 [01:57:09] Al Bielek:  
-Well, it's an interesting question and a thought. We did arrive in 1983. There are records to this effect. I don't have all of the records, but I remember the dates, and there are other people who remember exactly what happened at Montauk, because later on, as Al Bielek, I was also at the Montauk station and part of that project, as was Duncan Number Two, and also Preston Nichols. But we know from other aspects and other people as to exactly what happened and the the dates, if not exactly, approximately, the dates for 12 August 43 and 83 are accurate and are exact.
+Well, it's an interesting question and a thought. We did arrive in 1983. There are records to this effect. I don't have all of the records, but I remember the dates, and there are other people who remember exactly what happened at Montauk, because later on, as Al Bielek, I was also at the Montauk station and part of that project, as was Duncan Number Two, and also Preston Nichols. But we know from other aspects and other people as to exactly what happened and the dates, if not exactly, approximately, the dates for 12 August 43 and 83 are accurate and are exact.
 
 [01:57:51] Art Bell:  
 Al, given an opportunity now, to go an equal distance into the future from today, would you go?

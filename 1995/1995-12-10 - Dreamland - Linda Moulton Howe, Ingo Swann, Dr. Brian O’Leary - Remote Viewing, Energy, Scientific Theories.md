@@ -181,7 +181,7 @@ Yeah, that's not really. That's certainly an impressive credential. I was in the
 Yeah. Before you sort of disavow that, though. Well, you know what I'm interested.
 
 [00:15:06] Dr. Brian O'Leary:  
-Well, I disavow it relatively speaking because my my whole life has been intensive research over the last 10 to 15 years on the paranormal UFOs, free energy, and stuff.
+Well, I disavow it relatively speaking because my whole life has been intensive research over the last 10 to 15 years on the paranormal UFOs, free energy, and stuff.
 
 [00:15:16] Art Bell:  
 Oh, I know. That will fill the bulk of our.
@@ -372,7 +372,7 @@ Right,
 And that simply didn't happen.
 
 [00:37:12] Art Bell:  
-And well, as a matter of fact, my my understanding is, Doctor, that they fought it tooth and nail. In other words, they did not. They they specifically said they would not go back and look at it again, and that seemed odd because they didn't have any other things that looked like faces on Mars.
+And well, as a matter of fact, my understanding is, Doctor, that they fought it tooth and nail. In other words, they did not. They they specifically said they would not go back and look at it again, and that seemed odd because they didn't have any other things that looked like faces on Mars.
 
 [00:37:30] Dr. Brian O'Leary:  
 Yeah, there was a political process where they were in denial for a while, and then were provoked into saying, "Well, okay, we'll look at it." But then, you see, one of the ironies of this is, of course, when Mars Observer, two days out of orbit from Mars, a couple of years ago, when it was coming into Mars, totally lost the signal. So we got nothing.
@@ -450,7 +450,7 @@ Well, it sure as hell isn't establishment stuff. So this,
 No, it isn't. In fact, I I find myself, if anything, and this is very sad, but very often ridiculed for what I consider very detailed photojournalistic work. But then again, we're talking. Yeah, you know, there's a great Bertrand Russell quote. I love this one. Is is that the the resistance to a new idea is is proportional to the square of its importance?
 
 [00:51:31] Dr. Brian O'Leary:  
-And so, for example, let's take the question of energy, and then we'll get back to the books in a moment. Yes, fine. But and the question of energy, we're talking about a $2 trillion highly polluting energy infrastructure, mostly due to the burning of oil worldwide, we we know we only have 40 years of oil left. Twenty years ago, I was a more presidential candidate, Morris Udall's energy advisor and speechwriter for his presidential candidacy, and I also orchestrated hearings for for the Interior House Interior Committee and subcommittee on energy and the environment. And this was 20 years ago, 1975. And during that time, we had an energy crisis. We had a perception that we had to develop alternative energy sources. And at that time, I was unaware of the zero point energy or free energy. And it was only over the last three years that I did my in-depth research, which resulted in Miracle in the Void. So that that book is just out and it's doing very well. By the way, it's been praised by people like Whitley Strieber and Tom Bearden, Bruce DePalma, and a number of other very well known- Dennis Weaver, the actor.
+And so, for example, let's take the question of energy, and then we'll get back to the books in a moment. Yes, fine. But and the question of energy, we're talking about a $2 trillion highly polluting energy infrastructure, mostly due to the burning of oil worldwide, we we know we only have 40 years of oil left. Twenty years ago, I was a more presidential candidate, Morris Udall's energy advisor and speechwriter for his presidential candidacy, and I also orchestrated hearings for the Interior House Interior Committee and subcommittee on energy and the environment. And this was 20 years ago, 1975. And during that time, we had an energy crisis. We had a perception that we had to develop alternative energy sources. And at that time, I was unaware of the zero point energy or free energy. And it was only over the last three years that I did my in-depth research, which resulted in Miracle in the Void. So that that book is just out and it's doing very well. By the way, it's been praised by people like Whitley Strieber and Tom Bearden, Bruce DePalma, and a number of other very well known- Dennis Weaver, the actor.
 
 [00:52:41] Art Bell:  
 Oh, here let me put in a plug. It says Whitley said, and I had him on here a couple of weeks ago. Whitley said, "I love this brilliantly conceived, wise and wonderful book." That's quite a wonderful quote from Whitley.
@@ -1049,4 +1049,4 @@ Well, thank you, Jack.
 No problem.
 
 [01:36:14] Art Bell:  
-All right, Jack. I guess that's it. Just a compliment. Very nice, Doctor. We are way out of time. I'm going to give the number to get your your book, your latest book, of course, Miracle in the Void, and your other materials. One eight hundred. Thank you, and good night, Doctor. That's Doctor Brian O'Leary, astronaut scientist with a very long academic set of credentials. And all I can say to Lone Eagle is, you should be ashamed of yourself, Lone Eagle. After hearing all of this, I did not hear a lot of establishment there, and I just don't know how Lone Eagle did. That refers to an earlier fax. My book, *The Art of Talk*, is available.
+All right, Jack. I guess that's it. Just a compliment. Very nice, Doctor. We are way out of time. I'm going to give the number to get your book, your latest book, of course, Miracle in the Void, and your other materials. One eight hundred. Thank you, and good night, Doctor. That's Doctor Brian O'Leary, astronaut scientist with a very long academic set of credentials. And all I can say to Lone Eagle is, you should be ashamed of yourself, Lone Eagle. After hearing all of this, I did not hear a lot of establishment there, and I just don't know how Lone Eagle did. That refers to an earlier fax. My book, *The Art of Talk*, is available.

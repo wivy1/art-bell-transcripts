@@ -1216,7 +1216,7 @@ Okay. So let's go back to
 The poor colonel.
 
 [01:40:11] David John Oates:  
-Yeah, poor colonel is really true. And there's actually a reversal on him towards the end where he says in reverse, "You know, all I want to do is serve." That's not the exact word, but when we get to it, you'll hear that. He he's really just doing his job.
+Yeah, poor colonel is really true. And there's actually a reversal on him towards the end where he says in reverse, "You know, all I want to do is serve." That's not the exact word, but when we get to it, you'll hear that. He's really just doing his job.
 
 [01:40:27] Art Bell:  
 His job. I know.

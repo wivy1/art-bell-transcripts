@@ -701,7 +701,7 @@ Hello, you two. You're up in Utah, aren't you?
 That's correct.
 
 [00:47:24] Art Bell:  
-Mm-hmm. All right. Well, I meant what I said and what I have said. I I've really looked, you know, very carefully. I know quite some bit about electronics and audio, into what you do. And let's briefly explain to these folks what you do. Your non-profit organization does. You take tape recorders, and now more recently, moving into the digital world, you've begun to use different types of recorders. I would assume many mini disc or what, whatever, right?
+Mm-hmm. All right. Well, I meant what I said and what I have said. I've really looked, you know, very carefully. I know quite some bit about electronics and audio, into what you do. And let's briefly explain to these folks what you do. Your non-profit organization does. You take tape recorders, and now more recently, moving into the digital world, you've begun to use different types of recorders. I would assume many mini disc or what, whatever, right?
 
 [00:48:01] Brendan Cook:  
 Oh yeah, yeah, that's definitely correct.

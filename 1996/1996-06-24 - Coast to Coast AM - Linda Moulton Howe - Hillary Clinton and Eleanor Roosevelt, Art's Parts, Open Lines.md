@@ -315,7 +315,7 @@ You. I mean, the animal rights people breaking into research facilities-that kin
 All kind, yeah, arson. I guess all types of things. you probably talked about why the media does not link up the Unabomber with these type of left-wing animal rights environmental groups, like they tried to link up McVeigh with.
 
 [00:34:21] Art Bell:  
-Well, one one thing that has not been publicized, for example, is that the vice president's book was among those treasured little items that Mr. Kaczynski kept close to him. In fact, with with underlined passages.
+Well, one one thing that has not been publicized, for example, is that the vice president's book was among those treasured little items that Mr. Kaczynski kept close to him. In fact, with underlined passages.
 
 [00:34:36] Caller 5:  
 See, I wasn't aware of that.
@@ -870,7 +870,7 @@ All right. Well, actually, of five hundred five hundred and that contracted AIDS
 Hi.
 
 [01:04:50] Caller 12:  
-Hi, Art. I heard a little while back on Lowell Ponte, the the libertarian talk show host. That's just before your your show.
+Hi, Art. I heard a little while back on Lowell Ponte, the the libertarian talk show host. That's just before your show.
 
 [01:04:59] Art Bell:  
 Yes.
@@ -1537,7 +1537,7 @@ Mm-hmm. Yeah, maybe if he would have, you know, talked to Attila the Hun or some
 Hillary's hotline to the dead. How about that?
 
 [01:31:08] Caller 28 (Russell):  
-You know, for for a woman who's so self-confident and so smart, I'm really surprised how, when she gets in front of grand jury, she tends to forget a lot of things, and now she's apparently not doesn't have as much self-confidence as she I thought, and she needs to consult with people like Eleanor Roosevelt. I don't know.
+You know, for a woman who's so self-confident and so smart, I'm really surprised how, when she gets in front of grand jury, she tends to forget a lot of things, and now she's apparently not doesn't have as much self-confidence as she I thought, and she needs to consult with people like Eleanor Roosevelt. I don't know.
 
 [01:31:26] Art Bell:  
 It's called grand jury forgetfulness. common disease.
@@ -3299,7 +3299,7 @@ To you know, to throw every the book at him.
 Which is what they're threatening to do over the remaining two thousand documents. And and imagine this: if they gave up those thousand documents, and that was in them, imagine what's in the next two thousand.
 
 [02:34:08] Caller 58:  
-But my my thing is, I think they have enough on him now, because the simple fact is, the thousand documents that he has given up.
+But my thing is, I think they have enough on him now, because the simple fact is, the thousand documents that he has given up.
 
 [02:34:16] Art Bell:  
 Yes.

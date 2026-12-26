@@ -600,7 +600,7 @@ This is beginning to sound like Primary Colors.
 Well, I'm going to tell you. Well, what do you call it when someone has an attitude? You go, I wouldn't go. I was too good to go. Don't do as I do. Do as I tell you. Now, isn't that the ultimate in a welfare recipient?
 
 [00:42:35] Art Bell:  
-Well, I'm not sure welfare recipient is the right word. Other people would use other words. Some of them quite mean. I'll tell you my attitude about it. I don't condone at all Clinton's behavior. Well, for anybody who doesn't know, that's who. Well, I did, and you and I both know that's who we're talking about. But so I don't condone it. He was wrong, but on the other hand, he he's the president, and he was duly elected, properly elected, and he's the president, and he actually is nauseating as it may be, the commander in chief, and when he gives an order, it is a military's job to follow it.
+Well, I'm not sure welfare recipient is the right word. Other people would use other words. Some of them quite mean. I'll tell you my attitude about it. I don't condone at all Clinton's behavior. Well, for anybody who doesn't know, that's who. Well, I did, and you and I both know that's who we're talking about. But so I don't condone it. He was wrong, but on the other hand, he's the president, and he was duly elected, properly elected, and he's the president, and he actually is nauseating as it may be, the commander in chief, and when he gives an order, it is a military's job to follow it.
 
 [00:43:21] Caller 5 (Ben):  
 Oh, I agree with you, but can I say one more thing?
@@ -612,7 +612,7 @@ They don't have to be happy about it, but they follow it.
 God bless Steve Forbes. Let's hope he makes it.
 
 [00:43:30] Art Bell:  
-I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And and while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
+I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And and while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
 
 [00:44:41] Caller 6:  
 Good morning, Art.
@@ -972,7 +972,7 @@ Probably.
 Since the House passed that bill, my insurance premium has gone to 300%.
 
 [01:00:25] Art Bell:  
-Wow. Well, how could it not? I mean, if people are allowed not to get insurance until they need, it's like saying you don't have to have car insurance. But listen, if you get into a terrible accident, you go down to the Allstate or whoever, and they they're forced to sell you insurance and pay off on the accident. I don't think so.
+Wow. Well, how could it not? I mean, if people are allowed not to get insurance until they need, it's like saying you don't have to have car insurance. But listen, if you get into a terrible accident, you go down to the Allstate or whoever, and they're forced to sell you insurance and pay off on the accident. I don't think so.
 
 [01:00:47] Caller 10 (Forrest):  
 Well, that's that's what they're doing here. We've got a morning talk show that comes on directly after yours does.
@@ -1704,7 +1704,7 @@ All right,
 Please.
 
 [01:35:00] Art Bell:  
-Thank you. Well, I'd like that too. Thank you very much, and I am looking forward to visiting Germany. That's. It's really going to be a good cruise. I hope you guys get the brochure and come along. It's going to be a lot of fun, and you know, needed after a while, I suppose. Much as I love doing this, every now and then I've got to be yanked away from it by by the scruff of my neck for my own good, I suppose.
+Thank you. Well, I'd like that too. Thank you very much, and I am looking forward to visiting Germany. That's. It's really going to be a good cruise. I hope you guys get the brochure and come along. It's going to be a lot of fun, and you know, needed after a while, I suppose. Much as I love doing this, every now and then I've got to be yanked away from it by the scruff of my neck for my own good, I suppose.
 
 West of the Rockies, you're on the...
 
@@ -3168,7 +3168,7 @@ Well, just the simple question. I'm an economics and finance.
 Well, I give you a simple answer. We'd have a trade war. You slap 30 on, everybody else will too, and we'll have a trade war. How would that help anybody?
 
 [02:37:02] Caller 33:  
-Well, we we might we might not. Again, again, the tax would be being paid by by U.S. individuals, yes, and that would discourage purchase of foreign goods, and they may threaten to do the same thing. But Japan, right now, my brother-in-law lives in Japan, and they basically do that to us right now, and have, and we've been running in trade deficits.
+Well, we we might we might not. Again, again, the tax would be being paid by U.S. individuals, yes, and that would discourage purchase of foreign goods, and they may threaten to do the same thing. But Japan, right now, my brother-in-law lives in Japan, and they basically do that to us right now, and have, and we've been running in trade deficits.
 
 [02:37:24] Art Bell:  
 Well, now I am in favor of doing what Clinton almost had the body parts to do, and that is raising import taxes here until they lower theirs. but
@@ -3244,7 +3244,7 @@ Oh, real nice, you know. He's he has people who disagree with him quite often on
 I know. Oh, I like Mohan. Yeah, he's a nice guy.
 
 [02:42:18] Caller 34 (Ernie):  
-It's a good show, and and he had this guy on there, and he was doing the same thing, and they they're taught to raise their voices, you know, and keep talking faster, and
+It's a good show, and and he had this guy on there, and he was doing the same thing, and they're taught to raise their voices, you know, and keep talking faster, and
 
 [02:42:29] Art Bell:  
 Right,
@@ -3658,7 +3658,7 @@ And and there's there's just got to be a better way. And I, you know, I, I don't
 Look, sir, in every area of society, laws that apply to pornography and children are vague. Of necessity, they are vague. A supreme, wait a minute. A Supreme Court justice even said, "I'm not exactly sure how to define pornography, but I know it when I see it."
 
 [03:01:28] Caller 37 (Mark):  
-Yeah, yeah, agree, and I don't disagree with your your premise on pornography specifically, or and specifically to children. I I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a specialty shop or anything like that. But it's some of the other writing that's actually in this law
+Yeah, yeah, agree, and I don't disagree with your premise on pornography specifically, or and specifically to children. I I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a specialty shop or anything like that. But it's some of the other writing that's actually in this law
 
 [03:01:53] Art Bell:  
 That covers it. Give me give me a specific objection.

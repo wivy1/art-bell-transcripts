@@ -337,7 +337,7 @@ Can a person learn enough about computers, Brian, in a year or two if you're dil
 Well, there are a lot of businesses that revolve around the use of computers. There are desktop publishing businesses. There's a new business now that's becoming very important: the multimedia business, where corporations and publishing companies want to convert. In the case of a publishing company, they want to convert a book, or in the case of a corporation, they want to convert a presentation to a multimedia form. And someone who would be a multimedia specialist would would get a computer system that could accommodate that, and a couple of the programs that you'd use to make multimedia, and acquire skill using those software packages, and then could either work in a corporation in a staff position that does that, or work as a contractor or consultant.
 
 [00:31:11] Art Bell:  
-Brian, we along this information superhighway, we seem to have road agents, people who hack, and it you know we have a lot of crime in America, and right now it seems as though a great deal of it, or at least a portion of it, is turning to this information superhighway for for crime, and it looks as though it's very lucrative so far. Is there a lot of that out there?
+Brian, we along this information superhighway, we seem to have road agents, people who hack, and it you know we have a lot of crime in America, and right now it seems as though a great deal of it, or at least a portion of it, is turning to this information superhighway for crime, and it looks as though it's very lucrative so far. Is there a lot of that out there?
 
 [00:31:38] Brian Hammerstein:  
 Well, I I don't know how much there is out there. I I would say that the security of the international networks that you and I tie into is really not that complete. And I would not send a charge card number, for example, over the internet. I would be very wary of doing that. If you saw a classified ad from someone on a network and they said, "I have this to sell," I would call them on the telephone and give them your number rather than emailing it.
@@ -481,7 +481,7 @@ No, and you don't need to learn a computer language to make business from using 
 See, that that really is it. That's what I'm trying to do here. Is I'm trying to remove some of the fear that so many people who actually they have a prejudice. I guess you've run into them, Brian. They have a prejudice against computers, and it's born of an ignorance and and almost a fear, and so they're almost anti-computer, Brian. Do you know those kind of people?
 
 [00:38:17] Brian Hammerstein:  
-Well, my mother used to be one of those people, and I-I sent her a PowerBook, an Apple PowerBook, against her will, and I-I said I really love you to try this, so you can understand the kinds of things that I do. And she was extremely reluctant. Now, my father is complaining because he can't tear her away from it. She just loves it, and she's just doing word processing and spreadsheets and so on. She's organized all of her financial affairs on it. And this is a woman who taught elementary school for for 20 years.
+Well, my mother used to be one of those people, and I-I sent her a PowerBook, an Apple PowerBook, against her will, and I-I said I really love you to try this, so you can understand the kinds of things that I do. And she was extremely reluctant. Now, my father is complaining because he can't tear her away from it. She just loves it, and she's just doing word processing and spreadsheets and so on. She's organized all of her financial affairs on it. And this is a woman who taught elementary school for 20 years.
 
 [00:38:51] Art Bell:  
 So a lot of times, it's really an irrational fear.
@@ -622,7 +622,7 @@ And Brian, I have an LC III Macintosh.
 Good for you, Dan. That's a nice machine.
 
 [00:43:24] Caller 8 (Dan):  
-Oh yeah, and I I'm told that there's a card or a chip that can be installed to hook it up to video
+Oh yeah, and I'm told that there's a card or a chip that can be installed to hook it up to video
 
 [00:43:36] Brian Hammerstein:  
 To capture a full motion video.
@@ -833,7 +833,7 @@ We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art
 Here again, I am. Good morning, everybody. You know they really are going to ban these assault weapons. That's going to force me to go out and try to buy another one before the ban goes into effect. I can't afford it. Every time they've got a new ban, I go out and buy a gun. That's my reaction. I'll probably do it again this time too. Huh? What a drag! Hi there. You're back on the air again, sir.
 
 [01:06:03] Caller 10:  
-Yes. As I was saying, two weeks ago this happened. It was a nice day. Our front door was open to our apartment, and when the lady came by, there was a few words exchanged over some problems that was going on. And she proceeded to come and she admitted to the police officers that came. She came into the house and beat on my my fiancee and her daughter, a four year old, threw a bike and hit the four year old with it.
+Yes. As I was saying, two weeks ago this happened. It was a nice day. Our front door was open to our apartment, and when the lady came by, there was a few words exchanged over some problems that was going on. And she proceeded to come and she admitted to the police officers that came. She came into the house and beat on my fiancee and her daughter, a four year old, threw a bike and hit the four year old with it.
 
 [01:06:26] Art Bell:  
 That's assault.
@@ -857,7 +857,7 @@ They wouldn't. The judge wouldn't say. We have to go back to the DA. Well, of co
 Well, that's ridiculous.
 
 [01:07:07] Caller 10:  
-Right. And so we come home, and tonight she's drinking, which is usually what causes the problem. And she, you know, walking by the you know the community sidewalk there, she reaches out her window with a knife and threatens my my fiance and her mother. And again, the police are called, and they tell us there's no crime. Now, to me, that my understanding of the law, that's brandishing a weapon and assault with a deadly weapon.
+Right. And so we come home, and tonight she's drinking, which is usually what causes the problem. And she, you know, walking by the you know the community sidewalk there, she reaches out her window with a knife and threatens my fiance and her mother. And again, the police are called, and they tell us there's no crime. Now, to me, that my understanding of the law, that's brandishing a weapon and assault with a deadly weapon.
 
 [01:07:30] Art Bell:  
 It's my understanding too.
@@ -1435,7 +1435,7 @@ I think it. I think it will end up passing.
 Well, all of a sudden, it's got. You know, it's rolling along like a snowball downhill. And yesterday, Ronald Reagan, to my chagrin, helped it out by signing a letter endorsing it. Can you believe it?
 
 [01:32:15] Caller 16 (Clint):  
-Yeah, I I didn't expect that from from President Reagan, but
+Yeah, I I didn't expect that from President Reagan, but
 
 [01:32:20] Art Bell:  
 Seven out of ten Americans believe it will cut down on help with crime.
@@ -1902,7 +1902,7 @@ No,
 It's true, and the and the tyranny is not from dogs, cats, wolves, or even deer. It's from people.
 
 [01:48:20] Caller 21 (Denise):  
-Right, but I dare say I could probably take out a deer if my kids were hungry. But still, it's a constitutional right, and I just don't know where we're going to draw the line. We we've had some people here in Wichita that have intercepted shortwave transmissions of some type of military exercise that was going on, and the point of the exercise they were sealing off the parameters of the city of Wichita, and
+Right, but I dare say I could probably take out a deer if my kids were hungry. But still, it's a constitutional right, and I just don't know where we're going to draw the line. We've had some people here in Wichita that have intercepted shortwave transmissions of some type of military exercise that was going on, and the point of the exercise they were sealing off the parameters of the city of Wichita, and
 
 [01:48:47] Art Bell:  
 Oh, oh my!
@@ -2331,7 +2331,7 @@ I mean, there is no such thing as an assault weapon unless it's a fully automati
 But what what is the need for all these high capacity ammunition weapons? Why do you need these for sport? I mean, either you're a really horrible shot, or you're out to kill a lot more than just.
 
 [02:04:33] Caller 30:  
-Well, my my plinking rifle carries sixteen rounds.
+Well, my plinking rifle carries sixteen rounds.
 
 [02:04:38] Caller 29:  
 Right.
@@ -2367,7 +2367,7 @@ Well, have you ever heard of boxes of ammunition?
 But it takes
 
 [02:05:32] Caller 30:  
-The guy that was on top of the tower down in Texas had boxes of ammunition and regular hunting rifles. He wasn't up there with a machine gun mowing people down. He didn't convert an AR-15. These kids that are out there on the street committing all these crimes with with these Uzis and stuff that look cool, none of them converted them to automatic. They just carried more ammunition. I mean, I can reload that I can reload a six-shot revolver a billion times.
+The guy that was on top of the tower down in Texas had boxes of ammunition and regular hunting rifles. He wasn't up there with a machine gun mowing people down. He didn't convert an AR-15. These kids that are out there on the street committing all these crimes with these Uzis and stuff that look cool, none of them converted them to automatic. They just carried more ammunition. I mean, I can reload that I can reload a six-shot revolver a billion times.
 
 [02:06:06] Caller 29:  
 But in the time it takes to reload, you're not able to fire at who would at that time be the good guys, if you will.
@@ -2492,7 +2492,7 @@ So I had I really do agree with a lot of the points that you bring up, and I mea
 No, I had not heard that.
 
 [02:11:45] Caller 29:  
-They approved three guns: the Glock, the Sig, and another gun. I'm not sure. I can't remember off the top of my head what the other one was. But they they're limited in the amount of ammo they can carry. They're not allowed to carry the full amount that the standard gun would actually carry, right? And I just think that lends a little bit toward the fact that you don't need that many bullets. And that's just another question I'd like to ask anybody who really thinks they need to this big forty round or plus or whatever banana clip. What are you going to do with that many rounds? Why do you need that many rounds? And as the guy I was talking to said,
+They approved three guns: the Glock, the Sig, and another gun. I'm not sure. I can't remember off the top of my head what the other one was. But they're limited in the amount of ammo they can carry. They're not allowed to carry the full amount that the standard gun would actually carry, right? And I just think that lends a little bit toward the fact that you don't need that many bullets. And that's just another question I'd like to ask anybody who really thinks they need to this big forty round or plus or whatever banana clip. What are you going to do with that many rounds? Why do you need that many rounds? And as the guy I was talking to said,
 
 [02:12:23] Art Bell:  
 Well, what what real difference does it make how many rounds you have in a clip? What real difference does it make?
@@ -2549,7 +2549,7 @@ Green River, Wyoming. Where is Green River, Wyoming, sir?
 It's in the southwest corner of Wyoming.
 
 [02:15:44] Art Bell:  
-The southwest corner of Wyoming. Yep. Okay, I I'm a little mystified about our being on the air there. I wasn't even aware that KUGR is it.
+The southwest corner of Wyoming. Yep. Okay, I'm a little mystified about our being on the air there. I wasn't even aware that KUGR is it.
 
 [02:15:55] Caller 33:  
 I beg your pardon.
@@ -3597,7 +3597,7 @@ Well, first of all, it's turncoat Democrats like you that make me sick, Doc Demo
 Not at all. I'm arguing common sense. This is symbolism over substance. This ban is not going to stop one crime. It's a waste of time. Let's face the fact.
 
 [02:59:32] Caller 51 (Charlie):  
-Let me tell you something. We had a police officer about two months ago killed by an assault weapon that went through her car door, went through her bulletproof vest, and now she's dead. You tell you tell her relatives that that that law wouldn't have saved her life, and I think they would have an argument for you. But it's even beyond that. You know, it's not about just stopping crime with with a ban on this. what it's about is this country finally saying is that we've gone too far on the gun side and that we need to change our social fabric concerning gun usage. And I think we've just we're just too gun crazy in this society, and we need to take a stand. And this is a step in doing that.
+Let me tell you something. We had a police officer about two months ago killed by an assault weapon that went through her car door, went through her bulletproof vest, and now she's dead. You tell you tell her relatives that that that law wouldn't have saved her life, and I think they would have an argument for you. But it's even beyond that. You know, it's not about just stopping crime with a ban on this. what it's about is this country finally saying is that we've gone too far on the gun side and that we need to change our social fabric concerning gun usage. And I think we've just we're just too gun crazy in this society, and we need to take a stand. And this is a step in doing that.
 
 [03:00:17] Caller 50 (Doctor Democrat):  
 Hey, assault weapons are no different than many semi-automatic rifles or shotguns. And yesterday, there was somebody killed in New York by a single-shot rifle. Should we ban that?
@@ -4100,7 +4100,7 @@ Well, they're taking away a future opportunity, and any time the government take
 Well, I'm getting to the point where any time I see an apparent government campaign against something. It means they plan legislation to do away with it soon. Because look how long they've been working on guns. Now they've got surveys showing seven out of ten people in America think it will affect crime in a positive way.
 
 [03:19:44] Caller 57 (Charles):  
-I doubt the credibility of those. But I'd like if excuse me for for butting in. But I'd like a couple other points I'd like to address.
+I doubt the credibility of those. But I'd like if excuse me for butting in. But I'd like a couple other points I'd like to address.
 
 [03:19:50] Art Bell:  
 Sure.

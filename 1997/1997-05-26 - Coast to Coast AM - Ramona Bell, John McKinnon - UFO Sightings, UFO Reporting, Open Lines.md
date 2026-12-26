@@ -695,7 +695,7 @@ And then the city in the government was given that money in turn, and then we we
 All right, what exactly were you doing? You said you were going to sort of do a TV version of what I was doing here.
 
 [00:48:03] John McKinnon:  
-Oh, yes, I started out with an investigative report on this gentleman in the area. His name is Billy D. He's very well known in this area, who has claimed to have been abducted by a UFO. Now let me get let me preface this with I'm very conservative, I I'm a lifelong Irish Catholic. I have never seen a UFO, and like your wife, I don't want to see a UFO either. I'm not interested in it, and I was very skeptical about Billy D. And the board of directors of this channel was very skeptical about having Billy D on this station.
+Oh, yes, I started out with an investigative report on this gentleman in the area. His name is Billy D. He's very well known in this area, who has claimed to have been abducted by a UFO. Now let me get let me preface this with I'm very conservative, I'm a lifelong Irish Catholic. I have never seen a UFO, and like your wife, I don't want to see a UFO either. I'm not interested in it, and I was very skeptical about Billy D. And the board of directors of this channel was very skeptical about having Billy D on this station.
 
 [00:48:43] Art Bell:  
 They didn't much like you're doing that sort of thing.
@@ -1848,7 +1848,7 @@ Yeah, it was just the point. I guess I was trying to make was apparently for whe
 I understand, and
 
 [01:54:29] Caller 27 (Floyd):  
-and and it worked. The other thing was, I just caught the tail end last night of a of a deal where the the the man up in in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
+and and it worked. The other thing was, I just caught the tail end last night of a of a deal where the man up in in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
 
 [01:54:45] Art Bell:  
 Yep, and there's been a follow-up to that. I got a fax today saying that within hours of that, the West Palm Beach Sheriff's Department had to be evacuated because the Halon system went off, and they don't for absolutely no reason whatsoever, and that just doesn't happen with Halon.
@@ -2337,7 +2337,7 @@ Well, I've heard. I mean, I've been listening to your show for a long time, and 
 Mm-hmm.
 
 [02:16:43] Caller 34 (Ria):  
-And I think I know a lot about astral projection, and I kind of wanted to relate some of the information that I knew, but I didn't want to take you up too long on the line. I was going to email you. Just I've had a problem with my my computer, but I did want to email you and write to you and tell you some of the things that I think maybe I could help you with on the show.
+And I think I know a lot about astral projection, and I kind of wanted to relate some of the information that I knew, but I didn't want to take you up too long on the line. I was going to email you. Just I've had a problem with my computer, but I did want to email you and write to you and tell you some of the things that I think maybe I could help you with on the show.
 
 [02:17:08] Art Bell:  
 All right. Well, you're welcome to do so when you get your computer fixed. It's Art Bell at aol.com. Art Bell at aol.com. I'm not sure that I would confuse some psychic ability with a UFO. The other hand, I'm not sure that they're disconnected either. But I've now seen two. No psychic ability has descended upon me. Just wonderment. You know, just wonderment. Damn it all! These things are real. In other words, things that are in our skies. That are not identifiable as from this earth. They're actually not identifiable as not from this earth either. But they don't perform as conventional aircraft, not even close. So, I guess the way I continue to look at all this is either we have technology that is so far ahead of what we admit we have, or we are being visited. One of the two. I, I have no way of knowing which it is, and I'm not jumping to any conclusions. I'm just telling you what I saw. Now, twice, both of them objects are performing completely unconventional aerobatics. But even now, I'm not willing to attach anything to it. I didn't become psychic. I didn't get struck like what's his name and phenomenon. It has made me very thoughtful about what's going on, and I'm really no different than millions and millions of the rest of you who have seen things that you flat cannot explain. Now, these incidences appear to be on the increase. All over the place: Florida, Texas, Phoenix. Ah, we are definitely in the middle of some kind of flap. A wild card line. You're on the air. Hi.

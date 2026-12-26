@@ -221,7 +221,7 @@ Oh gee, that is really a stuffed question, if you will, because a lot of my reco
 Yeah, but I'm not after that. I'm after your story.
 
 [00:19:13] Michelle LaVigne:  
-Okay, let me think. On in general, I'm usually picked up from my my home, usually in my bedroom. Generally, I'm woken up somehow. Sometimes they they like to pull my hair or say my name, and I and I wake up and I find that the room has usually there's a bluish, like a almost an electric powder blue. I know it's hard to explain the color light in the room.
+Okay, let me think. On in general, I'm usually picked up from my home, usually in my bedroom. Generally, I'm woken up somehow. Sometimes they they like to pull my hair or say my name, and I and I wake up and I find that the room has usually there's a bluish, like a almost an electric powder blue. I know it's hard to explain the color light in the room.
 
 [00:19:39] Art Bell:  
 And are you married, Michelle?
@@ -383,7 +383,7 @@ I know I'm going to get mail on this one.
 All right, wait, wait. This is very interesting. Describe their sense of humor. You said silly. Do you mean silly as in dry or just silly as in camp or? Well,
 
 [00:27:36] Michelle LaVigne:  
-Let's just let's just put it this way. One of the favorite things that they like to do to people is they like to return you to your home, and put you in your bed, cover you, cover you with your blankets, and then push your blankets, tuck them in underneath your your mattress so tight that you can't barely breathe, that you can't move. If you have a spouse or even a dog living with you, they'll put the spouse or the dog on top of the blankets to make make them even tighter. Okay, and then they'll look at you and say, "Sleep tight."
+Let's just let's just put it this way. One of the favorite things that they like to do to people is they like to return you to your home, and put you in your bed, cover you, cover you with your blankets, and then push your blankets, tuck them in underneath your mattress so tight that you can't barely breathe, that you can't move. If you have a spouse or even a dog living with you, they'll put the spouse or the dog on top of the blankets to make make them even tighter. Okay, and then they'll look at you and say, "Sleep tight."
 
 [00:28:05] Art Bell:  
 Now
@@ -634,7 +634,7 @@ Well, actually, it's not common, but it does happen. It that's one of the myths 
 They do.
 
 [00:44:17] Michelle LaVigne:  
-And I'm not sure that all of them know how to talk English. I couldn't tell you that. The ones that I have heard talk English, their their voices seem very nasally, and they sound rather mechanical when they speak. But like they're having a difficult time pronouncing some of the words. But I think the myth that they don't talk with with sound at all comes from the fact that they do seem to prefer telepathy. And also, when they do speak verbally, their mouths don't really move. It's almost like a small quiver on on the slit of their mouth. They don't articulate with their lips the way we do.
+And I'm not sure that all of them know how to talk English. I couldn't tell you that. The ones that I have heard talk English, their their voices seem very nasally, and they sound rather mechanical when they speak. But like they're having a difficult time pronouncing some of the words. But I think the myth that they don't talk with sound at all comes from the fact that they do seem to prefer telepathy. And also, when they do speak verbally, their mouths don't really move. It's almost like a small quiver on on the slit of their mouth. They don't articulate with their lips the way we do.
 
 [00:44:55] Art Bell:  
 Then I wonder how it really is possible to discern the difference between hearing something in your mind and hearing it with your ear. Yeah,
@@ -871,7 +871,7 @@ Hi. This is Mark in Honolulu, and I'm on line with the IRC people. And one of th
 All right, it's a good question, and and let's even expand it. Are you of any specific religion, Michelle?
 
 [01:00:16] Michelle LaVigne:  
-Not any longer. I was raised Catholic, and my my family had several religious changes into different Christian religions as I was growing up. None of which I followed very very closely. And as I got more and more into into the understanding of my own experiences, I started asking harder questions. You know, it's not easy to accept the box answers when you've seen outside the box, when you realize that that wait a minute, this is probably not the complete truth that they're selling me here, and you start to ask the bigger questions.
+Not any longer. I was raised Catholic, and my family had several religious changes into different Christian religions as I was growing up. None of which I followed very very closely. And as I got more and more into into the understanding of my own experiences, I started asking harder questions. You know, it's not easy to accept the box answers when you've seen outside the box, when you realize that that wait a minute, this is probably not the complete truth that they're selling me here, and you start to ask the bigger questions.
 
 [01:00:50] Art Bell:  
 I know.
@@ -1597,7 +1597,7 @@ Excuse me. I didn't hear the question.
 Okay. He said you asked some big questions about our past, our future, or religion. Some big questions. He asked, would you elaborate?
 
 [01:35:54] Michelle LaVigne:  
-Well, I I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate even in a half-hour segment, never mind a 10-minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
+Well, I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate even in a half-hour segment, never mind a 10-minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
 
 [01:36:26] Art Bell:  
 I would say I'm not even sure you should believe it based on some of the rest of what you've told us. Not not because you're fibbing to us, but because they seem to fib. Caller, you had a second question.

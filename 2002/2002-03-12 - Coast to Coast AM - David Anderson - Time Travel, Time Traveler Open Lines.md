@@ -1711,7 +1711,7 @@ It was nice speaking with you.
 All right. Well, so some of that does kind of sound like some of what you have done, although using a different plan.
 
 [01:41:00] David Anderson:  
-Yeah. What's interesting to me is I'm more, in some ways, I show my my conservativeism more from the classical physics world. But what always amazes me in the former Soviet Union, many facilities, many research centers were doing work with mechanical systems to accomplish time dilation, and I got to admit that I'm not an expert on the mechanical, the mechanical end of systems. Like I can talk more about classical physics from the electromagnetic relativistic.
+Yeah. What's interesting to me is I'm more, in some ways, I show my conservativeism more from the classical physics world. But what always amazes me in the former Soviet Union, many facilities, many research centers were doing work with mechanical systems to accomplish time dilation, and I got to admit that I'm not an expert on the mechanical, the mechanical end of systems. Like I can talk more about classical physics from the electromagnetic relativistic.
 
 [01:41:28] Art Bell:  
 All right. Again, your first experiment involved clocks, and that was very dramatic. The second one involving seeds and plants, very dramatic. And what was the third and the latest?
@@ -1741,7 +1741,7 @@ We we we would just be. We're already.
 But those who say you shouldn't even be investigating this area. They're full of it. What do they know?
 
 [01:44:18] David Anderson:  
-Yeah. Well, you know, the the benefit of this technology for for good applications, everyday applications, is it really is staggering.
+Yeah. Well, you know, the the benefit of this technology for good applications, everyday applications, is it really is staggering.
 
 [01:44:27] Art Bell:  
 Well, could this ultimately lead, in your opinion, to real time travel? And by that I mean, I hop in a chair surrounded by this field that you now have under control in some years, and I can actually go to three years away. Three years hence, I'll pop out on the other side, and I'll be three years in the future.
@@ -2107,7 +2107,7 @@ Well, yeah, we're moving into the metaphysical a little bit, but it is kind of a
 Right, it's a non mechanical based time effect, and I think it would kind of play into the theory here a little bit.
 
 [02:09:00] David Anderson:  
-Well, I tell you, my my first reaction is is for listeners, and it's surprising to hear me say this because I wouldn't have said this six years ago. I believe that eventually the ability to travel or transcend time, if you want to put it that way, will not only come from a technological solution, but also from probably from within the power of the human mind. And what your listener is saying here is very consistent. As I mentioned earlier, you know, Buddhist Buddhist monks will tell you that that they they don't understand why why we think that time moves when in fact it stays where it is. And in that philosophy, I don't mean to bring in karma, and I'm not an expert here, but the thought is when a person transcends karma and can achieve that pure state that that time, past, present, and future all becomes one, and they can see and transcend all time as being stationary and standing still.
+Well, I tell you, my first reaction is is for listeners, and it's surprising to hear me say this because I wouldn't have said this six years ago. I believe that eventually the ability to travel or transcend time, if you want to put it that way, will not only come from a technological solution, but also from probably from within the power of the human mind. And what your listener is saying here is very consistent. As I mentioned earlier, you know, Buddhist Buddhist monks will tell you that that they they don't understand why why we think that time moves when in fact it stays where it is. And in that philosophy, I don't mean to bring in karma, and I'm not an expert here, but the thought is when a person transcends karma and can achieve that pure state that that time, past, present, and future all becomes one, and they can see and transcend all time as being stationary and standing still.
 
 [02:09:53] Art Bell:  
 Caller, I think he's agreeing with you. Yes. All right. Okay. All right. Thank you very much, and take care.
@@ -2481,7 +2481,7 @@ Yeah, I am a long time fan of time travel, and now that I hear that science fict
 Okay.
 
 [02:30:25] David Anderson:  
-Well, actually, we we we've released some information to the public. Like I mentioned, there's been several different publications. Let me throw a few out. You if you check the Wall Street Journal, Fox also Fox Television is going to be bringing back a show called In Search of, and they're actually going to be showing some glimpses inside and outside of our laboratory, and some information about our work that will be airing next month. Our public release, also under freedom of information, you can find some early work prior to 1988. And within the next two months, we're going to be releasing and making public a new research paper that talks about some of the power problems we've been having with the field. But it's going to give a complete overview of the current status of the time warp field technology and our understanding of it.
+Well, actually, we've released some information to the public. Like I mentioned, there's been several different publications. Let me throw a few out. You if you check the Wall Street Journal, Fox also Fox Television is going to be bringing back a show called In Search of, and they're actually going to be showing some glimpses inside and outside of our laboratory, and some information about our work that will be airing next month. Our public release, also under freedom of information, you can find some early work prior to 1988. And within the next two months, we're going to be releasing and making public a new research paper that talks about some of the power problems we've been having with the field. But it's going to give a complete overview of the current status of the time warp field technology and our understanding of it.
 
 [02:31:16] Art Bell:  
 So, so the answer to your question, caller, is some of the information is out there if you know where to look. And he just told you. I listen, caller. Thank you. You're right. We don't have a lot of time, but I want to ask this, doctor. How much? you know that you can't tell me? Proprietary information. How much information is there that you can't discuss on the radio?
@@ -2511,7 +2511,7 @@ The tape is $39.
 $39. That's not much money for a good grasp of an understanding of time and a glimpse into the lab where you're working. And you do get a glimpse in.
 
 [02:33:42] David Anderson:  
-Absolutely, get a glimpse in a summary of our technology. overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from from twenty thousand years ago to the latest groundbreaking technology.
+Absolutely, get a glimpse in a summary of our technology. overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from twenty thousand years ago to the latest groundbreaking technology.
 
 [02:34:02] Art Bell:  
 Doctor, I hope you can get a little sleep before your flight. Boy, has this been a good program.

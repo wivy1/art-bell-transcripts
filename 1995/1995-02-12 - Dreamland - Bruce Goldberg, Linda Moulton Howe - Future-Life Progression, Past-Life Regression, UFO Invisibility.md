@@ -7,7 +7,7 @@
 [00:00:49] Art Bell:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
-Sunday evening once again in Dreamland. Hi everybody, I'm Art Bell, and I think you're going to enjoy this evening, as in a way kind of a follow-up to what we we've done with Gordon Michael Scallion and beyond, of course. But we'll follow up on a couple of those things as well, because our guest is going to be Dr. Bruce Goldberg, and his specialty is hypnosis, past life regression, future life progression. Wait a minute now, future life progression seems to me if we can look into the future, we can look into the future. So we'll ask him about some of what Gordon Michael Scallion said, predicted.
+Sunday evening once again in Dreamland. Hi everybody, I'm Art Bell, and I think you're going to enjoy this evening, as in a way kind of a follow-up to what we've done with Gordon Michael Scallion and beyond, of course. But we'll follow up on a couple of those things as well, because our guest is going to be Dr. Bruce Goldberg, and his specialty is hypnosis, past life regression, future life progression. Wait a minute now, future life progression seems to me if we can look into the future, we can look into the future. So we'll ask him about some of what Gordon Michael Scallion said, predicted.
 
 By the way, on that subject, our lines are just jammed with people trying to order that tape. And my recommendation to you is at continue to try if you're trying to get a tape of Gordon Michael Scallion. Begin tomorrow also during regular business hours. Repeat during regular business hours. You can continue to try tonight, or try tomorrow. And the number to call to get copies of Dreamland programs, to subscribe to our newsletter, or to order the tape of Mr. Scallion that so many are trying to get is 1-800-917-4278. 1-800-917-4278. 
 
@@ -124,7 +124,7 @@ I have some good news for both you and your listeners in reference to the topic 
 That's good news, and I'm glad to have something over on the other side. But I would ask you this: I can understand how one could easily document regression. You could go back and look at history and records, and you could go through careful documentation. I know you've done that and prove that your information is accurate. With regard to the future, how do you document it?
 
 [00:16:05] Bruce Goldberg:  
-Well, you can document age progression first, and obviously this is what we did on the three patients that were kind enough to come on The Other Side with me last or two months ago for for NBC at the show. Were patients who I had to work with about five years prior to the show, and what we did was I followed them up. I followed them through.
+Well, you can document age progression first, and obviously this is what we did on the three patients that were kind enough to come on The Other Side with me last or two months ago for NBC at the show. Were patients who I had to work with about five years prior to the show, and what we did was I followed them up. I followed them through.
 
 One of them was a case of a woman who had AIDS, and she was able to perceive into the future where she was able to be taken off experimental medication that was not working, and her immune system would respond between let's say four and five times the the quality that it was would have won it would have done had the medication worked. That's exactly what happened. Her her CD4 count is now six times what it was back about in March of last year as a result of being taken off the medication.
 
@@ -263,7 +263,7 @@ Well, it is. In fact, you know, in my older book, Past Lives, Future Lives, I ta
 Actually, there are quite some number. I've been reading a book called "You Don't Have to Die," and I can't remember the name of the author, but there were a lot of similar cases documented in there of people who have literally actually brought themselves out of the AIDS classification by raising their T4 count,
 
 [00:29:30] Bruce Goldberg:  
-And also people who have remissed cancer tumors. Because see, the research today, I had a call from an old friend from NIH, and she wants me to work on a research project with her, one of the grants in the future in reference to my my techniques, just just as more of a theoretical backup. And I said fine, but what they're doing is now they find that the classic AIDS research isn't working, just as in Mary's case, she had to be pulled off the drug because it wasn't working.
+And also people who have remissed cancer tumors. Because see, the research today, I had a call from an old friend from NIH, and she wants me to work on a research project with her, one of the grants in the future in reference to my techniques, just just as more of a theoretical backup. And I said fine, but what they're doing is now they find that the classic AIDS research isn't working, just as in Mary's case, she had to be pulled off the drug because it wasn't working.
 
 What they're doing now is they're using the cancer research because in cancer, you know, the problem with cancer is that the T lymphocytes, which fight cancer for the most part, they won't attack their own cells. That's why cancer, which is nothing but a normal cell that has become abnormal, the immune system doesn't attack its own. So that's why people these tumors grow and grow and grow. And they're trying to use some of the ways to stimulate the cancer immune system to deal with AIDS.
 
@@ -321,7 +321,7 @@ Now the question is, again, did he tell his wife about the thing? As a matter of
 I'm sure.
 
 [00:34:35] Bruce Goldberg:  
-She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And and that's what happened. She she's no longer in this on the earth plane on this this frequency anyway. But what is on earth? You see,
+She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And and that's what happened. She's no longer in this on the earth plane on this this frequency anyway. But what is on earth? You see,
 
 [00:35:02] Art Bell:  
 I understand. What would the implications be of having changed that? Do you think if he'd have said, oh well, of course I don't want my wife to die. Absolutely not. Allowed her to go out on any of those nights and had changed it.
@@ -680,7 +680,7 @@ In my particular specialty, when people come to see me and have past life dreams
 But doctor, would would this help be like in a regression sort of hypnosis to bring out what what this memory was?
 
 [01:02:50] Bruce Goldberg:  
-Sure. Absolutely, it would help you to find out what it is. But more importantly, interesting enough, that isn't even that important. What's important here is that this is a little complicated. But your your soul's energy where you're functioning right now is compromised, which is why you're vulnerable to those dreams. Once you raise the soul's energy, you don't even have to understand the content. You'll automatically be able to rise above the issue, just like building up your immune system.
+Sure. Absolutely, it would help you to find out what it is. But more importantly, interesting enough, that isn't even that important. What's important here is that this is a little complicated. But your soul's energy where you're functioning right now is compromised, which is why you're vulnerable to those dreams. Once you raise the soul's energy, you don't even have to understand the content. You'll automatically be able to rise above the issue, just like building up your immune system.
 
 [01:03:14] Art Bell:  
 I'm going to make the same parallel. It's just like the immune system, then?
@@ -856,7 +856,7 @@ Well, but so did Jesus talk about that, and so did the apostles. I mean, spirits
 Yes.
 
 [01:12:11] Bruce Goldberg:  
-And and to me, it's a clinical discipline. So to me, although I do agree and believe in the theory because I've tested clinically myself, however, my bottom line as a therapist, most angels here, is that patients come to me because they have real issues, habits, phobias. They they're victims of negative projection techniques. They have all kinds of things from sexual dysfunction to various forms of psychosomatic issues. 
+And and to me, it's a clinical discipline. So to me, although I do agree and believe in the theory because I've tested clinically myself, however, my bottom line as a therapist, most angels here, is that patients come to me because they have real issues, habits, phobias. They're victims of negative projection techniques. They have all kinds of things from sexual dysfunction to various forms of psychosomatic issues. 
 
 And using these techniques and energy cleansing techniques, which by the way are backed by hard science, simply helps them to resolve issues, to grow, to to empower themselves. Which is my main point here is having people become independent of drugs and of people like me, even therapists, is to go on with your lives. And to me, hey, if that's evil, then you know, sign me up for it.
 
@@ -941,7 +941,7 @@ What he did was in the dream levels, which is where almost all of the therapy th
 
 That shaman image could have been either a master or a guide, or his own higher self, projecting beautiful, perfect, positive energy, a white light kind of energy, not a dark light, at him and literally raise up his physiology, if you will, by causing a constriction of the blood vessels, which is needed to make the headache literally go away.
 
-This is beautiful. In fact, I have a headache tape that I that my my corporation markets, which helps people use these simple techniques to help project that positive energy, and he did it naturally by himself, and I think that is great. That is absolutely perfect. And what he just did was show the principle of empowerment. It's a great fax. So I'm glad he got the results. And what he did just there, anyone can do.
+This is beautiful. In fact, I have a headache tape that I that my corporation markets, which helps people use these simple techniques to help project that positive energy, and he did it naturally by himself, and I think that is great. That is absolutely perfect. And what he just did was show the principle of empowerment. It's a great fax. So I'm glad he got the results. And what he did just there, anyone can do.
 
 [01:18:14] Art Bell:  
 Wow. All right. Before we get back to the lines, which we're going to do, I don't want to leave the light people. I want to understand the light people one more time, please. Okay.
@@ -1157,7 +1157,7 @@ You you sound a lot more sure these days to me of this sort of thing than you we
 [01:32:25] Bruce Goldberg:  
 Well, I mean it's only been you know a couple of years, a year and a half or so. But I I'm just starting to see as far as I mean I don't have any doubt. I've never doubted the extraterrestrial contact, if you will, because of my work going back over 20 years, and I have cases of extraterrestrial contact going back about 17 or 18 years ago.
 
-What I what I have been more more acquainted with with some of my more recent patients have been simply the extent of the government cover up.
+What I what I have been more more acquainted with some of my more recent patients have been simply the extent of the government cover up.
 
 [01:32:49] Art Bell:  
 All right, we got to hold it right there. Hold it right there. Doctor Bruce Goldberg is my guest. This is CBC.
@@ -1173,7 +1173,7 @@ We'll get to yet another very interesting fax in just a moment. All right.
 About three years ago, my mother died. Shortly after, I had an awake experience. That's awake. I dreamt that she was sitting on a bed at my father's house. All my family members walked past her, but I stopped. I could even smell like fresh flowers. I could smell her like fresh flowers. I had such a calm feeling over me. All she did was project into me that she was okay, and that I, my and my future was going to be fine and not to worry. She really impressed me with the fact that everything was going to be fine. I have since then sensed her presence near or about me on several occasions. Doctor?
 
 [01:34:53] Bruce Goldberg:  
-What you're getting is your your mother, your late mother, was trying to tell you that she is okay on the other side, and she was trying to see people when they cross into spirit. They tend to make contacts with people they felt the closest to, and or let's just say a very strong bond.
+What you're getting is your mother, your late mother, was trying to tell you that she is okay on the other side, and she was trying to see people when they cross into spirit. They tend to make contacts with people they felt the closest to, and or let's just say a very strong bond.
 
 And what she was just trying to show you is that there is life after death. It's nothing to fear, and she was also trying to give you a little precognitive data about your future, as well as to have you say, really, basically, is like, please don't worry about me, don't believe of me, go on with your life, and you have a bright life in front of you.
 
@@ -1307,7 +1307,7 @@ And it was all like the house was all cleaned and everything was new. Well, I ha
 All right. So now things have changed. Now did your did your life change? Was there some major issue that you were dealing with in your life that coincided with this dream opening up now?
 
 [01:41:34] Caller 12:  
-I I'm more spiritual.
+I'm more spiritual.
 
 [01:41:37] Bruce Goldberg:  
 Well, that that could be part of it because you see, when you have a repeated dream, even if it's annual, I don't know whether it was the same time of the year that you got this dream, but this means that you're not getting something and your higher self is trying to communicate with you.

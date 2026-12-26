@@ -1660,7 +1660,7 @@ Well, I know that there's at least five of the seven dirty words you can't say o
 Oh yeah, I know it's my finger'd be worn out, eh, George? Eh, George?
 
 [03:10:22] Caller 10 (Patrick):  
-Listen, listening to you know broadcasts like these, and you have MK Ultra, you have the sprain, etc. You, it's kind of like you get the impression like we're all expendable. And maybe instead of talking about civil rights and human rights, maybe the next level of the the struggle is civilian rights.
+Listen, listening to you know broadcasts like these, and you have MK Ultra, you have the sprain, etc. You, it's kind of like you get the impression like we're all expendable. And maybe instead of talking about civil rights and human rights, maybe the next level of the struggle is civilian rights.
 
 [03:10:40] Art Bell:  
 No kidding.

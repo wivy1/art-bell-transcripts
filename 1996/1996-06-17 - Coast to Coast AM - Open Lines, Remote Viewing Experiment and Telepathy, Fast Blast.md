@@ -103,7 +103,7 @@ Right? That's exactly right.
 Art, thanks a lot.
 
 [00:25:34] Art Bell:  
-You're welcome, sir. Have a good morning. I just, you know, we've got the one volcano that's just let loose, and they're planning on detonating high explosives on Vesuvius. Now, I tell you, in the world of things that seem dumb, detonating high explosives at at a volcano that they say will go at any time just doesn't seem like a good idea. But what do I know? East of the Rockies, you're on the air. Top of the morning.
+You're welcome, sir. Have a good morning. I just, you know, we've got the one volcano that's just let loose, and they're planning on detonating high explosives on Vesuvius. Now, I tell you, in the world of things that seem dumb, detonating high explosives at a volcano that they say will go at any time just doesn't seem like a good idea. But what do I know? East of the Rockies, you're on the air. Top of the morning.
 
 [00:26:07] Caller 2:  
 Happy birthday, Art.
@@ -533,7 +533,7 @@ Happy birthday to you, and I've got a couple questions.
 One is, which side do you part your hair on?
 
 [00:37:36] Art Bell:  
-My my left side, and then I erase the part. I I just do that as part of the trap. And I
+My left side, and then I erase the part. I I just do that as part of the trap. And I
 
 [00:37:42] Caller 7:  
 Asked, I've got a couple of pictures of you, and what the pictures are, it's a it's a mirror image. One, you've got your hair part on the right. One, it's on the left. I got that when I set off for the travel stuff, and there were two different pictures, but it's the same picture. Somebody flipped the negative, and I was trying to figure out which one's right.
@@ -1876,7 +1876,7 @@ Within. Maybe in the future, it just might be. I
 Mean, you can't. It's not like you can drive even to Maui or Hawaii or anything.
 
 [01:37:37] Caller 28 (Mike):  
-Yeah, from from what I know, it's only on the state of Honolulu in the state of Oahu. I don't believe there's any interstates on the...
+Yeah, from what I know, it's only on the state of Honolulu in the state of Oahu. I don't believe there's any interstates on the...
 
 [01:37:45] Art Bell:  
 No interstates in the other islands. Really?
@@ -1933,7 +1933,7 @@ All right.
 I'm going by symbols here, objects, and all. I'm seeing something yellow, oblong, and having to do with a feather.
 
 [01:40:06] Art Bell:  
-All I can tell you is you didn't get it. I see. There were aspects. I see. I I've got to be very careful here. If somebody nails it, I'll tell them.
+All I can tell you is you didn't get it. I see. There were aspects. I see. I've got to be very careful here. If somebody nails it, I'll tell them.
 
 [01:40:15] Caller 30:  
 See, because the thing is, when you did it last time, I called you off the air one day. When you did it last time, I was seeing something wire and a photo, and then when your wife said what it was, she said it was a photo with a wire frame. That's exactly
@@ -4426,7 +4426,7 @@ I've got a quick birthday joke for you.
 All right.
 
 [02:58:01] Caller 186 (Mark):  
-Well, my my dog, I thought he brought home a chupacabra. I was all excited. This thing was just a bloody mess, but I thought it was a chupacabra. And a couple days later, my next door neighbor came over, and he's missing his pet snake. So we go out to the doghouse, and Art, it wasn't a chupacabra. It was a chewed up cobra.
+Well, my dog, I thought he brought home a chupacabra. I was all excited. This thing was just a bloody mess, but I thought it was a chupacabra. And a couple days later, my next door neighbor came over, and he's missing his pet snake. So we go out to the doghouse, and Art, it wasn't a chupacabra. It was a chewed up cobra.
 
 [02:58:18] Art Bell:  
 Chewed up cobra. All right, thank you. It's Fast Blast, is like everything else, I guess. Once you get it started, you can't get it stopped. East of the Rockies, you're on the air. Hello.
@@ -5305,7 +5305,7 @@ all computer. That would aggravate me. And about the church, you know, they can 
 Well, that's that's right. But still, you're talking about a very divisive thing. I'm telling you, you burn. I can't think of anything that would drive somebody to violence more than burning their church. And I've got a lot of respect for those people that have just, in effect, turned the other cheek. Because I don't think I could do that. First time caller line, you're on the air.
 
 [03:22:07] Caller 204:  
-Yeah, Art. Happy birthday! Hey, look at Glen Canyon water release. That was sixty thousand cubic feet per second. I looked up my bill. I do five hundred per month. At that rate, that for water released equated to something like twelve million housing units. I just can't believe the cost of that. I looked at at my rate. It equated about six point seven billion. They lost generating power, and also they had filtration.
+Yeah, Art. Happy birthday! Hey, look at Glen Canyon water release. That was sixty thousand cubic feet per second. I looked up my bill. I do five hundred per month. At that rate, that for water released equated to something like twelve million housing units. I just can't believe the cost of that. I looked at my rate. It equated about six point seven billion. They lost generating power, and also they had filtration.
 
 [03:22:36] Art Bell:  
 Well, the banks of the river are now nurtured once again. So

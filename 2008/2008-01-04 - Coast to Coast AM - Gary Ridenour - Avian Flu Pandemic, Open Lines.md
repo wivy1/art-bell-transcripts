@@ -47,7 +47,7 @@ Oh yeah, you can write in candidates, of course. But you know, this has got to b
 Yeah, that's not right.
 
 [00:13:54] Art Bell:  
-It isn't right. He he's got a lot more money than a lot of them now.
+It isn't right. He's got a lot more money than a lot of them now.
 
 [00:13:58] Caller 1 (James):  
 Oh yeah,

@@ -57,7 +57,7 @@ Call it. Well, yes and no. The problem with this is the fellow that selected the
 Right,
 
 [00:09:48] Ray Crowe:  
-And so you know we we're just holding our breath. You know we'll wait and see. You know even the worst drunk hoaxer, drug addict, whatever, could see a Bigfoot and could find Bigfoot evidence. So you know we're not writing him off completely, but we're keeping a pretty jaundiced eye
+And so you know we're just holding our breath. You know we'll wait and see. You know even the worst drunk hoaxer, drug addict, whatever, could see a Bigfoot and could find Bigfoot evidence. So you know we're not writing him off completely, but we're keeping a pretty jaundiced eye
 
 [00:10:08] Art Bell:  
 On him. Okay, I take it you are sort of a even though you speak on the subject, you're a little bit skeptical or skeptical at least of the claims made by many people in the field about Bigfoot.
@@ -604,7 +604,7 @@ But many people that have the virus never get sick.
 My my attitude: there are some that have not. My attitude is that drugs, as Duesberg has suggested, other lifestyle things. If you have this virus, probably come and get you much easier. In other words, if your immune system is already depressed, and you do things that depress your immune system even further, then you're probably going to die a lot faster. Whereas if you suddenly resurrect everything and stop the drugs and begin a good lifestyle and eat properly and get nutrition and exercise, blah blah blah blah. Then you can forestall the slow slide inevitable of the immune system. Makes sense.
 
 [01:21:10] Caller 3:  
-I think it very well could be a variety of factors, but I want to, you know, I want to keep people from being too fearful of, you know, about having a normal relationships and a normal sex life, because at least so far, I don't know about this type E, but when you look at the when you look at the statistical evidence of people don't don't get AIDS from from casual sex, and I think you you do a lot that you do a lot better by being as you said, not not doing drugs, staying away from mainstream medicine. It's I think a lot of times people are getting sick not from AIDS but from the AIDS drugs like AZT and so on. All right,
+I think it very well could be a variety of factors, but I want to, you know, I want to keep people from being too fearful of, you know, about having a normal relationships and a normal sex life, because at least so far, I don't know about this type E, but when you look at the when you look at the statistical evidence of people don't don't get AIDS from casual sex, and I think you you do a lot that you do a lot better by being as you said, not not doing drugs, staying away from mainstream medicine. It's I think a lot of times people are getting sick not from AIDS but from the AIDS drugs like AZT and so on. All right,
 
 [01:21:55] Art Bell:  
 Well that's also thank you, Dr. Duesberg's argument, and I buy into that one too. I'm not a big fan of AZT. AZT, according to Dr. Duesberg, is as much killer as AIDS, and he feels that AZT, when taken by somebody with a weakened immune system, shows a quick spike in T cell count and then a very very quick downturn, and that AZT itself murders the immune system. Very controversial position, but it may well be the case. The immune system is something that tries to muster its defenses against whatever assault is is underway, and so AZT itself, according to the doctor, assaults the immune system, producing a temporary spike or fight, which is then quickly overcome by both AZT and whatever effect there may be of AIDS. Doctor Duesberg probably wouldn't even include that, and the patient is killed. Now I have no way of knowing if that is true. It's a great debate in the scientific community. However, I think you're well to make note of this apparent new strain of AIDS that is predominantly heterosexual, AIDS continues to change constantly, and we better keep after it, or one of these changes is going to be a change we're not going to like one bit. That's my attitude about it.
@@ -905,7 +905,7 @@ I have a hard time believing that that having won 37% last time, that he's not g
 We'll see.
 
 [01:44:42] Caller 8 (Duke):  
-But one more final word in there for for Charlie. Pat Buchanan may be a radical, but I think our founding fathers were considered radicals in their day too.
+But one more final word in there for Charlie. Pat Buchanan may be a radical, but I think our founding fathers were considered radicals in their day too.
 
 [01:44:52] Art Bell:  
 All right, sir. Thank you very much. So was Goldwater, and they managed to slaughter Goldwater. God, I love that man, and I still do. And they destroyed Goldwater with a lot less ammunition in the in the belt than they have to use on Pat Buchanan. That's just something you ought to keep in mind.
@@ -1176,7 +1176,7 @@ I'm kind of angry about it. Yeah. I'm even a little angry at Buchanan for reacti
 Right.
 
 [02:01:46] Art Bell:  
-If there is no more to it than I'm led, than I understand so far, this whole thing is asinine, and I'm not particularly proud of Pat for for dumping Pratt like this.
+If there is no more to it than I'm led, than I understand so far, this whole thing is asinine, and I'm not particularly proud of Pat for dumping Pratt like this.
 
 [02:01:58] Caller 12 (Alan):  
 No, it's a non-issue to me as far as the information we've been given so far. It doesn't. It's not an issue.
@@ -1278,7 +1278,7 @@ No, I don't either. But so so we we understand and accept that this is something
 Yeah,
 
 [02:08:42] Caller 13 (Mark):  
-Yeah. So you know, I'm sure Larry Pratt. You know, I I'm a member of his organization, and I think he's a fine guy, and I don't think I don't never seen or heard anything racist about him or anything like that coming from him. Not
+Yeah. So you know, I'm sure Larry Pratt. You know, I'm a member of his organization, and I think he's a fine guy, and I don't think I don't never seen or heard anything racist about him or anything like that coming from him. Not
 
 [02:08:53] Art Bell:  
 Normally.
@@ -1439,7 +1439,7 @@ Well, about two
 Weeks.
 
 [02:21:33] Art Bell:  
-Bigelow didn't fire me at all. The grant ran for a year for your smart-eared little self. The grant ran for a year that supported that program, and that was all. And as far as Linda Thompson is concerned, I interviewed her while she had something to do. Where then was speaking about what went on at at Waco. The moment she stepped out of line, I came down on that quickly. Only you probably don't remember that, do you? Your raggedy ass little ears don't remember that, do they?
+Bigelow didn't fire me at all. The grant ran for a year for your smart-eared little self. The grant ran for a year that supported that program, and that was all. And as far as Linda Thompson is concerned, I interviewed her while she had something to do. Where then was speaking about what went on at Waco. The moment she stepped out of line, I came down on that quickly. Only you probably don't remember that, do you? Your raggedy ass little ears don't remember that, do they?
 
 [02:22:05] Caller 17:  
 Oh yeah, I remember that.
@@ -1631,7 +1631,7 @@ Well, it's people for whatever reason, whether it's some vengeance against mergi
 Yeah, it's. I don't know. I love your show. I listen to you every night, and it's maybe maybe with people like you out there, maybe we can have some some effect. Maybe you can make a make an influence or make a difference.
 
 [02:27:25] Art Bell:  
-Maybe if it's, I appreciate the call, and if there is an area I can make a difference, this is the area I would like to make a difference. Americans have got to realize that their heritage, their nation, their roots, their forefathers, that document we live by is more than just a document, and that change in America can be accomplished in the body and the spirit of that document. And God help us if we become so radicalized that the only way we can any longer think we can change things is with with booms and bangs and guns and bullets. In America, it seems like it's become the first thing that people grab for-not ballots, not grassroots movements, but bullets and bangs. See that's the end. West of the Rockies? No, make that the wild card line. You're on the air.
+Maybe if it's, I appreciate the call, and if there is an area I can make a difference, this is the area I would like to make a difference. Americans have got to realize that their heritage, their nation, their roots, their forefathers, that document we live by is more than just a document, and that change in America can be accomplished in the body and the spirit of that document. And God help us if we become so radicalized that the only way we can any longer think we can change things is with booms and bangs and guns and bullets. In America, it seems like it's become the first thing that people grab for-not ballots, not grassroots movements, but bullets and bangs. See that's the end. West of the Rockies? No, make that the wild card line. You're on the air.
 
 [02:28:37] Caller 20 (Mike):  
 Yeah, let me kill my radio real quick, Art.
@@ -1880,7 +1880,7 @@ I guess it would stop where the public would let it stop in terms of what they w
 Well, my suggestion to you is the public would realize quickly that once they made that change, there would be many other changes that would be made.
 
 [02:40:30] Caller 22 (Mike):  
-I can't argue because we're not there. But as I say, my my main thrust was trying to distinguish the.
+I can't argue because we're not there. But as I say, my main thrust was trying to distinguish the.
 
 [02:40:37] Art Bell:  
 No, I I understand I understand your argument. It's a legitimate argument, and let's see how everybody responds to it.
@@ -2033,7 +2033,7 @@ Well, there really was a day when I thought there might be something at the end 
 Right?
 
 [02:46:31] Art Bell:  
-Something, at at least something somewhat mystical, and so I chased them. I did. I chased rainbows. I admit it. I used to do that sort of thing. I used to be fascinated with weather. I still am, and so I chased rainbows. Never, never got to it though. Thank you very much.
+Something, at least something somewhat mystical, and so I chased them. I did. I chased rainbows. I admit it. I used to do that sort of thing. I used to be fascinated with weather. I still am, and so I chased rainbows. Never, never got to it though. Thank you very much.
 
 [02:46:48] Caller 24 (Jim):  
 Okay.

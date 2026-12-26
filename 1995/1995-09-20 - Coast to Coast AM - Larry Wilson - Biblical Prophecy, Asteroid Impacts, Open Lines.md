@@ -44,7 +44,7 @@ Well, Art, in a in a nutshell, I've come to the conclusion that there there is a
 Larry, these are incredible statements, and I've been neglectful. I probably should have done it. I don't know that I've got a good strict bio on you. What is your background?
 
 [00:10:45] Larry Wilson:  
-Well, I at that time I was working for a large hospital in the Dayton, Ohio area. My my specialty was in the area of health and health promotion and health improvement. And
+Well, I at that time I was working for a large hospital in the Dayton, Ohio area. My specialty was in the area of health and health promotion and health improvement. And
 
 [00:11:04] Art Bell:  
 Well, that's a long way from comets crashing. So, how did you get?
@@ -140,7 +140,7 @@ Well, Bible prophecy operates as a continuum. You have a beginning point, and yo
 Well, what does your great clock say with regard to these comets? I mean, this is a very non-trivial matter. When?
 
 [00:16:40] Larry Wilson:  
-Sure. Well, well, my understanding is that we're in a window of time from from 1994 until around the turn of the century of 1998, perhaps the year 2000, the turn of the millennium. You know.
+Sure. Well, well, my understanding is that we're in a window of time from 1994 until around the turn of the century of 1998, perhaps the year 2000, the turn of the millennium. You know.
 
 [00:16:58] Art Bell:  
 Yes.
@@ -739,7 +739,7 @@ Okay, you know that is the name of the Creator, right?
 I know that's what the Jews called him. Yes.
 
 [00:53:38] Caller 3:  
-Well, it's just not the Jews. That's just yeah. That just happens to be his name. I I'm a person that calls upon the name of Yahweh, and and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
+Well, it's just not the Jews. That's just yeah. That just happens to be his name. I'm a person that calls upon the name of Yahweh, and and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
 
 [00:54:19] Art Bell:  
 Well, I would say our government is somewhat beastly. Do you do you follow all that? The UN, the one world order, all that, Larry.

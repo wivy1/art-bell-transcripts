@@ -1565,7 +1565,7 @@ All right, Visby. Hold it at Visby. We're at the bottom of the hour. We'll come 
 Once again, here I am. Hi, everybody. Paul Niskanen. Back in a moment, and we'll finish up on the trip of a lifetime, and we'd love to have you come along. We're approaching Visby, which is not, you said, seen very frequently or visited by Americans.
 
 [01:43:27] Paul Niskanen:  
-That's right, Art. Visby is and actually a Swedish fishing port, but it's also a splendid medieval village that's been well preserved for several several centuries. Makes a nice stop and a nice contrast from from the larger cities that we've been visiting along the way.
+That's right, Art. Visby is and actually a Swedish fishing port, but it's also a splendid medieval village that's been well preserved for several several centuries. Makes a nice stop and a nice contrast from the larger cities that we've been visiting along the way.
 
 [01:43:49] Art Bell:  
 Right
@@ -1694,7 +1694,7 @@ Gone.
 There were people, Art. It was tough, difficult to believe, but there were people that would call up with their credit card and say, " If Art Bell's going, I want to be on there. Take my booking and send me the material."
 
 [01:49:10] Art Bell:  
-All right. Yeah, I know. Before they even got the materials, I was amazed. Anyway, there are three separate telephone numbers that people can call, and I should tell people: a, your your office is open today, Saturday, and it's also open Sunday, right?
+All right. Yeah, I know. Before they even got the materials, I was amazed. Anyway, there are three separate telephone numbers that people can call, and I should tell people: a, your office is open today, Saturday, and it's also open Sunday, right?
 
 [01:49:28] Paul Niskanen:  
 Right.
@@ -3560,7 +3560,7 @@ Exactly, various bank accounts around United States. But anyway.
 One thing I'm curious about, and that is, you married them. At some point, didn't they notice that you didn't seem to be getting any older?
 
 [03:00:58] Caller 32 (Gabriella):  
-Yes, they did, and Art, it was harder to explain it to friends and business partners. And what I ended up doing was just wearing a scarf and sunglasses. And you know, I guess the best explanation was kind of pulled a Jackie Kennedy type of thing, where I covered my my face a lot. Do
+Yes, they did, and Art, it was harder to explain it to friends and business partners. And what I ended up doing was just wearing a scarf and sunglasses. And you know, I guess the best explanation was kind of pulled a Jackie Kennedy type of thing, where I covered my face a lot. Do
 
 [03:01:19] Art Bell:  
 You have any idea what made you immortal?
@@ -4145,7 +4145,7 @@ Oh, oh!
 But I can tell you this. Remember this phone call, because in a few years my mission will begin, and everyone will know who I am.
 
 [03:18:12] Art Bell:  
-Ah, oh, that will be ominous sounding to the the religious people out there. We will remember your your call, though, sir.
+Ah, oh, that will be ominous sounding to the the religious people out there. We will remember your call, though, sir.
 
 [03:18:21] Caller 37 (Don):  
 I will say my name is Don. That's not my name.

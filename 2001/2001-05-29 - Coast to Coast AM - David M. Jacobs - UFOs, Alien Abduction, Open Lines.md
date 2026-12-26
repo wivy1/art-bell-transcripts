@@ -299,7 +299,7 @@ There are no such thing as dumb questions there are only dumb answers
 You characterized how they would like it to be and as you characterize how they would like it to be, you were characterizing Japanese or Chinese culture.
 
 [00:37:38] David M. Jacobs:  
-Well, but they they're still within a certain free ethic that is to say, people have a freedom to do what they want to do to a certain extent, maybe less or maybe more in those societies, and certainly more in Japan than maybe in China. But the way I took this sentence that this person who was extremely reliable in her memories, I must say,
+Well, but they're still within a certain free ethic that is to say, people have a freedom to do what they want to do to a certain extent, maybe less or maybe more in those societies, and certainly more in Japan than maybe in China. But the way I took this sentence that this person who was extremely reliable in her memories, I must say,
 
 [00:38:02] Art Bell:  
 Even more dramatically, you took it obviously.

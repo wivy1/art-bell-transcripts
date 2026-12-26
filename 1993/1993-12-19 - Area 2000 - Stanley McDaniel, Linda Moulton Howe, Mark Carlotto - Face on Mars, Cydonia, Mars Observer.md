@@ -497,7 +497,7 @@ Now, I have put in my report a set of recommendations. One of which is that in a
 Has that been officially proposed to NASA?
 
 [00:56:48] Stanley McDaniel:  
-I have put it in my recommendations, which have been sent to a number of congressmen and also to the president's office. I don't know whether the president has read it or not, but I I've done the best I can.
+I have put it in my recommendations, which have been sent to a number of congressmen and also to the president's office. I don't know whether the president has read it or not, but I've done the best I can.
 
 That raises one point. I have had to try to distribute this document at my own expense, and I ran out of funds way before I could send any to more than a very handful of congressmen. I'm trying now to raise funds to pay for sending free copies to all of the members of Congress, and it has been difficult to get this done.
 

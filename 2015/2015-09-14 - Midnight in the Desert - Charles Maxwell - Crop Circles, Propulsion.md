@@ -1769,7 +1769,7 @@ So I think, well, maybe that's a little strange, but then of course I don't go i
 Would have been interesting to compare the two MRIs.
 
 [02:13:01] Caller 20:  
-Well, yes, and I don't know what the hospital did. I mean, we just kind of let it go with that. But I I've been thinking about it. It's this happened in two thousand, and I have just been wondering about it ever since, and always wanting to approach you with it.
+Well, yes, and I don't know what the hospital did. I mean, we just kind of let it go with that. But I've been thinking about it. It's this happened in two thousand, and I have just been wondering about it ever since, and always wanting to approach you with it.
 
 My experience that was in Nebraska, and my experience happened in Sedona, Arizona. And he he was waiting out front. He wasn't with me when that happened. I we had got into there, and I had never set my foot on the ground in that state. But we were hungry. It was late at night. We stopped in at a hamburger joint that was very crowded. There was a whole row of registers and lines of people, and the room was very crowded. I walk into that room, and a lot of people turn around and look at me and say, "Well, you're back already. You were just here." Yes. And and that could have been like somebody who looked like me or was dressed like me or whatever. So I mean, I didn't give as much credence to that as I did. You can't be giving people one MRI after another one, and that that's what really stuck with me.
 

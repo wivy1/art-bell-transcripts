@@ -192,7 +192,7 @@ And I don't know if you've heard this, but they now claim there's a lot more. Su
 [00:14:39] Richard C. Hoagland:  
 Well, we know that there's a lot of stuff locked up in the soil and in the polar caps in what's called the regolith, or in this term, in this sense, it's really permafrost. If you warm the place up a little bit, more of that stuff is going to thaw and be released into the atmosphere.
 
-In fact, there are some geologists based on the Viking data and previous observations from the Mariner series, and even going back to the terrestrial telescopic data, who think that Mars, like the Earth, goes through long cyclic ice age swings in its climate, and that during warm periods, you know, you can actually get the the surface to thaw out a bit, and the stuff comes out and fills the atmosphere, so the atmosphere goes up and down in pressure and in composition, it changes, and there is more moisture, and if it gets far enough, you actually get enough moisture in the air where where it could rain, but it hasn't rained in probably half a billion years according to these these geologists, so we we're not looking at something that drastic, but there are subtle variations, and Viking data actually predicted that those things could possibly occur.
+In fact, there are some geologists based on the Viking data and previous observations from the Mariner series, and even going back to the terrestrial telescopic data, who think that Mars, like the Earth, goes through long cyclic ice age swings in its climate, and that during warm periods, you know, you can actually get the the surface to thaw out a bit, and the stuff comes out and fills the atmosphere, so the atmosphere goes up and down in pressure and in composition, it changes, and there is more moisture, and if it gets far enough, you actually get enough moisture in the air where where it could rain, but it hasn't rained in probably half a billion years according to these these geologists, so we're not looking at something that drastic, but there are subtle variations, and Viking data actually predicted that those things could possibly occur.
 
 And I guess now the new Hubble data, new observations made from the Hubble telescope, now that it has been fixed, which you've seen on the Internet, some of those stunning, you know, full disc images in color.
 
@@ -949,7 +949,7 @@ This laser blinking like a flashlight - you know, when when a plane is down, one
 Sure.
 
 [00:55:12] Richard C. Hoagland:  
-Or, or, you know, send a Morse code and with with the flashlight if you got a flashlight that works at night. Same thing, except this was a high-tech laser across half the solar system, beamed from a spacecraft in orbit around Mars. If it was still there.
+Or, or, you know, send a Morse code and with the flashlight if you got a flashlight that works at night. Same thing, except this was a high-tech laser across half the solar system, beamed from a spacecraft in orbit around Mars. If it was still there.
 
 [00:55:25] Art Bell:  
 And they wouldn't do it.
@@ -1055,7 +1055,7 @@ Literally goes away, Richard, or is absorbed.
 [01:02:53] Richard C. Hoagland:  
 Well, it, it is made extinct. It is- there's genocide. There's mass genocide. People are killed in all kinds of various ways, and their culture is trampled, and ultimately, there isn't even a damp spot left. And there are pale little stories of what they used to do and what they used to believe.
 
-And Margaret Mead firmly believed and said so in this report, along with many other prestigious scientists, that if NASA were to discover evidence of either active life out there on the Moon, Mars, or Venus, they even were specific in terms of where, by, by manned missions or unmanned probes, or even their ruins, Art, that the result could be that kind of catastrophe for civilization on this planet.
+And Margaret Mead firmly believed and said so in this report, along with many other prestigious scientists, that if NASA were to discover evidence of either active life out there on the Moon, Mars, or Venus, they even were specific in terms of where, by manned missions or unmanned probes, or even their ruins, Art, that the result could be that kind of catastrophe for civilization on this planet.
 
 [01:03:37] Art Bell:  
 Not even a wet spot left.
@@ -1293,7 +1293,7 @@ Uh huh.
 [01:20:13] Richard C. Hoagland:  
 Anyway, let me continue. When this thing happened, which was the May- in the spring of 1990, when Hubble was launched in April, and a few weeks later they announced that this mirror had this incredible flaw, that they just didn't get around to catching.
 
-I and a number of other people who have worked with with amateurs to make telescope mirrors, you know, frankly, didn't buy it because, you know, we we live in an era where every imaginable test was and could have been performed on this mirror. It was the heart of the system.
+I and a number of other people who have worked with amateurs to make telescope mirrors, you know, frankly, didn't buy it because, you know, we we live in an era where every imaginable test was and could have been performed on this mirror. It was the heart of the system.
 
 An old colleague of mine, Lyman Spitzer at Princeton, had been the founder of the idea of a space telescope back oh 50 years ago. One of my duties as a consultant to NASA to Goddard was to work on the history of all the observatory programs, the orbiting astronomical observatory programs that NASA has launched. To which there have been three of them. That was my job there, among other things. And I can tell you that the mirror was lavished with the most attention because without a good mirror, you ain't got a project.
 
@@ -1319,7 +1319,7 @@ You stick a pin in the side of the tin can. You put the tin can over a candle. A
 Right. Yes.
 
 [01:22:04] Richard C. Hoagland:  
-Okay. You then put this little flame burning in the tin can with the light coming out the pinhole at one end of a long bench. At the other end of which you have your your mirror propped up against the wall so it's looking sideways, and you're looking at it. Right. You know the reflective part.
+Okay. You then put this little flame burning in the tin can with the light coming out the pinhole at one end of a long bench. At the other end of which you have your mirror propped up against the wall so it's looking sideways, and you're looking at it. Right. You know the reflective part.
 
 [01:22:20] Art Bell:  
 Sure.
@@ -2349,13 +2349,13 @@ And then instead of following up on that very crucial and amazing statement, he 
 I see.
 
 [02:07:21] Richard C. Hoagland:  
-They're hiding a breakthrough of shattering, stunning Einsteinian proportions, and they put it in a black program, and they're hovering over the mountains and keeping everybody from knowing that it's accessible, and this man, this correspondent, is talking about how much it costs. Now, my my bottom line is, I think an awful lot of the UFO stuff is just disinformation designed to keep Tom Brokaw and the New York Times and Walter Cronkite and my old colleagues at CBS and the Washington Post and the Wall Street Journal from ever asking, "What is this government really doing with all this information?"
+They're hiding a breakthrough of shattering, stunning Einsteinian proportions, and they put it in a black program, and they're hovering over the mountains and keeping everybody from knowing that it's accessible, and this man, this correspondent, is talking about how much it costs. Now, my bottom line is, I think an awful lot of the UFO stuff is just disinformation designed to keep Tom Brokaw and the New York Times and Walter Cronkite and my old colleagues at CBS and the Washington Post and the Wall Street Journal from ever asking, "What is this government really doing with all this information?"
 
 [02:07:53] Art Bell:  
 Right.
 
 [02:07:54] Richard C. Hoagland:  
-And I am determined we're all going to get to the bottom of it and put this to use so that you guys out there on the highways don't kill your brains and beat your brains out on trucks and pay enormous amounts of dollars for for diesel fuel when in fact you could have something much more efficient, much safer, and much more economical.
+And I am determined we're all going to get to the bottom of it and put this to use so that you guys out there on the highways don't kill your brains and beat your brains out on trucks and pay enormous amounts of dollars for diesel fuel when in fact you could have something much more efficient, much safer, and much more economical.
 
 [02:08:13] Art Bell:  
 All right, we've got to do it. Let's get to the moon. The moon is close. The moon can be examined. The moon has been examined. You've got some new stuff. First, let's cover the old stuff. What I say, old stuff. I know you're talking about giant crystalline or glass structures that you believe you found on the moon.
@@ -2854,7 +2854,7 @@ There's a great book by Clifford Simak, by that title. It was published in the 1
 All right. All right.
 
 [02:31:12] Richard C. Hoagland:  
-Anyway, so we started looking at at an atlas through an industrialist friend of mine, and lo and behold, smack dab in the center of the moon on a clear moon night when you can see the full moon, there is a 16-mile-diameter crater, and in that crater there is this incredible equilateral triangle, dark against the bright lunar highlands, and that equilateral triangle is the mathematical symbol of hyperdimensional physics. It's like the triangle marked the spot, and then we were off and running, and we began ordering from various NASA archives, various missions, various lighting, various geometries, zeroing in on the Apollo missions. And as they used to say, the rest is history. We now have all kinds of photographs coming out of our ears, showing wondrous, stunning things that should not exist on the moon that support the model. And you'll see evidence in the paper as you read through it that somebody left an awful lot of stuff on the moon a long time ago. And because of the airless conditions and the fact that it's only been battered by meteors and asteroids, a lot of it is still surviving, and some places it's in better condition than others because it's been shielded from meteor bombardment by its orbit around the Earth.
+Anyway, so we started looking at an atlas through an industrialist friend of mine, and lo and behold, smack dab in the center of the moon on a clear moon night when you can see the full moon, there is a 16-mile-diameter crater, and in that crater there is this incredible equilateral triangle, dark against the bright lunar highlands, and that equilateral triangle is the mathematical symbol of hyperdimensional physics. It's like the triangle marked the spot, and then we were off and running, and we began ordering from various NASA archives, various missions, various lighting, various geometries, zeroing in on the Apollo missions. And as they used to say, the rest is history. We now have all kinds of photographs coming out of our ears, showing wondrous, stunning things that should not exist on the moon that support the model. And you'll see evidence in the paper as you read through it that somebody left an awful lot of stuff on the moon a long time ago. And because of the airless conditions and the fact that it's only been battered by meteors and asteroids, a lot of it is still surviving, and some places it's in better condition than others because it's been shielded from meteor bombardment by its orbit around the Earth.
 
 [02:32:22] Art Bell:  
 But it's, it's, yeah, it's good enough. It's good enough. What's still there. True, what you're saying. All right, hold on, Richard. We'll be right back to you, Richard C. Hoagland, on the CBC Radio Network.

@@ -351,7 +351,7 @@ That's an odd. That's an odd thought. But
 Anyway,
 
 [00:23:12] Caller 4 (Mark):  
-I thought that was kind of an interesting coincidence the speed of light would be there, and that it would happen to just be the the guys off in the east where the light comes in first.
+I thought that was kind of an interesting coincidence the speed of light would be there, and that it would happen to just be the guys off in the east where the light comes in first.
 
 [00:23:21] Art Bell:  
 Hey, it's worthy of consideration.
@@ -1113,7 +1113,7 @@ How you doing?
 Fine.
 
 [00:52:25] Caller 16 (Mark):  
-The gentleman called in about the the basketball-sized rock in the swimming pool. That's about the size of the rock that hit Windfall, Arizona.
+The gentleman called in about the basketball-sized rock in the swimming pool. That's about the size of the rock that hit Windfall, Arizona.
 
 [00:52:35] Art Bell:  
 So, so in other words, his swimming. But well, of course, when he got to the business about trading it for the Tickle Me Elmo doll, it was obvious that he was, you know, had rocks in other places than his pool.
@@ -1291,7 +1291,7 @@ That's true.
 Yes, but the organization that that pulled the stats
 
 [01:00:00] Art Bell:  
-Yeah. Okay. I've already got you. I've got a a question for you, sir. Sure. Yes. And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
+Yeah. Okay. I've already got you. I've got a question for you, sir. Sure. Yes. And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
 
 [01:00:32] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
@@ -1413,7 +1413,7 @@ So anyway, I wanted to call and salute you on your decision to have Mr. Alan Hal
 Well, we had quite a conversation, Tim. And look, this comet is too big and too important to let petty differences get in the way of an important discussion about it. I mean, this is going to be the most amazing sight that most most people in the world have seen in their lifetimes.
 
 [01:18:26] Caller 22 (Tim):  
-Well, we we're putting together a party to go out on an early morning here in the next couple weeks and view it. So I agree with you. I think it's very important.
+Well, we're putting together a party to go out on an early morning here in the next couple weeks and view it. So I agree with you. I think it's very important.
 
 [01:18:35] Art Bell:  
 It is very important. Thank you very much. You have never seen anything like it. I dragged my wife out at about 4:30 in the morning, and she doesn't much like cold weather. It gets pretty cold here in the desert, you know, early morning hours. And I, she said, "Holy smokes!" Actually, a derivative of that that I can't say on the air when she saw it. I mean, it is that impressive. Take the time, set your alarm clock, get up, you know, before you go to bed. Go outside, look. Be sure you've got a clear sky, and get up about an hour before sunrise and go look at this comet. Ooh, it's something. First time caller line, you're on the air. Hi.
@@ -1482,7 +1482,7 @@ What?
 That is godlessness, and and a few other reasons is because our children they see the $6 trillion deficit, and the kids are smart nowadays. They see that our great great grandparents and everybody have lived really good, and now we've left this big burden on these kids, and they have to pay all this money back. Right. America is really in a bad state right now. We don't realize it.
 
 [01:21:41] Art Bell:  
-Well, there is that. Thank you. As a matter of fact, our children are going to be cursing us, and their children. I mean, we're doing all kinds of things that we're not quite thinking through clearly. Have you ever read the the implications of storage of high-level nuclear materials, which they plan to store somewhere near me here at Yucca Mountain? We have very short lifespans-70, 80 years, if we're lucky. Some, a very few, longer, not much. That's about it. But we are proposing to store poisonous materials that will have to stay stored and safe for tens of thousands of years. Tens of thousands of years. Can you imagine that? I can barely imagine that these materials will have to stay safe from geologic disruption and trouble for tens of thousands of years. That, my friend, is quite an undertaking and somewhat egotistical. I know they show us containers that will hold this high-level nuclear stuff, and they drop them out of cars and out of airplanes and so forth and so on. Tens of thousands of years. Boy, a lot can happen in that kind of the Rockies, you're on the air. Hi.
+Well, there is that. Thank you. As a matter of fact, our children are going to be cursing us, and their children. I mean, we're doing all kinds of things that we're not quite thinking through clearly. Have you ever read the implications of storage of high-level nuclear materials, which they plan to store somewhere near me here at Yucca Mountain? We have very short lifespans-70, 80 years, if we're lucky. Some, a very few, longer, not much. That's about it. But we are proposing to store poisonous materials that will have to stay stored and safe for tens of thousands of years. Tens of thousands of years. Can you imagine that? I can barely imagine that these materials will have to stay safe from geologic disruption and trouble for tens of thousands of years. That, my friend, is quite an undertaking and somewhat egotistical. I know they show us containers that will hold this high-level nuclear stuff, and they drop them out of cars and out of airplanes and so forth and so on. Tens of thousands of years. Boy, a lot can happen in that kind of the Rockies, you're on the air. Hi.
 
 [01:23:18] Caller 25:  
 Hi,
@@ -2130,7 +2130,7 @@ And they've got computers,
 And they cost $30,000 and $40,000.
 
 [01:49:34] Caller 32 (Hobner):  
-That's right, and like the what do you call it, the the brakes, the anti-lock brakes. They're saying that they don't work either.
+That's right, and like the what do you call it, the brakes, the anti-lock brakes. They're saying that they don't work either.
 
 [01:49:45] Art Bell:  
 Well, it's no wonder kids are doing drugs, sir. I appreciate your call. We were actually discussing what it is that's the new stat out this morning is that double the number of young people are using marijuana as were a few years ago, and we were wondering out loud why people are turning to drugs. I believe the stats. I'm sure they're true, but why is there an increased need for escapism? That's a pretty good question, huh? Wildcard line, you're on the air. Hi.
@@ -2166,7 +2166,7 @@ Well, was six hundred and three score and six talents of gold.
 Uh huh.
 
 [01:51:05] Caller 33 (Bob):  
-That's six sixty six. Right. And you know, see, as far as the beast himself, on the forehead could be the the mark, or his name, or the number of his name. The six sixty six is a symbolic numerical representation of his name.
+That's six sixty six. Right. And you know, see, as far as the beast himself, on the forehead could be the mark, or his name, or the number of his name. The six sixty six is a symbolic numerical representation of his name.
 
 [01:51:23] Art Bell:  
 Tell me something.
@@ -2706,7 +2706,7 @@ But actually, you really want it that way because depending, of course, on what 
 That's true.
 
 [02:06:27] Art Bell:  
-In other words, as you grow older, you want your clone to be in early twenties, mid twenties, somewhere in there, so that if you need a liver or a heart or a a lung or you know whatever it is you need, you get a good fresh one.
+In other words, as you grow older, you want your clone to be in early twenties, mid twenties, somewhere in there, so that if you need a liver or a heart or a lung or you know whatever it is you need, you get a good fresh one.
 
 [02:06:39] Caller 42:  
 Now, with an intelligent clone, does it have my thoughts and my feelings or just my you know hereditary traits or what?
@@ -2888,13 +2888,13 @@ Well, you know, how else am I going to explain to him that I call another man in
 But which one?
 
 [02:14:15] Caller 44 (Ten):  
-I don't know. Hey, you know, how about that pistol packing pagan that called last night? Remember him, the the pistol instructor?
+I don't know. Hey, you know, how about that pistol packing pagan that called last night? Remember him, the pistol instructor?
 
 [02:14:24] Art Bell:  
 The pistol packing pagan.
 
 [02:14:26] Caller 44 (Ten):  
-Yeah, almost before, after three thirty, he called up and he he's a gun instructor.
+Yeah, almost before, after three thirty, he called up and he's a gun instructor.
 
 [02:14:33] Art Bell:  
 Oh yeah, I remember that. I like that.
@@ -3428,7 +3428,7 @@ About dumb.
 Dumb.
 
 [02:33:02] Caller 51:  
-Oh man, I was calling because I heard that chick on the air-the one that was the the goddess.
+Oh man, I was calling because I heard that chick on the air-the one that was the goddess.
 
 [02:33:09] Art Bell:  
 Yes.
@@ -3590,7 +3590,7 @@ Again in January '97.
 Well, now see, right away I wonder about it. How well circulated could it be? Because I just found out about it today. I mean, well, now yesterday, and she reported on it back in November.
 
 [02:37:36] Caller 53:  
-Well, he he's done a lot of work in California on the EPA Log Check II program out here, and that's where most of her work has been in California. Well,
+Well, he's done a lot of work in California on the EPA Log Check II program out here, and that's where most of her work has been in California. Well,
 
 [02:37:48] Art Bell:  
 How does she get from that to Art Bell's in the Trilateral Commission?
@@ -3899,7 +3899,7 @@ Yes.
 This is an apparent endless hole.
 
 [02:46:03] Caller 58 (Peerless):  
-Well, actually, we don't. We we've never found a bottom, and this one's full of water. And it's next to a lake.
+Well, actually, we don't. We've never found a bottom, and this one's full of water. And it's next to a lake.
 
 [02:46:11] Art Bell:  
 What what could possibly have motivated you to go down?
@@ -4763,7 +4763,7 @@ They found. Excuse me. They found what?
 They found a dinosaur in China. It's a small dinosaur with downy sort of feathers that were visible the imprinted in the in the stone.
 
 [03:08:18] Art Bell:  
-What a oh oh oh oh you mean it was a a dead dino?
+What a oh oh oh oh you mean it was a dead dino?
 
 [03:08:22] Caller 67 (David):  
 Oh yeah.

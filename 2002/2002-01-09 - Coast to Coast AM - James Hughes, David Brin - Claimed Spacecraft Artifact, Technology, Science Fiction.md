@@ -337,7 +337,7 @@ You know, don't know how they arrived at the the reduction by ten percent.
 Now, is that is that every week they reduce it that much?
 
 [00:22:36] James Hughes:  
-No, they don't. They they've been very honest so far. They they just keep running it.
+No, they don't. They've been very honest so far. They they just keep running it.
 
 [00:22:42] Art Bell:  
 And it's been running for how long?
@@ -610,7 +610,7 @@ And I thought, I mean, this is the country of freedom of speech and and all that
 Sure is.
 
 [00:30:29] James Hughes:  
-Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this this big response, you know, but I just I put that in there because I thought, well, for for one thing, with with the price tag which I placed on it, I I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
+Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this this big response, you know, but I just I put that in there because I thought, well, for one thing, with the price tag which I placed on it, I I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
 
 [00:31:08] Art Bell:  
 So that's what you would do with the money.
@@ -1039,7 +1039,7 @@ Well, that is a scenario. That's a technological scenario, and under the right c
 Not.
 
 [00:54:56] David Brin:  
-What's the best approach for preserving the core privacy and freedom that you need? The thing that's angered me the most since 9/11 has been the the rift, the cross rift that we've seen between the security pundits and the civil liberties pundits on all these talk shows. They they're like pro wrestlers screaming at each other. One says we must be prepared to sacrifice some freedom for security, and the civil libertarian screaming, we must be prepared to put up with some insecurity in order to protect precious liberty, and what they are both pushing is an underlying assumption that I despise, and that is the notion that I must choose between freedom or security for my children.
+What's the best approach for preserving the core privacy and freedom that you need? The thing that's angered me the most since 9/11 has been the the rift, the cross rift that we've seen between the security pundits and the civil liberties pundits on all these talk shows. They're like pro wrestlers screaming at each other. One says we must be prepared to sacrifice some freedom for security, and the civil libertarian screaming, we must be prepared to put up with some insecurity in order to protect precious liberty, and what they are both pushing is an underlying assumption that I despise, and that is the notion that I must choose between freedom or security for my children.
 
 [00:55:48] Art Bell:  
 Well, the fact, though, that you don't like the choice doesn't make it go away.
@@ -1237,7 +1237,7 @@ Maybe there's none. I I don't know. I was just curious how you.
 Well, I would like to make sure that that child is loved. I'd like to make sure first off that there's not a huge expectation that this is going to be a duplicate of this person because he's not. He's going to be raised differently, and that he deserves to run his own life.
 
 [01:10:14] Art Bell:  
-All right. What about the the prospect then taking another leap, and that is, it would be possible to have designer people. For for example, you could you could certainly in the cloning process ensure that some functions of the brain are essentially disabled, and that this being is and would be a very nice, happy, fulfilled, willing slave.
+All right. What about the the prospect then taking another leap, and that is, it would be possible to have designer people. For example, you could you could certainly in the cloning process ensure that some functions of the brain are essentially disabled, and that this being is and would be a very nice, happy, fulfilled, willing slave.
 
 [01:10:44] David Brin:  
 Well, again, we have to make decisions ourselves in ways that that well, it goes back to what we were talking about before. The ideal set of laws for Americans is law is a set of laws that lets us have our cake and eat it. In other words, we're used to trying our best to get the good and eliminate the bad, and we've been very, very good at it.
@@ -1860,7 +1860,7 @@ You, you, you don't, you don't get it, Art. I'm on the committees. I, I would, I
 Oh, would you actually be on first on the committee to meet them? Do you think?
 
 [01:51:54] David Brin:  
-Oh no, I know I know the people who would be on the first on the committee. There's a former diplomat named Michael Michaud who's written in to show how open-minded our civilization is getting. Ten years ago, the Foreign Service Journal would never have published this article that it just published by by my friend, a former Foreign Service officer, about the diplomatic implications of contact with alien life.
+Oh no, I know I know the people who would be on the first on the committee. There's a former diplomat named Michael Michaud who's written in to show how open-minded our civilization is getting. Ten years ago, the Foreign Service Journal would never have published this article that it just published by my friend, a former Foreign Service officer, about the diplomatic implications of contact with alien life.
 
 [01:52:18] Art Bell:  
 Mm-hmm.
@@ -2261,7 +2261,7 @@ That's what we're here for.
 Okay. Did you ever consider the possibility that the dead may be waiting to be rescued by the living?
 
 [02:22:31] Art Bell:  
-Actually, that's a pretty intriguing question in a lot of ways because cloning brings with it one other possibility that we didn't discuss with with David, and that is the the cloning of the dead. You thought about that one, David?
+Actually, that's a pretty intriguing question in a lot of ways because cloning brings with it one other possibility that we didn't discuss with David, and that is the the cloning of the dead. You thought about that one, David?
 
 [02:22:47] David Brin:  
 Well, actually, it is. It's a fascinating notion that's been a lot in the literature lately in several different ways. For instance, a physicist, one of the best physicists in the world, named Frank Tipler, wrote a book called "The Physics of Immortality" about five years ago, in which he suggested the possibility that physics itself predicts that at the end of the universe, all the intelligent life forms would have so much energy and computing power available to them that they'd be able to take all the infrared radiation in space and use it to see the people who stood outside and radiated it from their bodies into space, and therefore know who they were and compute, simulate, bring them back. That's sort of it's a fascinating notion that is sort of very, very much in many ways parallels some of the religious notions of resurrection of the dead. Now, on a more near-term basis, there's the notion of potentially cloning, but that only brings back the body, not the mind. There are people who talk about freezing, who sign up to have their head frozen until?
@@ -2318,7 +2318,7 @@ All sorts of possibilities.
 I mean, once you can download memory into something and have the the conscious, self aware being, then you don't have to limit limit it to a you know a short term volatile memory.
 
 [02:26:55] David Brin:  
-Well, for one thing, what about being able to download your your mind into different kinds of bodies, animal bodies, dolphin bodies, dolphin bodies, the opposite sex. Boy, would we have more empathy with each other?
+Well, for one thing, what about being able to download your mind into different kinds of bodies, animal bodies, dolphin bodies, dolphin bodies, the opposite sex. Boy, would we have more empathy with each other?
 
 [02:27:11] Art Bell:  
 Boy, wouldn't we?
@@ -2369,7 +2369,7 @@ Well, I tried to limit it down to two. I won't even mention.
 Well, limit it to
 
 [02:28:14] Caller 5 (Steve):  
-Whether, as a kid, I grew up on a ranch and caught a fledgling sparrowhawk, and and since it's a falcon, tried to train it. And I always thought how wonderful it would be if it was smart enough through some surgery to be smart. and after raising a lot of pigs and hogs, one of our hogs was so intelligent he knew how to short out the electric fence to escape. And if we get to the point where we can uplift animals, and someone goes and starts uplifting produce animals like cows or hogs, what what kind of repercussions would that have for for the produce industry? And also the the probability of when we actually do, or if we actually do get into space, will it be? Do you think it could be possible that it'd be more like Star Trek meets Call of Cthulhu? In other words, there'd be hideous intelligence out there that their minds are so strange and psychology so foreign that it would just short circuit our ability to comprehend them.
+Whether, as a kid, I grew up on a ranch and caught a fledgling sparrowhawk, and and since it's a falcon, tried to train it. And I always thought how wonderful it would be if it was smart enough through some surgery to be smart. and after raising a lot of pigs and hogs, one of our hogs was so intelligent he knew how to short out the electric fence to escape. And if we get to the point where we can uplift animals, and someone goes and starts uplifting produce animals like cows or hogs, what what kind of repercussions would that have for the produce industry? And also the the probability of when we actually do, or if we actually do get into space, will it be? Do you think it could be possible that it'd be more like Star Trek meets Call of Cthulhu? In other words, there'd be hideous intelligence out there that their minds are so strange and psychology so foreign that it would just short circuit our ability to comprehend them.
 
 [02:29:25] David Brin:  
 Two excellent questions, boy. You have great listeners, Art.

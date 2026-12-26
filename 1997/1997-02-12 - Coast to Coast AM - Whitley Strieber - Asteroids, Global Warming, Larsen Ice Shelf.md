@@ -820,7 +820,7 @@ Well, when we have done cores of deep ice in Greenland, we haven't found that to
 Good.
 
 [01:27:36] Whitley Strieber:  
-So I don't say that it's impossible, but at the moment we have never unleashed any unknown bacteria when we've taken those cores out from from very deep ice, so hopefully that won't happen.
+So I don't say that it's impossible, but at the moment we have never unleashed any unknown bacteria when we've taken those cores out from very deep ice, so hopefully that won't happen.
 
 [01:27:49] Art Bell:  
 But they have found, have they not, Whitley, animals with, as you put it earlier, greenery still in their digestive systems?

@@ -254,7 +254,7 @@ In that, that radius to broadcast. The rest of the time, which will be most of t
 Can't do that.
 
 [00:18:16] David Kagan:  
-Well, sir, the this is government. This is federal government, and as you well know, the the Federal Communications Commission is part of our government, and they are the folks that are responsible for these restrictions. And of course, they they're going to be playing ball with the project.
+Well, sir, the this is government. This is federal government, and as you well know, the the Federal Communications Commission is part of our government, and they are the folks that are responsible for these restrictions. And of course, they're going to be playing ball with the project.
 
 [00:18:33] Art Bell:  
 I'll tell you right now, people at NAB are not going to like this one bit.
@@ -293,7 +293,7 @@ In total agreement with you there. The it may, however, be something we'll have 
 Right.
 
 [00:22:57] David Kagan:  
-All right. So, what's going to happen is that there will be a modification of cloud dynamics and precipitation within the troposphere. Now, that might sound on the minor side until you think about it for for a while. That a modification of cloud dynamics. What does that mean?
+All right. So, what's going to happen is that there will be a modification of cloud dynamics and precipitation within the troposphere. Now, that might sound on the minor side until you think about it for a while. That a modification of cloud dynamics. What does that mean?
 
 [00:23:18] Art Bell:  
 Exactly.
@@ -506,7 +506,7 @@ Shitting.
 This has been going on, and the, as I say, the the satellite, the the small test satellite codenamed Spartan, and the the current plans that are going now on the drawing drawing boards at the Defense Department call for the construction of a large solar power satellite, which will be built alongside the new space station, which is about to get underway, this is how it will be done. The space station will be built in orbit on time. It will be ready and online in the year 2002. It will be done. At that time, components for a large solar power satellite will be hoisted into low orbit, constructed by astronauts, and lofted into a higher orbit for some very serious space-to-Earth tests. Now, by a large satellite, what I mean, 10 megawatts of microwave energy will be produced by the satellite, which is enough to power about 10,000 homes on Earth. This is the the power outage that they're talking about, and that as I did mention, tests of this system, various pieces, various portions, have been going on for 11 years. For instance, the April ninety three test, the of the Spartan, it involved not only the Spartan satellite, which generated the microwave beam in space, but it involved a thirty centimeter diameter target satellite, which was attached to the Spartan by a tether. Now, this target satellite was acted as a rectenna in space, and it did supply a certain amount of electricity directly to the station.
 
 [00:41:11] Art Bell:  
-Well, I did hear something, David. We we're at the top of the hour. We've got a right. Hold, hold on, just a moment. We'll be right back to you. Author of Sunstroke, my guest is David Kagan. Is it science fiction or is it real?
+Well, I did hear something, David. We're at the top of the hour. We've got a right. Hold, hold on, just a moment. We'll be right back to you. Author of Sunstroke, my guest is David Kagan. Is it science fiction or is it real?
 
 [00:42:41] Art Bell:  
 My guest is David Kagan, author of Sunstroke. What is Sunstroke? It's a novel, science fiction. I'm sorry to say, based on science reality, the proposed alternative energy idea prepared by NASA and the Department of Energy, one they are planning apparently to deploy, this giant collector of energy in space that would be miles in size, collect energy directly from the sun 24 hours a day, converting it to microwave energy and beaming it back to Earth. Now, sounds like a good idea. The output of five nuclear generators. Till you begin to pick it, pick it apart a little bit, and of course NASA and everybody's saying nothing can go wrong. Nothing can go wrong. David Kagan has been in the aerospace industry now for years and years. We'll get to his qualifications again next hour, but he's well qualified to be speaking on the subject he's speaking to us about. And we're we're touching on HAARP. We're touching on a lot. Art, what happens to an airplane that goes off course and flies into this beam? Of course, we covered that in the last hour. Instant incineration. And what about birds? Also, if the direction of the beam is accidentally shifted to Pahrump, Nevada. You won't need to worry about amplitude modulation reception. This is not funny, Art. And then Art sent me a second fax and said, "Hey, you stole my questions." Well, Art, I just now got your fax. It's not here; it's in the other room. So I did not steal your questions, Art. They are the obvious. The one you do add, though, is about birds. And while you might restrict airspace certainly for airplanes to ensure passengers are not cooked like a TV dinner flying through this proposed beam, what about birds, David? Wouldn't they sort of sort of get fried?
@@ -788,7 +788,7 @@ Right, right,
 Exactly. These terrestrial-based methods of generating power that you just mentioned are experimental. They break even point, for instance, for the fusion experiments going on currently in the United States and in Russia, has not been achieved yet. They've come really close. In other words, they've come really close to matching the amount of energy that's put into the project, that's put into these devices and these reactors, but not quite. They have not really generated yet energy greater than the input.
 
 [01:06:35] Art Bell:  
-Yeah, I you hear a lot about it, but I I've yet to see an actual demonstration. We'll get a lot of argument about that and a call about Mister Newman and a lot of people.
+Yeah, I you hear a lot about it, but I've yet to see an actual demonstration. We'll get a lot of argument about that and a call about Mister Newman and a lot of people.
 
 [01:06:44] David Kagan:  
 Right. Let's talk real briefly about ground-based solar collectors. These are terrific. We live in the Great Southwest. We live in a wonderful desert region of the U.S., which is exposed. I believe we have far more days of sunlight than anywhere else in the country. We're proud of it here in Arizona. I tell you, I love the sun.
@@ -1901,7 +1901,7 @@ Apparently, the answer was no.
 Yeah, because there was a lot of money involved.
 
 [02:28:17] Art Bell:  
-Uh huh. All right, sir. I I've got to run. Thank you very much. But you see, you you say that was a moral debate, huh? Well, you say that it was settled by the money argument. The moral debate was settled by the the money argument. Should we inform the public of what we're about to do here, or the dangers of what we're about to do here? There's an awful lot going on they're not telling us about. I don't like it. Cold war is over, sort of, and we should try and figure out a way to get more honesty, more openness from government. particularly when something is not absolutely locked up into national security. All right, medical experiments, the AIDS virus, and I'm all for fighting it. It's a horrible disease. Or energy to replace the forms of energy we have now, which we've got to work on. All of these things, I am not against them. I simply want to be informed about them. Is that a reasonable position to take? I'm not against them necessarily. I simply want to understand them and have a chance to consider it and talk with all of you about it and have it laid out, and so that we understand, I mean, look, all of life is a risk. There are risks involved in many bold ventures, but we're not collectively that dumb. And I think we can know. Sounds like a plea, doesn't it? East of the Rockies, you're on the air. Hello.
+Uh huh. All right, sir. I've got to run. Thank you very much. But you see, you you say that was a moral debate, huh? Well, you say that it was settled by the money argument. The moral debate was settled by the the money argument. Should we inform the public of what we're about to do here, or the dangers of what we're about to do here? There's an awful lot going on they're not telling us about. I don't like it. Cold war is over, sort of, and we should try and figure out a way to get more honesty, more openness from government. particularly when something is not absolutely locked up into national security. All right, medical experiments, the AIDS virus, and I'm all for fighting it. It's a horrible disease. Or energy to replace the forms of energy we have now, which we've got to work on. All of these things, I am not against them. I simply want to be informed about them. Is that a reasonable position to take? I'm not against them necessarily. I simply want to understand them and have a chance to consider it and talk with all of you about it and have it laid out, and so that we understand, I mean, look, all of life is a risk. There are risks involved in many bold ventures, but we're not collectively that dumb. And I think we can know. Sounds like a plea, doesn't it? East of the Rockies, you're on the air. Hello.
 
 [02:30:06] Caller 12:  
 Good morning, Art.
@@ -2889,7 +2889,7 @@ Yeah, I'm right here, just outside Oklahoma City.
 All right.
 
 [03:10:58] Caller 24 (John):  
-And this is John. I've called you before, and I get like, oh, probably about at at least seventy five phone calls a day that are wrong.
+And this is John. I've called you before, and I get like, oh, probably about at least seventy five phone calls a day that are wrong.
 
 [03:11:09] Art Bell:  
 You're kidding.

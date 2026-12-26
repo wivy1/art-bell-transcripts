@@ -1130,7 +1130,7 @@ I had a time machine. Ah, yeah. Since we're talking about bridges, and the the D
 Well, forward, but not with Clinton, because that's inherently backwards. I Think.
 
 [01:24:13] Art Bell:  
-All right. Thank you very much for the call. Well, look, I have concluded that Mr. Clinton is going to be reelected. I I'm convinced of it. It's not what I want, but it's what's going to happen. Four more years of Bill Clinton. Well, America will withstand it. In my opinion, we'll live through it, and things will continue. There would be minor differences between Clinton and Dole, but either way, the nation will survive it. Constitution and the Bill of Rights mainly will survive it. I am convinced. So it is not it's not a terrible tragedy either way. And frankly, the direction of America and where we go in the 21st century depends a lot more on the American people than it does the American president, whoever it might be. Wildcard line, you're on the air.
+All right. Thank you very much for the call. Well, look, I have concluded that Mr. Clinton is going to be reelected. I'm convinced of it. It's not what I want, but it's what's going to happen. Four more years of Bill Clinton. Well, America will withstand it. In my opinion, we'll live through it, and things will continue. There would be minor differences between Clinton and Dole, but either way, the nation will survive it. Constitution and the Bill of Rights mainly will survive it. I am convinced. So it is not it's not a terrible tragedy either way. And frankly, the direction of America and where we go in the 21st century depends a lot more on the American people than it does the American president, whoever it might be. Wildcard line, you're on the air.
 
 [01:25:14] Caller 26 (Jeremy):  
 Yes, Art. I'd like to offer some thoughts on the Flight 800 investigation and seek your comment.
@@ -1379,7 +1379,7 @@ I absolutely agree with that. Why do you think Bob Dole was Richard one of the c
 Oh yes, they do. And the flock that was running at the White House was Morris and Clinton.
 
 [01:42:24] Caller 31 (Charlie):  
-Well, I think I think you know something. Let's let's let's face facts, okay? Politicians, politicians. What you're talking about, Bob Dole, or what you're talking about, Bill Clinton, have dirt in their closet, okay? Neither guy is perfect, and for for the Republicans to sit there and say, you know what, Bob Dole is so perfect and he's so clean and he's next to God, well, that's a bunch of crap, okay? Every any any intelligent person knows that, and the average American citizen knows that that's a bunch
+Well, I think I think you know something. Let's let's let's face facts, okay? Politicians, politicians. What you're talking about, Bob Dole, or what you're talking about, Bill Clinton, have dirt in their closet, okay? Neither guy is perfect, and for the Republicans to sit there and say, you know what, Bob Dole is so perfect and he's so clean and he's next to God, well, that's a bunch of crap, okay? Every any any intelligent person knows that, and the average American citizen knows that that's a bunch
 
 [01:42:52] Art Bell:  
 Of. I know that is Bob Dole is not perfect and period. Now, from if you want to have a discussion about morality, I think that Bob Dole is arguably more personally moral than is Bill Clinton.
@@ -1605,7 +1605,7 @@ Yes. Hello, Mister Bell. Hello. Yes, I have to take issue with your little trip 
 What secrets do you think I gave them?
 
 [01:56:21] Caller 37:  
-Sensitive radio production secrets regarding Harp, because you have your your insiders who send you those those medals and and such, and the fact that you would insinuate that there is life on other worlds is simply an act of trying to degrade the God given status of the most sacred beings in the universe by saying that we are not unique, that we have.
+Sensitive radio production secrets regarding Harp, because you have your insiders who send you those those medals and and such, and the fact that you would insinuate that there is life on other worlds is simply an act of trying to degrade the God given status of the most sacred beings in the universe by saying that we are not unique, that we have.
 
 [01:56:44] Art Bell:  
 No, wait a minute, wait a minute, wait wait a minute. It was NASA that said there was life on Mars.
@@ -2004,7 +2004,7 @@ But but but but but if a missile hit the plane, there should arguably be even if
 You're right, and they haven't found any parts of the missile or any parts of a an explosive that would be a greater amount than would be used in just a detonator, like you said on the PETN trace. I guess that was just a very small trace amount. That and you had said earlier that they don't carry ordnance on the planes, which is true. But I guess that they were handling PETN and maybe stepped on some deton cord or something. They might have tracked it into the carpet. But I like your theory. I'm going to think about that a little bit more because that that's about the best I've heard.
 
 [02:24:53] Art Bell:  
-Really, I you know I just fish that one out of nowhere just because I I'm beginning to get puzzled at the fact that there's no evidence of an impact or or a a detonate a large detonation within other than the main fuel tank blowing up. So why not imagine that it was the main tank fuel tank that blew up and that something rather small wouldn't take much to detonate it, would It?
+Really, I you know I just fish that one out of nowhere just because I'm beginning to get puzzled at the fact that there's no evidence of an impact or or a a detonate a large detonation within other than the main fuel tank blowing up. So why not imagine that it was the main tank fuel tank that blew up and that something rather small wouldn't take much to detonate it, would It?
 
 [02:25:16] Caller 44 (David):  
 No, I would think just just spark would be you know probably enough. And if you had something as large as a you know know, number six or number eight blasting cap, or whatever the military would use, that that ought to do it. Other than trying to reconcile it with the eyewitness accounts, I think it's a darn good theory.
@@ -2486,7 +2486,7 @@ The only thing that you can't know, though, is as articulate as you are now. May
 Well, I understand, and that's a that's a different end of the argument. I think you know our personal responsibility. I think that's the basic problem that we have in this country is that we're not taught personal responsibility, and that's something that I suppose our big brother government has to take some credit for. But I think everything we see in society is a manifestation of some part of human nature that would exist regardless of who's in the White House, and you know even regardless of our basic system of government. And I think that the more that we teach personal responsibility and tell the truth all the way across the board, the fewer problems that we'll have. I mean, you know, there's a fairly long list of people who have been quote substance abusers of some sort or another who've Achieved remarkable success, you know, in their own field of endeavor. But as I say, when something is is made illegal, it's a crime to partake, you know, simply because of the fact that it's illegal. But and that drives underground a whole lot of people who who otherwise, well, who are the people next door, you know, and are the people that you respect, you know, because of the secret that they keep.
 
 [02:47:36] Art Bell:  
-Well, I'm not sure that you're helping. I mean, by by sounding very articulate and very together, and yet admitting you you've been using this for 20 years, you sort of become a marijuana poster boy.
+Well, I'm not sure that you're helping. I mean, by sounding very articulate and very together, and yet admitting you you've been using this for 20 years, you sort of become a marijuana poster boy.
 
 [02:47:51] Caller 50:  
 Well, there's millions and millions of marijuana poster people, I suppose. You know, and as I say, they do everything under the sun. I just don't think that the real issue is marijuana any more than it's alcohol or tobacco or anything. I think that the real issue that's critical to our development as humans is self-awareness and personal responsibility across the board. Whether it's about how many drinks you have, or whether you choose to go out and get in a car after you drink, you know. And I think that a lot of these okay,
@@ -2501,7 +2501,7 @@ I do too, and it does get complicated when you start discussing the ramification
 Where are we going to? Yeah, but where are we going to get all these people you're talking about?
 
 [02:49:25] Caller 50:  
-Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually. You know, I suppose that's the thing that separates us from from our ancestors, even a couple of hundred years ago. You know, I mean, the
+Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually. You know, I suppose that's the thing that separates us from our ancestors, even a couple of hundred years ago. You know, I mean, the
 
 [02:49:38] Art Bell:  
 Sort of. I know, but the trend. Listen, I've got a lead line, but the trend is going the wrong way. I don't think we're getting more and more individually responsible people who do everything in moderation. In fact, the argument goes the other way that we're getting more people, arguably, who are irresponsible, who are out for whatever they can get. View things as deteriorating and think they're going to grab their big piece of the pie right now and get piece of the pie before everything goes to hell in a handbasket. Sort of a " I'm going to get mine, hell with you" kind of attitude. We're getting more of those people, arguably, not less. Our consciousnesses collectively are not being raised, but are lowering. Wild card line, you're on the air.
@@ -2548,7 +2548,7 @@ No.
 Okay.
 
 [02:51:15] Art Bell:  
-Well, I mean, maybe they are in a way, in the sense that they they'll bring life from one planet to another. Scientists have thought of asteroids and meteorites as sort of a space sperm for a long time. Well, in honor of my caller a few moments ago, here you go, sir. This is your song.
+Well, I mean, maybe they are in a way, in the sense that they'll bring life from one planet to another. Scientists have thought of asteroids and meteorites as sort of a space sperm for a long time. Well, in honor of my caller a few moments ago, here you go, sir. This is your song.
 
 [02:52:39] Art Bell:  
 Ah, if that isn't a cat getting its tail stepped on, I don't know what it is. And Walt down in Arizona says, " Hi, Art, for your information, Grand Grandparents Day is Sunday, September eighth. So I blew that one big time. Well, I finally figured out on my own. It takes a village. So thank you out there, village. That grandparents' day is not this Sunday. It would have been too big a crunch because you could not have ordered flowers today except for Saturday delivery, and you could not have done that for forty-two ninety-five. So it's next weekend, but you can order the flowers now so that your grandparents are not, you know, sitting there and weeping, mentally asking themselves how they could have raised a child that was so neglectful of their personal emotional feelings. Hey, no pressure here. First time caller line, you're on the air. Hi. Whoops, you would have been. Wild card line, you're on the air. Hi.
@@ -2587,7 +2587,7 @@ No kidding. I drove the Alcan. Went about fifteen hundred of the miles were grav
 Uh huh. Smoother road, so.
 
 [02:54:35] Art Bell:  
-Yeah. Otherwise, your your car looks like it came through the, you know, the the the meteorite belt out there.
+Yeah. Otherwise, your car looks like it came through the, you know, the the the meteorite belt out there.
 
 [02:54:43] Caller 52 (Earl):  
 Yeah, that's about it. That's about it. She's getting better though.
@@ -2956,7 +2956,7 @@ Here, that might change a little bit with all the million dollar jocks, but me a
 No, every time Charlie calls, we're paying for the call because he uses the government phone.
 
 [03:05:37] Caller 56 (Keith):  
-That's right. That's what. Yeah, that's that's the point. So you know, oh, you think he's using the government phone at at work? Hell yes. Instead of Comal. That's because I guess that's not going to do me any good because he works.
+That's right. That's what. Yeah, that's that's the point. So you know, oh, you think he's using the government phone at work? Hell yes. Instead of Comal. That's because I guess that's not going to do me any good because he works.
 
 [03:05:50] Art Bell:  
 He works, sir, for the U.S. Customs Service, and he's awake at this hour because he's working. So that tells you he's. You don't think he's running out to a phone booth, dude?

@@ -112,7 +112,7 @@ Right.
 And he says, "Well, we don't have any lists." And I said, "Well, what do you mean you don't have any lists?" And he says, "We don't keep track of missing people inside our parks." And I said, "How can that be?" And he says, "Nope, we don't have any lists." Well, at the time, I was a published author, so I said, "Okay, I want an author's exemption because I'm published. I want the list." And he says, "Well, we'll have to get back to you."
 
 [00:13:06] Art Bell:  
-With with a list that they don't have.
+With a list that they don't have.
 
 [00:13:10] David Paulides:  
 Well, I'm asking him to do the job now.
@@ -833,7 +833,7 @@ I have more than probably two or three dozen cases of two-year-old, three-year-o
 Impossible is a word, and that's that's what keeps drawing people back. I think too, including me, to the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
 
 [01:27:52] David Paulides:  
-Well, there's a Survivorman, Les Stroud. He he's read the books. We actually interviewed him for the trailer for our movie.
+Well, there's a Survivorman, Les Stroud. He's read the books. We actually interviewed him for the trailer for our movie.
 
 [01:28:00] Art Bell:  
 Yeah, I know his show.
@@ -1048,7 +1048,7 @@ Hi, Art and David. How are you?
 Fine.
 
 [01:50:22] Caller 8:  
-A couple things, Art. I could probably talk to you till you go off the air, but I'm the former president of a missing persons foundation here in Missouri that was created in honor of two children that were murdered that were missing for over three years. Wow. Went through a lot of extensive training. We actually created and established a group here. conjunction with local law enforcement as well as county, and and they put us through some extensive training. Had crime scene guys come in. I noticed the deputy called a few minutes ago, and he was asking about about helping everything. And believe it or not, when somebody says that the police don't need your help, they really do. There's this is just so unorganized throughout the whole country. I know, like locally here, we search for people local. Thank goodness for an organization like ours. But you can go to the next jurisdiction over, and and they're scrambling. What do we do? What do we do? And you know, get into this national parks thing. I can recall a case. I don't remember the person's name. That wasn't missing in Arizona. parked his car, went hiking, was missing for a year or two. They finally found his remains because people were persistent in searching. But you get out in those isolated areas, you don't have cell service, and just like a small town where I live, we've been out searching for people and we've walked, we we've grid searched wooded areas. You would not believe the amount of homeless people that we encounter while we're out there.
+A couple things, Art. I could probably talk to you till you go off the air, but I'm the former president of a missing persons foundation here in Missouri that was created in honor of two children that were murdered that were missing for over three years. Wow. Went through a lot of extensive training. We actually created and established a group here. conjunction with local law enforcement as well as county, and and they put us through some extensive training. Had crime scene guys come in. I noticed the deputy called a few minutes ago, and he was asking about about helping everything. And believe it or not, when somebody says that the police don't need your help, they really do. There's this is just so unorganized throughout the whole country. I know, like locally here, we search for people local. Thank goodness for an organization like ours. But you can go to the next jurisdiction over, and and they're scrambling. What do we do? What do we do? And you know, get into this national parks thing. I can recall a case. I don't remember the person's name. That wasn't missing in Arizona. parked his car, went hiking, was missing for a year or two. They finally found his remains because people were persistent in searching. But you get out in those isolated areas, you don't have cell service, and just like a small town where I live, we've been out searching for people and we've walked, we've grid searched wooded areas. You would not believe the amount of homeless people that we encounter while we're out there.
 
 [01:51:51] Art Bell:  
 Let me ask you a question, if I might. With the number of searches you've done, how many times have you come up? I mean, completely empty. Something that would fit the criterion that David's been talking about.

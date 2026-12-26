@@ -558,7 +558,7 @@ Again, my company is one year out from a final report, but I'd say we're looking
 And what is this all related? Now you talked about babies dying, immunological changes, our immune systems weakening or being weakened, and the climate changes. Is this all being produced or done by? Is the same effect behind it somewhere?
 
 [01:10:56] Edward A. Dames:  
-It. I'm not certain. I'm not certain if the two are correlated. All I'm saying is that when we work the way that we work, we see this parallel. These parallel tracks: the degradation of the atmosphere in conjunction with very rapid mutations and extremely serious epidemics and pandemics, mostly bacteriological, to the point where the Center for Disease Control, along with many laboratories, will not be able to keep up with with vaccines. The bacteriologic mutations and their subsequent epidemics, epidemiologically speaking, will run ahead of our ability to counter them, producing very serious epidemics, particularly third world countries, Africa, and even even the developed countries like China.
+It. I'm not certain. I'm not certain if the two are correlated. All I'm saying is that when we work the way that we work, we see this parallel. These parallel tracks: the degradation of the atmosphere in conjunction with very rapid mutations and extremely serious epidemics and pandemics, mostly bacteriological, to the point where the Center for Disease Control, along with many laboratories, will not be able to keep up with vaccines. The bacteriologic mutations and their subsequent epidemics, epidemiologically speaking, will run ahead of our ability to counter them, producing very serious epidemics, particularly third world countries, Africa, and even even the developed countries like China.
 
 [01:11:43] Art Bell:  
 Major, what what probability do you assign to this all occurring, as you have suggested it will occur? In other words, is there some probability that a different path can be?
@@ -705,7 +705,7 @@ Well, I am here, more or less. Not quite in the same condition I was a half hour
 Hi, Art. Did you get a package from the U District in the last week? Ten days.
 
 [01:25:47] Art Bell:  
-I don't know. I've got. Listen, I I've got so much mail that I can't answer that question.
+I don't know. I've got. Listen, I've got so much mail that I can't answer that question.
 
 [01:25:55] Caller 7:  
 I sent you a air combat game computer.
@@ -738,7 +738,7 @@ Yeah, Charlie, liberal in California.
 Speaking of 300 mile an hour destructive winds.
 
 [01:29:48] Caller 8 (Charlie Liberal):  
-Yeah, right. Let me just say that I wanted to thank that black college for keeping this despicable, you know, the black Supreme Court Justice, what's his face? From speaking at at one of their forums. What's his face?
+Yeah, right. Let me just say that I wanted to thank that black college for keeping this despicable, you know, the black Supreme Court Justice, what's his face? From speaking at one of their forums. What's his face?
 
 [01:30:08] Art Bell:  
 We're talking about a Supreme Court Justice of the United States.
@@ -827,7 +827,7 @@ Yes, sir.
 I was wondering. I've never heard anybody discussing astrology as it's called on your show. Do you have any feelings about it?
 
 [01:40:56] Art Bell:  
-Well, I, I, I'll tell you about it. I am number one. Generally, a believer in sun signs. In other words, I'm a Gemini. For what it's worth, and I absolutely have Gemini characteristics. And I have observed that other people generally also follow their sun sign characteristics. So I, I sort of believe in it. But what I don't like, and I have never done, because it stinks, is to have some astrologer on, and you know, you call up and give your your date and your time of birth or whatever, and then they tell you about yourself. You know what I think of that?
+Well, I, I, I'll tell you about it. I am number one. Generally, a believer in sun signs. In other words, I'm a Gemini. For what it's worth, and I absolutely have Gemini characteristics. And I have observed that other people generally also follow their sun sign characteristics. So I, I sort of believe in it. But what I don't like, and I have never done, because it stinks, is to have some astrologer on, and you know, you call up and give your date and your time of birth or whatever, and then they tell you about yourself. You know what I think of that?
 
 [01:41:37] Caller 11:  
 No, on that on that line there. If you've ever noticed on those like infomercials for psychics,
@@ -1155,7 +1155,7 @@ Well, hey, you guys have had some pretty bad weather.
 Yeah, that's true. Did you have a rerun last night?
 
 [02:13:42] Art Bell:  
-Yes, I did. My my wife went to the hospital in a very traumatic condition. She had a very serious asthmatic attack, and
+Yes, I did. My wife went to the hospital in a very traumatic condition. She had a very serious asthmatic attack, and
 
 [02:13:52] Caller 16 (Chris):  
 I hope she's all right.

@@ -449,7 +449,7 @@ Yeah, John Anthony West.
 That's about John Anthony West's wonderful work on the Sphinx, and John West is an individual to whom we should all pay credit because John was a lone voice crying in the wilderness for 20 years about the implications of the geological weathering patterns on the Sphinx, and John single handedly managed to mobilize the effort and the energy that got that geological study done, which proved that the Sphinx couldn't possibly have been built in 2,500 BC. That the erosion patterns alone demonstrate absolutely, objectively, that it's thousands of years older than that. And yes, so that that's *The Mystery of the Sphinx*, and it was first shown in 1993.
 
 [01:01:55] Caller 3 (Steve):  
-It reinforced the idea that behind the Egyptian sacred science was a complex understanding of you know number systems and you know geometry. And I I've been musing over the past year or so about the possibilities of a proportional symbolic relationship between the face on Mars.
+It reinforced the idea that behind the Egyptian sacred science was a complex understanding of you know number systems and you know geometry. And I've been musing over the past year or so about the possibilities of a proportional symbolic relationship between the face on Mars.
 
 [01:02:15] Art Bell:  
 All right, all right. I must ask you both to hold on. We'll be right back. Graham Hancock is my guest on his game for sure.
@@ -563,7 +563,7 @@ Yes.
 Do you know whether or not that book is banned by the Catholic Church? Because I know the Catholic Church is very strong in Louisiana.
 
 [01:14:12] Graham Hancock:  
-I I'm not aware of any formal ban on the books anywhere. The way that the knowledge filter works in our society is to generally discourage people in one way or another. Sometimes by making books difficult to get from reading things.
+I'm not aware of any formal ban on the books anywhere. The way that the knowledge filter works in our society is to generally discourage people in one way or another. Sometimes by making books difficult to get from reading things.
 
 [01:14:33] Art Bell:  
 She may have run into a personal ban.
@@ -2191,7 +2191,7 @@ I may have. I stress may have a very unusual event tomorrow night. Maybe Robert 
 Okay,
 
 [03:05:19] Art Bell:  
-Who is a Native American, may be here, and maybe not. I don't know. I I've had a communication from him. He's a very interesting individual. So if you're interested in things Native American,
+Who is a Native American, may be here, and maybe not. I don't know. I've had a communication from him. He's a very interesting individual. So if you're interested in things Native American,
 
 [03:05:31] Caller 32:  
 Oh, wonderful!
@@ -2472,7 +2472,7 @@ Thank you. By the way, I'm talking on a VTech. It's amazing.
 It is. Well, I try. I keep trying to tell people.
 
 [03:12:31] Caller 36 (Joe):  
-It's well, if they buy it, they they've got a 30 day guarantee. They'll never send it back. It's amazing.
+It's well, if they buy it, they've got a 30 day guarantee. They'll never send it back. It's amazing.
 
 [03:12:37] Art Bell:  
 I know.

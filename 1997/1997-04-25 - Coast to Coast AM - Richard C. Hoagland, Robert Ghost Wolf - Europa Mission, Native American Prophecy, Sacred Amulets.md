@@ -86,7 +86,7 @@ And then Ted Koppel basically blew the game totally out of the water by being a 
 Well, if we go with this scenario, then what do you think NASA thinks that if they simply cancel the mission to Europa now, that all will fade away and interest will go and people will forget and what?
 
 [00:17:56] Richard C. Hoagland:  
-Well, it's you know we have Washington crises where the the admonition is to bite the bullet, you know, if if you're going to have bad stuff happen, have it happen quickly.
+Well, it's you know we have Washington crises where the admonition is to bite the bullet, you know, if if you're going to have bad stuff happen, have it happen quickly.
 
 [00:18:06] Art Bell:  
 Yes.
@@ -245,13 +245,13 @@ Well, Monday we're looking at the whole Heaven's Gate situation and Hale-Bopp's 
 Right.
 
 [00:33:18] Jim Forbes:  
-So since Heaven's Gate, and we spent the the evening of Heaven's Gate with you in Nevada, as you were going through this great introspection. What we've done since then is go through the chronology of it, look at Courtney Brown and the revelations of Hale-Bopp's companion back in November, and you're releasing the image on the website in January and the fraud, essentially, that's taken place,
+So since Heaven's Gate, and we spent the evening of Heaven's Gate with you in Nevada, as you were going through this great introspection. What we've done since then is go through the chronology of it, look at Courtney Brown and the revelations of Hale-Bopp's companion back in November, and you're releasing the image on the website in January and the fraud, essentially, that's taken place,
 
 [00:33:47] Art Bell:  
 Right?
 
 [00:33:47] Jim Forbes:  
-And what we've done, we're dedicating our lead story on Monday to looking at this and how this all came about, and in fact that the the image was a fraud and looking as to how it really came about.
+And what we've done, we're dedicating our lead story on Monday to looking at this and how this all came about, and in fact that the image was a fraud and looking as to how it really came about.
 
 [00:34:00] Art Bell:  
 All right, so the whole story laid out on Monday on Strange Universe
@@ -287,7 +287,7 @@ Well, I'm glad to see that Jim is on the case because shows like Strange Univers
 Well, this is just beyond all reason to me.
 
 [00:35:22] Richard C. Hoagland:  
-Well, I mean, in terms of what they're concerned with, which is things like Oklahoma City and you know the the China Syndrome, these are the Clinton and the President's Summit coming up in Philadelphia this weekend. In other words, NASA is betting that the American people are so concerned with the immediate, with gratification, with luxury, with television, with TV shows, with with movies, with fads, with OJ Simpson, with anything that they really don't give a darn, and what they will do is simply forget this and they'll say, oh well, it probably was a waste of money anyway. That's the bet.
+Well, I mean, in terms of what they're concerned with, which is things like Oklahoma City and you know the the China Syndrome, these are the Clinton and the President's Summit coming up in Philadelphia this weekend. In other words, NASA is betting that the American people are so concerned with the immediate, with gratification, with luxury, with television, with TV shows, with movies, with fads, with OJ Simpson, with anything that they really don't give a darn, and what they will do is simply forget this and they'll say, oh well, it probably was a waste of money anyway. That's the bet.
 
 [00:36:01] Art Bell:  
 You know what? It's probably a pretty good bet.
@@ -678,7 +678,7 @@ Right.
 But what we've had going on now is there's so many ship sightings going on and basically people are becoming very casual about it. They tend to pay no more attention to it than you would a passing truck on the freeway. There are rumblings going on in the ground that cause shakings that could be interpreted as earthquakes, but they're not. There's been strange glowing lights happening in the mountains around an area called Mexican Hat, where there have been numerous sightings. Derek Stone, who was with me on the radio station last week down there from Window Rock, has seen them himself. Where the whole mountain seems to glow, and these lights, triangular shaped lights, configurations of lights that pulsate red, white, and blue. I don't know if that's patriot, I don't know if they're patriots, but they seem to go into the mountain and they seem to disappear. And now this has been happening on a regular basis. No one can really get near the area. It's swarming with military vehicles, and this is basically why I went down there.
 
 [01:09:30] Art Bell:  
-All right. You have a couple of images up on my website. I'll tell everybody right now, and I suppose here will come the the rush. They these are of stones. and I they're very interesting. Can you explain what they are? And anybody wants to take a look at what we're about to talk about, it's on my website. You'll see it, Stone A and Stone B. And I'm looking at Stone A right now. Where did these stones come from?
+All right. You have a couple of images up on my website. I'll tell everybody right now, and I suppose here will come the rush. They these are of stones. and I they're very interesting. Can you explain what they are? And anybody wants to take a look at what we're about to talk about, it's on my website. You'll see it, Stone A and Stone B. And I'm looking at Stone A right now. Where did these stones come from?
 
 [01:09:59] Robert Ghost Wolf:  
 These stones come from one of the pyramids in Illinois, and they were found in a burial chamber right alongside the pyramid.
@@ -753,7 +753,7 @@ Yes, it will trigger genetic memory. It will trigger genetic memory.
 So these sightings, these things that we see now, they're not new. They're very old. We've been through this before.
 
 [01:17:34] Robert Ghost Wolf:  
-We've not only been through this once before. We've been through this several times before. And the evidence, just like what Richard C. Hoagland brought up about Mars, you know, the connection between Mars, between Cydonia and Giza, between Giza and Stonehenge, between Stonehenge and Machu Picchu, between Machu Picchu and Chichen Itza, the sacred geometry involved shows that we have been much more connected, and we have given credibility for for a long time. And perhaps if we also took into account that we worship all of these pyramids in Egypt, and there are just really a handful. But when we come to North America alone, not including South America, we're talking about literally hundreds of these pyramids that exist up through the Mississippi Valley.
+We've not only been through this once before. We've been through this several times before. And the evidence, just like what Richard C. Hoagland brought up about Mars, you know, the connection between Mars, between Cydonia and Giza, between Giza and Stonehenge, between Stonehenge and Machu Picchu, between Machu Picchu and Chichen Itza, the sacred geometry involved shows that we have been much more connected, and we have given credibility for a long time. And perhaps if we also took into account that we worship all of these pyramids in Egypt, and there are just really a handful. But when we come to North America alone, not including South America, we're talking about literally hundreds of these pyramids that exist up through the Mississippi Valley.
 
 [01:18:29] Art Bell:  
 Is it worth asking? I mean, we have the classic story of why we think the pyramids were built in Egypt as burial tombs for pharaohs, et cetera, et cetera, et cetera, King. But one might reasonably ask, why were they built here? Why were they built in South America? Why the similarity from so many ancient cultures of one simple design?
@@ -771,7 +771,7 @@ It's absolutely doesn't make any any conscious sense.
 And it lends credibility to the idea that, in fact, they know damn well what's there and has been there for a long time and been here for a long time, and they don't want the information out yet.
 
 [01:19:58] Robert Ghost Wolf:  
-Well, it's sort of the same thing that's going on with the moon, isn't it? Yeah. They they know what's going on in the moon. They've got the undeniable photographs of it, and some of those photographs were even published in early issues of Life magazine, which you now cannot get any longer, and the the photographs are now unattainable and unavailable. And if you write to them for copies of the negatives or the photographs, they're just simply not there. Sort of like when you pull up on your net site, 404 Not Found.
+Well, it's sort of the same thing that's going on with the moon, isn't it? Yeah. They they know what's going on in the moon. They've got the undeniable photographs of it, and some of those photographs were even published in early issues of Life magazine, which you now cannot get any longer, and the photographs are now unattainable and unavailable. And if you write to them for copies of the negatives or the photographs, they're just simply not there. Sort of like when you pull up on your net site, 404 Not Found.
 
 [01:20:26] Art Bell:  
 Yeah.
@@ -899,7 +899,7 @@ It was a necklace of some some sort. I am not going to say that this was a high 
 That's that was going to be my next question.
 
 [01:36:19] Robert Ghost Wolf:  
-The the energy that comes off them is quite incredible. They seem to have very strong healing powers, and when you working with them, you get a very clear state of mind, and you also get a lot of pictures in your mind. I could call that remote vision, and be safe. I will call it spiritual awakening. All right. What many of the people believe when we work with these stones is that they were put there because they hold memory. There are phenomena that I experienced while looking at some Hopi petroglyphs up in the San Francisco Peaks by Flagstaff, where to look at them is one form of incredible realization and information. The other thing is to the the grandfather said, "Well, we used to sing these into the stones. These are the living words. Here, I'll show you. Give me your compass." And so as we went through the story of the merging from the third world into the fourth world and into the fifth world, and he went through the prophecies. You could move the compass up along the drawing, and literally it would spin counterclockwise. And then in another location it would spin clockwise. In another location it would point in the opposite direction, showing that there's definitely an energy coming off these petroglyphs, and there is a similar energy that comes off these stones. But we're getting a little bit esoteric there, for some people. If they think Richard's far out, we can really get strange with this. The situation is that when they asked the Hopi once about their tablets, the Hopi tablets, they said, "Well, how old are these?" And the Hopi said, "Well, they're over ten thousand years old." They said, "Well, we want to take a little piece so we can test it," and they said, well, why? They said, because we want to find out how old it is.
+The energy that comes off them is quite incredible. They seem to have very strong healing powers, and when you working with them, you get a very clear state of mind, and you also get a lot of pictures in your mind. I could call that remote vision, and be safe. I will call it spiritual awakening. All right. What many of the people believe when we work with these stones is that they were put there because they hold memory. There are phenomena that I experienced while looking at some Hopi petroglyphs up in the San Francisco Peaks by Flagstaff, where to look at them is one form of incredible realization and information. The other thing is to the the grandfather said, "Well, we used to sing these into the stones. These are the living words. Here, I'll show you. Give me your compass." And so as we went through the story of the merging from the third world into the fourth world and into the fifth world, and he went through the prophecies. You could move the compass up along the drawing, and literally it would spin counterclockwise. And then in another location it would spin clockwise. In another location it would point in the opposite direction, showing that there's definitely an energy coming off these petroglyphs, and there is a similar energy that comes off these stones. But we're getting a little bit esoteric there, for some people. If they think Richard's far out, we can really get strange with this. The situation is that when they asked the Hopi once about their tablets, the Hopi tablets, they said, "Well, how old are these?" And the Hopi said, "Well, they're over ten thousand years old." They said, "Well, we want to take a little piece so we can test it," and they said, well, why? They said, because we want to find out how old it is.
 
 [01:38:18] Art Bell:  
 Right.
@@ -907,7 +907,7 @@ Right.
 [01:38:19] Robert Ghost Wolf:  
 So they they took a little piece and I believe that they brought it to down to Washington University. For some reason, a lot of things go to Washington State University.
 
-And when they tested it, they came back and they said, well, they're at least ten thousand years old. They could be older. And the Hopi basically looked at them and said, we know that. I think if people are welcome to do that kind of research with with this, but what they have to be prepared for is what if they find out that it is. It's sort of like if they find out that in Cydonia this is really an ancient city that absolutely reflects the pyramids of Giza. What? I mean, if they're not letting us know the truth about that, maybe that's why a lot of this has been covered up.
+And when they tested it, they came back and they said, well, they're at least ten thousand years old. They could be older. And the Hopi basically looked at them and said, we know that. I think if people are welcome to do that kind of research with this, but what they have to be prepared for is what if they find out that it is. It's sort of like if they find out that in Cydonia this is really an ancient city that absolutely reflects the pyramids of Giza. What? I mean, if they're not letting us know the truth about that, maybe that's why a lot of this has been covered up.
 
 [01:39:06] Art Bell:  
 I'm beginning to get convinced, and you know, I'm really a skeptic. Even though I air all kinds of things, Robert, I'm a skeptic. Until I can prove something to myself or lay my hands on it, I present the information, but I remain internally skeptical. This latest business on Europa is really getting under my skin. See,
@@ -975,7 +975,7 @@ This is an intelligent attempt by people to say, let's look at what's going on, 
 We're going to keep coming out with what we know, and that's part of the reasons why I decided to disclose the stones. And there's other things behind that. It's time now for us to look at the facts, and the facts are indisputable. They're all here. They're still here. We still have them.
 
 [01:49:14] Art Bell:  
-The one thing that has always puzzled me. I I'm sitting here looking at the Barbury Castle crop circle right now. It's absolutely incredible, and you know, you have the feeling when you look at it, there is a message here, but I don't know what it is when I look at that, I don't know what the message is, and the question is, if somebody wants us to know something, why are they making it so damn difficult to decipher?
+The one thing that has always puzzled me. I'm sitting here looking at the Barbury Castle crop circle right now. It's absolutely incredible, and you know, you have the feeling when you look at it, there is a message here, but I don't know what it is when I look at that, I don't know what the message is, and the question is, if somebody wants us to know something, why are they making it so damn difficult to decipher?
 
 [01:49:41] Robert Ghost Wolf:  
 You know, it's not as difficult as it looks.
@@ -989,7 +989,7 @@ It's if if you understand certain ancient symbols, if we can look at some of the
 And sometimes we see combinations of them.
 
 [01:50:51] Robert Ghost Wolf:  
-What the crop circles seem to be talking to us about is the DNA structure. There's a lot, a lot of information about the DNA structure, possibly because we're going through a lot of changes in our DNA structure, we're going through a lot of emotional changes. We're seeing the the birth of a lot of new diseases on the planet.
+What the crop circles seem to be talking to us about is the DNA structure. There's a lot, a lot of information about the DNA structure, possibly because we're going through a lot of changes in our DNA structure, we're going through a lot of emotional changes. We're seeing the birth of a lot of new diseases on the planet.
 
 [01:51:09] Art Bell:  
 I know.
@@ -1095,7 +1095,7 @@ From my observation and and from my explanation, I'm going to give. I have to gi
 And what would that commonality suggest in terms of prophecy? that lies ahead.
 
 [02:16:18] Robert Ghost Wolf:  
-We have reached a point where, to use a Hopi term, we have reached the point of koyaanisqatsi. We have reached the point of the world is out of balance, and we are out of balance with it. We no longer understand the ways of the earth. In in our in our reference to her as a rock, as a thing, as an object, we we've forgotten her language. We've forgotten how to speak with her. When a shaman does something, or they don't necessarily command the elements. It's more or less an agreement. It's a it's an agreement between the elements and the energy of the shaman. It's a state of consciousness. We have reached a point with the earth where we have now so put her out of balance, where we have urbanized everything without any regard for the importance of the sound of the songs of birds.
+We have reached a point where, to use a Hopi term, we have reached the point of koyaanisqatsi. We have reached the point of the world is out of balance, and we are out of balance with it. We no longer understand the ways of the earth. In in our in our reference to her as a rock, as a thing, as an object, we've forgotten her language. We've forgotten how to speak with her. When a shaman does something, or they don't necessarily command the elements. It's more or less an agreement. It's a it's an agreement between the elements and the energy of the shaman. It's a state of consciousness. We have reached a point with the earth where we have now so put her out of balance, where we have urbanized everything without any regard for the importance of the sound of the songs of birds.
 
 [02:17:14] Art Bell:  
 Yes.
@@ -1189,7 +1189,7 @@ And it's when you're living inside a synthetic bubble, you tend to think that th
 Any idea why?
 
 [02:42:54] Robert Ghost Wolf:  
-Yes. What you've got is that you've got a place down in the Southwest where one, the crust of the Earth between the inner Earth and the outer Earth is a lot thinner than in other places, and and the interaction between inner Earth beings coming up and a lot of the ships that people see don't necessarily come from the stars, they come from the inner Earth, and the relationships have been going on for for centuries there. If if we look at the the archaeological background of North America, we'll notice that that's where all the ancient cities were. They were all along the Mississippi Valley, and they were all throughout the Southwest. And so there is a relationship. If we can take take the step beyond time, and realize that once we leave this atmosphere, there is no time. So these people, these beings, who the natives call, who I call, our ancestors, our relatives, are coming back home. And wouldn't it be a surprise if some of them looked a lot like us?
+Yes. What you've got is that you've got a place down in the Southwest where one, the crust of the Earth between the inner Earth and the outer Earth is a lot thinner than in other places, and and the interaction between inner Earth beings coming up and a lot of the ships that people see don't necessarily come from the stars, they come from the inner Earth, and the relationships have been going on for centuries there. If if we look at the archaeological background of North America, we'll notice that that's where all the ancient cities were. They were all along the Mississippi Valley, and they were all throughout the Southwest. And so there is a relationship. If we can take take the step beyond time, and realize that once we leave this atmosphere, there is no time. So these people, these beings, who the natives call, who I call, our ancestors, our relatives, are coming back home. And wouldn't it be a surprise if some of them looked a lot like us?
 
 [02:44:04] Art Bell:  
 No, it really wouldn't.
@@ -1571,7 +1571,7 @@ Hi. I have a question about some Egyptian art pieces I have.
 All right.
 
 [03:20:06] Caller 5 (Mickey):  
-That I live with, because I had a lady who came in and saw some my art pieces and got real paranoid. And I started thinking about this. Is there a problem living with some of these art pieces that may possibly bring some kind of energy or something that could possibly be negative? I mean, I'm looking at something looking me straight in the eyes, and I don't even know what it's called because I'm ignorant when it comes to the the art history or even the names of some of the things I have.
+That I live with, because I had a lady who came in and saw some my art pieces and got real paranoid. And I started thinking about this. Is there a problem living with some of these art pieces that may possibly bring some kind of energy or something that could possibly be negative? I mean, I'm looking at something looking me straight in the eyes, and I don't even know what it's called because I'm ignorant when it comes to the art history or even the names of some of the things I have.
 
 [03:20:38] Caller 5 (Mickey):  
 Some of it was given to me. This is a head that was a copy of something that was in New York, a place in a museum in New York. It's an exact copy, not worth a lot of money or anything. But just having the features of it, the face and all, I was told that could probably bring some bad luck.
@@ -1998,13 +1998,13 @@ The Mighty Blowtorch, KEX 1190.
 Mighty indeed.
 
 [04:11:35] Caller 14 (Victor):  
-You're ringing loud and clear, Art. Resonating in my brain and feeding my soul. Robert, you're one of my favorite guests. I listen to guests a lot on your program, and Art, you have a doom and gloom report. I'd like to see if there's any solutions or bring some solutions. Would Would hemp, for example, be a solution to you know switch over to a commodity-based economy because I think it's going to collapse, or would your program say it's going to collapse as far as the monetary system? And if this time around is sort of civilization included with with hemp?
+You're ringing loud and clear, Art. Resonating in my brain and feeding my soul. Robert, you're one of my favorite guests. I listen to guests a lot on your program, and Art, you have a doom and gloom report. I'd like to see if there's any solutions or bring some solutions. Would Would hemp, for example, be a solution to you know switch over to a commodity-based economy because I think it's going to collapse, or would your program say it's going to collapse as far as the monetary system? And if this time around is sort of civilization included with hemp?
 
 [04:12:12] Art Bell:  
-All right, your your question would seem to be, can hemp save civilization? Robert, you want to tackle that?
+All right, your question would seem to be, can hemp save civilization? Robert, you want to tackle that?
 
 [04:12:23] Robert Ghost Wolf:  
-I don't think hemp is going to save our civilization. I think that what's going to happen is eventually we're going to move into a form of a a solid republic in in which we're going to. I'm going to take a little step to the edge here and say that, from my understanding of other galactic societies, whether we're talking about Syrians and Andromedans, I could go on and on with that. But there, they do not have a monetary system. The monetary system is basically an archaic system. It's based on well, how do we learn how to how to trade? You know, we're going to go into a form of exchange that's going to have to do on energy to energy and service to service. It's not going to be based upon economy. What's happened with economy is it's become the invisible the invisible leash of the new tyranny. It's we no longer have bars and whips. We now have credit cards and credit reports.
+I don't think hemp is going to save our civilization. I think that what's going to happen is eventually we're going to move into a form of a solid republic in in which we're going to. I'm going to take a little step to the edge here and say that, from my understanding of other galactic societies, whether we're talking about Syrians and Andromedans, I could go on and on with that. But there, they do not have a monetary system. The monetary system is basically an archaic system. It's based on well, how do we learn how to how to trade? You know, we're going to go into a form of exchange that's going to have to do on energy to energy and service to service. It's not going to be based upon economy. What's happened with economy is it's become the invisible the invisible leash of the new tyranny. It's we no longer have bars and whips. We now have credit cards and credit reports.
 
 [04:13:27] Art Bell:  
 Let me ask you about something fairly recent. There was a recent court decision that said that members of the U.S. military service may use peyote as part of a religious ceremony if it is if that's in fact what it is, and they declared it to be so. And I just thought I'd get your reaction to that. Surprised were you surprised when you heard that?
@@ -2061,7 +2061,7 @@ Why were those two?
 Well, that's the grand question, of course.
 
 [04:15:52] Robert Ghost Wolf:  
-Yeah, what they mean is what I think that they would have to do with the particular energy or the particular statement. When someone comes from a certain mystery school, for instance, and they achieve a completion of their initiation, what happens is that they then have the right or the authority to wear the symbol of that school. So I would assume that these amulets were pretty similar, and that the the people who wore them had the right to execute that knowledge from that particular wisdom school.
+Yeah, what they mean is what I think that they would have to do with the particular energy or the particular statement. When someone comes from a certain mystery school, for instance, and they achieve a completion of their initiation, what happens is that they then have the right or the authority to wear the symbol of that school. So I would assume that these amulets were pretty similar, and that the people who wore them had the right to execute that knowledge from that particular wisdom school.
 
 [04:16:29] Art Bell:  
 All right, East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
@@ -2123,7 +2123,7 @@ Yes.
 And I have American Indian blood in me, seven generations back. Could you elaborate on that?
 
 [04:17:44] Robert Ghost Wolf:  
-We go through cycles. We go through cycles of four. We go through cycles of seven. We go through cycles of eleven. When we come back on the loop of seven, we basically come back to the beginning of what we had created seven generations ago. for instance, what we feel that we have gone through since the Indian Wars of the 19th century is that now we have come back seven generations, and it is now time to change the direction of the wheel. It's time to now open up and expand and to step forth with with what we are. And life itself is showing us that that is happening. It's not an easy road, but that is happening. I mean, now you can travel through America and you can go into a Lakota in Nipi Lodge, and you can see Tibetan monks sitting there and sharing ceremony. You'll see natives from North America, from from the Iroquois to the Ojibwa to Apache to Lakota, going down South America and sharing and exchanging information and knowledge, and we're seeing that happening throughout the world. So this is again where the the sacred hoop, the circle of life, now becomes a spiral, and we get a chance to grow.
+We go through cycles. We go through cycles of four. We go through cycles of seven. We go through cycles of eleven. When we come back on the loop of seven, we basically come back to the beginning of what we had created seven generations ago. for instance, what we feel that we have gone through since the Indian Wars of the 19th century is that now we have come back seven generations, and it is now time to change the direction of the wheel. It's time to now open up and expand and to step forth with what we are. And life itself is showing us that that is happening. It's not an easy road, but that is happening. I mean, now you can travel through America and you can go into a Lakota in Nipi Lodge, and you can see Tibetan monks sitting there and sharing ceremony. You'll see natives from North America, from the Iroquois to the Ojibwa to Apache to Lakota, going down South America and sharing and exchanging information and knowledge, and we're seeing that happening throughout the world. So this is again where the sacred hoop, the circle of life, now becomes a spiral, and we get a chance to grow.
 
 [04:18:59] Art Bell:  
 East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
@@ -2306,7 +2306,7 @@ Let me see if I can. That's an interesting way to put it.
 Again, let me see if I can understand, Robert. About Native American belief with regard to the body after our life has left it, after our soul has left it. Why, why are, I mean, to everybody, I guess to some degree, burial grounds for everybody in some way or another sacred. But others believe that when our soul is gone from our body, it is as nothing. So what is sacred about a burial ground? Straight out question.
 
 [04:35:46] Robert Ghost Wolf:  
-What is sacred about a burial ground is that we are literally walking on the dust of our ancestors. We're breathing that in, and when when we put people in the ground, when we bury them in that fashion, we're literally putting the consciousness of those people into the earth. It's the same reason why the pharaohs were were buried in the in the manner that they were buried in Egypt, and why the the high Mayan people priests were buried the fashion that they were. They become batteries of the consciousness, so that that consciousness can continue on the earth plane. When we go to places like Machu Picchu or some of the mounds, Cahokia down in by St. Louis, those people are not here on this plane anymore. And when you walk there, you very often get a very strange feeling. It's like you don't feel anything. If anything, you feel a vacuum. And so, what we do by not desecrating these places is we keep that consciousness here, here on the plane with us, so we have something to attach to. But my my question would be, how come they don't like want to go to New York City and build hotels over the cemeteries there?
+What is sacred about a burial ground is that we are literally walking on the dust of our ancestors. We're breathing that in, and when when we put people in the ground, when we bury them in that fashion, we're literally putting the consciousness of those people into the earth. It's the same reason why the pharaohs were were buried in the in the manner that they were buried in Egypt, and why the the high Mayan people priests were buried the fashion that they were. They become batteries of the consciousness, so that that consciousness can continue on the earth plane. When we go to places like Machu Picchu or some of the mounds, Cahokia down in by St. Louis, those people are not here on this plane anymore. And when you walk there, you very often get a very strange feeling. It's like you don't feel anything. If anything, you feel a vacuum. And so, what we do by not desecrating these places is we keep that consciousness here, here on the plane with us, so we have something to attach to. But my question would be, how come they don't like want to go to New York City and build hotels over the cemeteries there?
 
 [04:37:00] Art Bell:  
 Ah, well, we'll let that one hang in the air as an obvious good question. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
@@ -2336,7 +2336,7 @@ Okay, I asked a question about the connection between prophets and prophecy, and
 All right. Well, that that goes to the visions and premonitions question, which I meant to tackle after the break. Anyway, visions, premonitions, remote viewing, seers, all of that sort of thing. Robert, what do you believe about all of that?
 
 [04:37:48] Robert Ghost Wolf:  
-What I believe about that is if we go back to the ancient teachings, regardless of which avenue we we travel along, whether we we study the teachings of the ascended masters, or we go back to Alice Bailey or Blavatsky, or whether we go through India, or whether we go to the Native American or the Tibetan avenue, prophets were not just. There's a difference between a prophet and a psychic, and and a prophet basically is is someone who basically has to go through a lot of question, a lot of trial to see how the visions come. The prophet doesn't necessarily do psychic readings, so it's a different kind of an energy. Remote vision, that's remote vision, is a deliberate projection to a specific destination where you're trying to extract information through a visual perception. Where again, a psychic premonition would be something that you're getting mentally, not necessarily in pictures, or it can be both. What this has to do with with what we are in this time, because a lot of people are getting it, and it has to do again with the prophecies, in that in this time we will all become psychics, we will all become visionaries, and we have been put on this plane to master our emotional reaction to all of life, because it's through emotion, and there are those who believe that we could be the last race in the universe that still has emotion and passion, but it is through emotion that we manifest reality. It is not through intellect. So we're put here and put through different experiences to master our emotion, and what I've been hearing from a lot of people tonight has been a lot of reliance and emphasis put on what's going on externally, which is is telling me that perhaps people should go internally a little more, which is what maybe the Native American wisdom is really about. You understand what's going on outside once you get clear inside. Once you no longer have questions inside, the outside is no longer a mystery.
+What I believe about that is if we go back to the ancient teachings, regardless of which avenue we we travel along, whether we we study the teachings of the ascended masters, or we go back to Alice Bailey or Blavatsky, or whether we go through India, or whether we go to the Native American or the Tibetan avenue, prophets were not just. There's a difference between a prophet and a psychic, and and a prophet basically is is someone who basically has to go through a lot of question, a lot of trial to see how the visions come. The prophet doesn't necessarily do psychic readings, so it's a different kind of an energy. Remote vision, that's remote vision, is a deliberate projection to a specific destination where you're trying to extract information through a visual perception. Where again, a psychic premonition would be something that you're getting mentally, not necessarily in pictures, or it can be both. What this has to do with what we are in this time, because a lot of people are getting it, and it has to do again with the prophecies, in that in this time we will all become psychics, we will all become visionaries, and we have been put on this plane to master our emotional reaction to all of life, because it's through emotion, and there are those who believe that we could be the last race in the universe that still has emotion and passion, but it is through emotion that we manifest reality. It is not through intellect. So we're put here and put through different experiences to master our emotion, and what I've been hearing from a lot of people tonight has been a lot of reliance and emphasis put on what's going on externally, which is is telling me that perhaps people should go internally a little more, which is what maybe the Native American wisdom is really about. You understand what's going on outside once you get clear inside. Once you no longer have questions inside, the outside is no longer a mystery.
 
 [04:40:07] Art Bell:  
 Did I get that? Oh, you sort of got it all right. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
@@ -2453,7 +2453,7 @@ Right.
 And that's something that you you become very aware of intuitively.
 
 [04:46:31] Caller 25:  
-Okay, see right, and see my my intuitions is telling me that this is a person that is trying to take Native American heritage and mix it in with some of his own manipulations. He may have he
+Okay, see right, and see my intuitions is telling me that this is a person that is trying to take Native American heritage and mix it in with some of his own manipulations. He may have he
 
 [04:46:44] Robert Ghost Wolf:  
 May have a personal agenda. He's trying to fill.
@@ -2500,7 +2500,7 @@ Yeah, actually, I just want to relay the story and see if you see other explanat
 Okay, we're very short on time, so if it's real quick.
 
 [04:47:29] Caller 26 (Paul):  
-Okay, he told me that when he was a child, he used to have to go out to get firewood, and they used to he used to have to bring a whip with him to fight off coyotes if they came around. He said one time he had gone out and a coyote had come. He had whipped it three times across the back, and when he got home with the firewood, his aunt was laying across the the porch, and she had three whip lashes across the back.
+Okay, he told me that when he was a child, he used to have to go out to get firewood, and they used to he used to have to bring a whip with him to fight off coyotes if they came around. He said one time he had gone out and a coyote had come. He had whipped it three times across the back, and when he got home with the firewood, his aunt was laying across the porch, and she had three whip lashes across the back.
 
 [04:47:55] Art Bell:  
 Wow!
@@ -2524,7 +2524,7 @@ But for the most part, they want to stay a hundred miles away from you. Coyotes 
 You believe shapeshifters can are are do exist?
 
 [04:48:59] Robert Ghost Wolf:  
-I don't just believe it. I I've had personal experience with it. Remember, my name's Ghost Wolf.
+I don't just believe it. I've had personal experience with it. Remember, my name's Ghost Wolf.
 
 [04:49:07] Art Bell:  
 That's a good point. I guess you got that name somehow or another. West of the Rockies, you're on the air with man named Ghost Wolf. Hello.

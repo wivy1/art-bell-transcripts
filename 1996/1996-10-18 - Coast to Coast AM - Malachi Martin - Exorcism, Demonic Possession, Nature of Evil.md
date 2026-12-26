@@ -86,7 +86,7 @@ I was thirty-three. Thirty-three. Thirty-three, and it it that was in 1954.
 And when did you first encounter, as a young priest? How did you encounter anybody who was possessed? I know you have done. How many exorcisms have you done?
 
 [00:14:56] Malachi Martin:  
-I've done thousands of minor exorcisms, And about a couple of hundred major ones. Major ones, in duration and in intensity, are difficult, very difficult, and there there are far fewer than the thousands of exorcisms you do every year. Exorcisms against various ailments, like for instance persecution, a complex where you're really being obsessed by by a devil or a demon, or alcoholism, or or or or or it says the human ills. The the list is enormous. Now I first of all came across it in Cairo. That was the first time that I assisted at an exorcism. Cairo,
+I've done thousands of minor exorcisms, And about a couple of hundred major ones. Major ones, in duration and in intensity, are difficult, very difficult, and there there are far fewer than the thousands of exorcisms you do every year. Exorcisms against various ailments, like for instance persecution, a complex where you're really being obsessed by a devil or a demon, or alcoholism, or or or or or it says the human ills. The the list is enormous. Now I first of all came across it in Cairo. That was the first time that I assisted at an exorcism. Cairo,
 
 [00:15:45] Art Bell:  
 Egypt.
@@ -116,7 +116,7 @@ Two and a half years. Yeah, yeah. It's been written up very recently by a simple
 You said again, you said demons. So the majority of possessions are by demons.
 
 [00:19:01] Malachi Martin:  
-That's right. They are all all true possession is by demons. Now, see, there is a distinction between possession and obsession. But obsession is where somebody is being bothered continually. By, for instance, cases I have in hand in the present moment are people who are bothered continually by by appearances of animals with human faces, bothering them or pressures on them at night when they want to go to sleep.
+That's right. They are all all true possession is by demons. Now, see, there is a distinction between possession and obsession. But obsession is where somebody is being bothered continually. By, for instance, cases I have in hand in the present moment are people who are bothered continually by appearances of animals with human faces, bothering them or pressures on them at night when they want to go to sleep.
 
 [00:19:31] Art Bell:  
 Yes.
@@ -161,7 +161,7 @@ He did.
 Once he went into the real thing.
 
 [00:20:56] Art Bell:  
-My my question was going to be how many people who thought they were possessed were diagnosed, in your opinion, incorrectly by psychiatrists who might tend to, because of their own prejudice, want to claim this apparent malady as as their own territory. So, how many never made it to you because they were incorrectly diagnosed?
+My question was going to be how many people who thought they were possessed were diagnosed, in your opinion, incorrectly by psychiatrists who might tend to, because of their own prejudice, want to claim this apparent malady as as their own territory. So, how many never made it to you because they were incorrectly diagnosed?
 
 [00:21:20] Malachi Martin:  
 A very great number, especially when we come down to a thing called MPDs. It's a it's an abbreviation used by psychiatrists for multiple personality disorders. That is, you know, say, let's take the name Hilda, and Hilda says that she becomes Mary in certain occasions, then she becomes a Joan on other occasions, right? And she becomes Geraldine on third occasion. You know, multiple personality disorder, and for a long time, MPDs were simply analysed as MPDs, and then, under certain circumstances, they began to find out that it was much more than that. It was a case of demonic possession, and that has to be very carefully distinguished because you you can make a dreadful mistake and think a true MPD is possessed, or vice versa, that a person really possessed is an MPD.
@@ -523,7 +523,7 @@ And the exorcist could say about that: it was obvious that they were used as obs
 Did somebody like you have consulted with Susan Smith?
 
 [01:14:47] Malachi Martin:  
-Well, if I was asked to, generally we people we we we're very chary about intervening at all, and there's enough work on our plate to keep us going. But yes.
+Well, if I was asked to, generally we people we're very chary about intervening at all, and there's enough work on our plate to keep us going. But yes.
 
 [01:15:01] Art Bell:  
 Can can can somebody, doctor, of any faith, be possessed?
@@ -613,7 +613,7 @@ No, except unless in exceptional cases, you have children born and quickly devel
 How? Let's see. What's the right word? What word am I looking for? In a generational case of possession, is the does the parent actively actively teach this child in the dark ways?
 
 [01:21:18] Malachi Martin:  
-Oh, yes. Yes. They they assign the child to their demon. They they're satisfied with that. The demon becomes what they call a familiar of theirs, and they give it a name. They call it Philip. They call it George. They call it John. They call it James. They call it Mary, whatever. And they assign the child to it. They teach the child to do obeisance to it, and they make the child participate in ceremonies, satanist ceremonies.
+Oh, yes. Yes. They they assign the child to their demon. They're satisfied with that. The demon becomes what they call a familiar of theirs, and they give it a name. They call it Philip. They call it George. They call it John. They call it James. They call it Mary, whatever. And they assign the child to it. They teach the child to do obeisance to it, and they make the child participate in ceremonies, satanist ceremonies.
 
 [01:21:46] Art Bell:  
 Wow, there's a lot of that going on in America today?
@@ -718,7 +718,7 @@ It is impossible not to know it once the person starts talking. It is impossible
 So it's like a war.
 
 [01:39:49] Malachi Martin:  
-It's a war. It's a war. Once it begins, it's a real confrontation, and this is where people make a mistake about treating with with evil spirits. If they think or suspect or know that they're being bothered, they attempt to take it on themselves, and you can't do it. You have no authority.
+It's a war. It's a war. Once it begins, it's a real confrontation, and this is where people make a mistake about treating with evil spirits. If they think or suspect or know that they're being bothered, they attempt to take it on themselves, and you can't do it. You have no authority.
 
 [01:40:06] Art Bell:  
 He's going to say this is one of those " don't try to home things." In other words,
@@ -940,13 +940,13 @@ I do not know Eva. I don't don't work. I love San Francisco. I've been there sev
 Don't don't bother. I I don't choose to be here.
 
 [02:09:29] Malachi Martin:  
-I know. I know. Well, that that's what happens with most of us. Our place of living is imposed on us. But in any case, you have to apply to the local bishop for for an exorcist.
+I know. I know. Well, that that's what happens with most of us. Our place of living is imposed on us. But in any case, you have to apply to the local bishop for an exorcist.
 
 [02:09:43] Caller 1 (Eva):  
 Now you say that a person who is truly possessed is aware of it and and has made a deal.
 
 [02:09:52] Malachi Martin:  
-Well, put it like this: Yes, with with conditions and restrictions. That's true of anybody who's possessed, partially possessed.
+Well, put it like this: Yes, with conditions and restrictions. That's true of anybody who's possessed, partially possessed.
 
 [02:10:02] Caller 1 (Eva):  
 Is it a straightforward deal?
@@ -1126,7 +1126,7 @@ They go after you. They try to challenge your faith.
 Of course, and it's very subtle. And you mustn't be shook by that. You mustn't be shaken by that. You must be able to deal with it and never answer a question. Never take up something shoved at you. Always be in patrol.
 
 [02:17:22] Art Bell:  
-Yeah, a priest. A priest is also a man with with faults, with guilt, with all the things, perhaps fewer than the rest of us, but things that can be thrown into his face to make him weak.
+Yeah, a priest. A priest is also a man with faults, with guilt, with all the things, perhaps fewer than the rest of us, but things that can be thrown into his face to make him weak.
 
 [02:17:35] Malachi Martin:  
 That's right. They can. They can shame him, and they can weaken him. And for that reason, he needs to be virtuous. He needs not to have sin on his soul. He needs to have cleansed his soul in confession. He needs to be clean. If he's not clean, the demon will know it.
@@ -1627,7 +1627,7 @@ Yes, sir.
 Genuine ghosts are visitations by people already dead, who are allowed by God to visit the living for some reason or other, usually known to the person visited, but not admitted by them until they wake up. There are some cases where what we call ghosts is demonic infestation of a house, or a city, or a street. It does happen.
 
 [03:10:25] Art Bell:  
-Have you had occasion where you have exorcised a spirit or a ghost or whatever it is, from from a house, from a structure?
+Have you had occasion where you have exorcised a spirit or a ghost or whatever it is, from a house, from a structure?
 
 [03:10:33] Malachi Martin:  
 In a house, yes, going from room to room, and expelling the demon. It must be done. I'll be doing that in December in in Washington, DC.
@@ -1801,7 +1801,7 @@ That's what the doctors have said. Now I've seen her as normal as you and I. I m
 Yeah, you can presume her normal.
 
 [03:15:43] Caller 7 (Rita):  
-Yeah, but she, she, see, my my daughter pretends to vomit, and she'll just go off.
+Yeah, but she, she, see, my daughter pretends to vomit, and she'll just go off.
 
 [03:15:48] Malachi Martin:  
 Yeah,
@@ -2140,7 +2140,7 @@ What about what about those people that suffer physical maladies that are termin
 I know, I know.
 
 [03:41:05] Art Bell:  
-Simply want out? And I I've thought about this and talked about it on the radio as it talks over many years. And my position was always sort of whose life is it anyway? I'll be in control of my own life. Nobody will tell me what to do. My wife told me, Doctor, "Don't do it. Even if you're suffering, you are meant to go through this. And if you don't go through it, something terrible is going to happen." So, and those words have rung in my ears for years.
+Simply want out? And I've thought about this and talked about it on the radio as it talks over many years. And my position was always sort of whose life is it anyway? I'll be in control of my own life. Nobody will tell me what to do. My wife told me, Doctor, "Don't do it. Even if you're suffering, you are meant to go through this. And if you don't go through it, something terrible is going to happen." So, and those words have rung in my ears for years.
 
 [03:41:33] Malachi Martin:  
 I know, and Art, they ring in my ears now that you've said them, and I won't forget them. They've been said to me on other occasions by other people for other reasons, for the same reasons. The I don't know. I really don't know, Art, in the whole of human history that I have read and talked about and inquired into, I don't know of any explanation justifying human suffering, except the sufferings of Jesus Christ on His cross. If I can identify with His sufferings, in spite of my cancer, in spite of my arthritis, in spite of my AIDS, if I have these things, if I can identify with His sufferings, I can merit.

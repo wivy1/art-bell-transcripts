@@ -2339,7 +2339,7 @@ I'm a big fan of the C. Crane Company. In fact, they have my real talk right now
 They can do it. Wonderful. They believe me. They can do it.
 
 [02:29:44] Caller 8 (Lauren):  
-Yeah. Oh, they are. They they're doing it. They're great people.
+Yeah. Oh, they are. They're doing it. They're great people.
 
 [02:29:47] Art Bell:  
 Anyway, have you a question for David?

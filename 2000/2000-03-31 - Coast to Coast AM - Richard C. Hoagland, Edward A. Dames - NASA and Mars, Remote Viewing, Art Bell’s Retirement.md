@@ -667,7 +667,7 @@ It was never quite clear. I talked to after the Cold War was over. I talked to m
 Do you think it's possible, though, that if anybody can do it or has done it, that maybe Ingo, because of his answer, can do it?
 
 [01:22:26] Ed Dames:  
-No, I I've seen this attempted before. What gets in the way, and this may come as a surprise to you, what gets in the way of its effective use is guardian angels. Turns out that people who have guardian angels, the guardian angel blocks the attack.
+No, I've seen this attempted before. What gets in the way, and this may come as a surprise to you, what gets in the way of its effective use is guardian angels. Turns out that people who have guardian angels, the guardian angel blocks the attack.
 
 [01:22:50] Art Bell:  
 Now, here's another place that I want to draw a line. Ingo's was very careful. You are a loose cannon compared to Ingo. In other words, Ingo only went for verifiable targets, real time verifiable targets. He would never.
@@ -937,7 +937,7 @@ Oh, both of us. In terms, I was king of arrogance for many years. Was a cavalry 
 But how do you consciously, in a session, take an ego that really does still exist in the world, you know, in the everyday world, and go into a remote viewing session and squish it?
 
 [02:08:35] Ed Dames:  
-Oh, that's easy to do when you're remote viewing. It's easy to do when you're meditating. It's tough to do when you're relating to other people. That's when your buttons are pushed. You can go off and sit in the mountain and do all kinds of wonderful meditative sessions. You can remote view and do a great job. But the buttons, the ego buttons, don't get pushed until you start comparing yourself with others, until you start, you know, the one-upmanship, that kind of thing. Those buttons don't get pushed until you're around other people. You know the saints. Hey, they're you know they they're cutouts. They go off by themselves, but they don't have to worry about those buttons being pushed.
+Oh, that's easy to do when you're remote viewing. It's easy to do when you're meditating. It's tough to do when you're relating to other people. That's when your buttons are pushed. You can go off and sit in the mountain and do all kinds of wonderful meditative sessions. You can remote view and do a great job. But the buttons, the ego buttons, don't get pushed until you start comparing yourself with others, until you start, you know, the one-upmanship, that kind of thing. Those buttons don't get pushed until you're around other people. You know the saints. Hey, they're you know they're cutouts. They go off by themselves, but they don't have to worry about those buttons being pushed.
 
 [02:09:13] Art Bell:  
 It's true. Well, what I would like to do at risk, and I'm going to instruct my audience now. I do want to take some calls, but with regard to the announcement I made in the second hour of the program, I do not want to talk about that. I want to take questions for Ed Dames. So if you have questions for Ed, and only if you have questions for Ed, should you be dialing right now. And of course, all the lines have been going readily all night long. I'm going to take a chance and dip in, but I want the subject to be what it is: remote viewing. So here we go. First time caller line, you're on the air with Major Ed Dames. Good morning. Turn your radio off, please.

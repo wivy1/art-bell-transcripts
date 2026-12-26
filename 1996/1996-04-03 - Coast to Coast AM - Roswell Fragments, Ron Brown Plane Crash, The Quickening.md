@@ -182,7 +182,7 @@ So you know that was kind of nice.
 As a wife who knows the route to your heart.
 
 [00:14:00] Caller 3:  
-Oh, sure. We we've been going at it for quite a few years now, and so we know how to get along and appease each other's needs.
+Oh, sure. We've been going at it for quite a few years now, and so we know how to get along and appease each other's needs.
 
 [00:14:08] Art Bell:  
 Well, there you are. Thank you, my friend. I'm glad you enjoyed them.
@@ -244,7 +244,7 @@ Right? Right. I've seen, I've seen and read about that as well. You know, regard
 Well, I don't either. Sorry about the death of Ron Brown. They were going to try to do some rebuilding and get some money injected into the area, so that's tragic. But we are due to leave, and they say we will be out on time. And it is my firm opinion when we leave Bosnia, the fighting is going to resume.
 
 [00:19:43] Caller 4:  
-One other foreign policy comment, you know, regarding the the beating of the aliens, you know, it strikes me that you know we have due process here, and and the fact that we apply it to individuals who are not necessarily U.S. citizens says something about us as a nation. I mean, we seem to be somewhat schizophrenic in that we're a nation of immigrants or descendants of immigrants, and really the American dream is you know bettering bettering our lives. The situation. We we obviously need to do something, but you know I think that due process is important, and I agree with your your statements regarding that.
+One other foreign policy comment, you know, regarding the the beating of the aliens, you know, it strikes me that you know we have due process here, and and the fact that we apply it to individuals who are not necessarily U.S. citizens says something about us as a nation. I mean, we seem to be somewhat schizophrenic in that we're a nation of immigrants or descendants of immigrants, and really the American dream is you know bettering bettering our lives. The situation. We we obviously need to do something, but you know I think that due process is important, and I agree with your statements regarding that.
 
 [00:20:25] Art Bell:  
 I'm glad. Thank you very much for the call. A lot of people don't. They're virtually faxing me and saying, "Boy, did they get what they deserved? Boy, is that going to send a cool message down to Mexico? Come to America, you'll be beaten." Yeah, we definitely need a message, but I don't think that is the one that we wish sent. Now, somebody sent me an interesting fax, and I'm willing to acknowledge they're absolutely right. Dear Art, Here's an experiment. Let's load up an old pickup truck with about 21 white guys. Then let's crash through the Mexican border, race around at a hundred miles an hour, refusing to stop for the policia, and see what happens. Bet you'd have a hard time coming up with volunteers. And if that's not fun enough, let's try it in Israel. Yeah, but I guess the whole point is, this is not Mexico. It's not even Israel. It's America. Back we go west of the Rockies. You're on the air. Hi.
@@ -388,7 +388,7 @@ Yeah, well, I definitely think they're handling this different than they would h
 They are, and a short of one fatigue-clad loony up in Michigan, the rest of the the rest of the militias are staying away and urging everybody else to stay away. And even the militias, even the militias, are saying this is not Waco, this is not Ruby Ridge, it's not the same. And let's not go in.
 
 [00:37:02] Caller 7 (Mister Nomad):  
-Yeah, I'm glad they they're taking that stance and kind of figure that out.
+Yeah, I'm glad they're taking that stance and kind of figure that out.
 
 [00:37:06] Art Bell:  
 Well, I hope that we helped out a little bit by talking to Montana for several days.
@@ -469,7 +469,7 @@ Raid.
 So the police invaded a an apartment building.
 
 [00:39:51] Caller 8:  
-No, raided an apartment building with with with the medical people.
+No, raided an apartment building with the medical people.
 
 [00:39:58] Art Bell:  
 Yes, and what did they find?
@@ -1233,7 +1233,7 @@ I wanted to tell you about something that my wife and I are making.
 Okay.
 
 [01:36:08] Caller 19 (Scott):  
-We we're not doing this under the the government, but we are at present putting together a spacecraft.
+We're not doing this under the the government, but we are at present putting together a spacecraft.
 
 [01:36:18] Art Bell:  
 You're making a spacecraft.
@@ -1443,7 +1443,7 @@ On on the bodies of all the gray gray skin, large eyed aliens.
 Well, I I don't believe in that actually.
 
 [01:40:09] Caller 19 (Scott):  
-Huh. But well, what I have is very believable. And I thought with with all your coverage of the the Richard C. Hoagland stuff.
+Huh. But well, what I have is very believable. And I thought with all your coverage of the the Richard C. Hoagland stuff.
 
 [01:40:19] Art Bell:  
 Oh no! Listen, I'm really fascinated. Is an intense magnetic field created?
@@ -1655,7 +1655,7 @@ I don't know if if the Quickening is, is what you know. I don't know if that's r
 I think it is, and it's like any continuing dramatic story. It's going to be interesting to see where it goes. But I think I know.
 
 [02:06:37] Caller 21 (Joe):  
-Yeah, well, I don't know, and maybe you do. And that leads me to another subject. I wanted, I've been wanting to call you for for three days now, and actually, I've been trying when I had the chance.
+Yeah, well, I don't know, and maybe you do. And that leads me to another subject. I wanted, I've been wanting to call you for three days now, and actually, I've been trying when I had the chance.
 
 [02:06:48] Art Bell:  
 Right.

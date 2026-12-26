@@ -140,7 +140,7 @@ Well, isn't it a pay me now or pay me later thing? In other words, yeah, sure, w
 Well, that's right.
 
 [00:12:05] Art Bell:  
-And so it'll put the whole thing off. But at at some point, even a layman looking at the numbers knows that it's going to crash and burn.
+And so it'll put the whole thing off. But at some point, even a layman looking at the numbers knows that it's going to crash and burn.
 
 [00:12:14] Andrew Gause:  
 Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to $5.5 trillion. Then We're going to print $500 billion worth of bonds,
@@ -448,7 +448,7 @@ Not only will it be worth money, but as the economy gets in trouble, it's it'll 
 [00:35:07] Andrew Gause:  
 That's right. Everyone knows the golden rule. That's right. Whoever has the gold makes the rules. And in a system where there's financial chaos everywhere, and people are losing their shirts to stocks and bonds and other paper-type investments, tangibles shine. And and the person who has those tangibles will be able to swoop in and take advantage of bargains. I mean, I remember in 1980, entire houses trading hands for $2,000 in silver quarters, or for a couple of $20 gold pieces.
 
-These are the types of trades that you'll be able to take advantage of if you've properly positioned yourself. Now, if you're like everybody else in stocks and bonds, you'll be trying to get out with with what's left of your skin. So, take a portion of your wealth and move it over to what the Constitution says is money, and that's gold or silver coins. I publish some booklets. Are you know? I'll give them away to any of your listeners who use your name. Educate yourself, find out what's going on out there, and then take action to protect yourself.
+These are the types of trades that you'll be able to take advantage of if you've properly positioned yourself. Now, if you're like everybody else in stocks and bonds, you'll be trying to get out with what's left of your skin. So, take a portion of your wealth and move it over to what the Constitution says is money, and that's gold or silver coins. I publish some booklets. Are you know? I'll give them away to any of your listeners who use your name. Educate yourself, find out what's going on out there, and then take action to protect yourself.
 
 [00:36:07] Art Bell:  
 You've got a number people can call.
@@ -1180,7 +1180,7 @@ It is.
 We do it for all kinds of reasons. We're very free with money, but I just know those other nations. If we ever got in trouble, oh well, yeah, they might come bail us out, but it wouldn't be with a smile and a forgiveness. It would be. It would be a hardball game, wouldn't it?
 
 [01:20:22] Andrew Gause:  
-You're absolutely right. There would be strings attached everywhere, and you really have to consider where the United States has gone in the last 40 years. You know, we've gone from being the biggest creditor nation and therefore the one less likely to be pushed around to the biggest debtor nation, and now the one most likely to be pushed around. So I think that your your assessment is correct. No one's going to give us an outstretched hand unless it's got a hammer in it.
+You're absolutely right. There would be strings attached everywhere, and you really have to consider where the United States has gone in the last 40 years. You know, we've gone from being the biggest creditor nation and therefore the one less likely to be pushed around to the biggest debtor nation, and now the one most likely to be pushed around. So I think that your assessment is correct. No one's going to give us an outstretched hand unless it's got a hammer in it.
 
 [01:20:48] Art Bell:  
 You want to do one more hour?
@@ -1350,7 +1350,7 @@ All right, thank you. Well, there's the biblical economic take on things, and do
 Technology's certainly there. I can't argue with that, but I just say to people who are waiting, those if you're waiting for somebody to come and say put this chip under your hand before you take action, I think you're waiting a little too long. I suggest that by the time that occurs, if that even occurs, we will have already moved into a cashless society, and most transactions will be conducted electronically. This will be just sold as a method of convenience.
 
 [01:33:24] Art Bell:  
-Well, my my mom always told me that God helps those who help themselves.
+Well, my mom always told me that God helps those who help themselves.
 
 [01:33:28] Unknown Speaker 4:  
 Indeed.
@@ -1443,7 +1443,7 @@ If it's in cash, you have a real problem. You really do, because what I suspect 
 Yes, indeed.
 
 [01:39:09] Andrew Gause:  
-So I would urge you, if you have that much cash, just you know, get out of it. That's like keeping your your milk on the porch. It's spoiling while you're holding it. it, you'd be much better off to buy food, to buy gold and silver coins, to buy art, antiques, an old automobile, an old Harley-Davidson motorcycle. I could think of a hundred things better than just keeping it in cash.
+So I would urge you, if you have that much cash, just you know, get out of it. That's like keeping your milk on the porch. It's spoiling while you're holding it. it, you'd be much better off to buy food, to buy gold and silver coins, to buy art, antiques, an old automobile, an old Harley-Davidson motorcycle. I could think of a hundred things better than just keeping it in cash.
 
 [01:39:29] Art Bell:  
 All right, Andrew. Time for one more, I think, before the bottom of the hour. West of the Rockies, you're on the air with Andrew Gause. Hi.
@@ -1755,7 +1755,7 @@ It certainly is, and and everyone should have a nice, well-stocked pantry and th
 We were thinking about digging up grass and planting corn.
 
 [01:54:34] Andrew Gause:  
-Exactly, because that's how you really produce wealth. You know, when you grow stuff out of the ground, you are producing real wealth. When you exchange paper dollars for for produce, you are not producing anything. That's what we really need to get to in this country: is a production-based economy, and a tax on consumption and free production. If we will just take those steps and remonetize our Federal Reserve System with United States notes, we could have this republic back on a steady course within five years.
+Exactly, because that's how you really produce wealth. You know, when you grow stuff out of the ground, you are producing real wealth. When you exchange paper dollars for produce, you are not producing anything. That's what we really need to get to in this country: is a production-based economy, and a tax on consumption and free production. If we will just take those steps and remonetize our Federal Reserve System with United States notes, we could have this republic back on a steady course within five years.
 
 [01:55:03] Caller 19 (Barb):  
 Have you heard this rumor that that one more hat that Rubin has available to him is selling our gold reserves?
@@ -2071,7 +2071,7 @@ I don't think so at all. No. No. You you might. You know, I was thinking about t
 Who do you think Dole would look to for a VP? That's what I meant when I said talk.
 
 [02:12:00] Caller 24 (Steve):  
-Well, if if he isn't courting Colin Powell now, I don't know. I really and I don't care. I mean, my my governor here in this state is is supporting. If I
+Well, if if he isn't courting Colin Powell now, I don't know. I really and I don't care. I mean, my governor here in this state is is supporting. If I
 
 [02:12:14] Art Bell:  
 If I was Colin Powell,
@@ -2956,7 +2956,7 @@ Oh, I'm calling. I'm from Sacramento.
 Sacramento. So it must be whatever comes on KSTE after me.
 
 [02:54:41] Caller 37:  
-Okay. What it was, it was on the decriminalization of marijuana, and I like to know what are your your views on that. What do you think?
+Okay. What it was, it was on the decriminalization of marijuana, and I like to know what are your views on that. What do you think?
 
 [02:54:52] Art Bell:  
 That I believe that it should be decriminalized.
@@ -3214,7 +3214,7 @@ Because I was going to see if any of your callers knew where I could get a copy 
 That's right, and I don't think you're going to be able to. I made it a point to tape it. The heck was that called? Doggone it!
 
 [03:01:52] Caller 40 (Debbie):  
-Oh, I don't know. I've been racking my my brain.
+Oh, I don't know. I've been racking my brain.
 
 [03:01:55] Art Bell:  
 It was one. It was one where we blew up one of them, and then we blew up two of them, and then the very end of it was where there were zillions of them coming down.

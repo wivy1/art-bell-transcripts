@@ -115,7 +115,7 @@ Yeah, and and you know how stupid I was. I did it several times, figuring I just
 Yeah,
 
 [00:29:09] Art Bell:  
-Really stupid. I appreciate the call, sir. Thank you. We used to go. My grandmother's name was E. She was so named because E. Well, I named her actually. As you would go down in Connecticut to my grandma's house, you would go down this incredible hill, and you know I was a little baby at the time. And when we'd go down the hill, I go E, and so she got her name E. Well, we would visit my grandmother at times when there would be hurricanes coming, and my my next thought at flight concerned taking an umbrella and running down the street in front of about a forty or forty five mile an hour wind. Now that also worked sort of. It would pick you up off the ground and deposit you on your rear end, but for a second you had the feeling of flight east of the Rockies, you're on the air. Hello.
+Really stupid. I appreciate the call, sir. Thank you. We used to go. My grandmother's name was E. She was so named because E. Well, I named her actually. As you would go down in Connecticut to my grandma's house, you would go down this incredible hill, and you know I was a little baby at the time. And when we'd go down the hill, I go E, and so she got her name E. Well, we would visit my grandmother at times when there would be hurricanes coming, and my next thought at flight concerned taking an umbrella and running down the street in front of about a forty or forty five mile an hour wind. Now that also worked sort of. It would pick you up off the ground and deposit you on your rear end, but for a second you had the feeling of flight east of the Rockies, you're on the air. Hello.
 
 [00:30:03] Caller 3:  
 Hey Art, how are you doing?
@@ -151,7 +151,7 @@ The way a bird lands. Haven't you ever watched a bird land?
 Well, sure.
 
 [00:30:38] Art Bell:  
-Well, same way. I mean, you sort of, if you watch a bird, they they'll zoom in and they'll sort of the wings will come up for a second, and they'll brake in the air, and sort of gently come down on their little clawed feet.
+Well, same way. I mean, you sort of, if you watch a bird, they'll zoom in and they'll sort of the wings will come up for a second, and they'll brake in the air, and sort of gently come down on their little clawed feet.
 
 [00:30:51] Caller 3:  
 Yeah, I get the idea that people who would be happiest about the wings would be the leg doctors, you know, the people dealing with human knees, which are, you know, already kind of bad.
@@ -771,7 +771,7 @@ All right. If you're going to make X rays, X rays, as you know, require a lot of
 Yes.
 
 [01:11:10] Seth Shostak:  
-X rays are pretty energetic, and that's why they can go right through your shoe and through your teeth and everything else. I guess they don't go through your teeth, but they can go through your your head and show your teeth.
+X rays are pretty energetic, and that's why they can go right through your shoe and through your teeth and everything else. I guess they don't go through your teeth, but they can go through your head and show your teeth.
 
 [01:11:19] Art Bell:  
 But a specific spot at the North Pole with gigawatts of X rays.
@@ -795,7 +795,7 @@ No, we don't. It would be very difficult to do that from the ground. Obviously, 
 That's correct.
 
 [01:13:01] Seth Shostak:  
-Yeah, and the Chandra Observatory, of course, is not on the ground, sitting you know somebody's backyard. It's up in orbit, and the reason for that is that the X-rays really don't make it through our atmosphere. They they get they get stopped by by the atmosphere. Fortunately for us, I might say. So it would be tough for us to look for X-rays.
+Yeah, and the Chandra Observatory, of course, is not on the ground, sitting you know somebody's backyard. It's up in orbit, and the reason for that is that the X-rays really don't make it through our atmosphere. They they get they get stopped by the atmosphere. Fortunately for us, I might say. So it would be tough for us to look for X-rays.
 
 [01:13:19] Art Bell:  
 But Chandra found it very quickly. Now, just humor me. Is it not true? What are they called? You know, this concept that aliens might place the equivalent of an obelisk or something on a moon that would either send out signals or wait to receive a certain thing and then you know sort of relay back to the ETs that hey guess what folks somebody has arrived
@@ -1179,7 +1179,7 @@ Oh, I see, and then come back and see if...
 Huh.
 
 [01:42:12] Seth Shostak:  
-The the idea is really quite simple. I mean, if you have a telecommunications satellite or a local radar or something like that, that signal will be so strong that you'll pick it up no matter where you point your your antenna.
+The the idea is really quite simple. I mean, if you have a telecommunications satellite or a local radar or something like that, that signal will be so strong that you'll pick it up no matter where you point your antenna.
 
 [01:42:23] Art Bell:  
 Right.
@@ -1623,7 +1623,7 @@ Yes,
 It's an instrument that we can use 24/7. We can use it all the time, which you know we can't do with Arecibo. Arecibo is in such tremendous demand that we get these you know weeks in the spring and weeks in the fall. But by having more telescope time, you can sort of make up for some of that loss in sensitivity. But the really interesting thing is you can look at stars much more quickly with it because you don't have to look at them one at a time. Right, we have to do here. Okay, it's enormously faster.
 
 [02:17:04] Art Bell:  
-All right. Do you, from time to time, actually check on what's going on with with the installation?
+All right. Do you, from time to time, actually check on what's going on with the installation?
 
 [02:17:11] Seth Shostak:  
 Oh yeah, absolutely. Yeah, and they're not being planted in the ground yet. We're not that that far. We have a small test array actually near Berkeley, California, of more conventional backyard satellite antennas, which allow us to test out systems for rejecting interference and you know things like that. So no, it's a big big engineering job, and it's well on its way. These guys are very keen and I might say very clever.
@@ -2029,7 +2029,7 @@ Well, I think if we get a signal, it probably will have a message on it. Now, mi
 Well, all right, but even when you consider the carrier, as I recall, the first contact in the movie Contact, it was pulsing prime numbers. Would that be a a reasonable a mathematical communication that could be done with the carrier itself?
 
 [02:44:39] Seth Shostak:  
-Well, you could do that. That's sort of like Morse code. You know, any ham knows that you can take a a carrier, you know, just essentially a a pure tone, and just turn it on and off with your your hand there and make Morse code. And if they were doing that, you might pick up some of that. They'd have to have a really slow fist. They'd have to be sending the those characters really slowly for.
+Well, you could do that. That's sort of like Morse code. You know, any ham knows that you can take a a carrier, you know, just essentially a a pure tone, and just turn it on and off with your hand there and make Morse code. And if they were doing that, you might pick up some of that. They'd have to have a really slow fist. They'd have to be sending the those characters really slowly for.
 
 [02:44:59] Art Bell:  
 Yeah, but the likelihood that the equivalent of Morse would have invented something like that elsewhere is very slim. But but prime numbers are prime numbers, and

@@ -1521,7 +1521,7 @@ Well, why
 Don't we really alter it? They really, if that was a real intention, it'd be interesting to see. There's one of Shakespeare's play. I think it's Othello about the women are withhold marital relations with their men, and that's not the worst. I mean, you can imagine what enough people doing something together could do. I think
 
 [02:27:09] Caller 12:  
-Just praying for the whole world to get along, or or for just end this war. Why we were there on a false pretense, and then now we're still killing people for for what? For the false pretense.
+Just praying for the whole world to get along, or or for just end this war. Why we were there on a false pretense, and then now we're still killing people for what? For the false pretense.
 
 [02:27:23] Bill Sweet:  
 Well, you see how complicated it became instantly. Now it's become very complicated. It's not a simple thing at all.

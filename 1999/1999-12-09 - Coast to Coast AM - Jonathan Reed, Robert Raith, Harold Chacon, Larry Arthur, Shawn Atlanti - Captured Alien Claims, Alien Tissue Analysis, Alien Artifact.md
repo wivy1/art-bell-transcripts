@@ -709,7 +709,7 @@ Okay. When we keep sampling and testing it, we look for chromosomes because we'r
 Yes.
 
 [01:11:57] Harold Chacon:  
-And we're looking for for more specific proofs and findings, and when we did the chromosome study, it revealed that the red blood cells, or what we could be resembling red blood cells, they have a chromosome count of 46, exactly as humans.
+And we're looking for more specific proofs and findings, and when we did the chromosome study, it revealed that the red blood cells, or what we could be resembling red blood cells, they have a chromosome count of 46, exactly as humans.
 
 [01:12:17] Art Bell:  
 Okay.
@@ -865,7 +865,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the Premiere
 I would like to remind all of you, the photographs documenting everything we're talking about tonight are on my website right now. These include new photographs never before seen, an object that will be described to you that has markings similar to those found in 1947 and claimed to be from the Roswell crash. Go look for yourself; it's a mind bender. My guests are Dr. Jonathan Reed, Robert Raith, the alien in the freezer story. Last hour we heard from Dr. Harold Chacon that the blood samples and the tissue samples and muscle that he examined were not human samples. Repeat, without question, without question, not human samples. In a moment, we'll hear from Dr. Reed's former landlord about what happened up there, and we'll verify more of his story. So all of that coming up. Stay right there. In a moment, we resume the program and the trail of evidence. Well, all right, back now to my guests, gentlemen. Welcome back, Dr. Reed, Robert Raith, and we are now joined by Larry Arthur. But first, Dr. Reed, when exactly in the chronology of events in the story, was your house ransacked?
 
 [01:30:03] Jonathan Reed:  
-The ninth day from from day one, when I brought the creature home, I basically had been driving back to my house in the evening and realized that there were three large step vans parked in front of my house and people going in and out them with hand trucks, with men dressed in like moving, moving attire, like like similar to a jumpsuit.
+The ninth day from day one, when I brought the creature home, I basically had been driving back to my house in the evening and realized that there were three large step vans parked in front of my house and people going in and out them with hand trucks, with men dressed in like moving, moving attire, like like similar to a jumpsuit.
 
 [01:30:31] Art Bell:  
 Right.
@@ -907,7 +907,7 @@ Well, didn't provide too many details over the phone, but he didn't sound like h
 All right, so over you went, and what did you find?
 
 [01:32:36] Larry Arthur:  
-Well, I don't know how to describe it. It certainly wasn't vandalism, but it looked to me like somebody was looking for something. I do a lot of remodeling, and in fact, after the fact, after this happened, I had been considering selling the house. This clinched that decision for me. It took me a couple of months working, you know, in my spare time. But I put quite a few hours in the house, getting it ready for for sale and cleaning up.
+Well, I don't know how to describe it. It certainly wasn't vandalism, but it looked to me like somebody was looking for something. I do a lot of remodeling, and in fact, after the fact, after this happened, I had been considering selling the house. This clinched that decision for me. It took me a couple of months working, you know, in my spare time. But I put quite a few hours in the house, getting it ready for sale and cleaning up.
 
 [01:33:22] Art Bell:  
 Well, how would how would you describe the condition of the house? I mean, were drawers torn open and emptied? Were things smashed? Was it a search that had gone on in your opinion, or you know, what was the condition?
@@ -1830,7 +1830,7 @@ It's getting darker.
 Getting darker. All right. So
 
 [02:27:59] Jonathan Reed:  
-My my whole thought mindset at that point was I've got to get out of here. I started to put things back, my camera back in the pack, and I thought I've got a thermal blanket. A thermal blanket is something that you take with you just in case you have to cover yourself up for a night and survive.
+My whole thought mindset at that point was I've got to get out of here. I started to put things back, my camera back in the pack, and I thought I've got a thermal blanket. A thermal blanket is something that you take with you just in case you have to cover yourself up for a night and survive.
 
 [02:28:20] Art Bell:  
 That's right.
@@ -3074,7 +3074,7 @@ He was also physically beaten in his you know around and about his head, where i
 Okay. I'm sorry to hear that. Is there any way though I could get your book on audio cassette?
 
 [03:28:06] Jonathan Reed:  
-Well, we're working on that. We're going to work on getting them on audio cassette for for the sight impaired. And you know we can only do so much at a time.
+Well, we're working on that. We're going to work on getting them on audio cassette for the sight impaired. And you know we can only do so much at a time.
 
 [03:28:16] Caller 8:  
 Yeah.
@@ -3202,7 +3202,7 @@ This is Buck from Virginia.
 Hi there.
 
 [03:32:32] Caller 10 (Buck):  
-Hi, Dr. Reed. I find you very credible. However, a lot of people obviously may have different opinions. On December 21, 1998, Major Ed Dames was a guest on this program, and he expressed a lot of disbelief in your your claims.
+Hi, Dr. Reed. I find you very credible. However, a lot of people obviously may have different opinions. On December 21, 1998, Major Ed Dames was a guest on this program, and he expressed a lot of disbelief in your claims.
 
 [03:32:50] Art Bell:  
 Actually, he was the one who thought that there was a shadow box. I'm trying to remember how he put it. A shadow box. For the obelisk photo. photo.

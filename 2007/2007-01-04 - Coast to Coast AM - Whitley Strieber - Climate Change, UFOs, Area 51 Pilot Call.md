@@ -1187,7 +1187,7 @@ Yeah, yeah, absolutely. And and I know Graham too. Yeah. So, anyway, there's thi
 That's right.
 
 [02:34:04] Whitley Strieber:  
-We are very attuned to this extraordinary mystery. That's why there's a huge spiritual awakening taking place on Earth right now, on a religious level, and from from from the most conventionally religious people to the most unconventionally, there is this sense of something great in our presence, in the air, all around us, and within us, and it's true because there is a change of age taking place, and we're part of it.
+We are very attuned to this extraordinary mystery. That's why there's a huge spiritual awakening taking place on Earth right now, on a religious level, and from the most conventionally religious people to the most unconventionally, there is this sense of something great in our presence, in the air, all around us, and within us, and it's true because there is a change of age taking place, and we're part of it.
 
 [02:34:36] Art Bell:  
 All right, maybe one more, Lloyd, in Calgary, Canada. You're on with Whitley.

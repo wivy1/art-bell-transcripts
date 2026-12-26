@@ -137,7 +137,7 @@ Can you imagine the insensitivity? The cavalier attitude.
 What is this? The mainframe computer that that holds all this information is called Big Brother.
 
 [00:26:23] Caller 2 (Jerry):  
-Apparently, they've been assembling a database from from day one in the White House. This reported on CNN and also on CBN.
+Apparently, they've been assembling a database from day one in the White House. This reported on CNN and also on CBN.
 
 [00:26:31] Art Bell:  
 Yeah, I can almost I can almost picture Craig Livingstone with a big old piece of mainframe computer lugging it down to the basement of the White House on his back, beginning to do data entry.
@@ -229,7 +229,7 @@ I think the American people realize too that the Republicans are just a bunch of
 I think if you were to ask the American people and poll them, they would say that the the Democrats are every bit as pathetic and worthless and corrupt as the Republicans. Now, what do you think about that?
 
 [00:29:58] Caller 3 (American Observer):  
-I think. Be honest now. I think you're correct, but you know the Republicans seem to seem to be be willing to go to any lengths, including this thing with with Mrs. Clinton consulting a guru. They seem to be willing to go to any lengths to discredit this presidency. Now let
+I think. Be honest now. I think you're correct, but you know the Republicans seem to seem to be be willing to go to any lengths, including this thing with Mrs. Clinton consulting a guru. They seem to be willing to go to any lengths to discredit this presidency. Now let
 
 [00:30:21] Art Bell:  
 Me let me try and remember back to the business about the astrologer and Nancy Reagan. There's something about that, wasn't there?
@@ -433,7 +433,7 @@ However, I just really feel that the Christian Coalition and the Republican Part
 Yeah, I'm not a big fan of Ralph Reed's. As a matter of fact, lately he's been annoying me. Yeah,
 
 [00:36:47] Caller 7 (Jeff):  
-You know, he's been annoying me for for a while as well. And you know, it's just it seems that too many people in this country are just looking for somebody to blame their problems on instead of taking personal responsibility.
+You know, he's been annoying me for a while as well. And you know, it's just it seems that too many people in this country are just looking for somebody to blame their problems on instead of taking personal responsibility.
 
 [00:37:00] Art Bell:  
 That's right.
@@ -2020,7 +2020,7 @@ Too too long an acronym. There's a problem with it right there.
 Well, how about the United Earth Committee? That's better. Okay, United Earth Committee. Well, I figure there's four laws.
 
 [02:23:11] Art Bell:  
-See, the the liberals have a way of coming up with good acronyms like Earth First. You know, I mean that has a real ring to it. Even though it it politically is off the left bank, it has a good ring. They they're good with acronyms. Earth First. It has kind of a ring to it. Everybody would say that. It's like saying Motherhood First, right? Earth First. It sounds so good. West of the Rockies, you're on the air.
+See, the the liberals have a way of coming up with good acronyms like Earth First. You know, I mean that has a real ring to it. Even though it it politically is off the left bank, it has a good ring. They're good with acronyms. Earth First. It has kind of a ring to it. Everybody would say that. It's like saying Motherhood First, right? Earth First. It sounds so good. West of the Rockies, you're on the air.
 
 [02:23:37] Caller 32 (Clyde):  
 Hi, Art. This is Clyde over here in Las Vegas.
@@ -2181,7 +2181,7 @@ Yeah.
 Because I don't think I should give my beliefs, impose my beliefs in other people. If somebody else wants to do it, fine. Myself, I won't do it. I will not let it do it. You know, so I agree with you. You have your beliefs, believe in them, but don't impose them on other people.
 
 [02:31:45] Art Bell:  
-All right, sir. Thank you very much. I don't know. There is, I don't know. Abortion is kind of a different deal. And my my belief on abortion is that it is life. It is life. When you abort a child, even even late-term abortions. My God, that's really awful. You imagine that partial birth? You know what that means? That means when all of the child has exited the the mother's uterus, but the head, they reach up with a pair of scissors and stick it in the back of the baby's head. Now, I'm no supporter of that. To me, that's murder. 
+All right, sir. Thank you very much. I don't know. There is, I don't know. Abortion is kind of a different deal. And my belief on abortion is that it is life. It is life. When you abort a child, even even late-term abortions. My God, that's really awful. You imagine that partial birth? You know what that means? That means when all of the child has exited the the mother's uterus, but the head, they reach up with a pair of scissors and stick it in the back of the baby's head. Now, I'm no supporter of that. To me, that's murder. 
 
 However, I am a supporter of birth control, and that's that's choice. You know, you're choosing not to get pregnant. I'm a big supporter of that. And what's biggest thing gets in the way of that? Catholic Church. And I'm not a supporter of that for that reason. You know, I I see nothing wrong with preventing the birth, preventing the the horrible choice that inevitably, no matter what we argue about and talk about, people are going to make. They've got a pregnancy they don't want. A lot of them are going to turn to abortion, and you and I both know that's right. What, two and one and a half million a year? Shameful. We should be preventing these births. That's the answer to abortion. 
 
@@ -2238,7 +2238,7 @@ Yeah, he asked all the questions, and he goes, "Oh, that was cool." I thought th
 Well, it reminded me of the hearing yesterday, frankly.
 
 [02:35:23] Caller 36 (Karen):  
-Yeah, basically that's true. Also, I I've noticed that the declination of our society, like you know, the other night in Fresno where I live, they had three shootings, and then the other night they had some useless stabbing, which was kind of annoying, and just things like that just really irritate me. I mean,
+Yeah, basically that's true. Also, I've noticed that the declination of our society, like you know, the other night in Fresno where I live, they had three shootings, and then the other night they had some useless stabbing, which was kind of annoying, and just things like that just really irritate me. I mean,
 
 [02:35:46] Art Bell:  
 Yeah, it's like you get sick of seeing it. You turn on the local news, and it's a parade of death and maiming.
@@ -2550,7 +2550,7 @@ Oh my God!
 Hey, what a way to end a show.
 
 [02:45:59] Caller 41 (Rittmeister Gerhard):  
-Well, from from California, which is going to be proud to have the honor to be the millstone around Bill Clinton's liberal extremist...
+Well, from California, which is going to be proud to have the honor to be the millstone around Bill Clinton's liberal extremist...
 
 [02:46:08] Art Bell:  
 How come that...

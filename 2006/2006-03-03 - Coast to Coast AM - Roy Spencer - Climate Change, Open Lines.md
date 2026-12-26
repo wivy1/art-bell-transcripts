@@ -122,7 +122,7 @@ Lung disease.
 Huh.
 
 [00:12:30] Art Bell:  
-About 40% or better. That's incredible. And so you know, many of these countries that you're talking about really are going to contribute very, very heavily. And as you point out, we've we've become a little better. I mean, California's a little cleaner. Some of our lakes and our water is cleaned up a little bit, and things are generally, I would say, admittedly better here. But then you've got Eastern Europe, you've got all of Asia, you've got all these emerging technological nations, and so I guess what we all want to know is if you take that natural cycle and then you're 50% a man's hand, and you look at the possibilities, no, the probabilities with with climate modeling or whatever, do you and Dr. Hansen disagree on the on the probable outcome, the effects for mankind if we continue on the same path, which obviously you believe we will?
+About 40% or better. That's incredible. And so you know, many of these countries that you're talking about really are going to contribute very, very heavily. And as you point out, we've we've become a little better. I mean, California's a little cleaner. Some of our lakes and our water is cleaned up a little bit, and things are generally, I would say, admittedly better here. But then you've got Eastern Europe, you've got all of Asia, you've got all these emerging technological nations, and so I guess what we all want to know is if you take that natural cycle and then you're 50% a man's hand, and you look at the possibilities, no, the probabilities with climate modeling or whatever, do you and Dr. Hansen disagree on the on the probable outcome, the effects for mankind if we continue on the same path, which obviously you believe we will?
 
 [00:13:30] Roy Spencer:  
 I think he believes that the climate system is more sensitive to extra CO2 than I believe it is. Probably by, I'm guessing, but let's say maybe at least a factor of two. And of course, then you've got people who think that there are these tipping points where you know the system is really sensitive beyond some point and it warms uncontrollably. I basically do not believe in that theory. But then you know this is an area of science that we don't have perfect knowledge of, so it's almost like anything is possible.
@@ -1399,7 +1399,7 @@ Jeffrey from Nashville.
 Yes, sir.
 
 [01:48:29] Caller 10 (Jeffrey):  
-Wilson, I I'm an amateur meteorologist, and I've been studying a lot of theories in the area, but I have to say that a portion of the global warming is from factories and automobiles and airplanes. Then another position of it is actually coming from natural Earth. We have gone through a standard warm cycle and we're getting warmer and warmer. As we get to a point, on the highest point of the warming cycle, like you put warm water in an ice tray in the freezer to cause it to freeze.
+Wilson, I'm an amateur meteorologist, and I've been studying a lot of theories in the area, but I have to say that a portion of the global warming is from factories and automobiles and airplanes. Then another position of it is actually coming from natural Earth. We have gone through a standard warm cycle and we're getting warmer and warmer. As we get to a point, on the highest point of the warming cycle, like you put warm water in an ice tray in the freezer to cause it to freeze.
 
 [01:49:10] Art Bell:  
 Yes.

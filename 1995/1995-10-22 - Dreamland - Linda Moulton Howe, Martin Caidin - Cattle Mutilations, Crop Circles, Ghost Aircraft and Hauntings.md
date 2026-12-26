@@ -301,7 +301,7 @@ And the, but this goes on. This is how Ghosts of the Air was written. I've been 
 I'm surprised they would even give you that permission now.
 
 [00:29:09] Martin Caidin:  
-They do for one. They only did for one reason because I went on the hook also by by explaining some of the things that had happened to me in the air, and with or without other people around, because I put my name on a line, I put my neck on a line, and they have been reading my stuff for years, and I've flown with many of them, so that decided them right there on spot. There was enough to let them go ahead.
+They do for one. They only did for one reason because I went on the hook also by explaining some of the things that had happened to me in the air, and with or without other people around, because I put my name on a line, I put my neck on a line, and they have been reading my stuff for years, and I've flown with many of them, so that decided them right there on spot. There was enough to let them go ahead.
 
 [00:29:33] Art Bell:  
 Very good friend of mine, also here in Las Vegas, John Lear, son of you know Bill Lear, Learjet fame.
@@ -574,7 +574,7 @@ They've seen things, but not one single astronaut will say flatly he's seen some
 The closest that I've heard is Neil Armstrong, who has made some very cryptic, unusual statements. Most recently at the White House, about things out there that we can barely imagine, and you know he hints at what might be there, as though he wants to tell but can't.
 
 [01:02:37] Martin Caidin:  
-It's tough to explain or to break down because even Gordon Cooper, when he was stationed in in northern Europe with with NATO, reported seeing discs flying so far overhead they could not intercept them with their F-84 Thunderjet fighters. But then, not being able to explain something doesn't give us the right to extrapolate what it might be a fact?
+It's tough to explain or to break down because even Gordon Cooper, when he was stationed in in northern Europe with NATO, reported seeing discs flying so far overhead they could not intercept them with their F-84 Thunderjet fighters. But then, not being able to explain something doesn't give us the right to extrapolate what it might be a fact?
 
 [01:03:00] Art Bell:  
 That's right.
@@ -1060,7 +1060,7 @@ Exactly, and the two jets came circling around us. And in the meantime, there we
 I see.
 
 [01:39:13] Martin Caidin:  
-And these two jets flew around us, and we heard the call from radar from from command control at Corpus. Have you have you intercepted the aircraft? They said yes, but you're not going to believe what we've got. So we finally landed. We landed at Corpus Christi, and the Coast Guard was kind enough to tow us into a hangar and give us emergency repairs.
+And these two jets flew around us, and we heard the call from radar from command control at Corpus. Have you have you intercepted the aircraft? They said yes, but you're not going to believe what we've got. So we finally landed. We landed at Corpus Christi, and the Coast Guard was kind enough to tow us into a hangar and give us emergency repairs.
 
 [01:39:34] Art Bell:  
 I have just two brief questions. Did you know that you did not have brakes when you took off?

@@ -3889,7 +3889,7 @@ This is Merchant in Sacramento. I have a dog story.
 A dog story.
 
 [02:34:53] Caller 83:  
-Yes, sir. I was up in Oregon in 1999, and this was during the time when this advertising was going on by by the Chihuahua on the advertising the Chalupas.
+Yes, sir. I was up in Oregon in 1999, and this was during the time when this advertising was going on by the Chihuahua on the advertising the Chalupas.
 
 [02:35:14] Art Bell:  
 I remember, yeah, the Chalupas.

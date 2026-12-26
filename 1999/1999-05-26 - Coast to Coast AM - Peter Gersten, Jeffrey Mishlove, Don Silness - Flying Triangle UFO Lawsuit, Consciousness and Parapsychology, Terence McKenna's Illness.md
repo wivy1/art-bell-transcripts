@@ -1980,7 +1980,7 @@ Family, and I feel much the same way. I think Terence was- is probably the most,
 Mm-hmm.
 
 [02:42:58] Jeffrey Mishlove:  
-in dealing with the, the tragedies that are taking place in these schools.
+in dealing with the tragedies that are taking place in these schools.
 
 [02:43:04] Art Bell:  
 Well, I surely agree with that as well. It's good to hear it from her and from other people. You don't hear enough of it these days, and maybe that's part of you know the whole picture of what's wrong now. I don't know, but yes, it was good to hear it from her. And I am contemplating what we might do in terms of mass concentration for Terence.
@@ -2529,7 +2529,7 @@ That's certainly worthy of consideration. At any rate, it would appear to be a f
 Well, it would probably make better sense for them to clone embryos because they'd all be starting out at the same age and wouldn't have that problem.
 
 [03:18:53] Art Bell:  
-It's a good point, but again, would you get these? What do they call these things? The caps, these telomeres. Would you get them? That's what they're going to have to find out. at at a fetal point, at a beginning point, or would you get them at the older point? No matter what you did,
+It's a good point, but again, would you get these? What do they call these things? The caps, these telomeres. Would you get them? That's what they're going to have to find out. at a fetal point, at a beginning point, or would you get them at the older point? No matter what you did,
 
 [03:19:21] Caller 15:  
 well, you're probably getting a perfect copy. of their older point. if you start out when they're three.

@@ -1065,7 +1065,7 @@ So, these spiritual truths now are known as prophecies, and these spiritual trut
 All right, on our toll free line, you're on the air with Lori Toye.
 
 [01:11:13] Caller 7:  
-Yeah, yes, Art. I've been listening very intently for the last 90 minutes, and with the extreme sincerity to Lori, I I'm retired now, but I was a clinical psychologist for 22 years, and I must tell you that this is a classical case, a classical case, textbook case of deep emotional rejection. The title of your map, I Am America, gave away pretty much the trouble that I see and hear in your voice, and I would just recommend that you seek some kind of professional help in your state. I can certainly recommend a couple of names of people that you might be able to see.
+Yeah, yes, Art. I've been listening very intently for the last 90 minutes, and with the extreme sincerity to Lori, I'm retired now, but I was a clinical psychologist for 22 years, and I must tell you that this is a classical case, a classical case, textbook case of deep emotional rejection. The title of your map, I Am America, gave away pretty much the trouble that I see and hear in your voice, and I would just recommend that you seek some kind of professional help in your state. I can certainly recommend a couple of names of people that you might be able to see.
 
 [01:11:58] Art Bell:  
 What is it, sir, that you think you hear?
@@ -1202,7 +1202,7 @@ Yes.
 And and did you ever read or hear of Josephus who wrote the history of the Jews?
 
 [01:19:48] Lori Toye:  
-I I'm not familiar with that work. No.
+I'm not familiar with that work. No.
 
 [01:19:51] Caller 10:  
 Well, he he said that there were three religious sects over there: the Sadducees, the Pharisees, and the Essenes. He cursed the Sadducees and the Pharisees, and he said beware of their doctrine. Now the doctrine of the Sadducees and the Pharisees was that they believed that man was in charge of his own fate.
@@ -1892,7 +1892,7 @@ Great.
 [01:54:16] Caller 21:  
 But I had a I had an experience at the age of 24 years old of a new birth, and it happened when I went into my home, and then I felt God's presence, and I used to wonder when people would say about being born again, and I experienced a spiritual birth, and that was the day when I took Christ as my personal Savior, and I have never been the same since.
 
-And I know in my heart that God is the Great I Am, and He's made such a difference in me, even in my thinking, and in my my appetites for things. He just it's like I became clay and He was the Potter, and I thought I'd share that with you, honey.
+And I know in my heart that God is the Great I Am, and He's made such a difference in me, even in my thinking, and in my appetites for things. He just it's like I became clay and He was the Potter, and I thought I'd share that with you, honey.
 
 [01:55:02] Lori Toye:  
 Thanks for sharing your heart.

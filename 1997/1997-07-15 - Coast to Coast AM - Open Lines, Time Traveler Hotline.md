@@ -232,7 +232,7 @@ Great pick. Hey, Art, I was recently back in Austin, Texas, at my brother's hous
 No, no, you're the first. First it's elves, now cousin of the chupacabra.
 
 [00:30:16] Caller 3 (Jim):  
-Well, this one here they they've dubbed it. Let's see if I can pronounce this right. Chupa lavetka, which means cousin of the chupacabra.
+Well, this one here they've dubbed it. Let's see if I can pronounce this right. Chupa lavetka, which means cousin of the chupacabra.
 
 [00:30:31] Art Bell:  
 I guess so.

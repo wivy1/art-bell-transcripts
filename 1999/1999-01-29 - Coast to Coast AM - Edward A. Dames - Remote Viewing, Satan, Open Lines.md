@@ -296,7 +296,7 @@ Yeah, it's a confluence of events now. There's no need to really do any predicti
 Yeah, I'm aware of it.
 
 [00:36:04] Edward A. Dames:  
-Hawaiian Islands, and we we've done that as a result of what we've seen over the horizon using our tool.
+Hawaiian Islands, and we've done that as a result of what we've seen over the horizon using our tool.
 
 [00:36:13] Art Bell:  
 Well, you've been in Hawaii for a while. How do you like it?

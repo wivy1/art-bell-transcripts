@@ -335,7 +335,7 @@ The Teletubbies started singing.
 By themselves, yeah. We were petrified. We woke up. We were like shaken and scared. I threw them out. You know, I threw them out.
 
 [00:13:52] Art Bell:  
-You know, I'll tell you what I'll do, Stephanie. I've got your phone number, your personal phone number. So if any investigator out there feels like pursuing this with cameras or a team, they they're going to need more details, and I'll sort of screen them, and if they, you know, I'll put you in touch. How's that?
+You know, I'll tell you what I'll do, Stephanie. I've got your phone number, your personal phone number. So if any investigator out there feels like pursuing this with cameras or a team, they're going to need more details, and I'll sort of screen them, and if they, you know, I'll put you in touch. How's that?
 
 [00:14:14] Stephanie:  
 I know, I appreciate it because I would like to, you know, I mean, if there's something here, if someone did, you know, some evil spirit here, I definitely wanted to get out of this house.
@@ -1405,7 +1405,7 @@ Well, microburst is what we talked about earlier about the winds falling from a 
 The downdraft, right?
 
 [01:11:42] Warren Faidley:  
-Right, the downdraft and move out across the ground. Or of course, if you're flying, that won't do you much good. But if you're up in the air and they they'll push you down towards the ground. So that's why you hear that term used.
+Right, the downdraft and move out across the ground. Or of course, if you're flying, that won't do you much good. But if you're up in the air and they'll push you down towards the ground. So that's why you hear that term used.
 
 [01:11:53] Art Bell:  
 These microbursts are visible on some types of radar.

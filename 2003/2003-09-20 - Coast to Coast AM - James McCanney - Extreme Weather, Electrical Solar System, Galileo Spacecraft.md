@@ -309,7 +309,7 @@ I mean, I don't know. I asked the same question before the war. I said, I'm not.
 Well, you know, I hate to say this, but it's almost like America's like becoming a terrorist nation, while the government-I should say, not the people, but the government-well, in a matter of speaking. You
 
 [00:40:49] Art Bell:  
-Know, from from the perspective, perhaps, of somebody in Iraq, that might be true. I'm sure I don't look at it that way. However, I really do question our motivation. It seems to me the only reason that you risk the life of your citizens, your young men and women, is if your nation is in prime danger. You know, if if somebody's threatening you, somebody has attacked you, and you can't pin nine one one on them, so that one didn't work, and and and it doesn't look like they had weapons of mass destruction. We haven't found them yet, anyway, and even if they do, they weren't poised to use them on us. And so, you know, I'm not clear about why we did it. There wasn't enough of an immediate threat to to toss American lives into the pot.
+Know, from the perspective, perhaps, of somebody in Iraq, that might be true. I'm sure I don't look at it that way. However, I really do question our motivation. It seems to me the only reason that you risk the life of your citizens, your young men and women, is if your nation is in prime danger. You know, if if somebody's threatening you, somebody has attacked you, and you can't pin nine one one on them, so that one didn't work, and and and it doesn't look like they had weapons of mass destruction. We haven't found them yet, anyway, and even if they do, they weren't poised to use them on us. And so, you know, I'm not clear about why we did it. There wasn't enough of an immediate threat to to toss American lives into the pot.
 
 [00:41:34] Caller 5 (Max):  
 Well, you know, I'm starting to see this, and I hate to say this, but George Bush Jr. is starting to look a little more and more like Hitler.
@@ -1034,7 +1034,7 @@ Now imagine when all of a sudden you get a solar flare, and the increased pressu
 Right.
 
 [01:37:08] James McCanney:  
-So that's when you get storm activity, and you can see this. So I look at the sun at SOHO, and by the way, when we we had a short conversation before the show about your your ham radio operation there in the last few weeks, I took a close look at the solar conditions.
+So that's when you get storm activity, and you can see this. So I look at the sun at SOHO, and by the way, when we we had a short conversation before the show about your ham radio operation there in the last few weeks, I took a close look at the solar conditions.
 
 [01:37:27] Art Bell:  
 Oh, let me tell you, brother, it's brutal.
@@ -1471,7 +1471,7 @@ Well, I'll give an example of one that was very much on the record. James Farquh
 Okay, what is it that you buy then? In other words, for example, the Galileo, what do you think they might what do you speculate they might do with it other than crash it into Jupiter
 
 [02:15:36] James McCanney:  
-Well there is a probe that will it was designed to crash into Jupiter's upper atmosphere crash is probably not a good word because it's just a very thin atmosphere up there. But at any rate, there are two disks on Galileo. I think there's two, possibly one, that was designed to actually go down into the atmosphere as part of the probe. And what I think they would do to answer that part of the question is send it down into the southern hemisphere, where possibly something that I suspect is down there and very difficult to see. Now, when new large comets come into the solar system, way way out there, they break the initial capacitor out there, and they form a very loose bound cloud around them, and they they're very difficult to see.
+Well there is a probe that will it was designed to crash into Jupiter's upper atmosphere crash is probably not a good word because it's just a very thin atmosphere up there. But at any rate, there are two disks on Galileo. I think there's two, possibly one, that was designed to actually go down into the atmosphere as part of the probe. And what I think they would do to answer that part of the question is send it down into the southern hemisphere, where possibly something that I suspect is down there and very difficult to see. Now, when new large comets come into the solar system, way way out there, they break the initial capacitor out there, and they form a very loose bound cloud around them, and they're very difficult to see.
 
 [02:16:31] Art Bell:  
 Well, but there's something here I don't get. Why would they lie to us? Why not just state the additional science goal that they're trying to demonstrate? Why lie about what's happening to the spacecraft? Why? What's the motive?

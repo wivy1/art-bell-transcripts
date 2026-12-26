@@ -2492,7 +2492,7 @@ Cape Town. Oh, oh, South Africa, Cape Town. Do you know? Do you know? I was ther
 Yes, I know. I followed you via your show on the internet while you were in South Africa. We kept hearing some news about you, and I hope you enjoyed our beautiful country.
 
 [03:10:21] Art Bell:  
-Oh God, did I have fun! Your your country was so incredible for me. As you know, I went up up into up into East Africa.
+Oh God, did I have fun! Your country was so incredible for me. As you know, I went up up into up into East Africa.
 
 [03:10:32] Caller 16 (Marius):  
 Up to Kruger.

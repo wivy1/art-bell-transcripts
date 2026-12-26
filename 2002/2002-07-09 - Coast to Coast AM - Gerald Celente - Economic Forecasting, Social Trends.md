@@ -1653,7 +1653,7 @@ Oh, I'm sorry, Art. He also asked how to get the information.
 Ah, okay.
 
 [02:12:58] Gerald Celente:  
-And that we we're not funded by anyone. We sell. I'm a publisher of you know I have books out and we have the Trends Journal and that's how we put the information out.
+And that we're not funded by anyone. We sell. I'm a publisher of you know I have books out and we have the Trends Journal and that's how we put the information out.
 
 [02:13:11] Art Bell:  
 Well, do corporations do you know? Do they read that journal? I mean,

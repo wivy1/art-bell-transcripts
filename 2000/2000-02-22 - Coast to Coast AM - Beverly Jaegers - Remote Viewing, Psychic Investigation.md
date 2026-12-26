@@ -232,7 +232,7 @@ I like them. If if anybody kills a frog by stopping its heart, then they could k
 I suppose.
 
 [00:11:50] Art Bell:  
-And if they were able to kill with the mind, then our CIA and NSA and whoever you know the real spooks are. They'd be all over that like flies on you know what, because they they'd love to do that kind of thing. And if it looks like, if it looks like a heart attack, smells like a heart attack, and is autopsied like a heart attack, you don't have a better weapon than that.
+And if they were able to kill with the mind, then our CIA and NSA and whoever you know the real spooks are. They'd be all over that like flies on you know what, because they'd love to do that kind of thing. And if it looks like, if it looks like a heart attack, smells like a heart attack, and is autopsied like a heart attack, you don't have a better weapon than that.
 
 [00:12:16] Beverly Jaegers:  
 No, you don't. But then you also have to ask yourself whether that was a completely healthy frog. So there were a lot of unanswered questions left hanging about, and in the remote viewing community, military, in our group, it's a subject of discussion, but it's not anything that we're working on.
@@ -457,7 +457,7 @@ He bought me a house, and it was on television and on the AP wire, and went out 
 I'm sure.
 
 [00:23:28] Beverly Jaegers:  
-But I had had practically hysterics waiting for for him to get his multi-million in, and I just I didn't want to be responsible for somebody else's money. Mine, that's different. Huh? Then I I bought a contract for myself in rubber futures, and he said, "Oh, that's silly. They're downsizing cars. That's going to be just a disaster." It tripled in a couple of weeks, and I bought bought it out, and I built myself a new kitchen. I
+But I had had practically hysterics waiting for him to get his multi-million in, and I just I didn't want to be responsible for somebody else's money. Mine, that's different. Huh? Then I I bought a contract for myself in rubber futures, and he said, "Oh, that's silly. They're downsizing cars. That's going to be just a disaster." It tripled in a couple of weeks, and I bought bought it out, and I built myself a new kitchen. I
 
 [00:23:58] Art Bell:  
 See. So, then again, circling back to where I was, this stuff about there being some moral imperative not to use psychic power for these kinds of things is baloney, basically.

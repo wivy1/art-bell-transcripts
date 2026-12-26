@@ -833,7 +833,7 @@ Arthritis, etc.
 Well, yeah, I suppose the the cellular genetic makeup would be present in that material.
 
 [00:58:36] Wayne Green:  
-Well, what happens is that your your tooth is a whole bunch of very small long cavities the way it's designed. Right. And when it is a dead tooth, then these germs live in there and gradually seep into your system. And he's got very good documentation on this.
+Well, what happens is that your tooth is a whole bunch of very small long cavities the way it's designed. Right. And when it is a dead tooth, then these germs live in there and gradually seep into your system. And he's got very good documentation on this.
 
 [00:59:01] Art Bell:  
 All right. So root canals.
@@ -1202,7 +1202,7 @@ No.
 And you attribute that to?
 
 [01:21:02] Wayne Green:  
-Well, I I've been bioelectrifying myself for some time.
+Well, I've been bioelectrifying myself for some time.
 
 [01:21:06] Art Bell:  
 Oh, you have?

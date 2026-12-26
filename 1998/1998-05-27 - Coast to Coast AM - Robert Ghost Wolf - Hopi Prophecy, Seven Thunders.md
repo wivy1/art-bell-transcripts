@@ -965,7 +965,7 @@ that, it'd be really hard for me to explain it verbally. I'd have to do it with 
 All right.
 
 [01:15:37] Robert Ghost Wolf:  
-What if we looked at at maps? Like if we used the star globe programs and we looked at maps, you'll see these planets in alignment. They're also in alignment with stars. I think there's like seven planets, seven heavenly bodies. Let's put it that way. And then we get into a little bit of a factor of do you call a moon a planet, or do you call a moon a moon?
+What if we looked at maps? Like if we used the star globe programs and we looked at maps, you'll see these planets in alignment. They're also in alignment with stars. I think there's like seven planets, seven heavenly bodies. Let's put it that way. And then we get into a little bit of a factor of do you call a moon a planet, or do you call a moon a moon?
 
 [01:15:59] Art Bell:  
 Well, I've always called a moon a moon, and to me, an eclipse was always when the moon passed before.

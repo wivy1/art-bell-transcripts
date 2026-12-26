@@ -479,7 +479,7 @@ Have a good night. All right, there you have it. Somebody who thinks that's it. 
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [00:43:04] Art Bell:  
-This hour, we're going to, as I said, toss open the unscreened dimensional portals and see what hops through. It'll be fun. Anything goes. You know the telephone numbers, or you should anyway. They are a little different when I am here, filling in for for George, who I hope is having a couple of very restful days off along with the weekend. It's wonderful to be here. Quickly in the news before we do jump in, our president will address the nation Sunday night, tomorrow night about Iraq amid growing U.S. casualties and criticism about his handling the war against terrorism. Last time he made such a speech was back on May 1st when he landed on the deck of the USS Abraham Lincoln. You recall that and declared that major combat operations in Iraq have ended. Since then, more have died than during the war. 
+This hour, we're going to, as I said, toss open the unscreened dimensional portals and see what hops through. It'll be fun. Anything goes. You know the telephone numbers, or you should anyway. They are a little different when I am here, filling in for George, who I hope is having a couple of very restful days off along with the weekend. It's wonderful to be here. Quickly in the news before we do jump in, our president will address the nation Sunday night, tomorrow night about Iraq amid growing U.S. casualties and criticism about his handling the war against terrorism. Last time he made such a speech was back on May 1st when he landed on the deck of the USS Abraham Lincoln. You recall that and declared that major combat operations in Iraq have ended. Since then, more have died than during the war. 
 
 The most powerful hurricane to hit Bermuda in 50 years went slamming into the island chain Friday. Winds of about 120 miles an hour. What you would expect: palm trees going down, power out, that sort of thing. That island has traditionally been kind of like a island of Steel in resisting hurricanes. We'll see how they do with this one. I hope well. The FBI has issued a worldwide alert Friday for four men linked to Al Qaeda, including a suspected terror cell leader and an avowed suicide attacker. After new intelligence indicates they might be plotting attacks against the U.S., they base this, of course, on increased chatter and that sort of thing. But you know, there's been a lot of that. All right, so we're going into open lines in a moment here. 
 
@@ -551,7 +551,7 @@ In '93, and this was way before *The Matrix* came out. You're my Morpheus. You c
 Was it a psychedelic red pill?
 
 [00:48:57] Caller 2 (Lido):  
-Well, concerning prophecy, I've always been a church going man. My my family were church goers. My my grandfather was a Pentecostal minister.
+Well, concerning prophecy, I've always been a church going man. My family were church goers. My grandfather was a Pentecostal minister.
 
 [00:49:05] Art Bell:  
 Wow, Bible's full of prophecy.
@@ -2250,7 +2250,7 @@ All over the country, and this was last Sunday evening.
 I'm well aware. Believe me, I got email messages. You,
 
 [02:19:00] Caller 26:  
-I didn't know whether your your calls would be good ones or bad ones, as far as he's concerned.
+I didn't know whether your calls would be good ones or bad ones, as far as he's concerned.
 
 [02:19:06] Art Bell:  
 Well, they should be good,
@@ -2358,7 +2358,7 @@ A ringer.
 A ringer. This is why we need SETI. We're we're calling out for help. We need some help from some unto, here for heard of party, that is going to come in and help us. We need a ringer.
 
 [02:22:00] Art Bell:  
-Well, I don't know. I as I said, a lot of people wish and hope and pray for this that somebody will come zooming in in their chrome saucers and save our butts. But I I'm not so sure. And I think hoping and praying for that is fine. But you better help yourself.
+Well, I don't know. I as I said, a lot of people wish and hope and pray for this that somebody will come zooming in in their chrome saucers and save our butts. But I'm not so sure. And I think hoping and praying for that is fine. But you better help yourself.
 
 [02:22:19] Caller 27 (Mark):  
 Amen to that, Art. Hey, first time caller, long time listener. Love you to death, Art.
@@ -2398,7 +2398,7 @@ Mine? They're not mine. They're ours, my friend.
 [02:22:50] Caller 28 (Paul):  
 Yes, and I'm listening on CC Radio, of course.
 
-My my stations I listen to would be the eleven ten and twelve ten. But I believe the crop circles are the poachers in the divine garden of souls. And Ed Dames has talked about this that we really are a crop of souls.
+My stations I listen to would be the eleven ten and twelve ten. But I believe the crop circles are the poachers in the divine garden of souls. And Ed Dames has talked about this that we really are a crop of souls.
 
 [02:23:14] Art Bell:  
 Yeah. Oh yes, and many and others have as well. It's a fascinating theory. Poachers in in the divine crop of souls, garden of souls, garden of souls. Well, and
@@ -2559,13 +2559,13 @@ I'm sorry.
 What historical artwork?
 
 [02:31:00] Caller 30 (Ryan):  
-Gosh, well, there's there's stuff hanging in the Louvre. I mean, so many things from from both the Renaissance and gosh, going back 30,000 years ago, cave paintings. You know, Matthew Hurley is is a man that you've had on in the past.
+Gosh, well, there's there's stuff hanging in the Louvre. I mean, so many things from both the Renaissance and gosh, going back 30,000 years ago, cave paintings. You know, Matthew Hurley is is a man that you've had on in the past.
 
 [02:31:16] Art Bell:  
 So you're referring to all of this old artwork that you believe depicts alien presence.
 
 [02:31:21] Caller 30 (Ryan):  
-I mean, these are hat shaped crafts with beams of light shining down on people with with with people and their animals looking up in the backgrounds.
+I mean, these are hat shaped crafts with beams of light shining down on people with people and their animals looking up in the backgrounds.
 
 [02:31:31] Art Bell:  
 You know, you are exactly right. Yes, there's a lot of

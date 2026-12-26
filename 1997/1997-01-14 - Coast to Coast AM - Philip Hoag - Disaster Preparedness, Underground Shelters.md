@@ -119,7 +119,7 @@ To a certain extent, it is treatable. Yes.
 But if there were mass exposure, not everybody would get treatment, would they?
 
 [00:13:39] Philip Hoag:  
-Yeah, that would be my assessment. And then there are there are other more deadly biological agents like the Ebola virus, and and we're already seeing mainline media preparation for for that sort of event, and just some of the movies that have been out. But there's a lot of information out there that goes into the fact that there's a very good possibility that Ebola was man-made virus.
+Yeah, that would be my assessment. And then there are there are other more deadly biological agents like the Ebola virus, and and we're already seeing mainline media preparation for that sort of event, and just some of the movies that have been out. But there's a lot of information out there that goes into the fact that there's a very good possibility that Ebola was man-made virus.
 
 [00:14:18] Art Bell:  
 When when I was young, a lot of the thinking was if there was a nuclear war, and I suppose this might translate to a biological assault as well. You might not want to be a survivor.
@@ -2118,7 +2118,7 @@ Well, anyway, it's tough listening to you on KEX.
 Yes, sir.
 
 [02:23:40] Caller 23:  
-Yesterday I was listening to your your friend Steve. Seven point eight. That's that's the killer. I everything. I've been playing with time travel for oh years now, and the protocols and rules that control time travel. got all wrong, but the thing is that mechanism. You've got it all right. No, well, no. What I'm saying is that that our relationship is between energy and and mass, and electromagnetism is a dimension outside of ours. A dimension is defined by infinity, an infinite quality, a finite quality, and a base, and that's what defines a dimension. Well, electromagnetism doesn't have its infinite quality that you can measure in our dimension. in our relationship, we're a phase between two dimensions. When he jumps into this this machine, I don't know what's going on. But the thing is that our relationship is that that magic seven point eight, which you you know you touched on. Am I getting confusing?
+Yesterday I was listening to your friend Steve. Seven point eight. That's that's the killer. I everything. I've been playing with time travel for oh years now, and the protocols and rules that control time travel. got all wrong, but the thing is that mechanism. You've got it all right. No, well, no. What I'm saying is that that our relationship is between energy and and mass, and electromagnetism is a dimension outside of ours. A dimension is defined by infinity, an infinite quality, a finite quality, and a base, and that's what defines a dimension. Well, electromagnetism doesn't have its infinite quality that you can measure in our dimension. in our relationship, we're a phase between two dimensions. When he jumps into this this machine, I don't know what's going on. But the thing is that our relationship is that that magic seven point eight, which you you know you touched on. Am I getting confusing?
 
 [02:25:07] Art Bell:  
 To me, you are. Yes. I mean, the 7.8. I certainly understand that frequency, but beyond that, I'm not sure.

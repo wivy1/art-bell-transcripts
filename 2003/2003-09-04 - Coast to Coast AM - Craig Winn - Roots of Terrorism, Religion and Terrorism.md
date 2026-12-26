@@ -356,7 +356,7 @@ Good evening, boy. It's my pleasure to be with you. You're the king of late nigh
 It is an honor to be here, actually. Thank you. I'm probably going to twist all of your questions out of the proper order here. The first thing I'm really quite curious about is *Tea with Terrorists*. Why? Why would you? Why did you decide? Well, no. Even before I ask you that, let me go back. What the hell is a vapor billionaire? I mean, you were a billionaire for a little while.
 
 [00:48:28] Craig Winn:  
-I was indeed. Well, that's that's what my stock certificates said. Anyway, if you when you found a company, you you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for for Value America, and by the time I had finished raising money, I owned about 45% of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
+I was indeed. Well, that's that's what my stock certificates said. Anyway, if you when you found a company, you you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for Value America, and by the time I had finished raising money, I owned about 45% of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
 
 [00:48:57] Art Bell:  
 What does that feel like?
@@ -533,7 +533,7 @@ You're where? I mean, you're you're in Palestinian controlled territory. I assum
 Yes. Yeah. Once you cross the border, that's for the reason why the Mossad says, "Hey, we can't go with you. There is nothing."
 
 [01:01:20] Art Bell:  
-And you did all of this with with no instructions nor support from the Mossad or CIA or any other government.
+And you did all of this with no instructions nor support from the Mossad or CIA or any other government.
 
 [01:01:27] Craig Winn:  
 I had instructions from the Mossad, which was don't do this.
@@ -557,13 +557,13 @@ That's an entirely different experience. You know, the trigger doesn't know that
 That's right,
 
 [01:02:29] Craig Winn:  
-And very very odd. They take me finally after they change cars, they change drivers to a bunker that's in this rock building underground. We walk through a series of steel doors, guards in a collection of either M16s or AK47s all the way along, go into one final steel door down in this basement. Basement's only about five feet ten. One light, broken light bulb hanging in the middle of the room. One table with with with steel chairs looks like a prison interrogation room.
+And very very odd. They take me finally after they change cars, they change drivers to a bunker that's in this rock building underground. We walk through a series of steel doors, guards in a collection of either M16s or AK47s all the way along, go into one final steel door down in this basement. Basement's only about five feet ten. One light, broken light bulb hanging in the middle of the room. One table with steel chairs looks like a prison interrogation room.
 
 [01:03:04] Art Bell:  
 Oh brother!
 
 [01:03:04] Craig Winn:  
-And and bars on the little slit that that exists in the room and that's it. I walk in, sit down, pull out my my note paper and my pen, and for the next six hours they paraded terrorists through the room.
+And and bars on the little slit that that exists in the room and that's it. I walk in, sit down, pull out my note paper and my pen, and for the next six hours they paraded terrorists through the room.
 
 [01:03:20] Art Bell:  
 All right, hold it right there. Well, how many of us would have the guts to do that? Nine year olds with automatic weapons pointing at you. Welcome, glad to have you here. I'm Art Bell. We'll be right back.
@@ -1322,7 +1322,7 @@ The the fact is that the Quran itself is is the place where the virgins are desc
 Going to have to I'm going to have to consider the the phrase perpetual virgin anyway. That just doesn't seem to work.
 
 [02:04:29] Craig Winn:  
-No, and these perpetual virgins are a special creation. They're not women from from Earth. In fact, according to Mohammed, he went to hell and he saw that most of the inhabitants of hell were women, and they were women because they complained.
+No, and these perpetual virgins are a special creation. They're not women from Earth. In fact, according to Mohammed, he went to hell and he saw that most of the inhabitants of hell were women, and they were women because they complained.
 
 [02:04:41] Art Bell:  
 Okay, well, anyway, suffice to say, there will be no shortage of martyrs or anybody to throw the coffee can up or whatever.
@@ -1421,7 +1421,7 @@ I'm not familiar with. No.
 Okay. Operation Northwoods was released by the Freedom of Information Act. It was during the Kennedy administration when Lemnitzer, who was the chief of, you know, general staff, whatever, had this plan to create terrorism. Excuse me, terrorism within America to blame on the Cubans, and it entails. And you can get it. It's Freedom of Information.
 
 [02:13:18] Art Bell:  
-To to to what to what? Excuse me, dear. To what end to create terrorism in America for for what?
+To to to what to what? Excuse me, dear. To what end to create terrorism in America for what?
 
 [02:13:23] Caller 8:  
 He was hijacking airplanes. He wanted to hijack airplanes to crash into buildings
@@ -1985,7 +1985,7 @@ There was a real reason we went. Number four. You want to reiterate, Craig?
 Yeah. Yes. The the fourth reason that any country goes to war is because it serves the politician's interest. And in this particular case, being a wartime president made George Bush very popular. I took his approval ratings up to 90%, and and Karl Rove knew that he could regain control of the Senate if he had a wartime president, and he did exactly that.
 
 [02:46:29] Art Bell:  
-All right. I want to give you a chance because we're at the end of the program to to go ahead and you know if somebody were to start out with with Craig Winn, fascinated by what they heard tonight, wanting to know the truth, willing to read one of your books, which one ought to be first?
+All right. I want to give you a chance because we're at the end of the program to to go ahead and you know if somebody were to start out with Craig Winn, fascinated by what they heard tonight, wanting to know the truth, willing to read one of your books, which one ought to be first?
 
 [02:46:45] Craig Winn:  
 Well, I would I would read *Tea with Terrorists* because the most pressing issue is this this threat that that we face as a nation and as a world. And they can buy *Tea with Terrorists* at `Amazon.com`. It'd probably be the best place to go. And if they wish to contact me, they can contact me at `www.teawithterrorists.com`. And there's a lot on the book there. I think *In the Company of Good and Evil* would be an interesting read if people want to understand what's going wrong with corporate America. And *Prophet of Doom* won't be out for another probably six weeks, but when it is, that's for people who are very serious, who who are willing to sit down and say, " I'm not going to trivialize this thing. I want to know everything. I want to know everything their scriptures say from creation all the way through terror. I want it put in order. I want all five books brought together. I really want to understand what what this doctrine itself teaches, and that'll be profitable when it's out here in about six weeks.
@@ -2006,7 +2006,7 @@ Half of the book is is their scriptures, and and I don't just footnote their scr
 I got you, Craig. Thank you for being here.
 
 [02:48:30] Craig Winn:  
-Oh man, I'm so happy that you're back, and thank you for for caring enough to expose this issue.
+Oh man, I'm so happy that you're back, and thank you for caring enough to expose this issue.
 
 [02:48:34] Art Bell:  
 Have a good night.

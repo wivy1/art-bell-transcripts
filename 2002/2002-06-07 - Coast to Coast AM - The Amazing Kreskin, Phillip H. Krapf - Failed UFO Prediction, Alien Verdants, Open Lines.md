@@ -565,7 +565,7 @@ Not prophecy. They simply said, basically reaffirmed what they were implied befo
 Do you think that there is any chance that they would conclude that we are not indeed indeed not fit to be in space, deep space, and as we began as we would begin to take steps to go to deep space, after they've made their decision. They would have to physically, in some manner, prevent us from leaving our little contaminated island here.
 
 [00:46:42] Phillip H. Krapf:  
-Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They they can do it. They they've demonstrated it to me. Well, at least told me how they how they did it, and it sounded it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary
+Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They they can do it. They've demonstrated it to me. Well, at least told me how they how they did it, and it sounded it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary
 
 [00:47:33] Art Bell:  
 Period. Did they suggest to you at any point how common life is everywhere? In other words, is is life all over the place? Is it a fairly rare thing? You know what?
@@ -733,7 +733,7 @@ Yeah, if if if I'm still, you know, if if I'm living in Los Angeles, you know, i
 Yes,
 
 [00:58:18] Phillip H. Krapf:  
-You know, and my my computer survives, you know, I suppose. But I do. I'm always think. I'm always thinking. Okay, what can I write about now? Because I do like to write. You know, what can I write? But I don't at the moment.
+You know, and my computer survives, you know, I suppose. But I do. I'm always think. I'm always thinking. Okay, what can I write about now? Because I do like to write. You know, what can I write? But I don't at the moment.
 
 [00:58:34] Art Bell:  
 Even after you had contact, Phil.
@@ -991,7 +991,7 @@ Well, I appreciate it. Thank you.
 Yeah.
 
 [01:16:43] Art Bell:  
-Take care. They're fine. Our newest cat, Yeti. He he's an amazing cat. He his entire life is devoted to play, and he plays hard. I mean, you can get into a pitched battle with Yeti, and and and it it makes his day, and he will come for you as hard as you come for him, if not actually harder at times. He is an amazing cat. Now, all of our cats are well. Yet Abby, who very nearly died, Abby had used up one of his cat lives. Is particularly healthy since he had his near death experience. He actually did stop breathing. It's a whole different story. He's come back. He's trimmed down. His gray hair has gone away. He has shiny black hair. It's absolutely amazing. I mean, it's just amazing. So he is once again among the healthy and wealthy and cat food and cat toys and that sort of thing. West of the Rockies, you are on the air. Good morning.
+Take care. They're fine. Our newest cat, Yeti. He's an amazing cat. He his entire life is devoted to play, and he plays hard. I mean, you can get into a pitched battle with Yeti, and and and it it makes his day, and he will come for you as hard as you come for him, if not actually harder at times. He is an amazing cat. Now, all of our cats are well. Yet Abby, who very nearly died, Abby had used up one of his cat lives. Is particularly healthy since he had his near death experience. He actually did stop breathing. It's a whole different story. He's come back. He's trimmed down. His gray hair has gone away. He has shiny black hair. It's absolutely amazing. I mean, it's just amazing. So he is once again among the healthy and wealthy and cat food and cat toys and that sort of thing. West of the Rockies, you are on the air. Good morning.
 
 [01:17:56] Caller 3:  
 Good morning. How are you?
@@ -1479,7 +1479,7 @@ I heard that. Yeah, that this doctor did did help Howard. I heard that.
 Well, I wasn't able to get to New York, Art, but I got his book, Healing Back Pain. I read about half of it, and I swear to God, in three days, my back pain was a thing of the past.
 
 [01:40:51] Art Bell:  
-Well, I'll give it a try. I have a copy of that book. Sir, now that you mention it, I have a copy. Thank you very much. Someone sent it to me. I haven't gotten to it yet, but I I've been to some of the best sports doctors in Los Angeles in the world. You know, take care of the NFL players and that sort of thing. So I kind of know what the story is with my back, but I'll read anyway. You are
+Well, I'll give it a try. I have a copy of that book. Sir, now that you mention it, I have a copy. Thank you very much. Someone sent it to me. I haven't gotten to it yet, but I've been to some of the best sports doctors in Los Angeles in the world. You know, take care of the NFL players and that sort of thing. So I kind of know what the story is with my back, but I'll read anyway. You are
 
 [01:41:52] Art Bell:  
 Our love is alive, and so it begins. And you know, I think I like this because I think basically I feel that love is probably, truthfully, the most important, powerful human emotion that exists, and there's a lot more to it than we understand right now. We'll be right back if you'll be so kind as to stay planted. Let us step back into the night. First-time caller line, you're on the air. Hello.
@@ -1809,7 +1809,7 @@ All right, check this out.
 Yes, I'm sure you're right. By the way,
 
 [01:57:45] Caller 16:  
-Yeah, yeah. No, and and I I really you know I really like the way your your honesty about about wanting that that feeling of you know righteous revenge or whatever. I mean, I think we all feel it to some degree, and so and sort of wrestling with the other side of it and stuff.
+Yeah, yeah. No, and and I I really you know I really like the way your honesty about about wanting that that feeling of you know righteous revenge or whatever. I mean, I think we all feel it to some degree, and so and sort of wrestling with the other side of it and stuff.
 
 [01:58:03] Art Bell:  
 Yeah.
@@ -2216,7 +2216,7 @@ And one other thing that's really mind-boggling is where they all-they all-all t
 That's incredible.
 
 [02:18:56] Caller 21 (Andre):  
-And I don't know how to explain it. I mean, it gives me chills because I can see it vividly today. The name of the boat and everything before she was even my my mother.
+And I don't know how to explain it. I mean, it gives me chills because I can see it vividly today. The name of the boat and everything before she was even my mother.
 
 [02:19:09] Art Bell:  
 And
@@ -2405,7 +2405,7 @@ Yes, not not doing a lot of elective flying. You know, for fun kind of flying.
 And then it dawned on me because I work at hotel in the Smoky Mountain area. It's a big tourist area, and most of our business is people who drive. So we didn't get hurt as much as other areas like your area did after shortly after September 11th.
 
 [02:27:52] Art Bell:  
-Oh man, Las Vegas for for a long time was really dormant. It was weird.
+Oh man, Las Vegas for a long time was really dormant. It was weird.
 
 [02:27:58] Caller 23 (Brandy):  
 And and we we didn't have as much an effect because you don't most people that come here don't go on a plane. Well, this season started like a bloody sledgehammer, and it's like everybody's here and they're here way early. And we were trying to figure out why. And one of my coworkers speculated that perhaps they're trying to get their summer vacation in before anybody starts lobbing nukes at anybody else.

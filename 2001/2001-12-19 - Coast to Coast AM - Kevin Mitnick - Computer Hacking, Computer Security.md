@@ -1724,7 +1724,7 @@ That's not necessarily true, Art, because I know of. I have a friend and colleag
 But it's new. A lot of it's new law. It's just forming law, right, regarding the internet.
 
 [02:23:26] Kevin Mitnick:  
-The law is usually behind when it comes to technology, and unfortunately, I I'm not really familiar with the new you know state statutes regarding this type of a tort or civil offense, if you will.
+The law is usually behind when it comes to technology, and unfortunately, I'm not really familiar with the new you know state statutes regarding this type of a tort or civil offense, if you will.
 
 [02:23:41] Art Bell:  
 Well, the problem is, as you pointed out early on, there are not a lot of now perhaps today that's changing, but there were not a lot of attorneys familiar with the internet at all, and they just they would throw up their hands and they'd say, sorry, it's not the internet.

@@ -243,7 +243,7 @@ Yeah. Now, what does that mean? Well, all it adds up to is really something very
 I'm with you, Whitley. Animals have instincts. I believe that human beings either had them at one time and to some degree do, or are now developing them. I can't tell which. I'm a mere mortal, but a lot of us can feel it. You know, you can feel something about to happen. The other foot, oh yeah, the other shoe about to come down.
 
 [00:24:07] Whitley Strieber:  
-Yeah, I've been feeling that very strongly since I first had my encounters in in with with the visitors, because there's been a I had a a real quickening of that take place in 1989, too, and then again in 1994 when I started writing Breakthrough, and then again just recently there've been some like the finishing of The Secret School was accompanied by the biggest physical encounter I've had with with non-human beings in years.
+Yeah, I've been feeling that very strongly since I first had my encounters in in with with the visitors, because there's been a I had a a real quickening of that take place in 1989, too, and then again in 1994 when I started writing Breakthrough, and then again just recently there've been some like the finishing of The Secret School was accompanied by the biggest physical encounter I've had with non-human beings in years.
 
 [00:24:46] Art Bell:  
 Can you describe? Would you describe that?
@@ -376,7 +376,7 @@ So we're close.
 Well, I don't think it matters anymore. I think it's gone so far that you're wasting your time. I mean, you can't put a Band-Aid on Niagara Falls.
 
 [00:37:00] Art Bell:  
-You know, it's interesting. That's about where I got to with with John Lear, and you know, he concluded. He still investigates ufology and follows it, but he's kind of retired. And his attitude, Whitley, is: look, enjoy your family, live your life, take it a day at a time. What's going to happen, you can't prevent.
+You know, it's interesting. That's about where I got to with John Lear, and you know, he concluded. He still investigates ufology and follows it, but he's kind of retired. And his attitude, Whitley, is: look, enjoy your family, live your life, take it a day at a time. What's going to happen, you can't prevent.
 
 [00:37:22] Whitley Strieber:  
 Yeah, that's right. But I think that
@@ -464,7 +464,7 @@ And I'm pretty sure that slush fund had to do with this. And because I said to t
 You know, that's where I am, by the way, right out next to you.
 
 [00:44:31] Whitley Strieber:  
-I know you are. Well, they found out already that a lot of that thing out there isn't funded by the United States government. It's not. It's not the funding. The expenses that are that are being incurred out there are not fully covered by by the U.S. Treasury, and they don't. I don't think they know yet how that money comes.
+I know you are. Well, they found out already that a lot of that thing out there isn't funded by the United States government. It's not. It's not the funding. The expenses that are that are being incurred out there are not fully covered by the U.S. Treasury, and they don't. I don't think they know yet how that money comes.
 
 [00:44:50] Art Bell:  
 Boy, you know about the recent autopsy video? Do the creatures depicted therein look familiar to you?
@@ -873,7 +873,7 @@ There's some kind of connection.
 Yeah, absolutely. All right. Again, returning to some of Mr. Hoagland's theories, you know, what he's found the Cydonia region on Mars. Now, newer findings on the moon, the existence of these 500,000-year-old ruins would seem to tie in with exactly what you're saying about a past sophisticated civilization here on Earth.
 
 [01:17:32] Whitley Strieber:  
-Oh, yeah. Lots of evidence. The first of all, the the face on Mars is is absolutely central to my own encounter experience. It's in the new book that I just finished, The Secret School. It starts with my relationship to the face on Mars, and in 1985, Dick Hoagland and Dr. John Gliedman showed me the pictures that Vince DiPietro and Greg Molenaar had created out of the out of the digital data from from the Viking Orbiter and that face staring up from Cydonia was a stunning thing, and I embraced that immediately. And I gave Brian O'Leary and Mark- Dr. Mark Carlotto money to do a more complete study of it. Dr. Carlotto is a is an imaging expert, and I think everyone knows that Brian is the former Mars was going to be the Mars astronaut. And they did the study that led to the even more detailed photograph of the face that shows almost like teeth in the mouth and so forth. They published their results in the Journal of the British Interplanetary Society, and they proved conclusively, at least, that the face is definitely an anomalous object and should be studied further.
+Oh, yeah. Lots of evidence. The first of all, the the face on Mars is is absolutely central to my own encounter experience. It's in the new book that I just finished, The Secret School. It starts with my relationship to the face on Mars, and in 1985, Dick Hoagland and Dr. John Gliedman showed me the pictures that Vince DiPietro and Greg Molenaar had created out of the out of the digital data from the Viking Orbiter and that face staring up from Cydonia was a stunning thing, and I embraced that immediately. And I gave Brian O'Leary and Mark- Dr. Mark Carlotto money to do a more complete study of it. Dr. Carlotto is a is an imaging expert, and I think everyone knows that Brian is the former Mars was going to be the Mars astronaut. And they did the study that led to the even more detailed photograph of the face that shows almost like teeth in the mouth and so forth. They published their results in the Journal of the British Interplanetary Society, and they proved conclusively, at least, that the face is definitely an anomalous object and should be studied further.
 
 [01:18:53] Art Bell:  
 And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoid any further look at the Cydonia region.

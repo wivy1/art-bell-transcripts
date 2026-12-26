@@ -822,7 +822,7 @@ Very profound, very accurate, very profound statement. That's actually true.
 And there's no way to really know how to separate and purify which is which.
 
 [01:11:36] Bruce Goldberg:  
-Well, of course not. This is why you know. Like, but I appreciate what Art, who is a good friend and really is one of the best interviewers I've ever had. Art, I tell you right now, I love you dearly. But at the same time, when you ask those questions, I have to simplify this for the average audience out there. I'm not dealing with with an engineering or quantum physics convention where I would speak very differently. But here, I have to try to get to the mass public who doesn't have the same background that I have, or maybe you have, if you've done the reading here, and so I can't speak always in the form of the quantum foam and the black holes and the white holes and and all these little things. You know, you can't do that.
+Well, of course not. This is why you know. Like, but I appreciate what Art, who is a good friend and really is one of the best interviewers I've ever had. Art, I tell you right now, I love you dearly. But at the same time, when you ask those questions, I have to simplify this for the average audience out there. I'm not dealing with an engineering or quantum physics convention where I would speak very differently. But here, I have to try to get to the mass public who doesn't have the same background that I have, or maybe you have, if you've done the reading here, and so I can't speak always in the form of the quantum foam and the black holes and the white holes and and all these little things. You know, you can't do that.
 
 [01:12:09] Art Bell:  
 All right, but let me follow up. Make it simple for the audience, as you just suggested. There was a study, Dr. Goldberg, about clinicians who interviewed young children about sexual abuse. Right. And it was absolutely remarkable regarding the injection of the interviewer's questions and thoughts and ideas in formulating the responses they got. That is what we're talking about.
@@ -834,7 +834,7 @@ Well, he's talking about like a false memory syndrome.
 That's well, that's exactly right, and it relates to what we're talking about. But that's
 
 [01:12:44] Bruce Goldberg:  
-Very different because false memory, and that's like leading the witness in court. What I'm saying is that, for example, if you and I, since you're an electronic expert or aficionado, and I'm sure your your listeners will relate to this, let's say you were doing a friction physics experiment,
+Very different because false memory, and that's like leading the witness in court. What I'm saying is that, for example, if you and I, since you're an electronic expert or aficionado, and I'm sure your listeners will relate to this, let's say you were doing a friction physics experiment,
 
 [01:12:57] Art Bell:  
 Okay?
@@ -1010,7 +1010,7 @@ Now what it says is that you know the term matter antimatter.
 Yeah.
 
 [01:26:57] Bruce Goldberg:  
-Okay, that term was really means that if you have a chair in parallel universe number one, and of course it would have an equivalent chair in parallel universe number two. If those two ever touched each other, you'd have kaboom, you'd have an explosion. So you obviously can't touch physically each other because you would explode it, you'd cause a demolition of it. But you can get images, or you can have like think of it like a television signal, like this monitor, like what Art was describing with with Scallion's three monitors in front of him, that kind of thing. If you're getting, you can get information, you can get alpha waves or electromagnetic radiation, which is what our soul is and what a television signal and radio signal is. You can get that without that's not going to cause an explosion. So you can get information from parallel universes. What you can't do is take a souvenir back.
+Okay, that term was really means that if you have a chair in parallel universe number one, and of course it would have an equivalent chair in parallel universe number two. If those two ever touched each other, you'd have kaboom, you'd have an explosion. So you obviously can't touch physically each other because you would explode it, you'd cause a demolition of it. But you can get images, or you can have like think of it like a television signal, like this monitor, like what Art was describing with Scallion's three monitors in front of him, that kind of thing. If you're getting, you can get information, you can get alpha waves or electromagnetic radiation, which is what our soul is and what a television signal and radio signal is. You can get that without that's not going to cause an explosion. So you can get information from parallel universes. What you can't do is take a souvenir back.
 
 [01:27:43] Caller 7:  
 Right. Well, my question, I guess, is the the parallel universe theory. The way I understand it, says that there is an infinite number of of realities. In other words, an infinite infinite number of universes. Therefore, how could a person in quote this reality possibly know or communicate with the infinite?

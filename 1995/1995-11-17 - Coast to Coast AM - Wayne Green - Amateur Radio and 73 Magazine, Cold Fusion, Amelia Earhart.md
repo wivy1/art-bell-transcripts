@@ -146,7 +146,7 @@ Oh, absolutely.
 Yes. Okay. Well, then you realize fully, don't you, that these frequencies that we operate on are a matter of treaty with other nations.
 
 [00:07:15] Wayne Green:  
-Yes, I I've represented this at the ITU.
+Yes, I've represented this at the ITU.
 
 [00:07:20] Art Bell:  
 Also, that
@@ -1513,7 +1513,7 @@ Yes, let me get the radio turned on here, Art.
 Turn it off, please.
 
 [01:32:37] Caller 6:  
-Yes. Good morning, Art Wayne. I have a question. Perhaps Wayne can follow up on his. I mean, he's quite a fellow at paraphrasing his books. At the ways to cut the federal government back fifty percent, and with with this thing on the Congress not decided, and I understand the people of the country would just as soon see the non essentials cut out. I wonder if he could paraphrase his book.
+Yes. Good morning, Art Wayne. I have a question. Perhaps Wayne can follow up on his. I mean, he's quite a fellow at paraphrasing his books. At the ways to cut the federal government back fifty percent, and with this thing on the Congress not decided, and I understand the people of the country would just as soon see the non essentials cut out. I wonder if he could paraphrase his book.
 
 [01:33:03] Art Bell:  
 All right.
@@ -1783,7 +1783,7 @@ All right. Have you had any communication with God on any ham bands?
 No, not directly. But if you read any of the books, and there are many of them, about near death experiences, you'll find that most of the people who have near death experiences experience God, and they come back quite much more religious. But they come back not adhering to any of the commercial religions.
 
 [01:44:35] Art Bell:  
-There you are, west of the Rockies. You're on the air with Wayne Green. Hi. Do the wild thing at 702-727-1295. Well, I guess that was a comment. Wildcard line. You're on the air with with Wayne Green. Hello.
+There you are, west of the Rockies. You're on the air with Wayne Green. Hi. Do the wild thing at 702-727-1295. Well, I guess that was a comment. Wildcard line. You're on the air with Wayne Green. Hello.
 
 [01:44:50] Caller 14 (Ken):  
 Hi, Wayne. Ken here, up in Seattle.
@@ -2086,4 +2086,4 @@ Listen, I'll give you the honor. Just say good night, America.
 Good night, America.
 
 [01:54:01] Art Bell:  
-That's it from from New Hampshire and from Wayne Green and from Art Bell. Good night, America. His fax number, fax folks 603-588-3205 from the high desert. Good night, America.
+That's it from New Hampshire and from Wayne Green and from Art Bell. Good night, America. His fax number, fax folks 603-588-3205 from the high desert. Good night, America.

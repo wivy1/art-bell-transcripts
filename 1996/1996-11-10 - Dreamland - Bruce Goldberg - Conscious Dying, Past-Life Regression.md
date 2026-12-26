@@ -294,7 +294,7 @@ No? These were these were these would be the equivalent of like his his guides, 
 What are spirit guides? Are they beings who have lived previously or not?
 
 [00:23:07] Bruce Goldberg:  
-Well, actually, the answer is is yes and no. But let me tell you what my my experience has been. Spirit guides are confused with the term angels, and there's a theo, there's a theoretical or philosophical, or shall we say, a theological difference to what I find myself. These spirit guides are really people who you've probably known in past lives, and that's what most of my patients report. These are people who you know maybe four or five hundred years ago, maybe a thousand years ago, and they have perfected their souls. So now they can do one of two things: they can ascend into the higher planes or go to heaven or nirvana, whatever you want to call it, or they can stay around. What I call the Buddha technique and be a guide, and they decide to simply help you. and the reason they're attracted to you is because they literally you were karmic good buddies centuries ago. Not every time, but very commonly you are. So these are people who are just entities who are just trying to help you to do what they did, and that is to perfect your soul and to be able to then either ascend or remain a guide yourself. Now, people will use the word angels, especially when I work with children and adolescents, when they describe meeting spirit guides, they always use the word angels. If they're Westerners, of course, and so that's that's what spirit guides are. But they are perfect forms of energy that we eventually will be. The difference between what I'm saying and what the medieval church said back you know way back a thousand years ago or so is that they feel that angels were on a different level, messengers of God that never was human on a different convergent evolution and never had a corporeal or physical body. And see, I disagree with that. I feel the angels are really either the spirit guides I'm referring to, or some people may confuse their own higher self with an angelic spirit.
+Well, actually, the answer is is yes and no. But let me tell you what my experience has been. Spirit guides are confused with the term angels, and there's a theo, there's a theoretical or philosophical, or shall we say, a theological difference to what I find myself. These spirit guides are really people who you've probably known in past lives, and that's what most of my patients report. These are people who you know maybe four or five hundred years ago, maybe a thousand years ago, and they have perfected their souls. So now they can do one of two things: they can ascend into the higher planes or go to heaven or nirvana, whatever you want to call it, or they can stay around. What I call the Buddha technique and be a guide, and they decide to simply help you. and the reason they're attracted to you is because they literally you were karmic good buddies centuries ago. Not every time, but very commonly you are. So these are people who are just entities who are just trying to help you to do what they did, and that is to perfect your soul and to be able to then either ascend or remain a guide yourself. Now, people will use the word angels, especially when I work with children and adolescents, when they describe meeting spirit guides, they always use the word angels. If they're Westerners, of course, and so that's that's what spirit guides are. But they are perfect forms of energy that we eventually will be. The difference between what I'm saying and what the medieval church said back you know way back a thousand years ago or so is that they feel that angels were on a different level, messengers of God that never was human on a different convergent evolution and never had a corporeal or physical body. And see, I disagree with that. I feel the angels are really either the spirit guides I'm referring to, or some people may confuse their own higher self with an angelic spirit.
 
 [00:24:46] Art Bell:  
 You're sort of saying there are not angels as people think of them. In other words, an angel is a fallen, fallen, shall we say, a cabinet member of God, if you will.
@@ -519,7 +519,7 @@ Oh my!
 So Paula apparently was the reincarnation of Edna. Now she consciously was reborn. At the same time, she was having, as a child, as an infant, she literally had these memories of her past life. She also was a model student. She had playmates. She did like to associate with older people, like her grandparents. But she also had a lot of friends her age, and she was one spiritually evolved soul. So, I mean, here's an example of conscious dying, conscious rebirth, and actually reincarnation evidence.
 
 [00:40:56] Art Bell:  
-All right. How would a skeptic approach that? Is there any way for a skeptic to approach it? In other words, you've got a child with with evidence that she couldn't possibly have, and information about an adult who had died.
+All right. How would a skeptic approach that? Is there any way for a skeptic to approach it? In other words, you've got a child with evidence that she couldn't possibly have, and information about an adult who had died.
 
 [00:41:10] Bruce Goldberg:  
 Right. There's no way. I mean, of course, a skeptic will always say, "Well, how do we know that this wasn't some confabulation?" I said, "Well, somebody's pretty patient, waiting nine years." And by the way, none of these people did it with the expectation of me writing about it in my columns, or this is going to be in a new book, or they had no knowledge of doing that, nor did I at the time. So, really, this is another suggestive evidence. Just like, for example, in the Search for Grace case, you know, that that CBS movie that was made out of my last book.
@@ -1019,7 +1019,7 @@ Well, my point was, though, a lot of people have passed on in their sleep, somet
 Right?
 
 [01:04:02] Art Bell:  
-And along came this horrible thing, and I detached from my body, and I went to this place, and I wasn't going to die, but I was traveling out of body, and somebody snapped my my ethereal cord,
+And along came this horrible thing, and I detached from my body, and I went to this place, and I wasn't going to die, but I was traveling out of body, and somebody snapped my ethereal cord,
 
 [01:04:14] Bruce Goldberg:  
 Okay,
@@ -1283,7 +1283,7 @@ I I think most. You're describing something. Again, that would be one thing I wo
 Let's talk a little bit about UFOs. You mentioned them earlier in the program. You seem to scoff a little bit at them, and now you mentioned them as if, well, maybe that's an explanation.
 
 [01:14:27] Bruce Goldberg:  
-Oh, if you got the impression, we we've done past interviews. If you got the impression that I scoff at UFOs, do not. I have I have done seventy five UFO abduction as far as the regressions are concerned, and I am on the list of I believe in UFOs, and you can put that in your Guinness Book of Records. Oh, absolutely. What What I'm saying is that what I said was that the UFO ice as I was referring to was I went to a UFO West convention a couple of years ago, and they were talking about July of 1997 is when we're taken over by whatever, and I just have a problem with that. That's what I was referring to. Not not the. You
+Oh, if you got the impression, we've done past interviews. If you got the impression that I scoff at UFOs, do not. I have I have done seventy five UFO abduction as far as the regressions are concerned, and I am on the list of I believe in UFOs, and you can put that in your Guinness Book of Records. Oh, absolutely. What What I'm saying is that what I said was that the UFO ice as I was referring to was I went to a UFO West convention a couple of years ago, and they were talking about July of 1997 is when we're taken over by whatever, and I just have a problem with that. That's what I was referring to. Not not the. You
 
 [01:14:58] Art Bell:  
 Mentioned remote viewing as well.
@@ -1301,7 +1301,7 @@ Remote viewing is an out of body experience, and that
 Is an out of body, and it is real.
 
 [01:15:06] Bruce Goldberg:  
-Oh, absolutely! It's been documented by by SRI, Stanford Research Institute. Then
+Oh, absolutely! It's been documented by SRI, Stanford Research Institute. Then
 
 [01:15:11] Art Bell:  
 I wonder what you would say about Dr. Courtney Brown, a fairly well known remote viewer,

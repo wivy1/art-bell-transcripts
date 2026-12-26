@@ -214,7 +214,7 @@ Oh, it does work. It's. But anyway, I. I'm probably paying for the sins of my yo
 Yeah.
 
 [00:22:51] Stan Deyo:  
-Oh yeah, Holly. Holly, my nurse is online here. She's been taking good care of me, but she said not to forget the, the other tests. I've got something else wrong down there. They're testing it for Crohn's disease or something like that.
+Oh yeah, Holly. Holly, my nurse is online here. She's been taking good care of me, but she said not to forget the other tests. I've got something else wrong down there. They're testing it for Crohn's disease or something like that.
 
 [00:23:04] Art Bell:  
 What what disease?
@@ -226,7 +226,7 @@ Crohn's. It's C-R-O-H-N-S. It's like an irritation of the bowel or something lik
 Oh boy!
 
 [00:23:19] Stan Deyo:  
-In addition to the kidney stone, I have it all the way across my my lower abdomen. Is somewhat every time a gas bubble passes, I'm ready to go to the moon again.
+In addition to the kidney stone, I have it all the way across my lower abdomen. Is somewhat every time a gas bubble passes, I'm ready to go to the moon again.
 
 [00:23:30] Art Bell:  
 Oh my, Stan! I'm really sorry to hear all of this.

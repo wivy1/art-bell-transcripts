@@ -663,7 +663,7 @@ Everybody gets sick in KC-135s, so I don't think that's a good predictor.
 Not a good predictor.
 
 [00:58:51] Tess Gerritsen:  
-No, and then the other things that happen to your body is immediately you start to have redistribution of your fluids. Fluid leaves your your intravascular system, your blood vessels, and goes into your soft tissues. So that very often when you see pictures of people from space, their faces are kind of puffy. It's because the fluid has moved into their into their soft tissues. Another problem is that calcium starts to leak out of the bones into your bloodstream, and so they will get premature osteoporosis if they stay up there very long. And they'll get kidney stones as well because of that extra calcium.
+No, and then the other things that happen to your body is immediately you start to have redistribution of your fluids. Fluid leaves your intravascular system, your blood vessels, and goes into your soft tissues. So that very often when you see pictures of people from space, their faces are kind of puffy. It's because the fluid has moved into their into their soft tissues. Another problem is that calcium starts to leak out of the bones into your bloodstream, and so they will get premature osteoporosis if they stay up there very long. And they'll get kidney stones as well because of that extra calcium.
 
 [00:59:26] Art Bell:  
 Ah, kidney stones are a disqualifier if you have them, aren't they?
@@ -1198,7 +1198,7 @@ Yes.
 And I'm just wondering, as a physician and as a novelist, you probably are going to consider it, but have you?
 
 [01:35:06] Tess Gerritsen:  
-I I'm not sure. I don't. You know what? I'm a skeptic. I'll tell you right now. I am very much a skeptic. With my background in science, I have to have something proven to me before I will think about the possibility of it. However, I also have an open mind. My theory right now about near-death experiences is that it's hypoxia, it's a hallucination that the brain experiences because of low oxygen levels.
+I'm not sure. I don't. You know what? I'm a skeptic. I'll tell you right now. I am very much a skeptic. With my background in science, I have to have something proven to me before I will think about the possibility of it. However, I also have an open mind. My theory right now about near-death experiences is that it's hypoxia, it's a hallucination that the brain experiences because of low oxygen levels.
 
 [01:35:33] Art Bell:  
 When when when scientists do experiments and deprive people of oxygen, do they report these experiences at some great percentage?

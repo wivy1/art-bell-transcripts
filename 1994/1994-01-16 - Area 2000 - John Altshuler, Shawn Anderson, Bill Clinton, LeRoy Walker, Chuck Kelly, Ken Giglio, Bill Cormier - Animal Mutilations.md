@@ -48,7 +48,7 @@ Well, she came to me having heard my name and having heard that I had been prese
 Yes,
 
 [00:05:01] John Altshuler:  
-And she called and she introduced herself and to her credentials and so on and what her interests were, and I refused to see her, which was the right decision, I can tell you, because at that time my my last desire was to be involved in any form of press in any way, absolutely. That was not my goal. I really like to remain in a low profile situation and to do my work without fanfare, but just to do it quietly and to do it honestly and to report what I find.
+And she called and she introduced herself and to her credentials and so on and what her interests were, and I refused to see her, which was the right decision, I can tell you, because at that time my last desire was to be involved in any form of press in any way, absolutely. That was not my goal. I really like to remain in a low profile situation and to do my work without fanfare, but just to do it quietly and to do it honestly and to report what I find.
 
 But anyway, she was persistent, and one day she turned up in my driveway.
 

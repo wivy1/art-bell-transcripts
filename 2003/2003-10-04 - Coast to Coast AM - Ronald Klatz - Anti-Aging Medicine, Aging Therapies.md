@@ -35,10 +35,10 @@ Yeah, I know. I wonder. I mean, I wonder if that could even possibly be true. Yo
 Yeah, I think they would probably regulate it pretty pretty heavily. But I got a question about one a show I heard like in two thousand one, and it was like a year before a year off the air, I think. And you were talking to some woman who said she could fly by using a trampoline to like I don't know get off the air, and then somehow she would.
 
 [00:28:09] Art Bell:  
-You mean she would launch herself with with a trampoline?
+You mean she would launch herself with a trampoline?
 
 [00:28:12] Caller 1 (Patrick):  
-Right, but then she would stay at at the top of her jump. She wouldn't fall down, and then the person who was there said, "Never do that again. You're not allowed back in the gym or something like that."
+Right, but then she would stay at the top of her jump. She wouldn't fall down, and then the person who was there said, "Never do that again. You're not allowed back in the gym or something like that."
 
 [00:28:21] Art Bell:  
 You know, I kind of don't remember that. However, I like the concept.
@@ -1018,7 +1018,7 @@ And we can grow new bodies now with cloning technology.
 Yes,
 
 [01:32:34] Ronald Klatz:  
-You could essentially, and very, you know, with with with with a high degree of probability, transplant your head from an old from your old diseased decrepit body onto a brand new fresh body.
+You could essentially, and very, you know, with a high degree of probability, transplant your head from an old from your old diseased decrepit body onto a brand new fresh body.
 
 And if the circulation is all intact, and if you have a a brand new immune system, brand new heart, brand new lungs, everything else,
 
@@ -1041,7 +1041,7 @@ Yeah.
 And I'm not saying we can do it today, but if we, if somebody really wanted to, I bet it could be done within 20 years or less. It's already been done in monkeys.
 
 [01:33:33] Art Bell:  
-Well, you said grow another human body, which we can do with with cloning. Okay, fine. But can you really grow a human body that's ready for another head, or do you have to take the the head that that was with the clone?
+Well, you said grow another human body, which we can do with cloning. Okay, fine. But can you really grow a human body that's ready for another head, or do you have to take the the head that that was with the clone?
 
 [01:33:51] Ronald Klatz:  
 The well, there's a lot of ethical issues involved.
@@ -1696,7 +1696,7 @@ We need a telethon art. We need an Art Bell, not me, but the profession needs an
 Right.
 
 [02:17:27] Ronald Klatz:  
-We need to do a radio telethon to raise the money to create a hospital based or university based center of excellence for clinical anti aging medical research to really move this profession into the mainstream. And you're the guy who can do it, Art. You can be the patron saint of anti aging medicine. I want your your listeners to send you letters and you know kind of encourage you in that direction, or at least if not that, to send Bill Gates or Michael Dell or one of those guys to the academy. Do you think you can help out?
+We need to do a radio telethon to raise the money to create a hospital based or university based center of excellence for clinical anti aging medical research to really move this profession into the mainstream. And you're the guy who can do it, Art. You can be the patron saint of anti aging medicine. I want your listeners to send you letters and you know kind of encourage you in that direction, or at least if not that, to send Bill Gates or Michael Dell or one of those guys to the academy. Do you think you can help out?
 
 [02:17:57] Art Bell:  
 Well, I don't know. What do you say to ten to fifteen years. You clip that off, we'll talk.
@@ -1930,7 +1930,7 @@ Any aspect of it. Now it turns out, let's talk about human growth hormone. There
 In other words, if you already have cells that are growing out of control, you don't want to toss gasoline on the process.
 
 [02:27:23] Ronald Klatz:  
-You may or you may not. It actually DHEA happens, by the way, independently to be an anti-cancer substance. It's used experimentally in people with with breast cancer.
+You may or you may not. It actually DHEA happens, by the way, independently to be an anti-cancer substance. It's used experimentally in people with breast cancer.
 
 [02:27:34] Art Bell:  
 Sure, interesting.
@@ -2073,7 +2073,7 @@ Well, you really are right.
 You know, so, so, you know, I think it's, I think it's, you know, it loses the point if you look at anti-aging medicine in terms of immortality. Let's look at anti-aging medicine in terms of eliminating the diseases of aging, and let's live healthy and happy and youthful and productive right up to the very end. And if you want that very end to be age eighty, God bless you. If you want that that very end to be age one hundred and eighty, well, you know, you got my vote.
 
 [02:35:11] Art Bell:  
-And your your research, or as much as you're going to be able to do with a limited resources you have. I, I really would have thought there would have been much more in the way of resources thrown into this, considering the, the interest that you know older people would have.
+And your research, or as much as you're going to be able to do with a limited resources you have. I, I really would have thought there would have been much more in the way of resources thrown into this, considering the, the interest that you know older people would have.
 
 [02:35:27] Ronald Klatz:  
 You know, Art, I did too.
@@ -2271,7 +2271,7 @@ Hey, Art. Just real quick, I want to say I'm glad that you're back on the air. F
 Thank you.
 
 [02:43:59] Caller 12:  
-We missed you. And second of all, my my question originally was about the coral reef calcium supplement and keeping the body and with the whole acid base balance, keeping the body more alkaline than acidic, and if that helped with fighting off diseases and such, but in listening to to you talk, I wanted just to have a quick comment, and then I'll break off here about the whole growing older and everybody you know three hundred years old and all that. Imagine an Einstein that's three hundred years old. You know, all that other stuff will work itself out as far as like where we're going to put these people and where we're going to you know where the food's going to come from and all that. But I think that it boils down to survival instinct.
+We missed you. And second of all, my question originally was about the coral reef calcium supplement and keeping the body and with the whole acid base balance, keeping the body more alkaline than acidic, and if that helped with fighting off diseases and such, but in listening to to you talk, I wanted just to have a quick comment, and then I'll break off here about the whole growing older and everybody you know three hundred years old and all that. Imagine an Einstein that's three hundred years old. You know, all that other stuff will work itself out as far as like where we're going to put these people and where we're going to you know where the food's going to come from and all that. But I think that it boils down to survival instinct.
 
 [02:44:39] Art Bell:  
 Okay,

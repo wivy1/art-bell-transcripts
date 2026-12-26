@@ -3479,7 +3479,7 @@ All sorts of things right now are very, very suspicious, and so you think that a
 Like getting two, you know, the good brother and the bad brother fighting in the middle of the road, and meanwhile they're they don't see the runaway truck coming down the road hitting them, you know. And you know, I don't know. I have an open mind about you know all this, and but I'm just suspicious, I guess.
 
 [03:50:08] Art Bell:  
-Well, good for you. You should be suspicious. We all should be highly suspicious of our government, and we need to keep an eye on them. And the minute you don't, you know, they they're like my cats; they get into big trouble. So we've got to keep our eye very closely fixed on what our government is doing. And you know, this what do you think, by the way, of the name shadow government?
+Well, good for you. You should be suspicious. We all should be highly suspicious of our government, and we need to keep an eye on them. And the minute you don't, you know, they're like my cats; they get into big trouble. So we've got to keep our eye very closely fixed on what our government is doing. And you know, this what do you think, by the way, of the name shadow government?
 
 [03:50:33] Caller 28 (John):  
 Well, it's pretty funny actually. I mean, it's he has a sense of humor at the Post or something.

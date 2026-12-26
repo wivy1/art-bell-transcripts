@@ -509,7 +509,7 @@ That's an interesting question. It was in 1991. I was, I was a you know a readin
 All right, hold it right there, Tom. Tom Carey is my guest. He's a first time guest on Coast, but a long time investigator of the Roswell case, and we have big new news on Roswell tonight. We'll be right back. Here I am. All right, everybody, it's breaking everywhere now. At this hour, we're collecting stories from this is London dot co dot uk. So from England, I'm seeing yet another story I just found. Daily Mail in London also just broke the story. So at this hour, it's breaking worldwide. What am I talking about? I'm talking about Lieutenant Walter Haut, and it's funny the way news stories break, isn't it? Actually, Tom got it in the last chapter of his book, and we'll find out the timing on that here shortly. But this is just breaking now around the world. It's one of those stories that, once it breaks in one place, it's going to break everywhere. And thank goodness the timing is absolutely perfect for this night and my guest, Tom Carey. The subject: Roswell. Breaking news. We'll be right back.
 
 [01:00:29] Art Bell:  
-Tom, we've got to come back to it for a moment here because it's breaking in the mainstream press very rapidly. I've now got two stories from Great Britain, which has always just bugged the hell out of me-the fact that I've got to get important news about things that occur here in the U.S. from from other nations, particularly from Great Britain and, of course, Australia. Now, Tom, why do you think this is at virtually, as we're speaking at this hour, beginning to break so hard in the mainstream press?
+Tom, we've got to come back to it for a moment here because it's breaking in the mainstream press very rapidly. I've now got two stories from Great Britain, which has always just bugged the hell out of me-the fact that I've got to get important news about things that occur here in the U.S. from other nations, particularly from Great Britain and, of course, Australia. Now, Tom, why do you think this is at virtually, as we're speaking at this hour, beginning to break so hard in the mainstream press?
 
 [01:01:07] Tom Carey:  
 That's a good question, Art.
@@ -749,7 +749,7 @@ Not to this witness. If if anything like that would have transpired, I would sus
 Well, that's probably the right word.
 
 [01:29:52] Tom Carey:  
-When it was in the care of our military at, at Wright-Patterson or we, you know, perhaps it was loaned elsewhere. We don't know, but as far as we're concerned, that gets into the area of speculation because we're asked that question occasionally. You know where where were they from? Why were they here?
+When it was in the care of our military at Wright-Patterson or we, you know, perhaps it was loaned elsewhere. We don't know, but as far as we're concerned, that gets into the area of speculation because we're asked that question occasionally. You know where where were they from? Why were they here?
 
 [01:30:21] Art Bell:  
 I'm sorry again. How many how many bodies total?
@@ -878,7 +878,7 @@ And he has since passed.
 Oh yes, yes he he was long gone by the time the case became known to investigators. So we got the information from his daughter.
 
 [01:38:59] Art Bell:  
-All right, Tom, hold hold tight from his daughter. Wow, Tom Carey is my guest, and this is without a doubt a breaking news night from the High Desert and the Great American Southwest. I'm Art Bell. Isn't this Isn't this fascinating? I mean, this news has been out. It really has. It's in Tom Carey's book. Apparently, that was the first place, and it's really been sitting there since about oh December or so. But it didn't break. I mean, it may have been recited by one person or another, and certainly appeared in the book. And now, all of a sudden, click. It's fascinating the way our press works. It really is. What a story! Tom Carey is my guest. He'll be right back. I don't know what's true. Maybe it's true that information gets out and and somehow it's not recognized for the level of importance that it carries for some time. I I'm not sure. Let me ask you this. Scott sent me a message here from Texas, Humble, Texas. It says, "Art, for the sake of good record, do any medical records exist that show without any doubt that Colonel Haut was not suffering from some sort of senility or any other medical defect caused by old age on the date of twelve twenty two two thousand two when that affidavit was signed." Hello.
+All right, Tom, hold hold tight from his daughter. Wow, Tom Carey is my guest, and this is without a doubt a breaking news night from the High Desert and the Great American Southwest. I'm Art Bell. Isn't this Isn't this fascinating? I mean, this news has been out. It really has. It's in Tom Carey's book. Apparently, that was the first place, and it's really been sitting there since about oh December or so. But it didn't break. I mean, it may have been recited by one person or another, and certainly appeared in the book. And now, all of a sudden, click. It's fascinating the way our press works. It really is. What a story! Tom Carey is my guest. He'll be right back. I don't know what's true. Maybe it's true that information gets out and and somehow it's not recognized for the level of importance that it carries for some time. I'm not sure. Let me ask you this. Scott sent me a message here from Texas, Humble, Texas. It says, "Art, for the sake of good record, do any medical records exist that show without any doubt that Colonel Haut was not suffering from some sort of senility or any other medical defect caused by old age on the date of twelve twenty two two thousand two when that affidavit was signed." Hello.
 
 [01:40:33] Tom Carey:  
 Yes. The. As a matter of fact, he had just had a medical examination, a physical, at that time, and he was in good health. So it was at that time, they said, " Let's let's do a sealed statement now, because he's feeling good. He just had you know medical a physical,
@@ -1484,7 +1484,7 @@ Okay.
 "Witness to Roswell." Well, that'll help people in looking it up. "Witness to Roswell: Unmasking the 60-Year Cover-Up." That's quite a correction. All right, thank you. But aside from that, Tom, anything else that we should be getting on the air tonight that you wanted to get on that we haven't?
 
 [02:18:43] Tom Carey:  
-The reason we wrote the book, Art, was to put out most of the not most but many new witnesses to the case. Everybody knows the the original witnesses, but we we've been uncovering, prying loose, whatever you want to term it, new witnesses since we teamed up in 1998. And we wanted to give them a voice. We wanted to tell their story in their own words. It's not our interpretation of what they said. So that was the purpose in writing the book to get their their stories out.
+The reason we wrote the book, Art, was to put out most of the not most but many new witnesses to the case. Everybody knows the the original witnesses, but we've been uncovering, prying loose, whatever you want to term it, new witnesses since we teamed up in 1998. And we wanted to give them a voice. We wanted to tell their story in their own words. It's not our interpretation of what they said. So that was the purpose in writing the book to get their their stories out.
 
 [02:19:27] Art Bell:  
 Okay, so people can read the witness testimony and decide for themselves.
@@ -1547,7 +1547,7 @@ Yes, sir.
 You know this is interesting because,
 
 [02:22:17] Caller 12 (Diane):  
-And I'd love to give you my my friend's name and number.
+And I'd love to give you my friend's name and number.
 
 [02:22:22] Art Bell:  
 Well, listen, don't do it here. Do you have the email address that we gave out?
@@ -1577,7 +1577,7 @@ Yes.
 The Admiral Byrd's expedition to the South Pole, where they had the UFO bases or the U-boat bases, secret bases? Was there a secret war going on at this time? And what you know was Roswell kind of at the center of that? You know, based on well, this was where the bomber wing that that dropped the atomic bombs in the end of World War II. I'm I just I'm kind of wondering you know with this piece of the puzzle coming in, it's trying to make a lot of those other questions a lot more important. Any comments?
 
 [02:24:34] Tom Carey:  
-Well, I'm not sure about a secret war, but certainly New Mexico was the hub of military activity in 1947. We had the White Sands Proving Grounds west of Roswell, where the captured German V2 rockets were being tested. We had the development of the atomic bomb in New Mexico, with the first detonation in 1945 at Trinity Site. Had Los Alamos there, number of air bases, and the and the only atomic bomb strike force in the world was stationed at Roswell. So we don't like to speculate, but if I'm flying through the universe and would want to pick a place to visit on Earth in 1947, it might be New Mexico, but and certainly Operation Paperclip, the captured German scientists were housed at Fort Bliss in El Paso, Texas, at the time, headed up by Wernher von Braun. And we did get a lead from a woman in Georgia a few years ago. She had a college roommate in 1964 whose father was one of the Paperclip Germans, and she told the story that her father told her that he saw the Roswell aliens, and this is in 1964 or earlier from the Roswell crash. Unfortunately, we we've never been able to find the roommate of our source.
+Well, I'm not sure about a secret war, but certainly New Mexico was the hub of military activity in 1947. We had the White Sands Proving Grounds west of Roswell, where the captured German V2 rockets were being tested. We had the development of the atomic bomb in New Mexico, with the first detonation in 1945 at Trinity Site. Had Los Alamos there, number of air bases, and the and the only atomic bomb strike force in the world was stationed at Roswell. So we don't like to speculate, but if I'm flying through the universe and would want to pick a place to visit on Earth in 1947, it might be New Mexico, but and certainly Operation Paperclip, the captured German scientists were housed at Fort Bliss in El Paso, Texas, at the time, headed up by Wernher von Braun. And we did get a lead from a woman in Georgia a few years ago. She had a college roommate in 1964 whose father was one of the Paperclip Germans, and she told the story that her father told her that he saw the Roswell aliens, and this is in 1964 or earlier from the Roswell crash. Unfortunately, we've never been able to find the roommate of our source.
 
 [02:26:20] Art Bell:  
 Okay, you know it's always made sense to me, Tom, that if there are others out there, and I am convinced there are, our our detonation of a nuclear weapon above ground would beyond anything else.

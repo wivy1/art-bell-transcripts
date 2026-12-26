@@ -287,7 +287,7 @@ Oh, if it argued, it would argue for it as opposed to against it.
 Okay, all right. It seems as logical as any other. With regard to what we're supposed to do while we're here, beats the hell out of me. I think that we're probably supposed to do the best we can and cope. I, you know, life doesn't give you much else. What What do you think?
 
 [00:34:23] Bruce Moen:  
-Well, I guess I would say that after I answered my my first great question, knowing or believing that reincarnation was true, I began to focus on that second one. What am I supposed to do while I'm here? And as a, I would submit that there's no twenty-something-year-old person that that has a prayer of answering that. But since that time, primarily as a result of exploring this afterlife and beyond there, I would say that that there are primarily two purposes, and the first one I would say is that, well, I'll cut it down to one, that we as human beings exist for the purpose of learning to experience and express unconditional love to an ever greater degree. That, in my opinion, that's the purpose of humankind.
+Well, I guess I would say that after I answered my first great question, knowing or believing that reincarnation was true, I began to focus on that second one. What am I supposed to do while I'm here? And as a, I would submit that there's no twenty-something-year-old person that that has a prayer of answering that. But since that time, primarily as a result of exploring this afterlife and beyond there, I would say that that there are primarily two purposes, and the first one I would say is that, well, I'll cut it down to one, that we as human beings exist for the purpose of learning to experience and express unconditional love to an ever greater degree. That, in my opinion, that's the purpose of humankind.
 
 [00:35:14] Art Bell:  
 Unconditional love, that's a really strong statement. That means, for example, the people that blew up our buildings in New York and hit the Pentagon and all the rest of it. We should unconditionally love them. Is that right?
@@ -596,7 +596,7 @@ I would suggest that you first close your eyes and relax,
 Right?
 
 [00:55:06] Bruce Moen:  
-And then I would suggest that you begin to imagine a scene that you and your grandfather are going to be in. That essentially you pretend. Maybe you pretend that you're sitting on the back porch. It's a hot, muggy day. The the grass needs to be cut. You wanna you're gonna have this imaginary conversation with your your grandfather. And it's such a hot day, you're gonna give him a cold beer.
+And then I would suggest that you begin to imagine a scene that you and your grandfather are going to be in. That essentially you pretend. Maybe you pretend that you're sitting on the back porch. It's a hot, muggy day. The the grass needs to be cut. You wanna you're gonna have this imaginary conversation with your grandfather. And it's such a hot day, you're gonna give him a cold beer.
 
 [00:55:30] Art Bell:  
 That you so it's set and setting.
@@ -1175,7 +1175,7 @@ I agree with that, and I would say that I see that as part of the Earth changes.
 You do.
 
 [01:35:56] Bruce Moen:  
-Yes. I see that, in my view, from from what I've found, I would say that, first of all, that I've talked about the power of love. Love also has a way of opening one's perception beyond its normal limits, and I would say that for the last perhaps 10 years, the reality, this physical world that we live in, has been passing into what you might think of. You might think of it this way. You might think that that somewhere in the universe there is a source of pure unconditional love energy, perhaps the size of a galaxy,
+Yes. I see that, in my view, from what I've found, I would say that, first of all, that I've talked about the power of love. Love also has a way of opening one's perception beyond its normal limits, and I would say that for the last perhaps 10 years, the reality, this physical world that we live in, has been passing into what you might think of. You might think of it this way. You might think that that somewhere in the universe there is a source of pure unconditional love energy, perhaps the size of a galaxy,
 
 [01:36:38] Art Bell:  
 Okay,
@@ -1223,7 +1223,7 @@ And maybe in maybe in losing, we can still learn more about what it means to exp
 Yeah, that's that's an interesting road to go down for a second. What? Of course, you've had conversations with the dead, so I was about to ask you what makes you. What is your understanding of the nature of our soul?
 
 [01:40:09] Bruce Moen:  
-Oh, the understanding of the nature of our soul. I would say that that the one you're talking to, this Bruce fellow, is an individual expression of a much larger being that some people might call their greater self, some might call their higher self. Monroe called it his I. There, I call it my disc only because, in my experience, that's how I encountered it. That that I exist as an individual expression of a larger being, and that even though I I'm not aware, typically of that larger being, I and it are really the same being.
+Oh, the understanding of the nature of our soul. I would say that that the one you're talking to, this Bruce fellow, is an individual expression of a much larger being that some people might call their greater self, some might call their higher self. Monroe called it his I. There, I call it my disc only because, in my experience, that's how I encountered it. That that I exist as an individual expression of a larger being, and that even though I'm not aware, typically of that larger being, I and it are really the same being.
 
 [01:40:49] Art Bell:  
 I don't suppose you've had any conversations with Robert Monroe, have you?
@@ -1652,7 +1652,7 @@ Hello, hi Bruce. I know you touched on this previously, but I'd like to take a l
 Yeah.
 
 [02:13:20] Caller 2:  
-And they they're obviously just as deeply in love with this other person. Now, when all three of these people, or who knows, sometimes there might be multiple marriages, and with people as deeply in love with each other, how does this
+And they're obviously just as deeply in love with this other person. Now, when all three of these people, or who knows, sometimes there might be multiple marriages, and with people as deeply in love with each other, how does this
 
 [02:13:36] Art Bell:  
 How does this play out in heaven? How does it play out in heaven? Yeah.
