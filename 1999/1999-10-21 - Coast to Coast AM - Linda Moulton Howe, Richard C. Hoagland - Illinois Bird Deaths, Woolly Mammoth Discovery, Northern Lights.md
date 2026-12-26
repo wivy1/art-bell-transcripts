@@ -299,10 +299,16 @@ That's right.
 Because it's coming this way.
 
 [00:20:55] Art Bell:  
-Uh-huh. And 7,000 feet, that'd be about the first place it would touch. Thank you. You're welcome. Very welcome. Very welcome. But I mean, in Arizona, you know, Harry, the power's off. What do we do?
+Uh-huh. And 7,000 feet, that'd be about the first place it would touch.
+
+[00:20:58] Richard C. Hoagland:  
+Thank you.
+
+[00:20:59] Art Bell:  
+Mm-hmm. You're wel- very welcome. But I mean, in Arizona, you know, Harry, the power's off. What do we do?
 
 [00:21:03] Richard C. Hoagland:  
-Well, actually, this is interesting because it means that we can actually kind of eavesdrop and look over these guys' shoulders and see what's really going on.
+Yep. Well, actually, this is interesting because it means that we can actually kind of eavesdrop and look over these guys' shoulders and see what's really going on.
 
 [00:21:10] Art Bell:  
 Not that far away.

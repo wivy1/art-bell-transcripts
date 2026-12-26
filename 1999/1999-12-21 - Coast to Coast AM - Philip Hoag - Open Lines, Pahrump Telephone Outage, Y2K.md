@@ -557,7 +557,13 @@ You're talking to some hardcore Pahrumpians.
 It was so nice because I always wanted to call one day and say, "Calling from west of Mount Charleston."
 
 [00:29:29] Art Bell:  
-Well, excellent. Thank you very much. You're welcome. I'm glad you called. Take care. Calling from west of Mount Charleston. That's right out here. I shouldn't pound. I just heard some crackling in my audio, so I guess I better not pound on my own desk. So that's all we've got right now for entertainment, folks of the town, the people right here in town. Again, 727-1222, if you're in Pahrump, or 727- Pahrump's opportunity to actually talk to the entire world, and on my first time caller line, you're on the air. Hi.
+Well, excellent. Thank you very much.
+
+[00:29:31] Caller 6:  
+You're welcome.
+
+[00:29:31] Art Bell:  
+I'm glad you called. Take care. Calling from west of Mount Charleston. That's right out here. I shouldn't pound. I just heard some crackling in my audio, so I guess I better not pound on my own desk. So that's all we've got right now for entertainment, folks of the town, the people right here in town. Again, 727-1222, if you're in Pahrump, or 727- Pahrump's opportunity to actually talk to the entire world, and on my first time caller line, you're on the air. Hi.
 
 [00:30:11] Caller 7 (Roger):  
 Hi, Art. This is Roger in Pahrump.

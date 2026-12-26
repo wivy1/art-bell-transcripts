@@ -3230,10 +3230,16 @@ Yes, I kind of quite enjoy them myself.
 I spent many, many, very passionate nights in a drive-in theater, so I have warm memories of them.
 
 [04:26:58] Caller 32 (Chris):  
-Yeah, well, maybe who knows one day you'll get a chance to visit one again.
+Yeah, well, maybe, who knows, one of these days you'll get a chance to visit one again.
 
 [04:27:03] Art Bell:  
-You're absolutely right. Thank you. You bet. Take care. International line, you're on the air. Good morning.
+You're absolutely right. Thank you.
+
+[04:27:05] Caller 32 (Chris):  
+You bet.
+
+[04:27:06] Art Bell:  
+Take care. International line, you're on the air. Good morning.
 
 [04:27:09] Caller 33 (Mark):  
 G'day, Art, from Melbourne, Australia. This is Mark. How you doing, mate?

@@ -3099,7 +3099,7 @@ Oh,
 So I hope you understand.
 
 [03:01:18] Caller 20 (Mitch):  
-I can understand that, but yeah, I just that's a bell. I wanted to ask you about is you know I just you know the-
+I can understand that, but yeah, I just - that's about all I wanted to ask you about is, you know, I just, you know, the-
 
 [03:01:24] Art Bell:  
 No, we're going to do a show on it.

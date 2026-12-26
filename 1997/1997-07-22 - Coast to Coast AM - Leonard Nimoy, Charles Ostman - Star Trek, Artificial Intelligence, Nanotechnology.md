@@ -863,7 +863,13 @@ And you didn't know that, huh? Mm hmm. Uh huh. You missed them, huh? Well, anywa
 Great. In the meantime, I'll catch the skip in the late night.
 
 [01:05:12] Art Bell:  
-Skip. Yes. Thank you. You're welcome. Thank you very much for the call. The Big Apple, west of the Rockies. You're on the air. Hi.
+Skip, skip. Yes.
+
+[01:05:13] Caller 8:  
+Thank you.
+
+[01:05:14] Art Bell:  
+You're welcome. Thank you very much for the call. The Big Apple, west of the Rockies. You're on the air. Hi.
 
 [01:05:19] Caller 9:  
 Hello, Art.

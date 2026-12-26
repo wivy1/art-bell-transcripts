@@ -1961,21 +1961,40 @@ Right?
 But you know, I get in the woods a lot, and how many people have been out there hunting and have found the carcass of a bear or even seen a live bear? You know, hunters. I know a lot of hunters. Like I said myself, I hunt, and I've never seen a mountain lion. I've seen track. You know, it's just one of those things. I think there's something
 
 [01:32:39] Art Bell:  
-To it. Yeah. Well, I think there's something to it too. There's something going on. I can't put my finger on it. Those some kind of creature is out there. The other night, Dan Rather, at the beginning and end of his newscast, said that Sasquatch is now put on the endangered species list. So there's obviously people out there that very firmly believe there is such a creature, and I'm going to keep plugging away, and we will eventually find somebody to speak to us on the subject
+To it. Yeah. Well, I think there's something to it too. There's something going on. I can't put my finger on it. Those some kind of creature is out there. The other night, Dan Rather, at the beginning and end of his newscast, said that Sasquatch is now put on the endangered species list. So there's obviously people out there that very firmly believe there is such a creature, and I'm going to keep plugging away, and we will eventually find somebody to speak to us on the subject in depth.
 
 [01:33:14] Caller 20 (Mike):  
-In depth. Okay. One more comment, and I'll get off. My wife said she heard on the radio about that. That I'm not trying to throw a monkey wrench into this, but that that stuff they were analyzing that was supposed to be Sasquatch hair, yes, turned up to be a synthetic.
+Okay. All right. One more comment, and I'll get off. My wife said she heard on the radio about that. That I'm not trying to throw a monkey wrench into this, but that that stuff they were analyzing that was supposed to be Sasquatch hair,
+
+[01:33:26] Art Bell:  
+Yes.
+
+[01:33:26] Caller 20 (Mike):  
+It turned up to be a synthetic.
 
 [01:33:28] Art Bell:  
-No, that came from my show, and that yes, it did, and that is not the hair sample or fur sample, if you will, or whatever it is that is presently being examined. That was another case. Okay.
+No, that came from my show, and that -
+
+[01:33:31] Caller 20 (Mike):  
+Did it?
+
+[01:33:31] Art Bell:  
+Yes, it did, and that is not the hair sample or fur sample, if you will, or whatever it is that is presently being examined. That was another case.
+
+[01:33:41] Caller 20 (Mike):  
+Okay.
+
+[01:33:41] Art Bell:  
+Okay?
 
 [01:33:42] Caller 20 (Mike):  
-Okay. That clears me up.
+Okay. That clears me up. Thank you very much.
 
 [01:33:42] Art Bell:  
-Thank you very much. You bet. That was on my program, as a matter of fact, we'll be right back. 
+Yeah - you bet. That was on my program, as a matter of fact. We'll be right back.
 
-Back now to the phones, wildcard line, you're on the air. Hi,
+[01:33:47] Art Bell:  
+G M X. Back now to the phones, wildcard line, you're on the air. Hi,
 
 [01:33:51] Caller 21 (Mark):  
 Hello, Art. This is Mark from Collinsville on Satcom.

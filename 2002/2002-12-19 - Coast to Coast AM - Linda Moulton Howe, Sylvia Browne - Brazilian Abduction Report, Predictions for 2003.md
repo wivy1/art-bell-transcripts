@@ -2024,10 +2024,19 @@ Anything else, sir?
 Sylvia, I love what you do to people. You're a huge inspiration. I hope you- I don't even know what to say. I love what you do.
 
 [02:29:53] Sylvia Browne:  
-Thank you.
+Thank you very -
 
 [02:29:53] Art Bell:  
-Keep doing it. I guess would be the wish. Thank you very much. Thank you for calling. East of the Rockies. You're on the air with Sylvia Browne. Hello.
+Keep doing it, I guess, would be the wish.
+
+[02:29:55] Caller 7:  
+Yes.
+
+[02:29:56] Sylvia Browne:  
+Thank you very much, dear.
+
+[02:29:56] Art Bell:  
+All right. Thank you for calling. East of the Rockies. You're on the air with Sylvia Browne. Hello.
 
 [02:30:02] Caller 8:  
 Hi, Art.

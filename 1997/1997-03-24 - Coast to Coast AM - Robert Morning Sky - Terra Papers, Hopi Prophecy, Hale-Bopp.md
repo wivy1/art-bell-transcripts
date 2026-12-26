@@ -2020,13 +2020,43 @@ Yes.
 Is it going to be on tape?
 
 [03:03:18] Art Bell:  
-Eventually. In other words, it. Well, I'll tell you. I. I will. Well, eventually means exactly what it says. I. I don't have a date to give you. Eventually it will be. I'm giving you a hard time. It's like my other book, you know. It came out first as a hardcover book, and eventually we got it out on audio tape. So that's your answer. Okay. Thanks a lot. You're welcome. for quite a while, it's going to be out as a hardcover only. Then we will see. East of the Rockies, you're on the air. Hello.
+Eventually. In other words, it -
+
+[03:03:21] Caller 28 (Francis):  
+What does "eventually" mean?
+
+[03:03:21] Art Bell:  
+Well, I'll tell you. I will - well, eventually means exactly what it says. I don't have a date to give you. Eventually it will be out.
+
+[03:03:29] Caller 28 (Francis):  
+I'm giving you a hard time.
+
+[03:03:30] Art Bell:  
+It's like my other book, you know. It came out first as a hardcover book, and eventually we got it out on audio tape. So that's your answer.
+
+[03:03:37] Caller 28 (Francis):  
+Okay. Thanks a lot.
+
+[03:03:38] Art Bell:  
+All right. You're welcome. For quite a while, it's going to be out as a hardcover only. Then we will see. East of the Rockies, you're on the air. Hello.
 
 [03:03:52] Caller 29 (Ronnie):  
-Hello, Mr. Bill. Yes. Hi. My name is Ronnie from Florissant. Florissant,
+Hello, Mr. Bell.
+
+[03:03:53] Art Bell:  
+Yes.
+
+[03:03:54] Caller 29 (Ronnie):  
+Hi. My name is Ronnie from Florissant.
+
+[03:03:56] Art Bell:  
+Florissant?
+
+[03:03:57] Caller 29 (Ronnie):  
+Florissant, Missouri.
 
 [03:03:58] Art Bell:  
-Florissant, Missouri. Okay.
+Okay.
 
 [03:03:59] Caller 29 (Ronnie):  
 Okay. I think I could confirm what Sean David Morton was saying about the alien that's being pink and gray colored.
