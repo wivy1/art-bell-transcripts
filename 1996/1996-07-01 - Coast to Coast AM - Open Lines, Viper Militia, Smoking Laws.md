@@ -2223,10 +2223,10 @@ Thank you. There you go. Took a leave of absence from the Red Cross. So I heard 
 West of the Rockies, you're on the air. Hello.
 
 [02:16:06] Caller 38:  
-Yes, I wanted to comment on the the Mesa. Are
+Yes, I wanted to comment on the the Mesa.
 
 [02:16:10] Art Bell:  
-You in Mesa?
+Are you in Mesa?
 
 [02:16:11] Caller 38:  
 I'm in Phoenix, which Mesa is a suburb of Phoenix.

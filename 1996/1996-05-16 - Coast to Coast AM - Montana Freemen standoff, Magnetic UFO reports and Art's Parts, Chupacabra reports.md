@@ -646,16 +646,22 @@ You do.
 A number of times.
 
 [00:57:55] Caller 13:  
-Huh. And you don't know anything about the the number, and you should know that
+Huh. And you don't know anything about the the number, and you should know that it's-
 
 [00:58:01] Art Bell:  
-The number is six six six on the chip in my hand. Is that is that
+The number is six six six on the chip
+
+[00:58:03] Caller 13:  
+Well-
+
+[00:58:04] Art Bell:  
+In my hand. Is that is that what you meant?
 
 [00:58:05] Caller 13:  
-What you meant? But but
+Six, six, but but the-
 
 [00:58:07] Art Bell:  
-The that that is the number of the beast, is it not?
+That that is the number of the beast, is it not?
 
 [00:58:10] Caller 13:  
 Well, no, nobody's proven it.

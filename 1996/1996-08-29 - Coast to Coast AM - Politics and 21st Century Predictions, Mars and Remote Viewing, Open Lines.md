@@ -1857,16 +1857,22 @@ That's what they're saying. Sir, I can't swear to it. I wasn't there, but I do k
 How do you how can you even confirm it was done?
 
 [02:02:10] Caller 38:  
-Through peers that I know. Peers that you know. Yes, sir.
+Through peers that I know.
+
+[02:02:15] Art Bell:  
+Peers that you know?
+
+[02:02:16] Caller 38:  
+Yes, sir.
 
 [02:02:16] Art Bell:  
-Would you would you put us
+Would you would you put us-
 
 [02:02:17] Caller 38:  
-Disclose any of that.
+I can't disclose any of that. I'm sorry.
 
 [02:02:19] Art Bell:  
-Of course not. Of course not. Okay, thank you very much for the rumor, the call. I, you know, unless somebody is willing to step forward and say, "Hey, a missile was fired. Here are the people," then it's rumor. And indeed, they said it was not a live-fire exercise. Now, maybe that's wrong. Maybe there was a missile loose by mistake. Who knows? But all I'm going to say, and I'm going to say it again, is while I don't discount the possibility, and my mind is certainly open to it, it would require a cover-up that is so massive that I just, I genuinely don't think they could maintain it. And I don't think that. I mean, so many people would have to be involved. It just anything could be, and maybe ultimately we will discover that it was such a thing. But if it was a cover-up going to the highest levels, then boy, God help us as a nation. He says again, East of the Rockies, you're on the air. Hi.
+Can't disclose any of that. Of course not. Of course not. Okay, thank you very much for the rumor, the call. I, you know, unless somebody is willing to step forward and say, "Hey, a missile was fired. Here are the people," then it's rumor. And indeed, they said it was not a live-fire exercise. Now, maybe that's wrong. Maybe there was a missile loose by mistake. Who knows? But all I'm going to say, and I'm going to say it again, is while I don't discount the possibility, and my mind is certainly open to it, it would require a cover-up that is so massive that I just, I genuinely don't think they could maintain it. And I don't think that. I mean, so many people would have to be involved. It just anything could be, and maybe ultimately we will discover that it was such a thing. But if it was a cover-up going to the highest levels, then boy, God help us as a nation. He says again, East of the Rockies, you're on the air. Hi.
 
 [02:03:28] Caller 39 (Joe):  
 All right, I finally made it.

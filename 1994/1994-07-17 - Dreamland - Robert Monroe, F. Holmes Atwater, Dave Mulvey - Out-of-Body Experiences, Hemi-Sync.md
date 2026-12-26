@@ -21,7 +21,13 @@ As a school, the Monroe Institute is composed of two divisions, and we will hear
 Well, I'm glad to be here.
 
 [00:03:29] Art Bell:  
-Gee, do we have more than one person on the phone line here? Because it's very it's very weak. It's very weak. Very weak. Yes.
+Gee, do we have more than one person on the phone line here? Because it's very it's very weak.
+
+[00:03:35] Robert Monroe:  
+It's very weak?
+
+[00:03:36] Art Bell:  
+Very weak. Yes.
 
 [00:03:36] Robert Monroe:  
 Well, we can take one out and see what happens.

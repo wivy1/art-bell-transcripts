@@ -827,22 +827,22 @@ Oh, okay. I wanted to make a couple of comments first, Mr. Goddard.
 Yes.
 
 [00:32:48] Caller 9:  
-I truly appreciate your intellectual view on life. It's not it's not too often. I don't
+I truly appreciate your intellectual view on life. It's not it's not too often-
 
 [00:32:55] Ken Goddard:  
-Know how intellectual it is. I'm just enjoying life at this. Well,
+I don't know how intellectual it is. I'm just enjoying life at this point.
 
 [00:32:59] Caller 9:  
-It's not too often somebody comes along and you know can have a good moral view and a scientific view at the same time. I'm sure you could understand the depth of the, you know, the whole lean out into you know that unknown understanding. Oh yeah,
+Well, it's not too often somebody comes along and you know can have a good moral view and a scientific view at the same time. I'm sure you could understand the depth of the, you know, the whole lean not unto, you know, thine own understanding.
 
 [00:33:12] Ken Goddard:  
-We try we we try to take our work seriously, but not ourselves seriously.
+Oh yeah, we try we we try to take our work seriously, but not ourselves seriously.
 
 [00:33:16] Caller 9:  
-Yeah, I wanted to make a couple of comments first. That that guy that that guy that hung up on with the whole occult thing. I don't know where he was going with it, but I'd like to give you my view on it. I think it's got a lot of you know it's got a. I've read quite a few books, you know, and there's a strong link between that and the New Age movement, you know, and it's pretty dangerous because the New Age movement, you know, it's a rather positive thinking thing, you know, and it's rather addictive to a lot of people. All right,
+Yeah, I wanted to make a couple of comments first. That that guy that that guy that you hung up on with the whole occult thing. I don't know where he was going with it, but I'd like to give you my view on it. I think it's got a lot of you know it's got a. I've read quite a few books, you know, and there's a strong link between that and the New Age movement, you know, and it's pretty dangerous because the New Age movement, you know, it's a rather positive thinking thing, you know, and it's rather addictive to a lot of people.
 
 [00:33:44] Art Bell:  
-But again, that is kind of off topic, and that's why. And he even wandered further than that, so I don't see how that necessarily applies to something.
+All right, but again, that is kind of off topic, and that's why. And he even wandered further than that, so I don't see how that necessarily applies to something.
 
 [00:33:51] Caller 9:  
 Well, I just wanted to make that small comment. But my my my the reason I started the call about an hour ago,

@@ -257,13 +257,13 @@ I don't either,
 Some people describe the feeling that they are more than one set of personality characteristics, and all of us share to some extent a variety of selves or identities that we subsume under you know the name or the ego. And it may well be that you're having those kind of experiences, or it may be something beyond. But that's fascinating. I hope you keep track of it, and maybe someday you'll have a label for it.
 
 [00:33:37] Art Bell:  
-I I yeah I don't know I have no idea what it is. I just know that it's new to me. It's about two months old, and it's been going on consistently, and it's so vivid, Doctor, that I can awaken and I can describe buildings and towns. I can name people's names. I can tell you what I was doing in this life, and it's. Do you
+I I yeah I don't know I have no idea what it is. I just know that it's new to me. It's about two months old, and it's been going on consistently, and it's so vivid, Doctor, that I can awaken and I can describe buildings and towns. I can name people's names. I can tell you what I was doing in this life, and it's-
 
 [00:33:59] R. Leo Sprinkle:  
-Have a sense of time when, when.
+Do you have a sense of time when, when-
 
 [00:34:01] Art Bell:  
-Yes, everything,
+Yes, everything.
 
 [00:34:03] R. Leo Sprinkle:  
 I mean, future or past or present.

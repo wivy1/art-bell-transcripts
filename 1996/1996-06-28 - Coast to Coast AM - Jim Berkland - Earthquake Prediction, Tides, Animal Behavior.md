@@ -921,10 +921,28 @@ Holy mackerel!
 It killed a couple hundred people there.
 
 [01:00:42] Art Bell:  
-Ah, an an eight magnitude
+Ah, an an eight magnitude-
 
 [01:00:45] Jim Berkland:  
-Quake in the islands? Wouldn't yeah on the Big Island? Wouldn't that's about the only place that's still shaking really strongly.
+Mm-hmm.
+
+[01:00:45] Art Bell:  
+Quake in the-
+
+[01:00:45] Jim Berkland:  
+Yeah.
+
+[01:00:46] Art Bell:  
+Islands? Wouldn't that-
+
+[01:00:46] Jim Berkland:  
+Yeah, on the Big Island. Uh-huh.
+
+[01:00:47] Art Bell:  
+Wouldn't-
+
+[01:00:47] Jim Berkland:  
+That's about the only place that's still shaking really strongly.
 
 [01:00:50] Art Bell:  
 Well, I know, but wouldn't something like that potentially produce a tsunami?

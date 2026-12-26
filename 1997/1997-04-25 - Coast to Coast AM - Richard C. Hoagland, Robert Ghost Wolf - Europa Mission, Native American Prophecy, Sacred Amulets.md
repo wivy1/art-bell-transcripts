@@ -2348,22 +2348,73 @@ Doing okay here.
 Fine.
 
 [04:32:56] Caller 21:  
-Okay, I had a couple of questions. Robert must be coming up there. Pardon? Ron must be coming up there. Almost. Won't be very long. Robert, I had I was wanting to ask you, what tribe are you? I'm a mixed blood, like I said earlier. Okay. Well, I missed quite a bit of the show. All
+Okay, I had a couple of questions for Robert.
+
+[04:32:59] Robert Ghost Wolf:  
+Sun must be coming up there.
+
+[04:33:01] Caller 21:  
+Pardon?
+
+[04:33:02] Robert Ghost Wolf:  
+Sun must be coming up there.
+
+[04:33:03] Caller 21:  
+Almost. Won't be very long. Robert, I had I was wanting to ask you, what tribe are you?
+
+[04:33:11] Robert Ghost Wolf:  
+I'm a mixed blood, like I said earlier.
+
+[04:33:13] Caller 21:  
+Okay. Well, I missed quite a bit of the show.
 
 [04:33:15] Art Bell:  
-Right. Well, what what
+All right. Well, what what what is your mixed blood? Oh, what what-
 
-[04:33:16] Caller 21:  
-What is your mixed blood?
+[04:33:19] Robert Ghost Wolf:  
+I have Iroquois and Lakota blood in me.
 
-[04:33:18] Robert Ghost Wolf:  
-Oh, what what? I have Iroquois and Lakota blood in me. Iroquois and Lakota. It's back to my great grandmother. I caught just a little bit of a caller's response to a location somewhere in the southeast here. Some burial sites where quite a bit of artifacts have been removed. And I've been asked to be as one of the representatives for the Native American community in this area to go visit the site before the remains are removed. And I was wondering now if if if the amulets that that you're talking about, if they may have come from this area. They didn't come from Tennessee. Not in this area. No, but I do know of of there are pyramids in Tennessee. Oh yes. And there are great mounds there. And my question is, why do they want to disturb the people who are sleeping? I could never understand that. I've worked with quite a few people, several tribes that have come here to our area with this issue of grave desecration. It's a it's a major problem. Well, what tribe were you with there, Muskogee Creek Nation of Oklahoma? Oh, well, you got to trust your heart, brother, and find out if it's really necessary. I don't think the destruction of all these of the mounds and the burial sites is necessary because I do agree with you that that some things are better better left alone that that they are meant to be put to sleep.
+[04:33:23] Caller 21:  
+Iroquois and Lakota.
+
+[04:33:24] Robert Ghost Wolf:  
+It's back to my great grandmother.
+
+[04:33:26] Caller 21:  
+Okay. I caught just a little bit of a caller's response to a location somewhere in the southeast here. Some burial sites where quite a bit of artifacts have been removed. And I've been asked to be as one of the representatives for the Native American community in this area to go visit the site before the remains are removed. And I was wondering now if if if the amulets that that you're talking about, if they may have come from this area?
+
+[04:34:07] Robert Ghost Wolf:  
+They didn't come from Tennessee.
+
+[04:34:09] Caller 21:  
+Not in this area. Okay.
+
+[04:34:10] Robert Ghost Wolf:  
+No, but I do know of of there are pyramids in Tennessee.
+
+[04:34:15] Caller 21:  
+Oh yes.
+
+[04:34:16] Robert Ghost Wolf:  
+And there are great mounds there. And my question is, why do they want to disturb the people who are sleeping?
+
+[04:34:25] Caller 21:  
+I could never understand that. I've worked with quite a few people, several tribes that have come here to our area with this issue of grave desecration.
+
+[04:34:39] Robert Ghost Wolf:  
+It's a it's a major problem. Well, what tribe were you with there?
+
+[04:34:41] Caller 21:  
+Muskogee Creek Nation of Oklahoma.
+
+[04:34:43] Robert Ghost Wolf:  
+Oh, well, you got to trust your heart, brother, and find out if it's really necessary.
+
+[04:34:53] Caller 21:  
+I don't think the destruction of all these of the mounds and the burial sites is necessary because I do agree with you that that some things are better better left alone that that they are meant to be put to sleep.
 
 [04:35:07] Art Bell:  
-Let me see if I can. That's an interesting way to put it.
-
-[04:35:09] Art Bell:  
-Again, let me see if I can understand, Robert. About Native American belief with regard to the body after our life has left it, after our soul has left it. Why, why are, I mean, to everybody, I guess to some degree, burial grounds for everybody in some way or another sacred. But others believe that when our soul is gone from our body, it is as nothing. So what is sacred about a burial ground? Straight out question.
+Let me see if I can. That's an interesting way to put it. Again, let me see if I can understand, Robert. About Native American belief with regard to the body after our life has left it, after our soul has left it. Why, why are, I mean, to everybody, I guess to some degree, burial grounds for everybody in some way or another sacred. But others believe that when our soul is gone from our body, it is as nothing. So what is sacred about a burial ground? Straight out question.
 
 [04:35:46] Robert Ghost Wolf:  
 What is sacred about a burial ground is that we are literally walking on the dust of our ancestors. We're breathing that in, and when we put people in the ground, when we bury them in that fashion, we're literally putting the consciousness of those people into the earth. It's the same reason why the pharaohs were buried in the manner that they were buried in Egypt, and why the the high Mayan people priests were buried the fashion that they were. They become batteries of the consciousness, so that that consciousness can continue on the earth plane. When we go to places like Machu Picchu or some of the mounds, Cahokia down in by St. Louis, those people are not here on this plane anymore. And when you walk there, you very often get a very strange feeling. It's like you don't feel anything. If anything, you feel a vacuum. And so, what we do by not desecrating these places is we keep that consciousness here, here on the plane with us, so we have something to attach to. But my question would be, how come they don't like want to go to New York City and build hotels over the cemeteries there?

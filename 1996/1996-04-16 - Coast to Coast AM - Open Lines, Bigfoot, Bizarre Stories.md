@@ -1810,10 +1810,10 @@ Right.
 But
 
 [01:45:57] Art Bell:  
-Right. But what I'm saying is, you could by putting as the appropriate amount of powder in create a bullet with that. No,
+Right. But what I'm saying is, you could by putting as the appropriate amount of powder in create a bullet with that-
 
 [01:46:05] Caller 27:  
-no. The weight of the bullet is the copper and lead projectile itself, and it's impossible for 243 to shoot a bullet that heavy because it will not catch it will not catch the rifling and fire. Another point was a when he was climbing through the brush. This is one of the old wives' tales that all semi knowledgeable gun people hear is he fired a 44 Magnum at this thing and knocked it back 4 feet.
+No, no. The weight of the bullet is the copper and lead projectile itself, and it's impossible for 243 to shoot a bullet that heavy because it will not catch it will not catch the rifling and fire. Another point was a when he was climbing through the brush. This is one of the old wives' tales that all semi knowledgeable gun people hear is he fired a 44 Magnum at this thing and knocked it back 4 feet.
 
 [01:46:27] Art Bell:  
 Yeah. In other words, the creature may have reacted in that manner when it was hit. Is that not possible?
