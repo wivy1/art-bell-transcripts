@@ -201,7 +201,7 @@ And I think it was the very next day I went to see a sister of mine, and- in Sta
 I see. I can understand that. My gosh, what an experience. It, it- I'm recalling, Michael, and again, I'm not Catholic, but the beginning of the genre of the movies was The Exorcist. No movie ever scared me as much as The Exorcist, and I guess it was because it involved the church and it all seemed so very real. So I've got a question for you: Do those things go on?
 
 [00:18:19] Michael H. Brown:  
-Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who who have been involved in exorcisms that are that are literally, literally as dramatic as some of the parts of the movie.
+Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who who have been involved in exorcisms that are literally, literally as dramatic as some of the parts of the movie.
 
 Not that the head twists around in the back, and not that there's pea soup flying across your movie screen, but certainly physical manifestations of levitation and just tremendously, in some cases, gruesome phenomena that occurs. But like I said, they get rid of these spirits, whereas the movie kind of displayed the devil is more powerful than the force of good.
 
@@ -923,7 +923,7 @@ Hi. First of all, I want to thank Art Bell and, of course, his speaker Michael B
 Well, I would also say in New Orleans, you're on the front lines.
 
 [01:24:38] Caller 5 (Darlene Miller):  
-Yes, exactly. I called into a talk show about a week ago, and when I mentioned that, a lot of callers behind me called in and were furious. And that's the, that's the deception. They have been deceived. And I like when Mr. Brown used that word "deceived" because that is exactly what is going on.
+Yes, exactly. I called into a talk show about a week ago, and when I mentioned that, a lot of callers behind me called in and were furious. And that's the deception. They have been deceived. And I like when Mr. Brown used that word "deceived" because that is exactly what is going on.
 
 As, as much as I don't want to sound like a preacher or what have you, I think the more you get into the Word of God, the more He reveals to you the spiritual things, those spiritual mysteries that you can begin to see spiritually the things that are happening, the things that are Antichrist.
 
@@ -1175,7 +1175,7 @@ And the field that is supposed to be handling, that has been assigned to handle 
 [01:47:43] Michael H. Brown:  
 Well, I have pretty strong feelings on this, and again, I don't want to sound like Mister Know-It-All because I recognize how very little I do know, and I mean that sincerely.
 
-However, I've got to say that there are a lot of things in psychology and psychiatry that are that are mislabeled. A lot of the schizophrenia and psychosis, other forms of psychosis, including, of course, multiple personality, I think speaks more to possession and spiritual problems than to something, quote, psychological, unquote. And I think that calling it a psychological term like schizophrenia is a smokescreen that prevents us from solving the problem.
+However, I've got to say that there are a lot of things in psychology and psychiatry that are mislabeled. A lot of the schizophrenia and psychosis, other forms of psychosis, including, of course, multiple personality, I think speaks more to possession and spiritual problems than to something, quote, psychological, unquote. And I think that calling it a psychological term like schizophrenia is a smokescreen that prevents us from solving the problem.
 
 If we would look at the spiritual roots of a lot of the problems in our society, whether it's drug use or or crime or whatever, then I think we could make real progress. And the same with somebody who is, quote, mentally ill, unquote.
 

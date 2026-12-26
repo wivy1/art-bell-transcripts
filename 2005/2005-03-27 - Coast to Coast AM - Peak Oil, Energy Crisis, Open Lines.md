@@ -1698,7 +1698,7 @@ In other words, something like this could never happen anywhere but the U.S., hu
 No, that's not what I'm saying at all.
 
 [01:54:35] Art Bell:  
-Well, it is sort of. I mean, you're pointing you're pointing that out as an example of what we're doing here in the United States.
+Well, it is sort of. I mean, you're pointing that out as an example of what we're doing here in the United States.
 
 [01:54:43] Caller 20:  
 Well, I speak of the new world order and one world government. You know that doesn't just have to do with the United States. But what I'm saying is that Bush and his cronies and the entire Congress are all in on it. That's what I'm saying.

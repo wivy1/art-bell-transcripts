@@ -1141,7 +1141,7 @@ Would you say that somebody who knows roughly that they are going to die, that t
 [01:28:15] Robert Monroe:  
 Oh, I very much believe in the believe is not enough. I should put it in the known category. That we should have a choice in dying. Absolutely, I think that the individual, when because we so many we have discovered them already, and through the research that we did for this new thing, and that is that many many people have a death wish, and it's not it's you can't stop that death wish. They'll get a stroke, and then they'll get cancer or whatever it is, and that reason for that can't be detected because once you meet the master, they've got the process underway, and they don't know this until they some do, but they don't really consciously know it. It's because they've completed what they came to do, and having completed it, there's no sense in hanging around, and it's that simple.
 
-I had a very dear friend who did exactly that, and no one knew why he would he would have a stroke, and then after that was taken care of pretty well. Then he then developed abdominal cancer, and till I met him after he died, I didn't see any reason why. But he had done what he had done. He was
+I had a very dear friend who did exactly that, and no one knew why he would have a stroke, and then after that was taken care of pretty well. Then he then developed abdominal cancer, and till I met him after he died, I didn't see any reason why. But he had done what he had done. He was
 
 [01:29:37] Art Bell:  
 He was ready.

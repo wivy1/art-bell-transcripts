@@ -1561,7 +1561,7 @@ Well, the devil is a liar, and he takes many forms.
 Well, how convenient!
 
 [02:18:20] Caller 13 (Mike):  
-Broad is the road to destruction, and narrow is the way to life. That's what that's what the Bible says.
+Broad is the road to destruction, and narrow is the way to life. That's what the Bible says.
 
 [02:18:24] John Hogue:  
 Okay, but the Hindu priest, with as much sincerity as you, has said exactly the same thing about your side of your point of view, and the Muslims have the same about the other, and vice versa, and all this name-calling, condemning in the name of God, has given us about 5,000 wars in the last 3,000 years. Is this something we can continue with?
@@ -2005,7 +2005,7 @@ Yes. I'm trying to get a copy of it. I don't think it holds much weight.
 I just I wondered if.
 
 [02:51:11] John Hogue:  
-I mean, I get I get that question a lot. Did O.J. do it? Well, I think at least my study of prophecy is focused on more matters that affect us all personally, like the movements of leaders, of political and religious changes and earth changes.
+I mean, I get that question a lot. Did O.J. do it? Well, I think at least my study of prophecy is focused on more matters that affect us all personally, like the movements of leaders, of political and religious changes and earth changes.
 
 [02:51:35] Art Bell:  
 Is it is it some somehow bad bad karma to use prophecy for lesser things? Well,

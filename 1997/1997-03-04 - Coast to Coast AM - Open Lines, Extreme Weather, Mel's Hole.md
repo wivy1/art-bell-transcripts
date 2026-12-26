@@ -5198,7 +5198,7 @@ I'm a Dallas girl. You know what?
 What?
 
 [03:21:27] Caller 73 (Kate):  
-I got this thing. I'm a, I'm a paramedic, and I went on a retreat, and kind of like a search and rescue. Sure. And I met this guy there, and he's really pretty cool.
+I got this thing. I'm a paramedic, and I went on a retreat, and kind of like a search and rescue. Sure. And I met this guy there, and he's really pretty cool.
 
 [03:21:36] Caller 73 (Kate):  
 And he gave me the seat, and talks about the Antichrist. Yes, the seat says the Antichrist is.

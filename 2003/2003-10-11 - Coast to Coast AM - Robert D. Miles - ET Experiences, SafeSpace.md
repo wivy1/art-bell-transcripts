@@ -232,7 +232,7 @@ Well, I don't know, but in the actual physical, in the actual form of a spirit a
 You can't.
 
 [00:35:22] Caller 3 (Walter):  
-And so, like one thing that has been happening to me in the last few months is that I've been looking up at the moon and at Mars and praying the rosary and asking Mary if you can really have this power. Go ahead and move that in front of me, and I, I swear, I believe that it's been moving. And I have a friend of mine who almost, who almost passed out when, when he, he thought it was moving.
+And so, like one thing that has been happening to me in the last few months is that I've been looking up at the moon and at Mars and praying the rosary and asking Mary if you can really have this power. Go ahead and move that in front of me, and I, I swear, I believe that it's been moving. And I have a friend of mine who almost passed out when, when he, he thought it was moving.
 
 [00:35:45] Art Bell:  
 And and well, that actually brings up a pretty interesting subject, sir. And I, you say your friend saw it, and so when you're talking about miracles, then you always have to wonder, I guess a little bit. At least I always have, whether miracles are actually apparent to all, or whether they're visual manifestations that only certain witnesses and people associated with the immediate event see, and that others do not. So you can't know about somebody like this. Oh, by the way, coming up in the next hour, we're going to be interviewing an abductee. I think you know Robert Miles is his name. He doesn't refer to himself as an abductee, but that certainly is what happened to him. And I scheduled this guest myself after he sent me direct information about his experience. He's written a book called *SafeSpace*, which is in part fiction. However, his experience and the experience from which he drew the information to write the book is not. And what you'll be hearing tonight is his personal story. First time caller line, you are on the air. Hello.
@@ -630,7 +630,7 @@ And she began to talk to me.
 Oh.
 
 [00:58:30] Robert D. Miles:  
-And as she spoke to me, I could I could just feel this incredible calmness, and you know I said, you know, how is this possible? And she said, we're friends.
+And as she spoke to me, I could just feel this incredible calmness, and you know I said, you know, how is this possible? And she said, we're friends.
 
 [00:58:45] Art Bell:  
 So you were thinking normally. I mean,
@@ -789,7 +789,7 @@ LaGuardia Airport.
 LaGuardia. LaGuardia. Interesting. What do you need an airport for? All right, so you imagined New York, and there you are at LaGuardia. Do you remember anything of the process of this, I guess, teleportation? I don't know what else to call it.
 
 [01:08:23] Robert D. Miles:  
-Well, that's what that's what I call it because I remember a sensation, but it was almost you know instantaneous. There was there actually was a sense.
+Well, that's what I call it because I remember a sensation, but it was almost you know instantaneous. There was there actually was a sense.
 
 [01:08:36] Art Bell:  
 What what kind of sense? Now sensations can be described. I once had the honor of being able to fly faster than the speed of sound between the United States and Paris, France. And as you pass the speed of sound, Robert, there is a kind of a all I can I can describe it this way: your body feels like it goes forward a little and then back, you know, like there's acceleration. So you go forward a little bit, which is sort of like dipping through the barrier, and then back again with the acceleration. It's kind of a weird, little subtle feeling, but that's what it feels like when you break the sound barrier. When when you teleported, is there any similar feeling you can describe?
@@ -2452,7 +2452,7 @@ Well, only that during the time I was working on the motion picture,
 Yes,
 
 [02:44:03] Robert D. Miles:  
-I felt like it was it was not understandable to me why the script could not be developed, why the main characters and the driving force behind the movie, instead of being a story of hope, turned into be a story of control and the assassination of the leaders on the planet.
+I felt like it was not understandable to me why the script could not be developed, why the main characters and the driving force behind the movie, instead of being a story of hope, turned into be a story of control and the assassination of the leaders on the planet.
 
 [02:44:25] Art Bell:  
 Well, that's simple. That's because that's what Hollywood would want. That's what they would want. What do you think sells?

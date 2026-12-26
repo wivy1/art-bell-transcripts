@@ -77,7 +77,7 @@ Oh yeah, it wasn't all that powerful. I mean, it was. I mean, I used clothes han
 Couple of kilowatts. Okay.
 
 [00:12:37] Michael Marcum:  
-Yeah. And I had I had no way to measure the laser power, but it was hot enough. I mean, it was hot enough to where it lowered the resistance of the air to get an arc started. So,
+Yeah. And I had no way to measure the laser power, but it was hot enough. I mean, it was hot enough to where it lowered the resistance of the air to get an arc started. So,
 
 [00:12:46] Art Bell:  
 And that arc was about how big?
@@ -185,7 +185,7 @@ So
 Even invisible is cool, right?
 
 [00:17:47] Michael Marcum:  
-Yeah. I mean, they can they can actually do that these days with metamaterials, but not in 1995. So that'd been a major discovery anyway. So
+Yeah. I mean, they can actually do that these days with metamaterials, but not in 1995. So that'd been a major discovery anyway. So
 
 [00:17:55] Art Bell:  
 Sure. So either way, it's cool. Time travel, disappearing, becoming invisible, going to a different spot-all of it is cool, and you can't account for it with any known science that I'm aware of. So anyway, you decided you needed bigger, and stronger, and more powerful everything.
@@ -1142,7 +1142,7 @@ Yep, I ended up just crawling on top of the bucket. So.
 Yeah. And and how long did you sit there and think about it before you jumped?
 
 [01:08:35] Michael Marcum:  
-Well, that's the thing. I figured I figured if I'd think about too long, I'm going to chicken out here. I mean, normally, like at the like I said, I had almost infinite risk tolerance at the time. I mean, somebody dare me to do something, no matter what it was, I'd probably do it.
+Well, that's the thing. I figured if I'd think about too long, I'm going to chicken out here. I mean, normally, like at the like I said, I had almost infinite risk tolerance at the time. I mean, somebody dare me to do something, no matter what it was, I'd probably do it.
 
 [01:08:50] Art Bell:  
 So.
@@ -1782,7 +1782,7 @@ I believe it. I absolutely believe it. So it's
 Like these guys are PhDs, and it's like, oh my God, can you? You basically know more about this than I do, and you're still doing it.
 
 [01:55:31] Art Bell:  
-It's almost it's almost like you were in a timeless coma for two years. I don't know how else to think about it. I mean, you've got to ask yourself. I certainly ask. Where was Madman for two years? Where were you? Did you simply jump through that time and land on the field? It seems that way.
+It's almost like you were in a timeless coma for two years. I don't know how else to think about it. I mean, you've got to ask yourself. I certainly ask. Where was Madman for two years? Where were you? Did you simply jump through that time and land on the field? It seems that way.
 
 [01:55:55] Michael Marcum:  
 Yeah, I mean, as far as I could, I didn't. Like I said, I didn't physically age. As far as I could tell, I mean, my fingernails were the same length as they were. I didn't. I didn't have not even one day's of not even one day's growth of facial hair. So as far as I can, as far as I could tell, I just skipped over that two years. So
@@ -1803,7 +1803,7 @@ Yeah, I just wanted to. I missed part of the show, unfortunately, and I just wan
 That's a very, very good question. A very good question.
 
 [01:56:38] Michael Marcum:  
-I mean, well, that's another thing. I mean, Hollywood basically, they'd have, they'd have to, they'd, they'd have me, the men in black, show up and make me disappear. Well, obviously, that didn't, that didn't actually happen. So,
+I mean, well, that's another thing. I mean, Hollywood basically, they'd have, they'd have to, they'd, they'd have me, the men in black, show up and make me disappear. Well, obviously, that didn't actually happen. So,
 
 [01:56:51] Art Bell:  
 Did anybody from the government at all contact you?

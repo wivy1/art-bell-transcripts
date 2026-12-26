@@ -2032,7 +2032,7 @@ There is an idea.
 Yeah.
 
 [02:17:03] Art Bell:  
-All right, I would go for that or some other sign. I don't know what he could do. Yeah. It may it may well be that wherever he is, he can even hear us right now. He just somehow can't
+All right, I would go for that or some other sign. I don't know what he could do. Yeah. It may well be that wherever he is, he can even hear us right now. He just somehow can't
 
 [02:17:13] Caller 27:  
 hear us right now.
@@ -2128,7 +2128,7 @@ Hey, I don't know about 1977 or so. I I gave my neighbor, a big, I don't know. I
 Yes.
 
 [02:25:54] Caller 30:  
-And he made some sort of a conical coil, and I was there. He threw a silver spoon through it, and it disappeared. We tore we tore his entire room apart.
+And he made some sort of a conical coil, and I was there. He threw a silver spoon through it, and it disappeared. We tore his entire room apart.
 
 [02:26:04] Art Bell:  
 Yep.

@@ -864,7 +864,7 @@ Oh well, don't worry. I wasn't going in that direction, but I was thinking of so
 Correct.
 
 [01:45:13] Caller 14 (Jim):  
-That's enough for me. And while while I don't I don't go into the highly religious way, I do think that you know there are certain principles that kind of make sense.
+That's enough for me. And while while I don't go into the highly religious way, I do think that you know there are certain principles that kind of make sense.
 
 [01:45:27] Art Bell:  
 Yeah, but Jim, Jim, we can scientifically explain and even show how radio or television waves propagate and why they propagate. What we cannot show and cannot yet understand is how evil and or good propagate. Whether there really are points from which they emanate, just to use the to stick with the analogy of radio or television, we know where radio and television signals come from, and again, we know how they propagate. With good and evil, we don't know from where they come, and we don't know how they propagate.

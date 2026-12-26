@@ -618,7 +618,7 @@ It seems to be something like that. Although we believe, of course, we're biased
 Yeah.
 
 [00:55:33] Edward A. Dames:  
-And then when I saw you in person, it the the way you physically appear, would not would not make so much of a difference to us. And we think that if, for instance, if let's say they land and they're the they're the Ferengi.
+And then when I saw you in person, it the the way you physically appear, would not would not make so much of a difference to us. And we think that if, for instance, if let's say they land and they're the Ferengi.
 
 [00:55:51] Art Bell:  
 Yeah.
@@ -1321,7 +1321,7 @@ Well, you know, to a human being, Ed, a cold, beautiful, beautiful intellect, pu
 Right. So so so you come up with that word, evil.
 
 [01:49:08] Edward A. Dames:  
-I didn't make that connection. I was I was frightened, but I did never made a connection of evil. It's just something I would not want to be around. This thing, when you turn your attention to it, knows you're looking at it. I don't know where it is in time, or but it is sentient and it's real.
+I didn't make that connection. I was frightened, but I did never made a connection of evil. It's just something I would not want to be around. This thing, when you turn your attention to it, knows you're looking at it. I don't know where it is in time, or but it is sentient and it's real.
 
 [01:49:30] Art Bell:  
 And so then you cannot, since it recognized the fact that you were there. It recognized your presence. You cannot rule out the fact that it had some sort of effect that even you now even now you you don't know.

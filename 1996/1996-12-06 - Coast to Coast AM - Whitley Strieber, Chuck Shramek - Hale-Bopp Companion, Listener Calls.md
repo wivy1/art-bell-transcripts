@@ -553,7 +553,7 @@ Hi.
 How are you? I'd like to. Question I have is: There's been a lot of talk of the frequency that the signals have been received on, and I would like to know. I would really like to know what those are.
 
 [00:34:07] Art Bell:  
-Oh, that makes three of us. Now, let me give you what I've got. And I've, Whitley, I've got something I haven't told you about. I've got, I've got an audio signal, submitted by a ham, and I'm, I'm not sure what to do with it. I'm not sure what it is, and it was received in the K band area. So I'll just let that sit. And I don't know what you may have, but what I've heard is K band.
+Oh, that makes three of us. Now, let me give you what I've got. And I've, Whitley, I've got something I haven't told you about. I've got an audio signal, submitted by a ham, and I'm, I'm not sure what to do with it. I'm not sure what it is, and it was received in the K band area. So I'll just let that sit. And I don't know what you may have, but what I've heard is K band.
 
 [00:34:41] Whitley Strieber:  
 Well, if it's in the K band area, and other hams begin to pick up the same signal, then we've got something.

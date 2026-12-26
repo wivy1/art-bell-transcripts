@@ -621,7 +621,7 @@ Right.
 And I take it what you had in your sights was a biped of some sort, up on two legs. Right.
 
 [00:49:09] Caller 11 (Bugs):  
-Right, right. Well, when we first seen what it was, we seen the eyes. It was basically reddish at first. We thought it could be a deer. The eyes were similar, and as we got closer, it was probably-I assumed it was in a crouched or kneeling position, and when we as we got closer, we came we came around a bend in the road that went into this flat area that run alongside the river, and it was a plowed field. And we were able to see as we got closer when we hit the lights, the pickup lights hit it first, brought spotlights on it. We're using five thousand five five hundred thousand candle watt quartz beam lights.
+Right, right. Well, when we first seen what it was, we seen the eyes. It was basically reddish at first. We thought it could be a deer. The eyes were similar, and as we got closer, it was probably-I assumed it was in a crouched or kneeling position, and when we as we got closer, we came around a bend in the road that went into this flat area that run alongside the river, and it was a plowed field. And we were able to see as we got closer when we hit the lights, the pickup lights hit it first, brought spotlights on it. We're using five thousand five five hundred thousand candle watt quartz beam lights.
 
 [00:49:57] Art Bell:  
 Wow!
@@ -2157,7 +2157,7 @@ And and that is the way a lot of people have hunted for a long time.
 No, no, I understand. Proper, but yeah. But anyway, those are my two main concerns. I mean, that far away, of course, you know, and then having the time. And one thing he did say that lent to to his to give it the positive side was he said once they he said they spotted it in the scope. Yes. It was not a doubt. He knew what it was. You remember that part?
 
 [02:03:11] Art Bell:  
-Well, or at least that it didn't appear human. Now that was that was my question. If you have something standing on two feet, which he said it wasn't, it was down on all fours or crouched, he said.
+Well, or at least that it didn't appear human. Now that was my question. If you have something standing on two feet, which he said it wasn't, it was down on all fours or crouched, he said.
 
 [02:03:20] Caller 33 (Ron):  
 Correct.

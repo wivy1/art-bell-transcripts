@@ -312,7 +312,7 @@ That's true. Yeah, it things pop in and out, and it's nothing we could do about 
 Thank you.
 
 [00:33:29] Caller 2:  
-And I was I was reading. I was with some person who understands Spanish a little better than I do. And as you know, the UFO phenomenon is really prevalent in Mexico, and there's a lot of investigators out there doing a lot of research on it.
+And I was reading. I was with some person who understands Spanish a little better than I do. And as you know, the UFO phenomenon is really prevalent in Mexico, and there's a lot of investigators out there doing a lot of research on it.
 
 [00:33:46] Art Bell:  
 I know. I know. I know. Look, they have collisions with UFOs in Mexico. I mean, documented collisions. Planes taking off from Mexico City have collided with UFOs.
@@ -1563,7 +1563,7 @@ Oh no, there's also
 A gel. You can light yourself on fire with a gel.
 
 [01:55:38] Ky Michaelson:  
-Oh yeah, there's a gel. There's a gel that you can put on. As a matter of fact, what you do is you take pantyhose and you put on your arms and then you soak it in this gel. Yeah. And that will you can you can control the flames, you know, keep them keep away from your face. I mean, you'll see you'll see fire gags nowadays where they don't have those suits
+Oh yeah, there's a gel. There's a gel that you can put on. As a matter of fact, what you do is you take pantyhose and you put on your arms and then you soak it in this gel. Yeah. And that will you can you can control the flames, you know, keep them keep away from your face. I mean, you'll see fire gags nowadays where they don't have those suits
 
 [01:55:59] Art Bell:  
 On. Oh.
@@ -2397,7 +2397,7 @@ Well, what you can do is put those seeds in there and send them over to Iran and
 I see. All right. Well, thank you. You might want to explain the difference since we're talking about Iraq a little bit between a rocket like you're building and a ballistic missile.
 
 [02:40:52] Ky Michaelson:  
-Well, we we have what's I mean what you call as a sounding rocket originally, but you know it is blessed. I mean this thing what we're building is it goes Mach five. You know it. You know we're talking we're talking Mach five in 15 seconds. We're talking about a tremendous amount of speed, a tremendous amount of heat build that build up because it's still in the atmosphere when it's going that speed.
+Well, we we have what's I mean what you call as a sounding rocket originally, but you know it is blessed. I mean this thing what we're building is it goes Mach five. You know it. You know we're talking Mach five in 15 seconds. We're talking about a tremendous amount of speed, a tremendous amount of heat build that build up because it's still in the atmosphere when it's going that speed.
 
 [02:41:15] Art Bell:  
 Well, no. I said ballistic missile. Now, what is the difference? A ballistic missile is something that you fire at the right angle to just like go as far as you can get it to go, right?

@@ -1934,7 +1934,7 @@ I’m looking at the puta by the name of Geraldo Rivera.
 Yo yo.
 
 [02:03:57] Caller 26 (Sam):  
-Who has—who has gone on every day in L.A. and he has he acts like he was dating Nicole Simpson. When you actually think about it, Art, how many of the people who are angry about the decision actually knew Nicole? If she wasn't, she wasn't married to O.J. Simpson, who would really care?
+Who has—who has gone on every day in L.A. and he has he acts like he was dating Nicole Simpson. When you actually think about it, Art, how many of the people who are angry about the decision actually knew Nicole? If she wasn't married to O.J. Simpson, who would really care?
 
 [02:04:20] Art Bell:  
 All right, thanks for the call. But you know, you should have taken the opportunity I gave you. You thought O.J. was innocent. You argued incessantly that he was innocent. So when he finally walked, I would think you'd want the opportunity to thank the wonderful, fair, just American judicial system for doing its constitutional job. And I tried very hard to give you that opportunity. And I'm just, I'm shocked that you wouldn't want to take that that moment to applaud the wonderful, just, properly weighted judicial system, but you just you fluffed right by that. I can't believe it. So disappointed. On the first-time caller line, you're on the air. Hello. Hello. Hello. Yes.

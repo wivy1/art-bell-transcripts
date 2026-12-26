@@ -630,7 +630,7 @@ What will Major Dames and Company do? What are you doing? Can you even tell us? 
 That's correct. Personally and from a corporate point of view, we are preparing ourselves to survive.
 
 [01:20:01] Art Bell:  
-Well, you're in you're in Beverly Hills, California.
+Well, you're in Beverly Hills, California.
 
 [01:20:06] Edward A. Dames:  
 Not for long.

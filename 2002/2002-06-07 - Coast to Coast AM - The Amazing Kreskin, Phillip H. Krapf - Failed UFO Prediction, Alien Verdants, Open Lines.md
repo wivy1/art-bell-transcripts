@@ -430,7 +430,7 @@ Yes, they do.
 How did you discern that from them?
 
 [00:36:46] Phillip H. Krapf:  
-We had we had discussions, and again, I don't remember if I put it in the book.
+We had discussions, and again, I don't remember if I put it in the book.
 
 [00:36:51] Art Bell:  
 That would be a big one to miss.

@@ -2289,7 +2289,7 @@ Now, now, now, she may be pulling my leg, but I mean, we have a temperature diff
 Have you have you or anybody other than your wife sensed it in any other way, personally?
 
 [02:19:39] Rodney:  
-There's a there's a cold presence in the house. I mean, not not chilly cold, just just eerie.
+There's a cold presence in the house. I mean, not not chilly cold, just just eerie.
 
 [02:19:45] Art Bell:  
 And then there's this cat,

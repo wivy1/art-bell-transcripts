@@ -2749,7 +2749,7 @@ Well, one one thing I wanted to tell you that that I thought you might be intere
 Yeah, I know, but we're talking about fifty separate channels.
 
 [02:11:50] Caller 23:  
-Well, I agree. I'm telling you, it sounds very suspicious. It sounds as a communications expert, I find it incredibly suspicious that that would that would happen unless the satellite only rotated a few degrees, and well, one side of the array were on the other side. I'm not familiar with that satellite because it's not it's nothing I've ever worked on, worked with. But some of the satellites have antennas on the sides, and if they were, do you follow me? If it rotated a degree or two, and you might lose half of the satellite, but most of the modern satellites don't work that way.
+Well, I agree. I'm telling you, it sounds very suspicious. It sounds as a communications expert, I find it incredibly suspicious that that would happen unless the satellite only rotated a few degrees, and well, one side of the array were on the other side. I'm not familiar with that satellite because it's not it's nothing I've ever worked on, worked with. But some of the satellites have antennas on the sides, and if they were, do you follow me? If it rotated a degree or two, and you might lose half of the satellite, but most of the modern satellites don't work that way.
 
 [02:12:18] Art Bell:  
 Well, the Ku band is a very sharp narrow beam width, and that's the nature of Ku band. And when we called GE Americom, when my network did, they said that the satellite lost Earth lock. Would you accept that?

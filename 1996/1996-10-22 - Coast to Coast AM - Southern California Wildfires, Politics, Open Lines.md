@@ -2718,7 +2718,7 @@ I was just talking to my wife earlier. I must be out of state. She's up in Idaho
 No. See
 
 [02:02:27] Caller 41:  
-What this Pahrump place is all about, but yeah, I've been really, really enjoying your show. It's a it's a godsend. I mean, that someone would take the time to bring some of these issues to the air with. I mean, it's like I know you cannot act with impunity. I'm sure that there's you know concerns that may allay many of the issues that could be dealt with.
+What this Pahrump place is all about, but yeah, I've been really, really enjoying your show. It's a godsend. I mean, that someone would take the time to bring some of these issues to the air with. I mean, it's like I know you cannot act with impunity. I'm sure that there's you know concerns that may allay many of the issues that could be dealt with.
 
 [02:02:56] Art Bell:  
 Not really. No, actually, the truth is I can talk about anything I want.
@@ -3615,7 +3615,7 @@ I was unable to, and all. I had a couple of questions I wanted to ask him, but I
 Stopped me cold. Man, I mean, I knew to the audience that listens to my show, I really didn't even have to say anything. I knew all of you were catching it.
 
 [02:36:27] Caller 51 (Mike):  
-Oh golly, boy! I mean, it was it was right down to the t. But he said one thing that jumped out at me when we started talking about the Antichrist, whether he is yet to come or may already be here.
+Oh golly, boy! I mean, it was right down to the t. But he said one thing that jumped out at me when we started talking about the Antichrist, whether he is yet to come or may already be here.
 
 [02:36:37] Art Bell:  
 Right,

@@ -749,7 +749,7 @@ And you know that most of them end up not well at all.
 Okay.
 
 [00:35:13] Art Bell:  
-People who get money boom like that, they generally, they generally do all the wrong things.
+People who get money boom like that, they generally do all the wrong things.
 
 [00:35:19] Caller 8 (Mark):  
 Oh sure, they trip over themselves spending it.

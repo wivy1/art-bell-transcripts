@@ -467,7 +467,7 @@ I find that more than a coincidence. If you have a moment, let me give you some 
 All right. Well, I do want to get to that, and I want to get to the Bible as well. But I want to ask you before we get to the top of the hour, were you able to locate the Sky and Telescope by any chance?
 
 [01:11:45] Robert Morning Sky:  
-I believe my little brother Mike took it, and I don't have it. And I really, I hope I have not misquoted the magazine. I will I will try and chase it down this evening. If not, first thing in the morning, I will fax you the issue and the quote.
+I believe my little brother Mike took it, and I don't have it. And I really, I hope I have not misquoted the magazine. I will try and chase it down this evening. If not, first thing in the morning, I will fax you the issue and the quote.
 
 [01:11:59] Art Bell:  
 All right. Well, in the meantime, somebody in the audience, please fax it to me, and we'll have it in minutes.

@@ -1565,7 +1565,7 @@ Well, I never heard it, but I know that I personally and none of my liberal frie
 You never said a disparaging word about Ronald Reagan?
 
 [02:14:12] Caller 23 (Mickey):  
-You can you can criticize a person's actions without disrespecting the author.
+You can criticize a person's actions without disrespecting the author.
 
 [02:14:19] Art Bell:  
 You never heard the phrase the Teflon President, huh?

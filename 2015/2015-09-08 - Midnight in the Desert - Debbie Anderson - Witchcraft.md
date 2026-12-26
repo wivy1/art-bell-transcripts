@@ -290,7 +290,7 @@ Exactly.
 And it seems to work.
 
 [00:22:12] Caller 1 (Sharon):  
-Well, yeah, it seems like you've been you've been doing pretty well with what you do.
+Well, yeah, it seems like you've been doing pretty well with what you do.
 
 [00:22:19] Art Bell:  
 Well, I have noticed something very different about Midnight in the Desert.

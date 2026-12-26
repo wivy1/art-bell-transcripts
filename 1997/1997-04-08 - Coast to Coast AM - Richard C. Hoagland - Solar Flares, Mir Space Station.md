@@ -584,7 +584,7 @@ Yeah.
 And we don't want you to come up with why it's doing what it's doing. Well, lo and behold, John Nelson worked for several years and he developed an astrological model for solar activity, sunspot activity, flare activity, interference with shortwave radio, and it was based on the geometry. beginning to sound familiar, of the motions of the planets around the sun, and it was John Nelson's data, which we factored in now to our own model, which is exquisitely predictive, which demonstrates overwhelmingly that the solar activity, for inexplicable reasons from the mainstream crowd, is dependent on where the planets are in orbit around the sun. So, in other words, the big guys especially.
 
 [00:28:11] Art Bell:  
-It enhances it enhances your hyperdimensional model.
+It enhances your hyperdimensional model.
 
 [00:28:14] Richard C. Hoagland:  
 Well, because it's the fleas wagging the dog.

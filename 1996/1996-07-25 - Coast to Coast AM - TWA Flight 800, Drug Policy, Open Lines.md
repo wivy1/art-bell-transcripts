@@ -2019,7 +2019,7 @@ Yeah, but I'm I was really serious about it. They're going to start stopping mor
 Well, I think I know what one looks like. It's on page 11 of your newsletter.
 
 [01:55:04] Art Bell:  
-Page 11 of my newsletter. I don't have a current copy here. What is what is that a photograph of?
+Page 11 of my newsletter. I don't have a current copy here. What is that a photograph of?
 
 [01:55:09] Caller 28 (Steve):  
 The chupacabra.
@@ -3698,7 +3698,7 @@ Yes.
 It just doesn't seem right. To to what? To to force people to make a decision about. You know, it's like two wrongs do not make a right. It just is unfathomable to me that we can, you know.
 
 [02:57:47] Art Bell:  
-Oh, you're against you're against the death penalty.
+Oh, you're against the death penalty.
 
 [02:57:49] Caller 47:  
 Yes, definitely.

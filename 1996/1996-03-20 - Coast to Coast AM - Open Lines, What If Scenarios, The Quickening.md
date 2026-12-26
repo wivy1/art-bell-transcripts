@@ -2320,7 +2320,7 @@ Okay.
 And give you his name and my name, and you could call him. And He's a very interested in stuff like this, and may not know of Richard's work because of where he is. But I think he'd be very interested to find out. Is there any going to be anything on cable in the morning?
 
 [02:41:23] Art Bell:  
-I don't know. So the answer, I don't know. I'm getting I'm getting all kinds of different reports. Some say yes, some say no. So I don't know.
+I don't know. So the answer, I don't know. I'm getting all kinds of different reports. Some say yes, some say no. So I don't know.
 
 [02:41:33] Caller 36 (Bill):  
 All right. Well, I'll try to track this. I will track this gentleman down, and if he's interested, I will fax you.

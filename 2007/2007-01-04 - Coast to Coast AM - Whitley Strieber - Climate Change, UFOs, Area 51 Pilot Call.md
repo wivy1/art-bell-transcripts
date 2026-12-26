@@ -518,7 +518,7 @@ Well, because we have gone beyond the edge in terms of the climate. The climate 
 Yeah, that that word is filled with a lot of. No, I don't know what the right word for it is, but but a lot of meaning, a lot of
 
 [01:01:19] Whitley Strieber:  
-It's got a lot of weight because when we started out, I mean, I remember going out on the radio. I mean, going out on TV and stuff and being scoffed at pretty much by people who I thought at the time were idiots, and I still do. And it was unpleasant for both of us. And what was what was astonishing, though, is to see the way the world weather systems began to set themselves up for just what we were afraid of.
+It's got a lot of weight because when we started out, I mean, I remember going out on the radio. I mean, going out on TV and stuff and being scoffed at pretty much by people who I thought at the time were idiots, and I still do. And it was unpleasant for both of us. And what was astonishing, though, is to see the way the world weather systems began to set themselves up for just what we were afraid of.
 
 [01:01:50] Art Bell:  
 I wonder how many people remember that interview that we did with Matt Lauer.
@@ -1169,7 +1169,7 @@ Hi, Bill and Art. Nice to speak to you and to Mr. Whitley. My grandmother, actua
 Oh, sure. Absolutely.
 
 [02:30:30] Caller 14 (Joseph):  
-And that's what it is. And she said the planet Earth goes into rejuvenation, like a woman after a childbirth, in the Egypt Egyptian time, after a woman have a child, they go and dip her in milk. If you're familiar with that, and this is the same thing as planet Earth right now. We're going into a freezing era, and that's rejuvenation in a way. That's going to, to me, it applies because a cold kills a lot of viruses. If you know that, and maybe that's what it is. That's a that's a cycle, and that's a rejuvenation to planet Earth with all the contamination that the human and actually, I don't contribute that entirely on human. You know.
+And that's what it is. And she said the planet Earth goes into rejuvenation, like a woman after a childbirth, in the Egypt Egyptian time, after a woman have a child, they go and dip her in milk. If you're familiar with that, and this is the same thing as planet Earth right now. We're going into a freezing era, and that's rejuvenation in a way. That's going to, to me, it applies because a cold kills a lot of viruses. If you know that, and maybe that's what it is. That's a cycle, and that's a rejuvenation to planet Earth with all the contamination that the human and actually, I don't contribute that entirely on human. You know.
 
 [02:31:22] Art Bell:  
 All right. Well, thank thank you for the call all the way from Egypt. Clearly, we are on the cusp, the edge of something. Something big is close.

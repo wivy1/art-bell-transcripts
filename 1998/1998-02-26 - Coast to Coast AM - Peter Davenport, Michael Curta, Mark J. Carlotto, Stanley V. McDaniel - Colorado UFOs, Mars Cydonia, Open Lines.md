@@ -2774,7 +2774,7 @@ It's not that you can't see through it. It-it would be you know like there would
 Is it—are, are you frightened of it?
 
 [03:04:10] Caller 20 (Marlene):  
-Well, I was kind of curious. I've seen this about three or four times, and yeah, I kind of get a feeling like I wouldn't I wouldn't want it approaching me. Any you know.
+Well, I was kind of curious. I've seen this about three or four times, and yeah, I kind of get a feeling like I wouldn't want it approaching me. Any you know.
 
 [03:04:22] Art Bell:  
 You wouldn't rush up and embrace it to see what it is.

@@ -1026,7 +1026,7 @@ And if the circulation is all intact, and if you have a brand new immune system,
 Yes,
 
 [01:32:57] Ronald Klatz:  
-Chances are good that the that the brain, which doesn't age very much at all, it doesn't age nearly as fast as the rest of body. The brain's probably good for 150 200 years without much in the way of of other than a really good circulation and maybe a few stem cells. You know, and with stem cell technology, you might be able to go much longer than that.
+Chances are good that the brain, which doesn't age very much at all, it doesn't age nearly as fast as the rest of body. The brain's probably good for 150 200 years without much in the way of of other than a really good circulation and maybe a few stem cells. You know, and with stem cell technology, you might be able to go much longer than that.
 
 [01:33:16] Art Bell:  
 Stem cells, stem cells, stem cells. We could talk about that too.

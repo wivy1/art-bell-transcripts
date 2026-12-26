@@ -1120,7 +1120,7 @@ How would you do that on a large scale? That means that you've got to have large
 Yes.
 
 [02:12:57] John B. Alexander:  
-And we laid some stuff out there, and he says, "My God, can we do that? Can the Soviets do that?" And we said, "Yeah, probably." And he said, "I didn't know that." Boy, here was the head of SDI, and we're keeping secrets from him. And it was it was not really intentional. It was just a matter of nobody thought to tell them these are the capabilities. So if if you had the system that you hypothesize, I think it's imperative that you actually have wide knowledge because if we have it, the chances are other people do as well. That's why I think with some of the more insidious systems that we haven't even got to yet, whether or not you choose to develop them, you'd better understand them so you can have countermeasures.
+And we laid some stuff out there, and he says, "My God, can we do that? Can the Soviets do that?" And we said, "Yeah, probably." And he said, "I didn't know that." Boy, here was the head of SDI, and we're keeping secrets from him. And it was not really intentional. It was just a matter of nobody thought to tell them these are the capabilities. So if if you had the system that you hypothesize, I think it's imperative that you actually have wide knowledge because if we have it, the chances are other people do as well. That's why I think with some of the more insidious systems that we haven't even got to yet, whether or not you choose to develop them, you'd better understand them so you can have countermeasures.
 
 [02:13:47] Art Bell:  
 Well, let's get to them then. Insidious systems like what?

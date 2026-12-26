@@ -880,7 +880,7 @@ I'm in Southern California.
 All right.
 
 [01:14:47] Caller 6:  
-I believe in ascension, and what you were saying about the lessons that you that you learn.
+I believe in ascension, and what you were saying about the lessons that you learn.
 
 [01:14:53] Art Bell:  
 Yes.

@@ -1139,7 +1139,7 @@ I'm calling from Long Beach, California.
 Yes, sir.
 
 [01:24:10] Caller 18 (Dan):  
-And I called to tell you that I have I have actually seen a picture of the chupacabra.
+And I called to tell you that I have actually seen a picture of the chupacabra.
 
 [01:24:16] Art Bell:  
 Me too.
@@ -2827,7 +2827,7 @@ So either Mesa wants to make a lot of money because the population is over 300,0
 I wonder how the police there feel about having to, you know, look out for smokers, stop them, ticket them, warn them even once, and then ticket them. If I catch you doing that again, son, it's going to be the big house. You know, whatever it is they're going to do. I wonder how the cops in Mesa. Now, I want to hear from a Mesa cop.
 
 [02:37:07] Caller 49 (Brad):  
-Well, I'm sure you'll get you'll get one online.
+Well, I'm sure you'll get one online.
 
 [02:37:09] Art Bell:  
 All right,

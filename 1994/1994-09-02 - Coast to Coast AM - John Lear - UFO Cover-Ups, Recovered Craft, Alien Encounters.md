@@ -140,7 +140,7 @@ Wow.
 [00:16:28] John Lear:  
 ...or the landing. They can also start fires. They do really interesting things to keep the people from seeing it.
 
-Anyway, they erected they erected these portable walls around this thing, and everybody stood around trying to figure out what to do. I think it was there for about five hours, and then all of a sudden it just left.
+Anyway, they erected these portable walls around this thing, and everybody stood around trying to figure out what to do. I think it was there for about five hours, and then all of a sudden it just left.
 
 [00:16:47] Art Bell:  
 Huh?
@@ -3483,7 +3483,7 @@ You know, it's just kind of like here on Earth. You know, Bosnia. You know, some
 Yeah, I agree with that, and I think your friend was right.
 
 [03:23:14] Caller 50 (Louis):  
-He, he also said though that the ones that you know were you know they kind of kept kept a over an overall picture of the thing. He said that most of the abductions were not being carried out by aliens, but they were being carried out by the government, and it was for use for later. You know they were they were programming people. They would go out and find people who would be susceptible to this.
+He, he also said though that the ones that you know were you know they kind of kept kept a over an overall picture of the thing. He said that most of the abductions were not being carried out by aliens, but they were being carried out by the government, and it was for use for later. You know they were programming people. They would go out and find people who would be susceptible to this.
 
 He said they had special editions of films that were very subliminal, and they would get like a control who would make friends with certain individuals, and they would go over to the guy's house, you know, and show him a special copy of E.T., except the guy's not knowing he's watching a special copy of E.T., and they would program these people up to a point where they would either give them a hypnotic experience, or they would actually - and I thought this kind of amusing - but he said they actually hired dwarfs and would dress them up and have a whole theater set up to be like a ship and give these people a physical experience, so that even if they took them out and they got out to a psychiatrist or a hypnotist who was not even believing in this, when he would put them under, that he would get the reading back from them that they actually believed what they went under.
 

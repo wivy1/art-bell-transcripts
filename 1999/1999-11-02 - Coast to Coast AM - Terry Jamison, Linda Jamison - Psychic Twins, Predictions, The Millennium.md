@@ -2795,10 +2795,10 @@ Washington.
 We may have William Thomas on the air tonight.
 
 [02:30:07] Caller 35:  
-Oh, okay. Well, I know I can't. I'm lucky to get through, and I listen to you all the time. And I just, I just wanted to report that it is so bad here in the Northwest.
+Oh, okay. Well, I know I can't. I'm lucky to get through, and I listen to you all the time. And I just wanted to report that it is so bad here in the Northwest.
 
 [02:30:17] Art Bell:  
-That's what, that's what I understand. I've been getting a million emails and faxes.
+That's what I understand. I've been getting a million emails and faxes.
 
 [02:30:22] Caller 35:  
 Yep, and when you look at the sky, you don't really see a sky anymore. You see kind of a blanket of chemicals, with an occasional glimpse of the real sky.

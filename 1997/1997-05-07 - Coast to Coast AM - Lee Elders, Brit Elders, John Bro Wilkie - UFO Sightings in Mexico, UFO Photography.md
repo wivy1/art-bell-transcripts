@@ -338,7 +338,7 @@ It was genuine up to a point. In 1982, that's when we terminated the investigati
 Did Billy Meier readily talk to you? Because I understand he was very reticent to talk to people.
 
 [00:34:18] Lee Elders:  
-Oh, we spent we spent 365 days at the farm collectively between four investigators.
+Oh, we spent 365 days at the farm collectively between four investigators.
 
 [00:34:24] Art Bell:  
 Really?

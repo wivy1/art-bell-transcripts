@@ -2306,7 +2306,7 @@ You know it's just kind of like here on Earth. You know Bosnia. You know somebod
 Yeah, I agree with that, and I think your friend was right.
 
 [02:15:20] Caller 34 (Lewis):  
-He also said though that the ones that you know were you know they kind of kept a over an overall picture of the thing. He said that most of the abductions were not being carried out by aliens, but they were being carried out by the government, and it was for use for later. You know they were they were programming people. They would go out and find people who would be susceptible to this.
+He also said though that the ones that you know were you know they kind of kept a over an overall picture of the thing. He said that most of the abductions were not being carried out by aliens, but they were being carried out by the government, and it was for use for later. You know they were programming people. They would go out and find people who would be susceptible to this.
 
 He said they had special editions of films that were very subliminal, and they would get like a control who would make friends with certain individuals, and they would go over to the guy's house, you know, and show him a special copy of ET, except the guy's not knowing he's watching a special copy of ET,
 

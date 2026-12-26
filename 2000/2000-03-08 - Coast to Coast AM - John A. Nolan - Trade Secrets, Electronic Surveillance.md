@@ -625,7 +625,7 @@ Maybe, but the other possibility, of course, is that it is used domestically to 
 I think that that's probably the bottom line. The bottom line, but please understand that those are people who are mixed in with all the rest of the people that are on the airwaves as well, whether they're French or whether they're Algerian.
 
 [00:48:18] Art Bell:  
-Oh, fine. So we share we share this lack of privacy with the rest of the world, is what you're telling me.
+Oh, fine. So we share this lack of privacy with the rest of the world, is what you're telling me.
 
 [00:48:24] John A. Nolan:  
 Yeah, effectively. But I guess that the real issue is, are you waiting for the jackboot of fascism to come down on our individual necks here in the United States?

@@ -173,7 +173,7 @@ Right.
 They might be able to actually focus low frequency energy down on a battlefield full of hundreds of thousands of the enemy, and create mental confusion, perhaps mood swings, as you pointed out. In other words, completely mentally demoralize the enemy.
 
 [00:27:33] Nicholas J. Begich:  
-And doesn't that sound like what happened there? I mean, the speculation that we've that we've heard, and it is speculation, that in fact they were testing these kinds of weapon systems in the Gulf War. And there's, in all likelihood, when you think back on the you know on the footage that was coming out of there, and I mean they didn't shoot back much. I mean we had situations there where people basically were confused and over large areas.
+And doesn't that sound like what happened there? I mean, the speculation that we've heard, and it is speculation, that in fact they were testing these kinds of weapon systems in the Gulf War. And there's, in all likelihood, when you think back on the you know on the footage that was coming out of there, and I mean they didn't shoot back much. I mean we had situations there where people basically were confused and over large areas.
 
 [00:27:58] Art Bell:  
 Only only one little thing though, doctor. There's a big controversy right now about a lot of our troops that are coming back.

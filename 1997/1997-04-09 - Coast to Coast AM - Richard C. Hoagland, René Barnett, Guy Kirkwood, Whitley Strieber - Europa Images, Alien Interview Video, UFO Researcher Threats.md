@@ -358,7 +358,7 @@ Right.
 All right, René Barnett. Thank you so very, very much. Unless Whitley, do you have any questions or anything I didn't cover that you would like to cover?
 
 [00:24:54] Whitley Strieber:  
-No, I think that it was it was fine. We could go on at this point. I don't have any questions for René.
+No, I think that it was fine. We could go on at this point. I don't have any questions for René.
 
 [00:25:00] Art Bell:  
 All right, René. Thank you.
@@ -742,7 +742,7 @@ Absolutely. I think you and I and everyone else involved in this is in the same 
 Guy, is there anything else that you would like to say? I really appreciate you staying up and telling us this story. It's very important. Guy, do you think there is a general? There is reason for general concern among those involved in ufology now.
 
 [00:47:51] Guy Kirkwood:  
-Well, there's an old saying in the Air Force: the flak is heaviest over the target, and is an indicator that you're getting you're getting close to the the action source when when you see such things coming about, they apparently are are very tolerant of revealing of data and sharing data with groups of thirty, forty, fifty, a hundred people at a time at the lower level, knowing that there is not going to be any kind of organized threat to their activities. But when when you elicit this type of a reaction now, you know you're starting to hit home.
+Well, there's an old saying in the Air Force: the flak is heaviest over the target, and is an indicator that you're getting close to the the action source when when you see such things coming about, they apparently are are very tolerant of revealing of data and sharing data with groups of thirty, forty, fifty, a hundred people at a time at the lower level, knowing that there is not going to be any kind of organized threat to their activities. But when when you elicit this type of a reaction now, you know you're starting to hit home.
 
 [00:48:27] Art Bell:  
 That's a good point. I don't want you to reveal anything. You just heard what Whitley said about the government within one. You think that's a reasonable possibility? I mean, after all, I'm afraid this is a tragic truth. Tragic truth. The reason I say that is because here you are dealing with the FBI, which is the government, the government we see. But obviously, whoever threatened you had to have had motivation that that would have been as Whitley described. So, as the FBI pointed out, they said this is probably one of the most difficult, if not impossible, charges to prove and get a conviction in a court. They said even when they have voice tapes, it becomes very very difficult to convince the jury that the suspect is the actual perpetrator. And they said, irrespective of that, they said normally what they do is when they even when they've ID as such a caller, they'll send agents out to the address and show ID and then read the statute, the violation and the penalties. Said normally this will scare them straight. However, he said you have to understand when it gets to this magnitude that these are only employees. These are people who were only contract people who were carrying out the orders of their so-called bosses, if you will.

@@ -1217,7 +1217,7 @@ And and there was a emperor named Justinian, who basically didn't want reincarna
 Hate to reduce it to that, but okay.
 
 [01:46:54] Walter Semkiw:  
-But I mean, it's kind of like that. But they were they were anti-reincarnation, and let's say the Democrats were pro-reincarnation. Well, this guy Emperor Justinian, he kind of he called a meeting and basically just invited the anti-reincarnation group.
+But I mean, it's kind of like that. But they were anti-reincarnation, and let's say the Democrats were pro-reincarnation. Well, this guy Emperor Justinian, he kind of he called a meeting and basically just invited the anti-reincarnation group.
 
 [01:47:08] Art Bell:  
 Yes.

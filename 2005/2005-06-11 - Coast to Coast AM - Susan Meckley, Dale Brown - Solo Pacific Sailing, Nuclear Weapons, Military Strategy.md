@@ -1942,7 +1942,7 @@ Yes.
 Ever heard any talk about anything like that?
 
 [02:27:33] Dale Brown:  
-I think I never heard of a weapon so big that it would. I don't remember all the details about the Doomsday Device, but I'm not sure if it was one bomb or a series of bombs circling the earth or something like that that would, that would create a huge cataclysm. But no, I don't believe there's anything like that. I think the fear was that during the '60s and '70s we had so many nuclear weapons, so many warheads out there, that some trigger some, something happening in the world, a you know a dead Soviet premier or some sort of accident between submarines or some,
+I think I never heard of a weapon so big that it would. I don't remember all the details about the Doomsday Device, but I'm not sure if it was one bomb or a series of bombs circling the earth or something like that that would create a huge cataclysm. But no, I don't believe there's anything like that. I think the fear was that during the '60s and '70s we had so many nuclear weapons, so many warheads out there, that some trigger some, something happening in the world, a you know a dead Soviet premier or some sort of accident between submarines or some,
 
 [02:28:18] Art Bell:  
 Yes.

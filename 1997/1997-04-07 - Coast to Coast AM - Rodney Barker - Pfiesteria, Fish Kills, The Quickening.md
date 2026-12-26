@@ -194,7 +194,7 @@ I've heard more of those too.
 Is that related to this in any way?
 
 [00:19:07] Rodney Barker:  
-It's really hard to know. I mean, I think that you know this situation that our waters are continuing to be contaminated by a variety of sources, and that they are manifesting problems in wildlife. That, then, neurologically, is something that's on the increase. It's hard for me to speak to the specific situations because I don't want to overspeak, I think the water needs to be analyzed. The scientists need to come in on this, but certainly it is it is ominous.
+It's really hard to know. I mean, I think that you know this situation that our waters are continuing to be contaminated by a variety of sources, and that they are manifesting problems in wildlife. That, then, neurologically, is something that's on the increase. It's hard for me to speak to the specific situations because I don't want to overspeak, I think the water needs to be analyzed. The scientists need to come in on this, but certainly it is ominous.
 
 [00:19:39] Art Bell:  
 Here is from let's see the Wilmington, Delaware Sunday News Journal. The headline is sores on fish baffle state officials. It says state environmental officials are mystified by what is causing lesions and open sores that appear on fish that are now being harvested, and it's horrible. And even catfish, and they don't understand at all what it is. Now this is all the way up in Delaware and Maryland. Yeah,
@@ -221,7 +221,7 @@ This is such a terribly serious story that
 I want to
 
 [00:22:17] Art Bell:  
-Be very careful to delineate between what we know and what is what is theory.
+Be very careful to delineate between what we know and what is theory.
 
 [00:22:22] Rodney Barker:  
 I appreciate that, and I do too. So, I mean, right now they have found it almost everywhere they've looked. Biologists. water biologists, have asked for Dr. Burkholder to come and either teach them how to identify this organism, or they have sent her samples where they are having mysterious die-offs of fish that are unexplained by normal circumstances, and even physicians are contacting her where they are seeing mysterious medical syndromes that sound similar to the kind that those exposed to this organism are exhibiting.

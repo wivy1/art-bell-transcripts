@@ -95,7 +95,7 @@ And this is typical. This is one of probably five, six hundred similar stories I
 Yeah.
 
 [00:09:36] Whitley Strieber:  
-The late at night, ten thirty at night, they've taken the old the dog out for a walk. Now suddenly the dog becomes extremely restless. The wife decides. Well, I'll take him out again. Maybe he's not finished. She goes. She opens the front door. A huge ball of light flies away from the house and across the trees. She yells to her husband, "Uh-oh! You're going to get a call because he's in air the air business. I don't exactly remember which. I think it was an FAA inspector, and she thought it was a burning plane crashing. At that moment, their little seven-year-old runs down the stairs, saying, " Mommy, daddy, mommy, daddy! Little blue men came into my room, and they had his older brother with them, and he said to tell you he's okay. He had died in an auto accident the week before. Now, this isn't unusual, Art. This is this is typical, and they were frantic to know.
+The late at night, ten thirty at night, they've taken the old the dog out for a walk. Now suddenly the dog becomes extremely restless. The wife decides. Well, I'll take him out again. Maybe he's not finished. She goes. She opens the front door. A huge ball of light flies away from the house and across the trees. She yells to her husband, "Uh-oh! You're going to get a call because he's in air the air business. I don't exactly remember which. I think it was an FAA inspector, and she thought it was a burning plane crashing. At that moment, their little seven-year-old runs down the stairs, saying, " Mommy, daddy, mommy, daddy! Little blue men came into my room, and they had his older brother with them, and he said to tell you he's okay. He had died in an auto accident the week before. Now, this isn't unusual, Art. This is typical, and they were frantic to know.
 
 [00:10:34] Art Bell:  
 This is recent.
@@ -506,7 +506,7 @@ Thank you. It's great to be here. I have a lot of really serious questions for y
 What do I know about it?
 
 [00:46:26] Art Bell:  
-Yeah, that's right. What do you know about death? In other words, what do what do you know about what happens when we die from your perspective, from one who is a practitioner of of other than you know what we learn in church? I don't know how to put this. From your point of view as a practitioner, what do you know about the nature of death? What happens when we die?
+Yeah, that's right. What do you know about death? In other words, what do you know about what happens when we die from your perspective, from one who is a practitioner of of other than you know what we learn in church? I don't know how to put this. From your point of view as a practitioner, what do you know about the nature of death? What happens when we die?
 
 [00:46:55] Evelyn Paglini:  
 Well, naturally, there are many people who have had a near death experience. They have gone through the tunnel. They have seen the light. They have come into the presence of a divine light. Sometimes they have gone through other dimensions and have seen other spirits or souls or entities on their journey. Usually, they will go, as we have heard, into what we call a school, so that you can revisit that which you have accomplished or not accomplished in the physical plane in this manifestation. And then, for a time, you are, let's say, redeveloped. Your development is continued, and then you reincarnate and come back again.
@@ -1599,7 +1599,7 @@ I am also a law enforcement officer in the Midwest. I'll say the Midwest because
 Even I can understand.
 
 [01:55:51] Caller 1:  
-Yeah. Yeah. I use I use my craft in my work a lot.
+Yeah. Yeah. I use my craft in my work a lot.
 
 [01:55:57] Art Bell:  
 Really.

@@ -1736,7 +1736,7 @@ How could I find out more about them? Do you have any idea?
 I have a lot about them in the book, or you could read some works by José Argüelles.
 
 [02:35:31] Caller 7:  
-Okay, okay, because I read I read some of the studies by that Rose Dawn. Are you familiar with her?
+Okay, okay, because I read some of the studies by that Rose Dawn. Are you familiar with her?
 
 [02:35:38] Art Bell:  
 No, I'm not.

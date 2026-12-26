@@ -159,7 +159,7 @@ Sure.
 Okay. In January, there were ten quakes measuring six point zero or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first 10 days. So what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
 
 [00:11:27] Art Bell:  
-But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can you can look, but is there a discernible pattern?
+But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can look, but is there a discernible pattern?
 
 [00:11:39] Charles Watson:  
 Oh yeah. Oh well, following April and May, I can say that definitely we're in an upswing of seismicity. It's there. There are things happening now that it's mind-boggling, and this this is what like happened in 1995 when we had the most six point zeros ever recorded during a year, and we got 192, and I know I left a couple of them out, and there could be over 200 of them once all the final analyses are done.
@@ -1516,7 +1516,7 @@ Yes. Yes. Correct.
 Mm-hmm.
 
 [01:29:37] Caller 13:  
-You know, unfortunately, they they I think they kind of missed the point. They spent so much emphasis on how the book influences people in a negative way, as though this book. In other words, they gave they gave the book more appeal than it probably deserves. You know, because it's like I said, even as far as books go, it's and as far as the idea goes, both of them are nonsensical. You know,
+You know, unfortunately, they they I think they kind of missed the point. They spent so much emphasis on how the book influences people in a negative way, as though this book. In other words, they gave the book more appeal than it probably deserves. You know, because it's like I said, even as far as books go, it's and as far as the idea goes, both of them are nonsensical. You know,
 
 [01:30:07] Art Bell:  
 Well, the problem with it is, sir. Thank you. If you listen to Doctor Pierce, his delivery was literate, articulate, carefully presented, and just dangerous as hell because of all of the above. He is a brilliant man who, you know, I hesitate to use the word evil, but that much intelligence directed to what I consider to be an evil end is particularly chilling to me. And I would bet that a lot of the rest of you heard it exactly and feel exactly the same way. First-time caller line, you're on the air.
@@ -3383,7 +3383,7 @@ And that was centered directly under underneath Coalinga, downtown Coalinga, and
 Well, You're helpless if you're on the ground in an earthquake. There is no escape. You can't run away from it. Tornadoes, you can run away from.
 
 [03:01:46] Caller 41 (Scott):  
-Yeah, it hit it hit just after track practice, and everyone that was around me fell instantly to the ground.
+Yeah, it hit just after track practice, and everyone that was around me fell instantly to the ground.
 
 I mean, it was so strong.
 

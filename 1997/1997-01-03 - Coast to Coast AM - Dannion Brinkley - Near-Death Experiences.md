@@ -98,7 +98,7 @@ Some of us are probably far more hardheaded than others.
 And apparently with good stiff spines as well.
 
 [00:10:17] Dannion Brinkley:  
-Well, you know, it happens to us all. But the whole key to it, Art, is what happens in the course of this. When you take a guy who doesn't believe any of it, nothing. You know, he was born and grew up in the rural South. Fundamentalism ruled. He grows up in the 60s. He finds himself in the Vietnam era, and then he finds he finds himself in a place where his religion is really who lived and who died. And then one day, he finds himself and faces himself, and in the course of going through a near death experience, I mean, floating out of my body, going through a tunnel, coming to a place of light, having what is really the most important part of the whole experience, the panoramic life review, where he faces himself.
+Well, you know, it happens to us all. But the whole key to it, Art, is what happens in the course of this. When you take a guy who doesn't believe any of it, nothing. You know, he was born and grew up in the rural South. Fundamentalism ruled. He grows up in the 60s. He finds himself in the Vietnam era, and then he finds himself in a place where his religion is really who lived and who died. And then one day, he finds himself and faces himself, and in the course of going through a near death experience, I mean, floating out of my body, going through a tunnel, coming to a place of light, having what is really the most important part of the whole experience, the panoramic life review, where he faces himself.
 
 [00:11:07] Art Bell:  
 Dannion, 18 minutes the first time you were gone. 28. 28 minutes?

@@ -626,7 +626,7 @@ And I'd like to think.
 No, I mean you're really right. The only real experiment in that area we've had, well, there've been a couple, but the biggest one was certainly Orson Welles. No question about it. Now let's think about that. How do people react? They're eating people in New Jersey. Well, people went berserk, right? So yeah, I mean that's the only real mass psychological Rorschach test we have for what people might do, and it didn't turn out so well, did it?
 
 [00:52:47] Caller 3:  
-But I'd like to think that we've matured since then, because if 911 and the blackouts don't tell us that we've matured, I really believe it does, because there was calm, even though there was there was some chaos. Basically, the nation took it pretty well, and that could have been the beginning of the end right then, either one of those. And I think that the nation proved right then that we can handle more than we could way back then.
+But I'd like to think that we've matured since then, because if 911 and the blackouts don't tell us that we've matured, I really believe it does, because there was calm, even though there was some chaos. Basically, the nation took it pretty well, and that could have been the beginning of the end right then, either one of those. And I think that the nation proved right then that we can handle more than we could way back then.
 
 [00:53:13] Art Bell:  
 You make a really good point. If two things would equal, hey, we might now be able to handle it, and maybe Brookings is history and what was thought then is history. It might be nine eleven and the blackouts, and we did handle those extraordinarily well, didn't we?
@@ -1336,7 +1336,7 @@ Okay.
 I mean, people.
 
 [01:29:55] Art Bell:  
-I yeah, I meant I meant it could have been something from our country over here.
+I yeah, I meant it could have been something from our country over here.
 
 [01:29:59] Caller 13 (Matt):  
 Yeah.
@@ -2601,7 +2601,7 @@ It's a sound clip of hell. You can hear fire burning, and you can hear people li
 Soul burning. Where, where, where did this come from?
 
 [02:32:44] Caller 31:  
-Well, I have a. I listened to a satanist heavy metal band. They're named Deicide, and it's on it's on their CD. It's really cool.
+Well, I have a. I listened to a satanist heavy metal band. They're named Deicide, and it's on their CD. It's really cool.
 
 [02:32:51] Art Bell:  
 So in other words, they created the sound, right?
@@ -2851,7 +2851,7 @@ Well, I can't get into that right now, but I am involved with that.
 Ah, you're involved.
 
 [02:42:30] Caller 34 (Michael):  
-Oh yes, yes, and that's why that's why I wanted you to talk to Tom Danheiser, who has my number, because by October the seventh, you're going to see a dramatic breakthrough in the world.
+Oh yes, yes, and that's why I wanted you to talk to Tom Danheiser, who has my number, because by October the seventh, you're going to see a dramatic breakthrough in the world.
 
 [02:42:46] Art Bell:  
 All right, we're marking that one down on the calendar, October seventh. Dramatic breakthrough in the Middle East, west of the Rockies. You're on the air. Hello.

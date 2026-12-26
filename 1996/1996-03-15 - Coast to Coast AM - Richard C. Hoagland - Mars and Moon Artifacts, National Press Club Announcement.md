@@ -1758,7 +1758,7 @@ Yes, that well from the lips.
 Now, if you're a good soldier and you are obeying the letter of the law, but you disagree with the spirit because you have grown in your wisdom.
 
 [02:11:18] Art Bell:  
-Then you say you say things like he did.
+Then you say things like he did.
 
 [02:11:20] Richard C. Hoagland:  
 You try to communicate between the lines, and you're hoping the cavalry will come over the hill and rescue you because you're as much a victim as the 50 hostages in Iran.

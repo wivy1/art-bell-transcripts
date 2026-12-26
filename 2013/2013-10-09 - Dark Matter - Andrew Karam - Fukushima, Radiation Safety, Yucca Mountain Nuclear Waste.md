@@ -201,7 +201,7 @@ And I suppose I should back up again too a bit. Radiation sickness is what happe
 All right, Andy, you were there. You went to why did you go to Japan?
 
 [00:26:43] Andrew Karam:  
-I was I was there at the request of a New York City based non governmental organization or NGO, and they had sent some people over there immediately after the accident to find out what the Japanese needed. The Japanese NGO called the Tokushukai Medical Assistance Team. They said basically what we need is some people to come over here and teach us how to work with patients who are from these radiological areas. You know how to keep ourselves safe, how to recognize if they have radiation sickness, and how to take care of them. So, TMAT through the New York City Medics, or New York City Medics, got in touch with me and two of my colleagues and asked if we would go over there to help.
+I was there at the request of a New York City based non governmental organization or NGO, and they had sent some people over there immediately after the accident to find out what the Japanese needed. The Japanese NGO called the Tokushukai Medical Assistance Team. They said basically what we need is some people to come over here and teach us how to work with patients who are from these radiological areas. You know how to keep ourselves safe, how to recognize if they have radiation sickness, and how to take care of them. So, TMAT through the New York City Medics, or New York City Medics, got in touch with me and two of my colleagues and asked if we would go over there to help.
 
 [00:27:26] Art Bell:  
 I see.

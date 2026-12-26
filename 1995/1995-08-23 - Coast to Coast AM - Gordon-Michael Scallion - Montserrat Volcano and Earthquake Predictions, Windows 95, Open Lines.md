@@ -1073,7 +1073,7 @@ That's right,
 And I think that their one of their forecast windows is that an earthquake could occur any time starting back in July.
 
 [01:54:24] Art Bell:  
-Well, they missed they missed a couple predictions in Parkfield, I believe.
+Well, they missed a couple predictions in Parkfield, I believe.
 
 [01:54:28] Caller 19 (Ed):  
 Right, they have. So it's a budding science, and hopefully they'll get better with it.

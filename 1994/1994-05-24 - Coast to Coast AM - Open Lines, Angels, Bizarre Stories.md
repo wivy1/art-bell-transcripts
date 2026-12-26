@@ -2716,7 +2716,7 @@ Well, I would think that you would still see something there because you can see
 Yeah. Not not necessarily, sir. If that wallboard was on fire, then you would see the fire. It would appear as fire, and it did appear as fire.
 
 [02:32:31] Caller 31:  
-Well, I know, but there's enough of the video there that, as I watched it, you can watch the flame kind of curl back underneath the tank, and you don't see anything else burning at that point. It kind it kind of dissipates at that point, and that's just before she does cut away from it. And now I'm not saying anything about her editing or anything like that because I can't you know without having seen all the footage that was available for her to be utilizing for that.
+Well, I know, but there's enough of the video there that, as I watched it, you can watch the flame kind of curl back underneath the tank, and you don't see anything else burning at that point. It kind of dissipates at that point, and that's just before she does cut away from it. And now I'm not saying anything about her editing or anything like that because I can't you know without having seen all the footage that was available for her to be utilizing for that.
 
 [02:33:00] Art Bell:  
 Of course,

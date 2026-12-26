@@ -367,7 +367,7 @@ I mean, you look at what babies look like when they're born. That that's not fun
 Well, that's sure not the way mom remembers it.
 
 [00:36:22] Whitley Strieber:  
-And it's hard for mom too. And look at old mom. I mean, she's having she's having a hard time. The earth is. They. They. I was just reading the other day in USA Today that the rate of extinctions of species on this earth is fifty to one hundred times greater than it was anticipated that it would be in 1985 because of the expansion of humanity. Now, you know, I'm not a believer. I was a big environmentalist 10 years ago.
+And it's hard for mom too. And look at old mom. I mean, she's having a hard time. The earth is. They. They. I was just reading the other day in USA Today that the rate of extinctions of species on this earth is fifty to one hundred times greater than it was anticipated that it would be in 1985 because of the expansion of humanity. Now, you know, I'm not a believer. I was a big environmentalist 10 years ago.
 
 [00:36:49] Art Bell:  
 So we're close.

@@ -38,7 +38,7 @@ Very funny, Art.
 All right.
 
 [00:09:12] Richard C. Hoagland:  
-This is this is very serious because, as you know, this began with our looking closely at that videotape that the Millennium Group had put on their website.
+This is very serious because, as you know, this began with our looking closely at that videotape that the Millennium Group had put on their website.
 
 [00:09:22] Art Bell:  
 Yes.

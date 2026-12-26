@@ -1922,7 +1922,7 @@ That's right.
 With Katie Couric.
 
 [02:32:14] Art Bell:  
-That's right, and that's how that's how it ended up on the on MSNBC.
+That's right, and that's how it ended up on the on MSNBC.
 
 [02:32:19] Caller 38 (Ron):  
 Oh, that's what you mean by MS ... NBC.

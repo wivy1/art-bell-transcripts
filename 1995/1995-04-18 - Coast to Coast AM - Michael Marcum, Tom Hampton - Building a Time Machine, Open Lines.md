@@ -454,7 +454,7 @@ Yeah, 2,000 volts will arc, but it's like a 2,000 volts. That's like very touchy
 And 10,000 or 20,000 volts really arcs?
 
 [00:18:01] Michael Marcum:  
-Yeah. Well, it's what, what- it should make a, make an arc. A welder will arc when it's only it's only like 10 volts because there's so much amperage behind it. But-
+Yeah. Well, it's what, what- it should make a, make an arc. A welder will arc when it's only like 10 volts because there's so much amperage behind it. But-
 
 [00:18:13] Art Bell:  
 That's right.
@@ -1831,7 +1831,7 @@ Al Bielek.
 Ah, I'm trying to get in touch with that guy.
 
 [01:13:17] Art Bell:  
-I can get in touch with Mr. Bielek, and what I'm telling you, though, is we did a program with him in which he gave the exact technical details, the RF field and the electrical field that they, that they used, the intensities, the power, the whole thing.
+I can get in touch with Mr. Bielek, and what I'm telling you, though, is we did a program with him in which he gave the exact technical details, the RF field and the electrical field that they used, the intensities, the power, the whole thing.
 
 [01:13:33] Michael Marcum:  
 Yeah.

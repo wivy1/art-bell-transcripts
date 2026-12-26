@@ -1773,7 +1773,7 @@ I hope I'm explaining this well. It looked like it needed to be balanced out.
 Huh.
 
 [02:56:23] Caller 14 (Mary):  
-So I took, I took each line on it as if it were a piece of a puzzle and moved them around until they were even and balanced on, on, right through it. And it looked like the face of an elf. I know that sounds nutty, but that's what it looked like.
+So I took each line on it as if it were a piece of a puzzle and moved them around until they were even and balanced on, on, right through it. And it looked like the face of an elf. I know that sounds nutty, but that's what it looked like.
 
 [02:56:38] Art Bell:  
 Well, I can imagine that it would have been interesting to find the center and put it into rotation. Appreciate the call. East of the Rockies, you're on the air. Hi.
@@ -1977,7 +1977,7 @@ Yeah, yeah. I shall look into it. Sounds very interesting, Art.
 Ah, it is. What did you think of the program?
 
 [03:00:53] Caller 17 (Bob):  
-I thought, I thought the program was excellent. I only heard so far hours three and four, but I had my own tape running, so I will go back and listen to hours one and two.
+I thought the program was excellent. I only heard so far hours three and four, but I had my own tape running, so I will go back and listen to hours one and two.
 
 [03:01:06] Art Bell:  
 Please do that.

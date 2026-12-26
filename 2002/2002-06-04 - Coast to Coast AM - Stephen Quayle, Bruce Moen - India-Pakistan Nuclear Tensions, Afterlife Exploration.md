@@ -710,7 +710,7 @@ Well, I would say that that I've explored a number of heavens and a number of he
 I know. Right, I understand that. So my question is, where do they go?
 
 [01:03:40] Bruce Moen:  
-I would I would classify three specific areas in our afterlife. All right, that people go.
+I would classify three specific areas in our afterlife. All right, that people go.
 
 [01:03:46] Art Bell:  
 Yes,

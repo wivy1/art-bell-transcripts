@@ -871,7 +871,7 @@ Hey, let me tell you an interesting story. It's interesting you should mention t
 Yeah.
 
 [01:18:56] Art Bell:  
-And so we had a whole bunch of tomato plants going. One of them, one of them, went completely berserk. I mean, it became a tomato tree. This thing was monstrous. It had 900 tomatoes on it. We thought it was some sort of aberrant. We had no idea what it was, but we've never in our lives seen anything like it. It just, you know, next to his brothers and sisters that were all normal size, this thing grew into a monster, and it produced it produced more tomatoes than we could have had in a million years, and most of them died on the vine. We just-it was incredible.
+And so we had a whole bunch of tomato plants going. One of them, one of them, went completely berserk. I mean, it became a tomato tree. This thing was monstrous. It had 900 tomatoes on it. We thought it was some sort of aberrant. We had no idea what it was, but we've never in our lives seen anything like it. It just, you know, next to his brothers and sisters that were all normal size, this thing grew into a monster, and it produced more tomatoes than we could have had in a million years, and most of them died on the vine. We just-it was incredible.
 
 [01:19:35] Carl Edward Baugh:  
 How long did it live?

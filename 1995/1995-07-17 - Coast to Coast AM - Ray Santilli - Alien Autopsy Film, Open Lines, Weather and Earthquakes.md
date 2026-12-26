@@ -1151,7 +1151,7 @@ There's there's friendly ones and there's distrusting mischievous ones, you know
 Well, maybe they'll regard us as food. Nah. Yum yum yum. I'm not too worried about that, but you think you would not be a tasty morsel?
 
 [01:15:26] Caller 16 (Kevin):  
-I don't think so. I've heard I've heard human flesh tastes sweet to those that have tried it, but yeah. You haven't heard that?
+I don't think so. I've heard human flesh tastes sweet to those that have tried it, but yeah. You haven't heard that?
 
 [01:15:33] Art Bell:  
 No. No, I've never I've never heard the word sweet used.

@@ -1524,7 +1524,7 @@ Yes, I'm a strict Darwinist.
 Are you aware of the many credentialed scientists who are attacking Darwinism on scientific ground? For instance, Dembski and Michael Denton, and particularly Michael Behe. Have you read those books, Darwin's Black Box? Have you read it, sir?
 
 [02:12:22] Matthew Alper:  
-There are there are so many scientists out there who are whose ideas are adulterated by their spiritual function. As a matter of fact, while we took the last commercial break, a friend of mine faxed me a letter showing me an article from Scientific American, which which said that of 90% of scientists, of I mean, of scientists that were polled, 90% were shown to believe in a higher power. 10% were atheists. In the article, it said reflected basically the standard of any human population.
+There are so many scientists out there who are whose ideas are adulterated by their spiritual function. As a matter of fact, while we took the last commercial break, a friend of mine faxed me a letter showing me an article from Scientific American, which which said that of 90% of scientists, of I mean, of scientists that were polled, 90% were shown to believe in a higher power. 10% were atheists. In the article, it said reflected basically the standard of any human population.
 
 [02:12:56] Caller 2:  
 Well, that's true. But I asked you if if you do believe that Michael Behe wrote that book on religious grounds? Actually, it's very it's very scientific and factual. Have you read it, sir?

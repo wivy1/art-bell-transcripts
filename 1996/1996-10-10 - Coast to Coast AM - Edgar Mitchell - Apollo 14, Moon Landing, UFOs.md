@@ -359,7 +359,7 @@ Quantum holography.
 Yep. And it exactly demonstrates what we were talking about of bringing together the physical and the mental, or the physical and the spiritual, whatever words you want to use to approach this with. And it's now been validated. And quantum holography is the subject matter that's starting to become rather hot in these very esoteric circles, in which I try to explain in a little more simple lay terms.
 
 [00:30:39] Art Bell:  
-All right. When I said lost sense, I didn't mean totally lost, but what I what I meant was, isn't the modern day signal to noise ratio a little high compared to the spike of that still present sense, but it's repressed.
+All right. When I said lost sense, I didn't mean totally lost, but what I meant was, isn't the modern day signal to noise ratio a little high compared to the spike of that still present sense, but it's repressed.
 
 [00:30:58] Edgar Mitchell:  
 Yeah, I think I'd like to say it the following way: we have tended to exercise our rational deductive faculties and tended to ignore our intuitive pattern recognizing.

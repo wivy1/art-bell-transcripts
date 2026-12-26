@@ -831,7 +831,7 @@ And wonderful book. Matter of fact, I just put together a list of 49 books that 
 Unpublished editorials by Wayne Green. That's almost like Beatles music never heard.
 
 [00:56:54] Wayne Green:  
-Well, I run I run about four pages of very small type each month of my editorials, and I cover all kinds of things. I notice one here in this booklet on poisoning yourself, and of course I point out that we are poisoning ourselves regularly. We do it not only with nicotine and with drugs, but we do it with aspartame and, or otherwise known as NutraSweet. We do it with amalgam fillings in our teeth, which put mercury into our systems, which is a deadly poison. And we've had so many cases of multiple sclerosis and Alzheimer's that have been reversed by taking amalgam fillings out of teeth. We do it with.
+Well, I run about four pages of very small type each month of my editorials, and I cover all kinds of things. I notice one here in this booklet on poisoning yourself, and of course I point out that we are poisoning ourselves regularly. We do it not only with nicotine and with drugs, but we do it with aspartame and, or otherwise known as NutraSweet. We do it with amalgam fillings in our teeth, which put mercury into our systems, which is a deadly poison. And we've had so many cases of multiple sclerosis and Alzheimer's that have been reversed by taking amalgam fillings out of teeth. We do it with.
 
 [00:57:40] Art Bell:  
 You know, let me tell you something, Wayne.

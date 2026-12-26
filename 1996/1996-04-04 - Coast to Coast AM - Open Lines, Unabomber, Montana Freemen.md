@@ -671,7 +671,7 @@ Yeah, when they got beat like that, that-that's the spirit of America now. It's 
 Yes, yes, I think generally Americans are less humored than they used to be, less patient than they used to be, maybe a little meaner than they used to be. I think all that's kind of true.
 
 [01:01:52] Caller 10 (John):  
-Yes, sir. What you're talking about the technology and all that now. What do you think about the crash in Bosnia? I'm a I'm a pilot. I'm unemployed right now, but I am a pilot. And they were from the facts that I got through C-SPAN and everything. They were executing a what they call an NDB approach. It's non-directional approach.
+Yes, sir. What you're talking about the technology and all that now. What do you think about the crash in Bosnia? I'm a pilot. I'm unemployed right now, but I am a pilot. And they were from the facts that I got through C-SPAN and everything. They were executing a what they call an NDB approach. It's non-directional approach.
 
 [01:02:19] Art Bell:  
 There were two non-directional beacons. Listen, I've got to leave you at this point. I'm sorry, we've got a break. I'm not a pilot, so I couldn't offer an expert opinion, but we'll have a word or two to say about it here in a moment. We'll be right back.
@@ -1138,7 +1138,7 @@ Yes.
 Now, why would a comet be emitting X rays? I
 
 [01:41:13] Caller 18:  
-Have no idea. In fact, the thing that I think excited me more than the fact that X rays were coming from it was that it was it was announced, which and that is odd. And with all that we've been going through lately, trying to get information from NASA, I found it fascinating that here they've said the same sentence in in the let's see, it was the 12 o'clock news and the 1 o'clock news. And I turned on the television; nobody's saying anything there that I can tell, and no one has called your program yet.
+Have no idea. In fact, the thing that I think excited me more than the fact that X rays were coming from it was that it was announced, which and that is odd. And with all that we've been going through lately, trying to get information from NASA, I found it fascinating that here they've said the same sentence in in the let's see, it was the 12 o'clock news and the 1 o'clock news. And I turned on the television; nobody's saying anything there that I can tell, and no one has called your program yet.
 
 [01:41:53] Art Bell:  
 Dear lady, that is fascinating, and you just called my program, and now you've set my mind racing.
@@ -1354,7 +1354,7 @@ No, because the point.
 Oh, come on!
 
 [02:00:19] Caller 23 (Jack):  
-No, we sent we sent them TOW missiles to get hostages, which endangered Americans. They could kidnap more Americans for more weapons.
+No, we sent them TOW missiles to get hostages, which endangered Americans. They could kidnap more Americans for more weapons.
 
 [02:00:28] Art Bell:  
 And and you don't think someday we may end up fighting Iran?

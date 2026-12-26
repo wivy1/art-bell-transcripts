@@ -153,7 +153,7 @@ Absolutely. You know, that's a that's an often missed point. I think in the repo
 Is there any turning back or covering up now for the president, or is it inevitable that perhaps shortly into the second term, as you predicted, all of this is going to come tumbling down?
 
 [00:30:21] Roger Morris:  
-Well, I don't think there's any way to stop this. I think she has she has to face legal accountability for what she did as a Rose lawyer, what she said in the White House as first lady, trying to evade and in many respects, I think, falsified his record. She is looking at serious legal charges, and I think inevitably he will too. We're not only talking about Whitewater and and improprieties with a savings and loan. We're talking about shady campaign contributions, as this latest trial will show. We're talking about vote fraud. We're talking about potential bribery and corruption issues that go far beyond anything we've been talking about
+Well, I don't think there's any way to stop this. I think she has to face legal accountability for what she did as a Rose lawyer, what she said in the White House as first lady, trying to evade and in many respects, I think, falsified his record. She is looking at serious legal charges, and I think inevitably he will too. We're not only talking about Whitewater and and improprieties with a savings and loan. We're talking about shady campaign contributions, as this latest trial will show. We're talking about vote fraud. We're talking about potential bribery and corruption issues that go far beyond anything we've been talking about
 
 [00:31:04] Art Bell:  
 So far. Remarkable. What about Mr. Clinton's very early life? He had a very troubled family life, didn't he? And and does that tell us why he acts the way he does today?
@@ -549,7 +549,7 @@ So I, you know, we we can debate Bill Clinton's policies as president. My point 
 All right, no matter what happens in Russia, and it looks like the deal is in, it's going to be Yeltsin again, and that I guess would be good for us because we've had all our eggs in his basket. But at best, about half the Russian people, or near half, basically, want a return to communism. So somewhere down the line, there could be a big problem with Russia. They've got twenty thousand nuclear weapons still, basically, either pointed at or that could be pointed at us very quickly. I'm sure they still are, frankly. If this president was ever faced with a really serious presidential kind of first strike, what do we do? Kind of decision. Would... how much trouble would we be in?
 
 [01:11:07] Roger Morris:  
-I don't have very much confidence in Bill Clinton as a crisis manager. He never managed crises very well. And again, in his years as as governor of Arkansas, he hasn't had to confront, thank God, anything very earth shattering in these first three and a half years. But he is not known as a particularly cool customer. His aides are not particularly strong or brilliant in national security affairs. I think he would be a very political decision maker. He might well make his choices in terms of what his political fortunes were. That's the that's the peril, of course, of being under siege at home as he is making a decision about a fateful foreign policy issue in terms of his popularity or in terms of the political problems of the moment, not in terms of the long range interests of the country.
+I don't have very much confidence in Bill Clinton as a crisis manager. He never managed crises very well. And again, in his years as as governor of Arkansas, he hasn't had to confront, thank God, anything very earth shattering in these first three and a half years. But he is not known as a particularly cool customer. His aides are not particularly strong or brilliant in national security affairs. I think he would be a very political decision maker. He might well make his choices in terms of what his political fortunes were. That's the peril, of course, of being under siege at home as he is making a decision about a fateful foreign policy issue in terms of his popularity or in terms of the political problems of the moment, not in terms of the long range interests of the country.
 
 [01:11:54] Art Bell:  
 Warren Christopher is an interesting individual who, in my opinion, doesn't do very much of anything. The effective Secretary of State is more like Jimmy Carter. If we run into real trouble, is that who the president would turn to again?
@@ -1801,7 +1801,7 @@ Yes. I got to tell you, I've listened to you for a long time, and this thing it 
 Well, I look. I don't see it that way. There's no reason to panic. I don't know whether he's right or wrong, but I, you know, do what I do, live it a day at a time. If we're all going to go away in a big gustle wind in a few years, then that's the way it is.
 
 [02:04:43] Caller 27 (Dale):  
-Well, you know that's true. You know, but after that, I, I was it was more of an anger that what I was feeling, and I'll tell you why is, he tells us to move north and dig a hole eventually. Yeah, that's right. It's about right. Well, you know, I just can't buy that. I think that he knows a lot more about this than what he's what he's letting on, and you know, the thing that upsets me is the taxpayers paid for all the research.
+Well, you know that's true. You know, but after that, I, I was it was more of an anger that what I was feeling, and I'll tell you why is, he tells us to move north and dig a hole eventually. Yeah, that's right. It's about right. Well, you know, I just can't buy that. I think that he knows a lot more about this than what he's letting on, and you know, the thing that upsets me is the taxpayers paid for all the research.
 
 [02:05:13] Art Bell:  
 Yes.
@@ -2176,7 +2176,7 @@ Well, it's kind of like I don't understand how someone can be so fanatically par
 Well, it's because the world is full of all types, and he's one of them. Chuck's one of them. There are a whole group of them out there on the right and the left that are extremely focused on hatred of the other political party.
 
 [02:16:28] Caller 32:  
-But isn't there? I mean, isn't there a fine line between right and left? Isn't there a fine line between? I mean, I'm a young man who's very into politics, but I see, I see so much power from the lobby groups, from corporate America, that it really, it's unimportant who the president is. I mean,
+But isn't there? I mean, isn't there a fine line between right and left? Isn't there a fine line between? I mean, I'm a young man who's very into politics, but I see so much power from the lobby groups, from corporate America, that it really, it's unimportant who the president is. I mean,
 
 [02:16:53] Art Bell:  
 I tend to share that view, and it's just it's frustrating because. Maybe that's not always true, but in this election, much as I do in a lot of ways respect Bob Dole, at the presidential level, sir, there's just not going to be a lot of difference between Bob Dole and and Bill Clinton. I just I don't. On the other hand, Bill Clinton for me is so bad that Bob Dole, despite his shortcomings, looks good.

@@ -2295,7 +2295,7 @@ What do you mean?
 So where the callers, when they call up, they would know that they're on hold and they'd be- they'd be given a number, say you're you know fifteen or sixteen, and then instead of being hung up on and having to keep calling back, which only helps speed dialers, you know, then at least we could hold on and we'd know eventually we might get on.
 
 [02:07:06] Art Bell:  
-I could do that, but say from where you are there in Honolulu, that would that would cost you a fortune.
+I could do that, but say from where you are there in Honolulu, that would cost you a fortune.
 
 [02:07:14] Caller 34 (Patriot Mark):  
 Yeah, but it might be preferable to, you know, fighting with the redial button and just missing out every time.

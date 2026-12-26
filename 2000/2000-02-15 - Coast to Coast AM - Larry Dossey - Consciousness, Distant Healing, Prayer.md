@@ -1404,7 +1404,7 @@ Well, a slow moving semi truck.
 Okay, well.
 
 [02:08:24] Caller 12:  
-I just wanted to ask you a quick question. I the other day I was listening. I'm a I'm a ham, and I heard you on 29.6.
+I just wanted to ask you a quick question. I the other day I was listening. I'm a ham, and I heard you on 29.6.
 
 [02:08:33] Art Bell:  
 Oh, you heard me?

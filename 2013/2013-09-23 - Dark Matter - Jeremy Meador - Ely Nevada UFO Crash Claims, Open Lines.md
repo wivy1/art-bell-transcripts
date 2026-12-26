@@ -1166,7 +1166,7 @@ Sounds just like a scene out of Close Encounters of the Third Kind.
 No, no, it wasn't. No, I don't think it was. But at any rate, I got out of the car as well, and I'm like, I guess Mary was 18, and I was 14. So I got out of the car also, and so I was on the passenger side of the car. Mary was on the driver's side of the car, and she walked to the rear of the car, and I was already pretty much there. And there was this object, and there was no lights at this time. When we stopped and got out of the car. The lights were gone, and you couldn't even see where there had been headlights or anything. It was perfectly smooth. And I'll tell you what triggered this the other night, last night, when you had the guy on who said that the object that he saw that was black was like a what did he describe it as? A shoot. But at any rate, it wasn't square. It wasn't oblong or like a hot dog or anything like that. But it sort of had a rise in the center from the top, as though it rose. The bottom appeared to be flat, and the sides were curved, but very smooth.
 
 [01:55:34] Art Bell:  
-So you're saying you're saying it was a craft.
+So you're saying it was a craft.
 
 [01:55:37] Caller 1 (Teresa Freilicher):  
 It was a craft. Yes, it was a craft.

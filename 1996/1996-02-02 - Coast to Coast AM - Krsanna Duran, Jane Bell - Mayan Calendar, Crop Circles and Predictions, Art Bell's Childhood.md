@@ -801,7 +801,7 @@ Right.
 So in our environment, understanding this, we can arrange grounds, if you want to call them that. In other words, when you understand that it's just the base, it's really what you're doing is you're running an electrical system.
 
 [00:58:12] Art Bell:  
-And you're saying you're saying that under the circumstances, there are some safer places to be than others.
+And you're saying that under the circumstances, there are some safer places to be than others.
 
 [00:58:20] Krsanna Duran:  
 Absolutely.
@@ -816,7 +816,7 @@ Well, I would say that that would be an ideal place to go, except I think that t
 Yes.
 
 [00:58:31] Krsanna Duran:  
-Other than that, I would head for Salt Lake City, but I do think you're getting you're getting a lot of activity up there that should not be happening, and I do think it's because of the damage that's been done on with the Earth mantle through nuclear through underground testing.
+Other than that, I would head for Salt Lake City, but I do think you're getting a lot of activity up there that should not be happening, and I do think it's because of the damage that's been done on with the Earth mantle through nuclear through underground testing.
 
 [00:58:47] Art Bell:  
 All right, back to UFOs for a second. I am astounded by the photographs I'm getting from Mexico City.
@@ -4315,7 +4315,7 @@ I remember. Yeah,
 And and that I felt that you were, and I'm really really glad to hear you. I have kind of one question. Well, maybe two. How many things did Art Bell tear apart like electronically and stuff when he was younger?
 
 [03:17:58] Jane Bell:  
-He has he has never been far away from electricity. And if you could see the house we're in now, everything is either blinking or it's plugged in. I mean, they're. The electronics
+He has never been far away from electricity. And if you could see the house we're in now, everything is either blinking or it's plugged in. I mean, they're. The electronics
 
 [03:18:12] Art Bell:  
 Are everywhere. But he asked about when I was a child or when I was young. Thirteen, twelve, thirteen.

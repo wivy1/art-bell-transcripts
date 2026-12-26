@@ -745,7 +745,7 @@ Doctor, while we're on the subject of ghosts, I've got some pictures of ghosts, 
 [01:21:22] Bruce Goldberg:  
 Oh yes. Matter of fact, ghost ghost photography was actually developed by such people as Hans Holzer about 30 years ago, and I've known some people on the East Coast who do that.
 
-There's also something called electronic voice phenomena, where you can have a regular tape recorder and go by a cemetery or even an older house that's been around, say, for 50, 60 years, and you can actually get voices of people that of ghosts or poltergeists that are actually living in that house. So this is a phenomenon that's very well documented, and in fact I've seen I've seen some of the photos. I know Hans. I've seen some of the photos myself, and yes, they will raise the hair in the back of your neck.
+There's also something called electronic voice phenomena, where you can have a regular tape recorder and go by a cemetery or even an older house that's been around, say, for 50, 60 years, and you can actually get voices of people that of ghosts or poltergeists that are actually living in that house. So this is a phenomenon that's very well documented, and in fact I've seen some of the photos. I know Hans. I've seen some of the photos myself, and yes, they will raise the hair in the back of your neck.
 
 [01:21:58] Art Bell:  
 Yes,

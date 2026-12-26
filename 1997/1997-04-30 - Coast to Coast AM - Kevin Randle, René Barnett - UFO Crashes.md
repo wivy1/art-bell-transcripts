@@ -74,7 +74,7 @@ Who actually once got lost in Pahrump, Nevada, who was very interested in scienc
 Well, getting getting lost in Pahrump is like science fiction.
 
 [00:02:51] Kevin Randle:  
-That's what she said. And so it wasn't it wasn't a large leap in into into the UFO phenomena. Now, I've spent time as an Army helicopter pilot. I was an Air Force intelligence officer. I'm actually now what they call A.P.D. or A.B.D. All but dissertation for my Ph.D. And I'm currently working on my dissertation in psychology. So I'm just kind of all over the board with a very eclectic interest in the world around us.
+That's what she said. And so it wasn't a large leap in into into the UFO phenomena. Now, I've spent time as an Army helicopter pilot. I was an Air Force intelligence officer. I'm actually now what they call A.P.D. or A.B.D. All but dissertation for my Ph.D. And I'm currently working on my dissertation in psychology. So I'm just kind of all over the board with a very eclectic interest in the world around us.
 
 [00:03:22] Art Bell:  
 Usually, when people are at that sensitive point that you just described, A.B.D., they are loath to talk about things like UFOs.
@@ -1627,7 +1627,7 @@ Well, I could only speak for myself. It's half good, half bad. I mean, you go ar
 And you say Roswell, and they say ETS.
 
 [02:16:17] Kevin Randle:  
-Yeah, I can I can actually go you one better than that. I was sending a letter to Jesse Marcel Jr. and I went to the local post office to post it, and the and the the woman working behind the counter said, " Is this the guy that saw the flying saucer? I said, well, yes, it actually is. Do you know him?
+Yeah, I can actually go you one better than that. I was sending a letter to Jesse Marcel Jr. and I went to the local post office to post it, and the and the the woman working behind the counter said, " Is this the guy that saw the flying saucer? I said, well, yes, it actually is. Do you know him?
 
 [02:16:35] Caller 17:  
 Yes, I actually do.

@@ -2313,7 +2313,7 @@ Actually, I've realized that people have gotten a lot more dangerous than they u
 Oh, they have. Yes.
 
 [02:03:23] Caller 34 (Chris, The Crow):  
-I mean, it's become it's become a very almost sickening world. To I mean, you live. It used to be that you could go out on the street and people wouldn't.
+I mean, it's become a very almost sickening world. To I mean, you live. It used to be that you could go out on the street and people wouldn't.
 
 [02:03:33] Art Bell:  
 That's right.

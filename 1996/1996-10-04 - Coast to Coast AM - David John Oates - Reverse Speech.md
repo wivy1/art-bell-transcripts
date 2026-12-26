@@ -790,7 +790,7 @@ Bob's silence. Bob's silence. Deserve Bob's silence. Bob's silence.
 All right. Fairly clear. All right. It's fairly clear, but and I could hear that. But you know what I noticed about that particular clip is that there were not a lot, lot of high frequency range in it, and I think I guess I would ask you, does the clipping of the high frequency range cause you a problem in reversals?
 
 [00:54:03] David John Oates:  
-Yes, it definitely does. Reverse speech is very much a tonal language. It comes from the right brain hemisphere, and the right brain hemisphere is very emotional in nature. And it's the tonality. It's as the speech becomes more emotionally expressive, as the tonality varies, the reversals get clearer and clearer and clearer. And one way for the politicians to actually reduce their reversals is to talk in a very monotone voice. And if they use speech speech processing or speech, you know, or some form of speech processing or scrambling, they could they could actually reduce reversals down to bare minimum. So there is a way to get out of it. But as soon as they get emotional, as soon as they get passionate, they're in big trouble.
+Yes, it definitely does. Reverse speech is very much a tonal language. It comes from the right brain hemisphere, and the right brain hemisphere is very emotional in nature. And it's the tonality. It's as the speech becomes more emotionally expressive, as the tonality varies, the reversals get clearer and clearer and clearer. And one way for the politicians to actually reduce their reversals is to talk in a very monotone voice. And if they use speech speech processing or speech, you know, or some form of speech processing or scrambling, they could actually reduce reversals down to bare minimum. So there is a way to get out of it. But as soon as they get emotional, as soon as they get passionate, they're in big trouble.
 
 [00:54:49] Art Bell:  
 What do you think you could do with this, David?
@@ -1465,7 +1465,7 @@ Do you want me to run that again at normal speed?
 Sure.
 
 [01:19:56] David John Oates:  
-Okay, let me just just cue this up. And yes, that's quite correct. You're getting used to it now, you know. And it takes it takes a few hours of hearing these things to get used to. Plus the fact you've been a ham ham radio operator for years.
+Okay, let me just just cue this up. And yes, that's quite correct. You're getting used to it now, you know. And it takes a few hours of hearing these things to get used to. Plus the fact you've been a ham ham radio operator for years.
 
 [01:20:11] Art Bell:  
 That's right.
@@ -1687,7 +1687,7 @@ You.
 We just ran out of time. No, go ahead. What's it?
 
 [01:27:49] David John Oates:  
-Okay, this is this is right at the start of my when I had my first interview with you a couple of weeks weeks ago, and you're explaining the primitive mode I'm using. I'm holding a speaker up to the phone.
+Okay, this is right at the start of my when I had my first interview with you a couple of weeks weeks ago, and you're explaining the primitive mode I'm using. I'm holding a speaker up to the phone.
 
 [01:28:03] Art Bell:  
 Oh, that's right. Yes.

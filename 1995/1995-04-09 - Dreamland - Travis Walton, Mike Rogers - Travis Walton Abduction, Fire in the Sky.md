@@ -949,7 +949,7 @@ Yeah.
 They were trying to imply that there had been some fight between you and Dalis where he might have gotten that cut.
 
 [00:48:29] Travis Walton:  
-Yeah, there were there were theories, you know, about chainsaw murder and that sort of thing, and you know the movie went out of their way to sort of add suspicion or questionable circumstances that weren't really there.
+Yeah, there were theories, you know, about chainsaw murder and that sort of thing, and you know the movie went out of their way to sort of add suspicion or questionable circumstances that weren't really there.
 
 [00:48:44] Art Bell:  
 Well, they need a story.

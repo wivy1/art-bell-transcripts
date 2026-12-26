@@ -1742,7 +1742,7 @@ From Los Angeles.
 Yes,
 
 [02:31:23] Caller 21:  
-I'd love the more esoteric parts of your shows, and I like you, but I got to say, Pat Buchanan is not the Republican. He's a he's a caveman. I'm a I was raised as a Republican. My mother was a state representative in Connecticut for 15 years, and Republicans back then and there were classy, well educated. They weren't uneducated.
+I'd love the more esoteric parts of your shows, and I like you, but I got to say, Pat Buchanan is not the Republican. He's a caveman. I'm a I was raised as a Republican. My mother was a state representative in Connecticut for 15 years, and Republicans back then and there were classy, well educated. They weren't uneducated.
 
 [02:31:47] Art Bell:  
 Pat is well educated.

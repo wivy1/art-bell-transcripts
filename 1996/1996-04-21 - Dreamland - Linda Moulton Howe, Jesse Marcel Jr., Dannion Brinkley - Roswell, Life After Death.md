@@ -201,7 +201,7 @@ Well, it's still true, Art. Thank you. You're one of the best. But I'm just a ty
 It welded your shoes to the floor.
 
 [00:25:39] Dannion Brinkley:  
-Well, the key was if if I had I had brass wedges on, which in those days they nailed the heels.
+Well, the key was if if I had brass wedges on, which in those days they nailed the heels.
 
 [00:25:45] Art Bell:  
 Right.

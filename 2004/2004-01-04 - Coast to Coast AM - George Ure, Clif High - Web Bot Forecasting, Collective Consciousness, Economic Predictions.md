@@ -170,7 +170,7 @@ Absolutely.
 All right, do it.
 
 [00:13:45] Caller 2 (Russ):  
-This is before the Big Bang. We all believe in our own God. I call I call him the Creator.
+This is before the Big Bang. We all believe in our own God. I call him the Creator.
 
 [00:13:52] Art Bell:  
 Yes.
@@ -791,7 +791,7 @@ Well, once again, conventional thought knows that monsters don't like light.
 I know, and my my dog my dog, will stay up all night just barking at the same bedroom door, and my bathroom too. Whenever I'm taking a shower, like I keep having to move the shower curtain and look out. And I also have a large mirror in my home, and there's just I just get this bad feeling about it.
 
 [00:40:05] Art Bell:  
-Well, I'll tell you, I'm getting I'm getting calls from the haunted and the possessed tonight.
+Well, I'll tell you, I'm getting calls from the haunted and the possessed tonight.
 
 [00:40:10] Caller 11:  
 Well, I wondered if they you ever had anyone on that discussed anything about mirrors or about
@@ -1868,7 +1868,7 @@ It was really in June of two thousand and one. Now, bear in mind, I'd been plott
 All right, listen. Aside from the work you're doing right now, you wrote that you have some concerns about the future of the internet itself. What are those? What are you worried about?
 
 [01:56:56] George Ure:  
-I think I think there are a couple of things that that are interesting about the internet. One is that the internet is this place where consciousness can coalesce into groups, you know, news groups, discussion groups, and so forth.
+I think there are a couple of things that that are interesting about the internet. One is that the internet is this place where consciousness can coalesce into groups, you know, news groups, discussion groups, and so forth.
 
 [01:57:13] Art Bell:  
 Right.

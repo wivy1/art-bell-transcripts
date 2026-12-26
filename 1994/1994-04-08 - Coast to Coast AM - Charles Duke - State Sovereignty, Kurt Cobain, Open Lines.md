@@ -1254,7 +1254,7 @@ Yes. Go ahead.
 [01:42:41] Caller 15:  
 Okay. Thanks. I'm calling from Sacramento. I'm a law student. And I've been listening with a lot of interest to what the representative from Colorado has been saying. The state representative, Mr. Duke, right? Is that right? Okay.
 
-Well, I was thinking. You know, I think that what you're saying is very interesting. I think that that it's very positive in the sense that we've all we've all got to get back to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
+Well, I was thinking. You know, I think that what you're saying is very interesting. I think that that it's very positive in the sense that we've all got to get back to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
 
 And I wanted to make a suggestion.
 
@@ -2638,7 +2638,7 @@ It's where they're taking a laser beam and a microchip, and they're inserting it
 Now, my question is, well, first of all, that's kind of scary to me, but I don't understand why they have to put a computer chip in there. They could just put a tattoo on there. I guess it's the scanning device that they're going to use on your earlobe.
 
 [02:53:15] Art Bell:  
-Now they put they put a chip in your earlobe, and if you've got the chip in your earlobe, you get 10% off. Is that about right?
+Now they put a chip in your earlobe, and if you've got the chip in your earlobe, you get 10% off. Is that about right?
 
 [02:53:22] Caller 37:  
 Yes.

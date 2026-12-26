@@ -1323,7 +1323,7 @@ Yes, Steve.
 And I was just wondering if the human race was supposed to be around for millions of years, that- wouldn't we be more advanced now than we are?
 
 [01:41:02] Art Bell:  
-It's a, it's a very good point. And Michael, to add to what he just said, why has most of the technological development come so quickly here in the last 50 years, let's say?
+It's a very good point. And Michael, to add to what he just said, why has most of the technological development come so quickly here in the last 50 years, let's say?
 
 [01:41:18] Michael Cremo:  
 Okay, so Steve, I think we have become conditioned to what I would call the linear, progressive time sense-

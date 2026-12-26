@@ -302,7 +302,7 @@ Killed. Now we we could always there would always be technical remote viewers in
 I fully understand. I fully understand. How busy are you, folks? Now
 
 [00:28:19] Edward A. Dames:  
-We're constantly busy. We're particularly busy after having done these Art Bell shows. We've got received thousands of emails, particularly requests for training, and we only have 20 training slots. We only offer 20 training slots to the public per year. Boy, that's not many. No, it's not. But it takes it takes a lot of time and a lot of devotion to instill these skills into other individuals. It can't be done overnight. And
+We're constantly busy. We're particularly busy after having done these Art Bell shows. We've got received thousands of emails, particularly requests for training, and we only have 20 training slots. We only offer 20 training slots to the public per year. Boy, that's not many. No, it's not. But it takes a lot of time and a lot of devotion to instill these skills into other individuals. It can't be done overnight. And
 
 [00:28:52] Art Bell:  
 All right, well, I bet here are some typical questions. Somebody faxed me, and I'll bet this is what a lot of people are asking you. For example, how are applicants screened? What criterion is there for acceptance?
@@ -977,7 +977,7 @@ No, I don't mean that. I mean, what physics, or how is it that these you're able
 All right, is there a way to understand it through traditional physics? How about that?
 
 [01:26:15] Edward A. Dames:  
-We don't think so. We think the closest that we have models. We have to have models in order to train it. It is not psychoenergetic. There are no energetics involved that we that we understand or know of.
+We don't think so. We think the closest that we have models. We have to have models in order to train it. It is not psychoenergetic. There are no energetics involved that we understand or know of.
 
 [01:26:28] Art Bell:  
 So it's one of those things where the proof is in the pudding.

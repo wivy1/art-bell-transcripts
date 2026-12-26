@@ -320,7 +320,7 @@ In order to get that bailout, so we would be forced to do the same thing. We'd b
 One giant leap, in other words, toward the one-world consolidation.
 
 [00:24:45] Andrew Gause:  
-Well, certainly, if that you know, if there are there are people out there who firmly believe that this nation is hell-bent towards a one-world government, and if you believe that, then you should pay particular attention to what would happen in the event of a default, because that would play right into that scenario. Certainly, one of the things you need to have a one-world government is one-world currency and elimination of trade borders.
+Well, certainly, if that you know, if there are people out there who firmly believe that this nation is hell-bent towards a one-world government, and if you believe that, then you should pay particular attention to what would happen in the event of a default, because that would play right into that scenario. Certainly, one of the things you need to have a one-world government is one-world currency and elimination of trade borders.
 
 [00:25:10] Art Bell:  
 So that would be the way our phoenix would rise from the ashes.
@@ -2245,7 +2245,7 @@ Well, when you buy, for example, a double eagle, which is a U.S. mint $20 gold p
 Correct.
 
 [02:19:12] Art Bell:  
-You get one solid ounce of gold. Period. Flat out. No mistaken. Nothing shady about it. It's a it's a coin.
+You get one solid ounce of gold. Period. Flat out. No mistaken. Nothing shady about it. It's a coin.
 
 [02:19:22] Caller 26 (Tom):  
 Well, I know, but how do I get it? I mean, it's just a hunk of gold, or something that looks like just a hunk of gold.

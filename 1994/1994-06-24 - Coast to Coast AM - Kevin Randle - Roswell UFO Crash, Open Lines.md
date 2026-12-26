@@ -642,7 +642,7 @@ Right.
 [00:52:21] Kevin Randle:  
 And, and how do you explain a nail being pulled out of a block of granite, for crying out loud, if the nail wasn't dropped as the granite was forming millions of years ago, which would be suggestive of that?
 
-There's the tracks of the human and the dinosaur that they have in the bed, the riverbeds in Texas. And I've heard, I've heard theories that seem plausible, that the dinosaur walked through the place, the area solidified. Later on, it softened up, and then a human walked through it and left his footprint. So it looks like the footprints of a human with the footprints of a dinosaur, or was another type of dinosaur that had a human-looking footprint.
+There's the tracks of the human and the dinosaur that they have in the bed, the riverbeds in Texas. And I've heard theories that seem plausible, that the dinosaur walked through the place, the area solidified. Later on, it softened up, and then a human walked through it and left his footprint. So it looks like the footprints of a human with the footprints of a dinosaur, or was another type of dinosaur that had a human-looking footprint.
 
 You know, there are interesting things that I think we need to look at without an idea to, "Well, it can't possibly be. Therefore, it is not."
 

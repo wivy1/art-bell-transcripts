@@ -337,7 +337,7 @@ If if if it were legalized, wouldn't that do an awful lot for the small farmer?
 It absolutely would. It would open up so many new ways for this guy to to make to make it. I mean, they've done nothing but take ways away from him. Now, Kentucky used to be the greatest hemp growing state that we had, and when you took that away from the farmers, what did they? Now that you know, they started growing tobacco, but but if they were allowed to grow hemp, they could make so much more
 
 [00:28:10] Art Bell:  
-Money. Well, as I said, there were a number of Republican administrations, and and I kind of figured, and I think a lot other people figured, first time we got a Democrat in office, probably he would legalize or decriminalize pot. But then we've got this President Clinton, who I think puffed but didn't inhale or whatever it is, and it seems like he got himself stuck in a position where he can't, he can't make any moves politically.
+Money. Well, as I said, there were a number of Republican administrations, and and I kind of figured, and I think a lot other people figured, first time we got a Democrat in office, probably he would legalize or decriminalize pot. But then we've got this President Clinton, who I think puffed but didn't inhale or whatever it is, and it seems like he got himself stuck in a position where he can't make any moves politically.
 
 [00:28:38] Willie Nelson:  
 I'd give anything if he'd inhale.
@@ -2538,7 +2538,7 @@ Yeah, I know. They're talking to me about all that kind of stuff, and I'm I have
 Yeah,
 
 [01:59:46] Art Bell:  
-I mean, it's like they don't they don't take no. They just keep coming back. And well, how about if we do this, or how about if we do that, or we can make it easy on you. And oh man, they just keep coming. East of the Rockies, you're on the air with Willie Nelson. Hi.
+I mean, it's like they don't take no. They just keep coming back. And well, how about if we do this, or how about if we do that, or we can make it easy on you. And oh man, they just keep coming. East of the Rockies, you're on the air with Willie Nelson. Hi.
 
 [02:00:00] Caller 26:  
 Good morning, Art and Willie.

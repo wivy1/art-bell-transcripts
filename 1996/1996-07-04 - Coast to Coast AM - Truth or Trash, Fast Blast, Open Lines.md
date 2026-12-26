@@ -3109,7 +3109,7 @@ My name is Gary. I'm from Las Vegas.
 All right, Gary.
 
 [02:12:16] Caller 86 (Gary):  
-All right. So I pulled into a supermarket to pick up some items for a barbecue I was having on the Fourth. And as I pulled into a parking space, there was a lady in the car next to me. Looked like she was she was asleep. I paid no attention to it. I just went in to get my shopping.
+All right. So I pulled into a supermarket to pick up some items for a barbecue I was having on the Fourth. And as I pulled into a parking space, there was a lady in the car next to me. Looked like she was asleep. I paid no attention to it. I just went in to get my shopping.
 
 [02:12:31] Art Bell:  
 Sure.
@@ -3661,7 +3661,7 @@ And the motor started losing a little power. We had to land rather quickly. And 
 Oh no!
 
 [02:32:07] Caller 99 (Ralph):  
-It's a it's a big one. I mean, it's almost the size of a dog's leg. You know,
+It's a big one. I mean, it's almost the size of a dog's leg. You know,
 
 [02:32:13] Art Bell:  
 A frog leg the size of a dog's leg stuck in the air intake.

@@ -1361,7 +1361,7 @@ And the very next shot, she was all she was back in bed with the two children, b
 That gives me the heebie-jeebies.
 
 [01:41:02] Budd Hopkins:  
-Now that means that that camera had stopped. Whether this was, but it was shut off at the source, or whether the power was was interrupted, and it was it was off for the time that the abduction evidently took place, and so when she was placed back in bed-this is all speculation-but when she was placed back in bed with the children, and the UFO left and the power resumed, the camera just started going again.
+Now that means that that camera had stopped. Whether this was, but it was shut off at the source, or whether the power was was interrupted, and it was off for the time that the abduction evidently took place, and so when she was placed back in bed-this is all speculation-but when she was placed back in bed with the children, and the UFO left and the power resumed, the camera just started going again.
 
 But here you have an impossibility. There was no way that the film could have stopped and started this way without somebody doing it or some interruption to the power supply. All right. Otherwise, she would have filmed herself getting in bed.
 
@@ -1546,7 +1546,7 @@ All right, good. Thanks very much. Please do that, caller. And Budd, there are a
 [01:50:33] Budd Hopkins:  
 Well, things like that could happen. You know, I obviously the aftereffects of these experiences are are unfortunate enough just psychologically that I hate to suggest even more possible problems to people, but things have happened.
 
-I did look into an automobile accident once that seems to actually a couple of that seem to have had causes related to this, where it would it would seem nothing was done deliberately, but in one case it seems the car was stopped and the people were switched off or taken, and then the car was started up before the people were fully conscious and an accident occurred.
+I did look into an automobile accident once that seems to actually a couple of that seem to have had causes related to this, where it would seem nothing was done deliberately, but in one case it seems the car was stopped and the people were switched off or taken, and then the car was started up before the people were fully conscious and an accident occurred.
 
 [01:51:12] Art Bell:  
 All right, on the first time caller line, you're on the air with Budd Hopkins. Good evening.

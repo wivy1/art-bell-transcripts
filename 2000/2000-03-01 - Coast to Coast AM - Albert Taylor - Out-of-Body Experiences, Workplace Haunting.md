@@ -2427,7 +2427,7 @@ And specifically, I'd like to ask Dr. Taylor. I'd like to get his take on this t
 I get that all the time.
 
 [02:35:35] Caller 7:  
-So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right of my bed. Now I look back. towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing, I'm hearing the audio from your show, and ironically enough, it was about out of body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.
+So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right of my bed. Now I look back. towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing the audio from your show, and ironically enough, it was about out of body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.
 
 [02:36:20] Art Bell:  
 And could you see yourself?

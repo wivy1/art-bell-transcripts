@@ -1510,7 +1510,7 @@ Kuala Lumpur. Very good. Well, you you, it was a wonderful letter that you sent 
 Oh, thank you.
 
 [01:43:15] Art Bell:  
-And and I think everybody enjoyed hearing about it, hearing about Malaysia. And you're now you're now talking to the rest of the world. So, what would you like to tell everybody in America and Canada about Malaysia?
+And and I think everybody enjoyed hearing about it, hearing about Malaysia. And you're now talking to the rest of the world. So, what would you like to tell everybody in America and Canada about Malaysia?
 
 [01:43:29] Caller 24 (Foon Yen):  
 Oh, it's beautiful country. It's hot and humid, and it's green the whole year round.
@@ -1962,7 +1962,7 @@ Ah, yes, they have pictures of them. You know, alive in North Africa.
 In North Africa. All right, sir. Well, I've got to run. I appreciate the call from New Orleans once again. Oh, west of the Rockies, you're on the air. Good morning.
 
 [02:10:35] Caller 30:  
-You know, I was watching those vice president debates. You know, and and I was picking up on Ross Perot a little bit of a side show like he's doing. Is like he was his vice president running mate was saying like, if he gets 5% of the population vote, you know, of the vote, yeah, he is going to get 50% funding for next for the next for the next next race or whatever. And if he gets 25%, and he'll get he'll get a hundred percent funding for the next presidential race, or his party will.
+You know, I was watching those vice president debates. You know, and and I was picking up on Ross Perot a little bit of a side show like he's doing. Is like he was his vice president running mate was saying like, if he gets 5% of the population vote, you know, of the vote, yeah, he is going to get 50% funding for next for the next for the next next race or whatever. And if he gets 25%, and he'll get a hundred percent funding for the next presidential race, or his party will.
 
 [02:11:08] Art Bell:  
 Well, he doesn't need to worry about that. They're not going to get 25%. They'll be lucky to get five.

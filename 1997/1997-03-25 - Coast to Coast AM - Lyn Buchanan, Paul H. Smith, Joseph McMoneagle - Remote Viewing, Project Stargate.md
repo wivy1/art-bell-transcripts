@@ -374,7 +374,7 @@ I've been watching this on the net, and if you look very closely, the concept or
 Why do you guys? Let me restructure the question. Why do you guys not love Ed?
 
 [00:48:39] Lyn Buchanan:  
-There are several reasons. One, for one thing, when he got out of service, he started he started giving classified information to the public. Oh. While it was still classified, he is making claims that he ran the project, that he started the project, that it was you know that he briefed the president and and I mean these are laughable things. It not true. Happen.
+There are several reasons. One, for one thing, when he got out of service, he started giving classified information to the public. Oh. While it was still classified, he is making claims that he ran the project, that he started the project, that it was you know that he briefed the president and and I mean these are laughable things. It not true. Happen.
 
 [00:49:17] Art Bell:  
 You say not true.
@@ -467,7 +467,7 @@ I could certainly choose or pick targets that are completely unverifiable and ma
 Verified. All right. Well, that opens up another topic, and maybe a little bit in defense of Ed Dames, he's been on this program and said, I'm sure you're all familiar with the Amazing Randi, so-called. Yeah. Ed has been on this program and said, as straight out, he accepts Randi's challenge. There's something like $1 million, or now more, sitting there waiting for somebody to prove psychic ability. Ed Dames has said, I accept. I called the Amazing Randi, so called, and asked him to come on. He sent a fax and said, "Okay, there's numbers in my safe. Tell Ed to come up with these numbers." I said, "That's not fair. You're in control of the of the numbers, and I don't like that." So, how about coming on the program and setting up a structured test with the controls set up here on the program? And the Amazing Randi, so called, did not come on the program. Would not come on the program. Do any of you feel that the Amazing Randi's challenge could be taken and met?
 
 [00:54:44] Lyn Buchanan:  
-As it stands, he's basically a magician, a sleight of hand and sleight of mind. And if you if anyone does things on his terms, he wins. I don't care if you were a hundred percent accurate. Doing it on his terms, you would you would you would be subject to a magician's sleight of hand. And I mean, it's a it's a gimmick, you know, that he uses for his own popularity and
+As it stands, he's basically a magician, a sleight of hand and sleight of mind. And if you if anyone does things on his terms, he wins. I don't care if you were a hundred percent accurate. Doing it on his terms, you would you would you would be subject to a magician's sleight of hand. And I mean, it's a gimmick, you know, that he uses for his own popularity and
 
 [00:55:22] Art Bell:  
 So forth. Okay, but if yes, but if if the controls were set up independently from Mr. Randi, then he wouldn't participate. That's and so that's why he wouldn't come on the program.
@@ -914,7 +914,7 @@ That's right.
 But the fact of the matter is, I'm pretty convinced. Both Joe and Lyn are the same with me. We really don't know of anything going on, and can indeed believe that it got the legs cut out from under it. Let me ask.
 
 [01:45:57] Joseph McMoneagle:  
-Let me ask you something, Art. Sure. You know, I can understand your disbelief that that somebody wouldn't be paying attention to this, but I can tell you from experience that there are there are actually people in the government in very high positions that believe that psychic still believe that psychic functioning or use of remote viewing is a violation spiritual and theologic reasoning, and are eminently and and argumentatively against it just based on religious grounds. So, how do you deal with people that that are still holding?
+Let me ask you something, Art. Sure. You know, I can understand your disbelief that that somebody wouldn't be paying attention to this, but I can tell you from experience that there are actually people in the government in very high positions that believe that psychic still believe that psychic functioning or use of remote viewing is a violation spiritual and theologic reasoning, and are eminently and and argumentatively against it just based on religious grounds. So, how do you deal with people that that are still holding?
 
 [01:46:33] Art Bell:  
 Well, I guess I would ask you when Langley got religion.

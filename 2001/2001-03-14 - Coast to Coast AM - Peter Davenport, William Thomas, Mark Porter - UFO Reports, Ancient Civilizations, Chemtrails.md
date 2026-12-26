@@ -1512,7 +1512,7 @@ It's certainly respirable of a size that would affect human lungs. And I have a 
 You're calling it the Conspiracy Conference, huh?
 
 [02:48:43] William Thomas:  
-That's their that's their term for it. It's going to be wild. Be in the San Francisco Bay Area, and a lot of good information there.
+That's their term for it. It's going to be wild. Be in the San Francisco Bay Area, and a lot of good information there.
 
 [02:48:52] Art Bell:  
 Conspiracy conference, God! Why don't you just feed them the kind of headline they can really use? Now I can see lots of people jumping on that coverage of the first annual, it is the first annual, right?

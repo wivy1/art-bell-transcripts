@@ -1326,7 +1326,7 @@ Well, I agree with you there. I'm not defending this at all. I'm just saying thi
 No, I've got that, but I mean, if selective disassembly became mass disassembly.
 
 [01:39:03] Charles Ostman:  
-This could be a very bad thing. I am truly on your side with this, and so I'm not suggesting we want to do this, but I'm saying I'm saying it's a possibility.
+This could be a very bad thing. I am truly on your side with this, and so I'm not suggesting we want to do this, but I'm saying it's a possibility.
 
 [01:39:10] Art Bell:  
 All right, with the fact in mind that China might not have all the same cautions in place that we do, how worried are you?

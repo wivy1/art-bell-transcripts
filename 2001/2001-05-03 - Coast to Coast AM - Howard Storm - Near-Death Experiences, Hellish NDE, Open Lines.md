@@ -1658,7 +1658,7 @@ Yes, dreaming that you die.
 I have happened. I have never had that dream, so I don't have an opinion. But I would say, probably it's not good. On the other hand, on the other hand, if you've died in your dream and you've come back, that means that you don't die when you dream about dying. So that's good.
 
 [02:35:02] Caller 15 (Walter):  
-And the reason I'm saying is because I dream that I that I die, and I actually see the whole thing. I see myself getting killed. I see myself as a as knowing in the dream that I'm dead, and then I realize that I come back, that I, I am reborn again.
+And the reason I'm saying is because I dream that I die, and I actually see the whole thing. I see myself getting killed. I see myself as a as knowing in the dream that I'm dead, and then I realize that I come back, that I, I am reborn again.
 
 [02:35:26] Art Bell:  
 Well,

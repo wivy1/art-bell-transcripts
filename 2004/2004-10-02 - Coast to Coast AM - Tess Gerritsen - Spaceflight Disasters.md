@@ -1690,7 +1690,7 @@ When somebody would die in the family, they would take the body.
 And so, like the cows, right?
 
 [02:04:36] Tess Gerritsen:  
-They would they would cook them and eat them. And so the women were catching. Probably somebody had died spontaneously of CJD. The women ate them, ate that that corpse. They got it, and they were in turn eaten. And by the time this disease had run its course in this tribe, fifty the the ratio of men to women was two to one.
+They would cook them and eat them. And so the women were catching. Probably somebody had died spontaneously of CJD. The women ate them, ate that that corpse. They got it, and they were in turn eaten. And by the time this disease had run its course in this tribe, fifty the the ratio of men to women was two to one.
 
 [02:04:56] Art Bell:  
 Wow, you know we've had a number of guests on, Doctor. So I guess I've got to try this one on you, who suggests that CJD is much more common, and not diagnosed as cause of death in many cases, and so they try to build the case that there's CJD sort of all over the place, or there might be. I know crackpot theory, or is it more possible than we know?
@@ -1891,7 +1891,7 @@ Right. The engineering part. You know what? I downloaded probably 1,000 pages fr
 Really?
 
 [02:15:38] Tess Gerritsen:  
-Now I caution people who want to go on and find it that this is pre-9/11. That this was before NASA tightened up its security, and they were very open about everything, every single little engineering detail you wanted from you know what button pushed which which you know rocket. And when I went there, you know, one of the questions I had was I had a scene in mind where I wanted I wanted to have an autopsy of these infected bodies, but for that I needed the shuttle to crash not so badly that the bodies would be damaged.
+Now I caution people who want to go on and find it that this is pre-9/11. That this was before NASA tightened up its security, and they were very open about everything, every single little engineering detail you wanted from you know what button pushed which which you know rocket. And when I went there, you know, one of the questions I had was I had a scene in mind where I wanted to have an autopsy of these infected bodies, but for that I needed the shuttle to crash not so badly that the bodies would be damaged.
 
 [02:16:10] Art Bell:  
 Right.

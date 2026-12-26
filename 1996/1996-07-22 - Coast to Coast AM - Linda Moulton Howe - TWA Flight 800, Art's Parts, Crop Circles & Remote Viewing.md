@@ -484,7 +484,7 @@ And also that then, well, actually, 25, possibly 30 years ago, I thought the cou
 We were well.
 
 [00:36:00] Art Bell:  
-What makes you think you were you were wrong?
+What makes you think you were wrong?
 
 [00:36:05] Caller 7 (Tim):  
 Because I see the way the country is today, and I think
@@ -1365,7 +1365,7 @@ So then, why?
 Well, I just because it made me feel peaceful, and I recall that's the way that I greeted these people on the ship or wherever.
 
 [01:26:56] Art Bell:  
-Oh, I see. All right. Well, maybe that was it. Sort of like Spock's " Live long and prosper," signal, right? Abductee. Many people claim they have been abducted. I would not get on the table though. It's like it's like going to the dentist when the dentist says, "This may pinch a little bit." That means this is going to hurt like hell. Prepare yourself, nurse. Hold him down. When they tell you wound hurt at all, it's going to be moderate pain. East of the Rockies, you're on the air. Hello.
+Oh, I see. All right. Well, maybe that was it. Sort of like Spock's " Live long and prosper," signal, right? Abductee. Many people claim they have been abducted. I would not get on the table though. It's like going to the dentist when the dentist says, "This may pinch a little bit." That means this is going to hurt like hell. Prepare yourself, nurse. Hold him down. When they tell you wound hurt at all, it's going to be moderate pain. East of the Rockies, you're on the air. Hello.
 
 [01:27:32] Caller 19:  
 Good morning, Art. I've been trying to reach you for a long, long time.

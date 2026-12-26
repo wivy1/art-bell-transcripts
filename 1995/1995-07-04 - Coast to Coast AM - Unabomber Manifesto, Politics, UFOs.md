@@ -781,7 +781,7 @@ Ah. Okay.
 And I take the jar as far away from the house as I can and turn it loose.
 
 [01:18:36] Caller 11 (Kevin):  
-I thought maybe you had a little mouse trap, a non non harming mouse trap that you that you use.
+I thought maybe you had a little mouse trap, a non non harming mouse trap that you use.
 
 [01:18:44] Art Bell:  
 No, the ones that are the ones are outside. I don't care. Let them be outside.

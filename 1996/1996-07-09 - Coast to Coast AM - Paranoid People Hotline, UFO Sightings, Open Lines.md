@@ -3070,7 +3070,7 @@ Seven dogs.
 You should be on my paranoid line, not here. You have thirty-nine cats and seven dogs. That's impossible.
 
 [02:14:58] Caller 39 (Kevin):  
-Well, that's how many I have, and it takes it takes probably about $40 worth of food a week to feed them.
+Well, that's how many I have, and it takes probably about $40 worth of food a week to feed them.
 
 [02:15:04] Art Bell:  
 How did you end up with that many cats?

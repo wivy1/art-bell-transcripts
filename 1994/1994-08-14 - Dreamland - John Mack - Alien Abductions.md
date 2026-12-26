@@ -416,7 +416,7 @@ I think one of the most extraordinary aspects of this, and I think one of the th
 Do you think you're beginning to cross that barrier, Doctor, because of hard evidence in your research, or because of a kind of desperation to explain the inexplicable?
 
 [00:43:11] John Mack:  
-I think, I think that we simply don't have another way to think about it. In other words, that that you're dealing with something that does show up in the physical world. I mean, we do have physical evidence. It's not as good as the critics would like, but then, you know, I want to say something about that. You know, critics keep demanding, you know, good physical evidence, but you know, I've had people admit that they just didn't - wouldn't matter what physical evidence we had, they just wouldn't believe it because it can't be. In other words, that if a piece of a UFO were found in a field by a teenage boy, they'd examine the teenage boy, find him psychotic and unreliable, and destroy the pedigree.
+I think that we simply don't have another way to think about it. In other words, that that you're dealing with something that does show up in the physical world. I mean, we do have physical evidence. It's not as good as the critics would like, but then, you know, I want to say something about that. You know, critics keep demanding, you know, good physical evidence, but you know, I've had people admit that they just didn't - wouldn't matter what physical evidence we had, they just wouldn't believe it because it can't be. In other words, that if a piece of a UFO were found in a field by a teenage boy, they'd examine the teenage boy, find him psychotic and unreliable, and destroy the pedigree.
 
 They actually did find, you know, in a crop formation in Germany, a plate that was dug up in the crop formation, which had all the same symbols on it that the crop formation itself had.
 
@@ -679,7 +679,7 @@ I mean, it's the near-death experience has a whole lot of elements to it which a
 I guess I'm reaching out looking for some commonality in these varying described altered states. I wonder if there is any commonality in them.
 
 [01:04:59] John Mack:  
-Well, I think that they all they all involve the question of whether there can be a consciousness separated from the body or the brain, or whether you know whether there can be experiences that are not simply explainable in the ordinary physiological way. You know that there's a what Dr. Stan, Stanislav Grof calls transpersonal experiences, where our nature or our being or our existence can travel outside of our brains or outside of our present limits of reality. I mean, I think that it has that element in common.
+Well, I think that they all involve the question of whether there can be a consciousness separated from the body or the brain, or whether you know whether there can be experiences that are not simply explainable in the ordinary physiological way. You know that there's a what Dr. Stan, Stanislav Grof calls transpersonal experiences, where our nature or our being or our existence can travel outside of our brains or outside of our present limits of reality. I mean, I think that it has that element in common.
 
 [01:05:40] Art Bell:  
 Dr. Mack, what do you think, as you look down the research road, will finally put this thing in a box so that we can understand it? Will anything ever do that? Will it be physical evidence, or do you think that these alternative areas of research will finally prove to be the key to unlock all this?

@@ -3762,7 +3762,7 @@ That's right.
 I mean, I think I can do better up to Alaska. On anyway, I better not brag. All right, sir. What else were you going to say?
 
 [03:15:50] Caller 38 (Jim):  
-I just I just mentioned that we're watching the comet for the first time.
+I just mentioned that we're watching the comet for the first time.
 
 [03:15:54] Art Bell:  
 Oh, what? What do you think?

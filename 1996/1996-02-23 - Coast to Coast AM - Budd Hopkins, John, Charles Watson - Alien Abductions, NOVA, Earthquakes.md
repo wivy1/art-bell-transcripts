@@ -767,7 +767,7 @@ Right.
 7.5 is a major earthquake.
 
 [01:28:14] Charles Watson:  
-Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
+Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
 
 [01:29:03] Art Bell:  
 All right. When Gordon Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
@@ -1015,7 +1015,7 @@ Well, for example, I was in I was working in the Tampa Bay area when the Morgan 
 Wait, wait, wait, wait. What's a P wave?
 
 [01:46:18] Charles Watson:  
-That's the that's the first initial wave that that hit. They're the faster waves. there's a whole bunch of different.
+That's the first initial wave that that hit. They're the faster waves. there's a whole bunch of different.
 
 [01:46:25] Art Bell:  
 It doesn't mean what you do when you feel it.

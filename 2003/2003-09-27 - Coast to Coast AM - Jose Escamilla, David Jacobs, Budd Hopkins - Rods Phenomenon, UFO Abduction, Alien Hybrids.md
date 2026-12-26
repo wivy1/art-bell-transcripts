@@ -485,7 +485,7 @@ We are now several years down line from when I first interviewed both of you, an
 I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you just have to go where the evidence leads you, and and it leads you to one place. I think.
 
 [00:56:45] Budd Hopkins:  
-Yeah, Art, I've been asked about that same that same question a number of times, and I realized that it's with some regret that I realize that I no longer have the luxury of disbelief about this. It's such a difficult thing to accept. It's so crazy, and it's so outside what we want to be true, and the realm of the possible is was always imagined. It's outside that, and so to have to accept it is somehow a disadvantage.
+Yeah, Art, I've been asked about that same question a number of times, and I realized that it's with some regret that I realize that I no longer have the luxury of disbelief about this. It's such a difficult thing to accept. It's so crazy, and it's so outside what we want to be true, and the realm of the possible is was always imagined. It's outside that, and so to have to accept it is somehow a disadvantage.
 
 [00:57:19] Art Bell:  
 I really do actually agree with that. Prior to the hour, I said, you know, the bar has been kind of passed on the fact that it's occurring for me. That bar is passed, and I'm up to asking and really wanting to know why and what this is all about. So that that one bar is passed for me. It does seem to be happening. So I, I guess I'm sold on that one. The next obvious question is, what's happening to us? Why are they doing it? And hybrids would be a good place to start. I mean, why produce half human, half alien beings, and and what purpose would they serve here on Earth? Would they assist in continuing or or fostering new abductions, or what?
@@ -1015,7 +1015,7 @@ Right? But but I don't think that that's that's the case. I think that only a sm
 Huh.
 
 [01:51:32] David Jacobs:  
-But but certainly within that ballpark. I don't think it hits it hits double digits yet.
+But but certainly within that ballpark. I don't think it hits double digits yet.
 
 [01:51:36] Art Bell:  
 All right. Before we leave entirely the sexual aspect of this, if this phenomena cuts across every class,
@@ -1099,7 +1099,7 @@ It seems that, from what I can extrapolate, and I may be wrong about this, but t
 I sure hope people are listening very carefully to what you're saying because the traditional view is they're here to help us, they're benign, they're wonderful, the future is going to be great. Listen very carefully, folks, to what Dr. Jacobs is saying. They don't care about our institutions, they don't care about politics, they don't care about our social lives. So think about that. What does that mean? Exactly what he just said. That probably that won't be part of well our future when we get there, and we must be well on our way. Do you see? Let's presume for a second all of this is correct, Doctor, and they are not our friends, and they're about to change everything we know. And well, I don't know if we love politics, you know, but everything we sort of our way of being, that all that is going to change. Is there any way to stop it?
 
 [01:59:33] David Jacobs:  
-This is this is an area where not enough talented people have have thought about and put their minds together and try to figure out a way to stop it. Now the problem is this that this is a global phenomenon, and the amount of people who are being abducted around the world is just fantastic.
+This is an area where not enough talented people have have thought about and put their minds together and try to figure out a way to stop it. Now the problem is this that this is a global phenomenon, and the amount of people who are being abducted around the world is just fantastic.
 
 [01:59:52] Art Bell:  
 Dude, what's our best guess? What do we think?

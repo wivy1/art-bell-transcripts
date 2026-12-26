@@ -219,7 +219,7 @@ Uh huh. Which is that's one of the things that we have been discussing between o
 Now, by that, do you mean you didn't remember the event, or do you do you mean the event just didn't seem?
 
 [00:24:13] Ken:  
-It would just seem like everything just went passive on it. You know, like like there was there was really nothing going on. You know, it was in the back.
+It would just seem like everything just went passive on it. You know, like like there was really nothing going on. You know, it was in the back.
 
 [00:24:22] Art Bell:  
 Okay.

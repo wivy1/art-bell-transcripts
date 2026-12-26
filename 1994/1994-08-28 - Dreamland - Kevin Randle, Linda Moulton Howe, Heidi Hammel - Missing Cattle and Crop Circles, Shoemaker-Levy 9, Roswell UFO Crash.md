@@ -1301,7 +1301,7 @@ Of course.
 You know, this makes no sense to me at all. It's like the lady that scalded herself on the coffee in McDonald's got $2 million. For God's sake, lady, it's hot coffee. You should have known that.
 
 [01:36:55] Kevin Randle:  
-But but that that sort of thing happens, so that inhibits what we can do. But the property owner has been very cooperative with us as long as we don't interfere with the operations of the ranch, and we've been very careful to do that, to not to do that, not to interfere, and we've been very careful to leave nothing behind us when we leave, so we're not we're not leaving garbage and trash around.
+But but that that sort of thing happens, so that inhibits what we can do. But the property owner has been very cooperative with us as long as we don't interfere with the operations of the ranch, and we've been very careful to do that, to not to do that, not to interfere, and we've been very careful to leave nothing behind us when we leave, so we're not leaving garbage and trash around.
 
 [01:37:15] Art Bell:  
 Sure. All right. On the wild card line, you're on the air with Kevin Randle. Good evening.

@@ -1080,7 +1080,7 @@ I like adventure too. Let's see what happens. You know what we're doing here, Ar
 Yes,
 
 [01:18:22] Edward A. Dames:  
-That changes the relationship. Now they may choose to vaporize us, but that would leave them with the idea that somebody else is still going to know and be able to do this. The higher order of intelligence is that hey, they know. That means they have a consciousness tool that can look at anything. There's no secrets with remote viewing, as you'll see when I talk about the Chinese secret weapons program. So we go we go to the primary resupply point where, like bees or insects, they're taking away the stuff and have. It's not they. They have tools that they're doing very, very transcendental technology tools that are going and grabbing the raw material fossil fuel in this case and taking it away. We're not sure where they're taking it to yet, but we know they're taking it. And there's a primary collection point in North America, and it's gonna. It's not going to take us many more weeks to locate that. Now we're going to stand there and see what happens. Well, I'm not. I'm going to have a couple members of my team. I'll watch them from a distance.
+That changes the relationship. Now they may choose to vaporize us, but that would leave them with the idea that somebody else is still going to know and be able to do this. The higher order of intelligence is that hey, they know. That means they have a consciousness tool that can look at anything. There's no secrets with remote viewing, as you'll see when I talk about the Chinese secret weapons program. So we go to the primary resupply point where, like bees or insects, they're taking away the stuff and have. It's not they. They have tools that they're doing very, very transcendental technology tools that are going and grabbing the raw material fossil fuel in this case and taking it away. We're not sure where they're taking it to yet, but we know they're taking it. And there's a primary collection point in North America, and it's gonna. It's not going to take us many more weeks to locate that. Now we're going to stand there and see what happens. Well, I'm not. I'm going to have a couple members of my team. I'll watch them from a distance.
 
 [01:19:24] Art Bell:  
 Safe distance.
@@ -2143,7 +2143,7 @@ Well, all right. Qualify that or explain that. What does it matter? Because the 
 The loss of, in terms of biblical revelation, a third of the fishes in the sea, a third of the trees on land and plants, and a third of the people.
 
 [02:40:58] Art Bell:  
-That's a lot. Yeah, I guess in a way, then it doesn't matter. No. Except except for two thirds of the people that are that are left.
+That's a lot. Yeah, I guess in a way, then it doesn't matter. No. Except except for two thirds of the people that are left.
 
 [02:41:08] Edward A. Dames:  
 Well, eventually it'll matter when you when when you have to put when when you have to rebuild. Of course, it'll matter. So I'm you know I'm not being curt purposely. I'm just saying that we'll worry about that then.

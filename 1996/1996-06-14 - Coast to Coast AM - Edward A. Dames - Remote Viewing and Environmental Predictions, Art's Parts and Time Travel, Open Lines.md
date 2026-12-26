@@ -664,7 +664,7 @@ Another thing is a colder climate or an isolated islands are good because island
 Mm-hmm.
 
 [01:16:57] Edward A. Dames:  
-A lot of human traffic, a lot of source of bacteria. They're geographically isolated, and if they get a lot of rain, then you've got fresh water. And if they have a lot of underground lava tubes or caves, then you have protection from high winds when they occur, and they have a lot of sunlight because they're in they're in lower latitudes to get experience a lot of sun and food can grow very quickly, grow back quickly.
+A lot of human traffic, a lot of source of bacteria. They're geographically isolated, and if they get a lot of rain, then you've got fresh water. And if they have a lot of underground lava tubes or caves, then you have protection from high winds when they occur, and they have a lot of sunlight because they're in lower latitudes to get experience a lot of sun and food can grow very quickly, grow back quickly.
 
 [01:17:25] Art Bell:  
 Yeah, I was going to say if these winds descend on the central latitudes, then there will be climate changes elsewhere as a result as as a result of that, and so areas that previously have not been able to grow food might be able to, or areas that have been arid will be wet, or what other changes will result from this?
@@ -1831,7 +1831,7 @@ I wanted to. Uh huh. I just
 Couldn't get it all in. I mean, there
 
 [02:30:46] Caller 7 (Mike):  
-Were oh, I know. But that has a lot of that information in there, I believe, because what I was I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the Mars stuff, especially and the way Martian civilization came to its demise.
+Were oh, I know. But that has a lot of that information in there, I believe, because what I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the Mars stuff, especially and the way Martian civilization came to its demise.
 
 [02:31:18] Art Bell:  
 Mm

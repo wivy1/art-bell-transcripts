@@ -1708,7 +1708,7 @@ Oh yes, all right. East of the Rockies, you're on the air with Jim Motavalli. He
 Hello. Hi. Hi.
 
 [02:22:21] Caller 12 (David):  
-This is David from Connecticut. I'm just a layman, and I can I can even understand that the fossil fuels are dying out. We must have the knowledge and technology to build something better, and the question that I do have is that there's been ice ages over the millennium, surging back and forth, hot and cold, and then mini ice ages like in Britain. Do you know? Do you know if we are in a recession from an ice age?
+This is David from Connecticut. I'm just a layman, and I can even understand that the fossil fuels are dying out. We must have the knowledge and technology to build something better, and the question that I do have is that there's been ice ages over the millennium, surging back and forth, hot and cold, and then mini ice ages like in Britain. Do you know? Do you know if we are in a recession from an ice age?
 
 [02:22:53] Jim Motavalli:  
 Well, yes, we are in one. For the last ten thousand years, we've been in a recession from an ice age, and we could trigger another one. We were talking about that earlier. That some of the effects we're talking about could actually affect the climate in Western Europe, where it would plunge ten degrees. It doesn't take a very large temperature change to affect an ice age.
@@ -1863,7 +1863,7 @@ If we look at what causes climate change, what causes carbon dioxide emissions, 
 Chainsaws.
 
 [02:34:51] Jim Motavalli:  
-Chainsaws, because we are cutting down the world's forests. In some cases, burning them, which was even worse, because that is a huge global warming aggravator. We're cutting down the world's forests, and forests, as most people know, are carbon sinks in that they absorb carbon dioxide and prevent it from being released into the atmosphere. So we're burning forests, the world's rainforests, particularly in Brazil. We're turning we're turning these lovely old-growth forests into toilet paper and toothpicks, and we're getting into T's here. But we're also increasing the world's fleet of cars. It's currently at like 500 million cars, five or six hundred million. China is starting to add private cars. India is adding private cars at a huge rate, and this is a source of 30 or 40% of the carbon dioxide emissions. And then we have coal, which is one of our major fuels around the world. So those are the things that are producing carbon dioxide.
+Chainsaws, because we are cutting down the world's forests. In some cases, burning them, which was even worse, because that is a huge global warming aggravator. We're cutting down the world's forests, and forests, as most people know, are carbon sinks in that they absorb carbon dioxide and prevent it from being released into the atmosphere. So we're burning forests, the world's rainforests, particularly in Brazil. We're turning these lovely old-growth forests into toilet paper and toothpicks, and we're getting into T's here. But we're also increasing the world's fleet of cars. It's currently at like 500 million cars, five or six hundred million. China is starting to add private cars. India is adding private cars at a huge rate, and this is a source of 30 or 40% of the carbon dioxide emissions. And then we have coal, which is one of our major fuels around the world. So those are the things that are producing carbon dioxide.
 
 [02:36:03] Art Bell:  
 And the solutions?

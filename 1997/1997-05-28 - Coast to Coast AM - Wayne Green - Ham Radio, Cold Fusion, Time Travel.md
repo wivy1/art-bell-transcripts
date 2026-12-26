@@ -2666,7 +2666,7 @@ frankly, I would like to see New Hampshire break away and from the United States
 Well, I'm afraid Texas or Alaska is liable to go first.
 
 [02:24:35] Wayne Green:  
-Well, we're pretty we're pretty ornery up here.
+Well, we're pretty ornery up here.
 
 [02:24:39] Art Bell:  
 I know,

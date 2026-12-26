@@ -646,7 +646,7 @@ Dore.
 Dore. Dore. Thank you. I actually sent emails back and forth with Dr. Whitehouse, and he was very civil and very open. And I'm going to send him a little note and say, "Look at the Times paper." I presume he already is, given what we've been able to track this morning from the BBC. But just in case, you know, the internet gives us the ability. The internet gives us the ability. Oh, all of this to get to the bottom of these things.
 
 [00:34:58] Art Bell:  
-Yeah, and then there's the there's the Russians.
+Yeah, and then there's the Russians.
 
 [00:35:01] Richard C. Hoagland:  
 Yes, the Russians. I still say that this thing in Pravda, which appeared by the way on the 27th of May, right, was a telling little jab at NASA and George Bush about what this really means, and what the Russians know it really means, and what they're going to be lobbying for in terms of what it really means. Remember, there are Russians on the GRS team. There are Russians on the Odyssey team that found the water.
@@ -1734,7 +1734,7 @@ Well, what happens is that there's they cut back on production and you know play
 But it doesn't.
 
 [01:52:17] Harvey Wasserman:  
-No, we don't. Well, we don't have a real. You know, I'm not a free marketeer, but we don't have a market economy in energy. It's all it's all perverted by the monopolization, and that was the big myth of deregulation.
+No, we don't. Well, we don't have a real. You know, I'm not a free marketeer, but we don't have a market economy in energy. It's all perverted by the monopolization, and that was the big myth of deregulation.
 
 [01:52:29] Art Bell:  
 Well, that's why I'm more of a pessimist than you are. If they can, if they can control things that strongly in what's supposed to be a market economy, then I don't know, Harv. It doesn't seem like we got a lot, a big chance there.

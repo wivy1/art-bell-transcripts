@@ -197,7 +197,7 @@ Yeah, it was pretty- they were rude, too. I don't know. I just- it wasn't- I, it
 Well, okay, then the bigger question is: if we don't reform it the way the president wants to, how do we reform welfare?
 
 [00:28:58] Caller 3:  
-I say two years and you're off. I mean, that's plenty of time. I went, I went to a vocational school. I'm now a dental assistant. I feel great. I don't, you know. But what my point is, is if they're not forced to get off, the people who don't want to get off aren't going to get off. I mean, why should they? They have free money coming.
+I say two years and you're off. I mean, that's plenty of time. I went to a vocational school. I'm now a dental assistant. I feel great. I don't, you know. But what my point is, is if they're not forced to get off, the people who don't want to get off aren't going to get off. I mean, why should they? They have free money coming.
 
 [00:29:14] Art Bell:  
 Yeah. Okay. Here is my question, though. What about the welfare cow, the mom, 355 pounds? She's sitting there usually on the couch being interviewed. Has six kids running around the house. Seventh, seventh one's in the cooker. And what happens to those kids when you cut her off?
@@ -2149,7 +2149,7 @@ Okay, and O.J. is being accused of something basically before he's ever been cha
 Well, the president, in a way, is being charged with it—not in a criminal way, but in a civil court.
 
 [01:51:50] Caller 25 (Don):  
-Okay. All right, but I think I think I was just disgusted with the fact that when it's within Doc's agenda, then the person is of course innocent until proven guilty, right? But then the minute he just decides, well, then it's okay just to
+Okay. All right, but I think I was just disgusted with the fact that when it's within Doc's agenda, then the person is of course innocent until proven guilty, right? But then the minute he just decides, well, then it's okay just to
 
 [01:52:06] Art Bell:  
 actually. I think he's fun to listen to.

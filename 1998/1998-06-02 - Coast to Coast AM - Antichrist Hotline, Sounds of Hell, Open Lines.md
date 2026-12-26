@@ -3130,7 +3130,7 @@ He does. Yet he's very bitter. He just feels he feels that his brother has had a
 You know him well.
 
 [02:17:50] Caller 37:  
-Yeah, I avoid I avoid talking about him.
+Yeah, I avoid talking about him.
 
 [02:17:55] Art Bell:  
 So he's like kind of like a grumpy old guy.

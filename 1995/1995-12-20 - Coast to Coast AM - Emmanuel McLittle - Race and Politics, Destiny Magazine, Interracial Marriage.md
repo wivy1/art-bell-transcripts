@@ -2041,7 +2041,7 @@ Yeah.
 You may be a bit angry, and if you become,
 
 [02:23:56] Emmanuel McLittle:  
-Not usually, not usually, I do, I have not developed the ability to be truly objective with a certain kind of person, and liberal is not the word to describe them. This is this is one of the deceptions that America has swallowed. We think of them as liberals, but they're far more devious than that word would imply, and they have no problems upsetting the pillars and signposts that have guided human destinies to healthier ways of existing since the beginning. They have no problems separating separating us from that. They are experts at creating a kind of doubt and confusion in individuals and in whole groups of individuals, and it's almost like it's almost like. Do you have a computer, sir? Do you ever do you know? You ever had a virus? You ever seen the way a virus does a computer?
+Not usually, not usually, I do, I have not developed the ability to be truly objective with a certain kind of person, and liberal is not the word to describe them. This is one of the deceptions that America has swallowed. We think of them as liberals, but they're far more devious than that word would imply, and they have no problems upsetting the pillars and signposts that have guided human destinies to healthier ways of existing since the beginning. They have no problems separating separating us from that. They are experts at creating a kind of doubt and confusion in individuals and in whole groups of individuals, and it's almost like it's almost like. Do you have a computer, sir? Do you ever do you know? You ever had a virus? You ever seen the way a virus does a computer?
 
 [02:25:06] Caller 14:  
 Yeah, I knew something about it.

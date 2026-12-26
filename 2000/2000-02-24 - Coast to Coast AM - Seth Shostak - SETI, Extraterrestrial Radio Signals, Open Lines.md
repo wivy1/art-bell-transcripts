@@ -248,7 +248,7 @@ You're
 Right.
 
 [00:24:26] Art Bell:  
-All right. Well, thank you, and have a have a good morning. Maybe I've seen too many movies, you know, but I have this vision in my mind of this, and I think I think the movies have put it there. Even NASA's put it there, of this giant tumbling black rock about the size of Manhattan. That's what the movies have done to me. Of course, they've got that new new little thing in an orbit around one of these black rocks, and that's what it looks like: is a giant black rock tumbling through space, coming head on for Earth. Since we've now recognized, they say, what about one out of ten of these things that would potentially be headed for Earth, identified their orbits and so forth. What are the odds? Well, they're not in our favor. If there is one tumbling in our direction, the first we'd probably know of it would be when we looked up and saw a bright flash in the sky, a really bright flash in the sky. That's what I think, but that's me. West of the Rockies, you're on the air. Good morning.
+All right. Well, thank you, and have a have a good morning. Maybe I've seen too many movies, you know, but I have this vision in my mind of this, and I think the movies have put it there. Even NASA's put it there, of this giant tumbling black rock about the size of Manhattan. That's what the movies have done to me. Of course, they've got that new new little thing in an orbit around one of these black rocks, and that's what it looks like: is a giant black rock tumbling through space, coming head on for Earth. Since we've now recognized, they say, what about one out of ten of these things that would potentially be headed for Earth, identified their orbits and so forth. What are the odds? Well, they're not in our favor. If there is one tumbling in our direction, the first we'd probably know of it would be when we looked up and saw a bright flash in the sky, a really bright flash in the sky. That's what I think, but that's me. West of the Rockies, you're on the air. Good morning.
 
 [00:25:44] Caller 2:  
 Good morning, Art.
@@ -1340,7 +1340,7 @@ A laser kind of.
 Yeah, when when you really want a big Hollywood searchlight. So you know it depends a little bit on the technology, but you could reach many many millions, if not billions, of stars this way, and some of them might be interesting indeed.
 
 [01:34:16] Art Bell:  
-But there is that political consideration, and really, when you think about it, it is it is a diplomatic act, isn't it?
+But there is that political consideration, and really, when you think about it, it is a diplomatic act, isn't it?
 
 [01:34:26] Seth Shostak:  
 Well, I guess you could make that argument. I should mention the other reason that this isn't done very often, and it's much more pragmatic. In fact, there are two other reasons. One is, you know, in addition to this possible, you know, diplomatic problem. Yes. The second thing is that I don't know how many civilizations there are in the galaxy. Obviously, nobody knows. But if if there are say, ten thousand of them,
@@ -2318,7 +2318,7 @@ Right. Well, down here, rather carefully, because a lot of bones in the chicken.
 That's right.
 
 [02:37:35] Seth Shostak:  
-And so this is a special moment in time, the first moment in time in the whole history of this planet when we could we could do this experiment. And so some people say, you know, that's that's an interesting point. It's sort of like 1492. It's finally possible to build a wooden ship that maybe can cross the Atlantic.
+And so this is a special moment in time, the first moment in time in the whole history of this planet when we could do this experiment. And so some people say, you know, that's that's an interesting point. It's sort of like 1492. It's finally possible to build a wooden ship that maybe can cross the Atlantic.
 
 [02:37:51] Art Bell:  
 Sure.

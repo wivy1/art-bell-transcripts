@@ -32,7 +32,7 @@ Well, when you said that nine books, you have to remember that's over 25 years, 
 That's right. That's exactly right. But you did.
 
 [00:05:29] Harry Browne:  
-But that's what that's what women say after they have a baby. You know, I'll never have go through this again.
+But that's what women say after they have a baby. You know, I'll never have go through this again.
 
 [00:05:33] Art Bell:  
 It actually, I think the process is similar. Now I've never had one, but I'm told the process is very similar. I guess there's a million directions I want to go, but I'm going to start with some current news. Let me read you the Reuters top of the news right now. It says Dole backs Bosnia mission. Senate Republican leader Bob Dole has given the Clinton administration's Bosnia peace talks a big boost by announcing his support for the planned deployment of twenty thousand U.S. troops. Made a big speech on the Senate floor. I guess you should know, Harry. I am a conservative with libertarian tendencies. All right, and I am absolutely blown away at the Dole apparent Dole certainly Dole and maybe Gingrich support of the Bosnia plan. And I am not an isolationist, but I think this Bosnia business is going to be an outright disaster. And I wonder where you chime in, and are you surprised at Dole?
@@ -1475,7 +1475,7 @@ Well, I sure enjoyed the show. It was a great show.
 I've had a lot of things like that during my radio career because I allow them. I just, you know, I'm. I think the people who constrict talk radio to only, I hate the government. Discussions of let's see, Waco, Ruby Ridge, and that's all they do all the time. are making a horrible mistake.
 
 [02:29:13] Caller 15:  
-I agree with you wholeheartedly. It gets it gets pretty boring.
+I agree with you wholeheartedly. It gets pretty boring.
 
 [02:29:16] Art Bell:  
 It does, it does, and it's not to say those are not important topics, and I've certainly dealt with them here. But there's more to life.

@@ -623,7 +623,7 @@ Well, I don't. I didn't hear her say it wasn't true.
 No, but.
 
 [01:06:07] Art Bell:  
-All right, let's hold it a minute. Hold it a minute. Hold it a minute. Sure, slow down. Take a breath. What is it specifically that she said that you that you take issue with?
+All right, let's hold it a minute. Hold it a minute. Hold it a minute. Sure, slow down. Take a breath. What is it specifically that she said that you take issue with?
 
 [01:06:18] Caller 1:  
 Well, I think what she's saying is, it's a mixture of what Jesus has said in the Bible, in the New Testament, but it's wrapped. You know, it's kind of like the movie said. It's wrapped in an enigma. I mean, it's what she's saying is nothing that anyone can get their hands on. Jesus foretold in the Bible that we would have earthquakes, we would have beginning of birth pangs, but that there would be hope at the end of all that.

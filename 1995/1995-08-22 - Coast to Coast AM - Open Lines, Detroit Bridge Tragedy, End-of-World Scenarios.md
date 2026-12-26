@@ -600,7 +600,7 @@ Radio stations, sir, are may be owned by wealthy people. Radio and television ma
 Mister.
 
 [00:54:19] Art Bell:  
-You spend you spend a little time with this, and it will occur to you. You won't like it, but it will occur to you. You're asking why is most talk radio conservatively oriented? It is. There's a good reason. Most people are basically conservative.
+You spend a little time with this, and it will occur to you. You won't like it, but it will occur to you. You're asking why is most talk radio conservatively oriented? It is. There's a good reason. Most people are basically conservative.
 
 [00:54:36] Caller 7:  
 Well, like I said, they're pretty. You know, they don't even know who Mikhail Gorbachev was. They don't know what continent Somalia is on. The average, the average American, doesn't know things like that.
@@ -726,7 +726,7 @@ Is anybody out there? Well, no, you wouldn't want to say that because you'd alre
 Let's see.
 
 [01:01:49] Art Bell:  
-I'll give I'll give you a little time to think that one over, and you can call me back and lay it on us.
+I'll give you a little time to think that one over, and you can call me back and lay it on us.
 
 [01:01:54] Caller 9 (Russ):  
 Okay.
@@ -2581,7 +2581,7 @@ Yeah, it seems that if there are the thousands of people that are being abducted
 You've got to remember, other than say my newsletter, which you know got permission to publish these photos and some other various leaks on internet and so forth, the general public has not yet seen these.
 
 [02:44:02] Caller 36 (Dick):  
-Well, you're yeah, you're right there. I mean, I'm a I'm a nethead, so I'm on the World Wide Web all the time, and I've seen it for weeks. So yeah, I guess that they haven't been widely distributed.
+Well, you're yeah, you're right there. I mean, I'm a nethead, so I'm on the World Wide Web all the time, and I've seen it for weeks. So yeah, I guess that they haven't been widely distributed.
 
 [02:44:12] Art Bell:  
 How do you think the American public will absorb this information? It's a hell of a question. I mean, when they show it, if they just show it, what, what do you think will be the result?

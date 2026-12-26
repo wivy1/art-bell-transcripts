@@ -419,7 +419,7 @@ What do they, what, what do they want?
 [00:49:57] John Lear:  
 Well, supposedly, at least according to the documents that were read by Bob Lazar at the test site, we are an experiment. We were genetically changed, genetically experimented with. They made, I think, 65 separate corrections to make us what we are now, which is containers. They refer to us as containers. What we contain wasn't specified in the documents. You can speculate. It might be souls. It might be blood. It might be enzymes. But in any case, the aliens refer to us as containers, and they made these containers.
 
-Now, according to the documents he read, they also engineered the world's major religions, and they did that in an effort to organize and pacify. They created the miracles so that we would believe in an NDE, so we would we would you know not go off and rape and murder and pillage and that kind of stuff. We were given the Ten Commandments to live by, mainly so that they could organize and pacify and keep us all going in the same general direction.
+Now, according to the documents he read, they also engineered the world's major religions, and they did that in an effort to organize and pacify. They created the miracles so that we would believe in an NDE, so we would you know not go off and rape and murder and pillage and that kind of stuff. We were given the Ten Commandments to live by, mainly so that they could organize and pacify and keep us all going in the same general direction.
 
 [00:51:11] Art Bell:  
 They are our creators,

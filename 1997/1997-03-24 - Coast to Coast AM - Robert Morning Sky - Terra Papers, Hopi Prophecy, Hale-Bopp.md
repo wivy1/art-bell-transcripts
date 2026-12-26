@@ -1321,7 +1321,7 @@ Wow, way up there.
 Oh, and it's beautiful and Hale-Bopp. Believe it or not, is almost 2 inches long in the sky.
 
 [02:27:04] Art Bell:  
-Oh, you know, I've heard I've heard that way up north there in Fairbanks that it flies across just about the center of the sky. Yes,
+Oh, you know, I've heard that way up north there in Fairbanks that it flies across just about the center of the sky. Yes,
 
 [02:27:14] Caller 17:  
 It does.

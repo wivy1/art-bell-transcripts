@@ -541,7 +541,7 @@ That's why I am put in the position to defend remote viewing by default, and I'm
 Well, either one or both would be very important, certainly to the Kramers to know what's happened to their son.
 
 [00:57:17] Ed Dames:  
-We'll take we'll take that one first.
+We'll take that one first.
 
 [00:57:18] Art Bell:  
 And and to remote viewing, and I would think you had to have some self interest there to reveal who did this thing. I want to know. I've been very angry about it, Ed, and I'm sure in your own way and for your own reasons you have as well.

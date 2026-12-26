@@ -248,7 +248,7 @@ Uh huh.
 Have you seen anything like that at the base up there?
 
 [00:22:53] Sean David Morton:  
-No, I've just seen the. All we've seen is the discs or the brilliant balls of light. I do have a piece of videotape that was taken from on top of the Tropicana Hotel in April of 1991 of a number of brilliant triangles that that may be what you're what you're describing. But there was a whole. It looked like a squadron of about of them doing maneuvers over downtown Las Vegas.
+No, I've just seen the. All we've seen is the discs or the brilliant balls of light. I do have a piece of videotape that was taken from on top of the Tropicana Hotel in April of 1991 of a number of brilliant triangles that that may be what you're describing. But there was a whole. It looked like a squadron of about of them doing maneuvers over downtown Las Vegas.
 
 [00:23:26] Art Bell:  
 Are you still coming over to Area 51, or is that segment of your life over?
@@ -417,7 +417,7 @@ But there is some some saucer stuff going on out there, and that would make tota
 Really? You think it was on the job training with new technology?
 
 [00:41:42] Sean David Morton:  
-It's possible. It would make sense. I mean, that's why that's why they would test on a Wednesday. Monday they would fly in all the pilots, and the pilots were you know usually out partying or getting drunk on the weekends or what have you. So Monday was was the day that they would lay out the mission specs for the week. Tuesday was what they called nuts and bolts day, where they got to look over the shoulders of the engineers and make sure the gauges were working and everything was working right. Wednesday they were at their mental and physical peak, so they flew the mission. Thursday was usually debriefing, and it gave them actually an extra day if they wanted to do more flying or something didn't work right. And Friday was kind of barbecue day where everybody got together and bonded and sort of swapped stories, and everybody flew home.
+It's possible. It would make sense. I mean, that's why they would test on a Wednesday. Monday they would fly in all the pilots, and the pilots were you know usually out partying or getting drunk on the weekends or what have you. So Monday was was the day that they would lay out the mission specs for the week. Tuesday was what they called nuts and bolts day, where they got to look over the shoulders of the engineers and make sure the gauges were working and everything was working right. Wednesday they were at their mental and physical peak, so they flew the mission. Thursday was usually debriefing, and it gave them actually an extra day if they wanted to do more flying or something didn't work right. And Friday was kind of barbecue day where everybody got together and bonded and sort of swapped stories, and everybody flew home.
 
 [00:42:20] Art Bell:  
 Boy, you know an awful lot about this.
@@ -972,7 +972,7 @@ Exhausted. Yes.
 All right. Do you want to give us aside from what you've just said any other predictions that you have?
 
 [01:33:18] Sean David Morton:  
-Okay. This is what I'm laying down, and this is basically what I'm writing the newsletter on right now. I'm seeing I'm seeing events within the next 30 days in California that will be adjustment quakes. They will not be massive. You know, everybody's talking about June 16th as being you know. There's been a lot of very weird stories in Southern California with people who are picking up men dressed in white, and they say that June 16th is when the first trumpet will sound, and then the men disappear. I'm getting a line, by the way, on somebody who supposedly actually had this happen. And when I find the person that this actually happened to, I will get them in touch with you.
+Okay. This is what I'm laying down, and this is basically what I'm writing the newsletter on right now. I'm seeing events within the next 30 days in California that will be adjustment quakes. They will not be massive. You know, everybody's talking about June 16th as being you know. There's been a lot of very weird stories in Southern California with people who are picking up men dressed in white, and they say that June 16th is when the first trumpet will sound, and then the men disappear. I'm getting a line, by the way, on somebody who supposedly actually had this happen. And when I find the person that this actually happened to, I will get them in touch with you.
 
 [01:33:57] Art Bell:  
 Oh, by all means, please do.
@@ -1587,7 +1587,7 @@ Whatever happened with that?
 [02:05:11] Sean David Morton:  
 He swore in front of a national audience that he would go with me to Area 51. He said, " Sean, it's my 500th episode of the Montel Williams Show. I swear that I will go out to Area 51 with you. This is my bodyguard, Big Joe. We're going to go with you."
 
-We tried to put the trip together three times. He canceled all three times. The last time was the fifth of May. I put I put off a talk I was doing in Las Vegas. I was walking out the door with my airplane ticket in my hand, and his producer called and said, " Look, this has never happened before, but Montel has called. He's canceled. I didn't even get the call from him. This is what the producer was saying. It came from his assistant, and I said, ' I don't know, Alex. It sounds to me like he's being got to.' And he says, ' All I can tell you is just I've never seen this happen before.'
+We tried to put the trip together three times. He canceled all three times. The last time was the fifth of May. I put off a talk I was doing in Las Vegas. I was walking out the door with my airplane ticket in my hand, and his producer called and said, " Look, this has never happened before, but Montel has called. He's canceled. I didn't even get the call from him. This is what the producer was saying. It came from his assistant, and I said, ' I don't know, Alex. It sounds to me like he's being got to.' And he says, ' All I can tell you is just I've never seen this happen before.'
 
 [02:05:56] Art Bell:  
 Was it was it was it Montel? Was it Montel that was going to go storming into Area 51 was threatening to do that.
@@ -1729,7 +1729,7 @@ sixty-nine of the of the book of Enoch, and Semiaza was in fact the leader of th
 Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious rightist. Okay, this this is a book that's uncanonized, but according to this this treatise was sealed up in the desert until the end times, and this angel was the angel who led the original revolt of the angels, if you will, and the angels coupling with man, the beginning of the giants, the fields, and the film?
 
 [02:14:25] Sean David Morton:  
-He was he was the leader of the sons, the fallen sons of God. You're exactly right.
+He was the leader of the sons, the fallen sons of God. You're exactly right.
 
 [02:14:29] Caller 12:  
 Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. You know, and and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm as not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
@@ -2151,7 +2151,7 @@ Well, you know, yeah, okay. But the point I'm trying to get at is actually the q
 All right, it'll have to be a quick answer, Sean.
 
 [02:48:35] Sean David Morton:  
-No, everybody has their own personal path. I think mankind will begin to polarize where we have we have groups of people who begin to become enlightened very rapidly. We'll have groups of people who will just go straight down into the pit, so to speak. We'll have groups of people who will have to continue to come back over and over again because they don't get it. So it polarizes into a number of different paths.
+No, everybody has their own personal path. I think mankind will begin to polarize where we have groups of people who begin to become enlightened very rapidly. We'll have groups of people who will just go straight down into the pit, so to speak. We'll have groups of people who will have to continue to come back over and over again because they don't get it. So it polarizes into a number of different paths.
 
 [02:48:58] Art Bell:  
 If there is reincarnation, Sean, how how does reincarnation or the theory of it account for the fact that we are increasing in our numbers?

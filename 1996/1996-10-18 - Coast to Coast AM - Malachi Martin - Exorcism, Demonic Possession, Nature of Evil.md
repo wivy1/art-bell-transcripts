@@ -404,7 +404,7 @@ Yeah.
 I didn't even get to all the facets. Yeah. To me, it's many, many things. But you said there was a huge increase. Yeah. In the number of possessions, and I was going to ask you that. To me, that just adds to the pile. That is true. There's more now.
 
 [00:46:16] Malachi Martin:  
-It's about since 1975, when I really started noticed exorcisms in the United States. It's about it's about 800% increase in frequency. Oh my. In frequency, and it's extraordinary. It's extraordinary. And the one part of the phenomenon is this, Art, that now, for the first time, exorcists and psychiatrists are working closely together. And I work with psychiatrists. I do the spiritual side of it, and they do the psychiatric end of it. There's always a psychiatric preparation and follow up on after an exorcism.
+It's about since 1975, when I really started noticed exorcisms in the United States. It's about 800% increase in frequency. Oh my. In frequency, and it's extraordinary. It's extraordinary. And the one part of the phenomenon is this, Art, that now, for the first time, exorcists and psychiatrists are working closely together. And I work with psychiatrists. I do the spiritual side of it, and they do the psychiatric end of it. There's always a psychiatric preparation and follow up on after an exorcism.
 
 [00:46:57] Art Bell:  
 You mentioned that one psychiatrist simply gave up psychiatry.

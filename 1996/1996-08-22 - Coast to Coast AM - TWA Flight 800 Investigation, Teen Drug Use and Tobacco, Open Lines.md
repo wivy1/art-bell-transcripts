@@ -1786,7 +1786,7 @@ And the Russians are still producing nuclear submarines. Last year, the British 
 But well, anything's possible. The Russian mafia wouldn't have been my first choice. However, it may well be that the Russian mafia could have sold a weapon of this sort to somebody who wanted to do something like that.
 
 [02:22:02] Caller 26 (Bob):  
-Yeah, well, that's the thing with the Chechnya deal. The Muslim fanatics are really having a big impact on the underground there in Russia. It's really getting weird. Well, you were there. That Charlie liberal when he calls up, you ought to tell him there you've been to the end result of his liberal ideas. You've been to Russia. That's what that's what it all leads to-the socialism.
+Yeah, well, that's the thing with the Chechnya deal. The Muslim fanatics are really having a big impact on the underground there in Russia. It's really getting weird. Well, you were there. That Charlie liberal when he calls up, you ought to tell him there you've been to the end result of his liberal ideas. You've been to Russia. That's what it all leads to-the socialism.
 
 [02:22:23] Art Bell:  
 Well, and it certainly it didn't work. I will bring it up with him next time. I think I did mention his name. was the only thing I saw actually scratched there on the Kremlin wall, half in jest. Yeah, it didn't work, of course, and now they're in the pains, and and I can't even tell you whether they're going to make it. I tend to think not. I can hope that I'm wrong, but I think not. I don't think they're going to make the transition. They're too far gone. We'll see. We'll see. West of the Rockies, you're on the air. Hello.

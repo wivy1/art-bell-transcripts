@@ -26,7 +26,7 @@ Well, Art, remember that I'm a professor at Emory University, and I don't mind g
 That's correct.
 
 [00:12:52] Courtney Brown:  
-That's just my normal way of doing things. Remote viewing is a mental procedure, and it enables a person to extract accurate and descriptive information from distant locations. Now, remote viewing also works across time, in the sense that a remote viewer can extract information from the past, present, or the future. Now, scientific remote viewing, SRV, scientific remote viewing, refers to a set of procedures, protocols, that are a modernized, a highly modernized version of the original techniques that were developed and used by the U.S. military in the 1980s and 90s for espionage purposes, the protocols basically allow any normal, well-balanced individual to remote view with tremendous precision. Accuracy rates are typically above 85, and scientific studies using scientific studies using multiple remote viewers employing these protocols, where together with the analysis, typically can reach accuracy rates that are that are near complete.
+That's just my normal way of doing things. Remote viewing is a mental procedure, and it enables a person to extract accurate and descriptive information from distant locations. Now, remote viewing also works across time, in the sense that a remote viewer can extract information from the past, present, or the future. Now, scientific remote viewing, SRV, scientific remote viewing, refers to a set of procedures, protocols, that are a modernized, a highly modernized version of the original techniques that were developed and used by the U.S. military in the 1980s and 90s for espionage purposes, the protocols basically allow any normal, well-balanced individual to remote view with tremendous precision. Accuracy rates are typically above 85, and scientific studies using scientific studies using multiple remote viewers employing these protocols, where together with the analysis, typically can reach accuracy rates that are near complete.
 
 [00:14:00] Art Bell:  
 100,
@@ -173,7 +173,7 @@ Takes about six days, and they take you literally through using a mechanical sou
 Right.
 
 [00:35:23] Courtney Brown:  
-That can that can actually duplicate the brainwave patterns of a seer, someone who is in an altered state, someone who's been, say, in the Himalayas for decades.
+That can actually duplicate the brainwave patterns of a seer, someone who is in an altered state, someone who's been, say, in the Himalayas for decades.
 
 [00:35:31] Art Bell:  
 Yes.

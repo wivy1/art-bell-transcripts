@@ -1789,7 +1789,7 @@ I'm not, I'm not disputing that, Art. You know, Dr. Dr. Howard's correct, but it
 Yes.
 
 [02:32:10] Ronald Klatz:  
-We believe that old, that old age can be eliminated, just as we've eliminated tuberculosis, smallpox, and pol, and much of polio.
+We believe that old age can be eliminated, just as we've eliminated tuberculosis, smallpox, and pol, and much of polio.
 
 [02:32:21] Art Bell:  
 But something's still going to kill you.

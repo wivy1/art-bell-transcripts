@@ -1019,7 +1019,7 @@ It's not a bad check, exactly, and it is not. And I have a number of copies of t
 Well, somebody somebody must have had trouble cashing a check because that's one of the charges,
 
 [01:20:24] Caller 14 (Steve):  
-Right? Well, I would assume that the government doesn't like these things coming back to them, and so they're kind of upset that this is taking place, when in fact they are, they are liens, and the liens have been declared valid. They are a common-law type of lien, and that is the other thing that they really want to do. They want to get back to the common law as opposed to statutory law.
+Right? Well, I would assume that the government doesn't like these things coming back to them, and so they're kind of upset that this is taking place, when in fact they are liens, and the liens have been declared valid. They are a common-law type of lien, and that is the other thing that they really want to do. They want to get back to the common law as opposed to statutory law.
 
 [01:20:50] Art Bell:  
 No driver's licenses, printing up your own plates, no paying of income tax.

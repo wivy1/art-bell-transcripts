@@ -902,7 +902,7 @@ As I've mentioned on previous shows, when I train natural psychics, then there's
 Discipline problems.
 
 [01:11:53] Edward A. Dames:  
-It's a remote viewing. Is is not that rigorous. It's as rigorous as any other skill, whether whether it's playing the piano or skiing, it's it it takes some rigor. Otherwise, you can't do it. That's why you need a coach and you need a structure and a model. And that's what that's what I do.
+It's a remote viewing. Is is not that rigorous. It's as rigorous as any other skill, whether whether it's playing the piano or skiing, it's it it takes some rigor. Otherwise, you can't do it. That's why you need a coach and you need a structure and a model. And that's what I do.
 
 [01:12:08] Art Bell:  
 Yeah, I can buy that. Yeah, that's really is the center of what you do. You teach people how to do this.
@@ -1811,7 +1811,7 @@ Yeah, we're talking about a mutation of Claviceps purpurea, which the royal fung
 Just like the killer bees, just like the killer bees,
 
 [02:03:17] Edward A. Dames:  
-Faster, much faster. Yeah, because the killer bees are not carried on the wind, and they need they need a lot more life support than a fungi spores, fungal spores.
+Faster, much faster. Yeah, because the killer bees are not carried on the wind, and they need a lot more life support than a fungi spores, fungal spores.
 
 [02:03:29] Art Bell:  
 All right. Well, he thinks you've got a hit there. Would you agree with that, Ed?

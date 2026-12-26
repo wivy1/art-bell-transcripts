@@ -436,7 +436,7 @@ It's just so so natural what's happening, and so the earth is changing. The eart
 You always manage to get just a step ahead of me, and that's exactly where I was going. Did they tell you? Did they show you? What do you know about earth changes?
 
 [00:29:59] Joy Gilbert:  
-Yes. What I know is that it's happening very rapidly right now. Yes, and that it will it will increase, and that the only thing that each of us can do can is to focus on ourselves. This stuff about taking our energy into areas where we are constantly dealing with fighting with people or looking at the negative aspect of life is is serves no one and nothing. And the reality is that right now, I mean, according to these beings, they've asked me to share certain things with people.
+Yes. What I know is that it's happening very rapidly right now. Yes, and that it will increase, and that the only thing that each of us can do can is to focus on ourselves. This stuff about taking our energy into areas where we are constantly dealing with fighting with people or looking at the negative aspect of life is is serves no one and nothing. And the reality is that right now, I mean, according to these beings, they've asked me to share certain things with people.
 
 [00:30:35] Art Bell:  
 All right.

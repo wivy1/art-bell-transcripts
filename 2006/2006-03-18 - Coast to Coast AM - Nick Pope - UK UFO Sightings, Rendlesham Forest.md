@@ -808,7 +808,7 @@ That's absolutely correct. I mean, the terms of reference for the British govern
 Yeah, it always comes down to that, Nick, and that leads me right back to what I was saying before I came to you, and that is, the United States has sort of always laid back in the end and said, "Well, whatever they are, they're not a threat to national security." And you know, that's such that's so cool that they would say that. If an object's doing 25,000 miles an hour through the atmosphere, and we can't catch it, we can't shoot it down, we can't figure out who it is, and we can't stop them, and that doesn't constitute a threat to national security, then what does?
 
 [00:43:28] Nick Pope:  
-Well, when you said that in your introduction, I kind of winced a little bit here because I thought, "How can I actually go any better than the answer you've just given?" There's really not much I can do except agree with the assessment you've just you've just made.
+Well, when you said that in your introduction, I kind of winced a little bit here because I thought, "How can I actually go any better than the answer you've just given?" There's really not much I can do except agree with the assessment you've just made.
 
 [00:43:43] Art Bell:  
 Yes, yes, yes, yes. So maybe what they mean is, "Yeah, there is objects going 25,000 miles an hour. No, we can't catch them. No, we can't shoot them down." But on the other hand, they haven't shot at us yet.
@@ -1015,7 +1015,7 @@ I was as close as you can get to one.
 Well, well, the meteorological officer he said this thing was about 200 feet above the ground and maybe another 200 feet to the side, so it didn't come directly over his head. And a really interesting feature of this case is he said how slow this craft was going to start with.
 
 [01:01:22] Nick Pope:  
-But I'm going to tell you the story, and you may laugh again because I think I think these are things that you'll recognise Maybe from your own sighting, but certainly from descriptions that some of your other guests have have given. But this is from a military report made to the government's UFO project. Here, he said this thing was going maybe no more than twenty or thirty miles an hour. There was a narrow beam of light, he said, firing down from this craft and just sweeping across the fields.
+But I'm going to tell you the story, and you may laugh again because I think these are things that you'll recognise Maybe from your own sighting, but certainly from descriptions that some of your other guests have have given. But this is from a military report made to the government's UFO project. Here, he said this thing was going maybe no more than twenty or thirty miles an hour. There was a narrow beam of light, he said, firing down from this craft and just sweeping across the fields.
 
 [01:01:53] Art Bell:  
 That I didn't see.

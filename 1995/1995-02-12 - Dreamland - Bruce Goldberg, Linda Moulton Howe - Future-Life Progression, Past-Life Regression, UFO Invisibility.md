@@ -737,7 +737,7 @@ Right.
 And a few times she walked right out of the house and down the street.
 
 [01:04:45] Bruce Goldberg:  
-But I'll bet I'll bet she grew out of that as she grew older.
+But I'll bet she grew out of that as she grew older.
 
 [01:04:47] Art Bell:  
 She did, yes.

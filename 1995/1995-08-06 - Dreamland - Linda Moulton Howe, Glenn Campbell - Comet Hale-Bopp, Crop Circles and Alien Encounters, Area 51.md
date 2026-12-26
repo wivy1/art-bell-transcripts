@@ -918,7 +918,7 @@ But upon this, people have have piled their whole belief systems and piled on th
 It really it really brushes up against almost for some being a religion, doesn't it? In other words, they want to believe in this so much.
 
 [01:13:37] Glenn Campbell:  
-Absolutely, this is this is no different than humans have been all through through the generations. They want to believe certain things, and they will believe those things regardless of what the evidence is.
+Absolutely, this is no different than humans have been all through through the generations. They want to believe certain things, and they will believe those things regardless of what the evidence is.
 
 [01:13:49] Art Bell:  
 An article of faith, and that's just like a religion, and that's not far from a cult. Indeed. And there are some out there who say they are ufologists, who might almost be thought of as cult leaders.

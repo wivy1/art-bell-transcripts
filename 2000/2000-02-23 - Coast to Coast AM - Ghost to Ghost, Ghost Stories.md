@@ -1730,7 +1730,7 @@ Huh. So I said, okay. Could you just come to the door and and? I mean, he told m
 Right. Sure.
 
 [01:38:28] Caller 14:  
-Oh, so he says, "Okay," and he he gives me he he walks by me. I can feel him walking up to me, and he says, "Oh, you have such a beautiful shepherd. I love shepherds." And I say, "Thank you." And she wags her tail. And he comes up by me, and I said, "Can I take your arm?" And he says, "Most definitely." So I get his arm, and it's a it's a suit, but it doesn't have it has those cords on it. You know those braided cords.
+Oh, so he says, "Okay," and he he gives me he he walks by me. I can feel him walking up to me, and he says, "Oh, you have such a beautiful shepherd. I love shepherds." And I say, "Thank you." And she wags her tail. And he comes up by me, and I said, "Can I take your arm?" And he says, "Most definitely." So I get his arm, and it's a suit, but it doesn't have it has those cords on it. You know those braided cords.
 
 [01:38:52] Art Bell:  
 Yes.

@@ -1206,7 +1206,7 @@ Well, no, but we've skinned the rabbits and seen them all over the rabbits.
 Oh yuck! Well, that's all I have to say is yuck. I mean, I when I shoot something, I don't want to see anything crawl out of the hole at all.
 
 [01:41:21] Caller 10 (Jeremy):  
-Yeah, it gets it gets pretty rough, I guess, but I mean, totally
+Yeah, it gets pretty rough, I guess, but I mean, totally
 
 [01:41:24] Art Bell:  
 Gross.

@@ -1782,7 +1782,7 @@ Good morning, Jim.
 Dr. Martin, you impress me as a wise person.
 
 [02:21:10] Malachi Martin:  
-Well, thank you very much. It's a it's a compliment, really.
+Well, thank you very much. It's a compliment, really.
 
 [02:21:13] Caller 4 (Tim):  
 Well, so that's why I'd like to ask you a question about you know choosing a religion to put your faith in.

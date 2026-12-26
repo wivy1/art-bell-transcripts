@@ -194,7 +194,7 @@ Right. But right.
 [00:29:57] Courtney Brown:  
 Having remote viewed both myself and remote and having you know we've had over thirty students here at the Farsight Institute, that's F A R S I G H T, like seeing far onward. Yes. We've had over thirty students, and the military itself trained nineteen remote viewers. Having had these remote viewers operational, we now know that in fact we've perceived all sorts of things that it's clear as could be that we do not die. It's not just the existence of the ability to remote view and to train it; it's the fact that we have once gotten that exist, gotten that ability, trained ourselves, used it to perceive before our own birth, after our physical death, we have perceived things that deeply go into the realm of the non-physical.
 
-Mind you, that everything that I've talked about with remote viewing was originally developed, and in training is always done with verifiable targets, physical, hard target that you can verify. So when you use these exact same procedures, that you get extraordinarily accurate, great accuracy with, on the more difficult targets, more esoteric targets, things dealing with the realm of life after death and so on, we get very, very good, reliable types of information because using those same, those same procedures that are sufficiently accurate to risk men and women's lives on the battlefield for, you can then use those procedures answer other questions that are more global.
+Mind you, that everything that I've talked about with remote viewing was originally developed, and in training is always done with verifiable targets, physical, hard target that you can verify. So when you use these exact same procedures, that you get extraordinarily accurate, great accuracy with, on the more difficult targets, more esoteric targets, things dealing with the realm of life after death and so on, we get very, very good, reliable types of information because using those same procedures that are sufficiently accurate to risk men and women's lives on the battlefield for, you can then use those procedures answer other questions that are more global.
 
 [00:31:32] Art Bell:  
 All right. Before we leave the nature of the soul, I want to, or the soul, I want to ask you about the nature of the soul. Obviously, you have far sight with regard to the nature of the soul. So, Doctor, do we come back? Are we reincarnated?
@@ -924,7 +924,7 @@ What we really have is a situation in which the past still exists. It never went
 Sure.
 
 [01:57:13] Courtney Brown:  
-And this is another interesting lesson to learn. If you have some of your listeners out there who have seen flying saucers, UFOs, ETs, and they saw them in the sky and felt fear, perhaps they should discard that fear because in very great reality, you never know what you're looking at. Who's flying that saucer? We now know that there are there are extraterrestrials, truly different species.
+And this is another interesting lesson to learn. If you have some of your listeners out there who have seen flying saucers, UFOs, ETs, and they saw them in the sky and felt fear, perhaps they should discard that fear because in very great reality, you never know what you're looking at. Who's flying that saucer? We now know that there are extraterrestrials, truly different species.
 
 [01:57:38] Art Bell:  
 And when are they? And when are
@@ -1104,7 +1104,7 @@ Well they're humanoid, just like us now, uh, there are some Martians on Earth. W
 You have?
 
 [02:15:21] Courtney Brown:  
-It's a, it's a processing base. And in the book Cosmic Voyage, I have actually described where that base is. It's underneath a mountain outside of Santa Fe, called Santa Fe Baldy, and it's underneath that mountain, there's a base. Now mind you, that the Martians are not interested in warfare, they're interested in defense, and their only major defense is clandestine activity. They're hiding. And the real reason is, they have got to get to a point where humans openly want to both discuss things with them, talk to them, and say, you know, can we help, offer a helping hand. We now know for a fact that the rest of the galaxy is looking. This is the biggest spectator sport in the galaxy, to figure out what humans are going to do when they finally take their heads out of the sand like the proverbial ostrich, look up and say, "Alright, alright, alright, you've been flying under our noses for long enough, we admit, we are not alone in this universe, galaxy, or even our own solar system, you exist out there, let us talk." Are the humans going to freak out and send missiles?
+It's a processing base. And in the book Cosmic Voyage, I have actually described where that base is. It's underneath a mountain outside of Santa Fe, called Santa Fe Baldy, and it's underneath that mountain, there's a base. Now mind you, that the Martians are not interested in warfare, they're interested in defense, and their only major defense is clandestine activity. They're hiding. And the real reason is, they have got to get to a point where humans openly want to both discuss things with them, talk to them, and say, you know, can we help, offer a helping hand. We now know for a fact that the rest of the galaxy is looking. This is the biggest spectator sport in the galaxy, to figure out what humans are going to do when they finally take their heads out of the sand like the proverbial ostrich, look up and say, "Alright, alright, alright, you've been flying under our noses for long enough, we admit, we are not alone in this universe, galaxy, or even our own solar system, you exist out there, let us talk." Are the humans going to freak out and send missiles?
 
 [02:16:35] Courtney Brown:  
 "My lord, we have Martians, let's bomb them." Or, are we going to say, with compassion, "We hear you have troubles. Uh, can we help?"
@@ -1532,7 +1532,7 @@ Beyond KCSJ out of Pueblo.
 Yes, sir.
 
 [03:12:42] Caller 1:  
-And Doctor Brown, I'm a I'm a skeptic, but I'm an open minded skeptic, and I'm one of these show me type people.
+And Doctor Brown, I'm a skeptic, but I'm an open minded skeptic, and I'm one of these show me type people.
 
 [03:12:49] Courtney Brown:  
 That's healthy.

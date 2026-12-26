@@ -1991,7 +1991,7 @@ Ah,
 So because
 
 [01:59:07] Katia Romanoff:  
-That would be interesting to see what you're feeling, what residue is is coming into your waking, because you're not you're not supposed to interrupt a dreamer. Of course, we do it in sleep labs all the time, because we want to know what they're dreaming.
+That would be interesting to see what you're feeling, what residue is is coming into your waking, because you're not supposed to interrupt a dreamer. Of course, we do it in sleep labs all the time, because we want to know what they're dreaming.
 
 [01:59:21] Art Bell:  
 Well, I'm not certain that the laughter or the moaning or the crying or whatever emotion comes out is because a dream is going on. I don't know that to be true. I just know it's happening.

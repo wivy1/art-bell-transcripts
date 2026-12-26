@@ -218,7 +218,7 @@ You hope they're happy.
 That seriously.
 
 [00:23:43] Art Bell:  
-So there's no there's no surprise, shock, or discomfort that it creates for you.
+So there's no surprise, shock, or discomfort that it creates for you.
 
 [00:23:49] Caller 2 (Jeff):  
 No, and I take a little bit of pride in that. I actually do think about that, and especially when it's brought to my attention that people do have problems with that. Being raised in the South, racism is a part of the culture, and that's that's not something that is right. And I'm not here to debate whether or not that is right. It is something that I was raised around.
@@ -233,7 +233,7 @@ Oh no, oh no.
 Well, I think it is for a lot of people.
 
 [00:24:22] Caller 2 (Jeff):  
-Oh, definitely. And I grew up with that, and it's the thing. I'm going to speak in a lot of generalizations when I say what I do say. You tend, if you don't agree with it in the South, depending on who you're around, you tend you tend to just grin and bear it. You hear racists, you hear them make their statements and their comments.
+Oh, definitely. And I grew up with that, and it's the thing. I'm going to speak in a lot of generalizations when I say what I do say. You tend, if you don't agree with it in the South, depending on who you're around, you tend to just grin and bear it. You hear racists, you hear them make their statements and their comments.
 
 [00:24:45] Art Bell:  
 Oh, that's a really good point, and I've been around a number of racists in recent years, as a matter of fact, and that's kind of what you have to do.

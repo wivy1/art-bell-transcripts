@@ -704,7 +704,7 @@ Okay, so in the first episode, you saw John Loengard use it with Jesse Marcel, w
 That's right. Have you personally ever seen a UFO?
 
 [00:53:30] Bryce Zabel:  
-You know, it's interesting that you say that because I understand that when Spielberg was asked those questions after Close Encounters, he used to say it was too personal for him to talk about. Instead of answering no, and and I have, and I'd love to have some kind of glib answer, but the truth is, I've seen I've seen my share of lights in the sky that I think everybody has seen, and I would ascribe the likelihood of all the things that I have seen that they were just, you know, identifiable events to be very high. So I haven't seen anything that would be a good sighting. I do, however, have a number of people who I consider to be good, solid witnesses, and some friends and some just people that I've come to know who have seen things much more up close and personal, and they were very real to them. Tobe Hooper, Tobe Hooper, for example, who directed the pilot, saw your basic cigar-shaped UFO in Texas, I think, over 20 years ago, and it was anything but just a light in the sky. Toby described it as being the real deal. I mean,
+You know, it's interesting that you say that because I understand that when Spielberg was asked those questions after Close Encounters, he used to say it was too personal for him to talk about. Instead of answering no, and and I have, and I'd love to have some kind of glib answer, but the truth is, I've seen my share of lights in the sky that I think everybody has seen, and I would ascribe the likelihood of all the things that I have seen that they were just, you know, identifiable events to be very high. So I haven't seen anything that would be a good sighting. I do, however, have a number of people who I consider to be good, solid witnesses, and some friends and some just people that I've come to know who have seen things much more up close and personal, and they were very real to them. Tobe Hooper, Tobe Hooper, for example, who directed the pilot, saw your basic cigar-shaped UFO in Texas, I think, over 20 years ago, and it was anything but just a light in the sky. Toby described it as being the real deal. I mean,
 
 [00:54:42] Art Bell:  
 Yeah, I Bryce, I saw the real deal.
@@ -1613,7 +1613,7 @@ Right. We can always fall back on that. So our intent would be to get into it. I
 It is, and it suggests the idea that there is now life on Mars below the surface, and in fact, life here below a mountain in New Mexico. So there, there are a million directions that you can go, and if you were to listen to people like the people that are calling tonight, probably a million ideas. Where do you get your ideas, Bryce?
 
 [01:46:39] Bryce Zabel:  
-Well, I'll take I'll take them wherever I can get them, and I'll probably use some of these tonight as well. But as to how we actually began to lay out the series, what Brent and I did is we created this timeline, and what we did is we divided it into three sections. And the first was just plain historical events, so we literally went through a lot of these chronology books and just plugged in thousands of events, and then we went through every UFO book we could get our hands on, all the blue book cases, and and you know all kinds of events, plug them in, and then we started to look for matchups between things and and connections that people haven't seen before, and created our third column, which is our Dark Skies interpretation of events.
+Well, I'll take them wherever I can get them, and I'll probably use some of these tonight as well. But as to how we actually began to lay out the series, what Brent and I did is we created this timeline, and what we did is we divided it into three sections. And the first was just plain historical events, so we literally went through a lot of these chronology books and just plugged in thousands of events, and then we went through every UFO book we could get our hands on, all the blue book cases, and and you know all kinds of events, plug them in, and then we started to look for matchups between things and and connections that people haven't seen before, and created our third column, which is our Dark Skies interpretation of events.
 
 [01:47:24] Art Bell:  
 What happens when Dark Skies gets to Vietnam?
@@ -3980,7 +3980,7 @@ Are we now ready to join the Federation?
 I'm. I'm sorry, but this may come in time. Let me finish. The day may come for which you will be needed. We do feel interfering in your advancement would limit your own creativity to build your own and to provide.
 
 [03:16:06] Art Bell:  
-Okay, we're talking we're talking the Prime Directive here, right?
+Okay, we're talking the Prime Directive here, right?
 
 [03:16:10] Caller 51:  
 Right, and we feel interfering would really limit your creativity to build your own unique systems and intergalactic warships that would provide and leave our enemy.

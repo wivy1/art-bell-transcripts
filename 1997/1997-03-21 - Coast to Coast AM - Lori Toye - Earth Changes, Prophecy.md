@@ -308,7 +308,7 @@ I mean, it's hard even to keep a spiritual loving focus. You know, when you unde
 I know that people like yourself like to be positive in nearly every aspect of what's going to occur. In other words, it will be in the end a good thing.
 
 [00:30:54] Lori Toye:  
-It is a good thing, and it's a it's a duty, you know, to to state that. To you just can't, you know, tell people doom and gloom and give them no hope. But we also cannot be ostriches with our heads in the sand either, and we have to look at this right up front, right for what it is, and find the truth that it contains. It is a purification in a sense. This is a is a time of purification. It's a it's a time that that will make us better.
+It is a good thing, and it's a duty, you know, to to state that. To you just can't, you know, tell people doom and gloom and give them no hope. But we also cannot be ostriches with our heads in the sand either, and we have to look at this right up front, right for what it is, and find the truth that it contains. It is a purification in a sense. This is a is a time of purification. It's a it's a time that that will make us better.
 
 [00:31:24] Art Bell:  
 Purification. Your words seem to echo so closely Hopi prophecy.
@@ -392,7 +392,7 @@ Yeah, I did. And I spent about three days alone thinking that over if I wanted t
 But to get the money to print the map.
 
 [00:42:44] Lori Toye:  
-That's right. I well, I needed to get it out. I felt I felt a duty, an obligation to get it out. And when I finally made that commitment to do that, the house sold in eight hours.
+That's right. I well, I needed to get it out. I felt a duty, an obligation to get it out. And when I finally made that commitment to do that, the house sold in eight hours.
 
 [00:42:56] Art Bell:  
 Eight hours. Did you at that time? You were married then, right?
@@ -2168,7 +2168,7 @@ Mm-hmm.
 Well, there's. Believe me, a lot of listeners in Kansas City right now. What do you mean, the center of fire?
 
 [02:31:18] Lori Toye:  
-Well, in the prophecies, they said that that was going to be a sort of a major spiritual area after the times of changes, and that the prophecies for Kansas City is that it would be sort of like a intergalactic portal, and that in that area, that that would that would be an area where we would have maybe intercolonization between our world and other systems, other worlds. Almost like I guess I could sort of imagine like the bar in Star Wars or something like that. But very interesting prophecy that somewhat correlates that Omaha, Nebraska prophecy.
+Well, in the prophecies, they said that that was going to be a sort of a major spiritual area after the times of changes, and that the prophecies for Kansas City is that it would be sort of like a intergalactic portal, and that in that area, that that would be an area where we would have maybe intercolonization between our world and other systems, other worlds. Almost like I guess I could sort of imagine like the bar in Star Wars or something like that. But very interesting prophecy that somewhat correlates that Omaha, Nebraska prophecy.
 
 [02:31:58] Art Bell:  
 Well, I can almost hear the people at KCMO going, "Cool, you've got to have a sense of humor about all of this." You do. Yeah, first time caller line. You're on the air with Lori Toye.

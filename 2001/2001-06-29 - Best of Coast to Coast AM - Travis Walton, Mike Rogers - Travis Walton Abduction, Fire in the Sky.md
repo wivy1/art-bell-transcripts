@@ -315,7 +315,7 @@ Oh yeah.
 Oh really?
 
 [00:14:30] Mike Rogers:  
-Smacked the mirror, busted the mirror off. You know, there were there were actually humps in the road which they didn't show there. Humps that were bulldozed up mounds of dirt to prevent erosion, and every time I hit one of those things, the truck would go flying.
+Smacked the mirror, busted the mirror off. You know, there were actually humps in the road which they didn't show there. Humps that were bulldozed up mounds of dirt to prevent erosion, and every time I hit one of those things, the truck would go flying.
 
 [00:14:46] Art Bell:  
 Oh, incredible!
@@ -826,7 +826,7 @@ Yeah,
 They were trying to imply that there had been some fight between you and Dalis where he might have gotten that cut.
 
 [00:51:09] Travis Walton:  
-Yeah, there were there were theories, you know, about chainsaw murder and that sort of thing, and you know the movie went out of their way to sort of add suspicion or questionable circumstances that weren't really there.
+Yeah, there were theories, you know, about chainsaw murder and that sort of thing, and you know the movie went out of their way to sort of add suspicion or questionable circumstances that weren't really there.
 
 [00:51:24] Art Bell:  
 Well, they need a story.
@@ -1870,7 +1870,7 @@ Well, it was a really strange kind of a sound. You know, the closer I got to it,
 You were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [01:51:42] Travis Walton:  
-I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know all of us saw the same thing, and we you know we described the same object. But when it moved like that, I was really scared, and you know I jumped for cover right right when that happened. I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there, and you know tension was really building. I was pretty scared. I'd made up my mind to make a run for it, and when I raised up, I just felt this shock go through my body, just kind of a like a tingling sort of a feeling.
+I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know all of us saw the same thing, and we you know we described the same object. But when it moved like that, I was really scared, and you know I jumped for cover right right when that happened. I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there, and you know tension was really building. I was pretty scared. I'd made up my mind to make a run for it, and when I raised up, I just felt this shock go through my body, just kind of a like a tingling sort of a feeling.
 
 [01:52:49] Art Bell:  
 Well, everybody's had electrical shocks, yeah. It was kind of like that, was it?
@@ -1978,7 +1978,7 @@ It wasn't either one. It was extremely hectic. I mean, much of what some of the 
 Sure.
 
 [01:59:35] Mike Rogers:  
-You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was it was horrifying, and and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It was terrifying and and perplexing, and and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Kim I think brought it up first. One of us, me or Kim, that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him. And that that idea wasn't floating too well right there.
+You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was horrifying, and and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It was terrifying and and perplexing, and and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Kim I think brought it up first. One of us, me or Kim, that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him. And that that idea wasn't floating too well right there.
 
 [02:00:26] Art Bell:  
 What kind of a boss were you? I mean, were you the absolute word of the group, the leader of the group, or sort of the loose leader of the group?
@@ -2289,7 +2289,7 @@ Well, they were they were small. They were very small. All of them were about th
 All right.
 
 [02:22:27] Travis Walton:  
-They fell back easily. It wasn't like they were gigantic and fearsome in that way. It just, it just terrified me because, you know, I'd never seen anything like this.
+They fell back easily. It wasn't like they were gigantic and fearsome in that way. It just terrified me because, you know, I'd never seen anything like this.
 
 [02:22:38] Art Bell:  
 Of course,
@@ -2903,7 +2903,7 @@ No, none of that stuff.
 Well, you know what's peculiar is that in the movie credits you'll see Geiger counter man, and there is no Geiger counter man in the movie. So somewhere along the line that part was cut. For what reason I can't tell you.
 
 [03:05:04] Mike Rogers:  
-Do you know? And and in most films you you naturally you know you see a film based on a true story and you know that they're going to do some changes, but one of the most the things that you expect that they're going to do is they're going to exaggerate beyond what really happened, in this particular case, they underexaggerated. They cut out so much, you know, that was included. You know, they made the polygraph test look inconclusive. All of us, when in reality they were not. They threw a National Enquirer in the back seat. You know about some guy being kidnapped by a UFO. You know that was not the case. We didn't read them. I don't even think they sold them in our town. I'd never seen one before. You know, they played they played things down rather than exaggerate.
+Do you know? And and in most films you you naturally you know you see a film based on a true story and you know that they're going to do some changes, but one of the most the things that you expect that they're going to do is they're going to exaggerate beyond what really happened, in this particular case, they underexaggerated. They cut out so much, you know, that was included. You know, they made the polygraph test look inconclusive. All of us, when in reality they were not. They threw a National Enquirer in the back seat. You know about some guy being kidnapped by a UFO. You know that was not the case. We didn't read them. I don't even think they sold them in our town. I'd never seen one before. You know, they played things down rather than exaggerate.
 
 [03:05:44] Art Bell:  
 Yeah, these these were outright falsehoods.

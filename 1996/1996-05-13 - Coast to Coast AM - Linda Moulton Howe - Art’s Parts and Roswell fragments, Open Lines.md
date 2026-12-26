@@ -605,7 +605,7 @@ I got a question you might pose to him tomorrow that I saw on hard copy the othe
 No.
 
 [00:54:23] Caller 15:  
-Well, it's either it's either Avery on the moon or Avery Scotland. Is Scotland where they found the? What am I thinking of the? I don't know. Anyways, what happened? They took a picture of those circles on the moon next to the man and the face on the moon.
+Well, it's either Avery on the moon or Avery Scotland. Is Scotland where they found the? What am I thinking of the? I don't know. Anyways, what happened? They took a picture of those circles on the moon next to the man and the face on the moon.
 
 [00:54:39] Art Bell:  
 The faces on Mars, sir.

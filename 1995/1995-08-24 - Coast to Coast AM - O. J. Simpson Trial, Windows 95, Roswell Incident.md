@@ -150,7 +150,7 @@ All right. Well, that is one compelling argument. The other compelling argument 
 Well, do you think that if we don't ignore them, that there's something to be said for the fact that we will be making them a more sophisticated society, and that in some ways they may be more dangerous because of that?
 
 [00:34:00] Art Bell:  
-Well, I guess I guess I'm an advocate of economic upswing being followed by political change. It seems almost inevitable. And China has changed a little bit, sir, and it's because of the economic change.
+Well, I guess I'm an advocate of economic upswing being followed by political change. It seems almost inevitable. And China has changed a little bit, sir, and it's because of the economic change.
 
 [00:34:21] Caller 2 (Mike):  
 Well, you saw it. I mean, I take your word for it. I trust your opinion on that. I'm just wondering if if a situation develops where free and open trade to China is the norm. I think that might enable them to get a hold of a lot of technology there. Right now, they have to go through a lot of back doors to get.
@@ -1243,7 +1243,7 @@ The Republican actually they haven't carried out a lot of what they said they we
 Yes, they have.
 
 [01:43:51] Caller 17 (Charlie):  
-Maybe well, name a couple of things. I mean, they started out with the trying to get a couple of budget things through. They basically haven't gotten a lot through. That's why that's why you're basically going to see a logjam in October when Bill Clinton vetoes a lot of this stuff.
+Maybe well, name a couple of things. I mean, they started out with the trying to get a couple of budget things through. They basically haven't gotten a lot through. That's why you're basically going to see a logjam in October when Bill Clinton vetoes a lot of this stuff.
 
 [01:44:05] Art Bell:  
 Oh well, I didn't say the president wouldn't veto it. I said they have kept their promise and they have.

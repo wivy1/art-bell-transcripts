@@ -376,7 +376,7 @@ You see what I mean? But I actually was able to do that, and it was it it caused
 Other words, there is not a future in this timeline until we create it.
 
 [00:23:46] Fred Bell:  
-Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would it would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
+Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
 
 [00:24:28] Art Bell:  
 Why why have you not tried to go to the past?

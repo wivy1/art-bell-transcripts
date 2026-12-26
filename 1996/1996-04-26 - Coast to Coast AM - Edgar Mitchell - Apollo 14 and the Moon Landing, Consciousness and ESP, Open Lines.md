@@ -1395,7 +1395,7 @@ There's possibility. We were careful with regard to that. Watched each other pre
 If something like that had occurred, would it be automatically fatal, or would there have been time to do a quick patch job, assuming it wasn't a giant tear and you'd live through?
 
 [01:34:36] Edgar Mitchell:  
-We had we had ways to overcome small, small fissures or small holes in the suit, leaks in the suit for short periods of time. We had a buddy system. We had a emergency oxygen supply that could hold up for very small leaks, and that's about all that we really expected to encounter. Were it a massive tear, it would be too difficult to manage.
+We had ways to overcome small, small fissures or small holes in the suit, leaks in the suit for short periods of time. We had a buddy system. We had a emergency oxygen supply that could hold up for very small leaks, and that's about all that we really expected to encounter. Were it a massive tear, it would be too difficult to manage.
 
 [01:35:11] Art Bell:  
 Did you ever have any concern, or did you give any thought to what would have occurred if the LM had not been able to lift off from the moon? And I wonder how they could have handled that from a PR point of view at Houston.

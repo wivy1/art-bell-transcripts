@@ -1591,7 +1591,7 @@ Well, I generally don't recommend people playing with them because, as I stated 
 Why did the Ouija board work when it did? What's the whole theory? You know, several hands on a little widget.
 
 [01:31:04] James S. Templar:  
-Well, some people even use it together, which is even more dangerous. But I mean, use it by themselves, I should say. But again, you're drawing in spirits, and it's supposed to be actually moving this. Of course, you yourself are the channel through it. So again, it's difficult with that special type of system. again with getting credible information because if you got your hands on it, you are affecting it directly. So it's a it's a game, and it was popular one period of time, but it's really you know I wouldn't put any credibility other on it other than a party game.
+Well, some people even use it together, which is even more dangerous. But I mean, use it by themselves, I should say. But again, you're drawing in spirits, and it's supposed to be actually moving this. Of course, you yourself are the channel through it. So again, it's difficult with that special type of system. again with getting credible information because if you got your hands on it, you are affecting it directly. So it's a game, and it was popular one period of time, but it's really you know I wouldn't put any credibility other on it other than a party game.
 
 [01:31:32] Art Bell:  
 Mm-hmm. All right. Wildcard line three, you're on the air with James Templar in Las Vegas. Good morning.

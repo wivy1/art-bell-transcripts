@@ -182,7 +182,7 @@ Sphere.
 [00:13:51] Gordon-Michael Scallion:  
 This it seemed like it was a small sphere, probably the size of a grapefruit at first, at the end of the room near the door. Which again, I thought I thought was light coming underneath the door, and then it kind of the sphere was at the end of the bed, probably a foot or two from the end of the bed.
 
-This the sphere, and from that sphere, rays of purple, violet, indigo colors, mostly in that spectrum, and they were like shafts of light that came out. And as they came out, it was almost like a mist that filled that filled the room.
+This the sphere, and from that sphere, rays of purple, violet, indigo colors, mostly in that spectrum, and they were like shafts of light that came out. And as they came out, it was almost like a mist that filled the room.
 
 So, and I could look around, and even at this stage, I'm still thinking that it's something. You know, my technical mind is thinking that this is something technical is going on, and and you know, I don't I've been when I've been sailing, I have seen what they call ball lightning.
 
@@ -248,7 +248,7 @@ The imagery would be very vague.
 Just before- we're coming to the bottom of the hour very quickly, but before we continue the story, I want to ask you this: as you think back on it now, did it seem to happen in real linear time, or when you think back on it, did it seem like a slow-motion thing?
 
 [00:19:39] Gordon-Michael Scallion:  
-There was there was absolutely no awareness of time. The only the only realization that I had at all was that the images went from the symbols to and they within an instant they all evaporated.
+There was absolutely no awareness of time. The only the only realization that I had at all was that the images went from the symbols to and they within an instant they all evaporated.
 
 [00:19:54] Art Bell:  
 All right, hold it right there. They all evaporated. We'll pick up right at that point when we come back, which we will.
@@ -511,7 +511,7 @@ And and then in '91, when the visions really began to focus exclusively on the E
 And-
 
 [00:45:43] Gordon-Michael Scallion:  
-And then I learned that if visions repeated themselves, it was it was because that I hadn't gotten it yet. In other words, the messages were coming through, but I wasn't getting it. So the vision would repeat itself until I clearly got it.
+And then I learned that if visions repeated themselves, it was because that I hadn't gotten it yet. In other words, the messages were coming through, but I wasn't getting it. So the vision would repeat itself until I clearly got it.
 
 [00:45:56] Art Bell:  
 Until you got it. You once described to me, I think in the last interview, that your visions are you could almost describe it as three video presentations at one time, with one of the video presentations being more clearly defined than the others. Is that use your words?
@@ -596,7 +596,7 @@ They, I believe that that they are. There's a variable in the map of about fifty
 
 And I realized more recently that it has to do with with consciousness, how things are are happening. There are many people who who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
 
-It's a tough thing to do because my tendency is to want to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see I see two screens again. Currently, that's not the case. Another-
+It's a tough thing to do because my tendency is to want to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see two screens again. Currently, that's not the case. Another-
 
 [00:54:54] Art Bell:  
 Has that ever happened? By the way, in other words, in your visions, have you ever had what is narrowed to one screen and something that is definitely going to occur split back into two?
@@ -877,7 +877,7 @@ Since the first one has ran its course and went through all four stages, it indi
 Have you seen more? Have you seen you've seen the results? You've seen the glass on the ground from the skyscrapers. But what about the social effect? You told me something that I'll never forget. You told me where I am here in southern Nevada will be through the first event a place that people will flee to, along with no doubt many others. And there will be a movement of refugees or victims or the walking wounded from California that will move en masse toward my area. Is that correct?
 
 [01:23:11] Gordon-Michael Scallion:  
-That's what the visions indicate. The first waves create tent cities along the California-Nevada border, and literally that they house literally millions of people. And it's a military operation. And then, as changes increase between '95 and '98, they then move further into Nevada, and so the movement obviously is going to be eastward and north. Those are the two two areas of movement that I that I see.
+That's what the visions indicate. The first waves create tent cities along the California-Nevada border, and literally that they house literally millions of people. And it's a military operation. And then, as changes increase between '95 and '98, they then move further into Nevada, and so the movement obviously is going to be eastward and north. Those are the two two areas of movement that I see.
 
 One of the visions I had showed, and it was a nighttime scene where I saw cars that were somehow who had made it east of San Bernardino. They made it that far, and also further up, you know, towards east of Fresno, that area. Somehow they were cars that were bumper to bumper, just just winding over the mountain into Nevada and into into Phoenix, heading towards Phoenix. Thousands upon thousands of cars. It looked like a an amusement kind of a ride. Was just as far as I could see. I could just see the headlights and taillights of cars. Everybody trying to get out that could get out. Most were unable to, and literally found themselves, you know, ended up in these in these what I call tent cities. And in '91, I we talked about this this occurring by '97, and of course with Hurricane Andrew, we actually got a chance to see tent cities, the- what they really are like.
 
@@ -1334,7 +1334,7 @@ That may be starting now, Gordon. Because of your accuracy record, because of th
 [02:07:41] Gordon-Michael Scallion:  
 Yeah, it was. It was something that I would, on a conscious level, I would have, I would have never done this. There are too many other things that I would have liked to have done, and still have those feelings. Other things, but it was.
 
-You know, what happens is that when you start to see these visions and you see how it disrupts people's lives. I mean, Oklahoma was a classic case for me. I mean, the empathy that that Cynthia and I felt, and just watching that thing unfold, and then also seeing the outpouring and the compassion and the psychic link that went on with the millions of people who were tuning in, or probably billions of people in the world tuning in, I see I see more of that occurring. I see more of those kind of connections, and it's that those kinds of connections that I see that that tells me that as difficult as it may be, that there there's still some some really positive things that that come out of anytime there's a crisis or a relationship falls apart or you lose a job, you know, it gives you an opportunity, and I think we're going to be faced with those same kinds of opportunities. Lots,
+You know, what happens is that when you start to see these visions and you see how it disrupts people's lives. I mean, Oklahoma was a classic case for me. I mean, the empathy that that Cynthia and I felt, and just watching that thing unfold, and then also seeing the outpouring and the compassion and the psychic link that went on with the millions of people who were tuning in, or probably billions of people in the world tuning in, I see more of that occurring. I see more of those kind of connections, and it's that those kinds of connections that I see that that tells me that as difficult as it may be, that there there's still some some really positive things that that come out of anytime there's a crisis or a relationship falls apart or you lose a job, you know, it gives you an opportunity, and I think we're going to be faced with those same kinds of opportunities. Lots,
 
 [02:08:55] Art Bell:  
 Lots of opportunities. That's a positive way to look at it. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you, please?
@@ -1498,7 +1498,7 @@ Our whole system is breaking down. Our immune systems are breaking down. Many of
 Yes.
 
 [02:21:50] Gordon-Michael Scallion:  
-I mean, the difference is that there's very little life force in it. So it's amazing that we're able to even sustain ourselves. And yet we're in it. We're in a society that we, if we live in a city, we can't very well go and have big garden plots to serve our whole family. There are things that we can do, though. But in any case, I see I see the changing in the earth itself, the magnetic forces, all the chemicals we've pumped into the air, the pollution, the heavy positive ionization of the atmosphere.
+I mean, the difference is that there's very little life force in it. So it's amazing that we're able to even sustain ourselves. And yet we're in it. We're in a society that we, if we live in a city, we can't very well go and have big garden plots to serve our whole family. There are things that we can do, though. But in any case, I see the changing in the earth itself, the magnetic forces, all the chemicals we've pumped into the air, the pollution, the heavy positive ionization of the atmosphere.
 
 [02:22:19] Gordon-Michael Scallion:  
 I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.

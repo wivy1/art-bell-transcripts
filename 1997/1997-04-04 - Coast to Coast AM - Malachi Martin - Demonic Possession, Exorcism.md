@@ -911,7 +911,7 @@ They have said, "Give me, I don't know, success or love or whatever," and they'v
 No,
 
 [01:18:55] Art Bell:  
-But they've made they've made a deal and they know it, don't they?
+But they've made a deal and they know it, don't they?
 
 [01:18:59] Malachi Martin:  
 Sure, they know it. Then you see, odd, the terrible thing about it, that if you make the deal and live up to it, here's the thing that gives a chill to my spine, and probably is what you're talking about in your case. If you are totally faithful, put it like that, to your agreement, if you're totally faithful to it, you will be helped by the demon to a certain degree or a great degree. He will ferment you. It will ferment you. It will help you. It will enlighten you. You will get light. You will get solutions, and you suffer. Now your end may be miserable.
@@ -1007,7 +1007,7 @@ Yeah, let me finish, Father, about this particular person.
 Yes.
 
 [01:28:06] Malachi Martin:  
-Whoever he or she is, please let them listen to this very carefully. The only reason you repel that idea, the only reason that you choose not to follow that, and you were offended by the mere suggestion of it in your mind, that means that the Lord Jesus is in possession of your soul. Otherwise, you couldn't reject it. Now, are you in trouble? No. Are you liable to be attacked? Yes. You are liable to be tempted, but apparently, hitherto, to this very moment we're talking, Art Bell and I and you, and we are talking together. There's always that upper-level conversation, Art, I spoke about. You are safe because apparently the grace of our Lord Jesus is with you, whoever you are, wherever you are. But watch and pray. And by the way, I don't think it will violate your your your beliefs. Your great protection against anything nefarious, anything any nether temptation, will be just to pronounce the name of Jesus, it's a it's a shield.
+Whoever he or she is, please let them listen to this very carefully. The only reason you repel that idea, the only reason that you choose not to follow that, and you were offended by the mere suggestion of it in your mind, that means that the Lord Jesus is in possession of your soul. Otherwise, you couldn't reject it. Now, are you in trouble? No. Are you liable to be attacked? Yes. You are liable to be tempted, but apparently, hitherto, to this very moment we're talking, Art Bell and I and you, and we are talking together. There's always that upper-level conversation, Art, I spoke about. You are safe because apparently the grace of our Lord Jesus is with you, whoever you are, wherever you are. But watch and pray. And by the way, I don't think it will violate your your your beliefs. Your great protection against anything nefarious, anything any nether temptation, will be just to pronounce the name of Jesus, it's a shield.
 
 [01:29:19] Art Bell:  
 And I suppose if this person's life were to change around and they were to suddenly begin doing quite well,
@@ -1079,7 +1079,7 @@ No mistaking whatever. You won't necessarily begin to believe in God on this acc
 Would this be an event, Father, that the scientists would be able to explain for the spiritually nervous? Explain away. They would say, well, yes,
 
 [01:32:59] Malachi Martin:  
-They will. Like in 1938. There was this peculiar, this peculiar display of lights, which we now know was not. At that time, the scientist said, "Oh, this is Aurora Borealis," and of course, we now know it wasn't Aurora Borealis. And by the way, that night, that night in August 1938, Hitler, Adolf Hitler himself, was in the Wolf's Lair at Bertha's Garden, this secret hideaway he had. He was there with his chief people, Göring and Goebbels, and Himmler, and their aides, and they watched this phenomenon of lights, brilliant lights. And you know what Hitler said? He said, "Gentlemen, this means we now go to bloodshed." Hitherto, by that time, by the way, he had taken Czechoslovakia and Austria, and the Sudetenland, and he was well on his way to be a powerful figure. And he hadn't shed really blood; no German blood had been really shed. But this time, looking at this, this man instinctually, who was possessed, by the way, he said, "Now, this is the time that we have to shed blood, gentlemen."
+They will. Like in 1938. There was this peculiar display of lights, which we now know was not. At that time, the scientist said, "Oh, this is Aurora Borealis," and of course, we now know it wasn't Aurora Borealis. And by the way, that night, that night in August 1938, Hitler, Adolf Hitler himself, was in the Wolf's Lair at Bertha's Garden, this secret hideaway he had. He was there with his chief people, Göring and Goebbels, and Himmler, and their aides, and they watched this phenomenon of lights, brilliant lights. And you know what Hitler said? He said, "Gentlemen, this means we now go to bloodshed." Hitherto, by that time, by the way, he had taken Czechoslovakia and Austria, and the Sudetenland, and he was well on his way to be a powerful figure. And he hadn't shed really blood; no German blood had been really shed. But this time, looking at this, this man instinctually, who was possessed, by the way, he said, "Now, this is the time that we have to shed blood, gentlemen."
 
 [01:34:13] Art Bell:  
 Was that a sign of the beginning of the final solution?

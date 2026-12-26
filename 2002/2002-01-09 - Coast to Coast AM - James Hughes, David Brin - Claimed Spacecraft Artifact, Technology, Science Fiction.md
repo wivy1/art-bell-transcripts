@@ -185,7 +185,7 @@ And I didn't realize it has a layered structure.
 And how were you able to determine that? Did you take out a microscope and look at it, or no?
 
 [00:14:25] James Hughes:  
-You could you could just look at it. See, with the layers about half an inch thick, half a millimeter thick, it's easy to see them.
+You could just look at it. See, with the layers about half an inch thick, half a millimeter thick, it's easy to see them.
 
 [00:14:33] Art Bell:  
 So, wow! First time you noticed. Oh. Yes, it is, and. And because of your theory, you think that this layered structure may represent part of some sort of drive mechanism to.
@@ -925,7 +925,7 @@ Really?
 And he takes it with a lot more aplomb than one of Raymond Chandler's characters would.
 
 [00:48:39] David Brin:  
-I'm able I'm able to follow the conventions of the murder mystery a little more rigorously instead of the character being beaten up several times, he's killed several times.
+I'm able to follow the conventions of the murder mystery a little more rigorously instead of the character being beaten up several times, he's killed several times.
 
 [00:48:52] Art Bell:  
 This is set then in a time where creating Kiln People is a regular thing.
@@ -1386,7 +1386,7 @@ Well, first off, while it's on my mind, say hi to Dean Koontz when he's on the a
 I sure will.
 
 [01:20:36] David Brin:  
-The interesting thing about all of these daring things is, of course, that I'm not trained as a biologist. I simply, as a science fiction author, I get used to the notion that I can go out and make friends with people in any walk of life or any area of expertise that I that I want. And people out there listening should understand that as well. In any of these fields, it's possible to subscribe to a magazine, or get videos, or watch PBS, or learn more about any field that you like. And this didn't used to be the case. Back in the older civilizations, the priesthoods, who were the ones who said we know how the world works, we know the rules of this cosmos, they would pat the common man on the head and say you wouldn't understand. Today's high priests of knowledge, scientists, well, the very best of them. Maybe a lot of the average ones may be smug, but the very best of them compete with each other to get on PBS or to write magazine articles, to write popular books. So, whatever your interest is, there is some level at which you can find something at `Amazon.com`. You can find a magazine like Science News,
+The interesting thing about all of these daring things is, of course, that I'm not trained as a biologist. I simply, as a science fiction author, I get used to the notion that I can go out and make friends with people in any walk of life or any area of expertise that I want. And people out there listening should understand that as well. In any of these fields, it's possible to subscribe to a magazine, or get videos, or watch PBS, or learn more about any field that you like. And this didn't used to be the case. Back in the older civilizations, the priesthoods, who were the ones who said we know how the world works, we know the rules of this cosmos, they would pat the common man on the head and say you wouldn't understand. Today's high priests of knowledge, scientists, well, the very best of them. Maybe a lot of the average ones may be smug, but the very best of them compete with each other to get on PBS or to write magazine articles, to write popular books. So, whatever your interest is, there is some level at which you can find something at `Amazon.com`. You can find a magazine like Science News,
 
 [01:21:48] Art Bell:  
 Sure.
@@ -1431,7 +1431,7 @@ Yes,
 I would have been known today as Hazelwood. But because they looked for every excuse to try to stop my pipeline, they found an awful lot of my mistakes. And then civilization was wise enough to say, keep on criticizing, keep on criticizing, keep on criticizing. Okay, you're not coming up with anything new now. Go ahead and build your pipeline. And he said, "Now we have oil and caribou."
 
 [01:27:06] Art Bell:  
-Well, you know that's a that's a pretty interesting point. I've got to say. Listen, you've written a lot about aliens, contact with aliens. Let's take you into the area that you suggest you can speak on easily, and not that you seem to have any difficulties speaking on any of these areas. But you've done a lot with aliens, right? So
+Well, you know that's a pretty interesting point. I've got to say. Listen, you've written a lot about aliens, contact with aliens. Let's take you into the area that you suggest you can speak on easily, and not that you seem to have any difficulties speaking on any of these areas. But you've done a lot with aliens, right? So
 
 [01:27:27] David Brin:  
 Yeah,

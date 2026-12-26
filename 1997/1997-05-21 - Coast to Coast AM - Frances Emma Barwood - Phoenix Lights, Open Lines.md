@@ -1512,7 +1512,7 @@ Yeah. If anybody else has heard of that, you know, this thing has just been bugg
 Yeah.
 
 [01:51:58] Caller 13 (Scott):  
-Just that little that little escapade there cost me $150, suspended bust. They took my weapon away from me for six months, and took my driver's license away from me, and I didn't get all that reinstated till a month before I got out of service. You know, it-
+Just that little escapade there cost me $150, suspended bust. They took my weapon away from me for six months, and took my driver's license away from me, and I didn't get all that reinstated till a month before I got out of service. You know, it-
 
 [01:52:11] Art Bell:  
 Well, I look. Let me tell you something. I have serious questions about women in the military, period. And I have asked these questions before, and I get a lot of argument about it. And I know they now comprise a significant percentage of our military and are very necessary to what we do. But in combat situations, I don't know that I'm. Have any of you seen a movie? It's currently making the pay-per-view rounds, and I'm sitting here trying to think of the the name of it right now. It's a very good movie. It'll occur to me shortly, about the Gulf War and about a captain who flew a helicopter. And actually, it portrayed her. Well, I, you know, I don't want to tell you the plot of the movie. But it's worth seeing in view of what is going on right now. I highly recommend it, and I will go and get the name of the movie, or somebody will fax it to me. A very very good movie, by the way. West of the Rockies. You're on the air. Hello.
@@ -2423,7 +2423,7 @@ Thank you. Thanks. Take care. Yeah, sure. We're going to do that again soon too.
 Hi. The only thing I know about the Sacramento thing is my sister took a teddy bear, she threw the thing at me, hit me in the head, and said, "You listen to this guy," and I said, "Yes, I've been telling you about him for over a year," and that's what she did, and I don't understand it. What's wrong with that? So I'm interested to know what ran myself.
 
 [02:38:56] Art Bell:  
-Well, then that makes that makes at least two of us, and you know the TV crew was here for some period of time, and
+Well, then that makes at least two of us, and you know the TV crew was here for some period of time, and
 
 [02:39:04] Caller 24:  
 What what did you say to make my sister throw a a teddy bear?

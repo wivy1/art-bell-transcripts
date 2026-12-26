@@ -1121,7 +1121,7 @@ I was born a telepath, empath, high-level psychic abilities, and I've always bee
 No, that's a very good question. To those who, in effect, walk their own path, can they find the correct path?
 
 [01:23:02] David Scott:  
-Absolutely. You see, it's similar to having many tributaries and many streams flowing into a great river. For each individual that's on Earth, there's a separate path one must walk to find the one true path. There's only one way to the Father, and that's through Jesus Christ. Now, whether you have to find your way to Christ, your own way, that's your that's your life. That's the way you need to travel.
+Absolutely. You see, it's similar to having many tributaries and many streams flowing into a great river. For each individual that's on Earth, there's a separate path one must walk to find the one true path. There's only one way to the Father, and that's through Jesus Christ. Now, whether you have to find your way to Christ, your own way, that's your life. That's the way you need to travel.
 
 For someone to come to an individual and say, "Listen, either you believe the way I believe, or you're going to hell," is not of God. That is someone who doesn't understand the gospel of Jesus Christ.
 

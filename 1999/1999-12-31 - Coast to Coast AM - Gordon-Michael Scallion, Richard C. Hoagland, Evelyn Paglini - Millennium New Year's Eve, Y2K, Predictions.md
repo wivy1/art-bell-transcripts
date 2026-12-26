@@ -260,7 +260,7 @@ It all. That
 Man knew it then. What that? The man at the Coral Castle knew and utilized the same technology.
 
 [00:37:50] Gordon-Michael Scallion:  
-Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw he saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped.
+Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped.
 
 [00:38:37] Art Bell:  
 In other words, if we can't get a meter on it, we don't want it.
@@ -765,7 +765,7 @@ And then what I do is I make sure I spend my time trying to be centered and list
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?
 
 [01:37:47] Gordon-Michael Scallion:  
-I would I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next twenty-four month window, is going to be very critical. I'm hopeful that we'll just pass through it, and and the flares will not be enough to trigger it, and and we'll just
+I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next twenty-four month window, is going to be very critical. I'm hopeful that we'll just pass through it, and and the flares will not be enough to trigger it, and and we'll just
 
 [01:38:45] Art Bell:  
 Move on. Do you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next 24 months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
@@ -900,7 +900,7 @@ I was one of those who felt that the market would would do a correction near the
 But it didn't.
 
 [01:56:57] Gordon-Michael Scallion:  
-It didn't, and it's defying things, but if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
+It didn't, and it's defying things, but if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
 
 [01:57:46] Art Bell:  
 So in other words, the interest rates probably will bump a couple of times to try.
@@ -966,7 +966,7 @@ I see, I see some some major problems. There's a couple of things that are just,
 Did you see-
 
 [02:01:36] Gordon-Michael Scallion:  
-The internet with all of its its wonderfulness? Also, it's like anything; it has both both sides of the coin. And you know, it's very possible that that it contributes somewhat, not exclusively by any means, but it sets up at least the conditions for people to lose sight of things. That the family unit is in trouble has been in trouble. Socially, I see I see the speed up of the earth driving changes in social behaviors and patterns. Now, we also can look the family unit. We can look to the fact that you know, if we go back to when you and I were growing up, you know, we were playing with ham radio. We had a family. Things were different today. You know, both parents are working. Daycare is part of life. It's very busy. It's very competitive. Everything is running very very fast.
+The internet with all of its its wonderfulness? Also, it's like anything; it has both both sides of the coin. And you know, it's very possible that that it contributes somewhat, not exclusively by any means, but it sets up at least the conditions for people to lose sight of things. That the family unit is in trouble has been in trouble. Socially, I see the speed up of the earth driving changes in social behaviors and patterns. Now, we also can look the family unit. We can look to the fact that you know, if we go back to when you and I were growing up, you know, we were playing with ham radio. We had a family. Things were different today. You know, both parents are working. Daycare is part of life. It's very busy. It's very competitive. Everything is running very very fast.
 
 [02:02:38] Art Bell:  
 Everybody's on the internet. Ham radio is dying. As a matter of fact, by the way, they just restructured ham radio. The big announcement from the FCC, and they've reduced the code speed for any class of license down to five words per minute. Gordon, did you know that?
@@ -2976,7 +2976,7 @@ What is it that the truck drivers want?
 Ah, I don't know. Quite a bit. I don't know. It's kind of seems like they're just kind of everybody is starting to go against us a little bit, and.
 
 [03:59:42] Art Bell:  
-Oh, no, no. We we we love truck drivers. I live I live out here in the middle of the desert. If it wasn't for truck drivers, I wouldn't have a damn thing out here. Even toilet paper. We need you. Yes.
+Oh, no, no. We we we love truck drivers. I live out here in the middle of the desert. If it wasn't for truck drivers, I wouldn't have a damn thing out here. Even toilet paper. We need you. Yes.
 
 [03:59:54] Caller 22 (Todd):  
 Well, I mean, there's, you know, just like there's a few bad truck drivers. There's, you know, you only hear the words of the ones that are...

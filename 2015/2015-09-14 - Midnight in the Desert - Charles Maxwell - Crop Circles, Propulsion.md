@@ -929,7 +929,7 @@ That's right.
 Yes.
 
 [01:26:16] Charles Maxwell:  
-Yeah. Yeah. That was really interesting. Unfortunately, because it was in this, that's a Chilbolton formation as well, or that part of the world. So I'm afraid to say I don't have a lot of data on that one. It did come down, I think, about ten years ago. And so rather than put my foot in it, I'm just going to. I don't have enough kind of empirical data about what the layer that crop circle was. But off the top of my head, based on the ASCII disc, I have I have serious questions as to the legitimacy of that circle. I'm afraid.
+Yeah. Yeah. That was really interesting. Unfortunately, because it was in this, that's a Chilbolton formation as well, or that part of the world. So I'm afraid to say I don't have a lot of data on that one. It did come down, I think, about ten years ago. And so rather than put my foot in it, I'm just going to. I don't have enough kind of empirical data about what the layer that crop circle was. But off the top of my head, based on the ASCII disc, I have serious questions as to the legitimacy of that circle. I'm afraid.
 
 [01:26:53] Art Bell:  
 All right, all right. You're on the air with Charles Maxwell. Hello.
@@ -1444,7 +1444,7 @@ Yeah, me either. But I did want to correct Matt on something because I actually 
 What was that?
 
 [01:51:38] Caller 14 (Chris):  
-I'm a I'm a student of comparative religion at Christopher Newport University.
+I'm a student of comparative religion at Christopher Newport University.
 
 [01:51:42] Art Bell:  
 Yes.

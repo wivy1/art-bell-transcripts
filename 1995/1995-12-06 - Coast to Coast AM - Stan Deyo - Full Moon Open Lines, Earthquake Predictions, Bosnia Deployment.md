@@ -1921,7 +1921,7 @@ Okay, Stan. I know I don't have you for a long time. I would like to ask you how
 Well, on my web page is a good place place to start. I have the addresses on there of the U.S. Naval databases that I use. You can just click on your web page and it takes you there.
 
 [02:16:19] Art Bell:  
-Okay, there's now there's now a link between my web page, I understand, and yours. Correct.
+Okay, there's now a link between my web page, I understand, and yours. Correct.
 
 [02:16:24] Stan Deyo:  
 That's correct. They can go to your web page for people that have appeared on your show who have web pages. Click my name. That takes in my web page, and on my front page, there is a thing that says, well, down about three quarters of the way down, it says " Current Quakes," " Thermal Changes," and " Wave Height Changes." U.S. Naval Center, and you just click on those, and it takes you straight in, and then you have to pull those images down. And if you don't know how to kind of process them, you can write to me on email because my address is on the page, and I'll tell you how you you do it.

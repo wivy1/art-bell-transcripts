@@ -313,7 +313,7 @@ Well, I appreciate that.
 Okay, well, I don't think there was anything in the weed besides that.
 
 [00:35:24] Art Bell:  
-Besides weed, yeah. Okay. All right. So you saw you saw like a multitude of your faces.
+Besides weed, yeah. Okay. All right. So you saw like a multitude of your faces.
 
 [00:35:31] Caller 5 (Eric):  
 No, there were men, women. Most of them were Asian. Some were retarded, really deformed faces, and I just sat there and watched it like a movie.
@@ -1925,7 +1925,7 @@ I'm in South Carolina.
 Okay, South Carolina. Welcome to the program.
 
 [02:11:03] Caller 24 (Laura):  
-Thank you. I just started recently listening to you. My husband got me listening to you. I back when I was eighteen. I'm twenty-four now. I was watching my aunt's child, and it was it was dark. It was late at night. We were upstairs, and she's got a window at the bottom of stairs, and it's high up. It's higher than the trees, you know. At night, when the window makes like a mirror effect.
+Thank you. I just started recently listening to you. My husband got me listening to you. I back when I was eighteen. I'm twenty-four now. I was watching my aunt's child, and it was dark. It was late at night. We were upstairs, and she's got a window at the bottom of stairs, and it's high up. It's higher than the trees, you know. At night, when the window makes like a mirror effect.
 
 [02:11:37] Art Bell:  
 Oh, of course, yes.

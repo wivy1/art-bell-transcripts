@@ -754,7 +754,7 @@ Yeah.
 It is. And from what what is the dimension like that you are from?
 
 [00:29:29] Caller 5:  
-It's very similar, and that's one that's one problem that I had there was when I was sent. They gave me this special card that I was supposed to when I come back.
+It's very similar, and that's one problem that I had there was when I was sent. They gave me this special card that I was supposed to when I come back.
 
 [00:29:40] Art Bell:  
 You were sent.

@@ -2167,7 +2167,7 @@ You can't have it both. You cannot have it both ways. But the thing, the thing a
 Look, Bob Dole has made a brilliant move, and it's got you sick.
 
 [02:13:32] Caller 36 (Charlie):  
-Bob Dole. Let me say something. Bob Dole is basically like Jimmy Carter. I like Jimmy Carter, but Jimmy Carter projected weakness, and so does Bob Dole. And it's an unfortunate thing because Bob Dole's a nice guy, but he's going up against a guy, Bill Clinton. And to be honest with you, Bill Clinton is not a nice guy, and it's a it's a mismatch. And a lot of Republicans—
+Bob Dole. Let me say something. Bob Dole is basically like Jimmy Carter. I like Jimmy Carter, but Jimmy Carter projected weakness, and so does Bob Dole. And it's an unfortunate thing because Bob Dole's a nice guy, but he's going up against a guy, Bill Clinton. And to be honest with you, Bill Clinton is not a nice guy, and it's a mismatch. And a lot of Republicans—
 
 [02:13:50] Art Bell:  
 No! Bill Clinton is not a nice guy?
@@ -2383,7 +2383,7 @@ Yeah. Most of them, most of them did. There were a few people that did not belie
 Well, I certify it was you.
 
 [02:22:01] Caller 38 (Leon):  
-Yeah, that was great. You know, I have to say too, I really enjoyed the book signing. I had had a blast. I want to say one thing. I met I met a really nice lady that I went through the line with, and I took her picture with you, and I got her address to send her that picture. And her name's Helen, and she's from Seattle. And if she happens to be listening, I lost your address, and if you she has mine, if she I'd just love to send her that picture. If she could get a you know write me. All right. Well, I
+Yeah, that was great. You know, I have to say too, I really enjoyed the book signing. I had had a blast. I want to say one thing. I met a really nice lady that I went through the line with, and I took her picture with you, and I got her address to send her that picture. And her name's Helen, and she's from Seattle. And if she happens to be listening, I lost your address, and if you she has mine, if she I'd just love to send her that picture. If she could get a you know write me. All right. Well, I
 
 [02:22:32] Art Bell:  
 Bet she's listening. So Helen, send your address to
@@ -2734,7 +2734,7 @@ You know your box of parts.
 Ah, yes.
 
 [02:42:10] Caller 44:  
-I just remembered that if you wrote it down, that I made I made a prediction in January, that that was after the Alien film came out, you know, and I didn't think I wasn't too impressed. Yeah. I said that somebody would have a box in their house that would and it would be full of Roswell evidence and it would be the real smoking gun.
+I just remembered that if you wrote it down, that I made a prediction in January, that that was after the Alien film came out, you know, and I didn't think I wasn't too impressed. Yeah. I said that somebody would have a box in their house that would and it would be full of Roswell evidence and it would be the real smoking gun.
 
 [02:42:29] Art Bell:  
 Well, did you make that prediction during our official prediction period or was that after?

@@ -167,7 +167,7 @@ My guest, Professor Gerald Uelmen, OJ Simpson's attorney, and we'll get back to 
 Back now to Professor Uelmen, professor from Milo in El Paso. He asks me, "How does it feel, Art, to be dancing with the devil?" So there you go, Professor. They just attach it right to you, don't they?
 
 [00:23:20] Gerald Uelmen:  
-Yeah, you run into a lot of that, and you know, defense lawyers learn to live with that. We're in we're in a business where we know we're going to be identified with the unpopularity of our client.
+Yeah, you run into a lot of that, and you know, defense lawyers learn to live with that. We're in a business where we know we're going to be identified with the unpopularity of our client.
 
 [00:23:35] Art Bell:  
 Yeah, sort of talk show hosts, believe me.
@@ -1155,7 +1155,7 @@ I mean, without rain, what's it going to be like mid August?
 Right, it's not going to get any rain. It's the winds are too high and it's just it's blowing it out. It's almost uncontrollable. They don't know what to do.
 
 [01:52:08] Art Bell:  
-That's what that's what I'm hearing. Uncontrollable, and
+That's what I'm hearing. Uncontrollable, and
 
 [01:52:10] Caller 16:  
 They've got scare in their voices, and that's not good.
@@ -1635,7 +1635,7 @@ How you doing? Fine. the other night when you was having that discussion about s
 Oh yes.
 
 [02:10:18] Caller 24:  
-I've been I've been trying to get in. I want to know. You say you really don't know which way you'd go on that if it was your family.
+I've been trying to get in. I want to know. You say you really don't know which way you'd go on that if it was your family.
 
 [02:10:26] Art Bell:  
 Yeah, if it was a family member, I have no fixed easy answer for you. And and you know I've thought about it since we did that show. Yeah. I still don't have a fixed, easy answer.

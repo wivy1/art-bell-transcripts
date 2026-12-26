@@ -1366,7 +1366,7 @@ Mm-hmm.
 Is it possible?
 
 [01:37:57] Elton Elliott:  
-I would I would say probably with biotechnology you could do the same thing. You would need to go say as far as nanotech. Okay, in other word, in other words, yeah, that could that could be that could be something that could be done with today's technology.
+I would say probably with biotechnology you could do the same thing. You would need to go say as far as nanotech. Okay, in other word, in other words, yeah, that could that could be that could be something that could be done with today's technology.
 
 [01:38:11] Art Bell:  
 May have already done-

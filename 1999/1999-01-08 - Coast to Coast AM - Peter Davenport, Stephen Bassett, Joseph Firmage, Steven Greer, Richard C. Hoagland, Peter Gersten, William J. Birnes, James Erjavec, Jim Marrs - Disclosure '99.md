@@ -445,7 +445,7 @@ Well, your question will be answered time and time again for the next several ye
 Yes.
 
 [00:57:14] Joseph Firmage:  
-The actual authenticity and pristine originality of the information in these documents and the documents themselves is, of course, the most important question surrounding these materials. But I want to stress something that isn't widely discussed with any of the majestic documents or any of the other reported physical material evidence that surfaced around the UFO phenomenon, and that is that the mere existence of documents as sophisticated as most of these are strongly implies the truth of and the legitimate- the legitimacy of an underlying phenomenon, almost all of the serious-minded debunkers and supporters alike agree on one thing, and that is that is that these documents were authored in or by the intelligence community of a superpower.
+The actual authenticity and pristine originality of the information in these documents and the documents themselves is, of course, the most important question surrounding these materials. But I want to stress something that isn't widely discussed with any of the majestic documents or any of the other reported physical material evidence that surfaced around the UFO phenomenon, and that is that the mere existence of documents as sophisticated as most of these are strongly implies the truth of and the legitimate- the legitimacy of an underlying phenomenon, almost all of the serious-minded debunkers and supporters alike agree on one thing, and that is that these documents were authored in or by the intelligence community of a superpower.
 
 [00:58:19] Art Bell:  
 We'll be right back.

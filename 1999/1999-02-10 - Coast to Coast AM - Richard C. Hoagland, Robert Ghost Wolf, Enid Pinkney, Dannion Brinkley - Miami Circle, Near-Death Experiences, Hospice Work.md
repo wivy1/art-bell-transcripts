@@ -1734,7 +1734,7 @@ Well, remember, Art, we need volunteers for a lot of things. I mean, two things:
 Somebody wants to contact somebody because they want to volunteer. How do they do it?
 
 [02:08:51] Dannion Brinkley:  
-They would they would write or call Compassion in Action, and it's Compassion in Action as Post Office Box 84013, Los Angeles, California 90073, or they could call us at three two three. No, wait, wait,
+They would write or call Compassion in Action, and it's Compassion in Action as Post Office Box 84013, Los Angeles, California 90073, or they could call us at three two three. No, wait, wait,
 
 [02:09:11] Art Bell:  
 hold on. No, that that'd be wrong. That's not a good area code.

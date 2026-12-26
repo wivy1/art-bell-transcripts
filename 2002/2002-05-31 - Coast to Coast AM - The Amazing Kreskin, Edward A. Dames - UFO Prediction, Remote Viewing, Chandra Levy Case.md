@@ -377,7 +377,7 @@ We don't know though, because we haven't been around with an industrial world to
 But I mean, the cycle happens here regardless of us.
 
 [00:32:50] Art Bell:  
-I understand. I understand that, sir. But with regard to whether we have any part in say bringing it on earlier or delaying it or anything else, we have we have no idea what the effect of modern civilization is on this cycle or any cycle. That chapter has not yet been written. We're in, you know, we're writing that one right now. On the first time caller line, you're on the air. Hi.
+I understand. I understand that, sir. But with regard to whether we have any part in say bringing it on earlier or delaying it or anything else, we have no idea what the effect of modern civilization is on this cycle or any cycle. That chapter has not yet been written. We're in, you know, we're writing that one right now. On the first time caller line, you're on the air. Hi.
 
 [00:33:16] Caller 5 (Bill):  
 Hi, how you doing, Arthur?
@@ -473,7 +473,7 @@ You know, I didn't. I, I, a million people told me what you're telling me, and s
 Okay.
 
 [00:35:54] Art Bell:  
-I went, I went out and did all those measurements. Believe me, just like people said to
+I went out and did all those measurements. Believe me, just like people said to
 
 [00:35:59] Caller 6:  
 I've just been wanting to bring that up to you ever since you mentioned it.
@@ -820,7 +820,7 @@ Allow. How flat out, Ed? How sure are you we actually have that capability. Just
 Hypothesis, aren't? But I will tell you, you live close to a really interesting place. Things come and go out of that area a lot. At Mach 17, Mach 20, that's pretty fast. That's enough to be, you know, that's bad out of hell fast. That's enough to be someplace really quick. So that enough so that if you see something being fueled on the other side of the world, it may not reach. You know, they may not reach. They may not be able to top that baby off before it's destroyed on the ground. So by destruction, what I mean is, you know, we're not detonating the weapon in place because that would be just as stupid as us allowing a so we're destroying the capability to detonate the weapon in situ. Now, of course, the Pakistanis, if we did that, would be very upset. Well, let me ask
 
 [01:06:55] Art Bell:  
-You this: look at India, look at Pakistan. Remember the United States and the Soviet Union in the standoff, the Cold War. Certainly, I think it was pretty clear that if the Russians, Soviets, excuse me, so long ago, had thought we were we were defenseless, they would have erased this country in a New York second. They would have launched on this country, and that would have been that. I mean, if they knew we were we could not fight back with nuclear weapons, so what makes you think that India wouldn't take advantage immediately of the situation, take not only Kashmir, but perhaps take over Pakistan as well?
+You this: look at India, look at Pakistan. Remember the United States and the Soviet Union in the standoff, the Cold War. Certainly, I think it was pretty clear that if the Russians, Soviets, excuse me, so long ago, had thought we were defenseless, they would have erased this country in a New York second. They would have launched on this country, and that would have been that. I mean, if they knew we were we could not fight back with nuclear weapons, so what makes you think that India wouldn't take advantage immediately of the situation, take not only Kashmir, but perhaps take over Pakistan as well?
 
 [01:07:43] Edward A. Dames:  
 It's that could very well happen, Art.

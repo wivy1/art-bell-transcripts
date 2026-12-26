@@ -838,7 +838,7 @@ Ah, well, to begin with, what you-the first question-I think was something to do
 Yes. Yes.
 
 [01:09:59] Stan Deyo:  
-Certainly, I know they used hypnosis on us as teenagers when they were training us at the academy, and after that. So yes, I suppose it's possible. I have used the technique you're talking about as well for a number of years as I go to sleep, and possibly that's what keeps it going. I don't know. The magnetic field things-hard for me to say. The crop circle photos that Art has on his on the web page there-the recent ones over at Stonehenge, and the one that looks like a double DNA thing, looks, in my opinion, more like the double DNA thing, like a wave interaction between two nuclear or celestial bodies. It looks more like atoms with waves, probably ninety degrees out of phase or so. Using wave theory, I think that there's a lot more that we can learn from the universe that we're in, a lot more effects and new techniques that we can we can discover. So, unfortunately, I haven't I haven't I haven't done what you're speaking of, so I don't know whether it will work or what will happen. Art, can we?
+Certainly, I know they used hypnosis on us as teenagers when they were training us at the academy, and after that. So yes, I suppose it's possible. I have used the technique you're talking about as well for a number of years as I go to sleep, and possibly that's what keeps it going. I don't know. The magnetic field things-hard for me to say. The crop circle photos that Art has on his on the web page there-the recent ones over at Stonehenge, and the one that looks like a double DNA thing, looks, in my opinion, more like the double DNA thing, like a wave interaction between two nuclear or celestial bodies. It looks more like atoms with waves, probably ninety degrees out of phase or so. Using wave theory, I think that there's a lot more that we can learn from the universe that we're in, a lot more effects and new techniques that we can discover. So, unfortunately, I haven't I haven't I haven't done what you're speaking of, so I don't know whether it will work or what will happen. Art, can we?
 
 [01:11:09] Art Bell:  
 All right, wait before we go on. I just received a fax from somebody named Jan in French Polynesia, believe it or not, Stan. It says hi, Art. I've got a question for Stan in Australia. Good grief! This is Tahiti, he says, and several of our outer islands of French Polynesia suffered serious damage this last weekend when four to six meter waves swept through the territory. These high seas came from the Roaring Forties, south of the Austral Islands. Does he know if there were any recent earthquakes in the area that would have caused this reaction? He's been trying to call in and hasn't made it yet.
@@ -1698,7 +1698,7 @@ They're not all physics majors.
 Well, I noticed that because the last your fax who called in said that the accelerating photons. Yes. Well, last time I checked, I don't think a photon can accelerate. I mean that's just through my you know course work and experience and whatnot.
 
 [01:51:15] Stan Deyo:  
-You're saying you're saying the velocity of light is constant?
+You're saying the velocity of light is constant?
 
 [01:51:17] Caller 24 (Shane):  
 Yes.
@@ -2892,7 +2892,7 @@ Wow.
 That's a lot of work for Doug and Dave.
 
 [02:42:16] Caller 43:  
-Exactly. And I've heard other explanations, but it's still it's quite a mystery. And I'm wondering, I'm wondering when are you going to get my favorite author on your show?
+Exactly. And I've heard other explanations, but it's still it's quite a mystery. And I'm wondering when are you going to get my favorite author on your show?
 
 [02:42:30] Art Bell:  
 Who would that be?

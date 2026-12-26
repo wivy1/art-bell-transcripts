@@ -544,7 +544,7 @@ Right.
 I'd be interested how many of your listeners would agree with that. What they think.
 
 [00:51:30] Art Bell:  
-I think most people agree with it. A lot of people agree with a lot of what Harry Browne says, and it's a shame he's not going to be in the debates. But he-he certainly will be here. Thank you very much for the call, and I really wish I could give you a better answer. I'm trying to be as honest as I can about this gay marriage thing, and I'm going to have to do some thinking about it because there are there are arguments on both sides. Wildcard line, you're on the air. Hi.
+I think most people agree with it. A lot of people agree with a lot of what Harry Browne says, and it's a shame he's not going to be in the debates. But he-he certainly will be here. Thank you very much for the call, and I really wish I could give you a better answer. I'm trying to be as honest as I can about this gay marriage thing, and I'm going to have to do some thinking about it because there are arguments on both sides. Wildcard line, you're on the air. Hi.
 
 [00:52:09] Caller 8 (Dave):  
 Hi, Art. This is Dave KSMa.
@@ -1426,7 +1426,7 @@ So I would consider just you know, heterosexual relationships is is is not reall
 These same Christian talk shows that you're talking about. What do they say about abortion?
 
 [02:09:51] Caller 20 (Joseph):  
-Well, it's the same thing. I've changed my mind on abortion too. I, I had a lady friend, and you know, we were living together for like 14 years, and and she had an abortion, our first and only child we ever we ever conceived.
+Well, it's the same thing. I've changed my mind on abortion too. I, I had a lady friend, and you know, we were living together for like 14 years, and and she had an abortion, our first and only child we ever conceived.
 
 [02:10:06] Art Bell:  
 Did you agree to it?

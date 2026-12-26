@@ -1384,7 +1384,7 @@ Absolutely, but but I think let me just try and make a pass at the positive thin
 Are you not though somewhat in contradiction with yourself though? Because you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.
 
 [01:46:47] George Carlin:  
-Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a chemical accident, and I don't think there's any hope for us. The other thing, the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
+Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a chemical accident, and I don't think there's any hope for us. The other thing, the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
 
 [01:47:37] Art Bell:  
 A chemical accident. We crawled, in other words, way back when, out of some mud puddle or the ocean to become what we are now.
@@ -1588,7 +1588,7 @@ Yeah, it's nice to consider. And I'm not even prepared, Art. You know, I have a 
 Yeah.
 
 [01:54:54] George Carlin:  
-And I can listen to that, and I can hear how bad it is. I don't care, Art. You see, I'm just a person who doesn't care about these things. I really don't care. I know that when things like an earthquake, like I say, when when the amusement park ride is out of your control, you have to just hold on and enjoy the ride. And I know that that is a possibility, as you say, between now and the spring. I'm just I'm just hoping that a lot of overseas, a lot of other countries get really chaotic.
+And I can listen to that, and I can hear how bad it is. I don't care, Art. You see, I'm just a person who doesn't care about these things. I really don't care. I know that when things like an earthquake, like I say, when when the amusement park ride is out of your control, you have to just hold on and enjoy the ride. And I know that that is a possibility, as you say, between now and the spring. I'm just hoping that a lot of overseas, a lot of other countries get really chaotic.
 
 [01:55:20] Art Bell:  
 They're going to get hammered.
@@ -3009,7 +3009,7 @@ Yes, I am.
 Well, I want to mention to my fellow hams again that now that conditions are getting better, and they really are. Oh man, they're getting so much better. I am going to be on twenty-nine point six during the daytime on FM on ten meters.
 
 [03:25:34] Caller 17:  
-Now the FM. Let's see, that's a that's a band. I've worked ten meters before, but I haven't really. I'm familiar with that area of the band. I've just never worked there.
+Now the FM. Let's see, that's a band. I've worked ten meters before, but I haven't really. I'm familiar with that area of the band. I've just never worked there.
 
 [03:25:45] Art Bell:  
 Well, FM is really cool. It's so cool that when the band is right, you can be talking to somebody in New Zealand.

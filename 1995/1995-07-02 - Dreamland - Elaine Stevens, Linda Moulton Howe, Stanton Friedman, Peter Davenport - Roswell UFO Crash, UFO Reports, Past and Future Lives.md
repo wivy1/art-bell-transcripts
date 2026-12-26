@@ -1863,7 +1863,7 @@ Where are you calling from in Alaska?
 Wasilla, Alaska.
 
 [01:58:27] Art Bell:  
-Wasilla, Alaska. That's a that's a very, very good question. Have you ever observed that ability?
+Wasilla, Alaska. That's a very, very good question. Have you ever observed that ability?
 
 [01:58:34] Elaine Stevens:  
 Yes, I've had people lapse into German. Was the language that my client lapsed into? And I would need, I would repeatedly throughout the session needed to say to him, "Please speak in English. I do not understand German." And he would revert back to English.

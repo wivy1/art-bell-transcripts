@@ -1419,7 +1419,7 @@ I believe that we shouldn't have any businesses at all. We should atomize, atomi
 Well,
 
 [02:53:22] Harry Browne:  
-Well that's interesting. I think I think I'd like to leave that because it's so far from the realm of possibility right now that we have more immediate concerns that affect us in this election, and one of them is of course getting the government out of our incomes, and that is the primary plank in my campaign platform, which is to repeal the income tax and replace it with nothing, so that everything you make is yours to spend, to save, to give away as you see fit. And I remember what it was I wanted to say to the caller a couple of minutes ago when he said that he didn't agree with me completely on the drug issue. I want always that you keep this in perspective. We're bound to disagree on some things we've covered such a gamut of things here this morning.
+Well that's interesting. I think I'd like to leave that because it's so far from the realm of possibility right now that we have more immediate concerns that affect us in this election, and one of them is of course getting the government out of our incomes, and that is the primary plank in my campaign platform, which is to repeal the income tax and replace it with nothing, so that everything you make is yours to spend, to save, to give away as you see fit. And I remember what it was I wanted to say to the caller a couple of minutes ago when he said that he didn't agree with me completely on the drug issue. I want always that you keep this in perspective. We're bound to disagree on some things we've covered such a gamut of things here this morning.
 
 [02:54:06] Art Bell:  
 Yes.

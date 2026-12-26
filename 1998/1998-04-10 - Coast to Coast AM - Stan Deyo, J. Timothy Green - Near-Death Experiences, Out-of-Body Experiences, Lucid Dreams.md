@@ -2264,7 +2264,7 @@ And I was really amazed to hear you talking about lucid dreams, because when I w
 Okay, I understand exactly what you're talking about, but I'm not certain that that's lucid dreaming. I'm not sure that it is. In other words, I too, in around fifth and sixth grade, I was bored to tears with school. It was so boring, and you know, I would try and disconnect myself from what was going on and go inside my own head, and I did that. Now, is that lucid dreaming? I'm not so sure.
 
 [03:14:34] Caller 16 (Huck):  
-Yeah, it was. It was just so amazing, and I've told a few people about it, and I've never really met anybody who's who's actually. I mean, it was like, it was at the point where I can I can lay down right now and close my eyes and just think, and it was like that. But it would be like that the whole night, and it was just amazing. And it doesn't happen anymore. Now I have dreams, and I guess what you'd call normal sleep. But for a while there, I was just like completely conscious the entire night, even though I was asleep.
+Yeah, it was. It was just so amazing, and I've told a few people about it, and I've never really met anybody who's who's actually. I mean, it was like, it was at the point where I can lay down right now and close my eyes and just think, and it was like that. But it would be like that the whole night, and it was just amazing. And it doesn't happen anymore. Now I have dreams, and I guess what you'd call normal sleep. But for a while there, I was just like completely conscious the entire night, even though I was asleep.
 
 [03:15:05] Art Bell:  
 This would have been a very very good question for the doctor.

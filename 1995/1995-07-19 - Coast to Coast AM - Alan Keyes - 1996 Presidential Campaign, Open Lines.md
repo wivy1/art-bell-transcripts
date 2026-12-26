@@ -1194,7 +1194,7 @@ Oh, the idea. Once you start putting that idea in motion, once you start enforci
 You can only enforce laws against the result.
 
 [01:46:14] Caller 8 (Charles):  
-Away people's opportunity. That's where I have a problem with it, and we have to do something about it. We cannot allow people, skilled people, not to get positions that they that they are generally qualified for.
+Away people's opportunity. That's where I have a problem with it, and we have to do something about it. We cannot allow people, skilled people, not to get positions that they are generally qualified for.
 
 [01:46:27] Caller 9 (DJ):  
 Why do we have to do anything about it?

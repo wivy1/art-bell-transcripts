@@ -3289,7 +3289,7 @@ It's weird because there is a very narrow-minded take on this whole subject. You
 Yeah,
 
 [02:45:07] William Buhlman:  
-We don't want to deal with it. And it's a shame because this is, you know, this is so important to everybody because this is this is where we're all going. We're all going to become non-physical beings very shortly. I mean, in the big picture, what's 30 years or 20 years or whatever? And this is important stuff that impacts everybody's life.
+We don't want to deal with it. And it's a shame because this is, you know, this is so important to everybody because this is where we're all going. We're all going to become non-physical beings very shortly. I mean, in the big picture, what's 30 years or 20 years or whatever? And this is important stuff that impacts everybody's life.
 
 [02:45:31] Art Bell:  
 That I recognize, and that's the reason this program is here on such a large national scale. Yes, there's not very many others like it, but it's here because we're telling people things that they can't hear anywhere else. That's all there is to it. They can't hear them anywhere else. It doesn't make everything we say true, but we explore areas that are not explored elsewhere in great detail, and there's just not much of that going on out there right now. Wildcard line, you're on the air with William Buhlman. Hi.

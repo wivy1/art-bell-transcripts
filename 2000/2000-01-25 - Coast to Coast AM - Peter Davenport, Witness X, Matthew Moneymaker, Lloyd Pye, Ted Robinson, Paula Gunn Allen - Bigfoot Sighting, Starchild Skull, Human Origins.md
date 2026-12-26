@@ -1433,7 +1433,7 @@ Well, it's as he said earlier. Certainly not entirely human. One one can argue t
 Yeah, I listen to him very closely, and in every way that he could seem to be trying to say it, even though he didn't come right out and say it, I definitely got the impression that he feels it was not human.
 
 [01:56:41] Lloyd Pye:  
-Yeah. Well, he has to speak a lot more elliptically than I do. I mean, I can tell you, there's nothing like that in the books, and and we those of us that have studied and really looked for it know that this is this is something. You know, another hallmark we no one's mentioned yet, but another hallmark of deformity is asymmetry. You get lopsidedness. You don't get this thing is astonishingly symmetrical everywhere you look in it, particularly in the eye sockets. Those who would like to say, well, some kind of cranial pressure pressed those eye sockets down like that.
+Yeah. Well, he has to speak a lot more elliptically than I do. I mean, I can tell you, there's nothing like that in the books, and and we those of us that have studied and really looked for it know that this is something. You know, another hallmark we no one's mentioned yet, but another hallmark of deformity is asymmetry. You get lopsidedness. You don't get this thing is astonishingly symmetrical everywhere you look in it, particularly in the eye sockets. Those who would like to say, well, some kind of cranial pressure pressed those eye sockets down like that.
 
 [01:57:14] Art Bell:  
 Right, but but but it's symmetrical in both sides. Absolutely, perfect.

@@ -997,7 +997,7 @@ Is that the name of a planet?
 No, it's an alien.
 
 [00:56:34] Art Bell:  
-Oh, I see. So it's a, it's a race.
+Oh, I see. So it's a race.
 
 [00:56:36] Caller 12 (Jimmy):  
 Yeah, like you have people.
@@ -3092,7 +3092,7 @@ Yeah. Well. Anyway, they used to make us- they'll make them like they used to.
 Anyway, what's on your mind?
 
 [02:16:39] Caller 35:  
-Well, I tell you, all right. The other night when I got it through, I got so mixed up when you picked it up that I forgot what I was going to say. But I remember tonight. Chuck Harder the other night discussed Windows 95, and he doesn't want it on his computer either because apparently he's afraid the bugs will ruin his memory in, in his- So he doesn't have it either. He's using, he's using Windows 3.1.
+Well, I tell you, all right. The other night when I got it through, I got so mixed up when you picked it up that I forgot what I was going to say. But I remember tonight. Chuck Harder the other night discussed Windows 95, and he doesn't want it on his computer either because apparently he's afraid the bugs will ruin his memory in, in his- So he doesn't have it either. He's using Windows 3.1.
 
 [02:17:01] Art Bell:  
 I would have imagined Chuck's worry would have been more, you know, conspiracy-oriented, like maybe the, you know, getting information from him and issues of privacy and the Council on Foreign Relations reviewing Chuck's computer. Well. Anyway,

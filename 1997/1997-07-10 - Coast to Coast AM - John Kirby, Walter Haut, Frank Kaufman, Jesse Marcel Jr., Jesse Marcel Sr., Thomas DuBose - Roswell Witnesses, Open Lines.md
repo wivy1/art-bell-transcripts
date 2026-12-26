@@ -1847,7 +1847,7 @@ Well, we colonize. We well, first man on Mars. It happens about 2008. Okay. We b
 Well, that figures. And how did you get an opportunity to go to Mars? I mean, you claim that you're a homosexual, and you were in a an elite group that would not have favored you. Were you was was your going to Mars a different kind of being banished, or how did you get to go to Mars?
 
 [02:24:52] Caller 12 (Sam):  
-Well, it has nothing to do with my homosexuality. It was it was actually before the revolution.
+Well, it has nothing to do with my homosexuality. It was actually before the revolution.
 
 [02:25:01] Art Bell:  
 Revolution.
