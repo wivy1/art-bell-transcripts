@@ -721,7 +721,7 @@ You know, you're absolutely right. But it looks like a mutation. It looks more l
 Okay, but we don't we we we don't know what it is. I mean, you just you recited. I thought a pretty good example of one effect of overpopulation, and that is AIDS, which compromises the human immune system, and it continues to morph faster than we can come up with ways to slow it down.
 
 [01:57:23] William Louis McDonald:  
-Yeah, but autistics are well able to reproduce. I mean, I'm barely touched by it, but you know, I mean, I can get a lady pregnant at the drop of a hat. Autistic people can reproduce. If anything, they might be less responsible in their reproduction than than you know others. So,
+Yeah, but autistics are well able to reproduce. I mean, I'm barely touched by it, but you know, I mean, I can get a lady pregnant at the drop of a hat. Autistic people can reproduce. If anything, they might be less responsible in their reproduction than you know others. So,
 
 [01:57:46] Art Bell:  
 Autism is genetically passed on. We know that for certain, or not?

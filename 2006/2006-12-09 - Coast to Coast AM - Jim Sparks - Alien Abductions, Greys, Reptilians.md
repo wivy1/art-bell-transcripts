@@ -677,7 +677,7 @@ And
 They're not. There's no sexual differentiation.
 
 [01:29:02] Jim Sparks:  
-The groin area is if it's covered, you can't see it. Now I always it's like mashed in, so where you couldn't tell. But the I always get a sense, and I have over the years that better than 95% of of the greys that have I've encountered were male, and on rare occasions I've gotten have had experiences with a feminine touch where I thought it was women. Now, kind of where I was going to go later, but I'll touch on it now.
+The groin area is if it's covered, you can't see it. Now I always it's like mashed in, so where you couldn't tell. But the I always get a sense, and I have over the years that better than 95% of the greys that have I've encountered were male, and on rare occasions I've gotten have had experiences with a feminine touch where I thought it was women. Now, kind of where I was going to go later, but I'll touch on it now.
 
 [01:29:34] Art Bell:  
 No, no, that's fine. Why Why did you think? I mean, other than with no obvious sexual reference, why would you think male or female?

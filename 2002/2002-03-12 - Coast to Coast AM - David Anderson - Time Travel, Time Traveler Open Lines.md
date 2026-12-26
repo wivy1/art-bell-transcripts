@@ -1622,7 +1622,7 @@ When you slow down too far, the field becomes unstable.
 Yeah.
 
 [01:22:32] Art Bell:  
-So does that suggest that ultimately time travel going forward is going to be easier to achieve than than going back?
+So does that suggest that ultimately time travel going forward is going to be easier to achieve than going back?
 
 [01:22:41] David Anderson:  
 Oh, actually, we we that's a very accurate statement today, even without any knowledge of our research or any of the other researches going on research going on around the world. Yes, time travel in a forward direction is much easier and much more achievable today than time travel in a reverse direction.
@@ -1772,7 +1772,7 @@ But in the 10%, you did not destroy. What were you able to demonstrate?
 We were able to clearly show, clearly show that the that we were able to alter the time rates. The species, I can't remember the name of the species, the Latin name for it, but we have consultants who help us with this. But had a very, very predictable germination cycle and life cycle. We were able to show in that the samples inside the field versus the samples outside of the field experienced a much greater time time rate and a shorter life cycle, and vice versa.
 
 [01:33:45] Art Bell:  
-I take it because acceleration is easier than than the reverse. That you would accelerate them would be your best demonstration. So, in other words, a seed put in there versus the control seed outside the field would be well into germination.
+I take it because acceleration is easier than the reverse. That you would accelerate them would be your best demonstration. So, in other words, a seed put in there versus the control seed outside the field would be well into germination.
 
 [01:34:02] David Anderson:  
 Yes.

@@ -3101,7 +3101,7 @@ So, in almost every way.
 Almost, yes.
 
 [02:53:51] Art Bell:  
-And you would cite no no doubt examples of intelligence tests that would seem to show whites scoring higher than than blacks.
+And you would cite no no doubt examples of intelligence tests that would seem to show whites scoring higher than blacks.
 
 [02:54:04] Caller 38 (Steve):  
 Yes.

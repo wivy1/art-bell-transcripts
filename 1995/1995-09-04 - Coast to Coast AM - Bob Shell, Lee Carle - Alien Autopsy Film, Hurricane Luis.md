@@ -422,7 +422,7 @@ Some some people have already criticized it for being too good as it is. But wha
 Right. Well, that, that was another question. People will say, well, old film like that ought to have streaks, and I'm not the expert. You are in this area, but you know we've all seen it- the streaks and the little blurs and white blobs that appear and all the rest of that.
 
 [00:23:33] Bob Shell:  
-That comes from, from duplication and from repeated projection. This film has not been duplicated or projected, so it has no scratches from projection and it has no dust spots, which is what those blobs are from being copied.
+That comes from duplication and from repeated projection. This film has not been duplicated or projected, so it has no scratches from projection and it has no dust spots, which is what those blobs are from being copied.
 
 [00:23:51] Art Bell:  
 So it was, in essence, really a pristine copy.

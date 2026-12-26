@@ -612,7 +612,7 @@ Exactly. The isotope uranium 128, when it impacts against composite armor, it cr
 Mm-hmm.
 
 [01:16:38] Caller 3:  
-Pretty pretty lethal to the enemy tank if it doesn't brew up. But on the battlefield itself, it it's sort of an underlying. It we were worried more about that than than any NBC problem.
+Pretty pretty lethal to the enemy tank if it doesn't brew up. But on the battlefield itself, it it's sort of an underlying. It we were worried more about that than any NBC problem.
 
 [01:17:00] Art Bell:  
 All right, Joyce, the man has a point. I've heard a great deal about the depleted uranium problem. Now he brought up the fact that when it hits a tank, it creates a dust. I'm sure it does. But when it's fired, it creates a dust as well. What do you know about that?

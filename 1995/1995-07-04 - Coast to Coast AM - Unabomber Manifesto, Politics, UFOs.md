@@ -2829,7 +2829,7 @@ That they experience a similar knowledge about the person who they're talking ab
 
 Now she was alive 40 years before this black child was born, and exist coexisted at the same 10 years she lived, and then 10 years later she is defining how this murder happened.
 
-Now, it seems to me that she acquired this knowledge by other reasons than than some kind of you know previous lives or something like that. There's another case where
+Now, it seems to me that she acquired this knowledge by other reasons than some kind of you know previous lives or something like that. There's another case where
 
 [03:48:07] Art Bell:  
 Could be, sir. Who knows?

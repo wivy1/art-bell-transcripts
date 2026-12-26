@@ -762,7 +762,7 @@ It wasn't dark. It was blue gray. It had a beautiful hue to it. This the place t
 Right, but the tunnel itself was darker.
 
 [00:49:59] Dannion Brinkley:  
-It was darker. It completely enveloped me, and I, for the first time, felt an energy pulling me. You know, in the blue, in the place that I was floating, there was no breeze or anything. It was like I existed within this framework. I was a part of it, and it was like being more buoyant than, than you know, floating on water, but like floating in the air, like just skydiving and just floating. And then this tunnel enveloped me, and there was a force that was moving, and like like how a tide does in the ocean, you know, you get pulled along by the tide.
+It was darker. It completely enveloped me, and I, for the first time, felt an energy pulling me. You know, in the blue, in the place that I was floating, there was no breeze or anything. It was like I existed within this framework. I was a part of it, and it was like being more buoyant than you know, floating on water, but like floating in the air, like just skydiving and just floating. And then this tunnel enveloped me, and there was a force that was moving, and like like how a tide does in the ocean, you know, you get pulled along by the tide.
 
 [00:50:32] Art Bell:  
 Sure.

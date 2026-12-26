@@ -827,7 +827,7 @@ That there is evil everywhere, and you can feel it. You can know that is so.
 Yes.
 
 [01:10:36] Art Bell:  
-And these are the tools that you would use to keep it away from from you personally.
+And these are the tools that you would use to keep it away from you personally.
 
 [01:10:42] Evelyn Paglini:  
 Yes, and from your family, from your loved ones, you can put shields of protection around your loved ones, your family, your home.

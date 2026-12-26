@@ -2336,7 +2336,7 @@ No, I don't.
 All right, east of the Rockies, you're on the air with Richard C. Hoagland.
 
 [03:12:39] Caller 7 (Rich):  
-Hello. Yeah, this is Rich calling from South Carolina. A-10 plane. Is it possible that might be different kind of bombs than than what they're telling us?
+Hello. Yeah, this is Rich calling from South Carolina. A-10 plane. Is it possible that might be different kind of bombs than what they're telling us?
 
 [03:12:53] Art Bell:  
 Would be on that airplane, not 500-pound bombs, but something more dire, Richard.

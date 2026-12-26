@@ -1322,7 +1322,7 @@ I have the same exact problem. On the one hand, you're saying everything is pred
 No, there- there is absolutely no predestination at all. You- you have certain weaknesses, certain characteristics that you're inherently born with. Certain things that you need to learn and understand. Those things may- certain incidences in your life may be permitted to occur in order for you to have a greater understanding or learn a greater lesson. It's not like you come to this Earth and it's already planned out every experience, everything that's going to happen, as though that it was set in motion. And that's astrology. Well,
 
 [01:41:09] Caller 14:  
-How about the chemical imbalance and so forth? Like they've tested if you have a high dosage of testosterone, you know that you do become violent and aggressive, and you know if we're all comprised of chemicals, and I don't believe we're all the same. You know, you have varying degrees from- from one spectrum to the other. That some people come into this world with violence already imbruted in them.
+How about the chemical imbalance and so forth? Like they've tested if you have a high dosage of testosterone, you know that you do become violent and aggressive, and you know if we're all comprised of chemicals, and I don't believe we're all the same. You know, you have varying degrees from one spectrum to the other. That some people come into this world with violence already imbruted in them.
 
 [01:41:32] David Scott:  
 Oh, absolutely. And we're-

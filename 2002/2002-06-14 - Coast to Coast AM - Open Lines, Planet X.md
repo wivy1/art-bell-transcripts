@@ -2082,7 +2082,7 @@ And you know the chain will follow.
 What about these guys who have called earlier? The ones who said they'd be raping and pillaging. Don't you think you'd sort of have a rape and pillage here stamped on your forehead?
 
 [02:01:12] Caller 28 (Natalie):  
-I don't think so. I think that those guys just are more bark than than anything else.
+I don't think so. I think that those guys just are more bark than anything else.
 
 [02:01:18] Art Bell:  
 Think so?

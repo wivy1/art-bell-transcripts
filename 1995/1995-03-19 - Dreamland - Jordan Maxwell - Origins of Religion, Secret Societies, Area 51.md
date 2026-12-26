@@ -1134,7 +1134,7 @@ Yeah, and it's not by mere chance. I don't think it's by mere chance that even i
 West of the Rockies, you're on the air with Jordan Maxwell.
 
 [01:29:51] Caller 17:  
-Hello, Art. I agree with a lot of the points that are being made by by your guest. Now, I am a 32nd-degree Scottish Rite Mason.
+Hello, Art. I agree with a lot of the points that are being made by your guest. Now, I am a 32nd-degree Scottish Rite Mason.
 
 [01:30:02] Art Bell:  
 All right, well, I'm hearing echo on you for some reason.

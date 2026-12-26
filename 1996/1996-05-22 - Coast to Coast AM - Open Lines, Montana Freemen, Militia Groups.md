@@ -2715,7 +2715,7 @@ Well, you know, sometimes the thing is, is that if you're going to sacrifice liv
 Well, if you're talking about the relative, yeah, but if you're talking about the relative worth of lives, Charlie, what about the lives of the military personnel that would have to carry this out?
 
 [02:54:33] Caller 41:  
-Well, I think the military personnel would have the equipment to be a lot safer than than FBI agents who have decent equipment, but would be in a lot more danger. Well, why should we put their lives in danger?
+Well, I think the military personnel would have the equipment to be a lot safer than FBI agents who have decent equipment, but would be in a lot more danger. Well, why should we put their lives in danger?
 
 [02:54:46] Art Bell:  
 Well, I'll tell you why, Charlie, because people right now who are running things, the man you admire so much back in Washington, is politically sensitive to the use of the military. And

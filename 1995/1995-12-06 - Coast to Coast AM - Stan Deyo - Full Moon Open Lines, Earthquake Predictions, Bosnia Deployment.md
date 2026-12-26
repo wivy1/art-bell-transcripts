@@ -2504,7 +2504,7 @@ Okay, they've been alleged, but they really haven't been pursued or investigated
 Thank you.
 
 [02:38:51] Caller 39 (Radio Free America):  
-Now, you know, and I think that that's a heck of a lot more troubling to me than than Benedict Gingrich, who I'm no fan of, as you know, of his college Corsa dilly dally.
+Now, you know, and I think that that's a heck of a lot more troubling to me than Benedict Gingrich, who I'm no fan of, as you know, of his college Corsa dilly dally.
 
 [02:39:03] Art Bell:  
 That's simple political revenge.

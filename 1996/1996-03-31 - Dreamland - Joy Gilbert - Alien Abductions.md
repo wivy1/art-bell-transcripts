@@ -53,7 +53,7 @@ Well, they are. What? Where to start here? What have they done to you? Let's Let
 Well, see, my perception of what has been going on with my body is that they are not medical experiments. I perceive them as physical adjustments to my form. When they came and told me in 1993, it's time to remember. I remember that I was not my body. I remember that this body is only a vehicle that I live in while I'm in this dimension. There are thousands and thousands and thousands of different worlds, and there are thousands different forms of life. I mean, visually, if you just look at the world that we see with our eyes, you know, it's phenomenal, from the ants to the trees. I mean, the life forms are just, you know, awesome. So, so there are thousands and thousands of realms, like your program investigates, that that people do not see with their eyes, and also time and space.
 
 [00:03:23] Art Bell:  
-All right. Well, when my dentist tells me she's going to perform a physical adjustment to my to my my form, huh, or my body, I know what's coming. Now, now somehow your perception of whatever it was they have done is very different than than that.
+All right. Well, when my dentist tells me she's going to perform a physical adjustment to my to my my form, huh, or my body, I know what's coming. Now, now somehow your perception of whatever it was they have done is very different than that.
 
 [00:03:40] Joy Gilbert:  
 No, it's not actually.

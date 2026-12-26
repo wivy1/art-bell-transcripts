@@ -648,7 +648,7 @@ At the time, we, you know, I really didn't have that in mind because we did not 
 I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some resentment that Mike and company didn't stay there and try to get you. That they took off. When you hear all of this now from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
 
 [00:32:09] Travis Walton:  
-Well, you know, I felt less resentment than than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, "How could you go off and leave your friend like this?" You know.
+Well, you know, I felt less resentment than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, "How could you go off and leave your friend like this?" You know.
 
 So they were really dumping this load of guilt on him, which really added to the sort of feelings that he was getting from my family. You know, during the search and things.
 

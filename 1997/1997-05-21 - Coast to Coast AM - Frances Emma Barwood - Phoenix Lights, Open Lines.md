@@ -3043,7 +3043,7 @@ Oh, that was oh the voice was hilarious. You know, I wanted to ask you. I was wa
 And
 
 [03:03:38] Caller 29 (Super Dave):  
-I was just, you know, I was like, you know, it's the government. You know, a lot of these discs people are seeing in Mexico. You know, it's not far from from you know Area 51. You know, I think it's the big scam.
+I was just, you know, I was like, you know, it's the government. You know, a lot of these discs people are seeing in Mexico. You know, it's not far from you know Area 51. You know, I think it's the big scam.
 
 [03:03:52] Art Bell:  
 Well, it's something, sir. I don't know what, but it's definitely something. It's not nothing. There's something really going on, and I'm getting a little frustrated with the whole thing. That's why I had this very nice city council member on from Phoenix earlier. People like that are not just doing this for attention. This woman is getting clobbered. She's asking legitimate questions about a craft that hovered above a major U.S. city with 2 million people in the area for a substantial amount of time, and they're laughing at her. That kind of makes me angry.

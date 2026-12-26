@@ -2730,7 +2730,7 @@ Well, no, as a matter of personal defense, but not as a matter of convenience.
 Well, I don't know if a question of that magnitude fits into the word convenience. It's not a convenience. If your family is starving to death, you have serious decisions to make, right?
 
 [02:46:13] Caller 32 (Jim):  
-Oh, I agree, and I'd rather grow potatoes in a dirt filled tire than than bump someone in the head to steal theirs.
+Oh, I agree, and I'd rather grow potatoes in a dirt filled tire than bump someone in the head to steal theirs.
 
 [02:46:22] Art Bell:  
 Got you. All right. Thank you very, very much. And that was an exception to the way that that program or that question rather has been answered all through the evening. Pretty rare exception. East of the Rockies, you're on the air.

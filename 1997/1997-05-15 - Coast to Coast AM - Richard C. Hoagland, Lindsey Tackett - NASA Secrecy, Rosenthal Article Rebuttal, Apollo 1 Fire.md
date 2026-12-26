@@ -423,7 +423,7 @@ Well, after the BBC called me, I of course picked up the phone and I called Rose
 Indeed.
 
 [00:53:50] Richard C. Hoagland:  
-He said, "I'm only interested in the faxes." But he only, as you're going to hear from from our friend in a few minutes, he's only interested in a certain variety of the faxes. That is interesting new news.
+He said, "I'm only interested in the faxes." But he only, as you're going to hear from our friend in a few minutes, he's only interested in a certain variety of the faxes. That is interesting new news.
 
 [00:54:01] Art Bell:  
 All right, indeed, because somebody just sent me this. It says, "Hi, Art. I don't think anybody should be so upset about what Mr. Rosenthal wrote. He was just quoting a letter somebody had sent to NASA." That's from Brian. Now, why is it important to be calling Mr. Rosenthal in the Associated Press on this article? Why is it important? According to Brian, all he did was quote a letter someone sent to NASA. Why is it important, Richard?

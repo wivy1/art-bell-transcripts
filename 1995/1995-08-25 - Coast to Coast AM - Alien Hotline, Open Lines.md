@@ -1867,7 +1867,7 @@ You know what I think? I think that if a computer or the web, even or the intern
 Right,
 
 [01:30:52] Art Bell:  
-And took over, you've got to wonder: would it really do as a ruler a worse job or a better job than, than we're doing with ourselves? Right.
+And took over, you've got to wonder: would it really do as a ruler a worse job or a better job than we're doing with ourselves? Right.
 
 [01:31:04] Caller 23 (Susan):  
 Yeah.

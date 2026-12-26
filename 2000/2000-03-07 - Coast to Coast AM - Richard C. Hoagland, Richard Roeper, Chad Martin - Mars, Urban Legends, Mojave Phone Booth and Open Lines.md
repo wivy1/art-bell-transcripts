@@ -1634,7 +1634,7 @@ Now I believe you actually have hit on one that Richard wrote about.
 Yeah, really.
 
 [01:47:30] Richard Roeper:  
-Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is also mentioned in the movie Urban Legend. One of the characters is telling a girl this story, and the funky hit from the '70s, Love Rollercoaster, does have this very eerie, high pitched scream at one point on it. And the rumor, you know, these things get so detailed. It was supposedly the woman who actually appears on the cover of the album, dripping in honey, and she supposedly had suffered some burns from from the modeling session, and she was so mad that she showed up enraged and showed up at the studio, wielding a knife, and then was disarmed and stabbed to death herself by the manager of the group. And they loved the sound of her death so much they supposedly put it on the song. And of course, none of this is true.
+Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is also mentioned in the movie Urban Legend. One of the characters is telling a girl this story, and the funky hit from the '70s, Love Rollercoaster, does have this very eerie, high pitched scream at one point on it. And the rumor, you know, these things get so detailed. It was supposedly the woman who actually appears on the cover of the album, dripping in honey, and she supposedly had suffered some burns from the modeling session, and she was so mad that she showed up enraged and showed up at the studio, wielding a knife, and then was disarmed and stabbed to death herself by the manager of the group. And they loved the sound of her death so much they supposedly put it on the song. And of course, none of this is true.
 
 [01:48:14] Caller 5 (Charles):  
 Oh, it's not true.
@@ -2121,7 +2121,7 @@ Yes, I'm a subcontractor, so I can work when I want. I just contract myself out 
 So, so you can then devote your spare time to your hobby.
 
 [02:10:50] Chad Martin:  
-Yes, have more spare time than than most most people. Yeah, because I'm not really chasing after money. I can't give a damn about that.
+Yes, have more spare time than most most people. Yeah, because I'm not really chasing after money. I can't give a damn about that.
 
 [02:10:57] Art Bell:  
 Has anybody who's called ever, you know, either solicited you for money or sent you money or just plain solicited you?

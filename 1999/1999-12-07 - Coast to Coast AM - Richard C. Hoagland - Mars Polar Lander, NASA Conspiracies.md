@@ -1775,7 +1775,7 @@ Okay.
 second question. I want to see if I understand your theory correctly. Adolf Hitler accidentally stumbled across an ancient secret that the Masons have been protecting all these centuries, and they've been fighting ever since for control of the secret. Somewhere along the way, with Pentagon, after the Viking found the pictures on Mars, have been wiping out satellites in order to go up, excavate, catalog, and destroy the evidence before any of us find out what the secret is. That close?
 
 [02:08:39] Richard C. Hoagland:  
-I would say that's a variant of the truth. It could have a lot of of you know accuracy to it. What you have to understand is that there are two space programs. It's very clear now from the NASA videos, particularly the STS eighty that I you know gave art years ago.
+I would say that's a variant of the truth. It could have a lot of you know accuracy to it. What you have to understand is that there are two space programs. It's very clear now from the NASA videos, particularly the STS eighty that I you know gave art years ago.
 
 [02:08:56] Art Bell:  
 Oh yes.

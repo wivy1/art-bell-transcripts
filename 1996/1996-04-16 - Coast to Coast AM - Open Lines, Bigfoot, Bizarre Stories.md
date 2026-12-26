@@ -831,7 +831,7 @@ The it had a nose similar to a human's nose, but the mouth similar to an ape. Th
 Mm-hmm.
 
 [00:58:25] Caller 11 (Bugs):  
-Whereas ours, you know, kind of comes almost down on your eyes. This one hung probably half an inch or so out, more so than than ours would.
+Whereas ours, you know, kind of comes almost down on your eyes. This one hung probably half an inch or so out, more so than ours would.
 
 [00:58:34] Art Bell:  
 Did it have a neck?
@@ -1840,7 +1840,7 @@ Yeah, this is Herb from Nelchina, Alaska.
 Boy, all of a sudden Alaska is in here, hot and heavy. Yes, sir.
 
 [01:47:24] Caller 28 (Herb):  
-Well, you know, I've been listening to this thing on Bigfoot all night, and it's really intriguing. And I'm a retired big game hunting guide, and lived in Alaska a long time. And I find a few things wrong with with Bugs' story as he as he as you related it over the air tonight, but I think that the passage of time, you know, a hassling over these different bullet weights and everything. Well, I
+Well, you know, I've been listening to this thing on Bigfoot all night, and it's really intriguing. And I'm a retired big game hunting guide, and lived in Alaska a long time. And I find a few things wrong with Bugs' story as he as he as you related it over the air tonight, but I think that the passage of time, you know, a hassling over these different bullet weights and everything. Well, I
 
 [01:48:00] Art Bell:  
 Thought that was

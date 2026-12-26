@@ -526,7 +526,7 @@ Yes
 Quite as quite a simple matter, but certainly there are a number of nations in the world right now that perhaps combined have the ability to end life on Earth as we know it.
 
 [01:16:25] James Gilliland:  
-Oh, they do, and the interesting thing about that is they also know that all of that is going to be rendered inactive; that they're not even going to be able to use it. So, you know, they've seen countless demonstrations of, of you know, silos and installations being shut down and taken over, and you know, by these craft. And they've actually knocked a lot of their little rockets out of the sky. So,
+Oh, they do, and the interesting thing about that is they also know that all of that is going to be rendered inactive; that they're not even going to be able to use it. So, you know, they've seen countless demonstrations of you know, silos and installations being shut down and taken over, and you know, by these craft. And they've actually knocked a lot of their little rockets out of the sky. So,
 
 [01:16:50] Art Bell:  
 Well, I've talked. I've talked. Listen, I've talked with airmen who were in silos while contact went on, while there was some kind of craft literally over the silo here in the U.S. We had missiles disabled in the Soviet Union, the old Soviet Union. They had them actually activated, and be they began to count down. They scared the hell out of us. So they related to you that all of this is true, and they have been doing that.

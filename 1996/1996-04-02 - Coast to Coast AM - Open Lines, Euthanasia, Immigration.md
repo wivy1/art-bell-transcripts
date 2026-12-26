@@ -1099,7 +1099,7 @@ I'll tell you, it's a beautiful, beautiful area. I've been all around the United
 Still kind of cold up there now, isn't it?
 
 [01:12:43] Caller 14:  
-Yeah, it's about 10 degrees colder than, than normal, and it's been, you know, a cold winter all over. But
+Yeah, it's about 10 degrees colder than normal, and it's been, you know, a cold winter all over. But
 
 [01:12:50] Art Bell:  
 What's your temperature out there right now?

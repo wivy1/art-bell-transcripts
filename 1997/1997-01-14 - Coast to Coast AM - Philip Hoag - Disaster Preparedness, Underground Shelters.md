@@ -1223,7 +1223,7 @@ Well, that's a possibility. I don't know. That's up to you, you and Art to discu
 Well, I'm not an expert there.
 
 [01:42:34] Caller 7 (Dick):  
-Yeah, but so the army, you know, they support Wachuka down there, and back in '93, I guess they had a bunch of soldiers come back from from the war there, and they were all wearing the blue berets. Of the it was the first time I ever saw that. You remember that, Art?
+Yeah, but so the army, you know, they support Wachuka down there, and back in '93, I guess they had a bunch of soldiers come back from the war there, and they were all wearing the blue berets. Of the it was the first time I ever saw that. You remember that, Art?
 
 [01:42:54] Art Bell:  
 Yeah. Oh, yes.

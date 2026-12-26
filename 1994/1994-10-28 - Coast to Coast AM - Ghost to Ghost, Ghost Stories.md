@@ -1548,7 +1548,7 @@ And I went off and spent about a month doing that, and I found out exactly what 
 Well, we'll let people decide for themselves, but I think I'd be opting for the latter.
 
 [01:44:38] Caller 21 (Mick):  
-Ah, the only reason I lean to it is because apparently the way I felt to her scared her more than- than the voices. She thought I was dead.
+Ah, the only reason I lean to it is because apparently the way I felt to her scared her more than the voices. She thought I was dead.
 
 [01:44:48] Art Bell:  
 Thank you, thank you for the call, sir. I- that was a good story. I don't know. You tell me, folks, what happened to that man?

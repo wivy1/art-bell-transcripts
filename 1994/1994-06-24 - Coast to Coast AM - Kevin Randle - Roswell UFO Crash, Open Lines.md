@@ -984,7 +984,7 @@ Well, what would your what do you what? All right, all right. What do you think,
 [01:09:41] Kevin Randle:  
 I - the problem is we're forced to speculate what an alien mind would be thinking, and we just don't have a basis for that kind of a speculation.
 
-And I'm not sure that there is any kind of agreement between our government and the aliens to allow the abductions to go on. It may be something they've just decided to do, but I don't think it's nearly as widespread as we're being led to believe. I think it's a much more limited phenomenon than than is being reported.
+And I'm not sure that there is any kind of agreement between our government and the aliens to allow the abductions to go on. It may be something they've just decided to do, but I don't think it's nearly as widespread as we're being led to believe. I think it's a much more limited phenomenon than is being reported.
 
 [01:10:08] Art Bell:  
 All right, on the wild card line, you're on the air with Kevin Randle. Hi.

@@ -1924,7 +1924,7 @@ Okay. First of all, I'd like to say that as far as the subject of war was concer
 All right. So you're on the air. Let's have it.
 
 [01:43:02] Caller 31 (Lynn):  
-All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than than I do Simpson's lawyers. He apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
+All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than I do Simpson's lawyers. He apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
 
 Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things. I- yeah, yes, yeah, yes, yes, yes.
 

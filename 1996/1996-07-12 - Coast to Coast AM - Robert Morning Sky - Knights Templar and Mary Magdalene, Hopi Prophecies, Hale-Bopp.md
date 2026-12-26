@@ -925,7 +925,7 @@ Right,
 Yeah,
 
 [01:21:45] Caller 11 (Joe):  
-Right, and that would probably, I'm sure, that would elicit a more emotional response than than would probably be normal, but
+Right, and that would probably, I'm sure, that would elicit a more emotional response than would probably be normal, but
 
 [01:21:53] Art Bell:  
 Just a higher octave.

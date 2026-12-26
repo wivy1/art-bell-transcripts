@@ -898,7 +898,7 @@ Well, what's scarier about all that is? Wouldn't you think that before they clea
 Yeah, I would. I would think that.
 
 [01:14:44] Caller 8 (Larry):  
-That that bothers me. I think more than than the substance of what he said.
+That that bothers me. I think more than the substance of what he said.
 
 [01:14:48] Art Bell:  
 But see, I imagine a conversation that says, "Well, look, we can't say that, right?"

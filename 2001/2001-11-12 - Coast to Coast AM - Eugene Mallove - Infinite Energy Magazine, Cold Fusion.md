@@ -683,7 +683,7 @@ Yes, it does. But in a way, it's gotten. This is 13 years now. Remember, almost 
 Hey, welcome to the real world.
 
 [01:08:33] Eugene Mallove:  
-I know. I was in the imaginary world. I had no idea how bigoted and outrageous so-called scientists could be. I had no idea. Now, many people will say... I have a colleague, Jed Rothwell, is a friend of mine who's more in business than than in science. He said, "Well, of course, that's what did you expect would happen?" Well, maybe he was right. In other words, this outrageous treatment of a subject which should, at the very least, have gotten an impartial hearing. And if it had gotten an impartial hearing, they certainly would have concluded, you know, the evidence is building up. Maybe we cannot determine yes or no in four to five months that it's real or not real.
+I know. I was in the imaginary world. I had no idea how bigoted and outrageous so-called scientists could be. I had no idea. Now, many people will say... I have a colleague, Jed Rothwell, is a friend of mine who's more in business than in science. He said, "Well, of course, that's what did you expect would happen?" Well, maybe he was right. In other words, this outrageous treatment of a subject which should, at the very least, have gotten an impartial hearing. And if it had gotten an impartial hearing, they certainly would have concluded, you know, the evidence is building up. Maybe we cannot determine yes or no in four to five months that it's real or not real.
 
 But perhaps we should spend a little more money and time before we throw the baby out with the bathwater.
 

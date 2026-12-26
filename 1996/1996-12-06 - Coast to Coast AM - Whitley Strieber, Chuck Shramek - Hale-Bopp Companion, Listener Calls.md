@@ -871,7 +871,7 @@ Yes,
 Not very accessible, but not beyond accessible either. It's a good question, Whitley. Is there a chance you could contact him?
 
 [00:52:14] Whitley Strieber:  
-I don't think so. I've never been in contact with Arthur C. Clarke in my life. I sat beside Arthur C. Clarke during the opening of of one of his movies back in the '60s, and that's about as close as I've ever been to him.
+I don't think so. I've never been in contact with Arthur C. Clarke in my life. I sat beside Arthur C. Clarke during the opening of one of his movies back in the '60s, and that's about as close as I've ever been to him.
 
 [00:52:31] Art Bell:  
 I see. All right. What I have sent you on the net, and let me know if it doesn't come through right, but I think it will. Whitley, is something entitled "Leaked Photo," HBS T Nineteen . Jpg. Okay. That's sitting in your mailbox for later. I think it's an astonishing photograph. Astonishing. West of the Rockies. You're on the air with Whitley Strieber and Art Bell.

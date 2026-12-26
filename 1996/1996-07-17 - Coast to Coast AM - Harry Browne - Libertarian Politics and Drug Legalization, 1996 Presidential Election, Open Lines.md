@@ -487,7 +487,7 @@ Thank you, pardon.
 The public airwaves.
 
 [01:26:11] Harry Browne:  
-Well, the airwaves are no more public than than your property is where where your house is all it is is it's not public airways. Well, they are in the sense that it's government-dominated airways where government parcels it out as though government had created these, when in fact these airways exist and they're discovered by private individuals.
+Well, the airwaves are no more public than your property is where where your house is all it is is it's not public airways. Well, they are in the sense that it's government-dominated airways where government parcels it out as though government had created these, when in fact these airways exist and they're discovered by private individuals.
 
 [01:26:30] Art Bell:  
 Yes.

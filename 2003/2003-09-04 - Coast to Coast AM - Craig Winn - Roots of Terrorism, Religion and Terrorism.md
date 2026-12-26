@@ -803,7 +803,7 @@ I'm going to read. This is from the ninth surah. Slay the infidels wherever you 
 Wait, wait a minute. The protective tax.
 
 [01:21:03] Craig Winn:  
-Yeah, that's a real interesting thing. In Islam, there is there are two forms of taxation. In fact, Islam. If you when you read the Islamic Hadith, what you find is that Muhammad founded Islam for the money, and it becomes just a sea of of terrorist raids to confiscate other people's money. And once you become a Muslim in one of these raids, then you must pay a Islamic tax called the zakat. But if you are not a Muslim, you must pay the jizya, and that tax is hugely more punitive, and it is a tax imposed on all non-Muslims who are conquered by the sword of Islam, and when they conquer, their Quran tells them that they are to give the infidels, the unbelievers, three choices: convert and become a Muslim and pay the lesser tax, the zakat; stay a Christian or Jew and pay what is ultimately financial suicide, the jizya; or die.
+Yeah, that's a real interesting thing. In Islam, there is there are two forms of taxation. In fact, Islam. If you when you read the Islamic Hadith, what you find is that Muhammad founded Islam for the money, and it becomes just a sea of terrorist raids to confiscate other people's money. And once you become a Muslim in one of these raids, then you must pay a Islamic tax called the zakat. But if you are not a Muslim, you must pay the jizya, and that tax is hugely more punitive, and it is a tax imposed on all non-Muslims who are conquered by the sword of Islam, and when they conquer, their Quran tells them that they are to give the infidels, the unbelievers, three choices: convert and become a Muslim and pay the lesser tax, the zakat; stay a Christian or Jew and pay what is ultimately financial suicide, the jizya; or die.
 
 [01:22:15] Art Bell:  
 Gee, I shouldn't laugh, but I had no idea there were such provisions for buying oneself out of the necessity. Believe that's crazy. You know, I guess just about every war we really ever fight, or the reason we kill each other mostly is over religion, isn't it?
@@ -1865,7 +1865,7 @@ Thank you.
 And wouldn't you know, you'd have a wonderful program on tonight. And I just want to congratulate this, Mr. Winn. What was the name of his book again? That's going to be coming up.
 
 [02:36:28] Craig Winn:  
-Oh, *Prophet of Doom* is the book I've written after *Tea with Terrorists*. *Tea with Terrorists* is a voyage of discovery that takes you right through the meetings I had with with Al Qaeda and the like, and takes you through the voyage of discovery literally that I went on in a novel form, so that there's a story that takes you right through the learning experience, if you will. And *Prophet of Doom* is is quite a tome. It's all five of the Islamic holy books put together with a running commentary.
+Oh, *Prophet of Doom* is the book I've written after *Tea with Terrorists*. *Tea with Terrorists* is a voyage of discovery that takes you right through the meetings I had with Al Qaeda and the like, and takes you through the voyage of discovery literally that I went on in a novel form, so that there's a story that takes you right through the learning experience, if you will. And *Prophet of Doom* is is quite a tome. It's all five of the Islamic holy books put together with a running commentary.
 
 [02:36:55] Caller 12:  
 Wonderful. Well, I want I wanted to say a friend of mine is reading a book called *Treason*, and I think you probably know about that one.

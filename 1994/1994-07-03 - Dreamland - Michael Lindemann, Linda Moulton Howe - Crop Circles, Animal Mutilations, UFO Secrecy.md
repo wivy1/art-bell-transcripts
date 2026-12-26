@@ -531,7 +531,7 @@ But I would say, yes, we must start telling people that, that things have been g
 Well, well, after all, Michael, we did swallow the plutonium pill.
 
 [00:55:55] Michael Lindemann:  
-Yes, that deplorable pill. Quite, quite. It's true, and it may just be that people are so kind of, you know, kind of just generally overwhelmed with, with the rigors of daily life that they're kind of going to yawn and go, "Oh, yeah, right, aliens, no problem."
+Yes, that deplorable pill. Quite, quite. It's true, and it may just be that people are so kind of, you know, kind of just generally overwhelmed with the rigors of daily life that they're kind of going to yawn and go, "Oh, yeah, right, aliens, no problem."
 
 [00:56:13] Michael Lindemann:  
 Now, of - of course, it's been - there has been a running supposition in government, and we know this from looking at the Robertson Panel report from 1953, the CIA report about debunking, the Brookings Institute reports that came out of the late '50s and early '60s, reports from NASA and so forth, telling us unequivocally that the government has assumed that there would be some kind of a very unpredictable social disorder if they simply said, "Well, by - you know, by the way, we've got aliens and we can't catch them and we don't know who they are or what they want. Thought you'd want to know." That, that would probably precipitate a disaster which they were unwilling to take a risk on. I understand that. I think they're probably right.

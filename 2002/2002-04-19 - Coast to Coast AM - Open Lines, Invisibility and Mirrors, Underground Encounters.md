@@ -2515,7 +2515,7 @@ Freaked everybody else out. He put it away for like a month, and then all of a s
 Obsessive,
 
 [02:38:18] Caller 28 (Jeremy):  
-Totally obsessed with it. Because I mean, to him, this was like some kind of real proof, you know, of of you know non physical reality to him. And he never really gave it a passing thought before.
+Totally obsessed with it. Because I mean, to him, this was like some kind of real proof, you know, of you know non physical reality to him. And he never really gave it a passing thought before.
 
 [02:38:29] Art Bell:  
 Yeah, I know.

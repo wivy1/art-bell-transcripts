@@ -1752,7 +1752,7 @@ And to actually write write the story, *SafeSpace*.
 Right.
 
 [02:04:04] Robert D. Miles:  
-And the story is much more extensive than than we've talked about. It it is developed to the point where the safe space one is built.
+And the story is much more extensive than we've talked about. It it is developed to the point where the safe space one is built.
 
 [02:04:14] Art Bell:  
 Wait, wait a minute. Wait, wait, wait, wait. It's built.

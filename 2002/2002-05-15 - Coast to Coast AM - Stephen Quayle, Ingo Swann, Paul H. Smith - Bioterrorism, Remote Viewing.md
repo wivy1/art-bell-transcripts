@@ -992,7 +992,7 @@ As real as the state you're in right now on the phone.
 Yeah. No, it was more lucid. It was more liquid. You know, it was sort of a liquid state. No, we don't have terms for this. Sanskrit language has terms for these things, but English doesn't.
 
 [01:59:36] Art Bell:  
-Well, in some of these telepathic channels that you had opened during this program, or that you've opened during your life, have you encountered? I, you know, that's another good old loaded question. But have you encountered apparent consciousness disembodied from- from any physicality?
+Well, in some of these telepathic channels that you had opened during this program, or that you've opened during your life, have you encountered? I, you know, that's another good old loaded question. But have you encountered apparent consciousness disembodied from any physicality?
 
 [02:00:04] Ingo Swann:  
 You mean ghosts?

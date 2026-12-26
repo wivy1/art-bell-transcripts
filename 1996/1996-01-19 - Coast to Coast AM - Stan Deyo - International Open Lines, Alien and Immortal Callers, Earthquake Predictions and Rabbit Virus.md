@@ -1835,7 +1835,7 @@ I was very, very lucky, and I got an opportunity to fly the Concorde to Paris. A
 Oh, you can see the Tower of London itself, where you can see the Crown Jewels. You can go to Buckingham Palace, to Trafalgar Square. You can get a bus or a sightseeing tour, and it goes all round London for about oh £5, which would be about $7.50.
 
 [01:55:44] Art Bell:  
-That's wonderful. And listen, my friend, thank you and thank you for your very sharp listening abilities. Okay. Take care. That's London, England, on our international line. Cool. You see, isn't this amazing? I always thought if I tried this, there would be a tremendous response, and frankly, it's much greater than than I even thought.
+That's wonderful. And listen, my friend, thank you and thank you for your very sharp listening abilities. Okay. Take care. That's London, England, on our international line. Cool. You see, isn't this amazing? I always thought if I tried this, there would be a tremendous response, and frankly, it's much greater than I even thought.
 
 [01:56:10] Art Bell:  
 You're on the air, Coast to Coast, AM with Art Bell. Hello, where are you calling from?

@@ -74,7 +74,7 @@ All right, but you said-
 Slow procedure.
 
 [00:16:17] Art Bell:  
-Let me interrupt. You said plans. That that would really imply a fairly direct reading of somebody's a mind, rather than than mood. Plans imply we're going to attack Kuwait. you know, on a certain date.
+Let me interrupt. You said plans. That that would really imply a fairly direct reading of somebody's a mind, rather than mood. Plans imply we're going to attack Kuwait. you know, on a certain date.
 
 [00:16:32] Lyn Buchanan:  
 That's right, and it can be done, but it's a very it's an advanced level, and it's not like Paul says it's not something you just sit down and scribble off.
@@ -356,7 +356,7 @@ This is Lyn. I have talked to many of Ed Dames' students. Structure-wise, I don'
 All right. So in other words, there is not a lot of difference.
 
 [00:46:35] Lyn Buchanan:  
-There's not a lot. Now Ingo requested that people not use his terminology, and so I started using basically slang terms that the students developed. For instance, analytic overlay, which is basically your imagination taking over. My students called stray cats, and so I took over that terminology simply because Ingo put out a little basic letter saying, "Please don't use my terminology." And so basically. I would say as far as terminology goes, Eds is more, Eds is closer to the original than than anything I teach. All
+There's not a lot. Now Ingo requested that people not use his terminology, and so I started using basically slang terms that the students developed. For instance, analytic overlay, which is basically your imagination taking over. My students called stray cats, and so I took over that terminology simply because Ingo put out a little basic letter saying, "Please don't use my terminology." And so basically. I would say as far as terminology goes, Eds is more, Eds is closer to the original than anything I teach. All
 
 [00:47:29] Art Bell:  
 Right, may I?

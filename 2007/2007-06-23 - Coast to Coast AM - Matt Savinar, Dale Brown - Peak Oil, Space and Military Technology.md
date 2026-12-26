@@ -596,7 +596,7 @@ Well, there's no question in my mind that we will, within the next one to five y
 So inevitable, somewhere between one one and five years.
 
 [01:02:43] Dale Brown:  
-Yes, yes, within one to five years, I believe active planning. You know, there was a few news reports back a few months ago saying, "Well, the United States has an attack plan against Iran." Well, when I was in the Air Force back back 20 years ago, we had bags ready with with B-52 strike missions against against countries like Iran. We were I mean when the hostage crisis erupted in Iran, we had strike missions planned against Tehran. There was no doubt about it. We had we have ongoing active active reconnaissance and intelligence gathering going on, and I think a confrontation because Iran refuses to back down. I I see I see some promise now with the back channel negotiations now going more more more more overt rather than all back channel negotiations, we actually have State Department level officials meeting with Iranian officials, and I see that as a positive step. But but the but the to but the total thrust of the Iranian government and the theocratic regime tells me that they have no desire to change because they see an opportunity to take a leadership position in the Middle East.
+Yes, yes, within one to five years, I believe active planning. You know, there was a few news reports back a few months ago saying, "Well, the United States has an attack plan against Iran." Well, when I was in the Air Force back back 20 years ago, we had bags ready with B-52 strike missions against against countries like Iran. We were I mean when the hostage crisis erupted in Iran, we had strike missions planned against Tehran. There was no doubt about it. We had we have ongoing active active reconnaissance and intelligence gathering going on, and I think a confrontation because Iran refuses to back down. I I see I see some promise now with the back channel negotiations now going more more more more overt rather than all back channel negotiations, we actually have State Department level officials meeting with Iranian officials, and I see that as a positive step. But but the but the to but the total thrust of the Iranian government and the theocratic regime tells me that they have no desire to change because they see an opportunity to take a leadership position in the Middle East.
 
 [01:04:13] Art Bell:  
 All right, Dale, let me ask you this: If we hit Iran, which I agree with you, I think it's inevitable. Do you believe that it would be a series of surgical kind of strikes to take and knock knock their nuclear capability back years and years, or would we be after regime change?
@@ -944,7 +944,7 @@ My favorite book, boy, that's a good question. I have to tell you that my third 
 You've done a lot of that,
 
 [02:21:08] Dale Brown:  
-And that's what I did with with Day of the Cheetah. And I think I think I think pouring your emotions into that that story really elevated it. And I think that's my ultimate favorite book because I thought that was going to be the last one, and I wanted to put all of my energy and all my emotions into that book.
+And that's what I did with Day of the Cheetah. And I think I think I think pouring your emotions into that that story really elevated it. And I think that's my ultimate favorite book because I thought that was going to be the last one, and I wanted to put all of my energy and all my emotions into that book.
 
 [02:21:31] Art Bell:  
 And yet you picked yourself up and went on. All right.

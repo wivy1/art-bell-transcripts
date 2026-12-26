@@ -830,7 +830,7 @@ Well, ultimately, good will come from all of it, all all of it. But I do agree w
 Good. Let's talk about that. A lot of times, you know, I mean, we live in a practical world. You're talking to a lot of people living in Los Angeles right now, Lori. They have jobs, they have families, they have careers. They just can't pick up and move so easily. I mean, what do you say to these people?
 
 [01:15:01] Lori Toye:  
-Well, it's difficult. I mean, what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in the nicest place that had the cushiest job or that you know had the nicest perks.
+Well, it's difficult. I mean, what can you say if a person's not prepared to leave because of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in the nicest place that had the cushiest job or that you know had the nicest perks.
 
 [01:15:41] Art Bell:  
 Sure.
