@@ -421,10 +421,10 @@ Oh, good heavens! I was intrigued by this stuff since I was probably five years 
 Five years old. So then you were well into experimentation in your teens.
 
 [00:21:48] John Hutchison:  
-Oh yes, I scared down Vancouver into believing that there was a UFO invasion. You
+Oh yes, I scared Vancouver into believing that there was a UFO invasion.
 
 [00:21:54] Art Bell:  
-Did
+You did?
 
 [00:21:55] John Hutchison:  
 In 1965. It made the front page of the Vancouver Sun newspaper.
@@ -885,22 +885,22 @@ No, no, not the stock market.
 You mean physically shrinking money?
 
 [00:47:29] John Hutchison:  
-Physically shrinking money to one third its size, and I saw this at the Denver conference in 1994, when it was with Brian O'Leary and the whole crew there. Hal Puthoff when we're giving our lecture? Brian
+Physically shrinking money to one third its size, and I saw this at the Denver conference in 1994, when it was with Brian O'Leary and the whole crew there. Hal Puthoff when we're giving our lecture.
 
 [00:47:41] Art Bell:  
-O'Leary, yes,
+Brian O'Leary, yes.
 
 [00:47:42] John Hutchison:  
-Yeah.
+Yeah. Good friend of mine.
 
 [00:47:43] Art Bell:  
 Let me ask you this, John. Did you ever do any biological experiments? In other words, did you ever put anything biological into the field?
 
 [00:47:55] John Hutchison:  
-We tried a plant. A
+We tried a plant.
 
 [00:47:56] Art Bell:  
-Plant.
+A plant?
 
 [00:47:57] John Hutchison:  
 Yeah, plant, and nothing seemed to happen, and
@@ -1196,10 +1196,10 @@ That's no problem. All right. Sometime. I mean, I would have to do it later.
 All right, what was the article like? I mean, it talked about your materials being seized.
 
 [01:02:22] John Hutchison:  
-Basically, saying that ministry, that's part of the government up here, secretly built PCB site in Surrey, and it goes into the article, and then there was this paper chase. They found all these weird machines, big glass balls with wires coming out of
+Basically, saying that ministry, that's part of the government up here, secretly built PCB site in Surrey, and it goes into the article, and then there was this paper chase. They found all these weird machines, big glass balls with wires coming out of them.
 
 [01:02:43] Art Bell:  
-Them.
+Hmm.
 
 [01:02:44] John Hutchison:  
 Involved a lot of officials from the police department, from the other governments who were there. Names I'm trying to remember. Lynn was one name, and then it goes on in this lab being moved, and then it states, "Inventor Goes to Ground". It's kind of typical newspaper story thing.
@@ -1265,10 +1265,10 @@ For what?
 For having this laboratory. Ah. I don't know why. However, when I had to come back here, I did meet the representative Richard Glue of the Environment Protection Agency, and he showed me all these documents, which he actually gave them to me, showing all the procedures and things that went on when I was away about this laboratory. And basically, he said, " Well, this is something I can tell my grandchildren," kind of thing. About and I said, " Okay, but you said you have some of it in storage for me, which he did have, and that was all the test equipment with the PCBs. Anything related to Tesla was gone, and anything related to Tesla was gone, totally gone, and which contained no PCBs.
 
 [01:06:36] Art Bell:  
-And so this big group to do about PCBs that didn't give a damn about anyway, obviously, because they were going to give it back to you. Did they
+And so this big whoop-de-do about PCBs they didn't give a damn about anyway, obviously, because they were going to give it back to you. Did-
 
 [01:06:43] John Hutchison:  
-Did give it back to me, and I was so ticked off. And
+They did give it back to me, and I was so ticked off. And
 
 [01:06:46] Art Bell:  
 So it was all BS in the first place. They wanted access to the parts of the equipment they wanted,
@@ -1546,10 +1546,10 @@ Yeah, which I thought was rather intriguing.
 That is intriguing.
 
 [01:22:24] John Hutchison:  
-Very
+Very.
 
 [01:22:24] Art Bell:  
-Intriguing.
+Very intriguing.
 
 [01:22:25] John Hutchison:  
 Almost a monkey wrench, and already is a sort of a Pandora's box.

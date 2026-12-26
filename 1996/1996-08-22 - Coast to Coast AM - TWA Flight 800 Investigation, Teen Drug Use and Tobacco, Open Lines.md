@@ -1084,13 +1084,13 @@ And I wanted to pose a question concerning the drug problem.
 All right.
 
 [01:33:52] Caller 16 (Roger):  
-It has occurred to me that perhaps there's more emphasis, well, from my perspective anyway, on our nation's borders and protecting our nation's borders rather than perhaps the school zones or the school districts. I know here in town, there's you get in trouble if you have guns or weapons or illegal substances near school zones. And I thought, well, perhaps if they monitored the school zones as they do the borders of our country, perhaps that would alleviate some of the drug problems, especially in and around and near the schools, and it would. Well, I
+It has occurred to me that perhaps there's more emphasis, well, from my perspective anyway, on our nation's borders and protecting our nation's borders rather than perhaps the school zones or the school districts. I know here in town, there's you get in trouble if you have guns or weapons or illegal substances near school zones. And I thought, well, perhaps if they monitored the school zones as they do the borders of our country, perhaps that would alleviate some of the drug problems, especially in and around and near the schools, and it would-
 
 [01:34:31] Art Bell:  
-Suppose it might, but what we've got to do is somehow. But they
+Well, I suppose it might, but what we've got to do is somehow-
 
 [01:34:33] Caller 16 (Roger):  
-Couldn't do it in Houston.
+But they couldn't do it in Houston.
 
 [01:34:34] Art Bell:  
 Yeah, but what we've got to do, sir, is figure out how to lessen the demand for drugs. As long as the demand is there, trust me, a source will be found. Period. I think we all know that. So the demand has got to be taken care of, the demand side.
@@ -1099,7 +1099,19 @@ Yeah, but what we've got to do, sir, is figure out how to lessen the demand for 
 Yes, sir.
 
 [01:34:51] Art Bell:  
-And I don't. I'm not sure how we do that because, as I said earlier, we have forgotten the effects of these drugs. I mean, it all calmed down years ago because people began to see, oh, what these things did. I mean, we had the commercial about your your drug on your brain on drugs and all the rest of that. Yes. That isn't what did it. People saw what was doing it was doing to their friends, and that's what stopped them. Oh, we've forgotten that.
+And I don't. I'm not sure how we do that because, as I said earlier, we have forgotten the effects of these drugs. I mean, it all calmed down years ago because people began to see, oh, what these things did. I mean, we had the commercial about your your drug on your brain on drugs and all the rest of that.
+
+[01:35:09] Caller 16 (Roger):  
+Yes, sir.
+
+[01:35:09] Art Bell:  
+That isn't what did it. People saw what was doing it was doing to their friends,
+
+[01:35:12] Caller 16 (Roger):  
+Yes, sir.
+
+[01:35:12] Art Bell:  
+And that's what stopped them. Oh, we've forgotten that.
 
 [01:35:15] Caller 16 (Roger):  
 Well, they couldn't do it in Houston if they did anything. Anyway, there's something going on on the Houston Police Department here in town where the seal on the cars, the new police cars, says on the emblem there it says Space City, USA. But however, one cannot mail a letter to Space City and have the intended party receive it.
@@ -1114,13 +1126,13 @@ It has to do with the price of tea in China because the police have to operate o
 Well, there's NASA,
 
 [01:35:53] Caller 16 (Roger):  
-But that's
+But, according to the federal post office,
 
 [01:35:55] Art Bell:  
-What they're talking about. That doesn't
+That's wh- That's what they're talking about. That's a- That-
 
-[01:35:57] Caller 16 (Roger):  
-Exist.
+[01:35:56] Caller 16 (Roger):  
+It doesn't exist.
 
 [01:35:57] Art Bell:  
 So what? So what are people mailing letters to people in the Houston area based on what they see on the side of police cars?
@@ -1282,10 +1294,10 @@ I know. Anyway, let me just say on this Bill Clinton thing on welfare.
 By the way, you know when I was there, you know there's a photograph of me right in front of the Kremlin wall. And I. That's right. And the only graffiti that I saw on that entire wall said something like "Charlie was here."
 
 [01:48:05] Caller 19 (Charlie):  
-Yeah, right. Anyway, let me just say on this Clinton thing on on the on the welfare thing, it goes to show you that Bill Clinton is a guy with a backbone who will stand up to his own party, as opposed to Bob Dole, who couldn't even stand up to his own party on abortion. It goes to show you that. Well, I'm
+Yeah, right. Anyway, let me just say on this Clinton thing on on the on the welfare thing, it goes to show you that Bill Clinton is a guy with a backbone who will stand up to his own party, as opposed to Bob Dole, who couldn't even stand up to his own party on abortion. It goes to show you that-
 
 [01:48:26] Art Bell:  
-Glad that you feel that way, but I'm going to ask you just like last time we talked about this subject. Do you agree with the president's decision to sign that welfare bill?
+Well, I'm glad that you feel that way, but I'm going to ask you just like last time we talked about this subject. Do you agree with the president's decision to sign that welfare bill?
 
 [01:48:40] Caller 19 (Charlie):  
 Personally, I would not have signed it.
@@ -1315,13 +1327,13 @@ Solutions. So then, what you're really telling me is, Bill Clinton, without thin
 You could say Lincoln did that when he signed the Emancipation Proclamation that didn't free all the slaves in all the states. But the thing is, he couldn't do that because if he had, other states would have joined the South, and they would have, and they would have rebounded against the United States. He didn't have a choice. That's what that's what politics is about. It's about being pragmatic and understanding that you don't sometimes get everything that you want. That's being intelligent. Because you being a right wing extremist doesn't understand that.
 
 [01:49:45] Art Bell:  
-Charlie, Charlie, that of course is true of politics. You correctly defined it, and that is true for those who play nothing but the political game, which in the president's case certainly is absolutely true. It isn't true for those with principles, but then again, that's a
+Charlie, Charlie, that of course is true of politics. You correctly defined it, and that is true for those who play nothing but the political game, which in the president's case certainly is absolutely true. It isn't true for those with principles, but then again, that's a loss.
 
 [01:50:01] Caller 19 (Charlie):  
-Loss. No, it isn't true for those who are extremists, right wingers. Right wingers are the ones who will want to fall on their sword and and give up everything rather than move to the middle and compromise. Well,
+No, it isn't true for those who are extremists, right wingers. Right wingers are the ones who will want to fall on their sword and and give up everything rather than move to the middle and compromise.
 
 [01:50:12] Art Bell:  
-That's right. I mean, if you wanted define this president as somebody who basically doesn't care about principle and cares about being reelected, in other words, politics, then you have defined him accurately.
+Well, that's right. I mean, if you wanted define this president as somebody who basically doesn't care about principle and cares about being reelected, in other words, politics, then you have defined him accurately.
 
 [01:50:23] Caller 19 (Charlie):  
 Well, pragmatists have been some of our greatest presidents. Let me say lastly on the cigarette thing.
@@ -1522,18 +1534,24 @@ Oh, Roswell, New Mexico.
 No, Russell in Los Angeles. Oh, okay. And yeah, welcome back. Thank you. I wanted to talk about the drug issue here because I've been I went through that. But first, I think the real, basically, I think we're looking for the solutions in all the wrong places, Gary. I mean, you know, they talk about we have this drug education introduction laws, this and that, and and all these things. But you know, Gary Busey, he was on a show the other day, and he said that drug addiction, drug use, is just a way to fill a spiritual void in our lives. And it seems I think the biggest tragedy of the last 40 years is when we took prayer and Bible out of school in about 1961. If I mean, you look at it right after that Vietnam, the Kennedy assassination, we we've just gone. We went downhill from that point on, and this whole idea of well,
 
 [02:02:10] Art Bell:  
-Not not entirely with respect to drugs. We went downhill Then you are correct, but then things began to get a whole lot better. People seemed to realize what drugs were doing. The usage of drugs dropped sharply. I mean, very sharply. Well, and and so how would you account for that? Well, we
+Not not entirely with respect to drugs. We went downhill Then you are correct, but then things began to get a whole lot better. People seemed to realize what drugs were doing. The usage of drugs dropped sharply. I mean, very sharply. And
+
+[02:02:28] Caller 22 (Russell):  
+Well,
+
+[02:02:28] Art Bell:  
+And and so how would you account for that?
 
 [02:02:30] Caller 22 (Russell):  
-Had a spiritual leader in the White House by the name of Ronald Reagan, who is a very, is a. I don't know if most people knows he's a very religious, very God-fearing man.
-
-[02:02:40] Unknown Speaker 1:  
-Yes,
-
-[02:02:40] Caller 22 (Russell):  
-He was.
+Well, we had a spiritual leader in the White House by the name of Ronald Reagan, who is a very, is a. I don't know if most people knows he's a very religious, very God-fearing man.
 
 [02:02:40] Art Bell:  
+Yes, he was.
+
+[02:02:40] Caller 22 (Russell):  
+I mean, when you've got a guy-
+
+[02:02:41] Art Bell:  
 I don't know that Ronald Reagan was the replacement for prayer in school, though.
 
 [02:02:46] Caller 22 (Russell):  
@@ -1708,13 +1726,16 @@ No, they're keeping them out of the hands of kids. They're not doing anything ab
 They have put them on controlled substance list, and eventually, sir, that's going to lead to.
 
 [02:17:58] Caller 25:  
-What are you going to Obviously.
+What are you going to do?
 
-[02:18:02] Unknown Speaker 2:  
-Obviously,
+[02:18:01] Art Bell:  
+Obviously.
 
-[02:18:03] Art Bell:  
-No.
+[02:18:01] Caller 25:  
+Going to be an outlaw?
+
+[02:18:02] Art Bell:  
+Obvious- No.
 
 [02:18:04] Caller 25:  
 You're going to quit?
@@ -1723,19 +1744,13 @@ You're going to quit?
 I guess I'm going to have to if it gets to that.
 
 [02:18:07] Caller 25:  
-Well, they're not good for you. Why not quit now? That's
+Well, they're not good for you. Why not quit now? That's what you're saying about drugs.
 
 [02:18:10] Art Bell:  
-What
-
-[02:18:10] Caller 25:  
-You're
-
-[02:18:10] Art Bell:  
-Saying. I would love to. Now, I'm admitting I'm not. I'm not dealing out hypocrisy to you. I fully admit that I'm utterly, absolutely hooked, and I ain't happy about it at all. You know that
+I would love to. Now, I'm admitting I'm not. I'm not dealing out hypocrisy to you. I fully admit that I'm utterly, absolutely hooked, and I ain't happy about it at all.
 
 [02:18:20] Caller 25:  
-Sixty times more people die from cigarette use than do all the illegal drugs combined every year.
+You know that sixty times more people die from cigarette use than do all the illegal drugs combined every year.
 
 [02:18:27] Art Bell:  
 And why is that? That's because that's because of the wide availability. So many people using.
@@ -2080,10 +2095,10 @@ A love.
 Yes.
 
 [02:36:00] Caller 30 (Chief Full of Reality and Humor):  
-It means not hurting anyone unjustifiably. Number
+It means not hurting anyone unjustifiably. Number one.
 
 [02:36:05] Art Bell:  
-One is that what it means.
+Is that what it means?
 
 [02:36:06] Caller 30 (Chief Full of Reality and Humor):  
 Well, that's just one thing. It also means it's not hurting someone unjustifiably. It also means a lot of other things. It means caring. It means helping.

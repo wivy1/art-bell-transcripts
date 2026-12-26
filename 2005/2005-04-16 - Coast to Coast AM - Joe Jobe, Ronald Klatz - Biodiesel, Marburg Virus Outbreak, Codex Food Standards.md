@@ -233,10 +233,10 @@ Love. Heya, heyo. Heya, heya, heyo. Heya, heya, heyo. Heya, heya, heyo. Heya, he
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:58] Art Bell:  
-As you know, I'm a night owl, and as a good friend of mine says, that evil, God-forsaken sunshine. You have to be a night person to understand that point of view. But he's a pretty, pretty funny guy. Jim is his name, and he works, loves the same shift that I love, and that's the all-night shift. I heard him talking one night about he has to get asleep before the sun actually starts to come up, before that first little evil sliver of sun slips through the slats and defiles his room. He sounds like Dracula or something, doesn't he? Anyway, he's funny to listen talk about it. I drive at night. I'm a night driver. I stay up at night, and so if I drive all night long and arrive before the first evil sliver of sunshine, that's just great with me. And being out on the roads, the highways, the major interstates, 40, 10, you know those kind. I would say 90% of the traffic easily is eighteen wheelers. I mean, there's just good zillions of them out there transporting everything that you walk into a store and buy. Everything goes by road. These guys are out there, and believe me, they're out there in force at night. Thousands, millions, and millions and millions of gallons of diesel is required. So whether or not the American people have grasped the significance of having a vehicle that has a diesel engine, doesn't matter. The truck industry grasped it long ago. So there's plenty of market. Plenty of market for diesel. Trust me on that. We've got an expert on it, Joe Jobe, with the National Biodiesel Board, with us, and he'll be right back. Stay right where you are. When the
+As you know, I'm a night owl, and as a good friend of mine says, that evil, God-forsaken sunshine. You have to be a night person to understand that point of view. But he's a pretty, pretty funny guy. Jim is his name, and he works, loves the same shift that I love, and that's the all-night shift. I heard him talking one night about he has to get asleep before the sun actually starts to come up, before that first little evil sliver of sun slips through the slats and defiles his room. He sounds like Dracula or something, doesn't he? Anyway, he's funny to listen talk about it. I drive at night. I'm a night driver. I stay up at night, and so if I drive all night long and arrive before the first evil sliver of sunshine, that's just great with me. And being out on the roads, the highways, the major interstates, 40, 10, you know those kind. I would say 90% of the traffic easily is eighteen wheelers. I mean, there's just good zillions of them out there transporting everything that you walk into a store and buy. Everything goes by road. These guys are out there, and believe me, they're out there in force at night. Thousands, millions, and millions and millions of gallons of diesel is required. So whether or not the American people have grasped the significance of having a vehicle that has a diesel engine, doesn't matter. The truck industry grasped it long ago. So there's plenty of market. Plenty of market for diesel. Trust me on that. We've got an expert on it, Joe Jobe, with the National Biodiesel Board, with us, and he'll be right back. Stay right where you are.
 
-[00:26:05] Ross Mitchell:  
-World.
+[00:26:05] Ross Mitchell (recording):  
+When the world-
 
 [00:26:17] Art Bell:  
 Remember, everybody, we're not talking about some future science fiction dream. We're talking about right now. You go to a station that has biodiesel. You can fill up your truck and use it just as you would have used the regular diesel. Every bit as good. 80% less harmful to the environment, much less harmful to human beings. Smells a whole lot better, and there's simply no reason not to do it. Or is there, Joe? In other words, the heck, forget the four wheelers for a minute. The big trucks are all using diesel by the millions and millions of gallons. So the market is ready now.
@@ -389,7 +389,13 @@ No catch. No catches, Joe. That you found really.
 You know there, there are strengths and weaknesses to everything, you know. Right? It comes down to economics. As it becomes more and more economical, and you know, customers have to use it. People have to use it. But you know, this isn't a this. People get excited about it when they first learn about it because they think this is so great. Why have I heard about it before?
 
 [00:39:23] Joe Jobe:  
-The truth of the matter is that Rudolf Diesel, Doctor Christian Rudolf Carl Diesel, who invented the diesel engine, and he exhibited his first diesel engine in 1900 at the World's Fair in Paris. It was running on peanut oil. Most people don't know that,
+The truth of the matter is that Rudolf Diesel, Doctor Christian Rudolf Carl Diesel, who invented the diesel engine, and he exhibited his first diesel engine in 1900 at the World's Fair in Paris. It was running on peanut oil.
+
+[00:39:38] Art Bell:  
+Mr. Diesel.
+
+[00:39:38] Joe Jobe:  
+Most people don't know that.
 
 [00:39:39] Art Bell:  
 Mr. Diesel.
@@ -729,7 +735,7 @@ Get in a car and go.
 [01:14:44] Ronald Klatz:  
 Well, I would certainly, I would strongly consider. I would either consider hunkering down and staying where I was, and not coming in contact with too many people.
 
-[01:14:55] Unknown Speaker 3:  
+[01:14:55] Art Bell:  
 If there was a deliberate spread of Marburg in Chicago, or for that matter, any major U.S. city, you know, with a very dense central population, as our cities have, and it was intentionally spread in places like subways.
 
 [01:15:12] Art Bell:  
@@ -834,10 +840,10 @@ Yes, but see, this virus, doctor, is not working right. In other words, it's not
 Oh, it's entirely suspicious. Well, you know all the and you know all the bad news within you know with you know, when I was in medical school, you know, AIDS was the big news because you know you heard of a new disease maybe once every decade. You know, West Nile virus was first identified in 1937, dengue in 1950, Marburg in 1967. You know, these diseases didn't come up, you know, like every like like today, today it's almost a disease of the month club.
 
 [01:24:48] Art Bell:  
-And we're told so little. I mean, for example, doctor, this case of all these specimens, thousands of them going out to labs by quote mistake in a quote. You know, by now I would expect to see newspaper headlines. There's been an investigation. They've talked to the lab technicians. They've talked to the doctors, and the World Health Organization should be all over it. But where's the news about how the hell this happened? That's
+And we're told so little. I mean, for example, doctor, this case of all these specimens, thousands of them going out to labs by quote mistake in a quote. You know, by now I would expect to see newspaper headlines. There's been an investigation. They've talked to the lab technicians. They've talked to the doctors, and the World Health Organization should be all over it. But where's the news about how the hell this happened?
 
 [01:25:14] Ronald Klatz:  
-A good question, Art.
+That's a good question, Art.
 
 [01:25:15] Art Bell:  
 Yeah,
@@ -1520,7 +1526,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:13:07] Art Bell:  
 It is, and we kind of specialize in having people at the top of their game on this program. Dr. Ronald Klatz is clearly, clearly in that category. So we're going to go to the phones. If you have a question for Dr. Klatz about any of these new biological areas of research, these wild things, the wild things, nanotechnology, cloning-we have to touch on cloning, the Marburg virus, the dangerous things that are going on right now, the general state of the world, which is, I guess, what we've been talking about a little bit. We're about to dive into the phones. That means your turn tomorrow night. We're going to talk more about. Well, you remember at the beginning of the program, I talked to you about the Princeton eggs, the fact they're going berserk right now. Something you ought to pay close attention to. Incidentally, very close attention. Tomorrow night, we're going to sort of delve into that field a little more. Prayer, human consciousness, that sort of thing. It's absolutely fascinating the work going on at Princeton, and it'll be in that area that we travel tomorrow night on this program. In the meantime, Dr. Klatz and all of you coming up directly.
 
-[02:14:23] Unknown Speaker 4:  
+[02:14:23] Unknown Speaker 3 (recording):  
 Ever wonder who?
 
 [02:14:34] Art Bell:  
@@ -1611,16 +1617,28 @@ And if they are, then an apple a day is going to require a doctor,
 Almost certainly.
 
 [02:21:16] Art Bell:  
-Good lord! All right. And this
+Good lord! All right. Look-
 
 [02:21:19] Ronald Klatz:  
-Information, by the way, about the codex and DSHEA and the healthcare freedoms is available at, of course, `www.worldhealth.net`. Well,
+And this information, by the way, about the codex and DSHEA and the healthcare freedoms is available at, of course, `www.worldhealth.net`.
 
 [02:21:29] Art Bell:  
-I'll bet there. Humming right over to that website. I hope you've got the. I hope you've got the bandwidth to contend with it, because we've got a lot of notches on our " we've killed a website" log. Anyway, listen, we promised calls, so here they come. First time caller line, you're on the air with Dr. Klatz. Hi.
+Well, I'll bet they're humming right over to that website. I hope you've got the. I hope you've got the bandwidth to contend with it, because we've got a lot of notches on our " we've killed a website" log. Anyway, listen,
+
+[02:21:44] Ronald Klatz:  
+Yep.
+
+[02:21:44] Art Bell:  
+We promised calls, so here they come. First time caller line, you're on the air with Dr. Klatz. Hi.
 
 [02:21:49] Caller 1:  
-Hi, Dr. Klatz. and Art. Hi. Talk to you.
+Hi, Dr. Klatz, and Art.
+
+[02:21:52] Art Bell:  
+Hi.
+
+[02:21:52] Caller 1:  
+Good to talk to you.
 
 [02:21:53] Art Bell:  
 And you.
@@ -1687,11 +1705,11 @@ Right. Are they? Let me ask you this honestly: Have you talked with them private
 [02:25:32] Ronald Klatz:  
 Most of them don't are unaware, but the ones who are aware have raised their eyebrows and have said, " Now, my I don't have a tremendous amount of contacts who are involved in well in in the types of microbiology that would be sensitive. Most of my contacts are in clinical medicine, and so I don't deal in those dark realms where secrecy is a is a big issue. But even the guys I talk to in clinical medicine raise their eyebrows once I make them aware of this and they see the the numbers because these numbers are, you know, alarming, especially the types of death that you see, because these are relatively young people.
 
-[02:26:20] Unknown Speaker 3:  
-You're in
+[02:26:20] Art Bell:  
+You're the first-
 
 [02:26:21] Ronald Klatz:  
-Their 40s and 50s.
+In their 40s and 50s.
 
 [02:26:22] Art Bell:  
 You're the first doctor that I've heard say this in public.
@@ -1699,7 +1717,7 @@ You're the first doctor that I've heard say this in public.
 [02:26:27] Ronald Klatz:  
 Well, maybe I'm just foolish.
 
-I should keep my mouth.
+I should keep my mouth shut.
 
 [02:26:31] Art Bell:  
 No,
@@ -1726,19 +1744,25 @@ Yeah, you know that's a really good question. I think there are. Let me ask this
 There are there are ways to sequence sequence tissues or sequence genetics in an organism and see how closely or not so closely those sequences occur in nature, and if there's a real aberration, you know, does this fit? There are ways of doing that, but again, it's outside of my area of expertise. I'm not involved in those types of forensics.
 
 [02:27:55] Art Bell:  
-Well, wait a minute. You're saying there is a way. There
+Well, wait a minute. You're saying there is a way.
 
 [02:27:58] Ronald Klatz:  
-Are ways to get indications, but there is not. I don't think there is an absolute 100% way to say yes. This this occurred by the hand of man, or this occurred by nature. There are things that make you suspicious if you see sequences that don't occur within nature.
+There are ways to get indications, but there is not. I don't think there is an absolute 100% way to say yes. This this occurred by the hand of man, or this occurred by nature. There are things that make you suspicious if you see sequences that don't occur within nature.
 
 [02:28:15] Art Bell:  
-All right. Let's take the AIDS virus for example. There are so many suspicious things about that. It was discussed at a congressional or a Senate hearing. There's, you know, that's well known that such a virus could be constructed prior to its emergence. I might add. Yeah. But another
+All right. Let's take the AIDS virus for example. There are so many suspicious things about that. It was discussed at a congressional or a Senate hearing. There's, you know, that's well known that such a virus could be constructed prior to its emergence. I might add.
+
+[02:28:36] Ronald Klatz:  
+Yeah.
+
+[02:28:36] Art Bell:  
+But-
 
 [02:28:37] Ronald Klatz:  
-Thing that makes you go,
+Another thing that makes you go, hmm.
 
 [02:28:40] Art Bell:  
-Well, yeah. So, so the answer is there are indications that you could come up with, but no absolute smoking gun proof, huh?
+Well, yeah, hmm. So, so the answer is there are indications that you could come up with, but no absolute smoking gun proof, huh?
 
 [02:28:52] Ronald Klatz:  
 Not that I'm aware of. But again, it's beyond my level of sophistication and expertise. I have a passing knowledge of these things, but not a detailed understanding of forensics. You know, the person who would be great to talk to is Dr. Duesberg.
@@ -1749,7 +1773,7 @@ I have interviewed. I have interviewed Dr. Duesberg, as a matter of fact, and I 
 [02:29:17] Caller 2:  
 Yes, it does. And I have one final statement, real quickly.
 
-[02:29:21] Unknown Speaker 5:  
+[02:29:21] Art Bell:  
 Sure.
 
 [02:29:21] Caller 2:  
@@ -1845,8 +1869,8 @@ Really?
 [02:37:08] Ronald Klatz:  
 Yeah, it's scary, Art. It's like the Matrix. Only you know, I should have I should have not opted for the red pill.
 
-[02:37:16] Unknown Speaker 6:  
-No,
+[02:37:16] Art Bell:  
+Oh, jeez.
 
 [02:37:17] Ronald Klatz:  
 It's really really strange when you start looking at what's going on out there. So much that just doesn't make sense.
@@ -2017,13 +2041,22 @@ Well, thank you so much. And one of the things
 Controversial, though, I don't want to say that it's absolutely for real. There's still some microbiologists who are not convinced that the nano bacteria are in fact a separate class of bug, and that they do everything that I've talked about, but that's the way the literature is leaning right now.
 
 [02:48:07] Caller 7:  
-And thank you so much about mentioning codex. Also, I wouldn't be able to talk tonight if I couldn't use quercetin for my sinuses. Well, it's
+And thank you so much about mentioning codex. Also, I wouldn't be able to talk tonight if I couldn't use quercetin for my sinuses.
 
-[02:48:14] Ronald Klatz:  
-Something that it will affect everyone's life. All right,
+[02:48:15] Ronald Klatz:  
+Well,
+
+[02:48:15] Caller 7:  
+Isn't it great?
+
+[02:48:16] Ronald Klatz:  
+It's something that it will affect everyone's life.
+
+[02:48:19] Caller 7:  
+Gee.
 
 [02:48:19] Art Bell:  
-Thank you.
+All right, thank you.
 
 [02:48:20] Caller 7:  
 Thank you. Bye.

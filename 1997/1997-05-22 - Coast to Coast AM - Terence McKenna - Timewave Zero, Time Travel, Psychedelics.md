@@ -799,10 +799,10 @@ No, I think this word you introduced into the question, random. This word is a w
 I want to toss something, ask you something, Terence. I interviewed a scientist who now has a private company called PEAR Inc. He produces, you may know about this. He produces a computer program in which you are able, which is a gigantic random number generator designed to run on a good fast computer, and it enables you to pull down two pictures. For example, one of random absolute noise on the left, and the other of it wouldn't matter the scene of a mountain or any other physical photograph that you might want to bring down. It gives you many choices. You put them side by side, Terence, and then you the process of randomness will begin in the computer, and your job is to sit in front of the computer and cause the random noise. Well, you can do it either way. Cause the random noise to disappear, bringing the picture into perfect clarity, resolution. Or you can work on it the other way and try to cause the picture to be completely consumed by the random noise. And the suggestion is, and there is a rating given at each sitting. The suggestion and apparently the proof is that you, with your mind, are able to affect a rapidly generating random number a sequence generator, whatever. And by God, you can sit there and do it.
 
 [01:33:38] Terence McKenna:  
-Well, yes. There's a site on the web called the retro psychokinesis site where they claim you not only can move these random number generators around, but you can move them around in the past. In other words, in the
+Well, yes. There's a site on the web called the retro psychokinesis site where they claim you not only can move these random number generators around, but you can move them around in the past. In other words-
 
 [01:33:55] Art Bell:  
-Past.
+Wait. In the past?
 
 [01:33:56] Terence McKenna:  
 Yes. In other words, they invite you to numbers are being flashed on the screen. They invite you to concentrate on the numbers being odd or even, and then they demonstrate that to a small percentage, people can actually push this in the direction they want it to go.

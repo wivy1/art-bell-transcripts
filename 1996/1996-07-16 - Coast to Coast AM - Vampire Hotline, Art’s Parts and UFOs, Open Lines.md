@@ -16,19 +16,19 @@ Here's a little jewel for you, dear Art. This evening on Los Angeles News, there
 Boy, that was a good story about those vampires.
 
 [00:29:33] Art Bell:  
-Do you like that, Monterey Dave?
+Did you like that?
 
 [00:29:34] Caller 1 (Dave):  
-Yeah,
+Monterey Dave, yeah.
 
 [00:29:35] Art Bell:  
 Monterey Dave. Well,
 
 [00:29:36] Caller 1 (Dave):  
-It was kind of
+Just remember-
 
 [00:29:37] Art Bell:  
-Like that yesterday on Wall Street.
+It was kind of like that yesterday on Wall Street.
 
 [00:29:39] Caller 1 (Dave):  
 Yeah, that was exciting. Just remember, though, about the vampires-don't go toward the light. At any rate, yesterday on Wall Street, it was awesome.
@@ -43,10 +43,10 @@ In fact, in the 1930s, they had the same exact same thing occur on Black Thursda
 That was today. That's approaching what two-thirds of a trillion shares.
 
 [00:30:15] Caller 1 (Dave):  
-That's right. It was today, and so it's an exact duplicate. And look, you see the harsh, punitive economic policy that the Republicans were instituting back then. They want a constitutional balanced budget amendment. They want to restrict monetary and fiscal policy. They're trying to balance the budget on the backs of the poor. Exactly. Wait a
+That's right. It was today, and so it's an exact duplicate. And look, you see the harsh, punitive economic policy that the Republicans were instituting back then. They want a constitutional balanced budget amendment. They want to restrict monetary and fiscal policy. They're trying to balance the budget on the backs of the poor. Exactly.
 
 [00:30:34] Art Bell:  
-Minute. No, no, no. Are you blaming this volatility and the hundred and sixty-point loss the other day on the Republicans?
+Wait a minute. No, no, no. Are you blaming this volatility and the hundred and sixty-point loss the other day on the Republicans?
 
 [00:30:41] Caller 1 (Dave):  
 Yes, on the new freshman Republicans attempting to balance the budget, they're restricting the economy to deflationary levels. I've told you this over and over again.
@@ -108,17 +108,17 @@ I think that's pretty much of a brain dead person to think something like that.
 [00:33:22] Art Bell:  
 Well, anything is possible. Short of I appreciate your call, sir, but we've got to consider it is possible. It is possible. I mean, for all the research we're doing on Art's Parts. Oh, by the way, somebody sent me a photograph of a store down in Phoenix, Arizona, called Arts Parts. I about fell off the couch. I had to scan it and put it up on the internet. There it is. Arts parts. It's a store in Phoenix, next to a convenience store or something. It was really funny. Look, short of proof about little gray guys or any other colored guys coming down in saucers. I mean, real smoking gun proof. And right now, I may be holding the material that is closest to that. And in the end, I doubt that we're going to be able to prove that it has come from elsewhere. You never know. Maybe, but I doubt it. So, short of absolute proof, you have to embrace the possibility that we are alone. I don't really like that, and I don't think most people do. Do you? It wouldn't be sort of sad for all these worlds and all these suns and all these Saganish billions and billions of planets out there, no doubt, and we would be the only intelligent life. It's possible.
 
-[00:35:14] Art Bell:  
-On the first time caller line, you're on the air. Hello. Hello. Yes.
+[00:35:20] Art Bell:  
+On the first time caller line, you're on the air. Hello.
 
-[00:35:26] Caller 3 (Steve):  
+[00:35:25] Caller 3 (Steve):  
 Hello.
 
 [00:35:26] Art Bell:  
-This
+Yes. Hello.
 
 [00:35:26] Caller 3 (Steve):  
-Is Steve from Tacoma.
+This is Steve from Tacoma.
 
 [00:35:27] Art Bell:  
 Hello, Steve.
@@ -421,22 +421,25 @@ Yes.
 Then aliens will finally make themselves known. Now, the crazy thing about it is that at the time, Bob Dole wasn't known.
 
 [00:56:19] Art Bell:  
-Well, I would say that Bob Dole's becoming president is as likely as landing on the White House lawn. I think that yeah, I agree with that
+Well, I would say that Bob Dole's becoming president is as likely as landing on the White House lawn.
 
-[00:56:26] Caller 8:  
-Too. But my question
+[00:56:24] Caller 8:  
+I think that, yeah, I agree with that too. But my question is-
 
-[00:56:27] Art Bell:  
-Is, I feel so sorry saying things like that.
+[00:56:28] Art Bell:  
+God, I feel so sorry saying things like that.
+
+[00:56:30] Caller 8:  
+Oh, I know.
 
 [00:56:30] Caller 8:  
 My my my question is is can anyone verify? You know, because me and my brother both remember it, but you know.
 
 [00:56:38] Art Bell:  
-Well, I can't, but maybe you know. Yeah, I was
+Well, I can't, but maybe, you know, somebody in the-
 
 [00:56:40] Caller 8:  
-Hoping that maybe someone else would. And another question: I just started listening to your show, and I can physically blame you for almost being fired now for staying up for the past week till early in the morning. But my question is, what is the chaos theory?
+Yeah, I was hoping that maybe someone else would. And another question: I just started listening to your show, and I can physically blame you for almost being fired now for staying up for the past week till early in the morning. But my question is, what is the chaos theory?
 
 [00:56:59] Art Bell:  
 Somebody else would be. I can sort of give you a brief explanation of it. Thank you. Somebody else, I'm sure, could do much better. But basically, if you saw Jurassic Park, I think that it postulates that if any system becomes sufficiently complicated, sufficiently gigantic, something will go wrong. Now, that's a slaughtering of chaos theory. It's really not, but it's the way it was applied to that situation. The complexity of any given thing will lead to its ultimate demise. Somebody else, help me out here. I'm not really good with the chaos theory, but that was a general application. as it seemed to apply in Jurassic Park. East of the Rockies, you're on the air. Hi.
@@ -577,13 +580,19 @@ Ah, just the most amazing place, most amazing thing that ever happened to me. Wh
 Was it? Tell us.
 
 [01:02:02] Caller 11 (Wade):  
-Walked in, beautiful gals, white skin, black lips, dark eyes, dark hair, and it was you know four flights up, and it was the most amazing club I've ever been into, and things started to happen from there, and it's been all
+Walked in, beautiful gals, white skin, black lips, dark eyes, dark hair, and it was you know four flights up, and it was the most amazing club I've ever been into, and things started to happen from there, and it's been-
 
 [01:02:19] Art Bell:  
-Right. What did what? Now, obviously, don't get into anything pornographic, if you please. But of
+All right. What did what? Now, obviously, don't get into anything pornographic, if you
+
+[01:02:24] Caller 11 (Wade):  
+All right.
+
+[01:02:24] Art Bell:  
+Please. But-
 
 [01:02:25] Caller 11 (Wade):  
-Course.
+Of course.
 
 [01:02:25] Art Bell:  
 But I mean, what what happened to you?
@@ -934,13 +943,13 @@ I was. I gave it up.
 Well,
 
 [01:19:47] Caller 15:  
-I
+I would say that I'm-
 
 [01:19:48] Art Bell:  
-Would say that I'm. So you're a
+So you're a former vampire?
 
 [01:19:49] Caller 15:  
-Former vampire. I would say that on an etheric level, I probably still am, but I'm. I'm.
+I would say that on an etheric level, I probably still am, but I'm. I'm.
 
 [01:19:54] Art Bell:  
 Well, all right.
@@ -1369,10 +1378,10 @@ Exactly.
 How did you become a vampire?
 
 [01:39:14] Caller 18 (Peter):  
-I was brought into this world by my master. His name was Gregory. He took me in on that date after I surrendered my soul to
+I was brought into this world by my master. His name was Gregory. He took me in on that date after I surrendered my soul to him.
 
 [01:39:25] Art Bell:  
-Him. you know what I'm curious about? How did Gregory talk you into it?
+You know what I'm curious about? How did Gregory talk you into it?
 
 [01:39:36] Caller 18 (Peter):  
 I had just lost my love to another man. In anger, he came to me and gave me an option, and I took it.
@@ -1795,13 +1804,19 @@ And that nourishes you, feeds you.
 No, it doesn't. It keeps it keeps me from doing it again within 24 hours or however the time span is. Now, I don't have much time here.
 
 [01:54:19] Art Bell:  
-I'm very
+All right.
 
-[01:54:20] Caller 21:  
-Ill.
+[01:54:19] Caller 21:  
+I'm very ill.
 
 [01:54:20] Art Bell:  
-All right, very well. I will let you go to whatever whatever it is you're going to do. That's an interesting. That is an interesting description. That it is a compulsion, as other things are compulsions. He compared it to smoking. Something you have to do. Something you have to repeat. Now, I asked him, " Was it sustenance? Was it maintenance? And his answers just sort of seemed to be that it had to be. He had to do it. There's a compulsion to do it. An interesting answer and plausible. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Good morning.
+All right.
+
+[01:54:20] Caller 21:  
+I'm very ill.
+
+[01:54:21] Art Bell:  
+Well, I will let you go to whatever whatever it is you're going to do. That's an interesting. That is an interesting description. That it is a compulsion, as other things are compulsions. He compared it to smoking. Something you have to do. Something you have to repeat. Now, I asked him, " Was it sustenance? Was it maintenance? And his answers just sort of seemed to be that it had to be. He had to do it. There's a compulsion to do it. An interesting answer and plausible. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Good morning.
 
 [01:55:08] Caller 22 (Mike):  
 Art?
@@ -2011,16 +2026,34 @@ Yeah, it's real.
 That's what I thought. I really did think it was real. I mean, I started out with this fax, the internet business, but I really am coming to believe this is real. I thank you for the call, Art vampires are not evil in the sense that Claudia is. They are simply a product of their nature. They do consume blood, however, they do not need it nearly as much as is commonly believed. After they are embraced, which is the word used to describe when a human is taken and transformed into a vampire, they need to replace the blood which was taken from them in the process almost immediately. However, after that, they only need, in caps, to feed every few days, and as months and years pass, they must feed less and less. The blood does not get digested and ejected as food does; it becomes transformed into vampire tissue and begins to harden and strengthen the organs. Eventually, the entire body will have been transformed, and blood is no longer necessary. I do not know any individuals who have achieved it. Typically, in modern times, vampires mostly feed off the willing. They lure a following and feed off of them in small amounts to quench their thirst. However, there are vampires who are evil in nature and do enjoy the hunt. They are very good at the game, have learned methods of avoiding authorities. Vampires cannot get AIDS; they're not human any longer. They cannot fall ill from disease, any disease that would afflict man, and can only be killed through unique means. The only illness I've ever known to afflict a vampire is through a type of magic that hinders the flow of energy that night gives them. West of the Rockies, you're on the air. Hello.
 
 [02:05:44] Caller 25 (Stewart):  
-Well, Glorievsky, I got through with you. Art, my name's Stewart. I'm in Oakland, KSFO country. Yes, sir. Yeah, I'd like to see what I can do to help put the vampirism thing into a wider perspective, a wider context. Sure, I'm. I am biased. I'm a. I'm an Anne Rice fan. And if you had a gift so so precious, half the world would want to kill you, destroy you. The other half would would would give anything to have it. And yeah, give anything to have it. I got to calm my heart here for a second. Yes. Would you Would you want that Would you want that to be common knowledge? I mean. No.
+Well, Glorievsky, I got through with you. Art, my name's Stewart. I'm in Oakland, KSFO country.
+
+[02:05:50] Art Bell:  
+Yes, sir.
+
+[02:05:51] Caller 25 (Stewart):  
+Yeah, I'd like to see what I can do to help put the vampirism thing into a wider perspective, a wider context.
+
+[02:06:02] Art Bell:  
+Sure.
+
+[02:06:02] Caller 25 (Stewart):  
+I'm. I am biased. I'm a. I'm an Anne Rice fan. And if you had a gift so so precious, half the world would want to kill you, destroy you. The other half would would would give anything to have it. And yeah, give anything to have it. I got to calm my heart here for a second.
+
+[02:06:30] Art Bell:  
+Yes.
+
+[02:06:32] Caller 25 (Stewart):  
+Would you Would you want that Would you want that to be common knowledge? I mean,
 
 [02:06:40] Art Bell:  
-No. No. No. No. The
+No.
 
-[02:06:41] Caller 25 (Stewart):  
-Answer is a clear
+[02:06:40] Caller 25 (Stewart):  
+Sending things out on the radio?
 
-[02:06:43] Art Bell:  
-No. You would not want that to be common knowledge. Thank you, but I'll tell you something. There are people willing to tell a story as long as a forum is given for it. Now I know when we began the program this morning earlier, a lot of people went. Oh yeah, right. Come on, sure. What a bunch of baloney. And then an hour went by, and fewer people were saying that. Then two hours went by, and people were going, "Oh my god." Well, has it occurred to a lot of you out there that in this country we have, you want to call the chupacabra? We've got a lot of dead animals south of the border, thousands. There are missing children and missing people that nobody can and will account for. There are mutilations going on that some want to attribute to aliens. Well, if not aliens, then what? Vampires? No, you're sure? I'm not. Not at all. Listen carefully to what these people are saying before you dismiss it. So that-that's why we're doing this program this morning. Wildcard line, you're on the air. Hello.
+[02:06:41] Art Bell:  
+No. No. The an- No. The- No. No. The answer is a clear no. You would not want that to be common knowledge. Thank you, but I'll tell you something. There are people willing to tell a story as long as a forum is given for it. Now I know when we began the program this morning earlier, a lot of people went. Oh yeah, right. Come on, sure. What a bunch of baloney. And then an hour went by, and fewer people were saying that. Then two hours went by, and people were going, "Oh my god." Well, has it occurred to a lot of you out there that in this country we have, you want to call the chupacabra? We've got a lot of dead animals south of the border, thousands. There are missing children and missing people that nobody can and will account for. There are mutilations going on that some want to attribute to aliens. Well, if not aliens, then what? Vampires? No, you're sure? I'm not. Not at all. Listen carefully to what these people are saying before you dismiss it. So that-that's why we're doing this program this morning. Wildcard line, you're on the air. Hello.
 
 [02:08:02] Caller 26 (Jack):  
 Hi, R.
@@ -2980,22 +3013,22 @@ Okay, we were talking about the transfusion. The transfusion I had, and like tha
 Yeah,
 
 [02:42:49] Caller 38:  
-That's the way I felt after I had the transfusion, like I was addicted to something because I felt so great. And when I mentioned it to my doctor when I
+That's the way I felt after I had the transfusion, like I was addicted to something because I felt so great. And when I mentioned it to my doctor when I saw him,
 
 [02:43:03] Art Bell:  
-Saw him,
+Yeah.
 
 [02:43:04] Caller 38:  
-He got a very weird look in his face and did not want to stay in the same room with me. I was quite
+He got a very weird look in his face and did not want to stay in the same room with me. I was quite young.
 
 [02:43:10] Art Bell:  
-Young. I understand, but
+I understand. Probably-
 
 [02:43:13] Caller 38:  
-But then I realized I what I was driving for. I
+But, but then I realized I what I was driving for. I was-
 
 [02:43:17] Art Bell:  
-Mean, you actually you actually admitted this to your doctor.
+I mean, you actually you actually admitted this to your doctor.
 
 [02:43:20] Caller 38:  
 Well, I just told him that I felt great after the transfusion and I couldn't figure out why.
@@ -3148,16 +3181,22 @@ Say a twenty-eight eight is the best thing to use? The fourteen four is it quick
 No, you can use fourteen four. There's still a lot of people out there with twelve hundred baud modems, that kind of thing. That's a no-no.
 
 [02:49:04] Caller 40 (Glenn):  
-Yeah, and just one other quick question. You know, with Clinton and the presidential pardons and all that stuff. What
+Yeah, and just one other quick question. You know, with Clinton and the presidential pardons and all that stuff.
 
 [02:49:12] Art Bell:  
-Presidential pardons?
+What presidential pardons?
 
 [02:49:13] Caller 40 (Glenn):  
-Well, you know, the executive pardon privilege from the
+Well, you know, the executive pardon privilege from the president.
 
 [02:49:16] Art Bell:  
-President. Yes, I know what it is. Yeah.
+Yes, I know what it is. Yeah.
+
+[02:49:17] Caller 40 (Glenn):  
+Yeah.
+
+[02:49:17] Art Bell:  
+Mm-hmm.
 
 [02:49:18] Caller 40 (Glenn):  
 All these people in involved with Whitewater and all this stuff, Jim Guy Tucker, and all the people back in Arkansas.
@@ -3822,10 +3861,10 @@ Yes.
 Hi. This. I had one question. You mentioned the other night that Scallion was going to be on CNBC.
 
 [03:21:41] Art Bell:  
-That's right. Yes. What
+That's right. Yes.
 
 [03:21:41] Caller 54:  
-Happened?
+What happened?
 
 [03:21:43] Art Bell:  
 I guess he was on.
