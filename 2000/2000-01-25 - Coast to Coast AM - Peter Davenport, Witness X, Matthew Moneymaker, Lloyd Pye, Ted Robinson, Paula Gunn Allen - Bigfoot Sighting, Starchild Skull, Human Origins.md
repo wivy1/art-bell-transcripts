@@ -899,7 +899,7 @@ Starchildproject.
 Okay.
 
 [01:02:13] Lloyd Pye:  
-Dot com to anybody who doesn't have it, but www.starchildproject, all one word, dot com. Right, and when you go there, anybody that does, click your cursor on any of the photographs, and what you'll get is an immediate full screen blow up. And if you go, if you scroll down to the three skulls that sit above the X rays, when you see the X rays, the three skulls that are sitting above the X rays, click on those, any of those skulls, and you'll get a side by side comparison between the human and the Starchild. And there you can see, I think, the best view of the startling differences between the two.
+Dot com to anybody who doesn't have it, but www.starchildproject, all one word, dot com. Right, and when you go there, anybody that does, click your cursor on any of the photographs, and what you'll get is an immediate full screen blow up. And if you go, if you scroll down to the three skulls that sit above the X-rays, when you see the X-rays, the three skulls that are sitting above the X-rays, click on those, any of those skulls, and you'll get a side by side comparison between the human and the Starchild. And there you can see, I think, the best view of the startling differences between the two.
 
 [01:02:54] Art Bell:  
 All right, you know the website we've got up is `www.lloyd`. Right.
@@ -917,7 +917,7 @@ Okay. And you click into that, and you will just scroll down through the photogr
 All right.
 
 [01:03:18] Lloyd Pye:  
-And if you go to the three that sit the three skulls of the starchild, three photographs of the starchild that sit above the X rays, and click on either of them, you'll get a side by side with the human and the starchild.
+And if you go to the three that sit the three skulls of the starchild, three photographs of the starchild that sit above the X-rays, and click on either of them, you'll get a side by side with the human and the starchild.
 
 [01:03:30] Art Bell:  
 Mm-hmm. Okay. But

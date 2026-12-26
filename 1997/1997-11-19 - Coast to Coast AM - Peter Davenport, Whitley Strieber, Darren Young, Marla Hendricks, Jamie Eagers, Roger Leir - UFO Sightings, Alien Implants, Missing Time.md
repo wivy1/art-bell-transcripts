@@ -1352,7 +1352,7 @@ So from the get go, as I said, these surgeries were a little different. Now, on 
 Yes.
 
 [02:17:20] Dr. Roger Leir:  
-She was fairly well out. We began the surgery and using X rays as a marker, I tried to locate this foreign body. Well, when you do this, even after years of experience, so literally what you're looking for is like looking for a needle in a haystack. If you have modern, you know, super expensive equipment such as fluoroscopes and Lixiscopes, you can visualize this on a television screen and the job's a lot easier. But we didn't have the funds for all this stuff.
+She was fairly well out. We began the surgery and using X-rays as a marker, I tried to locate this foreign body. Well, when you do this, even after years of experience, so literally what you're looking for is like looking for a needle in a haystack. If you have modern, you know, super expensive equipment such as fluoroscopes and Lixiscopes, you can visualize this on a television screen and the job's a lot easier. But we didn't have the funds for all this stuff.
 
 [02:17:58] Art Bell:  
 In other words, you weren't seeing it three dimensionally.

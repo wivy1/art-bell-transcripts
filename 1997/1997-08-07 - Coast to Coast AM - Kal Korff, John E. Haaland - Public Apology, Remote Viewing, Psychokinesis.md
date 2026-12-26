@@ -254,7 +254,7 @@ Well, back then, you know, they basically what they did is they gave everybody e
 Yep.
 
 [00:26:32] Caller 4:  
-And then when they did the X ray, okay, they noticed that there was his TB in his lungs, and they did the surgery on him, and then they took him out of surgery, and then they found that most of the TB spots were gone.
+And then when they did the X-ray, okay, they noticed that there was his TB in his lungs, and they did the surgery on him, and then they took him out of surgery, and then they found that most of the TB spots were gone.
 
 [00:26:53] Art Bell:  
 Oh, how interesting! And so what you are suggesting is that the ether

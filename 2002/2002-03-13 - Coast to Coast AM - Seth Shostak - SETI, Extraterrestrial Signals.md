@@ -777,16 +777,16 @@ Well, I haven't read about it in detail, to be completely honest, Art, but I can
 Okay.
 
 [01:11:04] Seth Shostak:  
-All right. If you're going to make X rays, X rays, as you know, require a lot of energy to make.
+All right. If you're going to make X-rays, X-rays, as you know, require a lot of energy to make.
 
 [01:11:10] Art Bell:  
 Yes.
 
 [01:11:10] Seth Shostak:  
-X rays are pretty energetic, and that's why they can go right through your shoe and through your teeth and everything else. I guess they don't go through your teeth, but they can go through your head and show your teeth.
+X-rays are pretty energetic, and that's why they can go right through your shoe and through your teeth and everything else. I guess they don't go through your teeth, but they can go through your head and show your teeth.
 
 [01:11:19] Art Bell:  
-But a specific spot at the North Pole with gigawatts of X rays.
+But a specific spot at the North Pole with gigawatts of X-rays.
 
 [01:11:24] Seth Shostak:  
 So that's the clue to me: the fact that it's near the North Pole, because you see, Jupiter has a very strong magnetic field. The Earth has a magnetic field. Other other bodies in the solar system have magnetic fields. Not too many of them, actually, but Jupiter certainly does. It has a very strong magnetic field, and in fact, it may be that that magnetic field helps to possibly support some life on some of its moons. We might come back to that. But if you have a strong magnetic field, one thing it's going to do is it's going to channel incoming cosmic rays. These are you know high-speed particles that just cruise through the galaxy, and in fact, a whole bunch of them are going through your body as we're talking right now-cosmic rays.
@@ -1946,7 +1946,7 @@ Florida. Okay.
 Hello, Dr. Shostak. I'm sorry. Hello. This is actually my name is Lily. This is actually about the signal difficulty that you're having. I was thinking that maybe we. I mean, it should be. Well, I think it should be considered that we might be on a totally separate frequency than the extraterrestrial life form.
 
 [02:36:50] Art Bell:  
-Ah, okay. That's actually a very good question. Not so much a separate frequency, but there are many people now saying that why are we looking at all in the radio spectrum? It might well not be radio. It might be laser. It might be light. It could be, I guess, even X rays or you know who knows what it might be. It might not be radio, Doctor.
+Ah, okay. That's actually a very good question. Not so much a separate frequency, but there are many people now saying that why are we looking at all in the radio spectrum? It might well not be radio. It might be laser. It might be light. It could be, I guess, even X-rays or you know who knows what it might be. It might not be radio, Doctor.
 
 [02:37:14] Seth Shostak:  
 Yeah. Well, Marie, actually, as far as radio goes, by the way, that's really a good point. I mean, we may be just on the wrong channel, as it were, the wrong frequency in the radio. We try to minimize that possibility by checking out as much of the dial as we can. The receivers here cover almost 2,000 million channels for each star we look at. So we try and cover those bases as best we can. But the other point that well maybe radio isn't where the signal is. I mean that's possible. Radio is pretty good because it's easy to make radio waves and they go right through the gas and dust between the stars. But the SETI Institute also has an optical SETI project, which is to say, looking for flashing laser beams that might be headed our way, that might be deliberately sent our way.

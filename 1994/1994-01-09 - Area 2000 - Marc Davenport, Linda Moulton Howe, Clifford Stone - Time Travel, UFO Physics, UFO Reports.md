@@ -741,7 +741,7 @@ All right, there seems to be a strong hint that one way or the other, gravity is
 [01:09:59] Marc Davenport:  
 Well, ufologists have been doing that since probably the '60s. They have been building these little magnetometers and having them on their front porches, and whenever the things go crazy, they go out and look for UFOs, and often they see them. So, as far as that's concerned, yes, there are electromagnetic fluctuations that occur in the vicinity of these things.
 
-Now, some of the points that I've tried to make is that UFOs appear to have the ability to emit electromagnetic radiation of all different frequencies, from the lowest wavelength of radio waves up through microwaves, infrared, the whole total visible spectrum, ultraviolet, X rays, gamma rays.
+Now, some of the points that I've tried to make is that UFOs appear to have the ability to emit electromagnetic radiation of all different frequencies, from the lowest wavelength of radio waves up through microwaves, infrared, the whole total visible spectrum, ultraviolet, X-rays, gamma rays.
 
 [01:10:44] Art Bell:  
 Do they shift through it? Do they shift through those spectrums, or are they in all spectrums simultaneously?
@@ -757,7 +757,7 @@ So that sometimes when we see these things at night and they're glowing so brigh
 Huh. Boy, absolutely fascinating.
 
 [01:12:04] Marc Davenport:  
-Of course, we have also measured all different frequencies of radiation. There have been many cases where people have been sunburned. You may remember the Cash-Landrum affair down in Texas, where the recipients they not only had ultraviolet, they were sunburned, but they also appeared to be subjected to either gamma rays or X rays, some kind of hard radiation. They had radiation sickness and were hospitalized off and on for a period of years after that.
+Of course, we have also measured all different frequencies of radiation. There have been many cases where people have been sunburned. You may remember the Cash-Landrum affair down in Texas, where the recipients they not only had ultraviolet, they were sunburned, but they also appeared to be subjected to either gamma rays or X-rays, some kind of hard radiation. They had radiation sickness and were hospitalized off and on for a period of years after that.
 
 There have been other cases where people have been subjected to extreme heat. There were a couple of centuries of type of force in I believe it was Brazil back in the '50s. stripped their clothes off and screaming because they were on fire. They were so hot, which could either be large doses of either infrared or microwave. There have been many cases where radio waves have been detected. When one of these things is near, you can have a radio, and throughout all bands of the radio, there's nothing but static.
 

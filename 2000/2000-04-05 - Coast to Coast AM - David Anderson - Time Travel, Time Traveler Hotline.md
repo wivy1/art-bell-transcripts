@@ -2216,7 +2216,7 @@ This is my first contact with Art.
 Well, hi there.
 
 [02:13:17] Caller 8 (Scott):  
-And I got everything broken down real simple. Can be either expressed in space, atoms, or opinions. As for you, Art, and I got a question for the doctor, yes. In the EMR radiation spectrum, you got ionizing radiation, which is X rays, UVs, visual, and non-ionizing radiation, which is radio, microwave, VDTs, and even in the non-ionizing frequency, you know, ELF is a hundred hertz frequency down to ten, you know, which will attack and rupture the organic molecules in the human cells. I'm just curious of what frequency are you testing at?
+And I got everything broken down real simple. Can be either expressed in space, atoms, or opinions. As for you, Art, and I got a question for the doctor, yes. In the EMR radiation spectrum, you got ionizing radiation, which is X-rays, UVs, visual, and non-ionizing radiation, which is radio, microwave, VDTs, and even in the non-ionizing frequency, you know, ELF is a hundred hertz frequency down to ten, you know, which will attack and rupture the organic molecules in the human cells. I'm just curious of what frequency are you testing at?
 
 [02:14:01] Art Bell:  
 All right, that's a really good question. Hold the answer, doctor. In fact, you stay on the line, caller. We've got a break here, but that's a really, really good question. In what frequency range? Now that may be proprietary. I don't know. We'll find out. But it's a really good question. I know in the case of the Philadelphia experiment, I know what the range was there. So we'll find out here in a moment. I'm Art Bell.
@@ -2579,7 +2579,7 @@ No, it's. I have to think about that question before I answer it. If you put a c
 You're looking outward.
 
 [02:43:15] David Anderson:  
-You know the answer. The answer is there are other ways to do that. You don't need a time warp field to do that. There are ways that there are cameras that will, for instance, you know, look at you know X rays, ultraviolet light, visible light, and you could take that information and you could digitally bring it down. And there's actually a lot of systems out there that do that today. And believe it or not, I actually think in a lot of paranormal experiments, they actually use equipment like that today. So the answer is I. The answer is yes, you could use a time warp field, but it would be overkill.
+You know the answer. The answer is there are other ways to do that. You don't need a time warp field to do that. There are ways that there are cameras that will, for instance, you know, look at you know X-rays, ultraviolet light, visible light, and you could take that information and you could digitally bring it down. And there's actually a lot of systems out there that do that today. And believe it or not, I actually think in a lot of paranormal experiments, they actually use equipment like that today. So the answer is I. The answer is yes, you could use a time warp field, but it would be overkill.
 
 [02:43:50] Art Bell:  
 It would be overkill. Still, though, it might prove conclusively. We're always after this, chasing this life after death thing, and whether there are really, whether there is an existence after death. And I'm not sure it would prove that. But if you saw entities of a different sort, you would indeed be proving that there is an existence at a faster or higher frequency that we simply cannot perceive presently. You would prove that maybe in an orgielle way, but

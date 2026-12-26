@@ -1138,7 +1138,7 @@ Really?
 Yes.
 
 [01:41:06] Art Bell:  
-Now, why would a comet be emitting X rays? I
+Now, why would a comet be emitting X-rays? I
 
 [01:41:13] Caller 18:  
 Have no idea. In fact, the thing that I think excited me more than the fact that X rays were coming from it was that it was announced, which and that is odd. And with all that we've been going through lately, trying to get information from NASA, I found it fascinating that here they've said the same sentence in in the let's see, it was the 12 o'clock news and the 1 o'clock news. And I turned on the television; nobody's saying anything there that I can tell, and no one has called your program yet.
@@ -1237,7 +1237,7 @@ Okay. Well, my point is this: you know, Richard C. Hoagland's photos. A lot of l
 Oh, it's absolutely correct. What you're saying is correct, and I've had a lot of people now look at Hoagland's photos, and they look at them for a second, they go, "I don't see anything. Nothing to this." And then a certain percentage of those people have gone away, and again looked more carefully, and they inevitably have come back and said, "Well, now wait a minute. I've been looking at these more carefully, and I do see something."
 
 [01:54:56] Caller 21 (Dave):  
-Yeah, well, that's my point. It just you know it it does take a little bit of expertise in the field, just like looking at a medical X ray. I can't tell one thing from another on a medical X ray, but I'm sure if I studied it for a while, studied the field, then I might be able to make some.
+Yeah, well, that's my point. It just you know it it does take a little bit of expertise in the field, just like looking at a medical X-ray. I can't tell one thing from another on a medical X-ray, but I'm sure if I studied it for a while, studied the field, then I might be able to make some.
 
 [01:55:08] Art Bell:  
 Absolutely correct. That makes it a very difficult sell for Mr. Hoagland because the average person wants to be able to load one of those photographs and look and see, you know, the Chicago Towers sitting there, and that isn't what they see, and so they say, "Oh, what a bunch of baloney."

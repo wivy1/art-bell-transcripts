@@ -887,7 +887,7 @@ Beat it, beat it. That you know, at the time when I was looking out that hospita
 Most people don't.
 
 [00:53:58] Chuck Barris:  
-Yeah, I know, but this I got that by I mean it was an accident. I went in for a CAT scan for a rotator cuff, and they found it. And that's and I'm telling you, Art, tell your audience to get CAT scans if they ever smoke, because you can't find it on a chest X ray. You'll save lives by just telling people go out and get a CAT scan. Of course, that's what happened to me. The CAT scan caught it so early that it was just an operation. I never had to take chemo or radio or anything like that.
+Yeah, I know, but this I got that by I mean it was an accident. I went in for a CAT scan for a rotator cuff, and they found it. And that's and I'm telling you, Art, tell your audience to get CAT scans if they ever smoke, because you can't find it on a chest X-ray. You'll save lives by just telling people go out and get a CAT scan. Of course, that's what happened to me. The CAT scan caught it so early that it was just an operation. I never had to take chemo or radio or anything like that.
 
 [00:54:29] Art Bell:  
 They caught it right at the very beginning.

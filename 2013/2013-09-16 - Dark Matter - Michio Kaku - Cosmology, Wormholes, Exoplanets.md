@@ -764,7 +764,7 @@ Yes, not going to be pretty much pretty.
 Well, maybe it would be. I mean, would we die slowly or would we just blink out?
 
 [01:39:37] Michio Kaku:  
-It would take place over a matter of weeks. First of all, the ozone layer, which surrounds the Earth, is very sensitive to radiation. It protects us. Without the ozone layer, we would get sunburned very rapidly going outside. So if the gamma ray bursts were to hit us, it would knock out maybe 50% of the ozone layer, depending upon which calculation you look at. But you know, if 50% of the ozone layer is knocked out, that's a huge amount of X rays coming from the sun, just bathing all life forms on the planet Earth.
+It would take place over a matter of weeks. First of all, the ozone layer, which surrounds the Earth, is very sensitive to radiation. It protects us. Without the ozone layer, we would get sunburned very rapidly going outside. So if the gamma ray bursts were to hit us, it would knock out maybe 50% of the ozone layer, depending upon which calculation you look at. But you know, if 50% of the ozone layer is knocked out, that's a huge amount of X-rays coming from the sun, just bathing all life forms on the planet Earth.
 
 [01:40:11] Art Bell:  
 Oh my God!
@@ -794,7 +794,7 @@ Well, you know, even if there's a slightest chance of surviving, is is worthwhil
 So any big sun flare, any sort of radiation at all after that would get us.
 
 [01:42:08] Michio Kaku:  
-That's right. We'd be constantly bathed by intense X rays, which would kill off vegetation, kill off animals, blind animals with eyes. It's not going to be pleasant, and so it means that the population that survived underground is going to have a food crisis. They may have to grow food under underground, you know, using hydroponics, basically to create a whole civilization underground in order to grow food that is not going to be hit with all the X rays coming from the sun. So civilization, as we know it, would shrink enormously, because we would have to create an entire agriculture underground to survive, because it would be permanently too radioactive outside. That is too much X rays bathing the surface outside.
+That's right. We'd be constantly bathed by intense X-rays, which would kill off vegetation, kill off animals, blind animals with eyes. It's not going to be pleasant, and so it means that the population that survived underground is going to have a food crisis. They may have to grow food under underground, you know, using hydroponics, basically to create a whole civilization underground in order to grow food that is not going to be hit with all the X-rays coming from the sun. So civilization, as we know it, would shrink enormously, because we would have to create an entire agriculture underground to survive, because it would be permanently too radioactive outside. That is too much X-rays bathing the surface outside.
 
 [01:43:01] Art Bell:  
 Wow, that would change everything. Even if you got underground, and you were under Cincinnati or whatever, as you point out, you need food. All the green stuff would be gone. You'd need hydroponics. You'd need to plan ahead for this by years and years. I wonder, Professor, will there come a time when the world scientists will say, "Hey, this is happening," or we just observed a bright flash, and it's about to happen, or it's happening. However, the word will come down. Will there come a time that people like yourself will inform governments like ours that okay, it's a sink or swim, so to speak?

@@ -1844,7 +1844,7 @@ Very interesting.
 Were you aware that you could hear that kind of rise in noise level?
 
 [02:31:14] Ramon E. Lopez:  
-No, but it doesn't surprise me when something goes off on the sun. The first thing that's going to happen is that the electromagnetic radiation will hit the Earth, X rays and the radio noise.
+No, but it doesn't surprise me when something goes off on the sun. The first thing that's going to happen is that the electromagnetic radiation will hit the Earth, X-rays and the radio noise.
 
 [02:31:27] Art Bell:  
 How quickly? How quickly?
@@ -1862,7 +1862,7 @@ Right.
 If there was a gigantic event on the sun, just a one of those gigantic solar flares that was headed directly to Earth, how much warning would we have? Would that be eight minutes?
 
 [02:31:52] Ramon E. Lopez:  
-Eight minutes. Well, the thing goes off in the sun, and we don't know that it's happened yet because the speed of light is the fastest that information or anything can travel. So eight minutes later, we get the first rise in the X rays and everything else. That would tell us that something big has gone off. As far as the cloud of plasma and magnetic field that would come and hit the Earth's magnetic field and create one of these magnetic storms, that might take a day or two. So we've got some warning to protect our technology.
+Eight minutes. Well, the thing goes off in the sun, and we don't know that it's happened yet because the speed of light is the fastest that information or anything can travel. So eight minutes later, we get the first rise in the X-rays and everything else. That would tell us that something big has gone off. As far as the cloud of plasma and magnetic field that would come and hit the Earth's magnetic field and create one of these magnetic storms, that might take a day or two. So we've got some warning to protect our technology.
 
 [02:32:26] Art Bell:  
 Ah, okay, very interesting. So a day or two. Well, what we've noticed is that Hams, that is, that from you know you see that event as it occurs on the Sun, and you can actually then watch the chart on the internet start up. That's really interesting. But then two or three days later, the ionosphere begins to absorb, and all of a sudden, signals aren't going anywhere anymore in the short wave spectrum.

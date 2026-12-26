@@ -232,7 +232,7 @@ I thought she was just talking through her hat until
 No, no.
 
 [00:33:17] Caller 4 (Pete):  
-Until today, I was listening to. I think it was Dr. Dean Edell, and he reported that researchers have given rats with spinal cord injuries doses of X rays, and this appears to defeat the body's blocking attempts-the thing in our bodies that prevent neurons from healing themselves and connecting.
+Until today, I was listening to. I think it was Dr. Dean Edell, and he reported that researchers have given rats with spinal cord injuries doses of X-rays, and this appears to defeat the body's blocking attempts-the thing in our bodies that prevent neurons from healing themselves and connecting.
 
 [00:33:41] Art Bell:  
 Yeah, I saw some of the photographs. NBC ran some of the photographs of the rats, who had recovered partial use of their legs, it was fairly pathetic looking. But it is good research.

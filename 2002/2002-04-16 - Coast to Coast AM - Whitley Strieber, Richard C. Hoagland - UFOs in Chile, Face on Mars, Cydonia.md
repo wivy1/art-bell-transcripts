@@ -1304,10 +1304,10 @@ Yeah, it's about a month. Skeptical of the writer as well as those people that s
 Somebody named Alexander Witz.
 
 [01:36:01] Richard C. Hoagland:  
-Uppermost in a lot of people's minds for a very long time since the Apollo missions and the space station. You know, when they talk about factors of two, you got to have a baseline. You got to know what your original number is, and the original number is about equivalent to one X ray. You get more radiation, Art. You know, if you're a let's say a Concorde pilot.
+Uppermost in a lot of people's minds for a very long time since the Apollo missions and the space station. You know, when they talk about factors of two, you got to have a baseline. You got to know what your original number is, and the original number is about equivalent to one X-ray. You get more radiation, Art. You know, if you're a let's say a Concorde pilot.
 
 [01:36:22] Art Bell:  
-Okay, so, Richard, I don't disagree with you for one second. You know, I mean, two X rays worth of a radiation on the you know to get to Mars, pui, no big deal, nothing at all. I mean, not even a consideration.
+Okay, so, Richard, I don't disagree with you for one second. You know, I mean, two X-rays worth of a radiation on the you know to get to Mars, pui, no big deal, nothing at all. I mean, not even a consideration.
 
 [01:36:36] Richard C. Hoagland:  
 So that's the background.

@@ -3319,7 +3319,7 @@ He believes that he has his in his ear, not nose.
 Oh, it's not in his nose.
 
 [03:05:24] Art Bell:  
-Right, and the first thing to do is to confirm that there is really something there, and to do that, you've got to go to a doctor, and a doctor will be more than happy to oblige you with an X ray or an MRI or whatever, and take a look and be sure something is really there.
+Right, and the first thing to do is to confirm that there is really something there, and to do that, you've got to go to a doctor, and a doctor will be more than happy to oblige you with an X-ray or an MRI or whatever, and take a look and be sure something is really there.
 
 [03:05:38] Caller 43:  
 Uh huh.

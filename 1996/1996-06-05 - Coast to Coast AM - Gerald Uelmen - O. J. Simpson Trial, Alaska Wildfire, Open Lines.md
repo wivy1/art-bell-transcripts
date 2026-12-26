@@ -3240,7 +3240,7 @@ Well, wait a minute. Now let's back up a little bit. UV rays don't penetrate clo
 Actually, he was saying that rays can get through clothing that cause cancer. I'm not sure exactly it's UV rays, but there's something in the sunlight that can penetrate through the clothes and cause cancer.
 
 [03:17:23] Art Bell:  
-Well, X rays and such can certainly penetrate clothing, but it's my understanding the UV rays are what we have to worry about, and I'm not a scientist, but I don't think they penetrate clothing.
+Well, X-rays and such can certainly penetrate clothing, but it's my understanding the UV rays are what we have to worry about, and I'm not a scientist, but I don't think they penetrate clothing.
 
 [03:17:36] Caller 48 (Sean):  
 Well, well, anyhow, that wasn't my what what he was predicting is the ozone is going to get so bad, it's to the point where we're going to be working at night and sleeping during the daytime because of exposure to the sun and the degradation of the atmosphere.

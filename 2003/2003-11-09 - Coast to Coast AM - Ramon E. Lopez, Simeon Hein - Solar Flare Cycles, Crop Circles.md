@@ -427,7 +427,7 @@ Well, they hadn't actually set an upper limit to the scale. What they had set is
 So what do you think they're recalibrating to right now?
 
 [00:39:50] Ramon E. Lopez:  
-Well, the instruments that are up there are the ones that are going to be up there for a while, so we won't have any other X ray instruments that have got that are able to record higher power levels, and they'll just do it the way that they do it now.
+Well, the instruments that are up there are the ones that are going to be up there for a while, so we won't have any other X-ray instruments that have got that are able to record higher power levels, and they'll just do it the way that they do it now.
 
 [00:40:02] Art Bell:  
 Let me restructure my question. If we were to launch another satellite tomorrow, the instruments would be capable of recording how big a flare? Do you suppose?

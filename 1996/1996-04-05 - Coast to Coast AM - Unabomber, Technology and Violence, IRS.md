@@ -1726,13 +1726,13 @@ Hale-Bopp. B O P. Okay.
 Oh, you said on the way toward Earth or whatever.
 
 [01:55:00] Art Bell:  
-No, the comet that emitted the X rays is the Japanese comet that just passed Hyakutake.
+No, the comet that emitted the X-rays is the Japanese comet that just passed Hyakutake.
 
 [01:55:09] Caller 29 (Mario):  
 Right.
 
 [01:55:09] Art Bell:  
-And it has been found to have emitted strong X rays, and even the experts are not sure why. They are puzzled.
+And it has been found to have emitted strong X-rays, and even the experts are not sure why. They are puzzled.
 
 [01:55:18] Caller 29 (Mario):  
 Oh yeah.

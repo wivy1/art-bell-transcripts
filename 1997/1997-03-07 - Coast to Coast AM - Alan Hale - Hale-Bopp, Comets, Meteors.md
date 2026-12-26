@@ -730,13 +730,13 @@ It's possible. Great comets tend to come about once every 10 years or so, on the
 Okay. Well, one of the things that I remember about that comet, and I do, I try to follow these things from a layman's point of view. I found it very interesting. They said, "Ooh, surprise, surprise! Hyakutake is emitting X rays." Why would a comet emit X rays?
 
 [00:53:13] Alan Hale:  
-That is a good question. We really don't know for sure. That was kind of a that was a definite surprise, and we still, although now let me make a disclaimer here. I'm not exactly an expert on all the different emissions and everything which come from comets, although I do know a fair amount about it. My understanding is we still don't really have a mechanism yet for what is causing the X rays to be emitted, and for a while it's thought we might just be seeing reflections of the sun's X ray emission, which the sun does give off X rays.
+That is a good question. We really don't know for sure. That was kind of a that was a definite surprise, and we still, although now let me make a disclaimer here. I'm not exactly an expert on all the different emissions and everything which come from comets, although I do know a fair amount about it. My understanding is we still don't really have a mechanism yet for what is causing the X-rays to be emitted, and for a while it's thought we might just be seeing reflections of the sun's X-ray emission, which the sun does give off X-rays.
 
 [00:53:42] Art Bell:  
 Mm-hmm.
 
 [00:53:43] Alan Hale:  
-Yeah, we thought we might be seeing reflections. I understand that there's been some observations since then which kind of tend to refute that. One of the interesting things is is that once the X rays were found in Comet Hyakutake, some researchers went back and looked through some old data taken by some of the X-ray satellites, like ROSAT and a couple of the others, and identified X-ray emission in some older comets which had been by over the past several years.
+Yeah, we thought we might be seeing reflections. I understand that there's been some observations since then which kind of tend to refute that. One of the interesting things is is that once the X-rays were found in Comet Hyakutake, some researchers went back and looked through some old data taken by some of the X-ray satellites, like ROSAT and a couple of the others, and identified X-ray emission in some older comets which had been by over the past several years.
 
 [00:54:09] Art Bell:  
 Uh huh.
@@ -751,7 +751,7 @@ So in other words, it's likely this is a regular occurrence, nothing specific to
 Right, and I, I although I don't believe anyone's detected X-rays in Hale-Bopp yet, I don't think anyone's looked for it yet. I know there are proposals out there and plans to look for X-rays from Hale-Bopp when it gets a little bit closer.
 
 [00:54:30] Art Bell:  
-All right, this may be out on a limb time here, but I'll ask you about it. Uh huh. There are a lot of people who have theories about an energy that is in space, here, all around us. They call it zero point energy, and that an object traveling through space, a mass traveling through space, would interact with this energy, and could that be one explanation for a source of energy to produce the emission of X rays?
+All right, this may be out on a limb time here, but I'll ask you about it. Uh huh. There are a lot of people who have theories about an energy that is in space, here, all around us. They call it zero point energy, and that an object traveling through space, a mass traveling through space, would interact with this energy, and could that be one explanation for a source of energy to produce the emission of X-rays?
 
 [00:55:00] Alan Hale:  
 Well, I'm not really sure I can comment on that because I'm not really familiar with the idea. I kind of tend to discount it. Would not the Earth do the same thing?
@@ -766,10 +766,10 @@ Would not the Sun produce energy because the Sun itself is traveling through spa
 Yes, I would think so.
 
 [00:55:17] Alan Hale:  
-Yeah, and of course we do. We do know the Sun gives off X rays, but that's through due to you know processes going on within its atmosphere, which causes that to happen.
+Yeah, and of course we do. We do know the Sun gives off X-rays, but that's through due to you know processes going on within its atmosphere, which causes that to happen.
 
 [00:55:26] Art Bell:  
-Well, if it's a snowball and there's water and there's various things. It's just hard to imagine where X rays would come from. They're a very short wavelength. Yeah,
+Well, if it's a snowball and there's water and there's various things. It's just hard to imagine where X-rays would come from. They're a very short wavelength. Yeah,
 
 [00:55:39] Alan Hale:  
 It probably has to do with some of the ionization processes that are going on. Again, as these substances like the water, some of the other substances like carbon monoxide and these other volatiles that I was talking about, as they ionize, we may be seeing an ionization effect. But I'm just kind of speculating in the dark right here, so don't put too much.

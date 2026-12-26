@@ -1508,7 +1508,7 @@ Ah, no. And even when I lived in Florida, I really didn't worry about it too muc
 See. All right, to Pennsylvania again, and Todd. Hello, Todd.
 
 [02:07:01] Caller 13 (Todd):  
-Hey, Art. Okay. There was an article that was in Popular Science years ago where they put the material that the control rods are made out of and bombarded it with X rays, and it gave off 10% more energy in gamma rays. I've never heard anything else about that since I read that magazine. Is wondering if Andy knew anything about that.
+Hey, Art. Okay. There was an article that was in Popular Science years ago where they put the material that the control rods are made out of and bombarded it with X-rays, and it gave off 10% more energy in gamma rays. I've never heard anything else about that since I read that magazine. Is wondering if Andy knew anything about that.
 
 [02:07:25] Andrew Karam:  
 Boy, that's one that I hadn't really heard. I've- I'm trying to think how that might happen, and that's just something I can't really give you a good answer to without wildly guessing, and I prefer not to do that. I'm sorry.
@@ -1517,7 +1517,7 @@ Boy, that's one that I hadn't really heard. I've- I'm trying to think how that m
 Yeah, it was either Popular Mechanics or Popular Science, but and I, you know, they just gave some crude examples like it could be used, you know, as power in a boat or an airplane, you know.
 
 [02:07:53] Andrew Karam:  
-Oh, okay. I think I know what you're talking about. I've I heard some kind of speculation that if you bombard certain types of atoms with low energy X rays, then they'll it'll trigger them to release higher energy things. What's happening there? It's kind of the equivalent of if you have a ball on the top of a table, you might only have to give it a little push, you know. So you only have to give it a little bit of energy to get it to drop off the table. Then it hits the floor with a lot more energy. And so, you know, so they're doing the equivalent. They're kind of giving a little push to an atom that's already radioactive, and the thinking is that maybe if they did that, it could trigger it to give off the higher level of energy. It's one of those things that sounds interesting in theory, but as far as I know, nobody's ever managed to really do that in a reliable sense.
+Oh, okay. I think I know what you're talking about. I've I heard some kind of speculation that if you bombard certain types of atoms with low energy X-rays, then they'll it'll trigger them to release higher energy things. What's happening there? It's kind of the equivalent of if you have a ball on the top of a table, you might only have to give it a little push, you know. So you only have to give it a little bit of energy to get it to drop off the table. Then it hits the floor with a lot more energy. And so, you know, so they're doing the equivalent. They're kind of giving a little push to an atom that's already radioactive, and the thinking is that maybe if they did that, it could trigger it to give off the higher level of energy. It's one of those things that sounds interesting in theory, but as far as I know, nobody's ever managed to really do that in a reliable sense.
 
 [02:08:46] Caller 13 (Todd):  
 Okay, did you guys already cover the thing that was in the news today about a new discovery with lasers, nuclear power?

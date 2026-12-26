@@ -986,7 +986,7 @@ Yeah, if you look at the Roper poll, I guess we can get some, you know, conserva
 What are you doing these days when you get an email from somebody who says, "Look, I was abducted. I have something. I would like to get an operation." I mean, you must get some number of those. Do you still follow up and?
 
 [01:20:03] Roger Leir:  
-Sure, we follow up. You say you got something in you. Well, you know, send me a CAT scan, an X-ray, or an MRI, and let me see it. No X-ray. You know, negative X ray or no X-ray, no CAT scan, no MRI, and better go elsewhere.
+Sure, we follow up. You say you got something in you. Well, you know, send me a CAT scan, an X-ray, or an MRI, and let me see it. No X-ray. You know, negative X-ray or no X-ray, no CAT scan, no MRI, and better go elsewhere.
 
 [01:20:21] Art Bell:  
 Let's, for a second, discuss because that's all we can do and speculate about what you think these things might be, what might be their purpose. What is your best guess?

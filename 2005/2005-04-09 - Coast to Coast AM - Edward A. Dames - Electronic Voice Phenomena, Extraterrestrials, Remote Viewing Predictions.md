@@ -853,7 +853,7 @@ What about the effect on the user of the device?
 They have to be shielded, just like any any other, like a high powered microwave device or just regular microwave devices. You have to be in a you have to be fairly shielded. Have to... copper RF suit or behind a shield.
 
 [01:23:26] Edward A. Dames:  
-It's not as powerful as X rays, but you still have to be shielded,
+It's not as powerful as X-rays, but you still have to be shielded,
 
 [01:23:30] Art Bell:  
 Or

@@ -2328,27 +2328,27 @@ It's only tremendous in that nobody expected it.
 Never previously detected.
 
 [02:29:45] Richard C. Hoagland:  
-Well, never previously looked for. Remember, you can't find something unless you're willing to look, and nobody in the astronomical community would have given a dollar to Navy beans that a comet would be emitting X-rays. So until this close flyby, nobody ever looked. That's number one. Number two, they didn't have the equipment upstairs in orbit to look. You can't see X rays from the ground. You got to be in orbit.
+Well, never previously looked for. Remember, you can't find something unless you're willing to look, and nobody in the astronomical community would have given a dollar to Navy beans that a comet would be emitting X-rays. So until this close flyby, nobody ever looked. That's number one. Number two, they didn't have the equipment upstairs in orbit to look. You can't see X-rays from the ground. You got to be in orbit.
 
-There was a specific satellite called the ROSAT for I forget what the acronym stands for, but anyway, it can see X rays.
+There was a specific satellite called the ROSAT for I forget what the acronym stands for, but anyway, it can see X-rays.
 
 [02:30:15] Art Bell:  
 Right.
 
 [02:30:16] Richard C. Hoagland:  
-It can make images of objects in space in X rays.
+It can make images of objects in space in X-rays.
 
 [02:30:18] Art Bell:  
 Well, it
 
 [02:30:20] Richard C. Hoagland:  
-Saw. What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and took some data. In other words, they acted as real scientists. They didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
+Saw. What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and took some data. In other words, they acted as real scientists. They didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X-rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
 
 [02:31:01] Art Bell:  
-Why? Why? Why is it emitting X rays?
+Why? Why? Why is it emitting X-rays?
 
 [02:31:03] Richard C. Hoagland:  
-Well, this is where Tom Van Flandern and I had a wondrous discussion, and you should probably talk to Tom. Get Tom back on your show because the X rays coming from Hyakutake appeared to be another confirmation of Tom's model that this solar system has gone through violent episodes, and that comets, in fact, are fragments of an exploded planet or planets in the past history of the solar system. The way it works is as follows: the comet that we see with an optical telescope or with the naked eye is a little tiny speck of something, presumably ice, surrounded by a cloud of gas being emitted as the ice melts under the action of sunlight. Right.
+Well, this is where Tom Van Flandern and I had a wondrous discussion, and you should probably talk to Tom. Get Tom back on your show because the X-rays coming from Hyakutake appeared to be another confirmation of Tom's model that this solar system has gone through violent episodes, and that comets, in fact, are fragments of an exploded planet or planets in the past history of the solar system. The way it works is as follows: the comet that we see with an optical telescope or with the naked eye is a little tiny speck of something, presumably ice, surrounded by a cloud of gas being emitted as the ice melts under the action of sunlight. Right.
 
 [02:31:44] Art Bell:  
 Right.
@@ -2390,15 +2390,15 @@ All right, 4,000 miles. Well, at 100 miles per second, those little dust particl
 Yes,
 
 [02:33:06] Richard C. Hoagland:  
-At 100 miles per second. He and I calculate that the energy of the collision in the solid little dust particles should have caused the dust particles to emit X rays.
+At 100 miles per second. He and I calculate that the energy of the collision in the solid little dust particles should have caused the dust particles to emit X-rays.
 
-And what was interesting in the observations by the ROSAT satellite, the X rays appeared to come from a surface that was kind of crescent shaped, like they were coming from some kind of sphere, solid sphere. Meaning that the X rays are being generated by an exterior and not from the interior of a gas cloud. In other words, they were coming from the dust particles closest to the surface, bombarded first by the solar wind, producing the emission of X rays.
+And what was interesting in the observations by the ROSAT satellite, the X-rays appeared to come from a surface that was kind of crescent shaped, like they were coming from some kind of sphere, solid sphere. Meaning that the X-rays are being generated by an exterior and not from the interior of a gas cloud. In other words, they were coming from the dust particles closest to the surface, bombarded first by the solar wind, producing the emission of X-rays.
 
 [02:33:52] Art Bell:  
 Fascinating, Richard.
 
 [02:33:53] Richard C. Hoagland:  
-And only a model of a broken-up planet can supply that amount of dust to provide that amount of X rays. That we wouldn't know about if the ROSAT guys hadn't just thrown caution and their peers' ideas to the wind and simply gone for it. Their own path. Look.
+And only a model of a broken-up planet can supply that amount of dust to provide that amount of X-rays. That we wouldn't know about if the ROSAT guys hadn't just thrown caution and their peers' ideas to the wind and simply gone for it. Their own path. Look.
 
 [02:34:09] Art Bell:  
 All right, your own path, Richard. We got to pause here at the top of the hour. You've come this far. You might as well go the whole way once again, right?

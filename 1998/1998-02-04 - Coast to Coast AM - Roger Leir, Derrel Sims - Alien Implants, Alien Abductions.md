@@ -317,7 +317,7 @@ That's correct, and there was no history of previous surgery on her medical reco
 Okay,
 
 [00:27:30] Derrel Sims:  
-So this got my attention, and I held this case for about three years working with her, and then I met a gentleman through my senior investigator, Dale Musser. A gentleman's name is Pat Parnello, and we went down and interviewed him, and he told me about an interesting object in his hand and so on. And he had gotten an X ray for us as we'd requested. And after we looked at the X ray for a while and talked to him for a while, listened to his stories, was remarkable man. A rather amusing thing happened. I pull out another X ray of the an object looked almost identical to his the lady's feet. He was a little concerned.
+So this got my attention, and I held this case for about three years working with her, and then I met a gentleman through my senior investigator, Dale Musser. A gentleman's name is Pat Parnello, and we went down and interviewed him, and he told me about an interesting object in his hand and so on. And he had gotten an X-ray for us as we'd requested. And after we looked at the X-ray for a while and talked to him for a while, listened to his stories, was remarkable man. A rather amusing thing happened. I pull out another X-ray of the an object looked almost identical to his the lady's feet. He was a little concerned.
 
 [00:28:11] Art Bell:  
 So that was the lady.
@@ -332,7 +332,7 @@ Hand
 In his hand as well.
 
 [00:28:21] Art Bell:  
-And so you pulled out, you put the X ray side by side and said, hey-
+And so you pulled out, you put the X-ray side by side and said, hey-
 
 [00:28:24] Derrel Sims:  
 They were very similar, and
@@ -1197,7 +1197,7 @@ Yeah, I can buy that as a possibility. If you got the needle down, so fine enoug
 Interesting. It's the only thing I've heard so far that would explain for a explain lack of a entry wound.
 
 [01:45:25] Derrel Sims:  
-Art, I might be able to comment a little bit. When I was in Brazil recently for the big Brazilian international conference, a lady showed me an X-ray of a square object about a quarter inch wide, about half inch long, inside her neck. And the remarkable thing about it is, there's no point of entry. There was no scar, nothing whatsoever. She had a an X ray after the fact, after the object is missing, and there again, no point of entry, no exit, nothing. But what I did see in the X ray, and she's supposed to send these to me, is that there were cuts, striations, cuts inside the muscle. You could actually see that there was some kind of a cutting inside the muscle itself, but not on the surface skin itself.
+Art, I might be able to comment a little bit. When I was in Brazil recently for the big Brazilian international conference, a lady showed me an X-ray of a square object about a quarter inch wide, about half inch long, inside her neck. And the remarkable thing about it is, there's no point of entry. There was no scar, nothing whatsoever. She had a an X-ray after the fact, after the object is missing, and there again, no point of entry, no exit, nothing. But what I did see in the X-ray, and she's supposed to send these to me, is that there were cuts, striations, cuts inside the muscle. You could actually see that there was some kind of a cutting inside the muscle itself, but not on the surface skin itself.
 
 [01:46:12] Art Bell:  
 Well, check me if I'm wrong here, but one common thread in so many abduction stories would be a needle.

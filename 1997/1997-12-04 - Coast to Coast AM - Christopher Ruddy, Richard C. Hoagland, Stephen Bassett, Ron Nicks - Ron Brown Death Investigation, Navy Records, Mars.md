@@ -26,7 +26,7 @@ Sure. Well, I mean, let's go through the layers of evidence. First of all, it's 
 Yes.
 
 [00:09:00] Christopher Ruddy:  
-Yes. That was very disturbing. The hole was then inwardly beveling, and that, according to pathologists, means that the hole got bigger as you went deeper. That's consistent with a gunshot. They took the initial X ray, according to Dr. Cogswell, and what did they find? They found metal fragments running, or metal dots running through the head along the left side of Brown's head around the eye socket, and Cogswell says that was consistent with a lead snowstorm, a term used to describe those as a bullet disintegrates in someone's brain.
+Yes. That was very disturbing. The hole was then inwardly beveling, and that, according to pathologists, means that the hole got bigger as you went deeper. That's consistent with a gunshot. They took the initial X-ray, according to Dr. Cogswell, and what did they find? They found metal fragments running, or metal dots running through the head along the left side of Brown's head around the eye socket, and Cogswell says that was consistent with a lead snowstorm, a term used to describe those as a bullet disintegrates in someone's brain.
 
 [00:09:38] Art Bell:  
 All right, an obvious first question is, Cogswell said here, when you have something like this, it appears to be a homicide. It should bring everything to a screeching halt. Lieutenant Colonel Steve Cogswell was the deputy medical examiner. Why the hell didn't he bring everything to a screeching halt then and there?

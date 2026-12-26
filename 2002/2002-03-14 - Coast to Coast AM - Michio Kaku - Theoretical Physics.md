@@ -1513,7 +1513,7 @@ That's right. We're so short on time. You have talked, I think it was you, have 
 Would do it to monitor us.
 
 [01:40:39] Art Bell:  
-Have you heard about this recent story about this incredible gigawatt transmission from a very, very specific place on the north pole of Jupiter? X rays, massive massive gigawatts of X rays that about every 45 minutes issue a burst.
+Have you heard about this recent story about this incredible gigawatt transmission from a very, very specific place on the north pole of Jupiter? X-rays, massive massive gigawatts of X-rays that about every 45 minutes issue a burst.
 
 [01:41:00] Michio Kaku:  
 Mm hmm. Well, I haven't heard about that. However, Jupiter is an enormous emitter of electromagnetic radiation. Oh yeah. It just staggers the imagination how much radiation comes out of Jupiter. Our space probes were practically blinded when they got close to Jupiter, so we have to be very careful. But it's so far the radiation that we've observed is not necessarily consistent with any pattern. You're suggesting that there's some kind of pattern here.

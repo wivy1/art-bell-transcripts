@@ -44,7 +44,7 @@ You did see you did see 2001, didn't you?
 Yes, sir. Yeah.
 
 [00:26:00] Art Bell:  
-Are you? exactly. So, what if all this time the beacon, the obelisk, the whatever you want to call it, emitting these X rays, really is just right there on Jupiter? I mean, what a hell of a question for Seth Shostak.
+Are you? exactly. So, what if all this time the beacon, the obelisk, the whatever you want to call it, emitting these X-rays, really is just right there on Jupiter? I mean, what a hell of a question for Seth Shostak.
 
 [00:26:16] Caller 1 (Dean):  
 Well, you know, be ironic because we actually go there and discover what it is, and it turns out to be a television antenna that was somebody. We're just, you know, actually sending our signal to some other planet, you know, far off, and we're just winding up to be an idiot on another network.

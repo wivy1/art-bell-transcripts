@@ -1733,7 +1733,7 @@ Oh yes.
 Unconventional Flying Objects. Is his reach? I haven't really had a chance to really go into it. Does he pretty much parallel what you're talking about with using the? It sounds like you use three components: the Tesla coil, that the a condenser, and a Van de Graaff generator. You said earlier.
 
 [02:47:54] Mark McCandlish:  
-Well, that's what I'm proposing. You could also try something like a Wimshurst electrostatic generator, which is the kind of thing that Fred Bell had talked about in his Time Machine, but Paul Hill in his book goes through and analyzes a multitude of UFO cases and breaks down the evidence according to the kind of factors that it would answer from a technical perspective. That is to say, if you have a certain kind of radiation that's been detected in a certain case where there was a sighting, does that mean that this vehicle was emitting X rays or gamma rays or what have you?
+Well, that's what I'm proposing. You could also try something like a Wimshurst electrostatic generator, which is the kind of thing that Fred Bell had talked about in his Time Machine, but Paul Hill in his book goes through and analyzes a multitude of UFO cases and breaks down the evidence according to the kind of factors that it would answer from a technical perspective. That is to say, if you have a certain kind of radiation that's been detected in a certain case where there was a sighting, does that mean that this vehicle was emitting X-rays or gamma rays or what have you?
 
 [02:48:32] Art Bell:  
 Mark, we are out of time.
