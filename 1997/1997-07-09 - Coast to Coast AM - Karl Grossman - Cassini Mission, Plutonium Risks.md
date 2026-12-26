@@ -881,25 +881,37 @@ Yeah, well I just like I said I was just wondering how you felt about her and I 
 Okay, take care. Yeah, Lori Toye is a very, very, very interesting individual and I'm not down on all channeling. I simply and I'm totally unable to discern the real from the fraudulent, and I think there is more fraudulent than there is real. On my international line, you are on the air. Good morning.
 
 [01:15:46] Caller 6 (Scott):  
-Good morning, Art. My name is Scott, and I'm calling from southwestern British Columbia area. All right. I'm calling about last week about the space program. I'm calling this week about the space program.
+Good morning, Art. My name is Scott, and I'm calling from southwestern British Columbia area.
+
+[01:15:53] Art Bell:  
+All right.
+
+[01:15:53] Caller 6 (Scott):  
+I'm calling about- call last week about the space program. I'm calling this week about the space program.
 
 [01:15:58] Art Bell:  
 Okay.
 
 [01:16:00] Caller 6 (Scott):  
-It. I really don't consider the risk of reentry on the slingshot to be probable in the slightest. They are able to calculate these things out to within a matter of a handful of miles from hundreds of millions. That's
+It. I really don't consider the risk of reentry on the slingshot to be probable in the slightest. They are able to calculate these things out to within a matter of a handful of miles-
+
+[01:16:15] Art Bell:  
+Mm-hmm.
+
+[01:16:15] Caller 6 (Scott):  
+From mil- hundreds of millions of miles away.
 
 [01:16:17] Art Bell:  
-Assuming that burns are correct and valves don't get stuck.
+That's assuming, that's assuming the burns are correct and valves don't get stuck and that sort of thing.
 
 [01:16:21] Caller 6 (Scott):  
-If the burns are incorrect, there is a higher likelihood of it being even further away because a simple couple pounds of thrust can throw the thing literally hundreds of thousands of miles out of whack, so it's more likely to miss Earth than to hit Earth if there is improper thrust.
+Well, if the burns are incorrect, there is a higher likelihood of it being even further away because a simple couple pounds of thrust can throw the thing literally hundreds of thousands of miles out of whack, so it's more likely to miss Earth than to hit Earth if there is improper thrust.
 
 [01:16:39] Art Bell:  
 Well, look, the only argument that I think is valid here is that NASA, I think, has a responsibility to tell everybody what the actual risks are.
 
 [01:16:51] Caller 6 (Scott):  
-There, I agree with you. And here's the task I want to take.
+There, I agree with you. And here's the task I want to take with you.
 
 [01:16:54] Art Bell:  
 And by the way, may I ask you a question?
@@ -911,7 +923,7 @@ Yes.
 Does Canada have a space program?
 
 [01:17:00] Caller 6 (Scott):  
-Oh yes, and in fact, matter of fact, every time the shuttle puts something out, that that arm has got a big Canada deco on it. That was made, I believe, by Bombardier in Montreal.
+Oh yes, in fact, matter of fact, every time the shuttle puts something out, that that arm has got a big Canada decal on it. That was made, I believe, by Bombardier in Montreal.
 
 [01:17:09] Art Bell:  
 Well, yeah, but what I mean is, do you do launch any vehicles yourself?
@@ -941,19 +953,25 @@ Not today. Well, I don't know. I don't know anything about them other than that 
 Okay.
 
 [01:17:51] Caller 6 (Scott):  
-What I wanted to take to task with you about was the attitude your discussion about putting plutonium and making it sound like it is the American people have a right to know what happened to the rest of the world. You know that's what. No, no, no.
+What I wanted to take to task with you about was the attitude your discussion about putting plutonium and making it sound like it is the American people have a right to know. What happened to the rest of the world? You know, that plutonium falls-
 
 [01:18:03] Art Bell:  
-We said that. We said that. That you know, we talk about Paris and London and it could come down anywhere.
+No, no, no. We said that. We said that. That you know, we talk about Paris and London and it could come down anywhere.
 
 [01:18:09] Caller 6 (Scott):  
-Yeah, people think they'll clean it up, but it still is parochial American attitude.
+Yeah, you think they'll clean it up, but it's still this parochial American attitude that, you know, we know what's best for the world.
 
 [01:18:12] Art Bell:  
-Well, but the point is, sir. The point is, if it came down in Australia, you can bet your bottom dollar, American dollar, that is, that the American taxpayer would be the band to clean it up.
+Well, but the point is, sir. The point is, if it came down in Australia, you can bet your bottom dollar, American dollar, that is, that the American taxpayer would be paying to clean it up.
 
 [01:18:25] Caller 6 (Scott):  
-Oh well, I doubt it because I tell you, we didn't get any money from the Russians when that Cosmo 931 or whatever was crashed up Northwest Territories. And you know, I was a little kid when that happened, and I can tell you, I've got real, I've got two relatives have died in the last two years from cancer, and you know, it's very suspicious. I hear all these things that will increase cancer rates in baby boomers, and you know, and I wonder why in British Columbia places where we don't have a lot of heavy industry, we don't have you know most our industry is natural resource based, not using a lot of chemicals like you know forestry, for example. Why do we have such an elevated incidence of cancer of the environmental type? And that's what's bothered me. And you know, plutonium carries on the wind quite far, especially if it's vaporized. It goes around the world in a matter of you know a few hours on the upper elevation wind.
+Oh well, I doubt it because I tell you, we didn't get any money from the Russians when that Cosmos 931 or whatever was crashed up Northwest Territories. And you know, I was a little kid when that happened, and I can tell you, I've got real, I've got two relatives have died in the last two years from cancer, and you know, it's very suspicious. I hear- you hear all these things about increased cancer rates in baby boomers, and-
+
+[01:18:47] Art Bell:  
+Yep. Yep.
+
+[01:18:48] Caller 6 (Scott):  
+You know, and I wonder why in British Columbia, of all places, where you don't have a lot of heavy industry, we don't have you know most our industry is natural resource based, not using a lot of chemicals like you know forestry, for example. Why do we have such an elevated incidence of cancer of the environmental type? And that's what's bothered me. And you know, plutonium carries on the wind quite far, especially if it's vaporized. It goes around the world in a matter of you know a few hours on the upper elevation winds that are going several hundred miles an hour.
 
 [01:19:19] Art Bell:  
 Can you imagine seventy plus pounds of plutonium scorching back into the atmosphere? That's unimaginable.
@@ -1679,25 +1697,37 @@ Yeah. Well, I just like I said, I was just wondering how you felt about her, and
 Okay. Take care. Yeah, Lori Toye is a very, very, very interesting individual, and I'm not down on all channeling. I simply, and I'm totally unable to discern the real from the fraudulent, and I think there is more fraudulent than there is real. On my international line, you are on the air. Good morning.
 
 [01:57:57] Caller 16 (Scott):  
-Good morning, Art. My name is Scott, and I'm calling from the southwestern British Columbia area. All right. I'm calling about call last week about the space program. I'm calling this week about the space program.
+Good morning, Art. My name is Scott, and I'm calling from southwestern British Columbia area.
+
+[01:58:04] Art Bell:  
+All right.
+
+[01:58:04] Caller 16 (Scott):  
+I'm calling about- call last week about the space program. I'm calling this week about the space program.
 
 [01:58:09] Art Bell:  
 Okay.
 
 [01:58:11] Caller 16 (Scott):  
-It I really don't consider the risk of reentry on the slingshot to be probable in the slightest. They are able to calculate these things out to within a matter of a handful of miles from millions, hundreds of millions. That's assuming
+It I really don't consider the risk of reentry on the slingshot to be probable in the slightest. They are able to calculate these things out to within a matter of a handful of miles-
+
+[01:58:26] Art Bell:  
+Mm-hmm.
+
+[01:58:26] Caller 16 (Scott):  
+From mil- hundreds of millions of miles away.
 
 [01:58:28] Art Bell:  
-That's assuming the burns are correct, and valves don't get stuck.
+That's assuming, that's assuming the burns are correct, and valves don't get stuck and that sort of thing.
 
 [01:58:31] Caller 16 (Scott):  
-If the burns are incorrect, there is a higher likelihood of it being even further away because a simple couple pounds of thrust can throw the thing literally hundreds of thousands of miles out of whack. So it's more likely to miss Earth than to hit Earth if there is improper thrust.
+Well, if the burns are incorrect, there is a higher likelihood of it being even further away because a simple couple pounds of thrust can throw the thing literally hundreds of thousands of miles out of whack. So it's more likely to miss Earth than to hit Earth if there is improper thrust.
 
 [01:58:50] Art Bell:  
 Well, look, the only argument that I think is valid here is that NASA, I think, has a responsibility to tell everybody what the actual risks are.
 
 [01:59:01] Caller 16 (Scott):  
-There, I agree with you. And here's the task I want to take.
+There, I agree with you. And here's the task I want to take with you.
 
 [01:59:05] Art Bell:  
 And by the way, may I ask you a question?
@@ -1709,7 +1739,7 @@ Yes.
 Does Canada have a space program?
 
 [01:59:10] Caller 16 (Scott):  
-Oh yes, in fact. Matter of fact, every time the shuttle puts something out, that that arm has got a big Canada deco on it. That was made, I believe, by Bombardier in Montreal.
+Oh yes, in fact. Matter of fact, every time the shuttle puts something out, that that arm has got a big Canada decal on it. That was made, I believe, by Bombardier in Montreal.
 
 [01:59:20] Art Bell:  
 Well, yeah, but what I mean is, do you do launch any vehicles yourself?
@@ -1721,7 +1751,7 @@ We do it through no, not in Canada. We do it in association with ESA and with NA
 Okay.
 
 [01:59:34] Caller 16 (Scott):  
-We have you know Canadian astronauts, Roberta Bondar, Mark Garneau, etc.
+We have you know Canadian astronauts, Roberta Bondar, Marc Garneau, etc.
 
 [01:59:39] Art Bell:  
 Sure.
@@ -1739,28 +1769,28 @@ Not today. Well, I don't know. I don't know anything about them other than that 
 Okay,
 
 [02:00:02] Caller 16 (Scott):  
-What I wanted to take to task with you about was the attitude of your discussion about putting plutonium and making it sound like it is the American people have a right to know. What happened to the rest of the world? You know, that's what. No, no, no.
+What I wanted to take to task with you about was the attitude of your discussion about putting plutonium and making it sound like it is the American people have a right to know. What happened to the rest of the world? You know, that plutonium falls-
 
 [02:00:14] Art Bell:  
-We said that. We said that. That you know, we talked about Paris and London and it could come down anywhere.
+No, no, no. We said that. We said that. That you know, we talked about Paris and London and it could come down anywhere.
 
 [02:00:19] Caller 16 (Scott):  
-Yeah, you think they'll clean it up? But it's still this parochial American attitude.
+Yeah, you think they'll clean it up? But it's still this parochial American attitude that, you know, we know what's best for the world.
 
 [02:00:22] Art Bell:  
-Well, the point is, sir. The point is, if it came down in Australia, you can bet your bottom dollar, American dollar, that is, that the American taxpayer would be paying to clean it up.
+Well, but the point is, sir. The point is, if it came down in Australia, you can bet your bottom dollar, American dollar, that is, that the American taxpayer would be paying to clean it up.
 
 [02:00:36] Caller 16 (Scott):  
-Oh well, I doubt it because I tell you we didn't get any money from the Russians when that Cosmos 931 or whatever crashed up Northwest Territories, and you know I was a little kid when that happened, and I can tell you I've got real I've got two relatives have died in the last two years from cancer, and you know it's very suspicious. I hear you hear all these things about increased cancer rates in baby boomers, and
+Oh well, I doubt it because I tell you we didn't get any money from the Russians when that Cosmos 931 or whatever crashed up Northwest Territories, and you know I was a little kid when that happened, and I can tell you I've got real I've got two relatives have died in the last two years from cancer, and you know it's very suspicious. I hear- you hear all these things about increased cancer rates in baby boomers, and-
 
 [02:00:58] Art Bell:  
-Yep,
+Yep. Yep.
 
 [02:00:58] Caller 16 (Scott):  
-You know, and I wonder why in British Columbia places we don't have a lot of heavy industry, we don't have you know most our industry is natural resource based, not using a lot of chemicals like you know forestry for example. Why do we have such elevated incidence of cancer of the environmental type? And that's what's bothered me, and you know, plutonium carries on the wind quite far, especially if it's vaporized, it goes around the world in a matter of you know a few hours on the upper elevation wind.
+You know, and I wonder why in British Columbia, of all places, where you don't have a lot of heavy industry, we don't have you know most our industry is natural resource based, not using a lot of chemicals like you know forestry for example. Why do we have such elevated incidence of cancer of the environmental type? And that's what's bothered me, and you know, plutonium carries on the wind quite far, especially if it's vaporized, it goes around the world in a matter of you know a few hours on the upper elevation winds that are going several hundred miles an hour.
 
 [02:01:29] Art Bell:  
-Imagine the seventy plus pounds of plutonium scorching back into the atmosphere? That's unimaginable.
+Can you imagine seventy plus pounds of plutonium scorching back into the atmosphere? That's unimaginable.
 
 [02:01:38] Caller 16 (Scott):  
 Well, I'll have my fingers crossed, along with you, on that date of the launch.
