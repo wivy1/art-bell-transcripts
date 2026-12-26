@@ -1040,19 +1040,61 @@ Pretty clear. Now the next two are out of character. It's like every now and the
 I think that as human beings we are unfairly punished at the hands of a creator who is not perfect.
 
 [01:17:53] David John Oates:  
-This reversal seems to be almost sympathetic towards God. It says, Cry, you've made him exhausted. Oh, you weird! Let me say that. Oh, you weird! Let me say that. You hearing that one okay?
+This reversal seems to be almost sympathetic towards God. It says, Cry, you've made him exhausted.
+
+[01:18:01] Harlot (recording):  
+Oh, you weird! Let me say that. Oh, you weird! Let me say that.
+
+[01:18:07] David John Oates:  
+You hearing that one okay?
 
 [01:18:08] Art Bell:  
 No, do it again, please.
 
 [01:18:10] David John Oates:  
-Okay, let's do it again. Oh, you weird! Let me say that. Oh, you weird! Let me say that.
+Okay, let's do it again.
+
+[01:18:12] Harlot (recording):  
+Oh, you weird! Let me say that. Oh, you weird! Let me say that.
+
+[01:18:18] David John Oates:  
+No?
 
 [01:18:19] Art Bell:  
-Nope. I'm having a hard time with that one.
+I'm having a hard time with that one.
 
 [01:18:21] David John Oates:  
-Huh? Interesting. Okay. Do the one more. Oh, you weird! Let me say that. Okay. All right. Well, there's only one reverse speech show I've done that you have me to help you hear, so. Right. So we'll just move on to the next one, and you know it's an interesting. And on that point, yeah, I don't claim to be 100% correct with this. You know, I mean it. It's an acquired skill that that you learn as time goes on. I mean, I think my accuracy rate is fairly high. So do I. But you know, I mean, anyone who claims they're 100% correct is needs to go and have a serious self-examination. This is an interesting reversal about Jesus himself.
+Huh? How interesting. Okay. Do one- one more.
+
+[01:18:24] Harlot (recording):  
+Oh, you weird! Let me say that.
+
+[01:18:27] David John Oates:  
+Okay. All right. Well, there's normally one reversal each show I've done that you haven't been able to hear, so-
+
+[01:18:32] Art Bell:  
+Right.
+
+[01:18:32] David John Oates:  
+So we'll just move on to the next one, and you know it's an interesting. And on that point, yeah, I don't claim to be 100% correct with this. You know, I mean it. It's an acquired skill that that you
+
+[01:18:45] Art Bell:  
+Sure.
+
+[01:18:45] David John Oates:  
+Learn as time goes on. I mean, I think my accuracy rate is fairly high.
+
+[01:18:50] Art Bell:  
+So do I.
+
+[01:18:51] David John Oates:  
+But you know, I mean, anyone who claims they're 100% correct is needs to go and have a serious self-examination.
+
+[01:18:59] Art Bell:  
+Ugh.
+
+[01:19:00] David John Oates:  
+This is an interesting reversal about Jesus himself.
 
 [01:19:02] Harlot (recording):  
 Jesus said, every time I say that name, well, he said, the Father in heaven knows all.

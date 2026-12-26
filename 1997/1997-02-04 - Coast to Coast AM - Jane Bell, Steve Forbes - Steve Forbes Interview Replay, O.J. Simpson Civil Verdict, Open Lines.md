@@ -980,13 +980,19 @@ This is CBC.
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:05:50] Art Bell (recording):  
-Hi, this is Art Bell. You know, if I knew what was coming next, I don't think it would be nearly so much fun. I do a program called Coast to Coast AM, and it's right here throughout the nighttime, late night hours. So if you can't sleep, or you don't want to sleep, or you just would like to join us for sort of an all night party, be here. CBC, Chancellor Broadcasting Company. For the strange and unusual, it's *Dreamland* with Art Bell. What do we discuss on *Dreamland*? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
+Hi, this is Art Bell. You know, if I knew what was coming next, I don't think it would be nearly so much fun. I do a program called Coast to Coast AM, and it's right here throughout the nighttime, late night hours. So if you can't sleep, or you don't want to sleep, or you just would like to join us for sort of an all night party, be here.
+
+[01:06:22] Unknown Speaker 2 (recording):  
+CBC, Chancellor Broadcasting Company. For the strange and unusual, it's *Dreamland* with Art Bell.
+
+[01:06:31] Art Bell (recording):  
+What do we discuss on *Dreamland*? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
 
 [01:07:13] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [01:07:37] Art Bell:  
-And oh, by the way, I would like to add, if you're out there in the international community, anywhere else in the world, would like to reach us, we have an international line available for you. And here's how you get to it: you call the AT&T operator and ask her to please connect you to the United States with a toll-free number, which is 800-893-0903. I'll give that again in a second here. The other way to do it is to get the AT&T USA direct country code for the country you're in, and then dial 800-893-0903. All right, coming now from Long Island, New York. My mom, and here she is, little Ma.
+And oh, by the way, I would like to add, if you're out there in the international community, anywhere else in the world, would like to reach us, we have an international line available for you. And here's how you get to it: you call the AT&T operator and ask her to please connect you to the United States with a toll-free number, which is 800-893-0903. I'll give that again in a second here. The other way to do it is to get the AT&T USA direct country code for the country you're in, and then dial 800-893-0903. All right, coming now from Long Island, New York. My mom. And here she is. Hello, Ma.
 
 [01:08:27] Jane Bell:  
 Hi, Trey.
@@ -1219,7 +1225,7 @@ Todd, I would ask you the same question I'm asking everybody else, and that is, 
 [01:13:19] Caller 15 (Todd):  
 That's correct. But if I may be completely truthful, Art, my and this is this may sound hateful, but my truth is, I mean, my feeling is that I really
 
-[01:13:30] Unknown Speaker 2 (recording):  
+[01:13:30] Unknown Speaker 3 (recording):  
 Call the wild card line area 702-727-1295.
 
 [01:13:36] Caller 15 (Todd):  

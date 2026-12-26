@@ -442,10 +442,16 @@ Okay.
 Because there's been some startling new information has come out, and this information actually has come out from mainstream academics, not from the historical alternative history fringe, as they like to call it. And this information concerns the collision of a gigantic comet with the Earth, and that collision, according to the latest evidence and information, took place 12,900 years ago, which is exactly the time frame in which to which all the evidence points that we lost a great civilization. This comet it may have had a diameter of as much as 10 kilometers, six six miles in diameter.
 
 [00:53:17] Art Bell:  
-That would do it. I've seen some specials on the subject, and it would engulf the world in flames. Virtually the entire world would would burst into flame.
+That would do it. I've seen some specials on the subject, and it would engulf the world in flames. Virtually the entire world would-
 
 [00:53:25] Graham Hancock:  
-The whole gigantic firestorms would would would would have swept the earth. The entire climate of the earth would have been changed overnight. We can understand why the ice sheets melted down so rapidly at that time and poured their contents into the seas. And really, the evidence for this comet striking the Earth is absolutely compelling. The Carolina Bays in the United States are very likely to have been created by fragments of this comet impacting with the continental United States.
+Would burst into flame. The whole-
+
+[00:53:26] Art Bell:  
+Yeah.
+
+[00:53:26] Graham Hancock:  
+Gigantic firestorms would, would, would, would have swept the earth. The entire climate of the earth would have been changed overnight. We can understand why the ice sheets melted down so rapidly at that time and poured their contents into the seas. And really, the evidence for this comet striking the Earth is absolutely compelling. The Carolina Bays in the United States are very likely to have been created by fragments of this comet impacting with the continental United States.
 
 [00:54:03] Art Bell:  
 All right, well that absolutely makes sense. It's certainly possible, but it also goes on to beg the question: Well, if it did happen, and that comet did hit us, why should we expect another one to hit us?
