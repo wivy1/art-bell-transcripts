@@ -998,7 +998,7 @@ Trying to figure out exactly how much animals have the ability to communicate.
 All right, all right, all right, all right, all right. Here is the first one. This is only so-so. It's good, but not great. You know that that sounds to me more like the victim of a proctologist. You know.
 
 [01:53:33] Caller 8 (Mike):  
-Yeah, that was the one that I heard.
+Yeah, that wasn't the one that I heard.
 
 [01:53:36] Art Bell:  
 That's right. The other one that I have is a very, very serious Yeti yell, and I have had experts on the air.

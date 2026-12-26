@@ -437,7 +437,13 @@ But what if I told you Father had absolutely nothing to do with that choice?
 Well, then I'd- I'd wonder, I'd wonder, wonder, David. I really would, because I would think that that would be the realm of, you know, the person that does see over those things.
 
 [00:43:25] David Scott:  
-He- see, the wonderful thing is that he's given us free choice. He's given us the right to choose whatever it is we want to do with our lives here. If we choose to do no unwise things, if we choose to be a mass murderer or to live in a unmoral- immoral way of life, we essentially will become such a person that will only feel comfortable and only be able to exist in a certain realm.
+He- see, the wonderful thing is that he's given us free choice. He's given us the right to choose whatever it is we want to do with our lives here. If we choose to do, oh, unwise things, if we choose to be a mass murderer
+
+[00:43:40] Art Bell:  
+Hmm.
+
+[00:43:41] David Scott:  
+Or to live in a unmoral- immoral way of life, we essentially will become such a person that will only feel comfortable and only be able to exist in a certain realm.
 
 On the other hand, if we live our life in forgiveness and we continually strive to serve and we continually seek to know the truth, then that- we're going to be in an entirely different existence, solely based on what we, what the desires of our heart is.
 

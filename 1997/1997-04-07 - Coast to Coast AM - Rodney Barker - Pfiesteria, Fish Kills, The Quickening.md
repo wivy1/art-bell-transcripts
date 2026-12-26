@@ -923,10 +923,28 @@ Yeah, well, I know that it's been linked to what is called the fertilization of 
 All right, I've got two reports here. One from MSNBC. Let me read it. At a conference in Brussels, insurance company scientists warn not only that climate is changing, but that resulting storms and other erratic weather could actually bankrupt the industry. A quote: " It is feared that climate change will produce in nearly all regions of the world new extreme values of many insurance-relevant parameters that will lead to natural disasters of unprecedented severity and frequency." And now from CNN, McGinty, Clinton's point person on environmental issues, largely steered clear of the blame, commenting, focusing instead on the consequences of doing nothing. McGinty said, " Quote: As we see increasingly severe storms, we begin to get a glimpse of what a post climate change world would look like. But I'm beginning to wonder if we're going to make it that far.
 
 [01:26:28] Rodney Barker:  
-You know, when it comes to the environment, art we have relied on other species to be our early warning systems. That's why miners took canaries into the mines with them. When they stopped singing, they knew they had air problems. But the assumption is, is when the environment reaches a point where it can no longer support wildlife, that we will recognize that, we'll pay attention to it, and we will react to it. And boy, some of the stories we've heard tonight-you hear about the frogs up in Minnesota and Wisconsin having growing legs out of different parts of their body.
+You know, when it comes to the environment, Art, we have relied on other species to be our early warning systems. That's why miners took canaries into the mines with them. When they stopped singing, they knew they had air problems. But the assumption is, is when the environment reaches a point where it can no longer support wildlife, that we will recognize that, we'll pay attention to it, and we will react to it. And boy, some of the stories we've heard tonight-you hear about the frogs up in Minnesota and Wisconsin-
+
+[01:26:56] Art Bell:  
+Oh, yes.
+
+[01:26:56] Rodney Barker:  
+Having growing legs out of different parts of their body.
 
 [01:26:59] Art Bell:  
-Let me give you one that you might not know about. Okay, I live out here in the desert, Rodney, and Lake Mead is the big drinking water supply for Las Vegas. And there were front page headlines about two months ago that said that the carp in Lake Mead were showing gross deformities. Now, bear in mind, this is in the drinking water of Las Vegas.
+Let me give you one that you might not know about.
+
+[01:27:01] Rodney Barker:  
+Okay.
+
+[01:27:01] Art Bell:  
+I live out here in the desert, Rodney,
+
+[01:27:03] Rodney Barker:  
+Mm-hmm.
+
+[01:27:04] Art Bell:  
+And Lake Mead is the big drinking water supply for Las Vegas. And there were front page headlines about two months ago that said that the carp in Lake Mead were showing gross deformities. Now, bear in mind, this is in the drinking water of Las Vegas.
 
 [01:27:27] Rodney Barker:  
 Well, you know, and there are those who say, you know, it's not fair to extrapolate from other species to human health. And I think that's the case. I make in this book is basically the line between us and them, between other species and people, has been crossed. The same things we're doing to the environment that are causing an organism to emerge is killing fish.

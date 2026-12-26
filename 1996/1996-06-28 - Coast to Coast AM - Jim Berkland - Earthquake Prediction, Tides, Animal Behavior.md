@@ -3173,22 +3173,34 @@ I kind of have a hunch along that line. We keep having these earthquake fairs an
 Yes.
 
 [03:10:15] Jim Berkland:  
-And, but it's really just logical. I really think that if the federal government could effectively predict earthquakes, they would be doing it.
+And, but it's really just logical. I really think that if the federal government could effectively predict earthquakes, they would be doing it. But they have failed time after time.
 
 [03:10:25] Art Bell:  
 Would they? Yeah, but would they really? I mean, let's say the federal government had, through whatever resource, Jim Berkland or anybody else, had knowledge that was going to be an eight-point quake in Los Angeles area. I think it's a big toss-up. I'm not so sure they'd tell people at all.
 
 [03:10:45] Jim Berkland:  
-Well, they at least tell the government. They'd say cancel the leaves. Yeah. The elective surgeries, postpone those.
+Well, they at least tell the government. They'd say cancel the leaves.
+
+[03:10:49] Art Bell:  
+Yeah.
+
+[03:10:50] Jim Berkland:  
+The elective surgeries, postpone those.
 
 [03:10:52] Art Bell:  
 Yeah.
 
 [03:10:53] Jim Berkland:  
-Open up the warehouses. Get ready to move foods. Check all the batteries. Check the reservoirs. That
+Open up the warehouses. Get ready to move foods. Check all the batteries.
+
+[03:10:58] Art Bell:  
+Yep.
+
+[03:10:58] Jim Berkland:  
+Check the reservoirs. That sort of thing.
 
 [03:11:00] Art Bell:  
-Sort of thing. Yeah, but the word would get out.
+Yeah, but the word would get out.
 
 [03:11:02] Jim Berkland:  
 Yes, and that's why I don't think they really had that. You know, I've gotten a few rumors at times. Well, they put all the fire engines outside the fire station.
@@ -3197,7 +3209,7 @@ Yes, and that's why I don't think they really had that. You know, I've gotten a 
 Yeah.
 
 [03:11:13] Jim Berkland:  
-Which is one of the techniques. And I've heard things about moving ships and so forth. I don't remember my old seismology professor Perry Byerly at Berkeley said one of his proudest moments is when there was some concern about an earthquake. There was a prediction,
+Which is one of the techniques. And I've heard things about moving ships and so forth. I do remember my old seismology professor Perry Byerly at Berkeley said one of his proudest moments is when there was some concern about an earthquake. There was a prediction,
 
 [03:11:31] Art Bell:  
 Yes,
@@ -3206,10 +3218,10 @@ Yes,
 And they said, "Should we move the fleet out into the Pacific?" And he felt this great sense of power that he never experienced before. Since he said, "No, no, in the harbor is the best place to be."
 
 [03:11:41] Art Bell:  
-Huh? I guess it would be. There'd be some some protection there. Oh
+Huh? I guess it would be. There'd be some some protection there.
 
 [03:11:45] Jim Berkland:  
-Yes, no tsunami. If there were that problem, open sea is the best place to be for a tsunami, where it's only a few feet high.
+Oh yes, no tsunami. If there were that problem, open sea is the best place to be for a tsunami, where it's only a few feet high.
 
 [03:11:53] Art Bell:  
 So, if you were going to look for signs that they knew something we didn't know, and they were getting ready for something big, what would you most look for?

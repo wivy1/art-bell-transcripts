@@ -785,24 +785,34 @@ And that's what I'm not- I'm really troubled with that. The astronomer should ha
 You qualified the guy as a top ten astronomer from one of the top ten universities. If he wouldn't know that's a fraud, who would?
 
 [01:00:17] Courtney Brown:  
-Well, that's the difficult- That's what's been so concerning us. All right, because we've had such a difficult time accepting the fact that it might have been done intentionally. I tell you, to this moment, I'm having trouble with that. But the evidence is pointing in that direction.
+Well, that's the difficult- That's what's been so concerning us.
 
-[01:00:31] Art Bell:  
-But it's overwhelming.
+[01:00:21] Art Bell:  
+All right.
 
-[01:00:32] Courtney Brown:  
-It's pointing in that direction.
+[01:00:22] Courtney Brown:  
+Because we've had such a difficult time accepting the fact that it might have been done intentionally. I tell you, to this moment, I'm having trouble with that. But the evidence is pointing in that direction, but I'm still having trouble with it.
 
-[01:00:33] Art Bell:  
-It's overwhelming.
+[01:00:31] Whitley Strieber:  
+It's overwhelming. It's not pointing in that direction. It's overwhelming.
 
+[01:00:35] Art Bell:  
 Yeah, it's overwhelming.
 
+[01:00:36] Whitley Strieber:  
+The photograph is a fraud.
+
 [01:00:36] Courtney Brown:  
-The photographs, even Nobel Prize winners have made mistakes, but this I admit the evidence is pointing in that direction. But nothing. The only way you're ever going to find out for sure is if this person actually comes out. Now, if the-
+Well, yeah, big time. Even Nobel Prize winners have made mistakes, but this I admit the evidence is pointing in that direction. But nothing. The only way you're ever going to find out for sure is if this person actually comes out. Now, if the-
 
 [01:00:49] Art Bell:  
-The hell with him coming out! This is a fraud. It's time to out him, not as the one who committed the fraud, but simply as the one who sent you the photograph. There is no legal liability in that. If you've got- yeah, if you've got records of that coming to you, then you can give his name and people, the press, myself, others, Whitley, everybody can go to him and say, "Excuse me, professor, where'd you get that?"
+The hell with him coming out! This is a fraud. It's time to out him, not as the one who committed the fraud, but simply as the one who sent you the photograph. There is no legal liability in that. If you've got-
+
+[01:01:04] Whitley Strieber:  
+None whatsoever.
+
+[01:01:04] Art Bell:  
+Yeah, if you've got records of that coming to you, then you can give his name and people, the press, myself, others, Whitley, everybody can go to him and say, "Excuse me, professor, where'd you get that?"
 
 I mean,
 

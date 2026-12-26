@@ -245,10 +245,16 @@ I'm Dale, and I'm in Cleveland, Ohio, right now. And I've just got a question fo
 Yes.
 
 [00:35:00] Caller 5 (Dale):  
-Situation. You know, Osama bin Laden is a pretty intelligent individual, wouldn't you say?
+Situation. You know, Osama bin Laden is a pretty intelligent individual, wouldn't you think?
+
+[00:35:06] Art Bell:  
+Hmm.
+
+[00:35:07] Caller 5 (Dale):  
+I mean-
 
 [00:35:07] Art Bell:  
-I mean, probably is. Yes.
+Yeah, he probably is. Yes. Mm-hmm.
 
 [00:35:09] Caller 5 (Dale):  
 I mean to take 15 men or so and bring them over here and keep them undercover for two years and all that.
@@ -257,7 +263,7 @@ I mean to take 15 men or so and bring them over here and keep them undercover fo
 Yes,
 
 [00:35:16] Caller 5 (Dale):  
-And he's got some people under him that are, I'd say, their IQ is above average. Would you think?
+And he's got some people under him that are, I'd say, their IQ is above average. Wouldn't you think?
 
 [00:35:22] Art Bell:  
 Perhaps so.

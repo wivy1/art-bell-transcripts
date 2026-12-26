@@ -956,7 +956,7 @@ Well, he, yeah, he sure. That was an experience for that guy. Now, you can even 
 Well, I there are some things there are some things perhaps better not imagined. You know, for safety here, let's get back to the rock part. What did the rock say to this person?
 
 [01:50:06] Red Elk:  
-I don't know. It was all on film. Not the people went out at my orders after this little exercise I teach, and all of them went out. One, one had so many things chatting, he couldn't decide which one was chatting at him. So he got a lot of nothing in the long run. But I knew one would be speaking to a rock. I had no idea.
+I don't know. It was all on film. Not the- the people went out at my orders after this little exercise I teach, and all of them went out. One, one had so many things chatting, he couldn't decide which one was chatting at him. So he got a lot of nothing in the long run. But I knew one would be speaking to a rock. I had no idea.
 
 [01:50:32] Art Bell:  
 A lot of people, really, and I'm certainly included in that group. Trust me, would want to know what a rock has to say, or even

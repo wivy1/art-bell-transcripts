@@ -441,7 +441,7 @@ There's tiny amounts of it. In fact, about two months ago, a group in Rome annou
 Dark matter in a box? Do you think they might have, or is it yet to be answered? Or is it unknown?
 
 [00:55:39] Michio Kaku:  
-They claim that it consists of subatomic particles. They claim that it weighs maybe fifty times the mass of the proton. But we've no tried to verify that experiment, and the people at Stanford and Berkeley say, "Hold your horses! You're jumping the gun." They did the same experiment at Berkeley and Stanford, and came up with nothing.
+They claim that it consists of subatomic particles. They claim that it weighs maybe fifty times the mass of the proton. But we've, you know, tried to verify that experiment, and the people at Stanford and Berkeley say, "Hold your horses! You're jumping the gun." They did the same experiment at Berkeley and Stanford, and came up with nothing.
 
 [00:55:59] Art Bell:  
 Sounds like the cold fusion thing.

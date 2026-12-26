@@ -723,7 +723,7 @@ Well, the truth is a very interesting thing, is it, isn't it? And I'm sure on yo
 Yes.
 
 [01:01:57] Nick Cook:  
-And what I have learned from investigating this story and others is that you know, even when you have so-called proof from government archives about things that have happened or not happened, it-you know-your senses, when faced with the incredible are still telling you, come on. I'm not still not sure, even though I'm looking at a government file here, whether this story is true or not. I mean that takes you perhaps into the UFO question. I've seen countless documents supposedly from very senior government officials saying, particularly when the phenomenon first arose in the kind of in the modern era in the late 1940s, Air Force generals going in classified memorandums, what is this phenomenon? But still, the official position in government circles is that the UFO phenomenon is not real. It does not exist, and we've got nothing to say on it. And yet, their files were full of Air Force generals saying, what the hell's happening out there, so there is a very fine line between reality and myth, and this zero-point story, to a degree, travels on that very fine line. But to my mind, it's more in the domain of reality than myth, and that's why I choose to pursue it.
+And what I have learned from investigating this story and others is that you know, even when you have so-called proof from government archives about things that have happened or not happened, it-you know-your senses, when faced with the incredible are still telling you, come on. I'm not- still not sure, even though I'm looking at a government file here, whether this story is true or not. I mean that takes you perhaps into the UFO question. I've seen countless documents supposedly from very senior government officials saying, particularly when the phenomenon first arose in the kind of in the modern era in the late 1940s, Air Force generals going in classified memorandums, what is this phenomenon? But still, the official position in government circles is that the UFO phenomenon is not real. It does not exist, and we've got nothing to say on it. And yet, their files were full of Air Force generals saying, what the hell's happening out there, so there is a very fine line between reality and myth, and this zero-point story, to a degree, travels on that very fine line. But to my mind, it's more in the domain of reality than myth, and that's why I choose to pursue it.
 
 [01:03:20] Art Bell:  
 Well, I don't think there is any more important subject you could be pursuing. I mean, as I said at the beginning, and I don't know if you agree with such a dramatic statement, but I think either we're going to run out of oil and fight wars over it as we run out, or we're going to end up polluting ourselves to the point that it won't it'll be a moot matter. And that's how important it is that we find some new source of energy. Do you think it's not quite that dramatic?
@@ -1216,16 +1216,22 @@ First of all, say hello to Yeti for me and give George a raise for that great in
 Okay.
 
 [02:25:21] Caller 10:  
-I want to back this guy up 100% in his research. First of all, let me for all your listeners so they can check out what I'm about to say if they want to look at one source, Technology Review, MIT's magazine of innovation, the August 2001 issue, there is an article in there called "The Light Brigade" by David Friedman. And let me tell you a little bit about what's going on here. Not first of all, Freeman Dyson, the world's premier physicist at the Advanced Institute, in his recent book, "The Sun, the Genome, and the Internet," poo-pooed the idea and predictions by sci-fi writers that laser weapons were an inevitable part of the future, which I found shocking. Not only are they already, you know, not only are they an inevitable part of the future, they're already here and they exist. They've been tested. They've been tested at Kirtland Air Force Base in New Mexico, White Sands Missile Range, the U.S. Army Space and Missile Defense Command in Huntsville, Alabama, and they're being developed by companies such as Boeing and TRW.
+I want to back this guy up 100% in his research. First of all, let me for all your listeners so they can check out what I'm about to say if they want to look at one source, Technology Review, MIT's magazine of innovation, the August 2001 issue, there is an article in there called "The Light Brigade" by David Friedman. And let me tell you a little bit about what's going on here. Not- first of all, Freeman Dyson, the world's premier physicist at the Advanced Institute, in his recent book, "The Sun, the Genome, and the Internet," poo-pooed the idea and predictions by sci-fi writers that laser weapons were an inevitable part of the future, which I found shocking. Not only are they already, you know, not only are they an inevitable part of the future, they're already here and they exist. They've been tested. They've been tested at Kirtland Air Force Base in New Mexico, White Sands Missile Range, the U.S. Army Space and Missile Defense Command in Huntsville, Alabama, and they're being developed by companies such as Boeing and TRW.
 
 [02:26:24] Art Bell:  
 Can you confirm any of that, Nick?
 
 [02:26:26] Caller 10:  
-Wait, there's more.
+Wait, there's more, Art.
 
 [02:26:27] Art Bell:  
-All right, just hold on. Let's - okay, let's - can you confirm any of that?
+Well, all right, just hold on. Let's-
+
+[02:26:29] Caller 10:  
+Okay.
+
+[02:26:29] Art Bell:  
+Let's- can you confirm any of that?
 
 [02:26:32] Nick Cook:  
 Well, we know absolutely what the caller is saying in terms of the fact that Kirtland and U.S. Army Missile Command at Huntsville, Alabama, Kirtland Air Force Base out in New Mexico are involved, deeply involved with high energy research. TRW and Boeing, well, those are companies that would have great interest in pursuing those kinds of technologies. There's no confirmation officially that those companies are involved in those fields, but of course they're involved in a lot of secret research.

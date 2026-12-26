@@ -956,13 +956,19 @@ All right.
 I could walk over there and shock myself right now.
 
 [01:30:28] Michio Kaku:  
-There's a military installation nearby, right?
+There's no military installation nearby, right?
 
 [01:30:30] Art Bell:  
 Oh, but no, no way. I wouldn't go that far.
 
 [01:30:33] Michio Kaku:  
-Because in military installations, they do experiment with electromagnetic pulse. You know, the electromagnetic pulse coming from hydrogen bombs. Oh. They regularly experiment with that.
+Because in military installations, they do experiment with electromagnetic pulse. You know, the electromagnetic pulse coming from hydrogen bombs?
+
+[01:30:40] Art Bell:  
+Oh.
+
+[01:30:41] Michio Kaku:  
+They regularly experiment with that.
 
 [01:30:43] Art Bell:  
 Oh. No, I'm near Mercury, I'm near Nellis, I'm near the test site. Oh no, there's military all over the place around.

@@ -161,7 +161,13 @@ Yes, sir. Okay.
 I guess I got two or three things for you. First off, you was talking about how all the weather was messed up, and I just happen to remember many years ago. This was back the exact 1986. Dan Rather did a report on the evening news of an environmental report predicting that within a hundred years, the environmental changes would allow palm trees to grow in Kansas. And our weather here, you know, it's almost turned tropical within the last couple years. It rains usually every two out of three days. A lot of times, hard cloud bursts, and it's been detrimental to the, a lot of the local small farmers around here.
 
 [00:18:58] Art Bell:  
-Well, we're not alone. What I was trying, the point I was really trying to make was, it's happening everywhere, and you just don't hear about it.
+Well, we're not alone. What I was trying, the point I was really trying to make was, it's happening everywhere.
+
+[00:19:04] Caller 3 (Wade):  
+Yeah.
+
+[00:19:04] Art Bell:  
+And you just don't hear about it.
 
 [00:19:06] Caller 3 (Wade):  
 Yeah. Since you're going to have Charles Smith, not I guess probably one of the first things you're going to talk to him about is the article he wrote about Bob Bigelow's company negotiating with the Chinese about that inflatable space station.

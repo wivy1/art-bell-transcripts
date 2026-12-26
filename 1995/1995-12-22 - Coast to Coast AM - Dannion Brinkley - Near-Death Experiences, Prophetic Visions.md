@@ -69,7 +69,13 @@ Marine Corps.
 So you got out of the Marine Corps. huh. After Nam, you got out of the Marine Corps. I did the same thing. Mine was Air Force, but you know, after after my time, four years. Thank you. Goodbye.
 
 [00:09:32] Dannion Brinkley:  
-Well, I stayed. I mean, I just went to work doing the same things, but on the outside, because then it was contracts. When you look at what a description of me would be now, would be plausible deniability, My existence, by you know, like I say, military intelligence is an oxymoron. But my my particular, if I had to describe it, it would be plausible, not deniability, that you could have someone who knew how to do it to do it, yet you could never take any responsibility for it. I think that what we let happen to us, Art, and I know you know this is true because we're in the same age group. That what we let happen is for one day, because we, a lot of people didn't want to really look at it. We chose to let lying, cheating, stealing, murder become ways in which we operated our government, our way of life is true. That way has created a moral decay in this country that's really affecting it because we let our that it was that instead of facing it and dealing with it and dealing with it and we chose to do the clandestine world which builds whole empires. I mean, you know, I lived in that from the time I was 19 years old until I was 25 years old, and I still have knowledge and stuff of being around a lot of things that go on in that world.
+Well, I stayed. I mean, I just went to work doing the same things, but on the outside, because then it was contracts. When you look at what a description of me would be now, would be plausible deniability, My existence, by you know, like I say, military intelligence is an oxymoron. But my my particular, if I had to describe it, it would be plausible, not deniability, that you could have someone who knew how to do it to do it, yet you could never take any responsibility for it. I think that what we let happen to us, Art, and I know you know this is true because we're in the same age group. That what we let happen is for one day, because we, a lot of people didn't want to really look at it. We chose to let lying, cheating, stealing, murder become ways in which we operated our government, our way of life.
+
+[00:10:31] Art Bell:  
+It's true.
+
+[00:10:32] Dannion Brinkley:  
+That way has created a moral decay in this country that's really affecting it because we let our that it was that instead of facing it and dealing with it and dealing with it and we chose to do the clandestine world which builds whole empires. I mean, you know, I lived in that from the time I was 19 years old until I was 25 years old, and I still have knowledge and stuff of being around a lot of things that go on in that world.
 
 [00:11:02] Art Bell:  
 Dannion, without you having to say anything, you know, looking at what Hazel O'Leary has admitted we've done to our own people, or looking at Nightline and the other programs that have recently come forward and said, "Guess what, folks? We've been doing remote viewing officially part of the U.S. government for 20 years now."
@@ -297,7 +303,19 @@ just, I do it.
 You when you go in and you're working with a dying person, do you come at them just about the way you're coming at us right now?
 
 [00:40:15] Dannion Brinkley:  
-Depends on the person. I come at each person, depending where they come from. Some people that I go that I'm with for a year, I never talk about near death experience. never deal with the issues. What I deal with is that's what the piece is about. The piece is me having and developing the structure by which to be able to become intuitive and to deal with the issues of closure in the final days. Right. And I write chapters about how to deal with it, what to look at. Not I'm a practical application kind of guy. I've went through the experiences. I understand that we're powerful spiritual beings. I understand that we don't die, and I understand that the way that institutions, religions, and governments have us, but we're afraid of facing these issues. And by not facing them, we create so many ways of horror, like the 10¢ of every dollar in health care spent in the last six months of life to extend life an average of 19 days. I know. They are torturing people to death.
+Depends on the person. I come at each person, depending where they come from. Some people that I go that I'm with for a year, I never talk about near death experience. I never deal with the issue. What I deal with is that's what the piece is about. The piece is me having and developing the structure by which to be able to become intuitive and to deal with the issues of closure in the final days.
+
+[00:40:42] Art Bell:  
+Right.
+
+[00:40:43] Dannion Brinkley:  
+And I write chapters about how to deal with it, what to look at. Not I'm a practical application kind of guy. I've went through the experiences. I understand that we're powerful spiritual beings. I understand that we don't die, and I understand that the way that institutions, religions, and governments have us, but we're afraid of facing these issues. And by not facing them, we create so many ways of horror, like the 20¢ of every dollar in health care is spent in the last six months of life to extend life an average of 19 days.
+
+[00:41:14] Art Bell:  
+I know.
+
+[00:41:14] Dannion Brinkley:  
+That means that they are torturing people to death.
 
 [00:41:18] Art Bell:  
 I know.

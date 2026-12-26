@@ -1027,7 +1027,13 @@ Well, church attendance is up. Programs like mine that deal a great deal with sp
 Well, when you have an increase in spirituality, you'll have an increase in evil.
 
 [01:23:48] Art Bell:  
-Not as a result. I mean, is this like you know, it's a war and we're the pawns?
+Not- as a result? I mean, is this-
+
+[01:23:51] Ralph Sarchie:  
+Yeah.
+
+[01:23:51] Art Bell:  
+Like you know, it's a war and we're the pawns?
 
 [01:23:53] Ralph Sarchie:  
 Well, basically, yeah. That's the way it works.
@@ -1039,7 +1045,7 @@ Basically, yeah.
 Yeah, basically.
 
 [01:23:59] Art Bell:  
-Right. Most Americans are used to about the only thing they know about exorcisms would be the movie The Exorcist, right? That's about all they know.
+All right. Most Americans are used to about the only thing they know about exorcisms would be the movie The Exorcist, right? That's about all they know.
 
 [01:24:09] Ralph Sarchie:  
 Right.

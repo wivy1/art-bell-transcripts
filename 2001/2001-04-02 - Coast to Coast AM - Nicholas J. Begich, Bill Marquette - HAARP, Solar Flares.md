@@ -1484,7 +1484,13 @@ Well, since last August, it's been revealed that there are at least three that w
 Gee, Shenzhen is supposed to be the safe place there.
 
 [02:30:43] Caller 11 (Ben):  
-Yeah, yeah. Well, not it's the one that's got more capitalism, that's for sure.
+Yeah, yeah. Well-
+
+[02:30:46] Art Bell:  
+Not, huh?
+
+[02:30:46] Caller 11 (Ben):  
+It's the one that's got more capitalism, that's for sure.
 
 [02:30:48] Art Bell:  
 That's right, but I guess the political control remains as it is further up in China.

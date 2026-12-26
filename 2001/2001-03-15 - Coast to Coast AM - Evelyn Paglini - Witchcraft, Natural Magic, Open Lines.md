@@ -2924,13 +2924,19 @@ And then?
 And then I feel it coming in, and sometimes I see it coming in the form of a beast or sometimes a person. And then I'm in a fight. Literally, I'm. It's like I'm half passed out, or in almost like a dream state, but I'm not totally conscious. And sometimes I don't know how long I'm under. Sometimes I'll wake up the next morning, and but I always wake up the same way. I feel like the blood's been sucked out of me, or like my breath has been. I feel totally weak. I can't stand up for a long time. My whole body's shaking.
 
 [03:19:21] Art Bell:  
-All right, we're still out of time, Evelyn. What might this young lady be facing?
+All right, we're so out of time, Evelyn. What might this young lady be facing?
 
 [03:19:26] Evelyn Paglini:  
 She may indeed be facing low entity beings or demonic possession.
 
 [03:19:32] Caller 30:  
-I just don't understand why me and no everyone I talk to, nobody else seems to.
+I just don't understand why me, and-
+
+[03:19:35] Art Bell:  
+Of course-
+
+[03:19:35] Caller 30:  
+No- everyone I talk to, nobody else seems to-
 
 [03:19:37] Art Bell:  
 Evelyn, what does she do?

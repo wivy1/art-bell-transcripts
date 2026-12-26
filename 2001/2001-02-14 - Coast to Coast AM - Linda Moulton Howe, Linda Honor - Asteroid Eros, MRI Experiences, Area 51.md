@@ -953,7 +953,13 @@ To the point of saying they've seen what they think to be employees, yes, and fo
 Uh huh.
 
 [02:01:02] Caller 5:  
-And I have noticed because I'm a maintenance electrician, and one of the things I do is frequently service the cabinets and go in, and I'm frequently in these fields and stuff. And yes, yes, I tell you to get a grasp of it. When we purchase wire, we purchase not like a 500-foot spool, right? And just something to do on the not quite so busy time, you can tie a 12 volt automotive wire light bulb across the two ends of this. Walk up on the field, up near the induction melting field, and boosh! There it is. If you get too close, pop.
+And I have noticed because I'm a maintenance electrician, and one of the things I do is frequently service the cabinets and go in, and I'm frequently in these fields and stuff. And yes, yes, I tell you to get a grasp of it. When we purchase wire, we purchase like a 500-foot spool.
+
+[02:01:21] Art Bell:  
+Right.
+
+[02:01:21] Caller 5:  
+And just something to do on the not quite so busy time, you can tie a 12 volt automotive wire light bulb across the two ends of this. Walk up on the field, up near the induction melting field, and boosh! There it is. If you get too close, pop.
 
 [02:01:41] Art Bell:  
 That's really high power.

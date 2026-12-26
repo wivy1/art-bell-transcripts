@@ -464,10 +464,10 @@ According to Air Force. Yes, in 1953 I was on active duty at the Marine Corps Ai
 Does it seem somewhat neglectful to you, Doctor, that nobody asks these questions at moments like this news conference that was held? I mean, there's not just a six-year gap; it's an impossible lie that was told, just an absolutely impossible lie. So, how did you react when you heard all of this?
 
 [01:09:35] J. Bond Johnson:  
-Well, I think like a lot of the other press people there, it was kind of, if I could hear the tittering that was going on, it seemed to be a ludicrous response from the media. That was my feel, and I thought that was one of the saddest comparisons. I remember clearly in 1947 when General Ramey explained what the what's now called the coverup, the disinformation explanation, that we all accepted it as gospel. I had, you know, just been in the Air Corps, and when a general said something, we saluted and said aye aye. There was no question about at all. He was a West Pointer, a man of high integrity, and there was no question from the press at all as to are you sure or anything like that.
+Well, I think like a lot of the other press people there, it was kind of, if I could hear the tittering that was going on, it seemed to be a ludicrous response from the media. That was my feel, and I thought that was one of the saddest comparisons. I remember clearly in 1947 when General Ramey explained what the what's now called the coverup, the disinformation explanation, that we all accepted it as gospel. I had, you know, just been in the Air Corps, and when a general said something, we saluted and said, "Aye aye, sir." There was no question about at all. Here was a West Pointer, a man of high integrity, and there was no question, not from the press at all as to are you sure or anything like that. Now-
 
 [01:10:29] Jaime Shandera:  
-Now the clarified, though he didn't say that in that office that day, did he? When you were
+Bond, clarify, though. He didn't say that in that office that day, did he? When you were
 
 [01:10:34] J. Bond Johnson:  
 No, no, that was but that's what you read the day when he had the next day, right? Within a couple of hours or so, he went on the radio and made that announcement. And when that happened, the next morning, the paper came out and it picked up that story that the general had made this explanation. And as far as I know, there was no discussion around the city room or among my peers at all as to any follow up. In other words, once it was spoken, that was it, and we went on to the next story. Now compare that today, how if a general says something, the next day they tear it apart, and it just fuels the fire now. And I think that's one of the things that's sad to me is the erosion of integrity in the government.
@@ -899,7 +899,19 @@ No, I would not have known.
 Well, but if as all descriptions the these radar reflectors, either simple foil or paperback foil, would you have been familiar with foil and or paperback foil?
 
 [01:54:11] J. Bond Johnson:  
-There's some interesting things when you go back and read the articles that were published the next day when they describe the wreckage. They describe it as covering about a half mile by a mile. Right. Now that's a lot of wreckage. It certainly is. A weather balloon or even multiple would cover that kind of a space. This would be something that you would expect, like the 747 that crashed in Scotland, that would cover that kind of a terrain.
+There's some interesting things when you go back and read the articles that were published the next day when they describe the wreckage. They describe it as covering about a half mile by a mile.
+
+[01:54:24] Art Bell:  
+Right.
+
+[01:54:25] J. Bond Johnson:  
+Now that's a lot of wreckage.
+
+[01:54:26] Art Bell:  
+It certainly is.
+
+[01:54:27] J. Bond Johnson:  
+A weather balloon or even multiple would cover that kind of a space. This would be something that you would expect, like the 747 that crashed in Scotland, that would cover that kind of a terrain.
 
 [01:54:40] Jaime Shandera:  
 Well, you know, Charles Moore, who was involved in the mogul balloon projects, which were supposedly secret at that time, has made the statement that they think this was, and they have the number of the specific flight, that they had launched that balloon on or about July second. But the problem is this: he claims, and all records show, there was an electrical storm going on. He claims that the balloons were already inflated, but the storm came up, so it destroyed their ability to run the tests that they were running.

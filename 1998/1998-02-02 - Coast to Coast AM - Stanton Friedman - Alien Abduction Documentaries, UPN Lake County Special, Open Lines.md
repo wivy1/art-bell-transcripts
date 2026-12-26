@@ -1742,7 +1742,13 @@ But wouldn't that suggest he would have to have some sort of background, as sugg
 A technician, Yeah, they had lots of technicians out there because that's a user facility. Scientists come from all over the world. They need help setting up their equipment. They can't bring a whole team of people. So you hire, you know, it's a labor pool, if you will, from Kirk-Mayer Corporation. So he's not an idiot, but he isn't a scientist either. And you know the story. There's no way to accumulate 500 pounds. No way to accumulate 10 pounds. And he talks about adding protons. Well, you already got lots of protons. Takes one heck of an accelerator. Doesn't show one on his system. Actually, his design seems to be based on the Billy Meier photographs or phony photographs, you want to call him, I am very upset when people make false claims about their background. And I was going to correct the woman. Somebody said something about Doctor Friedman. I do not have a doctorate. He corrected Larry King live with that about his background. He's a bright guy. He's good at making jet-powered cars.
 
 [02:44:36] Art Bell:  
-His story changed. You know, many ufologists tend to enlarge their story as time goes on. His has remained basically the same.
+His story changed. You know, many-
+
+[02:44:38] Stanton Friedman:  
+No.
+
+[02:44:38] Art Bell:  
+Ufologists tend to enlarge their story as time goes on. His has remained basically the same.
 
 [02:44:45] Stanton Friedman:  
 Not to expand it. Find a story that works. Stick with it. What's the point? I mean, look. I don't know. Somebody told me a hundred thousand of those models of his craft.
