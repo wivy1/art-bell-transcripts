@@ -612,7 +612,7 @@ All I can explain is a golden void. It was vast, like the sky. It was everything
 I have never had such an accident. So I've got to stop you and ask you. Go back to that moment of metal crushing. Was it fast in time, John, or did it play out slowly as you think of it now? Did it play out as it was occurring slowly to you?
 
 [01:04:01] John Hogue:  
-Well, that- that's the funny thing about these events. Time really gets warped, and it did play slowly. It's almost like it stood still, and yet at the same, it was even- It was paradoxical, too. It's- it's where- it's where in- in not only in the accident, but even in that golden space.
+Well, that's the funny thing about these events. Time really gets warped, and it did play slowly. It's almost like it stood still, and yet at the same, it was even- It was paradoxical, too. It's- it's where- it's where in- in not only in the accident, but even in that golden space.
 
 [01:04:21] Art Bell:  
 Did- did you have time?

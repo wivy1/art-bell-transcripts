@@ -47,7 +47,7 @@ Well, we just went through a period of about a week, Whitley, of very fast parti
 Maybe it built up a static charge in there.
 
 [00:04:42] Whitley Strieber:  
-That that's certainly a possibility.
+That's certainly a possibility.
 
 [00:04:43] Art Bell:  
 Well, you just gave me more information already than I had about Telstar, so that's interesting. Anyway, in the world of UFOs.

@@ -1045,7 +1045,7 @@ Oh yeah, some dramatic video of that. This was in the middle of the afternoon. I
 What about something, say a mile or so wide, doing the same thing, or something the size of Hale-Bopp doing that?
 
 [01:17:32] Alan Hale:  
-Oh boy, that that's an interesting question. I'm not sure I can give a the best answer to that. Certainly, something past, let's say Hale-Bopp, 25 miles now look diameter. Let's work that figure, and it passes 60 miles from the Earth. It would probably create a lot of heat, a lot of friction, and could produce a few forest fires over good parts of the Earth. It would not be the complete devastation that we had, say, with the Great Cretaceous-Tertiary impact, but there would definitely be some effects, at least in the area under which it passed.
+Oh boy, that's an interesting question. I'm not sure I can give a the best answer to that. Certainly, something past, let's say Hale-Bopp, 25 miles now look diameter. Let's work that figure, and it passes 60 miles from the Earth. It would probably create a lot of heat, a lot of friction, and could produce a few forest fires over good parts of the Earth. It would not be the complete devastation that we had, say, with the Great Cretaceous-Tertiary impact, but there would definitely be some effects, at least in the area under which it passed.
 
 [01:18:05] Art Bell:  
 We would regard it as a bad day.
@@ -1162,7 +1162,7 @@ If you're in Mongolia about this time, well, and actually in about the 20 hours 
 Wow! I also understand that in the middle of March there will be a nearly full lunar eclipse. Will that be an interesting time to view the comet?
 
 [01:25:59] Alan Hale:  
-Yes, it will. That that's on the night of the twenty third.
+Yes, it will. That's on the night of the twenty third.
 
 [01:26:02] Art Bell:  
 The twenty third.

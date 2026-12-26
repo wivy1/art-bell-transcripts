@@ -536,7 +536,7 @@ Yeah.
 No, what they will do is they will try to find exactly the people who would shoot up flares, locate those people, and have them identify themselves. Why were they doing it? Let's have them do that. Well, no one is coming forward because you haven't done it.
 
 [00:54:59] Art Bell:  
-Yeah, I've got the same question. Does it seem reasonable to both of you that with the amount of national coverage, and it has been incredible, yeah, that if there was somebody out there who shot flares on that night, that they would have by now come forward.
+Yeah, I've got the same question. Does it seem reasonable to both of you that with the amount of national coverage, and it has been incredible, yeah, that if there was somebody out there who shot flares on that night, that they would have by now come forward?
 
 [00:55:14] Caller 1 (Richard Motzer):  
 That is correct.
@@ -569,7 +569,7 @@ Needs to be done.
 You're arguing that these things were flares based on. Check me if I'm wrong, Richard. A news report.
 
 [00:56:11] Caller 1 (Richard Motzer):  
-No, didn't you just listen to what I said about how we process all the videotapes.
+No, didn't you just listen to what I said about how we process all the videotapes?
 
 [00:56:15] Art Bell:  
 Oh, yes, yes, yes, yes. But I mean, when we get right down to it, we're saying okay, if they were flares, somebody by now should have come forward. You agree with that, don't you?

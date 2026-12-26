@@ -2168,7 +2168,7 @@ Yes.
 Quick question: Unless we can make it real expensive, then what would that do to our economy? And I mean the world economy, not just ours.
 
 [02:35:40] Mark Pesce:  
-And that- that's exactly the point. I think that we're going to see this transition away from the value of the material world. Right now, money and value are based on scarcity.
+And that's exactly the point. I think that we're going to see this transition away from the value of the material world. Right now, money and value are based on scarcity.
 
 [02:35:49] Art Bell:  
 We have wars over this.

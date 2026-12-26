@@ -126,7 +126,7 @@ That, you know, the guys who wrote this paper didn't ever in there mention the p
 Wait a minute now. Wait a minute. The guy at Penn State-I shouldn't say the guy, the astronomer at Penn State-he's the one who said alien megastructures.
 
 [00:14:17] Seth Shostak:  
-Yeah, that-that's in a separate paper. But the discovery paper doesn't say anything about that. The discovery paper has a long laundry list of possible explanations.
+Yeah, that's in a separate paper. But the discovery paper doesn't say anything about that. The discovery paper has a long laundry list of possible explanations.
 
 [00:14:28] Art Bell:  
 Yeah,

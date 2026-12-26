@@ -319,7 +319,7 @@ And this was proven as I point out in my petition. I took the time to do my home
 All right, listen. We're running out of time. I want to ask you about something here, and it is the following: Have you considered the possibility of setting aside a certain portion of the spectrum, perhaps adjacent to the present FM band, or somewhere else in the VHF range, where you would allow people to put on broadcast stations, virtual anarchy, put on what you want, do what you want, in this spectrum only, and then begin to offer radios to people that would receive it. I mean, that is another possibility. Had you thought of that?
 
 [00:18:54] Rodger Skinner:  
-That that's been talked about. I don't give it much hope because I think what's important here is people need to be able to hear it.
+That's been talked about. I don't give it much hope because I think what's important here is people need to be able to hear it.
 
 [00:19:03] Art Bell:  
 Well, it's true, but I mean, also-

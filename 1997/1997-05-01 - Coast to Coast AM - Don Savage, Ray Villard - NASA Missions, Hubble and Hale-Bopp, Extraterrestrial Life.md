@@ -86,7 +86,7 @@ Models I've heard about for the nucleus. Again, talk of it as sort of a flying r
 Yes.
 
 [00:11:23] Ray Villard:  
-Even there, your pieces would be within a certain radius, and still not resolvable by Hubble. Let me mention, Art, that a year ago when Comet Hyakutake came by, in fact, we could see big pieces breaking off, which was interesting. We had we published a picture of what we called the sister particle following Hyakutake, which would again would attest that comets are very fragile. The comet that hit Jupiter broke into you know a year before the impact broke into to more than twenty pieces just based on the tug of Jupiter. So all of this would attest that these things are very fragile, and if they're not already in pieces,
+Even there, your pieces would be within a certain radius, and still not resolvable by Hubble. Let me mention, Art, that a year ago when Comet Hyakutake came by, in fact, we could see big pieces breaking off, which was interesting. We had we published a picture of what we called the sister particle following Hyakutake, which would again would attest that comets are very fragile. The comet that hit Jupiter broke into you know a year before the impact broke into to more than 20 pieces just based on the tug of Jupiter. So all of this would attest that these things are very fragile, and if they're not already in pieces,
 
 [00:12:07] Art Bell:  
 They're easily broken up into pieces. Okay, but there's there's nothing that would that you've observed so far that would rule out the Van Flandern model.
@@ -680,7 +680,7 @@ On the feed, and they go out on our satellite to whoever wants to pick them up. 
 All right. All right. The internet is a wonderful tool, really, truly a wonderful tool in this day and age. When you begin getting images back from one of your probes, wherever it might go, I think I've got a whole pile of angry faxes here regarding our earlier conversation about a proprietary period, anywhere from six months to the outside of a year, when a scientist the scientist who proposes the mission has an opportunity to pour over the data before we get to see it. Everything is public. The money the scientist uses is grant money, public money, your money is public money, NASA money. actually, a analog to digital or digital to analog conversion in this modern day and age is very possible. It's possible to be done very quickly indeed. And you were talking about the time it takes to convert the data that you get to image data. So, are you saying that? Do you still maintain that it could not be converted and dumped real time into the internet or whatever other resource to be distributed to the public?
 
 [01:33:37] Ray Villard:  
-Boy, that that's a good question, Art.
+Boy, that's a good question, Art.
 
 [01:33:43] Ray Villard:  
 Again, I think a basic problem is it would not be worth scientists, certainly people using Hubble, it would not be worth them to use their research time if they didn't have some amount of time to work with this. I know in the case of the Hubble images, there's a lot of image processing that needs to take place to clean up the image. Basically, the image is impacted with cosmic rays and such, so there's a technical problem. But again, this whole issue of how long does somebody have or deserve time to figure out what they've got-that that's a trickier issue.
@@ -1097,7 +1097,7 @@ Well, I would agree with you because of the the not only religious ramifications
 You want to hear something interesting? Yes, there would be religious problems, but you know the group that they suggest would be most affected. Interesting. The scientists. I agree. In other words, they would be least able to accept the reality of intelligent life, and they would be most disturbed by that news. The scientific community. Isn't that interesting?
 
 [02:28:49] Caller 9 (James):  
-That that's very interesting.
+That's very interesting.
 
 [02:28:51] Art Bell:  
 Well, I appreciate your comment. I appreciate your call, sir. Thank you. And good morning, west of the Rockies. You're on the air. Good morning.

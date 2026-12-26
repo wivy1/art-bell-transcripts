@@ -1334,7 +1334,7 @@ Oh man, Art.
 Toward experiencing a rich, full spiritual life as you have described?
 
 [02:08:46] Albert Taylor:  
-I'd say, Art, in some cases, there are religious, dogmatic beliefs that hold you back from finding out who and what you really are. I have a problem, especially when the result or the manifestations of this understanding and finding these things out have all been positive. I have a problem when people say you can't do these things, especially when no one's being hurt and when people are benefiting just because they say you can't. Most of the people, matter of fact, I'd say a hundred percent of the people who've told me this is evil or this is something negative,
+I'd say, Art, in some cases, there are religious, dogmatic beliefs that hold you back from finding out who and what you really are. I have a problem, especially when the result or the manifestations of this understanding and finding these things out have all been positive. I have a problem when people say you can't do these things, especially when no one's being hurt and when people are benefiting just because they say you can't. Most of the people, matter of fact, I'd say 100% of the people who've told me this is evil or this is something negative,
 
 [02:09:24] Art Bell:  
 100%?

@@ -2618,7 +2618,7 @@ But he didn't. Yeah, but he didn't say McVeigh was doing the speaking. It was wh
 He said that the only thing that was said was that a person heard him John Doe No. 2 speaking in an accent.
 
 [02:28:39] Art Bell:  
-And that's correct. That that's what he said.
+And that's correct. That's what he said.
 
 [02:28:41] Caller 36 (Kevin):  
 And but then again later on he said when I said something about them speaking another language he goes oh oh oh, and then he changes his story.

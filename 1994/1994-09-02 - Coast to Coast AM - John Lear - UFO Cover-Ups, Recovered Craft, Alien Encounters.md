@@ -1533,7 +1533,7 @@ I know.
 And but I think I found out pretty much what's going on, and so I'm continuing my life.
 
 [01:54:50] Art Bell:  
-And fatalistic is the right word. That that's kind of ominous for a lot of us, of course. Laugh. All right, on the east of the Rockies line, you're on the air with John Lear. Hi.
+And fatalistic is the right word. That's kind of ominous for a lot of us, of course. Laugh. All right, on the east of the Rockies line, you're on the air with John Lear. Hi.
 
 [01:55:01] Caller 11 (Kevin):  
 Yeah, this is Hey, Art. This is Kevin from KCMO.

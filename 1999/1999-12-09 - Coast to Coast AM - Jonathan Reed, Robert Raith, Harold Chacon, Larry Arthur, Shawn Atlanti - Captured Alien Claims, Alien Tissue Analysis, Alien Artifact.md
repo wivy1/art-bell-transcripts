@@ -476,7 +476,7 @@ I guess I should ask Dr. Reed about how these samples were obtained. Doctor. Did
 Well, the samples were obtained first of all during our, shall I say, clinical close-up analysis with Gary and I, my friend Gary.
 
 [00:58:50] Art Bell:  
-That-that's the time during which those photographs were taken.
+That's the time during which those photographs were taken.
 
 [00:58:53] Jonathan Reed:  
 Correct.

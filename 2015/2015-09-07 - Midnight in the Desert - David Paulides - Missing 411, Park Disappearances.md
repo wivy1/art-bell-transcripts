@@ -478,7 +478,7 @@ Yeah. That that is. It's just not within my realm of understanding. To I'm going
 There was a story a while back where a girl disappeared in the 1800s in Michigan, and her dad and another guy were looking for her. And as they walked up, something jumped off a log into the water. She was really a small girl; didn't have a good grasp on language yet because she was so small. And she said that wolf fed me berries. He asked where her hat was. Wolf ate it. What happened to your shoes? Wolf ate them. It. It was one of those stories that was fascinating, but you can't take it literally because of the limited language ability of a small child. So you don't really know what she might have been explaining.
 
 [00:48:45] Art Bell:  
-Okay. Well, that that's weird enough. I take it she was. She's still alive and well somewhere.
+Okay. Well, that's weird enough. I take it she was. She's still alive and well somewhere.
 
 [00:48:51] David Paulides:  
 I. I think that was. I think she's passed on. It was in the 1800s.

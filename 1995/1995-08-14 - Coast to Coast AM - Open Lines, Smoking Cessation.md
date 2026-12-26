@@ -981,7 +981,7 @@ It would come.
 It would come.
 
 [01:08:44] Art Bell:  
-Now that- that- that's kind of uncatlike.
+Now that's kind of uncatlike.
 
 [01:08:47] Caller 15:  
 Well, I never- I never really too much understood what the- what the- what was going on in this cat's mind.

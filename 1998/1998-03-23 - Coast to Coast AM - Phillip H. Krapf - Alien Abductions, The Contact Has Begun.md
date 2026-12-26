@@ -143,7 +143,7 @@ And what does that mean? Does that mean change?
 They're going to have to just be more pithy and get to the point. That readers just simply don't have the time to read the purple prose of reporters who consider themselves right throwers and they simply slow the story down too much.
 
 [00:20:04] Art Bell:  
-The fact that a lot of people don't read newspapers is evident or evidenced. I get a whole lot of email. I get about three hundred and fifty pieces of email every two hours. If I clear it, and a lot of the spelling in that email is-I mean, you would just sort of shake your head and feel sad.
+The fact that a lot of people don't read newspapers is evident or evidenced. I get a whole lot of email. I get about 350 pieces of email every two hours. If I clear it, and a lot of the spelling in that email is-I mean, you would just sort of shake your head and feel sad.
 
 [00:20:28] Phillip H. Krapf:  
 Yes.

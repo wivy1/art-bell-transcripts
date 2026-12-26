@@ -3754,7 +3754,7 @@ They're considered weapons.
 I consider them all weapons.
 
 [02:37:01] Caller 47 (Jeff):  
-Well, no, the magazine empty by itself-it holds more than ten bullets.
+Well, no, the magazine empty by itself-it holds more than 10 bullets.
 
 [02:37:07] Art Bell:  
 I suppose, I suppose, even empty, you could club somebody to death with one of them.

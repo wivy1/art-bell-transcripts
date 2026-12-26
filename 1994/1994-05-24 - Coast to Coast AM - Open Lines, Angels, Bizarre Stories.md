@@ -2527,7 +2527,7 @@ No, you're not listening to me on KGO.
 I certainly am. In fact, I'm also listening to you on one of those nice little television portable?
 
 [02:24:32] Art Bell:  
-Well, that that's great, but we're not on KGO.
+Well, that's great, but we're not on KGO.
 
 [02:24:35] Caller 30:  
 I thought that's what he said.

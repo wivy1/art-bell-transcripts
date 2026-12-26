@@ -449,7 +449,7 @@ Eyes. That's right.
 Right.
 
 [00:52:57] Art Bell:  
-So I just thought I would mention that. That that's another source.
+So I just thought I would mention that. That's another source.
 
 [00:53:01] Prudence Calabrese:  
 That's correct. Yeah, and many amateur astronomers have have noted all sorts of anomalies with Hale-Bopp, as far as the corona, the path, objects near Hale-Bopp. Now, we haven't done a scientific astronomical study on Hale-Bopp at the Farsight Institute. So all the most of those stories are just really anecdotal evidence. But these photographs that we have here, you know, are are are they're just irrefutable. It's just there. It's not a star.
@@ -1866,7 +1866,7 @@ A tree shaker, no question.
 All right, Whitley, does that sound reasonable? What he just described in terms of an encounter.
 
 [02:50:20] Whitley Strieber:  
-Well, it's unusual in that it's only one. Most people have a whole lifetime of encounters. If you have this in your life, it's in your life from the early from the beginning. But but not not totally. He's not the only one. There are plenty of people out there also who have just single encounters. That that's also common, but not nearly as common as lifetime.
+Well, it's unusual in that it's only one. Most people have a whole lifetime of encounters. If you have this in your life, it's in your life from the early from the beginning. But but not not totally. He's not the only one. There are plenty of people out there also who have just single encounters. That's also common, but not nearly as common as lifetime.
 
 [02:50:40] Art Bell:  
 Well, since you've had encounters with these beings more than the average, what if you had to guess regarding their motivations for contacting us, for doing abductions, for the whole interaction business, maybe for this ship or whatever it is coming toward us? What do they want?

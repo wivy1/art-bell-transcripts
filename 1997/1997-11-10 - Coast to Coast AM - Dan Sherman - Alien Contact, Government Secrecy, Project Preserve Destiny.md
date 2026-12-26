@@ -1760,7 +1760,7 @@ Well, there are two ways of looking at this, and I think the caller makes a good
 I'm sorry, folks. I made a mistake. My name is Bob Smith, not Dan Sherman.
 
 [02:35:10] Art Bell:  
-Ha ha ha ha. Is it worth asking whether Dan Sherman is your real name.
+Ha ha ha ha. Is it worth asking whether Dan Sherman is your real name?
 
 [02:35:15] Dan Sherman:  
 Yes, it is.

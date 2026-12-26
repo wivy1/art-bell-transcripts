@@ -42,7 +42,7 @@ All right, let me start at the beginning so I can get some predicate here for pe
 That was Superman's paper.
 
 [00:07:03] James Collier:  
-That was Superman. He ended up getting sued, as a matter of fact, by DC Comics to knock it off. We did go to court with them in New York City, but that's another story. And so Dell thought it was a good idea that Ken would go back to Miami and run as a Democrat in the primary against Claude Pepper, who was the father of Social Security, 70-year-old man, and ran unopposed mainly in Miami. And we wouldn't spend a nickel. What would the poorest guy in America be able to do if he was charismatic, and spoke at every church breakfast, shook every hand, and did all the street work required out there? And on election night, three minutes after the polls closed, September 3rd, 1970, at seven o'h three, the CBS affiliate down there called perfect vote percentages of two hundred and fifty candidates, and they were a hundred percent correct. And then 20 minutes later, the NBC affiliate called perfect vote percentages, the same numbers exactly, but they added the digital total that each candidate would get,
+That was Superman. He ended up getting sued, as a matter of fact, by DC Comics to knock it off. We did go to court with them in New York City, but that's another story. And so Dell thought it was a good idea that Ken would go back to Miami and run as a Democrat in the primary against Claude Pepper, who was the father of Social Security, 70-year-old man, and ran unopposed mainly in Miami. And we wouldn't spend a nickel. What would the poorest guy in America be able to do if he was charismatic, and spoke at every church breakfast, shook every hand, and did all the street work required out there? And on election night, three minutes after the polls closed, September 3rd, 1970, at seven o'h three, the CBS affiliate down there called perfect vote percentages of two hundred and fifty candidates, and they were 100% correct. And then 20 minutes later, the NBC affiliate called perfect vote percentages, the same numbers exactly, but they added the digital total that each candidate would get,
 
 [00:08:07] Art Bell:  
 And
@@ -2812,7 +2812,7 @@ Yes, I am. I'm in a little village called Ofterschwang. It's a sound of music co
 Wow, that that sounds really neat. And and how does the RealAudio come over there fairly well?
 
 [02:21:10] Caller 28:  
-Indeed, I'm listening on WOAI, and they seem to be the only one that really comes in well. That that's my experience. Salt Lake City station and the other station don't really work particularly well.
+Indeed, I'm listening on WOAI, and they seem to be the only one that really comes in well. That's my experience. Salt Lake City station and the other station don't really work particularly well.
 
 [02:21:25] Art Bell:  
 Well, what pray tell are you doing in Germany, within eyeshot of Austria?

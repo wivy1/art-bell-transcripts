@@ -840,7 +840,7 @@ Correct.
 Ah ha ha ha!
 
 [01:23:32] Glenn Steckling:  
-So, there are areas in here where, and it goes, I believe, as far as five, since this is a smaller crop version of the original picture, and it shows particular areas of interest here. And in conjunction with this shot, there seems to be an area where there seems some type of activity. We talked about terrace craters, walled areas. There's also an area which seems like there are reservoirs or constructions, irregular factions, like we have in Southern California, for water that, when you look straight down on them, at one particular point you can see into them, and other times from different angles, they're silvery, like reflection of water. So this is one in a series of perhaps twenty-five different pictures taken.
+So, there are areas in here where, and it goes, I believe, as far as five, since this is a smaller crop version of the original picture, and it shows particular areas of interest here. And in conjunction with this shot, there seems to be an area where there seems some type of activity. We talked about terrace craters, walled areas. There's also an area which seems like there are reservoirs or constructions, irregular factions, like we have in Southern California, for water that, when you look straight down on them, at one particular point you can see into them, and other times from different angles, they're silvery, like reflection of water. So this is one in a series of perhaps 25 different pictures taken.
 
 [01:24:16] Art Bell:  
 Pretty weird.

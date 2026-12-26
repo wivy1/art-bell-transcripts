@@ -1459,7 +1459,7 @@ Yeah,
 Listen to this guy. This is a whole different kind of talk radio, which it is.
 
 [01:42:01] Art Bell:  
-It is that, and I'll see what I can do for you. Thank you very, very much for the call, and I'm-I will see. I'll see what I can do for you. My book. You know, I've really got to organize myself. My book, my book, my book. You ought to see the pile I've got about two thousand pieces of paper in front of me. You can buy actually buy my book on the internet now, on my web page. There's a way you can take a jump from my web page to my book page, or my book part of my web page, or I don't exactly know how it works, but you can go up there and actually buy the book on the web page. Isn't that wild? That really is pretty cool. First time caller line, you're on the air. Hi.
+It is that, and I'll see what I can do for you. Thank you very, very much for the call, and I'm-I will see. I'll see what I can do for you. My book. You know, I've really got to organize myself. My book, my book, my book. You ought to see the pile I've got about 2,000 pieces of paper in front of me. You can buy actually buy my book on the internet now, on my web page. There's a way you can take a jump from my web page to my book page, or my book part of my web page, or I don't exactly know how it works, but you can go up there and actually buy the book on the web page. Isn't that wild? That really is pretty cool. First time caller line, you're on the air. Hi.
 
 [01:42:49] Caller 18:  
 Yes. I'm calling in regards to Friday's last Friday show.

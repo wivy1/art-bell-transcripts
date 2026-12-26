@@ -2109,7 +2109,7 @@ Right.
 And if you don't get that radiational cooling at night, then the weather patterns that are generated over your area and my area, the whole southwest part of the country, are going to be radically altered. You know, if there's a lot of cloud cover or a smoggy, dirty atmosphere, you're just not going to get that much radiational cooling, and therefore the weather patterns that are generated over our area and then move east are going to be radically altered. Yes.
 
 [02:25:03] Caller 10 (Lee):  
-Yes, and that-that's what's happened. Their experiment has failed. They were trying to destroy air pollution, and they've destroyed our natural weather pattern, and they're causing droughts.
+Yes, and that's what's happened. Their experiment has failed. They were trying to destroy air pollution, and they've destroyed our natural weather pattern, and they're causing droughts.
 
 [02:25:17] William Thomas:  
 Well, I'm not certain of the air pollution angle. For this reason, the International Panel on Climate Change, which looked at Teller's program, looked at this Sky Shield and said, "Yeah, I guess it could work if you go all the way." And all the way is 10 million tons of particulates sprayed into the atmosphere. And by any definition I know of, that is air pollution on a scale that's off the scale.

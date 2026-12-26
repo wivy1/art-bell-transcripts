@@ -238,7 +238,7 @@ Yeah, I think probably Clinton's got a glass chin.
 I think a couple of qualifying things could be if they make it for federal matching funds. Yes. If they're on the ballot in all 50 states, that would seem fair, wouldn't it?
 
 [00:34:29] Art Bell:  
-Yes, it would. Thank you very much for the call. I, you know, I don't know. On the ballot in all states would seem to be one good criterion. Federal matching funds. Ah, maybe. Why not just on the ballot? It seems to me, if you're on the ballot in all of the states, you have demonstrated sufficiently support to be worthy of being part of the debate. That that's my take, but I don't, I don't think it's going to play, folks. On the first time caller line, you're on the air.
+Yes, it would. Thank you very much for the call. I, you know, I don't know. On the ballot in all states would seem to be one good criterion. Federal matching funds. Ah, maybe. Why not just on the ballot? It seems to me, if you're on the ballot in all of the states, you have demonstrated sufficiently support to be worthy of being part of the debate. That's my take, but I don't, I don't think it's going to play, folks. On the first time caller line, you're on the air.
 
 [00:35:07] Caller 4:  
 Hello, Art.
@@ -2707,7 +2707,7 @@ Yeah, you want to do a Harry Browne to it. I hear you.
 Yeah, yeah. It's the coming over the border thing. I mean, who can blame the Mexicans for wanting to come over the border? Not me. If they're starving to death on the other side, not me. We got freebies over here.
 
 [03:16:05] Art Bell:  
-That's right. No, you're correct. Or even look, I don't even blame them. Forget the freebies. Who can blame them for wanting to come to a land of opportunity? Not me. I don't blame them for that. However, you can get too many cooks in the kitchen, then the pot gets spoiled. You know, I'm also aware of that. But that that's a whole different argument. That's an immigration thing. We'll do that on another night. East of the Rockies, you're on the air. Hello.
+That's right. No, you're correct. Or even look, I don't even blame them. Forget the freebies. Who can blame them for wanting to come to a land of opportunity? Not me. I don't blame them for that. However, you can get too many cooks in the kitchen, then the pot gets spoiled. You know, I'm also aware of that. But that's a whole different argument. That's an immigration thing. We'll do that on another night. East of the Rockies, you're on the air. Hello.
 
 [03:16:39] Caller 39 (Bob):  
 Oh, Art, you're doing a good job tonight. I'm Bob from Tuscaloosa.

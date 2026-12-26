@@ -95,7 +95,7 @@ I do, or anyone else that runs. If you are a training remote viewer, you simply 
 So, in other words, I take. I want everybody to understand this. I take as the control a random number. That random number means flight 800 or whatever the target is.
 
 [00:16:31] Ed Dames:  
-That that's correct, and we have to qualify, of course, what we mean by flight 800. You write down the name of the target. You're taught to remote view specific problems, and that's what this process is. It's a problem-solving tool. Unconscious is our best friend, and it's a master problem solver. So it knows at the collective level and the personal unconscious level what the target is. That we used to say in the intelligence business, it's okay to fool the enemy. It's not okay to fool the enemy, or it's okay to fool the enemy, but it's not okay to fool yourself. You're really at the unconscious level. It's already at the target. It's already in, since we, our individual unconsciousness, is immersed in the collective. You're all you're doing is turning your unconscious attention to the target in the collective.
+That's correct, and we have to qualify, of course, what we mean by flight 800. You write down the name of the target. You're taught to remote view specific problems, and that's what this process is. It's a problem-solving tool. Unconscious is our best friend, and it's a master problem solver. So it knows at the collective level and the personal unconscious level what the target is. That we used to say in the intelligence business, it's okay to fool the enemy. It's not okay to fool the enemy, or it's okay to fool the enemy, but it's not okay to fool yourself. You're really at the unconscious level. It's already at the target. It's already in, since we, our individual unconsciousness, is immersed in the collective. You're all you're doing is turning your unconscious attention to the target in the collective.
 
 [00:17:21] Art Bell:  
 But that assignment of the target-that's the one part I've never quite understood. In other words, Ed Dames assigns a random number, which means a certain target.
@@ -2428,7 +2428,7 @@ Technical remote viewing.
 Okay, why don't you technically remote view the inside of a extraterrestrial body so we can find out, you know, what what they're made of. I mean, that would seem to be some of the most important questions to pose to a technical remote viewer.
 
 [03:07:47] Ed Dames:  
-Oh, that that's an interesting question. What would you do with that information? You can't validate anything. Yeah,
+Oh, that's an interesting question. What would you do with that information? You can't validate anything. Yeah,
 
 [03:07:54] Caller 25:  
 But it would sure look great on the website.

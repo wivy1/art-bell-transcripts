@@ -271,7 +271,7 @@ That we can't. So if those parameters, meaning temperature and oxygen content an
 Well, I would hope that it's not an endless chain of repetitive life and extinction and life. And I just I want to think of myself as something more than somebody's future WD-40, you know?
 
 [00:41:18] Albert Taylor:  
-Yeah, I wonder about that too. Is this just the ebb and flow of this particular, you know, dirt ball floating in space, where life forms come up, become very civilized and advanced, and then sometime somehow either destroy themselves or destroy the planet till the planet no longer supports them, and then the planet goes back into a recovery mode.
+Yeah, I wonder about that too. Is this just the ebb and flow of this particular, you know, dirt ball floating in space, where life forms come up, become very civilized and advanced, and then sometime somehow either destroy themselves or destroy the planet till the planet no longer supports them, and then the planet goes back into a recovery mode?
 
 [00:41:39] Art Bell:  
 Well, there are many mainstream scientists now who think that that may be exactly the case. That-

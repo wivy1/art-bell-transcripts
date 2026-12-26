@@ -1514,7 +1514,7 @@ How would I mentally get into the mode, put myself in the mode to be able to do 
 Okay, there's two levels of this that you have to understand. Somebody asked me, "How do I play the piano?" I said, "Well, you take your finger and you press down on the key, plink." Okay, that's how you play the piano. That's one level. But then they say, "Well, yeah, but what about? But that doesn't sound like Beethoven or Mozart." I say, well, it does go a little deeper than that. I can show you how to play Twinkle, Twinkle in about five minutes. But if you want to sound like Beethoven, you're going to have to put you're going to have to go into it a little bit deeper. Okay. So when people go out to do cloud busting, okay, they may be able to do this right away, or they might have some a little trouble. Now, if they have trouble, it means they need to go into it deeper. Now, if you now that's why I wrote the Frontal Lobes Supercharge book and all the other brain books is because I give instructions how to go into these deeper levels. So if people can't do something right away, they will understand and get the exact instruction.
 
 [01:40:28] Art Bell:  
-Is it possible here on the radio in a sort of a 101 form to tell us how to do it.
+Is it possible here on the radio in a sort of a 101 form to tell us how to do it?
 
 [01:40:33] Neil Slade:  
 Yes, and I'm going to do that. I'm going to do that.

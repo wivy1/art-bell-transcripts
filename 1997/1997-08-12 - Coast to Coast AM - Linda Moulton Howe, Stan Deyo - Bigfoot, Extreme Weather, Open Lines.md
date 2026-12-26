@@ -1313,7 +1313,7 @@ I don't worship the Earth either, but I say there are people that do, and
 No, I'm not one of them. I don't worship the earth, but I'm respectful of it, and it's going to kick our butts if we keep treating it this way.
 
 [01:40:50] Caller 14 (Fred):  
-Well, okay. Another thing, little off the line on that. Talking about Linda Moulton Howe, I'm anxiously waiting to hear her Bigfoot thing. Yes. Did she happen to mention to you about a guy in Pennsylvania that woke up one morning and called her because he had a triangle with a line underneath of his the triangle with a line underneath of it burnt into his thumbs.
+Well, okay. Another thing, little off the line on that. Talking about Linda Moulton Howe, I'm anxiously waiting to hear her Bigfoot thing. Yes. Did she happen to mention to you about a guy in Pennsylvania that woke up one morning and called her because he had a triangle with a line underneath of his the triangle with a line underneath of it burnt into his thumbs?
 
 [01:41:15] Art Bell:  
 No, no, no. But I can ask.

@@ -251,7 +251,7 @@ Yeah, I mean, when you see something in your field that doesn't belong, and I ha
 Right, and could you just describe for like the radio audience exactly what you're looking at when you're seeing this formation from the air?
 
 [00:40:21] Todd Young (recording):  
-Okay, there is ten circles. The biggest being in the center, which is 47 feet wide. The outer three. the pyramid type situation. The next size is a twenty twenty eight feet circle on times three around it. The next one are I believe they are 17 feet. Then the smallest circles are 9 feet.
+Okay, there is 10 circles. The biggest being in the center, which is 47 feet wide. The outer three. the pyramid type situation. The next size is a twenty twenty eight feet circle on times three around it. The next one are I believe they are 17 feet. Then the smallest circles are 9 feet.
 
 [00:40:54] Linda Moulton Howe (recording):  
 And there were then nine in three arms, as you've just described, around the one large central circle.

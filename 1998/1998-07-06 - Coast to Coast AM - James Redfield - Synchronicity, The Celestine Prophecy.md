@@ -1967,7 +1967,7 @@ I've been trying to find this out for quite a long time now. I think in back in 
 That would be Professor Michio Kaku from New York City University.
 
 [02:38:28] Caller 21 (Mark):  
-Do you happen to know the date that was on, so I can listen to it from the internet.
+Do you happen to know the date that was on, so I can listen to it from the internet?
 
 [02:38:32] Art Bell:  
 No, I don't. But I just gave you the name, so if you browse through the programs and find that name, that's it.

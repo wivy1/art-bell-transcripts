@@ -3433,7 +3433,7 @@ So, in other words, they actually stop traffic.
 They shut them down.
 
 [04:18:16] Art Bell:  
-Well, that that'll prevent a glitch.
+Well, that'll prevent a glitch.
 
 [04:18:18] Caller 27:  
 Yeah,

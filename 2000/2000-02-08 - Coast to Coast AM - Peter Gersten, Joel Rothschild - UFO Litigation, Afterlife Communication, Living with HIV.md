@@ -799,7 +799,7 @@ Absolutely, absolutely. And this event, which was the most powerful event? I ser
 Well, with that perspective, he would have realized that he made an error, or is that not right?
 
 [01:13:47] Joel Rothschild:  
-Well, that that's not right because one of the things he said to me at that time was that it was his path and his destiny to take his life at that time, and and he. So he didn't acknowledge that he made an error. But
+Well, that's not right because one of the things he said to me at that time was that it was his path and his destiny to take his life at that time, and and he. So he didn't acknowledge that he made an error. But
 
 [01:14:04] Art Bell:  
 That

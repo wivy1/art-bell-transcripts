@@ -1222,7 +1222,7 @@ I haven't heard it.
 Ah, and I would love to, John. Yeah, I would. We'll have you back on Dreamland again. And B, I might think about having you on one Friday night, Saturday morning, if you have the time, on the regular syndicated program.
 
 [01:47:51] John Rhodes:  
-That that's the marathon program you have.
+That's the marathon program you have.
 
 [01:47:53] Art Bell:  
 You call it the marathon program.

@@ -1817,7 +1817,7 @@ Right wingers.
 Mm-hmm. That's the best way I can explain it.
 
 [01:29:13] Art Bell:  
-No, that, that's very good, actually. Yeah. All right. Well, thank you very much. Now there is a different slant on the whole thing. I never thought about that. One sun, two planets, one liberal, one conservative. I wonder how much the conservative planet had to support the liberal planet, and was there work on the liberal planet, or were there just people with flowers in their hair and sort of an attitude about the cosmos? I guess it's academic. Sun went nova, and they both went up. A bipartisan supernova.
+No, that's very good, actually. Yeah. All right. Well, thank you very much. Now there is a different slant on the whole thing. I never thought about that. One sun, two planets, one liberal, one conservative. I wonder how much the conservative planet had to support the liberal planet, and was there work on the liberal planet, or were there just people with flowers in their hair and sort of an attitude about the cosmos? I guess it's academic. Sun went nova, and they both went up. A bipartisan supernova.
 
 Wild card line, you're on the air. Hello.
 

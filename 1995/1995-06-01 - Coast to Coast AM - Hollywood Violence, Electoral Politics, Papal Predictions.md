@@ -1528,7 +1528,7 @@ Houston.
 Houston. Well, there will be, according to the Pope's diary, beings that will come down to Earth on June fifth.
 
 [02:06:04] Caller 28:  
-Oh, okay. That that's what you're talking about.
+Oh, okay. That's what you're talking about.
 
 [02:06:07] Art Bell:  
 Yep.

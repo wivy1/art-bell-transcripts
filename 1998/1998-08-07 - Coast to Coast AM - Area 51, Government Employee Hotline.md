@@ -982,7 +982,7 @@ I think it was a ten-year, ten thousand something like that was the bottom line 
 All right, just one last big thing. You said you're involved in a suit against the government right now, and in fact, there is a group suing the government, claiming they were injured working with materials or by the government burning materials at Area 51, exotic materials.
 
 [00:45:37] Caller 7 (Fred):  
-Yes. Yes. And that-that's in fact part of our thing. We know we just filed recently to go into the Court, and we got our date. Well, we filed our paperwork. We're waiting for a date now to go to Supreme Court.
+Yes. Yes. And that's in fact part of our thing. We know we just filed recently to go into the Court, and we got our date. Well, we filed our paperwork. We're waiting for a date now to go to Supreme Court.
 
 [00:45:52] Art Bell:  
 What do you think your chances are?

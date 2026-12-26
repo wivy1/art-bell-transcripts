@@ -2162,7 +2162,7 @@ My other question I heard of Malachi Martin for the first time when he was on yo
 Yes.
 
 [02:40:46] Caller 8 (Janina):  
-I was wondering if you ever had a chance to ask him. He said of course that he does not believe in reincarnation. And did you ever get a chance to ask him whether he is taking that position solely because that is the current position of the Catholic Church, or whether you know he sort of feels that prayer is sort of a revelatory experience for him, and that's kind of direct information that he's gotten.
+I was wondering if you ever had a chance to ask him. He said of course that he does not believe in reincarnation. And did you ever get a chance to ask him whether he is taking that position solely because that is the current position of the Catholic Church, or whether you know he sort of feels that prayer is sort of a revelatory experience for him, and that's kind of direct information that he's gotten?
 
 [02:41:15] Art Bell:  
 Well, I can't speak for him, but I'm sure that he would say that he believes that as an article of faith, his faith.

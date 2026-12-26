@@ -1929,7 +1929,7 @@ All right. Let's say it's 80,000 pounds.
 Okay, 80,000 pounds. If you have at least a half inch of brake pad, which is by law you have to have at least a half inch of brake pad, it takes 1,300, or excuse me, 1,235 feet to stop on dry pavement.
 
 [02:01:24] Art Bell:  
-Mmm. That that'd run over a whole bunch of Volkswagens.
+Mmm. That'd run over a whole bunch of Volkswagens.
 
 [02:01:30] Caller 26 (Mike):  
 Yeah, sure would. And another thing about drafting-you said you drafted behind a truck. That's called drafting. What you're talking about.

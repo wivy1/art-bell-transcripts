@@ -682,7 +682,7 @@ Okay.
 But in all honesty, I had not, or as far as I know, Yucca Mountain itself isn't receiving waste. But I do believe that the Department of Energy, at least they used to dispose of some radioactive waste from the DOE complex at the Nevada test site. And so it could be trucks of that are going out there. But I've got to give you an I don't know on that one.
 
 [01:11:50] Art Bell:  
-Okay, no problem. Let's talk about the high-level stuff, the really really dangerous stuff. Now we've got a lot of it right stored underneath reactors, mostly sitting in heavy water. I think safely. You love that word, safely. Heavy water, right? And that-that's the stuff that we're going to have to store for some period of time, actually.
+Okay, no problem. Let's talk about the high-level stuff, the really really dangerous stuff. Now we've got a lot of it right stored underneath reactors, mostly sitting in heavy water. I think safely. You love that word, safely. Heavy water, right? And that's the stuff that we're going to have to store for some period of time, actually.
 
 [01:12:16] Andrew Karam:  
 Yeah, and this is another one of those things. To me, I guess the way that I look at things is everything is a trade-off. Yeah, there's no perfect answer to anything. The advantages of what we have right now are that we don't have to transport the radioactive waste. We can basically leave it at the place where it was formed, and so that reduces the risks from transportation. You know, you don't have to worry about a train running into your spent fuel canister if the spent fuel canister never crosses a train track,

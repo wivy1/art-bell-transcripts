@@ -2132,7 +2132,7 @@ Right.
 But we've never exactly set it down in some sort of some sort of U.S. code that that we can do it.
 
 [03:04:28] Caller 38:  
-Right. Well, that that's what amazes me. That I read two years ago in the Kansas City Star, that the cities of Minneapolis, St. Paul, and the city of St. Louis in 1963 was actually sprayed with a nerve agent, and it was just a little article in the one of the weekend stars. I don't know, you know, the exact publication, but it was either a UPI or Associated Press story, and I was shocked. And but now to hear that there's actually a code and a law that allows them to do it, I mean, just it just blows me away enough to get up in the morning to call you at five o'clock in the morning on your show and say, you know, enough is enough here.
+Right. Well, that's what amazes me. That I read two years ago in the Kansas City Star, that the cities of Minneapolis, St. Paul, and the city of St. Louis in 1963 was actually sprayed with a nerve agent, and it was just a little article in the one of the weekend stars. I don't know, you know, the exact publication, but it was either a UPI or Associated Press story, and I was shocked. And but now to hear that there's actually a code and a law that allows them to do it, I mean, just it just blows me away enough to get up in the morning to call you at five o'clock in the morning on your show and say, you know, enough is enough here.
 
 [03:05:10] Art Bell:  
 Well, I'm not sure there's any going back. I'm I think that frankly, we're past the point of no return. Really, I do.

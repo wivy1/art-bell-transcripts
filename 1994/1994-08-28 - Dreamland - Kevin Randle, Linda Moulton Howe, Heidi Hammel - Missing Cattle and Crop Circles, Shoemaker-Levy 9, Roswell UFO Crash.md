@@ -720,7 +720,7 @@ What do you think movies like Roswell and books like your book will eventually p
 [00:57:27] Kevin Randle:  
 Well, what we're hoping is is the movie, because they followed as closely as they possibly could (keeping in mind it is a movie) the situation, it opens that door to a lot of people who had never heard of Roswell. What is Roswell? Well, the movie tells you pretty much what it is. It doesn't tell you how detailed the information is. 
 
-Our book, because we were very careful in listing the sources, footnoting everything, giving a bibliography that has more than two hundred items in it, the list of organizations that participated in the investigation, provided us with information. All that information is detailed in the book, so that when someone comes into this new, they realize the level of investigation is not Don Schmitt and Kevin Randle, sensationalists, decided that they were going to blow Roswell up into something.
+Our book, because we were very careful in listing the sources, footnoting everything, giving a bibliography that has more than 200 items in it, the list of organizations that participated in the investigation, provided us with information. All that information is detailed in the book, so that when someone comes into this new, they realize the level of investigation is not Don Schmitt and Kevin Randle, sensationalists, decided that they were going to blow Roswell up into something.
 
 [00:58:15] Unknown Speaker 4:  
 You are listening to North America

@@ -380,7 +380,7 @@ I see.
 To continue your work.
 
 [00:51:30] Ralph Sarchie:  
-I gotcha. Right. You know what? I don't have that that ability. You know, he was something different. He was something very special. Yes. You know, not many people are called to do things the way he did them. I'll say there was a lot more to him than just exercising demons, you know. And that that'll be brought out when this documentary comes out because there was so many much so many levels and dimensions to that man.
+I gotcha. Right. You know what? I don't have that that ability. You know, he was something different. He was something very special. Yes. You know, not many people are called to do things the way he did them. I'll say there was a lot more to him than just exercising demons, you know. And that'll be brought out when this documentary comes out because there was so many much so many levels and dimensions to that man.
 
 [00:52:06] Art Bell:  
 I know people say there is no Father Martin, another one out there, and they're right about that because trust me, we've looked and we have never found anybody anything like Father Martin, not even close.

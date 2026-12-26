@@ -608,7 +608,7 @@ Yes. Most of us do. There's one that works nice, but it's more quiet. The hubbub
 Ah, the implication being then, graveyards are good because the spirits of the dead hang around their old bodies.
 
 [00:53:08] Brendan Cook:  
-Yes, that that's true, and I also believe that the emotional feeling in graveyards is such that it can draw ghosts to it or keep them there.
+Yes, that's true, and I also believe that the emotional feeling in graveyards is such that it can draw ghosts to it or keep them there.
 
 [00:53:22] Art Bell:  
 Curious about something? I'm very curious about something, Brendan. When you die, what are your instructions? You're going to be buried or cremated?

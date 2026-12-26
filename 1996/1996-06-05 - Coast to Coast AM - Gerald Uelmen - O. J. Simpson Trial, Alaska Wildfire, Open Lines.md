@@ -729,7 +729,7 @@ It's real bad. It's real bad. And earlier, you're talking about you know strange
 I know. Well, you know whether it does or does not have something to do with HAARP. People are going to blame it on HAARP. You can be damn sure of that. I mean, weather control was part of what what effect a lot of people believe HAARP could have. So even if it's not responsible, this really weird twist in the weather is definitely going to get blamed on HAARP.
 
 [01:31:52] Caller 8:  
-Well, you know, and that that's good. I mean, blame or no blame, it's that the awareness that's coming about about HAARP, and you need to be really, really congratulated on and all you've done to help that awareness get out, because public knowledge of things that our government's having control over, and the awareness is the only thing that's going to save us.
+Well, you know, and that's good. I mean, blame or no blame, it's that the awareness that's coming about about HAARP, and you need to be really, really congratulated on and all you've done to help that awareness get out, because public knowledge of things that our government's having control over, and the awareness is the only thing that's going to save us.
 
 [01:32:17] Art Bell:  
 Well, I thank you, and our wishes and our prayers are with you. Believe me, I know what your area is like. Thank you. I lived there. I lived actually in Spenard in Anchorage, and worked for the affiliate that now carries me there, KENI. Alaska is a hard place to explain to people who have never lived there. In fact, impossible. Even watching Arctic Blue, which I thought was a really really good movie. Boy, what a sleeper that was. Even that, although it gave you a hint of what Alaska is about, you just cannot imagine what this state is like until you have been there. The wilderness, the majestic, incredible vistas of-it's just an amazing place-and I can't find the words to really explain it to you. Except that I was there, so I know about it. And to imagine an out-of-control wildfire in Alaska this early in the year is scary. West of the Rockies, you're on the air. Hello.
@@ -1381,7 +1381,7 @@ But
 And then the other problem is the humidity right now is, I think today it was 16%. Yesterday it was about 13.
 
 [01:59:30] Art Bell:  
-You've got to be kidding! That that's the kind of level of humidity that we have here in the desert.
+You've got to be kidding! That's the kind of level of humidity that we have here in the desert.
 
 [01:59:35] Caller 20 (Scott):  
 Yeah, it's been real real dry, and that's just that's you know, we have relatively low humidity most of the time. But that's extremely low.

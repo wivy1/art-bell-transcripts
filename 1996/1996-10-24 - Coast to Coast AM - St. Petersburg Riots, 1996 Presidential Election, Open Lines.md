@@ -397,7 +397,7 @@ You know.
 That's evolution.
 
 [00:32:50] Caller 6:  
-But according to the Bible, he says that God created man in His own image and in His own likeness, and like a monkey, for instance, it doesn't seem to be the image of God, and if we did evolve from monkeys, then how come monkeys are still walking around? And that-that's all I wanted to comment on evolution. Thank you.
+But according to the Bible, he says that God created man in His own image and in His own likeness, and like a monkey, for instance, it doesn't seem to be the image of God, and if we did evolve from monkeys, then how come monkeys are still walking around? And that's all I wanted to comment on evolution. Thank you.
 
 [00:33:10] Art Bell:  
 No, you're welcome. Maybe, maybe when we get-what if we get up to the Pearlys and there sits a great big Persian cat? Judgment Day. How did you treat cats while you were on Earth? First question. West of the Rockies, you're on the air. Hello.

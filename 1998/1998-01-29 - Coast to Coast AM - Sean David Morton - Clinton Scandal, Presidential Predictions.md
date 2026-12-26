@@ -1191,7 +1191,7 @@ Yeah. If you're not well, and also the Mormons save more food. I think isn't the
 No, I listen. I agree with Sean. You're a lot better off there. Imagine being in L.A. and having, oh my God, Social Security stop.
 
 [02:09:41] Caller 7 (Helen):  
-Well, but wouldn't you be better off in a very small town, sixty or seventy miles from a big city.
+Well, but wouldn't you be better off in a very small town, sixty or seventy miles from a big city?
 
 [02:09:47] Sean David Morton:  
 Well, yes and no. I mean, it depends. I mean, it's it depends on whether or not you're growing your own food and you know you have access to a rural agricultural area or not. You know, and I don't think it's you know once again it's all going to sort of collapse. You know, it's all going to sort of fall apart rather slowly. I think, and the major cities like Los Angeles are going to be hit the worst because

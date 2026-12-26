@@ -602,7 +602,7 @@ Like putting a firecracker under a can when you were a kid, and then suppose you
 Fascinating.
 
 [00:51:18] Jerry Pournelle:  
-And that-that's Orion, and it would work. It certainly would work. But the best way to get to the moon is the way Buck Rogers did it, which is-or to get space, the way Buck Rogers did it, which is to say, you take a ship, you fill it up with fuel, you fly it space, you bring it back, you fill it up, you fly it again, like you do an airplane. Instead of these disintegrating totem poles that we use, That basically throw most of the ship away on its way up.
+And that's Orion, and it would work. It certainly would work. But the best way to get to the moon is the way Buck Rogers did it, which is-or to get space, the way Buck Rogers did it, which is to say, you take a ship, you fill it up with fuel, you fly it space, you bring it back, you fill it up, you fly it again, like you do an airplane. Instead of these disintegrating totem poles that we use, That basically throw most of the ship away on its way up.
 
 [00:51:49] Art Bell:  
 All right, I had a member of one of those disintegrating phone poles on my show recently. Apollo 14 astronaut Edgar Mitchell. He's coming back.

@@ -1144,7 +1144,7 @@ So the computer then just looks for a tonal change.
 Correct. It recognises the way the program works. It highlights the section with a grey colour. I mean I'm not too sure how the software finds it, but you see the waveforms and then there's grey colour bar appears scattered throughout the waveforms where the reversals are. And we haven't really had the chance to use it yet. It's only just come out.
 
 [00:39:41] Art Bell:  
-Are they? Are you going to make it available to the public at some point.
+Are they? Are you going to make it available to the public at some point?
 
 [00:39:45] David John Oates:  
 Yeah, we are making that and a whole lot of other stuff available. We're having our first and we're having our first reverse speech annual convention in the first week of December on December 12th, 13th and 14th. And actually, if people are interested in that, maybe they could give us a call. That's at 1-800-669-5789
@@ -1578,7 +1578,7 @@ You're making ill maidens share the muck.
 What's it like hearing your own reversals, Art?
 
 [00:56:51] Art Bell:  
-Bizarre, bizarre, and I'm interested in your catch. Have you caught me in what would seem to be an incongruity.
+Bizarre, bizarre, and I'm interested in your catch. Have you caught me in what would seem to be an incongruity?
 
 [00:57:03] David John Oates:  
 No, I really haven't, and I was looking for it, but no, pretty much what you see from you is what you get. I'm just going through the transcript of the verse once I have to play, and I no, I really didn't. A lot of sometimes you're just commenting on off on just the controls and what you're thinking and getting the program going, and I really didn't. At least not this time, but maybe next show I will.

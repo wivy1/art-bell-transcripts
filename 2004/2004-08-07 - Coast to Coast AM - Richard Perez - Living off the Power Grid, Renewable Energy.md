@@ -2211,7 +2211,7 @@ And thoroughly because you can get them all over the place.
 Well, those stories you hear are well. Since they're manufactured, you know the tolerances are better. You don't have leaks and drafts in the house and that kind of thing.
 
 [02:39:06] Richard Perez:  
-And that-that's pretty much horsepucky because you know most modern construction is wrapped in Tyvek and vapor barriers, and homes are getting so tight these days, regardless of whether they're pre-manufactured or assembled by carpenters, that you're going to have air quality problems inside the house. So, you know, that's a matter of air leakage. When you're dealing with thermal characteristics, you're dealing strictly with insulation.
+And that's pretty much horsepucky because you know most modern construction is wrapped in Tyvek and vapor barriers, and homes are getting so tight these days, regardless of whether they're pre-manufactured or assembled by carpenters, that you're going to have air quality problems inside the house. So, you know, that's a matter of air leakage. When you're dealing with thermal characteristics, you're dealing strictly with insulation.
 
 [02:39:36] Art Bell:  
 Gotcha. All right, all right. International line, you're on the air with Richard Perez. Hello, where are you?

@@ -4175,7 +4175,7 @@ Yeah.
 But I guess I it could be. I mean, but but it's kind of like They they must have said something terrible to the agent to cause him to get that picky.
 
 [02:54:07] Caller 54 (Valerie):  
-That that's a very good possibility. He's also a slightly paranoid person to begin with. So just maybe his his.
+That's a very good possibility. He's also a slightly paranoid person to begin with. So just maybe his his.
 
 [02:54:15] Art Bell:  
 So you're calling my reaction around it.

@@ -1070,7 +1070,7 @@ Let me see if I can ask this.
 Okay.
 
 [01:08:13] Art Bell:  
-Do you know offhand whether I make it.
+Do you know offhand whether I make it?
 
 [01:08:17] Caller 2:  
 I can't answer that because that might alter the way you live your life.

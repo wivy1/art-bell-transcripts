@@ -2129,7 +2129,7 @@ I'm still doing what I always have been doing-stocking up food and ammo. Oh. 'Ca
 Well, look-stocking up on food, ammo, guns, radios, emergency supplies, medical kits, all the rest of it-that's a good idea, no matter who's in and who's out.
 
 [02:09:49] Caller 37 (Larry):  
-That-that's it. I mean, I-I tell you what, though-I was tickled. I'm tickled to death with what happened. I-I think the best news I got the other day was was when Mr. Foley
+That's it. I mean, I-I tell you what, though-I was tickled. I'm tickled to death with what happened. I-I think the best news I got the other day was was when Mr. Foley
 
 [02:10:01] Art Bell:  
 Yep

@@ -1421,7 +1421,7 @@ Or could you look at Art Bell, 1999 or 2000?
 No, no, no. Because calendrical time has no meaning in the collective unconscious. Think of time as a fourth as the fourth dimension. Mind where we operate from is in the fifth dimension.
 
 [02:15:56] Art Bell:  
-Okay, I've got you. Could you then look at a period of time where there was a benchmark event, let's say in the coming problems we're going to have with the ozone, and look at a benchmark point and then reference Art Bell.
+Okay, I've got you. Could you then look at a period of time where there was a benchmark event, let's say in the coming problems we're going to have with the ozone, and look at a benchmark point and then reference Art Bell?
 
 [02:16:14] Ed Dames:  
 Yes. What we do is, if we're looking in the past, we look at we bracket our target with benchmark events. If we're looking into the future, we download milestones, very key events, and we so we know when we hit that milestone, how what the next milestone will be.

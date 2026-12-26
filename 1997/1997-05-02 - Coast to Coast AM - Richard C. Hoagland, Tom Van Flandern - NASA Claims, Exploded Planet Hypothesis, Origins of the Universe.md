@@ -2255,7 +2255,7 @@ Eminently reasonable.
 [02:46:44] Richard C. Hoagland:  
 Yes.
 
-Now that that's point number one. If it's our guys and our guys here now in power know it, then the game is to keep us from knowing our own heritage. It would not be the first time in history that people in power control people under them by keeping their true heritage from them.
+Now that's point number one. If it's our guys and our guys here now in power know it, then the game is to keep us from knowing our own heritage. It would not be the first time in history that people in power control people under them by keeping their true heritage from them.
 
 [02:47:02] Art Bell:  
 But is it the most likely?

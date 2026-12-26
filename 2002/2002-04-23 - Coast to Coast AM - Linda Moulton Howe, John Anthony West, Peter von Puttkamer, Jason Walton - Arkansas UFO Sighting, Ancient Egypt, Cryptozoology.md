@@ -208,7 +208,7 @@ Yes. Hi.
 Well, you know, you've heard the Dover story now, John, and this comment from Bob Martin, the pilot, that he could see this triangle of stars seem to emerge right out of this constellation Auriga and move into Leo. Is there anything in Egyptian literature that suggests ancient knowledge about star formations that appear to move?
 
 [00:20:43] John Anthony West:  
-Well, in a manner of speaking, yes. There's a generally not, but there's one ancient prophecy. It's about 2,000 years old. That that's very dire. It seems to be promising the end of civilization and complete disruption on everything on Earth. Environmental disaster and so on, and there's one passage that says, "Then will the earth no longer stand unshaken, and the sea will bear no ships? Heaven will not support the stars in their orbits, nor will the stars pursue their constant course in heaven. All voices of the gods will of necessity be silenced and dumb. The fruits of the earth will rot, the soil will turn barren, etc., etc."
+Well, in a manner of speaking, yes. There's a generally not, but there's one ancient prophecy. It's about 2,000 years old. That's very dire. It seems to be promising the end of civilization and complete disruption on everything on Earth. Environmental disaster and so on, and there's one passage that says, "Then will the earth no longer stand unshaken, and the sea will bear no ships? Heaven will not support the stars in their orbits, nor will the stars pursue their constant course in heaven. All voices of the gods will of necessity be silenced and dumb. The fruits of the earth will rot, the soil will turn barren, etc., etc."
 
 Now, this could be figments of imagination. It could be. I mean, this is a prophecy, so who knows what they mean? It could be a reference to a still earlier time when some kind of cosmic catastrophe occurred, and it looked as though the, you know, the earth might have been out of kilter, but it looked as though the stars were not pursuing their course.
 
@@ -871,7 +871,7 @@ I seen this thing going across the top of the bushes, and the only way I can des
 Yeah, it sounds like a woman screaming, but real loud. If you can picture amplification, you know, loudest scream you ever heard, maybe ten times more or even fifteen times more, where it would wake you up out of a dead sleep, and it would just scream bloody murder, and I'm telling you, you had to hear it to believe actually how loud it would be.
 
 [01:16:37] Art Bell:  
-All right, that that's the first cut, and that's about the Jersey Devil, and this one too, Laura Leuter, I believe it is, followed by a couple of authors on the Jersey Devil.
+All right, that's the first cut, and that's about the Jersey Devil, and this one too, Laura Leuter, I believe it is, followed by a couple of authors on the Jersey Devil.
 
 [01:16:48] Laura Leuter (recording):  
 There's just the immense curiosity that builds up behind this legend. How can it be a hoax when all of this stuff has happened? How could all of these people have seen it? Is it really the Thirteenth Child? Is it a biological creature we haven't found yet? What is it?
@@ -1104,7 +1104,7 @@ Yes, very much, very much so. Going back to the original legend, and there's a l
 Oh my god!
 
 [01:35:04] Peter von Puttkamer:  
-And that that's one of the more demonic stories about it. And the
+And that's one of the more demonic stories about it. And the
 
 [01:35:12] Art Bell:  
 The only trouble I have with that is that if there's a paranormal aspect to these creatures, how could they eat people in this dimension where they can barely just appear, scaring the hell out of us? But I mean that's that would imply that this is some real creature, not some paranormal phenomenon.
@@ -1527,7 +1527,7 @@ Yes, I'm not too sure about the Cadborosaurus, but I think there are other accou
 Boy, I'll tell you, I'm just not having any luck. Everybody's hitting the website as we're talking about it, so I'm just-we murder one website after another after.
 
 [02:18:01] Peter von Puttkamer:  
-Oh well, that that's okay. But it this business of having an actual creature be pulled from the belly of a whale is
+Oh well, that's okay. But it this business of having an actual creature be pulled from the belly of a whale is
 
 [02:18:10] Art Bell:  
 Okay incredible. All right, what happened to it? I mean, you said there was stories about what you know what actually happened to the creature. What the scientists did? What did they do?

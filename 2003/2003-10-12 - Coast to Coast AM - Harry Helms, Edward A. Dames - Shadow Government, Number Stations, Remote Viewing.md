@@ -1334,7 +1334,7 @@ Now they're going into space soon.
 Very very soon, by hook or by crook. Yeah, by actually very soon they're going to have a man in space. Perhaps even in the next few days there'll be a big headline, or or he'll not make it. Whatever
 
 [01:38:08] Edward A. Dames:  
-They're doing that for one reason, it's a new space race out there. That that's the new strategic high ground because they know what the U.S. plans are in space and they cannot afford to be left behind. Or
+They're doing that for one reason, it's a new space race out there. That's the new strategic high ground because they know what the U.S. plans are in space and they cannot afford to be left behind. Or
 
 [01:38:20] Art Bell:  
 You know, I hate to say this, but I would say in that regard, thank God. And and it might might seem strange to say that, but you know what? Back when we had a space race going with the Russians, we were really active in space. We were making leaps and jumps and bounds and going a mile a minute. But since the Soviets faded as a threat, so did our space program.

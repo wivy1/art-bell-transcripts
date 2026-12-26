@@ -48,7 +48,7 @@ If you,
 I could swear I saw those airplanes plow right into the building with my own eyes.
 
 [00:26:18] Caller 1 (Jamie):  
-Well, the airplanes did plow into the building. Now that's another story. I don't know exactly how those came to be. You know, they say it was the terrorists in the planes that did it. That that's another issue. However, the planes going into the building-if you look at the actual World Trade Center towers, they're 110 stories. They were built like they had 47 steel columns running down the middle part of the building, and the outside kind of held the floors together with the others, those parts of steel. But anyway, what the planes did was they came in. The government said that the jet fuel was melted the steel that held the floors up, so they collapsed in a pancake fashion, right?
+Well, the airplanes did plow into the building. Now that's another story. I don't know exactly how those came to be. You know, they say it was the terrorists in the planes that did it. That's another issue. However, the planes going into the building-if you look at the actual World Trade Center towers, they're 110 stories. They were built like they had 47 steel columns running down the middle part of the building, and the outside kind of held the floors together with the others, those parts of steel. But anyway, what the planes did was they came in. The government said that the jet fuel was melted the steel that held the floors up, so they collapsed in a pancake fashion, right?
 
 [00:27:05] Art Bell:  
 That's right. Yes.

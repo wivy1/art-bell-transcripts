@@ -1595,7 +1595,7 @@ Yeah. Anyway, I was calling about a couple of things here. The one, Major Dames 
 I know.
 
 [02:38:41] Caller 23 (Dave):  
-So that, that's what really made it for me.
+So that's what really made it for me.
 
 [02:38:44] Art Bell:  
 I know. And then the thing that got to me was, I think more than anything, that it is not a sort of a road that we may go down.

@@ -176,7 +176,7 @@ Ah, look, I think that's true of anybody who becomes president, and I really mea
 Yeah, yeah. There's the whole disturbing thing in Clinton's reversals, and as and not just Clinton, the whole political scene about one of the themes I really would like to understand is who is controlling Clinton and the politicians. They talk about people above them constantly.
 
 [00:20:56] Art Bell:  
-I'd love to hear reversals. Have you ever gone back and done reversals on Richard Nixon during the Watergate era.
+I'd love to hear reversals. Have you ever gone back and done reversals on Richard Nixon during the Watergate era?
 
 [00:21:03] David John Oates:  
 I have done none on Nixon there at all.
@@ -505,7 +505,7 @@ Sorry.
 Yes, that is very clear. There is life.
 
 [00:57:02] David John Oates:  
-Yeah, he's hedging a bit forwards. Although you know, he says it's almost a hundred percent, and in reverse, he just says a very simple statement: "There is life."
+Yeah, he's hedging a bit forwards. Although you know, he says it's almost 100%, and in reverse, he just says a very simple statement: "There is life."
 
 [00:57:11] Don Savage (reversed recording):  
 There is life.

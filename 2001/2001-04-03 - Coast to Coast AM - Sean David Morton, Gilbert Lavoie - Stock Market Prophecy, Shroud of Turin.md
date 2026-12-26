@@ -941,7 +941,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 My guest is Dr. Gilbert Lavoie, an internationally recognized expert on the Shroud of Turin, and I know that a lot of this is very technical. I hope as many as possible are able to follow along on the website because it is important to see the photographs. We'll do another segment with Dr. Lavoie in a moment. Stay right where you are. Right. Once again, Doctor Lavoie, and we're looking on the website at photo number 73, which is of a volunteer, Doctor.
 
 [02:17:24] Gilbert Lavoie:  
-Yes. And that-that's the volunteer lying down. Is that 73? But there is no no light areas around at the face. Doesn't look at all like the shroud negative.
+Yes. And that's the volunteer lying down. Is that 73? But there is no no light areas around at the face. Doesn't look at all like the shroud negative.
 
 [02:17:37] Art Bell:  
 That's right.

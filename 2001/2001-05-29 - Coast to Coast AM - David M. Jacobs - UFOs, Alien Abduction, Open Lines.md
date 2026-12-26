@@ -1490,7 +1490,7 @@ Probably a mistake.
 There went my displays at the Kennedy Space Center. What else can I tell you?
 
 [02:20:55] Art Bell:  
-That that'll do, sir. Thank you very much. Oh my. So concerned about being normal that he went out and got a dog so he could poop in the yard so he could clean it up every Saturday morning. Oh boy! East of the Rockies, you're on the air. Hello.
+That'll do, sir. Thank you very much. Oh my. So concerned about being normal that he went out and got a dog so he could poop in the yard so he could clean it up every Saturday morning. Oh boy! East of the Rockies, you're on the air. Hello.
 
 [02:21:18] Caller 8:  
 Hi.

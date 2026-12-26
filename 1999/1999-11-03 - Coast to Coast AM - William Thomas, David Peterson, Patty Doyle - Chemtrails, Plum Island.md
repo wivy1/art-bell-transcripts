@@ -1070,7 +1070,7 @@ Sure.
 And it-it cleared it out of our system really, really fast. But we were really sick.
 
 [01:49:59] Art Bell:  
-Well, it bothers me that he would react just when you give him the symptoms and already know exactly what it was and know exactly what to prescribe. That-that's undoctor-like.
+Well, it bothers me that he would react just when you give him the symptoms and already know exactly what it was and know exactly what to prescribe. That's undoctor-like.
 
 [01:50:12] Caller 5 (Joy):  
 Very.

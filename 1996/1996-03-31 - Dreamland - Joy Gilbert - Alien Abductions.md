@@ -254,7 +254,7 @@ An angelic kick in the butt.
 Hey, man. I didn't know where it came from, Art. You know, I didn't know where it came from, but I knew that something had interceded there and saved my daughter's life. The doctors told me told me that if it had gone on any longer, that temperature that she would have died.
 
 [00:15:03] Art Bell:  
-Oh, of course. That-that's divine intervention. That's a guardian angel.
+Oh, of course. That's divine intervention. That's a guardian angel.
 
 [00:15:09] Joy Gilbert:  
 That's right. And at the time, I didn't realize that these beings were the same beings. They've been with me my whole life, caring for me in that way, loving me, leading me, guiding me, protecting me. Man, that's my experience of them. The love that I feel for them is more profound than a mother feels for her child.

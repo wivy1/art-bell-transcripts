@@ -227,7 +227,7 @@ And you're starting to really press the credibility issue now, Richard. Well, th
 Well, you know, let's
 
 [00:28:16] Edgar Mitchell:  
-Just let's just stick with data. Let's just stick with what we have without drawing conclusions. And at the moment, what you're suggesting is physical structure of some sort that looks very transparent and even old and ratty. That that's kind of an assumption. How do we know it's old and ratty? That didn't quite fit here. At least it's dense or not too dense. It transmits light. Apparently, you're trying to say that if we run into it with a spacecraft or with our bodies, we don't notice it, but light comes through it. No, I
+Just let's just stick with data. Let's just stick with what we have without drawing conclusions. And at the moment, what you're suggesting is physical structure of some sort that looks very transparent and even old and ratty. That's kind of an assumption. How do we know it's old and ratty? That didn't quite fit here. At least it's dense or not too dense. It transmits light. Apparently, you're trying to say that if we run into it with a spacecraft or with our bodies, we don't notice it, but light comes through it. No, I
 
 [00:28:58] Richard C. Hoagland:  
 Didn't say that. No, what I said was that it has to be of very low density so that the odds against running into it were very low. Otherwise, you guys wouldn't have survived.

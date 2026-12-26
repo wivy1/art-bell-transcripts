@@ -916,7 +916,7 @@ The minute that they do date computations, there will be a problem. I know. One 
 Okay, that worries me, and the fact that power companies are waiting to see what is going to happen with regard to the embedded chip problem.
 
 [01:16:25] Caller 8 (Larry):  
-Well, that that's scary. If they're waiting to see something that they don't already know, that tells you their level of knowledge of their own grid system, and probably some of the people who even design that are retired.
+Well, that's scary. If they're waiting to see something that they don't already know, that tells you their level of knowledge of their own grid system, and probably some of the people who even design that are retired.
 
 [01:16:35] Art Bell:  
 Huh. Well, they're going to get some really good offers.

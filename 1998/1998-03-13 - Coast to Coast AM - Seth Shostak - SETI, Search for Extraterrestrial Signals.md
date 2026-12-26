@@ -2351,7 +2351,7 @@ It is in fact a very very romantic job that you have. Do you see the funding and
 Well, I think so. Maybe I'm just maybe you should just call me Pollyanna. But I honestly do see that. I think that you know the public, the American public realizes. I think they're way ahead of the Congress on this sort of thing. They realize that this is the first generation that has a chance of answering this question. It's a question that everybody's interested in, and so I'm sanguine. I'm optimistic that we'll continue to get that support. I certainly hope so.
 
 [02:47:09] Art Bell:  
-Do you think there's a at least a fairly healthy percentage chance that this question will get answered in your lifetime, Seth.
+Do you think there's a at least a fairly healthy percentage chance that this question will get answered in your lifetime, Seth?
 
 [02:47:16] Seth Shostak:  
 I do, and now mind you, most SETI scientists will say that things are going to be answered in their lifetimes for obvious reasons. But you know, Art, the equipment is so much better now that I think that to say that we'll hear a signal within the next five, ten to ten years is not totally without basis. I think it may happen.

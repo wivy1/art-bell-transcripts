@@ -305,7 +305,7 @@ Okay.
 I know what the electrical signals are like in a brain. I have my radio and engineering background. You know, if you want to talk about trying to think of the brain sending out radio waves for telepathy, forget it. Such a rotten transmitter. You know, it takes really high-tech equipment and electrodes right on the head to get a decent signal. You could pick up a meter away if you put a million dollars into a shielded room, but it'll never explain telepathy. So I think you know, mind can do things that the brain can't do. And sure, we can continue researching the brain. I mean, that's fascinating, but we've got to figure out what mind is on its own terms.
 
 [00:21:26] Art Bell:  
-Well, could it be that science, while it does, of course, receive impulses and electrically measurable impulses from the brain, with regarding telepathy, is simply not in effect, listening on the right frequency.
+Well, could it be that science, while it does, of course, receive impulses and electrically measurable impulses from the brain, with regarding telepathy, is simply not in effect, listening on the right frequency?
 
 [00:21:42] Charles T. Tart:  
 No, I don't think so. Art, think about it in terms of power. Think about it in terms. For instance, if telepathy is electromagnetic, you're going to find some kind of inverse square law, right? The further you get away from the brain that's transmitting, it, the worse your reception is going to get.

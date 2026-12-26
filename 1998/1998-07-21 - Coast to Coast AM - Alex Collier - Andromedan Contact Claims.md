@@ -1771,7 +1771,7 @@ Sure.
 Okay. When we were talking about the protocol about addressing extraterrestrial.
 
 [02:27:21] Art Bell:  
-Oh, that-that's right. The individual protocol.
+Oh, that's right. The individual protocol.
 
 [02:27:22] Alex Collier:  
 Right. You said that it would be a very difficult thing for them to do when they were meeting their creator.

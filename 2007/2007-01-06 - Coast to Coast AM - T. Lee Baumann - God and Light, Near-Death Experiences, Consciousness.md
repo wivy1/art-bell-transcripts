@@ -112,7 +112,7 @@ I'm doing all right tonight. Glad to have you back in the United States. I just 
 Thank you very much.
 
 [00:23:08] Caller 3 (Tim):  
-I'm not sure if you're aware of it, but they recently passed this law. Unfortunately, I lost my identification and my social security card recently, and I went down to the social security office to try to get a new card, and they informed me that the information that I had been using up until now to get my social security card is no longer good, and that they only issue ten cards now, and they retrodate it back to your birth. So if your mother has gotten you a social security card and you've lost it a couple of times, and you get up to ten, they will not give you another one. And I was talking to the security guard about it, and he says, " Well, they've already turned away about 30 people," and he says, " I don't know what they expect them to do." He says, "You need to either go to a country, a different country, or go live under a bridge because you won't..."
+I'm not sure if you're aware of it, but they recently passed this law. Unfortunately, I lost my identification and my social security card recently, and I went down to the social security office to try to get a new card, and they informed me that the information that I had been using up until now to get my social security card is no longer good, and that they only issue 10 cards now, and they retrodate it back to your birth. So if your mother has gotten you a social security card and you've lost it a couple of times, and you get up to ten, they will not give you another one. And I was talking to the security guard about it, and he says, " Well, they've already turned away about 30 people," and he says, " I don't know what they expect them to do." He says, "You need to either go to a country, a different country, or go live under a bridge because you won't..."
 
 [00:23:59] Art Bell:  
 Go to a different country.
@@ -666,7 +666,7 @@ Well, they don't talk about it, and as we alluded to earlier in the conversation
 God at the Speed of Light. Your book apparently helped to inspire CBS's Joan of Arcadia. How did all that occur?
 
 [01:07:24] T. Lee Baumann:  
-Well, that that's an interesting story. I was just on the internet one day back in the fall of 2003, and my name came up on one of these search engines under the heading of a TV show, and so I had to check it out, find out you know what this was all about. And lo and behold, here was this very prestigious Hollywood producer and director who named my book as one of the books that she had read and had inspired her to create this TV series. Now you have to think back; I was a first time author, and you know, still quite naive as to all all the transpirings that often occur following you know even a modestly successful book, and I just couldn't believe it. I felt sure that she had the name wrong, and somehow things had gotten messed up, and it wasn't me at all, or it wasn't my book at all. But as I went on and read about it, indeed, it dealt with the TV show, dealt with spirituality, and the character was kind of a tangent or an offshoot off of the character Joan of Arc, who would often see God in this TV series. So I was very flattered. It was quite quite a thrilling experience
+Well, that's an interesting story. I was just on the internet one day back in the fall of 2003, and my name came up on one of these search engines under the heading of a TV show, and so I had to check it out, find out you know what this was all about. And lo and behold, here was this very prestigious Hollywood producer and director who named my book as one of the books that she had read and had inspired her to create this TV series. Now you have to think back; I was a first time author, and you know, still quite naive as to all all the transpirings that often occur following you know even a modestly successful book, and I just couldn't believe it. I felt sure that she had the name wrong, and somehow things had gotten messed up, and it wasn't me at all, or it wasn't my book at all. But as I went on and read about it, indeed, it dealt with the TV show, dealt with spirituality, and the character was kind of a tangent or an offshoot off of the character Joan of Arc, who would often see God in this TV series. So I was very flattered. It was quite quite a thrilling experience
 
 [01:08:51] Art Bell:  
 For. I'm sure it was. I'm sure it was. Now, I want to talk a little more about consciousness. Are you familiar with the work going on at Princeton? In you know, with respect to consciousness,
@@ -1027,7 +1027,7 @@ But what sort of novel, out of curiosity?
 Well, it's going to be a science fiction novel dealing with time delays attributable to near light speeds. Some people might call it almost time travel.
 
 [01:50:28] Art Bell:  
-That makes sense from the work you've done. That that's a logical extension.
+That makes sense from the work you've done. That's a logical extension.
 
 [01:50:33] T. Lee Baumann:  
 Yes,

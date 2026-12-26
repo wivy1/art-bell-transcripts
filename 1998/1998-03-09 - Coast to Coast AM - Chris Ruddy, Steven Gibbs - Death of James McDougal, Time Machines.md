@@ -593,7 +593,7 @@ That's the witness. See the witness below the circle.
 Yes.
 
 [00:42:56] Steven Gibbs:  
-Yeah, that-that's the indication. That the witness is the indicates that the witness is above where it's written, you know, in the circle.
+Yeah, that's the indication. That the witness is the indicates that the witness is above where it's written, you know, in the circle.
 
 [00:43:08] Art Bell:  
 What does witness mean?

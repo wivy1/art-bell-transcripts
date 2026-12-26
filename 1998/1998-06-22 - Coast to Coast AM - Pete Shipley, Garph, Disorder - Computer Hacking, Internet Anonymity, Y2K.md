@@ -3395,7 +3395,7 @@ But they rarely, I take it, the companies that or the government agencies that g
 Yeah, that's probably the situation with Randal Schwartz. Was he was securing that? He was securing a system, and someone said, " oh, I don't want him to secure that one. Let's nail him."
 
 [03:19:26] Art Bell:  
-Is there a lot of example making going on with regard to hackers, in other words, a lot of times they might not who they might know who you are, and not get you, and they just pick somebody out, and they throw the book at them.
+Is there a lot of example making going on with regard to hackers, in other words, a lot of times they might not who they might know who you are, and not get you, and they just pick somebody out, and they throw the book at them?
 
 [03:19:40] Pete Shipley:  
 Yes, exactly.

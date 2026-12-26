@@ -1126,7 +1126,7 @@ Whoa!
 If you've got this kind of cloudiness over you and you don't get radiational cooling in the desert, you're talking about 20 or 30 degrees of difference. That's a very very serious amount of difference, and we generate different weather systems. You know, weather systems move generally west to east here, if you create a great difference in temperature at night, then what you get the next day moving east is decidedly different than it would have been otherwise.
 
 [01:50:24] Jim Larranaga:  
-Definitely, it just carries the pattern forward. So that that's interesting.
+Definitely, it just carries the pattern forward. So that's interesting.
 
 [01:50:29] Art Bell:  
 Mm-hmm.

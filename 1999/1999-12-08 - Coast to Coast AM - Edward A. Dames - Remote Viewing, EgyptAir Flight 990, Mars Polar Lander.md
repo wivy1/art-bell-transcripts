@@ -215,7 +215,7 @@ We have had a lot of people make a lot of money in horse racing, especially some
 Why not? Right. I mean, that's what everybody says about this kind of thing. If you really can, in effect, see a future event, then why not capitalize on it? As stock market, lotteries, I know numbers are hard. A sporting event outcomes. There is a million different ways that one could potentially profit.
 
 [00:22:30] Edward A. Dames:  
-That that's correct. But what are you profiting at? I mean, what does it get? What does it get you? Does it make you money? Yeah, it's money. But that's all that it is. What is what are your goals in life? I think this. Well, that's after that. I think the people that do this long enough, they start to really question what the time life is a finite length of time, and one might start to wonder, gee, you know, am I happy? I
+That's correct. But what are you profiting at? I mean, what does it get? What does it get you? Does it make you money? Yeah, it's money. But that's all that it is. What is what are your goals in life? I think this. Well, that's after that. I think the people that do this long enough, they start to really question what the time life is a finite length of time, and one might start to wonder, gee, you know, am I happy? I
 
 [00:22:55] Art Bell:  
 Can see that. Yeah, I can see that. That if you're if you were actually able to look into the future in that way, you would begin to look at life itself in a very different sort of way. In
@@ -518,7 +518,7 @@ I don't think that's the right question. I think the right the right question is
 Are there too many of us?
 
 [00:58:43] Edward A. Dames:  
-In other words, is the quick answer, of course, would be yes. The stress, you know, and any any ecology one on one student will tell you what population densities are the function of stress and population densities. That that's a given. But I don't know what the real answer is.
+In other words, is the quick answer, of course, would be yes. The stress, you know, and any any ecology one on one student will tell you what population densities are the function of stress and population densities. That's a given. But I don't know what the real answer is.
 
 [00:59:03] Art Bell:  
 Well, everybody knows about the experiment where they put a bunch of rats together and they end up cannibalizing each other and fighting and being very destructive. And we're not all that different. They pack us into cities. the The world has a lot of space, but we're not utilizing it. We're generally packing people into very small spaces, very close together. And it seems like we're getting close to the point that the Earth will not support what we're doing. And I've never thought of it as sort of a vengeful God, raining some terror retribution down upon us, but rather a simple balance that the Earth will seek. In other words, something is out of balance, and we have assisted greatly in getting it out of balance, and it will strike back as a natural returning the balance kind of thing. Does that make sense uh

@@ -2401,7 +2401,7 @@ About the same distance. This was just getting a little bit too weird. There had
 Right.
 
 [02:02:14] Caller 26 (Matt):  
-Well, the door wasn't there anymore. It was laying all over the stairs in about a hundred pieces.
+Well, the door wasn't there anymore. It was laying all over the stairs in about 100 pieces.
 
 [02:02:19] Art Bell:  
 Oh my gosh!

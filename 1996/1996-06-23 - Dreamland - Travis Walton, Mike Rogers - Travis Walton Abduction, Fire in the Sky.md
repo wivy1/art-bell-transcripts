@@ -1001,7 +1001,7 @@ Some point where you don't want to remember, or it's too dangerous for you to re
 Yeah.
 
 [01:08:56] Art Bell:  
-That that'd be the thing of nightmare for me.
+That'd be the thing of nightmare for me.
 
 [01:08:58] Travis Walton:  
 Yeah. Yeah. You know, basically, you know, I would die if if they continued any further. And and my brother told me, you know, he advised me not to not to mess with it. And and I haven't.

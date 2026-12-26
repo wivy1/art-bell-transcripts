@@ -1783,7 +1783,7 @@ Yeah. But
 not 60 days before the election.
 
 [02:38:06] Art Bell:  
-That that's like outlawing politics. Come on, you can't.
+That's like outlawing politics. Come on, you can't.
 
 [02:38:09] Caller 26 (Greg):  
 Well, thanks, Art.
@@ -2032,7 +2032,7 @@ Well, I would say anybody who would be doing that should and would be taken into
 Well, according to somebody who called in C-SPAN yesterday, who was on the scene, they said that was one of the most prominent things was repeated shouting of the F word.
 
 [02:57:00] Art Bell:  
-Okay, that that'd be a big problem. I mean,
+Okay, that'd be a big problem. I mean,
 
 [02:57:02] Caller 30:  
 If that is true, I would say that should be taken into consideration.

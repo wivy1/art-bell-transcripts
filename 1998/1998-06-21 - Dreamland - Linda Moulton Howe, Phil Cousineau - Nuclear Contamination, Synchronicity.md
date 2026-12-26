@@ -827,7 +827,7 @@ Well, it must be because at the moment that I left this cushy job I had from the
 Now that example, even the words you chose were just perfect because that's the state that we're in, mostly in the West, in Europe, and in America. That it's what they call the mind-body or the mind-soul split, and it's betrayed in the language. People will always say, "Have you lost your mind? What do you mean? You want to take a year off of work and go live in Paris for a year? Have you? Has something happened to your mind?"
 
 [01:31:28] Art Bell:  
-Well, all right, that does it. Now that's the second time you've said Paris, and here's something that I haven't told anybody about, and certainly you didn't know about. But do you know that Wednesday, you know, like Monday, Tuesday, Wednesday, this coming, I'll be in Paris.
+Well, all right, that does it. Now that's the second time you've said Paris, and here's something that I haven't told anybody about, and certainly you didn't know about. But do you know that Wednesday, you know, like Monday, Tuesday, Wednesday, this coming, I'll be in Paris?
 
 [01:31:45] Phil Cousineau:  
 No,

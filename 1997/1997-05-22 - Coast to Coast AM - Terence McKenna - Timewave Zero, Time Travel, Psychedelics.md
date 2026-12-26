@@ -943,7 +943,7 @@ Good morning, Art and Terence. How are you?
 Good. How are you?
 
 [01:43:38] Caller 3 (Tony):  
-I'm doing pretty good. You know, I want to ask you a couple questions. Do you think the reason why people generally, like remote viewers, for instance, lose credibility is because, like psychics, they have a distasteful track record and don't predict stuff like the Oklahoma bombing or a bank robbery before it happens? And do you think that time machines can be, the possibility, the future of time machines might have something to do with something that's very normal in nature, such as extreme shockwave technology and just normal physical things that happen generally, and mainstream physics that will create synthetic time travel reality.
+I'm doing pretty good. You know, I want to ask you a couple questions. Do you think the reason why people generally, like remote viewers, for instance, lose credibility is because, like psychics, they have a distasteful track record and don't predict stuff like the Oklahoma bombing or a bank robbery before it happens? And do you think that time machines can be, the possibility, the future of time machines might have something to do with something that's very normal in nature, such as extreme shockwave technology and just normal physical things that happen generally, and mainstream physics that will create synthetic time travel reality?
 
 [01:44:26] Terence McKenna:  
 Well, I don't know from what direction time travel is going to come. It used to be completely unrespectable to discuss it in the scientific literature, and if you run literature searches now, you'll see over the past 10 years this has gone from unmentionable to quite respectable. Right. There's a book called Time Travel in Physics and Science Fiction by Nahin that will definitely bring you up to speed on the many, many approaches to time travel. It's been known since 1948. There was a paper by Kurt Gödel, with a scheme for time travel that would work. It simply requires that you spin a cylinder half the size of the solar system at the speed of light. But everybody agrees if you could do that and then travel along its transverse axis, you would be moved backward into time. So in the sort of in the way we started out with vacuum tubes and now go to the Pentium, we have now very Rube Goldberg approaches to time travel. But I'm sure by 2012 we will have brought this to a kind of perfection.
@@ -1114,7 +1114,7 @@ Nope.
 No.
 
 [01:53:56] Art Bell:  
-I wouldn't make that judgment. That that's something that only you can conclude.
+I wouldn't make that judgment. That's something that only you can conclude.
 
 [01:54:01] Caller 6:  
 I see, but also I want to make a suggestion for a guest. I think Terence might be familiar with him, but have you ever heard of Douglas Rushkoff?

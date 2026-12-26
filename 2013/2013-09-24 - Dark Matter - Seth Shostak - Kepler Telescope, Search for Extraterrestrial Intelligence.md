@@ -969,7 +969,7 @@ Yeah, because
 Let's say we could do it. We've got a rocket now. What?
 
 [01:55:12] Seth Shostak:  
-Okay. Well, that that's the big question mark. Now what? What's the best scheme? Let's assume you can get a rocket out there, but what do you do with a rocket? Do you just use it to loft some nuclear weapons and just nuke the thing?
+Okay. Well, that's the big question mark. Now what? What's the best scheme? Let's assume you can get a rocket out there, but what do you do with a rocket? Do you just use it to loft some nuclear weapons and just nuke the thing?
 
 [01:55:24] Art Bell:  
 Would it work?

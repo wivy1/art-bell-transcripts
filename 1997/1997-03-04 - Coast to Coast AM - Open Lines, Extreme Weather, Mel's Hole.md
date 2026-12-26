@@ -918,7 +918,7 @@ Is it
 That bad? Is it that bad?
 
 [00:43:53] Art Bell:  
-Yeah. In other words, is it that bad out here that so many people are turning to drugs? That that's kind of a commentary on the state of society or civilization.
+Yeah. In other words, is it that bad out here that so many people are turning to drugs? That's kind of a commentary on the state of society or civilization.
 
 [00:44:03] Caller 10:  
 Apparently it is because there are so many people using drugs that we have to fight this big war on drugs and ruin people's lives on a daily basis. But the most important thing that this has really, really bothered me is that it's infinitely easier for me to believe that aliens gave us religion to guide us and and possibly more than to believe in God as men in the Bible. And really, as an added bonus, how easy is it to conquer a world that believes in seeing angels, holographic projections maybe, to make Christians kill non-Christians, thus leaving only faithful slaves? Pretty cunning plan. I can believe that, and I can believe in aliens a lot more than I can believe in the concept of a God as in the Bible. And
@@ -2667,7 +2667,7 @@ Well, they're just not
 Right here, they don't understand the sense of humor.
 
 [02:04:27] Art Bell:  
-That, that's right. And and I guess they're looking for something to say, you know, something to scare people with. Art Bell is a member now of the One World Government. You can no longer trust anything he says. He's one of them.
+That's right. And and I guess they're looking for something to say, you know, something to scare people with. Art Bell is a member now of the One World Government. You can no longer trust anything he says. He's one of them.
 
 [02:04:40] Caller 41:  
 Hey, I got a newsflash for you. Yeah, what? We have a Chupacatra. My daughter has a pet Chupacatra.

@@ -754,7 +754,7 @@ Would you- That, that's okay.
 Was wondering how a truckload of explosives could have done that much damage myself.
 
 [00:46:46] Art Bell:  
-All right, that-that's a very, very interesting direction. Is that a direction that you would explore as a defense?
+All right, that's a very, very interesting direction. Is that a direction that you would explore as a defense?
 
 [00:46:53] Douglas Palaschak:  
 Absolutely. I'll tell you why. I, I also have a background in engineering and I have been looking into explosives just from a scientific point of view, of course. And I was amazed that explosives of that nature could do that much damage. I don't know for sure if they ruined the steel structure, but gosh, like was eight floors up or something? I- that really surprised me. I'm not saying it couldn't be done, but we would certainly have to have an expert witness to compute the forces and the distance and recreate it, sort of like accident reconstruction, see if it could have been done.

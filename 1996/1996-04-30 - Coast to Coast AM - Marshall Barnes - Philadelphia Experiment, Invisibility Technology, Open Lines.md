@@ -2434,7 +2434,7 @@ And I, you know, with the kind of show you've got going there, I really think it
 Yeah, it's kind of eclectic, and it reflects what's going on out there. And what's going on out there right now is a less civil society.
 
 [02:31:37] Caller 36 (Andy):  
-Yeah, and that that's scary. I mean, if you extrapolate that a little bit, that gets real scary. Well,
+Yeah, and that's scary. I mean, if you extrapolate that a little bit, that gets real scary. Well,
 
 [02:31:44] Art Bell:  
 I surely do agree with you, and I hold this program open the way it has always been in the sense that I don't screen calls, except in that rare instance when I'm looking for something special. And I gave that whole speech one night. You may recall when when I just couldn't get people to leave the line clear. They had to call up and play pranks, no matter what.

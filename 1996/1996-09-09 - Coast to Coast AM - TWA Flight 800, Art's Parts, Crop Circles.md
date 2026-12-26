@@ -2767,7 +2767,7 @@ They had the power. That's the reason they got the money.
 What's that?
 
 [02:31:45] Caller 32 (Socialist from Kansas City):  
-They had the power. That that's the reason they got the money. And I got news for you, buddy. The Democratic Party was not not a party of the left. They never have been. Thanks to these Southern Democrats, these bow weevils, we've always had had a cadre of conservatives all throughout the Democratic Party. That's a plot too, you know.
+They had the power. That's the reason they got the money. And I got news for you, buddy. The Democratic Party was not not a party of the left. They never have been. Thanks to these Southern Democrats, these bow weevils, we've always had had a cadre of conservatives all throughout the Democratic Party. That's a plot too, you know.
 
 [02:32:04] Caller 33 (Ben):  
 Really?

@@ -337,7 +337,7 @@ Well, we have nothing specifically in Atlanta just yet. We're all over Georgia. 
 Do you have the numbers?
 
 [00:34:59] Art Bell:  
-I have a lot of numbers, sir. But we're on two hundred and seventy-eight affiliates. So if you're going to the Georgia, the Atlanta area, just take a good radio and tune carefully up and down the dial. You'll find us.
+I have a lot of numbers, sir. But we're on 278 affiliates. So if you're going to the Georgia, the Atlanta area, just take a good radio and tune carefully up and down the dial. You'll find us.
 
 [00:35:13] Caller 4:  
 Okay. Thanks.
@@ -1513,7 +1513,7 @@ Right.
 And and let me say this: one of the first things that we notice is that they have the most predominant drug, as such, being used is cigarettes. That's almost like a rite of passage. The first thing they want to do is is smoke cigarettes, and they're very easy to obtain, right out of mom's purse or dad's jacket pocket, whatever. And so I think sometimes when we say that cigarettes are the gateway drug, I think they truly are. They're very easy, and I'm just as concerned about beer and and and alcohol that may be in the home and may be easy to get right out of the refrigerator. And and for too long society has just well we've glamorized all these things. These kids, heroes, their videos, everything that they watch, there is either cigarette smoking going on, marijuana smoking going on, and and they're invulnerable to it. You know, it's not going to hurt me. It's going to hurt somebody else.
 
 [01:59:03] Art Bell:  
-Well, I do not disagree with you, ma'am, and I thank you for your call. Can you think of much that is sadder than what she just said? 60% of a classroom at any given time, high on some drug or another. That that's hard to even contemplate. Now, when I was in school, there were drugs. They were rare. People thought of heroin addicts as, you know, gutter people in the street. That's that was the image then. And even if it's just marijuana, I mean, can you imagine in your mind six out of ten students sitting there stoned out of their mind? Can you imagine? Yikes!
+Well, I do not disagree with you, ma'am, and I thank you for your call. Can you think of much that is sadder than what she just said? 60% of a classroom at any given time, high on some drug or another. That's hard to even contemplate. Now, when I was in school, there were drugs. They were rare. People thought of heroin addicts as, you know, gutter people in the street. That's that was the image then. And even if it's just marijuana, I mean, can you imagine in your mind six out of ten students sitting there stoned out of their mind? Can you imagine? Yikes!
 
 [02:00:43] Art Bell:  
 Ah, good morning, everybody. It's good to be here. I'm Art Bell, and this is Coast to Coast AM, live, unscreened talk radio. It's wild. Whatever direction it goes, is fair game. Here we go. West of the Rockies, you're on the air. Good morning.

@@ -1661,7 +1661,7 @@ I can live with that. But but wait, now it's in a public building.
 Right.
 
 [01:58:16] Art Bell:  
-Now that that that's a different piece of territory in my mind.
+Now that's a different piece of territory in my mind.
 
 [01:58:19] Caller 15:  
 It's the Museum of Fine Arts.

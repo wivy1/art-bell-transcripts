@@ -1076,7 +1076,7 @@ Oh, all right. Well, it's going to be difficult. Hold on, hold on. Stay right wh
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:41:49] Art Bell:  
-It absolutely is. At a hundred and ninety two affiliates, adding WAZL, Hazleton, Pennsylvania, and KIOV in Payette, Idaho.
+It absolutely is. At 192 affiliates, adding WAZL, Hazleton, Pennsylvania, and KIOV in Payette, Idaho.
 
 [01:42:01] Art Bell:  
 Boy, we're getting big fast. Going over two hundred soon, and we will party. At two hundred, we will party.

@@ -101,7 +101,7 @@ How are we to know when this person is on Earth?
 Well, the Hopi have an intuitive sense that he's on Earth now. They call him Pahana, the True White Brother. The Iroquois believe he's on Earth now as well. The signal was the birth of the white buffalo calf several years ago, actually in 1994.
 
 [00:10:38] Art Bell:  
-That, that's right.
+That's right.
 
 [00:10:40] William Henry:  
 Further, we have Nostradamus who says that he'll arrive in July of 1999.
@@ -599,7 +599,7 @@ You didn't. She was actually, she called herself a witch, but I would call her m
 Mm-hmm.
 
 [00:50:33] Art Bell:  
-And she would, I think, find what you've had to say here very helpful to her cause and her belief. Now, that's just my opinion. And have you examined and worried yourself about what you've done in terms of creating your belief system based on sort of a part of the Bible and a part of this and a part of that, and throwing it all together, in a conclusion that this being who is coming that will precede Christ will be a positive entity, and you can be so sure that it's not the Antichrist.
+And she would, I think, find what you've had to say here very helpful to her cause and her belief. Now, that's just my opinion. And have you examined and worried yourself about what you've done in terms of creating your belief system based on sort of a part of the Bible and a part of this and a part of that, and throwing it all together, in a conclusion that this being who is coming that will precede Christ will be a positive entity, and you can be so sure that it's not the Antichrist?
 
 [00:51:19] William Henry:  
 Oh, absolutely.

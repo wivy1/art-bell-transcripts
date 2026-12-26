@@ -1465,7 +1465,7 @@ Well, the thing is, it's better to know than not to know because then you have t
 Steve, in Niagara Falls, on the Canadian side, on the Fast Blast, asks Dr. Day, "You remarked on the negativity of coffee and so forth. Are these not vegetable-based items?"
 
 [01:48:39] Lorraine Day:  
-Well, arsenic is a vegetable-based item too. I mean, you have to really be a little bit discriminating. Just because something is a vegetable, doesn't mean that it is edible. So that that's not really a legitimate question.
+Well, arsenic is a vegetable-based item too. I mean, you have to really be a little bit discriminating. Just because something is a vegetable, doesn't mean that it is edible. So that's not really a legitimate question.
 
 [01:48:56] Art Bell:  
 Okay, west of the Rockies, you're on the air with Dr. Lorraine Day. Hopefully, you have a legitimate question.

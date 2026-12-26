@@ -695,7 +695,7 @@ You need a planet of sufficient size so it can retain its atmosphere, and so it 
 Does that have to do with how many objects are likely to impact in a certain area of the galaxy, or what?
 
 [01:00:23] Guillermo Gonzalez:  
-That that's part of it.
+That's part of it.
 
 [01:00:24] Art Bell:  
 In other words, life killers.

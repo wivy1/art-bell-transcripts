@@ -2681,7 +2681,7 @@ Uh huh.
 And you're claiming that a notebook disappeared when you applied power.
 
 [03:26:28] Caller 28:  
-Uh huh. I can't find the damn notebook nowhere. And that-that's the only place that I had it. I was.
+Uh huh. I can't find the damn notebook nowhere. And that's the only place that I had it. I was.
 
 [03:26:38] Art Bell:  
 Has it-has it occurred to you, or even crossed your mind, that yeah, maybe there is an auction like you described, and maybe you did buy a machine like you've described, but has it crossed your mind that what you're doing might be dangerous?

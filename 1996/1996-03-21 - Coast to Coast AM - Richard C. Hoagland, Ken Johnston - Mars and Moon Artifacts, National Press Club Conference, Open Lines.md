@@ -574,7 +574,7 @@ On Apollo 12, from Ken's archive, we have photographs of Pete Conrad looking at 
 All right, Ken. You were a NASA data and photo documentation supervisor, or under contract to do that for NASA. Do you have you seen these same things that Richard is now talking about?
 
 [00:53:55] Ken Johnston:  
-Yes, I have. In fact, that-that's what I was saying when they first came over to my house, and we just got a normal. I guess, what were those, about five or ten power little loupe?
+Yes, I have. In fact, that's what I was saying when they first came over to my house, and we just got a normal. I guess, what were those, about five or ten power little loupe?
 
 [00:54:04] Richard C. Hoagland:  
 Yeah, we had little photographic loupes
@@ -981,7 +981,7 @@ Let me tell you some other positive news because I don't want to end on a downer
 Yes,
 
 [01:21:15] Richard C. Hoagland:  
-There were awful. There were it was it was it was a mob scene. There were, as I said, almost twenty cameras. We could not move for having a camera and a microphone stuck on our face, and there were not silly questions. There were very serious questions. A lot of information has gone out somewhere and is reaching someone. And when I got back to the hotel, one of my press people, you know, ran down the hall and said, "You've got to come here immediately. John Holliman is on the phone."
+There were awful. There were it was it was it was a mob scene. There were, as I said, almost 20 cameras. We could not move for having a camera and a microphone stuck on our face, and there were not silly questions. There were very serious questions. A lot of information has gone out somewhere and is reaching someone. And when I got back to the hotel, one of my press people, you know, ran down the hall and said, "You've got to come here immediately. John Holliman is on the phone."
 
 [01:21:43] Art Bell:  
 Oh,

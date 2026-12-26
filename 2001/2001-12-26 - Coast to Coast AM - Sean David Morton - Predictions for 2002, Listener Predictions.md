@@ -533,7 +533,7 @@ You mean like ice people?
 Ah, probably more of a civilization.
 
 [00:35:48] Art Bell:  
-Oh, that-that's what I mean.
+Oh, that's what I mean.
 
 [00:35:49] Caller 9 (Mike):  
 Uh huh. Yeah, probably that there's a lot going up near there. Ah, and it's going to bring a lot of stuff to light that's been going, you know, from the past.

@@ -836,7 +836,7 @@ Exactly. Absolutely. For example, the painting by Bosch that I mentioned earlier
 Are there any NDEs that have gone? I would assume that people go to various stages. In other words, ultimately reaching. I don't know. Do we use the word heaven? I guess what I'm asking is, how much of an NDE have we ever had described? How far have they actually gone all the way, Doctor, to the other side and then come back?
 
 [01:07:08] Sam Parnia:  
-Well, that that's a very difficult question for me to answer because it depends on what we mean by the other side.
+Well, that's a very difficult question for me to answer because it depends on what we mean by the other side.
 
 [01:07:13] Art Bell:  
 That's true.

@@ -2714,7 +2714,7 @@ Yeah, but this thing is moving much faster.
 Okay, so basically a satellite would go about I'm saying 18,000 miles an hour.
 
 [02:31:52] Art Bell:  
-Well, that that'd be about the speed that would escape Earth orbit. Who knows what speed it would be going at?
+Well, that'd be about the speed that would escape Earth orbit. Who knows what speed it would be going at?
 
 [02:31:58] Caller 36:  
 Okay, that's what I was looking at, you know, because if it takes that long to get to Mars, and this is outside of the solar system, like have they actually found this planet already?

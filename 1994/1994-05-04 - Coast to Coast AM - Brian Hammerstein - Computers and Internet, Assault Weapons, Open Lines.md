@@ -1799,7 +1799,7 @@ And he turns his back.
 Yeah, and if you listen to his explanation of why he did it, was totally pathetic. He said, he said, well, you know, even if it doesn't do anything, it's going to make people feel more secure, and that's why I'm voting for it. Now that was limp.
 
 [01:43:15] Caller 20 (Jerry):  
-Yeah. Well, the thing I like to ask you about would be, okay, let's say this. It does, like you said, it does kind of look like it's going to pass. And let's say it does pass. Okay. Now, Congress makes a law. It's a federal law to no longer sell these nineteen firearms. Right.
+Yeah. Well, the thing I like to ask you about would be, okay, let's say this. It does, like you said, it does kind of look like it's going to pass. And let's say it does pass. Okay. Now, Congress makes a law. It's a federal law to no longer sell these 19 firearms. Right.
 
 [01:43:33] Art Bell:  
 That's correct. In fact, the law says you may not even manufacture them.

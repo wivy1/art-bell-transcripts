@@ -2532,7 +2532,7 @@ This reminds me of arguments I used to have with Physics 101 when you talk about
 I know, Richard. Richard, and there's a lot of high school kids out there listening to me and saying you're damn right, Richard, and you're wrong.
 
 [02:57:43] Richard C. Hoagland:  
-Can you find me an engineer who will look at the LEM design and tell me that he agrees with you.
+Can you find me an engineer who will look at the LEM design and tell me that he agrees with you?
 
 [02:57:48] James Collier:  
 Yeah, I'll find you. Who? Who?

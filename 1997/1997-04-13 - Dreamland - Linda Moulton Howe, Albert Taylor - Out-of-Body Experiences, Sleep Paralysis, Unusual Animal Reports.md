@@ -1651,7 +1651,7 @@ Yes, I definitely feel I was out of my body.
 Mm-hmm.
 
 [02:17:03] Art Bell:  
-All right, well that that that that'll do.
+All right, well that'll do.
 
 [02:17:05] Albert Taylor:  
 As a result of the LSD.

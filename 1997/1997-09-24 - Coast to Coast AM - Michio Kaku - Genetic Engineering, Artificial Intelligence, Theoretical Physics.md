@@ -1562,7 +1562,7 @@ All right. Here's a far-out question for you. You mentioned that as you move up 
 That's right.
 
 [02:26:46] Art Bell:  
-Now, is it not possible that somebody would come zooming along, need to refuel, stop by our sun, refuel, virtually dousing our sun, and just keep going and not even know what they did to us.
+Now, is it not possible that somebody would come zooming along, need to refuel, stop by our sun, refuel, virtually dousing our sun, and just keep going and not even know what they did to us?
 
 [02:27:03] Michio Kaku:  
 Yeah, I thought about that. That's that is possible. A type two civilization uses energy outputs of entire stars. Okay, in fact, the Dyson sphere is one proposal by which you could extract total energy from a star by simply putting a sphere around it.

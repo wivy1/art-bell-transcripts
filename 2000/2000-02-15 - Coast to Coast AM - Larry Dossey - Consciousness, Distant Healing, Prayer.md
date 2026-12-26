@@ -1000,7 +1000,7 @@ Can you tell me exactly how you applied it?
 I actually used certain gadgets, sophisticated solid-state gadgets that measured, for example, the temperature of my hands, my fingers, and I would learn to raise the temperature, which is an indication of turning off sympathetic nervous system activity in the body, dilating your blood vessels, allowing more blood to flow to the periphery of the body, which is a great index toward relaxation. I really got good at that. I also monitored my muscle tension at key areas around the head and neck, and I learned to lower that. And so, hand-warming techniques and muscle-tension-lowering techniques were the two modalities which I really had fun with.
 
 [01:42:06] Art Bell:  
-That that's amazing, absolutely amazing. All right, east of the Rockies, you're on air with Dr. Dossey. Hi.
+That's amazing, absolutely amazing. All right, east of the Rockies, you're on air with Dr. Dossey. Hi.
 
 [01:42:13] Caller 5:  
 Hi. I did research that shows evidence that there is such a thing as out of body memory, and that real looking dream characters, memory puppets recorded all the way through, and that the brain is simply a mechanism in the center of all this. This research is based on how real looking dream characters can bend the way I can bend, and they are unable to bend the same way I'm unable to bend.

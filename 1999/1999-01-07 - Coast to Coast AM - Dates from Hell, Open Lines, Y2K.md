@@ -2407,7 +2407,7 @@ And I tie this in with time machines.
 Really.
 
 [01:49:05] Caller 28 (John):  
-And did you know that the Catholic Church has a time machine, in which whereby you can nullify past mistakes.
+And did you know that the Catholic Church has a time machine, in which whereby you can nullify past mistakes?
 
 [01:49:16] Art Bell:  
 No.
@@ -4099,7 +4099,7 @@ Yeah. When you talk about it has three LEDs, is that enough to actually illumina
 Yes, it is. It is. Yep. Oh, cool. It's amazing technology, actually. Amazing. For one thing, there was never such a thing as white LED light, but they combined LEDs in some new way so that the combination of the colors make white, and it's bright enough that if you shine it in your eye, it hurts your eye. Isn't that amazing?
 
 [03:08:18] Caller 43:  
-Yeah, that that's the missing element for LEDs because you have the reds and the greens.
+Yeah, that's the missing element for LEDs because you have the reds and the greens.
 
 [03:08:24] Art Bell:  
 That's right.

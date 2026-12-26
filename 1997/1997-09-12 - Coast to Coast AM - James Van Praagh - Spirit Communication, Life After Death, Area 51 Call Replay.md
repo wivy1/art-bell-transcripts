@@ -830,7 +830,7 @@ Oh yes.
 Very, very similar to what I do. I bring through evidential details, but you don't need to sit and hold hands. And it's very funny because the Los Angeles Times was here and they did a piece on me, and they were they expected all of that. They expected the dark curtains and the dark, you know, the dark room and the candles, and I'm just an ordinary guy sitting in my living room and saying, "Okay, let's start." And they're like, "Wait a minute, don't we have to hold hands or something?" I said, "No, we don't do any of that. That's very Hollywood."
 
 [00:59:06] Art Bell:  
-Are there ever during a séance physical, actual physical manifestations from the other side that that others see other than you.
+Are there ever during a séance physical, actual physical manifestations from the other side that that others see other than you?
 
 [00:59:18] James Van Praagh:  
 Yes, actually, yes, they do many times. And again, it depends on the type of mediumship being used. I am predominantly a mental medium, which means I will get mental impressions. But there are physical mediums where actual physical manifestations occur. I went to a séance about two months ago, and these people from England were here, and we saw spirit lights all throughout the room. There were fingers in the air, hands in the air, and when you touch them, there was nothing behind them. You feel people touching your hair, and it was a conditioned séance room. I made sure of it because you know, like I said, I'm very skeptical. I checked everything, and yes, that does happen many times. And I will be doing readings, though. I will have someone. Cold breezes will happen. Bells will. I have a bell in my room, and that'll go off. Music will start. I've had that happen.

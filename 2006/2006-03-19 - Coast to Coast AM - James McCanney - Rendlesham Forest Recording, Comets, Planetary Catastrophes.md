@@ -1851,7 +1851,7 @@ Right, and not only that, it might be keeping -
 Well, no, wait a minute, wait a minute. That's a good one. Stop right there while you're ahead. What about that, James?
 
 [01:59:50] James McCanney:  
-Well, that that's a good question. I don't believe the lake is very deep, but certainly water is heavy. Yeah, the question is if you know could you induce the bulge to grow more by taking the water out? Well, there again you would have to look at the ah like maybe engineering of this.
+Well, that's a good question. I don't believe the lake is very deep, but certainly water is heavy. Yeah, the question is if you know could you induce the bulge to grow more by taking the water out? Well, there again you would have to look at the ah like maybe engineering of this.
 
 [02:00:15] Caller 10 (Ken):  
 Cause it to blow sooner.

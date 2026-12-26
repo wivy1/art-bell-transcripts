@@ -883,7 +883,7 @@ Yes.
 Is that what it'll be called?
 
 [01:00:08] Larry Wilson:  
-That that's the word. The word wormwood is taken from a reference in Jeremiah chapter nine, where in ancient times, because of Israel's great apostasy, God gave Israel poisonous waters to drink, called wormwood, and as a result of this impact of the blazing star, the water becomes poisonous or bitter.
+That's the word. The word wormwood is taken from a reference in Jeremiah chapter nine, where in ancient times, because of Israel's great apostasy, God gave Israel poisonous waters to drink, called wormwood, and as a result of this impact of the blazing star, the water becomes poisonous or bitter.
 
 [01:00:37] Caller 4 (Woody):  
 Yes,

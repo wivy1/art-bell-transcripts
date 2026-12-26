@@ -215,7 +215,7 @@ Mm-hmm.
 By percentage, Seth, you would know this, and maybe nobody else would. Who could tell me by percentage? How many secret military satellites are up there versus polar orbiters that we know of-the NOAA satellites or the GPSs or whatever? What percentage of them are secret military satellites? You must know that.
 
 [00:16:10] Seth Shostak:  
-No, I don't know that, Art. That-that's a secret. I don't know.
+No, I don't know that, Art. That's a secret. I don't know.
 
 [00:16:13] Art Bell:  
 Yes, Seth, you have to know that.

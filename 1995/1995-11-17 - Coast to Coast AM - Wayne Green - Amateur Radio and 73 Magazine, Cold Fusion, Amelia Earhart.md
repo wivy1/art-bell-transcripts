@@ -1192,7 +1192,7 @@ Oh, good. I'm sorry. The good old fashioned phone company. Thank you very much.
 Indeed.
 
 [01:20:24] Art Bell:  
-They did us in. Well, that that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I don't know, but it's been deteriorating. What I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals? This is something this poor person has been looking for all their life. Is that the title of your book?
+They did us in. Well, that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I don't know, but it's been deteriorating. What I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals? This is something this poor person has been looking for all their life. Is that the title of your book?
 
 [01:21:07] Caller 2 (John):  
 Art, I'd like to say something to you.
@@ -1693,7 +1693,7 @@ Hello there.
 Hi. The skin diving out there is super. I dived all six islands just recently.
 
 [01:40:30] Caller 10 (Dave):  
-Well, that that's great to help our tourism industry. I apologize. I'm actually a Popular Communications reader. I'm a short waver. I have a Kenwood R5000 as well as Sanji and portables.
+Well, that's great to help our tourism industry. I apologize. I'm actually a Popular Communications reader. I'm a short waver. I have a Kenwood R5000 as well as Sanji and portables.
 
 [01:40:43] Art Bell:  
 No, we're going to have to throw you off the air then, sir.

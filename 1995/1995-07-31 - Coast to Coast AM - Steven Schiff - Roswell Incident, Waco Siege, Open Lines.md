@@ -150,7 +150,7 @@ Sure.
 [00:12:36] Steven Schiff:  
 I was meeting with GAO officials on other subjects, and while they were in the office, I told them about this problem with Roswell, and I said, you know, there ought to be records of what happened, no matter what they say. I mean, I mean, here at the very least, there should have been an "oh, shoot" memorandum. I may have described it slightly differently to the GAO, but at the very least, if everything happened the way the Air Force, Army Air Corps said, somebody at the Roswell Army Air Field has to explain to their superiors why the best bomb group in the United States Army Air Corps, the only bomb group carrying nuclear weapons at that time, doesn't know a weather balloon from a flying saucer. At this point, there's a lot of explaining to do, at the very least.
 
-I said there ought to be records of all of this, and so I asked the General Accounting Office, still in late 1993, would you be willing to do a, essentially a search for records? And that that's what this was all about. It was about the General Accounting Office at my request, trying to find what records exist, if any.
+I said there ought to be records of all of this, and so I asked the General Accounting Office, still in late 1993, would you be willing to do a, essentially a search for records? And that's what this was all about. It was about the General Accounting Office at my request, trying to find what records exist, if any.
 
 [00:13:44] Art Bell:  
 They, they were receptive to the idea?
@@ -960,7 +960,7 @@ Well, that's all right. Just go ahead.
 I was wondering, Congressman Schiff, if you saw the FBI agent today's testimony saying that he was one of the ones driving the CEV or Bradley, I think, and he did. He says he did see someone lighting a fire inside, and also, I was thinking that if they hadn't done the raid when they did, and a couple days later, the Davidians came outside, holding children, and firing. People would then look at Roger Altman's memo and say, "Why did you let him stop you from doing something?" And another thing, I wish.
 
 [01:16:41] Art Bell:  
-Well, all right, that that's quite a bit to handle right there. Let's hold it there. The testimony of the FBI agent who said he saw somebody lighting a fire.
+Well, all right, that's quite a bit to handle right there. Let's hold it there. The testimony of the FBI agent who said he saw somebody lighting a fire.
 
 [01:16:51] Steven Schiff:  
 I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and the most reasoned then conclusion is that it was it was it was deliberately set inside. I think that's the preponderance of the evidence. I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what what were the alternatives and what were the risks.

@@ -216,7 +216,7 @@ And then censure.
 Censure, yes.
 
 [00:24:09] Art Bell:  
-Okay. Yeah, that's kind of my call too. So we agree. All right. Do you want to outline a little bit of I guess what you've been doing and what we've got coming up tonight.
+Okay. Yeah, that's kind of my call too. So we agree. All right. Do you want to outline a little bit of I guess what you've been doing and what we've got coming up tonight?
 
 [00:24:19] Stephen Bassett:  
 Yeah, let me put this program in perspective, and I'll try to be quick on this. I hope some of your listeners have got a good memory. One year ago, actually last Tuesday, the fifth of January, you hosted a program similar to this one, where the centerpiece was the public airing by Dr. Steven Greer of briefings on the UFO issue given to President Clinton, Hillary Clinton, advisors to the president, and the CIA Director Admiral Woolsey.
@@ -376,7 +376,7 @@ And reason number three is, I personally believe that there is nothing more impo
 What convinced you that this was all real enough for you to make those life-altering decisions?
 
 [00:45:13] Joseph Firmage:  
-Well, that that's a very simple answer to a torturous process. I've let me give you a little bit of my background. I was raised, as most people in this nation are, in a Christian faith, and by age 12 or so, I was largely disenchanted with the religious concepts and some of the dogma that's typically preached in any of these organized religions today. They seem to be preoccupied with trivialities instead of the generalities that are far more important, the spiritual substrate.
+Well, that's a very simple answer to a torturous process. I've let me give you a little bit of my background. I was raised, as most people in this nation are, in a Christian faith, and by age 12 or so, I was largely disenchanted with the religious concepts and some of the dogma that's typically preached in any of these organized religions today. They seem to be preoccupied with trivialities instead of the generalities that are far more important, the spiritual substrate.
 
 The that led to a passion for science and physics in particular. I have always sought the meaning in things rather than just descriptions and understandings of the whats. I like to know perhaps I like to know more the whys of existence, and so my particular course took me into physics for the next 10 years or so of my life, and as one advances to the limit of what we know in physics today, we are literally every day coming to conclusions about the nature of our universe that are striking in their similarity to some basic concepts of spirituality and basic concepts of universal consciousness and other concepts that, until very recently, you couldn't utter in a room full of scientists without laughter, but today are seriously discussed in very sober journals.
 

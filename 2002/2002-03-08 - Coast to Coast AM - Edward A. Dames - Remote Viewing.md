@@ -1949,7 +1949,7 @@ Anyway, for Mr. Dames, something I've been doing for a few years, I sort of do l
 OSETI, optical SETI, the optical search for extraterrestrial intelligence.
 
 [02:30:14] Caller 12:  
-That that's right. What I did is Venus, or brightest star in the sky. I use a camcorder, and I zoomed up on the planet, and I use high shutter speed. I slow it down, and I've received images of people, humans, and robes. And it's really crazy. My heart almost stopped when I did that.
+That's right. What I did is Venus, or brightest star in the sky. I use a camcorder, and I zoomed up on the planet, and I use high shutter speed. I slow it down, and I've received images of people, humans, and robes. And it's really crazy. My heart almost stopped when I did that.
 
 [02:30:31] Art Bell:  
 Well, why don't you capture some of these images and email them to me?

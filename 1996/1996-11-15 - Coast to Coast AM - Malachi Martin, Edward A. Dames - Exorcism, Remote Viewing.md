@@ -462,7 +462,7 @@ Losing the balance perspective, religious.
 Actually, in the sense of a whole body, in both mental and emotional. Oh, really? This became almost an end all. It was became more than a passion in their lives. The answers to all questions, not only a means to an end, but an end of itself. Almost as if they felt empowered by this absolute knowledge.
 
 [00:43:44] Malachi Martin:  
-Yeah. And that that that that's what you referred to when you said a decrease in balance.
+Yeah. And that's what you referred to when you said a decrease in balance.
 
 [00:43:53] Edward A. Dames:  
 They lost their stability. Stability. They did not function in a balanced way. It was noticed by all around them, and these were people who were in positions of authority and great responsibility.

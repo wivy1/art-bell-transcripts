@@ -361,7 +361,7 @@ I brought the word shaking into it for obvious reasons. We're not going there wi
 You go down the birth canal. Yeah. It can't be fun. Let's face it.
 
 [00:36:14] Whitley Strieber:  
-I mean, you look at what babies look like when they're born. That that's not fun.
+I mean, you look at what babies look like when they're born. That's not fun.
 
 [00:36:19] Art Bell:  
 Well, that's sure not the way mom remembers it.

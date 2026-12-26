@@ -61,7 +61,7 @@ I'm really sure it's possible that there's been a manipulation. I suspect the an
 Indeed, wouldn't we all?
 
 [00:04:11] Ken Goddard:  
-Yeah. And and now how it's used is something else again. That that's why the other fiction writers love to dwell on those things.
+Yeah. And and now how it's used is something else again. That's why the other fiction writers love to dwell on those things.
 
 [00:04:17] Art Bell:  
 And as long as we're there for a second, if somebody was wandering around like that, there's one thing they'd know for sure, and that is that if they were discovered, people like Ken Goddard and his influence in every capital in the world would take them and do what we did to frogs in ninth grade.

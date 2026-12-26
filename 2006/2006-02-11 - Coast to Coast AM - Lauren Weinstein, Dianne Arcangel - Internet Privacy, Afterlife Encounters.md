@@ -122,7 +122,7 @@ It would. It would probably be fair if you could do that without preventing non-
 So, are you telling me that, for example, anything they would do to say a DVD so that it could not be copied would affect its use so that you couldn't properly use the product? Is that it?
 
 [00:09:21] Lauren Weinstein:  
-That's actually a pretty easy one. That that's on the easy end of the scale. If you want to create a DVD system that's heavily encrypted to prevent copying, that on the face of it is one of the less controversial aspects. Now there isn't there is a counter argument to that too.
+That's actually a pretty easy one. That's on the easy end of the scale. If you want to create a DVD system that's heavily encrypted to prevent copying, that on the face of it is one of the less controversial aspects. Now there isn't there is a counter argument to that too.
 
 [00:09:39] Art Bell:  
 What is that?

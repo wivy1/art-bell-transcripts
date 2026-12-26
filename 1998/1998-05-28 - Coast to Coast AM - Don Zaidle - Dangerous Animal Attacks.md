@@ -446,7 +446,7 @@ Oh.
 It may be if the dog attacks, particularly when the dog attacks the young children, elderly people, or people who have an unusual gait, such as walking on a cane or they limp badly, or perhaps even locomotion in a wheelchair or even on a bicycle or roller skates.
 
 [00:35:05] Art Bell:  
-Now, is that because the animal somehow instinctually understands you are weaker than others and it's like calling out the herd.
+Now, is that because the animal somehow instinctually understands you are weaker than others and it's like calling out the herd?
 
 [00:35:17] Don Zaidle:  
 Yes, it elicits a predatory response.

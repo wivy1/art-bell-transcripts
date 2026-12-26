@@ -542,7 +542,7 @@ Right? Pressure is building. Well, you're not satisfied. I go, I'm doing the bes
 Sure.
 
 [00:47:20] David Adair:  
-Okay. So it's cranking up. Now they're really under pressure. They're moving further behind schedule. They're working faster and faster, and working those poor workers, which are some of the finest engineers on the planet, which is the workforce of NASA. And now that the poor workers down there has a bureaucratic cesspool on top of them, that's going nuts. Underneath them, they got a technological nightmare called a space shuttle. That O-ring is what we call a critical item. And when an A one critical item fails, you will lose ship and crew. Do you know how many A one critical items are on that thing? Two hundred and fifty items. Any one of them fails, and you'll lose ship and crew. I like playing Russian roulette in this game with two hundred and loaded cylinders.
+Okay. So it's cranking up. Now they're really under pressure. They're moving further behind schedule. They're working faster and faster, and working those poor workers, which are some of the finest engineers on the planet, which is the workforce of NASA. And now that the poor workers down there has a bureaucratic cesspool on top of them, that's going nuts. Underneath them, they got a technological nightmare called a space shuttle. That O-ring is what we call a critical item. And when an A one critical item fails, you will lose ship and crew. Do you know how many A one critical items are on that thing? 250 items. Any one of them fails, and you'll lose ship and crew. I like playing Russian roulette in this game with two hundred and loaded cylinders.
 
 [00:48:01] Art Bell:  
 Wow!

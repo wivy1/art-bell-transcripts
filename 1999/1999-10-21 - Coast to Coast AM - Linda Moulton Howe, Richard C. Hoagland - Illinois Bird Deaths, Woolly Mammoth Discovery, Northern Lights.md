@@ -527,7 +527,7 @@ Really upset about that.
 I know. Well, because if you look at the polls, and Clinton has been driven by polls. Less than 1% of the Puerto Ricans give a damn about independence. They want to be part of the United States of America. Right. So there was no political hay to be gained on the part of the Puerto Rican community, and you know the Clinton is not out of touch in terms of polls and pollsters, polling. He has spent an incredible amount of money on polls to find out which way the wind is blowing. That's right. My theory, and again, it's merely part of this shadowy thing we're trying to put together, is that maybe this president is trying to tell us that he is really not running the system.
 
 [00:32:38] Art Bell:  
-You know, lame ducks. Lame ducks don't care as much about polls, or for that matter, what they say, as much. But talk of a third term. Now that that's a little disturbing.
+You know, lame ducks. Lame ducks don't care as much about polls, or for that matter, what they say, as much. But talk of a third term. Now that's a little disturbing.
 
 [00:32:49] Richard C. Hoagland:  
 It's well, it's repeating. It's over and over and over again. I mean, I was startled tonight to find more references, two more references in the last couple weeks. Now, let me tell you what I think is going on with this terrorist business in New York, if there is some event, and remember ABC ran a full week of bioterrorism.

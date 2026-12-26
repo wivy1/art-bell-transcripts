@@ -1264,7 +1264,7 @@ Yeah, that's right.
 So it's me studying how it works more so than you know than worrying about if I have it. But I think we all have this. I write about them in the books, and I listen.
 
 [02:46:51] Art Bell:  
-Listen, let me stop you because all right, everybody by now probably has ten pieces of paper and ten pens. I hope your two books, *Saved by the Light*, the first about what occurred to you when you were struck by lightning, and *At Peace in the Light*. I take it that was a book written after the second.
+Listen, let me stop you because all right, everybody by now probably has 10 pieces of paper and 10 pens. I hope your two books, *Saved by the Light*, the first about what occurred to you when you were struck by lightning, and *At Peace in the Light*. I take it that was a book written after the second.
 
 [02:47:08] Dannion Brinkley:  
 It was because I realized, when I wrote the first book, you know, you're telling people what a miserable bastard you are, and you kind of hold some things back. And then after I wrote the first book, and so many people wrote me hundreds of thousands of well, not hundreds of thousands, like a hundred and six thousand letters to the day, and they would write to me and tell me how much it helped them in dealing with losing children and losing their parents, and how the techniques and the things that I described really helped them, and that I was honest and open about who I am. I'm no.

@@ -128,7 +128,7 @@ All right, last question, important question, chain of evidence. In other words,
 Art, that's the area that is most incomplete and has not been satisfactorily disclosed at this point. And I do believe it will be satisfactorily disclosed.
 
 [00:19:25] Art Bell:  
-Is it the kind of thing, Paul, where somebody anonymously mailed something or handed something to somebody.
+Is it the kind of thing, Paul, where somebody anonymously mailed something or handed something to somebody?
 
 [00:19:30] Paul Davids:  
 No, it's not that, Art. No, it's very, very personal relationship. In other words, somebody military person involved who's a pensioner, who you know, people worry: are they going to lose their pension?

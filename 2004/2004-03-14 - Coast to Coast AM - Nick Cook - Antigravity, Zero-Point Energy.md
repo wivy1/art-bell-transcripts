@@ -214,7 +214,7 @@ Or if you sort of think, gee, you see the UFOs, there they are. Why are they bei
 Could be we're even manifesting the aliens.
 
 [00:29:47] Caller 4 (Sean):  
-That that's another possibility that I've thought about a lot. A sort of Jungian archetype. They do look an awful lot like us.
+That's another possibility that I've thought about a lot. A sort of Jungian archetype. They do look an awful lot like us.
 
 [00:29:53] Art Bell:  
 It's like from Planet X, the monster of the id. You know, it all comes from inside.

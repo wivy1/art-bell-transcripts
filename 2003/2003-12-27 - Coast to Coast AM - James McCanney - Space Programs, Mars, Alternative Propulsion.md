@@ -1349,7 +1349,7 @@ I mean, that would be.
 I mean, it's a damnedest thing, a damnedest answer you could get, and it stuck with me ever since. Basically, that all of that to him, that time on the moon was foggy.
 
 [01:45:34] James McCanney:  
-That that's bizarre.
+That's bizarre.
 
 [01:45:36] Art Bell:  
 It is. It is bizarre. It truly is bizarre, and you think obviously the reason for that is that we didn't go.

@@ -328,7 +328,7 @@ It's not it's not unconstitutional to put a wall there.
 It is well, I don't know if a wall would actually stop it, but I I don't see a wall. Mexican - Mexican Americans are just too powerful politically. It's not going to happen. There's never going to be a wall there. This this problem is never going to go away, and it's only going to get worse. We're beefing up the border patrol. That's not going to help.
 
 [00:31:39] Art Bell:  
-Well, that that's where you are shown to be an extreme liberal.
+Well, that's where you are shown to be an extreme liberal.
 
 [00:31:42] Caller 6 (Charlie Liberal):  
 Well, I'm just. I mean, you're you know, I'm not saying I'm in favor of it. I'm telling you what I believe is going to happen. What's going to happen is we have our there's a huge dam. We have our finger in the dike, and it's cracking. And there is nothing, and there's not a damn thing that we can do about it. And economically speaking, you look at the fact that Japan's buying up land all over the United States. The world is getting smaller. Barriers are breaking down. There's a lot of bad, you know, there's a lot of bad side to that. There's no question about that. But that is what's happening, and there's nothing that we can do about it.

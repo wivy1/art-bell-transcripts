@@ -2047,7 +2047,7 @@ That's right. That's my original training.
 What can you say about the creatures' eyes? These are eyes located in front of the face, giving a stereo view to judge depth to attack the victim. I'm not sure what all that means, but from Mike in Seattle. But what about the eyes?
 
 [02:02:11] Bob Shell:  
-Well, he's right that, that hunters evolve stereoscopic vision and prey don't. That, that's part of the evolutionary system and always has been. So you would assume that something with forward-facing stereoscopic eyes evolved from a hunter creature initially, if, if these are evolved creatures, and we speculated earlier that they may not be. But the eyes are physically far larger than human eyes. They're golf-ball-sized, and the eye sockets are far larger.
+Well, he's right that, that hunters evolve stereoscopic vision and prey don't. That's part of the evolutionary system and always has been. So you would assume that something with forward-facing stereoscopic eyes evolved from a hunter creature initially, if, if these are evolved creatures, and we speculated earlier that they may not be. But the eyes are physically far larger than human eyes. They're golf-ball-sized, and the eye sockets are far larger.
 
 [02:02:44] Art Bell:  
 You're able to make those determinations by measurements of other relevant, the size of other relevant things in the room, the other human beings,
@@ -3488,7 +3488,7 @@ And that photographer not only would his name be known to government, but is a p
 Well, that's hard to believe. I mean, that that was such a big thing to have only one photographer.
 
 [03:14:14] Caller 29 (Ed):  
-There were over fifty cameras involved. But can I quote my reference here to you? It says his he's been interviewed in his book, and he says. Okay,
+There were over 50 cameras involved. But can I quote my reference here to you? It says his he's been interviewed in his book, and he says. Okay,
 
 [03:14:22] Art Bell:  
 Well, but you're building on a base that I'm unable to verify. I don't recall Bob Shell is having said that.

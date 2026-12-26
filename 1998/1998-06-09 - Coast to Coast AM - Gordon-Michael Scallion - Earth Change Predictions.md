@@ -1413,7 +1413,7 @@ A couple of months ago, you had this woman on. She was having a problem with thi
 No, I recall well. Yes.
 
 [02:32:55] Caller 14 (Daniel):  
-Do you know if she ever got in touch with Doctor Malachi Martin.
+Do you know if she ever got in touch with Doctor Malachi Martin?
 
 [02:33:00] Art Bell:  
 Yes, she did.

@@ -2058,7 +2058,7 @@ Yeah.
 Explore this for yourself and have the experience yourself. Self-initiate the experience.
 
 [01:29:59] Art Bell:  
-Here. Try this one out, William. During this break, my wife and I were talking, and I remember I don't know, it was months and a year ago maybe. My wife was driving. We were on the way home, last leg on the way home, and she said, "I've got to stop." She put her head down. She said, "We got to stop the car for a minute." And she said, "Did you know that was an OBE?" And I, I said, "No." They can occasionally occur at truly inopportune moments when you know when you're in a car or driving or whatever. That that's a really bad moment for one of these, but they do happen, don't they?
+Here. Try this one out, William. During this break, my wife and I were talking, and I remember I don't know, it was months and a year ago maybe. My wife was driving. We were on the way home, last leg on the way home, and she said, "I've got to stop." She put her head down. She said, "We got to stop the car for a minute." And she said, "Did you know that was an OBE?" And I, I said, "No." They can occasionally occur at truly inopportune moments when you know when you're in a car or driving or whatever. That's a really bad moment for one of these, but they do happen, don't they?
 
 [01:30:39] William Buhlman:  
 Absolutely. Yeah, I write about that in one of my books where a woman actually, she found herself. She was watching herself driving the car as she was floating above her car.

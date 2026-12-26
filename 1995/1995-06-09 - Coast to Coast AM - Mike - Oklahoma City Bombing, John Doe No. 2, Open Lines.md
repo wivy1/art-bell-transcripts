@@ -296,7 +296,7 @@ Right. I'll tell you what. If you can get real good and close to the phone and s
 Okay, I'm right in it right now.
 
 [00:24:24] Art Bell:  
-All right, that that'll help a lot.
+All right, that'll help a lot.
 
 [00:24:25] Mike:  
 Wonderful. Basically, Jayna Davis did her package, put everything together. We both together, her and I, checked and double-checked and sourced and resourced and banged our heads together, basically trying to go what to do. You know, people of above power at her news channel decided. Well, look, here's what'll happen. Let's go ahead and contact the FBI, which management at the news channel contacted the FBI, told them they were going to run with the story, and wanted them, you know, gave them time and let them know we're not out to hurt any investigation. It's just time for the truth to come out.

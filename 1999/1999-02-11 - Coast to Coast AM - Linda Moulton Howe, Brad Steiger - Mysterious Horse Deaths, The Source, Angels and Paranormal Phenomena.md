@@ -1521,7 +1521,7 @@ Mm-hmm.
 And the speed of computers, the storage of computers, the ability of computers to process information at higher and higher speeds, incredible speeds, is growing exponentially. And one of these days, pretty soon, we are going to have an aware computer. Now, will that aware computer be considered an immortal being? And is there not some possibility that entity will have, for all intents and purposes, a soul? I'm not exactly sure what constitutes a soul. We could have a long discussion about that. But I mean, once you have self-awareness and you have emotional responses. Then you are an entity, and that could be the meaning of a soul, couldn't it? And that would, in effect, put us into the category of creators.
 
 [02:18:59] Brad Steiger:  
-That that's again a fascinating question. I think of my late friend Philip Dick's book, uh, “Do Robots Dream of Electric Sheep?” which they made into.
+That's again a fascinating question. I think of my late friend Philip Dick's book, uh, “Do Robots Dream of Electric Sheep?” which they made into.
 
 [02:19:11] Art Bell:  
 That's a great title.

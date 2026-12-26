@@ -1436,7 +1436,7 @@ Ball lightning.
 That's right. And well, what they seem to call ball lightning, whatever. But the first few sightings, we noticed that these balls of light always prelude or come after a lot of activity over here at Keesler Air Force Base. One of my neighbors even experienced an encounter with a you know a UFO and claims that he saw three of these ball lightning deals come out. My question is pretty obvious, I guess. Why is it these balls of lightning can't be intelligent? Because ones I've seen seem rather intelligent in their movements. And I'll listen all day, I guess.
 
 [01:45:26] Art Bell:  
-All right. Well, it is. It certainly is true, Charles, that associated with a lot of UFO sightings have been what appear to be ball lightning. They have lights that appear on a regular basis and appear to be ball lightning down in Texas in certain areas. And would it be reasonable to suggest that near large electromagnetic fields produced by whatever ball lightning would not be as unusual a phenomenon.
+All right. Well, it is. It certainly is true, Charles, that associated with a lot of UFO sightings have been what appear to be ball lightning. They have lights that appear on a regular basis and appear to be ball lightning down in Texas in certain areas. And would it be reasonable to suggest that near large electromagnetic fields produced by whatever ball lightning would not be as unusual a phenomenon?
 
 [01:45:56] Charles Cagle:  
 No, I don't think that it would be unusual to be produced any time you've got if you have a large magnetic field is changing rapidly, then it induces a large electric field, which then induces a current, which then could produce one.

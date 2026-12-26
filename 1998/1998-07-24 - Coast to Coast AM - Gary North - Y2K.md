@@ -185,7 +185,7 @@ Well, if either one of you are even partially correct, there's going to be a lot
 Well, if you're talking 1999, this is going to be the story all over the world as 1999 unfolds. The Y2K story is going to be the story. It is going to hypnotize people as they finally realize that these are not hypothetical science fiction stories, these are not just for Hollywood spectacular movies, but that it would actually personally affect them.
 
 [03:25:23] Art Bell:  
-Are there going to be virtual witch-hunt trials, that kind of thing.
+Are there going to be virtual witch-hunt trials, that kind of thing?
 
 [03:25:33] Gary North:  
 I don't think there will be certainly in 1999, and afterwards it's going to depend on how bad the problems are. I really think this is one of those situations in which people will finally come to the conclusion that no one person is responsible, and the one's who did it are probably dead or retired. It's 40 years ago that this procedure was begun. How are you going to bring to trial people who are dead or in retirement 40 years back who just went along with the policy that everybody else was doing. That's why I think on the laying of actual legal blame, I would hope that this is not done. But I will tell you this much, any leader who does not take a stand now, is an incumbent who isn't going to come back in the elections of 2002.

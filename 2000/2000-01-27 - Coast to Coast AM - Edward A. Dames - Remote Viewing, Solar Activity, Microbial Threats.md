@@ -833,7 +833,7 @@ Is there? And everybody would ask this: Is there anything that will prevent or, 
 I have looked and I have explored this using the best of my skills, and I cannot find anything that will mitigate or ameliorate the effects of this two pronged attack. My guess, though, is prayer. That's my only guess. And you know that miracles are an adjunct to prayer. So that would be that's what I'm going to do. I don't know about anybody else.
 
 [01:13:26] Edward A. Dames:  
-I'm praying my head off. So that that's all I know.
+I'm praying my head off. So that's all I know.
 
 [01:13:31] Art Bell:  
 Well, that would be prayer for divine intervention, and again, we would be praying for the ability to give some of the keys back. And I wonder how many human beings really would be willing to give that up, Ed, to give up their, you know, their free will to do bad if they want to, or their free will to do whatever. I mean, their freedom. It's so cherished. It's at the very center of even what our whole country is about.
@@ -1650,7 +1650,7 @@ All right.
 I just want to let you know, Ed, my son just barely purchased your tapes, and we're really excited to get started on. Because I have had some experiences as far as remote viewing in a little different way. It's been more on a spiritual nature to where it just kind of came to me. To you know, I was just curious to see if you've had anyone that you know to where your spirit goes places and people talk to you, you know, and let you know specific information.
 
 [02:16:15] Edward A. Dames:  
-That that's something else. And and don't don't obfuscate the training methods with the with with that kind of natural I call it talent. It would be good if you train with your son together, but don't interject any of that into the training process at all, because you can't control it. And remote viewing is a controlled process. It's robotic. It's a skill. And what you're talking about is not a skill. It's an innate ability. It's a natural ability that some people have. And if your son doesn't have that, he gains nothing by you adulterating the training process with that kind of thing.
+That's something else. And and don't don't obfuscate the training methods with the with with that kind of natural I call it talent. It would be good if you train with your son together, but don't interject any of that into the training process at all, because you can't control it. And remote viewing is a controlled process. It's robotic. It's a skill. And what you're talking about is not a skill. It's an innate ability. It's a natural ability that some people have. And if your son doesn't have that, he gains nothing by you adulterating the training process with that kind of thing.
 
 [02:16:54] Art Bell:  
 All right, we've got to leave it right there. This is Coast to Coast AM.

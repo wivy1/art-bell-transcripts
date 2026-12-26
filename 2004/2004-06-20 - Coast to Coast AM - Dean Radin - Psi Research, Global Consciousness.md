@@ -2195,7 +2195,7 @@ Oh, yeah.
 That's pretty interesting. The state of the geomagnetic field.
 
 [02:28:39] Dean Radin:  
-Yeah. Well, that that's been known now for at least 30 years. It was first noticed many years ago when reviews of spontaneous cases were looked at in terms of the dates, and what was noticed was that spontaneous psychic events tended to occur on days that were quiet from a geomagnetic point of view.
+Yeah. Well, that's been known now for at least 30 years. It was first noticed many years ago when reviews of spontaneous cases were looked at in terms of the dates, and what was noticed was that spontaneous psychic events tended to occur on days that were quiet from a geomagnetic point of view.
 
 [02:29:02] Art Bell:  
 Huh.

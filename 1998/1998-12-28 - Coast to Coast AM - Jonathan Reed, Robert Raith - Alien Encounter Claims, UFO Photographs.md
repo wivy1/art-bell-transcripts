@@ -1687,7 +1687,7 @@ Good afternoon, I thanks for taking my call. This is Dave in Toronto.
 Toronto, it can't possibly be afternoon in Toronto.
 
 [01:31:46] Caller 10 (Dave):  
-Oh, I'm sorry. Good morning. Good morning. Early, early morning. A quick comment for Dr. Reed, actually. I hate to sound like a skeptic, but one point that I'm really having a problem trying to understand is when you said when you smashed this thing in the head with a baseball bat, you were not a hundred percent sure it was not a child. You only determined it was not a child until you smashed it in the head.
+Oh, I'm sorry. Good morning. Good morning. Early, early morning. A quick comment for Dr. Reed, actually. I hate to sound like a skeptic, but one point that I'm really having a problem trying to understand is when you said when you smashed this thing in the head with a baseball bat, you were not 100% sure it was not a child. You only determined it was not a child until you smashed it in the head.
 
 [01:32:15] Jonathan Reed:  
 Right.

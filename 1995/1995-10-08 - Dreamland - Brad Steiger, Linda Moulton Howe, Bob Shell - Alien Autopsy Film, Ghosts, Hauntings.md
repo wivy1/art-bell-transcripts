@@ -127,7 +127,7 @@ Absolutely incredible. I mean that is incredible.
 Yes, and the fact that we've been trying to back engineer, and that we haven't gotten much further now than where they began 50 years ago, says something about the kind of technology involved.
 
 [00:09:13] Art Bell:  
-I'm not surprised. That that's an incredible report, absolutely incredible.
+I'm not surprised. That's an incredible report, absolutely incredible.
 
 [00:09:17] Linda Moulton Howe:  
 And of course, yeah, and it goes on because Santilli had told me that in the autopsy on the being that we have not seen that is under the control of Volker Spielberg in Germany, that the other humanoid had a sort of blemished and shriveled look to the skin, and Santilli had almost, I guess, he had just inferred that that was an older being.

@@ -15,7 +15,7 @@ There is concern tonight that an emergency summit meeting may be the only thing 
 
 In Central Africa, real trouble. Rwanda and Burundi, I believe it is Burundi. The presidents of both those countries were killed in what was thought to be a rocket attack, shooting down their airplane. The BBC this morning is reporting thousands of bodies. Let me repeat that: thousands of bodies. There are 255 American civilians there. We may need to evacuate them. President Clinton is calling the situation serious, and so between Central Africa and South Africa, on the verge of a civil war, I just don't know what we're going to do, or what we should do. But it seems to me this is one place we absolutely cannot become involved. But of course I'm wrong, and we can, and you know it.
 
-Now, strangely, I talked to you last week about my mail, the mail I receive from a lot of you. In my estimation, some of it gets tampered with. Sometimes I suppose it is innocently ripped open, sometimes perhaps not so innocently. There were a hundred and seventy-one billion pieces of mail last year, every year delivered by the U.S. Post Office. That's a lot, and so I suppose the assault on the mail or the fraud is, by the numbers, small. But cash, credit cards, food stamps, greeting cards-all of these are targets of thieves inside and outside the post office. And 20/20 last night, and it almost sent little shivers up my spine. Showed video pictures of postal employees ripping open letters, looking for cash, credit cards, anything else that might be sent through the mail. Of course, everybody knows don't send cash through the mail, but people do it. They put a $20 bill in for a son or daughter, for this or that or more.
+Now, strangely, I talked to you last week about my mail, the mail I receive from a lot of you. In my estimation, some of it gets tampered with. Sometimes I suppose it is innocently ripped open, sometimes perhaps not so innocently. There were 171 billion pieces of mail last year, every year delivered by the U.S. Post Office. That's a lot, and so I suppose the assault on the mail or the fraud is, by the numbers, small. But cash, credit cards, food stamps, greeting cards-all of these are targets of thieves inside and outside the post office. And 20/20 last night, and it almost sent little shivers up my spine. Showed video pictures of postal employees ripping open letters, looking for cash, credit cards, anything else that might be sent through the mail. Of course, everybody knows don't send cash through the mail, but people do it. They put a $20 bill in for a son or daughter, for this or that or more.
 
 There were six thousand eight hundred arrests last year, people tampering with the mail. One in five of that number, unfortunately, work for the post office. There are twenty-two thousand complaints every year of stolen food stamps, and there are even reports. I'm sorry to say, of postal employees, delivery people, who are, I guess, sick or lazy or whatever it is, sick of delivering the mail, instead of delivering the mail, just taking it and dumping it in the dumpster.
 
@@ -270,7 +270,7 @@ I imagine he said Jesus and ducked.
 Well, I don't know what happened to cigarettes, but he said his cigarette habit disappeared. He never was bothered with it again.
 
 [00:32:01] Art Bell:  
-Well, that that's a wonderful story, Leonard. I imagine the preacher probably had to go away and cure his black and blue marks. All right, Leonard, thank you.
+Well, that's a wonderful story, Leonard. I imagine the preacher probably had to go away and cure his black and blue marks. All right, Leonard, thank you.
 
 Well, there it is. The power, the power. I don't know. Well, I don't know. I've tried about everything to kick this habit. You know. You know what's really going to kick it for me when they raise. And I've made a promise to myself, and I shall keep it too. When they raise the tax on cigarettes, I'm not. I'm not playing the game. I'm not going to do it. And that's what I'm going to quit. And every time I think of a cigarette, I'm going to think of Bill Clinton, and it's going to help me quit. I just know it.
 
@@ -2697,7 +2697,7 @@ Medford.
 [02:54:16] Art Bell:  
 Medford. Okay. O P E. Very good. Thank you very much for the call. Then you'd have a chip on your shoulder. Chips inserted in our brains, in through our ear with four-inch needles and all the rest of it. It's terrible stuff. Take me away in a black helicopter.
 
-All right, everybody. Now I'm reserving away the toll-free line. Hear me now. That gentleman may have already been dialing. I'm reserving away the toll-free line for listeners of my new affiliate WBLY, you join now, coming up on a hundred affiliates in Springfield, Ohio.
+All right, everybody. Now I'm reserving away the toll-free line. Hear me now. That gentleman may have already been dialing. I'm reserving away the toll-free line for listeners of my new affiliate WBLY, you join now, coming up on 100 affiliates in Springfield, Ohio.
 
 So if you're in Springfield, Ohio, and you're up at this hour, welcome to All Night Talk Radio. You can reach us at 1-800-618-8255. And on that line, you're on the air. Where are you calling from, please?
 
@@ -3235,7 +3235,7 @@ Yes.
 I'm 24. I've been listening to that music ever since it started back in the 80s, and they've been around a while, you know. And I don't think anybody can really speculate on that guy just because nobody knew him personally other than his friends anymore.
 
 [03:20:01] Art Bell:  
-That that's true. All you can do is kind of comment generally about you know his having had so much and giving up so early.
+That's true. All you can do is kind of comment generally about you know his having had so much and giving up so early.
 
 [03:20:07] Caller 50:  
 Sure, but you know you never know. Heroin is a very very very hardcore drug. I mean, it's not like sitting down and having a drink or smoking a joint or something-it's like sticking a needle in your veins, and you know it's a hardcore drug.

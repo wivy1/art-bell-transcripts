@@ -53,7 +53,7 @@ Well, that's what I thought for a very long time, and I still, when I look at my
 Right.
 
 [00:14:07] Linda S. Godfrey:  
-They have the shaggy fur. They have the long snout. They have big fangs. They have pointy ears on top of their heads. They snarl and growl, and most the interesting thing is that most of the time, I mean, they can chase cars, chase people. People feel that they're going to be eaten instantly, and then at the last second, what they do is they run off into the woods or the cornfield or whatever cover is near them, and it ends that way, you know. So that that's unusual, and there are a few other things about them. But just to look them, I've said for a long time: if you found a dead one, you would just say, "There's a kind of weird-looking, really big wolfish-looking dog lying there, dead."
+They have the shaggy fur. They have the long snout. They have big fangs. They have pointy ears on top of their heads. They snarl and growl, and most the interesting thing is that most of the time, I mean, they can chase cars, chase people. People feel that they're going to be eaten instantly, and then at the last second, what they do is they run off into the woods or the cornfield or whatever cover is near them, and it ends that way, you know. So that's unusual, and there are a few other things about them. But just to look them, I've said for a long time: if you found a dead one, you would just say, "There's a kind of weird-looking, really big wolfish-looking dog lying there, dead."
 
 [00:14:53] Art Bell:  
 All right,

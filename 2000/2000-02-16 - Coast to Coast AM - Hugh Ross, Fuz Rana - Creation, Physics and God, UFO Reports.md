@@ -221,7 +221,7 @@ Ten.
 Yes.
 
 [00:25:29] Art Bell:  
-Oh, now that that's very interesting. Well,
+Oh, now that's very interesting. Well,
 
 [00:25:33] Hugh Ross:  
 We've even published a book on it.

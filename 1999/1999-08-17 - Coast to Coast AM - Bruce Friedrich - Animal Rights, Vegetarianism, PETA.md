@@ -3865,7 +3865,7 @@ Pardon me.
 I asked you.
 
 [03:32:04] Art Bell:  
-I know, but I don't. You know what? No, but nobody works for me. That that's the real honest answer. Nobody works.
+I know, but I don't. You know what? No, but nobody works for me. That's the real honest answer. Nobody works.
 
 [03:32:11] Caller 24 (Steve):  
 I know you're an amazing guy.

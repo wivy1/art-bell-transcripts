@@ -542,7 +542,7 @@ All right. So then, could we draw this parallel that if a transistor says yes an
 Well, it's interesting because it does work analogistically. We looked at it; it works in a way not too dissimilar from the way we think the rods and cones of an eyeball work, of the human eye work by storing gradients of light. Although in this particular case, it's not storing light; it's dealing with predominantly electromagnetic memory.
 
 [01:04:07] Art Bell:  
-All right, then could we slap this analogy on it that if a transistor is black and white, this has every shade in between.
+All right, then could we slap this analogy on it that if a transistor is black and white, this has every shade in between?
 
 [01:04:17] Jack Shulman:  
 Yeah, I think that's a good one. A very, very good analogy because if you were to take a look at it, if the old style television camera could only record a black or a white image, the human eyeball could, in fact, store or actually examine and analyze and store a memory of color images.

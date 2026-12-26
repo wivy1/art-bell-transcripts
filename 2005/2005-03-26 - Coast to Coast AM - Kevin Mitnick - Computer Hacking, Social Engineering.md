@@ -1322,7 +1322,7 @@ It's. I don't know, Art. You know, it's really, you know, I would think that the
 Was the whole thing a sting?
 
 [01:43:40] Kevin Mitnick:  
-So yeah, that that's the question. Was this whole you know was was this guy an FBI operative, an informant, or was he a double agent that he was also he he was recruiting kids to break into systems and at the same time was cooperating with the FBI? I don't know. It's unfortunately we don't know the whole story, but it's very interesting.
+So yeah, that's the question. Was this whole you know was was this guy an FBI operative, an informant, or was he a double agent that he was also he he was recruiting kids to break into systems and at the same time was cooperating with the FBI? I don't know. It's unfortunately we don't know the whole story, but it's very interesting.
 
 [01:44:00] Art Bell:  
 And

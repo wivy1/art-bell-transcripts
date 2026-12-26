@@ -720,7 +720,7 @@ And if you go through in one direction, it will take you-excuse me-it'll take yo
 Like Jodie Foster in Contact.
 
 [00:56:57] Brian Greene:  
-Yeah, that's right. That-that's what was meant by the graphic illustration, where she was going through this very colorful, psychedelic journey.
+Yeah, that's right. That's what was meant by the graphic illustration, where she was going through this very colorful, psychedelic journey.
 
 [00:57:07] Art Bell:  
 Yes.

@@ -1381,7 +1381,7 @@ Yes, sir.
 How are you, Mike?
 
 [02:02:00] Caller 9 (Mike):  
-Fine, sir. Art, can I say first that I appreciate the fact that you allow your listeners that have websites to actually put a link to your website.
+Fine, sir. Art, can I say first that I appreciate the fact that you allow your listeners that have websites to actually put a link to your website?
 
 [02:02:19] Art Bell:  
 Sure.

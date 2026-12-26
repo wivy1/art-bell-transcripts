@@ -976,7 +976,7 @@ I do not know Eva. I don't don't work. I love San Francisco. I've been there sev
 Don't don't bother. I don't choose to be here.
 
 [02:09:29] Malachi Martin:  
-I know. I know. Well, that that's what happens with most of us. Our place of living is imposed on us. But in any case, you have to apply to the local bishop for an exorcist.
+I know. I know. Well, that's what happens with most of us. Our place of living is imposed on us. But in any case, you have to apply to the local bishop for an exorcist.
 
 [02:09:43] Caller 1 (Eva):  
 Now you say that a person who is truly possessed is aware of it and has made a deal.

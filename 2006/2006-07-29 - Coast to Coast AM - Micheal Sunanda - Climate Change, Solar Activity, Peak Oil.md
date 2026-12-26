@@ -758,7 +758,7 @@ Yes, I'm sorry. I caught you busy there, Michael. I am quite curious. One questi
 Well, what I'm attempting to do is to get us to analyze how much we're using and how wasteful it is, and just based on the amount of waste that we're creating and the pollution that we're creating and the future for our children that we're creating with the amount of waste. I mean, the worst case would be nuclear waste. The most constant would be the air pollution that just blows away, but in some cities it hangs in there. So basically, I'm saying that it's doomed because the cities are becoming unlivable, and that for healthy people.
 
 [01:43:43] Art Bell:  
-Well, okay, but that that's not the same as doomed to run out.
+Well, okay, but that's not the same as doomed to run out.
 
 [01:43:47] Micheal Sunanda:  
 Well, okay, I overstated it there.

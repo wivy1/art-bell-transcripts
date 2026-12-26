@@ -827,7 +827,7 @@ Yes.
 But these days, Mel, doesn't make any difference. I mean, tomorrow morning you're liable to wake up and there'll be tanks and Boutros Boutros-Ghali over there.
 
 [00:27:53] Mel Waters:  
-Yeah, that that's true.
+Yeah, that's true.
 
 [00:27:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Mel.

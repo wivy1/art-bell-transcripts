@@ -1724,7 +1724,7 @@ Is it not a fact?
 Pardon?
 
 [02:09:55] Jim Dilettoso:  
-Is it not a fact that Bob Kiviat already pitched on your behalf the dispute between you and I, with proof in this radio station that you have created an engenderment to this controversy that can arrive you at large dollars from facts.
+Is it not a fact that Bob Kiviat already pitched on your behalf the dispute between you and I, with proof in this radio station that you have created an engenderment to this controversy that can arrive you at large dollars from facts?
 
 [02:10:17] Kal Korff:  
 I don't understand the question. I'm sorry. Well, what are you getting at?

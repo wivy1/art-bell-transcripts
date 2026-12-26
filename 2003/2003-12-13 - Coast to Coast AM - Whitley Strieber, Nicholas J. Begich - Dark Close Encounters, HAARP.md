@@ -215,7 +215,7 @@ Oh yeah, there you go.
 I stop in my tracks because I am not going down to that voice. No way.
 
 [00:20:40] Art Bell:  
-Well, see, that-that's what I mean. That kind of a voice, Whitley.
+Well, see, that's what I mean. That kind of a voice, Whitley.
 
 [00:20:45] Whitley Strieber:  
 And when we come back, let me tell you what happened next. Are we?

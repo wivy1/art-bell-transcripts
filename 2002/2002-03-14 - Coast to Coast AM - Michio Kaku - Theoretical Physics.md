@@ -38,7 +38,7 @@ If they collapse very uniformly, then temperatures skyrocket as a consequence, a
 Right.
 
 [00:02:56] Michio Kaku:  
-That that's what takes place in the center of the sun, not just on the surface of sun, but in the center of the sun, and that's fusion. So, in other words, anyone who can create fusion on a tabletop could, in fact, create a second industrial revolution. Now, this of course has to be verified in other laboratories, and it has to be watched very carefully. There are already some naysayers who say that perhaps there was contamination involved. But this group at the Oak Ridge National Laboratory claims that neutrons, which are of course nuclear radiation, neutrons were coming out of acetone.
+That's what takes place in the center of the sun, not just on the surface of sun, but in the center of the sun, and that's fusion. So, in other words, anyone who can create fusion on a tabletop could, in fact, create a second industrial revolution. Now, this of course has to be verified in other laboratories, and it has to be watched very carefully. There are already some naysayers who say that perhaps there was contamination involved. But this group at the Oak Ridge National Laboratory claims that neutrons, which are of course nuclear radiation, neutrons were coming out of acetone.
 
 [00:03:32] Art Bell:  
 Yeah, they measured it, right? They measured the radiation.

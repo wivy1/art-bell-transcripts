@@ -2559,7 +2559,7 @@ Hi, Art. Hello, Roy.
 Hi.
 
 [02:52:11] Caller 9:  
-Art, can I say first of all that I appreciate the fact that your website allows us to link your banner on our websites.
+Art, can I say first of all that I appreciate the fact that your website allows us to link your banner on our websites?
 
 [02:52:19] Art Bell:  
 Sure.

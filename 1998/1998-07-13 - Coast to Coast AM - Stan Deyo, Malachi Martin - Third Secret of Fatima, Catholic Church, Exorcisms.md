@@ -2028,7 +2028,7 @@ And you anticipate that, don't you?
 I anticipate as a possibility, Art. I can't. You know, I can't predict, but I anticipate as a possibility. Certainly, yes. I do,
 
 [02:41:54] Art Bell:  
-Father Martin, as always, it has been tremendous, absolutely tremendous. Would you give your personal address after one more time, quickly.
+Father Martin, as always, it has been tremendous, absolutely tremendous. Would you give your personal address after one more time, quickly?
 
 [02:42:01] Malachi Martin:  
 I would indeed. It is 217, 217, East 66th Street, 66th, New York, New York, 10021.

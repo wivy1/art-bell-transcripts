@@ -1474,7 +1474,7 @@ Is `nidsci.org`, but the NIDS email address. I would definitely encourage people
 Okay, and I apologize for probably taking your website down. Anything that gets posted up there is visited by many hundreds of thousands of people at one time, and you know the result is usually inevitable. It'll go down for a period of time, but it will live again. So keep checking the website, folks.
 
 [02:50:28] Colm Kelleher:  
-Well, that, that's actually a very good thing. If, if, if there's that many people out there, I think that's great.
+Well, that's actually a very good thing. If, if, if there's that many people out there, I think that's great.
 
 [02:50:36] Art Bell:  
 A lot of notches in our website belt. Believe me, I want to thank you, Colm, for being here. Say hi to Robert, please, for me.

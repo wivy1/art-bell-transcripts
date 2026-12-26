@@ -470,7 +470,7 @@ We're in a lot of trouble. We are in a lot of trouble, particularly with regard 
 Just dead water.
 
 [00:45:01] Edward A. Dames:  
-Just dead water. Well, because many of the organisms that live in the water, their eggs and the developmental stages are exposed to much at very shallow depths, limnologically speaking, to very high levels of ultraviolet. That that's where it'll become most noticeable.
+Just dead water. Well, because many of the organisms that live in the water, their eggs and the developmental stages are exposed to much at very shallow depths, limnologically speaking, to very high levels of ultraviolet. That's where it'll become most noticeable.
 
 [00:45:19] Art Bell:  
 Well, dead water, widespread dead water, would lead to dead people.

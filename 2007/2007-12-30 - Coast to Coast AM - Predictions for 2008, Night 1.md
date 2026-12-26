@@ -892,7 +892,7 @@ Yeah, before he leaves office, I think.
 Okay.
 
 [00:53:23] Caller 16 (Manny):  
-That-that's what's kind of behind it, I think. They, I believe, they could have been pardoned earlier, but maybe they held off. I mean, the reason they're there in the first place is probably something we'll never understand.
+That's what's kind of behind it, I think. They, I believe, they could have been pardoned earlier, but maybe they held off. I mean, the reason they're there in the first place is probably something we'll never understand.
 
 [00:53:34] Art Bell:  
 Yeah, the whole thing is a scandal.

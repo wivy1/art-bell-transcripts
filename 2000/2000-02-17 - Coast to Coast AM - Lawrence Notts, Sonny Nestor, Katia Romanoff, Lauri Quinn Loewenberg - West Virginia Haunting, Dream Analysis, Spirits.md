@@ -1940,7 +1940,7 @@ Right. I love that term.
 Well, actually, I do too, and that's the sleep I would like to have. Dreamless sleep. There have been times. I think I've said this to you before, when I've had dreams where I was so active that when I did wake up, I felt like I'd been working because I was dreaming of such a dream that that instead of waking up rested, I go, God, glad that's over. Now I'm awake.
 
 [01:57:19] Katia Romanoff:  
-Yes, that that's very common for people who have broken sleep patterns. You feel worse than when you went. You know, I just should have stayed awake.
+Yes, that's very common for people who have broken sleep patterns. You feel worse than when you went. You know, I just should have stayed awake.
 
 [01:57:28] Art Bell:  
 Yes,

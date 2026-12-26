@@ -2015,7 +2015,7 @@ Cell memories. Very interesting. That's the part that grabs me. Are you suggesti
 Las Vegas, all right.
 
 [02:50:35] Caller 16:  
-Does this? Are you suggesting I'll be able to possibly store memories, and let's say my left pinky finger or my bottom left wisdom tooth or something of that nature.
+Does this? Are you suggesting I'll be able to possibly store memories, and let's say my left pinky finger or my bottom left wisdom tooth or something of that nature?
 
 [02:50:44] Art Bell:  
 No, I think he's suggesting you're doing that now.

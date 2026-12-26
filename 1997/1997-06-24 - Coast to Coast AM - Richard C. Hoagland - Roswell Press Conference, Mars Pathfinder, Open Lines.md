@@ -2128,7 +2128,7 @@ Yeah.
 Was that a yes?
 
 [02:25:43] Caller 29:  
-Yes. Is there a way for a minute that you could play a commercial or an ad, and I can speak to you off the air.
+Yes. Is there a way for a minute that you could play a commercial or an ad, and I can speak to you off the air?
 
 [02:25:53] Art Bell:  
 Yeah. There's a way. If it's really that hot now, you're not blowing smoke here, are you?

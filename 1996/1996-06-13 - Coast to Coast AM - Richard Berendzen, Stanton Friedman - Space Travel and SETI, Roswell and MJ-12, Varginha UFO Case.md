@@ -890,7 +890,7 @@ Oh, I think that's true. I mean, I don't know whether he's unfriendly, but he ce
 Unidentified.
 
 [01:27:37] Richard Berendzen:  
-Unidentified, indeed. But 90, 95% of them end up being explained, and now there's a residual 5 or 10%, which some people want to explain in terms of extraterrestrials coming to visit us. But my personal hunch is that fully a hundred percent are explicable in terms of natural, normal terrestrial phenomena of one sort or another.
+Unidentified, indeed. But 90, 95% of them end up being explained, and now there's a residual 5 or 10%, which some people want to explain in terms of extraterrestrials coming to visit us. But my personal hunch is that fully 100% are explicable in terms of natural, normal terrestrial phenomena of one sort or another.
 
 [01:28:02] Art Bell:  
 If we are being watched, and there is always that possibility that we are being observed by some group, I think if I were up there observing and looking at the social structure down here presently, I wouldn't land.

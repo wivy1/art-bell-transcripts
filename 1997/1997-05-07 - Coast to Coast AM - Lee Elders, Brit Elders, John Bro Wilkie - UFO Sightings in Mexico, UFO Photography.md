@@ -173,7 +173,7 @@ Right.
 So I think it's time that this country woke up, got in step with what's happening.
 
 [00:16:57] Art Bell:  
-Well, that that's the next question, Lee. Ah, yes. All that coverage in Mexico, but what about here? Why not here?
+Well, that's the next question, Lee. Ah, yes. All that coverage in Mexico, but what about here? Why not here?
 
 [00:17:06] Lee Elders:  
 Well, we have the proverbial ostrich with the head in the sand situation, and I think we have to go back a number of years to understand why, because 30, 40 years ago we had more coverage on the events than we do now, and I think maybe media burned out on it. I don't know. Maybe they're looking for this hard evidence, a smoking gun, that that we can't seem to find. I mean, videotape is great, congressional hearings is fine, but until we get some really hard evidence, so many people don't believe it because it has such a stigma attached to it, and that's in part with press and that's in part with Hollywood. This has been going on for many, many years. I hope it changes. Maybe Mexico and what's happening in Arizona and Ohio and Wisconsin Texas and New Mexico right now, will get a lot of people to wake up and demand some sort of press coverage on it.

@@ -995,7 +995,7 @@ I haven't got the book yet. No, we we all everybody at the institute ordered it 
 Yeah, I can imagine. I can imagine. I'm sure in some future funding hearing that book's going to come out, isn't it?
 
 [01:11:49] Seth Shostak:  
-That that's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. And that makes for an interesting discussion, and maybe you could sell a few books about it too.
+That's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. And that makes for an interesting discussion, and maybe you could sell a few books about it too.
 
 [01:12:15] Art Bell:  
 Yes.
@@ -2282,7 +2282,7 @@ Yes.
 If you assume that somebody could get here or somebody's could get here, we would be observed for a long time before actual contact was made.
 
 [02:35:37] Seth Shostak:  
-Yes. That that's certainly a possibility, and it doesn't even require that they get here, they could just and people have suggested this that that maybe they send a probe, right?
+Yes. That's certainly a possibility, and it doesn't even require that they get here, they could just and people have suggested this that that maybe they send a probe, right?
 
 [02:35:48] Art Bell:  
 Right.

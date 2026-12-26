@@ -2072,7 +2072,7 @@ And
 Noodles.
 
 [02:34:02] Caller 13 (Tom):  
-Yeah, but that that's my point. Wouldn't you? Wouldn't you think if you were?
+Yeah, but that's my point. Wouldn't you? Wouldn't you think if you were?
 
 [02:34:05] Art Bell:  
 I don't know, sir. Look, we're possibly dealing with a manufactured biological entity, or an alien, or something that is supposedly from someplace else. So, you know, if let's say that the alien autopsy, and I've seen it, had they'd opened it up, and there had been lungs and kidneys and livers, and then what would people said? They just said, "Oh come on, it's human. Can't you see the organs?"

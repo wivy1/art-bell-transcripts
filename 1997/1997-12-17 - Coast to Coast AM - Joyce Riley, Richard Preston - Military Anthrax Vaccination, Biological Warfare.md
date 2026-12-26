@@ -514,7 +514,7 @@ Would it be possible, in your opinion, to genetically modify one of these five e
 Very easily, easily, yes. And I think one of the big concerns is that this type of biology, this military biology, which is thought to be occurring in a number of different countries around the world, is really going forward into the area of biotechnology and biotech, where you can alter organisms in the laboratory to make them do what you want. And of course, biotechnology is used for curing diseases, but nowadays the military people are also using it to create new diseases.
 
 [00:57:40] Art Bell:  
-Would you think that any country would create a disease or modify a disease for which they had not developed a vaccine.
+Would you think that any country would create a disease or modify a disease for which they had not developed a vaccine?
 
 [00:57:51] Richard Preston:  
 Yes, and to my knowledge, it's already been done. Let me give you some examples. This material is part of the Cobra event. I want to just give you a little bit of a summary of the Cobra event.

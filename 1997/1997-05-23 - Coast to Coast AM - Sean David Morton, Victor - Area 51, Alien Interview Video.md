@@ -247,7 +247,7 @@ Right.
 And that these craft were specifically taken to places like Area 51 and-
 
 [00:32:55] Art Bell:  
-All right. All right. All right. I want to ask a question. Would you cite the STS-48 video as proof of the kind of technology you're talking about right now, because clearly there seems to be in the STS-48 video something that comes up from Earth, seems to intercept an object, and that object then immediately changes course and takes off like a bat out of hell away from Earth.
+All right. All right. All right. I want to ask a question. Would you cite the STS-48 video as proof of the kind of technology you're talking about right now, because clearly there seems to be in the STS-48 video something that comes up from Earth, seems to intercept an object, and that object then immediately changes course and takes off like a bat out of hell away from Earth?
 
 [00:33:22] Sean David Morton:  
 Absolutely, and actually in that same video, there's that's not even the most. I mean, you sort of miss it, sort of like a magician, because you see the most spectacular thing coming up out of the atmosphere and then juking to the right. But there's another saucer in the lower left-hand corner. There's other video from STS-48 that also shows an entire what appears to be a whole Star Wars operation, complete with buoys and saucers moving in docking maneuvers. I mean, it's all over the place.

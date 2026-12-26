@@ -2092,7 +2092,7 @@ No, I've seen the satellite imagery, and it is appears to be intact.
 I wanted to mention one other thing about your fax. You using a what do you call that the inkjet? Why don't you use a thermal fax?
 
 [02:22:42] Art Bell:  
-No way. Well, that that's right, but I because of what I'm doing, I want plain paper. I'm using plain paper.
+No way. Well, that's right, but I because of what I'm doing, I want plain paper. I'm using plain paper.
 
 [02:22:51] Caller 29:  
 And does it have a feeder that just puts one sheet in at a time for you?
@@ -2421,7 +2421,7 @@ I mean, let's let's put it this way. There's lots of people out there who hate m
 But
 
 [02:35:44] Art Bell:  
-Well, because you know, if there's eight million, let's say there's eight million people out there listening, all right, and that's a realistic estimate. We're on about two hundred and four affiliates, about eight million people. If if only one one hundredth of a percent of the people hate my guts, that's still a fair number of people. You know what I'm saying? No, I so, I have means to protect myself, good means.
+Well, because you know, if there's eight million, let's say there's eight million people out there listening, all right, and that's a realistic estimate. We're on about 204 affiliates, about eight million people. If if only one one hundredth of a percent of the people hate my guts, that's still a fair number of people. You know what I'm saying? No, I so, I have means to protect myself, good means.
 
 [02:36:12] Caller 34 (Alan):  
 Oh, I'm glad of that, and I'm staying up all night listening to you. And my wife goes to sleep every night. Does your wife keep any sort of hours to match your schedule, or do you?

@@ -425,7 +425,7 @@ Big altitude, yeah.
 Yeah, yeah, and if it was high enough to be conning, it would not have been under the control of a tower controller. It would have been under the control of what they call an ARTCC, which when you hear it on the radio, they refer to it as center. You know, an airliner will call Los Angeles Center or Seattle Center or whatever.
 
 [00:32:11] Art Bell:  
-Okay, well that that's one of the appeals I'm making. I appreciate your input. I'm so somebody at one of those centers.
+Okay, well that's one of the appeals I'm making. I appreciate your input. I'm so somebody at one of those centers.
 
 [00:32:18] Caller 5 (Clint):  
 Exactly. If it was over Southern Nevada like that, it would have been Los Angeles Center, and if it was working towards the northwest, like you said, it would eventually work into Oakland Center's airspace.
@@ -1052,7 +1052,7 @@ This is actually true. I've heard from very credible people, not just Billy D, h
 Now, did- John, did Billy D show you, or did you get footage of the medallion?
 
 [01:10:34] John McKinnon:  
-Yes, I. The medallion. Are we talking about some sort of co-satellite thing that they brought in here to act as a diversion.
+Yes, I. The medallion. Are we talking about some sort of co-satellite thing that they brought in here to act as a diversion?
 
 [01:10:45] Caller 11 (Eric):  
 Well, no, it's more of a gift. It's a little medallion that he was given.

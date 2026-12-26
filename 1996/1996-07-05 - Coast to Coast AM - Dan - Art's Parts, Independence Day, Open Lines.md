@@ -505,7 +505,7 @@ It was flown across the border, and we gave we the military gave the aircraft ba
 Right.
 
 [00:47:05] Dan:  
-Now, in most cases, it was tube type electronics, and they were very easy to figure out and determine their purpose. But that-that's an example of the type of reverse engineering is to figure out what they did, bandwidth performance if it was jamming equipment and things of that nature.
+Now, in most cases, it was tube type electronics, and they were very easy to figure out and determine their purpose. But that's an example of the type of reverse engineering is to figure out what they did, bandwidth performance if it was jamming equipment and things of that nature.
 
 [00:47:22] Art Bell:  
 Sure, sure. So that was the conventional kind of work you did. Did you back engineer anything, shall we say, more exotic?

@@ -759,7 +759,7 @@ I'm in Hawaii, Honolulu, Hawaii.
 So she wants you to do what? Hop the first available plane.
 
 [01:07:09] Robert D. Miles:  
-Well, that that's where it gets really bizarre.
+Well, that's where it gets really bizarre.
 
 [01:07:13] Art Bell:  
 Okay.

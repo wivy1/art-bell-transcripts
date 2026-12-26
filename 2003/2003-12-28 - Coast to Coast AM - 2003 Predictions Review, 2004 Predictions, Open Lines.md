@@ -802,7 +802,7 @@ We would respond with nuclear weapons,
 Correct?
 
 [00:39:46] Art Bell:  
-And we would blow their butts off the face of the earth. And that-that's what I think will prevent that from occurring. The Middle East spinning out of control-that could very easily occur, I'm afraid.
+And we would blow their butts off the face of the earth. And that's what I think will prevent that from occurring. The Middle East spinning out of control-that could very easily occur, I'm afraid.
 
 [00:39:57] Caller 9 (Fred):  
 Well, this leads into World War III.

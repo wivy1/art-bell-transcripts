@@ -857,7 +857,7 @@ Yes, that generally would be my view.
 I choose the latter view. That does not actually make for a prettier picture in the short run. We must face the fact that things are going to get very very dicey, and if you throw aliens in that,
 
 [01:12:12] Art Bell:  
-Well, that that's crazier. Exactly. Okay. Now I want to do that. I want to throw aliens into it. At some point in a disintegrating social structure, would the revelation of an alien presence be possibly unifying if things were really rough?
+Well, that's crazier. Exactly. Okay. Now I want to do that. I want to throw aliens into it. At some point in a disintegrating social structure, would the revelation of an alien presence be possibly unifying if things were really rough?
 
 [01:12:30] Michael Lindemann:  
 My belief is that they will hope against hope that that will be its function, and that makes their job of handling the aliens so very very delicate. Yes. Because aliens can either tip us over the cliff,

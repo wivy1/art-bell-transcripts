@@ -188,7 +188,7 @@ Like Roy Neary did in the movie, and our feeling, our kind of motto at Dark Skie
 Well, you said you believe they are not friendly little guys. Sure, based on
 
 [00:18:33] Bryce Zabel:  
-Well, I when I say I believe, I don't know that they're you know Dark Skies takes its own interpretation, and we'll I'm sure get into it later tonight about you know my feeling about Dark Skies being entertainment first, I'm not personally sure whether this interaction is of a completely hostile nature, but I don't think that it's of a benevolent bringing us into the cosmic universe kind of nature either. So that that's really where I come down on a personal level.
+Well, I when I say I believe, I don't know that they're you know Dark Skies takes its own interpretation, and we'll I'm sure get into it later tonight about you know my feeling about Dark Skies being entertainment first, I'm not personally sure whether this interaction is of a completely hostile nature, but I don't think that it's of a benevolent bringing us into the cosmic universe kind of nature either. So that's really where I come down on a personal level.
 
 [00:19:05] Art Bell:  
 All right, hang tight. We are at the bottom of the hour. We'll take a break, and when we come back, I'm going to replay free shot on this one, the Dark Skies commercial, and then ask you a little bit about it. How's that?

@@ -941,7 +941,7 @@ Yeah, it is.
 So it's a specific details that really is the proof, I believe.
 
 [00:49:03] Art Bell:  
-Well, you know, of course, that skeptics say that that's where the parlor tricks come in. In other words, that somehow people like yourself obtain those kind of details or things that shouldn't be known ahead of doing this. That that's the big charge.
+Well, you know, of course, that skeptics say that that's where the parlor tricks come in. In other words, that somehow people like yourself obtain those kind of details or things that shouldn't be known ahead of doing this. That's the big charge.
 
 [00:49:22] James Van Praagh:  
 Sure, and that's a legitimate charge for them in their belief system. That's the way they think, and that's fine. But when there are so many details which they can't easily. I mean, how could someone have known about a chipped tooth? Or how would someone know about a tattoo?

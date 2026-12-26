@@ -705,7 +705,7 @@ Well, there are people who feel that way, that it is technically that way, but i
 Okay.
 
 [00:36:30] Art Bell:  
-So that that's the best I can do.
+So that's the best I can do.
 
 [00:36:32] Caller 9:  
 Okay, Art. Thank you.
@@ -3264,7 +3264,7 @@ Well, my cat spot kisses me all the time, and you know you tell people about tha
 Well, these are people who don't matter.
 
 [02:20:10] Caller 46 (Roberta):  
-That that's true. A few weeks ago, I sent you a letter about a UFO sighting at our local high school here. I don't know if you had occasion to get it yet or not.
+That's true. A few weeks ago, I sent you a letter about a UFO sighting at our local high school here. I don't know if you had occasion to get it yet or not.
 
 [02:20:24] Art Bell:  
 I think I do recall it at a local high school. Yes, I do recall it.

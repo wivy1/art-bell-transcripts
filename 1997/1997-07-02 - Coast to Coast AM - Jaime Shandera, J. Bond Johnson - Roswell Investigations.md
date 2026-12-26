@@ -674,7 +674,7 @@ Nevertheless, there's been a lot of press that have interviewed you.
 Yes.
 
 [01:29:07] Art Bell:  
-Aren't you curious why some of these people who know exactly what you did and when you did it, we're not at that press conference querying Colonel Haynes.
+Aren't you curious why some of these people who know exactly what you did and when you did it, we're not at that press conference querying Colonel Haynes?
 
 [01:29:21] J. Bond Johnson:  
 I have no knowledge of that. I don't know who, how the selection came, who invited the media that were there. I don't know what the criteria. You know, I have no knowledge.

@@ -2168,7 +2168,7 @@ Benson specializes in the distasteful. You know, I saw he did a cartoon on pries
 [02:34:45] Caller 30:  
 I got to bring that one up. I'd like to take a picture of that one.
 
-As far as your book and writing your book, yeah, I'll give you a hint to make it look like a real fast, thick one. Is what you want to do is just write on one side of the page and stick in there about a hundred pictures. And when and I might even be myself willing to go down and buy one if you put one at the top of your head in there. I'd like to see if there's the-
+As far as your book and writing your book, yeah, I'll give you a hint to make it look like a real fast, thick one. Is what you want to do is just write on one side of the page and stick in there about 100 pictures. And when and I might even be myself willing to go down and buy one if you put one at the top of your head in there. I'd like to see if there's the-
 
 [02:35:04] Art Bell:  
 Top of my head?
@@ -2511,7 +2511,7 @@ I could see that happening.
 Maybe, maybe that would prevent a lot of terrible things from occurring. I mean, if a child is unmanageable and is destined or likely to do something awful, and they're not in control of that child, then maybe they ought not be in custody of that child.
 
 [02:56:27] Caller 36 (Don):  
-That, that, that, that's true. But there's also another thing I could see. I could see where insurance might have a niche in here, where you can pre-plan, get insurance for this type of action.
+That's true. But there's also another thing I could see. I could see where insurance might have a niche in here, where you can pre-plan, get insurance for this type of action.
 
 [02:56:40] Art Bell:  
 That's true.

@@ -75,7 +75,7 @@ Okay.
 Of the cases researched, what would you guesstimate the percentage of conscious recollection of these things is versus that recollection dredged up from repressed memories? Through hypnosis and so forth.
 
 [00:13:55] Budd Hopkins:  
-Sure. Well, I would say that a third of all of the accounts I have are remembered without hypnosis, and that's the other issue. So that that's one of the other issues that they chose to use to misrepresent the phenomenon. They tried to pretend this only happens at night. It only happens to a single person one at a time. There are no such things as multiple abductions. At least that's the message subliminally that goes out. And it's always a product of hypnosis. All of those statements, they knew to be false.
+Sure. Well, I would say that a third of all of the accounts I have are remembered without hypnosis, and that's the other issue. So that's one of the other issues that they chose to use to misrepresent the phenomenon. They tried to pretend this only happens at night. It only happens to a single person one at a time. There are no such things as multiple abductions. At least that's the message subliminally that goes out. And it's always a product of hypnosis. All of those statements, they knew to be false.
 
 [00:14:27] Art Bell:  
 Well, again, I'm going to circle back to my why. In other words, who do you think is really behind this? If they want to do a piece that causes people to think 25 times before ever admitting anything or coming forward to a person like you or anybody else for that matter, why? What is it? Is the phenomenon growing in some evil way? Do you think they perceive, or is it dangerous to them in some way, or why?

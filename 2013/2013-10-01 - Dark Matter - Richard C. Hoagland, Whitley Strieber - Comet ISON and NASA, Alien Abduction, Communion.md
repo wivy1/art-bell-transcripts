@@ -2028,7 +2028,7 @@ Man, Man, great! Because I saw this movie, The Fourth Kind, and that really kind
 Well, it's a fiction. The Fourth Kind. It's called a faux documentary. In other words, it's a false documentary. There, it didn't really happen.
 
 [03:23:33] Caller 12:  
-Oh, okay. That-that-that's what I wanted to know.
+Oh, okay. That's what I wanted to know.
 
 [03:23:36] Whitley Strieber:  
 But it could have happened. I mean, he-he was Olatunde was we. And I spent some time with him talking about this whole experience, just in general, the director, and you know, he-he-it's credible in the sense that it's something that certainly could have happened.
