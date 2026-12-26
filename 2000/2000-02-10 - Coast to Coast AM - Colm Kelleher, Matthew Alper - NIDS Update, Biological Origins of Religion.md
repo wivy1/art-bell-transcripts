@@ -268,7 +268,7 @@ That's right.
 Has NIDS done any hard thinking, and I'm sure they have, about why the ranch, why that specific area, or for that matter, why any specific area for an abundance of this kind of phenomena?
 
 [00:30:10] Colm Kelleher:  
-Well, one of the things we've we we focused our first two or three years of our existence on an area in Utah and an area in New Mexico that we knew had had had been host to a lot of activity. And what those areas and other areas that have in common is that they're way off the beaten track. They're very isolated communities. They're not people who are really interested in going forth into the media. They're not interested in publicity.
+Well, one of the things we've we we focused our first two or three years of our existence on an area in Utah and an area in New Mexico that we knew had been host to a lot of activity. And what those areas and other areas that have in common is that they're way off the beaten track. They're very isolated communities. They're not people who are really interested in going forth into the media. They're not interested in publicity.
 
 [00:30:40] Art Bell:  
 Right.

@@ -1326,7 +1326,7 @@ But when you look at what was published in English and German, it fills several 
 So, what do you think we did with all these papers? Did we shred them, burn them, lose them? No, I think the Roswell things, we lost all those records, right?
 
 [02:24:41] Nicholas J. Begich:  
-Right. You know, I think a lot of this, you know, what you see in the open literature is like the grain of sand on the beach of information, and you know, we do a fairly good job of rooting out the documents that are public. And you know, I think there's probably a lot to be said for where military science is today, and it's probably much further along than most of us imagine. And the advantages that show up when you start talking about weather modification is the advantages of waging covert wars, and the advantage of that in terms of governments is is is huge in terms of what one government might consider possible.
+Right. You know, I think a lot of this, you know, what you see in the open literature is like the grain of sand on the beach of information, and you know, we do a fairly good job of rooting out the documents that are public. And you know, I think there's probably a lot to be said for where military science is today, and it's probably much further along than most of us imagine. And the advantages that show up when you start talking about weather modification is the advantages of waging covert wars, and the advantage of that in terms of governments is huge in terms of what one government might consider possible.
 
 [02:25:17] Art Bell:  
 All right. Well, again, we've done a bad job this year because I mean it's going to affect our gross national product. It's been so bad. Wildcard line, you're on the air with Dr. Nick Begich. Hi.

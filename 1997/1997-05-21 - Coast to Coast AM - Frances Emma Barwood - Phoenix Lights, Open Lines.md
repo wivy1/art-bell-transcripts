@@ -2381,7 +2381,7 @@ Well, more so now when you go ahead and have a million and a half people, and I 
 Yeah, that does not does not condone adultery, but I'm telling you, there's a lot of it going on. So, if there's not more to it, and here there does seem like there is more to it.
 
 [02:31:34] Caller 22:  
-Well, my my my point basically is that we're talking about somebody goes ahead and lies and disobeys orders. That's in the military.
+Well, my point basically is that we're talking about somebody goes ahead and lies and disobeys orders. That's in the military.
 
 [02:31:42] Art Bell:  
 That's a very separate problem, and you're absolutely correct, my friend. Thank you. By the way, I want to get some calls from Sacramento. We'll be right back.

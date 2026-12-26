@@ -895,7 +895,7 @@ I was one of those who felt that the market would do a correction near the end o
 But it didn't.
 
 [01:56:57] Gordon-Michael Scallion:  
-It didn't, and it's defying things, but if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
+It didn't, and it's defying things, but if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
 
 [01:57:46] Art Bell:  
 So in other words, the interest rates probably will bump a couple of times to try.

@@ -2347,7 +2347,7 @@ Well, final, final, in what sense?
 In every sense that you can imagine. In other words, the end times.
 
 [03:14:49] Caller 28 (Mitch):  
-Well, see, a lot of people, including some Christians who don't know their Bibles very well, you know, talk about the end days, and then they use it interchangeably sometimes with the phrase "the end of the world." And this is not so whatsoever. And if you know those out there that know their their their scriptures, know that there's a thousand and seven years at least, and then there's an undetermined period after that that that the devil is let out of his you know the hole with a chain with a chain around him, an undetermined period of time at attacked onto the end of that.
+Well, see, a lot of people, including some Christians who don't know their Bibles very well, you know, talk about the end days, and then they use it interchangeably sometimes with the phrase "the end of the world." And this is not so whatsoever. And if you know those out there that know their scriptures, know that there's a thousand and seven years at least, and then there's an undetermined period after that that that the devil is let out of his you know the hole with a chain with a chain around him, an undetermined period of time at attacked onto the end of that.
 
 [03:15:26] Art Bell:  
 Well, I look. I think first of all, end of the world is a misnomer. The world is not going to end.

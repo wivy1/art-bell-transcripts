@@ -227,7 +227,7 @@ But the real archaeological treasure and technical treasure, I think, is all in 
 Do you want to go over and dig a bit?
 
 [00:27:24] Stan Deyo:  
-Oh, hey, I was talking to Cousteau’s people on board the Alcyone with the Captain Dourassoff in 1989 about going in, and you know, we had the problem with the the the Gulf War come up, and nobody could take a ship in the area without fear of a bubble mine breaking in half.
+Oh, hey, I was talking to Cousteau’s people on board the Alcyone with the Captain Dourassoff in 1989 about going in, and you know, we had the problem with the Gulf War come up, and nobody could take a ship in the area without fear of a bubble mine breaking in half.
 
 [00:27:41] Art Bell:  
 Well, that's right. Yes, I recall. So, but now things well, I won't say they're calm, but they're calmer. So, is there a real chance you might get over there?

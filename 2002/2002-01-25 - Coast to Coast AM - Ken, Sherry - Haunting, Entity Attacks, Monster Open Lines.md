@@ -1503,7 +1503,7 @@ They were fine yesterday.
 Well, in years.
 
 [01:22:49] Caller 2 (Chuck):  
-Well, the the the paleontologists say 20,000 years.
+Well, the paleontologists say 20,000 years.
 
 [01:22:53] Art Bell:  
 Oh, just twenty thousand.

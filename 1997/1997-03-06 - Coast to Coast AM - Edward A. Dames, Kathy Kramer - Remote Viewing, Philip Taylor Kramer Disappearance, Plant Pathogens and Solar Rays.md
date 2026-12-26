@@ -1749,7 +1749,7 @@ But I'm very serious about. I know you are many years. I know you are to identif
 Well, I just I thought it was worth reading from the professor. Basically, you know, he was shocked and decided to back you up right away, saying you're absolutely right. Under those conditions, that would be the food source that would work. So you apparently are right about that.
 
 [02:37:24] Edward A. Dames:  
-Well, again, we trust our our our work, our expertise, and we did identify it as a chlorella, and that is a freshwater algae, the one that you see that makes most of the fresh waters green, pond scum essentially. And prepared correctly, it is the healthiest thing around, and indeed, it may be the only thing around.
+Well, again, we trust our work, our expertise, and we did identify it as a chlorella, and that is a freshwater algae, the one that you see that makes most of the fresh waters green, pond scum essentially. And prepared correctly, it is the healthiest thing around, and indeed, it may be the only thing around.
 
 [02:37:47] Art Bell:  
 All right, sooner than you think. There is. This has been a night full of specifics, despite what the disgruntled, uncivilized have spewed forth. And by the way, while I'm on that subject, Ed, there have been a couple of very rude people. Inevitably, there always are. We are becoming not more, but very much less civilized. Ed, and I consider that to be part of what I call my little word, the phrase, the quickening.

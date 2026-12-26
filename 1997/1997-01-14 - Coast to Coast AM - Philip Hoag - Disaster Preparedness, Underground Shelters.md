@@ -563,7 +563,7 @@ Right, and I always recommend that people look at non-lethal means. You know, a 
 All right. So what's a good non-lethal means of stopping somebody intent on screwing up your air supply?
 
 [00:53:10] Philip Hoag:  
-Well, bear spray is is is one thing. You know, it incapacitates people. It doesn't create any real physical damage.
+Well, bear spray is one thing. You know, it incapacitates people. It doesn't create any real physical damage.
 
 [00:53:21] Art Bell:  
 What kind of spray?

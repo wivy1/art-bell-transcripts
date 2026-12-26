@@ -1410,7 +1410,7 @@ The interesting thing about all of these daring things is, of course, that I'm n
 Sure.
 
 [01:21:49] David Brin:  
-Or Discover magazine is a very good one. Well, in any event, my my my training was as a physicist, as an astronomer. So, when I talk about aliens and and things like that,
+Or Discover magazine is a very good one. Well, in any event, my training was as a physicist, as an astronomer. So, when I talk about aliens and and things like that,
 
 [01:22:00] Art Bell:  
 Oh, and we will.

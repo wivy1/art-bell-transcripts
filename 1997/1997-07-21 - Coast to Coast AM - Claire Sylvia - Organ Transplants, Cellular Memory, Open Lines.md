@@ -2389,7 +2389,7 @@ I'm wondering that too. I don't know. It's intriguing what's happening. It's exc
 I was going to ask about that.
 
 [02:25:18] Claire Sylvia:  
-Yeah, I don't know if that really is going to work because of my own experience and my own thought on it. I'm very excited about what's happening and the fact that scientists are studying now, the things that I'm talking about, and that the discussion is is is happening now, but some of the other things that are coming along, if they're misused, I think could be potentially dangerous.
+Yeah, I don't know if that really is going to work because of my own experience and my own thought on it. I'm very excited about what's happening and the fact that scientists are studying now, the things that I'm talking about, and that the discussion is happening now, but some of the other things that are coming along, if they're misused, I think could be potentially dangerous.
 
 [02:25:46] Art Bell:  
 You know, cloning is an obvious source of organs, but it's kind of a nightmare to contemplate, and we so we have a very uncertain future with all of this. East of the Rockies, you're on the air with Claire Sylvia near Boston. Hi, hello there.
@@ -2746,7 +2746,7 @@ Well, they're still doing them in different centers, but the shortage program of
 Are you convinced that if the doctors would pay more attention to the spiritual side of it, along with the medical side of it, that the success rate would go way up?
 
 [02:44:06] Claire Sylvia:  
-Well, I think they need to pay more attention to it. Yes, I don't know if the doctors can. I think the tunnel vision is is is necessary for them to do the miracles and the work that they're doing in their field. That the other people with the spiritual and the imagination and what the things we're talking about needs to be addressed. But let that be addressed by different people. Just be open to it, not as closed minded.
+Well, I think they need to pay more attention to it. Yes, I don't know if the doctors can. I think the tunnel vision is necessary for them to do the miracles and the work that they're doing in their field. That the other people with the spiritual and the imagination and what the things we're talking about needs to be addressed. But let that be addressed by different people. Just be open to it, not as closed minded.
 
 [02:44:30] Art Bell:  
 All right, Claire, we're at the end of an hour. I have one hour of show left, but I have you up in the middle of the night, and I suspect you need to get sleep. So, Claire, thank you.

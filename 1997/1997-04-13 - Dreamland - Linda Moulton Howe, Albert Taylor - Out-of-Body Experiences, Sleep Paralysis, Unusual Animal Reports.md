@@ -248,7 +248,7 @@ Well, that-that's 90% of it, right there, the desire.
 So when you went to your doctor, your doctor said, "Look, there is nothing physically wrong."
 
 [00:40:59] Albert Taylor:  
-Right, because I went through all kinds of neurological tests, and and this was what what was interesting is see when I finally mustered the the the words to tell the doctor why I was really there, she even said, "Oh, you're okay. That happens to me all the time. So, see, she even had no idea of what this particular phenomenon was. She just assumed there was something natural. And I've heard people say that everyone experiences this because the body releases a chemical to paralyze you at night so you don't act out your dreams. But I found that that's not quite true.
+Right, because I went through all kinds of neurological tests, and and this was what what was interesting is see when I finally mustered the words to tell the doctor why I was really there, she even said, "Oh, you're okay. That happens to me all the time. So, see, she even had no idea of what this particular phenomenon was. She just assumed there was something natural. And I've heard people say that everyone experiences this because the body releases a chemical to paralyze you at night so you don't act out your dreams. But I found that that's not quite true.
 
 [00:41:32] Art Bell:  
 Would it be true then that a sleepwalker doesn't have enough of that chemical?

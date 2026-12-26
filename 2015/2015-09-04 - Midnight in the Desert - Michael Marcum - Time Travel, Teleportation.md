@@ -449,7 +449,7 @@ Aluminum. So yeah. Yeah,
 Good idea. Okay. What about laser? Did you still fire it with a laser?
 
 [00:27:19] Michael Marcum:  
-Well, that's another thing too. Basically, well, what I ended up doing is I ended up rebuilding the the the CD laser, I guess you could say. Actually, what I did is ended up starting another one. Just got another CD player. So.
+Well, that's another thing too. Basically, well, what I ended up doing is I ended up rebuilding the CD laser, I guess you could say. Actually, what I did is ended up starting another one. Just got another CD player. So.
 
 [00:27:36] Art Bell:  
 Yeah, they're cheap.

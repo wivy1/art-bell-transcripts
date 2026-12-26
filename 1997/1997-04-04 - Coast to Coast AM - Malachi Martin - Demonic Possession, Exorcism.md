@@ -1448,7 +1448,7 @@ She just knows.
 She just knows, and mothers have it sometimes for their children, and fathers for their wives, and people related by blood. But there are further gifts, though. There are other gifts, as telekinesis, and there's also some people have a participation in a gift which they can develop, unfortunately, of affecting physically at a distance. And we sometimes we put that as a curse.
 
 [02:17:58] Art Bell:  
-So this middle area is is is neither good nor evil, but perhaps has most things both.
+So this middle area is neither good nor evil, but perhaps has most things both.
 
 [02:18:06] Malachi Martin:  
 Yes, it is. It's utilized by the demons, and if I can be attracted to that plateau, and exercise those gifts, if I have some of them, and a lot of us have remnants of these in our beings, I can be deceived. I can be taken over. And that's why channeling and remote viewing is so dangerous, or things like the Ouija board or transcendental meditation. Why? Because you open up your mind and soul. You say, "Come in, whoever you are. Come in and talk to me."

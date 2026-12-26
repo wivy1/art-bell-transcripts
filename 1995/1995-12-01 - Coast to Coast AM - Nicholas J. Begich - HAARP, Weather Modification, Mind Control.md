@@ -351,7 +351,7 @@ And before the way those were created was upper atmospheric detonation of thermo
 That's right.
 
 [00:46:54] Nicholas J. Begich:  
-Problem is, it's a little messy, okay, from a technological standpoint. But think about the rush now. Everyone's saying, okay, let's get rid of the thermonuclears, and you got to wonder, what do they got to replace it? Well, this technology, according to the patents, is is is exceptional for that application because you're saying they can create
+Problem is, it's a little messy, okay, from a technological standpoint. But think about the rush now. Everyone's saying, okay, let's get rid of the thermonuclears, and you got to wonder, what do they got to replace it? Well, this technology, according to the patents, is exceptional for that application because you're saying they can create
 
 [00:47:12] Art Bell:  
 An EMP pulse without a nuclear detonation.

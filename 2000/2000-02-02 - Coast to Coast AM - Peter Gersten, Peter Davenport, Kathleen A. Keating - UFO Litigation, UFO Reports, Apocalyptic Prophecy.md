@@ -3122,7 +3122,7 @@ It is possible. I've heard rumors that when there may be a shakeup coming in whe
 Really interesting, though.
 
 [02:56:20] Kathleen A. Keating:  
-George Washington had a vision that he did see a cardinal heading this country, and it may be that he saw the the the Pope that follows John Paul II.
+George Washington had a vision that he did see a cardinal heading this country, and it may be that he saw the Pope that follows John Paul II.
 
 [02:56:31] Art Bell:  
 All right, west of the Rockies, you're on the air with Kathleen Keating. Hi.

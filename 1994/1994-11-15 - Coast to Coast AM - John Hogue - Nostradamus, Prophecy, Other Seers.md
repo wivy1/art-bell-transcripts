@@ -660,7 +660,7 @@ And I recall presences there who were very loving and impressing upon me without
 Did you? Did you, John? Sorry, I've got to ask these questions. Did you have a consciousness as you have at this moment as you talk with us? Was there a consciousness, or was it something beyond what we know as consciousness?
 
 [01:08:19] John Hogue:  
-Well, I would say it was my first very strong, one of my first very strong tastes of a glimpse of what our consciousness can be, if we get beyond our identifications with our conditionings, our predictability, our, our, our ideas that we just take for granted as truth, when in fact we never - And unfortunately, most cultures don't even help us to question everything and to doubt everything that is put in our brains as children.
+Well, I would say it was my first very strong, one of my first very strong tastes of a glimpse of what our consciousness can be, if we get beyond our identifications with our conditionings, our predictability, our ideas that we just take for granted as truth, when in fact we never - And unfortunately, most cultures don't even help us to question everything and to doubt everything that is put in our brains as children.
 
 [01:08:53] Art Bell:  
 So it was a raised consciousness.

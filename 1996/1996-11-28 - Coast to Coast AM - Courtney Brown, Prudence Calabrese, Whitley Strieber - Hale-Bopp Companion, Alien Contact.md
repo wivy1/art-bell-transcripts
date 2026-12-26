@@ -1216,7 +1216,7 @@ Hi, Art.
 I just got a fax, and it retrenches some of what we've already done. But the question is, could this object be using the comet for its energy or propulsion system, or itself creating some kind of fusion that is heating the comet again, accounting for the outgassing before there should have been outgassing?
 
 [01:43:21] Prudence Calabrese:  
-Oh, sure. Any of those possibilities are are are possible. We really don't know what is propelling this object along, and we still don't know whether or not it's some type of interdimensional object. In other words, able to zap in and out of our universe, our visible universe. Right. It does emit light and it does seem to be affecting the comet in various ways. So those are our possibilities.
+Oh, sure. Any of those possibilities are possible. We really don't know what is propelling this object along, and we still don't know whether or not it's some type of interdimensional object. In other words, able to zap in and out of our universe, our visible universe. Right. It does emit light and it does seem to be affecting the comet in various ways. So those are our possibilities.
 
 [01:43:54] Art Bell:  
 Where there's that much light, there's probably some heat.

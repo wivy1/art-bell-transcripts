@@ -399,7 +399,7 @@ Okay, let's talk about a couple of different different effects. First, let's tal
 Oh my, that's very low.
 
 [01:27:04] Nicholas J. Begich:  
-Yes, and this happens to correlate to the predominant brain waves of human beings. And what we know from the research and literature is that the ability to entrain or lock on to human brainwaves is is is now fairly well known and understood.
+Yes, and this happens to correlate to the predominant brain waves of human beings. And what we know from the research and literature is that the ability to entrain or lock on to human brainwaves is now fairly well known and understood.
 
 [01:27:22] Art Bell:  
 Absolutely.

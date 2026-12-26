@@ -2131,7 +2131,7 @@ I hear they mentioned me on Seven Days the other day.
 Did you watch it yet?
 
 [02:48:28] Art Bell:  
-No, I, I, I have not. I've heard the audio. Somebody sent me the audio in a wave file, but I have not seen the program yet.
+No, I have not. I've heard the audio. Somebody sent me the audio in a wave file, but I have not seen the program yet.
 
 [02:48:35] Caller 9:  
 Movie writers out there listening now can take the best you've ever read from the future letter and create a movie as if it were fiction and make it so. Copy?

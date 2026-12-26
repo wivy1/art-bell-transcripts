@@ -1127,7 +1127,7 @@ All right, very quickly. Time for one last, I think, wild card line. You're on t
 [01:52:42] Caller 13:  
 Hi, good evening, Art. Richard, say, I'm in Pocatello, [unclear] Bob, and we are listening to KVEG. You know, following up on this idea about disinformation, I mean, I understand it's possible. Of course, you don't hear much about it anymore. But 20 years ago, the government was experimenting around with high, high-power pulsed CO2 lasers, and it is possible to create, with known technology, create these crop circles and things using infrared radiation at the very high power levels from space. And of course, what this woman said brought that to mind. It would occur probably in a few milliseconds, and you might see some ionization occur overhead as it came through the ionized layers.
 
-But but to what end? I mean, as you look, Brzezinski's book Between Two Ages, it talks about, you know, the, the, the East and the West uniting and in the ecological battle.
+But but to what end? I mean, as you look, Brzezinski's book Between Two Ages, it talks about, you know, the East and the West uniting and in the ecological battle.
 
 [01:53:51] Art Bell:  
 All right, sir, I'm afraid we're going to have to hold it there. I appreciate the question. It really concerns crop circles, and of course, Linda had an incredible piece at the beginning about regarding the videotape and the formation of a crop circle in about a second, they've got that on videotape. Doctor, any comments on crop circles and the possibility of origin?

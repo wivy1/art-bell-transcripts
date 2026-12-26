@@ -1059,7 +1059,7 @@ Availed.
 Well, I was wondering if in your meditations you can communicate with that aspect and see if you get more knowledge about, not only your own self but about society's shadow side.
 
 [01:46:21] Caller 4 (Mike):  
-Well, I, I, I read a little book. Some guy I can't remember his name in the 1920s wrote a book about the shadow. But another interesting thing happened where I was asleep in bed.
+Well, I read a little book. Some guy I can't remember his name in the 1920s wrote a book about the shadow. But another interesting thing happened where I was asleep in bed.
 
 [01:46:32] Art Bell:  
 Well, I don't understand how you kept your cool during that. If a being like that walked in on me, I'd say, "Okay, your death, I'm ready. Let's go."

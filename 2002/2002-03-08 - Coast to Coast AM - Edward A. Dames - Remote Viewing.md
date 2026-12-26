@@ -1411,7 +1411,7 @@ Oh no no, it's a it's not an experiment, it's a demonstration in case you needed
 What were you proposing to do to my clock? Let me just ask that.
 
 [01:52:20] Edward A. Dames:  
-Well, mine, the psychokinetic effect, sort of a big PK party on the air, and your clock would be the recipient of this. would be to turn all your listening audience's attention to the magnet in the clock, because the psychokinetic effect is is is very influential in magnetic fields. There's what I call a pre-quantum field, and just just below the magnetic field, there's an effect. And everybody's mind that turn if everyone turned their attention, if for instance to your clock when I said go,
+Well, mine, the psychokinetic effect, sort of a big PK party on the air, and your clock would be the recipient of this. would be to turn all your listening audience's attention to the magnet in the clock, because the psychokinetic effect is very influential in magnetic fields. There's what I call a pre-quantum field, and just just below the magnetic field, there's an effect. And everybody's mind that turn if everyone turned their attention, if for instance to your clock when I said go,
 
 [01:52:57] Art Bell:  
 Yes,
@@ -1471,7 +1471,7 @@ That's right. And that's why you would not do it.
 I wouldn't do it.
 
 [01:55:26] Edward A. Dames:  
-That's why I'm orchestrating this. And tonight has to happen while you sleep, Art. My experience with healing and watching tumors shrink and those kinds of things-when you when you do, when you do use prayer, the recipient is is is healed when they sleep. So when you go to sleep tonight, that's when it happens. Your clock, on the other hand.
+That's why I'm orchestrating this. And tonight has to happen while you sleep, Art. My experience with healing and watching tumors shrink and those kinds of things-when you when you do, when you do use prayer, the recipient is healed when they sleep. So when you go to sleep tonight, that's when it happens. Your clock, on the other hand.
 
 [01:55:48] Art Bell:  
 Well, I don't know what to tell you about my clock. It's still ticking. This, by the way, it's an it's a

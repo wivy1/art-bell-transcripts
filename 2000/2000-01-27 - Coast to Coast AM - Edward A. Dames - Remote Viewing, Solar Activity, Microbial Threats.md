@@ -912,7 +912,7 @@ I had been looking for Paula's address and phone number for months. She's a clos
 You're kidding! You're kidding!
 
 [01:15:53] Edward A. Dames:  
-No, oh no! In fact, she was so good, I hired her. In fact, she worked the O.J. Simpson project, the the the Nicole Simpson murder weapon project, and several others. In fact, some military projects. I even commissioned her. She was that good.
+No, oh no! In fact, she was so good, I hired her. In fact, she worked the O.J. Simpson project, the Nicole Simpson murder weapon project, and several others. In fact, some military projects. I even commissioned her. She was that good.
 
 [01:16:11] Art Bell:  
 She didn't say a word.

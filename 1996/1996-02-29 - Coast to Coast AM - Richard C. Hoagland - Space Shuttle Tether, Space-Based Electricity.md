@@ -308,7 +308,7 @@ Well, this tether was more than 10 times stronger, terms of tensile strength, be
 No sharks.
 
 [00:17:48] Richard C. Hoagland:  
-[unclear: Ten]. No sharks. No. No bluefin tuna. So when you look at the close-ups, now I have freeze-framed and grabbed frames from the video and put them into Photoshop and other programs, and I've zoomed in and enlarged and enhanced, this tether looks like it has fried and pulled apart like taffy. All right, meaning it melted and under the twenty-four pounds, you know. Tell you what, everybody does an experiment now. You you you get a candle out and you get a plastic soda straw, and you put the soda straw so that the candle is in the middle of it. And when it's beginning to melt, you pull the soda straw apart.
+[unclear: Ten]. No sharks. No. No bluefin tuna. So when you look at the close-ups, now I have freeze-framed and grabbed frames from the video and put them into Photoshop and other programs, and I've zoomed in and enlarged and enhanced, this tether looks like it has fried and pulled apart like taffy. All right, meaning it melted and under the twenty-four pounds, you know. Tell you what, everybody does an experiment now. You get a candle out and you get a plastic soda straw, and you put the soda straw so that the candle is in the middle of it. And when it's beginning to melt, you pull the soda straw apart.
 
 [00:18:27] Art Bell:  
 Right.

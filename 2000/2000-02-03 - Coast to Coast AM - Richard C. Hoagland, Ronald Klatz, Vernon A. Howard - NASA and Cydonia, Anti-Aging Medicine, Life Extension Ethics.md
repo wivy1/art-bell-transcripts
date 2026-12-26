@@ -806,7 +806,7 @@ That's a very good point. But by the time I wrote that book, I had already becom
 Yes, but Doctor, our entire society now demands that we die. I mean, it's set up that way. Insurance companies. What would become of them? Everything you could talk about, everything you could imagine, would change. Can we really, are we really prepared in the kind of time that Dr. Klatz is talking about to go through this kind of change? It's unimaginable.
 
 [01:11:29] Vernon A. Howard:  
-Art, I think that is is is precisely the question to ask, and in my own opinion, the answer is no. We are not prepared, and that's why we're having this conversation. Let me just add this. I think ageism is perhaps the last casual prejudice, rampant in the workplace and far beyond. And our society's preconceptions of age and aging are shaped by centuries of hardship, disease, and resignation to relative well, let's call it shortevity, and the religious, artistic, and cultural expressions engendered by that condition. So as a consequence, we have inherited a legacy of ageism in our personal lives, in corporate life, in education, in the media, and the popular press. That must change, if future longer-lived generations are to reach their full potential as responsible and productive citizens in a democratic society. No, we're not ready for that.
+Art, I think that is precisely the question to ask, and in my own opinion, the answer is no. We are not prepared, and that's why we're having this conversation. Let me just add this. I think ageism is perhaps the last casual prejudice, rampant in the workplace and far beyond. And our society's preconceptions of age and aging are shaped by centuries of hardship, disease, and resignation to relative well, let's call it shortevity, and the religious, artistic, and cultural expressions engendered by that condition. So as a consequence, we have inherited a legacy of ageism in our personal lives, in corporate life, in education, in the media, and the popular press. That must change, if future longer-lived generations are to reach their full potential as responsible and productive citizens in a democratic society. No, we're not ready for that.
 
 [01:12:22] Art Bell:  
 All right. When you hear that, Doctor Klatz, knowing the way the science is moving right now, and I know that you know the way it's moving, what do you say?
@@ -1024,7 +1024,7 @@ Well,
 But there are some. I'm not trying to. There are there are really some very serious questions, Doctor Howard.
 
 [01:30:57] Vernon A. Howard:  
-Yeah, no, no, I don't think Doctor Klatz is is is is is doing that at all. Always is a you know an honourable disagreement here. The vision that he sets out is indeed, I think, a positive and idealistic one.
+Yeah, no, no, I don't think Doctor Klatz is doing that at all. Always is a you know an honourable disagreement here. The vision that he sets out is indeed, I think, a positive and idealistic one.
 
 [01:31:14] Art Bell:  
 Sure.

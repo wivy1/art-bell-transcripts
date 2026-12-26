@@ -1250,7 +1250,7 @@ All right, here, here, here, and I provided the forum for Mr. Dilettoso to fight
 But Dilettoso wasn't the only issue here. Frances Barwood was involved. The field was involved. The politics was involved. It's not simply about Jim Dilettoso.
 
 [02:29:29] Art Bell:  
-People have been sticking pins in Frances for a long time now, and they will continue to do so. And the rest of us who are involved in this kind of thing that's part of the game. But and I agree with you. Fine, you can stick pins back, but you've got you know it goes back to your comment about the herd and the, the, the one sick one that is gonna be culled out. I know it sounds cruel, but if we are going to stand, Stephen, we have got to stand strong, and we've got to have a strong herd. And I really like Jim Dilettoso. I like the man, but he destroyed himself.
+People have been sticking pins in Frances for a long time now, and they will continue to do so. And the rest of us who are involved in this kind of thing that's part of the game. But and I agree with you. Fine, you can stick pins back, but you've got you know it goes back to your comment about the herd and the one sick one that is gonna be culled out. I know it sounds cruel, but if we are going to stand, Stephen, we have got to stand strong, and we've got to have a strong herd. And I really like Jim Dilettoso. I like the man, but he destroyed himself.
 
 [02:30:14] Stephen Bassett:  
 Yeah, Jim had a bad day. But again, I'm not going to be pinned on this, Art. I'm telling you that this is a rotten article, and I'm going to show that it's rotten, and then we'll deal with Jim Dilettoso.

@@ -742,7 +742,7 @@ On this video, what's really astonishing is there's a sequence where the ground 
 Sure.
 
 [01:11:39] Richard C. Hoagland:  
-Why would he be interested in just more crud? The answer is because this crud is doing something that no crud can do. Anyway, before you see it, you can't make a decision. My my my point and answer to their statement last night is that you have two different modes of handling the TV data from the shuttle.
+Why would he be interested in just more crud? The answer is because this crud is doing something that no crud can do. Anyway, before you see it, you can't make a decision. My point and answer to their statement last night is that you have two different modes of handling the TV data from the shuttle.
 
 [01:11:57] Art Bell:  
 Well, I know that when they're in there and we get a sort of a lineup of all the astronauts, men and women, saying hi, and it's wonderful up here, and we're having a great time. Wish you were here, whatever they say. That's live.

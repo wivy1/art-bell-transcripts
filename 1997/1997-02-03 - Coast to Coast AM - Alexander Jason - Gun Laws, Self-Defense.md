@@ -155,7 +155,7 @@ Right. I mean, there's no reason to shoot them. Here's the thing: every state ha
 Right.
 
 [00:14:40] Alexander Jason:  
-And they're going to look at you and they're going to listen to you, and what you say is going to place you either in the category of a suspect or a victim who had to shoot. And one of the the the most important things is the concept that you have to understand: if you're using a gun for self-defense, you have to be in the situation, where you can demonstrate that it was a last resort, that you didn't want to shoot the person, but you had to. In other words, you shoot for your life.
+And they're going to look at you and they're going to listen to you, and what you say is going to place you either in the category of a suspect or a victim who had to shoot. And one of the most important things is the concept that you have to understand: if you're using a gun for self-defense, you have to be in the situation, where you can demonstrate that it was a last resort, that you didn't want to shoot the person, but you had to. In other words, you shoot for your life.
 
 [00:15:09] Art Bell:  
 You should not be joyful at taking one more punk off the streets.

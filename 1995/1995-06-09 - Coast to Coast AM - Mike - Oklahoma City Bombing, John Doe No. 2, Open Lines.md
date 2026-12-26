@@ -1751,7 +1751,7 @@ All right. Can you tell the story of the brown pickup truck, and then tell us wh
 [02:03:55] Mike:  
 Certainly, I can tell you that within minutes after the bombing on April 19th, there was an all-points bulletin put out, which was broadcast on KFOR-TV for a brown pickup, late model, smoked windows, tinted windows, and a smoke-colored bug screen, with at least two Middle Eastern-looking male occupants. That went on for a few hours. Then, for some reason, it was taken off the APB. There were numerous, you know, over scanner traffic. You hear numerous people being pulled over in brown trucks. It kind of disappeared after a day or so. It kind of fell off the media.
 
-Then it was kind of brought back into the picture when they originally- the media or the FBI originally started investigating Fortier and said his truck, that cream-colored one, had ammonium nitrate in it, and then it was kind of thrust back into the picture. So that made us wonder, and we went back and we, we, we went from there. We don't know where the truck's at. I personally don't. I know Jayna doesn't know.
+Then it was kind of brought back into the picture when they originally- the media or the FBI originally started investigating Fortier and said his truck, that cream-colored one, had ammonium nitrate in it, and then it was kind of thrust back into the picture. So that made us wonder, and we went back and we went from there. We don't know where the truck's at. I personally don't. I know Jayna doesn't know.
 
 We can tell you with the new eyewitness that came forward in fear and was scared, but what knew it was something she felt in her heart she had to do.
 

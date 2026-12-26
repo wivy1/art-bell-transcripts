@@ -400,7 +400,7 @@ Correct. And as you've talked about on the chemtrails and the level of denial wh
 So basically, if a tree sitter is going to be removed, they're going to have to bodily carry them out of there. Is what it comes down to, huh?
 
 [00:36:03] Dirt:  
-Correct, or remove them with some kind of chemical agent. We've had people pepper sprayed in street trees in our town a couple years back, and Amnesty International actually sent a letter condemning our city's behavior for pepper spraying people. They could remove them by force, but I think it's highly unlikely because it's so incredibly risky, and I don't think all the money in the world is is is is good enough for a climber to take that extreme of a risk. We do want to see a peaceful resolution and a peaceful outcome, and that really has to do with the thoughts and fantasies and realities that we that each and every one of us create.
+Correct, or remove them with some kind of chemical agent. We've had people pepper sprayed in street trees in our town a couple years back, and Amnesty International actually sent a letter condemning our city's behavior for pepper spraying people. They could remove them by force, but I think it's highly unlikely because it's so incredibly risky, and I don't think all the money in the world is good enough for a climber to take that extreme of a risk. We do want to see a peaceful resolution and a peaceful outcome, and that really has to do with the thoughts and fantasies and realities that we that each and every one of us create.
 
 [00:36:44] Art Bell:  
 Let's get let's have that. What is the resolution you want to see?

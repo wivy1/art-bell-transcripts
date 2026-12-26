@@ -446,7 +446,7 @@ Well, I think the coalition, which was put together by President Bush on the tel
 Right.
 
 [00:50:01] Andrew Killgore:  
-That was and that was the UN resolution. That was the limit. It it it didn't go beyond expelling, freeing Kuwait from Iraqi domination. Now, when the Iraqi army was fleeing for its life, and it set all the oil wells in Kuwait on fire, and a fantastic kind of a holocaust. It was an incredible thing. That was the option. People, some people said at the time, "Well, we stopped too soon. We should have kept going." I don't think we would have had anyone with us. The gentleman from Lubbock, Texas, we wouldn't have had the Allies with us. We wouldn't have had the Arabs with us. I don't think. And Iraq is a big country. I lived. I lived a couple of years at the U.S. Embassy in the mid 1960s.
+That was and that was the UN resolution. That was the limit. It didn't go beyond expelling, freeing Kuwait from Iraqi domination. Now, when the Iraqi army was fleeing for its life, and it set all the oil wells in Kuwait on fire, and a fantastic kind of a holocaust. It was an incredible thing. That was the option. People, some people said at the time, "Well, we stopped too soon. We should have kept going." I don't think we would have had anyone with us. The gentleman from Lubbock, Texas, we wouldn't have had the Allies with us. We wouldn't have had the Arabs with us. I don't think. And Iraq is a big country. I lived. I lived a couple of years at the U.S. Embassy in the mid 1960s.
 
 [00:50:48] Art Bell:  
 Oh,

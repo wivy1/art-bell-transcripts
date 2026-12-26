@@ -879,7 +879,7 @@ Isn't that interesting? It just gets curiouser and curiouser and curiouser. And 
 You may,
 
 [01:26:27] Ronald Klatz:  
-You know, paraphrase that. You know, we live in a time, and again, I'm a futurist. I'm involved in biotechnology. I'm involved looking to the future of technology, and it's bright. I mean, we're on the cusp of cures for cancer, Alzheimer's disease, heart disease, diabetes. Stem cell technology is is is taking off.
+You know, paraphrase that. You know, we live in a time, and again, I'm a futurist. I'm involved in biotechnology. I'm involved looking to the future of technology, and it's bright. I mean, we're on the cusp of cures for cancer, Alzheimer's disease, heart disease, diabetes. Stem cell technology is taking off.
 
 [01:26:47] Art Bell:  
 Oh, you're right. We're going to talk about all that. Hold on, Doctor. We are at the top of the hour from the High Desert, the middle of the night, with some rough to take news. I'm Art Bell.

@@ -637,7 +637,7 @@ No, no, without without the renouncing. The time comes when you're asked to make
 Yes.
 
 [01:20:07] Malachi Martin:  
-And harassed terribly. And the major portion of cases that occupy my my my daily dealing with this are cases of obsession and harassment, and they're terribly distressing.
+And harassed terribly. And the major portion of cases that occupy my daily dealing with this are cases of obsession and harassment, and they're terribly distressing.
 
 [01:20:20] Art Bell:  
 What about the demographics of possession? We saw The Exorcist. Can a child be possessed?
@@ -895,7 +895,7 @@ What? If you go away and you pray, but you see, for instance, if I go into the g
 Have you ever wondered, doctor, about your own heart, about your own constitution, going into one of these?
 
 [01:50:19] Malachi Martin:  
-Yes, I have. Yes, I have, and my my my heart specialist has always warned me that that there's a danger there, and I know there is. There is, but you see, there's a. I mean, at the when you're over seventy, you know, the amount of good you can do in this world is limited because you're no longer twenty, twenty-five, thirty, and therefore whatever good you can do, you do if you're wise, because one day soon I'm going to take the high jump.
+Yes, I have. Yes, I have, and my heart specialist has always warned me that that there's a danger there, and I know there is. There is, but you see, there's a. I mean, at the when you're over seventy, you know, the amount of good you can do in this world is limited because you're no longer twenty, twenty-five, thirty, and therefore whatever good you can do, you do if you're wise, because one day soon I'm going to take the high jump.
 
 [01:50:53] Art Bell:  
 As we all shall.
@@ -1084,7 +1084,7 @@ One other time, I was listening to a talk radio program, and a woman was on who 
 Yes.
 
 [02:12:06] Caller 1 (Eva):  
-And I gave my name and my my my age and so on. And she said, you know, she said, there's a very strong presence of a man who's been with you for about 10 years, and you really need to do something about that.
+And I gave my name and my age and so on. And she said, you know, she said, there's a very strong presence of a man who's been with you for about 10 years, and you really need to do something about that.
 
 [02:12:18] Malachi Martin:  
 And was it accurate?

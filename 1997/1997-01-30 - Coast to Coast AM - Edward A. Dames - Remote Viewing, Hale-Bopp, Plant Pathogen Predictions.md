@@ -1261,7 +1261,7 @@ A lot of times in training, we look at- what we do for our trainees are what we 
 Well, here's a tough question for you. This is for the other 85%, Ed. What's your view of the afterlife?
 
 [01:55:49] Ed Dames:  
-It's there. I think personally, it's a better world, and it's a different world. A lot of the dark matter in the universe, the matter that's not accountable for, those worlds, those spheres are are are not dark when you have different eyes to live there with, and essentially we're reconstructed on those worlds. So so your personality continues. I won't get into all the spiritual dynamics in this conversation.
+It's there. I think personally, it's a better world, and it's a different world. A lot of the dark matter in the universe, the matter that's not accountable for, those worlds, those spheres are not dark when you have different eyes to live there with, and essentially we're reconstructed on those worlds. So so your personality continues. I won't get into all the spiritual dynamics in this conversation.
 
 [01:56:19] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames. Hi.

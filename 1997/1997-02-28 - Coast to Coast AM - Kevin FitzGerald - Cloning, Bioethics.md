@@ -1029,7 +1029,7 @@ So if we take something a little more common, it also works at present only in t
 I understand. Well, I the reason I said that is I was once told by a physician or a scientist that, with regard to the AIDS virus, he said, "When we get to the point where we can genetically change the color of your eyes, we'll be able to cure AIDS," and probably not until then.
 
 [01:58:09] Kevin FitzGerald:  
-Ah, well, I mean, the the the AIDS virus, what it does is gets into your cell and integrates itself in there in these particular T cells where it goes, but it can also hide away from the immune system, and so what he was talking about is the level of technology that would be needed to literally cure AIDS.
+Ah, well, I mean, the AIDS virus, what it does is gets into your cell and integrates itself in there in these particular T cells where it goes, but it can also hide away from the immune system, and so what he was talking about is the level of technology that would be needed to literally cure AIDS.
 
 [01:58:34] Art Bell:  
 So, in a general sense, you would agree with that, then?

@@ -348,7 +348,7 @@ Ah, that's that. Now you ask. Now you ask the question that is not being properl
 Please do.
 
 [00:44:59] Stan Tenen:  
-All right. First, let's state what's going on here. We have a situation where statisticians have determined that there are patterns. This information is being used by different groups of people with different preconceived notions to support their preconceived notions. The same patterns that the religious Bible scholars are saying prove that the Bible is prophetic, are being used by academic Bible scholars to prove that the text was deliberately encoded to include these patterns as kinds of checksums, and that the prophetic stuff is is is not legitimate.
+All right. First, let's state what's going on here. We have a situation where statisticians have determined that there are patterns. This information is being used by different groups of people with different preconceived notions to support their preconceived notions. The same patterns that the religious Bible scholars are saying prove that the Bible is prophetic, are being used by academic Bible scholars to prove that the text was deliberately encoded to include these patterns as kinds of checksums, and that the prophetic stuff is not legitimate.
 
 [00:45:37] Art Bell:  
 Checksums.

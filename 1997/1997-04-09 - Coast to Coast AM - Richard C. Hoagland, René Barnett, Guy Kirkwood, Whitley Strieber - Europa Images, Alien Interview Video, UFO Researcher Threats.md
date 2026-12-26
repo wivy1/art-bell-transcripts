@@ -1102,7 +1102,7 @@ Well, you'd think if they were malevolent, the last thing the government would w
 I agree.
 
 [01:13:12] Whitley Strieber:  
-It may be that the government itself is is is under some kind of a restraint. I don't know, but I do know this: that no matter what the visitors are, the situation is terribly complex,
+It may be that the government itself is under some kind of a restraint. I don't know, but I do know this: that no matter what the visitors are, the situation is terribly complex,
 
 [01:13:26] Art Bell:  
 And
@@ -1132,7 +1132,7 @@ He's, he's describing this. He's the person who brought the tape out.
 Victor,
 
 [01:14:55] Whitley Strieber:  
-Victor, yes, and he's describing the tape and describing the situation and some of the things he says are are are weak, to be frank. One of the things he says is that a telepath, that the man who is trying to interview the alien is a telepath, and the man who's sitting, seen sitting, in sort of in profile, sitting near the alien, and that the telepathic communication was unsuccessful because of the being's stress; it was incoherent, and that that whole scenario struck me as being made up or improbable in the same sense that the famous interview with, I believe, was Falcon, who turned out to be a gentleman named Richard Doty,
+Victor, yes, and he's describing the tape and describing the situation and some of the things he says are weak, to be frank. One of the things he says is that a telepath, that the man who is trying to interview the alien is a telepath, and the man who's sitting, seen sitting, in sort of in profile, sitting near the alien, and that the telepathic communication was unsuccessful because of the being's stress; it was incoherent, and that that whole scenario struck me as being made up or improbable in the same sense that the famous interview with, I believe, was Falcon, who turned out to be a gentleman named Richard Doty,
 
 [01:15:47] Art Bell:  
 Who

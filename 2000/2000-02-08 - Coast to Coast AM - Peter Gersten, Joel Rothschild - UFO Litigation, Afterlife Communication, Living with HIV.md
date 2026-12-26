@@ -1391,7 +1391,7 @@ Yes. I would assume so, but I don't know. You know, these were thrust upon me. I
 Do you now feel his presence really gone? In other words, from where it was when you would get occasional signals, messages suddenly gone. I mean, you can feel the vacuum.
 
 [01:58:12] Joel Rothschild:  
-Yep, absolutely. And I'm very sad to admit that. And you know, a lot of friends would would would probably say, "Oh, you're you're wrong," and he could never have left you. But yeah, it's not the same. It's not the same as it was in '95. You know, when these things were happening, bang, bang, bang, right after another.
+Yep, absolutely. And I'm very sad to admit that. And you know, a lot of friends would probably say, "Oh, you're you're wrong," and he could never have left you. But yeah, it's not the same. It's not the same as it was in '95. You know, when these things were happening, bang, bang, bang, right after another.
 
 [01:58:32] Art Bell:  
 Were there ever moments when you wished that presence that you felt, those voices that you heard were not happening?
@@ -1739,7 +1739,7 @@ Well, I'd say yes, wouldn't you?
 I would, but you know, I don't know. I mean, we're off into I don't know, caller. You experienced it. You tell us. I think we lost him. He was.
 
 [02:18:57] Joel Rothschild:  
-I mean, that sounds like it to me. I mean, I think the one thing that's happened, and to me, two things have happened, Art. I got the hate mail, and I got the the the name calling, and the other thing I got is the stories about people experiencing similar things and different things, in their own way, and that that's an example. Yeah.
+I mean, that sounds like it to me. I mean, I think the one thing that's happened, and to me, two things have happened, Art. I got the hate mail, and I got the name calling, and the other thing I got is the stories about people experiencing similar things and different things, in their own way, and that that's an example. Yeah.
 
 [02:19:19] Art Bell:  
 Yeah. Exactly.
