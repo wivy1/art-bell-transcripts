@@ -38,10 +38,16 @@ Well, yeah, we're all going to eventually die.
 Well, yes, but our cells are good for about 150 years. And
 
 [00:07:08] Art Bell:  
-Well, nobody's making that. No, there was one lady made it to about one twenty.
+Well, nobody's making that.
+
+[00:07:10] Wayne Green:  
+No.
+
+[00:07:11] Art Bell:  
+There was one lady made it to about one twenty, I believe.
 
 [00:07:14] Wayne Green:  
-Twenty something, right? Yeah. But even she was poisoning herself. She smoked up until she was about a hundred.
+One twenty-something, right? Yeah. But even she was poisoning herself. She smoked up until she was about a hundred.
 
 [00:07:21] Art Bell:  
 I know. I take great solace in that fact.

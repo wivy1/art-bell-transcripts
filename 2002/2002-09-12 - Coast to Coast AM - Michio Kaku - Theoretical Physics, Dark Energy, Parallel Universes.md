@@ -806,13 +806,31 @@ Yes. It may take a while before we have quantum teleportation.
 Perhaps so, but I mean that's why I asked you how much coincidence you're willing to believe in.
 
 [01:19:43] Michio Kaku:  
-Well, I haven't seen these experiments, so I can't say. You know, I'm a scientist, and we tend to like to look at the data. You know, the beef, the smoking gun, as they say. And until I see the smoking gun, I can't really say. However, there is a mechanical engineer at Princeton who claims that by thinking, you can affect the motion of a small little steel ball bearings that fall down a cascade.
+Well, I haven't seen these experiments, so I can't say. You know, I'm a scientist, and we tend to like to look at the data. You know, the beef, the smoking gun, as they say. And until I see the smoking gun, I can't really say. However, there is a mechanical engineer at Princeton who claims that by thinking, you can affect the motion of a small little steel ball bearings
+
+[01:20:07] Art Bell:  
+That's right.
+
+[01:20:07] Michio Kaku:  
+That fall down a cascade.
 
 [01:20:09] Art Bell:  
-Same effect. Lot of balls. Same effect. Yeah.
+Same effect.
+
+[01:20:09] Michio Kaku:  
+Waterfall.
+
+[01:20:10] Art Bell:  
+Same effect. Yeah.
 
 [01:20:11] Michio Kaku:  
-Yeah. He claims that by thinking he can change the pattern of a pile of ball bearings as they fall over like a little waterfall. Okay, it forms a big pile on the bottom of the waterfall, of course, right? Right. He claims he can affect the shape of the pile. Okay. Well, I don't know. I haven't seen the numbers, but yeah, there is a mechanical engineer at Princeton who claims this. I want to see the hard data. Okay.
+Yeah. He claims that by thinking he can change the pattern of a pile of ball bearings as they fall over like a little waterfall. Okay, it forms a big pile on the bottom of the waterfall, of course, right?
+
+[01:20:25] Art Bell:  
+Right.
+
+[01:20:25] Michio Kaku:  
+He claims he can affect the shape of the pile. Okay. Well, I don't know. I haven't seen the numbers, but yeah, there is a mechanical engineer at Princeton who claims this. I want to see the hard data. Okay.
 
 [01:20:37] Art Bell:  
 I'm sure after some of the shows we did, they. I bet you got to see the Princeton charts of the 9/11 non-random generator.
@@ -1208,19 +1226,43 @@ It's possible within the next 10 to 15 years. NASA is going to be sending up wha
 Of course. But I mean, when we get to the life part, then would we infer that they're so far ahead of us that they left electromagnetic type communications in the dust millions or billions of years ago, or they just don't care to contact us, or don't care whether we're here or not?
 
 [01:49:19] Michio Kaku:  
-Well, I think it's a combination of the above. I think they may have abandoned using simple electromagnetic radiation. It goes back to the person who lost his keys, and he looks underneath a lamppost, even though that's not where he dropped his keys. And he looks underneath the lamppost because that's where the light is, right? Okay. But the key, of course, dropped outside where the light is illuminating. So in other words, scientists only look where it's easy. Okay. We look at electromagnetic radiation, radio in the hydrogen frequency, because that's easy. We haven't done the hard stuff, which is to look at all spectrums, and we haven't looked at other kinds of radiation, neutrino radiation. There's a lot of radiation besides electromagnetic radiation. We haven't looked at these things because our instruments are not fine enough. We can just barely detect neutrinos at the present time with our devices. Neutrinos, for example, could go right through stars. Okay. It'd be the ideal form for a very very advanced civilization is to use neutrinos because it would go right through star systems and galaxies, you wouldn't have interference, static to worry about, and we can just barely pick up the neutrinos with our underground salt mines at the present time. So all I'm saying is, first of all, we don't really know for sure; we're speculating. But my attitude is, first of all, that they're going to be using other frequencies, other kinds of radiation. B, that they could be communicating in ways so far beyond us that we're just like ants.
+Well, I think it's a combination of the above. I think they may have abandoned using simple electromagnetic radiation. It goes back to the person who lost his keys, and he looks underneath a lamppost, even though that's not where he dropped his keys. And he looks underneath the lamppost because that's where the light is.
+
+[01:49:36] Art Bell:  
+Right.
+
+[01:49:36] Michio Kaku:  
+Okay. But the key, of course, dropped outside where the light is illuminating.
+
+[01:49:40] Art Bell:  
+Uh-huh.
+
+[01:49:40] Michio Kaku:  
+So in other words, scientists only look where it's easy. Okay. We look at electromagnetic radiation, radio in the hydrogen frequency, because that's easy. We haven't done the hard stuff, which is to look at all spectrums, and we haven't looked at other kinds of radiation, neutrino radiation. There's a lot of radiation besides electromagnetic radiation. We haven't looked at these things because our instruments are not fine enough. We can just barely detect neutrinos at the present time with our devices. Neutrinos, for example, could go right through stars. Okay. It'd be the ideal form for a very very advanced civilization is to use neutrinos because it would go right through star systems and galaxies, you wouldn't have interference, static to worry about, and we can just barely pick up the neutrinos with our underground salt mines at the present time. So all I'm saying is, first of all, we don't really know for sure; we're speculating. But my attitude is, first of all, that they're going to be using other frequencies, other kinds of radiation. B, that they could be communicating in ways so far beyond us that we're just like ants.
 
 [01:50:40] Art Bell:  
 Or that is, if they have even attempted to communicate. In other words, isn't it possible that a life form would exist that would have and could evolve even technically and have absolutely no interest because of the way they're made up?
 
 [01:50:56] Michio Kaku:  
-Yeah, because we're so arrogant to believe that anyone who's out there is going to come to us, visit us, and give us trinkets and beads? Right. They take us to our leader.
+Yeah, because we're so arrogant to believe that anyone who's out there is going to come to us, visit us,
+
+[01:51:01] Art Bell:  
+Right.
+
+[01:51:01] Michio Kaku:  
+And give us trinkets and beads,
+
+[01:51:02] Art Bell:  
+Right.
+
+[01:51:03] Michio Kaku:  
+And they take us to our leader, right?
 
 [01:51:04] Art Bell:  
-That's right.
+That's right. Yes.
 
 [01:51:05] Michio Kaku:  
-Yes. I don't do that to ants, so why should they do it to us? Right. So we're so arrogant to believe that they're going to go out of their way, go out of their way to visit us, make contact, and give us all sorts of energy and power and medicine and stuff like that.
+I don't do that to ants, so why should they do it to us? Right. So we're so arrogant to believe that they're going to go out of their way, go out of their way to visit us, make contact, and give us all sorts of energy and power and medicine and stuff like that.
 
 [01:51:18] Art Bell:  
 No, but then on the other hand, Professor, I was out in the middle of the street yesterday with my wife, and we were watching this ant carry this long stick about three times bigger than he was. He was carrying this stick for whatever reason across the road, and we just stood there and watched the ant.
@@ -1262,7 +1304,19 @@ Then we're very interesting. Then the probe should pick up Type 1 activity. Okay
 But at that point, would that be from the perspective? Isn't there an even shot that from their perspective, that might be as dangerous and negative as we imagine it might be positive? And you know all the warm and fuzzy.
 
 [01:53:17] Michio Kaku:  
-No, I think it's going to be very positive because once you're Type 1, you're planetary, and you have you know centuries to work out you know sectarian, religious, racial, nationalistic, fundamentalist passions that we inherited from the swamp, from the forest, and we'll have you know many hundreds of years stuck on this planet because you know we're not going to terraform Mars in any time soon. We're going to be stuck on the Earth for a while, right? And as a consequence, we're going to have many centuries by which to work out all the differences we have, and so at that point we become truly interesting to a civilization. When you were watching the ants, right? Yes. You didn't want to communicate with them because you didn't have much to offer.
+No, I think it's going to be very positive because once you're Type 1, you're planetary, and you have you know centuries to work out you know sectarian, religious, racial, nationalistic, fundamentalist passions that we inherited from the swamp, from the forest, and we'll have you know many hundreds of years stuck on this planet because you know we're not going to terraform Mars in any time soon. We're going to be stuck on the Earth for a while.
+
+[01:53:43] Art Bell:  
+Right.
+
+[01:53:44] Michio Kaku:  
+And as a consequence, we're going to have many centuries by which to work out all the differences we have, and so at that point we become truly interesting to a civilization. When you were watching the ants, right?
+
+[01:53:55] Art Bell:  
+Yes.
+
+[01:53:55] Michio Kaku:  
+You didn't want to communicate with them because you didn't have much to offer.
 
 [01:53:58] Art Bell:  
 No.
@@ -1694,7 +1748,19 @@ That's right. You have to be very careful. The end product of fusion is neutrons
 His second question involved the theory of everything, and he's essentially asking, how do we pursue that which we don't fully understand?
 
 [02:35:52] Michio Kaku:  
-Okay, it's a valid question. We have four fundamental forces. Some people have looked for a fifth, like maybe psychic power, ESP, or mind reading, or whatever. We have four established forces. First is gravity, which holds the solar system together. Second is the electromagnetic force, which lights up the cities, creates laser beams and radar and microwaves. Then the next two are the weak and the strong nuclear force, the force of radioactive decay, the force that lights up our sun and the stars. Now these are four fundamental forces. Don't like each other. They have different physics, different mathematics, different physical principles. Most of them are described by the quantum theory, but gravity is described by relativity. So we have these two gigantic formalisms: the relativity of Einstein and the quantum theory of the nuclear force. And these two frameworks summarize all physical knowledge. Now some of your listeners may find it very hard to believe, but all physical knowledge at a fundamental level can be summarized by two frameworks: relativity of Einstein, or the theory of the very big, and the theory of the very small, which is the quantum theory. If you could marry those two things together, you would be heralded as the greatest scientist of all time. There's a Nobel Prize out there for somebody who can meld together Einstein's theory of relativity with the quantum theory. Now, the leading candidate is string theory. Now, it doesn't mean it's right, however, it's the only game in town. It's the only theory which has survived every single mathematical challenge. Nobody can find any inconsistency with string theory. All other theories can be shown rather simply to be mathematically inconsistent. Okay. Now, that doesn't mean it's correct, but it is the leading candidate for a theory of everything. My job is to get it down to one inch, okay? Right. Like E equals mc squared is half an inch, and that will unlock the secret of the stars. We want an equation like E equals mc squared that will unlock the secret of existence, the secret of reality itself. Reading quote, "The Mind of God."
+Okay, it's a valid question. We have four fundamental forces. Some people have looked for a fifth, like maybe psychic power, ESP, or mind reading, or whatever. We have four established forces. First is gravity, which holds the solar system together. Second is the electromagnetic force, which lights up the cities, creates laser beams and radar and microwaves. Then the next two are the weak and the strong nuclear force, the force of radioactive decay, the force that lights up our sun and the stars. Now these are four fundamental forces. Don't like each other. They have different physics, different mathematics, different physical principles. Most of them are described by the quantum theory, but gravity is described by relativity. So we have these two gigantic formalisms: the relativity of Einstein and the quantum theory of the nuclear force. And these two frameworks summarize all physical knowledge. Now some of your listeners may find it very hard to believe, but all physical knowledge at a fundamental level can be summarized by two frameworks: relativity of Einstein, or the theory of the very big, and the theory of the very small, which is the quantum theory. If you could marry those two things together, you would be heralded as the greatest scientist of all time. There's a Nobel Prize out there for somebody who can meld together Einstein's theory of relativity with the quantum theory. Now, the leading candidate is string theory. Now, it doesn't mean it's right, however, it's the only game in town. It's the only theory which has survived every single mathematical challenge. Nobody can find any inconsistency with string theory. All other theories can be shown rather simply to be mathematically inconsistent. Okay. Now, that doesn't mean it's correct, but it is the leading candidate for a theory of everything. My job is to get it down to one inch, okay?
+
+[02:37:37] Art Bell:  
+Right.
+
+[02:37:38] Michio Kaku:  
+Like E equals mc squared is half an inch, and that will unlock the secret of the stars. We want an equation like E equals mc squared that will unlock the secret of existence.
+
+[02:37:48] Art Bell:  
+Huh.
+
+[02:37:48] Michio Kaku:  
+The secret of reality itself. Reading quote, "The Mind of God."
 
 [02:37:52] Art Bell:  
 I wonder if we'll get to that first. Or, Doug in Vancouver, BC, Canada asks, Doctor Kaku, could you calculate or give us your thoughts on the odds for humanity to survive 20 years without a Frankenstein escaping and virtually taking out most of the human race?

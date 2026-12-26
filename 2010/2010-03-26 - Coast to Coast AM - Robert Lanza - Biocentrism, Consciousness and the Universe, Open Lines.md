@@ -184,10 +184,10 @@ Do we get there when we discover the theory of everything?
 Well, I think yes. I think the theory of everything, right now, the way physics or science conceives of it, is as you know they want to put together some mathematical equations that explain the various forces of nature, and that's all great. But what a real theory of everything should do is actually not to say you know here's an equation you can write an equation down. It doesn't mean anything unless it explains something very real. And once we truly do know how the world is constructed, how it all operates, yes, I think that at that point, you know, there's going to be a lot, you know, that we're going to be able to do. That'll be quite amazing.
 
 [00:32:30] Art Bell:  
-I would love to be able to travel to the past. I would just simply love it, and it's been, I guess, a dream all my life. And you think that one day that will be possible? You is it going to take some sort of discovery in physics, some sort of machine to assist in that, or do you think that it can be done in consciousness?
+I would love to be able to travel to the past. I would just simply love it, and it's been, I guess, a dream all my life. And you think that one day that will be possible? You is it going to take some sort of discovery in physics, some sort of machine to assist in that, or do you think that it can be done in consciousness? With consciousness?
 
 [00:32:55] Robert Lanza:  
-Well, consciousness, right? Yeah. So first of all, I, you know, I doubt we could ever do anything using a machine because I think that I think you're thinking you probably need to think more along the lines. Actually, Christopher Reeves was in a movie called Somewhere in Time.
+Well, it- Right, yeah. So first of all, I, you know, I doubt we could ever do anything using a machine because I think that I think you're thinking you probably need to think more along the lines. Actually, Christopher Reeves was in a movie called Somewhere in Time.
 
 [00:33:10] Art Bell:  
 I was just about to mention that movie.
@@ -507,10 +507,7 @@ That all falls apart at the Big Bang, right?
 Well, actually, if you put consciousness the way I see it, and some of the things I've read is, if you have consciousness as the fundamental reality, and this physical frame as like a virtual reality frame. Then we are the observer, and we're just consciousness shifting our perspective as to what's physical and what's not. So when he was talking about when we go to sleep and we start dreaming, you know that seems very physical to us and very real. And then when we wake up, our consciousness just shifts back over to this reality or dimension, and this seems physical to us. But I think where these physicists get stumbled up is they're trying to study consciousness, which is totally subjective, as an objective thing, and they're trying to apply these physical rules in this reality to something that exists outside of our reality. So it doesn't apply. It has to be done from within. He has to go study consciousness from within himself, and that's where Einstein and a lot of these guys, I think, they just. And Hawking, they don't do that. They just try to map it through, you know, our physical laws, and I don't think it can apply to consciousness. It's not.
 
 [01:31:46] Art Bell:  
-Okay. Well, here's where I was going with it. If nothing exists until observed, then when you do get to the Big Bang, you have to maintain that there was consciousness present, and gee, now, whose consciousness would that be one second before the Big Bang?
-
-[01:32:09] Caller 1:  
-Could that be a creator?
+Okay. Well, here's where I was going with it. If nothing exists until observed, then when you do get to the Big Bang, you have to maintain that there was consciousness present, and gee, now, whose consciousness would that be one second before the Big Bang? Could that be a creator?
 
 [01:32:13] Caller 1:  
 Well, there's definitely a- I think the system of consciousness is the creative system that's evolving, and it just- consciousness comes in many different forms. Like you know, like he was talking about pigeons and lower animals having more of a group style consciousness, and not the same kind of awareness as a human being.
@@ -518,8 +515,8 @@ Well, there's definitely a- I think the system of consciousness is the creative 
 [01:32:33] Art Bell:  
 No, I don't think he said that. I no, wait, wait, wait, wait. I think that he said that a pigeon, I think it was a pigeon. He did represent that a pigeon had consciousness or self-awareness. He said self-awareness. Thank you very much for the call. Self-awareness was what he said. He said it gets, if I'm remembering correctly, a little foggier as you go down the chain from there. But again, if nothing technically exists until observed, then when you're talking about the Big Bang, there had to be a consciousness there, right? And that consciousness, well, gee, who could it have belonged to? Because we weren't here yet, right? There was nothing. There were no planets. There were no moons. There was no universe. There was nothing to measure time, because you need a couple of objects moving around. You need movement to measure, and then hence have time. You know, I don't know any more of what I'm talking about than anybody else does in this field, but I'm just going by what he represented, and that was that there is nothing until it is observed. Well, if you just drag that theory all the way back to the Big Bang, then there had to have been a consciousness involved for it to have occurred, right? Right. Wildcard line, you're on the air. Good morning.
 
-[01:34:06] Caller 2 (Bob):  
-Hey, it's Bob from Los Angeles.
+[01:34:05] Caller 2 (Bob):  
+Hey. Hey, it's Bob from Los Angeles.
 
 [01:34:08] Art Bell:  
 How you doing?
@@ -1033,10 +1030,10 @@ Well, you think you were abducted?
 I honestly do not know. I mean, but again, it happened on my 16th birthday. Then nothing on my 24th. I'm wondering if anything's going to happen on my 32nd birthday.
 
 [02:23:24] Art Bell:  
-Well, if it does, be sure and give us a call. You know, I don't know what to say about that, nor about abductions in general. But it is a fascinating topic. It really is, and I know it's there on the fringe of even what we talk about. But I've talked to a lot of abductees, and as I was saying a little bit earlier, even at the base of most lies, there is some truth. So there's something going on. Are we being told about it? No. Wildcard line, you're on the air.
+Well, if it does, be sure and give us a call. You know, I don't know what to say about that, nor about abductions in general. But it is a fascinating topic. It really is, and I know it's there on the fringe of even what we talk about. But I've talked to a lot of abductees, and as I was saying a little bit earlier, even at the base of most lies, there is some truth. So there's something going on. Are we being told about it? No. Wildcard line, you're on the air. Hello.
 
-[02:23:59] Caller 15 (Joe):  
-Hello. That me?
+[02:24:01] Caller 15 (Joe):  
+That me?
 
 [02:24:02] Art Bell:  
 That's you.

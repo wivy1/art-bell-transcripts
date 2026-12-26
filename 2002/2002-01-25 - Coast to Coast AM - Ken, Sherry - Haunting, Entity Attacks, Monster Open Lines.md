@@ -2717,10 +2717,10 @@ Would you?
 Yeah.
 
 [02:25:51] Art Bell:  
-You know the address,
+You know the address, right?
 
 [02:25:52] Caller 13 (Shane):  
-Right? Right. But you know, this went on right up through you know the end of high school and everything, and. I mean, it got involved after I got married. My wife, who at that time was my fiance, Janet, used to compete in beauty pageants, and this thing would follow her, you know, to different places.
+Right. But you know, this went on right up through you know the end of high school and everything, and. I mean, it got involved after I got married. My wife, who at that time was my fiance, Janet, used to compete in beauty pageants, and this thing would follow her, you know, to different places.
 
 One time, you know, her and my wife, my wife was going to help her with, you know, her makeup and her dress and stuff during a particular pageant, and it hid the makeup case from them. And there was nobody. I mean, she had her own little dressing room, and there was nobody else in there. And they had the makeup case. Susan turned around, you know, to you know help her apply some makeup. Turned back around, the makeup case was gone.
 

@@ -1249,7 +1249,13 @@ Well, no, it doesn't come up by leaning back. You have to grab that wooden handl
 I know the type.
 
 [02:13:52] Caller 14 (Connie):  
-Right, and it makes the noise, right? Yes. And I wake up to hearing that noise up and then going down,
+Right, and it makes the noise, right?
+
+[02:13:54] Art Bell:  
+Yes.
+
+[02:13:55] Caller 14 (Connie):  
+And I wake up to hearing that noise up and then going down,
 
 [02:14:00] Art Bell:  
 Yeah,

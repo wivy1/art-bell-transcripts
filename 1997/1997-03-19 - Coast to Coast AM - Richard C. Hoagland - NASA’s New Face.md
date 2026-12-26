@@ -272,7 +272,25 @@ If we had the space program that we should have, and we were putting the high le
 How?
 
 [00:27:50] Richard C. Hoagland:  
-Ah, it's simple. If the sun produces ozone by means of ultraviolet light on oxygen, right? Then man could produce ozone by means of ultraviolet light on oxygen. It's basically an income-outcome problem. All right. You have a bank account. Think of your bank account as ozone. All right. You go to your cash machine and you make withdrawals. Think of that as the chlorofluorohydrocarbon depletion of the ozone in your bank. You also have an income, a salary, right? Right. And you put in deposits, right? Think of that as sunlight making new ozone.
+Ah, it's simple. If the sun produces ozone by means of ultraviolet light on oxygen,
+
+[00:27:58] Art Bell:  
+Right.
+
+[00:27:59] Richard C. Hoagland:  
+Then man could produce ozone by means of ultraviolet light on oxygen. It's basically an income-outgo problem. All right. You have a bank account. Think of your bank account as ozone. All right. You go to your cash machine and you make withdrawals. Think of that as the chlorofluorohydrocarbon depletion of the ozone in your bank. You also have an income, a salary, right?
+
+[00:28:28] Art Bell:  
+Right.
+
+[00:28:29] Richard C. Hoagland:  
+And you put in deposits.
+
+[00:28:30] Art Bell:  
+Right.
+
+[00:28:31] Richard C. Hoagland:  
+Think of that as sunlight making new ozone.
 
 [00:28:34] Art Bell:  
 Okay, how do we make the deposit?
@@ -542,7 +560,10 @@ Precisely. And for those who are more familiar with Tom Bearden and the scalar d
 All right.
 
 [00:54:39] Richard C. Hoagland:  
-So if you keep stubbing your toe, it means you haven't got toe. Anyway, the point is that we've been seeking this unification. Well, if you go to the metaphysician, particularly in the last century, and some of the leading lights whose work, whose writings, you know, deserve to be studied and and followed, or if you look at metaphysicians over the last several centuries from the Far East, from also from the Western tradition, you find there are commonalities that seek to explain the world we can see in terms of an invisible world, an invisible reality that we can't see. Now, the only way that that is at all possible is if there is some mechanism of communication between the one level of reality and the other level of reality?
+So if you keep stubbing your toe, it means you haven't got toe. Anyway, the point is that we've been seeking this unification. Well, if you go to the metaphysician, particularly in the last century, and some of the leading lights whose work, whose writings, you know, deserve to be studied and and followed, or if you look at metaphysicians over the last several centuries from the Far East, from also from the Western tradition, you find there are commonalities that seek to explain the world we can see in terms of an invisible world, an invisible reality that we can't see. Now, the only way that that is at all possible is if there is some mechanism of communication between the one level of reality and the other level of reality.
+
+[00:55:37] Art Bell:  
+Mm-hmm.
 
 [00:55:37] Richard C. Hoagland:  
 You know, for people who might find it hard to imagine that the that the visible is somehow modulated or influenced or shaped by the invisible, it's very easy to prove this if you're flying in an airliner. All right, now you don't want to be part of the experiment, but at least when you're leaving the ground, every stewardess takes the time to describe a set of events whereby if you were to participate in those events, you would see the invisible becoming visible. They read through that checklist and they show you how if you were to lose cabin pressure,
@@ -551,19 +572,46 @@ You know, for people who might find it hard to imagine that the that the visible
 Yes,
 
 [00:56:17] Richard C. Hoagland:  
-The oxygen mask would drop down, right? Yes. What they don't tell you is if you lose pressure, what will happen is because of the sudden partial vacuum created as you're zipping along at 600 miles an hour, 35,000 feet over whatever, all of the water vapor in the air, which is normally invisible, will suddenly turn very visible and become a dense fog, and nobody will see anything, and you won't be able to see that oxygen mask for a few seconds. They don't tell you that.
+The oxygen mask would drop down, right?
+
+[00:56:19] Art Bell:  
+Mm-hmm. Yes.
+
+[00:56:21] Richard C. Hoagland:  
+What they don't tell you is if you lose pressure, what will happen is because of the sudden partial vacuum created as you're zipping along at 600 miles an hour, 35,000 feet over whatever, all of the water vapor in the air, which is normally invisible, will suddenly turn very visible and become a dense fog, and nobody will see anything, and you won't be able to see that oxygen mask for a few seconds.
+
+[00:56:49] Art Bell:  
+They don't tell you that.
 
 [00:56:50] Richard C. Hoagland:  
-They don't tell you. They should tell you that. They want to scare you. You know what?
+They don't tell you. They should tell you that.
+
+[00:56:52] Art Bell:  
+Right.
+
+[00:56:52] Richard C. Hoagland:  
+They don't want to scare you to- you know what?
 
 [00:56:54] Art Bell:  
-All right, look, we're trying to cover.
+All right, look, we're trying to cover things-
 
 [00:56:55] Richard C. Hoagland:  
-But that's the invisible that's there all the time. The water vapor is around you all the time, but under certain conditions, it suddenly becomes visible.
+But that's the invisible
+
+[00:56:57] Art Bell:  
+I've gotcha.
+
+[00:56:57] Richard C. Hoagland:  
+That's there all the time. The water vapor is around you all the time, but under certain conditions, it suddenly becomes visible.
 
 [00:57:03] Art Bell:  
-All right, all right. Clouds or fog. Hold up for a second. While we're here, Richard, stop for a second and let me read you this. Just came in. CBS says it has given investigators a piece of seat fabric that a freelance writer claims holds proof that TWA Flight 800 was down by a Navy missile. The FBI wanted the fabric because it's investigating whether evidence from the crash, get this, has been stolen. James Sanders is an advocate of the friendly fire theory, which the government says has no basis in fact. So you combine that with the second round from Pierre Salinger, and where and where do you think we are now, Richard, with Flight 800?
+All right, all right.
+
+[00:57:04] Richard C. Hoagland:  
+As clouds or fog.
+
+[00:57:05] Art Bell:  
+Hold up for a second. While we're here, Richard, stop for a second and let me read you this. Just came in. CBS says it has given investigators a piece of seat fabric that a freelance writer claims holds proof that TWA Flight 800 was down by a Navy missile. The FBI wanted the fabric because it's investigating whether evidence from the crash, get this, has been stolen. James Sanders is an advocate of the friendly fire theory, which the government says has no basis in fact. So you combine that with the second round from Pierre Salinger, and where and where do you think we are now, Richard, with Flight 800?
 
 [00:57:50] Richard C. Hoagland:  
 Well, what I'm intrigued with, over and beyond the catastrophe that took the lives of 240 some people and left us this lingering mystery since last July 17th, is how, when Salinger, who is no dummy, he is no fool, he is no idiot, he was press secretary to one of the more interesting and certainly legendary presidents of these United States, John Kennedy. He then had a distinguished career for 40 plus years as a journalist.
@@ -1439,7 +1487,13 @@ Yes, we do.
 Lay it out.
 
 [01:56:39] Richard C. Hoagland:  
-Let me start with the most interesting. The comet is supposed to reach perihelion, which is the closest point to the sun, at 3:13 Greenwich time on April 1st. Right? Okay. Okay. So-called April Fool's Day.
+Let me start with the most interesting. The comet is supposed to reach perihelion, which is the closest point to the sun, at 3:13 Greenwich time on April 1st. Right?
+
+[01:56:54] Art Bell:  
+Okay.
+
+[01:56:55] Richard C. Hoagland:  
+Okay. So-called April Fool's Day.
 
 [01:56:56] Art Bell:  
 Right.
@@ -1472,13 +1526,13 @@ So if we're dealing with a message model, the model is saying that something abo
 So April Fool's Day or April first is an important day numerically.
 
 [01:58:40] Richard C. Hoagland:  
-Critically, yes, because what it says is it's later than you think. We think this is 1997, right? Yeah. In fact, it's not. It's about 2001.
+Critically, yes, because what it says is it's later than you think. We think this is 1997, right?
 
-[01:58:52] Art Bell:  
-All right.
+[01:58:47] Art Bell:  
+Yeah.
 
-[01:58:55] Richard C. Hoagland:  
-Now there are certain calendars that are predicting certain events to come, right, Art?
+[01:58:48] Richard C. Hoagland:  
+In fact, it's not. It's about 2001. All right? Now there are certain calendars that are predicting certain events to come, right, Art?
 
 [01:59:01] Art Bell:  
 Oh yes.
@@ -1880,10 +1934,34 @@ No, it's not it.
 Notify me when that's it.
 
 [02:21:50] Richard C. Hoagland:  
-I certainly will. All right. Now this object, Hale-Bopp, is supposed to have a period 4,200 years long. Right. Right. Right. All right. The way you calculate the odds of this being an accident is you take that number of years, multiply it by the number of days in a year, by the number of hours in a day, by the number of minutes in an hour, and the number of seconds in a minute. That comes, for those folks who don't have ready calculators, to be 1.3 times 10 to the 11th seconds. That's about 130 billion seconds. All right. Then you take the error, which is four arc minutes from the meridian, and you divide that error in terms of the one hour, one rotation of the Earth's clock, into that huge number, and that gives you the odds that this is merely accidental, because since the orbit of Hale-Bopp in the standard NASA model is just a happenstance, all right, just a chunk of ice orbiting the Sun, right? Yeah. For it to reach its closest approach to the Sun precisely as Orion is on the meridian and Regulus, the heart of the Sphinx lion, is 19.5 degrees, 19.5 minutes above the horizon. There's an obvious, incredible statistical improbability here, right?
+I certainly will.
+
+[02:21:51] Art Bell:  
+Thank you.
+
+[02:21:51] Richard C. Hoagland:  
+All right. Now this object, Hale-Bopp, is supposed to have a period 4,200 years long.
+
+[02:21:58] Art Bell:  
+Right.
+
+[02:21:59] Richard C. Hoagland:  
+Right?
+
+[02:21:59] Art Bell:  
+Right.
+
+[02:22:01] Richard C. Hoagland:  
+All right. The way you calculate the odds of this being an accident is you take that number of years, multiply it by the number of days in a year, by the number of hours in a day, by the number of minutes in an hour, and the number of seconds in a minute. That comes, for those folks who don't have ready calculators, to be 1.3 times 10 to the 11th seconds. That's about 130 billion seconds. All right. Then you take the error, which is four arc minutes from the meridian, and you divide that error in terms of the one hour, one rotation of the Earth's clock, into that huge number, and that gives you the odds that this is merely accidental, because since the orbit of Hale-Bopp in the standard NASA model is just a happenstance, all right, just a chunk of ice orbiting the Sun, right?
+
+[02:23:02] Art Bell:  
+Yeah.
+
+[02:23:02] Richard C. Hoagland:  
+For it to reach its closest approach to the Sun precisely as Orion is on the meridian and Regulus, the heart of the Sphinx lion, is 19.5 degrees, 19.5 minutes above the horizon. There's an obvious, incredible statistical improbability here, right?
 
 [02:23:25] Art Bell:  
-All right,
+All right. People-
 
 [02:23:25] Richard C. Hoagland:  
 It's an incredibly tiny fraction of time that this works.
@@ -2600,16 +2678,52 @@ And the sale is from now to the 20th, right?
 Yeah.
 
 [03:12:29] Richard C. Hoagland:  
-The 20th, of course, is the equinox. So I input all this to the computer: 1650 Greenwich time, Helsinki, and of course Orion and Sirius are on the meridian. Hale-Bopp is 90 degrees and is precisely at sunset. Now here's the test. I believe that something happened the evening of the 13th and the morning of the 14th, and that what this is and was was a call to the inner circle. Magic, go home because that was the code in the commercial, which only ran twice nationwide on NBC. All right, Old Navy is a derivative of the Gap chain. All right, there are several hundred stores around the country. They are losing money. All right, they are losing money big time. Did you ever watch The Man from U.N.C.L.E.? Yeah. Remember how you would get down to control? You would go into this little dilapidated dry cleaner store, and you'd go past the guy at the counter, and you'd pull the third coat rack from the left, and you'd go down in the elevator. Yeah. All right. What I want the folks within the sound of my voice to do is to go, you know, call that number again, 1-800-OLD-NAVY, find the nearest Old Navy store to your location, you know, and show up tomorrow, the 20th. Now take a tetrahedron or an equilateral triangle. Go to the store manager and say, "We're here for the meeting," and see what happens. Now, in order to do this, you have to really want to know. This is what's going to happen, Art. If I'm right, thousands of people all over the country who are not part of the inner circle, yeah, who simply show up and do this, are going to throw the absolute bitches. into the inner circle.
+The 20th, of course, is the equinox. So I input all this to the computer: 1650 Greenwich time, Helsinki, and of course Orion and Sirius are on the meridian. Hale-Bopp is 90 degrees and is precisely at sunset. Now here's the test. I believe that something happened the evening of the 13th and the morning of the 14th, and that what this is and was was a call to the inner circle. Magic, go home because that was the code in the commercial, which only ran twice nationwide on NBC. All right, Old Navy is a derivative of the Gap chain. All right, there are several hundred stores around the country. They are losing money. All right, they are losing money big time. Did you ever watch The Man from U.N.C.L.E.?
+
+[03:13:27] Art Bell:  
+Yeah.
+
+[03:13:28] Richard C. Hoagland:  
+Remember how you would get down to control? You would go into this little dilapidated dry cleaner store, and you'd go past the guy at the counter, and you'd pull the third coat rack from the left, and you'd go down in the elevator?
+
+[03:13:43] Art Bell:  
+Yeah.
+
+[03:13:44] Richard C. Hoagland:  
+All right. What I want the folks within the sound of my voice to do is to go, you know, call that number again, 1-800-OLD-NAVY, find the nearest Old Navy store to your location,
+
+[03:13:57] Art Bell:  
+Yeah.
+
+[03:13:58] Richard C. Hoagland:  
+And show up tomorrow, the 20th. Now take a tetrahedron or an equilateral triangle. Go to the store manager and say, "We're here for the meeting," and see what happens. Now, in order to do this, you have to really want to know.
+
+[03:14:19] Art Bell:  
+Uh-huh.
+
+[03:14:20] Richard C. Hoagland:  
+This is what's going to happen, Art. If I'm right, thousands of people all over the country who are not part of the inner circle,
+
+[03:14:27] Art Bell:  
+Yeah.
+
+[03:14:28] Richard C. Hoagland:  
+Who simply show up and do this, are going to throw the absolute bejesus
 
 [03:14:33] Art Bell:  
-Of course, if you're wrong,
+Well, of course, if you're wrong-
 
 [03:14:34] Richard C. Hoagland:  
-If I'm wrong, nothing will happen. All right, but the fact is, it's time for the secrets to end. It's time for the codes to come out. It's time for us all to share in whatever is going down.
+Into the inner cir- If I'm wrong, nothing will happen. All right, but the fact is, it's time for the secrets to end. It's time for the codes to come out. It's time for us all to share in whatever is going down.
 
 [03:14:48] Art Bell:  
-All right, you've got it out. Can I answer that? Can I go through these people who have been waiting? Sure, sure. All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hello.
+All right, you've got it out. Can I ans- Can I go through these people who have been waiting?
+
+[03:14:52] Richard C. Hoagland:  
+Sure, sure.
+
+[03:14:53] Art Bell:  
+All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hello.
 
 [03:14:58] Caller 1 (Robert):  
 Good morning, Mister Bell. This is Robert in the San Joaquin Valley, California.

@@ -161,16 +161,46 @@ It kind of sounds that way.
 Yeah, but so 16 are still alive, okay, and the 16 are in different shape. I can only say this: it's the body's immune system, and I think that the best defense. And please, we can only do what we can do, and you do more than most. But the thing that we've got to do is remember that each person's system responds differently, and by building up your immune system, and you know, you probably had people on your show that are experts in that. You know, the bottom line is people can begin to take. That's a very proactive measure. You know, in other words, stay healthy.
 
 [00:35:12] Art Bell:  
-But so I'm all for that. But I mean, if you were you said yourself a little while ago, Stephen, that they've been developing for years and years. Russians have been developing all kinds of nasty little bugs, and they're probably loose and in all kinds of hands right now. Right. Nobody's immune system is ready for that stuff.
+But so I'm all for that. But I mean, if you were you said yourself a little while ago, Stephen, that they've been developing for years and years. Russians have been developing all kinds of nasty little bugs, and they're probably loose and in all kinds of hands right now.
+
+[00:35:28] Stephen Quayle:  
+Right.
+
+[00:35:28] Art Bell:  
+Nobody's immune system is ready for that stuff.
 
 [00:35:31] Stephen Quayle:  
-No, but let me share this still, and Art. This is what's so I guess ominous about talking about this stuff because you're going to have a lethal rate. In other words, how many people will die being exposed to each one of the different pathogens? Right. But it isn't a hundred percent, okay? Right. Never a hundred percent. It's just like the old. So the thing that I guess I'm saying, you know, I told when I was on with George last week, I think it was that it was somebody like one of the famous golfers, Tom Weiskopf, or somebody said he never got sick when he quit shaking hands, he ceased to get sick. And the point that I'm saying is even the basic hygiene, you know, I mean, no, you go into public restrooms, you go into public places, you can't not go those places. But you know, we take like our hands for granted. You know, you can buy that alcohol junk and wipe your hands. And I know that that sounds almost simplistic, but I'm saying, look, we do the best we can. We do the we can do the possible. We believe God to do the impossible. And then the rest is up for information. In other words, you live in the desert. You live you know in a very small community. You're obviously not in the middle of Las Vegas. And the thing is, is that given every precaution you've taken, still you've come down with something, but you're still alive, and please, you know that's the great news, okay? But you, but there are other people who absolutely, you know, do nothing, and unfortunately, it seems like it's either the very young or the elderly or someone with suppressed immune system.
+No, but let me share this still, and Art. This is what's so I guess ominous about talking about this stuff because you're going to have a lethal rate. In other words, how many people will die being exposed to each one of the different pathogens?
+
+[00:35:46] Art Bell:  
+Right.
+
+[00:35:47] Stephen Quayle:  
+But it isn't a hundred percent, okay?
+
+[00:35:49] Art Bell:  
+Right.
+
+[00:35:49] Stephen Quayle:  
+It's never a hundred percent.
+
+[00:35:51] Art Bell:  
+Sure.
+
+[00:35:51] Stephen Quayle:  
+It's just like the old. So the thing that I guess I'm saying, you know, I told when I was on with George last week, I think it was that it was somebody like one of the famous golfers, Tom Weiskopf, or somebody said he never got sick when he quit shaking hands, he ceased to get sick. And the point that I'm saying is even the basic hygiene, you know, I mean, no, you go into public restrooms, you go into public places, you can't not go those places. But you know, we take like our hands for granted. You know, you can buy that alcohol junk and wipe your hands. And I know that that sounds almost simplistic, but I'm saying, look, we do the best we can. We do the we can do the possible. We believe God to do the impossible. And then the rest is up for information. In other words, you live in the desert. You live you know in a very small community. You're obviously not in the middle of Las Vegas. And the thing is, is that given every precaution you've taken, still you've come down with something, but you're still alive, and please, you know that's the great news, okay? But you, but there are other people who absolutely, you know, do nothing, and unfortunately, it seems like it's either the very young or the elderly or someone with suppressed immune system.
 
 [00:37:06] Art Bell:  
 Well, I was about to say if I had been either very young or very elderly, I don't think I would have made it through this at all, not not a chance.
 
 [00:37:14] Stephen Quayle:  
-And the other thing you know that we've got to talk about is the taboo. You know, we've been continually bombarded with quote testing of the you know chemtrails in the skies and stuff, and people can deny that all they want, but it's real. Yes. And not only that is is that the immune suppression of barium and aluminum and diethylene bromide and some of the different substances that are found in the chemtrail sprays. You know, I mean, no offense, but if the EPA says they're carcinogenic and they're you know a level four carcinogen, meaning you can't get any worse than that, I don't think they should be spraying that stuff on us.
+And the other thing you know that we've got to talk about is the taboo. You know, we've been continually bombarded with quote testing of the you know chemtrails in the skies and stuff, and people can deny that all they want, but it's real.
+
+[00:37:28] Art Bell:  
+Yes.
+
+[00:37:29] Stephen Quayle:  
+And not only that is is that the immune suppression of barium and aluminum and diethylene bromide and some of the different substances that are found in the chemtrail sprays. You know, I mean, no offense, but if the EPA says they're carcinogenic and they're you know a level four carcinogen, meaning you can't get any worse than that, I don't think they should be spraying that stuff on us.
 
 [00:37:52] Art Bell:  
 I'm with you. I'm certainly with you there.
@@ -1328,7 +1358,19 @@ Oh yeah, yeah. Consciousness is interconnected. I guess I mean I'm sorry. Cleve 
 Now I had a lady. I had a lady who claimed that she made deals with insects. That you know they would drive her nuts, and that she would make deals with them. She would project thoughts to them that if they would basically leave her alone, mosquitoes and such, that she would not kill them. She came to some sort of agreement and claimed that it actually worked. That somehow there was some sort of understanding imparted, and by God they left her alone. You believe that?
 
 [02:37:22] Ingo Swann:  
-Yes, I think there's a couple traditions in Africa about that kind of thing. Yes. Yeah, yeah. I mean, we have only this one word, consciousness, but our intentions can send out ripples in the force, right? Yes. And if insects find that we don't have good intentions towards them, then they get excited and go into the warrior status right away. But if our intentions are interpreted as non-threatening, then they don't bother us.
+Yes, I think there's a couple traditions in Africa about that kind of thing.
+
+[02:37:28] Art Bell:  
+Yes.
+
+[02:37:28] Ingo Swann:  
+Yeah, yeah. I mean, we have only this one word, consciousness, but our intentions can send out ripples in the force, right?
+
+[02:37:40] Art Bell:  
+Yes.
+
+[02:37:40] Ingo Swann:  
+And if insects find that we don't have good intentions towards them, then they get excited and go into the warrior status right away. But if our intentions are interpreted as non-threatening, then they don't bother us.
 
 [02:37:55] Art Bell:  
 May I ask you both this? We now think, or we've thought for some time, that the most powerful force on Earth was nuclear energy, the bomb. Now, is it possible that once understood and developed, if not fully developed, developed significantly that the power of mass consciousness, directed thought or prayer, use substitute whatever word you want, could become the most powerful, or is now, or would be the most powerful force on Earth?

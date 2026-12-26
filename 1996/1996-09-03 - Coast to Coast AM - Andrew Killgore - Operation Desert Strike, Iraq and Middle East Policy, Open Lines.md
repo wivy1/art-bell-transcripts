@@ -932,7 +932,31 @@ It's going fine. Where are you, please?
 I'm calling from New Orleans, and we got a bad problem here.
 
 [01:28:35] Art Bell:  
-Oh, we already know about it. It's WODT in New Orleans, which, without a prior notice to anybody, apparently has gone all jazz and blues. Can you believe it? Yeah. Oh, yeah. Look, yeah. This kind of thing. Of course, I know this kind of thing occurs in broadcasting, and I'm going to tell you what you can pursue and how you can help. Okay. Okay. It looks as though they have taken the plunge to music, which I think is a big mistake. But it is theirs to make. AM radio doesn't have a lot of success with music. You know, if you want music, why not have it in stereo? And so you got FM, right? Exactly. So bad move. But that issue aside, it may well be that we've got a station now considering taking the show, and we did that in one day. Now it's not a done deal, but you could help out. It is WTIX.
+Oh, we already know about it. It's WODT in New Orleans, which, without a prior notice to anybody, apparently has gone all jazz and blues.
+
+[01:28:48] Caller 7:  
+Can you believe it?
+
+[01:28:49] Art Bell:  
+Yeah. Oh, yeah. Look,
+
+[01:28:50] Caller 7:  
+Yeah.
+
+[01:28:50] Art Bell:  
+This kind of thing. Of course, I know this kind of thing occurs in broadcasting, and I'm going to tell you what you can pursue and how you can help. Okay?
+
+[01:29:01] Caller 7:  
+Okay.
+
+[01:29:02] Art Bell:  
+It looks as though they have taken the plunge to music, which I think is a big mistake. But it is theirs to make. AM radio doesn't have a lot of success with music. You know, if you want music, why not have it in stereo? And so you got FM, right?
+
+[01:29:18] Caller 7:  
+Exactly.
+
+[01:29:18] Art Bell:  
+So bad move. But that issue aside, it may well be that we've got a station now considering taking the show, and we did that in one day. Now it's not a done deal, but you could help out. It is WTIX.
 
 [01:29:35] Caller 7:  
 Oh, great!
@@ -977,7 +1001,13 @@ Hello. Is this Art Bell?
 Yes, sir.
 
 [01:33:07] Caller 8:  
-Okay. Hello, sir. This is San Diego, California, and I'm just calling to, oh, pose a question. The question you had was, what was the purpose of bombing Iraq? Yeah. I I I sort of feel that it would, you know, carry through with the president having his political reasons because I think the possibility of maybe cleaning up the embarrassment of like two missiles missing from, you know, the flight 800. I think that would kind of, you know, erase all the bad publicity around that. At least that's sort of what I I feel.
+Okay. Hello, sir. This is San Diego, California, and I'm just calling to, oh, pose a question. The question you had was, what was the purpose of bombing Iraq?
+
+[01:33:19] Art Bell:  
+Yeah.
+
+[01:33:19] Caller 8:  
+I I I sort of feel that it would, you know, carry through with the president having his political reasons because I think the possibility of maybe cleaning up the embarrassment of like two missiles missing from, you know, the flight 800. I think that would kind of, you know, erase all the bad publicity around that. At least that's sort of what I I feel.
 
 [01:33:49] Art Bell:  
 Well, I have not heard one public utterance that would a affirm that it was a missile or even an act a bomb or a missile. They haven't made that determination. Number two, they're not even close to naming who might be responsible. And number three, they they've not said publicly that it has a thing to do with flight 800. Not a thing.
@@ -1541,7 +1571,13 @@ I think it I think it it really has to set a kind of a all of it evil. I think t
 All right, all right, all right. Well, we don't need to review all the history. I I appreciate a portion of what you've said, but I take strong issue with you when it when it comes to the the statement you made about the cowardly missiles. That's a bunch of crap. And as far as I'm concerned, if we as a nation can use robotic, and that's what they are, it's what it's coming to, robotic offensive weapons, and we don't have to risk American lives to do as they have done. I'm not discussing the advocacy of what we have done right now, but the way we have done it. To say they're cowardly missiles is a bunch of crap. I'm really in favor of using them as opposed to putting U.S. pilots over Iraq, as George Patton said, General Patton. The object is to make the other poor bastard die for his country, not to die yourself. So, I I object strenuously to your cowardly missile comment. Now, with regard to the advocacy of what we're doing, I don't know. I tend to agree with you that I personally, as I've thought about this, and I have been thinking tremendously about it over the last couple of days, have exhausted all the possibilities of understanding that I have tried out about why we are doing what we are doing, so I'm puzzled about that. Otherwise, your agenda was clear as the call went on. First-time caller line, you're on the air. Hello.
 
 [02:13:45] Caller 18:  
-Hi, Art. Hello. This is New Orleans.
+Hi, Art.
+
+[02:13:46] Art Bell:  
+Hello.
+
+[02:13:47] Caller 18:  
+This is New Orleans.
 
 [02:13:48] Art Bell:  
 Ah, yes, sir.
@@ -1549,8 +1585,11 @@ Ah, yes, sir.
 [02:13:49] Caller 18:  
 And I regret to say that we're off the air with you.
 
+[02:13:52] Art Bell:  
+No, we're-
+
 [02:13:52] Caller 18:  
-No, we're I'm picking you up from Cleveland, Ohio.
+But I'm picking you up from Cleveland, Ohio.
 
 [02:13:54] Art Bell:  
 Cleveland, yes, we are aware of the situation. As I explained to another caller,
@@ -1571,58 +1610,109 @@ Well, but that's your perspective.
 No, well,
 
 [02:14:11] Art Bell:  
-Now you know what my show is. You've been listening to my program a long time, right? Yes. So you know my attitudes about racism, right? Yes. So I think you're a fair person, a
+Now you know what my show is. You've been listening to my program a long time, right?
+
+[02:14:15] Caller 18:  
+Yes.
+
+[02:14:15] Art Bell:  
+So you know my attitudes about racism, right?
+
+[02:14:18] Caller 18:  
+Yes.
+
+[02:14:19] Art Bell:  
+So-
+
+[02:14:20] Caller 18:  
+I think you're a fair person,
+
+[02:14:22] Art Bell:  
+Well, okay.
 
 [02:14:22] Caller 18:  
-Real fair person when it comes to people.
+a real fair person when it comes to people.
 
 [02:14:23] Art Bell:  
-All right. So I'm not that way, and we want to be heard in New Orleans. You wouldn't consider WWL, would you? Well, I think that WWL runs the Truckers Network.
+All right. So I'm not that way, and we want to be heard in New Orleans. And-
+
+[02:14:30] Caller 18:  
+You wouldn't consider WWL, would you?
+
+[02:14:32] Art Bell:  
+Well, I think that WWL runs the Truckers Network.
 
 [02:14:37] Caller 18:  
-No, but they have four AM
+No, but they have four AM stations.
 
-[02:14:38] Art Bell:  
-Stations. Four? Yes, sir. Four?
+[02:14:40] Art Bell:  
+Four?
 
-[02:14:42] Unknown Speaker 2:  
+[02:14:41] Caller 18:  
+Yes, sir.
+
+[02:14:42] Art Bell:  
+Four?
+
+[02:14:42] Caller 18:  
 Four.
 
-[02:14:45] Caller 18:  
-Well, no,
-
-[02:14:46] Art Bell:  
-I wasn't aware of that. Speak
+[02:14:45] Art Bell:  
+Well, no, I wasn't aware of that.
 
 [02:14:47] Caller 18:  
-To Diane Newman; she's the general manager.
+You can speak to Diane Newman; she's the general manager.
 
 [02:14:51] Art Bell:  
-Well, I'm sure we will. In other words, it's a matter of what all caught us by surprise because, as you know, WODT gave no notice. I mean, they didn't tell a soul. They didn't tell us
+Well, I'm sure we will. In other words, it's a matter of what- it all caught us by surprise because,
+
+[02:14:58] Caller 18:  
+I know.
+
+[02:14:58] Art Bell:  
+as you know, WODT gave no notice. I mean, they didn't tell a soul. They just-
 
 [02:15:02] Caller 18:  
-Either.
+They didn't tell us either.
 
 [02:15:03] Art Bell:  
-Man, they just went to music boom like
+Man, they just went to music boom like that.
 
-[02:15:04] Caller 18:  
-That. And I told them what you told everybody else on the radio that AM radio doesn't have great reception. I don't know why they did that.
+[02:15:05] Caller 18:  
+And I told them what you told everybody else on the radio that AM radio doesn't have great reception.
+
+[02:15:11] Art Bell:  
+Well-
+
+[02:15:11] Caller 18:  
+I don't know why they did that.
 
 [02:15:12] Art Bell:  
-Well, not I mean not for if you want to listen to music, you listen to stereo. I mean that's what FM is for, right? Yeah. So
+Well, not I mean not for if you want to listen to music, you listen to stereo. I mean that's what FM is for, right?
 
 [02:15:18] Caller 18:  
-Whatever you do, I'll listen to you. I hope you get in back into the New Orleans area.
+Yeah.
+
+[02:15:18] Art Bell:  
+So it's-
+
+[02:15:18] Caller 18:  
+Well, whatever you do, I'll listen to you. I hope you get in back into the New Orleans area.
 
 [02:15:23] Art Bell:  
-All right, my friend. I really
+All right, my friend.
 
 [02:15:23] Caller 18:  
-Do miss you.
+I really do miss you.
 
 [02:15:24] Art Bell:  
-All right, thank you. Bye. Very kind. Glad you're able to pick us up. But WTIX is considering the program I know, so they would be one source to talk to. Now another big monster down there is WWL, and they may they may have I didn't realize they had four stations, really four. These things occur, but we will end up landing in New Orleans somewhere because, as of the last survey, this program had a 900% increase in audience. So obviously, somebody in in New Orleans is going to be wise to pick it up. It's a matter of where. Ah, let me see. To the first time caller line, you're on the air. Hi.
+All right, thank you.
+
+[02:15:25] Caller 18:  
+Bye.
+
+[02:15:26] Art Bell:  
+Very kind. Glad you're able to pick us up. But WTIX is considering the program I know, so they would be one source to talk to. Now another big monster down there is WWL, and they may they may have I didn't realize they had four stations, really four. These things occur, but we will end up landing in New Orleans somewhere because, as of the last survey, this program had a 900% increase in audience. So obviously, somebody in in New Orleans is going to be wise to pick it up. It's a matter of where. Ah, let me see. To the first time caller line, you're on the air. Hi.
 
 [02:16:12] Caller 19 (Doctor Independent):  
 Well, Mr. Bell, it's good to talk to you.
@@ -1781,19 +1871,37 @@ Well, I don't I don't think I think it's pretty well common knowledge. Well, we 
 Well, look, McDougal is said to be singing. So if they're joint at the hip, we'll find out about that.
 
 [02:25:37] Caller 21:  
-Yeah, and and that's another thing. If McDougal is singing and he doesn't win, and Bob Dole does win, Bob Dole's not going to pardon him like Al Gore would do. That's for damn sure. He has to win this election. His entire future depends on winning this election. You know, so so. Well, you have cats, right? Yes. Why? Why we don't just assassinate Saddam Hussein? You have cats, right?
+Yeah, and and that's another thing. If McDougal is singing and he doesn't win, and Bob Dole does win, Bob Dole's not going to pardon him like Al Gore would do.
+
+[02:25:47] Art Bell:  
+That's for damn sure.
+
+[02:25:47] Caller 21:  
+He has to win this election. His entire future depends on winning this election. You know, so so.
+
+[02:25:54] Art Bell:  
+Well, his-
+
+[02:25:55] Caller 21:  
+You have cats, right? Yes. Why? Why we don't just assassinate Saddam Hussein? You have cats, right?
 
 [02:25:59] Art Bell:  
-I do.
+I do, yes.
 
 [02:25:59] Caller 21:  
-Have you ever seen one catch a mouse? Do they kill it right away, or they play with it for a little while?
+Have you ever seen one catch a mouse?
+
+[02:26:02] Art Bell:  
+Yeah.
+
+[02:26:02] Caller 21:  
+Do they kill it right away, or they play with it for a little while?
 
 [02:26:04] Art Bell:  
-So we're doing to Saddam what? We're just having
+So we're doing to Saddam what a cat does?
 
 [02:26:07] Caller 21:  
-A little fun with him. We need an excuse to, you know, we just keep him on the back burner when when some when some powerful political leader needs an out or needs a little diversion. Look what happened last Thursday when it was Clinton's shiny moment to accept the nomination for the presidency.
+We're just having a little fun with him. We need an excuse to, you know, we just keep him on the back burner when when some when some powerful political leader needs an out or needs a little diversion. Look what happened last Thursday when it was Clinton's shiny moment to accept the nomination for the presidency.
 
 [02:26:22] Art Bell:  
 Sometimes, sometimes, sir, when a cat bites mouse, it gets terrible disease and dies too.

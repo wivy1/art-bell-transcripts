@@ -911,7 +911,25 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 All right, here we go back to Richard C. Hoagland, and what I want to do is drag him back down to Earth for a moment. All right, let's for the sake of argument, because I don't want one here, assume that they are wrong, that the redshift thing is wrong, that our theory of the how everything came to be and is wrong. Assume all of that. Assume hyperdimensional physics, and now tell me what the hell's going on in Mexico and Central America, where volcanoes are popping like crazy, the ground is 200 degrees centigrade in places. Volcanism is all over the place. It's causing fires. It's not being reported. The fires finally are being reported, but not one of the causes. What's going on?
 
 [01:05:45] Richard C. Hoagland:  
-Okay. The short answer is, it's a hyperdimensional model coming true. The hyperdimensional model basically says that since the constants are not constant, yep, then everything that we have assumed is dependent on standard models, standard equations, standard constants has to be reexamined. And you start with the basic energy from the sun. The standard model, the one that's accepted, says the sun is basically a huge contained thermonuclear bomb, right? Right. That it's shining because deep in the interior, in the core, at about twenty million degrees, you have protons fusing, smashing into each other at high velocity, and turning into helium and various other elements. And that a small percentage of the mass defect in that process works its way over about two million years, tortuously from the center of the sun to the surface, then escapes and flies at the speed of light to the Earth where we see it. And that's been going on for billions and billions of years. All right. Okay. The hyperdimensional model says there's something really wrong with this picture. Starting with the basic assumption that the energy of the sun is thermonuclear. Right now we go back to observation data. For about the last 25 years, various physicists around the world, particularly at the Homestead Mine in South Dakota, I believe, have built large tanks of perchloroethylene, which is a kind of a cleaning fluid, and they have attempted to capture and measure neutrinos, little tiny atomic particles coming from the center of the sun. These atomic particles, named by Fermi a neutrino, which in Italian meant little neutral one, were calculated as part of the standard physics models to be emitted by nuclear reactions, whether it's an A bomb or a star, these reactions measured in the lab produce neutrinos, and the neutrinos are supposed to come from the sun, fly outward at the speed of light, literally not seeing the sun because they interact so infrequently, and infrequently interact with Earth detectors. And by a set of calculations, scientists could predict back or extrapolate back to what was going on in the sun, even though they couldn't quote see it. Right? When they conducted these experiments, they started like you know 30 years ago, and they started with one particular set of reactions. And now the Russians and the Japanese have brought online other experiments, more sophisticated that can measure the primary reactions. Well, the bottom line is that they're not measuring anywhere near the number of neutrinos that they would expect if the sun is a shining thermal nuclear bomb. In fact, the defect ranges from two thirds to a hundred percent.
+Okay. The short answer is, it's a hyperdimensional model coming true. The hyperdimensional model basically says that since the constants are not constant,
+
+[01:05:53] Art Bell:  
+Yep.
+
+[01:05:53] Richard C. Hoagland:  
+then everything that we have assumed is dependent on standard models, standard equations, standard constants has to be reexamined. And you start with the basic energy from the sun. The standard model, the one that's accepted, says the sun is basically a huge contained thermonuclear bomb, right?
+
+[01:06:15] Art Bell:  
+Right.
+
+[01:06:15] Richard C. Hoagland:  
+That it's shining because deep in the interior, in the core, at about twenty million degrees, you have protons fusing, smashing into each other at high velocity, and turning into helium and various other elements. And that a small percentage of the mass defect in that process works its way over about two million years, tortuously from the center of the sun to the surface, then escapes and flies at the speed of light to the Earth where we see it. And that's been going on for billions and billions of years. All right?
+
+[01:06:50] Art Bell:  
+Okay.
+
+[01:06:50] Richard C. Hoagland:  
+The hyperdimensional model says there's something really wrong with this picture. Starting with the basic assumption that the energy of the sun is thermonuclear. Right now we go back to observation data. For about the last 25 years, various physicists around the world, particularly at the Homestead Mine in South Dakota, I believe, have built large tanks of perchloroethylene, which is a kind of a cleaning fluid, and they have attempted to capture and measure neutrinos, little tiny atomic particles coming from the center of the sun. These atomic particles, named by Fermi a neutrino, which in Italian meant little neutral one, were calculated as part of the standard physics models to be emitted by nuclear reactions, whether it's an A bomb or an H bomb or a star, these reactions measured in the lab produce neutrinos, and the neutrinos are supposed to come from the sun, fly outward at the speed of light, literally not seeing the sun because they interact so infrequently, and infrequently interact with Earth detectors. And by a set of calculations, scientists could predict back or extrapolate back to what was going on in the sun, even though they couldn't quote see it. Right? When they conducted these experiments, they started like you know 30 years ago, and they started with one particular set of reactions. And now the Russians and the Japanese have brought online other experiments, more sophisticated that can measure the primary reactions. Well, the bottom line is that they're not measuring anywhere near the number of neutrinos that they would expect if the sun is a shining thermal nuclear bomb. In fact, the defect ranges from two thirds to a hundred percent.
 
 [01:08:39] Art Bell:  
 So what's happening in Mexico, Richard?
@@ -923,13 +941,19 @@ Okay, we can't get to Mexico right away. We got to start with this the solar mod
 Correct.
 
 [01:08:58] Richard C. Hoagland:  
-Those connections are in the hyperdimensional model, absolutely accurate, and they're based on the idea that if the sun is not a thermonuclear furnace, if in fact its real energy supply is hyper-dimensional. Then you look at the equations and you say, "Okay, what fuels this burning center of the system? This gas ball which is incandescent." And it turned out turns out it is the rotation of the planets around the sun. Now that may sound absolutely silly, because the planets weigh nothing compared to the mass of the sun, right? Right. But if you read any astronomy textbook, you'll see that the sun possesses, or the solar system actually possesses, a quantity called angular momentum, which is basically the momentum of rotation or orbital revolution.
+Those connections are in the hyperdimensional model, absolutely accurate, and they're based on the idea that if the sun is not a thermonuclear furnace, if in fact its real energy supply is hyper-dimensional. Then you look at the equations and you say, "Okay, what fuels this burning center of the system? This gas ball which is incandescent." And it turned out turns out it is the rotation of the planets around the sun. Now that may sound absolutely silly, because the planets weigh nothing compared to the mass of the sun, right?
+
+[01:09:40] Art Bell:  
+Right.
+
+[01:09:41] Richard C. Hoagland:  
+But if you read any astronomy textbook, you'll see that the sun possesses, or the solar system actually possesses, a quantity called angular momentum, which is basically the momentum of rotation or orbital revolution.
 
 [01:09:55] Art Bell:  
 Okay.
 
 [01:09:55] Richard C. Hoagland:  
-And of the total angular momentum of the whole solar system, and the planets contain the other 99%. So even though the sun appears to be very important, it's the planets in the hyperdimensional model that are driving the system.
+And the sun contains 1% of the total angular momentum of the whole solar system, and the planets contain the other 99%. So even though the sun appears to be very important, it's the planets in the hyperdimensional model that are driving the system.
 
 [01:10:14] Art Bell:  
 So what's happening in Mexico?
@@ -992,22 +1016,58 @@ Yeah,
 Dewey and his guys said, and I've talked to the people at the institute in you know over several years now, what they said was that before he died, Dewey was coming to believe that there was some kind of ultimate underlying mechanism, which on the one hand would impel numbers of field mice or the lemming migration, and on the other hand would, you know, explain migrations of things in the tropics, you know, bursts of growth in tropical rainforests, or the pattern of flooding of the Nile going back thousands of years. And what he was able to do is to correlate these terrestrial cycles of all kinds of different phenomena with astronomical solar system cycles, and the model that now we can map that data set onto, which can explain in a theoretical fashion why these things might connect, is the hyper-dimensional energy transfer model from unseen dimensions.
 
 [01:16:55] Art Bell:  
-All right. Suppose I put
+All right. Suppose I-
 
 [01:16:56] Richard C. Hoagland:  
-More energy into this dimension.
+Put more energy into this dimension.
 
 [01:16:57] Art Bell:  
-Suppose I say, okay, fine to all of that. I want to know what it means. We all know the weather has taken a change for the worse. El Nino, whatever you want to call it. Yep. We've got it. It's bad. We don't even have a summer yet. We're being robbed here in the desert. I mean, it's totally bizarre. Earthquakes, lots and lots of volcanism, and ocean temperatures that appear to be warming, which the meteorological guys will say is the cause of El Nino. Anyway, all of this, what's going to happen, Richard? Where are we? If you think you know what you're talking about with regard to the cycles and where all this is coming from, then what's going to happen? Okay. Where are we?
+Right. Suppose I say, okay, fine to all of that. I want to know what it means. We all know the weather has taken a change for the worse. El Nino, whatever you want to call it.
+
+[01:17:11] Richard C. Hoagland:  
+Yep.
+
+[01:17:11] Art Bell:  
+We've got it. It's bad. We don't even have a summer yet. We're being robbed here in the desert. I mean, it's totally bizarre. Earthquakes, lots and lots of volcanism, and ocean temperatures that appear to be warming, which the meteorological guys will say is the cause of El Nino. Anyway, all of this, what's going to happen, Richard? Where are we? If you think you know what you're talking about with regard to the cycles and where all this is coming from, then what's going to happen?
+
+[01:17:38] Richard C. Hoagland:  
+Okay.
+
+[01:17:38] Art Bell:  
+Where are we?
 
 [01:17:39] Richard C. Hoagland:  
-The cycles that we, and to some extent we have been looking at, have been modulated by the visible guys, the visible planets, and their influence on the sun and their invisible influence on the underlying geology and meteorology and biology of the earth. Yeah. Okay. If there are more planets than the nine that we know of, if there are, as our model calls for, two more out there,
+The cycles that Dewey, and to some extent we have been looking at, have been modulated by the visible guys, the visible planets, and their influence on the sun and their invisible influence on the underlying geology and meteorology and biology of the earth.
+
+[01:17:54] Art Bell:  
+Yeah. Okay.
+
+[01:17:56] Richard C. Hoagland:  
+If there are more planets than the nine that we know of, if there are, as our model calls for, two more out there,
 
 [01:18:03] Art Bell:  
 Yes,
 
 [01:18:04] Richard C. Hoagland:  
-Then those are also moving in orbit around the sun. Correct. Much more slowly, right? Much than the inner guys, right? Which means over very long periods of time, measured in between thousands and perhaps tens of thousands of years, those configurations. Remember, the more mass of the planet and the farther away from the sun, in the angular momentum slash hyperdimensional model, the more influence that body will have on the events of the inner solar system.
+Then those are also moving in orbit around the sun.
+
+[01:18:06] Art Bell:  
+Correct.
+
+[01:18:07] Richard C. Hoagland:  
+Much more slowly,
+
+[01:18:09] Art Bell:  
+Right. Much-
+
+[01:18:10] Richard C. Hoagland:  
+than the inner guys,
+
+[01:18:10] Art Bell:  
+Right.
+
+[01:18:11] Richard C. Hoagland:  
+Which means over very long periods of time, measured in between thousands and perhaps tens of thousands of years, those configurations. Remember, the more mass of the planet and the farther away from the sun, in the angular momentum slash hyperdimensional model, the more influence that body will have on the events of the inner solar system.
 
 [01:18:36] Art Bell:  
 I must say I don't understand that, but okay. In other words, it seems to me the farther away, the less the influence.
@@ -1529,13 +1589,31 @@ Very good metaphor.
 I'm trying to get people to understand what it is we're talking about here.
 
 [01:51:32] Richard C. Hoagland:  
-Excellent metaphor, because you know, in other words, energy is flowing, right? Yes. What you want to do is you want to push the river just a little bit. When you build dikes and dams, you're not stopping nature; you're redirecting nature subtly.
+Excellent metaphor, because you know, in other words, energy is flowing, right?
+
+[01:51:35] Art Bell:  
+Yes.
+
+[01:51:35] Richard C. Hoagland:  
+What you want to do is you want to push the river just a little bit. When you build dikes and dams, you're not stopping nature; you're redirecting nature
 
 [01:51:45] Art Bell:  
-Correct. Yeah.
+Correct.
+
+[01:51:45] Richard C. Hoagland:  
+subtly.
+
+[01:51:46] Art Bell:  
+Yeah. Oh, yes. Correct.
 
 [01:51:46] Richard C. Hoagland:  
-Oh, yes. Correct. So what we have here is leverage. We have leverage. If we understand this physics, we can use our leverage to redirect these forces so that the energy appears in places where it won't anybody, it won't affect them. Control is perhaps too strong a term. Influence, I think, would be more appropriate. Well, influence is light years beyond what we have now, which is basically tornado strike. People stand out, you know, and say, "Oh my God, what is it?" This kind of physics ultimately can take us from Type Zero to Type One, and we've got to master it quickly because this cycle is building.
+So what we have here is leverage. We have leverage. If we understand this physics, we can use our leverage to redirect these forces so that the energy appears in places where it won't hurt anybody, it won't affect things. Control is perhaps too strong a term. Influence, I think, would be more appropriate.
+
+[01:52:06] Art Bell:  
+Well-
+
+[01:52:06] Richard C. Hoagland:  
+But influence is light years beyond what we have now, which is basically tornadoes strike. People stand out, you know, and say, "Oh my God, what hit us?" This kind of physics ultimately can take us from Type Zero to Type One, and we've got to master it quickly because this cycle is building.
 
 [01:52:23] Art Bell:  
 Or it could be used by a Type One to extinguish a Type Zero.
@@ -1931,7 +2009,31 @@ There is a field of physics called relativity, right? General and special relati
 You bet.
 
 [02:22:46] Richard C. Hoagland:  
-There's a venerable history of experiments, predictions, observations going back to Eddington and that famous eclipse in the early part of the century. And yet there is a whole body of physicists, some of them headquartered at the University of Colorado, who publish a journal called the Journal of Galilean Electrodynamics, who are absolutely and resolutely in the middle of the twenty, well, the end of the twenty twentieth century, convinced that Einstein is wrong. Relativity is not physics; it is wishful thinking or fantasy or whatever. So even in physics today, you have factions, you have separatists, you have rebels, you have people who do not agree on the numbers, right? We have the equivalent of relativity in terms of the hyperdimensional model. Relativity's cornerstone for most people is E equals MC squared, right? Right. Yes. Okay. The equivalent simple mathematical description of the hyperdimensional model is the angular momentum equivalence. In other words, we have found that the energy coming from other dimensions into this dimension seems to be proportional to simple total angular momentum. And I have produced a graph where I've looked at numbers from all over the solar system, and I'm trying to extend it now beyond as we get data from Hubble and other instrumentation. That I can graph on this beautiful, you know, two axis sheet of paper showing a nice straight line plot between the momentum of an object and the amount of internal energy it manifests from hyperdimensional physics, and it's pretty neat. It's pretty linear. It really seems to track. And I have been working on this for years since well 10 years since '88. In the next book, and maybe sooner on the web, you know, if I get it in the form that I really like, and other people can critique it, because I want to chop this around to people that know physics and other things. Sure. I will put this out there because this is kind of the predictive model. That's why I can come on your show and talk about all of these disparate things that you have generally lumped into this book of yours, which is a pretty neat book called The Quickening, that appear to be separate are in fact linked by this unifying model to be tested and tested and tested. I'm not sitting here tonight saying this is it, guys. I'm saying maybe it could be it, and we need to look closer and harder. And for God's sake, let's get rid of this damn secrecy, which is going to kill us.
+There's a venerable history of experiments, predictions, observations going back to Eddington and that famous eclipse in the early part of the century. And yet there is a whole body of physicists, some of them headquartered at the University of Colorado, who publish a journal called the Journal of Galilean Electrodynamics, who are absolutely and resolutely in the middle of the twenty, well, the end of the twenty twentieth century, convinced that Einstein is wrong. Relativity is not physics; it is wishful thinking or fantasy or whatever. So even in physics today, you have factions, you have separatists, you have rebels, you have people who do not agree on the numbers.
+
+[02:23:27] Art Bell:  
+Right.
+
+[02:23:28] Richard C. Hoagland:  
+We have the equivalent of relativity in terms of the hyperdimensional model. Relativity's cornerstone for most people is E equals MC squared.
+
+[02:23:37] Art Bell:  
+Right.
+
+[02:23:37] Richard C. Hoagland:  
+Right?
+
+[02:23:38] Art Bell:  
+Yes.
+
+[02:23:39] Richard C. Hoagland:  
+Okay. The equivalent simple mathematical description of the hyperdimensional model is the angular momentum equivalence. In other words, we have found that the energy coming from other dimensions into this dimension seems to be proportional to simple total angular momentum. And I have produced a graph where I've looked at numbers from all over the solar system, and I'm trying to extend it now beyond as we get data from Hubble and other instrumentation. That I can graph on this beautiful, you know, two axis sheet of paper showing a nice straight line plot between the momentum of an object and the amount of internal energy it manifests from hyperdimensional physics, and it's pretty neat. It's pretty linear. It really seems to track. And I have been working on this for years since well 10 years since '88. In the next book, and maybe sooner on the web, you know, if I get it in the form that I really like, and other people can critique it, because I want to chop this around to people that know physics and
+
+[02:24:42] Art Bell:  
+Sure.
+
+[02:24:43] Richard C. Hoagland:  
+other things. I will put this out there because this is kind of the predictive model. That's why I can come on your show and talk about all of these disparate things that you have generally lumped into this book of yours, which is a pretty neat book called The Quickening, that appear to be separate are in fact linked by this unifying model to be tested and tested and tested. I'm not sitting here tonight saying this is it, guys. I'm saying maybe it could be it, and we need to look closer and harder. And for God's sake, let's get rid of this damn secrecy, which is going to kill us.
 
 [02:25:18] Art Bell:  
 Well, let's talk for a second about this Type Zero, Type One thing. The lead news item this hour is: Pakistan has completed most preparations for testing a nuclear weapon. That's from U.S. intelligence. India, as you know, tested five a couple weeks ago. The fight between India and Pakistan Kashmiri border, continues with artillery and mortar fire. Now, I see a possible setup there. How about you?
@@ -2174,16 +2276,40 @@ Okay, far away.
 It's a pleasure to talk to you, and Richard. Richard, I was wondering about you're talking about the lack of data when you're talking about different spikes in what's happening relative to this Earth, where we're talking about geophysical, metaphysical, and relative data that's in our Earth relationship to the world or the universe and our solar system as is happening.
 
 [02:37:39] Richard C. Hoagland:  
-It's the solar system primarily,
+It's the solar system primarily, yeah.
 
 [02:37:41] Caller 5:  
-Yes, exactly. But if we look at pre some Sumerian times, if we look at the algorithm, let's say we take a sedimentary record that's left here on Earth, and we look at that as one spike in the graph, let's say of a highly complex algorithm that's interpreted through CGI graph, right? Right. But we can look at without knowing the data. We're talking about you're talking about missing data packets to make a qualitative total representation of the hyperdimensional picture that we're perceiving at multiple levels at one time. But if we look at pre some like pre-antediluvian times, there's an algorithm and natural nature that allows you to contract or to extract this kind of poetry that you're trying to collect and pose as a linear train of thoughts through your notes and your calculations.
+Exactly. But if we look at pre some Sumerian times, if we look at the algorithm, let's say we take a sedimentary record that's left here on Earth, and we look at that as one spike in the graph, let's say of a highly complex algorithm that's interpreted through a CGI graph, right?
+
+[02:38:02] Richard C. Hoagland:  
+Right.
+
+[02:38:02] Caller 5:  
+But we can look at without knowing the data. We're talking about you're talking about missing data packets to make a qualitative total representation of the hyperdimensional picture that we're perceiving at multiple levels at one time.
+
+[02:38:15] Richard C. Hoagland:  
+Right.
+
+[02:38:16] Caller 5:  
+But if we look at pre some like pre-antediluvian times, there's an algorithm and natural nature that allows you to contract or to extract this kind of poetry that you're trying to collect and pose as a linear train of thoughts through your notes and your calculations.
 
 [02:38:35] Richard C. Hoagland:  
 Yeah, it's basically a pattern match.
 
 [02:38:37] Caller 5:  
-Okay, but you can do it very qualitatively as a pattern match. I come from a school of thought where we buck the traditional system or academia and we scoff at it simply because I don't have any need to qualit to be to qualify this or make it quantitative through physics, a model or an equation to justify what's going on.
+Okay, but-
+
+[02:38:38] Richard C. Hoagland:  
+You can do it very qualitatively
+
+[02:38:39] Caller 5:  
+Uh-huh.
+
+[02:38:39] Richard C. Hoagland:  
+as a pattern match.
+
+[02:38:41] Caller 5:  
+I come from a school of thought where we buck the traditional system or academia and we scoff at it simply because I don't have any need to qualit to be to qualify this or make it quantitative through physics, a model or an equation to justify what's going on.
 
 [02:39:01] Art Bell:  
 This sounds like a long argument, and there's the end of the show bumper music coming on here, guys.

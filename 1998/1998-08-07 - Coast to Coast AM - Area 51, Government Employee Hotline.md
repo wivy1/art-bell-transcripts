@@ -166,7 +166,13 @@ Well, when you drive at night, you tend to look at the stars quite a bit.
 That's right.
 
 [00:14:13] Caller 1:  
-And I was watching this I just figured it wasn't, you know, a regular airplane, right? Mm-hmm. Now, unless we have figured out a way to make the g forces negligible or the laws of physics not apply, it was going in a straight line and immediately-I mean, immediately-did a 90-degree turn and was going in 90 degrees.
+And I was watching this light. I just figured it wasn't, you know, a regular airplane, right?
+
+[00:14:18] Art Bell:  
+Mm-hmm.
+
+[00:14:19] Caller 1:  
+Now, unless we have figured out a way to make the g forces negligible or the laws of physics not apply, it was going in a straight line and immediately-I mean, immediately-did a 90-degree turn and was going in 90 degrees.
 
 [00:14:40] Art Bell:  
 You know what that would do to a human being?
@@ -370,10 +376,22 @@ And do you realize how ecologically, politically incorrect that is? Do you reali
 Look at the government. You think they're going to care about weasels or beavers?
 
 [00:20:29] Art Bell:  
-Well, what about our president? Yeah. All right. Thank you very much, a time traveler from four months in the future. East of the Rockies, you're on the air.
+Well, what about our president?
 
-[00:20:42] Caller 4:  
-Hello. Hello. Hello there. How you?
+[00:20:32] Caller 3:  
+Yeah.
+
+[00:20:34] Art Bell:  
+All right. Thank you very much, a time traveler from four months in the future. East of the Rockies, you're on the air. Hello.
+
+[00:20:41] Caller 4:  
+Hello.
+
+[00:20:42] Art Bell:  
+Hello there.
+
+[00:20:43] Caller 4:  
+How you?
 
 [00:20:43] Art Bell:  
 I'm just fine. You're going to have to yell at us. You're not very loud.
