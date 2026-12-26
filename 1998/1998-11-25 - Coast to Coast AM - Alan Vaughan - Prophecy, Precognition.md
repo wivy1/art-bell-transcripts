@@ -820,7 +820,7 @@ This month.
 With regard to time,
 
 [01:00:50] Alan Vaughan:  
-Well, with regard to ESP, including precognition, UFOs, aliens, Bigfoot, a testable theory that we are extending into other dimensions where time there is no time, and that you know there are oh like twenty research studies that show that during low geomagnetic activity that spontaneous ESP tends to happen more often. And I've discovered, and I thought, well, this is because maybe we're penetrating into another dimension. We're pushing through somehow a barrier to another dimension, a barrier of geomagnetism.
+Well, with regard to ESP, including precognition, UFOs, aliens, Bigfoot, a testable theory that we are extending into other dimensions where time there is no time, and that you know there are oh like 20 research studies that show that during low geomagnetic activity that spontaneous ESP tends to happen more often. And I've discovered, and I thought, well, this is because maybe we're penetrating into another dimension. We're pushing through somehow a barrier to another dimension, a barrier of geomagnetism.
 
 [01:01:39] Art Bell:  
 Is it happening documentably more frequently?

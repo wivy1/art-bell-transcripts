@@ -365,7 +365,7 @@ Well,
 Not for a second.
 
 [00:31:53] Peter Gersten:  
-It, you know, the only people that were interested morning talk shows. I've been on about twenty talk shows in the last three weeks.
+It, you know, the only people that were interested morning talk shows. I've been on about 20 talk shows in the last three weeks.
 
 [00:32:00] Art Bell:  
 Morning talk shows?

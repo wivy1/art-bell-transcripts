@@ -1283,7 +1283,7 @@ Certainly, absolutely, and
 And I'm sure a lot of the reports are exactly of that sort of thing.
 
 [01:43:02] David Kagan:  
-Sure. Besides atmospheric reentries of satellites and of certain spacecraft components that do reenter and disintegrate and produce great bright light, there are these cosmic ray bursts. They are apparently a natural source of radiation that impacts the Earth's atmosphere and produces these displays on occasion from time to time. You just have to be out there at the right time. However, I will say that NASA takes them seriously enough. They're considering the deploying a series of approximately twenty three ground based arrays to detect this radiation. Some of them may be very well be located near where you are, sir, in Pahrump, Nevada.
+Sure. Besides atmospheric reentries of satellites and of certain spacecraft components that do reenter and disintegrate and produce great bright light, there are these cosmic ray bursts. They are apparently a natural source of radiation that impacts the Earth's atmosphere and produces these displays on occasion from time to time. You just have to be out there at the right time. However, I will say that NASA takes them seriously enough. They're considering the deploying a series of approximately 23 ground based arrays to detect this radiation. Some of them may be very well be located near where you are, sir, in Pahrump, Nevada.
 
 [01:43:44] Art Bell:  
 Oh, that's great to hear, David. Stand by. David Kagan, author of Sunstroke and soon Doom Watch, is my guest, and he will return.
@@ -2904,7 +2904,7 @@ Yeah, I'm right here, just outside Oklahoma City.
 All right.
 
 [03:10:58] Caller 24 (John):  
-And this is John. I've called you before, and I get like, oh, probably about at least seventy five phone calls a day that are wrong.
+And this is John. I've called you before, and I get like, oh, probably about at least 75 phone calls a day that are wrong.
 
 [03:11:09] Art Bell:  
 You're kidding.

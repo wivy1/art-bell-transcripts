@@ -471,7 +471,7 @@ Well, that possibly could have happened, but you know, to give a good story abou
 Yes.
 
 [01:06:56] Courtney Brown:  
-Fascinating book. When he came out with that, Harvard went through an academic inquisition, no less, and that's unheard of these times, where basically they dragged him through approximately forty closed door hearings, lawyers only type things, where they were trying basically no holds barred to get him removed.
+Fascinating book. When he came out with that, Harvard went through an academic inquisition, no less, and that's unheard of these times, where basically they dragged him through approximately 40 closed door hearings, lawyers only type things, where they were trying basically no holds barred to get him removed.
 
 [01:07:20] Art Bell:  
 Right

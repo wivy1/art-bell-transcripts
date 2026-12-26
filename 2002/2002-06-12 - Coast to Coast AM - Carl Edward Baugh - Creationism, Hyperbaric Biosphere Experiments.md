@@ -1581,7 +1581,7 @@ But it was Noah.
 Noah, Noah. I meant.
 
 [02:24:18] Carl Edward Baugh:  
-You know that bothered me for years, and I had to find the answer to that. Okay, most of what we call speciation is simply adaptation and variation. If you take the basic kinds, and in the Hebrew these are called baramin. If you take the basic kinds, you come up with no more than fifteen thousand basic kinds. You have a horse kind, and from that you have the zebras and the donkeys.
+You know that bothered me for years, and I had to find the answer to that. Okay, most of what we call speciation is simply adaptation and variation. If you take the basic kinds, and in the Hebrew these are called baramin. If you take the basic kinds, you come up with no more than 15,000 basic kinds. You have a horse kind, and from that you have the zebras and the donkeys.
 
 [02:24:46] Art Bell:  
 That's still, but but but still, I mean, someone was joking on a previous show and said you couldn't even, no, couldn't even shovel all the poop.

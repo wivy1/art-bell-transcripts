@@ -593,7 +593,7 @@ Right?
 And this is the first night I've heard you in years. Are you just on shortwave, or what's going on?
 
 [01:25:52] Art Bell:  
-No, no, no, no, no. Okay, no. So that you know, yes, we're on shortwave. We're on about fifty different radio affiliate stations across the country, and of course, we're on the internet everywhere. So it's kind of like we started out as an internet-only radio program, and we're sort of morphing into, I don't know what. So that's a deal.
+No, no, no, no, no. Okay, no. So that you know, yes, we're on shortwave. We're on about 50 different radio affiliate stations across the country, and of course, we're on the internet everywhere. So it's kind of like we started out as an internet-only radio program, and we're sort of morphing into, I don't know what. So that's a deal.
 
 [01:26:20] Caller 2:  
 All right. Well, man, it sure is good to hear you. Man, it's been years, and I've been wanting to talk to you for years and years and years. But you know that before when you was just on Coast to Coast, it was impossible just about to get in.

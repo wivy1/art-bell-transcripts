@@ -464,7 +464,7 @@ I think the best bet for space-based systems, or even high-altitude systems, are
 Yes.
 
 [00:56:34] John B. Alexander:  
-But looking down, and you've got to control for something like twenty-nine different variables, and things like the amount of-I'm sorry-moisture in the atmosphere, wind, temperature gradients. I mean, the list just goes on and on. So to use them effectively, I think the problem is if you attempt to do it, then your power requirements go up, and then you've got to have you know huge power sources. Again, I think the way you use them on high altitude platforms is laterally.
+But looking down, and you've got to control for something like 29 different variables, and things like the amount of-I'm sorry-moisture in the atmosphere, wind, temperature gradients. I mean, the list just goes on and on. So to use them effectively, I think the problem is if you attempt to do it, then your power requirements go up, and then you've got to have you know huge power sources. Again, I think the way you use them on high altitude platforms is laterally.
 
 [00:57:10] Art Bell:  
 Laterally, so a laser fired through space, not having to traverse the atmosphere or very much of it, could conceivably blow a hole right through an ICBM.

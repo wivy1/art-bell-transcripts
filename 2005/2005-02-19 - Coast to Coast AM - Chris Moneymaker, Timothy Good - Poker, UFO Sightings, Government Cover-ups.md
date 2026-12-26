@@ -1008,7 +1008,7 @@ Yes.
 And from that, I thought you might have some educated guesses.
 
 [01:25:29] Timothy Good:  
-Yes, but before I exploded with my coughing fit, I was about to tell you of Air Marshal Sir Peter Horsley, who was an equerry, like a kind of military attaché to the Queen and Prince Philip for seven years, back in 1954, and he was also Deputy Chief of Strike Command and a decorated war hero, flown ninety different types of aircraft. And he claims that in 1954 he had a two-hour meeting with an extraterrestrial being arranged via a British Army general, and this took place in the middle of London, in the presence of a witness. And he wrote up that story in his autobiography, Sounds from Another Room, and he gave me some additional information, which I published in my book Alien Base, and it's absolutely extraordinary.
+Yes, but before I exploded with my coughing fit, I was about to tell you of Air Marshal Sir Peter Horsley, who was an equerry, like a kind of military attaché to the Queen and Prince Philip for seven years, back in 1954, and he was also Deputy Chief of Strike Command and a decorated war hero, flown 90 different types of aircraft. And he claims that in 1954 he had a two-hour meeting with an extraterrestrial being arranged via a British Army general, and this took place in the middle of London, in the presence of a witness. And he wrote up that story in his autobiography, Sounds from Another Room, and he gave me some additional information, which I published in my book Alien Base, and it's absolutely extraordinary.
 
 [01:26:18] Art Bell:  
 And can you tell us about?

@@ -548,7 +548,7 @@ I think that what the individual is referring to is something like astral travel
 How many sessions were done, and how much analysis to verify the plant pathogen scenario?
 
 [01:08:32] Ed Dames:  
-About thirty remote viewing sessions by PSI TECH remote viewers themselves, and analysis. Actually, we spent about eight months. We were so nonplussed at what we were getting because this was supposed to be just a comet, ice, rock.
+About 30 remote viewing sessions by PSI TECH remote viewers themselves, and analysis. Actually, we spent about eight months. We were so nonplussed at what we were getting because this was supposed to be just a comet, ice, rock.
 
 [01:08:52] Art Bell:  
 Sure.

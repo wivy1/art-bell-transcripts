@@ -257,7 +257,7 @@ That would be me. And by the way, two things about my website. Number one, it we
 Back now to Charles, and Charles, we were discussing why atmosphere doesn't almost immediately dissipate ball lightning.
 
 [00:22:47] Charles Cagle:  
-Okay. Well, the simple answer really is that ball lightning is reason it has escaped everyone in the sense of people knowing what it was and why there are forty different theories, because it, you know, as I said, as soon as it passes through a piece of sheet metal, 99% of what we understand about physics falls off on this side of the sheet metal. And but yet it keeps going, and the reason is because what we know about physics or what we have known, a lot of it has just been wrong. And
+Okay. Well, the simple answer really is that ball lightning is reason it has escaped everyone in the sense of people knowing what it was and why there are 40 different theories, because it, you know, as I said, as soon as it passes through a piece of sheet metal, 99% of what we understand about physics falls off on this side of the sheet metal. And but yet it keeps going, and the reason is because what we know about physics or what we have known, a lot of it has just been wrong. And
 
 [00:23:20] Art Bell:  
 Are these things that Nikola Tesla understood or had some level of understanding that we do not today?

@@ -432,7 +432,7 @@ Very potentially dangerous.
 Oh, I should say because I get a lot of that stuff myself.
 
 [00:53:05] Patrick Combs:  
-Well, see, when I read that law, it hit me like you know what really happened here, and nobody nobody in the media has paid attention to it yet. But I've been trying to tell people that that company in Ohio that issued these checks mailed out forty million real checks.
+Well, see, when I read that law, it hit me like you know what really happened here, and nobody nobody in the media has paid attention to it yet. But I've been trying to tell people that that company in Ohio that issued these checks mailed out 40 million real checks.
 
 [00:53:20] Art Bell:  
 Because

@@ -830,7 +830,7 @@ Well, we all as humans have this sort of a truth switch where we know that it's 
 By the way, in one case where people berated you for not getting it right, the A-10 that went down in Colorado, there was a story yesterday, Ed, indicating that for all of their looking and all of their searching, the Air Force still does not have the foggiest idea where those four 500-pound bombs might be. They have not found them.
 
 [01:26:54] Edward A. Dames:  
-That's probably why we slipped on them because they were jettisoned in the northeast corner of Arizona. But that's not why we initiated a search for that aircraft. It was to determine whether or not the aircraft and the pilot were intact. That's the only reason we did that. The location was something that would have taken us at least thirty remote viewing sessions easily.
+That's probably why we slipped on them because they were jettisoned in the northeast corner of Arizona. But that's not why we initiated a search for that aircraft. It was to determine whether or not the aircraft and the pilot were intact. That's the only reason we did that. The location was something that would have taken us at least 30 remote viewing sessions easily.
 
 [01:27:19] Art Bell:  
 An update, if we can, on the plant pathogen. You said a long time ago that there was a cylinder and that it contained a plant pathogen that would enter our atmosphere, probably over Africa, begin in Africa, and would kill green things. Do you have an update on that?

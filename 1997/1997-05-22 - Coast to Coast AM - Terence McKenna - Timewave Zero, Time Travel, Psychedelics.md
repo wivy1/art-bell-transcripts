@@ -1411,7 +1411,7 @@ Right.
 That's so appropriate. Here comes everybody, indeed. Do you- are you able to answer the majority of the communications?
 
 [02:20:19] Terence McKenna:  
-I try. It may be short. I'm getting about seventy email messages a day. What you're going to do to me, Art? I can't even imagine. But I will make a valiant try. The conciseness counts.
+I try. It may be short. I'm getting about 70 email messages a day. What you're going to do to me, Art? I can't even imagine. But I will make a valiant try. The conciseness counts.
 
 [02:20:33] Art Bell:  
 All right, it does indeed, and people should understand that with the volume you're about to get, it may be brief. Terence, what a pleasure it has been. Again, we will do it someday. If they don't toss you into the volcano first, we'll do another interview one day. How about it?

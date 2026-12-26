@@ -1315,7 +1315,7 @@ Well,
 I recall, sir, that the big complaint from the left at the time was that my God, we are sending arms to a nation that we have said is a terrorist nation.
 
 [01:59:10] Caller 23 (Jack):  
-But what that was, we were sending something like two thousand TOW missiles to trade for hostages, which is basically opening up a market in American hostages, basically saying
+But what that was, we were sending something like 2,000 TOW missiles to trade for hostages, which is basically opening up a market in American hostages, basically saying
 
 [01:59:20] Art Bell:  
 So. If we send TOW missiles, more

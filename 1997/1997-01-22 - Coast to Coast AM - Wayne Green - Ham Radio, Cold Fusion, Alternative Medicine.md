@@ -1340,7 +1340,7 @@ Right. Yeah.
 That's- no matter how enthusiastic you are, they're going to rebel.
 
 [01:27:00] Caller 1 (Dave):  
-You know, some of the stuff is. I have a book called Radio Receiver Projects by Homer Davidson, and it gives thirty-three different radio projects. Right. I want to build them all. The problem is, is that there's two problems. It talks about all kinds of receivers, but I need some information on simple construction of broadcasters. And I also was looking for something, and I have a terrible time trying to find it. Remember the trench radios that were built during World War One? They get those little carburend and razor blades because they have the crystal.
+You know, some of the stuff is. I have a book called Radio Receiver Projects by Homer Davidson, and it gives 33 different radio projects. Right. I want to build them all. The problem is, is that there's two problems. It talks about all kinds of receivers, but I need some information on simple construction of broadcasters. And I also was looking for something, and I have a terrible time trying to find it. Remember the trench radios that were built during World War One? They get those little carburend and razor blades because they have the crystal.
 
 [01:27:30] Art Bell:  
 Well, I don't remember World War One that well.

@@ -518,7 +518,7 @@ Okay, I think that has to do with the ice age cycle, and the reason I say that i
 Got it.
 
 [00:58:06] Robert Felix:  
-Now, now that was we know more about the moon than we know about the ocean floor, really, because now if you go to NASA's website, NASA now estimates that there are as many as one million underwater volcanoes. I mean, this is a major change that no one is really exploring yet. The-
+Now, now that was we know more about the moon than we know about the ocean floor, really, because now if you go to NASA's website, NASA now estimates that there are as many as 1 million underwater volcanoes. I mean, this is a major change that no one is really exploring yet. The-
 
 [00:58:29] Art Bell:  
 Well, it's the way a planet has of expressing the amount of energy within. Yes. Yes.

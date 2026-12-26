@@ -1676,7 +1676,7 @@ Sure.
 And so since your organization, I don't know, looks at all of this worldwide, you must be able to answer to some degree what people of other faiths and beliefs report.
 
 [02:04:33] Jeffrey Long:  
-Yes, I sure can, Art. On our website, we actually have near-death experiences posted in over twenty different foreign languages. So we are actually interacting with people and very heavily all around the world.
+Yes, I sure can, Art. On our website, we actually have near-death experiences posted in over 20 different foreign languages. So we are actually interacting with people and very heavily all around the world.
 
 [02:04:47] Art Bell:  
 Good,

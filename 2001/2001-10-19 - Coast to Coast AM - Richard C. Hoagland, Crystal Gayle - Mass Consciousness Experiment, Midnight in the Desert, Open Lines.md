@@ -256,7 +256,7 @@ Exactly correct, sir.
 That's amazing.
 
 [00:35:42] Art Bell:  
-And it comes from what do you say, thirty-nine different places on the planet.
+And it comes from what do you say, 39 different places on the planet.
 
 [00:35:48] Caller 3 (Duncan):  
 Like a matrix.

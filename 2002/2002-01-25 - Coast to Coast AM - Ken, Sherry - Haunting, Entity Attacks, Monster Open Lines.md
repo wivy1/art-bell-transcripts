@@ -1799,7 +1799,7 @@ Beautiful. Yes. But as as they were above us, our minds were enlisted to where w
 Like what?
 
 [01:37:29] Caller 5 (Jason):  
-In the year-that's what I'm about to get to-in the year and a half since our first encounter with them, I've somehow been able to channel this great galactic music force, and so far I've completed eighty-three galactic songs. And they also let me know that once I was done, to get a hold of you because this is
+In the year-that's what I'm about to get to-in the year and a half since our first encounter with them, I've somehow been able to channel this great galactic music force, and so far I've completed 83 galactic songs. And they also let me know that once I was done, to get a hold of you because this is
 
 [01:37:48] Art Bell:  
 Beginning to sound like a galactic promo.

@@ -464,7 +464,7 @@ Yeah.
 What's it going to buy you?
 
 [00:35:43] Ronald Klatz:  
-It's going to buy you probably about thirty different nutrients every day.
+It's going to buy you probably about 30 different nutrients every day.
 
 [00:35:48] Art Bell:  
 No, no, no, no. What's it going to buy you? An extended life?
@@ -1644,7 +1644,7 @@ Nobody's been able to tell me.
 Okay, hold on.
 
 [01:43:15] Ronald Klatz:  
-Yeah, there's probably at least fifty different strains of marijuana that are commercially available and that are cultivated specifically for its level of this substance or that substance, and they have different effects. And so in places like Colorado, you can go into these marijuana and California too, these marijuana dispensaries that are really they're more pharmacies than they are anything else. And they will tell you, you know, really, really carefully and to the letter what the benefits of this strain versus that strain are.
+Yeah, there's probably at least 50 different strains of marijuana that are commercially available and that are cultivated specifically for its level of this substance or that substance, and they have different effects. And so in places like Colorado, you can go into these marijuana and California too, these marijuana dispensaries that are really they're more pharmacies than they are anything else. And they will tell you, you know, really, really carefully and to the letter what the benefits of this strain versus that strain are.
 
 [01:43:51] Art Bell:  
 Right.

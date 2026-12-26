@@ -1139,7 +1139,7 @@ Or I hate to say it, you know, sort of tongue in cheek, downtown Miami Beach.
 But there's a lot of that out there right now, and it's growing, David.
 
 [01:56:16] David Hagberg:  
-As there were Arabs, there were a lot of Arabs and the Muslims in the World Trade Center, there was what eighty different nationalities.
+As there were Arabs, there were a lot of Arabs and the Muslims in the World Trade Center, there was what 80 different nationalities.
 
 [01:56:23] Art Bell:  
 That's right.

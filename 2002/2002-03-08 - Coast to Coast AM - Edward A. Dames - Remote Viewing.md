@@ -1276,7 +1276,7 @@ These public service projects, I just want to let you know that these are public
 Yeah, I know that's been ongoing for a while. What when are we likely to see that?
 
 [01:44:44] Edward A. Dames:  
-In about anywhere from two to four months, I've got another thirty remote viewing sessions to confirm, and that's about oh nominally $6,000 worth of work. So you know these this but you have to pay your employees. I just want to let you know we're done gratis.
+In about anywhere from two to four months, I've got another 30 remote viewing sessions to confirm, and that's about oh nominally $6,000 worth of work. So you know these this but you have to pay your employees. I just want to let you know we're done gratis.
 
 [01:45:01] Art Bell:  
 All right, so the money that your organization makes come from sales of things like Mindazzle kit, Mindazzle, and that sort of thing, and as well as whatever you're commissioned to do. And and you get commissions what from private industry and

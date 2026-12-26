@@ -349,7 +349,7 @@ We are in Santa Monica, near Los Angeles.
 Okay, and Santa Monica actually is the exact area where you have been seeing, and more importantly, perhaps from a proof point of view, videotaping UFO and encounters. Is that correct?
 
 [00:38:46] Ed Sherwood:  
-That's correct. We have videotaped more than forty daylight UFO sightings above our apartment and immediate neighborhood since June of last year.
+That's correct. We have videotaped more than 40 daylight UFO sightings above our apartment and immediate neighborhood since June of last year.
 
 [00:38:57] Art Bell:  
 Okay, that's a very, very populated area, so one would expect to see newspaper headlines about this sort of thing. Or are they just barely visible to the naked eye?
