@@ -722,7 +722,7 @@ All right. Well, the whole idea, as I understood it, of remote viewing was that 
 Well, that's a nice ideal, but I really don't think, in practice, you can assume that's what's happening. The things will come in. It's very difficult to separate yourself totally from other aspects of your psyche,
 
 [00:58:23] Art Bell:  
-But in the military program, that is a defense department program. That's what they tried to do. That was the goal, wasn't it?
+But in the military program, that is a Defense Department program. That's what they tried to do. That was the goal, wasn't it?
 
 [00:58:29] Dale Graff:  
 No, the goal was not that at all. The goal was just simply to again let me talk about a basic remote viewing protocol, which basically came out of the laboratory work at the Stanford Research Institute in the early 1970s.
@@ -1154,7 +1154,7 @@ All right, I'm going to ask you something that I ask every remote viewer I have 
 At times,
 
 [01:39:19] Art Bell:  
-Yes, at time even at times, it would be a tool that our defense department or somebody in one of the alphabet agencies would absolutely consider to be indispensable. That's the word I would think of indispensable. And now, while they say all has officially ended, I don't believe it. And I isn't there every reason to be suspicious that at some level that we're not hearing about, just like we didn't hear about this program until Nightline, that something like this with a different name maybe is going on covertly.
+Yes, at time even at times, it would be a tool that our Defense Department or somebody in one of the alphabet agencies would absolutely consider to be indispensable. That's the word I would think of indispensable. And now, while they say all has officially ended, I don't believe it. And I isn't there every reason to be suspicious that at some level that we're not hearing about, just like we didn't hear about this program until Nightline, that something like this with a different name maybe is going on covertly.
 
 [01:39:57] Dale Graff:  
 Oh, I suppose that's always possible. But after knowing and being through the mill like I've been through, I would say it's highly unlikely that something similar to Stargate is actually being done at an official level. Now, I think because of the Stargate activities and all the publicity, that a lot of people within government has got new interest in this, and I wouldn't be at all surprised if, at an independent private level, people aren't looking into this. But I think it's unofficial, and I'm pretty sure that there are a number of people that would be very interested. Like you said, it is a useful tool. You don't ever want to use this kind of stuff alone, and when you get right down to it, Art, many people already do use their intuitive remote viewing abilities in ordinary work. Talk about PIs and people that require this kind of basic talent. I think it's happening all the time.

@@ -2090,7 +2090,7 @@ From a little spot on his ear.
 I know, and what he began, you know, resulted in the illegal destruction of documents, and we still don't have the person's name or any prosecution underway for who did that? It's just like a black hole, right?
 
 [02:40:34] Caller 21 (Val):  
-And another thing, they need to make it illegal to keep those secrets. And you know, and then want see if the joint chiefs of staff.
+And another thing, they need to make it illegal to keep those secrets. And you know, and then want see if the Joint Chiefs of Staff.
 
 [02:40:43] Art Bell:  
 But see, the problem here is that they thrive on those secrets. The secrets are what feed their children. The black ops programs that disperse more money than you can even imagine in your wildest dreams.

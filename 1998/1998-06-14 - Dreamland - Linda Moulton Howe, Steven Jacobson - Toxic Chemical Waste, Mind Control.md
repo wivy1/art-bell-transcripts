@@ -693,7 +693,7 @@ Now that it illustrates a big problem that we have, and that is we don't have th
 Yes.
 
 [01:12:21] Steven Jacobson:  
-Our currency looked very different back in 1963. There was a switch done. Our federal reserve notes between 1914 and 1963 looked different from what they do now, notwithstanding the changes in design in our currency. On our currency, it said that the United States of America will pay to the bearer on demand X number of dollars. In other words, if it was a $10 bill, it said we'll pay to the bearer on demand $10, which meant that the piece of paper wasn't the $10; it represented $10. Now, a dollar is a unit of measurement for gold and silver coin. If there's no gold, if there's no gold and silver coin, then the use of the word dollar is very misleading because it's well,
+Our currency looked very different back in 1963. There was a switch done. Our Federal Reserve notes between 1914 and 1963 looked different from what they do now, notwithstanding the changes in design in our currency. On our currency, it said that the United States of America will pay to the bearer on demand X number of dollars. In other words, if it was a $10 bill, it said we'll pay to the bearer on demand $10, which meant that the piece of paper wasn't the $10; it represented $10. Now, a dollar is a unit of measurement for gold and silver coin. If there's no gold, if there's no gold and silver coin, then the use of the word dollar is very misleading because it's well,
 
 [01:13:18] Art Bell:  
 It is no longer that.

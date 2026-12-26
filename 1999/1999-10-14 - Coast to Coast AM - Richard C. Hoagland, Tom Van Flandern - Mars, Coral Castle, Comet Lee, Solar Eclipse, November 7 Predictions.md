@@ -35,7 +35,7 @@ Who was fleeing from Cape Canaveral, who thought there were going to be comet im
 Yup. Totally bizarre story.
 
 [03:04:04] Richard C. Hoagland:  
-Yeah. Well, we have been doing our due diligence literally day and night. And I have had calls from intelligence agents that I know; I have had calls from intelligence agents that I don't know. I've had sources from as far away as Europe looking. I've talked with people who have had first-hand meetings with NASA astronomers that they've known for years and years. I have talked with former members of the national security council, who are looking into this, and who have had their own, you know, misgivings and disquietude around this whole thing. And frankly, tonight we do not have an answer yet. It is an open question.
+Yeah. Well, we have been doing our due diligence literally day and night. And I have had calls from intelligence agents that I know; I have had calls from intelligence agents that I don't know. I've had sources from as far away as Europe looking. I've talked with people who have had first-hand meetings with NASA astronomers that they've known for years and years. I have talked with former members of the National Security Council, who are looking into this, and who have had their own, you know, misgivings and disquietude around this whole thing. And frankly, tonight we do not have an answer yet. It is an open question.
 
 [03:04:48] Art Bell:  
 All right, let's go back.

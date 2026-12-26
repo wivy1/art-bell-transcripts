@@ -673,7 +673,7 @@ Precisely.
 All right. All right. No, that's a hint.
 
 [01:16:07] Richard C. Hoagland:  
-Or the military-industrial budget, or or you know how the defense department is spending our higher-end tax dollars, or something like that.
+Or the military-industrial budget, or or you know how the Defense Department is spending our higher-end tax dollars, or something like that.
 
 [01:16:14] Art Bell:  
 Hammers, whatever.

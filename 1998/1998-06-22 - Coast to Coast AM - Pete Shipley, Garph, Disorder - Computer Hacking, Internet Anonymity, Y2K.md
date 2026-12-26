@@ -1580,13 +1580,13 @@ I know that Pete has contracted for a multinational bank. I know that I've contr
 Really.
 
 [01:47:37] Disorder:  
-And I have talked to secret service agents who worked for our banks. It's all the same. It's all equally open.
+And I have talked to Secret Service agents who worked for our banks. It's all the same. It's all equally open.
 
 [01:47:50] Art Bell:  
-Are you treated well by the secret service people and those sorts?
+Are you treated well by the Secret Service people and those sorts?
 
 [01:47:55] Disorder:  
-The secret service. If they talk to Disorder, they probably hate me if the Secret Service talk to me by real name by my when I do a contract.
+The Secret Service. If they talk to Disorder, they probably hate me if the Secret Service talk to me by real name by my when I do a contract.
 
 [01:48:06] Art Bell:  
 Yes.

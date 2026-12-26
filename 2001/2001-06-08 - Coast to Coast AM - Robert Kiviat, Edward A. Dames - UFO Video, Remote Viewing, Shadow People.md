@@ -308,7 +308,7 @@ Of any UFO that clearly was a mechanical craft that didn't come from any country
 Yeah,
 
 [00:32:27] Robert Kiviat:  
-I have to believe that any NASA organization or any one of our defense department organizations, and there are many, you know, I gotta believe they would go public with that.
+I have to believe that any NASA organization or any one of our Defense Department organizations, and there are many, you know, I gotta believe they would go public with that.
 
 [00:32:38] Art Bell:  
 You think Dan would go public?

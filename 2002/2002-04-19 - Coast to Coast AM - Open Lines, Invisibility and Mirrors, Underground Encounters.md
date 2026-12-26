@@ -2578,7 +2578,7 @@ So then you could really go frame by frame.
 Exactly.
 
 [02:40:08] Art Bell:  
-You could look for this guy to appear, and how could he get past the you know the guards and the secret service and all the rest of it? The secret service was really embarrassed about that.
+You could look for this guy to appear, and how could he get past the you know the guards and the Secret Service and all the rest of it? The Secret Service was really embarrassed about that.
 
 [02:40:18] Caller 29 (Jenny):  
 Oh, I bet. That's a pretty big flaw there.

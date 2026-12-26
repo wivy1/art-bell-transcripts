@@ -38,7 +38,7 @@ The prediction was that a quake in the magnitude of 5.0 to 7.0 - the first one, 
 Let's move to Sonoma County and the Bay areas of Northern California. You predict it to be hit by a magnitude 8.5 earthquake, plus or minus .3?
 
 [00:06:56] Gordon-Michael Scallion:  
-That's part of the series of quakes I see along that line from Vancouver. I see a quake that will directly affect the Bay area, including the Bay Bridge and the Golden Gate; I see both of those down, damaged, unusable. I don't see the quake directly in San Francisco; I see it more in Sonoma County, but enough of a jolt where it damages the infrastructure. Eventually, San Diego, Los Angeles, San Francisco, Seattle-those major cities will all experience what I call Super Mega earthquakes. And then Washington has both quakes and volcanism to worry about.
+That's part of the series of quakes I see along that line from Vancouver. I see a quake that will directly affect the Bay Area, including the Bay Bridge and the Golden Gate; I see both of those down, damaged, unusable. I don't see the quake directly in San Francisco; I see it more in Sonoma County, but enough of a jolt where it damages the infrastructure. Eventually, San Diego, Los Angeles, San Francisco, Seattle-those major cities will all experience what I call Super Mega earthquakes. And then Washington has both quakes and volcanism to worry about.
 
 [00:07:34] Art Bell:  
 Let me continue down the list here. Portland, Oregon, within 50 miles, to be hit by a magnitude 7.2 earthquake, plus or minus .3.

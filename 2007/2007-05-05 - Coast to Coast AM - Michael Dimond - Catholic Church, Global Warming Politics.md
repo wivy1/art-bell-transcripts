@@ -1111,7 +1111,7 @@ Well, no, it's something where Jesus Christ set up certain people in his church,
 Yes, Jesus Christ set up His church, not the Pope's church, not the
 
 [02:09:56] Michael Dimond:  
-That church is the Catholic church.
+That church is the Catholic Church.
 
 [02:09:58] Caller 19 (Warren):  
 Well, that's your belief, and what I'm saying is,

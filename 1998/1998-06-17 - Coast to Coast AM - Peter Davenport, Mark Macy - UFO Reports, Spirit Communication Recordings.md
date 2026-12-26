@@ -2057,7 +2057,7 @@ All right, Mark.
 Okay, the seven beings I mentioned, those higher beings who work with us, right? They are what we might regard as clustered a clustered being. They live together in a very tightly enmeshed group. Occasionally, they can come apart to do individual tasks, such as work with a particular experimenter on a project on a particular contact. But they're most comfortable as a group of seven. When we receive contacts from them, they always identify themselves as, say, Iskumar, one of the seven, or simply the seven. So we're finding that as we get into these higher realms of existence, individuality fades away. But like the caller said, it doesn't disappear completely. They become united beings. And the difficulty one difficulty I'm finding on Earth is with our INIT group, is we find that in order for our relationship to be in the best possible form with our spirit friends, we should be more like them. And it's very difficult to set aside the ego and to become of one mind. It's a very difficult thing for humans to do, and it's a very important lesson we're learning, I think.
 
 [03:07:09] Art Bell:  
-Do you remember a story about two or three months ago, Mark? Down in Texas, a group from the far east had traveled all the way to this little town in Texas, where they were absolutely convinced they were going to hear from their Maker on a UHF television channel.
+Do you remember a story about two or three months ago, Mark? Down in Texas, a group from the Far East had traveled all the way to this little town in Texas, where they were absolutely convinced they were going to hear from their Maker on a UHF television channel.
 
 [03:07:28] Mark Macy:  
 I don't think I remember that.

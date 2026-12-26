@@ -101,7 +101,7 @@ We do not call ourselves hammers, sir.
 Well, what do you do? What do you call yourself?
 
 [00:20:54] Art Bell:  
-Amateur radio operators or hams, but not hammers. Hammers are something the defense department buys for great sums of money.
+Amateur radio operators or hams, but not hammers. Hammers are something the Defense Department buys for great sums of money.
 
 [00:21:05] Caller 3:  
 Well, what about all the simulated moon bounce you get off them satellites up there in orbit?

@@ -976,7 +976,7 @@ Anything is possible. Although I prefer not to accept that explanation because w
 Good point. And from Hawaii, this question: I've heard the explanation for the Bermuda Triangle-the shifting ocean bottom releasing trapped gas, causing ships to lose their buoyancy-and basically the same principle for aircraft above the area. Do you feel this is the explanation?
 
 [01:34:04] Martin Caidin:  
-I do not. I sailed it. I sailed through that area. I've been in the merchant marine, in the coast guard, and I've flown through the area also. There's not enough of that kind of force to take effect upon ships the way it has done. It's possible it took small ships down, like charter boats or small fishing boats, but not the big ones.
+I do not. I sailed it. I sailed through that area. I've been in the merchant marine, in the Coast Guard, and I've flown through the area also. There's not enough of that kind of force to take effect upon ships the way it has done. It's possible it took small ships down, like charter boats or small fishing boats, but not the big ones.
 
 [01:34:26] Art Bell:  
 All right, to the phones west of the Rockies. You're on the air with Martin Caidin. Welcome.

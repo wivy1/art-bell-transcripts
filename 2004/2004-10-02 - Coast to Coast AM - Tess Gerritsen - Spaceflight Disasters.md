@@ -579,7 +579,7 @@ They are.
 Right now, we there's science and then there's military. Sometimes not so publicly.
 
 [00:55:04] Tess Gerritsen:  
-Exactly, and they are they're different. They're very different missions. But then you look at the international space station, which is truly an international effort. I mean, we're working with the Russians to build that space station, so it's quite a change from the Cold War.
+Exactly, and they are they're different. They're very different missions. But then you look at the International Space Station, which is truly an international effort. I mean, we're working with the Russians to build that space station, so it's quite a change from the Cold War.
 
 [00:55:16] Art Bell:  
 I guess you've heard the latest, by the way, that there was an article, Reuters, I believe, indicating that if the Russians don't manage to fix the oxygen regenerator, they're going to have to abandon the whole station.

@@ -23,7 +23,7 @@ Our own upper Midwest and Northwest is getting, as a matter of fact, we're going
 HAARP is actually stands for High Frequency Active Auroral Research Project, and it's a jointly operated project here in Alaska by the Arm or the Air Force and the Navy, and the intention is using radio frequency to create a number of upper atmospheric and ionospheric events that then can be utilized for military purposes and other purposes. But it's a very very large project. Essentially, you can view it as a large ground based Star Wars weapons technology project operating here in Alaska.
 
 [00:05:16] Art Bell:  
-All right, what do they say that HAARP is? Surely they don't say HAARP is SDI related or a defense department operation of any kind. What do they say it is?
+All right, what do they say that HAARP is? Surely they don't say HAARP is SDI related or a Defense Department operation of any kind. What do they say it is?
 
 [00:05:28] Nicholas J. Begich:  
 Well, initially their story was it was just a strictly a ionospheric research project, and that it might have some communications applications in terms of military applications. And what you know, what we found, you know, in terms of their internal documents, indicate it's much more than that. But basically, then what they did is expand the scope of the project, sort of in successive press releases that basically start to lay out as they gain funding each year the additional attributes of the project. And for instance, this current year, they've been using it for testing a concept of earth-penetrating tomography. Also, some interaction with some satellite technologies as well have been part of the agenda for this current fiscal year.

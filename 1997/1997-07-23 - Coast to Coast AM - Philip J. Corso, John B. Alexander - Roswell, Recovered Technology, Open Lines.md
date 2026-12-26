@@ -1247,7 +1247,7 @@ Colonel, can you confirm that reverse engineering was going on at either Area 51
 Well, from information I had, yes, it was going on, but I don't have the details, and never bothered to try to get them, because I figured that was a sister service; they're military. In fact, General Trudeau went up in front of Congress, and he was testifying, and he recommended, and stunned everybody, that instead of turning it over to NASA, to turn everything in space over to the Air Force, and people were stunned when he said that, and he actually said this in front of a Senate committee. So we didn't bother with them; they were doing their own work. We trusted them, and we let them alone, and we figured it's best we stay where we are to ourselves.
 
 [01:32:11] Art Bell:  
-All right. To this day, how compartmentalized do you believe it is? For example, do you think the president and our current national security council are now in the loop, or is all of this still off to the side and a government, in effect, within a government that that harbors this information?
+All right. To this day, how compartmentalized do you believe it is? For example, do you think the president and our current National Security Council are now in the loop, or is all of this still off to the side and a government, in effect, within a government that that harbors this information?
 
 [01:32:31] Philip J. Corso:  
 Well, the government. You know, when you talk about the government, that's a huge organization.

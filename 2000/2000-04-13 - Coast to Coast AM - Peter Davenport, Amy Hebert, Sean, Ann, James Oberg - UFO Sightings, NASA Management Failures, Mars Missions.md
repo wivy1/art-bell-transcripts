@@ -1460,7 +1460,7 @@ Were our astronauts relatively safe on Mir?
 There was always a way out, but the hazards were not so much high as unknown, and that was what I objected to at the time. But the guys were there, and the guy and Dr. Lucid was there. They were aware that they might have to run for their lives. Dave Wolf, for example, made a point of whenever he slept, he would have a waist belt, a belt pack, with him of a couple of days' food and flashlight and batteries and film and things that. That he basically told me that if he heard the depressurization or fire alarm go, he said he knew how to get to the Soyuz in the dark and was not going to stop for anything on the way. He was equipped to run for his life, at a second's notice, and he slept peacefully under that condition.
 
 [02:04:56] Art Bell:  
-I see. Well, nominal. What? All right. We're about to build this international space station, and the Russians are donating some hardware to that. How comfortable about that should we be?
+I see. Well, nominal. What? All right. We're about to build this International Space Station, and the Russians are donating some hardware to that. How comfortable about that should we be?
 
 [02:05:09] James Oberg:  
 Oh, that's been a problem from the beginning because we were in love with some illusions about what they could do for us and NASA appears to have felt that that was what the White House wanted in terms of being friends with the Russians.

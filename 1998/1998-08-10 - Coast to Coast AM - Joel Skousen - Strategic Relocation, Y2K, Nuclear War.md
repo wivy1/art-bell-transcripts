@@ -371,7 +371,7 @@ To take out U.S. military targets.
 Why?
 
 [00:29:48] Joel Skousen:  
-The reason is Clinton is part of a conspiracy that wants a new world order. In order to get that done, you've got to remove the U.S. military from the foreign policy scene in the world. No one will ever give credit to the necessity of the UN army as long as the U.S. army exists.
+The reason is Clinton is part of a conspiracy that wants a new world order. In order to get that done, you've got to remove the U.S. military from the foreign policy scene in the world. No one will ever give credit to the necessity of the UN army as long as the U.S. Army exists.
 
 [00:30:06] Art Bell:  
 Well, that's true.

@@ -361,7 +361,7 @@ Well, here's how it gets even better, Art. You're probably familiar with the pri
 Or or pick up stations you want to pick up while rejecting the others, or pick up the rejected. And yes, uh huh.
 
 [00:26:00] Harry Helms:  
-The signal was coming from apparently a location right in the middle of the Nevada test site.
+The signal was coming from apparently a location right in the middle of the Nevada Test Site.
 
 [00:26:07] Art Bell:  
 Oh, oh, the test site. Oh, well, now why would the test site, as much as they have to do up there with whatever they do, why would they do something like that?

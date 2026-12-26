@@ -1943,7 +1943,7 @@ Exactly because that's how you really produce wealth. You know, when you grow st
 Have you heard this rumor that that one more half that Rubin has available to him is selling our gold reserves?
 
 [02:33:28] Andrew Gause:  
-Well, yes, technically, except that the gold reserves of the nation are pledged against the federal reserve issue, so that's when he can't sell the gold reserve, and I assure you that'll be the last thing he does because it's pledged against our Federal Reserve note issue, so that technically doesn't even belong to the United States. It belongs to the privately owned Federal Reserve Bank.
+Well, yes, technically, except that the gold reserves of the nation are pledged against the Federal Reserve issue, so that's when he can't sell the gold reserve, and I assure you that'll be the last thing he does because it's pledged against our Federal Reserve note issue, so that technically doesn't even belong to the United States. It belongs to the privately owned Federal Reserve Bank.
 
 [02:33:50] Art Bell:  
 Andrew, I've got a question for you. I would love to have this settled. I saw, oh, I forget with the new Bruce Willis movie.

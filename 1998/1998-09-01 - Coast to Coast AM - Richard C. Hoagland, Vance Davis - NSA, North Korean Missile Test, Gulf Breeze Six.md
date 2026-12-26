@@ -1912,7 +1912,7 @@ Well, our fax number at Enterprise is 505-771-0820. In terms of the physics, Tom
 Okay,
 
 [01:42:56] Richard C. Hoagland:  
-There are there's a contact number 360-491-3714. There's a link on our website to the information through your website at `artbell.com`. And I guess I'd like people to keep asking questions. When you see something on CNN, when someone lobs a missile over another country, and our state department and the Pentagon say ah, it's just a test, don't settle for second best. Ask questions. The one thing that I think we can agree on tonight is that we need more and better questions. These are extremely dangerous times, but as Vance said earlier, I think we have the potential to rise above the times. All right, we do it.
+There are there's a contact number 360-491-3714. There's a link on our website to the information through your website at `artbell.com`. And I guess I'd like people to keep asking questions. When you see something on CNN, when someone lobs a missile over another country, and our State Department and the Pentagon say ah, it's just a test, don't settle for second best. Ask questions. The one thing that I think we can agree on tonight is that we need more and better questions. These are extremely dangerous times, but as Vance said earlier, I think we have the potential to rise above the times. All right, we do it.
 
 [01:43:47] Art Bell:  
 You'll get no argument from me, gentlemen. To both of you, thank you and good night.

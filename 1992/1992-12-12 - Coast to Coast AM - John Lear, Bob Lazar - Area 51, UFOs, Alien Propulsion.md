@@ -251,7 +251,7 @@ Here is the number.
 It's 1-800-638-1066. You can call it right now. 1-800-638-1066. Or here in Las Vegas, Good Times Travel that represents the incredibly efficient Princess Cruise Lines. That's how I thought of them on the trip. 878-8900 878-8900. And back now to John Lear. John, for the first time, as I was saying, they apparently have confirmed, or as much as they're able, the existence of a black hole.
 
 [00:31:33] John Lear:  
-Now that the black hole is that hole into which at least $100 billion worth of defense budget is dumped, and the opening for this hole is in the center of the Nevada test site. It's called Area 51. I know all about that.
+Now that the black hole is that hole into which at least $100 billion worth of defense budget is dumped, and the opening for this hole is in the center of the Nevada Test Site. It's called Area 51. I know all about that.
 
 [00:31:47] Art Bell:  
 Yeah, so Al, that probably qualifies as one that's even more documentable. But they actually have discovered this black hole, and I was just wondering-not that you probably would know-but I was asked earlier tonight if you could get through it. What is likely on the other side of a black hole, John?
@@ -269,7 +269,7 @@ Well, in 1988, I had given a couple of lectures at the library here, and several
 Okay, Project Grudge, I believe, is a project that endeavors to what? Just
 
 [00:34:04] John Lear:  
-It's a collection of reports of sightings, and it was supposedly canceled by the Air Force in 1949 in favor of Project Blue Book. But in fact, it still continued. But anyway, he was able to document that yes, some of this stuff was true. So because he was so well schooled, he had at least two degrees, master's degrees, both of which were, I believe, from MIT, and because he had very powerful friends, namely Dr. Teller, he was able to get a job at EG&G local, or at least be interviewed by EG&G here in Las Vegas, and get a job up at the Nevada test site, specifically S-4, where they kept these saucers.
+It's a collection of reports of sightings, and it was supposedly canceled by the Air Force in 1949 in favor of Project Blue Book. But in fact, it still continued. But anyway, he was able to document that yes, some of this stuff was true. So because he was so well schooled, he had at least two degrees, master's degrees, both of which were, I believe, from MIT, and because he had very powerful friends, namely Dr. Teller, he was able to get a job at EG&G local, or at least be interviewed by EG&G here in Las Vegas, and get a job up at the Nevada Test Site, specifically S-4, where they kept these saucers.
 
 And I'll never forget the night that he first came to my house. It was December 6, 1988. He sat down and I'm writing out some checks, and he says, "John, I saw a disc today." And I said, "What?" And he said, "I saw a disc." And I said, "Theirs or ours?" And he said, "Theirs." And I said, "Oh my gosh, did you go to the test site?" And he said, "Yeah." And I said, "Well, you know, what are you doing here? Don't jeopardize your clearance. You know, just find out what's going on and then tell us what. Now he says you've taken a lot of flack over this, and I wanted to tell you that I saw it. It's all true. I know what the state of the technology is. It's not ours. It came from somewhere else, and that was about it.
 

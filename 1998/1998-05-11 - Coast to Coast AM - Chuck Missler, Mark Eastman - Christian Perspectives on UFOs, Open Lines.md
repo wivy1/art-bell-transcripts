@@ -503,7 +503,7 @@ Unifying to hunger, disease, poverty, indifference, and the exploration of space
 Uh-huh. But that would require a world tax.
 
 [00:32:07] Caller 6 (Morgan):  
-No, no. The international space station is already international.
+No, no. The International Space Station is already international.
 
 [00:32:15] Art Bell:  
 Well, yeah, but I mean, how many? How many? That's right. How many countries can have astronauts up there at one time?

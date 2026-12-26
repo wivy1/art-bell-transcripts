@@ -2370,7 +2370,7 @@ So, what did the president say to you?
 He said, he smiled. He said, turned to his secret service, said, "UFOs," and that's all.
 
 [02:16:00] Art Bell:  
-And the secret service guy probably made a note. And another guy at a distance focused his telescopic lens and took your photograph.
+And the Secret Service guy probably made a note. And another guy at a distance focused his telescopic lens and took your photograph.
 
 [02:16:09] Caller 25:  
 And I made sure, talking to a little old lady in the crowd, that I mentioned your name out loud.

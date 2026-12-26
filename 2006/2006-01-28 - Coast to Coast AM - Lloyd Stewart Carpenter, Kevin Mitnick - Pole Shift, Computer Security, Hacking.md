@@ -89,7 +89,7 @@ These are respected scientists that meet in world teams and announce to the worl
 How are they measuring the intensity of the magnetic field of the sun?
 
 [00:12:09] Lloyd Stewart Carpenter:  
-They have various ways of doing that, and they've always been able to do that. They, American scientists, European scientists, European space agency. They're very good at measuring solar flares and the magnetic field of the sun. It's so important to do that because the magnetic field of the sun shifts every 11 years.
+They have various ways of doing that, and they've always been able to do that. They, American scientists, European scientists, European Space Agency. They're very good at measuring solar flares and the magnetic field of the sun. It's so important to do that because the magnetic field of the sun shifts every 11 years.
 
 [00:12:28] Art Bell:  
 That I'm aware - I'm well aware of.

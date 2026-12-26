@@ -256,7 +256,7 @@ Dear Art, now you've got to understand. I don't pre-read these, so sometimes it'
 I've got a prediction from a listener here for you in a moment, but right now, back to the unexpected. West of the Rockies, you're on the air.
 
 [00:54:44] Caller 5:  
-Yeah, hello, Art. I just wanted to say that your fellow that wrote you from Oregon about the militias probably misses the point when he lumps together the sheriffs and the national guard, and because actually these people have different jurisdictions and different things that they deal with, and lumping them all together as some sort of unified police force is a is kind of a phony concept. So he, I think, he sort of misses the point.
+Yeah, hello, Art. I just wanted to say that your fellow that wrote you from Oregon about the militias probably misses the point when he lumps together the sheriffs and the National Guard, and because actually these people have different jurisdictions and different things that they deal with, and lumping them all together as some sort of unified police force is a is kind of a phony concept. So he, I think, he sort of misses the point.
 
 [00:55:07] Art Bell:  
 They do, however, work together.

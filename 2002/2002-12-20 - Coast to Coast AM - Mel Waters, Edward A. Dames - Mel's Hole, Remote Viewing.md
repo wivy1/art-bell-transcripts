@@ -1024,7 +1024,7 @@ Want to answer that now, Art?
 Sure.
 
 [00:50:59] Edward A. Dames:  
-Okay. The blight, no, blight is an anti-crop weapon, an offensive biological weapon. I was this country's biological warfare case officer for many years as a science and technology case officer, and biological warfare was my assignment. So I helped write some of the national intelligence estimates that went to the president and the national security council on biological warfare.
+Okay. The blight, no, blight is an anti-crop weapon, an offensive biological weapon. I was this country's biological warfare case officer for many years as a science and technology case officer, and biological warfare was my assignment. So I helped write some of the national intelligence estimates that went to the president and the National Security Council on biological warfare.
 
 [00:51:24] Art Bell:  
 Well, then I'm going to have a lot to ask you about.

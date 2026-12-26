@@ -1187,7 +1187,7 @@ Right.
 So, but you're convinced it would be open.
 
 [01:15:51] William R. Alschuler:  
-I think it would. I wouldn't say I'm absolutely convinced, but I think the probability is it would be open. I think the interest of science and scientists would be so overwhelmingly in the direction of being open that would have a major influence. I've tried to think about what scenario would be that the defense department would really be interested in keeping this classified. I can't quite see why the mere fact of contact would be worth classified. If you think that perhaps schematics for some set of weapon systems, or I don't know, some amazing energy generation system appeared out of the ether, so to speak, that they might have an interest in classifying.
+I think it would. I wouldn't say I'm absolutely convinced, but I think the probability is it would be open. I think the interest of science and scientists would be so overwhelmingly in the direction of being open that would have a major influence. I've tried to think about what scenario would be that the Defense Department would really be interested in keeping this classified. I can't quite see why the mere fact of contact would be worth classified. If you think that perhaps schematics for some set of weapon systems, or I don't know, some amazing energy generation system appeared out of the ether, so to speak, that they might have an interest in classifying.
 
 [01:16:32] Art Bell:  
 Well, so they would certainly conclude that any race of beings or aliens that would have technology that would get here would, at the very least, have, for example, a drive system of powering their craft that would be, you know, like a 747 compared to what the Wright brothers.

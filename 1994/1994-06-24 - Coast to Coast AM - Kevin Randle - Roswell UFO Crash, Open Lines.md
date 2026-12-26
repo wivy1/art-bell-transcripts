@@ -2304,7 +2304,7 @@ Oh boy.
 disintegrated.
 
 [02:32:31] Art Bell:  
-Oh boy. I over in the far east, I was near a B-52 that went down, and it's like the world's ending. I'm really sorry to hear that. I take it all the crew and so forth was killed.
+Oh boy. I over in the Far East, I was near a B-52 that went down, and it's like the world's ending. I'm really sorry to hear that. I take it all the crew and so forth was killed.
 
 [02:32:44] Caller 32 (Bill):  
 Yeah, nobody on the ground, fortunately, even though it happened right on the base.

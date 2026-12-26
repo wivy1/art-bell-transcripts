@@ -227,7 +227,7 @@ Okay, I certainly hope that one doesn't come true.
 I don't want it to come true, and that's why I'm putting it out now.
 
 [00:19:27] Art Bell:  
-Okay, so extra protection for that man. I, you know, he's. probably I'm sure he's getting secret service.
+Okay, so extra protection for that man. I, you know, he's. probably I'm sure he's getting Secret Service.
 
 [00:19:32] Evelyn Paglini:  
 I'm sure he is, but

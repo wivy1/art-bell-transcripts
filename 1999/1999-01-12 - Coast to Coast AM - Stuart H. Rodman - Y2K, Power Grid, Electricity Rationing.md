@@ -1664,7 +1664,7 @@ Well, I do know the Canadian government is making tremendous preparation.
 Correct.
 
 [01:31:49] Art Bell:  
-I've heard about national Guard beginning to make preparation in some states. Some of that information is beginning to surface.
+I've heard about National Guard beginning to make preparation in some states. Some of that information is beginning to surface.
 
 [01:31:59] Stuart H. Rodman:  
 Correct. Yes. Yes. The situation in Canada, as I understand it, is that all leaves have been canceled for military personnel in Canada.

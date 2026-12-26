@@ -2224,7 +2224,7 @@ Well, okay, so let's say she he appoints Christine Whitman or somebody. But in a
 I don't disagree with you.
 
 [01:59:58] Caller 29 (Josie):  
-And and he would be the good in the foreign policy issues and the things where presidents are needed, appointing the right kind of people in the justice department and so
+And and he would be the good in the foreign policy issues and the things where presidents are needed, appointing the right kind of people in the Justice Department and so
 
 [02:00:09] Art Bell:  
 On. Again, I surely don't disagree with you. So if
