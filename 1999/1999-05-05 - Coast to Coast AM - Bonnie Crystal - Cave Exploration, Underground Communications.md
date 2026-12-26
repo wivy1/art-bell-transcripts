@@ -688,7 +688,13 @@ Right.
 But when you're in a cave, a couple hundred feet below the surface is complete darkness.
 
 [00:57:28] Art Bell:  
-Doesn't matter, I guess. At that point, a couple hundred, a couple thousand, no difference.
+Doesn't matter, I guess. At that point, a couple hundred, a couple thousand-
+
+[00:57:32] Bonnie Crystal:  
+Right.
+
+[00:57:32] Art Bell:  
+No difference.
 
 [00:57:33] Bonnie Crystal:  
 And I just couldn't quite get up the energy to climb up through this. Well, for one thing, the passage was up above my head, and I had to climb up to this passage and then start to snake my body through with my hands above my head and pushing with my toes.

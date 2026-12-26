@@ -875,7 +875,13 @@ It's reality or realpolitik, I guess.
 I went about three years ago. I went to Russia and I went to Moscow and I had lunch in the Kremlin, right inside the Kremlin. It was really neat. But you know what I noticed when I was there, John, was that I was being watched every single second. Every tour had a person with it that was government affiliated, and even though there have been many changes, sort of on the surface, in Russia, there were a lot of things. For example, we were on a tour and we had one fellow who was sightless, didn't have sight, and he had a video camera with him, and he was using the video camera not to capture pictures but to capture audio, you know, because of the length of a videotape. And he was out wandering around Moscow and happened to be had his camera on near a factory, and this was a factory where people were showing badges as they went in, and they arrested him, and they arrested his mother, and they interrogated him for hours and hours. So we found that, you know, there was not. In other words, I guess I'm asking you, is the Cold War really over?
 
 [00:55:26] John A. Nolan:  
-Well, I'd have to answer you in two ways. The first is that the xenophobia and the suspicion that is so ingrained in the Russian mind is not something that is a creature of the Soviet state, but rather of the Russian states. And you saw that same fear of the outside, that fear and suspicion of foreigners back 200 years. So it's not a matter of just because the wall has come down and the bad guys are supposedly not in charge anymore that they're going to do away with that. Second piece of it is that, of course, I can understand why they would be taking umbrage at somebody taking pictures of badges, because of course it's a very easy trick to replicate a badge, put it on, and walk through the turnstile and gain access to whatever it is. I mean, that's an old counterintelligence-
+Well, I'd have to answer you in two ways. The first is that the xenophobia and the suspicion that is so ingrained in the Russian mind is not something that is a creature of the Soviet state, but rather of the Russian states. And you saw that same fear of the outside, that fear and suspicion of foreigners back 200 years. So it's not a matter of just because the wall has come down and the bad guys are supposedly not in charge anymore that they're going to do away with that. Second piece of it is that, of course, I can understand why they would be taking umbrage at somebody taking pictures of badges, because of course it's a very easy trick to replicate a badge, put it on, and walk through the turnstile and-
+
+[00:56:24] Art Bell:  
+Sure.
+
+[00:56:24] John A. Nolan:  
+Gain access to whatever it is. I mean, that's an old counterintelligence point.
 
 [00:56:28] Art Bell:  
 Sure, but this was on an open Moscow street.
@@ -1889,7 +1895,7 @@ I do not know that they were as successful as some writers have purported them t
 Okay, we'll leave it right there, and everybody can read between all that. Wildcard line, you're on the air with John Nolan. Hi.
 
 [02:36:38] Caller 4:  
-Hi, Art. On a quick side note, when's the last time that you've had any conversations with David Adair and what he's?
+Hi, Art. On a quick side note, when's the last time that you've had any conversations with David Adair and what he's doing?
 
 [02:36:47] Art Bell:  
 I talked to David Adair about a week ago.

@@ -1869,7 +1869,25 @@ Bear bombers? You chase Bear bombers?
 Do I? I don't want to say what I do exactly, but I don't think people realize just the state of affairs and the kind of stuff that's going on in the world around them.
 
 [01:39:35] Art Bell:  
-Well, I do know there's a bunch of dangerous stuff going on right now with Russian planes getting very close to us. There's a bunch of really dangerous stuff going on in the South China Sea right now.
+Well, I do know-
+
+[01:39:36] Caller 17 (John):  
+Or, in our case, above them.
+
+[01:39:37] Art Bell:  
+There's a bunch of dangerous stuff going on right now-
+
+[01:39:41] Caller 17 (John):  
+Absolutely.
+
+[01:39:41] Art Bell:  
+With Russian planes getting very close to us.
+
+[01:39:44] Caller 17 (John):  
+Mm-hmm.
+
+[01:39:44] Art Bell:  
+There's a bunch of really dangerous stuff going on in the South China Sea right now.
 
 [01:39:48] Caller 17 (John):  
 Absolutely.

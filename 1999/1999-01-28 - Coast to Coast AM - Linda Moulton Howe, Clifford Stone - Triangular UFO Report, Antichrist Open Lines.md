@@ -1729,7 +1729,7 @@ All right.
 All righty.
 
 [01:43:28] Art Bell:  
-Good. East of the Rockies, you're on the air. Hi, hello.
+Yeah, good. East of the Rockies, you're on the air. Hi, hello.
 
 [01:43:34] Caller 14:  
 This Art Bell?
@@ -2452,7 +2452,13 @@ I mean, enough is enough. I'm just saying. If I was,
 What about your family?
 
 [02:04:20] Caller 19:  
-I had the opportunity to be an antichrist. I mean, I would wreak havoc upon the face of the earth. I mean, it's just
+I had the opportunity to be an antichrist. I mean-
+
+[02:04:22] Art Bell:  
+You- you-
+
+[02:04:23] Caller 19:  
+I would wreak havoc upon the face of the earth. I mean, it's just
 
 [02:04:26] Art Bell:  
 What would you do? Out of curiosity, let's say that you had the power, and you could wreak this havoc. What would you do?
@@ -2533,16 +2539,16 @@ Did you see the story the other day about the man who got the new hand?
 I no, I didn't.
 
 [02:07:02] Art Bell:  
-No, they actually. You know, he had been missing a hand. He lost his hand in a firecracker accident, and he lost it.
+No, they actually- You know what? He had been missing a hand. He lost his hand in a firecracker accident, and he lost it.
 
 [02:07:10] Caller 19:  
-Oh, right. Okay. Right.
+Oh, right. Okay. Right. The transplant.
 
 [02:07:10] Art Bell:  
-Like 13 years ago or 15 years ago.
+Like 13 years ago or 15 years ago?
 
 [02:07:13] Caller 19:  
-The transplant.
+The transplant, yeah.
 
 [02:07:14] Art Bell:  
 Yeah. Yeah. Yeah. And they gave him a new hand. Well, you know where the hand came from, right?

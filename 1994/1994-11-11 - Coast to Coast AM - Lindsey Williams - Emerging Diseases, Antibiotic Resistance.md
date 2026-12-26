@@ -327,7 +327,7 @@ But people don't need to worry at all because there is something they can do if 
 Number two, learn the facts, and I would urge you to get a copy of my video, which hopefully we can talk about as we close out the program tonight. It's one hour, and it's a one-hour documentary on deadly diseases. The doctors themselves explain it. People go into the lab and see the cultures being grown. A doctor in Phoenix, Arizona, talks about vaccinations and how many children died last year as a result of vaccinations. Is probably 25% of the tape, and then the soldiers in the Middle East.
 
 [00:30:24] Art Bell:  
-Well, Lindsey, let me stop you right there. Let's take up the subject of vaccinations. Polio in this country was once a killer, big killer. Polio has made a recent, I suppose, resurgence of some sort, and they said it's because people have become lax with vaccinations. Why is being vaccinated for polio a bad idea?
+Well, Lindsey, let me stop you right there. Let's take up the subject of vaccinations. Polio in this country was once a killer, big killer. Polio has made a recent, I suppose, resurgence of some sort, and they said it's because people have become lax with vaccinations. Why is being vaccinated for polio a bad idea, Lindsey?
 
 [00:30:45] Lindsey Williams:  
 I am so glad that you ask about vaccinations, and I'm going to read it right from a reputable MD who is practicing today in Indiana. His doctor's name is Doctor W. B. Clark. He is a practicing MD. Now, this is not a homeopath. This is not a chiropractor. I have nothing against those. But this is a man who is a graduate of a medical school. I'm going to quote from his recent article.
@@ -473,7 +473,7 @@ Strengthen the immune system, but first you must know the issues as to what you 
 All right, Lindsey, I'm going to hold you over. You're at the top. We're at the top of the hour now, so I want you to relax, sit back for about six or seven minutes or eight minutes, and get comfortable, and we'll come back to you. All right.
 
 [00:42:16] Lindsey Williams:  
-Thank you.
+Thank you, Art.
 
 [00:42:16] Art Bell:  
 All right.
@@ -562,7 +562,7 @@ Well, animals have never processed sugar and white flour. They have never put ch
 There was a recent story that I found incredible, Lindsey. It said that since World War II, cancer in men has gone up 300%, 300% since the end of the Second World War. These are now non-smoking-related cancers, and I found that astounding. Why would cancer triple in that many years and not be smoking related?
 
 [00:53:03] Lindsey Williams:  
-Because that's the time frame in which we have destroyed our soil, cut down the rainforest, used antibiotics, which diminished the value of the immune system. All of these things that we've done to ourselves has been within that time frame, so naturally, cancer will increase more and more as time progresses, and we continue to do these.
+Because that's the time frame in which we have destroyed our soil, cut down the rainforest, used antibiotics, which diminished the value of the immune system. All of these things that we've done to ourselves has been within that time frame, so naturally, cancer will increase more and more as time progresses, and we continue to do these things.
 
 [00:53:24] Art Bell:  
 Should mankind be using penicillins, antibiotics at all, or should it just be eliminated, or just a judicious use of it? What would you say?

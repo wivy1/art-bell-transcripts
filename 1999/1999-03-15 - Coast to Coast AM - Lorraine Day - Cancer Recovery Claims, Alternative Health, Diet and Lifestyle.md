@@ -1570,7 +1570,13 @@ You have reported numerously on some groups looking for some extraterrestrial li
 No, this is inappropriate for what we're doing right now, sir. Why don't you ask Dr. Day the question?
 
 [02:11:12] Caller 15 (Tom):  
-Okay, Dr. Day. I just wanted to give you a quick little thing that my mother-in-law, at age 75, had a tumor of the liver. We were one of the largest medical centers on the West Coast. We had the best surgeon here. Opened her up, sewed her up. Said she's got three to ten days. We can't do anything. Take her home. She was 64 pounds and on morphine, right?
+Okay, Dr. Day?
+
+[02:11:14] Lorraine Day:  
+Yes.
+
+[02:11:15] Caller 15 (Tom):  
+I just wanted to give you a quick little thing that my mother-in-law, at age 75, had a tumor of the liver. We were one of the largest medical centers on the West Coast. We had the best surgeon here. Opened her up, sewed her up. Said she's got three to ten days. We can't do anything. Take her home. She was 64 pounds and on morphine, right?
 
 [02:11:41] Art Bell:  
 Oh boy.

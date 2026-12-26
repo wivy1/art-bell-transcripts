@@ -1153,7 +1153,13 @@ And can you tell me to go tell you what my miracle would be or whatever?
 This looks like miracle night. Yes, sir. If you could perform but one miracle.
 
 [01:26:44] Caller 22 (The Hammer):  
-Okay, my one miracle would be is I believe that everybody is put here for a mission to accomplish in their lifetime, and my mission is to give people hope. And what I'd do is I'd build concert stadiums throughout the United States, and I'd build theme parks like Worlds of Fun and Six Flags Over America, or Walt Disney World, and then I'd have restaurants, and I would buy football teams and baseball teams and basketball teams, and the money that I'd make off of these businesses.
+Okay, my one miracle would be is I believe that everybody is put here for a mission to accomplish in their lifetime, and my mission is to give people hope. And what I'd do is I'd build concert stadiums throughout the United States, and I'd build theme parks like Worlds of Fun and Six Flags Over America, or Walt Disney World.
+
+[01:27:03] Art Bell:  
+Really?
+
+[01:27:04] Caller 22 (The Hammer):  
+And then I'd have restaurants, and I would buy football teams and baseball teams and basketball teams, and the money that I'd make off of these businesses.
 
 [01:27:15] Art Bell:  
 Well, this is easy, sir. All you need to do is reincarnate as Ted Turner, and you're there.

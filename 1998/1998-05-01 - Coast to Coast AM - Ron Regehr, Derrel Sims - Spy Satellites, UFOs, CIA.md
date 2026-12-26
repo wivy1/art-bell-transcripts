@@ -1791,7 +1791,13 @@ I really did.
 Well, what he says here is, "Art, Ron is the real thing. Valuable information for you and your listeners, though he may have been out of the loop for a decade or more. Even he can only imagine what technology can do today. Still, he is walking a fine line. I'm sure that you know what I mean. He certainly does. A P.S. A talking point hint. Observe your guest's reaction. Suppose that I knew that a potential enemy country believed that UFOs were real. In that case, I could mimic the behavior of what that particular country recognized as a UFO and penetrate their airspace with impunity. This is not TV. I cannot observe your reaction with silence.
 
 [01:42:51] Ron Regehr:  
-Well, let me quote from a publication called the Soviet Military Review, June 1989, in an article titled "UFOs and Security."
+Well, let me quote from a publication called the Soviet Military Review-
+
+[01:43:00] Art Bell:  
+Okay.
+
+[01:43:01] Ron Regehr:  
+June 1989, in an article titled "UFOs and Security."
 
 [01:43:06] Art Bell:  
 Uh-huh.
@@ -2942,14 +2948,32 @@ So what's the is the state secrecy concerning UFOs? If the other hundred six hun
 [02:58:25] Ron Regehr:  
 What their claim is that revealing these data would show capabilities of some of our intelligence gathering or signals intelligence gathering capabilities.
 
+[02:58:37] Art Bell:  
+Ah.
+
 [02:58:37] Derrel Sims:  
 May I add to that our intelligence gathering capabilities in reference to UFOs in particular.
 
+[02:58:44] Ron Regehr:  
+Yeah.
+
 [02:58:44] Art Bell:  
-There was a CAUS internet item the other night about a UFO tracked by the Royal Air Force RAF. Yes, traveling across the Atlantic in our direction. By the way, traveling at first at 17 miles per hour, it claimed two F-16s went up and tried to give chase. It accelerated to 24,000 miles an hour, and must have deflated the egos of the two F-16 jockeys severely. But that is, and they claim they've got records of it, and that was a CAUS report. Other people doubt that it was a true report. Do either one of you know?
+There was a CAUS internet item the other night about a UFO tracked by the Royal Air Force RAF.
+
+[02:58:54] Ron Regehr:  
+Yes.
+
+[02:58:55] Art Bell:  
+Traveling across the Atlantic in our direction. By the way, traveling at first at 17,000 miles per hour, it claimed two F-16s went up and tried to give chase. It accelerated to 24,000 miles an hour, and must have deflated the egos of the two F-16 jockeys severely. But that is, and they claim they've got records of it, and that was a CAUS report. Other people doubt that it was a true report. Do either one of you know?
 
 [02:59:25] Derrel Sims:  
-I have no knowledge of that. No, I don't. I have no way to verify that.
+I have no knowledge of that.
+
+[02:59:26] Ron Regehr:  
+No. No, I don't.
+
+[02:59:27] Derrel Sims:  
+I have no way to verify that.
 
 [02:59:29] Art Bell:  
 Okay, well I keep trying.

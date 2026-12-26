@@ -425,7 +425,13 @@ Correct.
 And it is just beautiful out there.
 
 [00:29:54] Caller 6 (John):  
-Yeah, it's very nice. What I wanted to discuss with you tonight was last night's program. I got onto the website before the show began, and I was waiting with eagerness to hear about the some new information with the crop glyphs and all that because my son and I have been watching it pretty closely. In fact, he was doing some diddling with the artwork and produced some interesting.
+Yeah, it's very nice. What I wanted to discuss with you tonight was last night's program.
+
+[00:29:59] Art Bell:  
+Yes.
+
+[00:30:00] Caller 6 (John):  
+I got onto the website before the show began, and I was waiting with eagerness to hear about the some new information with the crop glyphs and all that because my son and I have been watching it pretty closely. In fact, he was doing some diddling with the artwork and produced some interesting things.
 
 [00:30:16] Art Bell:  
 Wait a minute! I'm getting a psychic vision. There's a plane going over your house.
@@ -1517,10 +1523,16 @@ And as it turns out, when I got back to the office, that's what I found out that
 On the FBI frequency.
 
 [01:29:46] Candice DeLong:  
-Well, well, on the same frequency he was using, of course.
+Well, well, on the same frequency he was using, of course. And-
 
 [01:29:48] Art Bell:  
-Was he aware that he was on an FBI?
+Was he aware that-
+
+[01:29:49] Candice DeLong:  
+You know-
+
+[01:29:49] Art Bell:  
+He was on an FBI frequency?
 
 [01:29:50] Candice DeLong:  
 Absolutely not.

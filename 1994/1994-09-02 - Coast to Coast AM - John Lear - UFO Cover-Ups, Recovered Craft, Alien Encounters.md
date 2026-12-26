@@ -920,7 +920,13 @@ Here's the second-
 I'm not sure I like being thought of as part of the ant farm, but I guess I am. Huh?
 
 [01:20:54] John Lear:  
-Here's the second question: If the government couldn't cover up Watergate, how could they cover this up for years? 
+Here's the second question:
+
+[01:20:55] Art Bell:  
+Mm.
+
+[01:20:55] John Lear:  
+If the government couldn't cover up Watergate, how could they cover this up for 45 years? 
 
 Well, the Watergate episode was an inside job to get Nixon out of office, just as the assassination of President Kennedy was, but with a little more, but not much more, tact. Now that doesn't mean I agree with Nixon, but but that was an inside job. The fact is, the government can cover up anything they want to if it's important enough, and I can sure assure you that if you are reasonably well informed, that you only know about 5% of what there is to know.
 
@@ -1599,7 +1605,13 @@ Yes, sir.
 Okay. First of all, love it.
 
 [01:57:07] Art Bell:  
-Outstanding. Glad you're enjoying it.
+Glad-
+
+[01:57:07] Caller 13:  
+Outstanding.
+
+[01:57:08] Art Bell:  
+Glad you're enjoying it.
 
 [01:57:09] Caller 13:  
 Okay. For Mr. Lear, I have a couple questions. First of all, are you familiar with Guardian?
@@ -1705,7 +1717,7 @@ All right, we've only got about a minute, John. Can you do it?
 I'm not sure whether areas he's talking about. Yes, that they had both of those things there. Once, you know, I told you the stories where the hangar door was open. He walked into the craft to do some work. He was in there about two hours, and when he came out, it was exactly the same same time as before he went in. And when he asked what the explanation was, that they said because the saucer's time shifted.
 
 [02:03:00] Art Bell:  
-Right, we'll have to hold it there. From Youngstown, Ohio, thank you, John. We'll be right back to you.
+All right, we'll have to hold it there. From Youngstown, Ohio, thank you, John. We'll be right back to you.
 
 [02:03:05] John Lear:  
 Okay.
@@ -1924,10 +1936,10 @@ Then I went to Europe to work with a Gurdjieff group, but in '55 we went on the 
 But I wonder if he's familiar. Johnny, familiar with Gurdjieff's book, All and Everything, where he talks about Karnak, the Gurdjieff Karnak.
 
 [02:14:55] John Lear:  
-I'm not catching the last name.
+I'm not catching the last name. What-
 
 [02:14:56] Caller 19 (Bob):  
-What Gurdjieff? Man named Gurdjieff. He has groups that are-
+Gurdjieff. Man named Gurdjieff. He has groups that are working.
 
 [02:15:00] Art Bell:  
 Say the name slowly, Bob.
@@ -3054,10 +3066,10 @@ Well, in that movie and in descriptions of Roswell, there is a number of witness
 Right.
 
 [03:05:10] Art Bell:  
-Is that similar to the material that you described a little while
+Is that similar to the material that you described a little while ago?
 
 [03:05:15] John Lear:  
-As the construction.
+As the construction?
 
 [03:05:17] Art Bell:  
 Yes, sir.
@@ -3093,13 +3105,13 @@ So, so this may have already been answered, but I got three short questions for 
 No.
 
 [03:05:51] Caller 41 (Greg):  
-About the Council on Foreign Relations?
+How about the Council on Foreign Relations?
 
 [03:05:54] John Lear:  
 No.
 
 [03:05:55] Caller 41 (Greg):  
-About a member of the Masons?
+How about a member of the Masons?
 
 [03:05:57] John Lear:  
 Of what?
@@ -3107,8 +3119,26 @@ Of what?
 [03:05:58] Art Bell:  
 The Masons.
 
+[03:05:58] Caller 41 (Greg):  
+The Masons.
+
 [03:05:59] John Lear:  
-I. I know, but what is it? Oh, the Masonic Lodge. Oh, the. No, but I can tell you that I have certainly been accused of that. Okay.
+I- I know, but what is it?
+
+[03:06:04] Caller 41 (Greg):  
+Oh, the Masonic Lodge?
+
+[03:06:05] John Lear:  
+Oh, the Masonic-
+
+[03:06:05] Caller 41 (Greg):  
+Never mind.
+
+[03:06:05] John Lear:  
+No, but I can tell you that I have certainly been accused of that.
+
+[03:06:09] Caller 41 (Greg):  
+Okay.
 
 [03:06:09] Art Bell:  
 How about the CIA, John? Let's cover them all. KGB. NSA. No.

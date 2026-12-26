@@ -395,7 +395,13 @@ Well, there's a thought.
 Yeah.
 
 [00:38:12] Art Bell:  
-Maybe all of his students turning on him, like so many vipers, ripping his brain apart.
+Maybe all of his students turning on him-
+
+[00:38:15] Caller 8 (Greg):  
+Yeah.
+
+[00:38:15] Art Bell:  
+Like so many vipers, ripping his brain apart.
 
 [00:38:19] Caller 8 (Greg):  
 Yeah, well, when you had Sean David Morton on not too long ago, that's exactly, his thought on it was exactly mine, is that it's a black op, the bird flu.
@@ -1271,10 +1277,10 @@ Well, gee, Ed, if it's really possible to affect random number generators. For e
 The reason is that remote influencing, so called psychokinesis telekinesis, was not made to work on call. It was sporadic, random, and spurious. That's why we dropped it.
 
 [01:41:39] Art Bell:  
-But the goal
+But the goal-
 
 [01:41:39] Edward A. Dames:  
-We were ruining our own.
+We were breaking- we were ruining our own computer.
 
 [01:41:41] Art Bell:  
 Sure, but the goal obviously would be to make it reliable and repeatable.

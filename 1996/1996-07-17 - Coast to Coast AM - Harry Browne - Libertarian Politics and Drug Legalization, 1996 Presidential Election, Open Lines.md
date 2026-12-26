@@ -676,13 +676,13 @@ Oh yes, but but suppose for a minute that I couldn't be. At least we would have 
 What do you think that President Clinton would do with a second term?
 
 [01:38:58] Harry Browne:  
-I don't really think it would be much different from the first term. The people have said, "Well, freed of all the restraints of having to run for reelection, he would just be a flaming liberal and so on." President Clinton just likes power. I mean, that's what he liked in Arkansas. That's what he likes in Washington, and he loves anything that gives him power and prestige and so forth. But he wouldn't have any more luck getting his programs through in the second term than he did in the first term. So
+I don't really think it would be much different from the first term. The people have said, "Well, freed of all the restraints of having to run for reelection, he would just be a flaming liberal and so on." President Clinton just likes power. I mean, that's what he liked in Arkansas. That's what he likes in Washington, and he loves anything that gives him power and prestige and so forth. But he wouldn't have any more luck getting his programs through in the second term than he did in the first term.
 
 [01:39:27] Art Bell:  
-He'd be more like a flaming weather vane.
+So he'd be more like a flaming weather vane.
 
 [01:39:31] Harry Browne:  
-Well put.
+Yes. Well put.
 
 [01:39:32] Art Bell:  
 East of the Rockies, you're on the air with Harry Browne. Hi.
