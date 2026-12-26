@@ -1268,7 +1268,7 @@ I know. Well, we'll get to it.
 Because I keep reading books and I say, gee, people should know about this book. My gosh!
 
 [01:21:49] Art Bell:  
-All right, well, we'll talk about those things and get calls coming up after the break. Good morning, everybody. Rolling along with Wayne Green, editor of Seventy Three Magazine, Ham Radio Magazine, and so much more. You're listening to the American CBZ Radio Network.
+All right, well, we'll talk about those things and get calls coming up after the break. Good morning, everybody. Rolling along with Wayne Green, editor of Seventy Three Magazine, Ham Radio Magazine, and so much more. You're listening to the American CBC Radio Network.
 
 [01:22:42] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -2546,7 +2546,7 @@ For example.
 For example, copper. For example, silver, beryllium, boron, antimony, and so forth.
 
 [02:02:01] Art Bell:  
-All right, good, Wayne. Stay right there. We'll be back to you after the break. Wayne Green is my guest, the editor of Seventy Three Magazine. If you have anything you want to ask or contribute, we are here. You're listening to the American CBZ Radio Network.
+All right, good, Wayne. Stay right there. We'll be back to you after the break. Wayne Green is my guest, the editor of Seventy Three Magazine. If you have anything you want to ask or contribute, we are here. You're listening to the American CBC Radio Network.
 
 [02:02:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -3907,13 +3907,13 @@ Hello, Art Bell.
 Yes, sir.
 
 [02:53:22] Caller 29:  
-It's JB in Central
+It's JB in Central Kentucky.
 
 [02:53:24] Art Bell:  
-Kentucky. Howdy.
+Howdy.
 
 [02:53:24] Caller 29:  
-Howdy. I've been thinking about Richard Holblen and this UFO stuff that we've been you've been talking about lately. And you asked the question, "Why now?" and "What's going on?" and "Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or would you solidify a group of people except by presenting to them
+Howdy. I've been thinking about Richard Hoagland and this UFO stuff that we've been you've been talking about lately. And you asked the question, "Why now?" and "What's going on?" and "Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or would you solidify a group of people except by presenting to them
 
 [02:53:53] Art Bell:  
 A common threat, a common enemy? Yes, indeed.

@@ -3275,13 +3275,13 @@ Yeah.
 Okay.
 
 [03:19:56] Caller 34:  
-They thought more about it. Okay,
+They thought more about it. Okay, thank you.
 
 [03:19:57] Art Bell:  
-thank you. See you later. Wildcard line, you're on the air. Good morning.
+Yep. See you later. Wildcard line, you're on the air. Good morning.
 
 [03:20:00] Caller 35:  
-All right, good morning. I'm glad I got you before you went off the air. My question is, I thought I heard you mention at the beginning of the program that you had an update about Richard Holman.
+Art, good morning. I'm glad I got you before you went off the air. My question is, I thought I heard you mention at the beginning of the program that you had an update about Richard Hoagland.
 
 [03:20:10] Art Bell:  
 I do, and I just never got to it.

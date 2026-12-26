@@ -1072,7 +1072,7 @@ But Stan, but Stan, I know, but the guy intentionally distorted some of the info
 Sure.
 
 [01:20:39] Art Bell:  
-All right, we'll do some more then. Stan Deyo from Perth, Australia. He'll be back. We'll be back. This is CBZ.
+All right, we'll do some more then. Stan Deyo from Perth, Australia. He'll be back. We'll be back. This is CBC.
 
 [01:21:17] Ross Mitchell (recording):  
 Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -1189,7 +1189,7 @@ Where is that Saint Paul, Minnesota?
 Yes.
 
 [01:29:15] Art Bell:  
-Okay, we're holding this for the Caribbean, sir. I appreciate your call. Thank you. West of the Rockies, you're on the air with Standale in Perth, Australia. Hello.
+Okay, we're holding this for the Caribbean, sir. I appreciate your call. Thank you. West of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Hello.
 
 [01:29:23] Caller 16 (Michael):  
 Hi, my name is Michael. I'm in Honolulu.

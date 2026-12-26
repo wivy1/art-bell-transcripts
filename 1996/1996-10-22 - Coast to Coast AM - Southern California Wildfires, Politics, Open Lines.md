@@ -19,7 +19,7 @@ Yes, sir. I'd like to talk about Flight 800.
 All right. What do you want to say about it?
 
 [00:14:40] Caller 1:  
-Well, Mr. Bell, you had a guest on, Dr. Richard Holmgren.
+Well, Mr. Bell, you had a guest on, Dr. Richard Hoagland.
 
 [00:14:46] Art Bell:  
 Yes.
@@ -196,7 +196,7 @@ I was just wondering. You know, you talk about the Philadelphia Experiment, and 
 Holy mackerel! That would be really hard. They made two movies: The Philadelphia Experiment and The Philadelphia Experiment Two. It was an experiment alleged to, during the Second World War, try to make a ship disappear.
 
 [00:20:59] Caller 2:  
-Okay, so is it kind of like Mad Markham?
+Okay, so is it kind of like Mad Marcum?
 
 [00:21:04] Art Bell:  
 A different scale, but the same idea.
@@ -205,7 +205,7 @@ A different scale, but the same idea.
 Okay.
 
 [00:21:07] Art Bell:  
-Like Madman Markham, yes.
+Like Madman Marcum, yes.
 
 [00:21:09] Caller 2:  
 And they were using energy forces to do it.
@@ -1857,7 +1857,7 @@ Good. I sent you a couple of faxes off and on the past month or two. I don't kno
 Well, it did not cover that. It's always something to worry about. I. I. What worries me is even if they've got it right and they've come up with a virus that will kill cats, how can they be sure they're going to keep it in Australia?
 
 [01:19:11] Caller 27:  
-Yeah, that's another concern too. It could very easily, I would think, be transmitted. Other question is too. I just wanted to tell you thank you very much for your show, and also this stuff is getting very, very scary. You put together what Ed Dames says and Richard Holman says and Malachi Martin, which I caught the first hour of. It's frightening, frightening stuff.
+Yeah, that's another concern too. It could very easily, I would think, be transmitted. Other question is too. I just wanted to tell you thank you very much for your show, and also this stuff is getting very, very scary. You put together what Ed Dames says and Richard Hoagland says and Malachi Martin, which I caught the first hour of. It's frightening, frightening stuff.
 
 [01:19:34] Art Bell:  
 Well, it is in the sense that so many people from so many disciplines are all saying the same thing? Any one of them, you could probably ignore. Taken together, I think you ignore at your own peril.
@@ -4146,7 +4146,7 @@ What What are you referring to?
 Oh, the the conference call with I was trying to think about the pyramids and everything.
 
 [02:59:09] Art Bell (recording):  
-Oh yes, yes, yes, yes. Oh, you mean the Graham Hancock, Robert Buvall, Richard C. Hoagland extravaganza?
+Oh yes, yes, yes, yes. Oh, you mean the Graham Hancock, Robert Bauval, Richard Hoagland extravaganza?
 
 [02:59:15] Caller 56 (recording):  
 Oh, that was fantastic.
