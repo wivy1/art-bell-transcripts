@@ -62,22 +62,22 @@ Good morning.
 Good morning.
 
 [00:24:47] Caller 1:  
-Yeah, I was Art.
+Yeah, I was- Art?
 
 [00:24:49] Art Bell:  
 Well, yes, that's me.
 
 [00:24:51] Caller 1:  
-I was wanting to wish you a happy birthday.
+Yeah, I was wanting to wish you a happy birthday.
 
 [00:24:53] Art Bell:  
 Thank you.
 
 [00:24:53] Caller 1:  
-A little late though, isn't it?
+I think it's a little late, though, isn't it?
 
 [00:24:55] Art Bell:  
-No, it's a little early actually. My birthday will be in about twenty twenty one and a half minutes.
+No, it's a little early actually. My birthday will be in about twenty- twenty-one and a half minutes. Assuming I make it.
 
 [00:25:02] Caller 1:  
 Well, I want to say thanks for the stimulating stimulating programs that you've had over the years. It's really got a lot of food for thought to it.
@@ -284,13 +284,13 @@ Okay, I've been listening since you were in Vegas.
 Long time.
 
 [00:32:22] Caller 4 (Mike):  
-Yeah, and I bought a lot of things, you know, antennas and stuff. And remember, I was the one with the fancy stereo that couldn't get nothing. And
+Yeah, and I bought a lot of things, you know, antennas and stuff. And remember, I was the one with the fancy stereo that couldn't get nothing, and-
 
 [00:32:29] Art Bell:  
-Oh yes,
+Oh, yes.
 
 [00:32:29] Caller 4 (Mike):  
-And now you got me with the fax. What do you This stuff, this Sanyo fax is great.
+And now you got me with the fax. What do you- This stuff is- this Sanyo fax is great!
 
 [00:32:36] Art Bell:  
 All right, sir. Thank you. I, you know, he's very happy with that, and for good reason. I keep saying it in the advertisement. Of course, I'm right. That Sanyo machine is the best there is. I mean, there's nothing that even comes close for the money. And I say that about the 818CS radio too. And it's also true about that. 

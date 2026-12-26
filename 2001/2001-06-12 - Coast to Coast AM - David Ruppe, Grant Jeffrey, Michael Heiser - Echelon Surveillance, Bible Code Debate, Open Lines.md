@@ -898,19 +898,49 @@ Right. We have the Bible we have.
 Okay, and we would have a Bible, but your argument the Dead Sea Scrolls code. Your argument Dead Sea Scrolls, wherever they vary from the Masoretic text, is in fact, you know, correct and the accurate, and then the Masoretic text is wrong.
 
 [01:46:41] Michael Heiser:  
-No, no. Both texts are Masoretic. Okay, this is why when you read in books, and this is true, people aren't hoodwinking us when they say the Great Isaiah Scroll agreed 98% of the time with the medieval Masoretic text. Of course. That's true. Yes. That's true. Because you know why? Because they're not talking about a code. They're not talking about a letter sequence. They're talking about the proper words that convey the proper meanings.
+No, no. Both texts are Masoretic. Okay, this is why when you read in books, and this is true, people aren't hoodwinking us when they say the Great Isaiah Scroll agreed 98% of the time with the medieval Masoretic text.
+
+[01:46:57] Grant Jeffrey:  
+Right. Of course.
+
+[01:46:58] Michael Heiser:  
+That's true.
+
+[01:46:59] Grant Jeffrey:  
+Yes.
+
+[01:47:00] Michael Heiser:  
+That's true. And you know why? Because they're not talking about a code. They're not talking about a letter sequence. They're talking about the proper words that convey the proper meanings.
 
 [01:47:09] Grant Jeffrey:  
 I understand.
 
 [01:47:11] Michael Heiser:  
-Okay. So that is true. You know, they're not hoodwinking their readership, but if you want to again say that God put a code in the text via the letters, then use the text that is closest to the act of inspiration. If you don't, you have to give the rabbis who took those consonants out and substituted little dots and dashes, the medieval vowel system. You have to give the rabbis credit for inventing the code, and they're not divine.
+Okay. So that is true. You know, they're not hoodwinking their readership.
+
+[01:47:15] Grant Jeffrey:  
+Mm-hmm.
+
+[01:47:16] Michael Heiser:  
+But if you want to again say that God put a code in the text via the letters, then use the text that is closest to the act of inspiration. If you don't, you have to give the rabbis who took those consonants out and substituted little dots and dashes, the medieval vowel system. You have to give the rabbis credit for inventing the code, and they're not divine.
 
 [01:47:42] Art Bell:  
-Mike, I have a question for you. Sure, and that is this. He said, Grant said that the mathematical probabilities of finding, say, 41 names, Isaiah 52 and 53, would be billions to one. How do you refute that?
+Mike, I have a question for you.
+
+[01:47:43] Michael Heiser:  
+Sure.
+
+[01:47:44] Art Bell:  
+And that is this. He said, Grant said that the mathematical probabilities of finding, say, 41 names, Isaiah 52 and 53, would be billions to one.
+
+[01:47:57] Michael Heiser:  
+Mm-hmm.
+
+[01:47:58] Art Bell:  
+How do you refute that?
 
 [01:47:59] Michael Heiser:  
-Well, if you go with if you insert or delete the 150 115 letter differences I'm talking about, the code evaporates. Now up on my website, again, I'm not a statistician, but I have some quotations. You go up to the website, and by the way, I have to mention this since, Art, you've been so kind to have me on again. I am practically giving away the book. It's 50% off, but only to your audience and only for two days. And you can't get it through Amazon. You've got to go through my site.
+Well, if you go with- if you insert or delete the 150- 115 letter differences I'm talking about, the code evaporates. Now up on my website, again, I'm not a statistician, but I have some quotations. You go up to the website, and by the way, I have to mention this since, Art, you've been so kind to have me on again. I am practically giving away the book. It's 50% off, but only to your audience and only for two days. And you can't get it through Amazon. You've got to go through my site.
 
 [01:48:28] Art Bell:  
 Oh.

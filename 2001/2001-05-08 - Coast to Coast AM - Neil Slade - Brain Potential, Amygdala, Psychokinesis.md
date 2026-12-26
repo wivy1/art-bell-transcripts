@@ -2306,10 +2306,16 @@ Yes, yes, much so, and I would say the idea of being kind of held there and well
 Well, the commonality is is this, and I mentioned this earlier in the program that the effects are cumulative, and they happen after you've been doing it. You sort of like build up an energy reserve, and at a certain point you have this, you burst through. We call this the frontal lobe's transcendence, or big bang, or you know pre-popper experience. What's common is is it's cumulative. It happens after you practice the clicking for a long time, but also that it happens when you least expect it. It's not something that you plan. It in a way, it's it happens when you're not planning it, and you never know when it's going to happen. And you know, when I tell people, they can expect something like this between two weeks and three years of doing the clicking exercise, and it's a life changing experience. I one analogy I say is that it's like going the speed. You feel like the energy of a diesel train is moving through your brain and body at 100 miles an hour, but pleasurable so, or it's like when, you know, Christopher Columbus or Magellan or someone-they're on the ocean for what seems like an eternity, and they're waiting to fall off the ocean any minute. And all of a sudden, somebody else, land ho! It's that kind of experience, and it's what happens when you practice brain self-control, and it's more predictable than 20 years of meditation, and it's a it's more of a direct route to this cosmic experience that I was referring to earlier. And you're one guy who is showing that I'm not full of baloney.
 
 [03:09:46] Caller 14:  
-Oh, great! Thank you so much for your sharing. I appreciate it. And Art, thank you for keeping the open flow of information coming to the folks. You bet.
+Oh, well, great! Thank you so much for your sharing. I appreciate it. And, Art-
 
-[03:09:56] Art Bell:  
-Take care. East of the Rockies, you're on the air with Neil Slade. Good morning.
+[03:09:50] Art Bell:  
+Yes, sir.
+
+[03:09:50] Caller 14:  
+Thank you for keeping the open flow of information coming to the folks.
+
+[03:09:55] Art Bell:  
+You bet. Take care. East of the Rockies, you're on the air with Neil Slade. Good morning.
 
 [03:10:00] Caller 15:  
 Yeah, how you doing, Art?

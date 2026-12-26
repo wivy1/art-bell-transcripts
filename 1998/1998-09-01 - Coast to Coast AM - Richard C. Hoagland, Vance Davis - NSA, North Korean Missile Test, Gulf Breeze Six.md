@@ -629,10 +629,16 @@ Yeah, well, why not just ask Vance?
 Well, I don't think Vance knows. I mean, Vance and I have discussed this.
 
 [00:32:14] Vance Davis:  
-Let me give you scenario, Richard. Okay. In art, and for you guys,
+Let me give you a scenario, Richard.
 
-[00:32:18] Art Bell:  
-It's all on. We're coming up on a break here.
+[00:32:16] Richard C. Hoagland:  
+Okay.
+
+[00:32:17] Vance Davis:  
+And Art, and for you guys to mull on.
+
+[00:32:19] Art Bell:  
+It's- we're coming up on a break here.
 
 [00:32:21] Vance Davis:  
 Yes, we can carry it on. Let's say it deals with the game of Cold War, in the game of war, in what I call the game of kings and queens.
