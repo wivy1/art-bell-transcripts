@@ -2859,7 +2859,7 @@ All that jazz. Yeah. Well, I love your show, Art, and I love to hear about the c
 Now well, I've got one up in Nebraska. I mean, the guy called from Nebraska a little while ago, and they've got one in Butte, Nebraska.
 
 [02:40:38] Caller 43:  
-I-that's news to me. And that's right when I turned in or tuned in was when he was talking about this, this crop circle, and the authorities checked it out. Yeah, from what I understand.
+I-that's news to me. And that's right when I turned in or tuned in was when he was talking about this crop circle, and the authorities checked it out. Yeah, from what I understand.
 
 [02:40:51] Art Bell:  
 Yeah, scientist Dr. Levengood. Everybody's saying it is not a hoax.

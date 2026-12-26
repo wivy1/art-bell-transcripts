@@ -3470,7 +3470,7 @@ Oh no. God, no. I mean, I didn't even—couldn't even bring that up. I mean, I w
 Yes
 
 [03:24:12] Caller 37:  
-Yeah so so anyways my parents, they bought this, this house that was built in, like, 1920. And when I first started—when I went to go visit them and I was staying there, the room that I was staying in was like right off of where the basement was, and this is going to sound really weird, and nobody believes me. They think it's all like mental conditioning or something. But I went to sleep that night. It was I don't know. I'd been there for like a week or something, and there was. I woke up and I felt like I was levitating, and it wasn't me. It wasn't like a hot feeling or anything. I just felt like I had like I was weightless, and I could actually feel energy. Like not. It was almost like elect electricity.
+Yeah so so anyways my parents, they bought this house that was built in, like, 1920. And when I first started—when I went to go visit them and I was staying there, the room that I was staying in was like right off of where the basement was, and this is going to sound really weird, and nobody believes me. They think it's all like mental conditioning or something. But I went to sleep that night. It was I don't know. I'd been there for like a week or something, and there was. I woke up and I felt like I was levitating, and it wasn't me. It wasn't like a hot feeling or anything. I just felt like I had like I was weightless, and I could actually feel energy. Like not. It was almost like elect electricity.
 
 [03:24:56] Art Bell:  
 You're sure—you're sure this is—was not a hot flash?

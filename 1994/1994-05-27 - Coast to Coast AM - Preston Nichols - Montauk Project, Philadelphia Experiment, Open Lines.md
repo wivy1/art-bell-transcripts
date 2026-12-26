@@ -894,7 +894,7 @@ Yeah. I've read the same thing. That's supposedly the Star Wars weapon.
 Exactly.
 
 [00:48:48] Preston Nichols:  
-We really don't need that. All we got to do is accelerate particles to C. They do it by starting out with a large accelerator, dumping into a smaller one, into a smaller one yet, and each each time you go to a smaller and smaller one, the velocity just goes up.
+We really don't need that. All we got to do is accelerate particles to C. They do it by starting out with a large accelerator, dumping into a smaller one, into a smaller one yet, and each time you go to a smaller and smaller one, the velocity just goes up.
 
 Remember, as you bring the particles closer in the circle, what happens? The momentum makes them go faster and faster. And at some point, you are going to reach C, the speed of light, and magical things happen when you reach the speed of light.
 

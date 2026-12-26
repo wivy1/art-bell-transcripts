@@ -1622,7 +1622,7 @@ Well, you had a gentleman on one night that was explaining the theories with Nik
 Yes.
 
 [01:00:53] Caller 4:  
-Okay, and I've studied Tesla in depth. I've been studying Tesla for a good 25 years, and I'd like to ask your guest a question. Where did he come up with this, this idea that he would use high voltage?
+Okay, and I've studied Tesla in depth. I've been studying Tesla for a good 25 years, and I'd like to ask your guest a question. Where did he come up with this idea that he would use high voltage?
 
 [01:01:06] Art Bell:  
 All right, it's a good question. Where did you?

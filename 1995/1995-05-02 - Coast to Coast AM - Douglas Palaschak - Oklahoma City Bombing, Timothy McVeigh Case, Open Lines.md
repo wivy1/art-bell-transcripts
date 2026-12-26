@@ -2751,7 +2751,7 @@ Very unusual. I'm speaking now as a generally a patient supporter of the preside
 I just said to myself, I just said, yeah, I said to myself, oh my God, you know this is going to constitute an overreaction, and that's all these patriot quote unquote groups are going to need. Exactly. And and and the war is on. If it hasn't already begun, then it's about to.
 
 [02:54:12] Caller 48 (Dave):  
-Yeah, you question their. I mean, the president's advisers and his his intelligence to do something like this, or his motivation. It's simply going to add fuel to the fire, and and almost. And if if I'm thinking as as a you know quote unquote one of those patriot types, they're just going to say aha, see.
+Yeah, you question their. I mean, the president's advisers and his intelligence to do something like this, or his motivation. It's simply going to add fuel to the fire, and and almost. And if if I'm thinking as as a you know quote unquote one of those patriot types, they're just going to say aha, see.
 
 [02:54:31] Art Bell:  
 Of course, of course they are. It's unbelievable. So even not debating this man's qualifications, he may be eminently qualified as a law enforcement official. The political decision to do what they have done was obviously deliberate. They had to know the message it would send out. The militias are going to be receiving that, like warning of Armageddon day after tomorrow, and so this clash is coming. And how do we stop it?

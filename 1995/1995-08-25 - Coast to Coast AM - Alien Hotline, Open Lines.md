@@ -4002,7 +4002,7 @@ Don, calling from Peoria.
 Yes, sir.
 
 [03:02:16] Caller 49 (Don):  
-Art, you, you feel like this, this autopsy viewing could be the element we need to blow the lid off this thing? I mean, can we raise public awareness to a point where people start to ask the right questions?
+Art, you, you feel like this autopsy viewing could be the element we need to blow the lid off this thing? I mean, can we raise public awareness to a point where people start to ask the right questions?
 
 [03:02:28] Art Bell:  
 It is going to raise public awareness, absolutely. I don't know how it's going to be received. I'm really curious.

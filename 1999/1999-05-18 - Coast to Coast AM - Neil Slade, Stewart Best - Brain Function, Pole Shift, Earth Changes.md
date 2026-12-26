@@ -2062,7 +2062,7 @@ Well, there are several classes that are being taught to our kids. We got into d
 What what grade level is that being taught at?
 
 [02:14:56] Stewart Best:  
-It's- it's been from every book I can get of the people that have studied it. It starts virtually from kindergarten and goes all all the way up through high school.
+It's- it's been from every book I can get of the people that have studied it. It starts virtually from kindergarten and goes all the way up through high school.
 
 [02:15:06] Caller 4 (Greg):  
 Yeah, because our kids are well, they're young. I mean, they're in first and second grade ending these years, and we're very involved in their school activities and what's taught at school. And we do help out at school as well at times. And I have never run across anything like that, and that's why-

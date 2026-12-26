@@ -244,7 +244,7 @@ And I'm the first time I've called, and I'm not sure if you're ascribing any sor
 I don't ascribe any power behind it. I just observe it. In other words, maybe it's God, maybe it's the devil at work on Earth, maybe it's the final days, maybe it's a lot of things. I don't know.
 
 [00:30:40] Caller 4:  
-Well, I've thought about this point a bit. I have a few few observations. The thing that I've always understood is that technology. The physical background tends to drive our culture, meaning what we can do, our possi-the things the things that are possible for us to do, that sort of thing, like you know how how large our world is, what we can see, what we can do, and the thing is is that the technology is changing so quickly. I think that's what sort of drive that's what tends to be driving our culture, and you see things that I've heard people describe as sort of half jokingly as bad craziness, like you mentioned the twelve the mother with the two boys.
+Well, I've thought about this point a bit. I have a few observations. The thing that I've always understood is that technology. The physical background tends to drive our culture, meaning what we can do, our possi-the things the things that are possible for us to do, that sort of thing, like you know how how large our world is, what we can see, what we can do, and the thing is is that the technology is changing so quickly. I think that's what sort of drive that's what tends to be driving our culture, and you see things that I've heard people describe as sort of half jokingly as bad craziness, like you mentioned the twelve the mother with the two boys.
 
 [00:31:26] Art Bell:  
 Yes,

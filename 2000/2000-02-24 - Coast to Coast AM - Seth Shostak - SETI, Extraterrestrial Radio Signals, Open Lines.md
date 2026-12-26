@@ -2483,7 +2483,7 @@ Okay. And people with backyard satellite dishes and the ability to build a trans
 That's right.
 
 [02:50:32] Seth Shostak:  
-they would you know I'm sure they would start sending their personal philosophies to these, this, this alien planet, wherever it was. But then what? Well, what would happen is that probably we would start building a very much larger instrument to go back and try and find the message because the message might be very hard to get with this kind of a setup that we have here because it's going to be a faint signal and that means that you have to sort of average it over long periods of time in order to just see it
+they would you know I'm sure they would start sending their personal philosophies to these, this alien planet, wherever it was. But then what? Well, what would happen is that probably we would start building a very much larger instrument to go back and try and find the message because the message might be very hard to get with this kind of a setup that we have here because it's going to be a faint signal and that means that you have to sort of average it over long periods of time in order to just see it
 
 [02:51:02] Art Bell:  
 Right.

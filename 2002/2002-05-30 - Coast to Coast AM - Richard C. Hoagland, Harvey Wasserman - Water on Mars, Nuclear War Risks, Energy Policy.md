@@ -86,7 +86,7 @@ Well, let me tell you what happened two weeks ago. When you were ill two weeks a
 Yes.
 
 [00:09:35] Richard C. Hoagland:  
-And we basically discussed an upcoming Odyssey briefing by the new mission manager, Dr. Roger Gibbs at JPL and Pasadena City College. And I had put on the web a kind of a list of what people should do when they went to the briefing to ask questions. We gave them ten or twelve sample questions, and we basically promoted using you know coast to coast. A lot of enterprise folks showed up both nights, including people like Paul Davids and folks from RKO Studios, and you know folks from our our conference, some wonderful folks, and they asked some brilliant questions, which all got videotaped. Gibbs stammered and stuttered and drank a lot of water and sweated and really looked like he was the most uncomfortable man in the world because we came on this show. And
+And we basically discussed an upcoming Odyssey briefing by the new mission manager, Dr. Roger Gibbs at JPL and Pasadena City College. And I had put on the web a kind of a list of what people should do when they went to the briefing to ask questions. We gave them ten or twelve sample questions, and we basically promoted using you know coast to coast. A lot of enterprise folks showed up both nights, including people like Paul Davids and folks from RKO Studios, and you know folks from our conference, some wonderful folks, and they asked some brilliant questions, which all got videotaped. Gibbs stammered and stuttered and drank a lot of water and sweated and really looked like he was the most uncomfortable man in the world because we came on this show. And
 
 [00:10:22] Art Bell:  
 Do you think

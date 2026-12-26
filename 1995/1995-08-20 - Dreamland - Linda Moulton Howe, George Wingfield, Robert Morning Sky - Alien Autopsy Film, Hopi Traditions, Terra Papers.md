@@ -118,7 +118,7 @@ That's right, and it's off on the end of a dirt road, about 10 miles off the hig
 But let me just make Michael Hesemann's position clear. He spoke. He gave an absolutely brilliant lecture this afternoon in Sheffield, which had you could have heard a pin drop because people hung on every word. And as I say, he's done a lot of research here. He said this film may be, may very well be authentic. I don't say this film is definitely the real thing. I only say that everything we checked out, checked out in favor of it. Indications that it might be a hoax did not check out. We have more indications that it is the real thing than we have against it, and that is a remarkable statement.
 
 [00:09:58] Linda Moulton Howe:  
-And what is it that the cameraman himself has released as his own story about how he came to film this, this remarkable footage?
+And what is it that the cameraman himself has released as his own story about how he came to film this remarkable footage?
 
 [00:10:12] George Wingfield:  
 Well, let me just run roughly through the cameraman's story, and I'll put a few quotations in here because I have the words in front of me. The cameraman was in the military from 1942 to 1952. Despite having polio as a child, he managed to join the army, Army Air Force, as a cameraman. He worked exclusively as cameraman in intelligence capacity, and he had top secret clearance. He filmed such things as part of the Manhattan Project and the testing of the Trinity Site in New Mexico.

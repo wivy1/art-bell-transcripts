@@ -787,7 +787,7 @@ It was too bad, you know. They should just put them to death and save us.
 Oh, I see. All right, that was your argument then for the death penalty. I think I finally follow you. East of the Rockies.
 
 [00:54:06] Art Bell:  
-Hey, I'm up in a chat room. It's called Chit Chat. That's actually the name of it. Chit Chat. So that's on my website. So if you happen to be on my website checking those those new photographs we've got of crop circles, you might want to take a good, careful look at those and then pop over to the Chit Chat room. I thought I would try it, and that's where I am presently. One of my own chat rooms. So there you are, Chit Chat. It's called Chit Chat. Come on in. Water's fine. First time caller line. You're on the air. Hi.
+Hey, I'm up in a chat room. It's called Chit Chat. That's actually the name of it. Chit Chat. So that's on my website. So if you happen to be on my website checking those new photographs we've got of crop circles, you might want to take a good, careful look at those and then pop over to the Chit Chat room. I thought I would try it, and that's where I am presently. One of my own chat rooms. So there you are, Chit Chat. It's called Chit Chat. Come on in. Water's fine. First time caller line. You're on the air. Hi.
 
 [00:54:44] Caller 16 (Mark):  
 Well, hello, Art.

@@ -455,7 +455,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, here I am. Good morning. There are millions of Americans who have cellular phone out there. From NASA, Don Savage and Ray Villard will be right back. Do you three pure call right now? One eight hundred three one three P U R E. Back now to my guests, Don Savage and Ray Villard, let us return to the subject of the face on Mars. To most Americans, they look at it and they say, "Boy, that looks like a face." And it seems like it is intended to be seen from at the very least Mars orbit or with our telescopes like Hubble. I don't know what we can see. I guess we can't resolve Ray. That would be a good question for you. Can Hubble resolve the Cydonia region to any effect?
 
 [01:04:19] Ray Villard:  
-No, this, this feature that that looks like a face, I believe, is about a mile across.
+No, this feature that that looks like a face, I believe, is about a mile across.
 
 [01:04:25] Art Bell:  
 Okay.

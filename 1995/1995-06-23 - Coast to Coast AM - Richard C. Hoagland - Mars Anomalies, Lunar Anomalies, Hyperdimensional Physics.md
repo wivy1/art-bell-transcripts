@@ -2340,7 +2340,7 @@ Yep.
 I think I said on the tape, and I'll say it here, that that's our anti-gravity spacecraft of the hidden space program, developed by this core group that has known the real physics and figured the real stuff out before we got onto it, and they've simply kept this hidden because of quote, "national security,", which is a great catch-all because the economic implications of democratizing this technology would change the world.
 
 [02:06:19] Art Bell:  
-All right, well here's where I stop you for a second, Richard. And again, you're not known as a UFO guy, but Richard, I live up here next to Area 51, and let me tell you, if we have this technology, if it's being tested and/or used or developed, it's being done there and maybe at a couple of other other places and a couple of other locations.
+All right, well here's where I stop you for a second, Richard. And again, you're not known as a UFO guy, but Richard, I live up here next to Area 51, and let me tell you, if we have this technology, if it's being tested and/or used or developed, it's being done there and maybe at a couple of other places and a couple of other locations.
 
 [02:06:39] Richard C. Hoagland:  
 One of my former colleagues at NBC, Fred Francis,

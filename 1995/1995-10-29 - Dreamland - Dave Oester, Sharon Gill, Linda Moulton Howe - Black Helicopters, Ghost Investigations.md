@@ -586,7 +586,7 @@ Well, sure.
 And she called us. She'd gotten a copy of the book. She'd read it, and there were many stories in the book that of very similar nature. And she realized that she hadn't been going crazy; that these were ghosts.
 
 [00:45:12] Art Bell:  
-All right, let's try this, this attack. You said generally you don't - do not exorcise or attempt to remove these entities. Correct?
+All right, let's try this attack. You said generally you don't - do not exorcise or attempt to remove these entities. Correct?
 
 [00:45:21] Dave Oester:  
 That's correct.

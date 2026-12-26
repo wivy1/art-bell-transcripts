@@ -489,7 +489,7 @@ Have to be very exact
 Without reference to what has given you this power? Do you think that the time that you could diagnose people by reading in effect auras and having some visions was training so that you could be in effect switched over and begin to look at the earth as you looked at people, a sort of a way to bring you into it so you could understand it?
 
 [00:43:54] Gordon-Michael Scallion:  
-I believe that that's exactly what I have been preparing for. Never knew it. Never. The whole journey was like an E ride at the at Disney World, and and so each each day was a new experience, and it continues to be. And so I never was really able to project where it was going.
+I believe that that's exactly what I have been preparing for. Never knew it. Never. The whole journey was like an E ride at the at Disney World, and and so each day was a new experience, and it continues to be. And so I never was really able to project where it was going.
 
 I was spending so much time figuring out where I've just come from, but it clearly was doing that, and then I began to understand a lot more of why it was happening to me and and what and what the purpose of it was. That was the most important thing. I was searching for purpose.
 
@@ -1334,7 +1334,7 @@ That may be starting now, Gordon. Because of your accuracy record, because of th
 [02:07:41] Gordon-Michael Scallion:  
 Yeah, it was. It was something that I would, on a conscious level, I would have, I would have never done this. There are too many other things that I would have liked to have done, and still have those feelings. Other things, but it was.
 
-You know, what happens is that when you start to see these visions and you see how it disrupts people's lives. I mean, Oklahoma was a classic case for me. I mean, the empathy that that Cynthia and I felt, and just watching that thing unfold, and then also seeing the outpouring and the compassion and the psychic link that went on with the millions of people who were tuning in, or probably billions of people in the world tuning in, I see more of that occurring. I see more of those kind of connections, and it's that those kinds of connections that I see that that tells me that as difficult as it may be, that there there's still some some really positive things that that come out of anytime there's a crisis or a relationship falls apart or you lose a job, you know, it gives you an opportunity, and I think we're going to be faced with those same kinds of opportunities. Lots,
+You know, what happens is that when you start to see these visions and you see how it disrupts people's lives. I mean, Oklahoma was a classic case for me. I mean, the empathy that that Cynthia and I felt, and just watching that thing unfold, and then also seeing the outpouring and the compassion and the psychic link that went on with the millions of people who were tuning in, or probably billions of people in the world tuning in, I see more of that occurring. I see more of those kind of connections, and it's that those kinds of connections that I see that that tells me that as difficult as it may be, that there there's still some really positive things that that come out of anytime there's a crisis or a relationship falls apart or you lose a job, you know, it gives you an opportunity, and I think we're going to be faced with those same kinds of opportunities. Lots,
 
 [02:08:55] Art Bell:  
 Lots of opportunities. That's a positive way to look at it. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you, please?

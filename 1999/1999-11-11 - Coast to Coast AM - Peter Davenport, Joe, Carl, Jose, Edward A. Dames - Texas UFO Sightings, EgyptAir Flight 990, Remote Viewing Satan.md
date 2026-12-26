@@ -1235,7 +1235,7 @@ The reason that was released is to decompress the public because intelligence ag
 What do you mean decompress?
 
 [01:32:55] Edward A. Dames:  
-Our decompression is a desensitization to prepare the public for such such a scenario, and sometimes intelligence agencies will purposely leak information to because they wring their hands, they can't stop an event like that, and they want to be able to at least alert the public in some way to do something. So sometimes news media will be used as vehicles, conduits for information like that.
+Our decompression is a desensitization to prepare the public for such a scenario, and sometimes intelligence agencies will purposely leak information to because they wring their hands, they can't stop an event like that, and they want to be able to at least alert the public in some way to do something. So sometimes news media will be used as vehicles, conduits for information like that.
 
 [01:33:27] Art Bell:  
 Not your show. That's really interesting. Oh, I don't know about that. Ed, I mean, people find ways to get information to me from credible sources that want to remain anonymous, and I really mean credible. I get these reports, and I I just I guess I'm at a point in my life where I don't give a damn anymore. So I usually report them to the audience. I mean, if I hear it, I report it, and then something turns out to be true. So more times than not. So I-I think they use my program. Ed, I'm used. I-I have no doubt about it.

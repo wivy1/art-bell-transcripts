@@ -2356,7 +2356,7 @@ Oh, that this this book you were talking about that you'd written, The Quickenin
 Quickening, yes.
 
 [02:13:10] Caller 30:  
-That's what it's called. I've, I've, I don't know. It's just over the last, I'd say, four or five years. It's like a, it's like the same thing with me. I've got this, this feeling, you know, like there's change going on all around, you know.
+That's what it's called. I've, I've, I don't know. It's just over the last, I'd say, four or five years. It's like a, it's like the same thing with me. I've got this feeling, you know, like there's change going on all around, you know.
 
 [02:13:25] Art Bell:  
 Yes, I know.

@@ -445,7 +445,7 @@ It sure did break slowly, Mike, very interesting, and I wonder if some of the sa
 [00:35:09] Mike:  
 Follow you. I, the, the, you know, I- all I can say from my experience in this is it takes, it takes a lot of nerve. It takes both from an individual all the way up to news channel, news station. You know, KFOR-TV in Oklahoma City, the NBC affiliate, just swept number one across the board in Oklahoma, in the Oklahoma City market, so they're number one without a question, and, and with definite, you know, definition in their number one standing.
 
-So it took a lot of nerve, and it- and the detail that had to go into this, the second sourcing, it is- it's remarkable. And, and the majority of the witnesses we have, both you know on camera and the ones that just are too scared to go even with their, their voices and face, you know, in disguise, have- a number of them have been, have been interviewed by the FBI.
+So it took a lot of nerve, and it- and the detail that had to go into this, the second sourcing, it is- it's remarkable. And, and the majority of the witnesses we have, both you know on camera and the ones that just are too scared to go even with their voices and face, you know, in disguise, have- a number of them have been, have been interviewed by the FBI.
 
 But you have to remember, most of the interviews came within hours or within a day or so of the bombing. The first videotape I took of this John Doe No. 2 lookalike wasn't until April 24, which was five days after the bombing. So at that time, you know they wouldn't have the stills and the videos we provided to, to produce in a photo lineup.
 

@@ -232,7 +232,7 @@ And that's kind of the role that I see. Having said that -
 Having - well, let me interrupt you again. Having said what you just said, I'm - I have to ask, what is the rough accuracy percentage? I note that you keep careful track of your predictions, so I would assume you you track the accuracy.
 
 [00:22:46] Gordon-Michael Scallion:  
-We just - yes, we have a staff that does that, and there are other other people who do it as well. We just completed 1994. It was done back last Friday, and I just saw the drafts of it this weekend.
+We just - yes, we have a staff that does that, and there are other people who do it as well. We just completed 1994. It was done back last Friday, and I just saw the drafts of it this weekend.
 
 [00:23:03] Art Bell:  
 You mean '95? I would, I would - oh, '94. I see, accuracy on '94.

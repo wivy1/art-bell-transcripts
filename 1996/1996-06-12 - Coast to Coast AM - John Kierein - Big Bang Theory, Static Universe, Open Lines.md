@@ -1576,7 +1576,7 @@ I'm in Texarkana, USA. This is Mitch.
 You bet.
 
 [02:15:52] Caller 25 (Mitch):  
-I wanted to talk, you know, how your your ideas on Jesus and all that we talk about, or you talk about quite a bit. I wanted to say I heard a song the other day. It reminded me of you. It I don't remember the name. You might know it better than I do. It's more of a late 60s, early 70s. But it goes to say, I swear there is no heaven, and I pray there is no
+I wanted to talk, you know, how your ideas on Jesus and all that we talk about, or you talk about quite a bit. I wanted to say I heard a song the other day. It reminded me of you. It I don't remember the name. You might know it better than I do. It's more of a late 60s, early 70s. But it goes to say, I swear there is no heaven, and I pray there is no
 
 [02:16:17] Art Bell:  
 Hell. Well, that those wouldn't be my words.

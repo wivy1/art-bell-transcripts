@@ -223,7 +223,7 @@ And the tools that I use are simply first of all to collect the open information
 Well, I take it when you moved into your trailer and you began to establish you know some sort of relationship with the locals, you would talk to people. Do they talk about it much up there, or are they very closed-mouthed about it?
 
 [00:23:15] Glenn Campbell:  
-Well, the locals there in Rachel, the vast majority don't have any connection to the base. This town is only 20 miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
+Well, the locals there in Rachel, the vast majority don't have any connection to the base. This town is only 20 miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
 
 [00:23:39] Glenn Campbell:  
 I think that most most of the interest is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.

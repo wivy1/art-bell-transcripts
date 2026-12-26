@@ -2065,7 +2065,7 @@ Oh, I would think that's certainly possible. You know, remnants of a collapsed s
 Oh yes, yes.
 
 [02:59:00] Bob Lazar:  
-That was one of the theories that a small black hole collided there. A piece of antimatter landed there. They had all all kinds of explanations for that.
+That was one of the theories that a small black hole collided there. A piece of antimatter landed there. They had all kinds of explanations for that.
 
 [02:59:12] Art Bell:  
 Would the damage done there fit what would probably occur were we to ever collide with a black hole? Collide with us would be more likely.

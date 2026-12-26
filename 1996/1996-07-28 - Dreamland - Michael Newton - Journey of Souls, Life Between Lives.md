@@ -251,7 +251,7 @@ But for the average subject, as they pass out of their bodies, it's a sense of r
 Just died. So much documentation there that it's hard for me to believe the scientific community has not yet begun to really truly embrace it.
 
 [00:23:52] Michael Newton:  
-It is hard. I know there are medical doctors who believe it. I can tell you that I've been associated with a number of hospice workers, they will tell you that the appearance of that body at the moment of death from the previous moment of life is a very definitive change to the eye. I mean, they can they they claim they can actually see it. And ask someone whose whose husband has just died, for example, if she doesn't feel the soul of her husband in the room.
+It is hard. I know there are medical doctors who believe it. I can tell you that I've been associated with a number of hospice workers, they will tell you that the appearance of that body at the moment of death from the previous moment of life is a very definitive change to the eye. I mean, they can they they claim they can actually see it. And ask someone whose husband has just died, for example, if she doesn't feel the soul of her husband in the room.
 
 [00:24:23] Art Bell:  
 Doctor, there's no question. I interviewed Dannion Brinkley. I'm sure you know his name, and he does as his life's work. He does hospice work, and he says basically exactly what you have just said.

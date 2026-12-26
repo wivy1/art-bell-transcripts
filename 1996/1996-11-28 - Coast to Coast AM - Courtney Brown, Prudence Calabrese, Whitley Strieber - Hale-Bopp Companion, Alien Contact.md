@@ -1575,7 +1575,7 @@ Well, I note that the Hubble Space Telescope hasn't released any pictures of the
 All right. In in the warning that I read at the beginning of the program, at the end I said, "What follows is, to the best of our knowledge, real, not a drama." I just got a fax from Jerry in Sparks, Nevada, and it says, "Art, can you absolutely state that you're not kidding with this topic?" And this really will answer many people out there who are sitting there saying, "Well, come on, are these guys? Is this another War of the Worlds kind of broadcast? Is are they kidding? Is this a hoax?" To the best of your knowledge, Whitley?
 
 [02:14:17] Whitley Strieber:  
-No, it's not a hoax. I spent some some time today and yesterday talking to various astronomers and people in astrophysics whom I know, basically trying to figure out because it's clear that the datum is is exists. The photographs that we've been given are quite real.
+No, it's not a hoax. I spent some time today and yesterday talking to various astronomers and people in astrophysics whom I know, basically trying to figure out because it's clear that the datum is is exists. The photographs that we've been given are quite real.
 
 [02:14:34] Art Bell:  
 Yes.

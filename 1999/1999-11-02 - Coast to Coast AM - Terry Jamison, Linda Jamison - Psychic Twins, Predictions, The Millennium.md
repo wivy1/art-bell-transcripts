@@ -617,7 +617,7 @@ I knew. See, I knew it. I knew it. All right. Well. So anyway.
 That's funny.
 
 [00:52:01] Art Bell:  
-Well, it had its its ups and downs. Anyway, listen, girls. When you well, ladies, I guess. When did you discover there was a psychic? Let's go even further back than that. As twins, without special psychic abilities, most twins say there is a relationship, a psychic relationship, or communication between the two that other people don't have. True?
+Well, it had its ups and downs. Anyway, listen, girls. When you well, ladies, I guess. When did you discover there was a psychic? Let's go even further back than that. As twins, without special psychic abilities, most twins say there is a relationship, a psychic relationship, or communication between the two that other people don't have. True?
 
 [00:52:36] Unknown Speaker 2:  
 Yeah. Well, an extrasensory kind of connection. Although we tell people that we have that, but we're psychic for other people.

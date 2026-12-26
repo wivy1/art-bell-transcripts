@@ -206,7 +206,7 @@ And you actually are Professor Jim Deardorff, correct?
 Yes, emeritus. I've been retired for about eight years.
 
 [00:20:49] Art Bell:  
-I see. Well, I'm curious. First of all, what in the world led you to this- this whole area from a traditional academic background, Jim? This is quite a jump. How'd you make it?
+I see. Well, I'm curious. First of all, what in the world led you to this whole area from a traditional academic background, Jim? This is quite a jump. How'd you make it?
 
 [00:21:04] James W. Deardorff:  
 Yes, I had been just a research professor or researcher first in the National Center for Atmospheric Research in Boulder, Colorado, for 16 years, a senior scientist, and moved back to Oregon State in 1978, and continued my research there. But not too long after that, I became more interested in ufology and looked into the Eduard Meier case of Switzerland.
@@ -1410,7 +1410,7 @@ Good evening. Do you totally disbelieve the teachings of the Bible, and what mad
 All right, good question.
 
 [01:43:26] James W. Deardorff:  
-It was the Talmud of Jmmanuel itself that got me started looking into this, and then I suddenly realize that well, everyone's got to start looking into this for themselves. And why should I just accept what one minister or pastor tells me when there's all these other major religions in the world, and all, there are hundreds of millions of people that believe just what they're told and their their traditions.
+It was the Talmud of Jmmanuel itself that got me started looking into this, and then I suddenly realize that well, everyone's got to start looking into this for themselves. And why should I just accept what one minister or pastor tells me when there's all these other major religions in the world, and all, there are hundreds of millions of people that believe just what they're told and their traditions.
 
 [01:43:47] Art Bell:  
 Let me rephrase his question, or repeat it rather. Do you totally disbelieve the teachings of the Bible?

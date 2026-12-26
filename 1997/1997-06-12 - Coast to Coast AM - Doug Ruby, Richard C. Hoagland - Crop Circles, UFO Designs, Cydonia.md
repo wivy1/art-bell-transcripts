@@ -1761,7 +1761,7 @@ And well, I really enjoyed the show tonight, and I've been into some crop circle
 Yes.
 
 [02:55:42] Caller 14 (Mary):  
-In June or July of 1994, there was a pictogram and some crops near Windsor, Ontario, and there was a photo in the paper, and a friend of mine did a excellent drawing of this crop circle. Well, not exactly a circle. It's you know, it's a pictogram, and the thing that struck me when I looked at it was that it looked like a puzzle. And I, I took all the elements of this, this pictogram and evened them out, so to speak.
+In June or July of 1994, there was a pictogram and some crops near Windsor, Ontario, and there was a photo in the paper, and a friend of mine did a excellent drawing of this crop circle. Well, not exactly a circle. It's you know, it's a pictogram, and the thing that struck me when I looked at it was that it looked like a puzzle. And I, I took all the elements of this pictogram and evened them out, so to speak.
 
 [02:56:16] Art Bell:  
 Yes.

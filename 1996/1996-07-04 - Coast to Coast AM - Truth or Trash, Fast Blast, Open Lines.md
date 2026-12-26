@@ -1034,7 +1034,7 @@ And then they asked if it was mine.
 And so now, you didn't take the money?
 
 [00:50:51] Caller 24 (Eugene):  
-I was surprised. I picked up. I saw. I saw all all the winnings there, and I looked at my wallet and it was empty. And I really started to scratch my head, wondering what was going on,
+I was surprised. I picked up. I saw. I saw all the winnings there, and I looked at my wallet and it was empty. And I really started to scratch my head, wondering what was going on,
 
 [00:51:04] Art Bell:  
 But you didn't take the money.

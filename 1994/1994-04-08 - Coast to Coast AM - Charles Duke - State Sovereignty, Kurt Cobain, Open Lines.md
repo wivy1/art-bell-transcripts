@@ -674,7 +674,7 @@ Well, you know, I think what I was looking for was a strong message to Congress,
 And even though I think a number of states are considering adopting that resolution, I wanted to find a way before we get to that. Let's try to exercise all of our options that we have available to us.
 
 [01:04:49] Charles Duke:  
-Here, we haven't done everything positive we can do before we just tear the whole darn thing down. And so, you know, I'm I think any any reformation of borders by the United States would put us at risk from a number of other countries around the world. And I think that would be a very tenuous time. So I'm trying to find a way.
+Here, we haven't done everything positive we can do before we just tear the whole darn thing down. And so, you know, I'm I think any reformation of borders by the United States would put us at risk from a number of other countries around the world. And I think that would be a very tenuous time. So I'm trying to find a way.
 
 Look, there's nothing wrong with our Constitution. There's really nothing wrong with our system of government. There's a lot wrong with the people that's in it, and there's a lot wrong with the way the power has been distributed around the country. If we can redistribute this and get it on a more normal and what I would consider regular footing, then I think we have a chance of holding this country together and being the dominant country we have a destiny to be.
 

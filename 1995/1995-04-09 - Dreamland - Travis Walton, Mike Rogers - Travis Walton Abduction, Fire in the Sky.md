@@ -444,7 +444,7 @@ Mile away.
 Quarter of a mile away, and you saw it lift up and streak away at this point?
 
 [00:19:58] Mike Rogers:  
-Right. It was- it was so fast, and, you know, you couldn't see it clearly because you're looking through the trees. Remember, these trees right next to us are reaching to the sky, and there wasn't any way that, that you can see anything clearly. But you can- you can see through the foliage. You can see this, this light a quarter of a mile away raise up and- and streak away.
+Right. It was- it was so fast, and, you know, you couldn't see it clearly because you're looking through the trees. Remember, these trees right next to us are reaching to the sky, and there wasn't any way that, that you can see anything clearly. But you can- you can see through the foliage. You can see this light a quarter of a mile away raise up and- and streak away.
 
 [00:20:17] Art Bell:  
 Wow.

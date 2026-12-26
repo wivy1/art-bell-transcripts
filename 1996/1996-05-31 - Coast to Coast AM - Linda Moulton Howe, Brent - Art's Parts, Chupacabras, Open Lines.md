@@ -713,7 +713,7 @@ No, no, not not your not your aluminum samples, and certainly the other sample w
 And it sounds like that would be consistent, where the source wrote in his letter that it was found as the undercoating on the craft, and it appeared at least if the source is correct as a coating to the disc. Then what you're describing, for whatever reasons, it might have been used as a protective shield in some part of this craft.
 
 [01:18:59] Brent:  
-Right, right. You don't have to be high tech in all all your applications. You just have to use good sound engineering, and perhaps somebody else has figured out how to do that some some other location.
+Right, right. You don't have to be high tech in all your applications. You just have to use good sound engineering, and perhaps somebody else has figured out how to do that some some other location.
 
 [01:19:10] Art Bell:  
 Brent, thank you very much. That that was Brent, a nuclear engineer at Westinghouse Hanford Company in Richland, Washington. And I'm trying to be very careful, as I know you are, Linda.

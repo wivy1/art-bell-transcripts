@@ -648,7 +648,7 @@ Don't ask too much.
 All right. Anyway, gentlemen, scientifically, eh?
 
 [00:37:12] Seth Shostak:  
-All right. Well, let me just throw out a few things here. I mean, we're into describing the message, but I do think that it is important to look at the context a little bit about this, this whole idea of using crop circles because they can't be covered up. You know, the same is true of graffiti sprayed on the subway cars of New York. It takes them a while to cover that up, too.
+All right. Well, let me just throw out a few things here. I mean, we're into describing the message, but I do think that it is important to look at the context a little bit about this whole idea of using crop circles because they can't be covered up. You know, the same is true of graffiti sprayed on the subway cars of New York. It takes them a while to cover that up, too.
 
 [00:37:32] Art Bell:  
 That is why they put it there, though.

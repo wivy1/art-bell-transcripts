@@ -287,7 +287,7 @@ Hey, I had a quick little story about something that happened to me about 10 to 
 Demons. All right. Demons. What happened?
 
 [00:23:07] Caller 4 (Mike):  
-Well, this was like some some time ago. Me and my sister was present. She was well above age, so I know this wasn't something I was just imagining. I'm going to tell it to you just how it happened, and let you take it from there. Well, basically, we were in the room discussing things in one of the back bedrooms, and we had three dogs in the house. All three dogs scattered towards the room, went under the bed, and in the other room, and then this red light appeared underneath the door. And as I was pushing the door, trying to close it, something was pushing back towards me. Back. That's really about all I can remember about it because it was such a long time ago. Other than the fact that it was scary, and when I rebuked it with the Bible, it went away.
+Well, this was like some time ago. Me and my sister was present. She was well above age, so I know this wasn't something I was just imagining. I'm going to tell it to you just how it happened, and let you take it from there. Well, basically, we were in the room discussing things in one of the back bedrooms, and we had three dogs in the house. All three dogs scattered towards the room, went under the bed, and in the other room, and then this red light appeared underneath the door. And as I was pushing the door, trying to close it, something was pushing back towards me. Back. That's really about all I can remember about it because it was such a long time ago. Other than the fact that it was scary, and when I rebuked it with the Bible, it went away.
 
 [00:24:08] Art Bell:  
 Well, what? Oh, I see. So it never got you.
