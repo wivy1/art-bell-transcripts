@@ -458,7 +458,7 @@ I believe we are too. I, the masters, continue to say that our choices will make
 All right, I think without putting honey over it, I'd like to hear what's coming and your best guess about when.
 
 [00:45:43] Lori Toye:  
-Okay, after in the series of the prophecies I explained earlier about the meteor asteroid and and the melting of polar caps.
+Okay, after in the series of the prophecies I explained earlier about the meteor asteroid and the melting of polar caps.
 
 [00:45:55] Art Bell:  
 For those who didn't hear it, an asteroid is going to hit southern Nevada.
@@ -788,10 +788,10 @@ Well, no respect for life itself.
 Something like that.
 
 [01:12:16] Lori Toye:  
-Very much, and and I thought it was another part of the prophecies. You know, this all sort of fits in. I mean, when you kind of get the overall perspective on it. You can see how this fits in at this time. I just mentioned people are even more polarized. In the teachings, they speak about you know that we have a good side and a dark side, and if we don't face our dark side that is inside of us and begin to own that and understand that and and mold and shape that dark towards good through our choices, that that we will not then be able to move on into the new world.
+Very much, and and I thought it was another part of the prophecies. You know, this all sort of fits in. I mean, when you kind of get the overall perspective on it. You can see how this fits in at this time. I just mentioned people are even more polarized. In the teachings, they speak about you know that we have a good side and a dark side, and if we don't face our dark side that is inside of us and begin to own that and understand that and mold and shape that dark towards good through our choices, that that we will not then be able to move on into the new world.
 
 [01:12:52] Art Bell:  
-But the dark side is winning. I mean, if if it's a battle that can be defined as a winner and a loser, the good and the bad.
+But the dark side is winning. I mean, if it's a battle that can be defined as a winner and a loser, the good and the bad.
 
 [01:13:02] Lori Toye:  
 Well, they exist side by side. In the prophecies, they call that balance. Prince Siddhartha called it the middle way. The Hopis call it to walk in balance. To understand that there is a middle way that we can walk when we understand that both of these realities are existing side by side, it lessens our suffering in this time.
@@ -818,7 +818,7 @@ Well, ultimately, good will come from all of it, all all of it. But I do agree w
 Good. Let's talk about that. A lot of times, you know, I mean, we live in a practical world. You're talking to a lot of people living in Los Angeles right now, Lori. They have jobs, they have families, they have careers. They just can't pick up and move so easily. I mean, what do you say to these people?
 
 [01:15:01] Lori Toye:  
-Well, it's difficult. I mean, what what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in the nicest place that had the cushiest job or or or that you know had the nicest perks.
+Well, it's difficult. I mean, what what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in the nicest place that had the cushiest job or or or that you know had the nicest perks.
 
 [01:15:41] Art Bell:  
 Sure.
@@ -1148,7 +1148,7 @@ All right, ma'am.
 All right. I'm on a reservation, and like southeast here, and we have like Dixon Entrance is right out there, and Ketchikan is in the way. We've got an island called Duke Island in the back, and Percy Island, and I'm kind of curious about that.
 
 [01:29:59] Lori Toye:  
-Well, you know, I still would would say, you know, coastal areas, watch out.
+Well, you know, I still would say, you know, coastal areas, watch out.
 
 [01:30:04] Art Bell:  
 Islands, watch out.
@@ -1310,7 +1310,7 @@ Pardon me.
 I saw these maps today, but could you tell where is the safe safe areas areas in that?
 
 [01:37:53] Lori Toye:  
-Well, there is an area outlined, and it's north of what after after the times of changes is known as Unity Lake, because all of the lakes sort of flood together and form one huge lake. I'm talking about the Great Lakes. It's quite interesting. There is another protected area that is going to exist after the time that during and after the time of changes. That's in British Columbia, and looks like a part of it is in Alberta. But it's best, really, if you know to observe the changes for Canada. If if you want to get up on my website, I've outlined them all under the Canadian prophecies and described them very thoroughly there.
+Well, there is an area outlined, and it's north of what after after the times of changes is known as Unity Lake, because all of the lakes sort of flood together and form one huge lake. I'm talking about the Great Lakes. It's quite interesting. There is another protected area that is going to exist after the time that during and after the time of changes. That's in British Columbia, and looks like a part of it is in Alberta. But it's best, really, if you know to observe the changes for Canada. If you want to get up on my website, I've outlined them all under the Canadian prophecies and described them very thoroughly there.
 
 [01:38:40] Art Bell:  
 Well, let me tell you, and let's advise the people again. I'm trying to get back into your website, and I can't make it.
@@ -1322,7 +1322,7 @@ Okay.
 So it's in total gridlock.
 
 [01:38:48] Lori Toye:  
-Okay. Okay. So basically, again, the Canadian prophecies they talked about the widening of the St. Lawrence Seaway. They actually they talked about it was so interesting. The master spoke about how many other rivers would would run backwards, and that is going to be one river that will run backwards.
+Okay. Okay. So basically, again, the Canadian prophecies they talked about the widening of the St. Lawrence Seaway. They actually they talked about it was so interesting. The master spoke about how many other rivers would run backwards, and that is going to be one river that will run backwards.
 
 [01:39:08] Art Bell:  
 Okay.

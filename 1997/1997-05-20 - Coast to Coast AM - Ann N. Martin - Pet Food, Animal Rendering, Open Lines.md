@@ -1266,7 +1266,7 @@ Right
 Now, what about legislation or a law that would require pet food producers to list the specific ingredients in the food?
 
 [01:13:54] Ann N. Martin:  
-I don't think we have pet food companies in business if that was the case. If if consumers read on the labels exactly what was in it, no, I don't think we ever see that happen. And don't forget that that would be fighting a billion dollar industry. And I know from experience with different government agencies, it won't happen. It won't happen. It never will happen. They have an organization, U.S. It's called. It's a trade organization, the Association of American Feed Control Officials, and they have state government representatives. Last year, I wrote every state in the U.S. These representatives. I asked if they prohibited the use of rendered companion animals in pet food. I received replies back. I think from 27 states in the U.S.
+I don't think we have pet food companies in business if that was the case. If consumers read on the labels exactly what was in it, no, I don't think we ever see that happen. And don't forget that that would be fighting a billion dollar industry. And I know from experience with different government agencies, it won't happen. It won't happen. It never will happen. They have an organization, U.S. It's called. It's a trade organization, the Association of American Feed Control Officials, and they have state government representatives. Last year, I wrote every state in the U.S. These representatives. I asked if they prohibited the use of rendered companion animals in pet food. I received replies back. I think from 27 states in the U.S.
 
 [01:14:50] Art Bell:  
 Yes.
@@ -1864,7 +1864,7 @@ All right, my friend. Thank you.
 All right, thank you. You have a good night.
 
 [01:58:32] Art Bell:  
-Take care. G underground. Now that is in Area 51. In an elevator, going down below Area 51, what do you think they've got down there? I have a hard time swallowing that, but a anything's possible, I suppose. However, if I had a camera crew and I could get on Area 51 somehow, if they would take me there, which I doubt, a b, if they were to take me in and take me down an elevator and show me something or another, would I have confidence that I saw what was really there in its totality? Not a chance. So I doubt it first, but secondly, even if if that did occur, and I will check into it. Yes, I'd love to see that. If it really did occur, then I doubt they saw anything other than what the people there wanted them to see. First-time caller line, you're on the air.
+Take care. G underground. Now that is in Area 51. In an elevator, going down below Area 51, what do you think they've got down there? I have a hard time swallowing that, but a anything's possible, I suppose. However, if I had a camera crew and I could get on Area 51 somehow, if they would take me there, which I doubt, a b, if they were to take me in and take me down an elevator and show me something or another, would I have confidence that I saw what was really there in its totality? Not a chance. So I doubt it first, but secondly, even if that did occur, and I will check into it. Yes, I'd love to see that. If it really did occur, then I doubt they saw anything other than what the people there wanted them to see. First-time caller line, you're on the air.
 
 [01:59:35] Caller 18 (Alex):  
 Hi, Art. This is Alex from Santa Ana.

@@ -2041,7 +2041,7 @@ But I'm trying to let well enough alone. See, I could. Well, they're not hold. I
 I understand.
 
 [02:07:11] Caller 35 (Gary):  
-If if I really wanted to be really stinky about it, what I could have done for their harassing me with their unlawful statutes in the first place was put a lien against the judges that that enforces it.
+If I really wanted to be really stinky about it, what I could have done for their harassing me with their unlawful statutes in the first place was put a lien against the judges that that enforces it.
 
 [02:07:24] Art Bell:  
 Well, you could try,
@@ -2932,7 +2932,7 @@ Entombed in concrete. God, you guys are cruel.
 Hey, they deserve it. They're criminals. They deserve anything they get. I mean, if we wanted to get really nasty, we’d just have the Air Force fly over and drop a fuel-air explosive over it, just flatten the whole place. This at least would give them an opportunity to come out.
 
 [02:50:13] Art Bell:  
-Don't you think a fuel-air explosion would would upset the patriot community?
+Don't you think a fuel-air explosion would upset the patriot community?
 
 [02:50:22] Caller 47 (Chris):  
 Oh, immensely! But they got to prove what it was first.

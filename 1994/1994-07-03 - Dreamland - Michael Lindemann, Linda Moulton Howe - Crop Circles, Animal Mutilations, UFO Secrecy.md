@@ -175,7 +175,7 @@ Wow, that's what I say to that. Wow. Did he happen to tell you any of those freq
 No, those are the kinds of things that when you get into details, none of us really ever get, and that may or may not be wise on the part of some of the people in the government who have some assignments in some of this. They're monitoring, and I think they monitor. I don't, I don't think the government has all the answers, Art. I think that the government, like we, are trying to struggle with a phenomena that is so complex and ever changing that they themselves must study it.
 
 [00:13:36] Art Bell:  
-That then would, would certainly make sense. That's very intriguing, Linda. And if you can find out any more, or if anybody out there knows any more about this...
+That then would certainly make sense. That's very intriguing, Linda. And if you can find out any more, or if anybody out there knows any more about this...
 
 [00:13:46] Linda Moulton Howe:  
 Call me.

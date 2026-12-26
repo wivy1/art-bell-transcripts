@@ -1939,7 +1939,7 @@ Right.
 However, I too join that faxer in that I don't want anybody else's religion jammed down my throat.
 
 [02:18:19] Caller 30:  
-But how- And how has the religious right ever attempted to jam- The religious right is made up of a conglomeration of evangelical Christians, Roman Catholics, yep, you know, Baptist, Methodist. How in the world would, would a conglomeration itself try to force a single religion down somebody's throat?
+But how- And how has the religious right ever attempted to jam- The religious right is made up of a conglomeration of evangelical Christians, Roman Catholics, yep, you know, Baptist, Methodist. How in the world would a conglomeration itself try to force a single religion down somebody's throat?
 
 [02:18:39] Art Bell:  
 Well, I'll give you an example.

@@ -2015,7 +2015,7 @@ That, and I've been just fascinated with the show tonight, and I've got a couple
 Yes.
 
 [02:32:47] Caller 11 (Charlie):  
-About the rotating fields on on the on the transmitters, if you was to cross south of the equator, would would the rotating fields need to go clockwise instead of counterclockwise?
+About the rotating fields on on the on the transmitters, if you was to cross south of the equator, would the rotating fields need to go clockwise instead of counterclockwise?
 
 [02:33:00] Caller 11 (Charlie):  
 I know it sounds a little stupid, but
@@ -2540,7 +2540,7 @@ All right. What I've been able to read about Doctor Nikolaus, I believe Tesla, h
 Yes.
 
 [02:56:13] Caller 20:  
-Yeah, in a lot of his inventions. And what I was wondering is, could could you comment on your thoughts and feelings if he had remained alive to develop his theory instead of going to Pulse, and would they had conversed or would they had been buried, and we would have had maybe not the tyranny of the government behind this, but maybe some light behind some alternate theories.
+Yeah, in a lot of his inventions. And what I was wondering is, could you comment on your thoughts and feelings if he had remained alive to develop his theory instead of going to Pulse, and would they had conversed or would they had been buried, and we would have had maybe not the tyranny of the government behind this, but maybe some light behind some alternate theories.
 
 [02:56:46] Al Bielek:  
 Well, it's an interesting question. Tesla, of course, got into trouble around right after the turn of the century when he proposed free energy at that time for the people, for the masses, without the mass of generating systems and of course the whole power grid that developed well after that, but the financial interest, J.P. Morgan and others, of course, were making huge sums of money off of generators and motors and the whole AC power system which he developed, and they did not want to see a change like free and power by putting an antenna in the air and another in the ground, as J.P. Morgan once stated. And you can't put a meter on it. That was the basis of the philosophy. We can't meter it. How are we going to charge them for it?

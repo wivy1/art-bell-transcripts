@@ -36,7 +36,7 @@ Right.
 What was that to do?
 
 [00:01:29] Mike Rogers:  
-Well, we had to thin out the trees that were damaged and diseased and, and whatnot after a logging operation, and pile the debris.
+Well, we had to thin out the trees that were damaged and diseased and whatnot after a logging operation, and pile the debris.
 
 Basically, it's just kind of an ecological program that cleans up the forest after logging and makes the trees grow better.
 
@@ -424,7 +424,7 @@ Yeah.
 And, as a matter of fact, I would think the other guys would resent the way the movie portrayed them.
 
 [00:18:53] Mike Rogers:  
-Well, yeah, there has been a little of that. Well, for all of us, I guess there's been the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and, and had any, you know, look-see, when in reality everybody went back.
+Well, yeah, there has been a little of that. Well, for all of us, I guess there's been the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and had any, you know, look-see, when in reality everybody went back.
 
 And one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys were getting in, we looked back over in the direction that this thing had been, and- and a light. This thing never really got above the treetops. It just- you could see the light. I mean, it lifted up and streaked away to the northeast.
 
@@ -1090,7 +1090,7 @@ Well, looking back now, but at the time, I was just total confusion. You know, I
 Yeah, I hear you. I would be, too.
 
 [00:55:11] Travis Walton:  
-Just screaming and, and lashing out at them. And they stopped when I did that and turned and left the room. Simultaneously, they all just turned and went out the door.
+Just screaming and lashing out at them. And they stopped when I did that and turned and left the room. Simultaneously, they all just turned and went out the door.
 
 [00:55:22] Art Bell:  
 Huh.
@@ -1394,7 +1394,7 @@ If you were to guess, and I know it is just speculation, but again, you, you thi
 [01:08:45] Travis Walton:  
 Well, it- for a long time it was just something that, you know, there was just a- it was like there was just a fragment of things, and, and you couldn't- didn't really have enough information to go on and it was just something that would have just driven me nuts, you know, to try to piece something together from what I remembered at the time.
 
-So I just sort of put it out of my mind and tried to get on with my life and, and live as normal a life as possible, not just constantly delve into it.
+So I just sort of put it out of my mind and tried to get on with my life and live as normal a life as possible, not just constantly delve into it.
 
 [01:09:16] Art Bell:  
 You didn't, you didn't end up being consumed by it, wanting to go to a hypnotherapist and get regressed and all the rest of that sort of stuff.
@@ -1705,7 +1705,7 @@ Yeah.
 How does your wife react to this, Travis?
 
 [01:26:09] Travis Walton:  
-Well, you know, my policy here in the house has not been to delve into this and and let it dominate our lives. I've tried to provide a normal sort of environment for my children, and not something we talk about at home. It's not like a taboo or a dark secret, you know, but it's just something I have tried to you know steer things into.
+Well, you know, my policy here in the house has not been to delve into this and let it dominate our lives. I've tried to provide a normal sort of environment for my children, and not something we talk about at home. It's not like a taboo or a dark secret, you know, but it's just something I have tried to you know steer things into.
 
 [01:26:32] Art Bell:  
 Of course.

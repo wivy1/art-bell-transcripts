@@ -55,7 +55,7 @@ Keith, would you please put that picture in the newest items for tonight? If you
 Great.
 
 [00:06:01] Art Bell:  
-In the meantime, it's not coming from either the wingtips or the engine. I can tell you that, and it's obviously spraying something now. Sure, I suppose it could be. You say though, dumping fuel would would be done at the wingtip?
+In the meantime, it's not coming from either the wingtips or the engine. I can tell you that, and it's obviously spraying something now. Sure, I suppose it could be. You say though, dumping fuel would be done at the wingtip?
 
 [00:06:17] William Thomas:  
 That's right. Unless it was a KC-135 tanker, and it would dump fuel in an emergency from its main fuel probe under the tail, but again, not at the tips of the tail.
@@ -707,7 +707,7 @@ Hold on here. Hold on here. Red flag. We have another red flag here. We have one
 So, in other words, you're really saying the whole thing is a giant cover-up, and you think this has come from Plum Island and not out of thin air, as they seem to more or less suggest.
 
 [01:16:54] William Thomas:  
-Not out of thin air. Not out of old tires. This was a genetically altered virus, according to CDC. Whether natural or or bio-engineered, we will know by the end of the month, according to the scientists doing the DNA testing. Hopefully, they'll release that information.
+Not out of thin air. Not out of old tires. This was a genetically altered virus, according to CDC. Whether natural or bio-engineered, we will know by the end of the month, according to the scientists doing the DNA testing. Hopefully, they'll release that information.
 
 [01:17:15] William Thomas:  
 I believe that this was an outbreak from crows or other birds flying from Plum Island to the mainland, and that this brain took place as a panic reaction. Remember, we had only one death, and the New York Times was saying in an editorial that based on experience elsewhere, people exposed in that area of the outbreak could expect to become sick, and they would have a one in three hundred thousand chance of becoming sick with something that would give them a 48-hour flu-like symptom, unless they were elderly or had compromised immune systems. And the CDC estimated a maximum death toll of 10 people, and we have spraying for, according to the mayor, every five days for at least five weeks, and it will resume in the springtime with a malathion spraying that has a four-page warning label saying keep this away from people.
@@ -1295,7 +1295,7 @@ What what I wanted to bring out, which he hasn't brought out, is this whole busi
 Yeah, emerging from labs.
 
 [02:04:25] Caller 10 (Gord):  
-That's where they're emerging from. If you look at it very closely, they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a is a shift of a fraction of a degree upwards in average annual temperatures. That's right. Yes, doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.
+That's where they're emerging from. If you look at it very closely, they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a is a shift of a fraction of a degree upwards in average annual temperatures. That's right. Yes, doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.
 
 [02:05:56] Art Bell:  
 But of course, one might argue we live in the jet age now.

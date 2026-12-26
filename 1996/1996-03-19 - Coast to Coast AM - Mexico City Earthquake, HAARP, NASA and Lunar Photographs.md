@@ -529,7 +529,7 @@ I was I only caught bits and pieces of the program, and I was trying to get thro
 No, I'm sorry. I've done so many programs of that genre, that it you know it rings bell certainly in a general sense.
 
 [00:52:34] Caller 9 (Tim):  
-It was it had something to do with aging technology. The government was withholding about aging and and space and time travel.
+It was it had something to do with aging technology. The government was withholding about aging and space and time travel.
 
 [00:52:46] Art Bell:  
 All right, thank you. Yeah, we've talked about that kind of thing many times. Those kinds of topics. So to pin that down to a show a year or two ago, I certainly cannot do. But we deal with those kinds of topics here and on other shows. Aging. I get calls and faxes from people who claim to be immortal. I think I'm the only talk show who gets that. I get a lot of it. Government having alien technology. lot of people think that. You know what I've always wondered though, if you're an alien, why make contact with the government? Why not make contact with, I don't know, news people, if you want to get the word out, or some private large industrial concern that you might mix it up with, providing something for them, or in other words, why the government? Wouldn't necessarily be the government. Now of course the government would have great interest in keeping something like that to itself, so it certainly is possible. Time travel, we've talked of that many, many, many times. East of the Rockies, you're on the air. Hello.
@@ -1659,7 +1659,7 @@ Right?
 Then that's going to challenge a lot of conventional thought and religion and archaeology and just about every science there is is good.
 
 [01:48:41] Caller 28 (Travis):  
-But shouldn't that be the way it is, though? I mean, if if we're living in a lie and an illusion.
+But shouldn't that be the way it is, though? I mean, if we're living in a lie and an illusion.
 
 [01:48:47] Art Bell:  
 Well, all right. Let me let me give you a good better
@@ -2508,7 +2508,7 @@ I can't sleep tonight.
 Good answer.
 
 [02:32:18] Caller 39:  
-And and another question of mine was, besides the people like me who can't sleep and and the people who are working who can can afford to call while they're working, who who else listens to your show?
+And and another question of mine was, besides the people like me who can't sleep and and the people who are working who can afford to call while they're working, who who else listens to your show?
 
 [02:32:32] Art Bell:  
 My mom.

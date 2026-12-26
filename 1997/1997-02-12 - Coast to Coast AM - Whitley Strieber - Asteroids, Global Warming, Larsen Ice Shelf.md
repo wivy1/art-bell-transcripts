@@ -844,7 +844,7 @@ Hey Art, I just wanted to say from everybody in Middle Tennessee, we regard you 
 I thank you.
 
 [01:30:27] Caller 1:  
-I had one thing to say. A while back, I took a in vitro chemistry course, and on in there, the professor talked about that there's a basic formula in nature itself that nature, whether it's radioactivity or or bacteria in a petri dish, there's a basic curve, and it's I think he called it the bell curve, where things grow geometrically to a point and then they stop or they severely diminish and taper off, and this is true throughout the course of any kind of scientific study. I'm sure Whitley,
+I had one thing to say. A while back, I took a in vitro chemistry course, and on in there, the professor talked about that there's a basic formula in nature itself that nature, whether it's radioactivity or bacteria in a petri dish, there's a basic curve, and it's I think he called it the bell curve, where things grow geometrically to a point and then they stop or they severely diminish and taper off, and this is true throughout the course of any kind of scientific study. I'm sure Whitley,
 
 [01:31:05] Whitley Strieber:  
 That's right. It is true, and it tells us that there is going to be a mechanism that reduces the human population at some point when we trip that wire, wherever it is.

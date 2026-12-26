@@ -2462,7 +2462,7 @@ Yep. I know. I know. That's that's. Look, I've seen all my life. I've seen contr
 Right. And what I was going to tell you is that my son called me. He's stationed in Quantico, Virginia. He called me early this morning, and I talked to him about the contrails. He says, "Oh, they tell us in the military. The higher ups tell them that they're just testing new jet fuel." And that's what he says. That they're all told that they're just testing new jet fuel.
 
 [03:23:00] Art Bell:  
-Well, whatever it is, there's got to be some kind of answer out there because what's going on is not normal. And instead of being critical, I would think that people presented with this would would take the opportunity to do some investigative work on their own, instead of criticizing as irresponsible anybody who would suggest that there might be something going on. What do you think? First-time caller line, you're on the air. Hello.
+Well, whatever it is, there's got to be some kind of answer out there because what's going on is not normal. And instead of being critical, I would think that people presented with this would take the opportunity to do some investigative work on their own, instead of criticizing as irresponsible anybody who would suggest that there might be something going on. What do you think? First-time caller line, you're on the air. Hello.
 
 [03:23:35] Caller 25 (Mark):  
 Hi there, Art. This is Mark KB3CZD in Phillipsburg, Pennsylvania.

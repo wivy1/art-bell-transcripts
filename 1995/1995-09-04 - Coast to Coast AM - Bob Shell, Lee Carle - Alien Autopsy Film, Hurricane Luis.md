@@ -2002,7 +2002,7 @@ Well, I've been asking that. I would imagine after the program we're doing this 
 Yeah, but if you think of that big of a story, you think they would get the rights?
 
 [01:59:46] Art Bell:  
-I agree. I mean I absolutely agree. Their news departments would be pursuing this. I also think, sir, that if there was a major hole that could be shot in this, NBC or ABC or one of the others would, would do it and, and get Fox at the same time. Wouldn't you?
+I agree. I mean I absolutely agree. Their news departments would be pursuing this. I also think, sir, that if there was a major hole that could be shot in this, NBC or ABC or one of the others would do it and, and get Fox at the same time. Wouldn't you?
 
 [02:00:07] Caller 16:  
 Yeah, I would. I just- I just seems like you know, the thing looks like a doll when you first look at it. It's kind of hard to believe, you know, because I was reading one of those alien books and I was reading true stories of this guy and his wife that got snatched up by an aircraft and it was unbelievable to read something like that. You can't believe it. It's hard to-

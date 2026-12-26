@@ -204,7 +204,7 @@ Okay. I have a story. A long time ago, when I was in my teens, I had a dream tha
 Sure.
 
 [00:24:45] Caller 4:  
-And there was a lady outside pouring water into a bird bath, and she waved and smiled at me, and she was a very beautiful lady. And I waved and and smiled and said hi back, and I kept walking down the road. And there was a white picket fence. And as I walked down the road, the trees kind of made an arch, and as I walked through the arch, a tree's not a perfect arch, but just kind of an arch.
+And there was a lady outside pouring water into a bird bath, and she waved and smiled at me, and she was a very beautiful lady. And I waved and smiled and said hi back, and I kept walking down the road. And there was a white picket fence. And as I walked down the road, the trees kind of made an arch, and as I walked through the arch, a tree's not a perfect arch, but just kind of an arch.
 
 I woke up and I felt pure pleasure. I just felt great, and I got up. I smoked a quarter of a cigarette and got a drink of water. Went back to bed.
 
@@ -269,7 +269,7 @@ Okay. When my dad died, my mom started going into just - she just started deteri
 [00:29:44] Art Bell:  
 Thank you very much for the call from, I believe, the St. Louis area.
 
-Well, it does bring up though another topic, and that has to do with the feeling of a presence. Now, that much I can say, I have had. There have been a few times during my life when I have felt distinctly a presence, and I don't recall that it particularly scared me, but I was absolutely aware of it, and I'm sure that it may have happened. Well, I guess I shouldn't say I'm sure, but I would bet that it's happened to many of you. And you just you can feel human beings, much like animals, I believe, have an instinctual sense about them, as you can sense somebody's actual physical presence in a room. I believe that the sensitive among us can can feel the presence of other things and beings nearby. Does that make sense? It always has to me, and I don't think it's anything all that deep. I think it's just a purely instinctual thing that human beings have and have always had. Some are able to feel it now and use it now. Many are not because of the noise of modern civilization. It tends to blot out these more obscure, but I believe, real feelings.
+Well, it does bring up though another topic, and that has to do with the feeling of a presence. Now, that much I can say, I have had. There have been a few times during my life when I have felt distinctly a presence, and I don't recall that it particularly scared me, but I was absolutely aware of it, and I'm sure that it may have happened. Well, I guess I shouldn't say I'm sure, but I would bet that it's happened to many of you. And you just you can feel human beings, much like animals, I believe, have an instinctual sense about them, as you can sense somebody's actual physical presence in a room. I believe that the sensitive among us can feel the presence of other things and beings nearby. Does that make sense? It always has to me, and I don't think it's anything all that deep. I think it's just a purely instinctual thing that human beings have and have always had. Some are able to feel it now and use it now. Many are not because of the noise of modern civilization. It tends to blot out these more obscure, but I believe, real feelings.
 
 On the wild card line, you are on the air. Good morning.
 

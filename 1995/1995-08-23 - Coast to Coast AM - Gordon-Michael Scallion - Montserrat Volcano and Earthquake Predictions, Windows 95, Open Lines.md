@@ -1005,7 +1005,7 @@ It's as follows: that Jesse Jackson is, is, is a, is, is, is a liberal. But then
 All right, stop there. How how is a conservative black different than a conservative white?
 
 [01:44:51] Caller 18:  
-I'll say it right now because Louis Farrakhan represents a conservative black view, which is based on self-reliance and and not blaming white people and the white power structure, whatever that is, you know, on the problems of Black America and taking all the responsibility upon themselves.
+I'll say it right now because Louis Farrakhan represents a conservative black view, which is based on self-reliance and not blaming white people and the white power structure, whatever that is, you know, on the problems of Black America and taking all the responsibility upon themselves.
 
 [01:45:11] Art Bell:  
 Well, I think you're I think you're you may be half right. Now I'm willing to suspend my opinion until I interview him. In other words, you're certainly right about his preaching blacks taking responsibility for themselves. You're right about that, but I'm not sure you're right that he doesn't blame whites. He's done some pretty big blaming of whites,
@@ -2918,7 +2918,7 @@ And that's.
 Oh, I wonder, and I wonder what percentage of that is. I tend to believe it based on what I've seen versus I want to believe it.
 
 [03:19:24] Caller 48 (Robert):  
-I think it goes more by what I've seen, what I've heard, what I've read. You know, you know how the government covers up as much as they possibly can, and if it was real, you know, like you said, would would the people panic or go crazy?
+I think it goes more by what I've seen, what I've heard, what I've read. You know, you know how the government covers up as much as they possibly can, and if it was real, you know, like you said, would the people panic or go crazy?
 
 [03:19:38] Art Bell:  
 Yeah, they would.

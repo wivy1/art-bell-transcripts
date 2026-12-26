@@ -384,7 +384,7 @@ Yeah, incredible, incredible heat. And yet, in these cases of spontaneous human 
 That's right
 
 [00:29:16] Bill Miller:  
-Smoke, but they don't go up in flames. And we're talking about curtains and drapery and you know simple things that would would go up in a heartbeat.
+Smoke, but they don't go up in flames. And we're talking about curtains and drapery and you know simple things that would go up in a heartbeat.
 
 [00:29:24] Art Bell:  
 I know. So the implication is it really is internal or it begins internally in the human body. What about this particular case? What happened?

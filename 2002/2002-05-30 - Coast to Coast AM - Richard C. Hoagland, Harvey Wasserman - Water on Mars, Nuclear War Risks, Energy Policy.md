@@ -151,7 +151,7 @@ Yeah.
 That would be. Everybody except NASA is looking at this, and I'm going to give you some quotes in a second. All right. And saying basically, this this opens the door to everything we've ever speculated on-life, up to and including intelligence, everybody. The only people who are not willing to say that on the record is our friendly local neighborhood space agency called NASA. So if you were planning to have this press conference, you want to make a big splash.
 
 [00:12:59] Art Bell:  
-Well, everybody knows that. I can't avoid those. Everybody knows that water probably, water and and underground tectonic or volcanic action will make life. Yeah, probably.
+Well, everybody knows that. I can't avoid those. Everybody knows that water probably, water and underground tectonic or volcanic action will make life. Yeah, probably.
 
 [00:13:11] Richard C. Hoagland:  
 Well, we have life living in the Antarctic. In fact, there's a brilliant story in I think it was last month's Discover, where they found little guys living in ice crystals in the frozen Arctic seas off Alaska.
@@ -867,7 +867,7 @@ And how about the immediate areas, the areas of warfare? For how long would I me
 Well,
 
 [00:50:07] Art Bell:  
-Yeah, what do they have to look forward to? And could could we really go in and clean all that up?
+Yeah, what do they have to look forward to? And could we really go in and clean all that up?
 
 [00:50:11] Harvey Wasserman:  
 No, I mean, how
@@ -1044,7 +1044,7 @@ Suicidal, yeah. But Harvey, but
 There's no reason to use a tactical nuclear weapon.
 
 [01:03:48] Art Bell:  
-Well, there might be if if we're attacked and millions of people die in a biological attack, Harvey.
+Well, there might be if we're attacked and millions of people die in a biological attack, Harvey.
 
 [01:03:53] Harvey Wasserman:  
 But who's going to attack us with that?
@@ -1497,7 +1497,7 @@ Well, I'll tell you, the wind maps show that 100% of the electricity used in the
 Could it be that constant supply? Have there been studies done that would show how many areas you would have to literally cover with windmills for it to be a constant supply? I mean, obviously you've got wind in some areas, not others, sometimes, and it changes around. Technically, it would all work.
 
 [01:34:09] Harvey Wasserman:  
-Oh yeah, I mean, ironically or happily, the windmills use in a farming situation, and of course, it's going to be smaller and smaller areas as the windmills get bigger and bigger. But with current technology, you know, on your average farm in the Great Plains, the wind power that's available would use up about 5% of the land. I mean, the cows-if you're raising cattle or or buffaloes or whatever-can go right up to the towers. You really lose very little. Where you lose actually is in the service roads, not on the windmills themselves, which take up a minuscule amount of land. And as the windmills themselves get bigger, as they are doing, they take up less and less land. There's really no tangible loss of land with wind power in the Great Plains. East of the Mississippi, you've got you know you've got scenic areas, but in New York and Pennsylvania now, there's very substantial wind power going up east of the Mississippi. We even looked at in Ohio. There's some south of the Mason Dixon line. You got to go to solar. Really, there's not that much wind.
+Oh yeah, I mean, ironically or happily, the windmills use in a farming situation, and of course, it's going to be smaller and smaller areas as the windmills get bigger and bigger. But with current technology, you know, on your average farm in the Great Plains, the wind power that's available would use up about 5% of the land. I mean, the cows-if you're raising cattle or buffaloes or whatever-can go right up to the towers. You really lose very little. Where you lose actually is in the service roads, not on the windmills themselves, which take up a minuscule amount of land. And as the windmills themselves get bigger, as they are doing, they take up less and less land. There's really no tangible loss of land with wind power in the Great Plains. East of the Mississippi, you've got you know you've got scenic areas, but in New York and Pennsylvania now, there's very substantial wind power going up east of the Mississippi. We even looked at in Ohio. There's some south of the Mason Dixon line. You got to go to solar. Really, there's not that much wind.
 
 [01:35:12] Art Bell:  
 All right. I mean, if all of this is so completely obvious, Harvey. Then why isn't the administration that A is real worried about terrorism right now, and a B? Well, actually, A will do. But that's a good start. You know, I mean, they're very concerned about that, and ultimately about the energy situation, all the rest of it. Why aren't they pressing this? They're certainly not. They're just sitting on it, and the nuclear plants continue. I mean, what's going on politically?
@@ -2139,7 +2139,7 @@ It's a really devastating question, and you know, we at the top of the hour, I t
 We're the international authority. Even if the UN gets involved, who does the heavy lifting? It's the U.S.
 
 [02:16:23] Harvey Wasserman:  
-Well, but the U.S. has turned its back on the World Court, and I think that's a terrible decision because there has to be a higher authority to try these people. I'm very much in favor of these war crimes tribunals against Milosevic and and other people who are involved.
+Well, but the U.S. has turned its back on the World Court, and I think that's a terrible decision because there has to be a higher authority to try these people. I'm very much in favor of these war crimes tribunals against Milosevic and other people who are involved.
 
 [02:16:38] Art Bell:  
 Yeah, but you just don't go in and handcuff Saddam Hussein and drag him off to the World Court. Isn't the way it works?

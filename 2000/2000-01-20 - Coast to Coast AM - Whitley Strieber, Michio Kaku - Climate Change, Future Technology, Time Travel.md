@@ -234,7 +234,7 @@ Yeah, in fact, I got an email from the War College last year. They read my book 
 Could a cyberwar, in its own way, be as serious as a nuclear war? I mean, what can you imagine?
 
 [00:21:17] Michio Kaku:  
-In some sense, yeah. If if you were able to seize control of an enemy's computer system, you could then turn their munitions against them. Right? You could blind them. You could send spurious signals to them. During the Balkans War, that was the first major war where the United States deliberately messed up banking records, messed up communication protocols, and basically paralyzed the Yugoslav electronic infrastructure. It's sort of like in a fight, throwing sand in the enemy's eyes.
+In some sense, yeah. If you were able to seize control of an enemy's computer system, you could then turn their munitions against them. Right? You could blind them. You could send spurious signals to them. During the Balkans War, that was the first major war where the United States deliberately messed up banking records, messed up communication protocols, and basically paralyzed the Yugoslav electronic infrastructure. It's sort of like in a fight, throwing sand in the enemy's eyes.
 
 [00:21:51] Michio Kaku:  
 If you throw sand in the enemy's eyes for a few brief minutes, he's paralyzed, right? He's defenseless. It'll take time for him to get his bearings again, right?

@@ -1919,7 +1919,7 @@ Correct? But at the same time, a lot of the resources and the computing power th
 Might that not be part of the shorter economic cycle, George?
 
 [02:00:15] George Ure:  
-Sure, sure, absolutely, absolutely. But but on the longer timescale, one of the concerns we've had in the web bots outputs has been that they keep seeming to indicate that from November 2003 forward, and this goes back to some of our 2001 runs. There was some question about the relevance of the U.S. Fed and and the future of the overall global economy, and that's kind of worrisome stuff, especially now that since November the decline of the dollar has picked up speed.
+Sure, sure, absolutely, absolutely. But but on the longer timescale, one of the concerns we've had in the web bots outputs has been that they keep seeming to indicate that from November 2003 forward, and this goes back to some of our 2001 runs. There was some question about the relevance of the U.S. Fed and the future of the overall global economy, and that's kind of worrisome stuff, especially now that since November the decline of the dollar has picked up speed.
 
 [02:00:54] Art Bell:  
 It has.
@@ -2198,7 +2198,7 @@ Well, see what you've got to do is wrap all that up into a program that'll run o
 I love it, Art.
 
 [02:30:38] Art Bell:  
-Well, I'm trying to think market here, you know. Yeah. And I figured you'd love it because I can see which side of this you're on, and this, you know, so this is one way. You really could do this. I mean, if you could sort of work this into a program that would would run, it would be real popular, and you would make money.
+Well, I'm trying to think market here, you know. Yeah. And I figured you'd love it because I can see which side of this you're on, and this, you know, so this is one way. You really could do this. I mean, if you could sort of work this into a program that would run, it would be real popular, and you would make money.
 
 [02:30:57] George Ure:  
 Well, you could actually use the technology in a little different way. You could build something that would scan all of your incoming emails and would tell you what people really think about you because it's a lexical shift over time.

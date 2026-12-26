@@ -1885,7 +1885,7 @@ Greed is not what's running these companies. They're employees that get paycheck
 That's right. And they have a duty to see to it that, if they can, that that you're enriched for your investment.
 
 [02:10:01] Caller 27:  
-Exactly. So he needs this big liberal idea of a big conspiracy of all the rich sitting on top of the hill, keeping keeping us poor, lowly citizens down with their right foot. That's just the wrong idea, and those kind of people are never going to get anywhere. But thank God we live in a country where you and I can can work a little bit and make some good investments and hopefully we won't let the liberals get us down.
+Exactly. So he needs this big liberal idea of a big conspiracy of all the rich sitting on top of the hill, keeping keeping us poor, lowly citizens down with their right foot. That's just the wrong idea, and those kind of people are never going to get anywhere. But thank God we live in a country where you and I can work a little bit and make some good investments and hopefully we won't let the liberals get us down.
 
 [02:10:26] Art Bell:  
 Well, he's working hard on it.
@@ -2650,7 +2650,7 @@ Oh, I understand. Well, I can't either, and I'm a singer. But I'm a movie buff l
 Sure.
 
 [02:39:54] Caller 38 (Clay):  
-And I want to tell you this story. I think your listeners will will be blown away as well if they believe it. And I've taken notes. I tend to stutter, so I've taken notes so that I can be concise here.
+And I want to tell you this story. I think your listeners will be blown away as well if they believe it. And I've taken notes. I tend to stutter, so I've taken notes so that I can be concise here.
 
 [02:40:06] Art Bell:  
 Well, go ahead and do it because we don't have a lot of time.

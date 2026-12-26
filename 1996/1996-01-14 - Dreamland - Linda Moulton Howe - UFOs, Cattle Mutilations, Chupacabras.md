@@ -74,7 +74,7 @@ All right, thank you very much. There's another one. I I just I have no idea wha
 Well, Animal react... Art, animal reactions are so fascinating because in a lot of these cases, around lights, sometimes dogs will go crazy. There was a case in Colorado where the people on the inside of the house east of Colorado Springs were not aware of anything until two large Labrador dogs literally attacked the wall next to the door, left great big claw marks, were barking. The people were totally disoriented about what could possibly be happening when they opened up the door. Outside was this gigantic round light above their house. Now, when people have aggressive animals like that, the larger majority seem to have animals that go the other way, that put their tails between their legs and cower, cower under furniture, cower under bed, just simply don't respond the way you would think.
 
 [00:06:17] Art Bell:  
-I had a golden retriever used to go to the bathtub. It was actually embarrassing. All right, hold on, I'll be right back to you. Whenever there'd be a bang or a noise, this golden retriever of mine, which I very much loved, named Coburg, would, would take off like a bandit and be centered in the bathtub, and you couldn't get that dog to move for a long time. We'll be right back.
+I had a golden retriever used to go to the bathtub. It was actually embarrassing. All right, hold on, I'll be right back to you. Whenever there'd be a bang or a noise, this golden retriever of mine, which I very much loved, named Coburg, would take off like a bandit and be centered in the bathtub, and you couldn't get that dog to move for a long time. We'll be right back.
 
 [00:08:40] Art Bell:  
 Okay, with that, back now to Linda Moulton Howe. Linda, are you there?
@@ -242,7 +242,7 @@ Okay, it was in Plains, Kansas, and it was 2:30 in the morning or 3 o'clock. A f
 All right. Well, thank you. There's yet one more. You could take reports like that from now until doomsday, and by the way, I think we will. And one of these days, Linda, we've got to nail it down.
 
 [00:14:55] Linda Moulton Howe:  
-Well, at least I'm trying to concentrate on physical, hard evidence and tonight we didn't even go into all the pathology and medical and and hard physical facts that we're finding in crop circles and animal mutilations and soil and other things. And on Dreamland, over the next few months, that's what I will continue to try to concentrate on the harder fact aspect.
+Well, at least I'm trying to concentrate on physical, hard evidence and tonight we didn't even go into all the pathology and medical and hard physical facts that we're finding in crop circles and animal mutilations and soil and other things. And on Dreamland, over the next few months, that's what I will continue to try to concentrate on the harder fact aspect.
 
 [00:15:20] Art Bell:  
 All right. Well, I appreciate your contribution, and especially done at the last minute like that, Linda. Bless your heart. Thank you.

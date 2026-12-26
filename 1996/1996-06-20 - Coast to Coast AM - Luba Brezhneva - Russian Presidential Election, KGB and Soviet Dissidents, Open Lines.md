@@ -265,7 +265,7 @@ The people have the choice between hate and between fear. The people really hate
 Well, they must give up because if the communists come back, the only way communism ever did survive was to expand, to take other countries and to take wealth from other countries as it expanded. When it could no longer expand, that is when it collapsed.
 
 [00:32:00] Luba Brezhneva:  
-Yes, that's true, and I'm sure that if the communists will will be back, the first step they will will make it will be the restoration of the former Soviet Union. It's possible to do know, in one way by force, and if the commies will come back, you know, this Yeltsin is the chosen. Yeltsin is the leader of two evils. Everybody understands right now, okay. But at the same time, if the commies will be back, it will lead a lot of bloody conflicts and repression, and you know, and it it especially the economic blockade from the Western countries and from America.
+Yes, that's true, and I'm sure that if the communists will be back, the first step they will will make it will be the restoration of the former Soviet Union. It's possible to do know, in one way by force, and if the commies will come back, you know, this Yeltsin is the chosen. Yeltsin is the leader of two evils. Everybody understands right now, okay. But at the same time, if the commies will be back, it will lead a lot of bloody conflicts and repression, and you know, and it it especially the economic blockade from the Western countries and from America.
 
 [00:32:44] Art Bell:  
 Of course,
@@ -1234,7 +1234,7 @@ Right?
 But you knew that he went home and beat his wife. Would would you say I'm not going to go to that mechanic because even though he's the best mechanic, but he beats his wife at home?
 
 [01:56:57] Art Bell:  
-Well, I still might take my car to him to be fixed. If if you presuppose that he's a good mechanic, however, I do not presuppose that our president is a good mechanic.
+Well, I still might take my car to him to be fixed. If you presuppose that he's a good mechanic, however, I do not presuppose that our president is a good mechanic.
 
 [01:57:08] Caller 18:  
 No,

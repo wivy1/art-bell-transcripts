@@ -1218,7 +1218,7 @@ Mm-hmm. Well,
 I mean, I'll—
 
 [01:47:32] Caller 15:  
-I tend to. I. I. You know what? I agree with you completely, but I also tend to think that if if this is forgotten, it will be completely forgotten. I think it's something that needs to be kept in the public's mind. It needs to be out there, and you know, working for mainstream media, it isn't always easy to do that, but I think your show provides a perfect venue for that. I mean,
+I tend to. I. I. You know what? I agree with you completely, but I also tend to think that if this is forgotten, it will be completely forgotten. I think it's something that needs to be kept in the public's mind. It needs to be out there, and you know, working for mainstream media, it isn't always easy to do that, but I think your show provides a perfect venue for that. I mean,
 
 [01:47:53] Art Bell:  
 here's what I think they do: when something really big like that happens and there really is a conspiracy, they seal it until most of the people who were arguing about it have died. And then, when the next generation comes along, they come forward and say, "Here we are. We're going to tell the truth." But they don't do it until the you know the people who are worried about it die.

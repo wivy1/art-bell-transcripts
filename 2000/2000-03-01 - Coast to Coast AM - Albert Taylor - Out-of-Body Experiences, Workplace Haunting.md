@@ -1734,7 +1734,7 @@ Right? Exactly. She was more. She was in a in her pure pure form, rather than in
 So you're saying she's better than she was?
 
 [01:48:51] Albert Taylor:  
-Oh, definitely, definitely, because you've let go of a lot of the things that really cause us the most problems in our lives, and that is our ego and and fears and all those things. She wasn't in that state at all. She was in a maybe a super state of consciousness and awareness and actual being. But the thing about it
+Oh, definitely, definitely, because you've let go of a lot of the things that really cause us the most problems in our lives, and that is our ego and fears and all those things. She wasn't in that state at all. She was in a maybe a super state of consciousness and awareness and actual being. But the thing about it
 
 [01:49:11] Art Bell:  
 All of this sounds so nice, but I mean, what about football, beer, and sex?

@@ -267,7 +267,7 @@ And all of the injustice. I think the crime is part of the quickening. I mean, i
 Well, here's what I want to say. We have always had crime since man has been walking about on earth. After tossed out of Eden, we've had crime of varying kinds. But today's crime is palpably different. In other words, and I love this example. Maybe I wouldn't say love. It's a good analogy. There was a day when robbers would walk into a convenience store, hold a gun on a guy, take what's in the cash register, and get out of there. Today, they walk in, take what's in the cash register, and shoot the guy who's got his hands up and leave?
 
 [00:38:16] Caller 4 (Daryl):  
-That's it, and I wonder why they do it. I like you know. I think that it's part of the quickening that the reason we're having like the ring of fires going crazy and and like volcanoes going off and stuff.
+That's it, and I wonder why they do it. I like you know. I think that it's part of the quickening that the reason we're having like the ring of fires going crazy and like volcanoes going off and stuff.
 
 [00:38:30] Art Bell:  
 Mother Earth.
@@ -554,7 +554,7 @@ I think so. I think in a way that that's absolutely correct. And I think, unfort
 Gee, Charlie, I thought you were going to say political power only grows from the barrel of a gun.
 
 [00:59:34] Caller 8 (Charlie Liberal):  
-Well, well, in a way, they only understand meanness. Bill Clinton's the first person on the left in about 30 years to understand that concept, and it's too bad that a lot of liberals don't understand that. But you have to answer meanness with meanness. Let me say on this on these gun wackos out there who want to water this anti-terrorist thing down, it just goes to show you the Republicans are being pushed around and and who they bow down to and kiss the feet of. But again, how in the hell can a person be? You know, on one hand, you have to register your car, and they're saying that that that bombs don't have to be registered. What kind of garbage is that? I think it shows you how extremists these people actually are.
+Well, well, in a way, they only understand meanness. Bill Clinton's the first person on the left in about 30 years to understand that concept, and it's too bad that a lot of liberals don't understand that. But you have to answer meanness with meanness. Let me say on this on these gun wackos out there who want to water this anti-terrorist thing down, it just goes to show you the Republicans are being pushed around and who they bow down to and kiss the feet of. But again, how in the hell can a person be? You know, on one hand, you have to register your car, and they're saying that that that bombs don't have to be registered. What kind of garbage is that? I think it shows you how extremists these people actually are.
 
 [01:00:18] Art Bell:  
 How do you register a bomb?
@@ -2692,7 +2692,7 @@ Only with intentional thought.
 Well, of course. Well, it's been intentional thought since the early '60s, I guess.
 
 [02:51:11] Art Bell:  
-I mean, even I mean, this is a big story. Look, if if you bring NASA people forward who are willing to stand up and tell their story and say that NASA has not been telling the American people the truth, forget about Richard C. Hoagland, forget about the stuff on the moon or the monuments of Mars or any of the rest of it. If NASA people are going to stand up, then the press ought to be there, in my opinion.
+I mean, even I mean, this is a big story. Look, if you bring NASA people forward who are willing to stand up and tell their story and say that NASA has not been telling the American people the truth, forget about Richard C. Hoagland, forget about the stuff on the moon or the monuments of Mars or any of the rest of it. If NASA people are going to stand up, then the press ought to be there, in my opinion.
 
 [02:51:37] Caller 39:  
 Well, NASA scientists, I mean, what do they have to gain or lose from putting this out? Wasn't it true that there was a picture of Apollo Ten astronauts pointing to a structure? I heard something.

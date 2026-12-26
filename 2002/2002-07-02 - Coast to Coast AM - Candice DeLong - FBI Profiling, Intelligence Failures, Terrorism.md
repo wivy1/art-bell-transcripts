@@ -823,7 +823,7 @@ Right,
 I think probably things are better if Director Mueller follows through on some of the things that he was suggesting. Things have got to be better, but there's other things that have to change for things to get better and stay better, and they have nothing to do with the things Mueller has put into place the last few weeks.
 
 [01:23:02] Art Bell:  
-Well, for as long as I can remember, between agencies, there's been traditional, very old pissing contests. I mean, it's our case, it's your case. We're taking the witness. You're taking the witness. Fights over leads and and all the rest of it. I mean, it's really almost too much to believe that all of that psychology is just suddenly gone since nine eleven. And if it's not gone, then it's not fixed.
+Well, for as long as I can remember, between agencies, there's been traditional, very old pissing contests. I mean, it's our case, it's your case. We're taking the witness. You're taking the witness. Fights over leads and all the rest of it. I mean, it's really almost too much to believe that all of that psychology is just suddenly gone since nine eleven. And if it's not gone, then it's not fixed.
 
 [01:23:36] Candice DeLong:  
 Right. I think, like I said, Mueller has put some programs in place, some new programs that isn't going to change what you just touched on. Jurisdictional,
@@ -1082,7 +1082,7 @@ Of the moment.
 At the moment, and he tried to pin, you know, his letters tried to pin the rap on Islamic terrorists.
 
 [01:46:49] Art Bell:  
-Is this, in your opinion, the kind of person who would would quit forevermore after taking the opportunistic moment of delivering these letters, or would he inevitably strike again?
+Is this, in your opinion, the kind of person who would quit forevermore after taking the opportunistic moment of delivering these letters, or would he inevitably strike again?
 
 [01:47:07] Candice DeLong:  
 I think he's going to strike again, and I wouldn't be surprised to find out that he's listening to the show.
@@ -1469,7 +1469,7 @@ Yes,
 1999 was apprehended simply because God blessed her. A border patrol agent thought he seemed a little nervous when she was questioning him. Asked him if she could look in the trunk, and he, stupidly for him, wisely for us, said yes. And then she noticed some wires.
 
 [02:22:52] Art Bell:  
-Well, no, no, no. Let's back up a little bit. I've been through borders north and south many times. Now, if they ask you if if it's okay to look in the trunk, you don't really have an option to say no. It isn't, do you? I mean, if you say no, then you go to what's called the secondary, and they rip every piece of your vehicle apart, pretty much, right?
+Well, no, no, no. Let's back up a little bit. I've been through borders north and south many times. Now, if they ask you if it's okay to look in the trunk, you don't really have an option to say no. It isn't, do you? I mean, if you say no, then you go to what's called the secondary, and they rip every piece of your vehicle apart, pretty much, right?
 
 [02:23:15] Candice DeLong:  
 Right, right.

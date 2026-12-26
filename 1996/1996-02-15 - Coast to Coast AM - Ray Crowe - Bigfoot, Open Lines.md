@@ -141,7 +141,7 @@ Yes, we'll get to that. You've got plenty of time. As a matter of fact, I got a 
 Okay.
 
 [00:15:21] Ray Crowe:  
-Anyways, there's an awful lot of people like Peter Byrne. Peter Byrne used to be a tiger hunter way back down when, but he reversed around and has become a strict conservationist. He's just returned recently from Nepal, where he's been working on a wildlife reserve, and I had a hint that he was chasing down people who were poisoning tigers and and such, but he doesn't want to see one of these things harmed in any way, shape, or form. That's the reason the dart approach. Many other people have thought of tranquilizing them in the past, but that could be very well very dangerous
+Anyways, there's an awful lot of people like Peter Byrne. Peter Byrne used to be a tiger hunter way back down when, but he reversed around and has become a strict conservationist. He's just returned recently from Nepal, where he's been working on a wildlife reserve, and I had a hint that he was chasing down people who were poisoning tigers and such, but he doesn't want to see one of these things harmed in any way, shape, or form. That's the reason the dart approach. Many other people have thought of tranquilizing them in the past, but that could be very well very dangerous
 
 [00:15:59] Art Bell:  
 Also. Well, tranquilizers, I think, have to take into account the mass, weight, size of the animal. Exactly,
@@ -881,7 +881,7 @@ First thing I want to say is that boy, you can really tell that that Pat has him
 Look, I'm telling you, it's only the beginning. Oh, sure. Everybody knew it. Pat has a long paper, or more likely, audio clip trail behind him, and they're going to dredge it all up and beat him to death.
 
 [01:43:36] Caller 8 (Duke):  
-The thing to remember, though, is that Pat also knew it was going to come, and I think that this is what I have to say about it. I think it's great that it's coming out now, and I only pray and hope that Pat can can still win the nomination with all this out. Because if he does, well, that's only going to hurt the White House because the liberal Trump card has already been laid.
+The thing to remember, though, is that Pat also knew it was going to come, and I think that this is what I have to say about it. I think it's great that it's coming out now, and I only pray and hope that Pat can still win the nomination with all this out. Because if he does, well, that's only going to hurt the White House because the liberal Trump card has already been laid.
 
 [01:43:57] Art Bell:  
 Yeah. Did you see the debate?
@@ -963,7 +963,7 @@ Ah, yeah, about 90% of the time, I would say I was in agreement.
 Same here. Same here.
 
 [01:52:58] Caller 10 (Tim):  
-Ah, I thought maybe. What do you think about this for an a future debate? If if they expounded on it just a bit to where when you know the center line that they showed, where they had the male and female in the center line,
+Ah, I thought maybe. What do you think about this for an a future debate? If they expounded on it just a bit to where when you know the center line that they showed, where they had the male and female in the center line,
 
 [01:53:12] Art Bell:  
 Yes,

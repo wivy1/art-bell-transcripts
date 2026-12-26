@@ -1720,7 +1720,7 @@ You know, to the future version of the PC, and they'd play it back, and the kid 
 Would mean everything. It would just like take away the whole aspect of a kid's life, like trying to get out of.
 
 [01:58:56] Art Bell:  
-Just think of it. What fun could could there be in life if you couldn't lie?
+Just think of it. What fun could there be in life if you couldn't lie?
 
 [01:58:59] Caller 26:  
 Exactly. That's all I wanted to say.

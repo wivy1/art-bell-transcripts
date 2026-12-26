@@ -1702,7 +1702,7 @@ Art, one of the reasons, one of the main reasons we wrote this book is because w
 I think that's one of the key things about our book that we want to keep in focus is that if we're correct, and there's ways to test that, but if we're correct, then the then then people are at some level of risk of being deceived and being pawns in something far larger than they have any awareness of. And what the book attempts to do is explain why we have that view, explains how to test our view, and some remedies or preventatives in terms of what I would call spiritual hygiene to be on the guard for these things. It's interesting that Jacques Vallée, in his books, argues that someone who believes they've had an abduction experience should not allow themselves to be hypnotized. And these kinds of thoughts are startling to many because it's such a commonly used clinical technique. Well,
 
 [02:23:45] Art Bell:  
-again, gentlemen, I think that you have made a wonderful case for both possibilities. That's my take so far. Now, I want to open the phone lines and just let people ask you questions. We're at the bottom of the hour, so when we come back, if if you're ready, we'll subject you to the great numbers of people from coast to coast and beyond. How's that?
+again, gentlemen, I think that you have made a wonderful case for both possibilities. That's my take so far. Now, I want to open the phone lines and just let people ask you questions. We're at the bottom of the hour, so when we come back, if you're ready, we'll subject you to the great numbers of people from coast to coast and beyond. How's that?
 
 [02:24:05] Chuck Missler:  
 Wonderful.
@@ -2092,7 +2092,7 @@ It's fairly modern times since they've had access. So look at all those souls th
 It's a very serious issue.
 
 [02:44:47] Mark Eastman:  
-Yeah. Paul the Apostle dealt with that in the book of Romans, where he said that creation testifies of the existence of God, and we don't know the answer to that question from a biblical perspective of what what happens to the person who's never heard of Christ and and the redemption through his crucifixion and resurrection. But we do know this: that God loves us and that He is fair, and that He has provided a way of salvation through through redemption in Christ, and that this whole UFO ET thing we believe is supernatural beings manifesting that are trying deceive people and to try to get them to go away from the truth revealed in the Word, which, as Chuck said, you can demonstrate had its origin from outside of our time domain. It's the only book on the earth. By the way, you can do that.
+Yeah. Paul the Apostle dealt with that in the book of Romans, where he said that creation testifies of the existence of God, and we don't know the answer to that question from a biblical perspective of what what happens to the person who's never heard of Christ and the redemption through his crucifixion and resurrection. But we do know this: that God loves us and that He is fair, and that He has provided a way of salvation through through redemption in Christ, and that this whole UFO ET thing we believe is supernatural beings manifesting that are trying deceive people and to try to get them to go away from the truth revealed in the Word, which, as Chuck said, you can demonstrate had its origin from outside of our time domain. It's the only book on the earth. By the way, you can do that.
 
 [02:45:32] Art Bell:  
 All right. My guess is lots of people have lots of questions. Top of the hour. Can you both hold on?

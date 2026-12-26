@@ -256,7 +256,7 @@ You know, it's, like, real faint. But now I was expecting- I knew that it was go
 Sort of like a glow.
 
 [00:11:35] Michael Marcum:  
-Not really a glow. It's like, if, if you don't really look at it, you can't see it. It's like, it's like normal. No.
+Not really a glow. It's like, if you don't really look at it, you can't see it. It's like, it's like normal. No.
 
 [00:11:44] Art Bell:  
 Is it like- you know when you're out the desert in the middle of summer and you see the shimmering coming off a road?
@@ -3361,7 +3361,7 @@ Is that your kind of thinking?
 [02:25:18] Caller 29:  
 Well, years ago when I was in high school, our science teacher said that when you would put something through the stratosphere, that you would change the molecules, which would have a lot to do with the weather and what have you.
 
-And every time they go up, it seems that there is freak floods, freak earthquakes, and I really think that it has a lot to do with the ozone and, and everything else because it's bound to have pollution from the fuel they use.
+And every time they go up, it seems that there is freak floods, freak earthquakes, and I really think that it has a lot to do with the ozone and everything else because it's bound to have pollution from the fuel they use.
 
 [02:25:53] Art Bell:  
 Well, I guess there's that. I mean, who knows? There are people who believe that our moral behavior is causing this. There are people who believe it is the space shuttle. There are people who believe that it's an angry God shaking his finger at us.

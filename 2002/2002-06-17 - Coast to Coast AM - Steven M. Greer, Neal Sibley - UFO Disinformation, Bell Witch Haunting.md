@@ -151,7 +151,7 @@ Then could it be that I serve? I serve a useful purpose.
 That's correct. I think you serve a useful purpose, and I think that there are growing numbers of people within these very secret programs who did not even know what a lot of the agendas were that they were serving, because it's so compartmented. And I think once they found out what it is, that there is a large and growing number of people who support what what we're trying to do with getting the truth out about.
 
 [00:33:43] Art Bell:  
-Doctor, if if these are relatively benign beings, then why are we shooting at their craft?
+Doctor, if these are relatively benign beings, then why are we shooting at their craft?
 
 [00:33:52] Steven M. Greer:  
 You know, I asked back in back in the early nineties. I asked a Navy intelligence guy who had personally witnessed one of these events, and I asked him why are we doing that. He says, " Well, you know how dogs go around and pee on the corners of your property and mark their territory." He says, " It's just that simple. It's that stupid and that arrogant and that simple." And I said, " Are you got to be kidding?" He says, " No. I mean, you know, a lot of this. I mean, people get too grand in their in their thinking. Imagine this: we have, for example, witnesses who were on your show when you're back without the gentleman George Noory
@@ -1023,7 +1023,7 @@ You know, that brings back the i the the one argument I can never get past and I
 Well, it's going to make a little bit more sense tonight.
 
 [01:27:13] Art Bell:  
-Is it really okay? Well, let's rock then. I would love to understand how God's will is is in any way relates to that which He gave us, which is free will. Either we have free will or or we don't. So let's so anyway continue. Maybe all this will come together. You've got a lot to pull together here, partner.
+Is it really okay? Well, let's rock then. I would love to understand how God's will is is in any way relates to that which He gave us, which is free will. Either we have free will or we don't. So let's so anyway continue. Maybe all this will come together. You've got a lot to pull together here, partner.
 
 [01:27:32] Neal Sibley:  
 Okay. So I've seen a lot. So anyhow, it also you know it covered a lot of ground, but it also what I thought was interesting is it it interesting is that it. It demonstrated that how a spirit, such as itself, which was created as a spirit, it was never a human. It was created by God as a spirit. In other words, the angels, and then the fallen angels, which were demons, were all created by God as spirits.
@@ -1223,7 +1223,7 @@ Right.
 What's that?
 
 [01:37:58] Neal Sibley:  
-On the back side of the farm, there's a, you know, the river. Just right above the river, there's a cave. It's sort of a bluff area, and then there's a cave inside, and they always refer to as the Bell Witch Cave. The family would would fish there, and they would also store. You know, the cave was cool. They would store goods inside the cave to keep. You know, sort of a refrigeration, serve as a refrigerator basically. But they would hear its voice come from the cave a lot or in the area, and it just over the years became known as the Devil's Cave. But the people that own the farm say that this, I mean, incredible things happen in that cave, and it's very common now to take photographs, and the demons show up in front of the cave or in the cave in some fashion or form. So this, these things appearing on my photograph, I really kind of expected it.
+On the back side of the farm, there's a, you know, the river. Just right above the river, there's a cave. It's sort of a bluff area, and then there's a cave inside, and they always refer to as the Bell Witch Cave. The family would fish there, and they would also store. You know, the cave was cool. They would store goods inside the cave to keep. You know, sort of a refrigeration, serve as a refrigerator basically. But they would hear its voice come from the cave a lot or in the area, and it just over the years became known as the Devil's Cave. But the people that own the farm say that this, I mean, incredible things happen in that cave, and it's very common now to take photographs, and the demons show up in front of the cave or in the cave in some fashion or form. So this, these things appearing on my photograph, I really kind of expected it.
 
 [01:38:49] Art Bell:  
 Really?
@@ -2006,7 +2006,7 @@ That's right.
 So why would this demon come because of this molestation?"
 
 [02:30:39] Neal Sibley:  
-Okay, what I'm saying is, this demon was allowed to manifest. Now it didn't just come; it manifested itself in a way that was overt. I mean, it made itself known to the whole nation. This is very unusual that a demon like this would would actually talk to people. It was evidently allowed by God to demonstrate to make this demonstration so that it could be, you know, conveyed to the public in a believable manner. Yeah, I don't know if that's getting answering the question or not.
+Okay, what I'm saying is, this demon was allowed to manifest. Now it didn't just come; it manifested itself in a way that was overt. I mean, it made itself known to the whole nation. This is very unusual that a demon like this would actually talk to people. It was evidently allowed by God to demonstrate to make this demonstration so that it could be, you know, conveyed to the public in a believable manner. Yeah, I don't know if that's getting answering the question or not.
 
 [02:31:18] Art Bell:  
 No, it is. It is.

@@ -1540,7 +1540,7 @@ Oh, you're not.
 No, and a lot of people aren't familiar with them. What it is is it's a little device you use in your home. You plug it in, and it gets rid of pests such as insects and rodents, small mice, and things like that by a like an ultrasonic high frequency sound wave.
 
 [01:57:39] Art Bell:  
-Oh, oh! All right, I was featuring in my mind, and I couldn't figure it out how a bug zapper would would keep anything. Right, I
+Oh, oh! All right, I was featuring in my mind, and I couldn't figure it out how a bug zapper would keep anything. Right, I
 
 [01:57:50] Rodney:  
 Just chose the wrong words.

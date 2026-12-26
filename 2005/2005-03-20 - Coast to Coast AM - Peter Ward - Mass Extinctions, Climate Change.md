@@ -1691,7 +1691,7 @@ A rock, yeah. Um...
 People are seriously trying to get the government's attention to get a conduit in because of this.
 
 [01:59:46] Art Bell:  
-Is there truly none now? I mean, if if one of our cities vaporized, is there no level-headed person that would imagine it might be something other? I mean, after all, we wouldn't have it. We've got satellites looking for stuff in boost phase, right? From any logical place where they could be launched, in Russia and China and wherever, you know, we have this this looking shield, don't we? And we could say, well, we didn't see anything in the boost phase, so
+Is there truly none now? I mean, if one of our cities vaporized, is there no level-headed person that would imagine it might be something other? I mean, after all, we wouldn't have it. We've got satellites looking for stuff in boost phase, right? From any logical place where they could be launched, in Russia and China and wherever, you know, we have this this looking shield, don't we? And we could say, well, we didn't see anything in the boost phase, so
 
 [02:00:16] Peter Ward:  
 They would think they missed it. I mean, we know that there's huge holes in this whole thing. There would be an immediate DEFCON, whatever it is. All the missiles would be put on alert.

@@ -2419,7 +2419,7 @@ Oh, good morning, Mr. Bell.
 Good morning.
 
 [03:15:30] Caller 36:  
-Just wanted to tell you a little story about yesterday and and the eclipse and the Hale-Bopp.
+Just wanted to tell you a little story about yesterday and the eclipse and the Hale-Bopp.
 
 [03:15:35] Art Bell:  
 Yes.

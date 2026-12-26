@@ -157,7 +157,7 @@ Yes.
 That sounded qualified.
 
 [00:14:29] Douglas Palaschak:  
-Well, I'm, I'm, I am not going to sit here and, and be in a pie-throwing contest. But I'm interested in, you know, discussing this matter. And I've never heard your show degenerate to a pie-throwing contest. So I'll trust your moderation will be-
+Well, I'm, I'm, I am not going to sit here and be in a pie-throwing contest. But I'm interested in, you know, discussing this matter. And I've never heard your show degenerate to a pie-throwing contest. So I'll trust your moderation will be-
 
 [00:14:45] Art Bell:  
 I, I can't guarantee what they're going to throw, but we'll try to keep under-
@@ -1947,7 +1947,7 @@ Oh, to the degree that somebody would be justified in not putting a license plat
 [01:47:34] Douglas Palaschak:  
 I think I'll backtrack a little bit on that one. There are reasons for and against driving rules, but I'm saying in California, it's you you can see it's getting way out of hand.
 
-Just this year, they're towing cars left and right. I get calls every couple of weeks from somebody who's had their car towed for some silly reason, and they're using that just to make money for the police and and these fines and everything.
+Just this year, they're towing cars left and right. I get calls every couple of weeks from somebody who's had their car towed for some silly reason, and they're using that just to make money for the police and these fines and everything.
 
 [01:48:01] Art Bell:  
 You know, Douglas, you seem to have the strength of convictions of the president you criticize so much. As far as I'm concerned.
@@ -1986,7 +1986,7 @@ Yes, Leilani.
 You know, I feel really lost in this whole conversation, but I would like to ask a very simple question of your guest: is is he as a lawyer, is he doing this because he really believes in the justice system of innocent until proven guilty, or is he doing this as for the same reason that the O.J. Simpson lawyers seem to be piling on on O.J. Simpson's side for money and prestige and all the whole glamour and glory?
 
 [01:49:19] Douglas Palaschak:  
-I can answer that. I have no reason of knowing why Simpson's lawyers are doing what they're doing. Not that I disagree with anything. I'm not going to try and and read their minds. I can tell you where my thoughts are coming from.
+I can answer that. I have no reason of knowing why Simpson's lawyers are doing what they're doing. Not that I disagree with anything. I'm not going to try and read their minds. I can tell you where my thoughts are coming from.
 
 Before Gideon gave us the right to have appointed lawyers, we didn't have that right in many cases. So many of the rights that we take for granted now were hammered out in just a sort of situation where we really didn't know what to do. And I'm trying to figure out some sort of a solution here for this guy.
 
@@ -2757,7 +2757,7 @@ Yeah, you question their. I mean, the president's advisers and his his intellige
 Of course, of course they are. It's unbelievable. So even not debating this man's qualifications, he may be eminently qualified as a law enforcement official. The political decision to do what they have done was obviously deliberate. They had to know the message it would send out. The militias are going to be receiving that, like warning of Armageddon day after tomorrow, and so this clash is coming. And how do we stop it?
 
 [02:54:58] Caller 48 (Dave):  
-As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and and tell them how I feel as a voting, sane, middle of the road American, and and call your show, I guess, and encourage other people to do the same.
+As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and tell them how I feel as a voting, sane, middle of the road American, and and call your show, I guess, and encourage other people to do the same.
 
 [02:55:16] Art Bell:  
 Yeah.
@@ -3237,7 +3237,7 @@ Precisely. I mean, I would not- I think the one we have now is an extremely intr
 Well, look. If there are two freight trains headed down the same track at each other, doing 90 miles an hour, and they're about a fourth of a mile apart, how do you stop it?
 
 [03:17:23] Caller 56 (Tony):  
-Well, I would just ask people not to resort to violence and, and remember that democracy cannot be done with guns blazing.
+Well, I would just ask people not to resort to violence and remember that democracy cannot be done with guns blazing.
 
 [03:17:30] Art Bell:  
 I appreciate your call.

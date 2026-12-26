@@ -1394,7 +1394,7 @@ I just people had always kind of teased me, like, "Gosh, are you psychic or what
 Well, all right. How about this? When when people would call, if you perceived it, did you ever deliver bad news?
 
 [03:19:04] Caller 4 (Marcy):  
-Ah, like bad news. I think the ultimate would would be death. Okay.
+Ah, like bad news. I think the ultimate would be death. Okay.
 
 [03:19:09] Art Bell:  
 Oh, that'd be it all right, yes.

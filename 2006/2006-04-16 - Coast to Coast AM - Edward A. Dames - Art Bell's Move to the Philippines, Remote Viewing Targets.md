@@ -566,7 +566,7 @@ Well, I would now. In fact, right now with this technique, with this Geofix tech
 Well, that's a serious, very very serious improvement. If you've really done this, I would think the military would be most immediately interested in such an increase in capability. I mean, it is an emerging and changing. We've not heard the last word on remote viewing. Obviously, it's morphing, right?
 
 [00:47:30] Edward A. Dames:  
-Oh, it's well. Obviously, the CIA is very very interested in this in terms of strategic intelligence. And I'll tell you what I'm interested in the moment. But as one might imagine, in terms of strategic intelligence collection, the highest priority for this breakthrough is nuclear terrorism. And I think it's an interesting coincidence that this particular breakthrough probably came, perhaps, not a minute too late. In this context, my team is not only a national asset in terms of, let's say nuclear emergency search team support, but we're an international asset as well, and and that's after 22 years. I this this discovery, 22 years in the field. This discovery is beyond simply meeting the promise of RV, which would would have been what I would have been happy with to be able to find the missing child each time, for instance. But it's really going to silence the skeptics. And historically speaking, it's profound not only in terms of intelligence collection, but also in terms of let's say human potential.
+Oh, it's well. Obviously, the CIA is very very interested in this in terms of strategic intelligence. And I'll tell you what I'm interested in the moment. But as one might imagine, in terms of strategic intelligence collection, the highest priority for this breakthrough is nuclear terrorism. And I think it's an interesting coincidence that this particular breakthrough probably came, perhaps, not a minute too late. In this context, my team is not only a national asset in terms of, let's say nuclear emergency search team support, but we're an international asset as well, and and that's after 22 years. I this this discovery, 22 years in the field. This discovery is beyond simply meeting the promise of RV, which would have been what I would have been happy with to be able to find the missing child each time, for instance. But it's really going to silence the skeptics. And historically speaking, it's profound not only in terms of intelligence collection, but also in terms of let's say human potential.
 
 [00:48:33] Art Bell:  
 Well, and if you so much as identify the exact whereabouts very publicly of somebody very publicly missing, you could immediately add ten tons of credibility, and you'd have people rapping at your door. No question.
@@ -1232,7 +1232,7 @@ I call them controllers. Yeah, they appear to be running things at least in this
 That starts to answer the question about whether they're puppets or
 
 [01:31:01] Edward A. Dames:  
-No. It really doesn't because I don't. There's no chain of custody between that we've established between the controllers and and the greys. Are they just observing what the greys are doing as well as observing or
+No. It really doesn't because I don't. There's no chain of custody between that we've established between the controllers and the greys. Are they just observing what the greys are doing as well as observing or
 
 [01:31:11] Art Bell:  
 Orchestrating it?
@@ -1946,7 +1946,7 @@ Oh yes, yes, absolutely. Years ago, unfortunately. I did not believe at the time
 Yes,
 
 [02:07:53] Edward A. Dames:  
-And that was not the case. It was a conspiracy. There was a flechette that was fired from the, that actually was remotely fired from the dashboard of the car that that man was in, and went through his Adam's apple. And I was so shocked, and I for two days I was beside myself. I just could not believe that an element within my own country would would take out the president of the United States. I was extremely upset.
+And that was not the case. It was a conspiracy. There was a flechette that was fired from the, that actually was remotely fired from the dashboard of the car that that man was in, and went through his Adam's apple. And I was so shocked, and I for two days I was beside myself. I just could not believe that an element within my own country would take out the president of the United States. I was extremely upset.
 
 [02:08:15] Art Bell:  
 Yeah, I know it's hard to swallow, isn't it?

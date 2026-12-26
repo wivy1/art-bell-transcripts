@@ -1300,7 +1300,7 @@ Exactly.
 I thought that's what you were going to say.
 
 [02:39:26] Stephen Bassett:  
-Jim and I are going to talk about a number of things a little later on toward the end of the program. But I wanted to give James a chance to say a little bit more about SPSR's mission and and the book, educate people a little bit who may not know that a lot of mainstream scientists, a lot of mainstream engineers, have been studying face intently and have by no means put this issue aside, as explained.
+Jim and I are going to talk about a number of things a little later on toward the end of the program. But I wanted to give James a chance to say a little bit more about SPSR's mission and the book, educate people a little bit who may not know that a lot of mainstream scientists, a lot of mainstream engineers, have been studying face intently and have by no means put this issue aside, as explained.
 
 [02:39:49] James Erjavec:  
 Okay, well let me plug the book, The Case for the Face. Probably the easiest way to get it is to go to Amazon.com and my website. You can access through Art Bell's website is probably the simplest way to do that at this point.

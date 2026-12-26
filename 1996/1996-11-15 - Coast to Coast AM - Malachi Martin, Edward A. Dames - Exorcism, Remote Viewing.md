@@ -412,7 +412,7 @@ He himself wondered when he discovered the breakthrough techniques that we use, 
 You still experience that?
 
 [00:41:43] Edward A. Dames:  
-Yes. Yes, we do. If if I attempt to teach someone how to open one's mind up, I'll use a loose loose term.
+Yes. Yes, we do. If I attempt to teach someone how to open one's mind up, I'll use a loose loose term.
 
 [00:41:52] Malachi Martin:  
 Yes.
@@ -782,7 +782,7 @@ Yes, yes. That's essentially that. That was enlightenment. You still have that d
 Oh, absolutely.
 
 [01:12:14] Malachi Martin:  
-Well, see, that's the now. I only wanted to use a thing which I've talked about before, which I can never put exactly. It is the supernatural. The supernatural is the, by essence, in the Christian tradition and in the Jewish tradition too. But since I'm a Christian, I better speak authoritatively only about that. This idea of the supernatural is is disturbing in one sense, but consoling in another sense, because the Christian idea is that the supernatural itself is totally alien to human nature, but has come to human nature to elevate it and therefore to protect it in this in this field, especially in this field, but in the normal field of human behavior too. But that is alien to it in the sense that I myself cannot, of myself, just with my human powers, attain the wisdom I need in order to avoid collision and damage and and harm. That's the idea of the supernatural in Christianity.
+Well, see, that's the now. I only wanted to use a thing which I've talked about before, which I can never put exactly. It is the supernatural. The supernatural is the, by essence, in the Christian tradition and in the Jewish tradition too. But since I'm a Christian, I better speak authoritatively only about that. This idea of the supernatural is is disturbing in one sense, but consoling in another sense, because the Christian idea is that the supernatural itself is totally alien to human nature, but has come to human nature to elevate it and therefore to protect it in this in this field, especially in this field, but in the normal field of human behavior too. But that is alien to it in the sense that I myself cannot, of myself, just with my human powers, attain the wisdom I need in order to avoid collision and damage and harm. That's the idea of the supernatural in Christianity.
 
 [01:13:20] Art Bell:  
 Doctor, may I ask you this?
@@ -1687,7 +1687,7 @@ Oh, I think I'll tell you what I think the structure of the near future of the w
 Of prediction of
 
 [02:14:36] Malachi Martin:  
-It. The idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
+It. The idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
 
 [02:15:41] Caller 2 (Eliza):  
 Okay.
@@ -2809,7 +2809,7 @@ It would of course. Although that's a long way away to judge by the Orthodox. Th
 But
 
 [02:49:36] Malachi Martin:  
-The present pope is always is almost grumbling with them in the good sense of the word. But they sort of walk by them. They sort of say, Oh no, you've got to change everything. We don't care about the papacy. It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, John, because I think that it will be after our time, darling. We'll be playing hop to looking down.
+The present pope is always is almost grumbling with them in the good sense of the word. But they sort of walk by them. They sort of say, Oh no, you've got to change everything. We don't care about the papacy. It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, John, because I think that it will be after our time, darling. We'll be playing hop to looking down.
 
 [02:50:11] Caller 14 (Joan):  
 I hope,

@@ -124,7 +124,7 @@ Don't you think, though? Listen, even though you're a trucker and you're out in 
 Well, I'm sure they could if they really wanted to, but there's many of us that's got out.
 
 [00:27:24] Art Bell:  
-Yeah, but speaking out this way about the one thing that could could have got you killed.
+Yeah, but speaking out this way about the one thing that could have got you killed.
 
 [00:27:29] Caller 2:  
 Well, somebody's got to tell it. Might as well be me. There's lots of people out there telling it.
@@ -2932,7 +2932,7 @@ Well, again, my question was, were you actually involved in the investigation in
 No, I wasn't. I was working in the witness protection program at the time. But the way it came over didn't make any sense. And well,
 
 [03:22:23] Art Bell:  
-All right, then let me ask you then about something you know about the witness protection program. If if somebody rats on the mob or rats on somebody that would you know kill them for giving testimony, and they enter the witness protection program, can they really feel safe? Will the witness protection program really do what it says it does, or will they get to you anyway?
+All right, then let me ask you then about something you know about the witness protection program. If somebody rats on the mob or rats on somebody that would you know kill them for giving testimony, and they enter the witness protection program, can they really feel safe? Will the witness protection program really do what it says it does, or will they get to you anyway?
 
 [03:22:51] Caller 16:  
 There's a value.

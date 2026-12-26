@@ -1511,7 +1511,7 @@ To me, that would seem like a very vulnerable target for something that's lookin
 I've said the same thing, but those who claim they travel out of body say, "Hey, no problem. You always come back."
 
 [02:04:29] John Milor:  
-Of course. I've read a couple of books from people that have astral projected, and there's another warning sign that I have come across is that I have yet to find one that doesn't contradict Christianity and and support Eastern mysticism, and the idea that we are one with God and all these other things, and that the Bible says are are just flat out wrong.
+Of course. I've read a couple of books from people that have astral projected, and there's another warning sign that I have come across is that I have yet to find one that doesn't contradict Christianity and support Eastern mysticism, and the idea that we are one with God and all these other things, and that the Bible says are are just flat out wrong.
 
 [02:04:56] Art Bell:  
 No, I didn't do the Shirley MacLaine go to the halfway to the moon or moon or whatever with a silver cord and all that. I just popped out and popped back in again. Now, let me tell you something that might surprise you and some of the audience. The woman lying next to me in this hotel in Paris, my wife, practices sorcery and magic and witchcraft.
@@ -1754,7 +1754,7 @@ Okay, I'm calling you from Palm Beach.
 All right, Palm Beach. Okay. Turn your radio off.
 
 [02:22:27] Caller 3:  
-Thank you. Yes, yes, sir. do you guess? Most Catholics have a theory of reincarnation. My doctrine does not teach reincarnation per se. We believe in astral projection no more than a cat can blink its eye. I love the Catholics, but we believe in reincarnation in a doctrinal sense. We shall be changed in a moment, in the twinkling of an eye. This is after death, and after the quickening rapture. This is after death, and I don't believe that we will will live again here on earth in the sense of reincarnation. I think that's what you stated, but I do believe that one day we shall be changed from mortality to immortality.
+Thank you. Yes, yes, sir. do you guess? Most Catholics have a theory of reincarnation. My doctrine does not teach reincarnation per se. We believe in astral projection no more than a cat can blink its eye. I love the Catholics, but we believe in reincarnation in a doctrinal sense. We shall be changed in a moment, in the twinkling of an eye. This is after death, and after the quickening rapture. This is after death, and I don't believe that we will live again here on earth in the sense of reincarnation. I think that's what you stated, but I do believe that one day we shall be changed from mortality to immortality.
 
 [02:23:14] John Milor:  
 Well, yeah. Well, you're talking about the rapture, and yes, hardly the same doctrine as reincarnation.
@@ -2021,7 +2021,7 @@ But there were there were people
 almost got an almost got an apology from the guy who's not a mediator here yesterday. Not quite, but almost.
 
 [02:33:40] John Milor:  
-Yeah, but there were people that spoke up, but they were quickly hushed, mainly out of fear. They didn't want to rock the boat or anything, and I tell you, I think if if the Christian Church would have rose up at that time, Hitler would have never had that rise in power.
+Yeah, but there were people that spoke up, but they were quickly hushed, mainly out of fear. They didn't want to rock the boat or anything, and I tell you, I think if the Christian Church would have rose up at that time, Hitler would have never had that rise in power.
 
 [02:33:58] Art Bell:  
 Well, then maybe there'll be a forthcoming apology. Who knows? Anyway, listen, John, your book, Aliens in the Bible, is actually on the net, right?

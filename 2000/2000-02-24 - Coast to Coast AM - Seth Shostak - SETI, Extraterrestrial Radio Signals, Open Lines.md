@@ -1817,7 +1817,7 @@ Dot org as organization.
 Okay, Seth S E T H at SETI S E T I dot org. That's easy. Well, I'm sure you're going to get lots of mail with lots of comments. All right. Well, look, we were talking about the politics of reception. Let's finish that one up. I I just the Cold War is over, but we're worried about secrets leaking to China. China is building rockets. The what used to be the Soviet Union is looking more like the Soviet Union these days than less, that the leadership there is kind of hardcore right now. In other words, if there was a signal received, I just can't believe that we wouldn't be extremely concerned that there would not be military value in that signal. And so, before we would tell the Chinese, "Hey, guess what," or the Russians, "Hey, guess what," we would we'd take a you know little time out and we'd have a talk about it at some very high levels. Now, disabuse me of that notion.
 
 [02:06:19] Seth Shostak:  
-Well, okay, since you challenge me to do that, there are two lines of reasoning here. One is, first off, if if we pick up a signal here, and occasionally we do, of course, before we would claim that we had found ET, we would insist that it be verified at another radio observatory. Because after all, in the end, you know, something that might convince us could just be a bug in the software, or maybe even a prank. I mean,
+Well, okay, since you challenge me to do that, there are two lines of reasoning here. One is, first off, if we pick up a signal here, and occasionally we do, of course, before we would claim that we had found ET, we would insist that it be verified at another radio observatory. Because after all, in the end, you know, something that might convince us could just be a bug in the software, or maybe even a prank. I mean,
 
 [02:06:48] Art Bell:  
 Okay, fine. So then maybe England, maybe Australia, but not Beijing or Moscow.
@@ -2561,7 +2561,7 @@ You're gonna have the you know the world's best cryptographers, I suppose, would
 Yes,
 
 [02:55:35] Seth Shostak:  
-That's one possibility. I don't think that's so likely, but it could happen, and maybe that's sort of what'll happen to us. We suddenly get in contact with an advanced civilization. We benefit from that. The other possibility is that you don't figure it out, sort of like you know the Indians-they got these books, and it's clearly due to some sort of advanced society on the other side of the ocean, but they don't actually figure out what the books mean. And then what happens? Well, you can say that's still profoundly interesting because now they at least know that there's somebody else out there, and I think that would be interesting. And maybe you know, who knows? The books become the object of study for 100 years. Maybe we would be studying these bits from space for 100 years. All the best minds in the world working away on it. You know, maybe various religious cults would would come into being. You know, the
+That's one possibility. I don't think that's so likely, but it could happen, and maybe that's sort of what'll happen to us. We suddenly get in contact with an advanced civilization. We benefit from that. The other possibility is that you don't figure it out, sort of like you know the Indians-they got these books, and it's clearly due to some sort of advanced society on the other side of the ocean, but they don't actually figure out what the books mean. And then what happens? Well, you can say that's still profoundly interesting because now they at least know that there's somebody else out there, and I think that would be interesting. And maybe you know, who knows? The books become the object of study for 100 years. Maybe we would be studying these bits from space for 100 years. All the best minds in the world working away on it. You know, maybe various religious cults would come into being. You know, the
 
 [02:56:20] Art Bell:  
 There'd be cults, all right, but there would also be the mainstream world of theology, and you know, theologians would-I don't know what they do, frankly-but they'd be busy.
@@ -2705,7 +2705,7 @@ By moving the feed horn, I take it.
 Yeah, exactly. By moving the feed horn and the receiver. But in any case, that still doesn't allow us to get any closer than about 25 degrees away from the galactic center.
 
 [03:09:36] Art Bell:  
-Well, there you are, caller. Okay. They're lucky. They're not looking at it. All right. I take it that Australia or Great Britain might might be able to do that.
+Well, there you are, caller. Okay. They're lucky. They're not looking at it. All right. I take it that Australia or Great Britain might be able to do that.
 
 [03:09:48] Seth Shostak:  
 Yes, actually, Australia can very easily. And when we were running this experiment in 1995 in Australia, another an Australian astronomer and I actually did point at the galactic center with this instrument. See what we could see, and there was a lot of noise.

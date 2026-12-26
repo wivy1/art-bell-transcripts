@@ -431,7 +431,7 @@ Fine. That's fine.
 Yes, I think he would. He would have said, "We're all sons of God." Of course, he's a very special one, being given so much power to teach about these things on this planet.
 
 [00:37:11] Art Bell:  
-Well, I'm sure there's - there are a lot of people who would sort of take you on. I mean, an awful lot of what's in the Bible is very specific and would, would not at all jive with Michael Cremo, right?
+Well, I'm sure there's - there are a lot of people who would sort of take you on. I mean, an awful lot of what's in the Bible is very specific and would not at all jive with Michael Cremo, right?
 
 [00:37:24] Michael Cremo:  
 Oh, I'm sure there are those who are- who, who will want to take a view like that. I'm sure there are others who will be able to appreciate the similarities between what you might find in one book of knowledge and another.
@@ -1134,7 +1134,7 @@ Could you give me a couple of examples of where you think they may have interfer
 Oh, if you look at the whole history of the human race, you'll see many accounts of divine interventions. Practically, the origin of every religion on this planet is attributed to some kind of intervention from some extraterrestrial source.
 
 [01:27:28] Art Bell:  
-All right. Well, then here's a hell of a question for you, Michael. Okay. If if everything went to hell in a handbasket in Russia, which frankly is very unstable right now, with as you know, at least 30,000 deliverable nuclear weapons, and somebody over there went out of their mind and did the unthinkable and launched their weapons against us. If there would ever be a moment for intervention, that would be it. Would you think the launch and the war would be successful, in other words, in ending the human race, or would there be intervention?
+All right. Well, then here's a hell of a question for you, Michael. Okay. If everything went to hell in a handbasket in Russia, which frankly is very unstable right now, with as you know, at least 30,000 deliverable nuclear weapons, and somebody over there went out of their mind and did the unthinkable and launched their weapons against us. If there would ever be a moment for intervention, that would be it. Would you think the launch and the war would be successful, in other words, in ending the human race, or would there be intervention?
 
 [01:28:08] Michael Cremo:  
 It's a very good question, Art. Yes, and I think this is something that comes up all of the time. I think there's something pretty much of a cosmic paranoia when we're confronted either with the type of event that you've described or the fears of what different kinds of alien beings might do,

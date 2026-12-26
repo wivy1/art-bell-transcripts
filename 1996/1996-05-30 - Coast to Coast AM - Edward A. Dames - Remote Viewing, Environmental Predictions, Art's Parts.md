@@ -104,7 +104,7 @@ When you had the guy on to talk about nanotechnology, he said one of the things,
 Well, that may be. I mean, that's as good a guess as any right now until we get. But you know, we're at the stage now with the testing where we've got a very serious mystery on our hands.
 
 [00:18:19] Caller 2 (Dave):  
-Well, I suggest that you try, if if it's at all possible, try electron scanning.
+Well, I suggest that you try, if it's at all possible, try electron scanning.
 
 [00:18:26] Art Bell:  
 They've already done it,
@@ -534,7 +534,7 @@ Our work indicates again, not finished studies, but our own study indicates that
 Us.
 
 [01:06:53] Edward A. Dames:  
-Yeah, and ultraviolet's a good way of accelerating that. So you see a lot of mutations, of course, in bacteria and viruses, particularly bacteria. That's the information that we have. Again, our report won't be finished for another year, but I thought I would tip you off, particularly about the problem with babies. It appears that there is a bovine AIDS that is developing. This will jump ship, and it's transmitted by dairymen who use the same needle to inject hormones in their dairy cows. Of course, they'll deny this until they can't any longer, but this bovine AIDS will will become a toxicological insult. That's the terminology in toxicology to human babies whose immune systems are nascent, and they will die in relatively large numbers.
+Yeah, and ultraviolet's a good way of accelerating that. So you see a lot of mutations, of course, in bacteria and viruses, particularly bacteria. That's the information that we have. Again, our report won't be finished for another year, but I thought I would tip you off, particularly about the problem with babies. It appears that there is a bovine AIDS that is developing. This will jump ship, and it's transmitted by dairymen who use the same needle to inject hormones in their dairy cows. Of course, they'll deny this until they can't any longer, but this bovine AIDS will become a toxicological insult. That's the terminology in toxicology to human babies whose immune systems are nascent, and they will die in relatively large numbers.
 
 [01:07:48] Art Bell:  
 So
@@ -570,7 +570,7 @@ No, no. The answer is no. I wouldn't be talking to you on the phone. When I spea
 God, what what advice do you give to individuals if somebody called you and said, " All right, I believe you. All this is going to happen. I think you're right. What can I do?
 
 [01:12:45] Edward A. Dames:  
-All right, you need to move to a cold climate. Colder the better. Here are the parameters. Cold climates will will stay the introduction of tropical diseases. African equine encephalitis, chickenpox, Ebola, a number of other orphan diseases are are tropical and they can't mutate fast enough to become other than latent in cold weather. So cold climates they are are very will will be of survival value as well as presenting the opportunity for fresh water. Snowpacks have lots of fresh water. So that's one thing. The winds that will be predominant in the mid latitudes of the earth mostly are going to be very high. So if you could build underground or be in extremely solid structures, that that will be necessary. Food will be a real problem, a very very serious problem. And
+All right, you need to move to a cold climate. Colder the better. Here are the parameters. Cold climates will stay the introduction of tropical diseases. African equine encephalitis, chickenpox, Ebola, a number of other orphan diseases are are tropical and they can't mutate fast enough to become other than latent in cold weather. So cold climates they are are very will will be of survival value as well as presenting the opportunity for fresh water. Snowpacks have lots of fresh water. So that's one thing. The winds that will be predominant in the mid latitudes of the earth mostly are going to be very high. So if you could build underground or be in extremely solid structures, that that will be necessary. Food will be a real problem, a very very serious problem. And
 
 [01:13:46] Art Bell:  
 So, in other words, store food.
@@ -1663,7 +1663,7 @@ I think I mentioned that the other night. I'm a nocturnal creative person.
 Well, maybe you can have some apocalyptic inspiration, and who knows?
 
 [02:40:43] Caller 24:  
-You know what? What I don't have any of these you know, feelings that this is something that I've known or or anything, and that's a little shocking to me because it's sort of just like right out of left field for me. And the guy sounded really serious and like he knows what he's talking about. But one thought that I had was I'm wondering all that the quickening, these children killing each other and stuff. If people do have a sense that this is coming and don't have any way to express it, could it be that it's sort of a subconscious or subconscious way of expressing this kind of doom that people seem to be aware of.
+You know what? What I don't have any of these you know, feelings that this is something that I've known or anything, and that's a little shocking to me because it's sort of just like right out of left field for me. And the guy sounded really serious and like he knows what he's talking about. But one thought that I had was I'm wondering all that the quickening, these children killing each other and stuff. If people do have a sense that this is coming and don't have any way to express it, could it be that it's sort of a subconscious or subconscious way of expressing this kind of doom that people seem to be aware of.
 
 [02:41:21] Art Bell:  
 Yes, but my reaction to it, even even assuming that I believe everything I heard, and I'm sorry to say I do, is not to go mad and put a gun to somebody's head or anything else. It's quite the opposite. No,

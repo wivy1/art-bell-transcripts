@@ -1976,7 +1976,7 @@ I want to talk to you for a second about cyber snobbery. That's what I call it. 
 
 It's kind of like with amateur radio. We get people involved in ham radio by getting one of the early licenses, a no-code license or a novice license or something that is relatively easy to get in the beginning and easy to use and doesn't require you to be a rocket scientist to participate and so it brings people into the hobby just the way AOL and some of the other services bring people into cyberspace and then they move on from there 
 
-but why is this why is there this great rivalry and and a very nasty one at that in the cyber world right now I call it cyber snobbery and there's hatred that spews from these people whatever it is they're on is the right thing and everything else is wrong and or if not evil it's an interesting phenomenon, cyber snobbery. I'm going to call it. West of the Rockeries, Rockeries, Rockies. You're on there. Hi.
+but why is this why is there this great rivalry and a very nasty one at that in the cyber world right now I call it cyber snobbery and there's hatred that spews from these people whatever it is they're on is the right thing and everything else is wrong and or if not evil it's an interesting phenomenon, cyber snobbery. I'm going to call it. West of the Rockeries, Rockeries, Rockies. You're on there. Hi.
 
 [02:00:03] Caller 20 (Aaron):  
 Hey, Art. It's Aaron from Melrose, California.

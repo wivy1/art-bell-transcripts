@@ -660,7 +660,7 @@ And I recall presences there who were very loving and impressing upon me without
 Did you? Did you, John? Sorry, I've got to ask these questions. Did you have a consciousness as you have at this moment as you talk with us? Was there a consciousness, or was it something beyond what we know as consciousness?
 
 [01:08:19] John Hogue:  
-Well, I would say it was my first very strong, one of my first very strong tastes of a glimpse of what our consciousness can be, if, if we get beyond our identifications with our conditionings, our predictability, our, our, our ideas that we just take for granted as truth, when in fact we never - And unfortunately, most cultures don't even help us to question everything and to doubt everything that is put in our brains as children.
+Well, I would say it was my first very strong, one of my first very strong tastes of a glimpse of what our consciousness can be, if we get beyond our identifications with our conditionings, our predictability, our, our, our ideas that we just take for granted as truth, when in fact we never - And unfortunately, most cultures don't even help us to question everything and to doubt everything that is put in our brains as children.
 
 [01:08:53] Art Bell:  
 So it was a raised consciousness.
@@ -700,7 +700,7 @@ And so I definitely am one of those people that's come out of a near-death exper
 When you, when you say gone -
 
 [01:11:18] John Hogue:  
-Well, I mean they saw me slumped over, ashen face. They thought that I had been concussed or, or dead, and they were working on the other man who had hit me. And I know all this because of witnesses.
+Well, I mean they saw me slumped over, ashen face. They thought that I had been concussed or dead, and they were working on the other man who had hit me. And I know all this because of witnesses.
 
 And when I decided to go back, I kind of came back into my body. And first thing I noticed was that my body wasn't broken. And I looked around, and I saw that the dashboard had been made into an accordion. It took most of the force of the collision. Another split second, he would hit me square in the door, and that would have killed me. I - the foot pedals were tied in a bow tie. Still don't know how that happened, but they were all tied in a bow tie. Drive shaft was bent. Seats were at odd angles, and, and -
 

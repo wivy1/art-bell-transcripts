@@ -2531,7 +2531,7 @@ Oh, I think it's a great dream.
 Well, do you think Roger Ailes would like that?
 
 [02:27:04] Art Bell:  
-I would imagine that anybody, any any Republican would would think that would be great. However, it's Dreamsville. Thank you very much for the call. And I realize that you have your tongue so far into the cheek, into your cheek, that you're in danger of choking to death, there, sir. Don't try and swallow like that. Damage yourself. That's a good dream, but I realize how facetiously you were presenting it. No, it's not going to happen. Not going to happen. Not in this lifetime, anyway. Not in this dimension.
+I would imagine that anybody, any any Republican would think that would be great. However, it's Dreamsville. Thank you very much for the call. And I realize that you have your tongue so far into the cheek, into your cheek, that you're in danger of choking to death, there, sir. Don't try and swallow like that. Damage yourself. That's a good dream, but I realize how facetiously you were presenting it. No, it's not going to happen. Not going to happen. Not in this lifetime, anyway. Not in this dimension.
 
 [02:27:44] Art Bell:  
 Toll free line, you're on the air.
@@ -3928,7 +3928,7 @@ Well, I've heard something about that.
 Oh, me too. But you know, you hear that all the time. They can read exactly how much money you've got in your pocket. No, I don't believe they can. I'm willing to have it demonstrated to me that they could, but right now, as far as I know, that's a bunch of, you know, scare stuff.
 
 [03:19:37] Caller 62 (Bob):  
-Well, just think about this, Art. If, if the technology is there that they can do that, what would prevent anybody from detecting the credit cards that are in your wallet? It'd be the same thing, wouldn't it?
+Well, just think about this, Art. If the technology is there that they can do that, what would prevent anybody from detecting the credit cards that are in your wallet? It'd be the same thing, wouldn't it?
 
 [03:19:53] Art Bell:  
 To what end?

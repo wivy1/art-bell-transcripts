@@ -20,7 +20,7 @@ Oh no, I would not have been out in the street demonstrating on behalf of the en
 Doctor, which one do you believe, even with today's perspective, would be true that they should, or that we should have gone all the way. Which which do you think?
 
 [00:05:17] William Pierce:  
-You know, if if it had been my choice to make, I would have stayed out from the beginning. But once in, once committed, once having made a major sacrifice, my inclination would have been to go ahead and finish the thing.
+You know, if it had been my choice to make, I would have stayed out from the beginning. But once in, once committed, once having made a major sacrifice, my inclination would have been to go ahead and finish the thing.
 
 [00:05:29] Art Bell:  
 Quick atomic weapons,
@@ -256,13 +256,13 @@ Yeah, you know, if I go out and and take money away from my neighbor who is not 
 All right. Well, then, having said that, we are extensively we cover the whole state of Montana like a blanket. They've got radios. You are probably somebody they would listen to. The FBI surrounded them. Hundred FBI out there. They're getting ready to turn off the power. This whole thing is headed south. Bo Gritz has been there. State Senator Duke has been there. Both of them threw up their hands and said, " These people are not the Patriot Movement. These people are not the people you want to be supporting, and we can't do anything with them. They don't keep any agreements, and they walked away. So they're listening to you, no doubt, tonight. What advice would you give them with the FBI all around them, and no doubt some sort of violent resolution or dynamic entry, possible or probable?
 
 [00:29:02] William Pierce:  
-Well, you know, as I said before, I don't know any of these folks up there personally. I don't know much about their organization except what I've seen on the news, and I hesitate a little bit to give advice because I don't really know what all of their considerations are. If I were into this thing as deeply as they are, with you know facing the prospect of many years in prison, I might be inclined just to stick in there and fight it out. I'd say, what have I got to lose? If I could go back, however, and start over again, I'd say, hey, I did this the wrong way. I think that it's possible to withdraw, to get the government out of my hair to a certain extent, to keep my kids out of the public schools without getting entangled with the FBI the way these Freemen have. And if the government could offer them some sort of a deal where they could make restitution for some of the economic irregularities that they are alleged to have been engaged in, but didn't have to go to jail. I think maybe I would would look at a deal like that long and hard. Say, hey, I didn't didn't really start this off the way I should have. If I can get out of this without having to spend the rest of my life in jail, maybe I'll try to do that and then go my own way a little bit more prudently in the future.
+Well, you know, as I said before, I don't know any of these folks up there personally. I don't know much about their organization except what I've seen on the news, and I hesitate a little bit to give advice because I don't really know what all of their considerations are. If I were into this thing as deeply as they are, with you know facing the prospect of many years in prison, I might be inclined just to stick in there and fight it out. I'd say, what have I got to lose? If I could go back, however, and start over again, I'd say, hey, I did this the wrong way. I think that it's possible to withdraw, to get the government out of my hair to a certain extent, to keep my kids out of the public schools without getting entangled with the FBI the way these Freemen have. And if the government could offer them some sort of a deal where they could make restitution for some of the economic irregularities that they are alleged to have been engaged in, but didn't have to go to jail. I think maybe I would look at a deal like that long and hard. Say, hey, I didn't didn't really start this off the way I should have. If I can get out of this without having to spend the rest of my life in jail, maybe I'll try to do that and then go my own way a little bit more prudently in the future.
 
 [00:30:32] Art Bell:  
 But short of a deal of that magnitude, you'd probably, in their position, fight it out.
 
 [00:30:37] William Pierce:  
-If if I were faced with spending the rest of my life in jail, I think I'd shoot it out.
+If I were faced with spending the rest of my life in jail, I think I'd shoot it out.
 
 [00:30:44] Art Bell:  
 Why is your book in its present reincarnation being published by a Jewish man?
@@ -484,7 +484,7 @@ Well, I guess it depends upon how you look at it. I think that the Unabomber was
 All right, Timothy McVeigh. For a second aside, how do you feel about the fact that your book has been embraced as sort of a bible of the extreme right? Is that upsetting to you? Pleasing to you? How do you feel about that?
 
 [00:52:17] William Pierce:  
-Well, I don't know that I have. I don't know that I am upset by this claim or or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would accept it as a Bible.
+Well, I don't know that I have. I don't know that I am upset by this claim or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would accept it as a Bible.
 
 [00:53:19] Art Bell:  
 Are you a religious man?

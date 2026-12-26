@@ -979,7 +979,7 @@ In some cases, yes. The idea is behind coping with their abduction experiences, 
 You know, Michelle, don't you? I'm sorry to interrupt, but don't you don't you worry that you're a tool of them, and that having seen them lie once, I always worry when somebody lies to me once. I never trust them again, and don't you worry that you are a tool for them in calming people, in getting people to accept this abduction. Have you ever given that any thought?
 
 [01:05:45] Michelle LaVigne:  
-You know, I have thought about that in the past, but you know what I've noticed is that if if this was something that were bad for people,
+You know, I have thought about that in the past, but you know what I've noticed is that if this was something that were bad for people,
 
 [01:05:53] Art Bell:  
 Yes,

@@ -2748,7 +2748,7 @@ Finally, I got through. Hello, Art. Hello, Mel. How are you?
 Okay.
 
 [02:44:10] Caller 24:  
-Mel. Yes. Now with this hole and these people who are on your land, you have to understand they are listening to this radio program right now. I'm sure. I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or or anything along those lines is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain.
+Mel. Yes. Now with this hole and these people who are on your land, you have to understand they are listening to this radio program right now. I'm sure. I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or anything along those lines is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain.
 
 [02:44:50] Mel Waters:  
 Oh, yeah, yeah, yeah.

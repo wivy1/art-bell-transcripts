@@ -419,7 +419,7 @@ Oh, the. I'm sorry. On the Roswell situation, what we tried to do, just for thos
 That's right.
 
 [00:36:36] Bryce Zabel:  
-That they came and presented us with what amounted to a surrender ultimatum, and that we shot at them and and took a chunk out of it, and that's why it dropped into the New Mexico desert. So your question is, was do I have any basis to allege that Harry Truman was at Roswell?
+That they came and presented us with what amounted to a surrender ultimatum, and that we shot at them and took a chunk out of it, and that's why it dropped into the New Mexico desert. So your question is, was do I have any basis to allege that Harry Truman was at Roswell?
 
 [00:36:54] Art Bell:  
 That's right.
@@ -1613,7 +1613,7 @@ Right. We can always fall back on that. So our intent would be to get into it. I
 It is, and it suggests the idea that there is now life on Mars below the surface, and in fact, life here below a mountain in New Mexico. So there, there are a million directions that you can go, and if you were to listen to people like the people that are calling tonight, probably a million ideas. Where do you get your ideas, Bryce?
 
 [01:46:39] Bryce Zabel:  
-Well, I'll take them wherever I can get them, and I'll probably use some of these tonight as well. But as to how we actually began to lay out the series, what Brent and I did is we created this timeline, and what we did is we divided it into three sections. And the first was just plain historical events, so we literally went through a lot of these chronology books and just plugged in thousands of events, and then we went through every UFO book we could get our hands on, all the blue book cases, and and you know all kinds of events, plug them in, and then we started to look for matchups between things and and connections that people haven't seen before, and created our third column, which is our Dark Skies interpretation of events.
+Well, I'll take them wherever I can get them, and I'll probably use some of these tonight as well. But as to how we actually began to lay out the series, what Brent and I did is we created this timeline, and what we did is we divided it into three sections. And the first was just plain historical events, so we literally went through a lot of these chronology books and just plugged in thousands of events, and then we went through every UFO book we could get our hands on, all the blue book cases, and and you know all kinds of events, plug them in, and then we started to look for matchups between things and connections that people haven't seen before, and created our third column, which is our Dark Skies interpretation of events.
 
 [01:47:24] Art Bell:  
 What happens when Dark Skies gets to Vietnam?
@@ -2855,7 +2855,7 @@ And I was also thinking about the how a lot of people who say that they've been 
 Yes.
 
 [02:37:01] Caller 33:  
-And I was thinking that if if everything is going in this circle and humans have already evolved and and they've come back to warn us and everything, that maybe the implants are soul catchers. You know.
+And I was thinking that if everything is going in this circle and humans have already evolved and they've come back to warn us and everything, that maybe the implants are soul catchers. You know.
 
 [02:37:16] Art Bell:  
 Well, soul catchers will be implants. There's no question about that. So your speculation is reasonable.

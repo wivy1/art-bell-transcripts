@@ -582,7 +582,7 @@ Well, I'll be talking about. It's ironic, paradoxical, although nothing surprise
 Really?
 
 [00:51:21] Edward A. Dames:  
-Yes. It was. I mentioned here before that the that it appears from our work that based upon tracking UFOs and just and describing life in the cosmos, because remote means just that remote viewing. The universe is teeming with life, as as we know, and Project Starman dealt with contact. And our assumption was based upon our remote viewing work that we could build something-a beacon, or a let's say a passive corner reflector, something that would would attract and possibly lead lead to contact.
+Yes. It was. I mentioned here before that the that it appears from our work that based upon tracking UFOs and just and describing life in the cosmos, because remote means just that remote viewing. The universe is teeming with life, as as we know, and Project Starman dealt with contact. And our assumption was based upon our remote viewing work that we could build something-a beacon, or a let's say a passive corner reflector, something that would attract and possibly lead lead to contact.
 
 [00:52:01] Art Bell:  
 Had something to do with lasers, didn't it?
@@ -720,7 +720,7 @@ Caught him in the act.
 Yeah.
 
 [01:02:32] Edward A. Dames:  
-Well, that's what remote viewing at the expert level can do. It can can look at the Wizard pulling the strings and say, "We see you," and then things change. But what we have with regard to cattle mutilations appears to be that at an extremely advanced level. I'll get into the details in a moment. Dr. Kelleher tasked me and my team with this with the north the northeast Utah case, this calf, about a year ago.
+Well, that's what remote viewing at the expert level can do. It can look at the Wizard pulling the strings and say, "We see you," and then things change. But what we have with regard to cattle mutilations appears to be that at an extremely advanced level. I'll get into the details in a moment. Dr. Kelleher tasked me and my team with this with the north the northeast Utah case, this calf, about a year ago.
 
 [01:03:03] Art Bell:  
 Oh no! See, I had no idea that had been done. No idea.
@@ -1690,7 +1690,7 @@ Yes.
 Could it be a navigational aid? Well, yeah. Pulsars, pulsars are like like beacons. To be sure, they are. Ed, what about it? Could they?
 
 [02:16:13] Edward A. Dames:  
-If if I were traveling in time through space, especially parsec distances, galaxy to galaxy or intergalaxy, if you pop out somewhere and you need to know where you are, the I think. I mean, in my limited experience as a human being, that pulsars would be a pretty darn good time reference if somebody else had already, if if you had pulsars in a register somewhere,
+If I were traveling in time through space, especially parsec distances, galaxy to galaxy or intergalaxy, if you pop out somewhere and you need to know where you are, the I think. I mean, in my limited experience as a human being, that pulsars would be a pretty darn good time reference if somebody else had already, if if you had pulsars in a register somewhere,
 
 [02:16:40] Art Bell:  
 They really would, wouldn't they?
@@ -1777,7 +1777,7 @@ It happens to me too. It's the damnedest thing. I've never remote viewed the cau
 Well, there you go. There, there is another cute little target for you.
 
 [02:19:41] Edward A. Dames:  
-It is actually an interesting one too. I like it. I like it because it deals with human potential. You know, and and if you can develop a model for something, whether it's one of the beauties of expert remote viewing, the technique itself is it's a foot in the door. If you turn your attention and and your expertise on to other areas of human potential, you can develop a model for what may be going on. If you can develop a model, then you can teach it.
+It is actually an interesting one too. I like it. I like it because it deals with human potential. You know, and and if you can develop a model for something, whether it's one of the beauties of expert remote viewing, the technique itself is it's a foot in the door. If you turn your attention and your expertise on to other areas of human potential, you can develop a model for what may be going on. If you can develop a model, then you can teach it.
 
 [02:20:11] Art Bell:  
 Is this a specific enough thing?
@@ -1905,7 +1905,7 @@ Glenn Kimball emailed me, very nice email, and asked me if I might want to parti
 Well, I don't either. Ed, is it easy to look back? Is it is easy or easier to look back than it is to look forward, or is it equally easy, or hard?
 
 [02:26:10] Edward A. Dames:  
-It's no, it's not equal. Events that haven't the sort of an event horizon that exists going forward in time for remote viewers, that doesn't exist in the past. If if we can effectively use, let's say, a team of six remote viewers to look at an and they describe an event in the future, let's say an explosion somewhere, then that event is usually a fait accompli. It's going to happen. Other otherwise, I would say that things are sometimes fuzzy in the future unless they're very big
+It's no, it's not equal. Events that haven't the sort of an event horizon that exists going forward in time for remote viewers, that doesn't exist in the past. If we can effectively use, let's say, a team of six remote viewers to look at an and they describe an event in the future, let's say an explosion somewhere, then that event is usually a fait accompli. It's going to happen. Other otherwise, I would say that things are sometimes fuzzy in the future unless they're very big
 
 [02:26:48] Art Bell:  
 And not as fuzzy in the past.
@@ -2093,7 +2093,7 @@ Shasta Dam.
 Right.
 
 [02:35:09] Edward A. Dames:  
-Let's say that the Federal Bureau of Investigation knows that already and and is watching them. Then I have just interfered with one of their operations, but I took the risk because I don't think that the FBI is on to it. Is on to it, yeah.
+Let's say that the Federal Bureau of Investigation knows that already and is watching them. Then I have just interfered with one of their operations, but I took the risk because I don't think that the FBI is on to it. Is on to it, yeah.
 
 [02:35:22] Art Bell:  
 That may well be.

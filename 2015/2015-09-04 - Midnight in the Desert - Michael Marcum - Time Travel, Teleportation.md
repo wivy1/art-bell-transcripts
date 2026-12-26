@@ -68,7 +68,7 @@ Right. That that was the first step, and if I recall correctly, you then modifie
 Yeah. Basically, I wanted to do something a little bit different, so I decided to basically take a laser and have the laser ignite the arc. So.
 
 [00:12:21] Art Bell:  
-Okay. So if if I remember correctly, the original one was about how tall? Not not that tall.
+Okay. So if I remember correctly, the original one was about how tall? Not not that tall.
 
 [00:12:27] Michael Marcum:  
 Oh yeah, it wasn't all that powerful. I mean, it was. I mean, I used clothes hanger wires, so I think it was something like a couple kilowatts.
@@ -1085,7 +1085,7 @@ All right, do me a favor and back about an inch away from the phone. Your your i
 Okay, can you hear me now?
 
 [01:03:58] Art Bell:  
-I can. Yeah, I hear you fine. It just eliminates the popping. Okay. All right. So now here we are. You're experimenting with animals. They're turning up elsewhere. They're disappearing and then turning up elsewhere. So you've got to sit down and start. I'm sure you were asking yourself, okay, so what the hell's happening here? What have I? What am I doing to these creatures? Obviously, they're okay, but is it time travel? Is it just shifting? Is it disappearance and and shifting of location? Or, I mean, you had to begin to wonder about the theory of what was going on.
+I can. Yeah, I hear you fine. It just eliminates the popping. Okay. All right. So now here we are. You're experimenting with animals. They're turning up elsewhere. They're disappearing and then turning up elsewhere. So you've got to sit down and start. I'm sure you were asking yourself, okay, so what the hell's happening here? What have I? What am I doing to these creatures? Obviously, they're okay, but is it time travel? Is it just shifting? Is it disappearance and shifting of location? Or, I mean, you had to begin to wonder about the theory of what was going on.
 
 [01:04:40] Michael Marcum:  
 Yeah, I mean, yeah, I mean, the low power tests-they were actually, well, they weren't just stopping once, like disappear in the center of the tornado and reappear, like nearby right away. Sometimes they would disappear for a minute, sometimes two minutes. So,
@@ -1989,7 +1989,7 @@ Yeah, but I guess I had two questions.
 Sure.
 
 [02:07:58] Caller 8:  
-One of them, or a question and a comment. One is that on the DARPA side of things, if they, I mean, if everything that we hear is, or even if half of what we hear is true, I would think that they wouldn't really need you. Honestly, I feel like to a certain extent, they'd probably be way beyond what you're doing, and their only interest would would be to shut you up. If anything, they probably just figured, oh, he'll burn himself up, or do it wrong, or he won't remember, or we've already done that, so we don't care.
+One of them, or a question and a comment. One is that on the DARPA side of things, if they, I mean, if everything that we hear is, or even if half of what we hear is true, I would think that they wouldn't really need you. Honestly, I feel like to a certain extent, they'd probably be way beyond what you're doing, and their only interest would be to shut you up. If anything, they probably just figured, oh, he'll burn himself up, or do it wrong, or he won't remember, or we've already done that, so we don't care.
 
 [02:08:26] Art Bell:  
 Yeah, it's kind of a good point, Mike. If you've done this,

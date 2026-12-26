@@ -81,7 +81,7 @@ Weird world of Disney.
 Because Brian De Palma, who has been for two years now shepherding this 120 million dollar mega project, ranking up there with some of the most expensive films of all time.
 
 [00:07:37] Art Bell:  
-Of all time, yeah. This is basically a movie about a mission to Mars and and then losing contact with it, and a second rescue mission going to Mars to get the first guys and find out what the hell's going on. Basically, that's right, right?
+Of all time, yeah. This is basically a movie about a mission to Mars and then losing contact with it, and a second rescue mission going to Mars to get the first guys and find out what the hell's going on. Basically, that's right, right?
 
 [00:07:51] Richard C. Hoagland:  
 Yep. Anyway, the Sunday night of the print press preview, the print press premiere, De Palma suddenly, with absolutely no excuse, cancels all of his interviews, and has steadfastly for over a week and a half now refused to talk to anybody. In fact, one report coming out of Disney this afternoon said that the night following the premiere, he got on a plane and was in Europe somewhere.
@@ -950,7 +950,7 @@ No, he didn't.
 He did not say
 
 [01:02:58] Richard Roeper:  
-He did not. And in fact, I've obtained the NASA transcripts, and you know, your enterprising listeners who know their way around the internet can get access even there to the actual transcripts of what happened. What he said after that was, you know, a lot of technical terms, just about you know how the surface of the moon felt and and things like that, and kind of describing the feeling of being on the moon. But the supposed comment about Mr. Gorsky has just lived on in infamy, and some people thought, well, he must be signaling a Russian cosmonaut, and others said, well, it has to mean something deeper than that. And according to the urban legend, just a few years ago there was supposedly a press conference where a young reporter asked Neil Armstrong at maybe a NASA reunion party or something.
+He did not. And in fact, I've obtained the NASA transcripts, and you know, your enterprising listeners who know their way around the internet can get access even there to the actual transcripts of what happened. What he said after that was, you know, a lot of technical terms, just about you know how the surface of the moon felt and things like that, and kind of describing the feeling of being on the moon. But the supposed comment about Mr. Gorsky has just lived on in infamy, and some people thought, well, he must be signaling a Russian cosmonaut, and others said, well, it has to mean something deeper than that. And according to the urban legend, just a few years ago there was supposedly a press conference where a young reporter asked Neil Armstrong at maybe a NASA reunion party or something.
 
 [01:03:42] Art Bell:  
 That's right.
@@ -968,7 +968,7 @@ Yeah, he really is. And and the folks at NASA strongly advised me that I probabl
 Just wanted to thank you, Neil. So that one-I mean, I literally get that one every day. That one is really back up and going.
 
 [01:05:23] Richard Roeper:  
-Yeah, and once again, because of the internet, I think if if not for the internet, some of these stories might finally die out. But they just keep getting reborn, and you'd think that, especially you know, the younger people who are so cynical about you know, don't believe everything you read or don't you know believe half of what you hear. You'd think people would be more jaded, but I swear they hear these stories and they still think that because it's on the internet, it must be true.
+Yeah, and once again, because of the internet, I think if not for the internet, some of these stories might finally die out. But they just keep getting reborn, and you'd think that, especially you know, the younger people who are so cynical about you know, don't believe everything you read or don't you know believe half of what you hear. You'd think people would be more jaded, but I swear they hear these stories and they still think that because it's on the internet, it must be true.
 
 [01:05:45] Art Bell:  
 Well, there's no way, is there? I mean, but but this was, of course, these went around even before the internet, not so well as today. But there must be some way to finally track down the author of this thing, somebody wrote it with feeling. I mean, they really had to think this out to get this as this good a story. And wouldn't it be wonderful to somehow find that person?
@@ -1061,7 +1061,7 @@ My wife is is half Filipino. For God's sakes, I would never write such a thing. 
 Yeah, and that's the unfortunate fallout from this art. No matter what you do, and you're doing the right thing because to ignore it is not going to make the problem go away. So you've got to put. You have done what many of these companies have done, where you just go right after the source. You try to issue the denials. You put the information on the website. You do everything you can, but you, as you know all too well, there are just going to be people who are only going to hear the urban legend and never hear the denial or never see the denial. Of course. And they're going to repeat it, and they think that they're performing some sort of information service. Well, here's what this guy said. Unfortunately, they're contributing to the problem. That's why I always caution people. It's fun to talk about these things, even to share them on the internet. But you know what? At least let people know. Hey, this is a fun urban legend. It's not true. In your case, not a fun urban legend.
 
 [01:14:58] Art Bell:  
-Yeah, there are some fun. A lot of fun urban legends, and a lot that are not so funny. They can be damaging either to people, or, as you point out, to companies. Yeah. And and there've been a lot of those. There also have been a lot of urban legends that have surrounded movies. Now, the best of those has got to be, and and you know I I'm afraid I believe this one Three, Three Men and a Baby. Now, there is it's either I don't know what it is. It's a single frame in Three Men and a Baby that would would purport to show either a cardboard cutout or a ghost, but it's only one single frame of a boy, and I don't want to attack this one until we get back because we're at the top of the hour. But I guess you're going to tell me it's not true, huh?
+Yeah, there are some fun. A lot of fun urban legends, and a lot that are not so funny. They can be damaging either to people, or, as you point out, to companies. Yeah. And and there've been a lot of those. There also have been a lot of urban legends that have surrounded movies. Now, the best of those has got to be, and and you know I I'm afraid I believe this one Three, Three Men and a Baby. Now, there is it's either I don't know what it is. It's a single frame in Three Men and a Baby that would purport to show either a cardboard cutout or a ghost, but it's only one single frame of a boy, and I don't want to attack this one until we get back because we're at the top of the hour. But I guess you're going to tell me it's not true, huh?
 
 [01:15:49] Richard Roeper:  
 Yeah, I'm afraid I'm going to have to tell you it's not true.
@@ -2043,7 +2043,7 @@ Yeah, I read an article in the L.A. Times not long ago. It said ‘Mojave Ranger
 Why? Why would they? Why would they not? Well, because they don't want people spoiling the area environmentally?
 
 [02:08:27] Chad Martin:  
-Yeah, it's a natural preserve, and it's a place. It's not a place for tourists. Don't usually go. So if if people start crowding there, that means they have to go out of their way to drive 15 miles up that road just to make sure things are right. At least 15 miles. Well, I'm sure. Yeah, it's 15 miles from the nearest paved road.
+Yeah, it's a natural preserve, and it's a place. It's not a place for tourists. Don't usually go. So if people start crowding there, that means they have to go out of their way to drive 15 miles up that road just to make sure things are right. At least 15 miles. Well, I'm sure. Yeah, it's 15 miles from the nearest paved road.
 
 [02:08:45] Art Bell:  
 What? That would not be easy to find.
@@ -3614,7 +3614,7 @@ Hello, Bill.
 One of your most fascinating guests you had was the fellow that had the hole in the earth that apparently went down forever. Is there any follow up on that?
 
 [03:10:14] Art Bell:  
-Mel, yeah, sure there was, and here it is. Mel sent me email and said he was here in the states, and he wanted to come on and give us all an update. He said that he actually he sent me one from Australia first, and then one when he actually got here, and I called Mel, and he was supposed to be on the air that night. And when I called his phone, I couldn't get Mel. And so we're supposed to have an update from Mel. And Mel, if you're out there, come on, buddy. You promised and and bailed out on me. So one can only imagine that the forces moved. I mean, my phones are monitored.
+Mel, yeah, sure there was, and here it is. Mel sent me email and said he was here in the states, and he wanted to come on and give us all an update. He said that he actually he sent me one from Australia first, and then one when he actually got here, and I called Mel, and he was supposed to be on the air that night. And when I called his phone, I couldn't get Mel. And so we're supposed to have an update from Mel. And Mel, if you're out there, come on, buddy. You promised and bailed out on me. So one can only imagine that the forces moved. I mean, my phones are monitored.
 
 [03:10:54] Caller 20 (Bill):  
 Well, I tell you, that was a fascinating story, and I kind of hope that it's true. It's kind of great.

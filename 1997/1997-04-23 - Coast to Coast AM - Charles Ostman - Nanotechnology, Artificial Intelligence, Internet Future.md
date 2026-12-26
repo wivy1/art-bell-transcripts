@@ -856,7 +856,7 @@ Yeah.
 Okay, I think the answer is that those who have will have it, and those who don't will not, and there will be bigger, more important class distinctions that make today's class distinctions look like nothing.
 
 [01:23:43] Charles Ostman:  
-If if we go down that particular branch, yes, that would be the case.
+If we go down that particular branch, yes, that would be the case.
 
 [01:23:47] Art Bell:  
 Does that answer? Does that answer your question?

@@ -98,7 +98,7 @@ No, we're like we
 Have been having
 
 [00:17:00] Edward A. Dames:  
-Weather chaos is essentially not on the horizon. It's here too. 10 years ago on your show, I said a point's going to be reached in the not too distant future where mankind will not be able to raise crops the way they used to, because the vicissitudes of the weather will will preclude us doing that. We'll have to put crops in a sealed biosphere in order to eat.
+Weather chaos is essentially not on the horizon. It's here too. 10 years ago on your show, I said a point's going to be reached in the not too distant future where mankind will not be able to raise crops the way they used to, because the vicissitudes of the weather will preclude us doing that. We'll have to put crops in a sealed biosphere in order to eat.
 
 [00:17:28] Art Bell:  
 And Ed, the problem is that the systems compound upon each other. Now, for example, we had a typhoon a couple of weeks ago, as you know, a big one. 1,000 people plus died here in the Philippines.
@@ -1137,7 +1137,7 @@ I'd like to say first of all, good morning, because I'm from New York and our ti
 Well, if that's true, I'm very angry at them. We've had a typhoon every week here lately, and so I'm angry at them.
 
 [02:24:33] Caller 25 (Darrell):  
-Okay, but it made me very curious. It made me go into an areas of which I can't get in my area because I'm in a very Christian area. I can't get a hold of like witches, warlocks, and Wiccans, and I would would like to have their views on if the government can control this. Do they feel that they have equipment that can do this, or do they have people that can actually control weather?
+Okay, but it made me very curious. It made me go into an areas of which I can't get in my area because I'm in a very Christian area. I can't get a hold of like witches, warlocks, and Wiccans, and I would like to have their views on if the government can control this. Do they feel that they have equipment that can do this, or do they have people that can actually control weather?
 
 [02:25:02] Art Bell:  
 No, I don't think so, Darrell. To be honest with you, I really don't think the government nor anybody else can control weather. Now I say that with some margin of error. The Russians have made claims about being able to control this or that. I don't know. I kind of doubt it because it's really been getting bad. It's been been getting considerably worse, hasn't it? The storms have been getting more in number, more in severity. So if they are controlling the weather, then they're either doing a lousy job of it, or they're intentionally screwing things up. First-time caller line, Rob from Clearwater, Florida.
@@ -1278,7 +1278,7 @@ Yeah, about the cyclical time phenomenon.
 Yes.
 
 [02:36:13] Caller 31 (Francis):  
-There's a time gap in between at the end of a cycle, the beginning of the other cycle, where it seems like parallel timelines come in contact, and we feel right now other timelines where there was a big catastrophe, and that's the reason why people are afraid, and fear brings out evil in people. Some people go under; they believe that we will will be destroyed. They feel their instinct tells them we're going to be destroyed. Others think that maybe.
+There's a time gap in between at the end of a cycle, the beginning of the other cycle, where it seems like parallel timelines come in contact, and we feel right now other timelines where there was a big catastrophe, and that's the reason why people are afraid, and fear brings out evil in people. Some people go under; they believe that we will be destroyed. They feel their instinct tells them we're going to be destroyed. Others think that maybe.
 
 [02:36:40] Art Bell:  
 And you think we're just feeling what came from a prior destruction? Well, that's entirely possible, and as good an answer as anybody has. Listen, ladies and gentlemen, that's it. That's all the time we've got. I appreciate being able to fill in for George with open lines. It's been fascinating. Tomorrow night we will launch the normal weekend. So, from Manila in the Philippines, I'm Art Bell. Good night.

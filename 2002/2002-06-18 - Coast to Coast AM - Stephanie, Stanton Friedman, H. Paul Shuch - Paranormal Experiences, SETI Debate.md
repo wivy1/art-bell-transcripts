@@ -1895,7 +1895,7 @@ All right, hold, both of you hold on. You agreeers, you hold on. I'm Art Bell fr
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:05:33] Art Bell:  
-These are two great men in their own fields: a nuclear physicist, Stanton Friedman, and Dr. Paul Shuch, who is headed. He has been head of the SETI League and continues to be involved in the SETI League. And they both, frankly, have a great deal in common. In fact, really, all three of us have a great deal in common in terms of what we're looking for, what we imagine might be true. So, what I think I'll do is to begin opening the phone lines for the audience and let them field your questions. That's coming right up. By the way, when I'm in the next hour, two a.m. Pacific time, in about I don't know 47 minutes or so from now, I will be myself radiating heavily on thirty-eight thirty on the seventy-five meter ham band. That's three eight three zero thirty-eight thirty on the seventy-five meter ham band. You might find it very very interesting. Ham radio is an awful lot of fun, as the good doctor I'm sure would would tell you, isn't it, doctor?
+These are two great men in their own fields: a nuclear physicist, Stanton Friedman, and Dr. Paul Shuch, who is headed. He has been head of the SETI League and continues to be involved in the SETI League. And they both, frankly, have a great deal in common. In fact, really, all three of us have a great deal in common in terms of what we're looking for, what we imagine might be true. So, what I think I'll do is to begin opening the phone lines for the audience and let them field your questions. That's coming right up. By the way, when I'm in the next hour, two a.m. Pacific time, in about I don't know 47 minutes or so from now, I will be myself radiating heavily on thirty-eight thirty on the seventy-five meter ham band. That's three eight three zero thirty-eight thirty on the seventy-five meter ham band. You might find it very very interesting. Ham radio is an awful lot of fun, as the good doctor I'm sure would tell you, isn't it, doctor?
 
 [02:06:41] H. Paul Shuch:  
 Oh, absolutely. Ham radio is a training ground for all kinds of technological careers. I mean, you and I got our start in ham radio, and look where it's taken us.
@@ -1991,7 +1991,7 @@ If I were writing
 Before,
 
 [02:11:45] H. Paul Shuch:  
-If I were writing the prime directive, I think that would be one of my basic rules. The pity of it all is we have some wonderful radio astronomy facilities in India, the GMRT, the Giant Metrewave Radio Telescope, using ropes and and stressed parabolas and trusses to pull all this stuff together very very cheaply. What we like to call the Indian rope trick. They are absolute geniuses in that part of the world at developing wonderful technology. And unfortunately, that same capacity for technology has led them to the nuclear brink.
+If I were writing the prime directive, I think that would be one of my basic rules. The pity of it all is we have some wonderful radio astronomy facilities in India, the GMRT, the Giant Metrewave Radio Telescope, using ropes and stressed parabolas and trusses to pull all this stuff together very very cheaply. What we like to call the Indian rope trick. They are absolute geniuses in that part of the world at developing wonderful technology. And unfortunately, that same capacity for technology has led them to the nuclear brink.
 
 [02:12:15] Art Bell:  
 Yeah.
@@ -2225,7 +2225,7 @@ I'm well aware.
 Yeah, not in great health. I know. But I was the first to publish about the star map work that leads us back to Zeta Reticuli, and I want to correct. I made a a boo boo earlier. I said that from a planet around one of the two Zeta One or Zeta Two Reticuli, looking at the other, I said it was twenty-five to thirty-five times brighter than Sirius. What I meant was 25 to 30 times what I should have said, brighter than Venus, and 350 times as bright as Sirius.
 
 [02:34:37] Art Bell:  
-All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem like a fertile ground, and and since you're separate from the SETI Institute and and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and could they please point that direction and do some real careful listening?
+All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem like a fertile ground, and and since you're separate from the SETI Institute and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and could they please point that direction and do some real careful listening?
 
 [02:35:06] H. Paul Shuch:  
 Well, of course, the SETI League has no direct influence on the star targets, the catalogs.
@@ -2237,7 +2237,7 @@ No, no, no, no. Forget the forget the institute. I'm talking about the SETI leag
 I don't think we have the resources to do targeted searching with our small dishes. If we did, certainly Zeta Reticuli would be on our target list, along with several other very interesting stars. And if we get larger facilities, we'll certainly be looking at stars in both the northern and the southern skies. Specific interesting stars, and Zeta Reticuli would be on that list.
 
 [02:35:37] Art Bell:  
-Well, Doctor, if if that's true, and it would be near the top of your list, then why is it not at the top of the SETI Institute's list?
+Well, Doctor, if that's true, and it would be near the top of your list, then why is it not at the top of the SETI Institute's list?
 
 [02:35:44] H. Paul Shuch:  
 You'll have to ask Seth next time he's on the program. I don't know.

@@ -2011,7 +2011,7 @@ We have seen two. One was a triangular craft which flew directly over our heads.
 That's what I thought this was, and I was sitting on the hood of my car, and people are driving by, and no one else is stopping, and it's like, okay, you know, I just wish someone else had seen it with me, but but I still don't believe it was a military craft. I've never seen anything move like that, and I've seen Harriers do their vertical lift, and they're not silent. So,
 
 [02:02:17] Art Bell:  
-Well, I appreciate your call and your comment. I too cannot. Well, I can't discount the possibility that it was a military craft. It could be, but I don't think that's what I saw. I mean, it could be, and that's just it's got to remain an open possibility. After all, I do live in an area where experimental craft are regularly exercised. We get to see them, so it could could be, but I don't know. It was close to nothing that I can even imagine we actually have. Wildcard line, you're on the air. Hello.
+Well, I appreciate your call and your comment. I too cannot. Well, I can't discount the possibility that it was a military craft. It could be, but I don't think that's what I saw. I mean, it could be, and that's just it's got to remain an open possibility. After all, I do live in an area where experimental craft are regularly exercised. We get to see them, so it could be, but I don't know. It was close to nothing that I can even imagine we actually have. Wildcard line, you're on the air. Hello.
 
 [02:02:50] Caller 23 (Teresa):  
 Yeah. Hi, Art.

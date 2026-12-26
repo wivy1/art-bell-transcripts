@@ -419,7 +419,7 @@ Or general or or some kind of you know Patrick Henry.
 Same problem channeling.
 
 [00:26:18] James R. Lewis:  
-Yes, and but I think if you look at what the association of past life therapies and research, I think that's what they're called. The evidence they produce is that most most of the people who they regress turn out to be you know just Joe the farmer or barmaid or or somebody, and their evidence is a lot more more convincing to me than a lot of the flashier kinds of things, and I think that I mean I guess I tend to believe in reincarnation and-
+Yes, and but I think if you look at what the association of past life therapies and research, I think that's what they're called. The evidence they produce is that most most of the people who they regress turn out to be you know just Joe the farmer or barmaid or somebody, and their evidence is a lot more more convincing to me than a lot of the flashier kinds of things, and I think that I mean I guess I tend to believe in reincarnation and-
 
 [00:26:58] Art Bell:  
 Okay, then my question stands. Or then you agree with me. People say conscious will that we continue. To me, a continuation, and maybe it's just not enough enough depth of understanding on my part, but a continuation would entail a continuation of conscious awareness as we now understand it, and that doesn't seem to fit into the reincarnation philosophy.
@@ -511,7 +511,7 @@ Well, to tell you what I believe, I believe that when I die,
 Yes,
 
 [00:32:25] James R. Lewis:  
-I will go, you know, into a realm of light and communicate with people I knew from the past. I will still be in a state of full consciousness or or even fuller consciousness there, and interact and communicate with people and in a in a kind of in a spiritual realm that's a highly refined state that I really don't. I really don't know what what what my what I will see or anything like that.
+I will go, you know, into a realm of light and communicate with people I knew from the past. I will still be in a state of full consciousness or even fuller consciousness there, and interact and communicate with people and in a in a kind of in a spiritual realm that's a highly refined state that I really don't. I really don't know what what what my what I will see or anything like that.
 
 [00:33:08] Art Bell:  
 Well, you no doubt have interviewed people who have seen things. Stand by just one moment, Doctor. We'll be right back to you. We're speaking with Dr. James R. Lewis, who has written along with other things, the Encyclopedia of Afterlife Beliefs and Phenomena. Let's look very carefully into all of this. Right back.
@@ -1287,7 +1287,7 @@ And it's interesting that you find even a few cases of that back in the 19th cen
 Is that something embraced by the Native American belief system?
 
 [01:32:03] James R. Lewis:  
-Well, I don't think that Native Americans would would talk in terms of other planets. I think that they would conceptualize it differently in terms of other other realms.
+Well, I don't think that Native Americans would talk in terms of other planets. I think that they would conceptualize it differently in terms of other other realms.
 
 [01:32:18] Art Bell:  
 Their association would be more, but closer to the Earth. Stand by, doctor. I'll be right back to you.

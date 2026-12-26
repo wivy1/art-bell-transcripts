@@ -395,7 +395,7 @@ You know it would definitely present a scope of problems for them.
 Oh, I'm sure that they would sit in their think tanks back there and conclude much of the Western U S. is going to disappear. To announce now weeks ahead of time that it's going to occur might save some lives, or it might cost more lives in terms of people tromping over each other and anarchy and trying to get out of the way of this thing with the population shifts. They might conclude it would be better to say nothing.
 
 [00:29:56] Lori Toye:  
-Absolutely, absolutely, and and just let it happen and and that's sort of hopeless in a sense. That's hopeless for us people who are getting that something is going on, and we feel like we're victims. We wonder, well, what can we do with this type of thing?
+Absolutely, absolutely, and and just let it happen and that's sort of hopeless in a sense. That's hopeless for us people who are getting that something is going on, and we feel like we're victims. We wonder, well, what can we do with this type of thing?
 
 And and that's part of the process that we feel we really help with here at I Am America is that we feel right now all the choices that we make in living our lives make a difference in the overall scheme of things.
 
@@ -697,7 +697,7 @@ Could that be in our future?
 [00:52:33] Lori Toye:  
 Not, no, not presently. It's not. Of course, it is because everything has a timing or a sattva, a rhythm that we talked about.
 
-But here's something really interesting to bring this into real layman's terms, so so people can can grasp the scope of what can happen if we get shifting of the poles and that kind of stuff that are all on the I Am America map.
+But here's something really interesting to bring this into real layman's terms, so so people can grasp the scope of what can happen if we get shifting of the poles and that kind of stuff that are all on the I Am America map.
 
 I'm going to read you a little note I pulled here. Scientists have long questioned how Lake Titicaca could have the remnants of a very ancient city nearby when its elevation couldn't even grow corn. The city was real close near to it. They've got an elevation of about 12,000 feet. Its chemical composition and fauna also resembled an ancient ocean. Research now tells the incredible story. Millions of years ago, before our own moon was caught by the Earth, another moon circled dangerously close, pulling ocean waters towards the equator. So we had another moon, not the moon we have now.
 
@@ -1490,7 +1490,7 @@ Can they be, Lori?
 What is this question again?
 
 [01:35:13] Art Bell:  
-Biblical creation and and evolution. Do you see that they can be reconciled or not?
+Biblical creation and evolution. Do you see that they can be reconciled or not?
 
 [01:35:22] Lori Toye:  
 Oh, absolutely.
@@ -1740,7 +1740,7 @@ And which side of that line do you live on?
 [01:46:38] Lori Toye:  
 Actually, we live right on the line, and you know that that coastline, and of course, that's taking the prophecies literally, is pretty ambiguous.
 
-In fact, I noticed when I was working with maps that boundaries could could change according to perspective and everything.
+In fact, I noticed when I was working with maps that boundaries could change according to perspective and everything.
 
 And I really do feel that this map is a generalization of what could happen. I think if we go into a time of cataclysmic Earth changes prophecy here, that those coastlines could vary quite distinctively.
 

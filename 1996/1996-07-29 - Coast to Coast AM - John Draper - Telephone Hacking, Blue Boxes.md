@@ -4300,7 +4300,7 @@ I've known quite some time that ever since they did the 10 xxx codes, so it's li
 Yes.
 
 [02:41:49] John Draper:  
-A lot of the hotel PBXs were programmed to ignore those, and turns out that a lot of hackers would would go to a hotel phone and do one oh xx seven, and dial out on the hotel phone. It would know it wouldn't know how to handle it, so it just put the call through.
+A lot of the hotel PBXs were programmed to ignore those, and turns out that a lot of hackers would go to a hotel phone and do one oh xx seven, and dial out on the hotel phone. It would know it wouldn't know how to handle it, so it just put the call through.
 
 [02:42:07] Art Bell:  
 So in other words, that that guy whose hotel manager was going crazy probably was correct. That's how they did it.

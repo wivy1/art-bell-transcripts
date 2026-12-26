@@ -397,7 +397,7 @@ Certainly, certainly a one of a kind. But I don't know if you've ever read any o
 What aspect of Malachi have you not heard?
 
 [00:34:30] Caller 6 (Wes):  
-Well, what it basically involves around involved is his work with the, I guess, the higher levels of the Vatican. He doesn't go into to his his his actual dealings with it, but in the books that I've read, but he kind of really just more describes the Vatican's view on politics and and the state of the world and where the world's headed in general.
+Well, what it basically involves around involved is his work with the, I guess, the higher levels of the Vatican. He doesn't go into to his his his actual dealings with it, but in the books that I've read, but he kind of really just more describes the Vatican's view on politics and the state of the world and where the world's headed in general.
 
 [00:34:54] Art Bell:  
 Right.
@@ -409,7 +409,7 @@ And anyway, I've read two in particular, which really seem to talk talk about th
 Yes.
 
 [00:35:07] Caller 6 (Wes):  
-And I was just curious if I sent you some questions that would kind of that were drawn from the the both of those books, if if you might just kind of look over them sometime and see what you think. They're kind of interesting. It's really I find.
+And I was just curious if I sent you some questions that would kind of that were drawn from the the both of those books, if you might just kind of look over them sometime and see what you think. They're kind of interesting. It's really I find.
 
 [00:35:17] Art Bell:  
 Look, if they're good questions, how about if I just ask Malachi when I have him back on?

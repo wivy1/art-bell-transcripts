@@ -874,7 +874,7 @@ You know something about our space program? If there were an object out there, a
 Probably not. If you had years of warning, you could go out and perhaps stick a little rocket engine on the thing and give it a bit of a nudge. If you give it a bit of a nudge now, 50 years from now, that nudge makes a big difference. If, on the other hand, you have a few weeks of warning, there's probably not much you can do. Theoretically, you could maybe launch a few nuclear warheads at the thing. What's going to happen is you're going to break it into a few smaller fragments. So you have a choice: you have one real big object coming at you. Do you want a half dozen smaller ones coming at you?
 
 [01:07:08] Art Bell:  
-Is there a big difference? In other words, would would one larger object be a total planet killer? If you divided that into six objects, then are you better off, or does it just take out more cities on more continents?
+Is there a big difference? In other words, would one larger object be a total planet killer? If you divided that into six objects, then are you better off, or does it just take out more cities on more continents?
 
 [01:07:25] Alan Hale:  
 A large object hitting you, say, you know, six mile across object, would probably be a planet killer at least in terms of the significant life forms on the planet.
@@ -991,7 +991,7 @@ It's somewhere in that ballpark, I believe.
 Mm-hmm. All right. So your forecast for this comet, and this surprised me when we talked the other day. I had thought that around April 1st at the latest it would be at its brightest, but that is not necessarily so. And the truth is, you said it could continue to brighten through April. Is that right?
 
 [01:13:58] Alan Hale:  
-Through part of April. My feeling is is well, its brightest will probably be right at the near the very beginning of April. It may start to fade slowly, although with who knows? Again, these comets do weird things from time to time. But the tail development will will probably be better towards the middle of April. I mean, that's I'm kind of assuming here that comet's going to behave like a typical comet and, of course, get dangerous after a while. But the comet should be a brilliant object at least through the end of April, at least, and will actually still be bright, although fading by May and June still. But
+Through part of April. My feeling is is well, its brightest will probably be right at the near the very beginning of April. It may start to fade slowly, although with who knows? Again, these comets do weird things from time to time. But the tail development will probably be better towards the middle of April. I mean, that's I'm kind of assuming here that comet's going to behave like a typical comet and, of course, get dangerous after a while. But the comet should be a brilliant object at least through the end of April, at least, and will actually still be bright, although fading by May and June still. But
 
 [01:14:39] Art Bell:  
 All right, we will not pass, or will we, through the orbit of Hale-Bopp?
@@ -3537,7 +3537,7 @@ He can he can make the sound of a quail and he bobs his head like a quail. So he
 Is, and I think a quicken is a great name for it.
 
 [03:08:21] Caller 34 (Ed):  
-Yeah, and you know, I mean, my cat never sent me a thing about murdering, but he almost like wanted to like murder the computer. I guess he thinks I spend too much time on it because he almost like deleted my Netscape one time by deciding to I don't know how they did this, but walked across the keyboard enough and and hit the mouse, and it was almost ready to send it off into La La Land.
+Yeah, and you know, I mean, my cat never sent me a thing about murdering, but he almost like wanted to like murder the computer. I guess he thinks I spend too much time on it because he almost like deleted my Netscape one time by deciding to I don't know how they did this, but walked across the keyboard enough and hit the mouse, and it was almost ready to send it off into La La Land.
 
 [03:08:42] Art Bell:  
 Well, maybe the cat knows more than you do.

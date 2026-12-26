@@ -1493,7 +1493,7 @@ You planning to do anything with them?
 I have not yet decided what to do them.
 
 [01:29:26] Caller 27:  
-Yeah, and another thing too, Art. A couple of weeks ago, when they spent they sent that space shuttle up, you told us what time to look outside. I was wondering if if it's going to be the same way again, and would you let me know? You let us know.
+Yeah, and another thing too, Art. A couple of weeks ago, when they spent they sent that space shuttle up, you told us what time to look outside. I was wondering if it's going to be the same way again, and would you let me know? You let us know.
 
 [01:29:39] Art Bell:  
 You know I will.
@@ -1959,7 +1959,7 @@ And I described what I had seen, and they were looked like big white balloons, r
 So what? What did Hamilton say?
 
 [01:45:29] Caller 33 (Gloria):  
-Well, they didn't say anything. They just thanked us for the call. They sent planes up to observe them and and to see what they were.
+Well, they didn't say anything. They just thanked us for the call. They sent planes up to observe them and to see what they were.
 
 [01:45:38] Art Bell:  
 Did they stay there while the Hamilton?
@@ -3257,7 +3257,7 @@ Hi. Good evening, Art. Hi. I'd like to. I got a question for you.
 Yes.
 
 [02:33:03] Caller 58:  
-It's about the president and and what happened. Now, is obstruction of justice by a president is that an impeachable offense?
+It's about the president and what happened. Now, is obstruction of justice by a president is that an impeachable offense?
 
 [02:33:11] Art Bell:  
 Yes, it is.

@@ -95,7 +95,7 @@ Well, then you're not listening, sir.
 Okay.
 
 [00:25:25] Art Bell:  
-Thank you. See, I happen to know he's in Las Vegas. I happen to know Las Vegas doesn't come on the air for another hour or so. Now he could could have been listening somewhere else, but I knew he wasn't. Ah, not if he had to ask. Are we talking about the comet that's going? No, we're not. Mm hmm.
+Thank you. See, I happen to know he's in Las Vegas. I happen to know Las Vegas doesn't come on the air for another hour or so. Now he could have been listening somewhere else, but I knew he wasn't. Ah, not if he had to ask. Are we talking about the comet that's going? No, we're not. Mm hmm.
 
 [00:25:43] Art Bell:  
 First-time caller line, you're on the air. Hello.

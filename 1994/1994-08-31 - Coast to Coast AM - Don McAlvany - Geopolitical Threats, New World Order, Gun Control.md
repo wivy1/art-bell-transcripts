@@ -602,7 +602,7 @@ If you could get out of- now, I'm speaking to a lot of people in a lot of cities
 [01:10:06] Don McAlvany:  
 Yeah, I certainly would. Let me tell you what I did a few years ago. I had a I had my precious metals company and my in my publishing company in Denver. I really began to get nervous. I mean, the crime, the gang warfare, the you know, it was just you know, it was getting bad. And as you know, 90% of Americans live in major cities, and that's where the the New World Order is going to try to control them. It's going to be easier to bottle up and control people in the cities. Much harder in the countryside.
 
-So I bit the bullet and I moved about 50 miles out of Denver. I moved out in the country. I wasn't that far out. I commuted. It took me about forty-five minutes to an hour, depending on traffic, to get into town. I drive kind of fast, and and and. But we got 10 acres. I cut my I cut my real estate buster my mortgage payment by probably 60% because real estate was cheaper in the country, and I got a smaller house. I didn't need as big a house, so I still had a mortgage, but I you know I cut it way down. You know, my kids were able to get horses. When I lived in town, I couldn't let my kids play in the front yard because they kidnapped people and and stuff. So that was a great step.
+So I bit the bullet and I moved about 50 miles out of Denver. I moved out in the country. I wasn't that far out. I commuted. It took me about forty-five minutes to an hour, depending on traffic, to get into town. I drive kind of fast, and and and. But we got 10 acres. I cut my I cut my real estate buster my mortgage payment by probably 60% because real estate was cheaper in the country, and I got a smaller house. I didn't need as big a house, so I still had a mortgage, but I you know I cut it way down. You know, my kids were able to get horses. When I lived in town, I couldn't let my kids play in the front yard because they kidnapped people and stuff. So that was a great step.
 
 And anybody anybody who says, well, I got I got I work in downtown Las Vegas or Portland, Oregon or Dallas, or whatever, and I, you know, and I can't give up my job. Okay, I understand. If you can't, you probably could, but people think they can't, and because they're in their comfort zone, they don't want to move out. Fine, but you could still move an hour away, and you could take the effort to commute in. You can listen to tapes on the radio.
 
@@ -680,7 +680,7 @@ The political left control the levers of power in this country, but they only ha
 
 Okay, and and so so our side has 5 or 10%. Now, unfortunately, in the middle are the 80 to 90% of the sheeple, the sheep, the people who don't think. The masses. Every civilization which is in decline has the great majority who don't think, and so the balance of power either goes between our 5 or 10% or their 5 or 10%. The difference is they control all the levers of power right now, and we don't. We do we do not control power in the United States. Our side, but we have made major inroads in the communications area and the homeschooling area.
 
-They don't know how to disarm the American people. They're going to try, and they're going to run run flat into a brick wall when they try. I believe, and so there are major obstacles, and and as as you and I both have agreed, major confrontation is coming over the next three or four years. How it will turn out, I don't know. As George Washington said, the event is in the hand of God. I don't know how it's going to turn out, but I do believe that if if more Americans don't wake up, we could very well lose all of our freedom and be served in the New World Order.
+They don't know how to disarm the American people. They're going to try, and they're going to run run flat into a brick wall when they try. I believe, and so there are major obstacles, and and as as you and I both have agreed, major confrontation is coming over the next three or four years. How it will turn out, I don't know. As George Washington said, the event is in the hand of God. I don't know how it's going to turn out, but I do believe that if more Americans don't wake up, we could very well lose all of our freedom and be served in the New World Order.
 
 [01:21:15] Art Bell:  
 Well, on the negative, on the negative side of things, what worries me is I'm going to drag you back to Waco for a second. Waco occurred. These people were literally burned out. I've felt that if they had a cross on top of that building, they never could have stood the pictures of the tanks crushing a building with a cross. But nevertheless, they did. The burning occurred. It was awful. In my opinion, it was murder.
@@ -709,7 +709,7 @@ Because they can with all the mendacity that the thinking people in your audienc
 Now the one way that they will get Bill Clinton is if the establishment decides to take him down. If they decide, look, people all over the world and in countries all over the world are laughing at us, and it's actually causing a little embarrassment for the New World Order. This is the man that's leading the American branch of the New World Order, and he's a buffoon.
 
 [01:24:26] Art Bell:  
-Well, that'll only occur if if he goes too far too fast.
+Well, that'll only occur if he goes too far too fast.
 
 [01:24:30] Don McAlvany:  
 True, or if he becomes too much of an embarrassment, and they say, "Look, we got it. We got to pull the plug on this guy." And and so if the establishment decides to get rid of him, and you'll know, you'll see him being massively attacked in the New York Times and the establishment media.
@@ -862,7 +862,7 @@ Everett, Washington.
 Everett. All right, go ahead.
 
 [01:40:38] Caller 1:  
-Well, I think on the on the medical, you know, the health bill and the crime bill, both they can be boiled down with you know free enterprise. If if you ban these guns, people make these guns, and that's their enterprise, that's their livelihood. If you ban that, you're banning their livelihood.
+Well, I think on the on the medical, you know, the health bill and the crime bill, both they can be boiled down with you know free enterprise. If you ban these guns, people make these guns, and that's their enterprise, that's their livelihood. If you ban that, you're banning their livelihood.
 
 The same way with health, if everyone is supposed to be guaranteed health benefits or whatever, that's just like all the doctors and the health providers are are slaves or whatever. You know, they have to do it.
 
@@ -998,7 +998,7 @@ The massive amount of when they when they go into his office and they start all 
 Why are they- Why are they ignoring the testimony of this late witness who saw the bodies, saw the hands in a different position, saw a lot, and they seem to be just ignoring it? How come?
 
 [01:57:20] Don McAlvany:  
-They don't want the- They don't want the truth to come out, and even the Republicans are not pursuing this thing like they should. The Republicans could could have put this guy down so long ago. They keep helping him along, and they have they have they they have no smell for blood. They could end this presidency if they had chosen to do so, and even they don't want to do so. They're going to ignore that witness as much as they can.
+They don't want the- They don't want the truth to come out, and even the Republicans are not pursuing this thing like they should. The Republicans could have put this guy down so long ago. They keep helping him along, and they have they have they they have no smell for blood. They could end this presidency if they had chosen to do so, and even they don't want to do so. They're going to ignore that witness as much as they can.
 
 It may be that this thing gets away from him. I don't know. I have friends in Washington that believe that between Whitewater, then it's Vince Foster murder, and all all the bimbo eruptions, et cetera, et cetera, that that he can't survive. I'm not so sure. I hope they're right. I'm not so sure. We'll have to see this guy. Their ability to cover up is great, and witnesses die very quickly. Let me give you a story. The a friend of mine knows the editor of the Washington Times.
 

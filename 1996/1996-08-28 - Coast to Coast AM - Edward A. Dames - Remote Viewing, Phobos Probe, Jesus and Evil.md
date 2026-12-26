@@ -476,7 +476,7 @@ Just dead water. Well, because many of the organisms that live in the water, the
 Well, dead water, widespread dead water, would lead to dead people.
 
 [00:45:26] Edward A. Dames:  
-Well, here we're only we're talking about lush green plant growth surrounding ponds and streams that have nothing in them. The plants are going to love this. Many many plants will will thrive under these in these circumstances. And you know what else will thrive? That blue-green algae.
+Well, here we're only we're talking about lush green plant growth surrounding ponds and streams that have nothing in them. The plants are going to love this. Many many plants will thrive under these in these circumstances. And you know what else will thrive? That blue-green algae.
 
 [00:45:45] Art Bell:  
 Mm.
@@ -500,7 +500,7 @@ Doesn't it? But that-that's the very bottom of the food chain, and in the oceans
 For those who don't know, by the way, we are in the mid latitudes. For your reference, those of you who are listening in the U.S. We're in the mid latitudes, so that affects us. So a very serious environmental crisis ahead. Avertible? No, no.
 
 [00:47:21] Edward A. Dames:  
-Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would would happen if we continued to abuse our environment, we are not together as a group of nations enough to agree to have prevented the problem. There's no. There would have been no remedial action that would have been practical. Do
+Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would happen if we continued to abuse our environment, we are not together as a group of nations enough to agree to have prevented the problem. There's no. There would have been no remedial action that would have been practical. Do
 
 [00:47:51] Art Bell:  
 You have any idea when we pass the point of no return?
@@ -908,7 +908,7 @@ Sure on what exactly what context.
 Well, all right, he was talking about the collective unconscious.
 
 [01:21:22] Edward A. Dames:  
-Are we tainting it? If we're all immersed as individuals, our individual consciousnesses and and our collective unconsciousness as an extension of that, we're immersed in the collective. Then anything we do is going to affect that that matrix, that library. So I think that as a, for instance, in modern times, as a race, our collective consciousness and possibly unconscious is chaos. Take a look around you. Is that where we're going for our information? I don't think so. I think that it's at another level, and I don't want to get into that too much now because it gets into the eschatological and theoretical concepts that we cover in our initial instruction in class, and it is complex. But tainting, yes, I think that all of us, as individuals and en masse, affect the collective unconscious. We're all tainting it. Every time we see a movie that's violent, every time we make some create violence, that becomes our collective. So we're tainting it all the time.
+Are we tainting it? If we're all immersed as individuals, our individual consciousnesses and our collective unconsciousness as an extension of that, we're immersed in the collective. Then anything we do is going to affect that that matrix, that library. So I think that as a, for instance, in modern times, as a race, our collective consciousness and possibly unconscious is chaos. Take a look around you. Is that where we're going for our information? I don't think so. I think that it's at another level, and I don't want to get into that too much now because it gets into the eschatological and theoretical concepts that we cover in our initial instruction in class, and it is complex. But tainting, yes, I think that all of us, as individuals and en masse, affect the collective unconscious. We're all tainting it. Every time we see a movie that's violent, every time we make some create violence, that becomes our collective. So we're tainting it all the time.
 
 [01:22:33] Art Bell:  
 Well, if that's the case, then what has this recent blockbuster movie ID4 done to the collective unconsciousness regarding extraterrestrials?
@@ -962,7 +962,7 @@ Okay. And the other question was, he speaks about these things so matter-of-fact
 Sure they are.
 
 [01:25:43] Caller 10:  
-And what I wanted to know is, did he have some kind of a mechanism, a physical mechanism, some physics we don't understand yet, by which this remote viewing or other paranormal things might might happen?
+And what I wanted to know is, did he have some kind of a mechanism, a physical mechanism, some physics we don't understand yet, by which this remote viewing or other paranormal things might happen?
 
 [01:25:55] Edward A. Dames:  
 We use no equipment.
@@ -1085,7 +1085,7 @@ And I was wondering if either you or your guest had been listening to Paul Harve
 Well, you know what we're talking about, then, Major. I had not heard that story, but I take her on her word that Paul Harvey did report on it. That's an amazing story. Again, we come back to the. I think the Chupacabra. There is something out there, Major. There's
 
 [01:35:17] Edward A. Dames:  
-Something that that is that esoteric in nature. We can pin it down. We'll take some work, but a report like this, that this is an actual event, would would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our ongoing Chupacabra work if this were a real event that police agencies could not solve.
+Something that that is that esoteric in nature. We can pin it down. We'll take some work, but a report like this, that this is an actual event, would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our ongoing Chupacabra work if this were a real event that police agencies could not solve.
 
 [01:35:54] Unknown Speaker 3:  
 Wow.

@@ -52,7 +52,7 @@ Well, the most compelling reason I think today is to get on the internet, which 
 Right?
 
 [00:08:00] Brian Hammerstein:  
-And I went to the radio broadcasting section, thinking I might be able to learn something that would would help me in tonight's enterprise. And I found a message from a person who was asking if anyone could recommend a late-night talk show to put on his radio station, and I, of course, indicated that the Art Bell program might be something he should consider. But the point is, of course, the point is that someone like yourself, who would benefit from that contact, really should be on the internet, and that goes really for every other area of endeavor. Whether you are a banker, a lawyer, a doctor, just an average person, salesman, garbage man, teacher, homemaker-does it matter? Because there's so much opportunity to exchange information and advice with other people. One of these 25 million people on this network will probably have something that could benefit or interest you.
+And I went to the radio broadcasting section, thinking I might be able to learn something that would help me in tonight's enterprise. And I found a message from a person who was asking if anyone could recommend a late-night talk show to put on his radio station, and I, of course, indicated that the Art Bell program might be something he should consider. But the point is, of course, the point is that someone like yourself, who would benefit from that contact, really should be on the internet, and that goes really for every other area of endeavor. Whether you are a banker, a lawyer, a doctor, just an average person, salesman, garbage man, teacher, homemaker-does it matter? Because there's so much opportunity to exchange information and advice with other people. One of these 25 million people on this network will probably have something that could benefit or interest you.
 
 [00:09:05] Art Bell:  
 Oh, I have found I'm on internet now. I'm on I've joined America Online.
@@ -475,7 +475,7 @@ There are two ways of getting into computers, and I don't want to scare people, 
 No, and you don't need to learn a computer language to make business from using a computer. Because there are so many programs that don't require programming, but that require a certain level of skill that really anyone can acquire if they're willing to take the time.
 
 [00:37:56] Art Bell:  
-See, that that really is it. That's what I'm trying to do here. Is I'm trying to remove some of the fear that so many people who actually they have a prejudice. I guess you've run into them, Brian. They have a prejudice against computers, and it's born of an ignorance and and almost a fear, and so they're almost anti-computer, Brian. Do you know those kind of people?
+See, that that really is it. That's what I'm trying to do here. Is I'm trying to remove some of the fear that so many people who actually they have a prejudice. I guess you've run into them, Brian. They have a prejudice against computers, and it's born of an ignorance and almost a fear, and so they're almost anti-computer, Brian. Do you know those kind of people?
 
 [00:38:17] Brian Hammerstein:  
 Well, my mother used to be one of those people, and I-I sent her a PowerBook, an Apple PowerBook, against her will, and I-I said I really love you to try this, so you can understand the kinds of things that I do. And she was extremely reluctant. Now, my father is complaining because he can't tear her away from it. She just loves it, and she's just doing word processing and spreadsheets and so on. She's organized all of her financial affairs on it. And this is a woman who taught elementary school for 20 years.
@@ -2721,7 +2721,7 @@ I don't buy that. I don't buy that. No, I tell you what, we're very liberal up h
 That's exact, and that's all it is.
 
 [02:21:37] Caller 34 (James):  
-Yeah, that's all it is. It's so frustrating. It's so frustrating. But I've already, I've got a Russian SKS on layaway. If if they pass it before it takes effect, I'm buying it.
+Yeah, that's all it is. It's so frustrating. It's so frustrating. But I've already, I've got a Russian SKS on layaway. If they pass it before it takes effect, I'm buying it.
 
 [02:21:48] Art Bell:  
 All right. Thanks. Thanks very much for the call. That's my inclination to go and buy another gun. Go and buy another assault rifle. Just to have it, just because they're going to pass the ban.

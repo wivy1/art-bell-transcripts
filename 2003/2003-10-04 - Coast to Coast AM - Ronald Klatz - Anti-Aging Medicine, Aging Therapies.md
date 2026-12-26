@@ -859,7 +859,7 @@ Is it?
 Of course it is, because before Viagra came along, what did we have? You got into your 50s or 60s, and the little guy just wouldn't get up and you know and salute anymore. You know, was tired all the time, and your wife was upset, or your girlfriend was even more upset, and you know, guys just you know felt like there was something missing. Now you take a little pill, and it's not just Viagra. Now we have three or four different substances that do all do the same thing equally as well.
 
 [01:23:28] Art Bell:  
-I've heard there's a pill now for the entire weekend. I mean, you take this baby on Friday and and it's party time all weekend long.
+I've heard there's a pill now for the entire weekend. I mean, you take this baby on Friday and it's party time all weekend long.
 
 [01:23:36] Ronald Klatz:  
 Yeah, that really is true. It's really true. And so now you can at least with one system of the body literally reverse time. You can perform as well as you did when you're 20.

@@ -100,7 +100,7 @@ And I think that the want to take a ride actually came from that.
 Jonathan Reed.
 
 [00:31:23] Caller 2 (Paul):  
-Yeah. Whatever happened? I mean, I never heard, and I apologize if if this you know had been debunked or whatever. But whatever happened to those guys? I mean, I know-
+Yeah. Whatever happened? I mean, I never heard, and I apologize if this you know had been debunked or whatever. But whatever happened to those guys? I mean, I know-
 
 [00:31:31] Art Bell:  
 Well, there's a lot. Look, there a lot of debunking went on. People claim to have seen people working in jobs and all all kinds of things. But as far as I'm concerned, it's still, as they say, in my gray box. There is not one thing that has not been debunked. I mean, look at Roswell. Look at anything really that you want to talk about. You know, if the debunkers want to go to work on something like that, they can absolutely ruin it.
@@ -1220,7 +1220,7 @@ Yeah, and well, I mean, I don't, I'm not quite sure how to answer that, but you 
 That's why I kind of rephrased the question.
 
 [02:31:53] Peter von Puttkamer:  
-Are you know one of the reasons? I mean, we go, you know, we go into deep ocean. I mean, it's not that difficult to you know go into a submersible and go down you know 20,000 feet nowadays, right? But going into a cave is an extreme environment for humans, and it's very difficult. You can't rapidly travel into a cave. It's a slow process of you know figuring out. First of all, getting in on the surface level, and then figuring out how hostile it is as you go in, and if you're going to need breathing apparatus and and this sort of thing. But all I'll tell you is, unlike the movies, caves aren't all lit up like in the Star Trek movies. It's darn black in there, and you better have two or three backup lights when you go in because once you.
+Are you know one of the reasons? I mean, we go, you know, we go into deep ocean. I mean, it's not that difficult to you know go into a submersible and go down you know 20,000 feet nowadays, right? But going into a cave is an extreme environment for humans, and it's very difficult. You can't rapidly travel into a cave. It's a slow process of you know figuring out. First of all, getting in on the surface level, and then figuring out how hostile it is as you go in, and if you're going to need breathing apparatus and this sort of thing. But all I'll tell you is, unlike the movies, caves aren't all lit up like in the Star Trek movies. It's darn black in there, and you better have two or three backup lights when you go in because once you.
 
 [02:32:47] Art Bell:  
 It's very good point, Peter. And most of the motion pictures, they have this fortunate, lucky luminous substance on the walls that lights their way the whole way down. No, what I was asking, Peter, let me try again: is whether the cavers that you talked to think that there may be somewhere sort of the Holy Grail of caves, something that would go very, very deep into the earth, much deeper than man has been.
@@ -1262,7 +1262,7 @@ Now, what about if and
 We're going to go up there and find our own life?
 
 [02:37:00] Caller 12:  
-Yeah, what about if if these microbes were exposed to a city like New York, where everything is concrete or brick?
+Yeah, what about if these microbes were exposed to a city like New York, where everything is concrete or brick?
 
 [02:37:08] Art Bell:  
 Okay, whether they could even survive outside of this little environment that they're in, I don't know, and I guess Peter doesn't know, and I'm not sure we want to find out.

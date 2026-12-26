@@ -578,7 +578,7 @@ Yes, I'm talking about a lot of scattered shotgun, quilt work, patchwork type of
 Are we going to be able to continue to live above ground, or are we going to have to abandon above ground life?
 
 [01:09:14] Edward A. Dames:  
-Above ground structures will will have to be made. This is why research like Biosphere Two is important in those kinds of hermetically sealed units. We need, first of all, first and foremost, some type of a habitat to grow crops in a very large habitat. My company has actually sketched these kinds of habitats that we use to grow crops. That these crops will be protected by high winds and will have enough light so that food can be produced by humans, and eventually these habitats for plants will become templates for cities, similar to biosphere two. It's important that we start these kinds of projects now, so that the technologies can mature, so that we work the bugs out. By the time we really need to migrate into these, the low ground structures and above ground structures they're going are are going to be necessary.
+Above ground structures will have to be made. This is why research like Biosphere Two is important in those kinds of hermetically sealed units. We need, first of all, first and foremost, some type of a habitat to grow crops in a very large habitat. My company has actually sketched these kinds of habitats that we use to grow crops. That these crops will be protected by high winds and will have enough light so that food can be produced by humans, and eventually these habitats for plants will become templates for cities, similar to biosphere two. It's important that we start these kinds of projects now, so that the technologies can mature, so that we work the bugs out. By the time we really need to migrate into these, the low ground structures and above ground structures they're going are are going to be necessary.
 
 [01:10:09] Art Bell:  
 But let's talk about numbers. I can understand you could do such a thing, grow crops even under those conditions, harsh as they would be. But numbers, major you even under the best of conditions with a crash program right now, America feeds itself and a good part of the world. Oh, we
@@ -708,7 +708,7 @@ Spies.
 That's what they called it, The Real X Files. They said that, or they asked you, well, okay, then why haven't you predicted the stock market? Why haven't you predicted lottery numbers? And your answer was that those are very small spikes in the future, and that they're much harder to read, and that you see the larger events much more clearly. Is that true?
 
 [01:21:06] Edward A. Dames:  
-Very clearly. Our students early in the game can can take a look at large earthquakes, volcanism, those kind of things quite easily because the event's happening now. It's a huge event. All of us are events, really, but that's an event that geological, geophysical events are very big. It's as if our unconscious is alerting us to, for survival reasons, to be on the lookout for these kind of things, like maybe we're tuned into cataclysms of a geophysical nature more than we are other things. But that's just speculation on my part.
+Very clearly. Our students early in the game can take a look at large earthquakes, volcanism, those kind of things quite easily because the event's happening now. It's a huge event. All of us are events, really, but that's an event that geological, geophysical events are very big. It's as if our unconscious is alerting us to, for survival reasons, to be on the lookout for these kind of things, like maybe we're tuned into cataclysms of a geophysical nature more than we are other things. But that's just speculation on my part.
 
 [01:21:44] Art Bell:  
 All right, not speculation is something we're going to talk about next. And as you know, I live adjacent to. In fact, we are the closest broadcast facility to an area called Area 51. It has been the object of great fascination for American people for a very long time. And you know something about Area 51, don't you?
@@ -1128,7 +1128,7 @@ That's rather tautological when you think about it, because how would we know? R
 Gordon Michael Scallion is a good friend of mine. He's been on the show many times. He does prophecy based on what he describes as seeing three TV screens or three visions. He likens it to three TV screens, with two of them being very pale pictures and one of them being bright and very colorful. Can you imagine that? With what you do as sort of a the more likely future, the more likely scenario?
 
 [01:53:52] Edward A. Dames:  
-No, we're it's linear in our terms. It's time and trajectories, state space trajectories of entities, in this case Earth and and humans, we see as linear. We don't. We are what we perceive as remote viewers. Visa vie the future of the Earth in terms of the next 100 years is grim as hell. There is nothing bright about it.
+No, we're it's linear in our terms. It's time and trajectories, state space trajectories of entities, in this case Earth and humans, we see as linear. We don't. We are what we perceive as remote viewers. Visa vie the future of the Earth in terms of the next 100 years is grim as hell. There is nothing bright about it.
 
 [01:54:17] Art Bell:  
 What do you
@@ -1182,7 +1182,7 @@ Mother's milk, guys, the way to go. And
 Otherwise, consider a move to a northern latitude.
 
 [01:56:54] Edward A. Dames:  
-I would northern latitude, or as communities start thinking about how how communities could could build structures to weather these storms and to grow food.
+I would northern latitude, or as communities start thinking about how how communities could build structures to weather these storms and to grow food.
 
 [01:57:07] Art Bell:  
 All right, Major, it has been a serious, seriously interesting night, and a lot of people are going to reflect very carefully on all you've said, and it's going to have scared a lot of people. But I guess you mean to do that, don't you?
@@ -1380,7 +1380,7 @@ You made a comment a few minutes ago, shortly after Major Dames went off, about 
 That's right.
 
 [02:12:43] Caller 2:  
-Because I believe you said something about it might diminish the quality of life. I feel just the opposite. I wouldn't want to know the exact minute of the exact day. But you know, if if they could tell me, you know, within six months, now say you're going to die in 2004 in the second half of the year, then I could go about my life doing all these things that I've always wanted to do but been afraid of doing.
+Because I believe you said something about it might diminish the quality of life. I feel just the opposite. I wouldn't want to know the exact minute of the exact day. But you know, if they could tell me, you know, within six months, now say you're going to die in 2004 in the second half of the year, then I could go about my life doing all these things that I've always wanted to do but been afraid of doing.
 
 [02:13:08] Art Bell:  
 Well, there is that, I suppose.

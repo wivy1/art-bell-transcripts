@@ -223,7 +223,7 @@ Well, there is an acceleration across the board from in the UFO area.
 Yes.
 
 [00:21:13] Whitley Strieber:  
-There is since in the past three or four years. There's been a what I would describe as just an outburst of sightings and and other phenomena, videotaped, for example, in Mexico, to the point where it's not really disputable that there's something there. I mean, I don't think that it's possible for a sane person to dispute that.
+There is since in the past three or four years. There's been a what I would describe as just an outburst of sightings and other phenomena, videotaped, for example, in Mexico, to the point where it's not really disputable that there's something there. I mean, I don't think that it's possible for a sane person to dispute that.
 
 [00:21:36] Art Bell:  
 Hundreds of thousands of people seeing them. Yes.

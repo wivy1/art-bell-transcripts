@@ -479,7 +479,7 @@ Yeah.
 Wow. I'm sure that you looked carefully at these two. Yeah. How did you judge their credibility to be?
 
 [00:56:10] Richard Boylan:  
-Excellent. This fellow is a highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
+Excellent. This fellow is a highly respected international businessman, interestingly enough, has been over to Europe and particularly Russia and is helping them make the transition to democracy and setting up a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
 
 [00:57:03] Art Bell:  
 Doctor, these messages that the aliens seem to give, gave in this in the case of both brothers, seem to be almost godlike. That is to say, addressing us as a race, telling us what lies ahead, what troubles there may be, what Earth needs to do. It's very godlike, isn't it?
@@ -1043,7 +1043,7 @@ I've actually got another one out now.
 Well, three books, and this is old info: extraterrestrial contact and human responses.
 
 [01:48:01] Richard Boylan:  
-Yeah, that's ninety-two out of print now. Superseded by my newest book, Close Extraterrestrial Encounters. This is mainly about my research with ET encounters and and what the ETs have done and said with people. The newest book is called Labored Journey to the Stars. That's just out this year and available from me. And if I may, Art, just give a phone number.
+Yeah, that's ninety-two out of print now. Superseded by my newest book, Close Extraterrestrial Encounters. This is mainly about my research with ET encounters and what the ETs have done and said with people. The newest book is called Labored Journey to the Stars. That's just out this year and available from me. And if I may, Art, just give a phone number.
 
 [01:48:25] Art Bell:  
 You may.

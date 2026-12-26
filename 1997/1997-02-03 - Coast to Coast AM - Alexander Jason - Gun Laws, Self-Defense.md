@@ -68,7 +68,7 @@ Oh, I think there's more than a hundred million. I don't know. No one, no one re
 And we have a lot of shootings in America. So I guess that keeps people like you very busy. But for the listeners of this program, I would like them to know when they can and when they can't use deadly force.
 
 [00:08:37] Alexander Jason:  
-Well, that's a very good question, and this is something that police officers are given intense training, continual training, and updated training on making those decisions. Whereas the average citizen is not. And when you talk about people having requiring being required to go to classes before they can get a concealed weapons permit or buy a gun in some states, this is true. But generally the classes are just on safety about don't don't clean the gun while it's loaded, keep it away from children, and that's fine. But here in California, we have a class now, basic firearm safety course. But safety, this never tells you when you can and when you cannot shoot someone in self-defense, because people are afraid to come out and say it. And that's the problem is if if the average citizen calls up the police department and says, excuse me, I want to know if a guy is coming in my window, am I allowed to shoot him if this or that happens? Well, they don't want to tell you, they don't want to answer your question because they don't know who you are. They don't want you going shooting somebody that night and saying, well, officer Bill Johnson over here at Central Station said it was okay.
+Well, that's a very good question, and this is something that police officers are given intense training, continual training, and updated training on making those decisions. Whereas the average citizen is not. And when you talk about people having requiring being required to go to classes before they can get a concealed weapons permit or buy a gun in some states, this is true. But generally the classes are just on safety about don't don't clean the gun while it's loaded, keep it away from children, and that's fine. But here in California, we have a class now, basic firearm safety course. But safety, this never tells you when you can and when you cannot shoot someone in self-defense, because people are afraid to come out and say it. And that's the problem is if the average citizen calls up the police department and says, excuse me, I want to know if a guy is coming in my window, am I allowed to shoot him if this or that happens? Well, they don't want to tell you, they don't want to answer your question because they don't know who you are. They don't want you going shooting somebody that night and saying, well, officer Bill Johnson over here at Central Station said it was okay.
 
 [00:09:41] Art Bell:  
 Right.
@@ -443,7 +443,7 @@ Listen, everything's changed. You know, in the old days, that that there were th
 He just dropped the gun. So that's the gun the guy had. Well, they looked at it and they found it had fibers on it, and when they looked at his clothing, the fibers matched his clothing, which matched the rug in his house and that sort of thing. So, I mean, you better be a super duper master criminal if you're going to try to pull stuff like that nowadays.
 
 [00:39:35] Art Bell:  
-And yet, the greatest public example standing is the O.J. Simpson case, where there were blood drops leading all the way right back up into his bedroom and so forth and and so on, and still he walked.
+And yet, the greatest public example standing is the O.J. Simpson case, where there were blood drops leading all the way right back up into his bedroom and so forth and so on, and still he walked.
 
 [00:39:48] Alexander Jason:  
 Well, yes. Well, that became a political issue, not not one of the forensic science or the facts.
@@ -671,7 +671,7 @@ Hi, I'm a police officer from Wisconsin. My first name is Chris.
 Yes, Chris.
 
 [01:04:52] Caller 1 (Chris):  
-I just, I don't want to have a question, I have a comment, and I want to say I think we should, should illustrate to the listeners that owning a gun has responsibility, and that we have taken effect that police officers are trained on how to use a gun.
+I just, I don't want to have a question, I have a comment, and I want to say I think we should illustrate to the listeners that owning a gun has responsibility, and that we have taken effect that police officers are trained on how to use a gun.
 
 [01:05:06] Art Bell:  
 Yes.

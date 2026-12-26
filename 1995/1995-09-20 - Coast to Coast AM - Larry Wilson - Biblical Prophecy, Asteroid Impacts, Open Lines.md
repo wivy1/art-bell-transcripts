@@ -170,7 +170,7 @@ Good morning, everybody, and welcome back. I'm Art Bell, and this is the largest
 All right, Larry Wilson, back on the air again. Larry, I know you've done a lot of scientific research, so that you know what you're saying is true. So go ahead and tell us. Set up the scenario that you believe is so close.
 
 [00:22:32] Larry Wilson:  
-Okay, Art. Let me let me do this to tell your listeners that if if they'll get a pencil handy, I'll be glad to give a copy of the little book that describes all of this as a complimentary gift.
+Okay, Art. Let me let me do this to tell your listeners that if they'll get a pencil handy, I'll be glad to give a copy of the little book that describes all of this as a complimentary gift.
 
 [00:22:51] Art Bell:  
 Free?
@@ -1123,7 +1123,7 @@ Yes.
 Which I don't necessarily relate to the Bible or anything else. Right. But then I listen to Scallion. You study Edgar Cayce, or you listen to Larry Wilson. They all seem to be saying about the same thing, and that that unnerves the hell out of me.
 
 [01:16:52] Caller 8:  
-I agree, and I think what's eerie about it is that with Scallion and and all these other people, there is no, how should I say it? There is no consequence to the decision and the faith you put in it. If Scallion, if everybody's right, the only person that has a consequence to it is this man's belief and Christian's belief, because in that sense there is a heaven and a hell. If Scallion's right and we die and we just turn into some goo, who cares? But if the Bible is right,
+I agree, and I think what's eerie about it is that with Scallion and all these other people, there is no, how should I say it? There is no consequence to the decision and the faith you put in it. If Scallion, if everybody's right, the only person that has a consequence to it is this man's belief and Christian's belief, because in that sense there is a heaven and a hell. If Scallion's right and we die and we just turn into some goo, who cares? But if the Bible is right,
 
 [01:17:24] Art Bell:  
 Wait a minute! Scallion never said we die and turn into goo.

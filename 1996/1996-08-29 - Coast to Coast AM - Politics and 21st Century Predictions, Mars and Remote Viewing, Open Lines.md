@@ -1719,7 +1719,7 @@ Yes. Hello, Mister Bell. Hello. Yes, I have to take issue with your little trip 
 What secrets do you think I gave them?
 
 [01:56:21] Caller 37:  
-Sensitive radio production secrets regarding Harp, because you have your insiders who send you those medals and and such, and the fact that you would insinuate that there is life on other worlds is simply an act of trying to degrade the God given status of the most sacred beings in the universe by saying that we are not unique, that we have.
+Sensitive radio production secrets regarding Harp, because you have your insiders who send you those medals and such, and the fact that you would insinuate that there is life on other worlds is simply an act of trying to degrade the God given status of the most sacred beings in the universe by saying that we are not unique, that we have.
 
 [01:56:44] Art Bell:  
 No, wait a minute, wait a minute, wait wait a minute. It was NASA that said there was life on Mars.
@@ -2109,7 +2109,7 @@ Heard something on shortwave today coming out of Canada concerning Flight 800 th
 Well, it's one theory. I don't know. What do you think of my theory? I mean, they're coming up dry pretty much, except for trace PETN, which would be used in explosive. Otherwise, they're coming up dry. And why wouldn't it be possible to put a small detonation type device only into a fuel tank.
 
 [02:23:54] Caller 44 (David):  
-I think that's a real good theory. The only thing I would say about it would would be the same thing that you said. What about the two military guys that should know? You know what a missile looks like rising to the plane.
+I think that's a real good theory. The only thing I would say about it would be the same thing that you said. What about the two military guys that should know? You know what a missile looks like rising to the plane.
 
 [02:24:03] Art Bell:  
 Absolutely.

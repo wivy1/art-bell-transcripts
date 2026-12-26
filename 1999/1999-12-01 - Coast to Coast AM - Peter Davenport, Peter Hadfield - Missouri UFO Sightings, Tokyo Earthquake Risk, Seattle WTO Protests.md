@@ -587,7 +587,7 @@ Well, if they wanted suddenly recall or repatriate, and they they you can't cert
 Yes, certainly. When I looked at this in the early 80s, and based on a study that had been done by a banker called the Tokyo Bank, they had prepared figures which showed basically a world recession resulting from this. Now I can't remember offhand the period of time, but we were looking at 6 years before the world could recover from that kind of a catastrophe.
 
 [00:54:38] Art Bell:  
-People don't seem to recognize the fact that we are profoundly tied to Japan economically and in fact to the rest of the world certainly to Europe as well, and a disaster of that proportion anywhere could could affect the entire world and people just somehow you know they sit comfy at home and they don't think about that.
+People don't seem to recognize the fact that we are profoundly tied to Japan economically and in fact to the rest of the world certainly to Europe as well, and a disaster of that proportion anywhere could affect the entire world and people just somehow you know they sit comfy at home and they don't think about that.
 
 [00:55:02] Peter Hadfield:  
 No, I think funnily enough even the Japanese try not to think about it and and there's there's something called the earthquake mentality as anybody in the West Coast will tell you. I think people that that experienced San Francisco or Northridge, you know how prepared are they today? You know they may have been through this in San Francisco's case 10 years ago, but people tend to forget very quickly and the same in Japan. It's something that you don't dwell on too much. You know.
@@ -680,7 +680,7 @@ Okay, let me start by saying we do hear this so often from you know geologists t
 That's right.
 
 [01:08:25] Peter Hadfield:  
-Now we've got a very similar situation here. We've got this huge crustal plate called the Pacific Sea Plate, which is under the ocean, and this part of the Earth's crust is diving down underneath the Japanese mainland. And as it does so, it's pulling the edge of the Japanese mainland down with it, rather like you're bending that ruler down. Now there's no way that the edge of the Japanese mainland is going to sort of crack and break off. The only alternative, of course, is that it's going to spring back up. Now they know from the past geological record that at this particular area where the two plates are coming together. Every 122 years, something like that, the this springing back occurs. It springs back up, then it gets dragged down gradually over the next 122 years. Then it springs back up again. Now this has been a very familiar pattern for millions of years, and the last time this happened was in 1854. Since then, of course, we have built a massive industrial zone in this area. But the Earth does not stop moving simply because man decides to put the third largest financial capital and and the third largest industrial area of the world on top of it.
+Now we've got a very similar situation here. We've got this huge crustal plate called the Pacific Sea Plate, which is under the ocean, and this part of the Earth's crust is diving down underneath the Japanese mainland. And as it does so, it's pulling the edge of the Japanese mainland down with it, rather like you're bending that ruler down. Now there's no way that the edge of the Japanese mainland is going to sort of crack and break off. The only alternative, of course, is that it's going to spring back up. Now they know from the past geological record that at this particular area where the two plates are coming together. Every 122 years, something like that, the this springing back occurs. It springs back up, then it gets dragged down gradually over the next 122 years. Then it springs back up again. Now this has been a very familiar pattern for millions of years, and the last time this happened was in 1854. Since then, of course, we have built a massive industrial zone in this area. But the Earth does not stop moving simply because man decides to put the third largest financial capital and the third largest industrial area of the world on top of it.
 
 [01:09:38] Art Bell:  
 That's right.
@@ -2145,7 +2145,7 @@ Well, it's not your fault, so don't apologize. You know, but if you're but Bobby
 Yeah.
 
 [03:11:11] Art Bell:  
-Saying something, doing something, becoming activist in some way, I'm not sure how many states are, you know, the way Oklahoma is with regard to the, you know, potential perpetrator and victim and and the rights of each respectively, but things have got to change. I mean, they really have to change. This is or
+Saying something, doing something, becoming activist in some way, I'm not sure how many states are, you know, the way Oklahoma is with regard to the, you know, potential perpetrator and victim and the rights of each respectively, but things have got to change. I mean, they really have to change. This is or
 
 [03:11:32] Caller 22 (Bobby):  
 You're absolutely right. The comment I'd like to make though is a area of Tulsa, Oklahoma, which is…

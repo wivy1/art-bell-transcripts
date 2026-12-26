@@ -595,7 +595,7 @@ Yeah, interesting. I also wanted to ask them about trains and aircraft.
 How would you guys feel being consolidated as U.S. never having been?
 
 [00:23:44] Caller 3 (Larry):  
-Well, if it was the natural evolution of history, I mean, it would be fine. You know what I mean? As long as you don't force the issue. I mean, if if that's the way it happened, well, that's the way it happened.
+Well, if it was the natural evolution of history, I mean, it would be fine. You know what I mean? As long as you don't force the issue. I mean, if that's the way it happened, well, that's the way it happened.
 
 [00:23:54] Art Bell:  
 That's right.

@@ -1125,7 +1125,7 @@ Yeah, yeah. I don't know.
 The story just unfolded correctly. I thought. I, you know, I'm not a hunter, so I can't judge that aspect of it, but-
 
 [01:13:40] Caller 14:  
-Well, I'm not a hunter either. But if you shot something like that that was close to human, half human and and reasonably half ape, you would probably react the same way they did too. I would think I'd be scared to death. I'd probably bury the thing too.
+Well, I'm not a hunter either. But if you shot something like that that was close to human, half human and reasonably half ape, you would probably react the same way they did too. I would think I'd be scared to death. I'd probably bury the thing too.
 
 [01:13:56] Art Bell:  
 I know that's what I said the other night.
@@ -1843,7 +1843,7 @@ Well, you know, I've been listening to this thing on Bigfoot all night, and it's
 Thought that was
 
 [01:48:02] Caller 28 (Herb):  
-You know anybody in 20 years can can get turned around on that, especially if they're not real experts at reloading and things that. My only question with the whole deal is that, you know, over the past thirty years or so thirty thirty five years, there's been a number of sightings and a lot of publicity on these Bigfoot and Abominable Snowman and all this other thing. I think that it's ironic that the fact that Bugs went into details about the calibers and everything, he didn't mention The smell or the stench of these animals, and that's the only question I have in the old in the whole thing. Because one, I do believe there are such critters, whatever they may be, in existence. Because there's just been too many sightings, and yeah, there's something to it, obvious, sure. But the key to the thing, and I just heard where Bugs re-faxed him; he's withdrawing.
+You know anybody in 20 years can get turned around on that, especially if they're not real experts at reloading and things that. My only question with the whole deal is that, you know, over the past thirty years or so thirty thirty five years, there's been a number of sightings and a lot of publicity on these Bigfoot and Abominable Snowman and all this other thing. I think that it's ironic that the fact that Bugs went into details about the calibers and everything, he didn't mention The smell or the stench of these animals, and that's the only question I have in the old in the whole thing. Because one, I do believe there are such critters, whatever they may be, in existence. Because there's just been too many sightings, and yeah, there's something to it, obvious, sure. But the key to the thing, and I just heard where Bugs re-faxed him; he's withdrawing.
 
 [01:49:04] Art Bell:  
 I don't blame him.
@@ -2768,7 +2768,7 @@ I was just wondering if you've ever seen that little segment whenever there's a 
 Yes, I've seen that many times.
 
 [02:39:05] Caller 41:  
-You ever ask him if if these creatures look something like that?
+You ever ask him if these creatures look something like that?
 
 [02:39:10] Art Bell:  
 I didn't ask him in the interview, but I'm now presuming we'll have an opportunity to do a follow up interview, and I will ask.

@@ -326,7 +326,7 @@ And they picked a point where they were going to pressurize the fuel tanks for t
 
 And so basically everybody's forgot about it.
 
-Pictures are coming down, great, beautiful, high-resolution pictures of Mars, and the public is none the wiser. They buy it. They believe in NASA. They believe in their government. They don't believe their government would would be above this kind of subterfuge.
+Pictures are coming down, great, beautiful, high-resolution pictures of Mars, and the public is none the wiser. They buy it. They believe in NASA. They believe in their government. They don't believe their government would be above this kind of subterfuge.
 
 [00:34:47] Art Bell:  
 John, there was a day when I was one of those people, and it wasn't very long ago, and I have been disappointed again and again with the FBI, with the BATF, and so my cynical quotient, as I like to call it, has risen and risen and risen to the point where I just I almost John, I almost don't believe anything they say anymore.
@@ -644,7 +644,7 @@ The reason for Apollo, Gemini, Mercury, the shuttle, the space lab, Mars Observe
 All right, wildcard line three. You're on the air with John Lear. Good morning.
 
 [01:04:26] Caller 2:  
-Good morning, John. Do you think the extraterrestrials could could be using the human DNA structure or reproductive system to manifest themselves on the face of the earth?
+Good morning, John. Do you think the extraterrestrials could be using the human DNA structure or reproductive system to manifest themselves on the face of the earth?
 
 [01:04:36] Art Bell:  
 All right, thank you.
@@ -1667,7 +1667,7 @@ Morning, Art. Cliff in Glendale, Arizona, KFYI.
 Yes, sir.
 
 [01:52:00] Caller 23 (Cliff):  
-I was wondering if John might have privileged information that might give us a clue to our future. Have we been told anything that might might tell us where we're headed?
+I was wondering if John might have privileged information that might give us a clue to our future. Have we been told anything that might tell us where we're headed?
 
 [01:52:16] John Lear:  
 No, I will tell you this: that in my brief career as a ufologist, I made several predictions, two or three of them, and they've all turned out false. So I may be a good researcher, but I'm a terrible prophet.

@@ -401,7 +401,7 @@ All right, take a good rest. We're at the top of the hour, and we'll be back sho
 My guest is somebody you may never have heard. You probably heard of her, but in all likelihood you've not heard her. This is your chance to do so. She is Elizabeth Clare Prophet. Coming up again in a moment. All right, back now to Elizabeth Clare Prophet. Welcome back. Hi. Hi there, Elizabeth. May I ask you a little bit about the press? Now, for a long time, you did not do interviews. Now you're going to go back on the circuit again, and I'm wondering how you feel in your life. You have been treated by the press, local in Montana, national. When you have said things, when you have been in the news, how would you rate your treatment by the press?
 
 [00:43:30] Elizabeth Clare Prophet:  
-Oh, I would say it's capricious. You know, now and then you get a good article, but but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when when when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
+Oh, I would say it's capricious. You know, now and then you get a good article, but but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when when when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
 
 [00:44:10] Art Bell:  
 Well, that's right. You had an interview not too long ago with 2020, and I thought they did something of a hatchet job on you. How did you feel about that?
@@ -509,7 +509,7 @@ And we don't fight for the rights of our children to be who and what they are. W
 Well, that's what ought to happen, but Elizabeth, that doesn't seem to me to be happening.
 
 [00:53:20] Elizabeth Clare Prophet:  
-It happens in many places where there is a wholeness, where there is the green shoot, where there is life. There are many communities around our nation and around the world where where people really do have a solid family core, and where they are not losing and and going down the mudslide of civilization.
+It happens in many places where there is a wholeness, where there is the green shoot, where there is life. There are many communities around our nation and around the world where where people really do have a solid family core, and where they are not losing and going down the mudslide of civilization.
 
 [00:53:40] Art Bell:  
 Is that why you established what you have established in Montana to be a green shoot in the middle of a bunch of brown weeds?
@@ -1076,7 +1076,7 @@ Cool. My name is Russell. I'm from Southern California. Right now, I'm in Santa 
 Okay.
 
 [01:36:19] Caller 6 (Russell):  
-I'm in the prayer, and I think it's almost synchronistic that you were just talking about how if if you have to go to the bathroom a lot at night, it's your prostate enlarged and all that stuff. In one of your ads.
+I'm in the prayer, and I think it's almost synchronistic that you were just talking about how if you have to go to the bathroom a lot at night, it's your prostate enlarged and all that stuff. In one of your ads.
 
 [01:36:29] Art Bell:  
 Yes.
@@ -1463,7 +1463,7 @@ I was, I enjoyed hearing Elizabeth's comments. I wondered if the next time you h
 Well, that would have been a good question. What I'm curious about, sir, is what I just asked about. There's a popular conception of her foisted on the American people by the press. You know, the ranch, the guns, the cult, that sort of thing.
 
 [02:00:35] Caller 14 (Sherman):  
-Well, where she comes from, if if she's connected to the original ones, they're a very patriotic group and have been around for quite a long while.
+Well, where she comes from, if she's connected to the original ones, they're a very patriotic group and have been around for quite a long while.
 
 [02:00:43] Art Bell:  
 Her answer to the guns was, you know, we do have a Second Amendment. We have the right to protect ourselves. That seemed like a pretty mainstream answer to me.

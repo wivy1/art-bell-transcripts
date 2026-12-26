@@ -391,7 +391,7 @@ Right. That's right. Yeah.
 So how in the world could that ever be done?
 
 [00:33:55] Marc Davenport:  
-Well, if these things have some kind of generator aboard or or whatever it is, something that creates a field around the craft that warps spacetime, then that craft is totally enveloped in that field, so that it's carrying its own little private universe around with it. It's outside of our normal spacetime, and it's sort of like the idea of a fly flying around inside your car, and you're traveling down the road at seventy miles an hour or sixty five if you want to be legal, and this fly is just buzzing around your car. It has no idea that you're going that fast because it's totally encased inside the car.
+Well, if these things have some kind of generator aboard or whatever it is, something that creates a field around the craft that warps spacetime, then that craft is totally enveloped in that field, so that it's carrying its own little private universe around with it. It's outside of our normal spacetime, and it's sort of like the idea of a fly flying around inside your car, and you're traveling down the road at seventy miles an hour or sixty five if you want to be legal, and this fly is just buzzing around your car. It has no idea that you're going that fast because it's totally encased inside the car.
 
 When you slam on the brakes because someone turns in front of you, the fly still buzzes around, totally unconcerned about what's happening outside, even though the air outside is rushing by at 65 miles an hour.
 
@@ -701,7 +701,7 @@ And even as you point out, when it's openly known, they don't admit it. I lived 
 Now, every day, the Okinawan, the Okinawan press, the television stations would go out and they would actually film the 135s taking off, and they would go on the air with it the next day. This went on for years, and they would get a military spokesman who, while he was denying it, saying absolutely not, they're not on the island, the video of the 135 taking off would be on the screen.
 
 [01:04:51] Marc Davenport:  
-Yes, that's the standard procedure. That's the way governments work. That's the way military works. And anyone who's ever been involved in any intelligence agency will will tell you that that's one of the first lessons that they learn is that if you deny things often enough, people will believe the denial, and that's the objective.
+Yes, that's the standard procedure. That's the way governments work. That's the way military works. And anyone who's ever been involved in any intelligence agency will tell you that that's one of the first lessons that they learn is that if you deny things often enough, people will believe the denial, and that's the objective.
 
 [01:05:12] Art Bell:  
 Well, precisely. What is is it Linda Cortile, is that is is or is it Linda Cort, I guess Tile or Teal.
@@ -717,7 +717,7 @@ That's a fascinating case. She was supposedly abducted from her 12th story Manha
 
 And at first, Budd Hopkins did not realize this when the girl came to him and told him that she'd had this abduction experience. He kind of filed it away with all the other hundreds that he gets, and didn't think that it was anything too unusual until he had these other independent witnesses come and tell him about a similar experience. And when he started putting the dates together, he found that they matched. So this made it very, very important, not just because there were multiple witnesses, but because one of them was a very important government official.
 
-And the interesting part about this to me is that Budd has been criticized for accepting some of the testimony in this, for the reason that there is a dock that should be in view of the apartment. It's a dock where workers. I think it's a newspaper place where newspapers are made, and these workers should should have been out on the dock at that time, and they should have been able to see this thing. If my hypothesis is correct, it could be that one of these UFOs could be right in front of your eyes, and if it's encased in this field, enveloped in it,
+And the interesting part about this to me is that Budd has been criticized for accepting some of the testimony in this, for the reason that there is a dock that should be in view of the apartment. It's a dock where workers. I think it's a newspaper place where newspapers are made, and these workers should have been out on the dock at that time, and they should have been able to see this thing. If my hypothesis is correct, it could be that one of these UFOs could be right in front of your eyes, and if it's encased in this field, enveloped in it,
 
 [01:07:23] Art Bell:  
 It would be invisible.

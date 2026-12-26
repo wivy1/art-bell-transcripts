@@ -1763,7 +1763,7 @@ What about a night cam? I mean, we have so many cameras with night vision on.
 I don't. I don't. I don't. I don't. My camcorder was bought in '05, and that's about the best I've got. You know, I don't have fancy cameras.
 
 [02:14:29] Caller 18:  
-Listen, I would think if if this Bigfoot is a creature that you've been encountering for years, at some point along the way, you would, you know, you could buy something like that for thirty bucks.
+Listen, I would think if this Bigfoot is a creature that you've been encountering for years, at some point along the way, you would, you know, you could buy something like that for thirty bucks.
 
 [02:14:44] Art Bell:  
 You could.

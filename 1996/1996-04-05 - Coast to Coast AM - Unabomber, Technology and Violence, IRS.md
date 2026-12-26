@@ -394,7 +394,7 @@ Sure. Yeah, it's really neat to see that happen. And I, I'm, you're to be commen
 No pain, no gain.
 
 [00:38:18] Caller 7 (Dan):  
-Yeah, that's right. If if you ever get bit or scratched again, do you have you ever tried taking increasing your dosage of vitamin C? It seems to help cut heal quicker, especially ester C, which will absorb.
+Yeah, that's right. If you ever get bit or scratched again, do you have you ever tried taking increasing your dosage of vitamin C? It seems to help cut heal quicker, especially ester C, which will absorb.
 
 [00:38:33] Art Bell:  
 Well, that's a good idea. But in my case, what I needed was immediate, massive antibiotics. Thanks, Dan. I appreciate the call, and I appreciate the tip on vitamin C. My hand began to swell. It got about twice its normal size, so it became imperative, and I went down and got all the appropriate shots in inappropriate places. West of the Rockies, you're on the air.
@@ -1330,7 +1330,7 @@ Correct.
 I thought that one was really dumb.
 
 [01:36:16] Caller 23 (Jim):  
-Yeah, well, you know, police officers are humans, and it just seems kind of kind of strange that you know that the people that are not police officers, you know, they downgrade them. You know, I've been many pursuits, I've been stabbed and and been spit at, been jumped on, been kicked, and called every name in the book, and it just seems kind of odd that these people out there that you know they don't have any sympathy for the police officer. As far as yeah, true enough, I watched this last one and I didn't think was righteous, and I think they ought to hang them. Really, I mean, if you're a bad cop, shame on you, just like anybody else, bad banker or bad business person. If you're you can't do your job right, you shouldn't be in it. But I don't know. I just just my view, and you know, I'm just one of many thousands of police officers out there. That
+Yeah, well, you know, police officers are humans, and it just seems kind of kind of strange that you know that the people that are not police officers, you know, they downgrade them. You know, I've been many pursuits, I've been stabbed and been spit at, been jumped on, been kicked, and called every name in the book, and it just seems kind of odd that these people out there that you know they don't have any sympathy for the police officer. As far as yeah, true enough, I watched this last one and I didn't think was righteous, and I think they ought to hang them. Really, I mean, if you're a bad cop, shame on you, just like anybody else, bad banker or bad business person. If you're you can't do your job right, you shouldn't be in it. But I don't know. I just just my view, and you know, I'm just one of many thousands of police officers out there. That
 
 [01:36:58] Art Bell:  
 I know that. And how many videotapes do we see of cops helping little old ladies across the street?
@@ -1650,7 +1650,7 @@ See you later.
 Have a nice week.
 
 [01:53:15] Art Bell:  
-Yeah, Braveheart was dynamite. The battle scenes were incredible. Incredible, really. You know, when I saw it, I thought Braveheart should have, if anything, cost as much or more to put together than Waterworld. No, I liked Waterworld. I guess I'm weird that way. I don't know. I thought the concept was different. I thought it was a complete reality escape kind of movie. I thought the chick was incredibly beautiful. God, she was pretty. And I, I just generally enjoyed it. Maybe I'm just, I, I just enjoy movies. Braveheart, fantastic. Seven, probably even better. Seven. I don't know why. I don't know what it was about seven, but it's just the best movie I've seen in a long time. That intense, and so with the little asterisk here at the bottom, that warning, warning, it is pretty rough. If if you can handle it, and you can, and you like a good, really good dramatic, well-produced movie, that's seven, and no cop out at the end. That much can be told. First time caller line, you're on the air. Hi.
+Yeah, Braveheart was dynamite. The battle scenes were incredible. Incredible, really. You know, when I saw it, I thought Braveheart should have, if anything, cost as much or more to put together than Waterworld. No, I liked Waterworld. I guess I'm weird that way. I don't know. I thought the concept was different. I thought it was a complete reality escape kind of movie. I thought the chick was incredibly beautiful. God, she was pretty. And I, I just generally enjoyed it. Maybe I'm just, I, I just enjoy movies. Braveheart, fantastic. Seven, probably even better. Seven. I don't know why. I don't know what it was about seven, but it's just the best movie I've seen in a long time. That intense, and so with the little asterisk here at the bottom, that warning, warning, it is pretty rough. If you can handle it, and you can, and you like a good, really good dramatic, well-produced movie, that's seven, and no cop out at the end. That much can be told. First time caller line, you're on the air. Hi.
 
 [01:54:37] Caller 29 (Mario):  
 How you doing? Art. It's Mario from California.
@@ -2637,7 +2637,7 @@ Well, yeah, I don't exactly see that happening. I don't think it's going to happ
 Yes.
 
 [02:42:57] Caller 45:  
-Now I was going to say, if if you could specifically isolate the gene for violence, I mean, what would be so wrong with that? I mean, human society not having violence-what would be so bad about that? I mean, what's so wrong with?
+Now I was going to say, if you could specifically isolate the gene for violence, I mean, what would be so wrong with that? I mean, human society not having violence-what would be so bad about that? I mean, what's so wrong with?
 
 [02:43:09] Art Bell:  
 Well, what what's so wrong about it is that with violence would go so many other things, drive competitiveness, yes, anger, the stronger emotions would all be siphoned away.

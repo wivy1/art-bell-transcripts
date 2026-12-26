@@ -686,7 +686,7 @@ Love and fear cannot be in the same place in the same time.
 So then you affirm that once that door is open, you might get something you're not ready for.
 
 [01:00:07] Bruce Moen:  
-Yes, and I would say that one's beliefs can can really play into this. Okay. Part of my own afterlife exploration, and and what I've done with that is to work with people who might have who might be described as schizophrenic, people who hear voices, people, and in some cases more than just hear voices, are dealing with exactly the sort of thing you're talking about that that they are essentially in contact with what they perceive to be a demon.
+Yes, and I would say that one's beliefs can really play into this. Okay. Part of my own afterlife exploration, and and what I've done with that is to work with people who might have who might be described as schizophrenic, people who hear voices, people, and in some cases more than just hear voices, are dealing with exactly the sort of thing you're talking about that that they are essentially in contact with what they perceive to be a demon.
 
 [01:00:40] Art Bell:  
 Right. Well, how why shouldn't I imagine that the people voluntarily or perhaps involuntarily got into the state you're talking about right now, and something got invited in, and now they're going to spend the rest of their life in a mental hospital. Well,
@@ -1031,7 +1031,7 @@ Hundreds or thousands of years in a second here on Earth. I'm Art Bell, and this
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:25] Art Bell:  
-Perhaps some night we'll do a whole show on your wildest dreams. It's a very interesting topic and it's actually kind of a parallel topic in a way to what we're doing right now. My guest is Bruce Moen and we're talking about the afterlife. He's told you how you can talk with the dead if you want to, and I'd be very interested in how some of you do if you try his description of how to do it. Sounds like it might be eminently possible. So if you have the cojones for it, you might might give it a shot. My guest is Bruce Moen. We'll continue to talk about the afterlife and the nature of it in a moment. All right. Once again, Bruce Moen. Bruce, it seems like your explanation of where we go and what happens to us when we die boils down to our expectations, and in a lot of ways, that seems without justice. In other words, there are very bad people who do very bad things, like people who knock down the towers and the Pentagon and all the rest of it. If their expectations are they're heroes and they will go to the land of virgins and all the rest of it, then your what you believe through your research about all of this suggests that might absolutely be true, and that that makes it seem like there's, like it's unjust.
+Perhaps some night we'll do a whole show on your wildest dreams. It's a very interesting topic and it's actually kind of a parallel topic in a way to what we're doing right now. My guest is Bruce Moen and we're talking about the afterlife. He's told you how you can talk with the dead if you want to, and I'd be very interested in how some of you do if you try his description of how to do it. Sounds like it might be eminently possible. So if you have the cojones for it, you might give it a shot. My guest is Bruce Moen. We'll continue to talk about the afterlife and the nature of it in a moment. All right. Once again, Bruce Moen. Bruce, it seems like your explanation of where we go and what happens to us when we die boils down to our expectations, and in a lot of ways, that seems without justice. In other words, there are very bad people who do very bad things, like people who knock down the towers and the Pentagon and all the rest of it. If their expectations are they're heroes and they will go to the land of virgins and all the rest of it, then your what you believe through your research about all of this suggests that might absolutely be true, and that that makes it seem like there's, like it's unjust.
 
 [01:27:53] Bruce Moen:  
 I would agree that that that specific incident you're talking about, I don't want those guys living in a place like that.
@@ -1064,7 +1064,7 @@ Populated entirely by thieves?
 Right, all right then. All right then, let's think about this. Where does an atheist go?
 
 [01:29:22] Bruce Moen:  
-You know, in some ways, atheists may may be in a good position.
+You know, in some ways, atheists may be in a good position.
 
 [01:29:27] Art Bell:  
 Why?
@@ -1622,7 +1622,7 @@ Thank you, Art.
 Right, that was just chance. That wasn't set up or anything else. That's amazing. So there's somebody who did it, Bruce. Bruce, I understand that you would like to have people attend your seminars, but have you told us enough in the program tonight so that people can try this with some hope of success based on what you've told us?
 
 [02:10:24] Bruce Moen:  
-Well, Art, there there is quite a bit more to it. Certainly, as Jenny just described, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is very good. But there are more things to know. Things like our beliefs can can affect how we perceive over there and what we perceive over there. There are a number of certainly in a two-day seminar. There's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality, can cause us to can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and and make contact
+Well, Art, there there is quite a bit more to it. Certainly, as Jenny just described, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is very good. But there are more things to know. Things like our beliefs can affect how we perceive over there and what we perceive over there. There are a number of certainly in a two-day seminar. There's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality, can cause us to can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and and make contact
 
 [02:11:29] Art Bell:  
 And go explore

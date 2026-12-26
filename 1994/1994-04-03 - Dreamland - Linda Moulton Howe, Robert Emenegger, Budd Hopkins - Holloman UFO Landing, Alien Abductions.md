@@ -735,7 +735,7 @@ Well, that
 And it's less than 200 years.
 
 [01:02:17] Budd Hopkins:  
-Huh. Well, the issue would be if if some kind of statement could be made that would be official about this. That would be big news.
+Huh. Well, the issue would be if some kind of statement could be made that would be official about this. That would be big news.
 
 [01:02:24] Art Bell:  
 Maybe this caller would like to comment on the paradox problem, since you seem familiar with what is
@@ -927,7 +927,7 @@ One of the problems, of course, with all of these ideas of which verge on conspi
 All right. Well, that's a really good point. What about the other major event in fairly distant history, the one in New Mexico, that Representative Schiff is now going to cause the GAO to apparently investigate?
 
 [01:11:29] Budd Hopkins:  
-Well, that's a very different issue because that's has to do with alien technology, not military technology, such as the Philadelphia Experiment would would indicate. This is an alien event. I have absolute now, after many years of studying the evidence and noticing more evidence as it's accumulated, some very good research. Don Schmitt's been doing wonderful research on that. So is Stan Friedman. A number of people. I think that I definitely feel that something crashed, a UFO crashed, or two. Perhaps there was the speculation that two collided. Bodies were recovered, material was recovered, and I have no doubt about that at this point.
+Well, that's a very different issue because that's has to do with alien technology, not military technology, such as the Philadelphia Experiment would indicate. This is an alien event. I have absolute now, after many years of studying the evidence and noticing more evidence as it's accumulated, some very good research. Don Schmitt's been doing wonderful research on that. So is Stan Friedman. A number of people. I think that I definitely feel that something crashed, a UFO crashed, or two. Perhaps there was the speculation that two collided. Bodies were recovered, material was recovered, and I have no doubt about that at this point.
 
 [01:12:11] Art Bell:  
 All right, very good. And on the toll-free line, you're on the air with Budd Hopkins. Good evening.

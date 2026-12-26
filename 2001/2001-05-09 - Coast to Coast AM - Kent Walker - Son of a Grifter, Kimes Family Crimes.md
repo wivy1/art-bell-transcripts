@@ -608,7 +608,7 @@ In fact, the majority of them never go to the long con.
 Thank God.
 
 [00:56:55] Art Bell:  
-Thank God, indeed. So your earliest memories, really, even your earliest memories, were of your mom being a grifter, of doing this, all this sort of thing. I guess not, probably not just the maids. That's just one thing. If, if you'll do that, well, you'll do all kinds of things, I would assume.
+Thank God, indeed. So your earliest memories, really, even your earliest memories, were of your mom being a grifter, of doing this, all this sort of thing. I guess not, probably not just the maids. That's just one thing. If you'll do that, well, you'll do all kinds of things, I would assume.
 
 [00:57:18] Kent Walker:  
 Right. Well, she, like I said, and my earliest memories, there's always the stealing. But she was also doing the bigger cons, also. I mean, every house that we lived in, I don't think she ever paid for. I remember one house where she got someone actually built it for her on a spec situation, and it looked like the Hilton, Las Vegas Hilton, out front, beautiful landscaping. After about six months, they came and yanked a cactus out of the front yard. Finally, cars, every car she drove was stolen. Just incredible.
@@ -2915,7 +2915,7 @@ And it's not that bad.
 No,
 
 [03:18:02] Art Bell:  
-And so if if that's what awaits, well, it's the worst scenario, but it's not that bad.
+And so if that's what awaits, well, it's the worst scenario, but it's not that bad.
 
 [03:18:07] Caller 22 (Dan):  
 But Martha told Jesus, you know, “I know He's going to rise in the last day, Lord.” So, see, that's another thing we've got. We've got a hope of a resurrection, meaning literally to restand, resurrect. So these individuals will be.

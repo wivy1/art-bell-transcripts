@@ -200,7 +200,7 @@ Hi, Art. This is Fred in Tacoma.
 Hi, Fred.
 
 [00:32:17] Caller 6 (Fred):  
-Hi. Hey, I know you're not a fan of the new Star Trek series, but it might be interesting to note that two weeks from now, an episode of DS9 will will air. It's called The Quickening.
+Hi. Hey, I know you're not a fan of the new Star Trek series, but it might be interesting to note that two weeks from now, an episode of DS9 will air. It's called The Quickening.
 
 [00:32:28] Art Bell:  
 Oh, you're kidding?
@@ -362,7 +362,7 @@ Hi, this is David. I'm in Seattle.
 Hi, David.
 
 [00:37:27] Caller 9 (David):  
-I got a question. You know, I was listening a little earlier about you know who's going to be president and and how nobody's interested in it and you know I kind of have a lack of interest myself.
+I got a question. You know, I was listening a little earlier about you know who's going to be president and how nobody's interested in it and you know I kind of have a lack of interest myself.
 
 [00:37:37] Art Bell:  
 Yeah,
@@ -1427,7 +1427,7 @@ Okay. I called the other night, and I want to apologize for not saying who I was
 Well, just give it your best shot, sir. Go ahead and say what you want to say.
 
 [01:48:52] Caller 31 (Loren):  
-Okay, as far as the UFOs and and the Roswell incident and stuff, I've watched stuff on the radio or on the TV and and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
+Okay, as far as the UFOs and the Roswell incident and stuff, I've watched stuff on the radio or on the TV and and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
 
 [01:49:16] Art Bell:  
 Why Why do you believe that?

@@ -3047,7 +3047,7 @@ That's what he meant.
 I couldn't really ask. I mean, you always need money, but you always need expertise and people to volunteer. But I am so close, and you know, like, I am so close. If I just stay out of my way and really put put out an effort with compassion, compassionate action is designed to take the centers into the VA and to create a study that I can take World War II veterans. They can go through this program. I believe that I can take a World War Two veteran and been in a German or Japanese prison camp and create a double-blind study and let a certain percentage go through the program and a certain percentage not go through the program. And I believe because this this this center, the center program will leave 17 to 22% faster. People who go through it will leave this world. A veteran would be able to let go because of what happens in the course of this program.
 
 [03:17:47] Art Bell:  
-Yeah, if you can prove that, Dan, the funding would would come. So, so that that double-blind test would be a good idea. Listen, I've got another question for you.
+Yeah, if you can prove that, Dan, the funding would come. So, so that that double-blind test would be a good idea. Listen, I've got another question for you.
 
 [03:17:56] Dannion Brinkley:  
 Okay.
@@ -3185,7 +3185,7 @@ And I got some really weird things going on here.
 Like what?
 
 [03:25:11] Caller 21:  
-I'll walk by and I'll check a room and and everything's in place. And I'll come back five minutes later. There'll be chairs stacked on top of tables.
+I'll walk by and I'll check a room and everything's in place. And I'll come back five minutes later. There'll be chairs stacked on top of tables.
 
 [03:25:19] Art Bell:  
 Nah.

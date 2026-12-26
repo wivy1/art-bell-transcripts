@@ -659,7 +659,7 @@ Yeah,
 [01:14:39] Greg Long:  
 You know the ball of light again, Art. You know we're trying to unravel this mystery of what's causing them. Yes. As I said earlier, there seems to be an association between balls of light and the so-called encounter reports. You know, Ed Conroy. I was again looking through some of the literature. It's such a mess of this, but Ed Conroy worked for the San Antonio Express and wrote a book called Report on Communion, in which he looked at Whitley Strieber's accounts to try to provide validity for them. And he himself saw on Strieber's property when he was invited out there a ball of light which was moving in an undulating fashion. It had the apparent size of a golf ball and moved just above the trees.
 
-So there seems to be some some compelling connection between balls of light and and aliens, if you will, or the abduction scenario, what have you.
+So there seems to be some some compelling connection between balls of light and aliens, if you will, or the abduction scenario, what have you.
 
 [01:15:31] Art Bell:  
 All right, let's hold it right there for a second. Greg Long is my guest. I kind of like that lady's idea. Some of the rest of you might bear it in mind. Ever faced with a gray or an alien face to face? She told him to “get the hell out of here,” and it did. That's probably worth remembering. North American trading has done a very wonderful program. Thank you.
@@ -862,7 +862,7 @@ No, no, it would tend to explain some of these that that tend to to hover always
 Question. If you were to compile and look at your database, how what percentage of the reports would you classify as resolvable by natural phenomenon?
 
 [01:34:00] Greg Long:  
-Well, you know, Art, the problem with that is not being able to do the seismic correlations yet. There is a, I guess, a fairly significant number of these objects that are reported that suggest to me something natural in respect that they are very short lived. They tend to move up from the ground. For example, they look like they're coming up from behind the tree or or a promontory or ridge or something. They hover for a period of time and they go out. They aren't doing anything that you would associate with intelligent maneuver or surveillance or moving toward people or that kind of thing.
+Well, you know, Art, the problem with that is not being able to do the seismic correlations yet. There is a, I guess, a fairly significant number of these objects that are reported that suggest to me something natural in respect that they are very short lived. They tend to move up from the ground. For example, they look like they're coming up from behind the tree or a promontory or ridge or something. They hover for a period of time and they go out. They aren't doing anything that you would associate with intelligent maneuver or surveillance or moving toward people or that kind of thing.
 
 The ones that follow automobiles for a period of time, the ones that are dividing and merging together and entering other objects. I have some cases where where balls of light are ejected from other objects,
 

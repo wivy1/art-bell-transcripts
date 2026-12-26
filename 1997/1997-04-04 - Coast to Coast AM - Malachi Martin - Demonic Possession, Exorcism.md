@@ -527,7 +527,7 @@ Well, normally this particular young man, the family was sufficiently well off t
 Their function.
 
 [00:50:01] Malachi Martin:  
-Their function. Well, let me give you a very simple example. Look, if if I go into a room where I say mass every week,
+Their function. Well, let me give you a very simple example. Look, if I go into a room where I say mass every week,
 
 [00:50:09] Art Bell:  
 Yes,
@@ -1166,7 +1166,7 @@ Yes. And and she said no, and we had hours of very serious conversation about th
 She is very godly.
 
 [01:40:01] Art Bell:  
-My wife is a Catholic, Father. She's very godly, and she finally convinced me of this. But I have a duality, a kind of schizoid view on suicide, and it is as follows: In other words, I would not. I believe her, and I believe that is correct. That we should play out this hand we're dealt. But, but, my political view, Father, is that of a libertarian. In other words, it seems to me that the government, the church aside for a second, the government has no right to make laws that would would get between a person and their decision about their own life. Hard question. Do you have an answer?
+My wife is a Catholic, Father. She's very godly, and she finally convinced me of this. But I have a duality, a kind of schizoid view on suicide, and it is as follows: In other words, I would not. I believe her, and I believe that is correct. That we should play out this hand we're dealt. But, but, my political view, Father, is that of a libertarian. In other words, it seems to me that the government, the church aside for a second, the government has no right to make laws that would get between a person and their decision about their own life. Hard question. Do you have an answer?
 
 [01:40:43] Malachi Martin:  
 Yes, I have the answer. I also share this view. I do not believe that human governments have anything to say to the inner decisions of a man or woman. Those decisions must be made in the light of their religious education,
@@ -1250,7 +1250,7 @@ Is the Antichrist alive now? Do you believe?
 Yes, the Antichrist is alive, not active as the Antichrist. He cannot die in the normal way, and he will come forth at the right time. The right time being the time appointed within God's general providence for the human race.
 
 [01:55:49] Art Bell:  
-All right, maybe this following question will will help. Please ask Father Martin exactly: What are demons? Are they the spirits of deceased evil men now prodigies of Satan, or are they created by Satan? How are they in effect born, or do they come to be?
+All right, maybe this following question will help. Please ask Father Martin exactly: What are demons? Are they the spirits of deceased evil men now prodigies of Satan, or are they created by Satan? How are they in effect born, or do they come to be?
 
 [01:56:09] Malachi Martin:  
 The belief, the Christian fundamental Christian belief, is as follows. God decided to create this world, this cosmos of planets and stars, and of Earth in particular. And he decided that he would create on that particular planet, this small little planet, by the way, he decided to create a race of men and women that would have bodies that were mortal and would have spirits that were eternal and immortal. Now, the nature of God in Christian theology is such that he simply doesn't himself do things directly. He does it through agents, through emissaries, he always acts with secondary causes, as they say. A primary cause, such as God, acts through secondary causes. Now he decided to confide the direction and the care and the running of this complicated universe of ours, this complicated earth of ours. He decided to confide that to a special series of beings he would create, namely angels, and they were created too, but they had no bodies, only souls, and of course will and intellect and memory and imagination of an intellectual kind, and they would have care and direction of this human race. But there was one outstanding fact about this human race that he let the angels know about, namely that he himself would allow his son to become a member of the human race, and therefore that the angels would have to adore somebody with a body, who was human, who was mortal, and one particular angel, the chief angel, whose name in scripture is given as Lucifer, son of the dawn, said, "No, I haven't got a mortal body. I'm not limited in age like this godlet. I will not serve," and he revolted, and there was therefore the war, which God allowed again, because God, there's a mystery about God, Art, and it's why He permits certain things to take place.

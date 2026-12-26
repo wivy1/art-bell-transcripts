@@ -1387,7 +1387,7 @@ It seems to me that what a lot of people are missing is the fact that there'd be
 That's my view. I think the people who are selling drugs would not suddenly turn legal. I think they'd keep using them. I think that because of additional addiction, there would be less productivity, more crimes in other categories. Yeah, sure, there'd be fewer people arrested for being on drugs or using drugs or possessing or selling drugs because there'd be no laws. But there'd be people committing drugs who are hired in committing crimes who are hired in a kite.
 
 [01:29:56] Caller 19 (Tom):  
-Yeah, it's true. I mean, the simple fact of matter is that people who are, you know, that drink, how many car accidents or, or whatever happens, especially these people who are saying, that they're for legalizing it. I mean, if their families were killed by someone who was, you know, psyched up on drugs or whatever, I mean, they would change their minds. And I think it's a much bigger issue than just, you know, saying, okay, let's legalize it. Let's just give up, you know, on something and just do the easy way out. Sure.
+Yeah, it's true. I mean, the simple fact of matter is that people who are, you know, that drink, how many car accidents or whatever happens, especially these people who are saying, that they're for legalizing it. I mean, if their families were killed by someone who was, you know, psyched up on drugs or whatever, I mean, they would change their minds. And I think it's a much bigger issue than just, you know, saying, okay, let's legalize it. Let's just give up, you know, on something and just do the easy way out. Sure.
 
 [01:30:21] Art Bell:  
 Which side of Long Island? Where are you on Long Island?
@@ -2136,7 +2136,7 @@ Well, okay, so let's say she he appoints Christine Whitman or somebody. But in a
 I don't disagree with you.
 
 [01:59:58] Caller 29 (Josie):  
-And and he would be the good in the foreign policy issues and and the things where presidents are needed, appointing the right kind of people in the justice department and so
+And and he would be the good in the foreign policy issues and the things where presidents are needed, appointing the right kind of people in the justice department and so
 
 [02:00:09] Art Bell:  
 On. Again, I surely don't disagree with you. So if

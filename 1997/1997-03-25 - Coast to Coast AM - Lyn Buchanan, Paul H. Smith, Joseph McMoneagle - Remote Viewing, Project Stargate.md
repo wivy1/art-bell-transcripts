@@ -50,7 +50,7 @@ So practice. All right.
 Sure. Just
 
 [00:13:34] Joseph McMoneagle:  
-Practice. One of the things. This is Joe. I wanted to add something, so that there's no confusion in the listener's mind. When we were discussing, or when Paul and Lyn and I were explaining what it is we do, ERV, CRV, or whatever whatever you want to call it. Those are the methodologies that each one of us uses to process the information, which may may be different. The thing I want to underscore is the fact that for any of those methodologies to be considered valid for remote viewing, they have to be done within the specified protocol, which is is different from the methodologies that are used.
+Practice. One of the things. This is Joe. I wanted to add something, so that there's no confusion in the listener's mind. When we were discussing, or when Paul and Lyn and I were explaining what it is we do, ERV, CRV, or whatever whatever you want to call it. Those are the methodologies that each one of us uses to process the information, which may be different. The thing I want to underscore is the fact that for any of those methodologies to be considered valid for remote viewing, they have to be done within the specified protocol, which is is different from the methodologies that are used.
 
 [00:14:12] Paul H. Smith:  
 Right. In fact, this is Paul again. You almost might make the analogy with different email programs. You can use Eudora, you can use Pegasus to download your email. They're just different ways of organizing the data, so to speak. But the email is the same, no matter you know the content is the same, no matter which particular program you use to sort it out with.
@@ -947,7 +947,7 @@ I had responded to that earlier, and there's an additional comment I can make in
 Well, there's a lot of talk going on now about influencing of a different sort by the Chinese with regard to our present administration, and one would have to imagine if there is a Chinese project, and remote influencing is possible, that would have been an obvious, a major project. Would you all agree? Go ahead,
 
 [01:48:53] Joseph McMoneagle:  
-Joe. I I would agree, except that I haven't seen any evidence that the Chinese are in fact doing that. So it's sort of a moot moot question, and I'm not sure how anyone would would evaluate the results of that.
+Joe. I I would agree, except that I haven't seen any evidence that the Chinese are in fact doing that. So it's sort of a moot moot question, and I'm not sure how anyone would evaluate the results of that.
 
 [01:49:09] Paul H. Smith:  
 There have been this is Paul. There have been a lot of reports about the Soviets having been involved in that in the past, but it's mostly kind of rumors and and and such. Again, no evidence. Of course, a thing of this nature would be hard to prove anyway. But there were some interesting and quite wild stories about what the Soviets could or might be doing.
@@ -1007,7 +1007,7 @@ Does. Let me jump in here. This is Paul. I taught myself how to play guitar, and
 All right.
 
 [01:59:30] Joseph McMoneagle:  
-I would like. This is Joe. I'd like to add just one comment to that. And Lyn Lyn made a very good statement when he referred to talent. Essentially, within the research side of things, we've pretty much firmly established that every every living human being has an inherent talent at being psychic, remote viewing, of course. Any instruction or remote viewing should be teaching the technology or the protocol, whatever the you know the approach should teach the appropriate protocol. And while you can teach that technology, you're going to be pretty much stuck with the inherent talent within the individual as it's displayed. There is no existent proof that I'm aware of, at least from a research standpoint, that you can expand or or make someone more accurate than what their inherent talent might be.
+I would like. This is Joe. I'd like to add just one comment to that. And Lyn Lyn made a very good statement when he referred to talent. Essentially, within the research side of things, we've pretty much firmly established that every every living human being has an inherent talent at being psychic, remote viewing, of course. Any instruction or remote viewing should be teaching the technology or the protocol, whatever the you know the approach should teach the appropriate protocol. And while you can teach that technology, you're going to be pretty much stuck with the inherent talent within the individual as it's displayed. There is no existent proof that I'm aware of, at least from a research standpoint, that you can expand or make someone more accurate than what their inherent talent might be.
 
 [02:00:23] Art Bell:  
 All right, this is an area where you all disagree, isn't it?
@@ -1034,7 +1034,7 @@ Oh, they were. Oh, that was of the the. I think it was a fuel pump assembly or s
 Some kind of piece of machinery or equipment. Of course, I had not a clue what it was. You know, I just drew it.
 
 [02:02:45] Art Bell:  
-So you then would would agree with Major Dames' assessment that was a mechanical malfunction.
+So you then would agree with Major Dames' assessment that was a mechanical malfunction.
 
 [02:02:55] Paul H. Smith:  
 Well, my particular set of viewings didn't really identify the ultimate cause. I specifically honed in on that piece of equipment. That that was whatever happened to that was a major contributor to the, or perhaps the major contributor to the incident with the aircraft. What made that malfunction? I didn't didn't get that. All
@@ -2041,7 +2041,7 @@ Yeah,
 How do you not take edamame home with you?
 
 [03:09:10] Lyn Buchanan:  
-There is a process of sitting there and going over everything you found in the session and saying, you know, is that me or him? You know, is it real or is it Memorex? And just one by one, sitting there and and taking every impression and working it out to get yourself back. This is one of the reasons why, even things like what could be called deep or even shallow mind probes is one thing that I do not encourage my students to do simply because you can get sucked into someone else's personality. And if you're not a good advanced viewer who's very experienced, don't do
+There is a process of sitting there and going over everything you found in the session and saying, you know, is that me or him? You know, is it real or is it Memorex? And just one by one, sitting there and taking every impression and working it out to get yourself back. This is one of the reasons why, even things like what could be called deep or even shallow mind probes is one thing that I do not encourage my students to do simply because you can get sucked into someone else's personality. And if you're not a good advanced viewer who's very experienced, don't do
 
 [03:10:00] Art Bell:  
 It. So again, there are things you will not teach people.

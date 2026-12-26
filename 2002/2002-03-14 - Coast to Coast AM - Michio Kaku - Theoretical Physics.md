@@ -143,7 +143,7 @@ That's right. When I was about to initiate my doctoral work, Edward Teller, the 
 How did you come to turn that down?
 
 [00:13:31] Michio Kaku:  
-Well, I began to realize that you know science is a double-edged sword. You know, it's very powerful. One edge of the sword can can create weapons of mass destruction. The other side of the sword can reduce poverty and cure disease and and create a material abundance.
+Well, I began to realize that you know science is a double-edged sword. You know, it's very powerful. One edge of the sword can create weapons of mass destruction. The other side of the sword can reduce poverty and cure disease and create a material abundance.
 
 [00:13:50] Art Bell:  
 Sure, surely though, Doctor Doctor Teller must have made some kind of moral argument to you to try and convince you.
@@ -566,7 +566,7 @@ Computers don't ask that question yet, right?
 Not yet.
 
 [00:37:19] Michio Kaku:  
-Right. But you know, on a time frame of about 50 years or so, long after Moore's law has exhausted itself, and we have this new generation of computers, we may have computers that have that kind of capability to begin to ask themselves that question. Now, my personal point of view is that we'll have silicon consciousness or atomic consciousness. They won't think like us. Our thinking is is a byproduct of our evolution on the Earth. We want to know where our next meal comes from, where our next date comes from. We want to know how to relax and have fun and and be entertained and have a good laugh. That's our consciousness. Robots may not have that consciousness. They may have a totally different way of looking at the universe than than us.
+Right. But you know, on a time frame of about 50 years or so, long after Moore's law has exhausted itself, and we have this new generation of computers, we may have computers that have that kind of capability to begin to ask themselves that question. Now, my personal point of view is that we'll have silicon consciousness or atomic consciousness. They won't think like us. Our thinking is is a byproduct of our evolution on the Earth. We want to know where our next meal comes from, where our next date comes from. We want to know how to relax and have fun and be entertained and have a good laugh. That's our consciousness. Robots may not have that consciousness. They may have a totally different way of looking at the universe than than us.
 
 [00:37:58] Art Bell:  
 Can we imagine how that might be?
@@ -722,7 +722,7 @@ Well, that's the problem. We're going to be very dependent on it. Whole cities, 
 Yeah.
 
 [00:46:59] Michio Kaku:  
-And we can't unplug it because then we'll unplug the sewage system and the power supplies and and everything that makes our cities work, right? So, but again, you know, in my book, Visions, I address this problem, but I also say that this is decades away, and as we lay the groundwork of the internet, let us keep some of this in mind.
+And we can't unplug it because then we'll unplug the sewage system and the power supplies and everything that makes our cities work, right? So, but again, you know, in my book, Visions, I address this problem, but I also say that this is decades away, and as we lay the groundwork of the internet, let us keep some of this in mind.
 
 [00:47:20] Art Bell:  
 Well, let me tell you something, Doctor. I interviewed a man last week, a scientist in Great Britain, who is having a chip transplanted into the neural network of his arm. That
@@ -905,7 +905,7 @@ No, he actually says that. He says he doesn't think humans could fly, but he can
 That's conceivable. I mean, if he can again suppress the immune system, B have the compatibility between neurons to be worked out. C, you would have to learn like a baby, learn like a baby how to wiggle that tail, wiggle that wing. Then, in principle, it could be possible. But again, right now, it is beyond our surgical capabilities. But 5 to 10 years is a time frame that is, you know, sort of realistic. I think if you could overcome those hurdles that I just mentioned. Okay.
 
 [01:01:07] Art Bell:  
-So, so then it's not impossible though that that neuron pathways could could begin to form. That that was kind of basically my question.
+So, so then it's not impossible though that that neuron pathways could begin to form. That that was kind of basically my question.
 
 [01:01:16] Michio Kaku:  
 That's right. In fact, on a stroke victim, this was done in Atlanta, Georgia, last year. A stroke victim had a neuron. I mean, a piece of wire placed in the brain. The nerves grew into the glass bead, which had wires coming out, the wires was hooked to a laptop, and the person, by thinking, was able to move the cursor on a laptop.

@@ -229,7 +229,7 @@ Well, you heard me say, I'm sure, a little while ago, I've had a lot of guest in
 [00:23:22] John Rhodes:  
 That fits in. They've either purposely been erased, in my opinion, or else they've been erased due to natural geological changes, including being sunken into the earth underground. And I think most recently we started as human beings being aware of the actuality of these civilizations, not only by seeing things above the surface, such as the great pyramids and the unexplained pyramids of Mexico and Central America, South America, all the beautiful pieces of architecture left behind that that really we sit here in awe with, even with today's engineering skills.
 
-But when we started, I think getting into looking underground as far as geological exploration for oil, and also subsurface use of space for storage, for oil fields and gasoline and and food, et cetera, that we started finding a lot of things underground that left even more of a mystery.
+But when we started, I think getting into looking underground as far as geological exploration for oil, and also subsurface use of space for storage, for oil fields and gasoline and food, et cetera, that we started finding a lot of things underground that left even more of a mystery.
 
 [00:24:19] Art Bell:  
 Again, again, I've got to stop you for a second, John. It's really interesting that you should be saying that because there is a project ongoing now in Alaska called HAARP.
@@ -261,7 +261,7 @@ And that's right.
 [00:25:40] John Rhodes:  
 He's done a lot of studies on this and brought a lot of information forward to the public, declaring that the United States and other countries by now have very easily been able to penetrate the Earth with these thermonuclear boring machines that literally vitrify the rock, and what's left over is about 25% of mass. And since it's molten lava, they compress it towards the tunnel walls, and it permeates through the tunnel walls, creating a self-lined tunnel.
 
-This is- this is great when you look back at a lot of the old stories of people in caves and caverns. Even when you're talking about books like Etidorhpa and and other stories like Smoky God, in which people talk about the hollow Earth, these stories were coming out long before we were even aware of the technology about glass-lined tunnels. And that's exactly what the technology is available today is to leave glass-lined tunnels behind. And these people reporting them way back in the last century.
+This is- this is great when you look back at a lot of the old stories of people in caves and caverns. Even when you're talking about books like Etidorhpa and other stories like Smoky God, in which people talk about the hollow Earth, these stories were coming out long before we were even aware of the technology about glass-lined tunnels. And that's exactly what the technology is available today is to leave glass-lined tunnels behind. And these people reporting them way back in the last century.
 
 [00:26:36] Art Bell:  
 But these are- these are tunnels, John, that we would have created. So we would therefore, for the most part, know they are there, certainly at high government levels. The implication of HAARP is that we're looking for stuff that we don't know is there.
@@ -276,7 +276,7 @@ There's an awful thought.
 So I mean,
 
 [00:27:29] Art Bell:  
-You know that- you're right. I mean, it would have national security implications, and now I suddenly understand even the alien question or or the reptilian question aside, there would be national security reasons. Suddenly it dawned on me.
+You know that- you're right. I mean, it would have national security implications, and now I suddenly understand even the alien question or the reptilian question aside, there would be national security reasons. Suddenly it dawned on me.
 
 [00:27:43] John Rhodes:  
 All the billions of dollars they had spent so far. Now they've just figured out that they've only done 50% of their job. So there had to be this large launch into being able to see who and what is underground at what depth and who they are. If, as I believe, there are other alien species coexisting here on this planet with us, they want to make sure not that these species are telling them where they are, but they want to be able to make sure of being able to verify themselves exactly who is where.

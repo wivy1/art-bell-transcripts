@@ -2214,7 +2214,7 @@ Hey, Art. Listen, I'm fed up with politics too. I am totally disgusted with the 
 I know.
 
 [02:00:13] Caller 36 (Art):  
-We have totally annihilated our own beliefs and our values and and the way that we should be coming off on the American public. What what happened to values? What happened to American ethics? You know, we should be supporting ourselves. We should be behind each other. We should be behind American. dignity.
+We have totally annihilated our own beliefs and our values and the way that we should be coming off on the American public. What what happened to values? What happened to American ethics? You know, we should be supporting ourselves. We should be behind each other. We should be behind American. dignity.
 
 [02:00:48] Art Bell:  
 All right, where are you calling from, sir?

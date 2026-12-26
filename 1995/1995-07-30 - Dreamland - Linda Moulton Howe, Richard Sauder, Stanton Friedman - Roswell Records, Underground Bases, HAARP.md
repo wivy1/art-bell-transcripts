@@ -1012,7 +1012,7 @@ By training and by inclination, that's what we do, and that's what I did. And I 
 Well, there's more than one way to skin a researcher too. And if a congressman cannot get to the bottom of what happened at Roswell, I wonder. You say you've obtained a lot of information from the government. They must send it out by accident because it
 
 [01:33:40] Richard Sauder:  
-It it is. I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom, determined that the great unwashed masses could could could get that you know focus their eyeballs on if if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
+It it is. I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom, determined that the great unwashed masses could could could get that you know focus their eyeballs on if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
 
 [01:34:12] Art Bell:  
 You- you- you've wounded me, Richard. I'm a talk show host. I do a regular talk show during- during the week. I have to watch the O.J. Simpson.
@@ -1227,7 +1227,7 @@ There's a gentleman named William Corliss who's written a book, a series of book
 But, but the size of a magnetic anomaly to pull a car backwards up a hill is almost unimaginable. It would have to be strong and very localized.
 
 [01:57:22] Richard Sauder:  
-Yeah, evidently they're around the planet here and there. There are nodal points or, or junctions, if you will, of conjunctions of energies, of forces that produce some unusual effects. And I don't have a good explanation for them, but I have read similar accounts. I have read references to this place in Florida before. We live on an unusual planet, and everything you taught in freshman chemistry 101, 102 does not necessarily rigorously hold in every case at every time. The universe is a strange place.
+Yeah, evidently they're around the planet here and there. There are nodal points or junctions, if you will, of conjunctions of energies, of forces that produce some unusual effects. And I don't have a good explanation for them, but I have read similar accounts. I have read references to this place in Florida before. We live on an unusual planet, and everything you taught in freshman chemistry 101, 102 does not necessarily rigorously hold in every case at every time. The universe is a strange place.
 
 [01:58:03] Art Bell:  
 Richard, we're running out of time. So, if you were to give everybody out there a warning based on all you know and all you think you know about what's coming, what would you say to people?

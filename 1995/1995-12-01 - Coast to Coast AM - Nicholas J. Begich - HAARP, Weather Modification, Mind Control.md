@@ -1824,7 +1824,7 @@ I mean, it just got wider and wider and more encompassing.
 Yes.
 
 [02:51:23] Caller 24:  
-Look, what I was going to say is I wanted to echo the views of a previous caller that said that it all points to the Antichrist. I'm doing a lot of research in a lot of different directions. I mean, my house is covered with papers and and newsletters and books, and I'm reading like six books at one time. It's not easy. I listen to about 60 hours of radio a week. It's not easy. Everybody thinks I'm a nut, but I'm building a case. You see, and the case is a serious indictment of the evil entity. If you know what I'm talking about, have you
+Look, what I was going to say is I wanted to echo the views of a previous caller that said that it all points to the Antichrist. I'm doing a lot of research in a lot of different directions. I mean, my house is covered with papers and newsletters and books, and I'm reading like six books at one time. It's not easy. I listen to about 60 hours of radio a week. It's not easy. Everybody thinks I'm a nut, but I'm building a case. You see, and the case is a serious indictment of the evil entity. If you know what I'm talking about, have you
 
 [02:51:52] Art Bell:  
 Have you figured out who that is yet?

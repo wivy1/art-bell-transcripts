@@ -202,7 +202,7 @@ Ah, yes, remote influencing. As you know, I've probably interviewed most of the 
 Right.
 
 [00:10:06] Art Bell:  
-And when you ask them about remote influencing, they usually get quiet for a few seconds, and they're not comfortable talking a lot about it. And you know, some of them hint that, yeah, you know, it might might indeed be possible. Others say, no, not that I've seen. You got to read between the lines, but a lot of them seem to know that something happened.
+And when you ask them about remote influencing, they usually get quiet for a few seconds, and they're not comfortable talking a lot about it. And you know, some of them hint that, yeah, you know, it might indeed be possible. Others say, no, not that I've seen. You got to read between the lines, but a lot of them seem to know that something happened.
 
 [00:10:36] Beverly Jaegers:  
 Well, that's what happened. It was done, and we know we knew who did it, and it eventually killed the operator.
@@ -721,7 +721,7 @@ I've got you. All right, Bev, hold on. We're at the top of the hour. So in other
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:37:55] Art Bell:  
-Well, good morning. Beverly Jaegers is here, and she is the real McCoy. A sensitive, a psychic. She didn't like that word. I don't know. We'll talk a little bit about that, the words, and the whole image thing. She works with police departments pro, pro bono, that means for free, and has for years. She's made people rich with her ability. She's solved crimes with her ability. She's predicted shuttle disasters with her ability, and that's what we're talking about this morning: her ability. Nothing different than you could could do. You could do it if you wanted to, and I'm sure she'll touch on that. All right, here we are again. Once again, the ageless Beverly Jaegers. All right. Listen, let's talk a little bit about emotions. In other words, you say close to the, like the police, there is the very best chance they will solve a crime in the first I don't know 36 hours. After that, the trail starts getting cold, and you say it's roughly the same for you.
+Well, good morning. Beverly Jaegers is here, and she is the real McCoy. A sensitive, a psychic. She didn't like that word. I don't know. We'll talk a little bit about that, the words, and the whole image thing. She works with police departments pro, pro bono, that means for free, and has for years. She's made people rich with her ability. She's solved crimes with her ability. She's predicted shuttle disasters with her ability, and that's what we're talking about this morning: her ability. Nothing different than you could do. You could do it if you wanted to, and I'm sure she'll touch on that. All right, here we are again. Once again, the ageless Beverly Jaegers. All right. Listen, let's talk a little bit about emotions. In other words, you say close to the, like the police, there is the very best chance they will solve a crime in the first I don't know 36 hours. After that, the trail starts getting cold, and you say it's roughly the same for you.
 
 [00:39:14] Beverly Jaegers:  
 Yes.
@@ -967,7 +967,7 @@ This is pretty wild stuff.
 It's true.
 
 [00:55:10] Art Bell:  
-How how many police departments nationwide are beginning to use sensitives either early on, if if there's been a lot of success, and or as a last resort? I mean, how? See, we're not told about it. Police don't really talk about it publicly. They will occasionally admit to consulting with psychics. That's pretty rare, but I mean, in cases it gets solved.
+How how many police departments nationwide are beginning to use sensitives either early on, if there's been a lot of success, and or as a last resort? I mean, how? See, we're not told about it. Police don't really talk about it publicly. They will occasionally admit to consulting with psychics. That's pretty rare, but I mean, in cases it gets solved.
 
 [00:55:38] Beverly Jaegers:  
 There are three people that I know of who can claim at least a hundred under their belt. They are not associated with the squad. That they are people that I know, and Dorothy Allison, who recently died, was one of those. Nellie Rainey, Nancy Fatway, our group. Between ourselves, probably 500 police departments.
@@ -1465,7 +1465,7 @@ I'm in Sacramento, California.
 Sacramento. All right.
 
 [01:25:16] Caller 1:  
-Yeah. Why I'm calling is I'm interested in knowing how to do this, and for the reasons that I'm a college student, I'm biochemistry major, and I'm interested in biological functions and and so how do you see that there could be a relationship that would would help with my studies? I mean, would it give me, you know, some sort of insight on, you know, where to search, you know, and and maybe how how to detect, you know, viruses and diseases and would would it be beneficial for me to sort of use it as sort of something in my studies?
+Yeah. Why I'm calling is I'm interested in knowing how to do this, and for the reasons that I'm a college student, I'm biochemistry major, and I'm interested in biological functions and and so how do you see that there could be a relationship that would help with my studies? I mean, would it give me, you know, some sort of insight on, you know, where to search, you know, and and maybe how how to detect, you know, viruses and diseases and would it be beneficial for me to sort of use it as sort of something in my studies?
 
 [01:25:59] Art Bell:  
 As an adjunct, yes. Yeah,
@@ -1831,7 +1831,7 @@ Yeah, you're probably right.
 I do want to I want to make sure. Look, people are listening tonight. They're going to think I've got a head bigger than the moon, and that we are omniscient and we know every answer there ever was. And that is not the case. We are people with jobs, with children, with families, with paychecks, with bills, and these are not putting us in the category of Michio Kaku or anybody like that who really knows something. We have honed a skill that everybody has and are using it for what we consider extremely important things. But it doesn't mean that we're anything other than the person next to us on the bus.
 
 [01:43:46] Art Bell:  
-Oh, you know, I suppose you have a point. I mean, really, if if I had known and been experienced with what came washing over me, you're right. I'd have gone out and moved my car, and it wouldn't have been hit. I never thought about that, actually.
+Oh, you know, I suppose you have a point. I mean, really, if I had known and been experienced with what came washing over me, you're right. I'd have gone out and moved my car, and it wouldn't have been hit. I never thought about that, actually.
 
 [01:43:57] Beverly Jaegers:  
 Well, that's what happens to most people, and then they start after they've had a couple like that. They start looking for it to happen, and then of course it does because they just opened a door. You understand that?

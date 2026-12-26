@@ -476,7 +476,7 @@ But you're not ruling it out.
 I'm not ruling it out in the sense that you know. At what point do you say when you're looking out for number one, you turn the other cheek? I mean, really, what what? I mean, it's hard.
 
 [00:49:01] Art Bell:  
-That's you personally, and it is that is me. All right, it's much harder, sir, for you personally to say what you just said, and I appreciate your honesty. But what about nationally? If the U S. was on its knees and had to have oil, would you say the U S. would would go to war to get oil?
+That's you personally, and it is that is me. All right, it's much harder, sir, for you personally to say what you just said, and I appreciate your honesty. But what about nationally? If the U S. was on its knees and had to have oil, would you say the U S. would go to war to get oil?
 
 [00:49:20] Caller 6 (Brian):  
 Ah, I would not feel good about it. I mean, it wouldn't. It would leave really lousy feeling in my belly.
@@ -580,7 +580,7 @@ Would you steal or kill to feed yourself or your family?
 Well, I mean, yeah. I mean, yeah, absolutely. I mean, to say it realistically in that situation.
 
 [00:53:44] Art Bell:  
-No, that's all I want. And and and then to extend that to the entire nation, if America was on its knees and someone somewhere had oil, which they probably will, the Saudis, whoever, would would you support the U.S. going to war?
+No, that's all I want. And and and then to extend that to the entire nation, if America was on its knees and someone somewhere had oil, which they probably will, the Saudis, whoever, would you support the U.S. going to war?
 
 [00:53:57] Caller 7 (Jim):  
 Well, I promise I'll make this concise, but it is-it's a bit of an answer because it's a comparative economic point again. If the U.S. is at its knees, then in the global economy, the world is at its knees. So if we continue our existing policy of working in concert with other nations to have military conquest to secure safe oil for everybody, then yeah, I support it. You know, our Alaskan oil goes to Japan. A lot of the Iraqi oil also goes to other places than us. And true, you know, so so we are actually right now fighting for the rest of the world to keep oil.

@@ -1031,7 +1031,7 @@ Yeah. Okay, my brother had a problem like this. Okay, and it's what some doctors
 Right.
 
 [01:11:08] Caller 15:  
-Sometimes, sometimes they'll recognize, you know, like their family. Sometimes not. My brother would would stand in the hall and he just have this look like he was staring straight at the face of evil itself, pointing at the corner of the wall. You know, and he was just speechless, just totally terrified. He grew out of it. He hasn't done in the last couple years.
+Sometimes, sometimes they'll recognize, you know, like their family. Sometimes not. My brother would stand in the hall and he just have this look like he was staring straight at the face of evil itself, pointing at the corner of the wall. You know, and he was just speechless, just totally terrified. He grew out of it. He hasn't done in the last couple years.
 
 [01:11:33] Art Bell:  
 Are you sure that's not a convenient term that we adults use to explain things away? In other words, it went away, so he or she grew out of it. How how the hell do we know they weren't seeing something? Well, you've got a very good point there.
@@ -2483,7 +2483,7 @@ More or less. Yeah, I mean there are various changes in the individual territori
 Okay, it's my understanding that you have promised the camera person, the person who took this, uh, film, anonymity. Is that correct?
 
 [02:24:05] Ray Santilli:  
-Yeah, um, it was a situation where we could only acquire the film by agreeing to certain terms and conditions. And you know, as much as you know, I understand the frustration of many people that have a love for the subject. You know, obviously they want to know who the cameraman is and they want to know you know exactly his details and and so forth. It's very difficult when you know the agreement we reached with him was to really respect and guarantee his privacy.
+Yeah, um, it was a situation where we could only acquire the film by agreeing to certain terms and conditions. And you know, as much as you know, I understand the frustration of many people that have a love for the subject. You know, obviously they want to know who the cameraman is and they want to know you know exactly his details and so forth. It's very difficult when you know the agreement we reached with him was to really respect and guarantee his privacy.
 
 [02:24:38] Art Bell:  
 All right. Well, we, we heard that he was about or in his 80s.
@@ -2731,7 +2731,7 @@ Oklahoma City, yes.
 The question I would have is, in one of the still frames, it appears that one of the examiners is wearing a latex glove. Were latex gloves around in that time period?
 
 [02:38:50] Ray Santilli:  
-You've got more information than any of us have got. I mean, I don't think that anybody here has pinpointed the fabric of either the costumes or or uniforms that are being worn, or of any of the other materials that are there. Yeah, I can't. I'm sorry. You would be able to determine latex glove from, you know, an internet third- or fourth-generation picture. I've got no idea, especially when we have the film. I can't determine that.
+You've got more information than any of us have got. I mean, I don't think that anybody here has pinpointed the fabric of either the costumes or uniforms that are being worn, or of any of the other materials that are there. Yeah, I can't. I'm sorry. You would be able to determine latex glove from, you know, an internet third- or fourth-generation picture. I've got no idea, especially when we have the film. I can't determine that.
 
 [02:39:20] Art Bell:  
 All right.

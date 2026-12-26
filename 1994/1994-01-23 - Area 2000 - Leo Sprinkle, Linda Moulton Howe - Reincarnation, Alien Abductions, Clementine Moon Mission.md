@@ -608,7 +608,7 @@ But a hypnotist brings a patient out of a trance. When you hypnotize yourself, w
 [00:58:18] Leo Sprinkle:  
 Most people who are unskilled would just go into a little nap, and then they wake up in the normal state.
 
-If a person is a trained self-hypnotist or meditator, then he or she could offer the statement: "I will relax deeply, and go deeper and deeper. When I return to the normal state, I can be alert, feeling fine, feeling good." This is kind of the same thing a person would would do under the state of recognizing whatever the person is focusing on.
+If a person is a trained self-hypnotist or meditator, then he or she could offer the statement: "I will relax deeply, and go deeper and deeper. When I return to the normal state, I can be alert, feeling fine, feeling good." This is kind of the same thing a person would do under the state of recognizing whatever the person is focusing on.
 
 [00:58:50] Art Bell:  
 Can a good hypnotist take a patient into a much deeper state than that patient could achieve by themselves?

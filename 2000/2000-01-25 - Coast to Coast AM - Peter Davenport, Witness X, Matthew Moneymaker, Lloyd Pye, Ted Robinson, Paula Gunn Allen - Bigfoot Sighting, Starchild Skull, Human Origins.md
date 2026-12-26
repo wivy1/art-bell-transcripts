@@ -746,7 +746,7 @@ So anyway, she she peels the dirt. She gathers her courage and she peels the dir
 So she got all, not just the skull, but all-
 
 [00:56:21] Lloyd Pye:  
-Not just the skull, but all the bones, put them in the basket. But she knew she had done something terribly wrong. But she felt compelled to keep them. So she hid them behind a tree near the home where she was staying, in the hopes that she'd figure out a way of what to do after she could get up the nerve to talk to somebody about it. A couple days later, a torrential rainstorm came and and just drowned everything. And a couple days later, she went back to see if anything was left, and nothing was. Everything had been washed away. She went down where the rain, the gully would have gone, and everything washed away.
+Not just the skull, but all the bones, put them in the basket. But she knew she had done something terribly wrong. But she felt compelled to keep them. So she hid them behind a tree near the home where she was staying, in the hopes that she'd figure out a way of what to do after she could get up the nerve to talk to somebody about it. A couple days later, a torrential rainstorm came and just drowned everything. And a couple days later, she went back to see if anything was left, and nothing was. Everything had been washed away. She went down where the rain, the gully would have gone, and everything washed away.
 
 [00:56:56] Art Bell:  
 You mean all the bones were washed away?
@@ -1136,7 +1136,7 @@ Well, one of the problems we have with money with this thing is we have to be ex
 No, but I mean, if you walk into the front door of the Smithsonian or I don't know some other large organization that would have the kind of money to look into this.
 
 [01:22:22] Lloyd Pye:  
-I wouldn't put it in the hands of the Smithsonian, Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would would be more open to doing this thing on a open and above board basis. And I, I don't think they would do that. I really don't.
+I wouldn't put it in the hands of the Smithsonian, Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would be more open to doing this thing on a open and above board basis. And I, I don't think they would do that. I really don't.
 
 [01:22:56] Art Bell:  
 What do you imagine? I mean, I'm imagining this human skeleton lying horizontally with the arm only of the whatever it is, Starchild,

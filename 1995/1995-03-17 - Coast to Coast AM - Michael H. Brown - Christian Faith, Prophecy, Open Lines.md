@@ -70,7 +70,7 @@ You see, in 1978, there was an evacuation of the 238 homes that were closest to 
 Could a person live at ground zero today, or is it still basically uninhabitable?
 
 [00:07:50] Michael H. Brown:  
-Absolutely not. There's a huge fence that makes that a zone of contamination for good. You couldn't even enter it walking down the street. You'd have to scale the fence and, and go into this large mound of clay. A lot of the homes that I initially investigated are now under this mound of clay that protects it from rainfall and therefore has stopped the leaking.
+Absolutely not. There's a huge fence that makes that a zone of contamination for good. You couldn't even enter it walking down the street. You'd have to scale the fence and go into this large mound of clay. A lot of the homes that I initially investigated are now under this mound of clay that protects it from rainfall and therefore has stopped the leaking.
 
 [00:08:15] Art Bell:  
 How was it discovered?
@@ -226,7 +226,7 @@ Hi.
 All right. Why? How do you know- how- if I were to ask you how you- what you saw, how do you know it was real? How do you know it wasn't just a- as, as they say, a bit of undigested baloney or something?
 
 [00:21:38] Michael H. Brown:  
-Well, I mean it could be. I just never had a three-part dream before. Haven't had one since. So I guess you had to be there. It was it was it was a feeling that was you know right to the quick. I mean it was right to the heart. You you had no doubt you were encountering something that was extremely unusual and certainly wasn't your standard dream. And that was, as I said, Art- I don't know. I mean, you could say it was subconscious, but that was one in a series of, quite frankly, many other events that began to occur, indicating to me that all of this talk about poltergeist phenomena- Yes. And I had done research earlier as a journalist of writing for the Atlantic Monthly and and other publications, and as a newspaper reporter, I had done some investigating into people who claimed haunted houses and experiments with parapsychology and all of that other junk and and so forth.
+Well, I mean it could be. I just never had a three-part dream before. Haven't had one since. So I guess you had to be there. It was it was it was a feeling that was you know right to the quick. I mean it was right to the heart. You you had no doubt you were encountering something that was extremely unusual and certainly wasn't your standard dream. And that was, as I said, Art- I don't know. I mean, you could say it was subconscious, but that was one in a series of, quite frankly, many other events that began to occur, indicating to me that all of this talk about poltergeist phenomena- Yes. And I had done research earlier as a journalist of writing for the Atlantic Monthly and other publications, and as a newspaper reporter, I had done some investigating into people who claimed haunted houses and experiments with parapsychology and all of that other junk and so forth.
 
 You know, I think that all of this tied in that when you that that when you really look at things, there is a dimension outside of the body, and you better be careful what you fool around with because it can bring something to your door.
 
@@ -397,7 +397,7 @@ Yeah.
 Ah. So, how much of what's going on right now do you think is that? How much is really a problem headed toward 2000 here?
 
 [00:37:36] Michael H. Brown:  
-Well, you know, a lot of it is millennial madness. A lot of it is psychological. I don't associate it with the year 2000 so much as a change of era that could occur after the year 2000 or before. It could could occur tomorrow for all we know. We have to be careful because these are human time frames and and things don't work like that in the supernatural.
+Well, you know, a lot of it is millennial madness. A lot of it is psychological. I don't associate it with the year 2000 so much as a change of era that could occur after the year 2000 or before. It could occur tomorrow for all we know. We have to be careful because these are human time frames and things don't work like that in the supernatural.
 
 There are - if you hear a prophecy that gives specific dates, usually it turns out to be a joke, something wrong, kind of a deception. And and so I don't put too much stock in the year 2000, but I do believe that in the next few years or few decades, we are really going to see some enormous events, unless unless things change very rapidly.
 
@@ -1005,7 +1005,7 @@ But I think you have to draw a distinction between occultic communication with t
 
 Although I got to also tell you that there are cases of people reporting the Virgin Mary that that turn out to be either products of imagination or exaggeration or spiritual deception. So that does happen.
 
-But I do think that we're right now in Revelation 12, and we're starting to begin Revelation chapter 13. And chapter 12 of Revelation talks about a woman clothed with the sun, and appearing in the remote hinterlands like Yugoslavia, and I think that if if you look back at that and what and what is said in Genesis about the woman putting her heel to the snake, the serpent's head - I think that there's - I think that we begin to form a precedent for what's going on.
+But I do think that we're right now in Revelation 12, and we're starting to begin Revelation chapter 13. And chapter 12 of Revelation talks about a woman clothed with the sun, and appearing in the remote hinterlands like Yugoslavia, and I think that if you look back at that and what and what is said in Genesis about the woman putting her heel to the snake, the serpent's head - I think that there's - I think that we begin to form a precedent for what's going on.
 
 [01:36:18] Art Bell:  
 Michael from AP down in San Diego, would you ask your guest his impression of Hal Lindsey's writings and Elizabeth Clare Prophet's teachings?

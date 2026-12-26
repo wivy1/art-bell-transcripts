@@ -163,7 +163,7 @@ Oh yes.
 And myself, see a pain specialist for chronic severe pain, and I take narcotics only as prescribed by the doctor. But I wouldn't be able to function normally without it.
 
 [00:30:57] Art Bell:  
-Yeah, I, I really, you know, if if somebody doesn't have the trouble, it's impossible to explain to them how horrible it is. It it really is. People just don't buy it, you know. I guess they, they think of malingerers and insurance scams and crap like that. But I'm telling you, if you really do have severe back problems, you have, they're so intractable. If if you didn't have the pain treatment, being dead would be better.
+Yeah, I, I really, you know, if if somebody doesn't have the trouble, it's impossible to explain to them how horrible it is. It it really is. People just don't buy it, you know. I guess they, they think of malingerers and insurance scams and crap like that. But I'm telling you, if you really do have severe back problems, you have, they're so intractable. If you didn't have the pain treatment, being dead would be better.
 
 [00:31:20] Caller 2:  
 Exactly.
@@ -1722,7 +1722,7 @@ And his the minute that he had developed the World Game model in Lincoln, Nebras
 Now you see, I didn't know about that. I mean, other than Bucky Ball Soup or something, I don't know what what he did that leaves us with evidence that all of this technology to improve everything existed then or now or ever. How do we know that?
 
 [02:02:48] Robert D. Miles:  
-Well, basically, I would invite you to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he went on to say that the basic cause of the shortages and those kind of things was the transportation and and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and and all those different things. But really, there's a much greater issue here.
+Well, basically, I would invite you to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he went on to say that the basic cause of the shortages and those kind of things was the transportation and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and all those different things. But really, there's a much greater issue here.
 
 [02:03:34] Art Bell:  
 And that is?

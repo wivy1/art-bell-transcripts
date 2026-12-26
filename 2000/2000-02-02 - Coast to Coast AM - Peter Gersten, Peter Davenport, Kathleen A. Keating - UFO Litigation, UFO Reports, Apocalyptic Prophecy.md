@@ -609,7 +609,7 @@ I sort of knew something of it, but not. You know, we kept things kind of confid
 All right. Anyway, look, you've got all kinds of intriguing books and movies underway. What is what is the final warning, and what is it all about?
 
 [00:43:20] Kathleen A. Keating:  
-Well, I could start with accidents that aren't really accidents that have been happening, but I think if if I have a moment here, I'd like to preface what I'm going to say before I answer the question, Father Martin detailed a lot of this stuff in his books, and of course on your show art, and the things that he saw for us in the future, and because of that, we were privy to some information that we would not normally know, and the stuff really affects each one of us to the point that nothing is going to be the same very shortly for any of us, no matter what we do.
+Well, I could start with accidents that aren't really accidents that have been happening, but I think if I have a moment here, I'd like to preface what I'm going to say before I answer the question, Father Martin detailed a lot of this stuff in his books, and of course on your show art, and the things that he saw for us in the future, and because of that, we were privy to some information that we would not normally know, and the stuff really affects each one of us to the point that nothing is going to be the same very shortly for any of us, no matter what we do.
 
 [00:43:56] Art Bell:  
 Sure.
@@ -2029,7 +2029,7 @@ Right, but don't we crucify Jesus every day by our actions? Doesn't he get re cr
 Will it be clear enough that we will understand? We really won't, will we? In other words, we will think that Christ has returned. That that'll be the nature of the Antichrist.
 
 [02:04:21] Kathleen A. Keating:  
-Well, yes and no. If we're paying attention, we're not going to miss it. We're going to know who he is, and at the miracle art that will happen in Garabandal, Spain. We will be shown. Everybody on Earth will will have a vision of who this Antichrist is, and that's when we are marked by God or by Him.
+Well, yes and no. If we're paying attention, we're not going to miss it. We're going to know who he is, and at the miracle art that will happen in Garabandal, Spain. We will be shown. Everybody on Earth will have a vision of who this Antichrist is, and that's when we are marked by God or by Him.
 
 [02:04:41] Art Bell:  
 Okay. East of the Rockies, you're on the air with Kathleen Keating. Hello.
@@ -3116,7 +3116,7 @@ Good morning. This is Bill in Burbank again. Art, how are you?
 Okay, Bill, you're going to have to yell at us. You're not very loud.
 
 [02:56:40] Caller 16 (Bill):  
-Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I have a problem with all of the fear and and awesomeness of the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
+Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I have a problem with all of the fear and awesomeness of the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
 
 [02:57:24] Kathleen A. Keating:  
 Referring to the Antichrist.

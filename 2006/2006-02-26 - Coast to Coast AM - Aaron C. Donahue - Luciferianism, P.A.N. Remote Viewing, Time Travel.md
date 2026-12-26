@@ -224,7 +224,7 @@ That's because they don't know, and it happens here where I live in the desert a
 Okay, and that's why I want to ask you because I trust you more than anybody I know. I don't even sleep at night because I'm scared to turn the radio off. I sleep with headphones on. So I just wonder if, in your opinion, and I'm 51, a little bit younger than you, and I'm a patriotic American, and up until a few years ago, I had 100% trust in our government, keeping us aware of happenings that would endanger us. I don't expect them to take care of me, but I just want to have enough heads up to where I can take care of my own.
 
 [00:22:51] Art Bell:  
-All right. Well, here's what I tell you, Linda. If, if it comes up, it's going to come up in your closet.
+All right. Well, here's what I tell you, Linda. If it comes up, it's going to come up in your closet.
 
 [00:23:03] Caller 3 (Diane):  
 What
@@ -590,7 +590,7 @@ No, and it no, they won't. In fact, the way to explain this is that right now, p
 No, we don't. So, what you're saying is not irrational exuberance.
 
 [00:51:41] Aaron C. Donahue:  
-No, I have proof. I have proof of what I'm talking about. In fact, if if anyone wants to go to my website at ummo.cc, and you click into my perspectives, that will be my blog. And at the very top, you're going to see proof for 11 days in a row. I did this just for your show, Art.
+No, I have proof. I have proof of what I'm talking about. In fact, if anyone wants to go to my website at ummo.cc, and you click into my perspectives, that will be my blog. And at the very top, you're going to see proof for 11 days in a row. I did this just for your show, Art.
 
 [00:51:59] Art Bell:  
 Yes.
@@ -896,7 +896,7 @@ I know.
 I know. Son of Lucifer.
 
 [01:10:37] Art Bell:  
-I know that in remote viewing, and I assume PAN timelines are difficult. So, if if you're telling me the third secret is that Lucifer is our father,
+I know that in remote viewing, and I assume PAN timelines are difficult. So, if you're telling me the third secret is that Lucifer is our father,
 
 [01:10:47] Aaron C. Donahue:  
 That's right,

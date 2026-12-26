@@ -2815,7 +2815,7 @@ Yes, I was just calling on the smokers' law. They have the law is in effect as o
 Are you a smoker?
 
 [02:36:24] Caller 49 (Brad):  
-No, not anymore. But the fact is, if if they wanted to enforce it, they could. They have a lot of bicycle patrol. They have a lot of police on bicycles, so it would be easy to drive up on somebody and slap a ticket on them. It is going to be a $200 fine after the second offense.
+No, not anymore. But the fact is, if they wanted to enforce it, they could. They have a lot of bicycle patrol. They have a lot of police on bicycles, so it would be easy to drive up on somebody and slap a ticket on them. It is going to be a $200 fine after the second offense.
 
 [02:36:40] Art Bell:  
 Yikes.
@@ -3031,7 +3031,7 @@ I'll probably about oh 700 miles north of the forty ninth, I believe.
 I see. Oh, that's way up. Yeah.
 
 [02:42:48] Caller 51:  
-Yeah, yeah. We're doing pretty good. Listen, now I'd really like to address, you know, the people that are beefing about smoking and and all that. I mean, we get forest fires, we get a lot of things that contaminate, you know, one's body. Yeah. I really have a hard time understanding how how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
+Yeah, yeah. We're doing pretty good. Listen, now I'd really like to address, you know, the people that are beefing about smoking and all that. I mean, we get forest fires, we get a lot of things that contaminate, you know, one's body. Yeah. I really have a hard time understanding how how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
 
 [02:43:19] Art Bell:  
 Maybe that

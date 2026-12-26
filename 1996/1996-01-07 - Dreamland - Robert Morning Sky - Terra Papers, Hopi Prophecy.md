@@ -1161,7 +1161,7 @@ I only know the name, sir. I do not know the work.
 Oh, okay.
 
 [01:47:03] Caller 16 (Curtis):  
-Well, I was just wondering if if you knew how art can get in touch with him if he gives interviews of any sort. But I think that would be a good good person to get in touch with.
+Well, I was just wondering if you knew how art can get in touch with him if he gives interviews of any sort. But I think that would be a good good person to get in touch with.
 
 [01:47:14] Art Bell:  
 Well, sir, if you can help me out, he worked.

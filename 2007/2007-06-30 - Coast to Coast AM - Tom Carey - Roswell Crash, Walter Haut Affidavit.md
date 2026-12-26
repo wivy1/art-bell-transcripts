@@ -842,7 +842,7 @@ Tom, you'll never know. I have quoted Brookings to the point of nausea. You know
 Certainly, we believe it's certainly still a factor, but the other factor is is that you said the perpetuation of a lie. We think it's those two.
 
 [01:37:24] Art Bell:  
-Well, maybe I'm not sure that religious institutions would crumble. I'm sure there'd be some shaking going on, but I don't see them as crumbling. You know, unless the real truth includes, you know, some kind of information. For example, that telepathically someone was told that they are our makers. You know, something of that magnitude could could certainly cause a collapse.
+Well, maybe I'm not sure that religious institutions would crumble. I'm sure there'd be some shaking going on, but I don't see them as crumbling. You know, unless the real truth includes, you know, some kind of information. For example, that telepathically someone was told that they are our makers. You know, something of that magnitude could certainly cause a collapse.
 
 [01:37:52] Tom Carey:  
 Yeah, something like that.

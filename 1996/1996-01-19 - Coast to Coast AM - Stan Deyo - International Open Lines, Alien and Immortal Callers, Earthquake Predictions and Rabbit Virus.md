@@ -665,7 +665,7 @@ Well, I know there is a big problem with corruption in Mexico, so big that many 
 That probably, if things don't change, that probably will be trouble, but not in the near future. Not in the near future.
 
 [01:01:40] Art Bell:  
-If if that should come, do you think there would be a rush? And I'm sure there would of refugees leaving Mexico, trying to get away from it, and coming right across our border up here.
+If that should come, do you think there would be a rush? And I'm sure there would of refugees leaving Mexico, trying to get away from it, and coming right across our border up here.
 
 [01:01:54] Caller 7 (Jim):  
 Some probably would. Actually, as far as I'm concerned, I have a lot of friends who have bank accounts in McAllen, Houston, and San Antonio, and this type of person would probably try to get across the border. You know, and it doesn't really create any problems for Americans because they come across the border just to spend their money.
@@ -1286,7 +1286,7 @@ Yeah, I would. You know, it would be in the class of a VLCC, a very large crude 
 All right, I've got to move on here, but I want to know how did you lose it or how did it disappear or?
 
 [01:27:59] Caller 10 (John):  
-Well, it the the target remained on the radar for about 20 minutes as we were you know continuing to track west and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and and we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
+Well, it the the target remained on the radar for about 20 minutes as we were you know continuing to track west and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
 
 [01:28:30] Art Bell:  
 Well, sounds
@@ -1538,7 +1538,7 @@ Exactly.
 Big theaters. People have no idea how. Oh man, these ships are incredible. All right, so Helsinki.
 
 [01:40:29] Paul Niskanen:  
-Then comes, even though my background is from Finland, I have to admit that on a sunny summer day, the most beautiful city in Europe has to be Stockholm, Sweden. We sail as we sail into Sweden. We'll sail through hundreds of islands in the Swedish archipelago. So it's important to be up on deck. You can. It feels as if you can literally reach out and touch the farmhouses and the summer houses and the salons and so forth, built right next to the sea in these islands. And the captain will will take a very winding course through these islands and go right into the famous harbor of Stockholm.
+Then comes, even though my background is from Finland, I have to admit that on a sunny summer day, the most beautiful city in Europe has to be Stockholm, Sweden. We sail as we sail into Sweden. We'll sail through hundreds of islands in the Swedish archipelago. So it's important to be up on deck. You can. It feels as if you can literally reach out and touch the farmhouses and the summer houses and the salons and so forth, built right next to the sea in these islands. And the captain will take a very winding course through these islands and go right into the famous harbor of Stockholm.
 
 [01:41:09] Art Bell:  
 We will be at very northern latitudes. Yeah. At that time of year, what should we expect? Is there a lot of light during the day, or?
@@ -1655,7 +1655,7 @@ That papyrus raft that he sailed from the Mediterranean towards South America, a
 And again, I want to remind people: you can either do that sort of thing and visit museums, or you can do what the Cranes and the Bells have done, and that's go find trouble. Entertainment, anyway. Yeah. Okay. So Norway, Oslo,
 
 [01:47:19] Paul Niskanen:  
-Norway, and then we have a day at sea to relax. We've been kind of going nonstop for a number of days, so we'll be sailing down the North Sea and towards the English Channel, bound for London. But a full day at sea, and the following morning, the ship sails up the Thames River towards London to a port called Tilbury. That's about forty-five to fifty minutes from downtown London, and the trip will conclude there. And some of the folks will will fly right home from that point, and then others will extend their trip, which is quite possible to stay on in
+Norway, and then we have a day at sea to relax. We've been kind of going nonstop for a number of days, so we'll be sailing down the North Sea and towards the English Channel, bound for London. But a full day at sea, and the following morning, the ship sails up the Thames River towards London to a port called Tilbury. That's about forty-five to fifty minutes from downtown London, and the trip will conclude there. And some of the folks will fly right home from that point, and then others will extend their trip, which is quite possible to stay on in
 
 [01:47:57] Art Bell:  
 London

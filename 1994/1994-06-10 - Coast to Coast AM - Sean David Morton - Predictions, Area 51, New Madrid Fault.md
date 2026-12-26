@@ -393,7 +393,7 @@ And that was another reason why you had Wackenhut private security guarding Area
 Yes, correct. All right. Well, is Wackenhut still guarding?
 
 [00:40:14] Sean David Morton:  
-I don't know. That's the one piece of information I need to find out. If if their security has gone back to legitimate military and gone out of the hands of Wackenhut, then you know that something has changed.
+I don't know. That's the one piece of information I need to find out. If their security has gone back to legitimate military and gone out of the hands of Wackenhut, then you know that something has changed.
 
 [00:40:26] Sean David Morton:  
 So I don't go out there as much as I did simply because there's not as much happening now on encounters. The one thing that we are going to cover is that there have been reports, and I've got some videotape on this that has been taken by some friends who've been out there. That the stuff that is actually being handled, that if there is any saucer stuff going on still out there, that the only way it can be seen, and this is a hint for all you Area 51 watchers, is you need second generation night scope equipment.
@@ -774,7 +774,7 @@ All right, all right, we'll get to it in just one second, sir. Sean, you're talk
 Yes.
 
 [01:14:04] Art Bell:  
-What advice would would you give him?
+What advice would you give him?
 
 [01:14:07] Sean David Morton:  
 You guys are going to have some problems this summer because the New Madrid fault closer closer to the Texas Texas and Mississippi is, in my opinion getting ready to release a great deal of energy. I think you're probably going to see it by you're going to see a substantial eruption by as late as August. You're looking at quakes. You need to look at quakes in the Southern California area as precursors to the New Madrid fault because the Southern California quakes and specifically the quakes in California as they begin to rattle send this energy across the United States across the continental platelet, which then builds up more and more and more pressure for that one huge fall to begin to to begin to ripple and rupture. And as the quakes in California get worse, the continent itself is actually going to be rocking back and forth.
@@ -1815,13 +1815,13 @@ Well, it's because cities are easy to choke off. Cities can't grow their own foo
 True.
 
 [02:20:17] Sean David Morton:  
-Los Angeles, all you'd have to do is basically just choke off the Mulholland Aqueduct, and the whole city would would die of thirst in about two weeks. Specifically, Las Vegas is also well well Los Angeles, Las Vegas, Phoenix, and Albuquerque are primarily artificial environments. There, I mean, if if the air conditioning went out in Phoenix for a couple of days, you'd have people dropping dead.
+Los Angeles, all you'd have to do is basically just choke off the Mulholland Aqueduct, and the whole city would die of thirst in about two weeks. Specifically, Las Vegas is also well well Los Angeles, Las Vegas, Phoenix, and Albuquerque are primarily artificial environments. There, I mean, if the air conditioning went out in Phoenix for a couple of days, you'd have people dropping dead.
 
 [02:20:39] Art Bell:  
 Ditto here, sure.
 
 [02:20:40] Sean David Morton:  
-Yeah, and in Las Vegas as well, they're artificial environments which are very very easily controlled, where you can control the entire population. I mean, if if you don't have food to eat, you don't have water. A gun's not going to do you any good unless unless you're going to take on unless you're going to take somebody on with it. Everybody talks about the fact that the entire United States is going to be under martial law for an extended period of time, and it's going to be like 1984. And I'm telling you, it's impossible. It's just not going to happen.
+Yeah, and in Las Vegas as well, they're artificial environments which are very very easily controlled, where you can control the entire population. I mean, if you don't have food to eat, you don't have water. A gun's not going to do you any good unless unless you're going to take on unless you're going to take somebody on with it. Everybody talks about the fact that the entire United States is going to be under martial law for an extended period of time, and it's going to be like 1984. And I'm telling you, it's impossible. It's just not going to happen.
 
 [02:21:05] Sean David Morton:  
 We've got 25 million guns here.
@@ -2266,7 +2266,7 @@ Yes.
 I guess that, and we address that. All right, Sean. There you've got it. There is one. They think that you're being influenced by dark forces, and I would ask you again, how can you be sure you're not?
 
 [02:55:33] Sean David Morton:  
-I have no answer for that other than the fact that I follow spirit every day. I pray, I meditate every day. I've I've always asked the I've always asked the creation for wisdom every single day, and I certainly hope that the things that I'm saying are more of a warning than anything else. I suppose if I knew these things and simply didn't talk about them and didn't warn people of them and didn't tell them of things going on and didn't warn them that they have to change their life and get back to a simpler path and go back to the true laws of creation and and start studying the first five books of the Old Testament and understanding the that they were set up to successfully set up a society set up a society and love one another. I don't I don't know. It's not my job to change anybody's vision, Art. It's not my job to change anybody's religion or anybody's vision. I think that
+I have no answer for that other than the fact that I follow spirit every day. I pray, I meditate every day. I've I've always asked the I've always asked the creation for wisdom every single day, and I certainly hope that the things that I'm saying are more of a warning than anything else. I suppose if I knew these things and simply didn't talk about them and didn't warn people of them and didn't tell them of things going on and didn't warn them that they have to change their life and get back to a simpler path and go back to the true laws of creation and start studying the first five books of the Old Testament and understanding the that they were set up to successfully set up a society set up a society and love one another. I don't I don't know. It's not my job to change anybody's vision, Art. It's not my job to change anybody's religion or anybody's vision. I think that
 
 [02:56:28] Art Bell:  
 I understand

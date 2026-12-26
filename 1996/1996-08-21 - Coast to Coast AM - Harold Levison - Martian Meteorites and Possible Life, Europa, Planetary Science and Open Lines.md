@@ -2593,7 +2593,7 @@ One one point that immediately proved that this fellow was not telling the truth
 Right.
 
 [03:23:22] Caller 25 (Jason):  
-The man would have greatly elaborated on the fact that expecting to land in water, landing on solid ground. Number one, he probably would break a something in your body, and number two, the shock would be extraordinary. So, I mean, that would would have been probably one of the most outstanding points in his mind over over everything else that happened to him.
+The man would have greatly elaborated on the fact that expecting to land in water, landing on solid ground. Number one, he probably would break a something in your body, and number two, the shock would be extraordinary. So, I mean, that would have been probably one of the most outstanding points in his mind over over everything else that happened to him.
 
 [03:23:43] Art Bell:  
 Plus, you'd probably have a heart attack. I mean, you're expecting to land in water, and you land on solid ground. No,

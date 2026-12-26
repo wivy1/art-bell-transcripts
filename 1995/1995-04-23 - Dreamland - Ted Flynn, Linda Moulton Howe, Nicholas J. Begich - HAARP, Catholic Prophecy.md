@@ -350,7 +350,7 @@ Well, that would be the physical form of it. I mean, if you were right now in So
 But the part I don't understand, Ted, is if anything, they're generally the innocents compared, say, to the way you've portrayed people in this country - rich, possibly even some greedy, no doubt - a country that's lost track primarily of its spiritual self. You would think if there was going to be big chastisement, it ought to be here, not not on the poor people in Somalia.
 
 [00:36:28] Ted Flynn:  
-Well, that would be the very logical part of that, but it's difficult to explain many times the logic and the reason for when and where and and how. You know, you were just mentioning before you got off the, you know, know the Oklahoma thing that we've been seeing now on the news every single evening. What's happening right now to where you know around the world we're really becoming desensitized to a lot of this material because we're seeing it so so frequently. There's a numbing.
+Well, that would be the very logical part of that, but it's difficult to explain many times the logic and the reason for when and where and how. You know, you were just mentioning before you got off the, you know, know the Oklahoma thing that we've been seeing now on the news every single evening. What's happening right now to where you know around the world we're really becoming desensitized to a lot of this material because we're seeing it so so frequently. There's a numbing.
 
 [00:37:00] Art Bell:  
 Yes.

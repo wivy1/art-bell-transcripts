@@ -82,7 +82,7 @@ Well, yeah, we do have to remember these figures are approximate. A couple of se
 Even if you took it by half.
 
 [00:09:16] Colm Kelleher:  
-Yeah. Either way, it's very very fast. The other thing that that seems to be puzzling, if if we're talking about a secret stealth black military program that that is flying a blimp, is that the craft was literally festooned with blinding lights. According to at least two of the police officers, the lights were extremely bright. It was traveling at about a thousand feet, so that's very very low.
+Yeah. Either way, it's very very fast. The other thing that that seems to be puzzling, if we're talking about a secret stealth black military program that that is flying a blimp, is that the craft was literally festooned with blinding lights. According to at least two of the police officers, the lights were extremely bright. It was traveling at about a thousand feet, so that's very very low.
 
 [00:09:45] Art Bell:  
 Our military wouldn't do that. I mean, if it's a stealth aircraft and you're flying over populated areas of the U.S., albeit some of them sparsely, you wouldn't put blinding lights on the craft, would you?
@@ -699,7 +699,7 @@ Honestly, that I've never heard of.
 There should be, shouldn't there?
 
 [01:10:49] Matthew Alper:  
-Sure, there. But see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, "My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email. my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, "My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, "Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can can trigger the spiritual function and activate it.
+Sure, there. But see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, "My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email. my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, "My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, "Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can trigger the spiritual function and activate it.
 
 [01:11:48] Art Bell:  
 What bothers me about your whole thesis is that it makes sense, and it rips at me because it makes sense. It just tears at me because it makes sense, and it rips at the fabric of what I believe. I mean, I really do have strong convictions. I'm not, I'm not a churchgoer. I don't go to church on Sunday, and I'm not even sure about the nature of God. But I surely believe there is a creator very strongly, and I am a spiritual person. And I believe
@@ -1302,7 +1302,7 @@ All right. Here's another one. Art, your guest is full of it. He simply must not
 Well, that's such an easy one to me. And first of all, when you say the Bible, it's a very presumptuous statement because it's presuming there's only one, and there's hundreds, there's thousands, and they've been around before the New Testament. I mean, there were people believing in a number of gods. There were civilizations created where they went to, you know, temple every day and prayed to a number of gods before there was a belief in a monotheistic god and b a holy Trinity with Jesus as its Messiah. So when we speak of the Bible, that's really just coming from the mindset of somebody who was raised in a Christian household and is convinced that the New Testament is the Bible and there is no other way. However, had that same person who wrote you that email or however or faxed you that letter been switched at birth and inadvertently raised as a Muslim, he'd send you that same fax, except he'd be preaching you the prophets of Muhammad and Allah, and he'd be telling you how can this person not accept the doctrine of Allah? Who is this man? Who is this infidel? So he's just preaching his training, the way he was raised. That's that's religion is the cultural manifestation of the spiritual impulse, just like French is the linguistic you know manifest the cultural manifestation of one's linguistic impulse, or English or German or Russian, the same as you know Judaism, Christianity, Islam, Buddhism,
 
 [01:53:17] Art Bell:  
-How would the world, how would Matthew Alper's world, a perfect world, be different if if there was no belief in anything beyond? If we all knew that it was dirt time at death, how would the world be different? Would it be a better world?
+How would the world, how would Matthew Alper's world, a perfect world, be different if there was no belief in anything beyond? If we all knew that it was dirt time at death, how would the world be different? Would it be a better world?
 
 [01:53:36] Matthew Alper:  
 Well, it's a very powerful question.
@@ -1476,7 +1476,7 @@ Right.
 You can't you can't suppress your genes. You can suppress your behavior, but you can't suppress your genes.
 
 [02:08:29] Caller 1:  
-A hypothetical example would be if if it led to depression, that could theoretically perhaps lead to less procreation. Well,
+A hypothetical example would be if it led to depression, that could theoretically perhaps lead to less procreation. Well,
 
 [02:08:45] Matthew Alper:  
 I mean, again, this is what Art and I were discussing before, which is what are the ramifications of you know of offering a theory like this, of putting a bug like this in people's heads.

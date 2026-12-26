@@ -328,7 +328,7 @@ Well, Area 51, as we know, is a top secret installation, and he knocked the vide
 Here, here.
 
 [00:23:45] René Barnett:  
-So I guess he has some concerns as to you know possible prosecution for what he's done. Plus, you know, he might be possibly in fear of his life if if this is true. I would imagine he should be in fear of his life.
+So I guess he has some concerns as to you know possible prosecution for what he's done. Plus, you know, he might be possibly in fear of his life if this is true. I would imagine he should be in fear of his life.
 
 [00:23:59] Art Bell:  
 Yes, there's a lot of strange things going on out there in the community right now with regard to threats and people have been burned out, threatening people to be burned out, and we're going to get into that a little bit next hour. All right, René, it should be a hell of a show. It's going to be Monday. It'd be a strange universe, the 14th at whatever time your local TV guide says it's on. Is that about right?
@@ -838,7 +838,7 @@ But that's now that was one part of the thing. The other part of it is at the sa
 Yeah, it would have burned. It would have accelerated and burned very
 
 [00:56:01] Whitley Strieber:  
-Very fast. And the other thing was that that even if the alarm system had not been tampered with, is obviously whoever was coming in could get right past it. And the system had set out an alarm. It would be about 20 or 25 minutes before the police could get there, too much time. So whatever was happening back in those days, it was quite clear. One thing was very clear: someone wanted us out of that cabin. Who was powerful enough, I think, to affect the activities of that bank? Because any of the attorneys involved will will attest to the fact that their actions made no sense in terms of getting their loan paid.
+Very fast. And the other thing was that that even if the alarm system had not been tampered with, is obviously whoever was coming in could get right past it. And the system had set out an alarm. It would be about 20 or 25 minutes before the police could get there, too much time. So whatever was happening back in those days, it was quite clear. One thing was very clear: someone wanted us out of that cabin. Who was powerful enough, I think, to affect the activities of that bank? Because any of the attorneys involved will attest to the fact that their actions made no sense in terms of getting their loan paid.
 
 [00:56:45] Art Bell:  
 Well, that would seem to argue, though, with your earlier assessment of their capabilities. In other words, on the one hand, they ought to be able to get crisscross directories. They ought to have no problem finding their way to David Oates' house or anybody else's house, if they want to. Yes. But on the other hand, they can influence a bank to accelerate a loan to ruin somebody.
@@ -1132,7 +1132,7 @@ We couldn't have an environment without microbes. Right. The number of microbes 
 Oh, of course.
 
 [01:17:04] Whitley Strieber:  
-So a statement like that is obviously not based on any scientific knowledge at all. And you would think that someone in the position that this man was supposed to be in, if the video was real, would would have enough basic scientific knowledge not to make a statement as silly as that.
+So a statement like that is obviously not based on any scientific knowledge at all. And you would think that someone in the position that this man was supposed to be in, if the video was real, would have enough basic scientific knowledge not to make a statement as silly as that.
 
 [01:17:20] Art Bell:  
 So it's a giant mixed bag. Yeah, it is a
@@ -1150,7 +1150,7 @@ Well, I think you should, and I think that people have to listen. If you spend a
 Well, where I was going with this was whether it seems to me to be an obvious hoax or you know very authentic. The breakdown always comes back about fifty-fifty. fifty. I mean, people will say I took a look at pixel number five hundred and seventy-eight, and this proves that there's order. It's true, and it comes back a mixed bag, no matter what you put up. And so, my question to you is: When the American public gets to see this on Strange Universe Monday, what do you think is going to be the result? A big, you think it'll be a big mixed bag? A lot of people who will feel as you that it's very sad. Will they feel angry? Will they go ha ha ha? What an obvious hoax! What do you think?
 
 [01:18:31] Whitley Strieber:  
-I think a lot of people will will believe it's an obvious hoax. That that would be my impression. You know, there's something else about it that I don't. We discussed earlier before we were on the air that I wasn't going to talk about, that I think I do want to talk about.
+I think a lot of people will believe it's an obvious hoax. That that would be my impression. You know, there's something else about it that I don't. We discussed earlier before we were on the air that I wasn't going to talk about, that I think I do want to talk about.
 
 [01:18:48] Art Bell:  
 Go ahead.

@@ -642,7 +642,7 @@ Yes, sir.
 With our eight experts that we had in addition to myself, and if I am hearing you correctly, is extremely negative impression of me, his name calling, Hoagland's a charlatan, etc., stemmed from his not being able to see the data we laid out in that two hour press conference with our eight other experts. Is that correct?
 
 [01:07:04] Lindsey Tackett:  
-Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he was just so down upon upon all of your work and and all sorts of things. He doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-
+Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he was just so down upon upon all of your work and all sorts of things. He doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-
 
 [01:07:31] Richard C. Hoagland:  
 Why does he have a bee in his bonnet about me personally? This is what I'm very intrigued with because I've never done anything to Harry Rosenthal. In fact, I've never singled out any individual by name in NASA or have I? Have you ever heard me ever mention anyone by name?
@@ -969,7 +969,7 @@ No, what bothersome to me is the process. And what was very serendipitous is tha
 Right.
 
 [01:32:45] Richard C. Hoagland:  
-And he is a student. He's there in Cleveland, and he apparently has access to some physicists at Cleveland State or or one of the universities there that want to take a look at this footage. So I'm going to make a copy of the STS-80 footage and send it to him to carry to the university for analysis. As part of our discussion, he got very irate and upset at this Rosenthal piece in on the AP. Sure. And he took it upon himself. You know, I didn't tell him to. I didn't know he was going to until he called this afternoon and said he had succeeded in getting through and had this rather remarkably interesting conversation for half an hour with Mr. Rosenthal.
+And he is a student. He's there in Cleveland, and he apparently has access to some physicists at Cleveland State or one of the universities there that want to take a look at this footage. So I'm going to make a copy of the STS-80 footage and send it to him to carry to the university for analysis. As part of our discussion, he got very irate and upset at this Rosenthal piece in on the AP. Sure. And he took it upon himself. You know, I didn't tell him to. I didn't know he was going to until he called this afternoon and said he had succeeded in getting through and had this rather remarkably interesting conversation for half an hour with Mr. Rosenthal.
 
 [01:33:26] Art Bell:  
 Very revealing. Yes.
@@ -1592,7 +1592,7 @@ Van Flandern.
 By accepting faxes, purported to be from listeners, after requesting the worst of the worst, with the names and the identities blacked out, and then writing a story based on that, he has put his journalistic integrity, as well as that of the Associated Press, on the line.
 
 [02:18:18] Caller 8 (John):  
-Mr. Is, but you know, if I started out an article tonight, then according to sources high up, that Mr. Rosenthal is an alien, and he's reported that his slander and cover up of these faxes because he is an alien, and you know, just put that that news out, didn't say anything else, and you put it out over the air, would would he be upset?
+Mr. Is, but you know, if I started out an article tonight, then according to sources high up, that Mr. Rosenthal is an alien, and he's reported that his slander and cover up of these faxes because he is an alien, and you know, just put that that news out, didn't say anything else, and you put it out over the air, would he be upset?
 
 [02:18:39] Richard C. Hoagland:  
 Yeah, his wife would be. They've been married 40 years.

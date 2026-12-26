@@ -2013,7 +2013,7 @@ Well, I guess what I'd ultimately like to do is is possibly in the future is is 
 Are you a morning kind of guy?
 
 [01:49:32] Caller 23:  
-Well, I don't know. I'm brand new to this thing. I really enjoy it a lot. It's a lot of fun to try to create, you know, your night and and that type of thing. I like to have fun. You know, it's just it's. I'm at the point where I don't know. You know, I just need some more experience, and but I'd also like to to get some literature that I could read that maybe would help me. And you know, I just don't know what avenue to take at this point. And I don't know. I just thought maybe you could help me out.
+Well, I don't know. I'm brand new to this thing. I really enjoy it a lot. It's a lot of fun to try to create, you know, your night and that type of thing. I like to have fun. You know, it's just it's. I'm at the point where I don't know. You know, I just need some more experience, and but I'd also like to to get some literature that I could read that maybe would help me. And you know, I just don't know what avenue to take at this point. And I don't know. I just thought maybe you could help me out.
 
 [01:50:15] Art Bell:  
 Well, let's see. I would say you're doing the right thing right now. I mean, okay. The way to get into radio is to find a radio station. If you're not in yet, then you hang around driving nuts until they say, "Kid, come here."
@@ -2043,7 +2043,7 @@ Well, you do it very well, by the way.
 Thank you.
 
 [01:51:06] Caller 23:  
-I guess I can just hope that I can get that under my belt sometime. But I feel very fortunate to be able to just walk into a radio station and and be hired in the first place. So, I just wish there was some kind of literature, some books out there that I could read that would help me as far as communication, ideas, that type of thing.
+I guess I can just hope that I can get that under my belt sometime. But I feel very fortunate to be able to just walk into a radio station and be hired in the first place. So, I just wish there was some kind of literature, some books out there that I could read that would help me as far as communication, ideas, that type of thing.
 
 [01:51:38] Art Bell:  
 There, are are you computer literate? Do you have a computer?

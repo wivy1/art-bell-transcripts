@@ -950,7 +950,7 @@ Ah, that's hard to say because there's such a mixed bag here. You know, people a
 Well, that's Florida.
 
 [01:31:37] Caller 8 (Michelle):  
-So I don't know. You got a melting pot here. It's really hard to say, but I think that the majority of the people I think will will like it because well,
+So I don't know. You got a melting pot here. It's really hard to say, but I think that the majority of the people I think will like it because well,
 
 [01:31:48] Art Bell:  
 most people most people, it seems like, when they first hear the program, they go, "What the hell? What is this?"

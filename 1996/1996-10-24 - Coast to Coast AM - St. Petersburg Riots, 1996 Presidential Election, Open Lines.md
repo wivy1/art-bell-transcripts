@@ -1995,7 +1995,7 @@ Well, I think that's because basically they're not getting the word out enough. 
 Well, first of all, it takes a hell of a lot more than C-SPAN. C-SPAN is the political junkie's place, but that's all. The average American person doesn't ever see C-SPAN, sir. They see NBC, CBS, ABC, Fox. That's what they see.
 
 [01:44:01] Caller 30 (Gordon):  
-Well, I understand that, but I still believe in Harry Browne, and I believe in his message. I think he has the right message concerning drugs too, because of the fact that if if drugs are illegal, then the price inflated to where it's like 25 times the amount it would normally be. Most people are not drug addicts.
+Well, I understand that, but I still believe in Harry Browne, and I believe in his message. I think he has the right message concerning drugs too, because of the fact that if drugs are illegal, then the price inflated to where it's like 25 times the amount it would normally be. Most people are not drug addicts.
 
 [01:44:23] Art Bell:  
 Let me tell you something, sir. I like Harry Browne better than anybody else who's running for president right now, and that's quite a statement to make. However, I can't get next to his drug policy, and I can't get next to his open borders policy. Well, were it not for those two, I'd be voting for Harry Browne.
@@ -2151,7 +2151,7 @@ Yeah, we're real. It's been raining lots here lately.
 Well, it's been dry here lots lately.
 
 [01:54:51] Caller 32 (John):  
-Yeah, I can imagine. Yeah. Well, anyways, I think that would be a great show if if you did that, because you know, there's lots of more stuff going on than I think mankind has ever seen in terms of. I
+Yeah, I can imagine. Yeah. Well, anyways, I think that would be a great show if you did that, because you know, there's lots of more stuff going on than I think mankind has ever seen in terms of. I
 
 [01:55:07] Art Bell:  
 Sure agree with that.
@@ -2741,7 +2741,7 @@ I just want to make a comment about Charlie. I wonder how Charlie would have fel
 I don't know. Everybody would feel the same way, probably.
 
 [02:16:53] Caller 39 (Phil):  
-Angry. Yeah, because of of the race. Also, if you were to run a recording of his conversations with with you backwards, some of the stuff would would probably come out something like this. Next break. Hurry. Need new cushion for chair. When is next raise? When is quitting time almost here?
+Angry. Yeah, because of of the race. Also, if you were to run a recording of his conversations with with you backwards, some of the stuff would probably come out something like this. Next break. Hurry. Need new cushion for chair. When is next raise? When is quitting time almost here?
 
 [02:17:25] Art Bell:  
 I love working for the
@@ -2765,13 +2765,13 @@ Hello. Hello. Yes, Art?
 Yes, that's me. All right.
 
 [02:18:13] Caller 40:  
-All right. I'm a truck driver. I listen to your show every night. I hope the reception's decent here. Great show. Every time I listen to Ed Dames, I get worried about things, and then he starts talking talking about remote viewing, people on Mars and things on Mars, and I discount everything. But then this thing with the biological stuff and the deformed babies and and what have you, it's really scary. had, I think, the right idea with the frogs too. That that that could possibly be that airborne. That this stuff got airborne, and it's doing that to them.
+All right. I'm a truck driver. I listen to your show every night. I hope the reception's decent here. Great show. Every time I listen to Ed Dames, I get worried about things, and then he starts talking talking about remote viewing, people on Mars and things on Mars, and I discount everything. But then this thing with the biological stuff and the deformed babies and what have you, it's really scary. had, I think, the right idea with the frogs too. That that that could possibly be that airborne. That this stuff got airborne, and it's doing that to them.
 
 [02:18:55] Art Bell:  
 It was a reasonable scenario.
 
 [02:18:58] Caller 40:  
-Yeah. About this riot in St. Pete, I'm not a racist or anything like that. I live in Tennessee. But it's just like the riots after the OJ thing. I mean, these people, or and I'm not saying black or white, but these people have nothing to do. But you know, everything's provided for them, and they just you know anything to spark anything to get out and give them a reason to loot and burn and and just you know raise hell. I mean, it's like the young people in the government housing and stuff. It seems like you know everything's there that they need. Then they just sit around and think about what they're going to do: sell drugs or or what they're going to do to get the things they want that they can't have. you know they and and here's a chance. Okay, here's a good reason to go loot and rob and burn. You know, let's just go wreak havoc on the town. We ain't got nothing better to do.
+Yeah. About this riot in St. Pete, I'm not a racist or anything like that. I live in Tennessee. But it's just like the riots after the OJ thing. I mean, these people, or and I'm not saying black or white, but these people have nothing to do. But you know, everything's provided for them, and they just you know anything to spark anything to get out and give them a reason to loot and burn and just you know raise hell. I mean, it's like the young people in the government housing and stuff. It seems like you know everything's there that they need. Then they just sit around and think about what they're going to do: sell drugs or or what they're going to do to get the things they want that they can't have. you know they and and here's a chance. Okay, here's a good reason to go loot and rob and burn. You know, let's just go wreak havoc on the town. We ain't got nothing better to do.
 
 [02:20:04] Art Bell:  
 All right, sir. I appreciate your call. Thank you. We'll hold it there. I think right now, based on what I've read, I see both sides of this. And I'll tell you something. There is racism; it's real. And if I had been there and I had seen this, maybe I would have rioted. To the casual observer, if this came down the way it reads, it looked like this man who had his hands in the air was assassinated. I'm sure it looked that way. In fact, I also understand why the cop shot. What the only part of this I don't understand is what the cop was doing in front of the car. When you do a traffic stop, there's a certain protocol you follow, and as far as I know, it does not include going into the front of the car before the person is out. So I'm reserving judgment on all of this. On the other hand, for whatever reason, if the cop was in front of the car and he thought that guy was trying to run him over, that is attempted murder, and he is justified in drawing his gun and shooting, using fatal force against fatal force. So I see both sides of this. Frankly, it never justifies the wider rioting. That is to say, the let's go join the crowd and get a free color TV or whatever. But so far as I read this situation, I understand both sides. Wildcard line, you're on the air.

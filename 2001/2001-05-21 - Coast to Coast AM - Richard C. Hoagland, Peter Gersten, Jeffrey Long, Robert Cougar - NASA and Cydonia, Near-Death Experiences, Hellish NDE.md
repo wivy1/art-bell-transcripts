@@ -1879,7 +1879,7 @@ And what's your answer?
 Use of a drug, even an illegal drug, does not necessarily mean abuse of a drug.
 
 [02:39:57] Art Bell:  
-No, it it doesn't, and it doesn't necessarily mean anything at all. But I mean, if if you have something that's compromising you, whether it be alcohol or a legal drug or an illegal drug, it's valid to ask whether part of the experience or even in total was produced by that drug.
+No, it it doesn't, and it doesn't necessarily mean anything at all. But I mean, if you have something that's compromising you, whether it be alcohol or a legal drug or an illegal drug, it's valid to ask whether part of the experience or even in total was produced by that drug.
 
 [02:40:17] Caller 6 (Richard):  
 Excellent point, which leads me into my last comment for this morning evening, and that is, why do we necessarily assume that being under the influence is compromising? And ah, isn't it true that our consciousness may have well developed just to support us on living on this particular surface of this planet at this time, and it may not necessarily be the best consciousness, and it may even be possible to quote artificially modify it into a superior state.

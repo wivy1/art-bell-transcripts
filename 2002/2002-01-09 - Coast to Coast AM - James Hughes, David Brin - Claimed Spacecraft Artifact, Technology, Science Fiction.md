@@ -505,7 +505,7 @@ Okay.
 You obviously would know how to do this. If you already have any, what I'd like to do is get a couple of JPEGs sent to me of this item. Would that be something you could do?
 
 [00:27:08] Paul:  
-Sure. As a matter of fact, if if you like the video footage that we took the day that we met with Jim, that didn't turn out as well as we would have liked to. I guess the lighting in the place that we took the pictures wasn't sufficient.
+Sure. As a matter of fact, if you like the video footage that we took the day that we met with Jim, that didn't turn out as well as we would have liked to. I guess the lighting in the place that we took the pictures wasn't sufficient.
 
 [00:27:27] Art Bell:  
 Right.
@@ -583,7 +583,7 @@ Even that'd be all right. If you fire me a link, I'll get that up.
 Yeah, the link that I'm talking about has to do with indium antimonide, and one one of the uses that I looked up yesterday on the internet talks about using it for semiconductors. But the the article that I was reading about today talks about using it in layers, and that's what caught my attention in the article was that they're talking about nanotechnology and layering to such a degree that so so micro so micro that that it's like four four atoms wide.
 
 [00:29:10] Art Bell:  
-You know, I have a very similar piece, is very very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and and get me that link, we'll get up the information on all of this.
+You know, I have a very similar piece, is very very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and get me that link, we'll get up the information on all of this.
 
 [00:29:32] Paul:  
 Okay, sure, no problem. I'll put I'll put Jim back on.
@@ -1377,7 +1377,7 @@ Listen, I'll hold it. We're right at the top of the hour, so hold on. You can ta
 I'm Art Bell from the High Desert, covering the world. This is Coast to Coast AM. It certainly is. Good morning, everybody. How are you? Incidentally, another author that we're going to have on very soon, I think, is Dean Koontz. Dean Koontz has kindly mentioned me in one of his latest novels, and so I thought, why not? Wouldn't he be an interesting person to have on the program? Dean Koontz coming up soon. All right, tonight we've got David Brin with us. Right now we're talking about the uplifting of dolphins. Now there's a concept for you-simply modifying them so they would-they probably already have self-awareness, intelligence. We just need to give them the ability to have speech. Maybe a little more. Who knows? We may be toying around with all kinds of things as time goes on. That's the kind of thing we're talking about. Be right back.
 
 [01:20:01] Art Bell:  
-Once again, here is David Brin. Welcome back, David. So, you think mankind within the foreseeable future might have the ability to manipulate genetics, and probably we would begin on animals before we would human beings. Hopefully, what am I saying? I already know that may may not be true. But you would think we would. And uplifting dolphins would be perhaps a worthy thing to do, or would it?
+Once again, here is David Brin. Welcome back, David. So, you think mankind within the foreseeable future might have the ability to manipulate genetics, and probably we would begin on animals before we would human beings. Hopefully, what am I saying? I already know that may not be true. But you would think we would. And uplifting dolphins would be perhaps a worthy thing to do, or would it?
 
 [01:20:31] David Brin:  
 Well, first off, while it's on my mind, say hi to Dean Koontz when he's on the air.
@@ -1407,7 +1407,7 @@ Yes.
 With the dolphins, it's by making squeak tones and pressing buttons. With the chimps, it's with sign sign language, but again and again I hear this from the people who work with them, that they feel as if these creatures are frustrated, that they are almost as if they're asking for help. So that's one of the reasons why I wrote some of these books like Startide Rising and the Uplift War and projecting into a future where we've actually given them this hand, where we've actually lifted them up. An awful lot of the cliched movies that we've seen, science fiction movies, show us as the young upstarts and some other race like the Vulcans being the old guys helping us out. But in fact, it looks as if the universe may be the other way around. We may be the first ones to show up and help others.
 
 [01:24:02] Art Bell:  
-So it's a concept that you find potentially agreeable. In other words, you think there could be a positive outcome to this. And the dolphins, for example, we've given speech and whatever all else we could bestow upon them would would be great fellow citizens.
+So it's a concept that you find potentially agreeable. In other words, you think there could be a positive outcome to this. And the dolphins, for example, we've given speech and whatever all else we could bestow upon them would be great fellow citizens.
 
 [01:24:22] David Brin:  
 Well, I like to think so, but I would hate for anybody like me to make such a decision all by his own opinion and his own impression of what's to do. That's why we have this wonderful civilization based on argument. That's why you, Art Bell, have the job you have of mediating open discussions among free citizens. The whole objective of my nonfiction book, The Transparent Society, is to describe how this openness that we have is precious. It enables us to have our cake and eat it too, to have both freedom and more safety and more wealth than any other civilization has ever had. So I wouldn't want to embark on genetically engineering dolphins or chimpanzees, and especially not changing genetically meddling in human beings without an awful lot of discussion, an awful lot of investigation of the ways things might go wrong.

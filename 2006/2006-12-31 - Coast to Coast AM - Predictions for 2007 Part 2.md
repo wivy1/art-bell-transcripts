@@ -343,7 +343,7 @@ More gun control.
 Yes.
 
 [00:30:33] Art Bell:  
-You don't, for one second, though, think that President Bush would would sign on, do you?
+You don't, for one second, though, think that President Bush would sign on, do you?
 
 [00:30:43] Art Bell:  
 You know.
@@ -484,7 +484,7 @@ Yeah, it seems to me. So
 All right, and so whatever. What would be your prediction?
 
 [00:37:14] Caller 12 (Tim):  
-Well, I told you that to let you know. So when I get a premonition about something happening in the future, I get really unnerved because that's not I'm not normally not not part of my ability. So, but here's my prediction: there is a super collider being built in France. It's called CERN. C E R N. You may may have heard of it.
+Well, I told you that to let you know. So when I get a premonition about something happening in the future, I get really unnerved because that's not I'm not normally not not part of my ability. So, but here's my prediction: there is a super collider being built in France. It's called CERN. C E R N. You may have heard of it.
 
 [00:37:31] Art Bell:  
 Yeah.
@@ -1810,7 +1810,7 @@ I believe that.
 I believe they'll fry them, just like Tehran. I do believe that. I think Israel is going to come in there, and I think they're going to take them out. But when they do, the United States and Great Britain is going to have to back them. There's going to be no question about it because they're going to be fighting on many fronts again. It'll be 1973 all over again.
 
 [02:03:25] Art Bell:  
-I'm afraid I have to agree with you. If if they decide they're going to go and enlarge their involvement, you're going to be right. We're going to have the draft.
+I'm afraid I have to agree with you. If they decide they're going to go and enlarge their involvement, you're going to be right. We're going to have the draft.
 
 [02:03:35] Caller 45 (Bob):  
 Yes, I do believe it's going to happen, and that's going to happen before the end of summer.
@@ -2451,7 +2451,7 @@ Do you feel like it would be a terrorist action? In other words, it's not anothe
 I don't feel that it is a terrorist action. I think it's a country.
 
 [02:34:17] Art Bell:  
-That would seem to be insane, because if if we determined that a nation state launched a chemical attack on a U.S. city, we would, without question, I think, retaliate with nuclear weapons, and we have so many that we would turn whoever it is into dust.
+That would seem to be insane, because if we determined that a nation state launched a chemical attack on a U.S. city, we would, without question, I think, retaliate with nuclear weapons, and we have so many that we would turn whoever it is into dust.
 
 [02:34:36] Caller 57 (Rusty):  
 A huge parking lot.

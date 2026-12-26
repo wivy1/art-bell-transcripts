@@ -4444,7 +4444,7 @@ Are you asking me?
 Yeah, absolutely.
 
 [03:21:38] Jane Bell:  
-Well, I wish someone would make a report on it and and show different kinds of income tax levels and how people would benefit by it. I haven't seen anything like that, and I can't figure it out.
+Well, I wish someone would make a report on it and show different kinds of income tax levels and how people would benefit by it. I haven't seen anything like that, and I can't figure it out.
 
 [03:21:53] Art Bell:  
 And who would benefit, and who really would get hurt?

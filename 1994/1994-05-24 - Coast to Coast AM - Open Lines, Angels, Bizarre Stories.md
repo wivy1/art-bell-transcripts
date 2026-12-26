@@ -559,7 +559,7 @@ Right.
 Well, here in Bakersfield today, our news station put on a segment where an NBC cameraman, actually who I personally know, he's an American Indian, I believe. We went into Denny's and he had to prepay for his meal.
 
 [00:47:07] Art Bell:  
-Yeah, that's one of the complaints, and some of the people who file complaints and lawsuits will will get a piece of that money.
+Yeah, that's one of the complaints, and some of the people who file complaints and lawsuits will get a piece of that money.
 
 [00:47:15] Caller 6:  
 You know, I just I can't believe because there's certain Denny's my husband and I happen to frequent all the time at all hours of the night and him and I actually have a certain amount of Indian blood in us and I'm sure a lot of people do. I just can't believe that in this day and age this is going on. It shocked me.
@@ -2081,7 +2081,7 @@ I read them and I say to myself nobody could be that bad.
 Well, I think maybe, too, people oftentimes, just because you don't disagree with somebody doesn't necessarily mean you agree with them, but they interpret it as you agreeing with them.
 
 [01:58:49] Art Bell:  
-Well, or the other way around. If if they disagree with you violently, politically, then nothing you can do and nothing you can say is right, and they hate your guts, and that's okay. You know that's all right.
+Well, or the other way around. If they disagree with you violently, politically, then nothing you can do and nothing you can say is right, and they hate your guts, and that's okay. You know that's all right.
 
 [01:59:00] Caller 25 (Ron):  
 Because I don't agree with absolutely everything you say,

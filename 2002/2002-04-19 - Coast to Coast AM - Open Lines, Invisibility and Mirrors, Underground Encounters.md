@@ -1611,7 +1611,7 @@ Yeah, I've been going to the VA to the psychiatrist since I got out of the army.
 Okie dokie. And what does your doctor say?
 
 [01:46:45] Caller 21:  
-Well, they put me under hypnosis to find out if this actually happens. To see, you know, because I wanted to know if if I was going crazy or not.
+Well, they put me under hypnosis to find out if this actually happens. To see, you know, because I wanted to know if I was going crazy or not.
 
 [01:46:56] Art Bell:  
 Fair enough. Yeah, sure.
@@ -1671,7 +1671,7 @@ Well, it may be somebody doing what I'm doing.
 Also documented in a Twilight Zone. You know that's right. It could be people like you. What a menace! I mean, you have this incredible talent, and what are you doing? You're looking up girls' dresses, and you're taking stuff from Circuit City. Now that's surely there has got to be. So what is it next? The bank? You're going to try a bank?
 
 [01:49:04] Caller 21:  
-No, that's two major leagues. If if it decides to peter out on you in the middle of the job, you're in trouble.
+No, that's two major leagues. If it decides to peter out on you in the middle of the job, you're in trouble.
 
 [01:49:13] Art Bell:  
 Well, yeah, but I mean, what jail could hold you?
@@ -1949,7 +1949,7 @@ And I was freaked at that point, so I called my aunt and my grandmother, and the
 Oh, really?
 
 [02:12:25] Caller 24 (Laura):  
-And I'm wondering if if that was her ghost, but I just saw the shadow of her footprints because I didn't see anybody, and nobody was in the house, and the window was too high up for it to be anybody outside.
+And I'm wondering if that was her ghost, but I just saw the shadow of her footprints because I didn't see anybody, and nobody was in the house, and the window was too high up for it to be anybody outside.
 
 [02:12:37] Art Bell:  
 I wonder if you had been looking directly instead of through that reflection, you would have seen anything at all.

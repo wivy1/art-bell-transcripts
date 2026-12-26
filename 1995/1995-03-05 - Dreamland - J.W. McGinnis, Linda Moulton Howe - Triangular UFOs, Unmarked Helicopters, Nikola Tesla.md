@@ -711,7 +711,7 @@ Well, now wait a minute. What, what happened to this guy? Where is he?
 [00:59:38] J.W. McGinnis:  
 Well, this is what happened to him. I was impressed, and as I said before, you know, I travel around the country and I get to these different areas, and always somebody out of nowhere. Well, this guy shows up, and I knew I had to see him again, and I had his address and so forth.
 
-So I arranged for another fellow to go down and, and visit him and try and get this technology. And this fellow went down there and this guy lived about 70 miles out in the desert from Tucson, Arizona. I mean, he was way out there in the middle of nowhere.
+So I arranged for another fellow to go down and visit him and try and get this technology. And this fellow went down there and this guy lived about 70 miles out in the desert from Tucson, Arizona. I mean, he was way out there in the middle of nowhere.
 
 [01:00:07] Art Bell:  
 Yes.

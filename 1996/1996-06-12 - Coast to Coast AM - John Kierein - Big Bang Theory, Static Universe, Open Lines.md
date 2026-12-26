@@ -468,7 +468,7 @@ Sure.
 If this push effect and consistent radiation that you say accounts for gravity near mass is present, even if faster than light travel is not possible, wouldn't this energy or couldn't this energy be harnessed as a means of propulsion for space travel?
 
 [00:58:37] John Kierein:  
-Well, it might might very well be possible to tap that energy somehow. In fact, I tried to do an experiment one time, where I tried to take a superconducting material and see it go from normal to superconducting state. And the idea being that if it became a superconductor, it might interact with this long wavelength radiation more strongly than otherwise and get heavier. And so, sure enough, we did that, and it got heavier. But we were also condensing some moisture out of the air at the same time. So I don't think we really proved that that we got that effect to occur. It's not easy. At first glance, it seems like you ought to be able to tap into this energy. But it's such a persistent. energy coming from all directions. That it's not quite as easy at first glance as you might think to be able to do that. What I've basically done is just sort of derived Newton's laws, gave a reason for it. But it still would be tough to tap into this energy somehow. There there might be a way to do it. Maybe the Tether satellite the answer.
+Well, it might very well be possible to tap that energy somehow. In fact, I tried to do an experiment one time, where I tried to take a superconducting material and see it go from normal to superconducting state. And the idea being that if it became a superconductor, it might interact with this long wavelength radiation more strongly than otherwise and get heavier. And so, sure enough, we did that, and it got heavier. But we were also condensing some moisture out of the air at the same time. So I don't think we really proved that that we got that effect to occur. It's not easy. At first glance, it seems like you ought to be able to tap into this energy. But it's such a persistent. energy coming from all directions. That it's not quite as easy at first glance as you might think to be able to do that. What I've basically done is just sort of derived Newton's laws, gave a reason for it. But it still would be tough to tap into this energy somehow. There there might be a way to do it. Maybe the Tether satellite the answer.
 
 [00:59:49] Art Bell:  
 All right, here is a real left field question for you. A number of weeks ago, I don't do you frequently listen to the program.
@@ -698,7 +698,7 @@ John.
 Yes.
 
 [01:16:05] Caller 10:  
-Just if you would please imagine that a model of the universe would would include concentric spheres, and that on each concentric sphere there are positioned various galaxies in a in let's say a pattern a very like crystalline pattern. If we were in the middle, and and let's say that these concentric spheres are are gradually expanding outwards. If if we were in the middle of near the near the middle of the universe, looking out, would there be any way to determine whether there is a red shift or a blue shift. If if everything from your perspective is is going away from you,
+Just if you would please imagine that a model of the universe would include concentric spheres, and that on each concentric sphere there are positioned various galaxies in a in let's say a pattern a very like crystalline pattern. If we were in the middle, and and let's say that these concentric spheres are are gradually expanding outwards. If if we were in the middle of near the near the middle of the universe, looking out, would there be any way to determine whether there is a red shift or a blue shift. If if everything from your perspective is is going away from you,
 
 [01:16:49] John Kierein:  
 No, no, you misunderstand. I don't believe that everything is going away. I believe everything is static. That's not moving, but the light as it travels to us from these distant sources is losing energy to the intervening medium. I believe there are free electrons between galaxies that are picking up energy from distant galaxies, and the more distant galaxy loses more energy than the more nearby galaxy.
@@ -1528,7 +1528,7 @@ No, it won't. They draw water out of the Ogallala, I think that's the right way 
 I figure I'm ahead of the game because I already live in the desert. Yeah,
 
 [02:13:26] Caller 24:  
-That's true. I had a few points I wanted to bring up, just kind of one liners, I guess. On these black churches, they've also been, according to Kim Hamlin on his talk show, 25 white churches firebombed or burned also. And so I don't know necessarily that this is the work of white supremacists. If it is, I hope they catch them and and nail them to the wall.
+That's true. I had a few points I wanted to bring up, just kind of one liners, I guess. On these black churches, they've also been, according to Kim Hamlin on his talk show, 25 white churches firebombed or burned also. And so I don't know necessarily that this is the work of white supremacists. If it is, I hope they catch them and nail them to the wall.
 
 [02:13:54] Art Bell:  
 Well, you know, I was beginning to buy into that scenario myself, that Ken Hamblin was talking about.

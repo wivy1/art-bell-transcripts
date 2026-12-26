@@ -29,7 +29,7 @@ All right, let me address that.
 That's question one.
 
 [00:02:10] Jim Marrs:  
-That's one of the things they discovered while working at SRI with this phenomenon. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine human psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. So they begin to realize. Did some other experimentation and and concluded that this remote viewing ability is not necessarily limited by time. There are several other examples I could give to you, but that was one of the things they determined.
+That's one of the things they discovered while working at SRI with this phenomenon. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine human psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. So they begin to realize. Did some other experimentation and concluded that this remote viewing ability is not necessarily limited by time. There are several other examples I could give to you, but that was one of the things they determined.
 
 [00:03:14] Art Bell:  
 Sorry, we're short on time, Jim. One other question: psychic warfare-that's what you called it. The psychic warfare program, right? Yeah, would it be called more properly psychic warfare, which implies an ability to do damage, or psychic sight, or maybe psychic spying? In other words, is there the ability with the power of the mind to affect others one way or the other?
@@ -855,7 +855,7 @@ Very profound, very accurate, very profound statement. That's actually true.
 And there's no way to really know how to separate and purify which is which.
 
 [01:11:36] Bruce Goldberg:  
-Well, of course not. This is why you know. Like, but I appreciate what Art, who is a good friend and really is one of the best interviewers I've ever had. Art, I tell you right now, I love you dearly. But at the same time, when you ask those questions, I have to simplify this for the average audience out there. I'm not dealing with an engineering or quantum physics convention where I would speak very differently. But here, I have to try to get to the mass public who doesn't have the same background that I have, or maybe you have, if you've done the reading here, and so I can't speak always in the form of the quantum foam and the black holes and the white holes and and all these little things. You know, you can't do that.
+Well, of course not. This is why you know. Like, but I appreciate what Art, who is a good friend and really is one of the best interviewers I've ever had. Art, I tell you right now, I love you dearly. But at the same time, when you ask those questions, I have to simplify this for the average audience out there. I'm not dealing with an engineering or quantum physics convention where I would speak very differently. But here, I have to try to get to the mass public who doesn't have the same background that I have, or maybe you have, if you've done the reading here, and so I can't speak always in the form of the quantum foam and the black holes and the white holes and all these little things. You know, you can't do that.
 
 [01:12:09] Art Bell:  
 All right, but let me follow up. Make it simple for the audience, as you just suggested. There was a study, Dr. Goldberg, about clinicians who interviewed young children about sexual abuse. Right. And it was absolutely remarkable regarding the injection of the interviewer's questions and thoughts and ideas in formulating the responses they got. That is what we're talking about.
@@ -1387,7 +1387,7 @@ Because if you're empowered, you won't choose to be a child who's sexually abuse
 Much. So, the ones that have brought it on themselves,
 
 [01:51:14] Bruce Goldberg:  
-Right? Just as people who are dying a car crash or or a plane crash or a military operation or dying by some just maniac on the road.
+Right? Just as people who are dying a car crash or a plane crash or a military operation or dying by some just maniac on the road.
 
 [01:51:21] Art Bell:  
 Wait a minute! Wait a minute! Wait a minute! When a 747 goes down, which hasn't, thank God, recently, and there are 500 people on board,

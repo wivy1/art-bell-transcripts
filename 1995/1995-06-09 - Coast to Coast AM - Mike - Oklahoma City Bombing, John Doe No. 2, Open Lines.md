@@ -1220,7 +1220,7 @@ Do you think that the FBI's, in fact, telling you to go ahead and broadcast? I m
 You know, we're assuming this man has a television set. I mean, you kind of have to know a little bit more of the investigation.
 
 [01:27:32] Art Bell:  
-If if not, maybe he's got a radio, huh?
+If not, maybe he's got a radio, huh?
 
 [01:27:35] Mike:  
 Yeah, yeah, that could be. That could be. Just, you know, there's a lot of the factors in there that we can assume and interject in there that that I don't know. I mean, to be honest with you, Art, this whole investigation, up to the point where it was breaking, made absolutely no sense. Then all of a sudden, it completely fell together.

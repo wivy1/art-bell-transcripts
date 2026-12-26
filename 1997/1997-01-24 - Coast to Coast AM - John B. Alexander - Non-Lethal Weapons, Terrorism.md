@@ -808,7 +808,7 @@ Okay, now the reason I brought that up, and this gets into this is back to the e
 Really.
 
 [01:37:54] John B. Alexander:  
-To be involved in weather modification, there are international treaties that get to be extremely difficult. Because, as you know, if if I cause rain to fall in one place, that means it's not going to fall someplace else. You're not really making rain. We're only discussing where the precipitation is going to occur.
+To be involved in weather modification, there are international treaties that get to be extremely difficult. Because, as you know, if I cause rain to fall in one place, that means it's not going to fall someplace else. You're not really making rain. We're only discussing where the precipitation is going to occur.
 
 [01:38:21] Art Bell:  
 Yes.
@@ -2330,7 +2330,7 @@ I can imagine how that would occur too. In a dense release, it would be like a w
 So they immediately flopped a classification on top of this thing, and it was used quite a bit during the Gulf War to black out parts of Baghdad and so forth.
 
 [03:22:08] Art Bell:  
-That's fascinating, and it makes absolute sense. Thank you very much. You might want to use something, of course, longer than chaff. Chaff would, it seems to me, act like a fuse and just go. But if you were to release something heavier that would lay across lines, or collectively, perhaps chaff would would do the job. I don't know, but I can see how you would short out lines from a release from an air. That's very interesting. East of the Rockies, you're on the air. Hi.
+That's fascinating, and it makes absolute sense. Thank you very much. You might want to use something, of course, longer than chaff. Chaff would, it seems to me, act like a fuse and just go. But if you were to release something heavier that would lay across lines, or collectively, perhaps chaff would do the job. I don't know, but I can see how you would short out lines from a release from an air. That's very interesting. East of the Rockies, you're on the air. Hi.
 
 [03:22:49] Caller 27 (Jerry):  
 Yeah, this is Jerry in St. Louis.

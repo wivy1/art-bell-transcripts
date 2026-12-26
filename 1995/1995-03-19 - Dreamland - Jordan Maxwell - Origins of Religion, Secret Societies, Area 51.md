@@ -268,7 +268,7 @@ Yes, and that caught my attention because that's a symbol that I have been very 
 But it would make sense. I mean, early man, Jordan, would have - I think - worshipped the sun. Would have looked at the sun as one of the biggest things in his world.
 
 [00:25:12] Jordan Maxwell:  
-Absolutely, and the sun represented life. It represented warmth and and light on the earth and life, L-I-F-E, life on the earth.
+Absolutely, and the sun represented life. It represented warmth and light on the earth and life, L-I-F-E, life on the earth.
 
 But it also is a very important symbol in the occult societies of Freemasonry, for instance, the communist symbols that are used during the Communist Party in Soviet Union, the Soviet national coat of arms used the rising sun. The the Nazi symbol of the swastika was the sun in motion. If you go through a flag book, Flags of the World and heraldry, you will find the sun in its rising is a symbol that is used by almost every culture in the world, and that's why it's a very important symbol. And as you say, it's because the sun was so important to ancient man.
 

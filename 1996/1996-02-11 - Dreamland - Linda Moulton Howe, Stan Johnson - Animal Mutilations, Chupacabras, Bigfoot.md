@@ -1511,7 +1511,7 @@ Well, good morning. That is good evening to you, gentlemen, and I'm calling from
 All right.
 
 [01:09:39] Caller 12:  
-Okay. I agree with Mr. Johnson. You don't have to be a scientist or a celebrity to experience the unknown or or the paranormal, but what I like to ask you, Mr. Bell, and you, Mr. Johnson, if you have experienced all these things, which you probably have, wouldn't you succumb to severe shock or a heart attack like the next person?
+Okay. I agree with Mr. Johnson. You don't have to be a scientist or a celebrity to experience the unknown or the paranormal, but what I like to ask you, Mr. Bell, and you, Mr. Johnson, if you have experienced all these things, which you probably have, wouldn't you succumb to severe shock or a heart attack like the next person?
 
 [01:09:58] Art Bell:  
 All right, that is a good question, Stan. Why didn't you? You mentioned somebody had a heart attack. How did you live through it, fright wise?

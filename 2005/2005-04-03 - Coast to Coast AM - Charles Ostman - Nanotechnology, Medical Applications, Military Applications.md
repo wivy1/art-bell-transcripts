@@ -1026,7 +1026,7 @@ Oh, they're funding it big time. In fact, there's something at MIT called the So
 Will a lot of this get to the civilian populace as quickly as it does to the military? Black project money.
 
 [01:19:45] Charles Ostman:  
-Well, that's a tricky question, and I will try to answer it to the best of my ability. The reason black project money goes so far and and does so quickly is because, and this is the double edged sword. It's not under the auspices of congressional control. There's no oversight committee that says spend money in this and do not spend money in that. So they have kind of the freedom to go exploring all kinds of wild things. Many of which don't work, by the way. But those that do get into the fast track of deployment. And so yes, out of the black projects world. The timeline could be anything from a handful of years to maybe a decade or so. Depends on really what it is and what the motives are.
+Well, that's a tricky question, and I will try to answer it to the best of my ability. The reason black project money goes so far and does so quickly is because, and this is the double edged sword. It's not under the auspices of congressional control. There's no oversight committee that says spend money in this and do not spend money in that. So they have kind of the freedom to go exploring all kinds of wild things. Many of which don't work, by the way. But those that do get into the fast track of deployment. And so yes, out of the black projects world. The timeline could be anything from a handful of years to maybe a decade or so. Depends on really what it is and what the motives are.
 
 [01:20:22] Art Bell:  
 So, Black Project money really is a scientist's best friend.

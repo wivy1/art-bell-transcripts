@@ -1847,7 +1847,7 @@ I first, I'd like to preface this question for Doctor Baugh saying I really like
 You've got about five million viewers each week worldwide on that program.
 
 [02:43:22] Caller 15 (Matthew):  
-Much to Mister Bell's chagrin, I am and do believe in creation and and what you're doing. But I have a couple questions.
+Much to Mister Bell's chagrin, I am and do believe in creation and what you're doing. But I have a couple questions.
 
 [02:43:29] Art Bell:  
 That's fine. I don't have a problem with that. I never question people's belief systems.

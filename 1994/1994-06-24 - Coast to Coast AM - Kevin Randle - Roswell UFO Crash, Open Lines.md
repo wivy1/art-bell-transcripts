@@ -949,7 +949,7 @@ Thank you.
 On this whole thing about abduction, what I don't understand, and I kind of fail to believe, is that if the government had a deal made with these aliens to kind of look the other way for an abduction, why would they go through abducting and keeping it as a hot topic? When would they be able to find volunteers to have them study or learn?
 
 [01:09:05] Art Bell:  
-Well, would, would you volunteer?
+Well, would you volunteer?
 
 [01:09:07] Caller 10:  
 Oh, in a second.
@@ -1243,7 +1243,7 @@ So we can document through the testimony of the people involved that they clearl
 Well, if if all of that is true and they were threatening to shoot people for looking into it, what makes you think you're not going to attract some lead?
 
 [01:21:35] Kevin Randle:  
-I think that the at this point their best move is just to leave us alone. Because if if they start trying to stop our talking about this or or suppress the information, they're giving us a tacit admission that we're right. But by leaving us alone, it's such an incredible secret - people have a tendency not to believe it.
+I think that the at this point their best move is just to leave us alone. Because if they start trying to stop our talking about this or suppress the information, they're giving us a tacit admission that we're right. But by leaving us alone, it's such an incredible secret - people have a tendency not to believe it.
 
 [01:21:54] Art Bell:  
 It's true.
@@ -2694,7 +2694,7 @@ No, I just, you know, I, you know, the Supreme Court had a ruling yesterday with
 But we have to find the middle ground. Otherwise, what we end up with is civil war, and that doesn't do anybody any good on either side of the fence does it?
 
 [02:53:34] Art Bell:  
-No, no, sir. But we have a system that's designed to have this adversarial relationship, for example, between the press and, and government, or various forms of government or branches of government. And without that, we've got much more danger to our future than if we were to all somehow talked into pulling on the same train.
+No, no, sir. But we have a system that's designed to have this adversarial relationship, for example, between the press and government, or various forms of government or branches of government. And without that, we've got much more danger to our future than if we were to all somehow talked into pulling on the same train.
 
 [02:53:59] Caller 37 (Jim):  
 I absolutely agree with you. I mean that's the press as watchdog, which they're roundly criticized for whenever as being you know negative reporting and so on and so forth.
@@ -2726,7 +2726,7 @@ Look, the only rap that I would have against Rush, and he has every right to do 
 
 And I think that any - a commentator, talk show host worth his salt, should not be afraid to face the calls as they come in. And by that I mean not screening them out for content or general interest level or ratio of agreement with the talk show host before the call is put through on the little computer screen.
 
-You can always recognize shows that have that because they will say, "John from Milwaukee, hi, welcome to the show." Well, the only way John from Milwaukee could, could be known before the fact was that somebody picked up the call and screened it. And then there are various levels of screening, for agreement, for interest, blah, blah, blah, blah. You can screen for all kinds of things.
+You can always recognize shows that have that because they will say, "John from Milwaukee, hi, welcome to the show." Well, the only way John from Milwaukee could be known before the fact was that somebody picked up the call and screened it. And then there are various levels of screening, for agreement, for interest, blah, blah, blah, blah. You can screen for all kinds of things.
 
 And as I've said, the best argument against a prepared point of view or a managed point of view is, is not managing. That's the best argument against it. It's what we do here. It's a braver form of talk radio, and I'm not saying that I'm that much braver than anybody else. I'm just saying that it's a good way to do it, and it's a good argument against regulation. That's all, and it's my way.
 

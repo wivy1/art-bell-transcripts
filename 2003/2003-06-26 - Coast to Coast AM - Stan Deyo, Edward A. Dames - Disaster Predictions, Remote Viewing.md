@@ -673,7 +673,7 @@ The first operations officer of the unit got interested in Mars and used Joe McM
 Like very very talented psychic.
 
 [01:16:29] Edward A. Dames:  
-Oh yeah, he served this country very well, but Fred Atwater, the first operations officer, started the experiment with Joe when Joe was in alternate states and and give him targets that were off planet, particularly Mars. In Joe's books, he says that he did this down the Monroe Street, but in reality, you're
+Oh yeah, he served this country very well, but Fred Atwater, the first operations officer, started the experiment with Joe when Joe was in alternate states and give him targets that were off planet, particularly Mars. In Joe's books, he says that he did this down the Monroe Street, but in reality, you're
 
 [01:16:48] Art Bell:  
 You're saying these were officially sanctioned.

@@ -2457,7 +2457,7 @@ Well, okay, if you're not going to pass on on on children, it would differ in th
 Yes.
 
 [02:28:03] Caller 29 (Mike):  
-Whether it be economical or or whatever factor they want to do.
+Whether it be economical or whatever factor they want to do.
 
 [02:28:05] Art Bell:  
 Yes.

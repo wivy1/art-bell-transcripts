@@ -3953,7 +3953,7 @@ Now consider that statement. I get probably, I don't know, thousands of letters 
 Well, my name's Kurt, and it's about the sounds of hell. I was wondering if you send me a copy of that on tape.
 
 [03:21:08] Art Bell:  
-Well, you've got to consider how many people would would want that. I can't, but I'll tell you what I'll do. If you if you get your recorder set up, I'll play it for you one night.
+Well, you've got to consider how many people would want that. I can't, but I'll tell you what I'll do. If you if you get your recorder set up, I'll play it for you one night.
 
 [03:21:19] Caller 43 (Kurt):  
 Okay.

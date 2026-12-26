@@ -398,7 +398,7 @@ It's gotten progressively worse, and the interrelationship between the accountan
 Now is this a view that you held prior to your Vapor billion, or did this come to you after the slide?
 
 [00:51:50] Craig Winn:  
-I. It is a view that I held prior. Really. And in fact, one of the the reasons that I'm in a position to do what I'm doing now on this link between Islam and and terror that you hinted at earlier in your introduction is that having been in a position where I was an outspoken person on behalf of what I thought was the corruption within the business world, the business world did not take kindly to that. I have been raped publicly, if you will. Truth is not a popular thing.
+I. It is a view that I held prior. Really. And in fact, one of the the reasons that I'm in a position to do what I'm doing now on this link between Islam and terror that you hinted at earlier in your introduction is that having been in a position where I was an outspoken person on behalf of what I thought was the corruption within the business world, the business world did not take kindly to that. I have been raped publicly, if you will. Truth is not a popular thing.
 
 [00:52:27] Art Bell:  
 No,
@@ -428,7 +428,7 @@ I believe we're looking at an outside window of two decades.
 Two decades. That's not very long. All right. Now, for some reason, you developed an interest in terrorists in Al Qaeda after 9/11. This all occurred after post 9/11,
 
 [00:54:37] Craig Winn:  
-Or oh yes, I was like the average American watching the events of 9/11 unfold in horror. difference was that I had retired from business, so I had some free time, and I was was quite well connected in the political sense, so I had the context to do something about it. And having been, you know, the been on the cover of national magazines and in the news so much, I recognized that apart from talk radio, which is really the last bastion of intelligent, I think, discourse in America, the mainstream media is wrong on almost everything it says. So I was convinced that our politicians and the mainstream media would miscommunicate what is really happening and why these terrorists are killing us. We wouldn't know who they are, and we would not know why they kill, and then we, as a nation, I thought would, would have a knee-jerk reaction to go after an enemy that we do not understand. And I wanted to learn as much as I could to see if I could help prevent that from occurring.
+Or oh yes, I was like the average American watching the events of 9/11 unfold in horror. difference was that I had retired from business, so I had some free time, and I was was quite well connected in the political sense, so I had the context to do something about it. And having been, you know, the been on the cover of national magazines and in the news so much, I recognized that apart from talk radio, which is really the last bastion of intelligent, I think, discourse in America, the mainstream media is wrong on almost everything it says. So I was convinced that our politicians and the mainstream media would miscommunicate what is really happening and why these terrorists are killing us. We wouldn't know who they are, and we would not know why they kill, and then we, as a nation, I thought would have a knee-jerk reaction to go after an enemy that we do not understand. And I wanted to learn as much as I could to see if I could help prevent that from occurring.
 
 [00:55:45] Art Bell:  
 You actually met with Al Qaeda.
@@ -500,7 +500,7 @@ Yes. In fact, the last words that the Mossad agent, who I came to really respect
 Huh. And so you didn't like make a decision to stay in the car. I mean, someone says you're a dead man, and somebody from the Mossad says you're a dead man, and most people would stay in the car and say, "Well, okay, I get your point."
 
 [00:59:48] Craig Winn:  
-Well, unless you really thought that you were called to do it. I felt that I was being called to do it, and so I recognized that if Yahweh, who's the name of the God of the Bible, if if he genuinely wanted me to do this, he was not going to allow me to get killed before I had a chance to report back to the American people what I had learned. And if I was wrong, then so be it. I was willing to take that risk. Somebody doesn't take that kind of a risk. How are we ever going to know?
+Well, unless you really thought that you were called to do it. I felt that I was being called to do it, and so I recognized that if Yahweh, who's the name of the God of the Bible, if he genuinely wanted me to do this, he was not going to allow me to get killed before I had a chance to report back to the American people what I had learned. And if I was wrong, then so be it. I was willing to take that risk. Somebody doesn't take that kind of a risk. How are we ever going to know?
 
 [01:00:15] Art Bell:  
 Well, that's right. So you're out of the vehicle. Now what?
@@ -1367,7 +1367,7 @@ No, that's counterproductive. First, depending on the whether it's an alpha or b
 Without detection.
 
 [02:05:36] Craig Winn:  
-Without detection. So if you were to take those two ingredients and surround them both by aluminum and and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a 1-gallon pail, but you know constructed of the right aluminum and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
+Without detection. So if you were to take those two ingredients and surround them both by aluminum and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a 1-gallon pail, but you know constructed of the right aluminum and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
 
 [02:06:09] Art Bell:  
 Why do you think it has not yet happened?

@@ -1119,7 +1119,7 @@ No, they were very happy because they got a tremendous amount of worldwide expos
 Well, the way it turned out, yeah.
 
 [01:22:49] Ky Michaelson:  
-Oh yeah, well yeah. Something happened. Something happened. In fact, if if you go to the CN Tower, go up there. There's a big plaque up there and photos of that jump. It's been there for years. So they're still proud of it.
+Oh yeah, well yeah. Something happened. Something happened. In fact, if you go to the CN Tower, go up there. There's a big plaque up there and photos of that jump. It's been there for years. So they're still proud of it.
 
 [01:22:59] Art Bell:  
 So who do you have to get permission from to do something like that?
@@ -1173,7 +1173,7 @@ That's a lot of money. You know, yeah. I, you know, the people will say to me, "
 And you're claiming that the reason is because it's all tested so well beforehand. You know, or you think you know exactly what's going to happen. What percentage of those high risk jumps go wrong?
 
 [01:24:48] Ky Michaelson:  
-Oh, I don't know the percentage. It's a very small percentage, but probably the most dangerous thing that you can do is a high fall. There's been a number of people who have actually gone right through the airbag or or have missed the airbag, and you know every couple of years it just seems like I hear somebody that lost their life. And you know nowadays with all the special effects and things that they're doing digitally, it really doesn't make sense to have a man or woman risk their life in that way.
+Oh, I don't know the percentage. It's a very small percentage, but probably the most dangerous thing that you can do is a high fall. There's been a number of people who have actually gone right through the airbag or have missed the airbag, and you know every couple of years it just seems like I hear somebody that lost their life. And you know nowadays with all the special effects and things that they're doing digitally, it really doesn't make sense to have a man or woman risk their life in that way.
 
 [01:25:19] Art Bell:  
 Yeah, they got this new show with something called Gear Girl. I don't know if you've seen that.
@@ -2454,7 +2454,7 @@ Hello, my name is Mike. I'm calling from the Big One, KOGO, here in San Diego, C
 Yes, sir.
 
 [02:43:17] Caller 16 (Mike):  
-And I'm calling about the rocket man. Yes. Now, if if he could actually put the camera on the rocket so that we could see maybe the UFOs and the other stuff, and I'll listen off the air.
+And I'm calling about the rocket man. Yes. Now, if he could actually put the camera on the rocket so that we could see maybe the UFOs and the other stuff, and I'll listen off the air.
 
 [02:43:32] Art Bell:  
 All right about the camera. Well,

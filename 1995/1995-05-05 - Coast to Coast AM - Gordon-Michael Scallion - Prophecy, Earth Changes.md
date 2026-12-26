@@ -217,7 +217,7 @@ It was just like a reaction, and I'm still, you know, my head is swinging around
 Right.
 
 [00:16:55] Gordon-Michael Scallion:  
-And and when I had reached over to get that bottle, I had jerked so hard that I had dislodged a pillow and and the nurse call button. So the nurse call button cable is now down on the floor.
+And and when I had reached over to get that bottle, I had jerked so hard that I had dislodged a pillow and the nurse call button. So the nurse call button cable is now down on the floor.
 
 The two IV bottles are swinging back and forth, and these symbols now are are just filling the room, and they seem to be moving closer to me. They're still pretty much at a perimeter around the bed, at the end of the bed, but they're not. They're not close to me. They're still like six feet away.
 
@@ -398,7 +398,7 @@ And I told him that, and then I also described how it happened. And and he says,
 Ivan. Just one sec. Let me stop you and ask you. That's something pretty specific to see that somebody is dying of mercury poisoning and the circumstances that brought it on. And so my question is, in what manner did that come to you? Was that a vision? Was that just a mental, you know, sort of a mental conclusion? You thought about it for a moment?
 
 [00:34:34] Gordon-Michael Scallion:  
-No, it was it was that as as he pressed hard with me, visions started to- And it was very similar to the visions that I, I mean, I was seeing visions since the night I lost my voice. The visions would would occur once a week, once a day. I never knew when they were going to occur.
+No, it was it was that as as he pressed hard with me, visions started to- And it was very similar to the visions that I, I mean, I was seeing visions since the night I lost my voice. The visions would occur once a week, once a day. I never knew when they were going to occur.
 
 It was the same kind of a vision, except this vision was very specific to him. Most of the visions I was seeing, I had no idea what they were. They were just they were ancient cities and future cities, and I just didn't know what I was seeing. In this particular case, it was related directly to him, and I would just I would just say, "This is what I see," and then he would ask me a question, and then I would see a part of a vision about- I would see, like, you know, some herbs, for example, or something and then I would see and I would just say, "Well, I'm seeing some herbs, and, and I see the name on their bottle," and, and then I would just say, "It's this and this and this." And, and then occasionally I would say things that wasn't that I couldn't possibly know from the vision. Like, the vision might show me something for example like the herbs and then I would say, "You need to take this and you need to grind this up and you need to make a poultice out of this and mix this with this."
 
@@ -505,7 +505,7 @@ Yes.
 [00:44:55] Gordon-Michael Scallion:  
 So what I learned is what happened in the hospital in that that half-hour experience was like a time capsule of my life. It was little flashing vignettes of things that I was going to experience in my life. And as these events happen, I flash back to the hospital and I say, "There was a piece of it there." So it was it was almost like a a time stream shift that occurred for me in the hospital.
 
-And and then in '91, when the visions really began to focus exclusively on the Earth, the details became you know very specific. I began to understand why certain storms were going to hit certain areas, or why a quake would would hit a particular area. I began to understand more about it by just studying it and looking at it.
+And and then in '91, when the visions really began to focus exclusively on the Earth, the details became you know very specific. I began to understand why certain storms were going to hit certain areas, or why a quake would hit a particular area. I began to understand more about it by just studying it and looking at it.
 
 [00:45:42] Art Bell:  
 And-
@@ -539,7 +539,7 @@ I I was when I was doing individuals, I was keenly aware of imagery because, for
 Yes.
 
 [00:48:28] Gordon-Michael Scallion:  
-And if I saw that person six months later, the amazing thing to me was that the the whatever I whatever discussion we had six months before would would be instant recall, and I would look at the screens again.
+And if I saw that person six months later, the amazing thing to me was that the the whatever I whatever discussion we had six months before would be instant recall, and I would look at the screens again.
 
 And and many times the screens would change. In other words, the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is always that possibility of free will that that we can change our destiny, change our path if we choose.
 
@@ -1088,7 +1088,7 @@ But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would s
 Now, Gordon, I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
 
 [01:43:42] Gordon-Michael Scallion:  
-Well, there's a there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who who moved there during the high tech times, especially in the '80s, a lot of those have family on the East Coast and and other parts. So those people who have family will will go there. The thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
+Well, there's a there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who who moved there during the high tech times, especially in the '80s, a lot of those have family on the East Coast and and other parts. So those people who have family will go there. The thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
 
 [01:44:24] Art Bell:  
 You've seen it happen. What I've-
@@ -1245,7 +1245,7 @@ All right, back down to Gordon-Michael Scallion. Gordon, this news is beginning 
 [02:00:19] Gordon-Michael Scallion:  
 Yeah, it's the pattern. You know, we've seen it begin with the floods, you know, the Mississippi floods. We've watched the hurricanes. This year is going to be devastating with hurricanes and tornadoes, just devastating. And and Texas is getting hit very hard, and has been this year, and yet more is to come. At least with wind.
 
-It is another indication. It's another part of that prophecy that that so many futurists out there have been stating for years that that when weather pattern changes become erratic and dynamic, that would indicate that we're into the final you know the final days when greater changes will will follow with the earth upheaval, and so you know we've entered that stage and we can just you know we will learn to expect that this will be happening on an ongoing basis.
+It is another indication. It's another part of that prophecy that that so many futurists out there have been stating for years that that when weather pattern changes become erratic and dynamic, that would indicate that we're into the final you know the final days when greater changes will follow with the earth upheaval, and so you know we've entered that stage and we can just you know we will learn to expect that this will be happening on an ongoing basis.
 
 [02:01:17] Art Bell:  
 All right, Gordon. I want to start answering some telephone calls. As you know, they've all been full for hours. Let's try it. East of the Rockies. You're on the air with Gordon-Michael Scallion. Hi.
@@ -1292,7 +1292,7 @@ Well, now there's a very good question. You've given us a map of our country, Go
 [02:03:25] Gordon-Michael Scallion:  
 Yeah, that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I get enough information. I'm assuming that because I live in the United States and and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
 
-I have, I have done audio tapes on the world. They're available. And to do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on what I can do for this country, and I'm trusting that other futurists and other countries will will be somehow guided to do what they have to do.
+I have, I have done audio tapes on the world. They're available. And to do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on what I can do for this country, and I'm trusting that other futurists and other countries will be somehow guided to do what they have to do.
 
 [02:04:39] Art Bell:  
 All right, Gordon, if you could snap- this is probably a hard question, but if you could snap your fingers right now and make all of this, all of the visions stop, would you?
@@ -1604,7 +1604,7 @@ We really are. It's true. Yeah,
 [02:30:36] Gordon-Michael Scallion:  
 We're seeing major weather changes and we're seeing geographical changes.
 
-Now, as far as networking, I have done I've done something significant. We've been testing this for a year. In fact, anybody who is a current Earth Changes Report subscriber will will receive notification of this in the June issue. We have actually created a massive database network system that operates with a regular telephone.
+Now, as far as networking, I have done I've done something significant. We've been testing this for a year. In fact, anybody who is a current Earth Changes Report subscriber will receive notification of this in the June issue. We have actually created a massive database network system that operates with a regular telephone.
 
 Anybody with a telephone anywhere in the world will be able to call in a prediction. Not just mine, but anybody can predict it. And by using a simple phone, they can register it. If it's three o'clock in the morning they get a vision, and these don't have to be people who are well known. They can just be because I think most people who get visions tend to want to keep it quiet.
 

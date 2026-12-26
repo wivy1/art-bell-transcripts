@@ -1157,7 +1157,7 @@ No.
 No, I worship Bast. She's the Egyptian goddess of pleasure, and she manifests as a black cat.
 
 [01:22:26] Caller 6 (Larry):  
-Okay, I'm having a problem with the duality between your masonry and and witchcraft, I don't get how those two go together. Really,
+Okay, I'm having a problem with the duality between your masonry and witchcraft, I don't get how those two go together. Really,
 
 [01:22:37] Debbie Anderson:  
 I apologize. I don't have a problem with them. As a matter of fact, I have quite a few witches who are also Masons.

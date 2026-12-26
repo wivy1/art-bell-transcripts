@@ -1553,7 +1553,7 @@ So
 again, it's like noise and signal ratio.
 
 [02:13:12] Art Bell:  
-Sure. So you would be very disinclined to imagine that they are traveling in some realm in which others may may travel or other beings may travel that would be dangerous. In other words, the only danger you see is from the mind of the individual.
+Sure. So you would be very disinclined to imagine that they are traveling in some realm in which others may travel or other beings may travel that would be dangerous. In other words, the only danger you see is from the mind of the individual.
 
 [02:13:32] John E. Haaland:  
 Right. Every time I've encountered anything that felt like that, I find that as soon as you embrace the danger entirely, it becomes something quite friendly and part of you.
@@ -1757,7 +1757,7 @@ Are you reading that from a letter, or is that from a wish?
 No, sir. I'm reading that from a letter.
 
 [02:28:13] John E. Haaland:  
-Wow, that's interesting. I mean, I mean, you'd be amazed as I talk to people about these things. It is amazing what people experience. I mean, I've got people that I would would never expect say that they're doing things to the weather. I amazing group of people tell me that they turn street lights out at night, but they've been afraid to tell anybody. There's just a whole set of people have had experiences that they don't talk about because they don't want to be locked up.
+Wow, that's interesting. I mean, I mean, you'd be amazed as I talk to people about these things. It is amazing what people experience. I mean, I've got people that I would never expect say that they're doing things to the weather. I amazing group of people tell me that they turn street lights out at night, but they've been afraid to tell anybody. There's just a whole set of people have had experiences that they don't talk about because they don't want to be locked up.
 
 [02:28:43] Art Bell:  
 And with good reason, they don't talk about them. But I mean, since we're having this conversation, in a way, a radio signal's reflection is a very complicated, random a matter. How it reaches you at two or three bounces off the ionosphere, back towards and so forth and so on. It's extremely random. The state of the ionosphere, the state of the sun cycle, all kinds of things come to bear on this fading in and out. And the fading in and out of a radio signal is very much like the fading in and out of the software program that you've produced.

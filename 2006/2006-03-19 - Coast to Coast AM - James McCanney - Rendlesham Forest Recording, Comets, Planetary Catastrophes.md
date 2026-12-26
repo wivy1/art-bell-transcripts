@@ -1170,7 +1170,7 @@ Well, we've seen mass extinctions many times on this planet, and we have, for ex
 Okay, so if you were if you were in charge, instead of being who you are, if you were in some high government position and you actually had to make a decision about whether to tell the people that something like an ELE is coming, or to keep your mouth shut. What would you do?
 
 [01:21:55] James McCanney:  
-Well, I have developed what I call mega projects, and one of them is to actually a number of them are to deal with this, where you have small population centers all over the planet which are locally prepared. Where you know it's not like FEMA can come out of Washington and and help everybody in the country if something major happens, but this would have to be handled at a local level.
+Well, I have developed what I call mega projects, and one of them is to actually a number of them are to deal with this, where you have small population centers all over the planet which are locally prepared. Where you know it's not like FEMA can come out of Washington and help everybody in the country if something major happens, but this would have to be handled at a local level.
 
 [01:22:21] Art Bell:  
 We had a hard time with just New Orleans, so
@@ -1206,7 +1206,7 @@ Right. The the other one of my what I call mega projects is to develop space col
 Get off the planet.
 
 [01:23:19] James McCanney:  
-Get off the planet, and there are certain people who would would go for this. And in a colony, would probably be I talk about launching tubes, large carbon fiber tubes with a rocket. I've talked about the water rockets that the Russians used back in the late '80s, early '90s. They were a nuclear powered water rocket, and they were a steam rocket basically. But they could get these things into orbit. But launch the tubes, strap them together, build a city like the much like the 2001: A Space Odyssey, rotating tire like or wheel like city, and then spin these off away from Earth and have them around the solar system. Also, they would need electromagnetic shielding because the comets, when they come through, are going to be zapping everything in sight electrically. So you would need shunts and bypass circuitry so these electric currents would would not damage the
+Get off the planet, and there are certain people who would go for this. And in a colony, would probably be I talk about launching tubes, large carbon fiber tubes with a rocket. I've talked about the water rockets that the Russians used back in the late '80s, early '90s. They were a nuclear powered water rocket, and they were a steam rocket basically. But they could get these things into orbit. But launch the tubes, strap them together, build a city like the much like the 2001: A Space Odyssey, rotating tire like or wheel like city, and then spin these off away from Earth and have them around the solar system. Also, they would need electromagnetic shielding because the comets, when they come through, are going to be zapping everything in sight electrically. So you would need shunts and bypass circuitry so these electric currents would would not damage the
 
 [01:24:25] Art Bell:  
 Just to see the human race survive.

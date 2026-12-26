@@ -560,7 +560,7 @@ And then once they got through.
 Once they got through, they had no control electronics to control the surge that came down, and and it poof they drained the ionosphere. Down the grid system, it came.
 
 [00:58:41] Art Bell:  
-So, they hooked up the ionosphere directly to the power grid, if if only for a moment, and poof.
+So, they hooked up the ionosphere directly to the power grid, if only for a moment, and poof.
 
 [00:58:50] James McCanney:  
 And yeah, poof. And you have to account for the energy once again, just like our weather system.

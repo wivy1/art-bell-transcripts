@@ -788,7 +788,7 @@ Hi Art, it's Marianne in Carrizozo, New Mexico.
 Hello there.
 
 [00:36:02] Caller 9 (Marianne):  
-Hi. I just wanted to answer the question you put forth at the beginning of the show about if if we create our own reality and we're making these things happen because I think about this quite a bit.
+Hi. I just wanted to answer the question you put forth at the beginning of the show about if we create our own reality and we're making these things happen because I think about this quite a bit.
 
 [00:36:14] Art Bell:  
 Or, or by understanding that they're coming and becoming more spiritual, preventing them from occurring or less or lessening their impact.

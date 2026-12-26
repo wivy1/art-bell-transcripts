@@ -1202,7 +1202,7 @@ Yes.
 Part of part part of your job. So would you use that?
 
 [01:34:18] Caller 15 (Charlie):  
-Yeah, and actually, actually, if, if society completely deteriorated, I'd have no problem with all with everybody having weapons. Unfortunately, that hasn't happened. I mean, not fortunately, but that hasn't happened yet. So I don't think there's no, there's no need to. But no, I'd have no problem with everybody carrying a weapon if if we lived in a Mad Max society.
+Yeah, and actually, actually, if, if society completely deteriorated, I'd have no problem with all with everybody having weapons. Unfortunately, that hasn't happened. I mean, not fortunately, but that hasn't happened yet. So I don't think there's no, there's no need to. But no, I'd have no problem with everybody carrying a weapon if we lived in a Mad Max society.
 
 [01:34:36] Art Bell:  
 Yeah, but, but according to your world, you're trying to get the guns away from people. So if it did turn into that, they wouldn't have guns.
@@ -1407,7 +1407,7 @@ Well, let me put it this: Do you remember the Star Trek with the probe?
 Star Trek Four.
 
 [01:41:40] Art Bell:  
-Yeah, yeah, the one with the probe. If, if it is not a big rock, a snowball rock, comet, then it's a probe. Just like the one in Star Trek.
+Yeah, yeah, the one with the probe. If it is not a big rock, a snowball rock, comet, then it's a probe. Just like the one in Star Trek.
 
 [01:41:53] Caller 18 (Shiloh):  
 Okay.
@@ -1487,7 +1487,7 @@ And I received some discrimination on that because I was in a gay rights parade,
 [01:45:15] Art Bell:  
 All right, thank you very much. Yeah, what happens, you know, if we find out that there are aliens here? Only they are, as a norm, homosexual. That is to say, they are of one gender and reproduce in that manner. I mean, it's entirely possible. Two questions: then, a, would we reject them and go to war immediately with them? And would we allow them to march in Earth parades?
 
-Yeah, I get criticized all the time, you know, because it's because I allow anybody to talk about anything here on the air, and whether that includes aliens or whatever else it is we happen to be talking about. And if you've been listening for a while now, you know it's anything on any given night. So who cares? I mean, life's too short. You know, I'm 50 years old now, and I am bound and determined to do this program the way I want to do it, which is to have it be an open forum, which is to have unscreened calls. And if some of these heroes out there who are criticizing me would would like perhaps to try for a few hours to do what it is that I do and take unscreened calls. Then, after that experience, after they have tasted the unexpected, the unexplained, sometimes the nearly intolerable, after they've tasted that, then they could bitch at me with some basis. But they don't. They hide behind their little screener TV screens. We'll be right back.
+Yeah, I get criticized all the time, you know, because it's because I allow anybody to talk about anything here on the air, and whether that includes aliens or whatever else it is we happen to be talking about. And if you've been listening for a while now, you know it's anything on any given night. So who cares? I mean, life's too short. You know, I'm 50 years old now, and I am bound and determined to do this program the way I want to do it, which is to have it be an open forum, which is to have unscreened calls. And if some of these heroes out there who are criticizing me would like perhaps to try for a few hours to do what it is that I do and take unscreened calls. Then, after that experience, after they have tasted the unexpected, the unexplained, sometimes the nearly intolerable, after they've tasted that, then they could bitch at me with some basis. But they don't. They hide behind their little screener TV screens. We'll be right back.
 
 [01:48:16] Art Bell:  
 The board operator at KCMO in Kansas City. This is reference call we had a lot earlier. Somehow, at the beginning of the program, KCMO got a switch in the wrong place or something, and there was rock and roll music on there for about 10 minutes, and then they got my show back on again. He called up and said, "Sorry, new at the job, threw the wrong switch." See, that kind of thing happens. So there you are. I will be on KCMO, Kansas City, during their morning show. I think around nine thirty, somewhere in there. So if you're in Kansas City and you stay up that late, I'll be on the air. Probably a lot of people who listen to KCMO at nine thirty don't even know who I am. Night creature that I be. All right, to the telephones west of the Rockies. You're on the air. Hello.

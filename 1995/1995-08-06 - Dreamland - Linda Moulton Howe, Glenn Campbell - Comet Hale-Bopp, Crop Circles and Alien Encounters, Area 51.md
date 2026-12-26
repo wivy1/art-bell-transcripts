@@ -526,7 +526,7 @@ When is a good time to go? I'm sure you get that question all the time.
 Again and again, and I come right back to the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to gaze at the stars because you have no light pollution up there, and you can see things for 100 miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
 
 [00:50:16] Art Bell:  
-What kind of security people? I mean, if if you violated this, went up to Freedom Ridge, had a camera with you, and so forth, and they closed in on you, are these plainclothes people who meet you? Some security service, or what can tell us about that?
+What kind of security people? I mean, if you violated this, went up to Freedom Ridge, had a camera with you, and so forth, and they closed in on you, are these plainclothes people who meet you? Some security service, or what can tell us about that?
 
 [00:50:33] Glenn Campbell:  
 These are camouflage-clad security guys with no name tags, no insignia.

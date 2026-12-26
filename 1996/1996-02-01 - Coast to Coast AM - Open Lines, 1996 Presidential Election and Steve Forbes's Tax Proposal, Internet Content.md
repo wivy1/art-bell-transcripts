@@ -2513,7 +2513,7 @@ No, I mean U.S. Customs.
 Customs. Oh, I'm sorry, Customs. That's right.
 
 [02:01:42] Caller 26 (Charlie):  
-Yeah, we're kind of interested in other things. Anyway, let me just say that, as far as I'm concerned, I think if if this guy were to win the nomination, which he won't, I think what he's going to do is damage Bob Dole and beat him up all the way until Bob Dole eventually gets the nomination. But if he were to get the nomination,
+Yeah, we're kind of interested in other things. Anyway, let me just say that, as far as I'm concerned, I think if this guy were to win the nomination, which he won't, I think what he's going to do is damage Bob Dole and beat him up all the way until Bob Dole eventually gets the nomination. But if he were to get the nomination,
 
 [02:01:59] Art Bell:  
 Yes,
@@ -3123,7 +3123,7 @@ They've been printing it in the basement, so to speak, and now it's not going to
 [02:30:47] Art Bell:  
 Well, I don't know. I'm a little bit cynical about the whole thing, Barb. Thank you very much for the call. Good to hear from you again.
 
-I I'm not sure whether the rise. I don't think I can attribute the rise in the price of gold to production limits in production. I don't believe that. I believe that the rise in the price of gold is because there's a lot of nervousness with regard to the underlying economy. Even though, as a general rule, when the market rises rapidly, gold falls because people are investing in the market. They're not scared. They're jumping into the market. But now we have a situation where the market is rising and the price of gold is rising. And unlike Barb, I think I believe that there are a lot of people out there, enough apparently, who believe there's an underlying problem. It's not to say our economy is a total disaster, but they're worried about the debt and the new money, and they ought to be. And whatever changes that's going to bring, gold would would sort of abridge the gap to the other side, as it were, and I think that accounts for the rise in gold. Production may have something to do with it, but that's a big hike. Wildcard line, you're on the air.
+I I'm not sure whether the rise. I don't think I can attribute the rise in the price of gold to production limits in production. I don't believe that. I believe that the rise in the price of gold is because there's a lot of nervousness with regard to the underlying economy. Even though, as a general rule, when the market rises rapidly, gold falls because people are investing in the market. They're not scared. They're jumping into the market. But now we have a situation where the market is rising and the price of gold is rising. And unlike Barb, I think I believe that there are a lot of people out there, enough apparently, who believe there's an underlying problem. It's not to say our economy is a total disaster, but they're worried about the debt and the new money, and they ought to be. And whatever changes that's going to bring, gold would sort of abridge the gap to the other side, as it were, and I think that accounts for the rise in gold. Production may have something to do with it, but that's a big hike. Wildcard line, you're on the air.
 
 [02:32:16] Caller 32:  
 Ah yes. Good morning, Art.

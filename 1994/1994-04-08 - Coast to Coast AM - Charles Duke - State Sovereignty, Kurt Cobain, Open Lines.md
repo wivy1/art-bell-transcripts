@@ -1201,7 +1201,7 @@ Oh, I know you do. I and and I don't mean to cast aspersions on the Indian reser
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
 
 [01:39:49] Charles Duke:  
-Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they come back and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
+Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they come back and it has a downside in that they place demands on the infrastructure from highways and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
 
 [01:41:04] Art Bell:  
 That's true.
@@ -1210,7 +1210,7 @@ That's true.
 To those gambling operators from other states, and so you know it really isn't the Indians running it for themselves. It is a business opportunity, and I think we would probably want to look at that at some point. But
 
 [01:41:23] Art Bell:  
-All right, another subject, and that is federal gun control. As you know, there's been a whole lot of it lately, and I wonder how you think Colorado would would treat some of those new federal laws, the Brady law, and more, under your resolution.
+All right, another subject, and that is federal gun control. As you know, there's been a whole lot of it lately, and I wonder how you think Colorado would treat some of those new federal laws, the Brady law, and more, under your resolution.
 
 [01:41:39] Charles Duke:  
 Well, my guess is that if we are going to get the ability to carry concealed or anything like that, it'll have to come from the people. I don't know of very many legislatures that are going to actually pass those kind of bills. So, but you would be in effect exempt from that if your state should choose to claim that exemption, you would have that power.
@@ -2114,7 +2114,7 @@ Well, here's the deal, okay, Art. Everything that I've read, like I say, from my
 And in fact, I heard a couple people call you last night that mentioned that that the surface was not hard. Now it does have a core in the center, but the deal about Jupiter, it is It's so large that.
 
 [02:29:17] Art Bell:  
-All right. Well, let's go with the unlikely but still slightly possible scenario that it would become a sun. If if that happened, what effect would that have on us ultimately?
+All right. Well, let's go with the unlikely but still slightly possible scenario that it would become a sun. If that happened, what effect would that have on us ultimately?
 
 [02:29:27] Caller 29:  
 Well, here's the deal, Art. As one of your callers said last night, it's so far away, and like I say, it's also it. It is very big, that even if it did become a, it would be a small sun because it wouldn't really increase in size if it did do that. It probably would have very little effect upon us. And like I say, it can't. It even if something really large hit it, it wouldn't destroy it.

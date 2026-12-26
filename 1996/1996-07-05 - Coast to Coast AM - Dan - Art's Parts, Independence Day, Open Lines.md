@@ -43,7 +43,7 @@ And if you dip it in there for two minutes, it should be a pretty good photograp
 Well, now wait a minute. I don't know about that because I when when I wrote my book, you know, the art of talk book I wrote, I got a lot of old photographs from my mom and my dad when they were in the Marine Corps, and they they frankly looked exactly like this photograph in terms of the yellowed oldness, almost identical.
 
 [00:24:51] Caller 1:  
-Putting it in the fixer solution for about two seconds will will do almost the same thing. Does does the photograph look like there's any like the gloss on it? Does it look like it's kind of tattered or
+Putting it in the fixer solution for about two seconds will do almost the same thing. Does does the photograph look like there's any like the gloss on it? Does it look like it's kind of tattered or
 
 [00:25:05] Art Bell:  
 Yeah, wrinkled would be the word.
@@ -988,7 +988,7 @@ Ron Brown. Harry Harry
 Browne. Harry Browne is the nominee, and we'll have him back on the air soon.
 
 [01:18:40] Caller 8 (Tim):  
-Yeah, you know, if these people that are always calling up and bitching about the government, if half of them would would just take the time to listen to what these people, the libertarians, have to say,
+Yeah, you know, if these people that are always calling up and bitching about the government, if half of them would just take the time to listen to what these people, the libertarians, have to say,
 
 [01:18:50] Art Bell:  
 I know.

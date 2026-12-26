@@ -2352,7 +2352,7 @@ Well, while we are spending billions of dollars on this, all they have to do is 
 Well, if one or two cities were vaporized, I'd like to have you in front of a Senate panel answering questions about why you didn't want to build it.
 
 [02:43:30] Caller 28:  
-Because it's obvious that if we drain the country with this military weaponry like we have been doing, then our roads, bridges, education will will fall, and we can't even keep up, you know, technologically.
+Because it's obvious that if we drain the country with this military weaponry like we have been doing, then our roads, bridges, education will fall, and we can't even keep up, you know, technologically.
 
 [02:43:44] Art Bell:  
 But at this point in the world, since the Cold War is at least not as cold as it was, or not as likely to become hot, instead of building a lot of offensive weapons, we can take what's left of the budget and shift it toward a good defense, and that does make sense to me.

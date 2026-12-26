@@ -4981,7 +4981,7 @@ I know. Maybe we can try and retrain a little bit. First thing I got for you, I 
 Wow!
 
 [03:13:48] Caller 70 (Pat):  
-And the implications are remarkable with motors and generators and and some of these levitation devices and hey and Levitron. Look at Levitron. We'll get it up there 3 inches right now.
+And the implications are remarkable with motors and generators and some of these levitation devices and hey and Levitron. Look at Levitron. We'll get it up there 3 inches right now.
 
 [03:14:00] Art Bell:  
 I was about to say another inch.

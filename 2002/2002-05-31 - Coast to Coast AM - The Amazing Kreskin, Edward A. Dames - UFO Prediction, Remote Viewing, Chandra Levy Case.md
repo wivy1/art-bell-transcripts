@@ -416,7 +416,7 @@ I'm calling you in regards to Pakistan and India.
 Yes.
 
 [00:33:40] Caller 5 (Bill):  
-I really think what we've got is two biggest bullies on the block in that area, and eventually they're going to fight. I just think we ought to go in and and wipe out both the governments and say, okay, now both of these belong to the United States. You're going to do what you told her,
+I really think what we've got is two biggest bullies on the block in that area, and eventually they're going to fight. I just think we ought to go in and wipe out both the governments and say, okay, now both of these belong to the United States. You're going to do what you told her,
 
 [00:33:54] Art Bell:  
 Be eliminated. You mean take their countries?
@@ -619,7 +619,7 @@ Not sure. It it it may have been. It the data that I had from my team and myself
 I got you.
 
 [00:47:43] Edward A. Dames:  
-Actually in the Potomac. Now we speculated at the time that we might be dealing with a serial killer, and we thought we think where again it's speculation. It's not data that this person may have done this before and may have previously killed a young woman and and put her body in the Potomac.
+Actually in the Potomac. Now we speculated at the time that we might be dealing with a serial killer, and we thought we think where again it's speculation. It's not data that this person may have done this before and may have previously killed a young woman and put her body in the Potomac.
 
 [00:48:01] Art Bell:  
 I'm certainly aware that the police have as one open option the possibility of serial killer in this case.
@@ -649,7 +649,7 @@ Yeah, it's just a miss. Very cool. But we're not going to miss on the killer, an
 I don't know who I don't know who you go to in DC, Ed, but I I there must be somebody pretty high up in intelligence or police or whatever. And and how do they take you when you you know if you march off to Washington DC and you deliver remote viewed evidence to the police.
 
 [00:50:16] Edward A. Dames:  
-The next week, and then it's more it's a more difficult problem. But here's the thing, Art. If if we're if our description, our description, our remote viewer's description of the killer, and we have a top gun team on this, if that matches one of the people that Chief Ramsey and his crew interviewed, then we're cooking. And you know, it's time for some unconventional things anyway. On whether it's terrorism or or murder, we know we can do this. And yes, I do have contacts in D.C. That is my old stomping ground. We face in Oregon. We were we're looking for. there's three children, Ashley Pond and Miranda Gaddis disappeared close to each other in time early earlier this year in Oregon City. There we we have fingered what we believe to be who we believe to be the murderer, and I cannot talk about that on the air.
+The next week, and then it's more it's a more difficult problem. But here's the thing, Art. If if we're if our description, our description, our remote viewer's description of the killer, and we have a top gun team on this, if that matches one of the people that Chief Ramsey and his crew interviewed, then we're cooking. And you know, it's time for some unconventional things anyway. On whether it's terrorism or murder, we know we can do this. And yes, I do have contacts in D.C. That is my old stomping ground. We face in Oregon. We were we're looking for. there's three children, Ashley Pond and Miranda Gaddis disappeared close to each other in time early earlier this year in Oregon City. There we we have fingered what we believe to be who we believe to be the murderer, and I cannot talk about that on the air.
 
 [00:51:22] Art Bell:  
 That's true.
@@ -667,7 +667,7 @@ Your crew up there in Medford.
 Well, good. You should certainly enjoy that. I how much difference or a degree of difficulty is there between locating a dead body and a living person?
 
 [00:52:35] Edward A. Dames:  
-Oh, the bodies are terribly difficult. Why? For instance, if if we were involved and we are not, it's all all of our work is public service, and in the Chandler Levy case, it's public interest because our public service work is only missing and exploited and endangered children. That's it.
+Oh, the bodies are terribly difficult. Why? For instance, if we were involved and we are not, it's all all of our work is public service, and in the Chandler Levy case, it's public interest because our public service work is only missing and exploited and endangered children. That's it.
 
 [00:52:54] Art Bell:  
 Why is it so much harder?
@@ -691,13 +691,13 @@ Well, that hasn't happened before in our work. That's why I'm saying, you know, 
 Then locating a specific body or a dead body of a person doesn't require the that there has to be no soul left in there. If there is a soul, there has to be no ongoing brain activity. None of that is important. You can find a dead body as easily as you can find a gas canister in Iraq.
 
 [00:57:14] Edward A. Dames:  
-I it's the same way in the same manner. Not it's never easy. In fact, it's very very difficult. Many times, we have to, for instance, on these let's let's go for one of the children that we're after in Tri City, Oregon. She it took a long time and and a lot of detailed work, remote viewing before we're now able to go up there, you know, with a team and and compare our sketches with the actual location and say okay, let's dig here. But it took a long time to do that because we have to now look for the most nearby, the most recognizable terrain features. We have to look for significant man-made features that are around because killers usually stick a body far off the beaten path. And in this case, we know exactly what kind of an old barn we're looking for. We know what kind of how far away from the barn she is, and those kinds of things. It takes a lot of work, art, a lot of work.
+I it's the same way in the same manner. Not it's never easy. In fact, it's very very difficult. Many times, we have to, for instance, on these let's let's go for one of the children that we're after in Tri City, Oregon. She it took a long time and a lot of detailed work, remote viewing before we're now able to go up there, you know, with a team and compare our sketches with the actual location and say okay, let's dig here. But it took a long time to do that because we have to now look for the most nearby, the most recognizable terrain features. We have to look for significant man-made features that are around because killers usually stick a body far off the beaten path. And in this case, we know exactly what kind of an old barn we're looking for. We know what kind of how far away from the barn she is, and those kinds of things. It takes a lot of work, art, a lot of work.
 
 [00:58:18] Art Bell:  
 Well, you constantly surprise me, Ed.
 
 [00:58:22] Edward A. Dames:  
-Well, we want we want to be make sure we're successful on this. Well, like I say, we're on the ground this time. It's not just remote viewing. It's a sandman team on the ground. It's a reconnaissance on the ground in Washington D.C. The remote viewing's over. It's time to go down with our work and and point or dig, and we've got we've got at least we have proof positive or affirmation from Oregon City that yes the person that we say is the murder is indeed one of the people that they are looking at.
+Well, we want we want to be make sure we're successful on this. Well, like I say, we're on the ground this time. It's not just remote viewing. It's a sandman team on the ground. It's a reconnaissance on the ground in Washington D.C. The remote viewing's over. It's time to go down with our work and point or dig, and we've got we've got at least we have proof positive or affirmation from Oregon City that yes the person that we say is the murder is indeed one of the people that they are looking at.
 
 [00:58:54] Art Bell:  
 All right, all right, Ed. Hold on, we're at the bottom of the hour. It's very interesting. I mean, Ed could have easily, because of all the talk that's going on in D.C. right now, just said, well, the body was in the Potomac and was moved, or a million other things, because they just really don't know, and it seems so impossible they didn't find the body. But no, he's just saying straight out, it was a miss. Every time I expect something of Ed, it seems like I get the exact opposite. It's really interesting. We're going to ask you, incidentally, about India-Pakistan and the ongoing tensions in a moment. I'm Art Bell. This is Coast.
@@ -1111,7 +1111,7 @@ No, this one was cracked by an absolute genius, one of my top guns.
 What is it that he depicted, or how specifically did he come up with this answer? Did you end up with a piece of paper showing, you know, a giant crane and a counterbalance? Was that drawn out for you?
 
 [01:26:36] Edward A. Dames:  
-Yeah, the I had had. See, on projects like this, because because professionally I'm so busy with on counterterrorism and and missing children projects, I use these projects, these fun projects, for my advanced training students when I teach in my institute in Los Angeles. I use these, right? And so I allow the students to do the work. Now allows me to concentrate on the other thing, the aforementioned.
+Yeah, the I had had. See, on projects like this, because because professionally I'm so busy with on counterterrorism and missing children projects, I use these projects, these fun projects, for my advanced training students when I teach in my institute in Los Angeles. I use these, right? And so I allow the students to do the work. Now allows me to concentrate on the other thing, the aforementioned.
 
 [01:27:05] Art Bell:  
 Right,
@@ -1390,7 +1390,7 @@ When? You know, I'm really sticking my neck out on this art.
 Well, it's not like your neck hadn't been out before.
 
 [01:45:03] Edward A. Dames:  
-No, it hasn't. I'm really sticking it out this time. Now, if if you do the calculations on theoretical Marduk or or Nemesis, it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
+No, it hasn't. I'm really sticking it out this time. Now, if you do the calculations on theoretical Marduk or or Nemesis, it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
 
 [01:45:41] Art Bell:  
 Oh, that that is early.

@@ -1738,7 +1738,7 @@ Wildcard line, you're on the air with Dr. Klatz. Good morning.
 Good morning, Art. Hi, Dr. Klatz. I'm also from Chicago. My question to you is: Has there been any research done that you know of, as far as the Marburg virus having been possibly lab-created?
 
 [02:27:11] Art Bell:  
-Yeah, you know that's a really good question. I think there are. Let me ask this, Doctor: Are there ways of looking at a virus and saying, "Ho, that's man man's hand is obviously involved here," or can can it be ruled out?
+Yeah, you know that's a really good question. I think there are. Let me ask this, Doctor: Are there ways of looking at a virus and saying, "Ho, that's man man's hand is obviously involved here," or can it be ruled out?
 
 [02:27:28] Ronald Klatz:  
 There are there are ways to sequence sequence tissues or sequence genetics in an organism and see how closely or not so closely those sequences occur in nature, and if there's a real aberration, you know, does this fit? There are ways of doing that, but again, it's outside of my area of expertise. I'm not involved in those types of forensics.
@@ -1768,7 +1768,7 @@ Well, yeah, hmm. So, so the answer is there are indications that you could come 
 Not that I'm aware of. But again, it's beyond my level of sophistication and expertise. I have a passing knowledge of these things, but not a detailed understanding of forensics. You know, the person who would be great to talk to is Dr. Duesberg.
 
 [02:29:08] Art Bell:  
-I have interviewed. I have interviewed Dr. Duesberg, as a matter of fact, and I might reach out and and look for him again, caller. Does that answer your question?
+I have interviewed. I have interviewed Dr. Duesberg, as a matter of fact, and I might reach out and look for him again, caller. Does that answer your question?
 
 [02:29:17] Caller 2:  
 Yes, it does. And I have one final statement, real quickly.
@@ -1939,7 +1939,7 @@ Well, it's a pretty hard thought, isn't it? That's really not it, you know. That
 Yeah, but you just talked to a guy who thinks, and he sounded reasonably intelligent. Obviously, believes very strongly that a culling of the population is in order. So, so that that kind of thinking, it may not be public a lot, but it's out there. Obviously,
 
 [02:42:25] Ronald Klatz:  
-Well, there are there are those who there are those who have suggested that the planet should should have a few billion less people on it than it does today. I'm not a proponent of that, and I would hate to think that there are forces at work trying to consciously achieve that goal.
+Well, there are there are those who there are those who have suggested that the planet should have a few billion less people on it than it does today. I'm not a proponent of that, and I would hate to think that there are forces at work trying to consciously achieve that goal.
 
 [02:42:47] Art Bell:  
 Well, I would think at the very least that people who would have that goal might not become, or perhaps shouldn't become, microbiologists in this modern day and age. Or at least there ought to be a psychological test, as the caller mentioned, for people into that field.

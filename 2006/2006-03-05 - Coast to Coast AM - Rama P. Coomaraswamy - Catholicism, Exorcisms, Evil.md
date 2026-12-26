@@ -1097,7 +1097,7 @@ Yes.
 And I can remember walking down the street with him one day when he said those two people who passed just were involved in a murder, and I kind of looked at him strangely and said, " Wow, how do you know? And he said, " Oh, my my angels told me," because I think he was trying to deflect from any sense that he had particular abilities in this direction. But he he did have the gift of discernment, which has come out in stories that people have told me about when he heard their confessions and so forth.
 
 [01:12:29] Art Bell:  
-There is no question that he had some sort of gift. I wonder, and it's a strange thing to wonder, Father, but I wonder if in fact he did have a gift that some of us would would call in the paranormal realm, but because of his background and because of his devotion to the church, he would just naturally attribute to something something from God.
+There is no question that he had some sort of gift. I wonder, and it's a strange thing to wonder, Father, but I wonder if in fact he did have a gift that some of us would call in the paranormal realm, but because of his background and because of his devotion to the church, he would just naturally attribute to something something from God.
 
 [01:13:02] Rama P. Coomaraswamy:  
 Well, I think he certainly had the ability to perceive things that we would normally call paranormal.

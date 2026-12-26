@@ -1873,7 +1873,7 @@ Well, I'm glad you made it through. Sort of. Are you, are you on a portable phon
 No, I'm not.
 
 [01:56:58] Art Bell:  
-Well, in that case, you need to call the phone company and, and tell them you have hum.
+Well, in that case, you need to call the phone company and tell them you have hum.
 
 [01:57:05] Caller 20:  
 Hum.

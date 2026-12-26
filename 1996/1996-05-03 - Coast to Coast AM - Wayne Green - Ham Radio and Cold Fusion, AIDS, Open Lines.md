@@ -272,7 +272,7 @@ Well, I keep chiding them about the things they ought to be doing as the major, 
 Well, explain it to us. What should be done if amateur radio is slipping a little bit? Why is it slipping, and how can it be fixed?
 
 [00:28:22] Wayne Green:  
-Well, the reason it's slipping is because 30 years ago, our blessed, our beloved ARRL put forth a rule change, proposed a rule change to the FCC, which virtually killed the hobby. And what they proposed was that all amateurs would have to go down and get re-licensed and and take a new exam and so forth in order to hold onto their privileges. And the amateurs responded by a large percentage of them selling their equipment as quick as they could for anything they could get for it, which reflected by putting almost well put 85% of the ham radio dealers, the stores around the country, out of business within a year. It put almost 100% of the manufacturers out of business within a year.
+Well, the reason it's slipping is because 30 years ago, our blessed, our beloved ARRL put forth a rule change, proposed a rule change to the FCC, which virtually killed the hobby. And what they proposed was that all amateurs would have to go down and get re-licensed and take a new exam and so forth in order to hold onto their privileges. And the amateurs responded by a large percentage of them selling their equipment as quick as they could for anything they could get for it, which reflected by putting almost well put 85% of the ham radio dealers, the stores around the country, out of business within a year. It put almost 100% of the manufacturers out of business within a year.
 
 [00:29:18] Art Bell:  
 Wow!
@@ -1013,7 +1013,7 @@ Oh, by the way, all right. Yes. This is you know this is a brand new field. It i
 All right, Wayne. Here comes here comes a bit of a wrap. Art, thanks to Wayne Green's pushing computers over the years, a great number of young people who might have taken up ham radio as a hobby instead took up computers. The result is ham radio is becoming an old man's hobby. Signed, Charlie, also a ham, ARRL life member. So there, there you are. Answer, answer that one.
 
 [01:04:57] Wayne Green:  
-Well, we've always had a lot of other attractions, and if you promote something, you sell it. And the ARRL has done virtually nothing in recent years to promote amateur radio in the general media. Back in the old days, when amateur radio was growing at 11% per year, the ARRL was doing promotion. When somebody new got a license, they sent out notices to the local newspapers. When somebody would get an award, they would send out notices to the newspapers. So there was a constant mentioning of amateur radio in newspapers and and so forth. But that all stopped.
+Well, we've always had a lot of other attractions, and if you promote something, you sell it. And the ARRL has done virtually nothing in recent years to promote amateur radio in the general media. Back in the old days, when amateur radio was growing at 11% per year, the ARRL was doing promotion. When somebody new got a license, they sent out notices to the local newspapers. When somebody would get an award, they would send out notices to the newspapers. So there was a constant mentioning of amateur radio in newspapers and so forth. But that all stopped.
 
 [01:05:41] Art Bell:  
 All right, let's move on a little bit. Last time you were on, you talked to us about I don't know if it's a cure for AIDS. I guess you have to be careful what you say here. But it it well, it
@@ -4261,7 +4261,7 @@ The transmission is pulling on the engine all the time. A lot of times, you want
 Right?
 
 [03:06:06] Caller 34:  
-And and I don't know if people in other areas do that, but it's particularly hot here. But also, they've got a gadget where when you're hitting the accelerator to go forward, there's one that you can put on that cuts out the air conditioning and other. In other words, it'll blow cold air, but the compressor's not on to cut it so the engine will will not have a you know a strain on it.
+And and I don't know if people in other areas do that, but it's particularly hot here. But also, they've got a gadget where when you're hitting the accelerator to go forward, there's one that you can put on that cuts out the air conditioning and other. In other words, it'll blow cold air, but the compressor's not on to cut it so the engine will not have a you know a strain on it.
 
 [03:06:34] Art Bell:  
 Yes, all right, thank you. I yeah, I don't know a lot about that, but I know it depends. I remember I used to drive some automatics. I don't like automatics. Every, as a matter of fact, every car I ever owned that had an automatic transmission had trouble. And I can remember bands slipping. You remember that, folks? Bands slipping-it's awful. And inevitably, they get into trouble. I like a standard. Just give me a good old standard transmission. Besides, I like I like shifting gears. I like that. I don't know why. I just I do. I like shifting gears. It gives me more of a feeling of the road and of what I'm doing. I like it. West of the Rockies, you're on the air. Whoops, would have been. Instead, wildcard line, you're on the air. Good morning.

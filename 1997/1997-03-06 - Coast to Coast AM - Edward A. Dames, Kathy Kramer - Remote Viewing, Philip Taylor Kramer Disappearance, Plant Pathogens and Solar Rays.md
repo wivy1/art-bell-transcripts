@@ -56,7 +56,7 @@ Right.
 Since the last program, Kathy, that we did, or the program we did with you, I take it that our show produced quite a number of leads.
 
 [00:07:31] Kathy Kramer:  
-I ended up probably with over 500 calls, and as many as I could, I sent out flyers to different people and spoke with some people, and but but but still, we just don't. We had one group of people that are art dealers in San Diego that said that they would gather and and dispense flyers and everything. We had a very supportive response from a lot of people.
+I ended up probably with over 500 calls, and as many as I could, I sent out flyers to different people and spoke with some people, and but but but still, we just don't. We had one group of people that are art dealers in San Diego that said that they would gather and dispense flyers and everything. We had a very supportive response from a lot of people.
 
 [00:08:00] Art Bell:  
 Well, that's wonderful. I understand that we actually produced more calls than the TV shows.
@@ -523,7 +523,7 @@ I would expect. And I, you know, I'm really not the company, although it stands 
 Boy, it's a hell of a way to have to establish credibility.
 
 [00:54:11] Edward A. Dames:  
-We can do it. We can do it in a minor way too by finding missing people and and reconstructing murder events, predicting the death of embryos, the dropping of the jet stream. It builds up.
+We can do it. We can do it in a minor way too by finding missing people and reconstructing murder events, predicting the death of embryos, the dropping of the jet stream. It builds up.
 
 [00:54:24] Art Bell:  
 All right, I thought there were two good questions asked in the videotape, and so I will reask them here. One is, somebody said the pathogen business. Is it possible that that it is will occur or is occurring in some other timeline that that you're looking what you're looking at and getting regarding the pathogen will occur on you know some in some other dimension, some other alternative earth or time.
@@ -604,7 +604,7 @@ I think about October fifteenth sticks in my name. I have to go to sticks in my 
 Okay.
 
 [01:09:21] Edward A. Dames:  
-But as you know, they're still putting Humpty Dumpty back together again in a warehouse, and it's that kind. We think that they'll do that. They the NTSB has requested an additional seventeen million from Congress, which I think they got, and they're going to put the aircraft back together again. And I'm sure the results will will reflect our own results.
+But as you know, they're still putting Humpty Dumpty back together again in a warehouse, and it's that kind. We think that they'll do that. They the NTSB has requested an additional seventeen million from Congress, which I think they got, and they're going to put the aircraft back together again. And I'm sure the results will reflect our own results.
 
 [01:09:45] Art Bell:  
 So you believe there will be some sort of relatively definitive answer from the NTSB about what actually did occur?
@@ -673,7 +673,7 @@ All right, you're not adverse to the money you're going to be making from this, 
 It's what a corporation is all about. And once we market advanced modules, then our internet site-I'll be on the internet site providing technical support to the advanced modules. People who want scientists, engineers, people who use these in their these techniques in their actual disciplines, particularly in the university atmosphere. But of course, a business is not adverse to that, and we spent 13 years developing them. So,
 
 [01:17:18] Art Bell:  
-Yeah, I just want to lay this out because your traditional course for people to come to PSI TECH and to go through the course with you would would have cost in the past how much?
+Yeah, I just want to lay this out because your traditional course for people to come to PSI TECH and to go through the course with you would have cost in the past how much?
 
 [01:17:30] Edward A. Dames:  
 The tuition is 4,500.
@@ -766,7 +766,7 @@ So what we do as remote viewers is, once we lock on to an event and we're not su
 Oh, so you can really you can refine it. What a fascinating way to do so. All right. Since we're on the subject of L.A. and you're being heard in L.A., people there are concerned, not overwrought with, but concerned about the possibility of an earthquake. Do you know anything specific?
 
 [01:30:33] Edward A. Dames:  
-We just had yes, yes. We know some specific things that the next quake will will not be as large as the last big one. That's good news. Again, epicenter San Gabriel Mountains. Lots of damage in Malibu, and we do have a ballpark of time on the date, but I think I'll wait on that one. Or, I think I'd rather teach our students how to do that on the website.
+We just had yes, yes. We know some specific things that the next quake will not be as large as the last big one. That's good news. Again, epicenter San Gabriel Mountains. Lots of damage in Malibu, and we do have a ballpark of time on the date, but I think I'll wait on that one. Or, I think I'd rather teach our students how to do that on the website.
 
 [01:31:05] Art Bell:  
 All right. All right. This may lead us in a direction that I think you want to go in. Let me read this to you, dear Art. I work for the largest grower, shipper of fresh vegetables, I believe, in the world, Dole Vegetables. Will Mr. Dames and his company be providing companies like mine on how we can make this impending situation any better? It seems that with the resources that companies such as Dole have, that we could help remedy or mitigate the pathogen problems somewhat. That's from Jen in Salinas, California. And it's a good question. All is not doom and gloom. A lot of people are going to die. You said 80%. Do you stand 80, 85%? Do you stand by that?
@@ -1237,7 +1237,7 @@ Okay. Because I don't know. I think I might have a clue for you. If you're Remot
 You're welcome. So in other words, you're just turning this technology loose. That's correct, Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to that?
 
 [02:09:29] Edward A. Dames:  
-I just I can only hark back. I can only look at my own experience and and witness what this has done to and for me, and and to and for others around me. And I think that it is 95% positive nominally and 5% negative.
+I just I can only hark back. I can only look at my own experience and witness what this has done to and for me, and and to and for others around me. And I think that it is 95% positive nominally and 5% negative.
 
 [02:09:54] Art Bell:  
 In your training, in your remote viewing training there at PSI TECH, in with regard to the number of people that you have trained, have you turned people down?

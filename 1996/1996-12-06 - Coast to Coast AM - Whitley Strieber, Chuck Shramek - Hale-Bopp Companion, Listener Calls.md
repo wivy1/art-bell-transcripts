@@ -802,7 +802,7 @@ Arthur's first book was like I think in like the late '60s, and then he collabor
 Maybe this is the future it was set in.
 
 [00:51:50] Caller 9:  
-Okay, I was just wondering if if you have any contact? Are you able, like in the same kind of realm of being a writer and science fiction writer in certain different aspects? Do you have contact with Arthur C. Clarke?
+Okay, I was just wondering if you have any contact? Are you able, like in the same kind of realm of being a writer and science fiction writer in certain different aspects? Do you have contact with Arthur C. Clarke?
 
 [00:52:03] Art Bell:  
 It's a very good question. Arthur C. Clarke is in Sri Lanka, of course.

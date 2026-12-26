@@ -346,13 +346,13 @@ And and I heard it on two different stations, and I tried to call you all last n
 Yeah.
 
 [00:35:05] Caller 7:  
-And gee, I mean, I don't like the guns and and all, but I think everyone should be calling, you know, their congressmen and you know everyone in the
+And gee, I mean, I don't like the guns and all, but I think everyone should be calling, you know, their congressmen and you know everyone in the
 
 [00:35:15] Art Bell:  
 Are you sure? Are you sure that it's the right thing to do?
 
 [00:35:21] Caller 7:  
-I think so. I think it might be. I really do. I think we should urge and everybody should call and and demand that they come forward and bring this before the public. I mean, what you know, what could be you know the harm in that?
+I think so. I think it might be. I really do. I think we should urge and everybody should call and demand that they come forward and bring this before the public. I mean, what you know, what could be you know the harm in that?
 
 [00:35:35] Art Bell:  
 Well, all right, thank you. But there could be harm in it. That's what I'm saying. There could be. Look, maybe it's an all right idea. I don't know, but the idea of under pressure making concessions. Look, if you wrote some hot checks, you, you, you, you, you, you, and they came to your home with an arrest warrant, and you said, "Back off, damn it, or I'm going to blow a hole through that door and you on the other side," and you began a holdout in your house with high-powered rifles. I mean, what do you think would happen to you? Just, just a random thought. Now, it may be they should make concessions to this group, but I, I tend to think not. I tend to think the damage from making that kind of concession Is greater. Well, then you want to say than a loss of life, no? So I'm not sure what's right. I'm not sure. East of the Rockies, you're on the air. Hello.
@@ -931,7 +931,7 @@ Yes, sir. But my point was that if many such decisions had already been made, th
 Right, you're right, and and because they haven't, that shows you that most most likely the militia have not have not decided that the point has been reached.
 
 [01:14:19] Art Bell:  
-And if they haven't, we're behind them. I'm sure in making that decision. So if if the militia has not made that decision, then what should be done? Should these men then be brought to just justice as you would be or I would be?
+And if they haven't, we're behind them. I'm sure in making that decision. So if the militia has not made that decision, then what should be done? Should these men then be brought to just justice as you would be or I would be?
 
 [01:14:35] Caller 16 (Tim):  
 Yeah, I think they should, and I think they will be. And as far as what gives them the right to have their say before they are brought to justice, I think if you look at it from their point of view, they're about to be railroaded. Now, I don't believe they are. You don't. We both. I think we both agree that they should be in jail, or at least be in court in front of a jury. But from their point of view, they're about to get railroaded. So they want to get they want to make public whatever it is they want to say before they are, you know, shelved, put away. And I think that's what gives them the right to take their stand and have their say before they are put away.

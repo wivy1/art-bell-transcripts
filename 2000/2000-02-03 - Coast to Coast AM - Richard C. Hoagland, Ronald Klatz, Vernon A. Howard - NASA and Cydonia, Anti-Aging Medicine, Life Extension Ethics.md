@@ -313,7 +313,7 @@ Very effectively, the extraordinary bump from New Hampshire is very encouraging 
 Hear, hear.
 
 [00:27:31] Richard C. Hoagland:  
-And the fact that he will be supported by a federal case, you know, we're going to make a federal case out of this, as people used to say, is is timed excruciatingly well because it means that when people, all the people in the Bell audience, that go to these town meetings, and ask, you know, Governor Bush and ask John McCain and you know Bill Bradley and Al Gore and and the others, these questions which are so crucial that are on the websites, they can point to the fact that this is now in federal court as an adjudicated problem to be decided by review of legal documents and evidence.
+And the fact that he will be supported by a federal case, you know, we're going to make a federal case out of this, as people used to say, is is timed excruciatingly well because it means that when people, all the people in the Bell audience, that go to these town meetings, and ask, you know, Governor Bush and ask John McCain and you know Bill Bradley and Al Gore and the others, these questions which are so crucial that are on the websites, they can point to the fact that this is now in federal court as an adjudicated problem to be decided by review of legal documents and evidence.
 
 [00:28:16] Art Bell:  
 That's going to be quite a hearing. That's all I. That's going to be quite a hearing.
@@ -1060,7 +1060,7 @@ Quite.
 So the guy in Africa, he dies because he doesn't have the money, he doesn't have the technology, he doesn't have anything. So he's going to die.
 
 [01:33:10] Vernon A. Howard:  
-I think what this exchange illustrates, and I'm sure Dr. Klatz would would agree with us, is the urgency of these issues. Yes. Not only the clinical ones, and they are remarkable. Just to listen to him talk about them leaves me. Every time I hear this, my jaw drops. But at the same time, I'm alerted to so many of the ethical, psychological, social problems of the kind that we've just touched upon here.
+I think what this exchange illustrates, and I'm sure Dr. Klatz would agree with us, is the urgency of these issues. Yes. Not only the clinical ones, and they are remarkable. Just to listen to him talk about them leaves me. Every time I hear this, my jaw drops. But at the same time, I'm alerted to so many of the ethical, psychological, social problems of the kind that we've just touched upon here.
 
 [01:33:39] Art Bell:  
 Well, he's not going to stop. Dr. Klatz isn't going to stop, and I wouldn't want him to.
@@ -1771,7 +1771,7 @@ Yeah.
 Well, there is going to be a protracted period of still debilitating illness before you come up with a complete magic pill to cure it all and make us completely immortal. There's going to be a protracted period of illness that's going to get you. In other words, if you cure cancer and you cure heart disease, then something else is, you know, arthritis or you know, who knows what.
 
 [02:30:21] Vernon A. Howard:  
-Well, something may get you, but I think Dr. Klatz would, would say whether it will be a protracted period of debilitation is moot, and I'm not equipped to address that question. That the phase of old age will be long, I think, is inevitable. That the phases of middle age will be long is inevitable. But I think our whole conception of what counts as middle age will be shifted further along the spectrum. In other words, instead of being from say forty to sixty, it'll be like sixty to eighty
+Well, something may get you, but I think Dr. Klatz would say whether it will be a protracted period of debilitation is moot, and I'm not equipped to address that question. That the phase of old age will be long, I think, is inevitable. That the phases of middle age will be long is inevitable. But I think our whole conception of what counts as middle age will be shifted further along the spectrum. In other words, instead of being from say forty to sixty, it'll be like sixty to eighty
 
 [02:30:55] Art Bell:  
 as middle age.

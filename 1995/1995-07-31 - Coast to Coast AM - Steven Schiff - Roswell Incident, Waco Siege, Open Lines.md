@@ -626,7 +626,7 @@ With respect to Bill Zeliff's conclusion, I've listened. I've listened to Bill, 
 Very.
 
 [00:46:03] Steven Schiff:  
-And I don't know if they're all talking about the same thing. I think what maybe they are, but but the most that Bill has said, Bill Zeliff from New Hampshire, co-chairman of these hearings, is that he believes that the the that the this was such an important matter at the time, such a touchy matter for legitimate reasons. Janet Reno was brand new as attorney general of the United States, that the president would would want to be involved in some way in the final decision.
+And I don't know if they're all talking about the same thing. I think what maybe they are, but but the most that Bill has said, Bill Zeliff from New Hampshire, co-chairman of these hearings, is that he believes that the the that the this was such an important matter at the time, such a touchy matter for legitimate reasons. Janet Reno was brand new as attorney general of the United States, that the president would want to be involved in some way in the final decision.
 
 [00:46:33] Art Bell:  
 Hard to imagine he wouldn't be.
@@ -1777,7 +1777,7 @@ What speck of truth can the public expect?
 Well, I'm beginning to think, as the congressman that I had on, that those who believe that it was murder will still think so. Those who think the government was right and Koresh was nuts, and all of it was justified, are still going to think so when it's all over, and, and I, I see this widening, sir. I see this widening gulf between the government and the people. At some point, it's going to reach a critical mass.
 
 [02:20:29] Caller 16:  
-Well, what can we expect then? The average person that sits back and you know just wants to basically do the right thing and and not be involved in any of this the stuff that we see on CNN where it says that 87% of the the black population of this country is willing to let a murderer go just because he's black.
+Well, what can we expect then? The average person that sits back and you know just wants to basically do the right thing and not be involved in any of this the stuff that we see on CNN where it says that 87% of the the black population of this country is willing to let a murderer go just because he's black.
 
 [02:20:50] Art Bell:  
 Yeah, yeah. I think that America's institutions, all of them, are facing a crisis of credibility, a very, very serious one. The American people, by the day and by the incident, are becoming more cynical, and I'm telling you, sir, it's really dangerous.
@@ -2434,7 +2434,7 @@ And a related story in 1984, which about 6 years later, friends of mine on the m
 Bad.
 
 [02:52:20] Caller 24:  
-And they called the cops. The cops came up. Cops traced it, and they found this tourist from New York City buried in this snowdrift, without a hand, and they they basically they they never ascertained if it was buried by a human or an animal. I don't know if if it's related, but it happened in the same general area.
+And they called the cops. The cops came up. Cops traced it, and they found this tourist from New York City buried in this snowdrift, without a hand, and they they basically they they never ascertained if it was buried by a human or an animal. I don't know if it's related, but it happened in the same general area.
 
 [02:52:43] Art Bell:  
 Well, I liked your Bigfoot story most. That was pretty good. You swear on all that's holy?
@@ -2790,7 +2790,7 @@ Hello, Art. This is Mickey. We're going to buy Chancellor Broadcasting, and then
 Well, you know, that'll be something, wouldn't it, to be bought by Disney?
 
 [03:20:06] Caller 32 (Pete):  
-Oh, man. I know. What is this world coming to? They bought ABC. Are they going to keep Peter Jennings and and what's his name on Nightline, Ted Koppel, or what are they going to do? Are they going to send- it's going to be-
+Oh, man. I know. What is this world coming to? They bought ABC. Are they going to keep Peter Jennings and what's his name on Nightline, Ted Koppel, or what are they going to do? Are they going to send- it's going to be-
 
 [03:20:20] Art Bell:  
 Well, you know-

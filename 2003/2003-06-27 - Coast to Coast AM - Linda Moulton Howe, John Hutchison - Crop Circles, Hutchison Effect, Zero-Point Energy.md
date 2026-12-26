@@ -2847,7 +2847,7 @@ Yeah.
 There'd be no problem in an experienced fundraiser in blowing this thing right out of the water.
 
 [02:44:09] Art Bell:  
-All right. Well, I'm certainly not against such an idea, nor would I be the organizer for it. So the idea is out there now. Somebody wants to glom onto it, but yeah, there ought to be a fund. It seems to me for investigating and then funding people like yourself, John, who are doing things and just making claims that would, you know, change the world we live in. If it's true, that should be enough to get somebody looking and and coming to somebody like you and getting you funded. So this can move forward despite what the giants out there think. What do you think?
+All right. Well, I'm certainly not against such an idea, nor would I be the organizer for it. So the idea is out there now. Somebody wants to glom onto it, but yeah, there ought to be a fund. It seems to me for investigating and then funding people like yourself, John, who are doing things and just making claims that would, you know, change the world we live in. If it's true, that should be enough to get somebody looking and coming to somebody like you and getting you funded. So this can move forward despite what the giants out there think. What do you think?
 
 [02:44:50] John Hutchison:  
 Interesting. It is interesting because there has been actually major billionaire funders that funded other people to duplicate my work. an area I don't want to really get into because it's very political. But I think that that's an intriguing idea.

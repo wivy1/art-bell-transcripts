@@ -14,7 +14,7 @@ Thank you, Art. Greetings from Seattle once again. Boy, am I looking forward to 
 I know I've thought that about my program Peter for a long time now. They're going to get me. It's just a matter of time. But that's all right. Until then, I'll have fun.
 
 [00:05:27] Peter Davenport:  
-I have similar concerns every once in a while, but it occurs to me that we may have a few listeners who to get through these UFO programs may need a a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And
+I have similar concerns every once in a while, but it occurs to me that we may have a few listeners who to get through these UFO programs may need a a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And
 
 [00:05:56] Art Bell:  
 Yeah, we're going to be talking ultimately to two major airline pilots, well, pilot and I think co-pilot, who saw the same thing. I mean, this is really serious. Close encounters of the third kind. You want to report one of those things? No, not me. Or whatever it was they said. Well, tonight we're actually having the pilots, the FAA controller, who are going to report one of these things. I don't think it's ever been done before. So, at any rate, Peter, before we get to all of that, you have some even closer in breaking news, right?
@@ -1235,7 +1235,7 @@ The reason that was released is to decompress the public because intelligence ag
 What do you mean decompress?
 
 [01:32:55] Edward A. Dames:  
-Our decompression is a desensitization to prepare the public for such such a scenario, and sometimes intelligence agencies will will purposely leak information to because they wring their hands, they can't stop an event like that, and they want to be able to at least alert the public in some way to do something. So sometimes news media will be used as vehicles, conduits for information like that.
+Our decompression is a desensitization to prepare the public for such such a scenario, and sometimes intelligence agencies will purposely leak information to because they wring their hands, they can't stop an event like that, and they want to be able to at least alert the public in some way to do something. So sometimes news media will be used as vehicles, conduits for information like that.
 
 [01:33:27] Art Bell:  
 Not your show. That's really interesting. Oh, I don't know about that. Ed, I mean, people find ways to get information to me from credible sources that want to remain anonymous, and I really mean credible. I get these reports, and I I just I guess I'm at a point in my life where I don't give a damn anymore. So I usually report them to the audience. I mean, if I hear it, I report it, and then something turns out to be true. So more times than not. So I-I think they use my program. Ed, I'm used. I-I have no doubt about it.
@@ -1247,7 +1247,7 @@ Well, the the West Nile virus variant appears to be of natural origin. The etiol
 True.
 
 [01:34:25] Edward A. Dames:  
-We're going to see these what was called orphan diseases in the past because they were subtropical, being carried into temperate climates and mutations will will do just fine now. Mosquito-borne diseases in the East Coast it's real now.
+We're going to see these what was called orphan diseases in the past because they were subtropical, being carried into temperate climates and mutations will do just fine now. Mosquito-borne diseases in the East Coast it's real now.
 
 [01:34:40] Art Bell:  
 Well, of course you predicted more and more of this emerging viruses, even call them whether they're emerging from labs or just from nature, and they are definitely emerging. We're getting more and more of them. The scientists are now a little bit worried. The mosquitoes are going to go dormant, and they're a little bit worried about what's going to happen in the spring when they come alive again. And should they be concerned, Ed?
@@ -1483,7 +1483,7 @@ Absolutely not.
 You don't think they know that?
 
 [01:57:14] Edward A. Dames:  
-No, mad. Either mad or nothing is the way to go. No government would would entertain the existence of, much less the involvement of angelic beings on this planet, at least not for a while.
+No, mad. Either mad or nothing is the way to go. No government would entertain the existence of, much less the involvement of angelic beings on this planet, at least not for a while.
 
 [01:57:30] Art Bell:  
 Huh.
@@ -2084,7 +2084,7 @@ But not what lies ahead for us.
 No, not not in the near future. In the out years. Yes.
 
 [02:44:10] Art Bell:  
-In the out years. So if if you're able to look way out, there is a time when mankind actually does begin to spiritually evolve.
+In the out years. So if you're able to look way out, there is a time when mankind actually does begin to spiritually evolve.
 
 [02:44:21] Edward A. Dames:  
 Yes, what's left of mankind? Yes,
@@ -2194,7 +2194,7 @@ Okay, put it on your list.
 Right
 
 [02:50:38] Art Bell:  
-Now, another person, Tom in Boise, Idaho, really asks a cool question here, particularly in view of the fact that you have remote viewed your own death, Art. If you can see your own death, as Ed has suggested, and that death comes by anything other than natural causes, then one should be able to prevent that death until the time when natural causes do result in death. Now, that's a pretty good question. If if you knew that you were going to board an aircraft that was going to crash, and did not board as a result, well, first of all, could could that be done, Ed?
+Now, another person, Tom in Boise, Idaho, really asks a cool question here, particularly in view of the fact that you have remote viewed your own death, Art. If you can see your own death, as Ed has suggested, and that death comes by anything other than natural causes, then one should be able to prevent that death until the time when natural causes do result in death. Now, that's a pretty good question. If you knew that you were going to board an aircraft that was going to crash, and did not board as a result, well, first of all, could that be done, Ed?
 
 [02:51:20] Edward A. Dames:  
 Yes, I think it could be done. From some of the research that we've done and some of the actual operational experience that I have, it does appear that if you have the knowledge, you can choose not to participate in that particular trajectory. So it looks as if there is a probable pathway for individuals where probability comes into play, but that if you're aware of that, you can manipulate it to some degree, not a lot, but to some degree.

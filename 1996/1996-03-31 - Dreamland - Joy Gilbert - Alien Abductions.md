@@ -5,7 +5,7 @@
 **Topic:** Alien Abductions  
 
 [00:00:12] Art Bell:  
-A child would would be screaming for mom. Did you do that?
+A child would be screaming for mom. Did you do that?
 
 [00:00:16] Joy Gilbert:  
 No, no. I didn't have those feelings of fear, Art. I experienced the being that came into my room at night have the same love for me and the same feelings for me as my grandfather did.

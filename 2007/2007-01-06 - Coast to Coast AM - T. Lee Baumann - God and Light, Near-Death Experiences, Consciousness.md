@@ -729,7 +729,7 @@ Yes, yes, and I have no doubt of that whatsoever. Now, back in the 1970s, I coul
 It's a good argument. I'm still kind of a skeptic. I you know unless I can absolutely prove something, and NDEs come close, but you know it's I still somewhere in my mind I say, well, this could be a dying brain. Now I've seen physicians stand up on television specials and say, look, it's the brain dying from the outside, moving inward, brain cells dying on the outside of the brain, finally moving inward until you begin to get to the core, the middle of the brain, and what people see as this light at the end of a what appears to be a long tunnel, is merely the last part of the brain that has not yet died. And for those few that come back, that's the experience they relate, and that's why they relate it. And and you dismiss that why?
 
 [01:16:09] T. Lee Baumann:  
-I have read those accounts. I have heard the arguments, but I don't buy it. If if you research the dying brain, in many it has so many similarities to when you're put under general anesthesia. Is the typical scenario that I like to bring forth. If you undergo general anesthesia, you know you're laying there on the table, and the anesthetist is telling you to count backwards, and you know what happens is everything goes black. It's not that they see light; everything goes black.
+I have read those accounts. I have heard the arguments, but I don't buy it. If you research the dying brain, in many it has so many similarities to when you're put under general anesthesia. Is the typical scenario that I like to bring forth. If you undergo general anesthesia, you know you're laying there on the table, and the anesthetist is telling you to count backwards, and you know what happens is everything goes black. It's not that they see light; everything goes black.
 
 [01:16:48] Art Bell:  
 That's right.
@@ -806,7 +806,7 @@ But but there's a period during that Cambrian era known as the Cambrian explosio
 And
 
 [01:24:57] T. Lee Baumann:  
-That period of the Cambrian era lasted only about five to ten million years. That is the time period during which single-celled organisms, both plant and animal, just exploded into all the multicellular, diverse life forms that have grown up to what we now recognize as complex life here on the Earth. If if you place into computer models all the genetic mutations, survival of the fittest-all that you know, complex detail that Darwin argued. If you place that into a computer model, what you find is there is no way that could have taken place over just five to ten million years. In fact, the computer models spit out time periods on the order of hundreds of millions of years, not just five or ten million years. So that is probably the greatest single argument against Darwinian evolution. And I would stress Darwinian evolution. I think there may well be other, perhaps modifications to this theory, accelerated forms of evolution, perhaps even evolution where life was seeded outside of our planet. You know, whether you want to argue Mars and the Martian meteorites, or even outside of our solar solar system, I think those are all possible. You know, candidate, excuse me, candidates, but Darwinian evolution just isn't compatible with the fossil record.
+That period of the Cambrian era lasted only about five to ten million years. That is the time period during which single-celled organisms, both plant and animal, just exploded into all the multicellular, diverse life forms that have grown up to what we now recognize as complex life here on the Earth. If you place into computer models all the genetic mutations, survival of the fittest-all that you know, complex detail that Darwin argued. If you place that into a computer model, what you find is there is no way that could have taken place over just five to ten million years. In fact, the computer models spit out time periods on the order of hundreds of millions of years, not just five or ten million years. So that is probably the greatest single argument against Darwinian evolution. And I would stress Darwinian evolution. I think there may well be other, perhaps modifications to this theory, accelerated forms of evolution, perhaps even evolution where life was seeded outside of our planet. You know, whether you want to argue Mars and the Martian meteorites, or even outside of our solar solar system, I think those are all possible. You know, candidate, excuse me, candidates, but Darwinian evolution just isn't compatible with the fossil record.
 
 [01:26:38] Art Bell:  
 You know, life was seeded, is what you said, right?
@@ -1003,7 +1003,7 @@ All right, but as humans, we are able to measure and discern the speed of light,
 Yes, yes.
 
 [01:48:06] Art Bell:  
-And yet, when we enter the world of quantum physics, two particles, without respect to any any measurement of time at all, can can react. And and that just throws me off completely. I I and I wonder if you've given it some thought. I mean, even Einstein was troubled by this. I forget what he called it.
+And yet, when we enter the world of quantum physics, two particles, without respect to any any measurement of time at all, can react. And and that just throws me off completely. I I and I wonder if you've given it some thought. I mean, even Einstein was troubled by this. I forget what he called it.
 
 [01:48:38] T. Lee Baumann:  
 No,
@@ -1066,7 +1066,7 @@ I have found people to be very receptive, which has really shocked me because I 
 How do you look at the world's various religions? There was not just Jesus, of course.
 
 [01:52:57] T. Lee Baumann:  
-No, no, and as I mentioned earlier, almost every god throughout the planet's religions is described in terms of light. If if I go in even to some of the tribal religions of Africa, because you mentioned Africa earlier,
+No, no, and as I mentioned earlier, almost every god throughout the planet's religions is described in terms of light. If I go in even to some of the tribal religions of Africa, because you mentioned Africa earlier,
 
 [01:53:13] Art Bell:  
 Yes,
@@ -1210,7 +1210,7 @@ Well, my first comment is: is if if you if you consider what God considers as ti
 Okay. All right. Light as matter, Doctor.
 
 [02:16:09] T. Lee Baumann:  
-Yes. Very good question, and certainly Einstein, with his famous equation E for energy equals m c squared, where m basically stands for matter, would verify that. So I feel that that's a proven concept that certainly exists out there. The fact that gravity is able to bend light, and wondering if you know gravity, whether Mark is suggesting that gravity has some type of power over light, and hence, hence God, which you know would would not be very rational. Again, I would make the observation that according to Einstein, gravity is merely a warping of space, and that that again is an observation that we as humans have regarding gravity because we're again locked within the four dimensions of space and time. Whether that actually holds true for the photon itself, because just because we observe something doesn't mean that that's the case for light. As
+Yes. Very good question, and certainly Einstein, with his famous equation E for energy equals m c squared, where m basically stands for matter, would verify that. So I feel that that's a proven concept that certainly exists out there. The fact that gravity is able to bend light, and wondering if you know gravity, whether Mark is suggesting that gravity has some type of power over light, and hence, hence God, which you know would not be very rational. Again, I would make the observation that according to Einstein, gravity is merely a warping of space, and that that again is an observation that we as humans have regarding gravity because we're again locked within the four dimensions of space and time. Whether that actually holds true for the photon itself, because just because we observe something doesn't mean that that's the case for light. As
 
 [02:17:22] Art Bell:  
 It's an interesting point. All right, Doctor, hold it right there. Doctor Lee Baumann is my guest from the high desert in the middle of the night. I'm Art Bell. You know, it's very interesting, actually. Over the years now, and it's been a lot of years. My own feelings, my own religious philosophy, and all the rest of it, my own feelings about how we got here, who God is, whether God's real, how it all fits together, have been formed by years of listening to the guests that I've had on this program, and that influence probably bigger than any other in my life, sort of the university of the air, as it were. Doctor Lee Baumann is the teacher this night, and he'll be right back.

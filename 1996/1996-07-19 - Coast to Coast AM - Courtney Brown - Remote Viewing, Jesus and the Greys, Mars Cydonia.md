@@ -912,7 +912,7 @@ Seeing
 It,
 
 [01:54:09] Courtney Brown:  
-Feeling it? That often does happen. Some of our remote viewers go through a couple sessions, three, four sessions a week, and a couple. Some of them go through one because one a week, depending on the nature of the session. If if the target is the Eiffel Tower, there's not much draining there. But in that case, for example, in the Battle of Gettysburg, that was really quite an experience for me to see that many people kill themselves. And if some other remote viewer were to go to the Battle of Gettysburg and to poke around long enough, they'd eventually find me. Meaning, they'd see something. They call it. There's some subspace being hovering above the battle. I'm
+Feeling it? That often does happen. Some of our remote viewers go through a couple sessions, three, four sessions a week, and a couple. Some of them go through one because one a week, depending on the nature of the session. If the target is the Eiffel Tower, there's not much draining there. But in that case, for example, in the Battle of Gettysburg, that was really quite an experience for me to see that many people kill themselves. And if some other remote viewer were to go to the Battle of Gettysburg and to poke around long enough, they'd eventually find me. Meaning, they'd see something. They call it. There's some subspace being hovering above the battle. I'm
 
 [01:54:45] Art Bell:  
 With you, Doctor. Listen to me for a second. While I ask this, doesn't this go back to our discussion of the nature of time?
@@ -1553,7 +1553,7 @@ That's healthy.
 I'm gonna I'm gonna get your book tomorrow, and I'm wondering if I'll be able to find information in that regarding your initial one week seminar, there
 
 [03:12:59] Courtney Brown:  
-Absolutely well actually in the back of the book there is a section for contacting the author at the Farsight Institute. So the P.O. box and everything the address is there in the book. I want to also say that on the web page people can contact us contact us on the web page and and we're also in the phone book and so on like that. So information about us is easily accessible. We have information packets plus applications that we mail out. In addition, if you go onto the web page, you can not only find us find out about us, but you can also see some of the student results. We're trying to get them posted as fast as we can. By the end of the summer, we'll have a whole bunch of new stuff. But we've got 11 people's stuff posted now. Lots more is coming.
+Absolutely well actually in the back of the book there is a section for contacting the author at the Farsight Institute. So the P.O. box and everything the address is there in the book. I want to also say that on the web page people can contact us contact us on the web page and we're also in the phone book and so on like that. So information about us is easily accessible. We have information packets plus applications that we mail out. In addition, if you go onto the web page, you can not only find us find out about us, but you can also see some of the student results. We're trying to get them posted as fast as we can. By the end of the summer, we'll have a whole bunch of new stuff. But we've got 11 people's stuff posted now. Lots more is coming.
 
 [03:13:45] Art Bell:  
 All right.

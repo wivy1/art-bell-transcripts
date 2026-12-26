@@ -1558,7 +1558,7 @@ Because we're living in a virtual reality world, everybody. We don't see images 
 That's right.
 
 [01:33:43] Richard C. Hoagland:  
-All right. Now, if if this was all a very artful dodge to create a foolproof, totally secure way, without the Russians knowing, for one thing, or the American people, that we were securing fifty times better images from Mars Observer, this would have been the way to do it. And then, when Mars went behind the Sun, and that window, that brief window was over, that's when the astronauts went up. Remember, they waited three years. If this telescope was so damn important that the military were willing to step aside to put it up there, why did they wait three years to fix it, Art?
+All right. Now, if this was all a very artful dodge to create a foolproof, totally secure way, without the Russians knowing, for one thing, or the American people, that we were securing fifty times better images from Mars Observer, this would have been the way to do it. And then, when Mars went behind the Sun, and that window, that brief window was over, that's when the astronauts went up. Remember, they waited three years. If this telescope was so damn important that the military were willing to step aside to put it up there, why did they wait three years to fix it, Art?
 
 [01:34:17] Art Bell:  
 All right, let's go from there. So now, so

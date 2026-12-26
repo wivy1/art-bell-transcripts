@@ -1850,7 +1850,7 @@ I'm going to. Oh yeah, I'll be to Seward. Sure.
 I was going to have the men in black meet you on a jet ski.
 
 [02:19:11] Art Bell:  
-If if my wife was here, she could tell you when we're going to be in Seward, and then I'm going to be in Anchorage. Very... Oh yeah.
+If my wife was here, she could tell you when we're going to be in Seward, and then I'm going to be in Anchorage. Very... Oh yeah.
 
 [02:19:19] Caller 19 (Ice Man):  
 Ah well, I yeah, you probably take a bus from Seward up to Anchorage or something.

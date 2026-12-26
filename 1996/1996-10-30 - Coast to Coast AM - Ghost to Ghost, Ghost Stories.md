@@ -2252,7 +2252,7 @@ And one time we were there watching the sun go down, you know, along the horizon
 Yes.
 
 [01:56:35] Caller 24 (Bill):  
-And she was running a mile a minute you know back to the car and she had tears rolling out of her eyes and she never never told me what what she heard or seen or or felt she would never talk about it and that's probably something I never forgot since I was on that island.
+And she was running a mile a minute you know back to the car and she had tears rolling out of her eyes and she never never told me what what she heard or seen or felt she would never talk about it and that's probably something I never forgot since I was on that island.
 
 [01:56:54] Art Bell:  
 Well, I too lived there many years, sir, at Kadena first Kadena Air Force Base, then Naha, and I can tell you, there were many bloody battles on that island. Many people died. Very violent deaths on that island. That's Okinawa, and it's a haunted island. We will be back.

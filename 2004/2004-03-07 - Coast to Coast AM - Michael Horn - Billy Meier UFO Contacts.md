@@ -1152,7 +1152,7 @@ Well, they actually he has written about that. He's called them, you know, depra
 Well, of course not all of Islam. Everybody knows that not right now.
 
 [01:51:51] Michael Horn:  
-They talked about the fanatics, the people who and he's criticized Yasser Arafat and the and the the Palestinians, the Israelis, the Iraqis. When the Serb, you know, when the war in Yugoslavia was going on, they were calling all these people wannabe Rambos and and insane people. I'm focusing on this stuff because this now is the information that appears, and is is here for us to either disregard if we don't like it, we can just ignore it.
+They talked about the fanatics, the people who and he's criticized Yasser Arafat and the and the the Palestinians, the Israelis, the Iraqis. When the Serb, you know, when the war in Yugoslavia was going on, they were calling all these people wannabe Rambos and insane people. I'm focusing on this stuff because this now is the information that appears, and is is here for us to either disregard if we don't like it, we can just ignore it.
 
 [01:52:18] Art Bell:  
 I know.

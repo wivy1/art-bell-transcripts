@@ -200,7 +200,7 @@ I think syndication is a grand idea. You know, yesterday I flew back from a sci-
 All right. What about the cast now? With the notice of cancellation, the cast will slowly begin to scatter, won't they?
 
 [00:17:26] Bryce Zabel:  
-There, there, there is that happening, and some of it was planned as well from creative point of view. In fact, I'll give you one little tease about the May thirty first episode. Not everybody gets out alive, and so some of the cast members, or a cast member of a lead is not going to make it through that episode, and that was planned. Then, of course, you're right. If if this goes on too long, we might lose some people. But I'll tell you something. Even though I think that we had a terrific cast, I believe that the isn't like the John Larroquette show where if you lose John Larroquette you're out of business. Dark Skies is about a concept. It's about an epic struggle and as such I think we can weather almost any cast defection that we we would have. But I hope not to lose them all. I hope that we keep the people we want to keep.
+There, there, there is that happening, and some of it was planned as well from creative point of view. In fact, I'll give you one little tease about the May thirty first episode. Not everybody gets out alive, and so some of the cast members, or a cast member of a lead is not going to make it through that episode, and that was planned. Then, of course, you're right. If this goes on too long, we might lose some people. But I'll tell you something. Even though I think that we had a terrific cast, I believe that the isn't like the John Larroquette show where if you lose John Larroquette you're out of business. Dark Skies is about a concept. It's about an epic struggle and as such I think we can weather almost any cast defection that we we would have. But I hope not to lose them all. I hope that we keep the people we want to keep.
 
 [00:18:21] Art Bell:  
 All right. Well, here's something that occurred to me. I I've in fact NBC advertised and I watched Invasion. Right. And I thought Invasion was kind of a rip off from Dark Skies.
@@ -503,7 +503,7 @@ Very resourceful man. By the way, it just struck me we were talking about the St
 That's right.
 
 [00:36:41] Bryce Zabel:  
-We need a little faster cure than that, and I think that the internet, the very power that you've just demonstrated with the internet here by being able to take something on the fly and and pass it on like that, is the very reason why. Since the rules have changed, we can save this show a lot faster than a Star Trek was saved.
+We need a little faster cure than that, and I think that the internet, the very power that you've just demonstrated with the internet here by being able to take something on the fly and pass it on like that, is the very reason why. Since the rules have changed, we can save this show a lot faster than a Star Trek was saved.
 
 [00:37:02] Art Bell:  
 Since you mentioned motion picture, now there's another idea.

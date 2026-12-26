@@ -1261,7 +1261,7 @@ No, I didn't. No, I did not.
 Okay,
 
 [01:45:39] Edward A. Dames:  
-We can do that a lot for individuals. Sometimes we can't. Sometimes we can. There are some ethics involved. It appears that the matrix will will actually, in no uncertain terms, lead you down a primrose path and provide you with what looks like solid information that is solidly wrong in the case where you violate some ethics. There appears to be an ethical gatekeeper in the matrix, the collective unconscious that we deal with. Very interesting.
+We can do that a lot for individuals. Sometimes we can't. Sometimes we can. There are some ethics involved. It appears that the matrix will actually, in no uncertain terms, lead you down a primrose path and provide you with what looks like solid information that is solidly wrong in the case where you violate some ethics. There appears to be an ethical gatekeeper in the matrix, the collective unconscious that we deal with. Very interesting.
 
 [01:46:12] Art Bell:  
 All right, then. Oh, then you've led me right where I want to go. With regard to the ethics of remote viewing, it would be possible, would it not? In fact, I think you may have done it to locate a religious artifact, like, for example, the Ark of the Covenant.
@@ -1309,7 +1309,7 @@ More like a gatekeeper. Some agency, and I even turned them an outside it, an ou
 Okay, with regard to the Ark of the Covenant, what do you know?
 
 [01:49:15] Edward A. Dames:  
-Well, this is a real bugbear in terms of a search term because you need a unique pattern to lock on to what most people would would conjecture would be this this Ark that is probably not apocryphal, but something that Moses really did put together.
+Well, this is a real bugbear in terms of a search term because you need a unique pattern to lock on to what most people would conjecture would be this this Ark that is probably not apocryphal, but something that Moses really did put together.
 
 [01:49:33] Art Bell:  
 Yes.
@@ -1949,7 +1949,7 @@ The answer is that geophysicists and meteorologists have not constructed a model
 In other words, if they don't know, they obviously can't tell us. That's
 
 [02:34:57] Edward A. Dames:  
-Right. Same thing with UFOs. You know, the UFOs may may be real, but a government is not going to talk about it because a government can't. The last thing in the world a responsible government is going to tell its citizens is we don't know.
+Right. Same thing with UFOs. You know, the UFOs may be real, but a government is not going to talk about it because a government can't. The last thing in the world a responsible government is going to tell its citizens is we don't know.
 
 [02:35:11] Art Bell:  
 Yeah. Well, no, that's absolutely true. true. It's too bad, but it's absolutely true. Listen, Ed, we're coming toward the end of this hour. Are you good to go for the last?

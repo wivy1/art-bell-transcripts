@@ -1389,7 +1389,7 @@ And in her findings, I found them very similar to your previous show that you ha
 Oh, that's a very good question, Prudence. Is that accurate? Is the remote viewing data that you have showing that there is an overwhelming lack of emotion, or what?
 
 [01:54:35] Prudence Calabrese:  
-Well, the target for these sessions was the object itself, and not the intelligence behind it, because we weren't sure what this object was when we targeted it, and so when you target an object, you're going to be focusing on the object itself. Now, if we had targeted the being, then we would have probably gotten whatever emotions that they're carrying. But the object itself, if it's a mechanical structure of some sort, to have a lack of emotion would would make sense.
+Well, the target for these sessions was the object itself, and not the intelligence behind it, because we weren't sure what this object was when we targeted it, and so when you target an object, you're going to be focusing on the object itself. Now, if we had targeted the being, then we would have probably gotten whatever emotions that they're carrying. But the object itself, if it's a mechanical structure of some sort, to have a lack of emotion would make sense.
 
 [01:55:10] Caller 8 (Chris):  
 Okay. Well, I just read the reports and on the website, and also listened, and it said that it was like in a matrix of thoughts, and that it was not just an object; it also had a sentience to it, but that it lacked emotion. But anyway, another point I was going to make is that two things. First off, is that it seems to be going to uncover some type of the truth here, or has knowledge that it wants to reveal?
@@ -1476,7 +1476,7 @@ Absolutely. Absolutely.
 Any final advice for those listening to all this tonight.
 
 [02:01:31] Prudence Calabrese:  
-My only advice is that you should just keep an open mind and wait for all the evidence to come in, and just keep in your thoughts this astronomer, and as he is in our thoughts, and we're hoping that that he continues to have the courage to come forward with this information, and that others who have heard this, who also have information, will will come forward as well.
+My only advice is that you should just keep an open mind and wait for all the evidence to come in, and just keep in your thoughts this astronomer, and as he is in our thoughts, and we're hoping that that he continues to have the courage to come forward with this information, and that others who have heard this, who also have information, will come forward as well.
 
 [02:01:56] Art Bell:  
 Prudence, it has been a distinct pleasure.
@@ -1581,7 +1581,7 @@ No, it's not a hoax. I spent some some time today and yesterday talking to vario
 Yes.
 
 [02:14:35] Whitley Strieber:  
-What might it be? If in terms of a natural object, in other words, what would would there be that's emitting a radio signal that that is appears like this, other than something that's intelligently controlled? And the only possibility would be as if it was a type of star, a very small, very very low energy star. But the problem with that is, a star like that would have a very enormous gravity, and the comet wouldn't be in front of it. It'd be either orbiting it or wouldn't be there at all. It'd been absorbed into it long ago.
+What might it be? If in terms of a natural object, in other words, what would there be that's emitting a radio signal that that is appears like this, other than something that's intelligently controlled? And the only possibility would be as if it was a type of star, a very small, very very low energy star. But the problem with that is, a star like that would have a very enormous gravity, and the comet wouldn't be in front of it. It'd be either orbiting it or wouldn't be there at all. It'd been absorbed into it long ago.
 
 [02:15:22] Art Bell:  
 Precisely.
@@ -1674,7 +1674,7 @@ Well, I don't either. I wouldn't say that. I wouldn't say that. Let me put it th
 That's true. Yeah. So a lot of the fear that you experienced may have been generated from within.
 
 [02:30:30] Whitley Strieber:  
-Well, I think not. I think it was all very healthy. I mean, if if you see something like that coming at you out of the middle of the night and you're not scared, you'd have to be a nut. I was really scared, of course.
+Well, I think not. I think it was all very healthy. I mean, if you see something like that coming at you out of the middle of the night and you're not scared, you'd have to be a nut. I was really scared, of course.
 
 [02:30:45] Art Bell:  
 That's exactly right.
@@ -1716,7 +1716,7 @@ Yeah, I have in all of my experience from the very first. There's been this what
 If they're bad, we need it.
 
 [02:35:32] Whitley Strieber:  
-Well, we do too. But you know, I don't. I feel very much protected by God, and I don't feel like. I think there are probably limits to what anything really evil in the universe can can do to us. I could be wrong about that, but I don't. I don't believe so. I'm not going to lose any sleep over over the idea of being invaded because. Seems to me that if that was going to happen, it would have happened a long time ago. Also, why bother? I mean, we're much more fun this way than we would be if we were just a bunch of slaves. I mean, what are they going to use slaves for? They've already got so much technology. How could they possibly need them?
+Well, we do too. But you know, I don't. I feel very much protected by God, and I don't feel like. I think there are probably limits to what anything really evil in the universe can do to us. I could be wrong about that, but I don't. I don't believe so. I'm not going to lose any sleep over over the idea of being invaded because. Seems to me that if that was going to happen, it would have happened a long time ago. Also, why bother? I mean, we're much more fun this way than we would be if we were just a bunch of slaves. I mean, what are they going to use slaves for? They've already got so much technology. How could they possibly need them?
 
 [02:36:09] Art Bell:  
 So you would generally counsel people that, though you don't exactly know what they are and what their motivations are,
@@ -2040,7 +2040,7 @@ I got about ten thousand things running through my head right now.
 Well, we've only got time for a couple, so pick out the important ones.
 
 [03:06:55] Caller 14 (Andy):  
-I'll do my best. starting first, there's a whole bunch of stuff preparing to happen. I think you know it just as well as everybody else listening here does. And I myself, I'm kind of fearful about what modern society is going to do when they get a hold of all this information and it starts being known and broadcasted around most of the major forms of media. I was hoping that maybe somehow through you and your ability to transmit over the airways, could come up with a, I don't know, maybe a guiding force, you know, some place where people could could contact each other and come up with a plan on what to do when this all hits the fan.
+I'll do my best. starting first, there's a whole bunch of stuff preparing to happen. I think you know it just as well as everybody else listening here does. And I myself, I'm kind of fearful about what modern society is going to do when they get a hold of all this information and it starts being known and broadcasted around most of the major forms of media. I was hoping that maybe somehow through you and your ability to transmit over the airways, could come up with a, I don't know, maybe a guiding force, you know, some place where people could contact each other and come up with a plan on what to do when this all hits the fan.
 
 [03:07:33] Art Bell:  
 Well, you know, I don't know what's going to happen now. It may well be that Whitley, myself, Professor Brown, Prudence may all be strung up publicly, and I'm

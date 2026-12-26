@@ -263,7 +263,7 @@ We've had enough bombs. We worked the Unabomber case for the FBI, and we have tw
 Really?
 
 [00:34:26] Ed Dames:  
-Yeah. A stolen a stolen nuclear weapon? Yes. Another. another bombs could go on forever, as well as missing persons. But it's better to train for our company to act as a cadre to train police forces and and intelligence officials and intelligence teams to do this themselves, rather than Psi Tech capacity constrained as we are to attempt to solve all these problems. And as I'll mention later on in the program, there's a there's something else that the public will be able to bail itself up.
+Yeah. A stolen a stolen nuclear weapon? Yes. Another. another bombs could go on forever, as well as missing persons. But it's better to train for our company to act as a cadre to train police forces and intelligence officials and intelligence teams to do this themselves, rather than Psi Tech capacity constrained as we are to attempt to solve all these problems. And as I'll mention later on in the program, there's a there's something else that the public will be able to bail itself up.
 
 [00:35:02] Art Bell:  
 What kind of targets do you like? What are your favorite kind of targets?
@@ -377,7 +377,7 @@ At least.
 Right. So you're telling me that you've created a videotape that will teach people how to do what you do.
 
 [00:43:39] Ed Dames:  
-We have an introductory video that will will show everyone that this is real and that they can do it themselves. It's quite a shocking thing when you do it for yourself in the privacy of your own home. After going through some very easy step-by-step instructions, your work shows you that you can do that, and you look around and you're the only one there. That can that's quite a mind-boggling thing. And there is a four-tape intermediate course, a module that is the complete home study course. Advanced modules are in development, and those are medical, space sciences, things like that. but those the. Why are you
+We have an introductory video that will show everyone that this is real and that they can do it themselves. It's quite a shocking thing when you do it for yourself in the privacy of your own home. After going through some very easy step-by-step instructions, your work shows you that you can do that, and you look around and you're the only one there. That can that's quite a mind-boggling thing. And there is a four-tape intermediate course, a module that is the complete home study course. Advanced modules are in development, and those are medical, space sciences, things like that. but those the. Why are you
 
 [00:44:17] Art Bell:  
 Why are you doing this, Ed?
@@ -431,7 +431,7 @@ It's a world without secrets eventually, and not everyone's going to want to com
 I'm sure all the other remote viewers out there are going. Oh my God, what's he doing?
 
 [00:47:13] Ed Dames:  
-I think it's a very exciting thing. It's a little bit scary, but it's exciting. And and when you see the tapes, when you're seeing neurosurgeons and young adults, teenagers, and and children doing this, it sort of puts things in perspective. At any rate, if people are interested in these tapes, I can give you an eight hundred number or or the website address again, and we can talk more later in the program about these.
+I think it's a very exciting thing. It's a little bit scary, but it's exciting. And and when you see the tapes, when you're seeing neurosurgeons and young adults, teenagers, and and children doing this, it sort of puts things in perspective. At any rate, if people are interested in these tapes, I can give you an eight hundred number or the website address again, and we can talk more later in the program about these.
 
 [00:47:42] Art Bell:  
 All right. What is the eight hundred number?
@@ -541,7 +541,7 @@ Well, I think that the damage. I don't know what good it would do to expose some
 Well, the reason is because they hurt remote viewing. I mean, that that's enough of a reason. I
 
 [00:58:05] Ed Dames:  
-I think though that it would be sort of a vindictive. I I mean, I'm not a vindictive person. The damage has already been done. We'll do it for interest purposes, but I know I don't want it to be perceived as a vendetta or or any degree of vindictiveness. It's just another challenge.
+I think though that it would be sort of a vindictive. I I mean, I'm not a vindictive person. The damage has already been done. We'll do it for interest purposes, but I know I don't want it to be perceived as a vendetta or any degree of vindictiveness. It's just another challenge.
 
 [00:58:20] Art Bell:  
 I understand, but let's look at it this way: whoever did it, as you pointed out, got away with it and is still to this moment getting away with it. They're liable to do it again, Ed. Some other photograph, some other place, some other person, maybe. But they'll do it again.
@@ -598,7 +598,7 @@ I'll have more to say about that in a moment.
 Now, when obviously, if if food becomes short, the supplies to the rest of the world will be the first to suffer.
 
 [01:04:45] Ed Dames:  
-The lesser developed countries will will starve first, yes. But but I think this sets the stage for Hale-Bopp.
+The lesser developed countries will starve first, yes. But but I think this sets the stage for Hale-Bopp.
 
 [01:04:54] Art Bell:  
 Okay.
@@ -1063,7 +1063,7 @@ I want to comment that they're not connected historically, and in the collective
 When did you find this?
 
 [01:48:10] Ed Dames:  
-A year ago. As the event becomes very strong, it starts to infiltrate or or dribble down into the collective unconscious. Mostly when people sleep and in dreams, we just do it for a living and and get it and specifically. But but people people are going to become aware of it as the event starts getting as we start getting closer to the event. And in one sense, it's already there. It's already happening, but it's happening a couple of years from now.
+A year ago. As the event becomes very strong, it starts to infiltrate or dribble down into the collective unconscious. Mostly when people sleep and in dreams, we just do it for a living and and get it and specifically. But but people people are going to become aware of it as the event starts getting as we start getting closer to the event. And in one sense, it's already there. It's already happening, but it's happening a couple of years from now.
 
 [01:48:44] Art Bell:  
 So you found it a year ago. When were you sure enough, finally, to do what you did tonight?
@@ -1402,7 +1402,7 @@ That was in his second book.
 I didn't read Bob's second book.
 
 [02:08:39] Caller 4 (Robin):  
-That that that that's what that's what we're here for, is that our souls, in a sense, are harvested for beings of some sort, and I guess my other question would would pertain to a repetitive dream that I a huge comet appearing in the sky, and then I'm walking around on the surface of the Earth, and like everything is total destruction. Is that some kind of remote viewing?
+That that that that's what that's what we're here for, is that our souls, in a sense, are harvested for beings of some sort, and I guess my other question would pertain to a repetitive dream that I a huge comet appearing in the sky, and then I'm walking around on the surface of the Earth, and like everything is total destruction. Is that some kind of remote viewing?
 
 [02:09:13] Ed Dames:  
 I think it's a precognitive remote viewing, but it's more like a premonition. Remote, technically remote viewing, the way we do it is extremely precise. But we would take something like a precognitive event like that, or a dream like that, and I think you'll find that when as we approach large events, that more and more people will have dreams just like that. As I'm saying, it's the dribble down effect in the collective unconscious.
@@ -2623,7 +2623,7 @@ We're still in a situation. Most people in this country are in a situation of ha
 It's just going to collapse. It's going to collapse all around their ears, all at once, like the one-hoss shay.
 
 [03:16:53] Caller 27:  
-So basically, if if we're ready to survive where we are, and if our instinct tells us that we are where we need to be,
+So basically, if we're ready to survive where we are, and if our instinct tells us that we are where we need to be,
 
 [03:17:03] Art Bell:  
 Don't worry about the mortgage. Worry about eating,

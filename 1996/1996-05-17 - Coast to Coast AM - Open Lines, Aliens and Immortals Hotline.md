@@ -994,7 +994,7 @@ Yes, that's exactly what they said, and they said they're kind of split, and.
 Well, we've got a whole different situation on our hands. If that's true,
 
 [00:58:34] Caller 14 (John):  
-Yeah. So I don't know how this is going to turn out. It's almost like you know, what are we going to do? Just sit out here and and wait for them? But they don't want it to be another Waco.
+Yeah. So I don't know how this is going to turn out. It's almost like you know, what are we going to do? Just sit out here and wait for them? But they don't want it to be another Waco.
 
 [00:58:46] Art Bell:  
 No, and I don't either. Thank you very much for the call. Look, they have not committed a capital crime or a potential capital crime at Waco. No matter how you feel about Waco, there were federal officers killed, people at the compound too. Here, nobody's been killed. There are children and women inside. However, however, if they are being forced to remain, then instead of a standoff, you really have a hostage situation, don't you? So that's going to change it. If this report is true, it's going to change it. And if the report came from Bo Grites, then I would be more inclined to believe it. Not because I'm a Bo Grites follower or fan necessarily, but because Bo Grites would tend, it seems to me, because of his own ideology, to not want to report such a thing. So it gives it, in a sense, more credibility. And I. hope that it's not true. If it is, it really, really does change things. First time caller line, you're on the air. Hi.
@@ -1818,7 +1818,7 @@ I am not sure of the circumstance that that that.
 Well, it's not important.
 
 [01:41:11] Art Bell:  
-What do you mean? If if I had to choose between life and death, I would choose life.
+What do you mean? If I had to choose between life and death, I would choose life.
 
 [01:41:15] Caller 27 (Chuck):  
 Okay, if you had to choose between choice and no choice, what would you choose?

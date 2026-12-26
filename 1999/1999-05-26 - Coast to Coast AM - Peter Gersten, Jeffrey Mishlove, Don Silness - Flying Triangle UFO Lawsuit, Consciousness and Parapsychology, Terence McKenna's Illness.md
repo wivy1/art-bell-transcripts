@@ -2469,7 +2469,7 @@ So to hang on to control power based on fear, it had to is that?
 There's quite a suggestion that that many of the teachings in the scriptures having to do with fear were were not the original teachings. But it's far for me to say. I'm certainly not an expert in all of this, and if I misstated something in the Bible, I could be wrong.
 
 [03:15:07] Art Bell:  
-I think a lot of Christians, born agains, or just regular Christians, would would indeed suggest that it is the only word.
+I think a lot of Christians, born agains, or just regular Christians, would indeed suggest that it is the only word.
 
 [03:15:17] Jeffrey Mishlove:  
 Yeah, but but assuming that Jesus did say, "I am the way, and the truth, and the light," I don't think he said that these four gospels, written 70 to 100 years after my death are the absolute truth and the absolute word of God.

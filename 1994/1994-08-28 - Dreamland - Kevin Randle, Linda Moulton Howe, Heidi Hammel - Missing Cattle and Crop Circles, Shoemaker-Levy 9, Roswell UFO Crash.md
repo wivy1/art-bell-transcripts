@@ -364,7 +364,7 @@ As you know, what, 90% of the state of Nevada is government territory.
 Oh, we well know that.
 
 [00:29:40] Kevin Randle:  
-Yeah, and our understanding is that there was a special facility created in central Nevada in the mountains for the preservation of the bodies and, and a great deal of the debris recovered at Roswell.
+Yeah, and our understanding is that there was a special facility created in central Nevada in the mountains for the preservation of the bodies and a great deal of the debris recovered at Roswell.
 
 [00:29:57] Art Bell:  
 Gee, I feel honored. In the same state with the bodies, huh? Is- would that be some- I'm always looking for some way, Kevin. Rather than reviewing what occurred all those years ago, fascinating as that is, to approach it today and try and prove it today. I mean, everybody wants to do that. That would be one way.
@@ -904,7 +904,7 @@ I wanted to ask Kevin if he found any evidence of what I guess what Richard C. H
 All right, thank you. Are you familiar with the research of Richard C. Hoagland?
 
 [01:10:46] Kevin Randle:  
-Oh, absolutely. Absolutely. There is again that we have found absolutely no connections between Roswell and and the structures on the moon or the face on Mars. Which doesn't mean there aren't any. We just we haven't found them, and that's not an area that we've really gone into because it's very hard to draw those conclusions without some kind of additional information provided by what was found at Roswell. 
+Oh, absolutely. Absolutely. There is again that we have found absolutely no connections between Roswell and the structures on the moon or the face on Mars. Which doesn't mean there aren't any. We just we haven't found them, and that's not an area that we've really gone into because it's very hard to draw those conclusions without some kind of additional information provided by what was found at Roswell. 
 
 My belief is that it it there's a 95% probability that what was found at Roswell was extraterrestrial. There's probably a 4% chance that it was an interdimensional type of craft. It's still extraterrestrial, if you will, but but not the classic nuts-and-bolts explanation we would think. And then there's probably about a 1% chance that it's time travelers from the Earth's future. So so clearly we're dealing with something extremely unusual that has no basis in our society.
 
@@ -930,7 +930,7 @@ Northern California.
 Yes, sir.
 
 [01:12:17] Caller 10:  
-Okay. Now, this thing that happened in Albuquerque last night at the convention center, there's supposed to be- was advertised as an intergalactic reception, kind of, sort of like, perhaps, like if enough of us Earthlings would would call for them to come in. Now, this took place yesterday.
+Okay. Now, this thing that happened in Albuquerque last night at the convention center, there's supposed to be- was advertised as an intergalactic reception, kind of, sort of like, perhaps, like if enough of us Earthlings would call for them to come in. Now, this took place yesterday.
 
 [01:12:38] Art Bell:  
 Now, are you aware of this, Kevin?
@@ -1349,7 +1349,7 @@ I really have no clues about the propulsion. We have no evidences for that at al
 So are you suggesting then that any craft that had moved through the kind of space it would have moved through to come here would have at least produced something above, or should have produced something above background radiation levels?
 
 [01:39:51] Kevin Randle:  
-There should be, there should that the craft itself should become irradiated as it moves through space at near relativistic speeds, unless there's something else going on that we don't understand, and I assume that's what's happening because very few cases is there any kind of radioactivity associated with the craft, whether it is the propulsion system or or the fact it's been bombarded by the hydrogen atoms as it moves through space.
+There should be, there should that the craft itself should become irradiated as it moves through space at near relativistic speeds, unless there's something else going on that we don't understand, and I assume that's what's happening because very few cases is there any kind of radioactivity associated with the craft, whether it is the propulsion system or the fact it's been bombarded by the hydrogen atoms as it moves through space.
 
 [01:40:14] Art Bell:  
 All right, this is going to have to be a quick answer. Chris in Everett, Washington, wants to know about something reported in the L.A. Times regarding a UFO fired on by the military allegedly. Have you heard of that?

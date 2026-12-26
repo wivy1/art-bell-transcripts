@@ -903,7 +903,7 @@ I think you have a couple of my awards there, where it says that I personally ch
 With the kind of thing that you say on this program, or sort of things you say on this program, a lot of people get angry, and I'm wondering if any of the people at the higher levels of government, when you told them, I mean, you weren't giving good news, Ed, did they ever respond with anger?
 
 [01:03:00] Edward A. Dames:  
-The the generals did generals predominantly and some did but for a reason it might be surprising to you the reason was that when you when you present based upon your intelligence work these conclusions that a threat country has now developed something that you have to when you're confronted with the information there's a responsibility now that you have to defend against or or help prevent that type of threat from killing your own force
+The the generals did generals predominantly and some did but for a reason it might be surprising to you the reason was that when you when you present based upon your intelligence work these conclusions that a threat country has now developed something that you have to when you're confronted with the information there's a responsibility now that you have to defend against or help prevent that type of threat from killing your own force
 
 [01:03:33] Art Bell:  
 And so their anger then was from
@@ -972,7 +972,7 @@ No landing. Plan B: take a scientific team back to the same place and attempt to
 Well, give me a little.
 
 [01:11:29] Edward A. Dames:  
-Yeah, we set up 31 different types of instruments into recorders, 12 channel recorders, and these instruments were anything from electromagnetic to ultraviolet to infrared, you name it. We had all kinds of sensors out, all kinds of transducers, and so our our our assignment was to gather ground truth to prove that the phenomenon was real. I'm not talking about UFOs that are Air Force or or somebody else's Air Force. I'm talking about stuff that we just can't explain. It appears to be connected with an intelligence. So we did that. We got some of the nice IR photographs and nice the kinds of wave waveforms that look like artifacts of something out there.
+Yeah, we set up 31 different types of instruments into recorders, 12 channel recorders, and these instruments were anything from electromagnetic to ultraviolet to infrared, you name it. We had all kinds of sensors out, all kinds of transducers, and so our our our assignment was to gather ground truth to prove that the phenomenon was real. I'm not talking about UFOs that are Air Force or somebody else's Air Force. I'm talking about stuff that we just can't explain. It appears to be connected with an intelligence. So we did that. We got some of the nice IR photographs and nice the kinds of wave waveforms that look like artifacts of something out there.
 
 [01:12:19] Art Bell:  
 Okay, so I presume then, with your discipline, you take that evidence and you use it as a focal point to remote view about what the hell's going on, right?
@@ -1044,7 +1044,7 @@ You assemble it, but you got to have something to assemble with, and that's what
 They're taking our oil.
 
 [01:16:52] Edward A. Dames:  
-Yeah, we're focusing on North America because my team is going to go in and and monkey with their primary collection point. We're not going to go in with guns.
+Yeah, we're focusing on North America because my team is going to go in and monkey with their primary collection point. We're not going to go in with guns.
 
 [01:17:01] Art Bell:  
 No wonder we're paying a buck eighty nine a gallon now.
@@ -1200,7 +1200,7 @@ I'll tell you right now. At this moment in time, it's still the most powerful th
 Right.
 
 [01:33:09] Edward A. Dames:  
-We do have other programs that are very secret, and you will live and die and and not know about them.
+We do have other programs that are very secret, and you will live and die and not know about them.
 
 [01:33:15] Unknown Speaker 1:  
 I.
@@ -1337,7 +1337,7 @@ Very very soon, by hook or by crook. Yeah, by actually very soon they're going t
 They're doing that for one reason, it's a new space race out there. That's the new strategic high ground because they know what the U.S. plans are in space and they cannot afford to be left behind. Or
 
 [01:38:20] Art Bell:  
-You know, I hate to say this, but I would say in that regard, thank God. And and it might might seem strange to say that, but you know what? Back when we had a space race going with the Russians, we were really active in space. We were making leaps and jumps and bounds and going a mile a minute. But since the Soviets faded as a threat, so did our space program.
+You know, I hate to say this, but I would say in that regard, thank God. And and it might seem strange to say that, but you know what? Back when we had a space race going with the Russians, we were really active in space. We were making leaps and jumps and bounds and going a mile a minute. But since the Soviets faded as a threat, so did our space program.
 
 [01:38:41] Edward A. Dames:  
 You're wrong.
@@ -1815,7 +1815,7 @@ Hello. Yeah. Hi. I'm from Great Falls, Montana.
 Yes, ma'am.
 
 [02:15:18] Caller 1:  
-Okay. I just want to know if he has seen anything about the Illuminati in the United States sending the ships to North Korea first to attack North Korea to take you know to take the site or whatever off of Bush and and his people because of Iraq.
+Okay. I just want to know if he has seen anything about the Illuminati in the United States sending the ships to North Korea first to attack North Korea to take you know to take the site or whatever off of Bush and his people because of Iraq.
 
 [02:15:42] Art Bell:  
 Okay, I'm going to extend your question a little bit. Her question was about the Illuminati perhaps orchestrating some sort of attack. A guest I had earlier tonight mentioned the shadow government. Ed, is there a giant agency of political power separate from those that we know as our elected officials driving U.S. policy? And might such a group do something like she just talked about?
@@ -1881,7 +1881,7 @@ You kind of stole my thunder, Art. I was going to ask about Yellowstone, but I h
 Well, Ed said that that he was afraid to look at Yellowstone.
 
 [02:18:35] Caller 2:  
-How's that? I caught that. I was wondering, given that man has a time on Earth and a Time to be called up. What if a predominant figure were targeted for an assassination? And art if Ed visualized this concept is happening, what would he do if if it came to fruition?
+How's that? I caught that. I was wondering, given that man has a time on Earth and a Time to be called up. What if a predominant figure were targeted for an assassination? And art if Ed visualized this concept is happening, what would he do if it came to fruition?
 
 [02:19:07] Art Bell:  
 Yeah. Well, there you know. Okay, I'll twist that a little bit. Is it possible to foresee something like the political assassination of a figure? Ed,
@@ -1929,7 +1929,7 @@ Hello. This is Michael in Norfolk, Virginia. Ed, I want to first say that I thin
 It's a skill. The remote viewing is a skill. The other the gift of gab and the verbosity and loquaciousness is a talent.
 
 [02:23:18] Caller 3 (Michael):  
-Well, it's more than a talent. I mean, it's an important function that that you are serving here, and I want to reference that to last night's guest. But in passing, while waiting to come on, you mentioned something that I just have to say. If Art will give me an extra minute here, just have to comment on. You talked about the Latin American cartels and and the fact that you would not attempt to remote view their location points. Those of us who are friends of Rush Limbaugh need to consider something here. The the drug enforcement agency has pointed out that many of the American drug kingpins that formerly were dealing with the Colombian cartels have switched to prescription drugs because it's more profitable and it's less risky. Now we, or let's say the general public, does not know for the same reason that that Ed Dames would be fearful of taking these people on. The general public doesn't know the exact nature of the dangers that Mister Limbaugh might be in at this time. So I would say reserve judgment. Now back to the subject of tonight and and last last night's guest. I too understand that he may have been very creative in the first part of the program with his novel and so forth, but that doesn't take away from the fact that the bottom line of what he was trying to do is to propose a way of solving the biggest problems in the world today. Problems like you've been talking about here tonight. We have to think about problem solving. We have to think about creative solutions. And what you said about exploding a nuclear weapon on the Korean Peninsula, and what you just said about how you might be able to or not prevent an assassination-the same principle would apply to both of those. If we use problem-solving approaches to these problems,
+Well, it's more than a talent. I mean, it's an important function that that you are serving here, and I want to reference that to last night's guest. But in passing, while waiting to come on, you mentioned something that I just have to say. If Art will give me an extra minute here, just have to comment on. You talked about the Latin American cartels and the fact that you would not attempt to remote view their location points. Those of us who are friends of Rush Limbaugh need to consider something here. The the drug enforcement agency has pointed out that many of the American drug kingpins that formerly were dealing with the Colombian cartels have switched to prescription drugs because it's more profitable and it's less risky. Now we, or let's say the general public, does not know for the same reason that that Ed Dames would be fearful of taking these people on. The general public doesn't know the exact nature of the dangers that Mister Limbaugh might be in at this time. So I would say reserve judgment. Now back to the subject of tonight and and last last night's guest. I too understand that he may have been very creative in the first part of the program with his novel and so forth, but that doesn't take away from the fact that the bottom line of what he was trying to do is to propose a way of solving the biggest problems in the world today. Problems like you've been talking about here tonight. We have to think about problem solving. We have to think about creative solutions. And what you said about exploding a nuclear weapon on the Korean Peninsula, and what you just said about how you might be able to or not prevent an assassination-the same principle would apply to both of those. If we use problem-solving approaches to these problems,
 
 [02:25:44] Art Bell:  
 All right. Well, hold it there, caller. So you too, you also, Ed, said that you had some comment on last night's guest. Go ahead.
@@ -2247,7 +2247,7 @@ One, what they, it's the different ways we perceive time. Time accelerates as we
 You mentioned regrets, Ed. Do you regret having remote viewed Satan?
 
 [02:46:37] Edward A. Dames:  
-No, not at all. It's just an idea, anyway. It's an idea. These are ideas, and whether or not, it's just information, and all that information can, can add or sometimes detract from quality of life or fulfillment. Just information.
+No, not at all. It's just an idea, anyway. It's an idea. These are ideas, and whether or not, it's just information, and all that information can add or sometimes detract from quality of life or fulfillment. Just information.
 
 [02:46:55] Art Bell:  
 One more. West of the Rockies. You're on the air with Major Ed Dames. Hello.

@@ -237,7 +237,7 @@ I mean, even the stuff that happened to Sherry, that you know, I mean, she would
 Yeah, I guess that's really the way life is. I've had a lot of traumatic events in my life, and they do pass, and you know, life does go on, as the old saying goes. And so, yeah, I understand. Okay.
 
 [00:24:50] Ken:  
-And you know, time and time again, we talked about getting out of there, you know, but it just it it wouldn't, you know, we'd make up excuses about stuff or or something, or you know, it didn't seem so bad. Yeah, you know, or Sherry would try to leave, like that's it, I've got to get out of here, and I would talk to her, and she would end up staying.
+And you know, time and time again, we talked about getting out of there, you know, but it just it it wouldn't, you know, we'd make up excuses about stuff or something, or you know, it didn't seem so bad. Yeah, you know, or Sherry would try to leave, like that's it, I've got to get out of here, and I would talk to her, and she would end up staying.
 
 [00:25:11] Art Bell:  
 Right.
@@ -2373,7 +2373,7 @@ Right.
 So it climbed out of the bag and into the grass. It made a couple of swoops around the yard. I remember ducking. Then it just kind of went north into these other neighbors' backyards and disappeared. And the thing is, when I heard you talk about your father and the bat, it just-I just about fell out of my chair. I had to call you up and tell you this. And I just, what you, my mother was such a good person. If this had happened before she had died, I think well, it was somewhat portentous. But this was like a month afterwards, and I-I
 
 [02:04:16] Art Bell:  
-Don't-I don't know if it would be a connection or or not. I, you know, who knows about these things? I-I appreciate the story. It was an odd story.
+Don't-I don't know if it would be a connection or not. I, you know, who knows about these things? I-I appreciate the story. It was an odd story.
 
 My father, as you probably know, had cancer and was in the final stages of that cancer. And I had booked a flight to be leaving that day. As a matter of fact, to go be with him. I don't know if you all knew this or not. And I was booked on a flight that day, and I got a call in the middle of the night saying my father had had passed away. He'd had a heart attack, and they thought it was quite merciful, as opposed to going through the end stages, the very end stages of cancer. You know, he just had a heart attack and suddenly passed away. And that morning, that same morning, something really, really, really strange happened. I mean, it just doesn't happen. It's never happened before nor since. We went out to the porch, and there on our porch was a bat. This is in the summer here in the desert. Here was a bat on our porch, just sitting there. We thought it was dead, but it wasn't dead. We thought it was sick, but it wasn't even apparently sick. So my wife scooped up the bat, and we took the bat into the causeway, where there was shade because you know it gets very hot here in the summer, the desert, very hot. And the bat just remained in the causeway, and when we got up much later, after dark, the bat was just gone. That bat stayed here all day. It just stayed the day. It was odd. It was really odd. East of the Rockies, you're on the air. Hello.
 

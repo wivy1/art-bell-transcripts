@@ -53,7 +53,7 @@ Well, yes,
 It is legal. I mean, there are Republicans talking about impeaching him.
 
 [00:05:24] Andrew Gause:  
-Well, they're talking to the wrong guy. See, because as the secretary of his of the Treasury, his actions were proper and prudent. In other words, he acted to save the Treasury of the United States. But as the trustee of the government employees trust fund, to my mind, he breached his fiduciary responsibility as a trustee of that fund. He allowed the fund to be effectively looted, you know, he took an IOU from a deadbeat. Effectively, if if in fact the nation is on the brink of default, and his action was taken simply to avoid default, then wasn't he breaching his fiduciary responsibility as the trustee of the trust fund?
+Well, they're talking to the wrong guy. See, because as the secretary of his of the Treasury, his actions were proper and prudent. In other words, he acted to save the Treasury of the United States. But as the trustee of the government employees trust fund, to my mind, he breached his fiduciary responsibility as a trustee of that fund. He allowed the fund to be effectively looted, you know, he took an IOU from a deadbeat. Effectively, if in fact the nation is on the brink of default, and his action was taken simply to avoid default, then wasn't he breaching his fiduciary responsibility as the trustee of the trust fund?
 
 [00:06:01] Art Bell:  
 I suppose you could argue his larger responsibility was to see to it that it didn't default, go into default, for as long as he could. Still, I guess he's in trouble either way.
@@ -617,7 +617,7 @@ No, I wouldn't claim that title.
 Okay, you are what then? What? I'm
 
 [00:44:07] Andrew Gause:  
-Just I'm a person who has studied the monetary history of the United States, right back to the founding of the republic and even before, when we were issuing continental currency and and the Coinage Act was being decided upon and the location of the mint was being decided upon.
+Just I'm a person who has studied the monetary history of the United States, right back to the founding of the republic and even before, when we were issuing continental currency and the Coinage Act was being decided upon and the location of the mint was being decided upon.
 
 [00:44:22] Art Bell:  
 Okay, how do you delineate between your expertise and that of one who would say he is an economist?
@@ -926,7 +926,7 @@ Well, there's no. You can't. Yeah, I know. I understand why a physical hedger us
 All right, caller. My understanding of the runway aspect of the derivatives is kind of like a football game where you bet, for example, that Joe Montana, where he's still there, would throw a ninety-yard pass in the second half. You make that bet, and derivatives, when they're based on solid things, as Mr. Gause said, are one thing. But have would you agree that they've moved off into the almost gambling area?
 
 [00:58:52] Caller 5:  
-Well, the innovation of financial financial instruments instruments is not. I mean, you could make arguments that they've been created and especially in the last four or five years. So, so major investment banks can can rack up huge huge brokerage credits and whatnot. But there is control mechanism. I would say not. I wouldn't be that cynical to say that the only reason they even developed these instruments was to rack up profits.
+Well, the innovation of financial financial instruments instruments is not. I mean, you could make arguments that they've been created and especially in the last four or five years. So, so major investment banks can rack up huge huge brokerage credits and whatnot. But there is control mechanism. I would say not. I wouldn't be that cynical to say that the only reason they even developed these instruments was to rack up profits.
 
 [00:59:24] Art Bell:  
 Churning, I believe they call it.
@@ -1356,13 +1356,13 @@ Certainly dangerous.
 But he would literally build a wall around us economically, and I guess in reality, you know, down on the border. But economically, he would close trade, and he we'd kind of stick our economic heads in the sand. What would that bring on?
 
 [01:26:28] Andrew Gause:  
-Well, there's a certain amount to be said for that. I certainly would would start protecting what little industry is left in this nation? I see the alarm in Pat's reasoning. You cannot manufacture wealth out of thin air. You need a productive society, and we have frankly encouraged our corporations and our people to not produce. I mean, how many farmers are we paying not to grow?
+Well, there's a certain amount to be said for that. I certainly would start protecting what little industry is left in this nation? I see the alarm in Pat's reasoning. You cannot manufacture wealth out of thin air. You need a productive society, and we have frankly encouraged our corporations and our people to not produce. I mean, how many farmers are we paying not to grow?
 
 [01:26:53] Art Bell:  
 It's true.
 
 [01:26:54] Andrew Gause:  
-You know, it's ridiculous this notion of stopping or slowing production in this country. We are the most productive nation on earth, folks. And until you get off of this taxing production and and not taxing consumption kick, we're going to continue down the path that we're on.
+You know, it's ridiculous this notion of stopping or slowing production in this country. We are the most productive nation on earth, folks. And until you get off of this taxing production and not taxing consumption kick, we're going to continue down the path that we're on.
 
 [01:27:10] Art Bell:  
 All right. I'll be talking about it after you're gone in the next hour. But what about Mr. Flat Tax Forbes, I can't let you get away without commenting on his flat tax idea. Is it a good idea?

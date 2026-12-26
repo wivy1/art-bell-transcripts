@@ -123,7 +123,7 @@ How do you believe the definition of freedom has been corrupted?
 [00:10:22] Alan Keyes:  
 Well, you know, freedom is defined in the Declaration of Independence as based on the idea that unalienable rights come from God, and if your rights come from God, then they must be respected out of respect for God's authority, and they must be exercised in a way which also preserves and respects that authority. So, the understanding of freedom is naturally tempered with a sense of respect and responsibility towards the authority from which they come. Freedom and responsibility therefore go hand in hand.
 
-In the last 20 or 30 years, we've redefined that. Freedom has been defined in terms of will and choice and convenience and and self-gratification, with no sense at all that there are any constraints or responsibilities that go along with it. And that is, I think, epitomized in the doctrine of abortion, where freedom is defined in such a way that you need respect not even the basic principles of freedom itself, and that in the end ends up being self-destructive, and so freedom is defined in such a way that it can be exercised so as to destroy its own premises, and that means that it comes to an end.
+In the last 20 or 30 years, we've redefined that. Freedom has been defined in terms of will and choice and convenience and self-gratification, with no sense at all that there are any constraints or responsibilities that go along with it. And that is, I think, epitomized in the doctrine of abortion, where freedom is defined in such a way that you need respect not even the basic principles of freedom itself, and that in the end ends up being self-destructive, and so freedom is defined in such a way that it can be exercised so as to destroy its own premises, and that means that it comes to an end.
 
 [00:11:24] Art Bell:  
 Let's see how pro, really pro-life you are. You know, the big test, of course, is always rape. If a 16-year-old girl is raped, no abortion, Ambassador?
@@ -1253,7 +1253,7 @@ How? Reality. The reality is this: white people generally control this society, 
 Fine, is it?
 
 [01:49:12] Caller 8 (Charles):  
-Having said that, having said that, a black person who is going out to get a job should should not be in fear that he's not going to get that job because the color of his skin.
+Having said that, having said that, a black person who is going out to get a job should not be in fear that he's not going to get that job because the color of his skin.
 
 [01:49:23] Caller 9 (DJ):  
 And why should a white person go out and be in fear that they are not going to get that job because of the color of their skin?
@@ -2284,7 +2284,7 @@ I'm in Montana.
 Montana, okay.
 
 [02:43:33] Caller 26:  
-And I believe in reembodiment and mercy and, and justice. And I like to talk about the Smith murders. I think that in any case, anybody who's impaired by being insane on a permanent or temporary basis is still responsible for their actions.
+And I believe in reembodiment and mercy and justice. And I like to talk about the Smith murders. I think that in any case, anybody who's impaired by being insane on a permanent or temporary basis is still responsible for their actions.
 
 [02:43:55] Art Bell:  
 Well, that's the argument, of course. Are they?

@@ -323,7 +323,7 @@ Of course.
 And it wasn't. So the next film.
 
 [00:13:17] Art Bell:  
-Well, moreover, more importantly, if if the only part of the picture that was moving was the bed up and down, not the whole picture,
+Well, moreover, more importantly, if the only part of the picture that was moving was the bed up and down, not the whole picture,
 
 [00:13:25] Sonny Nestor:  
 Right?
@@ -620,7 +620,7 @@ Well, everyone, everyone that talked to around, not everyone, but the majority o
 This is not a yeah. This is not a rude question, but did you ever ask yourself the same question any time during all this?
 
 [00:30:36] Lawrence Notts:  
-Yeah, but when it started to mess with other people, doing things to my daughters and and stuff, and one girl wasn't no relative to us here. Was here one night. She ran her mouth about. I told her this this thing. That's when Taz was still here, before he'd been cast out. And I said Taz is up and about, and he always pulled the hair above my right ear when he wanted me to know he was around. And I'd went out of state and stuff. And when the sun went down, Taz pulled my hair. I tried three different states and
+Yeah, but when it started to mess with other people, doing things to my daughters and stuff, and one girl wasn't no relative to us here. Was here one night. She ran her mouth about. I told her this this thing. That's when Taz was still here, before he'd been cast out. And I said Taz is up and about, and he always pulled the hair above my right ear when he wanted me to know he was around. And I'd went out of state and stuff. And when the sun went down, Taz pulled my hair. I tried three different states and
 
 [00:31:16] Art Bell:  
 Pulling your hair.
@@ -1304,7 +1304,7 @@ Now, there's just too much evidence of an unseen world, another realm overlappin
 Okay, you may not have heard this, but he brought somebody, I guess, at the advice of the church or from the church, who exorcised one spirit, and then he got two spirits.
 
 [01:15:09] Katia Romanoff:  
-Right. the The exorcism must must not have been as effective as it needed to be. Again, I really think he needs the assistance, perhaps a Christian exorcist working with a Native American shaman. They need to bring together those two cultures and as a communication bridge to those very unrestful spirits. I live on timbered land. I live on 20 acres of timbered land.
+Right. the The exorcism must not have been as effective as it needed to be. Again, I really think he needs the assistance, perhaps a Christian exorcist working with a Native American shaman. They need to bring together those two cultures and as a communication bridge to those very unrestful spirits. I live on timbered land. I live on 20 acres of timbered land.
 
 [01:15:36] Art Bell:  
 Yes.
@@ -2153,7 +2153,7 @@ Pardon?
 Wasn't that you that mentioned the shaman?
 
 [02:12:25] Katia Romanoff:  
-Yes, yes. Shaman would would help make a cultural bridge.
+Yes, yes. Shaman would help make a cultural bridge.
 
 [02:12:31] Art Bell:  
 Okay. Well, listen. Thank you, dear.

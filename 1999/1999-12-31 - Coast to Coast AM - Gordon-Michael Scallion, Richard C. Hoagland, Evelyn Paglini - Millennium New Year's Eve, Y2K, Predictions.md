@@ -329,7 +329,7 @@ They knew it was coming. They didn't know when, but they knew it was coming. And
 That's what I was about to say.
 
 [00:42:59] Gordon-Michael Scallion:  
-And so they wanted to construct a this temple of initiation where individuals could come and through training learn how to develop their what we would call today our higher intuitive skills. The device itself would enable communications with other worlds, not only other physical worlds such as in the Sirius sun system or the Pleiades, but other worlds in the Earth, and so an initiate would be one who would who have perfected these seven levels of consciousness. And so there were various schools of training, various temples of training, and then when you were ready, you would go with one of the priests and you would enter into this chamber. And the chamber was not in the king's chamber or the queen's chamber; those were the operating rooms where the controls were, functions and and the and the ascending and descending passageways and the grand hall. All of those were part of the machinery that was in there. But beneath the Great Pyramid were the control rooms for the operators, and when the machine functioned, and this would function at certain key times, as recorded in the Queen's Chamber. The Queen's Chamber has a niche in the wall, which they have not been able to figure out what it's all about. It's a it's a it's carved into the wall, and looks like it was sawed into it. It's one of those enigmas. What was this for? What it was for was to indicate the times when communications was possible. So the machine was charged with a gas, and the gas would would fill these chambers, the instrument and the Grand hall would function and tune itself, and it would then connect somebody down below, underneath the pyramid. And if you were able to achieve the right vibration, right meditative state, you would be able to enter in this time stream. And in the time stream, you would be able to know who you really were, who you were in the past life, glimpses of the future. So that was one mode of this. There were several other modes that it was used for as well. One of those was was what Carl Jung calls the collective consciousness, the universal mind.
+And so they wanted to construct a this temple of initiation where individuals could come and through training learn how to develop their what we would call today our higher intuitive skills. The device itself would enable communications with other worlds, not only other physical worlds such as in the Sirius sun system or the Pleiades, but other worlds in the Earth, and so an initiate would be one who would who have perfected these seven levels of consciousness. And so there were various schools of training, various temples of training, and then when you were ready, you would go with one of the priests and you would enter into this chamber. And the chamber was not in the king's chamber or the queen's chamber; those were the operating rooms where the controls were, functions and and the and the ascending and descending passageways and the grand hall. All of those were part of the machinery that was in there. But beneath the Great Pyramid were the control rooms for the operators, and when the machine functioned, and this would function at certain key times, as recorded in the Queen's Chamber. The Queen's Chamber has a niche in the wall, which they have not been able to figure out what it's all about. It's a it's a it's carved into the wall, and looks like it was sawed into it. It's one of those enigmas. What was this for? What it was for was to indicate the times when communications was possible. So the machine was charged with a gas, and the gas would fill these chambers, the instrument and the Grand hall would function and tune itself, and it would then connect somebody down below, underneath the pyramid. And if you were able to achieve the right vibration, right meditative state, you would be able to enter in this time stream. And in the time stream, you would be able to know who you really were, who you were in the past life, glimpses of the future. So that was one mode of this. There were several other modes that it was used for as well. One of those was was what Carl Jung calls the collective consciousness, the universal mind.
 
 [00:45:40] Art Bell:  
 Your impression, though, is that all of this was created by beings, I guess the word is indigenous to Earth without outside help, or was there outside help?
@@ -521,7 +521,7 @@ Yeah.
 Now, a lot of people don't comprehend what that sudden flip might mean? What might it mean?
 
 [01:11:20] Gordon-Michael Scallion:  
-There's several levels. One is that the magnetic field itself of the Earth could could shift, could change. So where your compass was pointing north, for example, it might point to a slightly different direction. And this could be a matter of a few degrees. It could be 90 degrees. It could be 180 degrees. There's a lot of variables. In our civilization, the variables are our technology, our global warming. All of that adds to the conditions. I mean, right now we've got, as you stated, a massive melt off. You know, that is
+There's several levels. One is that the magnetic field itself of the Earth could shift, could change. So where your compass was pointing north, for example, it might point to a slightly different direction. And this could be a matter of a few degrees. It could be 90 degrees. It could be 180 degrees. There's a lot of variables. In our civilization, the variables are our technology, our global warming. All of that adds to the conditions. I mean, right now we've got, as you stated, a massive melt off. You know, that is
 
 [01:11:57] Art Bell:  
 It's unbelievable.
@@ -533,7 +533,7 @@ Well, that is not caused by global warming. I mean, I mean, it's just-it's just 
 Well, now you're right about that because they said the thickness of the ice at the Arctic is 40% less than two decades ago. Now, that-that's incredible. That's an incredible amount of fresh water suddenly going into the the Arctic Ocean. That's just incredible amount. And
 
 [01:12:38] Gordon-Michael Scallion:  
-That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
+That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
 
 [01:13:28] Art Bell:  
 May fifth, two thousand.
@@ -844,7 +844,7 @@ It's there's several companies. PowerPlug is one of the largest ones. They're in
 Why not? Otherwise, it goes to waste. So
 
 [01:51:49] Gordon-Michael Scallion:  
-By the time you know they roll out the first units, and they're claiming delivery in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
+By the time you know they roll out the first units, and they're claiming delivery in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
 
 [01:52:27] Art Bell:  
 All say?
@@ -862,13 +862,13 @@ Yes.
 That, in other words, are there wars in our future? Are they going to be over oil, water? What will we fight about if we fight, or will it all stop?
 
 [01:53:13] Gordon-Michael Scallion:  
-You know, as an idealist, I would wish that this new millennium would mean that we would never have another war, we would never have another terrorist, we would never, we wouldn't see shootings in schools of our children, by children. However, I know that the speed that the planet is running right now, going faster and faster, that we're heading for some place in destiny where there'll be great changes, and wars have been part of our lifestyle forever. Right. In the future, however, if I look past the year 2012, I don't see that. I see a time period where there isn't this kind of wars, but I do, I still see a war. There's a screen of that war, and it's still there, and it doesn't go away. And it, you know, it starts off in Turkey and and goes to the Middle East. I don't know when. I just see it. I see it as one of those middle screens, which means that it hasn't gone away. But that could disrupt oil. But the next technology that will come after the fuel cell will be magnetic in nature. Magnetically, devices that are magnetically driven, but they're induced by an energy system contained within the Earth. It's like riding on the Earth's magnetic field. Right. Right. And so, since the magnetic field is all over the Earth, it's a simple matter of riding it and coupling to that energy.
+You know, as an idealist, I would wish that this new millennium would mean that we would never have another war, we would never have another terrorist, we would never, we wouldn't see shootings in schools of our children, by children. However, I know that the speed that the planet is running right now, going faster and faster, that we're heading for some place in destiny where there'll be great changes, and wars have been part of our lifestyle forever. Right. In the future, however, if I look past the year 2012, I don't see that. I see a time period where there isn't this kind of wars, but I do, I still see a war. There's a screen of that war, and it's still there, and it doesn't go away. And it, you know, it starts off in Turkey and goes to the Middle East. I don't know when. I just see it. I see it as one of those middle screens, which means that it hasn't gone away. But that could disrupt oil. But the next technology that will come after the fuel cell will be magnetic in nature. Magnetically, devices that are magnetically driven, but they're induced by an energy system contained within the Earth. It's like riding on the Earth's magnetic field. Right. Right. And so, since the magnetic field is all over the Earth, it's a simple matter of riding it and coupling to that energy.
 
 [01:54:52] Art Bell:  
 Okay, well that begins to move toward what we began with tonight-Tesla technology.
 
 [01:54:57] Gordon-Michael Scallion:  
-Yes. Uh huh. And I believe it is the same thing. I believe it's the standing wave technology that he was referring to. That's always present and and it's there. It's a whole different system. I mean, you know, if you watch lightning storms and you see what really happens in this new incredible photography, this high-speed photography, you watch this bolt from the Earth go up to the cloud and then a strike coming back down.
+Yes. Uh huh. And I believe it is the same thing. I believe it's the standing wave technology that he was referring to. That's always present and it's there. It's a whole different system. I mean, you know, if you watch lightning storms and you see what really happens in this new incredible photography, this high-speed photography, you watch this bolt from the Earth go up to the cloud and then a strike coming back down.
 
 [01:55:29] Art Bell:  
 That's correct.
@@ -892,7 +892,7 @@ No, no, the market ended up at a record high. The Nasdaq crested four thousand. 
 Right. That's what's out there. People who said that it was going to go down, you know, went down. The market went up, and
 
 [01:56:52] Gordon-Michael Scallion:  
-I was one of those who felt that the market would would do a correction near the end of the year.
+I was one of those who felt that the market would do a correction near the end of the year.
 
 [01:56:57] Art Bell:  
 But it didn't.
@@ -1191,7 +1191,7 @@ My pleasure.
 On this night to be here.
 
 [02:26:08] Gordon-Michael Scallion:  
-Happy New Year to you. I understand your wife is there. Happy New Year to her, and to all of my students and and readers, happy New Year to you as well. Happy New Year.
+Happy New Year to you. I understand your wife is there. Happy New Year to her, and to all of my students and readers, happy New Year to you as well. Happy New Year.
 
 [02:26:18] Art Bell:  
 Bye bye. Bye bye. That's Gordon Michael Scallion, folks. Ramona Bell's right here. Coming up on midnight.
@@ -6067,7 +6067,7 @@ A couple of different things. First, I'd like to convey a hope for the new mille
 Oh, I think the people of the U.S. have long now realized that. Or at least, I don't know about necessity. I'm not sure that's the right word. I well, maybe it is. Maybe it is necessary to revisit the whole question of marijuana. The trouble is, we came up with a president who, had that stupid remark that he made that blew any chance. Of I thought the first Democrat that came along would legalize marijuana, and then Clinton comes along says, "Oh, didn't inhale." Yeah,
 
 [06:00:58] Caller 51 (Chris):  
-Yeah, I see where you're coming from. Just from a medicinal standpoint, I believe that marijuana should should at least be legalized from that point of view. Well, of course, there have been ballots, ballot initiatives, as you know. Sure.
+Yeah, I see where you're coming from. Just from a medicinal standpoint, I believe that marijuana should at least be legalized from that point of view. Well, of course, there have been ballots, ballot initiatives, as you know. Sure.
 
 [06:01:17] Art Bell:  
 And there probably is going to be more of that. I mean, eventually it's going to move that way.

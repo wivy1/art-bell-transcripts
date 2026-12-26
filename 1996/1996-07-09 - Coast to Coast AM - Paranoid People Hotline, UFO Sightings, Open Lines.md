@@ -2558,7 +2558,7 @@ Thank you. If there is anybody, anybody of your listeners, or maybe you know som
 In what?
 
 [02:01:02] Caller 34 (Lydia):  
-Degeneration of the retina or or macula. It's an eye problem.
+Degeneration of the retina or macula. It's an eye problem.
 
 [02:01:10] Art Bell:  
 An eye problem.
@@ -3133,7 +3133,7 @@ Why? Why don't we give them?
 Mm.
 
 [02:16:29] Art Bell:  
-Because if if something was said that would lead to litigation, you know, court problems, it would not be so serious if there had not been a last name. I mean, there's a lot of Johns out there, a lot of Toms out there. You understand?
+Because if something was said that would lead to litigation, you know, court problems, it would not be so serious if there had not been a last name. I mean, there's a lot of Johns out there, a lot of Toms out there. You understand?
 
 [02:16:44] Caller 40:  
 I understand. Yeah.

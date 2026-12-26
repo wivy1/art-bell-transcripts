@@ -528,7 +528,7 @@ All right, I know that you've done some very interesting work in one rather sens
 [00:49:12] Katharina Wilson:  
 Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of being a female.
 
-And so there was a lot of documentation done, you know, with that for medical purposes, and and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would would happen.
+And so there was a lot of documentation done, you know, with that for medical purposes, and and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would happen.
 
 [00:49:52] Art Bell:  
 Okay, what did you discover?
@@ -849,7 +849,7 @@ I would definitely say be careful what you wish for because there is a lot of th
 It really is.
 
 [01:12:14] Katharina Wilson:  
-If you want to open yourself up, there are spirit beings. You know, there are forces out there that would gladly entertain you, and would would probably misguide you. And I would say be very careful what you wish for.
+If you want to open yourself up, there are spirit beings. You know, there are forces out there that would gladly entertain you, and would probably misguide you. And I would say be very careful what you wish for.
 
 [01:12:27] Art Bell:  
 Yes.
@@ -907,7 +907,7 @@ Hi. Thanks for letting me be on. This is Carol up in Mount Shasta.
 Hi, Carol.
 
 [01:14:59] Caller 4 (Carol):  
-Two things, Katharina. One, I'll take my answers on the air. How - I have a feeling that there are more walking about among us than most would would suspect. So my question is, how many millions are weaseling their way into our society? And the other is, I'm kind of appalled at your lack of horror. I mean, you're being used to - as an experimental guinea pig. There's mixing and matching going on by strangers that are messing up our airs, and I, for one, don't like it. I want someone in contact with them to say no.
+Two things, Katharina. One, I'll take my answers on the air. How - I have a feeling that there are more walking about among us than most would suspect. So my question is, how many millions are weaseling their way into our society? And the other is, I'm kind of appalled at your lack of horror. I mean, you're being used to - as an experimental guinea pig. There's mixing and matching going on by strangers that are messing up our airs, and I, for one, don't like it. I want someone in contact with them to say no.
 
 [01:15:47] Art Bell:  
 All right, a good point. First questions first. How many millions do you think are walking among us? Is it millions? Is it a few? Is it increasing numbers? What do you think, Katharina?
@@ -1367,7 +1367,7 @@ You know I can get all upset and hate the aliens and and you know instill a lot 
 All right.
 
 [01:43:01] Katharina Wilson:  
-Now as far as the government goes, I'm not by any means saying that it's okay for the government to do what they did and what I'm speculating they might might be doing now.
+Now as far as the government goes, I'm not by any means saying that it's okay for the government to do what they did and what I'm speculating they might be doing now.
 
 [01:43:11] Art Bell:  
 All right, Katharina, hold that thought. We're at the bottom of the hour. We'll be right back. Katharina Wilson is my guest, and when I meant as a third party, Katharina, you might think about this as we come back from the break. I meant as a non-human third party. We'll be back.

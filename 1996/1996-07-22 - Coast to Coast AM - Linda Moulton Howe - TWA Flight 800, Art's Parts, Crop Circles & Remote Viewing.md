@@ -401,7 +401,7 @@ Yes, I'm calling about that. What you'd like to have known 20 years ago.
 Yes, sir.
 
 [00:33:43] Caller 6 (Mike):  
-It would would have been real nice to know about remote viewing.
+It would have been real nice to know about remote viewing.
 
 [00:33:48] Art Bell:  
 That's true. That's true. And you know what? I don't think a lot of people have ever thought about it, but there would certainly be a seamier side to remote viewing, wouldn't there? Or couldn't there be?
@@ -988,7 +988,7 @@ Well, I guess he he hung himself up. That happens. People get nervous, you know,
 Hi.
 
 [01:09:04] Caller 14:  
-You were talking about, you know, the airplane crash and and all that, and mentioning that not so long ago it would have been unthinkable to even speculate about domestic terrorism.
+You were talking about, you know, the airplane crash and all that, and mentioning that not so long ago it would have been unthinkable to even speculate about domestic terrorism.
 
 [01:09:18] Caller 14:  
 Right.
@@ -3567,7 +3567,7 @@ But it's a horrible thing. I've been through two of them, and it's just without 
 I know.
 
 [02:49:25] Caller 47 (Betty):  
-There really isn't. We are a family, more so I think than most businesses are. They really are. I mean, they all kind of stick together. But I just admire the fact that you're still sticking with us and and keep it up, Art.
+There really isn't. We are a family, more so I think than most businesses are. They really are. I mean, they all kind of stick together. But I just admire the fact that you're still sticking with us and keep it up, Art.
 
 [02:49:38] Art Bell:  
 Depend. I'm really looking forward to the triple seven coming back.

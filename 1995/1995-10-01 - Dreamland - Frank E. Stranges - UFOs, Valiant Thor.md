@@ -1802,7 +1802,7 @@ Just the book of Revelation.
 But, is that really fair then not to give the full picture? Not to have the full disclosure to mankind?
 
 [01:56:03] Frank E. Stranges:  
-It's not fair. Not at all. This is why the Dead Sea Scrolls that I made, video tapes, will, will enlighten people all over the world. And furthermore, there is so much information that has been withheld because the original scriptures at the very beginning were changed and some of them were distorted, some of them were omitted just to suit the fancy of the people in charge of the project at that particular time. Remember the 1611 King James Version, uh, had to be completed by the time the King's birthday came along and thus allowing room for many mistakes and errors and omissions. Some by accident. Some on purpose. And if they didn't finish it by the King's birthday their heads would have come off!
+It's not fair. Not at all. This is why the Dead Sea Scrolls that I made, video tapes, will enlighten people all over the world. And furthermore, there is so much information that has been withheld because the original scriptures at the very beginning were changed and some of them were distorted, some of them were omitted just to suit the fancy of the people in charge of the project at that particular time. Remember the 1611 King James Version, uh, had to be completed by the time the King's birthday came along and thus allowing room for many mistakes and errors and omissions. Some by accident. Some on purpose. And if they didn't finish it by the King's birthday their heads would have come off!
 
 [01:57:20] Caller 13:  
 Um, one last question, uh, I, I know if you follow the Christian Bible. I guess you wouldn't really.

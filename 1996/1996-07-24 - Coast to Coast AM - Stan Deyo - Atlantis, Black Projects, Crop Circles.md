@@ -3594,7 +3594,7 @@ Okay, three D wise. Okay, because the plane is traveling at maximum stress on it
 Right. She's climbing up.
 
 [03:05:46] Caller 54 (Bob):  
-That's right. But anyway, the fuel explosion just a little bit behind the aircraft, but the aircraft is also getting sprayed with engine veins, and of course, under maximum stress, and your thing starts to break up, and of course the slipstream would would continue to tear it to pieces real quick.
+That's right. But anyway, the fuel explosion just a little bit behind the aircraft, but the aircraft is also getting sprayed with engine veins, and of course, under maximum stress, and your thing starts to break up, and of course the slipstream would continue to tear it to pieces real quick.
 
 [03:06:05] Art Bell:  
 Yes.

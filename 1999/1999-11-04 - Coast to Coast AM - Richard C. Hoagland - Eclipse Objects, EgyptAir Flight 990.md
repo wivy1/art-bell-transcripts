@@ -50,7 +50,7 @@ From the NASA shots in Turkey of the eclipse.
 Yes, when objects were sighted. Yeah.
 
 [00:09:28] Richard C. Hoagland:  
-Now we have come to the conclusion, and this has not been easy because getting, you know, good copies and and high signal to low noise copies of that video has been not easy. But we have done it finally, and we have analyzed what's on these images, and we have come to the conclusion that the objects recorded on that camera were, in fact, flash bulbs and light pole stanchions in a cutaway shot of the crowd taken just before totality itself.
+Now we have come to the conclusion, and this has not been easy because getting, you know, good copies and high signal to low noise copies of that video has been not easy. But we have done it finally, and we have analyzed what's on these images, and we have come to the conclusion that the objects recorded on that camera were, in fact, flash bulbs and light pole stanchions in a cutaway shot of the crowd taken just before totality itself.
 
 [00:10:00] Art Bell:  
 Oh.
@@ -346,7 +346,7 @@ Happy to hear that. It's all just a rumor, but hold on a sec. Let me, let me. Th
 Yeah, yeah, yep, yep. That's right. We think it's rumor, but geez, you know, let's see. The seventh, I'm not going to be on the air on the seventh. Yeah. Too bad because I could get you on the phone and we could be on the phone just to see what happens. Just yeah, and and then when we heard the screeching sound of your phone melting. No,
 
 [00:33:44] Caller 2 (Eric):  
-I don't. I'm quite. I'm quite glad. I live in the southern Manitoba, so it wouldn't matter. Yeah, yeah. 150 megaton would would cover quite a large area.
+I don't. I'm quite. I'm quite glad. I live in the southern Manitoba, so it wouldn't matter. Yeah, yeah. 150 megaton would cover quite a large area.
 
 [00:33:53] Art Bell:  
 It absolutely would.

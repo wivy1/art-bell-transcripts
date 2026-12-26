@@ -70,7 +70,7 @@ Yeah, probably is. Other than, of course, well, no, that's right. It is.
 It is, and I know you've looked at Roswell. I guess it's probably one of the first things that you studied when you jumped into all this. What kind of conclusions did you draw about it, John?
 
 [00:09:07] John Lear:  
-Well, at that time, 1985, when I first got into this, I think there was- then there was over 200 witnesses that were still alive that had either touched or or loaded or seen the craft and the bodies, and a good portion of those people are still alive now. But there was just overwhelming evidence that this occurred.
+Well, at that time, 1985, when I first got into this, I think there was- then there was over 200 witnesses that were still alive that had either touched or loaded or seen the craft and the bodies, and a good portion of those people are still alive now. But there was just overwhelming evidence that this occurred.
 
 [00:09:30] Art Bell:  
 What actually supposedly happened was. What is the best guess? Was there a collision? Did it blow up? Does anybody speculate about what happened to this craft?
@@ -834,7 +834,7 @@ No,
 Not at all. Not at all. So, through all these years of doing the interviews with you, John, as as you've investigated and I've done radio, I have yet to see you be involved in any profit aspect of this, and you just haven't gone after it. And I'm sure you could have. I mean, your name is everywhere in UFO journals, and you're have been at the very center of it. So you could have capitalized on it at any point.
 
 [01:15:59] John Lear:  
-No, I just wanted to find out what the truth is, if if that was possible, just for my own interest. You know, I love flying, and that's my business, and I do it. You know, 18 days a month, and I have 10, 12 days off, and I go out and on my days off and take care of my lawn and the rest of the things I have to do. I'm not, you know, totally absorbed as it's very easy to get in this field, and your whole life is consumed with chasing down every little lead. You know, I think I got to pretty much as much as we're ever going to find out, and that was enough for me.
+No, I just wanted to find out what the truth is, if that was possible, just for my own interest. You know, I love flying, and that's my business, and I do it. You know, 18 days a month, and I have 10, 12 days off, and I go out and on my days off and take care of my lawn and the rest of the things I have to do. I'm not, you know, totally absorbed as it's very easy to get in this field, and your whole life is consumed with chasing down every little lead. You know, I think I got to pretty much as much as we're ever going to find out, and that was enough for me.
 
 [01:16:34] Art Bell:  
 All right, you were working flying then, of course, as you always do,
@@ -1013,7 +1013,7 @@ I've heard some of the astronauts come out very vociferously and say, "Listen to
 The astronauts, particularly the ones that went to the moon, the early astronauts, have all had big trouble, John: psychological troubles, a lot of divorces, a lot of drinking, a lot of trouble. Period. And one source of that trouble, one might speculate, is that they have knowledge that they can't talk about. That's eating away at them. Could that be so?
 
 [01:28:23] John Lear:  
-Definitely. And that's one of the ways in which they keep this secret is through a - it's called pain, drugs, hypnosis - where, when they tell you this stuff, they give you a briefing, and, and it involves pain, it involves drugs, involves hypnosis, so that it doesn't bother you that much. But it doesn't always work on everybody, and they know they have this knowledge and and it's hard to know something with this, you know, with the ramifications of this kind of thing
+Definitely. And that's one of the ways in which they keep this secret is through a - it's called pain, drugs, hypnosis - where, when they tell you this stuff, they give you a briefing, and, and it involves pain, it involves drugs, involves hypnosis, so that it doesn't bother you that much. But it doesn't always work on everybody, and they know they have this knowledge and it's hard to know something with this, you know, with the ramifications of this kind of thing
 
 [01:28:56] Art Bell:  
 And not be able to tell
@@ -2495,7 +2495,7 @@ Morning, Art. Cliff in Glendale, Arizona, KFYI.
 Yes, sir.
 
 [02:37:43] Caller 30 (Cliff):  
-I was wondering if John might have privileged information that might give us a clue to our future. Have, have we been told anything that might, might tell us where we're headed?
+I was wondering if John might have privileged information that might give us a clue to our future. Have, have we been told anything that might tell us where we're headed?
 
 [02:37:58] Art Bell:  
 Oh,

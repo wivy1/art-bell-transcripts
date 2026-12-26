@@ -321,7 +321,7 @@ Yes, that I would agree with.
 Preston, is time travel possible?
 
 [00:18:26] Preston Nichols:  
-Well, the thing you have to keep in mind is if you go into pure metaphysics, the non-physical mind is a ripple or a transform or a form on the space-time continuum. If you're going to get your way into the non-physical mind, you got to generate a time wave, which is like a warping or or a repetitive bending of the time function. Now, if you could get into this, you have the remnants of a time machine.
+Well, the thing you have to keep in mind is if you go into pure metaphysics, the non-physical mind is a ripple or a transform or a form on the space-time continuum. If you're going to get your way into the non-physical mind, you got to generate a time wave, which is like a warping or a repetitive bending of the time function. Now, if you could get into this, you have the remnants of a time machine.
 
 Now, I know when things were being created out of real time. What I mean is when the concentration would be at three o'clock in the afternoon, and the object would appear early or after that time.
 

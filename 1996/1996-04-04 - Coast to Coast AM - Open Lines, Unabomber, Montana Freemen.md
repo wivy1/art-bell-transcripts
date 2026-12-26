@@ -128,7 +128,7 @@ Do that.
 So have I.
 
 [00:31:59] Caller 2 (Frank):  
-You know, I mean, I have a little bit of chemistry background, and I don't know if if what I'm doing is illegal, but I'm not doing it for illegal purposes.
+You know, I mean, I have a little bit of chemistry background, and I don't know if what I'm doing is illegal, but I'm not doing it for illegal purposes.
 
 [00:32:08] Art Bell:  
 How many of these people make pipe bombs and then and then construct meticulous notes on how to place them and send them in packages.

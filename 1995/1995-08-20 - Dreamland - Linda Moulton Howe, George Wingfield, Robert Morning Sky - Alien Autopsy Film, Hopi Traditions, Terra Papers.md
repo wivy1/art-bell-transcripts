@@ -967,7 +967,7 @@ All right, Robert, I want to ask you a question myself. It's about the nature of
 [02:02:42] Robert Morning Sky:  
 That's correct. I I can only suggest, and it's probably dangerous in a very brief period of time, to say that there is out there an essence of which we have been born, whether one chooses to call it God or some other title, I'd leave that to the individual. But I can only suggest that we choose, and within the in our workshops we talk about Earth 101. We have chosen to experience life in, on this plane. Some of us choose to be males, some choose to be females, some choose to be doctors, lawyers, attorneys. I mean, there are numerous things. But it is much like a university. We have chosen to be in this place to learn what we feel we need. Having completed that course, it may be necessary to repeat the course. It may be necessary, having been a male doctor, to return and now become a female doctor. I don't believe punishment has anything to do with it, karma that has turned against us. I think it is a learning process that we do have a connection far out there, and this is our learning process. This is our Earth 101.
 
-And perhaps at some point, the only way that we can understand peace or wisdom or awareness is if, in fact, we live and taste a life where there is madness, where there is chaos, where we are in fact murderers and rapists and and cruel, vicious beings. Perhaps some of us actually need to experience that in order to learn. So,
+And perhaps at some point, the only way that we can understand peace or wisdom or awareness is if, in fact, we live and taste a life where there is madness, where there is chaos, where we are in fact murderers and rapists and cruel, vicious beings. Perhaps some of us actually need to experience that in order to learn. So,
 
 [02:04:30] Art Bell:  
 Well, the taste is certainly strong in my mouth. Hold on, just one moment, Robert Morning Sky. We are honored to have him as a guest, a Native American of the Hopi Nation. We'll take more calls in a moment. Many…
@@ -1008,7 +1008,7 @@ Very much so, Doctor. When one has what one would call déjà vu, those moments 
 [02:06:01] Dr. Snow:  
 Yes, it is. Or the déjà vu often is a, in a sense, a past experience coming back, an echo of somewhere you may have been already, and you recognize it again.
 
-The kind of precognition, which is the second form, frequently comes when your mind, which at its different levels of consciousness can go outside of linear time, shoots forward to present to you an event or or a feeling, an emotion, or sometimes even a face of an individual that will be an important player in your learning process in your life.
+The kind of precognition, which is the second form, frequently comes when your mind, which at its different levels of consciousness can go outside of linear time, shoots forward to present to you an event or a feeling, an emotion, or sometimes even a face of an individual that will be an important player in your learning process in your life.
 
 [02:06:38] Caller 14 (Terry):  
 Okay, so is there...

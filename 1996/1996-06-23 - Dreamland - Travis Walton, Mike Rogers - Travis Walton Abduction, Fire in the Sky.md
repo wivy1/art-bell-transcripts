@@ -335,7 +335,7 @@ Yeah, it was about a half an hour search there, and we got ahead and jumped back
 Who was that? Was that the sheriff?
 
 [00:22:54] Mike Rogers:  
-No, it was a fellow there. I can't remember his name. Just one of the local authorities. And and he in turn called the sheriff right after we'd talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot, and the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid afraid to go back, and I let them take my truck and and take it on into town and notify girlfriends and wives and whatnot. And we we with the three, the sheriff and the other two deputy sheriffs, under sheriffs whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
+No, it was a fellow there. I can't remember his name. Just one of the local authorities. And and he in turn called the sheriff right after we'd talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot, and the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid afraid to go back, and I let them take my truck and take it on into town and notify girlfriends and wives and whatnot. And we we with the three, the sheriff and the other two deputy sheriffs, under sheriffs whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
 
 [00:24:07] Art Bell:  
 By now, since you had been back up there previously, I assume that you had more or less obscured the singular path of Travis, the footprints, by searching for him.
@@ -479,7 +479,7 @@ That that would be a natural conclusion. The brain would jump to if you were in 
 Yeah, you know, maybe there was some odor that I didn't register consciously. But anyway, you know, when I finally got clear enough to where I could see, I saw these creatures standing over me, and I just, I just went nuts. I just went hysterical immediately.
 
 [00:33:48] Art Bell:  
-All right, creatures. How can can you describe them?
+All right, creatures. How can you describe them?
 
 [00:33:53] Travis Walton:  
 Well, they looked, you know, basically humanoid in the sense of having two arms, two legs, you know, and like that. But you know, they had these large heads with no hair, these huge eyes. You know, the hardest thing to bear about the whole thing was these eyes that just seemed to just look right into me, right into the very core of me, and it just it was a way something that just was so unnerving that for a long time after the event, you know, the image of these eyes just I just couldn't shake it.
@@ -578,7 +578,7 @@ Because I felt like I was in pretty bad shape. I was struggling to catch my brea
 So you went down a hall.
 
 [00:38:44] Travis Walton:  
-Yeah, and you know, this hall curved sharply to the right, and so it was it actually curved so much that I couldn't see if they were behind me, and I really couldn't see if they were ahead of me, and I had this fear, you know, being they're all around, but probably behind me, you know. So running ahead may get me away from them, may be getting me into something worse, and it was just kind of this panic. I was torn in many ways, you know. But I just kind of lost it there for a minute and and took off running. And I went even went past an open doorway. I don't know what was in there. And oh,
+Yeah, and you know, this hall curved sharply to the right, and so it was it actually curved so much that I couldn't see if they were behind me, and I really couldn't see if they were ahead of me, and I had this fear, you know, being they're all around, but probably behind me, you know. So running ahead may get me away from them, may be getting me into something worse, and it was just kind of this panic. I was torn in many ways, you know. But I just kind of lost it there for a minute and took off running. And I went even went past an open doorway. I don't know what was in there. And oh,
 
 [00:39:20] Art Bell:  
 All right, you two hold on right there. We'll pick it up right at that point. We're headed to the bottom of the hour. My guests, Mike Rogers, Travis Walton. Their movie was Fire in the Sky, but more to the point, they've got a book, and we'll tell you how to get it. Their book is called Fire in the Sky: The Walton Experience. It's almost 400 pages, and it's very, very well documented, as this entire case is.
@@ -1094,13 +1094,13 @@ Yeah, and the change is just abrupt. You can just see it. You know, here's the g
 All right. Well, both of you have been working in timber, sort of the timber industry, cutting trees down. I take it that you've talked to some people, experts, about how this could be.
 
 [01:14:14] Mike Rogers:  
-Well, I actually I've tried. For instance, Stanton Friedman. I asked him specifically if he'd come and help conduct an investigation on this, and he declined. He said that he was too busy, and I haven't. There's other people that I've talked to that gave me various excuses. I haven't been able to find anybody yet of the right type of people. I already know what we would hear from Forest Service personnel because they know that thinning and logging produces increased growth. Of course, now their figures and what they know isn't anything like this. Not anywhere near this drastic. But I'm certain that anybody who didn't particularly believe in UFOs would would definitely come up with a natural answer for this.
+Well, I actually I've tried. For instance, Stanton Friedman. I asked him specifically if he'd come and help conduct an investigation on this, and he declined. He said that he was too busy, and I haven't. There's other people that I've talked to that gave me various excuses. I haven't been able to find anybody yet of the right type of people. I already know what we would hear from Forest Service personnel because they know that thinning and logging produces increased growth. Of course, now their figures and what they know isn't anything like this. Not anywhere near this drastic. But I'm certain that anybody who didn't particularly believe in UFOs would definitely come up with a natural answer for this.
 
 [01:14:56] Travis Walton:  
 And I have to say, I don't know what that would be, Mike, because you know it only happened to the trees right where the exactly close to where the trees were sampled
 
 [01:15:04] Mike Rogers:  
-Back in in the in the in the thickets where the trees had actually been thinned. That's another thing. See, if if this was natural in any way, it would either occur because of the logging, which means that it would the growth rings would be wider for three to four years prior to 1975 when the logging actually occurred. Not in you know, but they were never thinned. These trees in this opening were never thinned. There you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water draining off from the areas that were thinned because these trees were almost exactly on top of a ridge, and there's just no explanation for it.
+Back in in the in the in the thickets where the trees had actually been thinned. That's another thing. See, if this was natural in any way, it would either occur because of the logging, which means that it would the growth rings would be wider for three to four years prior to 1975 when the logging actually occurred. Not in you know, but they were never thinned. These trees in this opening were never thinned. There you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water draining off from the areas that were thinned because these trees were almost exactly on top of a ridge, and there's just no explanation for it.
 
 [01:15:39] Travis Walton:  
 And you go out into the surrounding areas and take other trees, and they don't show this.
@@ -1193,7 +1193,7 @@ Well, no one's ever going to get him to agree to something like that. No way. He
 Well, I mean, after the second lie detector test, even his own guy took off and left the Klass camp. Now, what does Klass say about all of this?
 
 [01:22:07] Travis Walton:  
-Well, I don't really care. You know, he spoke about me and dragged my name through the mud for years and years and years and years, and all I've come out and to do is is to speak the correct version of things and and just let the chips fall where they may. I don't have any intention of even you know caring what he has to say.
+Well, I don't really care. You know, he spoke about me and dragged my name through the mud for years and years and years and years, and all I've come out and to do is is to speak the correct version of things and just let the chips fall where they may. I don't have any intention of even you know caring what he has to say.
 
 [01:22:27] Art Bell:  
 All right, Travis. This is probably a tough one, but I'm going to try it anyway. You know, as as you told us the whole story, and then we talked about the hypnotic regression. I noticed that as we got to that part of the missing time, even now, even here, even in this conversation, your voice began to lilt. You began to not be particularly responsive. In other words, there's still something there. And Mike, I'll just ask you, Mike. Do you think Travis knows some stuff about that time, consciously or even subconsciously, that he's just not going to tell us about?
@@ -1226,7 +1226,7 @@ Well, as a matter of fact, I have decided to come out with some of that, and I g
 So you were talked to?
 
 [01:24:52] Travis Walton:  
-Yeah, more than once by people that I feel represented probably a government agency, certainly some organization that's intent on discrediting this case and and the subject in general.
+Yeah, more than once by people that I feel represented probably a government agency, certainly some organization that's intent on discrediting this case and the subject in general.
 
 [01:25:08] Art Bell:  
 All right, Travis. Somebody else wants to know what sense of these creatures, the two types, did you have? Did you have any sense that they were not wanting to harm you? In other words, trying to relax you, or did you think they were demonic or evil? What sense did you have?

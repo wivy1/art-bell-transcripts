@@ -3725,7 +3725,7 @@ Oh, that would be a miracle by our standards.
 Cleared up her speech entirely, and they gave her this blessing of these little, like little conifer leaves. That I've held them in my hands. She has a few of them left. People came and took most of them, but she has a few left, and it's still green. It's like it's fresh.
 
 [03:29:48] Art Bell:  
-People came and took most of them again. That's why we're not giving the real last name. We don't want to inflame a rush to destroy this man's privacy, and that's exactly what will happen if if we do. So I'm glad we're not doing that. I'm glad. So you actually held the leaves in your hand.
+People came and took most of them again. That's why we're not giving the real last name. We don't want to inflame a rush to destroy this man's privacy, and that's exactly what will happen if we do. So I'm glad we're not doing that. I'm glad. So you actually held the leaves in your hand.
 
 [03:30:10] Paul Coulbeck:  
 Yes, she actually has some now, and then after they told her a lot of things, and she was very comforted by this. They got up, they walked out the door, right by him, like he wasn't even there. They got into the car, drove away. He went back over to talk to her, and she was right back to the way she was before, but not unhappy about being that way because that's the way she is, and she'll tell you that when you talk to her.

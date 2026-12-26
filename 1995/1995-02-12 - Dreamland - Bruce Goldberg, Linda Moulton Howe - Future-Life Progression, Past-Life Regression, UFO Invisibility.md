@@ -173,7 +173,7 @@ In fact, I've worked with newscasters who predicted. In fact, in Past Lives, Fut
 One of the first things everybody would ask about this, Dr. Goldberg, if you can really begin to predict events, then you could predict the stock market. You could predict all kinds of financial trends and events that, frankly, could get you rich.
 
 [00:20:42] Bruce Goldberg:  
-Mm-hmm. And the answer is, you can do it. The problem here is that you have something called the laws of karma, and this is what it means. It isn't just one future. It's not like this is what I always have a problem when people tell me about their psychic readings or or some of the prognostications or even their own precognitive dreams that they have, because you're getting a frequency or an option.
+Mm-hmm. And the answer is, you can do it. The problem here is that you have something called the laws of karma, and this is what it means. It isn't just one future. It's not like this is what I always have a problem when people tell me about their psychic readings or some of the prognostications or even their own precognitive dreams that they have, because you're getting a frequency or an option.
 
 If you're not on that frequency, then the lottery number you get or the stock market reading you get is not going to be relevant to you. You have to be on the same frequency where that perception or progression is attained.
 
@@ -677,7 +677,7 @@ Okay. Now there is something about that dream that you did not deal with, or tha
 In my particular specialty, when people come to see me and have past life dreams, some of them are very violent endings. When we go through the experiences and when they learn to raise their soul's energy by what we call cleansing techniques, which they're also partially trained to use via tapes, then they no longer have the dreams. Just like Ivy in The Search for Grace, she no longer had the dreams of being murdered once she realized who Johnny was and once she was able to overcome that obsession and that attraction to him. So you need to deal with this, is what I'm saying.
 
 [01:02:42] Caller 2 (John):  
-But doctor, would would this help be like in a regression sort of hypnosis to bring out what what this memory was?
+But doctor, would this help be like in a regression sort of hypnosis to bring out what what this memory was?
 
 [01:02:50] Bruce Goldberg:  
 Sure. Absolutely, it would help you to find out what it is. But more importantly, interesting enough, that isn't even that important. What's important here is that this is a little complicated. But your soul's energy where you're functioning right now is compromised, which is why you're vulnerable to those dreams. Once you raise the soul's energy, you don't even have to understand the content. You'll automatically be able to rise above the issue, just like building up your immune system.
@@ -1257,7 +1257,7 @@ Why do we need it? You mean?
 No. Why do we leave them to begin?
 
 [01:39:37] Bruce Goldberg:  
-Well, you know, I mean, the reason is very simply I described before about the extraterrestrial concept about the idea of these light people playing around with human bodies. Unfortunately, human nature, being what it is, has a tendency to kind of like do things that it's not supposed to do. And if you look around with pollution of the environment and and all kinds of medical things and using drugs, abusing drugs, we simply have a tendency to kind of like go astray.
+Well, you know, I mean, the reason is very simply I described before about the extraterrestrial concept about the idea of these light people playing around with human bodies. Unfortunately, human nature, being what it is, has a tendency to kind of like do things that it's not supposed to do. And if you look around with pollution of the environment and all kinds of medical things and using drugs, abusing drugs, we simply have a tendency to kind of like go astray.
 
 [01:40:03] Art Bell:  
 All right. Put another way, a short way, free will.

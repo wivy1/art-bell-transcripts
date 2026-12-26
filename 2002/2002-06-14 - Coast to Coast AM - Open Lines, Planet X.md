@@ -101,7 +101,7 @@ You think he'd get religion?
 Well, without knowing him personally, I couldn't say that. But I think his survival instinct would kick in.
 
 [00:27:49] Art Bell:  
-All right. Well, maybe, but again, Sean says that's what he'd do. He's being honest here. He said, "I'd rape and pillage," and you know damn well there would be a percentage of people. It would be interesting to know how many, wouldn't it? That would would be the rapers and the pillagers. And I appreciate the honest response, by the way, Sean, because most people are going to say other things. You know, I would I would find God and be with God. I would be with my family. I would do this, do that. Well, there's a certain percentage of people out there that wouldn't do any of that. You know, they'd get real active, and that's that's why they wouldn't tell anybody. I'm sure of it. I mean, I'm just sure of it. Wildcard line, you're on the air. Hello.
+All right. Well, maybe, but again, Sean says that's what he'd do. He's being honest here. He said, "I'd rape and pillage," and you know damn well there would be a percentage of people. It would be interesting to know how many, wouldn't it? That would be the rapers and the pillagers. And I appreciate the honest response, by the way, Sean, because most people are going to say other things. You know, I would I would find God and be with God. I would be with my family. I would do this, do that. Well, there's a certain percentage of people out there that wouldn't do any of that. You know, they'd get real active, and that's that's why they wouldn't tell anybody. I'm sure of it. I mean, I'm just sure of it. Wildcard line, you're on the air. Hello.
 
 [00:28:34] Caller 2:  
 Good evening. How are you this evening?
@@ -389,7 +389,7 @@ Well, now your friend is a thinking guy. Okay. You know, if they've really got t
 The other thing, on a serious note, is I, you know, they've got all the calculations. It's going to reverse the poles. It's going to do this. It's going to do that. Yep. It may scare the bejesus out of everybody, only to find out that maybe six, seven out of ten people survive. And people like me that are a mile and a half from the Atlantic Ocean, you know, will be underwater. But maybe it won't be as bad. But it'll sure be sure be a revelation. People will got get religion, and it would really, you know, wreck us. It would almost look like the end days that you see in the Bible.
 
 [00:40:54] Art Bell:  
-And so, how do you think the majority of the population would would react? You think they'd get religion?
+And so, how do you think the majority of the population would react? You think they'd get religion?
 
 [00:41:00] Caller 6 (Larry):  
 It would be a mess because you forget it's not just our government. There's enough independent astronomers that this thing would leak, and it would be a problem. We, yes, I do think that people would have to move to a higher plane.
@@ -536,7 +536,7 @@ And I think if the Kokomo Hum is really the government digging underground holes
 Burrowing in, right?
 
 [00:52:07] Caller 9 (Cheryl):  
-Exactly. The gentleman that mentioned Father Malachi. Yes. I have listened to you for a number of years and remember, you know, his conversations with you, and I hope you've kept all those tapes because I think you can can look back at some of the things he said. And when the third secret of Fátima came up, it was clear that it was a deeply disturbing thing to him, and you could almost sense that he wanted to be able to tell you and your public what it was truly about, but you know he said that he could not.
+Exactly. The gentleman that mentioned Father Malachi. Yes. I have listened to you for a number of years and remember, you know, his conversations with you, and I hope you've kept all those tapes because I think you can look back at some of the things he said. And when the third secret of Fátima came up, it was clear that it was a deeply disturbing thing to him, and you could almost sense that he wanted to be able to tell you and your public what it was truly about, but you know he said that he could not.
 
 [00:52:39] Art Bell:  
 I know. Do you remember when he said there was deep corruption and evil within the Catholic Church?
@@ -1840,7 +1840,7 @@ Office talk,
 Office talk at NASA about Planet X?
 
 [01:52:47] Caller 25 (Mary):  
-Well, not so much like we're talking about the end of the world, but you do hear them talking about planets that may may be out there. Whether it's an asteroid, and they did notice one that was big. But I started out there in ninety nine, and I was just a contractor. And since December, I've been home with my grandchildren, helping my daughter with them. But as time goes by, you just start putting little pieces together. Well, if it was so, if the government was going to hide it, why would people be talking about it? That they had labeled it as a number at that time, Nebulan, or I can't remember the name. That they talked about this one planet that was way out there, that they just you know they knew what it was, but they weren't saying it was like Planet X. They called it another name. I think it's on the internet. I want to say Nebulan, or I can't remember the name of it. But I just try to keep an open mind about it. And it's in my grandchildren. I've got one a little girl that's four and a grandson that's three. And they're and it's funny that you know how animals have a keen instinct.
+Well, not so much like we're talking about the end of the world, but you do hear them talking about planets that may be out there. Whether it's an asteroid, and they did notice one that was big. But I started out there in ninety nine, and I was just a contractor. And since December, I've been home with my grandchildren, helping my daughter with them. But as time goes by, you just start putting little pieces together. Well, if it was so, if the government was going to hide it, why would people be talking about it? That they had labeled it as a number at that time, Nebulan, or I can't remember the name. That they talked about this one planet that was way out there, that they just you know they knew what it was, but they weren't saying it was like Planet X. They called it another name. I think it's on the internet. I want to say Nebulan, or I can't remember the name of it. But I just try to keep an open mind about it. And it's in my grandchildren. I've got one a little girl that's four and a grandson that's three. And they're and it's funny that you know how animals have a keen instinct.
 
 [01:53:58] Art Bell:  
 Yes,

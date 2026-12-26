@@ -2060,7 +2060,7 @@ Yeah. Most, like I said, most of the white hat hackers. I mean, even they have t
 You mean they have not upheld their promises?
 
 [02:22:28] Kevin Mitnick:  
-Well, what? I even know about five or six of them that are convicted felons. You know, they were convicted of computer-related crimes, but they simply do not disclose that to get the certification. But the truth of the matter is, a lot of people that are from the old school, and I don't mean hackers in the sense of writing worms and viruses and stealing credit card numbers and and in doing really malicious stuff. But I'm purely talking in the sense of unauthorized access.
+Well, what? I even know about five or six of them that are convicted felons. You know, they were convicted of computer-related crimes, but they simply do not disclose that to get the certification. But the truth of the matter is, a lot of people that are from the old school, and I don't mean hackers in the sense of writing worms and viruses and stealing credit card numbers and in doing really malicious stuff. But I'm purely talking in the sense of unauthorized access.
 
 [02:22:55] Art Bell:  
 Mm-hmm.
@@ -2309,7 +2309,7 @@ So so that way, the only threat is for denial of service attacks, and that's whe
 All right. Take care. I use a virtual private network myself for certain things, Kevin. So it's fairly secure.
 
 [02:31:10] Kevin Mitnick:  
-Yeah, yeah, yeah, yeah. I think it would would do the job. There's there there have been vulnerabilities identified with different types of implementations. I don't know what yours is, but it certainly raises the bar.
+Yeah, yeah, yeah, yeah. I think it would do the job. There's there there have been vulnerabilities identified with different types of implementations. I don't know what yours is, but it certainly raises the bar.
 
 [02:31:22] Art Bell:  
 On top of that, of course, it's virtually always connected. Right now, in my case, so

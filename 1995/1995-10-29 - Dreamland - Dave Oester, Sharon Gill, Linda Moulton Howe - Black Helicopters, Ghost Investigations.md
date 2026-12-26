@@ -657,7 +657,7 @@ No, all right, I'll tell you a story in a moment. You two stand by, my guests, D
 We're talking about ghosts, and again, it is very important. And I take a very serious approach to this topic because I believe there is something to it, as I believe there is something to an afterlife. And this is one method, and I particularly enjoy these two because they're doing actual measurements and finding actual differences in magnetic flux fields, and they're finding it in photography and all the rest of it. It's a hands-on kind of thing. Dave and Sharon, is that the way you decided to follow this as a hands-on kind of operation?
 
 [00:50:57] Dave Oester:  
-Yes. When we got into it, first. Is now the idea of writing about ghosts and, and folklore taking place? I kind of got attracted into. I started collecting. We got curious because, like you said before, if a ghost is real of life after death? We tried to eliminate as much as we could that could be explained by, by, for example, if you're on medication and you see something.
+Yes. When we got into it, first. Is now the idea of writing about ghosts and folklore taking place? I kind of got attracted into. I started collecting. We got curious because, like you said before, if a ghost is real of life after death? We tried to eliminate as much as we could that could be explained by, by, for example, if you're on medication and you see something.
 
 [00:51:21] Art Bell:  
 Right.
@@ -1096,7 +1096,7 @@ In some cases there may not be. They're unseen entities, or unseen the twilight 
 Well, might it not, though, depend on your perspective as an individual? Let us say you have an experience and you see an entity. Some people might come away from that and say, "I saw an alien. I saw something not of Earth." And another person might come back and say, "Well, I saw a ghost, or I saw Aunt Mary, or my grandmother, or whatever."
 
 [01:21:37] Sharon Gill:  
-Absolutely, it is all a matter of a person's perspective, because we have stories of a very protective entities who've taken care of children, and yet some people would, would label them as guardian angels.
+Absolutely, it is all a matter of a person's perspective, because we have stories of a very protective entities who've taken care of children, and yet some people would label them as guardian angels.
 
 [01:21:57] Dave Oester:  
 And yet you have others like this, like this energy vortex. Was that your picture of?

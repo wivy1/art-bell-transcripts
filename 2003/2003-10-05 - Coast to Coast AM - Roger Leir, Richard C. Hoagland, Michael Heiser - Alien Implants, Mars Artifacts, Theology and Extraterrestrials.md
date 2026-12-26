@@ -704,7 +704,7 @@ Damaged, right? In other words, the face.
 Well, no, that was the general consensus. Remember.
 
 [00:53:00] Art Bell:  
-Well, I mean, just kind of a general consensus. If if you imagined the face to be whole and complete, then you would look at the areas that we're now looking at as kind of damaged areas. Who knows, meteorites, whatever it is that did damage to the face originally, if you buy the fact that it was a full face at one time, these were then the damaged areas.
+Well, I mean, just kind of a general consensus. If you imagined the face to be whole and complete, then you would look at the areas that we're now looking at as kind of damaged areas. Who knows, meteorites, whatever it is that did damage to the face originally, if you buy the fact that it was a full face at one time, these were then the damaged areas.
 
 [00:53:21] Richard C. Hoagland:  
 Well, all right. When the 2001 image came out a couple years ago, the famous full face image,
@@ -2452,7 +2452,7 @@ Well, all right, one might ask.
 You have a guy named McCanney on the other night.
 
 [02:26:43] Art Bell:  
-Yes, one might ask though that if if all that's true, then how come they're dead?
+Yes, one might ask though that if all that's true, then how come they're dead?
 
 [02:26:48] Richard C. Hoagland:  
 Ah, because in the theological plan,
@@ -2572,7 +2572,7 @@ Well, I'll speak for the the Christian community.
 Sure.
 
 [02:33:27] Michael Heiser:  
-I think that the Christian community needs to be exposed again to what Richard's doing, and I don't want to misrepresent Dr. Ross or the Paul Nelson, our other speaker. I mean, they're going to be skeptical about extraterrestrial life from a scientific perspective, but if Richard's model is correct, especially the hyperdimensional, the mathematics, and all that, that screams intelligent design, and the church needs to be confronted with that, with reality. If this is reality, the church needs to be confronted with that, and I think slowly, it will acclimate. It will. It will. The mind will become open. God will come out of the box as God has done many times within the church, and people will start to think about it and see. Theologians, pastors, whatnot, will start wrestling with this and articulating for the laity that theism can sustain this, and this is you know just one of those things. It's exciting. It means something, but theism can can sustain this, so I think it's just a gradual educational process and thinking through the issues. But again, there are some you know non-negotiables. The whole the whole creative aspect.
+I think that the Christian community needs to be exposed again to what Richard's doing, and I don't want to misrepresent Dr. Ross or the Paul Nelson, our other speaker. I mean, they're going to be skeptical about extraterrestrial life from a scientific perspective, but if Richard's model is correct, especially the hyperdimensional, the mathematics, and all that, that screams intelligent design, and the church needs to be confronted with that, with reality. If this is reality, the church needs to be confronted with that, and I think slowly, it will acclimate. It will. It will. The mind will become open. God will come out of the box as God has done many times within the church, and people will start to think about it and see. Theologians, pastors, whatnot, will start wrestling with this and articulating for the laity that theism can sustain this, and this is you know just one of those things. It's exciting. It means something, but theism can sustain this, so I think it's just a gradual educational process and thinking through the issues. But again, there are some you know non-negotiables. The whole the whole creative aspect.
 
 [02:34:44] Art Bell:  
 Yes, it's the non-negotiables.

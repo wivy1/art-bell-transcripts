@@ -1283,7 +1283,7 @@ Yes.
 I have a feeling that a significant UFO event is going to happen next year. That's going to be probably at an outdoor sporting event or something that's going to involve a large group of people, possibly you know, there's going to be media there, and possibly some sort of a government or political function of some sort that'll be held outdoors, where it's going to be something that's going to be real hard to avoid or real hard to say.
 
 [01:43:05] Art Bell:  
-You know, having said that, that that would be such an interesting thing if, you know, pick on the Super Bowl. Why not? If if a UFO buzzed the Super Bowl and all the networks got you know close-up shots of it, and there was no question about it, how do you think this country and, in fact, the world would react?
+You know, having said that, that that would be such an interesting thing if, you know, pick on the Super Bowl. Why not? If a UFO buzzed the Super Bowl and all the networks got you know close-up shots of it, and there was no question about it, how do you think this country and, in fact, the world would react?
 
 [01:43:25] Caller 31 (Bill):  
 Well, I think it'd be pretty tough to, you know, to slide that one under the rug you know, and to swamp gas it, yeah.

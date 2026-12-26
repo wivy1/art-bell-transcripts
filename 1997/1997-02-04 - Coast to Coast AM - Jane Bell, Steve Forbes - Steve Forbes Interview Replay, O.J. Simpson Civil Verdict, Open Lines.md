@@ -3237,7 +3237,7 @@ Or or not, and also I think that guns should be should have have to have safety 
 All right, well yeah, that's right. They're called safeties. They have them.
 
 [02:17:55] Caller 50:  
-Yeah, I think that you should have to have some type of a key or a code or or something or voice command.
+Yeah, I think that you should have to have some type of a key or a code or something or voice command.
 
 [02:18:00] Art Bell:  
 The trouble trouble with that is, thank you. That if you need a gun, you need it quickly, and some sort of key or lock. I can't imagine fumbling around with that in the dark when you're trying to use a gun to defend your life. With regard to concealed weapons, putting a little advertisement on the outside of your car, or a decal on your butt, whatever the case would be, sort of defeats the idea of a concealed weapon. The idea of a concealed weapon is that it remain concealed so as to not disturb the public. A wild card line. You're on the air. Hello.

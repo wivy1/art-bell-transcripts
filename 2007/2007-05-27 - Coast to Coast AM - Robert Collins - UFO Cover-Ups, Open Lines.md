@@ -2139,7 +2139,7 @@ Right.
 You know, so basically, you know, if they wanted, you know, an end to it, it would be ending. You know, the Iraqi people are smart enough to take care of themselves. They've done it for a long time.
 
 [02:15:16] Art Bell:  
-Well, you know what I think. I think if we actually just up and pulled out, which I suppose could eventually occur, if public sentiment turns against the war enough, we could do that. We could pull out. We could do a Vietnam. We could just pull out. I think that Iraq would quickly degenerate first into a warlord kind of thing, with the various factions fighting each other, and then with that pretext of the instability, Iran would would quickly move to take over politically, and I I think that's how it would go, and that's one of the reasons we're not going to leave. East of the Rockies, You're on the air.
+Well, you know what I think. I think if we actually just up and pulled out, which I suppose could eventually occur, if public sentiment turns against the war enough, we could do that. We could pull out. We could do a Vietnam. We could just pull out. I think that Iraq would quickly degenerate first into a warlord kind of thing, with the various factions fighting each other, and then with that pretext of the instability, Iran would quickly move to take over politically, and I I think that's how it would go, and that's one of the reasons we're not going to leave. East of the Rockies, You're on the air.
 
 [02:15:59] Caller 33:  
 I'm on the air right now.

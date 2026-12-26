@@ -141,7 +141,7 @@ I think my experience now, after being in this field for 15 years and meeting so
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
 
 [00:12:08] Gordon-Michael Scallion:  
-I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our brothers and sisters, then I think it flourishes. It kind of blossoms.
+I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our brothers and sisters, then I think it flourishes. It kind of blossoms.
 
 [00:13:18] Art Bell:  
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
@@ -525,7 +525,7 @@ Yes,
 That's what this is, Gordon?
 
 [00:51:34] Gordon-Michael Scallion:  
-No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of the biblical work or or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see it just of the future. I see it of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
+No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of the biblical work or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see it just of the future. I see it of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
 
 I just got back from Egypt, where I learned all about the Great Pyramid of the Sphinx, what's going on, and why that's probably the most important thing in 1995 that's about to happen.
 
@@ -533,7 +533,7 @@ I just got back from Egypt, where I learned all about the Great Pyramid of the S
 What what is going to happen there?
 
 [00:52:32] Gordon-Michael Scallion:  
-There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the site there, the structure, is much older than than anybody could could imagine. And it's also going to have prophecies for our days, for the years, for the nineties, literally up to the year 1998. So we're going to have prophecies for our times.
+There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the site there, the structure, is much older than than anybody could imagine. And it's also going to have prophecies for our days, for the years, for the nineties, literally up to the year 1998. So we're going to have prophecies for our times.
 
 Plus, we're going to have a record of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and we've gone through Earth changes before.
 
@@ -559,7 +559,7 @@ The one that I've been predicting for two years to watch for to signal this begi
 What, what advice would you have for people? And there are massive numbers of people affected by your immediate predictions. Really, all of us, but in the most affected areas, Gordon. What advice would you give them? They're listening.
 
 [00:56:16] Gordon-Michael Scallion:  
-The some of the things that that I'm saying are, you know, people will will hear this one of two ways. They'll either hear it and immediately go into a denial, and and other people will hear it and panic, and then another group will hear it and want to know what we can do. Should I pull up my stakes and move? Should I do this and that?
+The some of the things that that I'm saying are, you know, people will hear this one of two ways. They'll either hear it and immediately go into a denial, and and other people will hear it and panic, and then another group will hear it and want to know what we can do. Should I pull up my stakes and move? Should I do this and that?
 
 [00:56:38] Art Bell:  
 I guess I'm asking, representing that group, and asking.
@@ -598,7 +598,7 @@ Gordon. Short on time, you have a newsletter. All of these predictions and much 
 [01:00:10] Gordon-Michael Scallion:  
 The easiest way is that you can call our eight hundred number between nine o'clock and five o'clock Eastern time, and that's one eight hundred matrix three one eight hundred six two eight seven four nine three one in a matrix three.
 
-Or they can write for a free information package from our institute, and they can write to Matrix P. O. Box three three six Chesterfield, New Hampshire, oh three four four three, and either one will will get some information out your way.
+Or they can write for a free information package from our institute, and they can write to Matrix P. O. Box three three six Chesterfield, New Hampshire, oh three four four three, and either one will get some information out your way.
 
 [01:00:53] Art Bell:  
 That is where you are, is in New Hampshire.
@@ -856,7 +856,7 @@ But we know that we live in a an earthquake zone that is overdue for major quake
 Yes,
 
 [01:26:14] Michael Lindemann:  
-Because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
+Because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
 
 On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can corroborate going back close to a billion years in terms of what we know about the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
 
@@ -972,7 +972,7 @@ We are in a time of great uncertainty in our own country. We are in a so-called 
 Michael, aren't we in a way as we propose the $40 billion in loan guarantees to Mexico, aren't we a kind of a fork in the road with nationalism going down one road and internationalism going down the other? Isn't it finally to the point where economics is forcing the hand of politics in the international arena?
 
 [01:40:44] Michael Lindemann:  
-Well, that is certainly one thing that is occurring, without a doubt. And of course, anyone who looks at the international side knows that they're trying, they're doing everything they possibly can to cobble together an international economic order, bringing down tariffs if they can, having more universal currency, currencies and currency exchanges, and an interlocking of currencies so that no one country can can go into a tailspin the way Brazil did some years ago, the way Mexico is today, all of that is very much part of the economic order that is emerging at this time.
+Well, that is certainly one thing that is occurring, without a doubt. And of course, anyone who looks at the international side knows that they're trying, they're doing everything they possibly can to cobble together an international economic order, bringing down tariffs if they can, having more universal currency, currencies and currency exchanges, and an interlocking of currencies so that no one country can go into a tailspin the way Brazil did some years ago, the way Mexico is today, all of that is very much part of the economic order that is emerging at this time.
 
 At the same time, there are powerful nationalistic forces, and this is one of the things that threatens to tear the world apart.
 

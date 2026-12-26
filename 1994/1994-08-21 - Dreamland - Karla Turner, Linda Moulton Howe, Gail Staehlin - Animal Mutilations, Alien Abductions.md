@@ -568,7 +568,7 @@ I think it may be one of those ironic accidents. And again, I'm theorizing. You'
 All right. Well, that's fair enough. All right. We are at the top of the hour, so hold your response if you would, please. We'll be back to Dr. Karla Turner, who's coming to us from rural Arkansas, and we'll talk more about abductions next. This is Dreamland.
 
 [00:41:59] Karla Turner:  
-That's just not fitting. The boxes are very limited. One thing we have to be committed to is, I think, researching the widest possible body of data, instead of being very selective because of personal biases or personal preconceptions about what we're going to consider. But the problem is, when you put it in the box, you don't have a good fit. If, if what's going on here were known to someone, it would be worth the rest of the world's attention, certainly, to know what the answers might be. I don't have any.
+That's just not fitting. The boxes are very limited. One thing we have to be committed to is, I think, researching the widest possible body of data, instead of being very selective because of personal biases or personal preconceptions about what we're going to consider. But the problem is, when you put it in the box, you don't have a good fit. If what's going on here were known to someone, it would be worth the rest of the world's attention, certainly, to know what the answers might be. I don't have any.
 
 We were talking about theories while ago. Certainly, everybody's got a theory. I would like to comment on something you did say earlier, though, about perhaps these creatures might have been our creators.
 
@@ -1080,7 +1080,7 @@ All right, I wouldn't think it would be our technology. What do you think, Dr. T
 [01:17:00] Karla Turner:  
 No, I certainly don't. I think, for instance, what I see is an individual responses to the phenomenon.
 
-I see people waking up to some of the illusions while they're still in the experience, but they're not doing it through technology. This is a one-at-a-time thing that I'm seeing happen, and yet it has an effect, a ripple effect through society's thinking and perceptions and and acceptances. I don't think it's because our technology has perceived new things, but it has shown us at least that we're able through other ways than the primitive five senses we know to make perceptions.
+I see people waking up to some of the illusions while they're still in the experience, but they're not doing it through technology. This is a one-at-a-time thing that I'm seeing happen, and yet it has an effect, a ripple effect through society's thinking and perceptions and acceptances. I don't think it's because our technology has perceived new things, but it has shown us at least that we're able through other ways than the primitive five senses we know to make perceptions.
 
 Now, if we suddenly develop the the for instance, the visual ability to see the ultraviolet and the infrared spectrum with our own eyes,
 
@@ -1613,7 +1613,7 @@ But they had found out there was a natural phenomenon in the south of Germany in
 So like, there's natural phenomena seeming to go on without any particular cause. But if someone is kind of research this type of thing, they might be able to manipulate it down to a level where, you know, they can just kind of tune into a certain frequency.
 
 [01:50:20] Karla Turner:  
-Well, it also may, may be one of the functions of the implants. Some people, well, we don't know what they are, so people hypothesize, and some think they're monitoring and tracking devices. Others think, others think that they are devices to monitor some bodily system or function. We have some evidence also that they are used to control in a number of ways the person with whom - in whom they're implanted.
+Well, it also may be one of the functions of the implants. Some people, well, we don't know what they are, so people hypothesize, and some think they're monitoring and tracking devices. Others think, others think that they are devices to monitor some bodily system or function. We have some evidence also that they are used to control in a number of ways the person with whom - in whom they're implanted.
 
 [01:50:43] Art Bell:  
 All right, doctor, we have one last break. Hold on just a moment. We'll be right back to you. My guest is Doctor Karla Turner. This is Dreamland.

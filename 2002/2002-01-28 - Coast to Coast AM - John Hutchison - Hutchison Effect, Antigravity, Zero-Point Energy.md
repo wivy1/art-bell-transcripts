@@ -1579,7 +1579,7 @@ Okay.
 Very good question. They have to be very precisely put in a geometric patterns.
 
 [01:23:05] Art Bell:  
-Yeah, is there a way you can describe distances or or the exact patterns they're in or how far apart they are?
+Yeah, is there a way you can describe distances or the exact patterns they're in or how far apart they are?
 
 [01:23:14] John Hutchison:  
 Actually within... Okay, how far apart they would be? Perhaps maximum three feet.
@@ -2140,7 +2140,7 @@ Okay,
 They would operate all equipment on the outside. I would had proper grounding and shielding. You need that here where you get too many X-rays and other odd types of things that would happen.
 
 [01:46:08] Caller 11:  
-Okay, so it's safe to assume that a human form anywhere even you know near the equipment would would suffer probably irreparable damage. Correct.
+Okay, so it's safe to assume that a human form anywhere even you know near the equipment would suffer probably irreparable damage. Correct.
 
 [01:46:21] John Hutchison:  
 I would probably think yes. Yeah, because everybody was cautious and would you know would seal the area off, and if it was media, they would be cautious. And if it was control experiments, they're cautious. And

@@ -2081,7 +2081,7 @@ Yeah, I had a question for your guest. All this monitoring of phones, email, it 
 Yes. You know, this really is not a good thing. You know, maybe it does some good with terrorists and things like that, but where does stop?
 
 [01:57:46] Art Bell:  
-Well, probably at your doorstep. I mean, that's what you've got to come to terms with here, I guess. Stop at your doorstep and and down your chimney and through your walls.
+Well, probably at your doorstep. I mean, that's what you've got to come to terms with here, I guess. Stop at your doorstep and down your chimney and through your walls.
 
 [01:57:57] John A. Nolan:  
 Well, I guess one way that you can look at it is you you can be happy that it's 16 years late. Oh well, that's just great. No, in actuality, what we're talking about the the nineteen eighty four in its in its most actually the drastic level is that it really was intrusive. It was in every room of every house, and it was in every situation, and and Big Brother really did control and even influenced your thoughts. Obviously, we don't have an administration these days that's trying to influence the thoughts of people.
@@ -2595,7 +2595,7 @@ Yeah, exactly, and so that's the major disincentive is is the getting caught par
 You and I talked about something on the air, off the air, briefly before we went on, and because I was talking about the weather. I mean, they're having you know like tornadoes and Wisconsin. We are having weather that is outrageously wrong. 80s along the east coast in winter. I mean, just a full blown tornado season all winter long in the American South. It's been blanking believable, and you had a comment or two about that. You want to?
 
 [02:21:02] John A. Nolan:  
-Yeah, I and frankly, I only know on the periphery. I don't even know that I know. I know. I know that I've been told by people who claim to have knowledge of some advanced climatological research and and applications of some of the research done by various countries in order to wreak havoc with another country's crops, for example, in a particular
+Yeah, I and frankly, I only know on the periphery. I don't even know that I know. I know. I know that I've been told by people who claim to have knowledge of some advanced climatological research and applications of some of the research done by various countries in order to wreak havoc with another country's crops, for example, in a particular
 
 [02:21:33] Art Bell:  
 Year. Weather wars. Do you remember? I know you do because we talked about the Russians actually publicly offered to put out the terrible fires in Southeast Asia that were raging.

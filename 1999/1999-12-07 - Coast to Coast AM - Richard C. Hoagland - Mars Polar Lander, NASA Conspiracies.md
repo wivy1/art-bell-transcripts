@@ -364,7 +364,7 @@ Yeah.
 With all the various maneuvers and commands, they would have sent the spacecraft from the time it left Earth until it prepared to enter Mars orbit. Hopefully, wouldn't they have had? Wouldn't they have? In other words, if you had two separate systems going on, would you not have had the problem crop up long before you were ready to insert into orbit.
 
 [00:31:33] Richard C. Hoagland:  
-Absolutely, and this is one of the things we pointed out in one of our postings on the Enterprise website. Really? And oh yeah, yeah. I mean, we've been looking at this, and we actually the conversion between metric and and imperial something like two and a half to one. So the error would have gotten bigger and bigger and bigger and bigger. Yeah. And the JPL analysis claimed that they saw a divergence at the end, but decided to dismiss it and not risk a fifth midcourse correction. And that's why they lost it. Well, this let me let me finish what Lisa says. Sure, yes, please. Something is very fishy. I had never been suspicious before about the Mars missions, but after seeing the complete despair and exasperation of this poor man. I am now convinced that a major cover-up is in the works. I don't want to reveal my friend's identity because I believe he may fear for his job. I can say, however, that he would certainly be in a position to know. And then she just signs it, Lisa in Denver.
+Absolutely, and this is one of the things we pointed out in one of our postings on the Enterprise website. Really? And oh yeah, yeah. I mean, we've been looking at this, and we actually the conversion between metric and imperial something like two and a half to one. So the error would have gotten bigger and bigger and bigger and bigger. Yeah. And the JPL analysis claimed that they saw a divergence at the end, but decided to dismiss it and not risk a fifth midcourse correction. And that's why they lost it. Well, this let me let me finish what Lisa says. Sure, yes, please. Something is very fishy. I had never been suspicious before about the Mars missions, but after seeing the complete despair and exasperation of this poor man. I am now convinced that a major cover-up is in the works. I don't want to reveal my friend's identity because I believe he may fear for his job. I can say, however, that he would certainly be in a position to know. And then she just signs it, Lisa in Denver.
 
 [00:32:33] Art Bell:  
 Yeah.
@@ -1697,7 +1697,7 @@ Okay.
 second question. I want to see if I understand your theory correctly. Adolf Hitler accidentally stumbled across an ancient secret that the Masons have been protecting all these centuries, and they've been fighting ever since for control of the secret. Somewhere along the way, with Pentagon, after the Viking found the pictures on Mars, have been wiping out satellites in order to go up, excavate, catalog, and destroy the evidence before any of us find out what the secret is. That close?
 
 [02:08:39] Richard C. Hoagland:  
-I would say that's a variant of the truth. It could could have a lot of of you know accuracy to it. What you have to understand is that there are two space programs. It's very clear now from the NASA videos, particularly the STS eighty that I you know gave art years ago.
+I would say that's a variant of the truth. It could have a lot of of you know accuracy to it. What you have to understand is that there are two space programs. It's very clear now from the NASA videos, particularly the STS eighty that I you know gave art years ago.
 
 [02:08:56] Art Bell:  
 Oh yes.

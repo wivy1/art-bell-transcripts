@@ -310,7 +310,7 @@ I don't know how far out you want to go with this.
 Not very. What I really want to know about is is time travel.
 
 [00:18:52] Fred Bell:  
-Yeah. Well, we're working on it here, you know. Now, now, if you were to, for example, get into a Pleiadian spaceship, and I'm sure you your listeners are probably familiar with some of the Pleiadian photos that have been taken by Billy Meier and and the talk about Pleiadian ships, and you were to go into one of some ship that's capable of going the fastest speed of light and beyond. Basically, what would happen as you accelerate up toward the speed of light and beyond?
+Yeah. Well, we're working on it here, you know. Now, now, if you were to, for example, get into a Pleiadian spaceship, and I'm sure you your listeners are probably familiar with some of the Pleiadian photos that have been taken by Billy Meier and the talk about Pleiadian ships, and you were to go into one of some ship that's capable of going the fastest speed of light and beyond. Basically, what would happen as you accelerate up toward the speed of light and beyond?
 
 [00:19:23] Art Bell:  
 Yes.
@@ -376,7 +376,7 @@ You see what I mean? But I actually was able to do that, and it was it it caused
 Other words, there is not a future in this timeline until we create it.
 
 [00:23:46] Fred Bell:  
-Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
+Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
 
 [00:24:28] Art Bell:  
 Why why have you not tried to go to the past?
@@ -951,7 +951,7 @@ From Philadelphia,
 Yes, right. But what did you think that you were doing in Michigan?
 
 [00:57:27] Fred Bell:  
-I didn't really know. I mean, I was young, and here I'm a young kid. I was a student, you know. The transistor had just been invented, so I was playing with that, and you know, we hadn't wasn't being used practically, so I was just learning stuff. You know, we were in 1954. We were hooking oscilloscopes up to our heads and and putting electrodes on our brains and and playing with our brain waves. I mean, where's that coming from? In you know, 1954, when I'm just a kid, I don't know where it was. At that time, I didn't know what I was going to be. And later in life, I just knew I had to have my hands into everything. And my dad also is a scientist. He brought the London Bridge over and put it in Havens New City. He invented the alternator.
+I didn't really know. I mean, I was young, and here I'm a young kid. I was a student, you know. The transistor had just been invented, so I was playing with that, and you know, we hadn't wasn't being used practically, so I was just learning stuff. You know, we were in 1954. We were hooking oscilloscopes up to our heads and and putting electrodes on our brains and playing with our brain waves. I mean, where's that coming from? In you know, 1954, when I'm just a kid, I don't know where it was. At that time, I didn't know what I was going to be. And later in life, I just knew I had to have my hands into everything. And my dad also is a scientist. He brought the London Bridge over and put it in Havens New City. He invented the alternator.
 
 [00:58:06] Art Bell:  
 Wait a minute! Wait a minute! Your dad did that?
@@ -3109,7 +3109,7 @@ Hi. This is Joe. And I had to turn down my radio.
 Hi, Joe.
 
 [02:36:01] Caller 33 (Joe):  
-Just want to say that the reason that I listen to the show is because there's no-it's an uppity show. Nobody wants to listen to this crap and this politics about everybody, you know, sad things and and people putting everybody down. I like to listen to people that are talking about positive things, like Gil Gross and you and Bruce Williams and things that make you happy. And the show keeps me interesting. And for all the other truck drivers, I do like to say that.
+Just want to say that the reason that I listen to the show is because there's no-it's an uppity show. Nobody wants to listen to this crap and this politics about everybody, you know, sad things and people putting everybody down. I like to listen to people that are talking about positive things, like Gil Gross and you and Bruce Williams and things that make you happy. And the show keeps me interesting. And for all the other truck drivers, I do like to say that.
 
 [02:36:27] Art Bell:  
 All right, we'll get back to more truckers in a moment. We're going to do that through the top of the hour. All right, I'm just trying to prove a point, and I think I'm doing it very well. Let me continue through the top of the hour. First time caller line, you're on the air. Hello.

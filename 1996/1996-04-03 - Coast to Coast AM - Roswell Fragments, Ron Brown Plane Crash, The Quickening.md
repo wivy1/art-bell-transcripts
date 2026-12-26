@@ -999,7 +999,7 @@ Yes, that's right. It must seem a world away to you, and I'm sure you're glad yo
 Ah, yeah, yeah. I mean, the people down here they're so peaceful. The only thing they have I've ever seen anybody shoot at one another, at least on this island, is empty beer bottles. Oh, and coconuts.
 
 [01:20:15] Art Bell:  
-And coconuts, huh? All right, my friend. Well, listen, you feel free to call any time and and chime in as you would.
+And coconuts, huh? All right, my friend. Well, listen, you feel free to call any time and chime in as you would.
 
 [01:20:23] Caller 14 (Bob):  
 Okay, well, you're getting in pretty good down here in Belize, and it's nice to hear you on a telephone receiver. I don't have to keep wiggling you around to keep picking you up. Keep good at work.
@@ -1059,7 +1059,7 @@ I see.
 If you want to stay home, it don't cost nothing.
 
 [01:22:34] Art Bell:  
-So you just stay in your three by three room and and look at the walls.
+So you just stay in your three by three room and look at the walls.
 
 [01:22:39] Caller 16:  
 Well, I live on the prairie. I can look at everything I want to look at.

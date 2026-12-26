@@ -580,7 +580,7 @@ Well, yeah, I guess that you know when when I said that prayer in the past when 
 Well, better he should get it than the other
 
 [01:07:25] Albert Taylor:  
-Guys. Right. He's going to get it anyway. That that particular prayer I think kind of comes from fear. But see, you don't have to necessarily. In my case, and a lot of other people and students that I've had, you don't have to pray at all. I mean, I recommend prayer. Don't get me wrong, but you don't have to do it to pray for protection because you are protected. No matter if you pray for it not. As a matter of fact, what you are doing is you're a child going out into a schoolyard and there is a teacher or or a guide if you want to call it. They're looking after you. No matter even if you try to hurt yourself, there's someone there to help you.
+Guys. Right. He's going to get it anyway. That that particular prayer I think kind of comes from fear. But see, you don't have to necessarily. In my case, and a lot of other people and students that I've had, you don't have to pray at all. I mean, I recommend prayer. Don't get me wrong, but you don't have to do it to pray for protection because you are protected. No matter if you pray for it not. As a matter of fact, what you are doing is you're a child going out into a schoolyard and there is a teacher or a guide if you want to call it. They're looking after you. No matter even if you try to hurt yourself, there's someone there to help you.
 
 [01:08:05] Art Bell:  
 Well, having said that, before the top of the hour, we never. You know, I'm coming back to it. I said, did you ever have a bad experience? And you said yes. And you said, but it was my own fault. So tell us about that, please.
@@ -1537,7 +1537,7 @@ And your guest. I'm Chris in Seminole, Florida.
 Hi, Chris.
 
 [02:10:15] Caller 7 (Chris):  
-First, a comment and a couple brief questions. Something that you can do to encourage astral travel and recall and participation, and recall as a result of participation is there a variety of minerals, but one that I've found is most effective is called cyanite. You can put sticks of cyanite because that's how it forms and sticks behind your ears, and that that really dramatically increases your abilities to actually, you know, consciously leave your body and and do whatever you feel you should do. But the first question I have is, as you said, there are many interests that you have when you recognize you're out of your body, you know, like your friends or the future or whatnot. But one one experience I found exciting is to fly around the airspace, to fly near aircraft and extraordinary vessels of both terrestrial and extraterrestrial origins, and I have aircraft or spacecraft caught your attention. And if so, can you describe some of the things that you've experienced?
+First, a comment and a couple brief questions. Something that you can do to encourage astral travel and recall and participation, and recall as a result of participation is there a variety of minerals, but one that I've found is most effective is called cyanite. You can put sticks of cyanite because that's how it forms and sticks behind your ears, and that that really dramatically increases your abilities to actually, you know, consciously leave your body and do whatever you feel you should do. But the first question I have is, as you said, there are many interests that you have when you recognize you're out of your body, you know, like your friends or the future or whatnot. But one one experience I found exciting is to fly around the airspace, to fly near aircraft and extraordinary vessels of both terrestrial and extraterrestrial origins, and I have aircraft or spacecraft caught your attention. And if so, can you describe some of the things that you've experienced?
 
 [02:11:21] Art Bell:  
 All right.
@@ -2266,7 +2266,7 @@ Not at all. I wouldn't rule it out at all.
 But it's a rough way to go.
 
 [02:44:46] Albert Taylor:  
-Yeah, because well, first of all, you don't need it. But you know the thing is, is some people have described having out of body experiences during sex or at the point of orgasm without LSD. So I don't know if the LSD helped or or whatever, but some people have had the experience without that.
+Yeah, because well, first of all, you don't need it. But you know the thing is, is some people have described having out of body experiences during sex or at the point of orgasm without LSD. So I don't know if the LSD helped or whatever, but some people have had the experience without that.
 
 [02:45:02] Art Bell:  
 By the way, folks, the big three networks tripped over themselves. The orgasm pill was a myth, and they all reported it. All three of them, just like robots. West of the Rockies, you're on the air with Albert Taylor. Hi. Going once, going twice, gone. East of the Rockies, you're on the air with Albert Taylor. Where are you?

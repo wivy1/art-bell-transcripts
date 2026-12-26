@@ -1136,7 +1136,7 @@ Forty-two. I'm now fifty-seven, and I remember those moonshots really, really we
 Yeah,
 
 [01:32:23] Art Bell:  
-You know, it used to be we had something to think about. So I'm hoping for a Mars mission. But from what you told me, a Mars mission would would be somewhat difficult based on what the sun would do.
+You know, it used to be we had something to think about. So I'm hoping for a Mars mission. But from what you told me, a Mars mission would be somewhat difficult based on what the sun would do.
 
 [01:32:35] Ramon E. Lopez:  
 That's right, and there are a lot of other difficulties as well. How do you keep these people from going crazy, being locked up in a small group, you know, in confined quarters for such a long time? How do you keep them alive? I mean, there are just so many problems. I would also love to see a Mars mission. I think that we will go there, and I think that when we get there, we're going to find evidence of early life on Mars. You know, if there was water on Mars, the conditions were right. I think we're going to find some evidence, and it's going to be a huge discovery.
@@ -1325,7 +1325,7 @@ Well, it's really hard to determine, first of all, why a satellite fails unless 
 I see. Speaking of God, as I sort of mentioned coming out of the break, when we find these isolated little pockets that have never been touched by modern civilization, a lot of times we find they worship the sun. Now, as much effect as the sun has on the Earth, and its inhabitants, they might not be too far off the mark, huh? Or do you not want to answer that?
 
 [01:51:09] Ramon E. Lopez:  
-Well, yeah, I mean, questions of religion. That the sun is the giver of life, and you know, if if you're looking for some way to express spirituality, and you don't have a sophisticated understanding of nature, it's not such a bad thing to point at.
+Well, yeah, I mean, questions of religion. That the sun is the giver of life, and you know, if you're looking for some way to express spirituality, and you don't have a sophisticated understanding of nature, it's not such a bad thing to point at.
 
 [01:51:27] Art Bell:  
 Yeah.
@@ -2108,7 +2108,7 @@ We we well, we would have temperatures similar to the core of the sun in a fusio
 Would there be a similar effect, a corona effect?
 
 [02:48:07] Ramon E. Lopez:  
-No, not not likely. In fact, that's part of the problem is with fusion reactors is keeping the magnetic field stable, and not having it transmit the energy and and in that way lose the energy and lose the trapping of the plasma. So a fusion reactor would have a very hot plasma that would be contained in some way, and we have made devices like that. What we haven't been able to do is make a device that makes more energy than we have to put into it.
+No, not not likely. In fact, that's part of the problem is with fusion reactors is keeping the magnetic field stable, and not having it transmit the energy and in that way lose the energy and lose the trapping of the plasma. So a fusion reactor would have a very hot plasma that would be contained in some way, and we have made devices like that. What we haven't been able to do is make a device that makes more energy than we have to put into it.
 
 [02:48:37] Art Bell:  
 Wouldn't we attempt to control it, for example, with a magnetic field?
