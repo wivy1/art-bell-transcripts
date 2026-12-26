@@ -1351,7 +1351,7 @@ Okay, Dr. Long, do you imagine that a board of physicians like yourself reviewin
 [01:49:32] Jeffrey Long:  
 Yes, absolutely. In fact, National Institute.
 
-[01:49:35] Ross Mitchell (recording):  
+[01:49:35] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [01:49:40] Jeffrey Long:  
@@ -1870,7 +1870,7 @@ Well, something doctor that something that adapted as the ages went on in order 
 [02:26:46] Tricia McGill:  
 Well, you know that's a distinct possibility. The way I kind of look at a lot of this sort of the possibility of brain chemicals and a part of the body actually being or the brain rather being identified as where an NDE takes place, I kind of feel that if I can just you know lay it out loud, God works in mysterious ways. I do believe in that, and I believe that if God created our brain, we have sort of a partnership in that, and He may have very well come up with a very true way for us to go to a different and very real plane of existence. In other words, just
 
-[02:27:31] Ross Mitchell (recording):  
+[02:27:31] Unknown Speaker 1 (recording):  
 First time callers area 702-727-1222.
 
 [02:27:37] Tricia McGill:  

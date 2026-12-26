@@ -2273,7 +2273,7 @@ All right, turn your radio off and speak up good and loud for us, if you would, 
 [02:53:25] Caller 7 (Lee):  
 Okay.
 
-[02:53:26] Ross Mitchell:  
+[02:53:26] Unknown Speaker 1 (recording):  
 First-time callers, call area 702-727-1222.
 
 [02:53:31] Caller 7 (Lee):  
@@ -2399,7 +2399,7 @@ Yes.
 [03:03:54] Caller 9 (Max):  
 I was just wondering if you-
 
-[03:03:55] Ross Mitchell:  
+[03:03:55] Unknown Speaker 1 (recording):  
 Do the wild thing at 702-727-1295.
 
 [03:04:01] Art Bell:  
@@ -2420,7 +2420,7 @@ I prefer you don't. Just sort of give us a sense.
 [03:04:23] Caller 9 (Max):  
 It's basically the Omega Agency, according to the newsletter, which was from an anonymous-
 
-[03:04:30] Ross Mitchell (recording):  
+[03:04:30] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [03:04:35] Caller 9 (Max):  

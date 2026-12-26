@@ -407,13 +407,13 @@ No, the worth is over $2.5 billion.
 [00:50:53] Art Bell:  
 My God. Yeah. Yeah. Wow. So there you were. Now let's, for a second, talk about the media itself. And I just before we went on the air, I've got the ABC News article, internet article that ran entitled "CEO Quits to Pursue UFOs." And if you look, I think the second headline, as you look down in the story, it says "Edged Out by Unsympathetic Board." This is some of the worst reporting I've seen in my entire life. If you just read the headline, it sounds like you were squeezed out by a bunch of very unhappy executives who were scared to death of what you were doing. But then, if you read in the story, there's not a word about that. In fact, exactly the opposite. It says that you left on your own, so that there would be no conflict of interest with regard to the image problems that might be created. That's the body of it. But the headline says, "You're squeezed out."
 
-[00:52:02] Ross Mitchell:  
+[00:52:02] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [00:52:07] Joe Firmage:  
 Bluntly.
 
-[00:52:09] Ross Mitchell (recording):  
+[00:52:09] Unknown Speaker 1 (recording):  
 First-time callers, area 702-727-1222.
 
 [00:52:14] Art Bell:  

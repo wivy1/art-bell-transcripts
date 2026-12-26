@@ -339,8 +339,8 @@ It's Doctor Kimball. I mean, you've got a Ph.D. here, Doctor Kimball. So, Doctor
 [00:34:48] Glenn Kimball:  
 I think that's a real important question. I think if we take the single perspective that comes biblically to us from history, we're looking at a very narrow perspective, not narrow in a critical sort of way, but certainly in terms of perspective, it's a single perspective in history. And the historians in our day have quoted Josephus as being the only other voice of historical records from the time of Jesus, which is blatantly false. Josephus was the greatest traitor the world has ever known, and wrote his histories of the Jewish wars as an adopted son of the Caesars after having betrayed his own people, and won that adopted status for having betrayed his own people. And that's like trusting Hitler to write the history of the Second World War for him to say. And for anyone to think that Josephus was the only voice that evidences the existence of Jesus in the world at the time of Jesus is just simply not true. We can return, for example, in history to the great book written in 1782 by Gibbon called The Decline and Fall of the Roman Empire, which we all have on the tip of our tongues, most of us. Tiberius Caesar, in that book, is quoted as having gone to the Roman Senate just after the death of Jesus, after the crucifixion, and petitioned the Roman Senate to raise Jesus as a god, little g, for alongside Mars and Saturn and Jupiter in the house of Rome. Now, if that's not a voice evidencing that Jesus exists, I don't know what was. And there are hundreds and hundreds and hundreds of us.
 
-[00:36:38] Ross Mitchell (recording):  
-Call us toll free at 1-800-618-825-
+[00:36:38] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
 
 [00:36:47] Art Bell:  
 Well, you know, this may, if it continues, force me to shut down a whole bunch of equipment here and go on to generator to isolate myself from- But you know what? That's not going to help me. I could go on a backup generator here, but with the phone companies going out the way they are, that is not going to help me. So what am I to do? Here we were getting this wonderful answer to a question, and once again the power went out. I truly don't understand it. From the time I went off the air last night until I went on the air tonight, we had not so much as one power glitch, but the minute that I got on the air, here they come again. So I don't know. We'll see. We'll see what happens. Anyway, we're going to get back to our guest right away and try and continue this.
@@ -757,9 +757,12 @@ So he had pressure at home.
 Right, but the other reason was remember that Pontius Pilate was educated at the great Druid universities in England or in Scotland, I should say, and that was the homeland where Joseph of Arimathea had his tin and lead mines. And both Jesus and Pontius Pilate had attended that great university. And at the site of the crucifixion, at the time of the crucifixion, very strange thing happened. Pontius Pilate and Jesus exchanged the Druid passwords to enter the Druid debates in order to identify one another. Now these are fraternal-type systems. You know, you have a handshake or a salute that you give each other to enter the Masonic temples, or in the fraternal orders of the Pirates, or in the Templar movement today, or whatever.
 
 [01:21:52] Art Bell:  
-So I'm told. Yes. Yep.
+So I'm told. Yes.
 
-[01:21:55] Ross Mitchell (recording):  
+[01:21:53] Glenn Kimball:  
+Yep.
+
+[01:21:55] Unknown Speaker 1 (recording):  
 First-time callers, area 702-727-1222.
 
 [01:22:01] Art Bell:  
@@ -1496,7 +1499,7 @@ I want to ask if there's any evidence in his studies that found any kind of sign
 [02:15:54] Art Bell:  
 No, you can't though, because we don't have the time. So the question actually is somewhat of a duplicate of one we had just a little while ago. You want to comment again, Doctor?
 
-[02:16:04] Ross Mitchell (recording):  
+[02:16:04] Unknown Speaker 1 (recording):  
 Call toll-free 1-800-618-8255.
 
 [02:16:12] Art Bell:  
