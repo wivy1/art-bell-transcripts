@@ -1256,7 +1256,7 @@ That makes unfortunately an awful lot of sense. All right, Wayne. What we're goi
 Oh, sure.
 
 [01:21:38] Art Bell:  
-All right. Well,
+All right. Well, I'm-
 
 [01:21:39] Wayne Green:  
 There's so much more to talk about.

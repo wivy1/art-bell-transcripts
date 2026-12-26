@@ -487,7 +487,7 @@ Yes.
 But however, in order to test the notion that you need locality, some of the generators are actually going to be in our lab in California.
 
 [00:40:56] Art Bell:  
-Oh, no kidding!
+Oh. Oh, no kidding!
 
 [00:40:57] Dean Radin:  
 A few hundred miles away from the desert.

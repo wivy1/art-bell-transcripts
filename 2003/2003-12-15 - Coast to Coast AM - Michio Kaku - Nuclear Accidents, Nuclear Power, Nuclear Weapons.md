@@ -1430,7 +1430,7 @@ Just with 100 megatons.
 Sure.
 
 [01:55:25] Michio Kaku:  
-We had 30,000 atomic and hydrogen bombs at the height of the Cold War, and the Russians did too. That's 60,000 nuclear weapons.
+We had 30,000, 30,000 atomic and hydrogen bombs at the height of the Cold War, and the Russians did too. That's 60,000 nuclear weapons.
 
 [01:55:35] Art Bell:  
 And we've been reducing ours. At what sort of rate? What percentage do we have left of what we had at the height?

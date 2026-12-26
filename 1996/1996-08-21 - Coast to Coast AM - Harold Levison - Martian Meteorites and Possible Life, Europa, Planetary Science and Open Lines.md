@@ -844,7 +844,13 @@ Right,
 That are several feet in some places, even more, where the moon, the gravitational tug of the moon lifts the water sort of away from the Earth, and there's a bulge. Well, everybody's familiar with that with the water. They may be less familiar with that with the land. It turns out there's a land tide, that the shape of the Earth itself, the rock, is deformed by the moon. It's about nine inches, I think, is the number that comes to mind. All right, and as the Earth turns, the rocks are moving around because of this tide, and that's actually slowing the Earth down. So the day is getting slightly longer as time goes on. And what it's also doing, and that energy from the rotation of the Earth is being turned into heat in the interior of the Earth. Now it turns out that's not very important for the Earth, but it turns out to be very important for Europa.
 
 [01:20:12] Art Bell:  
-Oh, okay. So Europa might have a heat source. It's got a big covering of tens of miles of ice,
+Oh, okay. So Europa might have a heat source.
+
+[01:20:16] Harold Levison:  
+That's right.
+
+[01:20:16] Art Bell:  
+It's got a big covering of tens of miles of ice,
 
 [01:20:20] Harold Levison:  
 Right?

@@ -214,16 +214,22 @@ Tulsa, All right, excellent.
 I have a blonde joke for you.
 
 [00:45:48] Art Bell:  
-All right, you're going to have to yell into your phone because you're not too loud because probably you're blonde, huh?
+All right, you're going to have to yell into your phone because you're not too loud because-
+
+[00:45:52] Caller 3:  
+Okay.
+
+[00:45:52] Art Bell:  
+probably you're blonde, huh?
 
 [00:45:53] Caller 3:  
 Sorry.
 
 [00:45:53] Art Bell:  
-Are you blonde? No,
+Are you blonde?
 
 [00:45:54] Caller 3:  
-I'm not blonde.
+No, I'm not blonde.
 
 [00:45:55] Art Bell:  
 All right, then it makes it easier for you.

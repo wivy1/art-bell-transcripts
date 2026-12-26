@@ -990,13 +990,13 @@ Hi, Art. This is Tapi in Tucson, Arizona. I was a young widow too at 35, and I'v
 Right.
 
 [01:58:17] Caller 21:  
-And I remember going under and hearing voices saying, "You're going to be all right. You're going to be all right," which was really weird.
+And I remember going under and hearing voices saying, "You're going to be all right. You're going to be all right."
 
-[01:58:24] Art Bell:  
-Yeah.
+[01:58:23] Art Bell:  
+Really?
 
-[01:58:25] Caller 21:  
-And I pretty much had almost given up, and she grabbed me, grabbed a hold of my coat or something, and dragged me all the way back to my grandparents' house. Which you know, and they ripped off my clothes and put me in cold water.
+[01:58:23] Caller 21:  
+And which was really weird. Yeah. And I pretty much had almost given up, and she grabbed me, grabbed a hold of my coat or something, and dragged me all the way back to my grandparents' house. Which you know, and they ripped off my clothes and put me in cold water.
 
 [01:58:40] Art Bell:  
 Of course, you know you're the second person to say that you heard a voice telling you you were going to be okay.
