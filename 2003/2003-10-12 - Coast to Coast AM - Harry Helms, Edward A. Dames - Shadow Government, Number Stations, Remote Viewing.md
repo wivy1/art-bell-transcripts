@@ -167,7 +167,7 @@ Ajax Cleaner. I don't even want to know what that one was.
 And Alert Lab.
 
 [00:14:04] Art Bell:  
-Alert Labs. Wow. And so you see, folks, you don't need a special license nor anything else to listen to what Harry's talking to you about. This is hot stuff, and it's going on daily, and and he monitored during nine eleven. This this kind of stuff is wild, and and so that is Mount Weather. I'll be damned. I'll be listening, okay.
+Alert Labs. Wow. And so you see, folks, you don't need a special license nor anything else to listen to what Harry's talking to you about. This is hot stuff, and it's going on daily, and and he monitored during nine eleven. This kind of stuff is wild, and and so that is Mount Weather. I'll be damned. I'll be listening, okay.
 
 And
 

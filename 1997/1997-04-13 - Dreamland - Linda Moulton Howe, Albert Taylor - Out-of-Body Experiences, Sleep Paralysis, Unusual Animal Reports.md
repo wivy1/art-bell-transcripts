@@ -1747,7 +1747,7 @@ Your physical head was down at the.
 Yes, my body was physically turned 180 degrees.
 
 [02:19:07] Albert Taylor:  
-Hmm. I don't know. As far as I can say, if you're out of body, your your body is not going to move.
+Hmm. I don't know. As far as I can say, if you're out of body, your body is not going to move.
 
 [02:19:13] Caller 10 (Don):  
 Right. I I understand that.
@@ -2197,7 +2197,7 @@ Would you recommend someone to use that
 Ooh.
 
 [02:42:23] Caller 17 (Daryl):  
-System of, of study?
+System of study?
 
 [02:42:25] Art Bell:  
 All right, that's Scientology, isn't it?

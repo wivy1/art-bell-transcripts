@@ -556,7 +556,7 @@ I don't believe that there are any technical fixes that are within the capabilit
 Okay, all right then. Here it comes. Wildcard line. I think it's Jonathan in Albuquerque, New Mexico. You're on the air.
 
 [02:03:38] Caller 8:  
-Aye, I have a question concerning a future biological internet slash control grid incorporating HAARP and the Schumann resonance, the number of humans on planet Earth is approaching the number of neurons in the brain. And Douglas Rushkoff he proposes that the Earth itself might actually become awakened when all humans collectively become networked and resonate at the same frequency. So my question is, can Dr. Nick, can you envision a future where a Wi-Fi biological internet using the Schumann resonance as a environmentally produced carrier wave, like like a backbone, whereby the blanket frequency under the ionosphere is broadcast to with say HAARP using ELF transmitters?
+Aye, I have a question concerning a future biological internet slash control grid incorporating HAARP and the Schumann resonance, the number of humans on planet Earth is approaching the number of neurons in the brain. And Douglas Rushkoff he proposes that the Earth itself might actually become awakened when all humans collectively become networked and resonate at the same frequency. So my question is, can Dr. Nick, can you envision a future where a Wi-Fi biological internet using the Schumann resonance as a environmentally produced carrier wave, like a backbone, whereby the blanket frequency under the ionosphere is broadcast to with say HAARP using ELF transmitters?
 
 [02:04:26] Nicholas J. Begich:  
 Okay, let's

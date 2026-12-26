@@ -2494,7 +2494,7 @@ That's right.
 And you hope you don't get run over by a Mack truck.
 
 [02:39:24] Art Bell:  
-That is about my attitude. And I don't commute anymore, so my, my odds of getting hit by the Mack truck are reduced.
+That is about my attitude. And I don't commute anymore, so my odds of getting hit by the Mack truck are reduced.
 
 [02:39:31] Caller 26:  
 Well, and I'm disabled, so I don't hardly go anywhere either.
@@ -2506,7 +2506,7 @@ Well, there you are. All right. Thank you very much for the call. And just hang 
 Well, you should never say never, but generally speaking, in the foreseeable generations, it would not be. It would reshape everything. I'm not saying all life would be extinguished because it would not, but it wouldn't be the same for a long time. So you contemplate these things as you do the birth of stars and photographs of the birth of stars and the process of creation and all of these other things. They're wonderful to contemplate, and so I'm happy to be around contemplating them. And I settle for that. West of the Rockies, you're on the air. Hi.
 
 [02:41:08] Caller 27:  
-Yeah, Art. Do you recall when they were investigating the Koresh problems and those two ATF agents were in the gun shop and the guy that owned the gun shop called Koresh and invited them to talk to him? And Koresh offered them to come out and inspect his, his armory.
+Yeah, Art. Do you recall when they were investigating the Koresh problems and those two ATF agents were in the gun shop and the guy that owned the gun shop called Koresh and invited them to talk to him? And Koresh offered them to come out and inspect his armory.
 
 [02:41:27] Art Bell:  
 I do.
@@ -2765,7 +2765,7 @@ He sure did.
 He said no, and that's a perfectly good reason why he likes President Clinton, having been in Vietnam myself for 18 months and two other wars. He I think he fits right up there with Willie.
 
 [02:57:47] Art Bell:  
-Appreciate your, your call, sir. Thank you. It would take an unusual person, which President Clinton is, to be able to order 20, 25,000 Americans to go stand in Bosnia in the middle of the landmines and all the danger, when he was not himself willing to fight in a war which, though very controversial, arguably had more national security reasons to be fought than what we're going to have to do in Bosnia. It would truly take a person with malleable principles. How's that, malleable principles, to be able to give such an order west of the Rockies, you're on the air. Hello.
+Appreciate your call, sir. Thank you. It would take an unusual person, which President Clinton is, to be able to order 20, 25,000 Americans to go stand in Bosnia in the middle of the landmines and all the danger, when he was not himself willing to fight in a war which, though very controversial, arguably had more national security reasons to be fought than what we're going to have to do in Bosnia. It would truly take a person with malleable principles. How's that, malleable principles, to be able to give such an order west of the Rockies, you're on the air. Hello.
 
 [02:58:43] Caller 30 (Joseph):  
 Hi, Art. This is Joseph from Arroyo Grande.

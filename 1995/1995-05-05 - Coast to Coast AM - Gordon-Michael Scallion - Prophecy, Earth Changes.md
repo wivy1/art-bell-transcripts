@@ -957,7 +957,7 @@ In three stages, as I have been shown in these visions, yeah. And and this whole
 Not much time. Well, there would be millions and millions and millions of people dead.
 
 [01:32:12] Gordon-Michael Scallion:  
-Ah, there can be, and it can be reduced. I think- if- I think as things begin to happen, there's another magical thing going on now that I observe. At the same time that this Earth is doing doing its its changes, I'm noticing a major shift in consciousness. I'm noticing because that's all I do all the time is work with vision and with other people who see vision, is that people are coming more intuitive every day, and and a larger number of people are listening within. They're starting to listen, and and they're just a lot of people. I've had so many letters of people who said, you know, something told me to move here or move there, and I didn't know why.
+Ah, there can be, and it can be reduced. I think- if- I think as things begin to happen, there's another magical thing going on now that I observe. At the same time that this Earth is doing doing its changes, I'm noticing a major shift in consciousness. I'm noticing because that's all I do all the time is work with vision and with other people who see vision, is that people are coming more intuitive every day, and and a larger number of people are listening within. They're starting to listen, and and they're just a lot of people. I've had so many letters of people who said, you know, something told me to move here or move there, and I didn't know why.
 
 [01:32:54] Art Bell:  
 Yes.

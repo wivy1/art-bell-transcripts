@@ -1541,7 +1541,7 @@ Well, you know that's really a vast subject. But in connection to your animal sp
 It can afford to be.
 
 [03:19:19] Robert Ghost Wolf:  
-And and yes, and yet it's got its its own defense mechanism that says keep a safe distance. And maybe with some of us, what we need to do to not feel so paranoid is to learn to define our borders. It's like this is my reality, and I'm not attacking your reality, but like let me have my space. I think that's what the porcupine does. So I wouldn't put the porcupine down.
+And and yes, and yet it's got its own defense mechanism that says keep a safe distance. And maybe with some of us, what we need to do to not feel so paranoid is to learn to define our borders. It's like this is my reality, and I'm not attacking your reality, but like let me have my space. I think that's what the porcupine does. So I wouldn't put the porcupine down.
 
 [03:19:42] Art Bell:  
 So that was good advice. Nor would I pick it up. No, no, no.

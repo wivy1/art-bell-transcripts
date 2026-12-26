@@ -742,7 +742,7 @@ If there was a deliberate spread of Marburg in Chicago, or for that matter, any 
 And I, I don't know. You can just imagine how horrible it really could be. I, I, for example, here's a question: How long? You might not know the answer to this. How, how long might Marburg virus last on a surface? Typically,
 
 [01:15:26] Ronald Klatz:  
-I have no idea what the latency of it, what what its its capacity is for maintaining viability on a on a you know on a on a non bio on a non living surface.
+I have no idea what the latency of it, what what its capacity is for maintaining viability on a on a you know on a on a non bio on a non living surface.
 
 [01:15:40] Art Bell:  
 If all right, then let me try this little scenario on you. Since we apparently. this Marburg can be caught through aerosolized a device. If it were, if a little airplane flew over Chicago and sprayed Marburg, what are the likely results?

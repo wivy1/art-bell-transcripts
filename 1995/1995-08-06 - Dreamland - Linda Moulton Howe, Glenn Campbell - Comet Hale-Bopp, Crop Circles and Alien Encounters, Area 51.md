@@ -866,7 +866,7 @@ But there is also a need for accountability, and there is this constant push and
 And you, you are the openness force.
 
 [01:10:35] Glenn Campbell:  
-That is that is my job, like like an advocate for a certain position.
+That is that is my job, like an advocate for a certain position.
 
 [01:10:38] Art Bell:  
 Well, may the force be with you then. Wildcard line, you're on the air with Glenn Campbell. Hi. Hello.

@@ -77,7 +77,7 @@ Right. Yeah. Exactly. Correct.
 So
 
 [00:09:09] David John Oates:  
-What I did for the first couple of months was I transferred all of these tracks backwards that I thought I was hearing, and began playing them to friends. And I set up several blind tests. You know, I would initially I would just play them to and backwards and ask them what they heard. Normally, most people could hear one or two words in the reversal without prompting. It's fairly difficult to get the whole sentence without without being used to the sound. So for that reason, I will normally tell people first what they what what the reversal says.
+What I did for the first couple of months was I transferred all of these tracks backwards that I thought I was hearing, and began playing them to friends. And I set up several blind tests. You know, I would initially I would just play them to and backwards and ask them what they heard. Normally, most people could hear one or two words in the reversal without prompting. It's fairly difficult to get the whole sentence without being used to the sound. So for that reason, I will normally tell people first what they what what the reversal says.
 
 [00:09:45] Art Bell:  
 All right. Look, I want to ask a question, David. Yeah. I need to understand, I guess, what the theory is. The theory is, is it not, that we say one thing consciously, correct, driven to say it in a certain way or certain words, correct, by our subconscious,

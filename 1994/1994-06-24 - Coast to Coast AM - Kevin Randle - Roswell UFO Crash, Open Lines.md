@@ -292,7 +292,7 @@ I, I don't, I don't see it that way, Kevin. I could understand, for example, the
 [00:24:41] Kevin Randle:  
 I think the point is there was a cover-up that took place, and it persists today. We've tried to research as carefully as possible all the alternative explanations. We looked into the, the Northrop Flying Wing, for example, because one researcher suggested that was what crashed there. We found it couldn't possibly have been. We looked at the rocket research out of White Sands. Nothing there to account for it.
 
-We looked into the balloon launchings of various projects, including Project Mogul, which was this, this idea that if you could put an instrument package into this acoustical level in the atmosphere, like the acoustical level in the ocean, they could monitor Soviet atomic experiments, and they couldn't discover a way of doing that, and they couldn't find the acoustical lever- level. So Project Mogul doesn't exist.
+We looked into the balloon launchings of various projects, including Project Mogul, which was this idea that if you could put an instrument package into this acoustical level in the atmosphere, like the acoustical level in the ocean, they could monitor Soviet atomic experiments, and they couldn't discover a way of doing that, and they couldn't find the acoustical lever- level. So Project Mogul doesn't exist.
 
 We looked at the alternative explanations and could find nothing that would account for the crash in the right time frame, the types of debris that was talked about, and the bodies. When you get to the bodies, it becomes very important.
 
@@ -371,7 +371,7 @@ There is no doubt in my mind that Roswell was extraterrestrial, and it's based o
 And I think we need to convince the journalistic community and the scientific community that this is an area that deserves further attention. It's not the realm of the weirdo or the nutcase, but it's something that clearly happened, and we've got the eyewitness testimony to prove it. Now we must move on to finding better documentation for it.
 
 [00:32:43] Art Bell:  
-All right, fine. So we've established all this. The government probably knows about it, probably is covering it up, and here we sit like like a person with a can of some of the fine tuna that I sell, turning it over and over without a can opener, trying to figure out how to get it open. So, how do we get the can open?
+All right, fine. So we've established all this. The government probably knows about it, probably is covering it up, and here we sit like a person with a can of some of the fine tuna that I sell, turning it over and over without a can opener, trying to figure out how to get it open. So, how do we get the can open?
 
 [00:33:02] Kevin Randle:  
 Well, as I said, one of the ways we get it open is is to convince the media to look into it and start pressing it. If we cannot convince the media, we'll never be able to create the pressure for Congress to act. If if we can blow it off by saying, "Well, you know, it's just it's just a bunch of kooks, and we don't have to worry about it," or "I'm too sophisticated to believe in this stuff," we're never going to get anywhere.
@@ -650,7 +650,7 @@ You know, there are interesting things that I think we need to look at without a
 All right. What about the source of criticism of Carl Sagan in this AP story I read you about abductions? Have you looked at the abduction phenomenon? And if so, what kind of credibility do you think it has?
 
 [00:53:22] Kevin Randle:  
-I think that there is some good credibility to the abduction phenomenon. I also think there is some very poor research that's been done. If you go back and you read some of the earlier works on abductions, you see that the technician or the hypnotherapist has asked very leading questions and has led the witness in a lot of directions. We know from our, our current studies about the false memory syndrome, where you can actually induce memories in people by trying to convince them that, that events took place. So our, our, our level of research as researchers must increase and must improve so that those kind of criticisms can't be directed at us.
+I think that there is some good credibility to the abduction phenomenon. I also think there is some very poor research that's been done. If you go back and you read some of the earlier works on abductions, you see that the technician or the hypnotherapist has asked very leading questions and has led the witness in a lot of directions. We know from our current studies about the false memory syndrome, where you can actually induce memories in people by trying to convince them that, that events took place. So our, our, our level of research as researchers must increase and must improve so that those kind of criticisms can't be directed at us.
 
 But I did it - I looked at one of the abduction cases from 1973. I looked at it in 1976. And the thing that's always bothered me about this is a number of people from the same family abducted, and the oldest daughter said that she thought the abduction took place at one o'clock in the morning, but the mother told me that they had filed a police report because they thought there was somebody messing with the house, some kind of an intruder, although I hesitate to use that term. And I went and found the police report. The police report had been filed at 12:40 a.m.
 
@@ -1593,7 +1593,7 @@ And asked her, "Who are you talking to?"
 I will say this. On the basis of the telephone calls, there's a lot of screaming and yelling, but there's no a thumping and a hitting. Not any that I was able to hear.
 
 [01:57:25] Caller 21 (James):  
-And then you hear, like, this, this knock where he sounds like he's closer and he's supposed, supposed to be checking a bedroom door to see who's behind it or something.
+And then you hear, like, this knock where he sounds like he's closer and he's supposed, supposed to be checking a bedroom door to see who's behind it or something.
 
 [01:57:32] Art Bell:  
 Yeah.

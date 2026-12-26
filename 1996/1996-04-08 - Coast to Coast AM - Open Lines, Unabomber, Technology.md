@@ -130,7 +130,7 @@ I feel. It was like you.
 I mean, do you feel the monster lurking somewhere down there, just barely held down by your strong will?
 
 [00:33:22] Caller 2 (Matt):  
-Sometimes I feel that these people like the Unabomber. They do have some kind of a vision of what you know the bad things that are going on, and it's you know, I'm it was like you were saying. I'm fascinated by what this guy says, his of course his his method of getting attention is quite antisocial, but my goodness, some of the things he says are just so right on.
+Sometimes I feel that these people like the Unabomber. They do have some kind of a vision of what you know the bad things that are going on, and it's you know, I'm it was like you were saying. I'm fascinated by what this guy says, his of course his method of getting attention is quite antisocial, but my goodness, some of the things he says are just so right on.
 
 [00:34:02] Art Bell:  
 I know that's that worries me as well. The man has an IQ in excess of 150. That's a bright guy. By the way, while we're back on that subject, Eard, yes, there is similarity between aspects of catastrophe theory and chaos theory, in that both theories make predictions about unstable systems, systems which may at first glance look simple, but then may suddenly change their state without warning. That's from Ron with a master's degree in math in Birmingham, Alabama. So I guess both theories look to the probability or even inevitability that a system that is complex beyond a certain point and working will at some point become unstable and stop working. Wildcard line, you're on the air. Hello.

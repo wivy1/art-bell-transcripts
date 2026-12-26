@@ -446,7 +446,7 @@ No kidding. I have to confess, I'm the thing I'm going to miss is what how you'r
 Ah, good point, Bryce. Very good point. Star Trek. You may recall, sure. It debuted. It was incredible. People loved it the way they loved Dark Skies, and then it got in trouble.
 
 [00:32:11] Bryce Zabel:  
-Well, you know why? It's because when you play at the number one network level, they're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its its run on NBC, and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.
+Well, you know why? It's because when you play at the number one network level, they're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its run on NBC, and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.
 
 [00:32:34] Art Bell:  
 I know, but you didn't have very many innings.

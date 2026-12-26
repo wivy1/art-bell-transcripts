@@ -1930,7 +1930,7 @@ Okay, the first question is about the mission Pathfinder, because we don't seem 
 [02:38:05] Richard C. Hoagland:  
 Well, there were published documents. There's a book written by Golombek of National Geographic on the mission. There are a variety of pictures, overwhelming numbers of pictures on the official website. What's peculiar, if you look at the book and you look at the website, is that all the photographs are very peculiarly fuzzy, and they change from the initial images that came down live on the CNN link. And I've done extensive presentations on our website, enterprisemission dot com. There are a lot of pristine images, including some that we got directly from CNN before they mysteriously changed as part of the official NASA website.
 
-So if you want to learn what was really found on the Pathfinder mission, go to enterprisemission dot com and just start doing a word search on on Pathfinder.
+So if you want to learn what was really found on the Pathfinder mission, go to enterprisemission dot com and just start doing a word search on Pathfinder.
 
 [02:38:49] Caller 3 (Larry):  
 All right. Okay. And my second one: Do you think by looking only at Mars, they might make a diversion?

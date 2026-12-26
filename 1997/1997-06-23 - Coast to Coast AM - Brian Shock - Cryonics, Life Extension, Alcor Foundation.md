@@ -1838,7 +1838,7 @@ Oh, that's too bad because I could have swore it was you. Sorry,
 Sorry about that.
 
 [02:33:57] Caller 18 (Matt):  
-Here's the question that I was going to ask based on something you said earlier about people not possibly knowing about about the afterlife, and therefore entering cryonic suspension, you know, to have some sort of insurance against that.
+Here's the question that I was going to ask based on something you said earlier about people not possibly knowing about the afterlife, and therefore entering cryonic suspension, you know, to have some sort of insurance against that.
 
 [02:34:15] Art Bell:  
 Well, I mean, what have you got to lose? In a way, if if you believe in the afterlife, the soul leaves the body, then then

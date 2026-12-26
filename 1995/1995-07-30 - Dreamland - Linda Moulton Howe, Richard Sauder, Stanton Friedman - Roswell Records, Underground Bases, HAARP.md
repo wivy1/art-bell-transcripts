@@ -656,7 +656,7 @@ Now, this is the kind of extremely soft information which I have been very caref
 This may not have anything to do with UFOs. It may be our very own government. That government we just spent talking a while about a while ago about that might not tell us the whole story.
 
 [01:07:05] Richard Sauder:  
-Exactly, and in fact, there was an excellent two-part series of articles entitled "The Web of Darkness" in Perceptions magazine by Richard Boylan, is based out of California about the secret government, the shadow government. He went into detail, and it was interesting to me as as someone with a PhD in political science that he listed agencies of the federal government that I had never heard about and didn't have the slightest idea existed.
+Exactly, and in fact, there was an excellent two-part series of articles entitled "The Web of Darkness" in Perceptions magazine by Richard Boylan, is based out of California about the secret government, the shadow government. He went into detail, and it was interesting to me as someone with a PhD in political science that he listed agencies of the federal government that I had never heard about and didn't have the slightest idea existed.
 
 Some of the more obvious ones would be the CIA, National Security Agency, the FBI, IRS, FEMA, which is the Federal Emergency Management Agency, the Federal Reserve, NASA, the military intelligence agencies, the National Reconnaissance Office, and others.
 

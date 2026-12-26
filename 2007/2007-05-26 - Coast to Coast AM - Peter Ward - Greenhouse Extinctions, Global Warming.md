@@ -1508,7 +1508,7 @@ This is a global phenomenon, and this certainly is adding to the entire CO2 budg
 Okay, we've had a big problem, professor, with bees. No, we have a big problem with bees. Colony collapse disorder. Is there any chance it's climate related? Have you even thought about it?
 
 [02:16:39] Peter Ward:  
-Yeah, because I was asked that same question actually in a radio station two days ago. Again, it's just a it's a problem that my friend Joe Kirschvink isn't on. He's also a bee expert. He has discovered the magnetite not only in bees but in human brains. I should hook him up with you one of these nights. Your, your listeners would love this guy.
+Yeah, because I was asked that same question actually in a radio station two days ago. Again, it's just a it's a problem that my friend Joe Kirschvink isn't on. He's also a bee expert. He has discovered the magnetite not only in bees but in human brains. I should hook him up with you one of these nights. Your listeners would love this guy.
 
 [02:16:59] Art Bell:  
 Let us absolutely do that.

@@ -1315,7 +1315,7 @@ It would appear to be.
 So, so there really must be that must be the soul. What they call in that article the soul substance.
 
 [02:01:18] Ed Dames:  
-I can't confirm the the study article. I can just tell you that when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our our vision band.
+I can't confirm the the study article. I can just tell you that when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our vision band.
 
 [02:01:44] Art Bell:  
 An angel, another word. Yes, that's word we're using. An entity that is not nor has

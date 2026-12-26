@@ -1515,7 +1515,7 @@ Well, the only thing that saved me, and I am now smoking again, but I quit for t
 Now that might help.
 
 [01:30:26] Caller 22 (Heidi):  
-Yeah, while I was on the phone or driving in the car, those- those times after a meal, I just stick that in my mouth.
+Yeah, while I was on the phone or driving in the car, those times after a meal, I just stick that in my mouth.
 
 [01:30:34] Art Bell:  
 I have some. I do feel like Pavlov's dog whenever I- whenever I pick up the telephone.

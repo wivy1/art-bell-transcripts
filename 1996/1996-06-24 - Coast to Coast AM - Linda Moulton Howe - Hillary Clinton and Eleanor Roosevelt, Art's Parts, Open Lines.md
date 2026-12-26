@@ -1466,7 +1466,7 @@ Okay,
 It talks about when one in the first one. It talks about when a comet comes overhead. There's thirst, famine, blood, of man and beast, a laying waste, most dread. That's the first one.
 
 [01:28:51] Art Bell:  
-All right. Well, that that'll do. Thank you. You're quoting from from the quatrains, and we don't quote quatrains, nor do we quote the Bible verbatim. First time caller line, you're on the air. Hello.
+All right. Well, that that'll do. Thank you. You're quoting from the quatrains, and we don't quote quatrains, nor do we quote the Bible verbatim. First time caller line, you're on the air. Hello.
 
 [01:29:06] Caller 27:  
 Yes, Art. I wanted to ask you two questions. I wanted to know, did that man ever send you those seeds?

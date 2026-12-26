@@ -391,7 +391,7 @@ So
 In this 1967 time period, and this is what we got back, and and the incident, the Echo Flight incident, was declassified.
 
 [00:21:59] Art Bell:  
-In in time, how close was the Echo Flight incident to what you experienced?
+In time, how close was the Echo Flight incident to what you experienced?
 
 [00:22:05] Robert Salas:  
 They both happened the same morning.
@@ -538,7 +538,7 @@ Yes.
 That this occurred.
 
 [00:32:58] Robert Salas:  
-Yeah. Let me read you just one part of of the document that I received.
+Yeah. Let me read you just one part of the document that I received.
 
 [00:33:02] Art Bell:  
 Sure. Right.
@@ -580,7 +580,7 @@ I assume she is.
 Uh huh. Can you imagine that this is still going on? In other words, do you think this was just an isolated incident, or in your imagination, do you imagine this has gone on for years?
 
 [00:35:38] Robert Salas:  
-Frankly, I think it has gone on for years. As a matter of fact, even around the Malmstrom, Great Falls area, there have been quite a few sightings. Even after ours, I think in 1975 there was another flap of sightings. So yes, I think this has happened since since our incident.
+Frankly, I think it has gone on for years. As a matter of fact, even around the Malmstrom, Great Falls area, there have been quite a few sightings. Even after ours, I think in 1975 there was another flap of sightings. So yes, I think this has happened since our incident.
 
 [00:36:03] Art Bell:  
 All right. One thing I never asked you was the technical follow up. In other words, I'm sure after this incident, they did as the Russians did and probably ripped things apart looking for what could be wrong.

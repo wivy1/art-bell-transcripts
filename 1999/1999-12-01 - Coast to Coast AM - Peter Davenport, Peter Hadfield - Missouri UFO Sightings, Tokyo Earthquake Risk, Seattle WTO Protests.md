@@ -884,7 +884,7 @@ I've been involved in quite a few, but yeah, people keep saying I pop up on tele
 Yes, precisely. All right, your book "Sixty Seconds That Will Change the World" is available. Roughly where?
 
 [01:38:32] Peter Hadfield:  
-It's-it's not-it's getting a bit sort of out of print now. I think it-it was originally published in '91, and then it was revised. We had a completely new revised edition in 1995 after the Kobe quake. So that would have hit the bookshelves in that year. But it did rather well, and I think most bookstores would have run out of copies within about two or three years. You can, I know, get it on `Amazon.com`, and you can, I believe, get it if you order it. So, if you can't get it through the internet, go to your your local bookshop and order it. And the publisher is Charles Tuttle in the U.S. That's Tuttle, T-U-double-T-L-E.
+It's-it's not-it's getting a bit sort of out of print now. I think it-it was originally published in '91, and then it was revised. We had a completely new revised edition in 1995 after the Kobe quake. So that would have hit the bookshelves in that year. But it did rather well, and I think most bookstores would have run out of copies within about two or three years. You can, I know, get it on `Amazon.com`, and you can, I believe, get it if you order it. So, if you can't get it through the internet, go to your local bookshop and order it. And the publisher is Charles Tuttle in the U.S. That's Tuttle, T-U-double-T-L-E.
 
 [01:39:14] Art Bell:  
 Charles Tuttle. All right, that'll help. Yeah, most bookstores you can walk in; they've got a database at least until the first of the year, and they can call it up, and it's there in just a few days.

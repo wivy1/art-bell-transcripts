@@ -1266,7 +1266,7 @@ Yes, hi. This is Wayne in L.A.
 Hello, Wayne.
 
 [02:18:27] Caller 8 (Wayne):  
-Good program tonight. Joining it as as usual.
+Good program tonight. Joining it as usual.
 
 [02:18:30] Art Bell:  
 Good.

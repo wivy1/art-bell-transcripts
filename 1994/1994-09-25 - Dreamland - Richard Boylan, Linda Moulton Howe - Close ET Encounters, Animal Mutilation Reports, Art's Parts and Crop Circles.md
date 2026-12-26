@@ -657,7 +657,7 @@ No, you thought that at night?
 Yes. Usually right around quarter of eleven.
 
 [01:07:00] Richard Boylan:  
-And night. What about their, their glow or their illumination struck you as different than general military aircraft?
+And night. What about their glow or their illumination struck you as different than general military aircraft?
 
 [01:07:07] Caller 3 (Mark):  
 Well, it was almost like an incandescent bulb floating in the sky, rather than a set of landing lights. And this was fairly large things that appeared to be about 50 feet in diameter.
@@ -709,7 +709,7 @@ Yes. In the 7:30 hour, Doctor Boylan, he asked Doctor Boylan a question. He said
 Well, that, that was all right. That was kind of a composite question. I was simply trying to ask you what you have concluded, Doctor. In other words, are they really here? And so, let's get specific. Are they here among us on an everyday basis?
 
 [01:10:31] Richard Boylan:  
-All I can tell you is from my, my research and from unimpeachable sources that I am in contact with. That's a little tricky question. There's no doubt that they are here making, in the sense that extraterrestrials are making physical and intense telepathic communication contacts with human beings every day in great numbers. My own personal estimate, based on my work and Robert Durant's research and the Roper poll, which I think it exaggerates the count. I've broken it by a factor of four down. But using kind of a composite of those sources, I estimated that there are 3,000 extraterrestrial contacts a day going on in the United States alone per day. Per day, and, and certainly the rest of the world is having its own fair share as well.
+All I can tell you is from my research and from unimpeachable sources that I am in contact with. That's a little tricky question. There's no doubt that they are here making, in the sense that extraterrestrials are making physical and intense telepathic communication contacts with human beings every day in great numbers. My own personal estimate, based on my work and Robert Durant's research and the Roper poll, which I think it exaggerates the count. I've broken it by a factor of four down. But using kind of a composite of those sources, I estimated that there are 3,000 extraterrestrial contacts a day going on in the United States alone per day. Per day, and, and certainly the rest of the world is having its own fair share as well.
 
 Now, in addition to not all of these are physical showing up where a person is pulled to the side of the road and gets out of the car and meets an individual, or somebody pops up in their bedroom. Some of these are mental contacts where intense amounts of information are dumped in their head during telepathic communications, often during the night hours.
 

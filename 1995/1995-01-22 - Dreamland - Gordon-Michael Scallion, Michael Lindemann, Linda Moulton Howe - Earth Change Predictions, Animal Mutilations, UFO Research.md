@@ -434,7 +434,7 @@ Yes.
 Gordon, I'm going to ask you a very selfish question. I'm located near Death Valley and west of Las Vegas. Should I not be comfortable about that?
 
 [00:43:15] Gordon-Michael Scallion:  
-Your, your state will experience earthquakes this year, and in the short term, the area that you're in, based on my future map, would indicate that short term in the short term, here is the next couple of years. There wouldn't be a concern that I would see. '98 to 2001, my visions show show your area to be at high risk.
+Your state will experience earthquakes this year, and in the short term, the area that you're in, based on my future map, would indicate that short term in the short term, here is the next couple of years. There wouldn't be a concern that I would see. '98 to 2001, my visions show show your area to be at high risk.
 
 So the things to watch for is to my future map shows things occurring in stages. I have an inset. It says this is the first thing that will happen, and the second thing, and the third thing. And so if the first thing does not happen, then you simply forget everything I've said; it would not have any validity.
 

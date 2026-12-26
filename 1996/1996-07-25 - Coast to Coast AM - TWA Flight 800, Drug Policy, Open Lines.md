@@ -533,7 +533,7 @@ I don't even know if I still have the first. I'd like to hear that one. I like t
 I'm just wondering.
 
 [00:43:06] Art Bell:  
-Well, you'll have to consult with someone else then, because I don't have it. The very first broadcast I did when I've done this show for a dozen years, other shows before it, up and down the dial, as they would say. I've got some very, very old broadcast tapes. I played those on occasion. They're very embarrassing. They really are very embarrassing. As a matter of fact, I can't listen to myself. For example, on on the weekend when some stations repeat the show, I can't listen. I can't do it. Gives me the heebie-jeebies to hear myself. I don't know why. It's always it's been that way all my life, and I know I can hear the echoes out there. "Well, we can't take it either."
+Well, you'll have to consult with someone else then, because I don't have it. The very first broadcast I did when I've done this show for a dozen years, other shows before it, up and down the dial, as they would say. I've got some very, very old broadcast tapes. I played those on occasion. They're very embarrassing. They really are very embarrassing. As a matter of fact, I can't listen to myself. For example, on the weekend when some stations repeat the show, I can't listen. I can't do it. Gives me the heebie-jeebies to hear myself. I don't know why. It's always it's been that way all my life, and I know I can hear the echoes out there. "Well, we can't take it either."
 
 [00:43:52] Art Bell:  
 East of the Rockies, you're on the air. Hello.

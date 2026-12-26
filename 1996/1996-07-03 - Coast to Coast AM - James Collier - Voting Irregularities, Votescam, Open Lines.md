@@ -2186,7 +2186,7 @@ I'm in Sacramento, California.
 Okay.
 
 [01:46:13] Caller 18:  
-And in our county, the way they did it was our voting place, our our polling place, just disappeared. And so I called up and asked why, and they said they couldn't afford to have it there. There wasn't enough people, and yet the houses had grown. It was middle upper income or middle class, you know, nice homes, a predominantly Republican area. So I called and asked why, and they said, "Well, you'll have to mail them in." Now, what I found strange was you have to do the mail in early, but they don't count those until late. In other words, they don't count those till last.
+And in our county, the way they did it was our voting place, our polling place, just disappeared. And so I called up and asked why, and they said they couldn't afford to have it there. There wasn't enough people, and yet the houses had grown. It was middle upper income or middle class, you know, nice homes, a predominantly Republican area. So I called and asked why, and they said, "Well, you'll have to mail them in." Now, what I found strange was you have to do the mail in early, but they don't count those until late. In other words, they don't count those till last.
 
 [01:46:48] James Collier:  
 Right,
@@ -2863,7 +2863,7 @@ The third world war?
 No, I'm kidding. I know when you get out of the country, you feel out of touch. What's going on? Well, there's all kinds of things going on. What are you interested in?
 
 [02:22:44] Caller 28:  
-I'm actually my my particular issue is drug legalization. I've lived for quite some time in the Netherlands as well, and there they have developed a workable paradigm which allows people the freedom to smoke marijuana without to without to say 10 years in prison, like like is the law in Nevada.
+I'm actually my particular issue is drug legalization. I've lived for quite some time in the Netherlands as well, and there they have developed a workable paradigm which allows people the freedom to smoke marijuana without to without to say 10 years in prison, like like is the law in Nevada.
 
 [02:23:05] Art Bell:  
 Oh yes.

@@ -1835,7 +1835,7 @@ Hello.
 Yes, hello.
 
 [02:20:33] Caller 21 (Al):  
-Hi. Okay, so I just had a theory. Since this creature is white, I was just thinking, well, the fur is at least perhaps it's an albino, and maybe if it is an albino, it's perhaps rejected from its its flock. You know
+Hi. Okay, so I just had a theory. Since this creature is white, I was just thinking, well, the fur is at least perhaps it's an albino, and maybe if it is an albino, it's perhaps rejected from its flock. You know
 
 [02:20:48] Art Bell:  
 What color? Actually, that's a pretty interesting point you just made. Again, if you were going to make this story up, it would be brown fur. You know, as you get usually with descriptions of Bigfoot.

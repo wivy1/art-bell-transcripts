@@ -677,7 +677,7 @@ What is going to happen in an economic emergency?
 I know.
 
 [00:46:52] Andrew Gause:  
-You know they don't even have their, their cupboard stocks.
+You know they don't even have their cupboard stocks.
 
 [00:46:54] Art Bell:  
 Okay. There here's another good one for you that points to the same thing, Andrew. A story from Honolulu the other day.

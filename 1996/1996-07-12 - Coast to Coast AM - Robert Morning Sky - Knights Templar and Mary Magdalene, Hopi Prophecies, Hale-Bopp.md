@@ -505,7 +505,7 @@ Would very much like to put all the information that we have. The original Terra
 She was staying way out. I think that'd be a good idea. She was she was talking about on tape.
 
 [00:52:27] Robert Morning Sky:  
-I think that's probably very plausible to to sit and to narrate or read from the papers. What we have is very plausible. I think it it's very likely. I mean, again, that once we get past the medical bills and these other things, that we can do that. Yeah.
+I think that's probably very plausible to sit and to narrate or read from the papers. What we have is very plausible. I think it it's very likely. I mean, again, that once we get past the medical bills and these other things, that we can do that. Yeah.
 
 [00:52:46] Art Bell:  
 Yep. All right. First time caller line. You're on the air with Robert Morning Sky. Hello.
@@ -1107,7 +1107,7 @@ I really would like to believe that it was an accident.
 Of course,
 
 [01:38:15] Robert Morning Sky:  
-I'm just very concerned because of the research that we're doing. That that it was a factor, and as I said, my wife and I agonized about it. We didn't know did we want to go ahead and say this or not. And so the gentleman is absolutely correct, and I would like to think it was an accident. That nevertheless does not change my, my feeling about the work.
+I'm just very concerned because of the research that we're doing. That that it was a factor, and as I said, my wife and I agonized about it. We didn't know did we want to go ahead and say this or not. And so the gentleman is absolutely correct, and I would like to think it was an accident. That nevertheless does not change my feeling about the work.
 
 [01:38:34] Art Bell:  
 And and right, west of the Rockies, you're on the air with Robert Morning Sky. Hello.

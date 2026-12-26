@@ -467,7 +467,7 @@ And it's way below Hubble's resolution. We're the resolution we have is good for
 Okay, but we do have a mission headed back that way, and it seems like NASA has been hedging a lot about whether or not we're going to be able to image the Cydonia region once again. Now, as I mentioned before the break, Daniel Goldin suggested in a public forum not long ago that yes, the public's interest in the face on Mars may affect an attempt to reimage it in this in the coming missions. Would you say that's accurate?
 
 [01:05:08] Don Savage:  
-Yeah, let me say that. You know, I don't know that we've been hedging exactly. What we're saying is we're going to make every effort to do that, to image those, and also to make the images available to you know both ahead of time to tell people that we're going to be imaging this area as the spacecraft goes into orbit. It sweeps up the line, I guess, the meridian, and images everything under its its path as it opens the camera shutter and it just takes you know kind of a strip of an image, feeding that back to Earth.
+Yeah, let me say that. You know, I don't know that we've been hedging exactly. What we're saying is we're going to make every effort to do that, to image those, and also to make the images available to you know both ahead of time to tell people that we're going to be imaging this area as the spacecraft goes into orbit. It sweeps up the line, I guess, the meridian, and images everything under its path as it opens the camera shutter and it just takes you know kind of a strip of an image, feeding that back to Earth.
 
 [01:05:45] Art Bell:  
 Essentially,

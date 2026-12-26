@@ -1030,7 +1030,7 @@ To testify that she had been sexually assaulted, raped by David Koresh
 At ten.
 
 [01:22:49] Steven Schiff:  
-And at ten, that's right. And I found her testimony believable. But the point is, why was it there? David Koresh was not being investigated by the Bureau of Alcohol, Tobacco, and Firearms for child rape, outrageous as that offense is. The BATF was investigating him and was putting together this search warrant and this raid for firearms violation, and I believe that testimony was introduced, and particularly with no effort made to conceal the child's identity, which is normally the case in a child abuse trial. I think to dominate the media, and and it worked like like a charm. I'm sorry the media was so predictable, but the headlines.
+And at ten, that's right. And I found her testimony believable. But the point is, why was it there? David Koresh was not being investigated by the Bureau of Alcohol, Tobacco, and Firearms for child rape, outrageous as that offense is. The BATF was investigating him and was putting together this search warrant and this raid for firearms violation, and I believe that testimony was introduced, and particularly with no effort made to conceal the child's identity, which is normally the case in a child abuse trial. I think to dominate the media, and and it worked like a charm. I'm sorry the media was so predictable, but the headlines.
 
 [01:23:36] Art Bell:  
 Actually, I thought it started the several days before that, the day before the hearings began, or actually the Friday night before they began. NBC did a big show on Waco that I thought, in balance, was quite pro-government, and so there was a big media drive and a very. I must actually, in a way, compliment the Democrats for getting that young lady up there from a public relations point of view, did exactly what they wanted to do.
@@ -1244,7 +1244,7 @@ Yeah, Art Bell.
 Yes.
 
 [01:54:50] Caller 7:  
-Yes, I'm calling to say that your format is getting too plain. In my region, I don't get the your after night. You know your your other show, and you don't talk more about adverse things like aliens and stuff like that. You're getting too political, like Rush Limbaugh.
+Yes, I'm calling to say that your format is getting too plain. In my region, I don't get the your after night. You know your other show, and you don't talk more about adverse things like aliens and stuff like that. You're getting too political, like Rush Limbaugh.
 
 [01:55:10] Art Bell:  
 Well, it's a different thing every night, sir. And
@@ -2099,7 +2099,7 @@ Yeah, evidently there's a paper trail though, if they will pursue it.
 Well, if they do, and if the president lied to us about this, then then you've got cover-up, and then you've got a problem.
 
 [02:36:42] Caller 20 (Todd):  
-Yeah, this is something I've been wanting to say. That's really damning. I mean, thanks, Republicans. You're doing us a great big favor. Thanks for nothing. If this guy needs to be gotten out, then damn it, get him out. Oh, they just want to weaken President Clinton so they can run against him. What does that say about you know, their, their self-image?
+Yeah, this is something I've been wanting to say. That's really damning. I mean, thanks, Republicans. You're doing us a great big favor. Thanks for nothing. If this guy needs to be gotten out, then damn it, get him out. Oh, they just want to weaken President Clinton so they can run against him. What does that say about you know, their self-image?
 
 [02:37:01] Art Bell:  
 I think it's damning to both sides. In other words, if they come up with something that would be impeachable, they wouldn't use it. That's damning.

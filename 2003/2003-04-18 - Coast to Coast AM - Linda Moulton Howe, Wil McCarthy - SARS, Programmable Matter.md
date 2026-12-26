@@ -339,7 +339,7 @@ Okay, but you say you could make it look like plastic.
 Well, yeah.
 
 [00:52:05] Art Bell:  
-In in what sense?
+In what sense?
 
 [00:52:08] Wil McCarthy:  
 Well, as I discuss in the book, there are devices, there are very very small electronic devices which are called quantum dots, and they are capable of trapping electrons in a space that's so small that they form these little clouds which resemble an atom.

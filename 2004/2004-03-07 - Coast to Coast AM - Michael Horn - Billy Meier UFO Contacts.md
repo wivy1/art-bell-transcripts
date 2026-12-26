@@ -1496,7 +1496,7 @@ I will tell you what.
 Maybe Billy's, you know, protecting them as I would imagine he would, very carefully. But a negative, negative or two wouldn't be too much to ask.
 
 [02:06:56] Michael Horn:  
-I'll tell you the problem with it. In my, my estimation.
+I'll tell you the problem with it. In my estimation.
 
 [02:06:59] Art Bell:  
 Please do.

@@ -1627,7 +1627,7 @@ That would be a wise thing to do, or getting, of course, a copy of my book, whic
 Well, you know that's true, Elaine. But again, I say we discussed it earlier in the program.
 
 [01:49:43] Art Bell:  
-You know, you said it can't be like throwing a switch off. You know, you die, boom, that's it, blackness. But in a way, it is. You may survive in the sense that you live on in others' minds who are living. You have offspring; they survive you, and it may be that your soul contributes to your next life in some esoteric way. But you're not conscious as as I understand consciousness right now, you and I are sitting here talking. We're conscious. We know what's going on around us. In that sense, in the next life, you're telling me, on the one hand, we are conscious, but on the other, we're not.
+You know, you said it can't be like throwing a switch off. You know, you die, boom, that's it, blackness. But in a way, it is. You may survive in the sense that you live on in others' minds who are living. You have offspring; they survive you, and it may be that your soul contributes to your next life in some esoteric way. But you're not conscious as I understand consciousness right now, you and I are sitting here talking. We're conscious. We know what's going on around us. In that sense, in the next life, you're telling me, on the one hand, we are conscious, but on the other, we're not.
 
 [01:50:27] Elaine Stevens:  
 Well,

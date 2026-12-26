@@ -2132,7 +2132,7 @@ And it's one of these brushes off a push broom, so it was a large wooden brush b
 Yes.
 
 [02:25:37] Caller 32 (Greg):  
-And just out of the blue, just a- about just before 12 o'clock noon, that brush took off on its own, started, you know, sliding down the roof. It went over the gutter, and it fell eighteen or more feet, and it hit my- my helper in the top of the head. He wasn't wearing any hat or anything.
+And just out of the blue, just a- about just before 12 o'clock noon, that brush took off on its own, started, you know, sliding down the roof. It went over the gutter, and it fell eighteen or more feet, and it hit my helper in the top of the head. He wasn't wearing any hat or anything.
 
 And I went down there and I was really upset because that was the third and the worst thing to happen to me all week long.
 

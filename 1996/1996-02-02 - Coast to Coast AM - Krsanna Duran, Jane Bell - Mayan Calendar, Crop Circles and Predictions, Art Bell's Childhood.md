@@ -2806,7 +2806,7 @@ Really, I don't know. Let me see now. Listen. Oh no, this is not the one. This i
 Hi, Miss Ma. Where do you think your son's staying up all night?
 
 [02:34:50] Jane Bell:  
-Well, since since he's been on the air all night, I've been staying up too.
+Well, since he's been on the air all night, I've been staying up too.
 
 [02:34:57] Art Bell:  
 As a matter of fact, coming out here, you've assumed my schedule.

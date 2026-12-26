@@ -262,7 +262,7 @@ Now, scientists say what they want to say. Remember, astrology is an art first, 
 Yes.
 
 [00:20:21] Louis Turi:  
-Okay. Yes. So I believe that man has lost his, his cosmic consciousness since he's begin to think like a scientist and put aside the deep values of God and His message through the stars.
+Okay. Yes. So I believe that man has lost his cosmic consciousness since he's begin to think like a scientist and put aside the deep values of God and His message through the stars.
 
 [00:20:32] Art Bell:  
 All right. Again, I want to understand how serious these dates are. How much energy there is?
@@ -1438,7 +1438,7 @@ Laughlin, Nevada. Yes. Yes.
 And I'd like to ask a couple questions. One is, what is the difference between his divine astrology and psychic astrology? As myself, okay. I'm a professional psychic, and I use the psychic astrology, and I predicted Megabucks two years in a row.
 
 [01:21:25] Louis Turi:  
-Very good, very good. What happened is, you see, I was born in the same village that Nostradamus in the south of France, and before they turned his house into a museum, I was lucky enough to go and look and study his- his type of astrology.
+Very good, very good. What happened is, you see, I was born in the same village that Nostradamus in the south of France, and before they turned his house into a museum, I was lucky enough to go and look and study his type of astrology.
 
 Remember, for all- all the people out there who are using Nostradamus' work to do predictions, you know, it's a difficult situation here. You have to take the 15th-century French, change it into our French. Then you have to speak our local dialect called the Provençal. And most of all, you have to do the astrology used to do, which is divine astrology.
 

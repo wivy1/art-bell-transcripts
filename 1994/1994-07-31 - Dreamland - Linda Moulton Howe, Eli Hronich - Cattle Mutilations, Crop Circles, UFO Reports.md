@@ -263,7 +263,7 @@ And, and when I give this address, I'm going to also follow up with an extraordi
 
 First, I'll start with, it's Linda Moulton Howe at Post Office Box 538 in Huntingdon Valley, Pennsylvania, spelled H-U-N-T-I-N-G, D is in dog, O-N. Huntingdon Valley, Pennsylvania, and the zip code is 19006.
 
-And before I read this, this extraordinary excerpt, I also want to make an announcement that is very gratifying to me, Art, and that is that the Barnes & Noble bookstores will now be carrying my new book, Glimpses of Other Realities, throughout the United States.
+And before I read this extraordinary excerpt, I also want to make an announcement that is very gratifying to me, Art, and that is that the Barnes & Noble bookstores will now be carrying my new book, Glimpses of Other Realities, throughout the United States.
 
 [00:31:45] Art Bell:  
 Wonderful.

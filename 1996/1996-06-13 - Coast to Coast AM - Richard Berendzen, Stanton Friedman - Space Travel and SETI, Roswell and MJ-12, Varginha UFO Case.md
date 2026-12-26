@@ -1079,7 +1079,7 @@ Well, that's an interesting idea. In other words, hitch a ride along on a long p
 By the way, surprise of the detection of X-rays being emitted by Hyakutake?
 
 [01:48:26] Richard Berendzen:  
-Absolutely, I mean nobody expected anything like that, and moreover, you know this is a very bizarre comet. Its its chemistry is now suggesting to us that either it's of a class of comets that we know virtually nothing about, or even more interesting, it's maybe not a part of our solar system. Maybe this is a comet that got captured by our solar system and was not originally a part of our own.
+Absolutely, I mean nobody expected anything like that, and moreover, you know this is a very bizarre comet. Its chemistry is now suggesting to us that either it's of a class of comets that we know virtually nothing about, or even more interesting, it's maybe not a part of our solar system. Maybe this is a comet that got captured by our solar system and was not originally a part of our own.
 
 [01:48:53] Art Bell:  
 What about the comet yet to come? I think in about a year, less than a year, a comet Hale-Bopp.

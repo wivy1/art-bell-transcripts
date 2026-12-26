@@ -1489,7 +1489,7 @@ Okay.
 Well,
 
 [02:08:31] Art Bell:  
-It'll be interesting. Maybe, maybe not. Interesting, it will be. You can bet on that. All right, stay right there. Oh boy. Coming up, that's what we're going to do. We're going to open the phone lines. My guest is Aaron Donahue, and isn't he odd? Indeed. I mean, so much of it is well, maybe almost blasphemous, right, from your point of view. But then, on the other hand, there's these, these moments of lucid intellectual concern.
+It'll be interesting. Maybe, maybe not. Interesting, it will be. You can bet on that. All right, stay right there. Oh boy. Coming up, that's what we're going to do. We're going to open the phone lines. My guest is Aaron Donahue, and isn't he odd? Indeed. I mean, so much of it is well, maybe almost blasphemous, right, from your point of view. But then, on the other hand, there's these moments of lucid intellectual concern.
 
 [02:09:24] Ross Mitchell:  
 Do

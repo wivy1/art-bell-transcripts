@@ -197,7 +197,7 @@ Yep. And well, long story short, maybe the transformer I used for this, I wound 
 Yeah, winding yourself is problematic at the very least.
 
 [00:18:42] Michael Marcum:  
-Yeah, I mean, well, these these days I have internet access. See, I mean the basic formulas to build a transformer have been around since the 1840s. But in 1995, with no internet access, I didn't know about the universal EMF equation. So that's basically where you start.
+Yeah, I mean, well, these days I have internet access. See, I mean the basic formulas to build a transformer have been around since the 1840s. But in 1995, with no internet access, I didn't know about the universal EMF equation. So that's basically where you start.
 
 [00:18:58] Art Bell:  
 Right.
@@ -1941,7 +1941,7 @@ Well, basically, like I said, as far as the video goes, all that disappeared wit
 Why not? I mean, I would think you would definitely, definitely want to know what happened to your stuff.
 
 [02:06:43] Michael Marcum:  
-Yeah, yeah, yeah. I mean, I would, but like I said, basically, you know what? That didn't actually cross my mind. I mean, like like I said at first, I couldn't even remember. I didn't even have the brains to remember my own name. So
+Yeah, yeah, yeah. I mean, I would, but like I said, basically, you know what? That didn't actually cross my mind. I mean, like I said at first, I couldn't even remember. I didn't even have the brains to remember my own name. So
 
 [02:06:56] Art Bell:  
 If well, I look. I know that the stuff was there. I know that and

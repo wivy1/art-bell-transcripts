@@ -1187,7 +1187,7 @@ Absolutely, yes.
 So my conclusion at the time was that well, there appears that we're going to have a military accident involving the money center of the United States. Because bear in mind, at the time, we were not modeling terrorism; I didn't even have the word included.
 
 [01:12:32] George Ure:  
-Yeah, in in fact, initially when I read the first web bot output, and and the paper is still up on my site, the conclusion that I drew was that something would go terribly wrong with the U.S. abrogating the anti-ballistic missile test treaty, because one of the things that that became clear in hindsight was when we put up the original web bot forecast in late June or or and and then updated it July second of two thousand one, we had no idea that this stuff we were picking off the internet would take so long to materialize.
+Yeah, in fact, initially when I read the first web bot output, and and the paper is still up on my site, the conclusion that I drew was that something would go terribly wrong with the U.S. abrogating the anti-ballistic missile test treaty, because one of the things that that became clear in hindsight was when we put up the original web bot forecast in late June or or and and then updated it July second of two thousand one, we had no idea that this stuff we were picking off the internet would take so long to materialize.
 
 [01:13:13] Art Bell:  
 I'm still not clear though, in simple language, how you came to either of the two conclusions that you just discussed based on the data that you described. To me, that's where the leap is, and I can't figure out how you made it. So how do you make it?

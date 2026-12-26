@@ -110,7 +110,7 @@ Sort of wafting out of your radio speaker grill, huh?
 And there was another thing.
 
 [00:19:22] Art Bell:  
-All right, the other thing we'll have to hold until after the break, as as will you. Stay right there. This is CBC.
+All right, the other thing we'll have to hold until after the break, as will you. Stay right there. This is CBC.
 
 [00:19:57] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
@@ -470,7 +470,7 @@ It's a single man's paradise.
 All right. Here is a fax. Art, please tell Stan that I was one of those people who turned on your show and heard the incredibly fantastic story that Stan was telling about his days in the Air Force Academy, unconventional black aircraft based on UFO technology. Would you be willing to say any more about that, or repeat a little bit of it?
 
 [00:42:30] Stan Deyo:  
-Well, I suppose so. I must correct the caller here that the the the black technology as such was not in the aircraft was not at the Air Force Academy. That was being done over west in the United States and down at the South Pole, as far as as I was instructed. I, when I left the academy, I went down to Dallas, got into business in computing down there with some of the IBM customers, and in the process, I was doing private research at home in my own lab on anti-gravity and propulsion and this kind of stuff, making some rather remarkable strides with things that I just kind of dreamed up in the morning, the early hours of the day. I couldn't figure out where the equations and drawings were coming from, but I'd get up and write them down. And somewhere along that time, in 1971, I think it was, I was approached by a second for Dr. James R. Maxfield, who has the Radiation Research Clinic in Dallas and Oklahoma, I think it is.
+Well, I suppose so. I must correct the caller here that the the the black technology as such was not in the aircraft was not at the Air Force Academy. That was being done over west in the United States and down at the South Pole, as far as I was instructed. I, when I left the academy, I went down to Dallas, got into business in computing down there with some of the IBM customers, and in the process, I was doing private research at home in my own lab on anti-gravity and propulsion and this kind of stuff, making some rather remarkable strides with things that I just kind of dreamed up in the morning, the early hours of the day. I couldn't figure out where the equations and drawings were coming from, but I'd get up and write them down. And somewhere along that time, in 1971, I think it was, I was approached by a second for Dr. James R. Maxfield, who has the Radiation Research Clinic in Dallas and Oklahoma, I think it is.
 
 [00:43:32] Art Bell:  
 Yes.
@@ -577,7 +577,7 @@ And the question is, when the comet Hyakutake was coming overhead. I was looking
 Wow, Stan!
 
 [00:49:07] Stan Deyo:  
-Wow. Well, all I can say is that I firmly believe that we have the ability to transmit and receive telepathically. How far? I have no idea. I can't even control it in myself. It's only sporadically that I've ever had this this thing happen. But so I do believe that it is possible. As far as the other cultures you're speaking of, I'm still undecided as to whether that is a hoax or by some other beings, or whether it is real. Certainly, there's something happening that is out of the human sphere. Whether it's our own governments, whether it is truly extraterrestrials or extra dimensionals or whatever you want to call them, I don't know. I think they exist, but whether this particular group is, I don't know.
+Wow. Well, all I can say is that I firmly believe that we have the ability to transmit and receive telepathically. How far? I have no idea. I can't even control it in myself. It's only sporadically that I've ever had this thing happen. But so I do believe that it is possible. As far as the other cultures you're speaking of, I'm still undecided as to whether that is a hoax or by some other beings, or whether it is real. Certainly, there's something happening that is out of the human sphere. Whether it's our own governments, whether it is truly extraterrestrials or extra dimensionals or whatever you want to call them, I don't know. I think they exist, but whether this particular group is, I don't know.
 
 [00:49:56] Art Bell:  
 All right, east of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Where are you, please?

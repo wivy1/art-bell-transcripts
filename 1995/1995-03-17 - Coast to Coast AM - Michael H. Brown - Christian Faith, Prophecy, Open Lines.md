@@ -52,7 +52,7 @@ All right, Michael. Let's - instead of reading, I've got sort of a bio on you he
 [00:04:49] Michael H. Brown:  
 Well, I started. I was a newspaper journalist, local reporter in Niagara Falls, involved, like you said, in the exposure and breaking of the story of the Love Canal toxic waste dump, as well as the entire situation of hazardous waste across America. I wrote a book back in 1980 called Laying Waste that was - that kept me busy for ten years afterwards, traveling around warning about this danger, and I lived in New York City for much of my career.
 
-I wrote a book on the Mafia. I wrote another book on the environment. I wrote a lot of science articles. I was - or books. I wrote a book called A Search for Eve, which was about, about a theory that through DNA they had tracked the first human being back their common ancestor of female ancestry in Africa and things of that nature. I was a contributing editor at Science Digest and so forth.
+I wrote a book on the Mafia. I wrote another book on the environment. I wrote a lot of science articles. I was - or books. I wrote a book called A Search for Eve, which was about a theory that through DNA they had tracked the first human being back their common ancestor of female ancestry in Africa and things of that nature. I was a contributing editor at Science Digest and so forth.
 
 Used to write magazine stories, and then about five years ago went into full-time research into what I would call, I guess, Christian phenomena, for lack of a better term. In other words-
 
@@ -529,7 +529,7 @@ I did.
 That phenomenon - is it real? I mean, are people able to move things or affect material things with their mind?
 
 [00:52:56] Michael H. Brown:  
-Well, they're certainly - they're certainly able. Yeah, I believe the answer. The short answer is yes, and the long answer, and I won't make it that long, is that I've been in laboratories where they did experiments with what they call random event generators and found out that that people could divert the randomness of these machines against odds of up to, I think it was 10 billion to one against chance. These, these atomic-type machines, or machines run on thermal noise. So there's a lot of evidence for that.
+Well, they're certainly - they're certainly able. Yeah, I believe the answer. The short answer is yes, and the long answer, and I won't make it that long, is that I've been in laboratories where they did experiments with what they call random event generators and found out that that people could divert the randomness of these machines against odds of up to, I think it was 10 billion to one against chance. These atomic-type machines, or machines run on thermal noise. So there's a lot of evidence for that.
 
 But once again, you got to be careful because I used to think of it as just a scientific pursuit, another power of the mind, some kind of electrical dynamic coming from the brain.
 

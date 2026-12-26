@@ -874,7 +874,7 @@ We had no idea what was going on. And then later, we tried re-engaging the autop
 All right, thank you. Now that's pretty serious stuff.
 
 [01:46:49] Nicholas J. Begich:  
-That's exactly the kind of thing that we're talking about. This is serious business. You're talking about technologies that you know that are that are they're not so difficult to understand when you think about how do you translate it out? And that was really our role when we wrote wrote our book was to translate complex science into into easy to understand terms, yet leaving the science intact, so you can read it at any level and understand it. And it is an important book. And again, if I can give that number for folks to get that, I sure would like to.
+That's exactly the kind of thing that we're talking about. This is serious business. You're talking about technologies that you know that are that are they're not so difficult to understand when you think about how do you translate it out? And that was really our role when we wrote wrote our book was to translate complex science into easy to understand terms, yet leaving the science intact, so you can read it at any level and understand it. And it is an important book. And again, if I can give that number for folks to get that, I sure would like to.
 
 [01:47:22] Art Bell:  
 Yeah, you can. Of course you can. No, we're not done. No, you're not done. We can't leave it here. East of the Rockies. If you've got a quick question for Dr. Nick Begich, you're on the air. Where are you calling from, please?

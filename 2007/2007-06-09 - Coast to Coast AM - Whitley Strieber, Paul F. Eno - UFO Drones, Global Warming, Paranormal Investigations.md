@@ -1311,7 +1311,7 @@ I don't know. But I'll have to.
 Oh ho! You've got to pick it up. Albert, in Northern California. You're on with Paul Eno.
 
 [02:29:00] Caller 6 (Albert):  
-Hi, thank you. Yeah, I have a kind of a question and comment for your guest. He said a little while ago that the early Christians did not believe in hell, and I want to know where he got that from because I have statements right here from Ignatius of Antioch, Clement, and Irenaeus. Ignatius and Clement were contemporaries with the apostles. Igna- and Irenaeus was one generation after the Apostle John, and they had- they wrote epistles where they said that there's an everlasting hellfire. So I want to know where your, your guest got that idea that the early Christians did not believe in hell.
+Hi, thank you. Yeah, I have a kind of a question and comment for your guest. He said a little while ago that the early Christians did not believe in hell, and I want to know where he got that from because I have statements right here from Ignatius of Antioch, Clement, and Irenaeus. Ignatius and Clement were contemporaries with the apostles. Igna- and Irenaeus was one generation after the Apostle John, and they had- they wrote epistles where they said that there's an everlasting hellfire. So I want to know where your guest got that idea that the early Christians did not believe in hell.
 
 [02:29:34] Art Bell:  
 All right, Paul?

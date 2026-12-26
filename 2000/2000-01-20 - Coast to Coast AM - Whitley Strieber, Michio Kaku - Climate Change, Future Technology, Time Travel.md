@@ -1393,7 +1393,7 @@ Oh yeah. Well, what we try to do is try we try to recreate like a detective a de
 In other words, if I had a psychic who could tell me tomorrow's events in detail, like tomorrow's headlines, the headlines of next week, letter for letter, word for word, then I'd be convinced, okay? But it's difficult to do that because that would be a reproducible event.
 
 [01:49:19] Art Bell:  
-Well, if you guys did get an angel, I wouldn't give two cents for its its welfare. Well,
+Well, if you guys did get an angel, I wouldn't give two cents for its welfare. Well,
 
 [01:49:26] Michio Kaku:  
 If you saw the movie E.T., the first thing that the scientists wanted to do the ET was

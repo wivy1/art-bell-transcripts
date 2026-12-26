@@ -1582,7 +1582,7 @@ And there's some research to suggest even diabetes.
 Really, all this from hyperactivity, stress.
 
 [02:06:13] Ronald Klatz:  
-Well, from the stress and its its negative effect on the body, on the physiologic system of the body, especially the hormonal system of the body. You see, stress raises cortisol, which is a hormone that, in high amounts, will lead to premature aging. And so we, you know, even though you need cortisol, too much of it is not a good thing.
+Well, from the stress and its negative effect on the body, on the physiologic system of the body, especially the hormonal system of the body. You see, stress raises cortisol, which is a hormone that, in high amounts, will lead to premature aging. And so we, you know, even though you need cortisol, too much of it is not a good thing.
 
 [02:06:34] Art Bell:  
 Not a good thing. Okay, what about the opposite? I was always told that when we sleep, and this is from your book. I know you have a big segment on sleep. When we sleep, that we regenerate cells, and I don't know our body does a sort of a natural repair cycle or something. People who get a lot of sleep versus people who get a little bit of sleep. I know a lot of people can survive on three and four hours of sleep. They say a night. Others who will sleep for ten, eleven hours. What's the diff?

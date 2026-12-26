@@ -810,7 +810,7 @@ Am I on the air? Okay, I didn't notice.
 Well, when I say when I picked up the line, I said you're on the air. That's an important cue.
 
 [01:03:50] Caller 1:  
-I understand. Okay, fine. Anyway, my ever since I was a child, my I had these, these feelings. I could see spirits, for example, or people, people on the other side. And when I was a little girl, I remember waking up and seeing these people in my room. And of course, I went to my father and told my father. When you're three and a half years old, what father pays attention to a child that's three and a half and is watching a Dallas football game? None.
+I understand. Okay, fine. Anyway, my ever since I was a child, my I had these feelings. I could see spirits, for example, or people, people on the other side. And when I was a little girl, I remember waking up and seeing these people in my room. And of course, I went to my father and told my father. When you're three and a half years old, what father pays attention to a child that's three and a half and is watching a Dallas football game? None.
 
 So, and now this year, after I'm 40 now, so this year, I talked to my next door neighbor and I asked her because I'd heard that she told she talked about these ghost stories and there were ghosts there. And I explained how these people looked like, and she told me you couldn't know them because you didn't move in at the time when this man died. So evidently I saw the man you know that used to live there, not in the house but the house next door, as a child. And now it's 1995. And are you still there? Hello.
 

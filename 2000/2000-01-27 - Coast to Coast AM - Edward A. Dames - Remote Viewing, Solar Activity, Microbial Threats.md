@@ -1219,7 +1219,7 @@ Intermediate TRV skills in four months. That means an hour a day or an hour ever
 All right.
 
 [01:41:40] Edward A. Dames:  
-Are people are interested in background on the tapes or want to see cuts from our media presentation, streaming video, those kinds of things, or want to order on the on the on our website? Can bounce over to our website via via your site.
+Are people are interested in background on the tapes or want to see cuts from our media presentation, streaming video, those kinds of things, or want to order on the on the on our website? Can bounce over to our website via your site.
 
 [01:41:56] Art Bell:  
 And you've got streaming video that gives a little sample of. Oh, that's really cool.

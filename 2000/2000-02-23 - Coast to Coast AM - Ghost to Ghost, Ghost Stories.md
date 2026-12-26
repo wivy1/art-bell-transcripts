@@ -1928,7 +1928,7 @@ Romeo? Why? Well, I was curious. I disconnected the phone line, thinking first o
 Okay.
 
 [01:44:59] Caller 16:  
-I actually started calling it visitor and marking its its responses. But over the course of time, most of the stuff it would leave-I mean, it left over overnight. It would usually leave about half a page to page and a half of just typing, just words back and back. But if you sat there and you read through all the gibberish,
+I actually started calling it visitor and marking its responses. But over the course of time, most of the stuff it would leave-I mean, it left over overnight. It would usually leave about half a page to page and a half of just typing, just words back and back. But if you sat there and you read through all the gibberish,
 
 [01:45:23] Art Bell:  
 Yes,

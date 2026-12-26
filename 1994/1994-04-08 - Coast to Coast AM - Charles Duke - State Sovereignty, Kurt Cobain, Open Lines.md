@@ -3094,7 +3094,7 @@ Aberdeen is a very isolated, small logging community, and Kurt Cobain's dream wa
 Like like the person who reads and finally ends up believing their own press clippings.
 
 [03:11:45] Caller 45:  
-Yes, sir. Exactly. He created this Nirvana. He created this this lifestyle that he wanted to lead, but he got what he wished for, and I think he wished for too much.
+Yes, sir. Exactly. He created this Nirvana. He created this lifestyle that he wanted to lead, but he got what he wished for, and I think he wished for too much.
 
 [03:11:57] Art Bell:  
 Well, they say be careful what you wish for, eh?

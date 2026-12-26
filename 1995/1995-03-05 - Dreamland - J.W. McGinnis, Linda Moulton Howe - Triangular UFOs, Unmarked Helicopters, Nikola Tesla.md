@@ -1515,7 +1515,7 @@ Okay. Well, he didn't really double-cross him. What happened is this: J.P. Morga
 
 Later on, when Tesla wanted to bring forth the wireless transmission of electricity, now this guy was not much of a businessman. I got to tell you, Tesla didn't really do it right there because he was always spending his own money instead of other people's money, like most people do.
 
-But in the course of developing his, his wireless transmission system, he ran out of money. He asked for a loan from Morgan. Morgan evaluated his technology and, after about a week or so, had told Tesla, "Look, it's great, something I'd be interested in, but there's one thing I don't see here. I don't see where you put the meters. So when people use this power, they pay for it." And at that point, Tesla saying, "Well, you give the people the power." When Tesla said that, his
+But in the course of developing his wireless transmission system, he ran out of money. He asked for a loan from Morgan. Morgan evaluated his technology and, after about a week or so, had told Tesla, "Look, it's great, something I'd be interested in, but there's one thing I don't see here. I don't see where you put the meters. So when people use this power, they pay for it." And at that point, Tesla saying, "Well, you give the people the power." When Tesla said that, his
 
 [01:48:08] Art Bell:  
 Course

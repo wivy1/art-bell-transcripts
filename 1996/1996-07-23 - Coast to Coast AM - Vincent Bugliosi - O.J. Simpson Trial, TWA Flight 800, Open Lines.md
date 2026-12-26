@@ -604,7 +604,7 @@ Well, we should. Thank you very much. The testimony that I find most credible of
 I think the government knows what happened.
 
 [01:14:51] Art Bell:  
-I don't want to believe that. I know a lot of people. There's even people out there right now who're saying the government did it. I'm not one of those people, and I don't want to believe that. And I don't believe it, really, that they did it. Now, do they know what really happened? Yes, I think it's entirely possible that they know what happened. Now I understand they're not going to release to the public information until they're reasonably sure, until they've got good evidence in hand. But thus far, the way the public statements, even at the highest level, even up at Panetta's level, they're all mixed up, and it's not exactly inspiring confidence in people like like me. I don't know about you, Wildcard Line. You're on the air. Hello.
+I don't want to believe that. I know a lot of people. There's even people out there right now who're saying the government did it. I'm not one of those people, and I don't want to believe that. And I don't believe it, really, that they did it. Now, do they know what really happened? Yes, I think it's entirely possible that they know what happened. Now I understand they're not going to release to the public information until they're reasonably sure, until they've got good evidence in hand. But thus far, the way the public statements, even at the highest level, even up at Panetta's level, they're all mixed up, and it's not exactly inspiring confidence in people like me. I don't know about you, Wildcard Line. You're on the air. Hello.
 
 [01:15:39] Caller 3:  
 Hello.
@@ -1569,7 +1569,7 @@ And I was wanting to know when you received that that information or those sampl
 Well, not that I'm aware of, except maybe the. It depends on what you believe about them. This man's grandfather gathered them allegedly at a crash site. So,
 
 [02:12:26] Caller 19:  
-Oh, okay, I know I know what you're referencing now. I'm familiar with with the one you're referencing, but you know the song you played before went to break. I remember that song fairly well, and I believe is it not like Willie Nelson and Waylon Jennings and Johnny Cash.
+Oh, okay, I know I know what you're referencing now. I'm familiar with the one you're referencing, but you know the song you played before went to break. I remember that song fairly well, and I believe is it not like Willie Nelson and Waylon Jennings and Johnny Cash.
 
 [02:12:47] Art Bell:  
 And

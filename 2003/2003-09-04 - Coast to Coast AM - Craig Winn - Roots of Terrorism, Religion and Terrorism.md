@@ -704,7 +704,7 @@ Did you...
 And now I probably know more than any American about Islam.
 
 [01:15:36] Art Bell:  
-Right. Did you know enough about Islam at that point to understand that you were hearing perversions in in the quotes?
+Right. Did you know enough about Islam at that point to understand that you were hearing perversions in the quotes?
 
 [01:15:44] Craig Winn:  
 I I did, and and unfortunately, my what I knew was that I was not hearing perversions in the quotes. What I expected to hear was.
@@ -1025,7 +1025,7 @@ It's directly from the the Fahd family.
 Yeah, but nobody wants to talk about that, do they? I notice that hardly even gets grazed in the press around.
 
 [01:41:36] Craig Winn:  
-You know what's amazing is the 28 pages that came out of the report that we paid for as taxpayers, that was funded by by Congress, on what really happened in nine eleven. The 28 pages that explain that it was the Saudis was classified and Americans can't even read it. That's what's on those 28 pages.
+You know what's amazing is the 28 pages that came out of the report that we paid for as taxpayers, that was funded by Congress, on what really happened in nine eleven. The 28 pages that explain that it was the Saudis was classified and Americans can't even read it. That's what's on those 28 pages.
 
 [01:41:55] Art Bell:  
 Well, then let's see what you're saying about this war. I never did properly understand the reason for the war because, well, we still don't have the weapons of mass destruction but that aside, you'd have to prove that they intended to use them on us before I would think you'd risk American lives so that couldn't be the reason

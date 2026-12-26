@@ -665,7 +665,7 @@ It's ignored, and it's exactly what this world needs.
 Are you telling me the big boys have their thumb on it and they won't let it up?
 
 [01:07:20] Eugene Mallove:  
-It's not what people think. Most people, when they hear about this, the first thing they think of is the oil companies have suppressed this, and they have not. It is academia. It is academia. It's the stupidity of academia. Look, I was at MIT. I'm an MIT graduate in engineering. I happen to have turned my my interest some to some extent into science journalism. I was the chief science writer at the MIT News Office when this broke, and I observed it very carefully. And I, of course, did not believe it in the beginning. I took a wait and see attitude, as most other people did.
+It's not what people think. Most people, when they hear about this, the first thing they think of is the oil companies have suppressed this, and they have not. It is academia. It is academia. It's the stupidity of academia. Look, I was at MIT. I'm an MIT graduate in engineering. I happen to have turned my interest some to some extent into science journalism. I was the chief science writer at the MIT News Office when this broke, and I observed it very carefully. And I, of course, did not believe it in the beginning. I took a wait and see attitude, as most other people did.
 
 [01:07:54] George Noory:  
 Does it still excite you?

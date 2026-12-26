@@ -768,7 +768,7 @@ Well, actually, it it was sort of, it was sort of a. well, you remember hearing 
 Yes.
 
 [01:07:18] Caller 19 (Sean):  
-Well, it occurred to me that one, you know, one thing might affect another, and that if there's, you know, big events such as that occurring in different areas around the world, it might affect, you know, volcanic activity. Let's say, or some other kind of activity. That's just my that was my my theory, I guess.
+Well, it occurred to me that one, you know, one thing might affect another, and that if there's, you know, big events such as that occurring in different areas around the world, it might affect, you know, volcanic activity. Let's say, or some other kind of activity. That's just my that was my theory, I guess.
 
 [01:07:37] Art Bell:  
 All right. Well, we'll see what happens. Thank you very much for the call. My God, an island the size of Pennsylvania. Can you imagine the value of that real estate out in the Pacific, somewhere near Hawaii? Yikes! All right, up to Wasilla, Alaska, on the west of the Rockies line. Dave, you're on the air.

@@ -1493,7 +1493,7 @@ I began to research this the day that three weeks after I deposited the check, t
 What is the actual definition? Non-negotiable.
 
 [01:52:58] Patrick Combs:  
-What I meant to say, Art, is that I used to use the use the word invalid until until I began reading the law books three three weeks after this, and now I now understand that in banking terms, it's called negotiable or non-negotiable.
+What I meant to say, Art, is that I used to use the use the word invalid until I began reading the law books three three weeks after this, and now I now understand that in banking terms, it's called negotiable or non-negotiable.
 
 [01:53:12] Art Bell:  
 Mm-hmm. All right. East of the Rockies again. You're on the air with Patrick Combs.

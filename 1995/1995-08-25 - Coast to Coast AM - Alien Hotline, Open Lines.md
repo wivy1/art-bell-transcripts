@@ -3231,7 +3231,7 @@ Well, I do have sense of humor. It's just you didn't come across as it was a sen
 Yeah.
 
 [02:23:36] Caller 37:  
-And you've changed. Your, your attitude changed a little bit.
+And you've changed. Your attitude changed a little bit.
 
 [02:23:40] Art Bell:  
 In what way?

@@ -857,7 +857,7 @@ I know exactly what you're saying, and I'm not going to dispute the theoretical 
 That's right. All right, on the toll-free line, you're on the air with Dave Talbott. Hi.
 
 [01:21:09] Caller 11:  
-Yeah, I'd like to ask your, your guest if he knows anything about Bode's law.
+Yeah, I'd like to ask your guest if he knows anything about Bode's law.
 
 [01:21:14] Art Bell:  
 About what?
@@ -957,7 +957,7 @@ Yes, but should there not be, David? Aside from the cultural differences and the
 [01:29:20] Dave Talbott:  
 Well, I think the stories are similar, but they're also duplicated to an incredible extent. I mean, the same mythical figures, for example, will exist by the hundreds in certain regions of the world.
 
-You see, there's an ancient mythical figure that I would call the warrior hero, for example. He can be identified through systematic analysis as as having been originally inspired by the behavior of the planet Mars. Now, that figure, the warrior hero, emerges in later times as a kind of trickster figure that just populates mythology by the thousands. And that's because every ancient tribe remembered this figure. This figure was very active. He is always a consort of the mother goddess, who turns out on analysis to have been the planet Venus. But what did that mean? I mean, these aspects of the story require quite fine analysis. But that there was a figure remembered by all of these ancient tribes as the great ancestral warrior hero is really significant. You look at details of that story down to many, many fascinating parts, and so on. That they would occur around the world is just too remarkable. This is the warrior hero prince who consorts with the daughter of a great king.
+You see, there's an ancient mythical figure that I would call the warrior hero, for example. He can be identified through systematic analysis as having been originally inspired by the behavior of the planet Mars. Now, that figure, the warrior hero, emerges in later times as a kind of trickster figure that just populates mythology by the thousands. And that's because every ancient tribe remembered this figure. This figure was very active. He is always a consort of the mother goddess, who turns out on analysis to have been the planet Venus. But what did that mean? I mean, these aspects of the story require quite fine analysis. But that there was a figure remembered by all of these ancient tribes as the great ancestral warrior hero is really significant. You look at details of that story down to many, many fascinating parts, and so on. That they would occur around the world is just too remarkable. This is the warrior hero prince who consorts with the daughter of a great king.
 
 Now, why? Where did such a story come from? Well, I believe you can actually answer that by going to the earliest expressions of those myths, and you see that the myths originated in a spectacular celestial epoch. I mean, an epoch of celestial figures behaving in very specific ways. The planet Saturn is at the heart of that story. The planet Venus is intimately involved in that story, as I suggested earlier, and the planet Mars is, in fact, the most active figure of all, and which is why he populates the mythscape so dominantly in later times.
 

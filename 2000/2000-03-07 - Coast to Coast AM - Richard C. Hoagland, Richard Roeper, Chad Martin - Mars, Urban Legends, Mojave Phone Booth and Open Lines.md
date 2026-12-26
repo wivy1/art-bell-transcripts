@@ -2226,7 +2226,7 @@ Well, I'll tell you. After I went up there for a week over the millennium, I cam
 Don't you get sunburned standing there?
 
 [02:15:54] Chad Martin:  
-Right now my, my nose is about to peel off my face. I forgot to put my sunscreen on.
+Right now my nose is about to peel off my face. I forgot to put my sunscreen on.
 
 [02:16:02] Art Bell:  
 Ah, you can't do that. I mean, the desert will kill you.

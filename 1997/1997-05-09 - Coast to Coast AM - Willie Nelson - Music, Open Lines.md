@@ -1671,7 +1671,7 @@ Yeah. On Island Records.
 Now, how in the world do you get from where you are to reggae?
 
 [01:23:22] Willie Nelson:  
-Don was a great producer who did the Border Borderline album that I did on on Columbia, and also did the Highwayman last Highwayman album that we did.
+Don was a great producer who did the Border Borderline album that I did on Columbia, and also did the Highwayman last Highwayman album that we did.
 
 [01:23:38] Art Bell:  
 Yeah.

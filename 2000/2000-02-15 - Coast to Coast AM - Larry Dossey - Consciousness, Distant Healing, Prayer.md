@@ -451,7 +451,7 @@ Then, what does that say about the nature of time? If there could be interventio
 [00:51:46] Larry Dossey:  
 What it means, in my judgment, is that time for this factor of the consciousness is not absolute; it's entirely relative. It is not linear and unidirectional. Time may be absolute and linear for that atomic clock you were describing earlier in the program, but for this aspect of the mind, timelessness, not time, is the premier factor.
 
-Let me give you an example of how this was made real to me in my practice. This this way of knowing in which people can acquire information outside the senses and bring it back in ways that may make them help them make smart decisions about their health. I had a patient who came into my office one morning, and she said, "I need your help. I'm scared to death." She said, "Last night I had a dream in which I saw three little white spots on my left ovary," and she said, "I'm afraid that that means cancer." This woman's examination was normal, so we decided to do a sonogram for pelvis. So I took her back and introduced her to the radiologist, and she made the mistake of telling him her dream, and he wasn't exactly into dreams, and and he ridiculed her.
+Let me give you an example of how this was made real to me in my practice. This way of knowing in which people can acquire information outside the senses and bring it back in ways that may make them help them make smart decisions about their health. I had a patient who came into my office one morning, and she said, "I need your help. I'm scared to death." She said, "Last night I had a dream in which I saw three little white spots on my left ovary," and she said, "I'm afraid that that means cancer." This woman's examination was normal, so we decided to do a sonogram for pelvis. So I took her back and introduced her to the radiologist, and she made the mistake of telling him her dream, and he wasn't exactly into dreams, and and he ridiculed her.
 
 [00:53:04] Art Bell:  
 Right.
@@ -2203,7 +2203,7 @@ And December 20th of '99, just before Christmas, I decided to have surgery. The 
 Yeah.
 
 [02:37:45] Caller 24 (Terry):  
-And I belong to a church, and my my parents, my dad's a deacon in the church, and I had the church to pray for me.
+And I belong to a church, and my parents, my dad's a deacon in the church, and I had the church to pray for me.
 
 [02:37:57] Art Bell:  
 Right.

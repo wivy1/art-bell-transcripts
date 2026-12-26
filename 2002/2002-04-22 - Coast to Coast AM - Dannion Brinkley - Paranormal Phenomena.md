@@ -1041,7 +1041,7 @@ Dreams May Come from with Robin Williams gives a pretty good way. Just pin it. N
 Finally did it. I think I've got it.
 
 [01:14:29] Dannion Brinkley:  
-Okay. But what I realize now is who that being is. People call it God and Krishna and Jehovah and Jesus and you know everybody that's had one of these experiences has a name for this this being. And what's and
+Okay. But what I realize now is who that being is. People call it God and Krishna and Jehovah and Jesus and you know everybody that's had one of these experiences has a name for this being. And what's and
 
 [01:14:41] Art Bell:  
 What's yours?
@@ -2448,7 +2448,7 @@ No, no? You get-I get really good stuff. I mean, there's two things. There are t
 All right, so caller, the answer is good and bad, just like life.
 
 [02:46:42] Dannion Brinkley:  
-Good and bad, but there's great future for us spiritually. But there'll be a few rough times, like like Art wrote about in the storm.
+Good and bad, but there's great future for us spiritually. But there'll be a few rough times, like Art wrote about in the storm.
 
 [02:46:51] Caller 15 (Brian):  
 Okay, all right. Thank you very much.

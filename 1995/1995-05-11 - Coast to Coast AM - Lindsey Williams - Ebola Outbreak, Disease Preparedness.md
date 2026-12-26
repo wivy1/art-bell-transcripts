@@ -1539,7 +1539,7 @@ Hi, this is Jane calling from Saskatoon, Saskatchewan, Canada.
 Hi, Jane.
 
 [02:34:54] Caller 10 (Jane):  
-Hi. I just wanted - there, there were a couple of points I wanted to make, and first of all, was I was listening to you last night, and I remember that program. I believe it was that program that when they were talking about the Ebola in, in Virginia.
+Hi. I just wanted - there, there were a couple of points I wanted to make, and first of all, was I was listening to you last night, and I remember that program. I believe it was that program that when they were talking about the Ebola in Virginia.
 
 [02:35:11] Art Bell:  
 Yeah, in Reston.

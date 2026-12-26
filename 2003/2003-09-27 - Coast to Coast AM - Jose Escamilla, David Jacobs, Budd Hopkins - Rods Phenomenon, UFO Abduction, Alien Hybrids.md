@@ -1420,7 +1420,7 @@ All right.
 They were. Go ahead. Describe them.
 
 [02:33:12] Caller 1 (Peggy):  
-Okay. They had these long brown hooded. I guess it looked like a robe or something. Went all the way down to their feet. And looked like a one piece garment, hood, and they they their their lower bodies were like heavier than their upper body. They were like I don't know like large behind and thighs, and they moved like their knees were permanently bent. So instead of like walking, they kind of shuffled and and you know like rolled from side to side.
+Okay. They had these long brown hooded. I guess it looked like a robe or something. Went all the way down to their feet. And looked like a one piece garment, hood, and they they their lower bodies were like heavier than their upper body. They were like I don't know like large behind and thighs, and they moved like their knees were permanently bent. So instead of like walking, they kind of shuffled and and you know like rolled from side to side.
 
 [02:33:48] Art Bell:  
 Yes.

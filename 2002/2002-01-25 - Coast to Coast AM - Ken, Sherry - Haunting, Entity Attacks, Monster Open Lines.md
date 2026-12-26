@@ -1445,7 +1445,7 @@ And
 I knew this kind of stuff was going on in labs privately around the world. I knew, right?
 
 [01:20:04] Caller 2 (Chuck):  
-And this this guy, you know, I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in it.
+And this guy, you know, I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in it.
 
 [01:20:28] Art Bell:  
 So this this was a good money-making venture for you.

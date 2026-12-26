@@ -842,7 +842,7 @@ You know, in fact, now you know they make it well known that they live in some o
 Okay. Well, you're in a place where I guess you will survive. Correct.
 
 [01:16:09] Lori Toye:  
-I don't know. I guess guess that's up up to me and the creator.
+I don't know. I guess guess that's up to me and the creator.
 
 [01:16:14] Art Bell:  
 Or at least you've got an opportunity.

@@ -2403,7 +2403,7 @@ Well, Alan, if you just got the catalog, then you look up in there and see the n
 Oh, are you saying you're ready to upgrade?
 
 [02:34:45] Art Bell:  
-Well, I've had this fax machine online now for about a year and a half, and I'll let somebody out out there do the math. But I get on average two to three hundred faxes a night, every night, and that's over a year and a half. So somebody out there do the math, and we'll find out how many faxes. I think that if it works at all anymore, it's a testimonial.
+Well, I've had this fax machine online now for about a year and a half, and I'll let somebody out there do the math. But I get on average two to three hundred faxes a night, every night, and that's over a year and a half. So somebody out there do the math, and we'll find out how many faxes. I think that if it works at all anymore, it's a testimonial.
 
 [02:35:11] Caller 34 (Alan):  
 Yeah.

@@ -2002,7 +2002,7 @@ Yes, ma'am.
 Yes, I think that if we are going to be invaded by an extraterrestrial being, I think it's going to be on the microbial level. You know, this is a funny thing. Ever since I was a child, and I continue to have this nightmare-believe it or not-I do have nightmares. My nightmare always has to do with invaders from the sky.
 
 [02:20:47] Tess Gerritsen:  
-And it's a strange thing. I've always been afraid of that. But when you look at certain organisms that we have on Earth, these archaeons that I talk about in in Gravity, which are true true organisms, they're single organisms are so ancient that they probably split off at the same time that bacteria and eukaryotes split off. So they're the third branch of life. They are extremely hardy. They archaeons,
+And it's a strange thing. I've always been afraid of that. But when you look at certain organisms that we have on Earth, these archaeons that I talk about in Gravity, which are true true organisms, they're single organisms are so ancient that they probably split off at the same time that bacteria and eukaryotes split off. So they're the third branch of life. They are extremely hardy. They archaeons,
 
 [02:21:11] Art Bell:  
 Right? Is that correct? Archaeons.

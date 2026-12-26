@@ -1638,7 +1638,7 @@ I want to preface my statement with the Dago Daveism for you. How free is a soci
 Now you see that sentence that you just said, is probably enough to get your this telephone conversation monitored.
 
 [01:40:41] Caller 8 (Dago Dave):  
-About about owning firearms.
+About owning firearms.
 
 [01:40:44] Art Bell:  
 Yes, and then the rest of it.

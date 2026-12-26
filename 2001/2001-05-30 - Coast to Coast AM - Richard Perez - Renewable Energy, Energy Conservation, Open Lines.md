@@ -2840,7 +2840,7 @@ That's a lot of money.
 Yeah, it is.
 
 [02:59:51] Art Bell:  
-Anyway, thanks for punctuating the point. You can save if your fridge is five years old. You can save, oh, two thirds of your electric bill every month, every day, every minute, on your your fridge, just by buying a new one. That's how much difference there is. Amazing, huh? West of the Rockies, you're on the air.
+Anyway, thanks for punctuating the point. You can save if your fridge is five years old. You can save, oh, two thirds of your electric bill every month, every day, every minute, on your fridge, just by buying a new one. That's how much difference there is. Amazing, huh? West of the Rockies, you're on the air.
 
 [03:00:21] Caller 28:  
 Hello, is this Art Bell?

@@ -190,7 +190,7 @@ Really great stuff.
 Thank you.
 
 [00:33:03] Caller 3:  
-I had some comments about the Republican issue. I sent you an email. I don't know if you got it about about the American distrust of the Republican Party, which I think is the big issue that that you're kind of avoiding when you talk about you know what's wrong with the American.
+I had some comments about the Republican issue. I sent you an email. I don't know if you got it about the American distrust of the Republican Party, which I think is the big issue that that you're kind of avoiding when you talk about you know what's wrong with the American.
 
 [00:33:18] Art Bell:  
 No, I'm not avoiding it. I I think that I I think

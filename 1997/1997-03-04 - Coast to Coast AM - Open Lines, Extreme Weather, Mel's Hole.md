@@ -4018,7 +4018,7 @@ Can't figure that out because you'd think if they were connected, maybe or somet
 The water level would be even, sure.
 
 [02:46:53] Caller 59 (Peerless):  
-Yeah. But anyway, and and I'm sick of of hearing these people call you and and quote scripture and stuff. That just really gets on my nerves.
+Yeah. But anyway, and and I'm sick of hearing these people call you and and quote scripture and stuff. That just really gets on my nerves.
 
 [02:47:02] Art Bell:  
 Well, I don't allow scripture quoting.

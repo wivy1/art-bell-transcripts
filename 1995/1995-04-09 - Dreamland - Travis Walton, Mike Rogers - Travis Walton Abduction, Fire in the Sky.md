@@ -444,7 +444,7 @@ Mile away.
 Quarter of a mile away, and you saw it lift up and streak away at this point?
 
 [00:19:58] Mike Rogers:  
-Right. It was- it was so fast, and, you know, you couldn't see it clearly because you're looking through the trees. Remember, these, these trees right next to us are reaching to the sky, and there wasn't any way that, that you can see anything clearly. But you can- you can see through the foliage. You can see this, this light a quarter of a mile away raise up and- and streak away.
+Right. It was- it was so fast, and, you know, you couldn't see it clearly because you're looking through the trees. Remember, these trees right next to us are reaching to the sky, and there wasn't any way that, that you can see anything clearly. But you can- you can see through the foliage. You can see this, this light a quarter of a mile away raise up and- and streak away.
 
 [00:20:17] Art Bell:  
 Wow.
@@ -1048,7 +1048,7 @@ It was, it was just such a shock. It just, you know, combined with the pain and,
 Were they just standing around you, or were they communicating among themselves? Can you recall?
 
 [00:53:39] Travis Walton:  
-Well, they were, you know, kind of standing over me. At least one of them was closer than the others. And when I saw him, I just involuntarily sort of lashed out at him. And I was just so weak that it was just more of a push than anything. And my, my arm hit him in the chest and knocked him back into, to the other one.
+Well, they were, you know, kind of standing over me. At least one of them was closer than the others. And when I saw him, I just involuntarily sort of lashed out at him. And I was just so weak that it was just more of a push than anything. And my arm hit him in the chest and knocked him back into, to the other one.
 
 [00:54:02] Art Bell:  
 Did he feel- I've never talked to anybody who's hit an alien before. Did he go over easily?
@@ -1128,7 +1128,7 @@ Sure.
 [00:56:25] Travis Walton:  
 Couldn't have been, couldn't have been, more than an hour or so at the most, probably less than an hour.
 
-And in the, in this, this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was- this coming to was soon after I was taken on board or, or, or later on.
+And in the, in this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was- this coming to was soon after I was taken on board or, or, or later on.
 
 [00:56:54] Art Bell:  
 Well, how much? If you had to guess, how much total conscious time can you remember spending in that craft? There were five days in real time that went by. To you, how much time went by?
@@ -1237,7 +1237,7 @@ And in just a moment, we will return to our guests, Travis Walton, the abductee,
 All right, back now to my guests, Mike Rogers and Travis Walton. Hi there, you two. We're back again. Travis, I just got a fax from somebody in Washington, and they asked the following: "Though there are many questions I'd like to ask both Mike and Travis, my main question is why the human-type being, the one who showed Travis the star map, was never shown in the movie?"
 
 [01:01:56] Travis Walton:  
-Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this, this being is just kind of like excluded from the report. You know, it came off that way from the very start.
+Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this being is just kind of like excluded from the report. You know, it came off that way from the very start.
 
 And to me, you know, this- the, the amazing similarity to human is- this could be the key to the whole thing. And you know, for people to just ignore this-
 

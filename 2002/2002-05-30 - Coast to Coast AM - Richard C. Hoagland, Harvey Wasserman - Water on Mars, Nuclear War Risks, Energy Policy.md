@@ -2070,7 +2070,7 @@ No, I'm sorry.
 But that, that is-
 
 [02:08:16] Harvey Wasserman:  
-Those numbers are fungible, and the the you know the industry likes to downplay its its contribution to background radiation. But the fact is that nobody knows, and nobody can answer your question really of the impact.
+Those numbers are fungible, and the the you know the industry likes to downplay its contribution to background radiation. But the fact is that nobody knows, and nobody can answer your question really of the impact.
 
 [02:08:30] Art Bell:  
 Caller, hold on.

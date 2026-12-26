@@ -366,7 +366,7 @@ Glad to be here.
 Well, where to start with you? I guess perhaps you might want to comment on Linda's book, which no doubt you have not yet seen, or do you have a copy?
 
 [00:31:21] Michael Lindemann:  
-Well, I haven't seen the final copy, but I have had the pleasure of reading it through. In fact, I've read it through twice because Linda asked for comments from me, as she did from some other people. So I have had the great pleasure of, of at least examining the text, and I can echo very strongly the sentiment that you've expressed that it is absolutely a magnificent book.
+Well, I haven't seen the final copy, but I have had the pleasure of reading it through. In fact, I've read it through twice because Linda asked for comments from me, as she did from some other people. So I have had the great pleasure of at least examining the text, and I can echo very strongly the sentiment that you've expressed that it is absolutely a magnificent book.
 
 And although the pictures are wonderfully illustrative of the strangeness and just a kind of scope of this whole phenomenon, I really do think the book as a whole breaks new ground. I think it's going to stand as a real basic contribution to understanding. And I think I just feel very proud of Linda and very glad to have played even a very small part in seeing this thing through because it's a magnificent piece of work.
 

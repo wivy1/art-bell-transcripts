@@ -809,7 +809,7 @@ The sun is not up yet.
 That's close to a damn mirror.
 
 [00:57:25] Richard C. Hoagland:  
-That's right, precisely. So behaving like what we call a specular mirror. And if you look at the various versions, you know, just scan down the paper and look at the various images. You don't even have to read the text; just look at the images. You'll see that when you turn the brightness down of the official version. All we've done here is to turn the brightness down, like like having a picture on your TV screen and you turn the brightness down.
+That's right, precisely. So behaving like what we call a specular mirror. And if you look at the various versions, you know, just scan down the paper and look at the various images. You don't even have to read the text; just look at the images. You'll see that when you turn the brightness down of the official version. All we've done here is to turn the brightness down, like having a picture on your TV screen and you turn the brightness down.
 
 [00:57:53] Art Bell:  
 Yeah.

@@ -317,7 +317,7 @@ The people performing the autopsy, which is really not an autopsy, it's really a
 Yes.
 
 [00:15:08] Bob Shell:  
-People doing that are all wearing these, these suits. The man who's behind the window, who is obviously isolated from them, is still wearing a surgical mask for no obvious reason.
+People doing that are all wearing these suits. The man who's behind the window, who is obviously isolated from them, is still wearing a surgical mask for no obvious reason.
 
 [00:15:20] Art Bell:  
 Well, except that one might imagine that an alien creature from some other planet would have bacteria or germs that we now regard as Level 4, you know, all the hot-zone kind of stuff. In other words, something from somewhere else. So I can imagine when we handle level 4 organisms, microorganisms, now we wear the equivalent of what we saw in that film.
@@ -718,7 +718,7 @@ Yes, yes, indeed. If this is a legitimate film having been on the inside once, B
 I would have once said this kind of a secret never could have been kept. But I mean, recently we've got Hazel O'Leary coming forward saying we fed, you know, plutonium or whatever to kids, and that was kept secret all those years. Very well, we never knew about it. Would have been the scandal of the century, but Hazel O'Leary walked out on to a podium and said, "Yes, we did this. It was horrible, but we did it." They kept that secret.
 
 [00:38:57] Bob Shell:  
-They kept quite a few things secret. Their, their current approach seems to be just sort of let this thing work itself out in the public arena and see what happens. I think they're taking a wait-and-see attitude. Before I got involved in this, I went, went to a very good friend of mine who's a ex-CIA person because I wanted to know if he thought I'd be incurring any real personal danger by getting involved with it.
+They kept quite a few things secret. Their current approach seems to be just sort of let this thing work itself out in the public arena and see what happens. I think they're taking a wait-and-see attitude. Before I got involved in this, I went, went to a very good friend of mine who's a ex-CIA person because I wanted to know if he thought I'd be incurring any real personal danger by getting involved with it.
 
 [00:39:25] Art Bell:  
 Right.
@@ -987,7 +987,7 @@ Several feet in diameter, that was torn off in the crash, and all the debris tha
 And nobody's seen this. Is Fox negotiating to get this, or do you think Fox at this point has blown the story up so big that somebody else will end up getting it?
 
 [00:57:47] Bob Shell:  
-Well, Fox has this, this footage of the debris, and they chose not to use it because it doesn't tie into the rest of their story. They're trying to make this part of the Roswell incident.
+Well, Fox has this footage of the debris, and they chose not to use it because it doesn't tie into the rest of their story. They're trying to make this part of the Roswell incident.
 
 [00:57:59] Art Bell:  
 I see.
@@ -1299,7 +1299,7 @@ Yes, sir.
 It appears to me as though this body that is in the film on Fox could possibly be one of these creatures that we hear about- that's artificially matured, like a human embryo. Does that seem reasonable to Bob?
 
 [01:16:50] Bob Shell:  
-Well, that's really outside of my, my range of expertise, but it doesn't seem unreasonable. I've speculated that what we're seeing is, is a biological robot rather than a biological entity per se, something that's engineered because it has a simplified internal structure, seems to have no digestive organs,
+Well, that's really outside of my range of expertise, but it doesn't seem unreasonable. I've speculated that what we're seeing is, is a biological robot rather than a biological entity per se, something that's engineered because it has a simplified internal structure, seems to have no digestive organs,
 
 [01:17:11] Art Bell:  
 And the, the crystal.

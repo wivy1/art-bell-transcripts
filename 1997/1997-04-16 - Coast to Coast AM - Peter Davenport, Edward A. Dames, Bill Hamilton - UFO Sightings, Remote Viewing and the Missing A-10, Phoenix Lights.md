@@ -581,7 +581,7 @@ Well, it was kind of like, you know, like when we're getting ready to go to war,
 A tripled. All right. Thank you very much. Does any of this add up to anything for you?
 
 [00:56:46] Peter Davenport:  
-I don't know. One thing I would like to know from that gentleman or anybody else who might be in a position to tell us either about the Widby base or any other base around the country is whether aircraft are coming in or whether aircraft which are stationed at these military facilities might be departing. That is, leaving their base, their their bases, and perhaps going out to peripheral bases for deployment or something along those lines.
+I don't know. One thing I would like to know from that gentleman or anybody else who might be in a position to tell us either about the Widby base or any other base around the country is whether aircraft are coming in or whether aircraft which are stationed at these military facilities might be departing. That is, leaving their base, their bases, and perhaps going out to peripheral bases for deployment or something along those lines.
 
 [00:57:15] Art Bell:  
 I have a general question I would like to ask you, Peter, and we'll see if you can answer this or are willing to even try, and I don't blame you if you don't. It goes to what we would be told, Peter. If there was an anomalous object out there, as this GOES Nine satellite seems to have shown, of that size, that giant size, or if there was an external threat, either one of which I would assume would get NORAD's attention. In your opinion, would we be told what was going on, or would we get some sort of story about some kind of terrorist threat? Which is more likely?

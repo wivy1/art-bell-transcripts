@@ -2792,7 +2792,7 @@ Ah.
 Definitely.
 
 [03:09:21] Art Bell:  
-Yeah, that's what everybody's saying, and I think it's going to be a bestseller. Thank you very much. Sorry you don't catch the last hour in Louisville. Louisville is a neat town, and we're glad to be on the big one in Louisville. Rarely does it go as far as as Sante, and I'm definitely going to be not just reading this book, which is in front of me, but watching the movie on CBS. It'll be interesting to see the treatment they give it, particularly after listening to Kent. A wild card line. You're on the air. Hello. Hello,
+Yeah, that's what everybody's saying, and I think it's going to be a bestseller. Thank you very much. Sorry you don't catch the last hour in Louisville. Louisville is a neat town, and we're glad to be on the big one in Louisville. Rarely does it go as far as Sante, and I'm definitely going to be not just reading this book, which is in front of me, but watching the movie on CBS. It'll be interesting to see the treatment they give it, particularly after listening to Kent. A wild card line. You're on the air. Hello. Hello,
 
 [03:10:00] Caller 21:  
 Am I on the air?

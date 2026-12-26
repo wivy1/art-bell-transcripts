@@ -3442,7 +3442,7 @@ Well, that sounds crazy. Yeah, we're sitting to wait for the earthquake now. I o
 Yes.
 
 [03:12:48] Caller 55 (Lou):  
-And that is that I read read in the paper that that Bob Dole has taken on the campaign advisors of Ronald Reagan, stuff like that, and that would explain his his sudden, you know, I guess you say charisma that he's come across in the best.
+And that is that I read read in the paper that that Bob Dole has taken on the campaign advisors of Ronald Reagan, stuff like that, and that would explain his sudden, you know, I guess you say charisma that he's come across in the best.
 
 [03:13:03] Art Bell:  
 Well, you don't, you don't, you don't make an omelet without breaking eggs, and now he's begun to break some eggs. We'll see if he follows up, but this is a good move, brilliant.

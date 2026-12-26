@@ -554,7 +554,7 @@ They're here?
 [00:49:43] David Scott:  
 Yeah, "Dad, they're here." And his dad would say, "Who's here, Roger? Who's there?" And old Roger would say, "They're there. They're- they're here now." And he closed his eyes and went back to sleep. And shortly thereafter, he died.
 
-So yes, I do know that. See, as one becomes closer to dissolution or to death, the thinner the veil becomes, and the more that you're going to be able to, you see, your- your spirit is partly here and it's partly there, and sooner or later, it's just going to just float out of the body and be taken onto wherever it goes after it's died or after death.
+So yes, I do know that. See, as one becomes closer to dissolution or to death, the thinner the veil becomes, and the more that you're going to be able to, you see, your spirit is partly here and it's partly there, and sooner or later, it's just going to just float out of the body and be taken onto wherever it goes after it's died or after death.
 
 [00:50:26] Art Bell:  
 Let's explore for a second near-death experiences because- which I guess we're doing. There was a show on that I can't shake from my mind, and I- now I can't even recall what program it was. It may have been 60 Minutes or, you know, 20/20 or program like that. And they interviewed a doctor who had for years been getting near-death experiences in the operating room.
@@ -1416,7 +1416,7 @@ I've studied the Bible and other religions, and so we have a lot in common. I al
 But you know, no, you're not. Go right ahead if you'd like.
 
 [01:45:19] Caller 16 (Martin):  
-Sure. I actually- it was about 15 years ago, and I won't get into details, but I actually- I was gone for several minutes. My wife called the ambulance. Neighbors came, and I was out of my body, looking down on them at the time, and watched my body turn ghost white, and them frantically trying to revive me, and the ambulance pulled up in the front. I could hear the ambulance drivers talking as they came up the steps, and I was up, hovering. I would say about ten feet above my- my body, around the ceiling. That was my vantage point.
+Sure. I actually- it was about 15 years ago, and I won't get into details, but I actually- I was gone for several minutes. My wife called the ambulance. Neighbors came, and I was out of my body, looking down on them at the time, and watched my body turn ghost white, and them frantically trying to revive me, and the ambulance pulled up in the front. I could hear the ambulance drivers talking as they came up the steps, and I was up, hovering. I would say about ten feet above my body, around the ceiling. That was my vantage point.
 
 To answer your question about why they didn't see the light that the doctor put up, the neon sign.
 

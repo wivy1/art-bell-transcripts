@@ -844,7 +844,7 @@ Yeah, I still wonder that.
 Hardcore aeronautics and all the interesting stuff you were doing to out of body experiences.
 
 [00:58:59] Albert Taylor:  
-Right, and you know, I that's the thing. I planned my career, my my aerospace career.
+Right, and you know, I that's the thing. I planned my career, my aerospace career.
 
 [00:59:06] Art Bell:  
 The only commonality is flying.
