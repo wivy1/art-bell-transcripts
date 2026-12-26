@@ -574,7 +574,7 @@ Yeah.
 Okay. There. There you go. All right. What is your idea?
 
 [00:41:03] Caller 7:  
-Well, the idea is to have a system of everyone's pager number, voicemail number, cellular phone, fax machine, all all of these numbers that you need, and they're hard to find. You can't just dial four one one and get them,
+Well, the idea is to have a system of everyone's pager number, voicemail number, cellular phone, fax machine, all of these numbers that you need, and they're hard to find. You can't just dial four one one and get them,
 
 [00:41:22] Art Bell:  
 Or you can't pick up a phone book and get them.

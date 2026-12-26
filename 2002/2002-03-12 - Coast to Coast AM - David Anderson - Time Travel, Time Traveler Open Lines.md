@@ -1922,7 +1922,7 @@ Well, it is. What's interesting? It is very, very tempting to us. First off, we 
 So you don't feel you have sufficient control of it yet.
 
 [01:43:42] David Anderson:  
-That's one. That's one. First off, I want to understand it better, and so does everybody on my team. Second off, we already have enough attention in different groups who think that we as a human race should not be experimenting with time, just like with genetics and cloning and nuclear power. Even even though that's an older story, there are groups that protest if we moved on to vertebrate animal testing without.
+That's one. That's one. First off, I want to understand it better, and so does everybody on my team. Second off, we already have enough attention in different groups who think that we as a human race should not be experimenting with time, just like with genetics and cloning and nuclear power. Even though that's an older story, there are groups that protest if we moved on to vertebrate animal testing without.
 
 [01:44:09] Art Bell:  
 Yeah, I know you'd be in trouble.
