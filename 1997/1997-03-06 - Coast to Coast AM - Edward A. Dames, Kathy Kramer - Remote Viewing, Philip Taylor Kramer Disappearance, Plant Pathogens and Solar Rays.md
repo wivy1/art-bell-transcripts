@@ -1009,7 +1009,7 @@ Well,
 How come?
 
 [01:47:59] Edward A. Dames:  
-There's a lot. It's there's a lot of egos involved here. Vanity, egos, the megalomania. This is it's the same as as any other a tight tightly controlled discipline. Plus, you've got disinformation and damage control. When PSI TECH was founded, and I did work for the United Nations and on the on Saddam Hussein locating Saddam Hussein's biological warfare stockpiles in the National Security Council, we broke the news of the existence of this kind of technology, and people thought that I would go directly to jail, not pass go.
+There's a lot. It's there's a lot of egos involved here. Vanity, egos, the megalomania. This is it's the same as any other a tight tightly controlled discipline. Plus, you've got disinformation and damage control. When PSI TECH was founded, and I did work for the United Nations and on the on Saddam Hussein locating Saddam Hussein's biological warfare stockpiles in the National Security Council, we broke the news of the existence of this kind of technology, and people thought that I would go directly to jail, not pass go.
 
 [01:48:40] Art Bell:  
 Right.

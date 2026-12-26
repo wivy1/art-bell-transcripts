@@ -959,7 +959,7 @@ Actually, a good indication is with what Mr. Shramek said is that the Hubble Spa
 Yes.
 
 [01:34:07] Courtney Brown:  
-So, so probably that's as good an estimate as as any. Now, remember, Art, I still have more information from this first session.
+So, so probably that's as good an estimate as any. Now, remember, Art, I still have more information from this first session.
 
 [01:34:14] Art Bell:  
 I understand. Well, Chuck is absolutely correct. I've heard this from many sources that our government began removing the Hubble photographs for some reason around May. That's correct.
@@ -1127,7 +1127,7 @@ Yes, and it's a way to alert us humans that in fact these E.T.s are benign, good
 Bad press.
 
 [01:53:00] Courtney Brown:  
-But, but yeah, they just hired the wrong Madison Avenue ad firm. That's the only problem. The reality is they're just like us. They're composite beings just like us, and they're actually involved in a genetic change program that involves half of us and their future selves are half human, and I have to say, in one sense, once you get past all of the fear and the ignorance about it, you have to say that they have honored us to choose to be. They have honored us and chosen us as, as their parents, and in a very real sense, their future genetic self is half of us. It's sort of like someone coming and saying, "I want you to be my dad, or I want you to be my mom." That's a great thing. Anyway, they're going to be flying over, with what we assume is going to be hundreds of thousands of ships. That's how many we see, and they're flying everywhere to completely alert everybody. It's a whole planetary thing. They're not interested in alerting only one nation or two nations. They want this is a whole species involvement, planetary involvement.
+But, but yeah, they just hired the wrong Madison Avenue ad firm. That's the only problem. The reality is they're just like us. They're composite beings just like us, and they're actually involved in a genetic change program that involves half of us and their future selves are half human, and I have to say, in one sense, once you get past all of the fear and the ignorance about it, you have to say that they have honored us to choose to be. They have honored us and chosen us as their parents, and in a very real sense, their future genetic self is half of us. It's sort of like someone coming and saying, "I want you to be my dad, or I want you to be my mom." That's a great thing. Anyway, they're going to be flying over, with what we assume is going to be hundreds of thousands of ships. That's how many we see, and they're flying everywhere to completely alert everybody. It's a whole planetary thing. They're not interested in alerting only one nation or two nations. They want this is a whole species involvement, planetary involvement.
 
 [01:53:58] Art Bell:  
 No, it'll be planetary involvement. or

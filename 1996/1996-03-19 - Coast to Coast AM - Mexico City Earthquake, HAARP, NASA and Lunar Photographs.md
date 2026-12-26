@@ -2219,7 +2219,7 @@ Right.
 You say, okay, this isn't something I want, and then you set it back down exactly where it was. Now, here's my question: Are you guilty of littering?
 
 [02:11:52] Art Bell:  
-Yes. Yes, because you are. It's a very that's as as bad a question as the cat thing, but technically yes. Once you have picked up that green piece of paper, even though your motivation was less than, well, I'm not going to say it less than worthy. I mean, if I saw money in the ground, I'd pick it up. I have. What's the most money you've ever found? I found a $100 bill once. So cool. Anyway, yes. Once you have that piece of paper in your hand, to then toss it back down makes you a guilty guilt by association. Certainly, it's complicity. Definitely, I would say it is littering. But it's a hard call. First-time caller line, you're on the air. Hello.
+Yes. Yes, because you are. It's a very that's as bad a question as the cat thing, but technically yes. Once you have picked up that green piece of paper, even though your motivation was less than, well, I'm not going to say it less than worthy. I mean, if I saw money in the ground, I'd pick it up. I have. What's the most money you've ever found? I found a $100 bill once. So cool. Anyway, yes. Once you have that piece of paper in your hand, to then toss it back down makes you a guilty guilt by association. Certainly, it's complicity. Definitely, I would say it is littering. But it's a hard call. First-time caller line, you're on the air. Hello.
 
 [02:12:46] Caller 36 (Scott):  
 Hi, Art, hang on.

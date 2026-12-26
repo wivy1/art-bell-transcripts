@@ -1466,7 +1466,7 @@ Now, obviously, the very large planets would to a larger degree.
 Yes.
 
 [01:07:17] Art Bell:  
-And a something as as powerful as a black hole to an extremely large degree.
+And a something as powerful as a black hole to an extremely large degree.
 
 [01:07:24] David Anderson:  
 Yeah, and something like the Sun, for instance. We know that if we look at the a radio signal from a distant quasar as it passes near the sun, or if we bounce a radio signal off a planet when it's on the other side of the sun or near the edge of the sun, we can actually measure the effects due to the gravitational effects of the sun. So it doesn't take a body much more massive than the sun or the earth to see the effect.

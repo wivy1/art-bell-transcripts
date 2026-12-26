@@ -3250,7 +3250,7 @@ Oh, okay, I got my radio going, so I'm going to go.
 Well, turn it off.
 
 [02:25:57] Caller 16:  
-Okay, it's off. God, I just I have the whole list of stuff in front of me, so I'm going to try to turn it down. So have I been listening to you forever? My first question is, I'm kind of like, why would the government want to perpetrate such a sham on us as as a phony moon landing, and-
+Okay, it's off. God, I just I have the whole list of stuff in front of me, so I'm going to try to turn it down. So have I been listening to you forever? My first question is, I'm kind of like, why would the government want to perpetrate such a sham on us as a phony moon landing, and-
 
 [02:26:19] Wayne Green:  
 $40 billion.

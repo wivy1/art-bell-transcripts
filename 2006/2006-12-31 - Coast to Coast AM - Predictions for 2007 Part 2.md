@@ -502,7 +502,7 @@ Well, you can. I mean, I don't think it will happen in 2007, but I think the cha
 Well, if you know, they're saying that a small black hole, a miniature black hole, would be benign; that it would disappear virtually instantly, not swallowing anything at all. Now, of course, there's always a margin for error. It could be they would create a black hole and it would absorb everything. That would be horrible.
 
 [00:38:45] Caller 12 (Tim):  
-Right, because the worst case scenario. I mean, a pretty big margin of error. The worst case scenario has the Earth being swallowed in about about 11 minutes.
+Right, because the worst case scenario. I mean, a pretty big margin of error. The worst case scenario has the Earth being swallowed in about 11 minutes.
 
 [00:38:52] Art Bell:  
 Really?

@@ -2431,7 +2431,7 @@ Yes, I can.
 Good.
 
 [03:11:04] Edward A. Dames:  
-There is a program. If you think of humans as as having a potential, we don't know what we're capable of doing. We have hints and insights based upon historical examples of savants and saints and all kinds of things and yogas, yogis, but there may be a program, there may be a thing, a switch, let's say, for lack of a better word, inside of us, that if thrown, and if it's capable of being thrown, does something that allows us to become something more than we ever imagined, and that may have been latent for thousands of years. No one, you could live and die and never know that you could do that, and that's what I'm talking about, or be actually be that.
+There is a program. If you think of humans as having a potential, we don't know what we're capable of doing. We have hints and insights based upon historical examples of savants and saints and all kinds of things and yogas, yogis, but there may be a program, there may be a thing, a switch, let's say, for lack of a better word, inside of us, that if thrown, and if it's capable of being thrown, does something that allows us to become something more than we ever imagined, and that may have been latent for thousands of years. No one, you could live and die and never know that you could do that, and that's what I'm talking about, or be actually be that.
 
 [03:11:54] Art Bell:  
 Wow, that's

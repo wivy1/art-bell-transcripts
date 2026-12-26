@@ -949,7 +949,7 @@ You made a prediction a couple years ago that as a lot of this information becam
 Yeah, yeah.
 
 [01:21:42] Caller 4:  
-That it would be believed that the human race evolved around the globe, not just in the one place as as is commonly believed, but throughout the planet.
+That it would be believed that the human race evolved around the globe, not just in the one place as is commonly believed, but throughout the planet.
 
 [01:21:52] Michael Lindemann:  
 Oh, I see what you're getting at. Okay, I see what you're getting at.

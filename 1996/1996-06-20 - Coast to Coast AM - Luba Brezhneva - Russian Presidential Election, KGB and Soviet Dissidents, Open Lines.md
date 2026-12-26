@@ -543,7 +543,7 @@ Yes. One of my friends spent four months in the hospital. just because he had $3
 So better not carry large amounts of money.
 
 [00:57:11] Luba Brezhneva:  
-I'm. You know what? What you know in Russia, you can be killed, murdered, just for nothing for the can of beer, for for example.
+I'm. You know what? What you know in Russia, you can be killed, murdered, just for nothing for the can of beer, for example.
 
 [00:57:22] Art Bell:  
 For a can of beer.

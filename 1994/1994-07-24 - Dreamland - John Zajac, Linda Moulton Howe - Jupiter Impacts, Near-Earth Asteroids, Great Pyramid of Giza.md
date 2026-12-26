@@ -1391,7 +1391,7 @@ All right. Care to talk about your beliefs at all, John?
 [01:50:46] John Zajac:  
 Well, yeah, sure. Why not? Because biases can't be removed.
 
-Though my book does not try to make a case for it, except to show similarity between science and theology, stating that they need not be diametrically opposed. I do, in fact, accept Jesus Christ as, as the Son of God, and I think that there's a lot of scientific things that can be proved scientifically within the Bible.
+Though my book does not try to make a case for it, except to show similarity between science and theology, stating that they need not be diametrically opposed. I do, in fact, accept Jesus Christ as the Son of God, and I think that there's a lot of scientific things that can be proved scientifically within the Bible.
 
 Though I am not trying to prove the Bible, rather that when I do the scientific investigation as a scientist, one says, "But haven't I heard some of this before?" And just as the other caller said, "Gee, does the Bible refer to the Great Pyramid?" It's interesting to note that it, it might, but I don't make a big deal about it.
 

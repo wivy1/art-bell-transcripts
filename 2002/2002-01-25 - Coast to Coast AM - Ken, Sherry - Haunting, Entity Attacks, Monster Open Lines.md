@@ -1793,7 +1793,7 @@ Oh yes,
 Really cool,
 
 [01:37:14] Caller 5 (Jason):  
-Beautiful. Yes. But as as they were above us, our minds were enlisted to where we could understand what they were saying, and I could read my friend's mind, and they gave us assignments to complete on Earth.
+Beautiful. Yes. But as they were above us, our minds were enlisted to where we could understand what they were saying, and I could read my friend's mind, and they gave us assignments to complete on Earth.
 
 [01:37:28] Art Bell:  
 Like what?

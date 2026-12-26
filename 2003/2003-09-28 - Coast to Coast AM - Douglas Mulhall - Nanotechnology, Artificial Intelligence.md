@@ -920,7 +920,7 @@ Well, here's a good example. You're absolutely right. Silicon materials can't st
 That's right.
 
 [01:31:30] Douglas Mulhall:  
-You can all heat your house with it. So as as these units get smaller and smaller, they generate more and more heat, and it's a real problem. They are going to run into a brick wall. Well, it appears as though the solution. One of the solutions is going to be diamonds.
+You can all heat your house with it. So as these units get smaller and smaller, they generate more and more heat, and it's a real problem. They are going to run into a brick wall. Well, it appears as though the solution. One of the solutions is going to be diamonds.
 
 [01:31:46] Art Bell:  
 Diamonds.

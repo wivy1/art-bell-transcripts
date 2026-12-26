@@ -1678,7 +1678,7 @@ Here I am. Can you hear me?
 I hear you just fine.
 
 [02:09:55] Sean David Morton:  
-Okay, good. Let me once again to any of the listeners that want to get my book, The Millennium Factor: Prophecy for the Next Thirty Years, or The Gulf Breeze Prophecies, which I co-wrote with Vance Davis. They're more than welcome to call, or I'm sorry, or a subscription to my newsletter, The Delphi Associates. The newsletter you have to have today because it tells you all about tomorrow. Please feel free to call 310-217-7579. That's 310-217-7579. All right, and they can get details about about the newsletter and about the how to order the book.
+Okay, good. Let me once again to any of the listeners that want to get my book, The Millennium Factor: Prophecy for the Next Thirty Years, or The Gulf Breeze Prophecies, which I co-wrote with Vance Davis. They're more than welcome to call, or I'm sorry, or a subscription to my newsletter, The Delphi Associates. The newsletter you have to have today because it tells you all about tomorrow. Please feel free to call 310-217-7579. That's 310-217-7579. All right, and they can get details about the newsletter and about the how to order the book.
 
 [02:10:29] Art Bell:  
 Sean, there are a lot of people worried about this country and about where it's going and about civil unrest and all the rest of it. Somebody faxes the following: Do you think there will be martial law in America this summer?
@@ -2168,7 +2168,7 @@ Well, I've always wondered about that.
 [02:49:09] Sean David Morton:  
 That's what I was talking about. Is that is it supposedly everyone who has either who has ever lived will be here now for this particular phase?
 
-And as far as increasing in our numbers goes, I mean you have to understand that we have had a super technology civilization on this planet for for I think at least the better part of forty thousand years, and possibly as far back as ninety to about a hundred thousand years or so.
+And as far as increasing in our numbers goes, I mean you have to understand that we have had a super technology civilization on this planet for I think at least the better part of forty thousand years, and possibly as far back as ninety to about a hundred thousand years or so.
 
 [02:49:32] Art Bell:  
 So toward the end, or the change, the gang's all here.

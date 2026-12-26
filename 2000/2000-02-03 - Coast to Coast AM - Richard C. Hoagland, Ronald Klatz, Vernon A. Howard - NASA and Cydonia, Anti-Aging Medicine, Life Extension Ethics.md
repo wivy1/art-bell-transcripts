@@ -1666,7 +1666,7 @@ Get us out of here, huh?
 Yeah, they're going to have to come across with ways to you know find new worlds to colonize because you know Earth's carrying capacity is probably ten billion or less, and we're getting pretty close to that right now.
 
 [02:15:40] Vernon A. Howard:  
-Well, let me interject something here. In general, Ron, I would agree with you. I mean, as as an individual, but I can understand the gentleman's concern, and I can see it both as a theological and as a metaphysical matter and a moral matter and I think that there are millions of people who might agree with him. Now, a lot of this has to do with education, and I'm not saying I'm not condescending in saying let's educate people out of their religious persuasions and so on. But there are many, many similar conceptual standoffs, moral standoffs that one can anticipate as the technology gets ever more sophisticated. And many of these problems do not have technological medical solutions because they are moral, conceptual, religious problems to the people who are confronting the technology. And I'm not saying which way it should go, but I'm simply saying these problems are very real, and the speaker's question beautifully illustrates it.
+Well, let me interject something here. In general, Ron, I would agree with you. I mean, as an individual, but I can understand the gentleman's concern, and I can see it both as a theological and as a metaphysical matter and a moral matter and I think that there are millions of people who might agree with him. Now, a lot of this has to do with education, and I'm not saying I'm not condescending in saying let's educate people out of their religious persuasions and so on. But there are many, many similar conceptual standoffs, moral standoffs that one can anticipate as the technology gets ever more sophisticated. And many of these problems do not have technological medical solutions because they are moral, conceptual, religious problems to the people who are confronting the technology. And I'm not saying which way it should go, but I'm simply saying these problems are very real, and the speaker's question beautifully illustrates it.
 
 [02:16:47] Art Bell:  
 You're yeah, you're simply stating a fact.
@@ -1753,7 +1753,7 @@ Well, I don't think we know very much about Methuselah in his 969 years. I mean,
 It's simple for a doctor. A doctor takes an oath to extend life and the quality of life as best he can, and he must do that. That's what a doctor does. But somewhere that collides, particularly in anti-aging, that that collides with the rest of a lot of the rest of the world.
 
 [02:28:37] Vernon A. Howard:  
-Well, I have a bit of a reservation about the idea of a hundred years of youth. If if what Dr. Klatz was referring to earlier as as practical immortality, meaning somewhere in the vicinity of one hundred twenty, one hundred fifty years,
+Well, I have a bit of a reservation about the idea of a hundred years of youth. If if what Dr. Klatz was referring to earlier as practical immortality, meaning somewhere in the vicinity of one hundred twenty, one hundred fifty years,
 
 [02:28:52] Art Bell:  
 Sure.

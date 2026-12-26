@@ -513,7 +513,7 @@ Yeah.
 Yeah. All right. See ya. There, there's, there's again the Aleutians. We're getting the eastern portion of the Aleutians anyway.
 
 [00:31:52] Charles Watson:  
-They had a couple of quakes back there in Fox Islands about about two months back, and then the Akutan volcano had a huge swarm. They thought that thing was going to go.
+They had a couple of quakes back there in Fox Islands about two months back, and then the Akutan volcano had a huge swarm. They thought that thing was going to go.
 
 [00:32:06] Art Bell:  
 Really?

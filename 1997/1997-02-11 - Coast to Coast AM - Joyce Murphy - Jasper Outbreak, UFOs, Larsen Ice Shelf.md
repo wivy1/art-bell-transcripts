@@ -1234,7 +1234,7 @@ Well, I doubt it too. I doubt that HAARP could be that specific geographically.
 Yeah, no, but I just hope that they get well, you know.
 
 [01:09:50] Art Bell:  
-Well, I do too. And as as far as I understand, or I guess, I guess they are getting well. Now we're having a hard time getting follow-up information so far. I don't know how we would do it. Somebody mentioned the CDC. Nobody has confirmed the CDC is there, but you know, it occurred to me that if they're not, they should be. Seems to me they should be. At any rate, onward west of the Rockies. You're on the air with Joyce Murphy and Art Bell. Hi.
+Well, I do too. And as far as I understand, or I guess, I guess they are getting well. Now we're having a hard time getting follow-up information so far. I don't know how we would do it. Somebody mentioned the CDC. Nobody has confirmed the CDC is there, but you know, it occurred to me that if they're not, they should be. Seems to me they should be. At any rate, onward west of the Rockies. You're on the air with Joyce Murphy and Art Bell. Hi.
 
 [01:10:21] Caller 8 (José):  
 Yeah, my name is José, and I was born in Mexico.

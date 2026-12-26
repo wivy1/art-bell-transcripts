@@ -2935,7 +2935,7 @@ On KLBM. I appreciate. I heard Stan the first time he was on the show, and I app
 Yes
 
 [02:48:25] Caller 29:  
-Closing businesses and stuff like this, right? But you know, you have Scallion now saying what he's saying, and tonight he's also saying that you know it was just not being reported to us for whatever reason, and I would appreciate if he would just be instead of just dancing around it, just be a little bit more specific, as as specific as he can be.
+Closing businesses and stuff like this, right? But you know, you have Scallion now saying what he's saying, and tonight he's also saying that you know it was just not being reported to us for whatever reason, and I would appreciate if he would just be instead of just dancing around it, just be a little bit more specific, as specific as he can be.
 
 [02:48:49] Art Bell:  
 Well, it didn't sound like a dance to me. I thought it was very clear. But go ahead, Stan.

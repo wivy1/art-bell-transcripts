@@ -1070,7 +1070,7 @@ That were planning to do something about the Freemen movement here.
 Right.
 
 [01:22:45] Caller 15:  
-Or excuse me, not about the movement, but about about the situation up in Jordan. We do. We were given information from the FBI, and at the last moment, they stepped in and took over the operation. From our intelligence, there is definitely women and children up on that ranch up there.
+Or excuse me, not about the movement, but about the situation up in Jordan. We do. We were given information from the FBI, and at the last moment, they stepped in and took over the operation. From our intelligence, there is definitely women and children up on that ranch up there.
 
 [01:23:07] Art Bell:  
 So I have heard, yes.
@@ -1118,7 +1118,7 @@ I have I have heard that too. I couldn't give you any type of an official on tha
 If you were in charge of having to deal with this, would you take the attitude of just sort of, in effect, surrounding them, or having a standoff and just waiting till hell freezes over, if necessary, so that it can end peacefully, or how would you handle it?
 
 [01:26:53] Caller 15:  
-Well, I think that what's being done is the correct way. There's a good quote in in Billings paper that that stated that taking Leroy Schweitzer away from the Freemen was like having half of your brain removed. That's a quote out of the Billings Gazette, and I think that's a good quote. Him and Mister Peterson were both spearheading this. They're the the mouthpieces for for them folks up there.
+Well, I think that what's being done is the correct way. There's a good quote in in Billings paper that that stated that taking Leroy Schweitzer away from the Freemen was like having half of your brain removed. That's a quote out of the Billings Gazette, and I think that's a good quote. Him and Mister Peterson were both spearheading this. They're the the mouthpieces for them folks up there.
 
 [01:27:26] Art Bell:  
 So, in other words, it may sort of fall apart given a little bit of time without their presence.

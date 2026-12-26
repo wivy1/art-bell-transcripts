@@ -1233,7 +1233,7 @@ That's yeah. That's really what I think.
 Yeah, unfortunately, that tends to be the way it happens. But yeah, you had Jim Marrs on the other day, and yeah, I just off the top of my head, I thought it might be a good idea for to get a sort of roundtable discussion going.
 
 [01:48:33] Art Bell:  
-If I thought—thank you—it would go anywhere at all, I would do that. But I don't. I don't think we would conclude anything, and it would be just as mushy and smoky and hard to deal with as as ever. I really don't think we would determine anything, and I don't think we're going to know until they really tell us. And they're not going to really tell us until most of us are gone or too old to care that much.
+If I thought—thank you—it would go anywhere at all, I would do that. But I don't. I don't think we would conclude anything, and it would be just as mushy and smoky and hard to deal with as ever. I really don't think we would determine anything, and I don't think we're going to know until they really tell us. And they're not going to really tell us until most of us are gone or too old to care that much.
 
 [01:48:58] Art Bell:  
 First-time caller line, you're on the air. Hi.

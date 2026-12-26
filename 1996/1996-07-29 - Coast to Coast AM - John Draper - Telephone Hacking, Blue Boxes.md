@@ -4627,7 +4627,7 @@ I had probably close to a thousand mailers wait for me in a week.
 Oh, good lord!
 
 [02:46:41] John Draper:  
-Took me about about a week to through it all. Oh, I can process mail pretty fast and rapidly. I mean, I usually answer and respond to just about anybody that sends mail to me.
+Took me about a week to through it all. Oh, I can process mail pretty fast and rapidly. I mean, I usually answer and respond to just about anybody that sends mail to me.
 
 [02:46:53] Art Bell:  
 Well, when will you see your mail after this, Captain? What is your? Do you have an actual? Obviously, you've got the web page, but do you have an email address?

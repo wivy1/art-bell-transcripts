@@ -557,7 +557,7 @@ There you are. So it was seen in that general area, wasn't it? In other words, i
 Right?
 
 [00:45:04] Art Bell:  
-So we're not talking about some little trivial incident here, which surprises me with regard to their attitude. Now, I've got to ask you this, Frances. Do you think that they know more than they're telling? In other words, that the Air Force came to perhaps the mayor or somebody at that level and said, "Look, it's something we were doing. We can't talk about it. We don't want publicity about it," which might account for for the Arizona Republic's halting reporting, delayed reporting. I don't know. I'm just you know stabbing in the dark here. It's such a large incident over such a big city that the response is a little puzzling.
+So we're not talking about some little trivial incident here, which surprises me with regard to their attitude. Now, I've got to ask you this, Frances. Do you think that they know more than they're telling? In other words, that the Air Force came to perhaps the mayor or somebody at that level and said, "Look, it's something we were doing. We can't talk about it. We don't want publicity about it," which might account for the Arizona Republic's halting reporting, delayed reporting. I don't know. I'm just you know stabbing in the dark here. It's such a large incident over such a big city that the response is a little puzzling.
 
 [00:45:49] Frances Emma Barwood:  
 Well, yeah, and I think you know people's imaginations go wild when you don't tell them anything.

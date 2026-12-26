@@ -769,7 +769,7 @@ They're actually, actually pretty good pets.
 What do you think about this man who's got? Are your rats the size of cats?
 
 [01:17:36] Caller 17:  
-No, they can get. I've never heard of one getting quite that big. The people I know that have rats, I've heard them getting about about the size of a chihuahua, maybe maybe
+No, they can get. I've never heard of one getting quite that big. The people I know that have rats, I've heard them getting about the size of a chihuahua, maybe maybe
 
 [01:17:47] Art Bell:  
 Chihuahua,

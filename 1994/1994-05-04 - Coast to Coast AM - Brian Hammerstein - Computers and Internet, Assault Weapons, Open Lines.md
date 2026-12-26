@@ -673,7 +673,7 @@ Thank you very much.
 You're welcome.
 
 [00:44:20] Art Bell:  
-All right, and thank you for the call, sir. Well, Brian, I, you know, we can't spend hours on this because I, it's kind of a narrow interest type of thing. But I wanted to have you on and wanted to expose everybody out there to a little bit of thinking about computers and about about what they should do, whether they should do anything or just ignore the whole thing and hope it will go away. And I think that's what a lot of people have done about computers now for years. They've been kind of ignoring them, staying away from them, even frightened of them, hoping that it would just would all go away. But it's not going to, is it?
+All right, and thank you for the call, sir. Well, Brian, I, you know, we can't spend hours on this because I, it's kind of a narrow interest type of thing. But I wanted to have you on and wanted to expose everybody out there to a little bit of thinking about computers and about what they should do, whether they should do anything or just ignore the whole thing and hope it will go away. And I think that's what a lot of people have done about computers now for years. They've been kind of ignoring them, staying away from them, even frightened of them, hoping that it would just would all go away. But it's not going to, is it?
 
 [00:44:55] Brian Hammerstein:  
 Well, no. It'll become pretty ubiquitous. It's just like the telephone, and the good news is that they'll become even easier to use, so the barriers will just get lower and lower every year.

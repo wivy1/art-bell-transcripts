@@ -993,7 +993,7 @@ Yeah, well, I mean, it gets to kind of like the issue of gun control. You're goi
 Yes.
 
 [01:05:06] John A. Nolan:  
-So I guess that the issue is if you want to go beyond trying to cause that one in a billion piece of legislation to make it up the chain, then what do you do? You take some personal actions, and there are personal actions that you can take as as companies take action. Like
+So I guess that the issue is if you want to go beyond trying to cause that one in a billion piece of legislation to make it up the chain, then what do you do? You take some personal actions, and there are personal actions that you can take as companies take action. Like
 
 [01:05:26] Art Bell:  
 What?

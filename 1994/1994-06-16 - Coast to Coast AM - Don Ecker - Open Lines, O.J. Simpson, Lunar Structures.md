@@ -1274,7 +1274,7 @@ I have one of those myself.
 Yeah.
 
 [01:11:25] Caller 17 (Coyote):  
-Keeps us young. Anyway, I think Paula Jones is probably, oh, as, as honest and true as a real dark Nevada night. Same in Colorado. I think she's right on.
+Keeps us young. Anyway, I think Paula Jones is probably, oh, as honest and true as a real dark Nevada night. Same in Colorado. I think she's right on.
 
 [01:11:39] Art Bell:  
 Well, she gave me more that impression than that of a hustler of some kind who wanted money, or, you know, I think she really did give me the impression she wanted her good name back.

@@ -522,7 +522,7 @@ On being court-martialed, they were found guilty.
 Well, I don't have that information.
 
 [00:39:18] Caller 9:  
-They came out on CNN about about an hour ago.
+They came out on CNN about an hour ago.
 
 [00:39:21] Art Bell:  
 Okay. Well, of course they did. Disobey a lawful order, so I expected that they

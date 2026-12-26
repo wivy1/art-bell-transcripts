@@ -809,7 +809,7 @@ All right.
 Well, Jesus Christ, we believe he is the Son of God, and that we believe that he had a threefold plan for man, which is in the Bible, and that is that man should seek for health, for happiness, and for immortality, and we agree with those goals as well.
 
 [01:17:26] Caller 11 (Denise):  
-Okay, and the second question I had then: If do you point to him as as one of the ascended masters, or one of the prophets, or great teachers?
+Okay, and the second question I had then: If do you point to him as one of the ascended masters, or one of the prophets, or great teachers?
 
 [01:17:37] Heber Jentzsch:  
 Well, it's interesting when you say ascended masters and prophets and great teachers. You just covered three other religions,

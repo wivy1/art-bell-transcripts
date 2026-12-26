@@ -763,7 +763,7 @@ Well, again, look at the solar one today, and you'll see what I mean. That is al
 What's going on?
 
 [01:03:18] Edward A. Dames:  
-Well, the sun's going on as predicted, but and this idea of of this of storms, we've talked about this over and over again. No matter how you cut it, as as technical remote viewers, the future holds one thing and one thing only: some very, very big storms, as an effect of the sun's behavior, and I mean big. Yeah,
+Well, the sun's going on as predicted, but and this idea of of this of storms, we've talked about this over and over again. No matter how you cut it, as technical remote viewers, the future holds one thing and one thing only: some very, very big storms, as an effect of the sun's behavior, and I mean big. Yeah,
 
 [01:03:43] Art Bell:  
 We're getting them, and

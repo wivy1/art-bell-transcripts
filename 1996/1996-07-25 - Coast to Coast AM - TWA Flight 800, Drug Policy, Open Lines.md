@@ -701,7 +701,7 @@ You're familiar with Rubin “Hurricane” Carter. He was a boxer. Bob Dylan bas
 Uh huh.
 
 [00:51:05] Caller 9:  
-And what happened is he was incarcerated for a murder in 1967, and Bob Dylan donated money and a lot of his friends for Carter's release, and he was not released for for about 18 years, but he was released in 1985 and found innocent.
+And what happened is he was incarcerated for a murder in 1967, and Bob Dylan donated money and a lot of his friends for Carter's release, and he was not released for about 18 years, but he was released in 1985 and found innocent.
 
 [00:51:23] Art Bell:  
 Uh huh.
@@ -4084,7 +4084,7 @@ Well, I know, but if they nominate Dick Lamm, then he would be the candidate.
 I know, but he's not the candidate that got 19% of the vote in the last election. Only Ross Perot would be eligible for those matching.
 
 [03:06:09] Art Bell:  
-Ah, no, it would depend on the amount of support you engendered. As in other words, if he engendered sufficient support, Dick Lamm did as as the official candidate of the party and raised X number of dollars, then he would be eligible for matching funds.
+Ah, no, it would depend on the amount of support you engendered. As in other words, if he engendered sufficient support, Dick Lamm did as the official candidate of the party and raised X number of dollars, then he would be eligible for matching funds.
 
 [03:06:27] Caller 51 (Steve):  
 Well, just to be perfectly libertarian, we are not going to take them.

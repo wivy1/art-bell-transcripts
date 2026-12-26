@@ -1073,7 +1073,7 @@ And since he'd been a minister, he was given a church, and he explained that thi
 Especially in heaven.
 
 [01:23:23] Bruce Moen:  
-Oh, especially in heaven, no, especially in this heaven, because the rules said that if you weren't married, you had to live in separate homes, and if you lived in the same home, you had to get married. He said, I went to these people, this couple's house, many times to counsel them, to try to get them to change their ways, because I knew if I didn't, I was going to have to perform the casting out ritual. If if they continued to break the rules and wouldn't abide by the rules, I was going to have to, as as I had taught as a minister, cast them into outer darkness.
+Oh, especially in heaven, no, especially in this heaven, because the rules said that if you weren't married, you had to live in separate homes, and if you lived in the same home, you had to get married. He said, I went to these people, this couple's house, many times to counsel them, to try to get them to change their ways, because I knew if I didn't, I was going to have to perform the casting out ritual. If if they continued to break the rules and wouldn't abide by the rules, I was going to have to, as I had taught as a minister, cast them into outer darkness.
 
 [01:23:55] Art Bell:  
 Wow!
@@ -1754,7 +1754,7 @@ Well, in a little bit of experience I have with such things, I would say that th
 Sounds a little communal.
 
 [02:14:33] Bruce Moen:  
-Yeah. As I said before, this focus twenty seven place, a place where no one forces their will or beliefs on another person. In such an encounter, people who've gotten to that place in our afterlife are the kind of people who would not force their will on their previous mate. Each person would be allowed by the other to do as as they themselves seem best fit.
+Yeah. As I said before, this focus twenty seven place, a place where no one forces their will or beliefs on another person. In such an encounter, people who've gotten to that place in our afterlife are the kind of people who would not force their will on their previous mate. Each person would be allowed by the other to do as they themselves seem best fit.
 
 [02:15:01] Art Bell:  
 Okay, east of the Rockies, you're on the air with Bruce Moen. Hello.

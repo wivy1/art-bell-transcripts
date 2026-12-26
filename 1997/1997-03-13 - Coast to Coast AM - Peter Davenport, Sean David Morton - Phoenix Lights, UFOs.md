@@ -720,7 +720,7 @@ It's a gigantic clock. It's literally a prophecy in stone. It is a way to show t
 Going to miss it.
 
 [01:15:01] Sean David Morton:  
-Well, no, we're going to be here. It's just a question of how we're going to then reincarnate. We're part of this group of souls that incarnates in mass. It's very much a transmigration of souls that is moving upwards. And that the the two specific dates that are coming up is from 1985 to 1999 are basically a blank space. And one of the things that I learned is that there there are no prophecies or predictions that literally mankind is shaping reality in 1985. And this was just as as Halley's comet was visible from the Earth. The statement, if you understand the geometry, is that powerful spiritual influences will begin to irradiate the enlightened, bringing them closer to spiritual and material perfection. That began in 85 with the God force literally becoming physically manifest. That then ends on February 12th of 1999, where it says that, and it simply states the kingdom of heaven comes to earth. And this is if you understand once again the angles. Now, the constellation of Orion is going to be directly above, in other words, at a meridian point directly above the Great Pyramid on May 5th of 2000.
+Well, no, we're going to be here. It's just a question of how we're going to then reincarnate. We're part of this group of souls that incarnates in mass. It's very much a transmigration of souls that is moving upwards. And that the the two specific dates that are coming up is from 1985 to 1999 are basically a blank space. And one of the things that I learned is that there there are no prophecies or predictions that literally mankind is shaping reality in 1985. And this was just as Halley's comet was visible from the Earth. The statement, if you understand the geometry, is that powerful spiritual influences will begin to irradiate the enlightened, bringing them closer to spiritual and material perfection. That began in 85 with the God force literally becoming physically manifest. That then ends on February 12th of 1999, where it says that, and it simply states the kingdom of heaven comes to earth. And this is if you understand once again the angles. Now, the constellation of Orion is going to be directly above, in other words, at a meridian point directly above the Great Pyramid on May 5th of 2000.
 
 [01:16:09] Art Bell:  
 Which is also the alignment of the planet
@@ -1014,7 +1014,7 @@ I'm sorry.
 Roswell.
 
 [02:02:02] Sean David Morton:  
-No, this was taken out of Area 51 about about eight months ago.
+No, this was taken out of Area 51 about eight months ago.
 
 [02:02:06] Art Bell:  
 Eight months ago.

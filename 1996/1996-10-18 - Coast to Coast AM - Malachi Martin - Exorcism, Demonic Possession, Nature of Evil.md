@@ -1153,7 +1153,7 @@ Well, He was a Jew.
 Eva, Emma, Emma, we are out of time, and we must go. But you, I think the upshot here is seek the advice of the Church of an exorcist.
 
 [02:14:23] Caller 1 (Eva):  
-What I'm saying is that I don't eschew Yeshu. I just don't want to leave it on that note. I am not. I mean, this much I accept about about Christ the Man and and what a wonderful,
+What I'm saying is that I don't eschew Yeshu. I just don't want to leave it on that note. I am not. I mean, this much I accept about Christ the Man and and what a wonderful,
 
 [02:14:35] Malachi Martin:  
 I know that.
@@ -2023,7 +2023,7 @@ They're not afraid of anything else, and therefore they try and cover anything u
 What are your feelings about vows of celibacy?
 
 [03:21:07] Malachi Martin:  
-I'll tell you something. My experience as follows: whether as a chaplain in the U.S. Air Force, which I was, oh, or as as a parish priest, which I have functioned as, and as a priest now dealing with people, there is no doubt about it that a priest who is a celibate, a real celibate, not just a eunuch, you know, a real celibate,
+I'll tell you something. My experience as follows: whether as a chaplain in the U.S. Air Force, which I was, oh, or as a parish priest, which I have functioned as, and as a priest now dealing with people, there is no doubt about it that a priest who is a celibate, a real celibate, not just a eunuch, you know, a real celibate,
 
 [03:21:31] Art Bell:  
 Yes.

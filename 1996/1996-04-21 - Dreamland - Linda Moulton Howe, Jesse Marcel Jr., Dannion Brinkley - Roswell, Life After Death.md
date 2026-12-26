@@ -574,7 +574,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 Good evening from the High Desert. My guest, Dannion Brinkley. He'll be right back.
 
 [01:00:10] Art Bell:  
-Back now to Dannion Brinkley. And Dannion, I think we talked about this last time. But I've been doing this talk show now for about about a dozen years. Just this this one, it's become larger and larger nationally. But Dannion, I have felt what I call, for lack of any better word, a quickening, and I think that goes right along with what you were saying. I've noticed that events in every arena, economic, social, geophysical, every arena, things are quickening, happening faster, becoming rapidly. I don't know if more dangerous is the right word. They're moving. In other words, it's moving towards something.
+Back now to Dannion Brinkley. And Dannion, I think we talked about this last time. But I've been doing this talk show now for about a dozen years. Just this this one, it's become larger and larger nationally. But Dannion, I have felt what I call, for lack of any better word, a quickening, and I think that goes right along with what you were saying. I've noticed that events in every arena, economic, social, geophysical, every arena, things are quickening, happening faster, becoming rapidly. I don't know if more dangerous is the right word. They're moving. In other words, it's moving towards something.
 
 [01:00:51] Dannion Brinkley:  
 It's expanding itself, and we're like getting microcosms. This expanding.

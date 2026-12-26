@@ -1164,7 +1164,7 @@ So everything kind of chilled out a while, and I'd say about five minutes passed
 Sure.
 
 [01:29:48] Caller 12:  
-And also, her older brother, the one like that was older than the one that had died. So I just followed, just you know, because I don't know. It's kind of like one of those little horror movies, I guess. You want to know what's going on, so I followed him into the room, and she's like pointing to these these I guess they're cupboards or whatever, but they're kind of like sliding doors above the bed, and they're about about 6 feet up in the air. And she's like, "He wants us to open those."
+And also, her older brother, the one like that was older than the one that had died. So I just followed, just you know, because I don't know. It's kind of like one of those little horror movies, I guess. You want to know what's going on, so I followed him into the room, and she's like pointing to these these I guess they're cupboards or whatever, but they're kind of like sliding doors above the bed, and they're about 6 feet up in the air. And she's like, "He wants us to open those."
 
 So my friend goes over to open it, and he can't make it budge. He cannot make this little door to this cupboard slide over. So he asks me to help him, and I get up there, and I'm not a little guy. I'm about 200 pounds and about 6 foot.
 

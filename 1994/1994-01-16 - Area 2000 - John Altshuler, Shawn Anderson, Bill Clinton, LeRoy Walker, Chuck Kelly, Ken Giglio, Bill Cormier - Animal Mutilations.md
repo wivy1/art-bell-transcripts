@@ -423,7 +423,7 @@ It runs a pretty good gauntlet, but the majority, by far, involve primarily catt
 Would you think, on balance, that the incidences of this altogether are on the increase, on the decrease, or do you see a constant, fairly constant number of
 
 [00:46:30] John Altshuler:  
-Well, there was a pretty substantial increase at various periods in the last 20 years, and I would say now that it's actually about about a year and a half ago there was a marked increase, and then it kind of dropped off a little bit, and I think it's picking up again.
+Well, there was a pretty substantial increase at various periods in the last 20 years, and I would say now that it's actually about a year and a half ago there was a marked increase, and then it kind of dropped off a little bit, and I think it's picking up again.
 
 [00:46:49] Art Bell:  
 So it appears cyclical.

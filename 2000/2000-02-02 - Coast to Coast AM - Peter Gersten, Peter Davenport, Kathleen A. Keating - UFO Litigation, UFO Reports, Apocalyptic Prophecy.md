@@ -1694,7 +1694,7 @@ God really loves us. He He made us to serve Him and to love him back, and I don'
 And
 
 [01:44:32] Kathleen A. Keating:  
-As far as as the dark side trying to come after us, we are prizes. Lucifer thinks in his own mindset that the more souls he captures, he will be allowed back into heaven. But when in reality, God is going to swat him back down into hell.
+As far as the dark side trying to come after us, we are prizes. Lucifer thinks in his own mindset that the more souls he captures, he will be allowed back into heaven. But when in reality, God is going to swat him back down into hell.
 
 [01:44:54] Art Bell:  
 So the outcome of this confrontation is known.

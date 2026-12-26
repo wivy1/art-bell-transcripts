@@ -65,7 +65,7 @@ Unfortunately, yes.
 A lot of stuff. Listen, we've got a presidential race looming on the horizon, assuming the horizon continues to be there, and George W. Bush is running, and so is McCain, and McCain is now, in some polls, taking a lead over Bush. Have you remote viewed the results of the next presidential election?
 
 [00:09:00] Edward A. Dames:  
-No, I have not. It's not something that I would normally have any interest in whatsoever. But it is eminently doable. In the past, in past elections, we've done things like this. It's tantamount to remote viewing the outcome of a sporting event, the Super Bowl or something like that. Now you can't resolve the problem, however, unless it has already been adjudicated and the likelihood is 100% in terms of the matrix or the collective unconscious. And that may be as as late as two weeks prior to the election, or it could be much earlier, up to six months or seven months.
+No, I have not. It's not something that I would normally have any interest in whatsoever. But it is eminently doable. In the past, in past elections, we've done things like this. It's tantamount to remote viewing the outcome of a sporting event, the Super Bowl or something like that. Now you can't resolve the problem, however, unless it has already been adjudicated and the likelihood is 100% in terms of the matrix or the collective unconscious. And that may be as late as two weeks prior to the election, or it could be much earlier, up to six months or seven months.
 
 [00:09:43] Art Bell:  
 In other words, until it becomes locked into the timeline, so to speak, you can't say absolutely.

@@ -692,7 +692,7 @@ Well, I don't rely. Maybe it's because I'm an old time seat of the pants ghost h
 Right.
 
 [01:20:41] Paul F. Eno:  
-The famous EMF meter people often tout as as ghost detectors, which I think is rather silly. But I do bring those, and as a matter of fact, there was a very interesting case of parasites in 1983 that I investigated in Uxbridge, Massachusetts. I call it the case of the almost suicide. Right. And this was a case where I brought in for the first time an electromagnetic field meter, the Gauss meter as they call it, and I was able to begin to trace what appeared to be a. Because you know electromagnetic magnetic fields form around electrical currents,
+The famous EMF meter people often tout as ghost detectors, which I think is rather silly. But I do bring those, and as a matter of fact, there was a very interesting case of parasites in 1983 that I investigated in Uxbridge, Massachusetts. I call it the case of the almost suicide. Right. And this was a case where I brought in for the first time an electromagnetic field meter, the Gauss meter as they call it, and I was able to begin to trace what appeared to be a. Because you know electromagnetic magnetic fields form around electrical currents,
 
 [01:21:16] Art Bell:  
 Right?

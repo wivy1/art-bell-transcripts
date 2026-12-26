@@ -922,7 +922,7 @@ Increasing numbers.
 Yeah, I would say increasing numbers and leave it at that because I'm really... I don't really know.
 
 [01:16:23] Art Bell:  
-What makes you think, Katharina, that we are not being, in effect, slowly - it's a hor- horrible scenario - but we are not being slowly replaced as as the gray replaced or joined the life force of the five-year-old boy you talked about?
+What makes you think, Katharina, that we are not being, in effect, slowly - it's a hor- horrible scenario - but we are not being slowly replaced as the gray replaced or joined the life force of the five-year-old boy you talked about?
 
 [01:16:45] Katharina Wilson:  
 Well, the you know when we talk about the existence of a soul, God, you know, can create many, many different types of beings, not just human beings. I think that the mixing is probably you know perhaps there are alien souls incarnating on the planet, you know, into this Earth plane, if you will, and I don't see anything wrong with that.

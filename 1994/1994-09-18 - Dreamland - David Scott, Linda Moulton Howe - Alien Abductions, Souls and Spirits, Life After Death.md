@@ -322,7 +322,7 @@ Now, there you are. I was going to say, like, like Dan Rather, people are going 
 Well, you see, what happens is is that when you come here to Earth, you come here with a certain agenda. To- it's personal for each individual who's ever lived, who is living now, who will live in the future. You come here with a certain agenda, and that agenda primarily is to create your own spirituality, to- to progress spiritually. And as you progress spiritually, you raise your vibrational level just a little bit, and just a little bit more, and just a little bit more, and then eventually you're going to be able to see around you the spirits that are tied to this Earth, or you're going to be able to receive direct communication from your spiritual servers or your heavenly father. And you're going to be a clear conduit in that regard. Yes, everything vibrates that way.
 
 [00:34:55] Art Bell:  
-Huh. So it is possible then, as- as you progress, to actually talk to the spirits that have gone before?
+Huh. So it is possible then, as you progress, to actually talk to the spirits that have gone before?
 
 [00:35:07] David Scott:  
 Oh, yeah, yeah. There are countless instances of that ever since recorded history. Of course, many people put it down as myth.
@@ -1384,7 +1384,7 @@ Yes, it did.
 Yes, it did.
 
 [01:43:43] Caller 15 (David):  
-Yes, it did. I've had my own personal experiences with death in the family and so forth, and I believe, as- as your guest does, that spirit is matter. It's more finely- more refined, but it can manipulate matter. I've definitely seen that.
+Yes, it did. I've had my own personal experiences with death in the family and so forth, and I believe, as your guest does, that spirit is matter. It's more finely- more refined, but it can manipulate matter. I've definitely seen that.
 
 My father passed away, and we had some real strange things happen afterwards. I was about sixteen at the time, and just things that no one could explain, as far as physical things in the house breaking, and he did die unexpectedly at a rather young age. So those may have been some manifestations of some anger or, you know, some rage, like you say.
 
@@ -1439,7 +1439,7 @@ And yet, though, sir, people have described the operating room revival efforts.
 Those things all, those things all focused on what's happening, the people, and what's significant. I believe these experiences happen for a reason. The divine creator is doing all of this and wants us to- to be enlightened as much as we're able to. You know, these little experiments that we do to try to break it down and figure it out intellectually are really insignificant, and he wants us to focus on the spiritual things.
 
 [01:47:04] Art Bell:  
-All right, that's a very good answer, a very good answer, and it's simply because- Do you accept that, David, as- as an answer, a reason why people might not see a neon sign? It is simply insignificant and not relevant to what the person is experiencing.
+All right, that's a very good answer, a very good answer, and it's simply because- Do you accept that, David, as an answer, a reason why people might not see a neon sign? It is simply insignificant and not relevant to what the person is experiencing.
 
 [01:47:19] David Scott:  
 Well, I wish I had thought of it.

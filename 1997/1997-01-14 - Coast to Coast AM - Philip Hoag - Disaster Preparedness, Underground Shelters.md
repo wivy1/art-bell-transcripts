@@ -1271,7 +1271,7 @@ Oh, I did get the mailing address, and that's good enough.
 Right. All right, good.
 
 [01:44:22] Caller 8 (Andy):  
-Well, about about pole shift, the possibility of such, and what kind of climate controls you may have prepared in your taking your own personal shelter for such. You know, if you are in a certain climate, if there was such an event, well, it might be different.
+Well, about pole shift, the possibility of such, and what kind of climate controls you may have prepared in your taking your own personal shelter for such. You know, if you are in a certain climate, if there was such an event, well, it might be different.
 
 [01:44:38] Philip Hoag:  
 It's kind of hard. Pole shift is a theory. Of course, it's scientifically verified that it's happened many, many times throughout the history of the Earth, and we're potentially, give or take 100,000 years, maybe at the point for another one. It's kind of hard to tell where you're going to end up when that stuff starts moving, or what the real effects are of that sort of activity. All you can do is bolt your equipment down really well, and you know what can I say?

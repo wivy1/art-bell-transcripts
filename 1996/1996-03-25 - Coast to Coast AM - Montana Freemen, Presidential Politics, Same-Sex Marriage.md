@@ -1885,7 +1885,7 @@ Of course, as you well know by my moniker, I'm a Bible believing Christian. Ther
 Yeah. All right. So you've got the answers. Give them.
 
 [02:03:18] Caller 23 (Mitch):  
-Well, hands down. I mean, in the scriptures, what we call and we revere as as the written word of God, what has come down to us today, say the King James version, which is about 350 years old now, it's clear it's clearly stated in both the Old Testaments and the New Testaments that it's an unacceptable, sinful behavior. And as for the, you know, thou shalt not judge. You know, you have to take everything in context.
+Well, hands down. I mean, in the scriptures, what we call and we revere as the written word of God, what has come down to us today, say the King James version, which is about 350 years old now, it's clear it's clearly stated in both the Old Testaments and the New Testaments that it's an unacceptable, sinful behavior. And as for the, you know, thou shalt not judge. You know, you have to take everything in context.
 
 [02:03:43] Art Bell:  
 Okay, Mitch, the magic Christian, or whatever you are, let's think about it this way: sinful, wrong. You may believe that; I may believe that. However, marriage today is not only conducted in a church; it's conducted in front of a civilly, in front of a justice of the peace.

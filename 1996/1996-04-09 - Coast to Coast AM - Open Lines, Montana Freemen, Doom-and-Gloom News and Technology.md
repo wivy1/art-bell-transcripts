@@ -2140,7 +2140,7 @@ I'm telling my roommate to turn the radio off.
 Yes.
 
 [02:14:22] Caller 36:  
-Okay. The caller you got earlier about about that animal cruelty show that he saw on HBO.
+Okay. The caller you got earlier about that animal cruelty show that he saw on HBO.
 
 [02:14:29] Art Bell:  
 Yes.

@@ -649,7 +649,7 @@ Yeah, it's the common it's the commonality that is utterly convincing. And what 
 Is all of this somehow encoded in our DNA?
 
 [01:48:39] Graham Hancock:  
-Well, this is an interesting mystery, and again, I explore this at length in Supernatural, much more at length than we can go into here. And can I just take the opportunity, since we're roughly midway through, just to say that I am, just to remind listeners, I am on a lecture tour. I will be talking tomorrow at the Bodhi Tree in Los Angeles. I'm travelling all over the United States. The details of the tour are on my website, which is `www.grahamhancock.com`. Go to the talks, workshops, and events page, and every event that I'm doing and the location is listed there. And of course, there's much more details about my book, Supernatural, there as as well.
+Well, this is an interesting mystery, and again, I explore this at length in Supernatural, much more at length than we can go into here. And can I just take the opportunity, since we're roughly midway through, just to say that I am, just to remind listeners, I am on a lecture tour. I will be talking tomorrow at the Bodhi Tree in Los Angeles. I'm travelling all over the United States. The details of the tour are on my website, which is `www.grahamhancock.com`. Go to the talks, workshops, and events page, and every event that I'm doing and the location is listed there. And of course, there's much more details about my book, Supernatural, there as well.
 
 [01:49:21] Art Bell:  
 Well, we're glad to have you here in the country, and I imagine you're going to do very well on the tour.

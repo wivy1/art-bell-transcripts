@@ -1842,7 +1842,7 @@ All right, check this out.
 Yes, I'm sure you're right. By the way,
 
 [01:57:45] Caller 16:  
-Yeah, yeah. No, and and I I really you know I really like the way your honesty about about wanting that that feeling of you know righteous revenge or whatever. I mean, I think we all feel it to some degree, and so and sort of wrestling with the other side of it and stuff.
+Yeah, yeah. No, and and I I really you know I really like the way your honesty about wanting that that feeling of you know righteous revenge or whatever. I mean, I think we all feel it to some degree, and so and sort of wrestling with the other side of it and stuff.
 
 [01:58:03] Art Bell:  
 Yeah.
@@ -2626,7 +2626,7 @@ Yeah.
 Somebody's fast blasted me a little while. Have I ever go? Have I ever seen a shadow person? And I've seen these little flicks in the corner of my eye. I've never seen one straight on. You have an actual attack story? Go ahead.
 
 [02:36:22] Caller 27:  
-Oh yeah, this happened back in 1993. About about three days after I did an Indian sweat lodge. I don't know if that had anything to do with it or not.
+Oh yeah, this happened back in 1993. About three days after I did an Indian sweat lodge. I don't know if that had anything to do with it or not.
 
 [02:36:30] Art Bell:  
 I'm betting it would.

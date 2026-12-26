@@ -1352,7 +1352,7 @@ All right. What about talk radio, Doctor? Now you didn't mention that, but I'll 
 [01:43:46] Bruce Goldberg:  
 Well, I mean, you know, I wouldn't say it's demonic. I don't think the news is trying to say take your firstborn and slit its throat, you know, things like that. But don't forget the people who write the news. If you if if you reported the news or not, you mean specifically personally you, but if the news was presented with a more shall we say equal time of positivity to negativity, then I think that would affect a lot of people.
 
-There was a recent psychological study that showed that people who did not read the paper and watched the eleven o'clock news got about about 35% improvement in their erotic level.
+There was a recent psychological study that showed that people who did not read the paper and watched the eleven o'clock news got about 35% improvement in their erotic level.
 
 [01:44:16] Art Bell:  
 I believe it. I believe it. Well, unfortunately, positive things really are not news. With rare exceptions, positive things are not news.

@@ -371,7 +371,7 @@ Can you get? Extreme detail, depending upon the length of the project, particula
 Yes.
 
 [00:34:41] Edward A. Dames:  
-We can we can sketch the actual particular part that's leaking. How fast it is leaking? We can sketch the assemblies and sub assemblies that are associated with it. We could go into we could actually describe what a person's mind state or modus operandi is. In fact, as as military intelligence officers and remote viewers, we used to do this when we assessed potential spies for recruitment. We would go into their minds first to see if they were recruitable. We would vet them remotely using these mind techniques that we discovered. Any other examples I could give you?
+We can we can sketch the actual particular part that's leaking. How fast it is leaking? We can sketch the assemblies and sub assemblies that are associated with it. We could go into we could actually describe what a person's mind state or modus operandi is. In fact, as military intelligence officers and remote viewers, we used to do this when we assessed potential spies for recruitment. We would go into their minds first to see if they were recruitable. We would vet them remotely using these mind techniques that we discovered. Any other examples I could give you?
 
 [00:35:18] Art Bell:  
 Can it be so detailed, for example, as you can read a billboard, a street sign, fine print in a newspaper being held by a target?

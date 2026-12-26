@@ -549,7 +549,7 @@ Well, I think that it has been all the troubles that have been happening all ove
 All right, one of you-I think it was you, Bob-said something earlier about there being a reason for humans to suffer. Right. Now there are many people with very debilitating, painful diseases that are terminal, and I've had discussions with people close to me that I love, not because I have a terminal disease, just as an academic discussion. Yep. And I've said, you know, if I had a terrible, terrible terminal disease, why I just might take the easy way out. And this person who will go unnamed said, "Oh no, no no, you're meant to go through that. You must. That's right. You must go through that. That's exactly correct. It is. Why?
 
 [01:10:00] Bob Luca:  
-Okay, it's like, how can I put it? In other words, as I said, everything is recorded. And as far as as pain, sorrow, and distress, if you're looking at it from the earthly viewpoint, from our viewpoint, right? My God, this is terrible.
+Okay, it's like, how can I put it? In other words, as I said, everything is recorded. And as far as pain, sorrow, and distress, if you're looking at it from the earthly viewpoint, from our viewpoint, right? My God, this is terrible.
 
 [01:10:16] Art Bell:  
 Right.

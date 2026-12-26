@@ -1148,7 +1148,7 @@ Will hold it. One thing at a time. Okay,
 Joyce.
 
 [01:39:03] Joyce Riley:  
-Yes, I have, and probably, and you know, we have to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for for the flu or whatever from '91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached to?
+Yes, I have, and probably, and you know, we have to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for the flu or whatever from '91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached to?
 
 [01:39:29] Caller 8 (Peter):  
 I was part of Special Ops.

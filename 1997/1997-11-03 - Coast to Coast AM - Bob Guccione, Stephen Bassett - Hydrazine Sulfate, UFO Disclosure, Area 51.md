@@ -1298,7 +1298,7 @@ Eventually, the number of people in this case amounted to twenty-six.
 Ah.
 
 [02:27:11] Stephen Bassett:  
-As as these guys were treated so badly, more people got angry, and they came forward again anonymously. In other words, they're being treated as John Does.
+As these guys were treated so badly, more people got angry, and they came forward again anonymously. In other words, they're being treated as John Does.
 
 [02:27:19] Art Bell:  
 Sure.

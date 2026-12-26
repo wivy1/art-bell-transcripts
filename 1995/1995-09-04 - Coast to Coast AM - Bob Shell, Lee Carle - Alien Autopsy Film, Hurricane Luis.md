@@ -577,7 +577,7 @@ Well, that is still not a resolved question.
 Oh really?
 
 [00:30:58] Bob Shell:  
-Whether there are or not nipples. What some people are interpreting as, as a nipple on the left side of the body. There's obviously no visible nipple on the right side of the body. On the left side of the body, it's been interpreted as a nipple.
+Whether there are or not nipples. What some people are interpreting as a nipple on the left side of the body. There's obviously no visible nipple on the right side of the body. On the left side of the body, it's been interpreted as a nipple.
 
 But I've looked at it. I've analyzed it on the computer. I've blown it up to giant size. I'm not sure what it is. It's an area where there's some difference in the skin, yes. But whether it's a nipple or whether it's a damaged area of skin or whether it's something else entirely, we just don't know yet.
 

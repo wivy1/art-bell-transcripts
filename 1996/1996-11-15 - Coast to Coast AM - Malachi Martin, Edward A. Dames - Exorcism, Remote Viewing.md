@@ -2809,7 +2809,7 @@ Well, to come back to the subject we were talking about, Doctor. Yes. First of a
 I will get it to you. I promise you.
 
 [02:47:09] Caller 14 (Joan):  
-But secondly, you've completely blown my theory about about the the last two popes. My, what I came to the conclusion of some time ago. It was considered that this was going to be the end of the world.
+But secondly, you've completely blown my theory about the the last two popes. My, what I came to the conclusion of some time ago. It was considered that this was going to be the end of the world.
 
 [02:47:20] Malachi Martin:  
 I know they thought that, but
