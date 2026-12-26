@@ -2410,7 +2410,7 @@ Well, she had this plan for a couple of months now.
 I see. Would there be a future time when we might be able to get Mrs. Rodney on?
 
 [02:20:20] Rodney:  
-I'm sure she. I'm sure she would love to do that.
+I'm sure she would love to do that.
 
 [02:20:22] Art Bell:  
 Uh huh. All right, there you go, caller. Well, thank you, sir. Thank you. Take care. West of the Rockies, you're on the air with Rodney.

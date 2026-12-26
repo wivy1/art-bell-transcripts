@@ -1124,7 +1124,7 @@ Yeah, it is. It is a frightening thought, isn't it?
 Not saying that it couldn't happen. It again with I really believe the emotions of will and intent focused for a particular purpose.
 
 [01:48:59] Art Bell:  
-Well, that's what they. That's what they have.
+Well, that's what they have.
 
 [01:49:01] Donna Good Higbee:  
 Exactly. Exactly.

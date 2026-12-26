@@ -403,7 +403,7 @@ So, you know, I haven't been able to get the information about this guy whether 
 Does it surprise you that the Roswell records-that one would think would be very, very, very important-have been, according to the military, lost?
 
 [00:42:15] Kevin D. Randle:  
-I don't think they're lost. I think they. I think they have them. I think the problem was the questions were poorly phrased, and it went to specific places where the records wouldn't be kept anymore, so that they could say, "Well, we have no records that are responsive to your request." Which is not to say that the records don't exist. It's just that the way you phrased your question might have been wrong.
+I don't think they're lost. I think they have them. I think the problem was the questions were poorly phrased, and it went to specific places where the records wouldn't be kept anymore, so that they could say, "Well, we have no records that are responsive to your request." Which is not to say that the records don't exist. It's just that the way you phrased your question might have been wrong.
 
 [00:42:39] Art Bell:  
 Actually, it seems to me a U.S. representative got that answer, and that they actually came back and said they cannot be located. Lost.

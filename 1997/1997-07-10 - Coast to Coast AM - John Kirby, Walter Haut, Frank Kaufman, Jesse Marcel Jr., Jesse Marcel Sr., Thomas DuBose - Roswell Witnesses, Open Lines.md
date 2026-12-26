@@ -1262,7 +1262,7 @@ Not a chance, huh? All right.
 Before we do tomorrow.
 
 [01:43:01] Art Bell:  
-Thank you. All we need is a possessed talk show host. I mean, that. I maybe I'll ask Malachi about that. I wonder if. I wonder if people are ever allowed into exorcisms. My guess would be no. That they're probably not. I would think it would be something they just simply wouldn't do. And can you imagine? I would come back to you on the air, you know, and I'd be a completely different guy. And all of a sudden, in the middle of what seems like a normal conversation, suddenly I'd go this way.
+Thank you. All we need is a possessed talk show host. I mean, that. I maybe I'll ask Malachi about that. I wonder if people are ever allowed into exorcisms. My guess would be no. That they're probably not. I would think it would be something they just simply wouldn't do. And can you imagine? I would come back to you on the air, you know, and I'd be a completely different guy. And all of a sudden, in the middle of what seems like a normal conversation, suddenly I'd go this way.
 
 [01:43:54] Art Bell:  
 I feel it. It's in me now. It's active. This is CBC.

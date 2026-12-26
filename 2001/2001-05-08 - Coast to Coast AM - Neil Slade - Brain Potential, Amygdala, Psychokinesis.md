@@ -452,7 +452,7 @@ Boy, I didn't catch that. No, you're talking about the doctor.
 No, no, no, I'm talking about your man. He's got-he's got something around his neck.
 
 [00:55:16] Neil Slade:  
-Oh, I'll have to-I'll have to look at that. It's probably just a necklace.
+Oh, I'll have to look at that. It's probably just a necklace.
 
 [00:55:20] Art Bell:  
 Or well, can do you? Is your own computer hooked up? Or have you?

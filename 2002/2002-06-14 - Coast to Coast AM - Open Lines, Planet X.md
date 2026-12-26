@@ -2343,7 +2343,7 @@ Well, that's at least a bit better, huh?
 All right.
 
 [02:12:55] Art Bell:  
-Well, listen. Thank you very, very much for calling all the way from Bangkok, Thailand. It's a that's a wild land. Bangkok is a. And he was talking about. He mentioned Patpong. Patpong is a bar district in Bangkok known for the sex trade. And so that's what he was talking about. If he's right near Patpong, that's a wild area. You've got to have. You've got to have a strong constitution to go anywhere near that area. Wildcard line, you're on the air. Hello.
+Well, listen. Thank you very, very much for calling all the way from Bangkok, Thailand. It's a that's a wild land. Bangkok is a. And he was talking about. He mentioned Patpong. Patpong is a bar district in Bangkok known for the sex trade. And so that's what he was talking about. If he's right near Patpong, that's a wild area. You've got to have a strong constitution to go anywhere near that area. Wildcard line, you're on the air. Hello.
 
 [02:13:28] Caller 31:  
 Hi, Art.

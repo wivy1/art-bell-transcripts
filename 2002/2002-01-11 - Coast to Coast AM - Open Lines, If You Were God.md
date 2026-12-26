@@ -1977,7 +1977,7 @@ They did not tell the presumed widow of the pilot or the parents of the backseat
 Well, let me extend your idea a little bit. Assuming that other planes are lost in chases after UFOs and that sort of thing, if I, sir, were a Air Force public relations guy, I'd say something like an F-15 was lost today in a training exercise over such and such Air Force Base.
 
 [01:43:09] Caller 34 (Matt):  
-That's what they. That's what they would say. That's what they said after one crashed in New York State in 1954.
+That's what they would say. That's what they said after one crashed in New York State in 1954.
 
 [01:43:15] Art Bell:  
 Well, see, there you are. There is something happening here. Maybe there are many planes up there.

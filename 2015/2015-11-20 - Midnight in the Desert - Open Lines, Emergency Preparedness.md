@@ -1825,7 +1825,7 @@ Have you listened to us on 5.085?
 Will those cheap shortwave radios pick that up?
 
 [01:57:31] Art Bell:  
-Of course they. Of course they will. And let me mention it to everybody else while I'm at it. We are on shortwave. Did you know that? 5.085. And you will hear us. And I am actually. Let me tell you something. I'm quite shocked at how many people are listening on short wave. It is astounding. I thought most of the short wave listeners out there sort of gave up because, frankly, there wasn't much interesting on short wave. I'm talking about commercial broadcasting now. So many of them have quit. It's very expensive. But we are on short wave, and so many people have found us. And so you can be one of those if you happen to have a hand crank radio, a short wave radio, five dot zero eight five every night live. Hello there, in Oklahoma City, Oklahoma.
+Of course they will. And let me mention it to everybody else while I'm at it. We are on shortwave. Did you know that? 5.085. And you will hear us. And I am actually. Let me tell you something. I'm quite shocked at how many people are listening on short wave. It is astounding. I thought most of the short wave listeners out there sort of gave up because, frankly, there wasn't much interesting on short wave. I'm talking about commercial broadcasting now. So many of them have quit. It's very expensive. But we are on short wave, and so many people have found us. And so you can be one of those if you happen to have a hand crank radio, a short wave radio, five dot zero eight five every night live. Hello there, in Oklahoma City, Oklahoma.
 
 [01:58:32] Caller 24:  
 Hello, Art.

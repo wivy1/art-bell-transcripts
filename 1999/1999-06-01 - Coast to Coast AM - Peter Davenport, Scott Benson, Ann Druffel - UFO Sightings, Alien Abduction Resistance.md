@@ -1200,7 +1200,7 @@ Right.
 But you must be aware of why you are paralyzed and how to break it. The second is physical struggle, which simply is to fight back with whatever you have - your hands, a gun, whatever.
 
 [01:20:37] Art Bell:  
-Give a good right to- a good right to the jaw.
+Give a good right to the jaw.
 
 [01:20:42] Ann Druffel:  
 A good right to the jaw would be fine.

@@ -1864,7 +1864,7 @@ Uh-huh.
 They're trying to say it was either a bear or a cougar, and they can't figure out what it was.
 
 [02:07:03] Art Bell:  
-Well, that's what they. That's what they always say.
+Well, that's what they always say.
 
 [02:07:06] Caller 18 (Mike):  
 Exactly, but they can't. They said that none of the things that had happened match up with either one. Well, it came up. One of them was

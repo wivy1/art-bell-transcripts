@@ -1445,7 +1445,7 @@ So this could happen on a- like a citywide scale?
 Of course, it happens in the heart of cities. It happens in small towns. It happens on the roads. It happens in public facilities. Okay.
 
 [01:35:55] Caller 12 (John):  
-And there was a lady that called earlier who said that she was in Las Vegas and only her and- only her and her husband saw UFO in an intersection. Can that happen?
+And there was a lady that called earlier who said that she was in Las Vegas and only her and her husband saw UFO in an intersection. Can that happen?
 
 [01:36:03] Karla Turner:  
 Yes, exactly. Of course, it happens. It happens over and over again. It is- that's what I was saying that there are at least two types of sightings reports. One is a random where anyone in the vicinity by accident can observe it, and the other is where it's targeted and only the selected person or group can see it.

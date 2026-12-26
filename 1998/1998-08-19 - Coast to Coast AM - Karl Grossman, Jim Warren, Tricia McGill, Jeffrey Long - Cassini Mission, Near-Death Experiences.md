@@ -929,7 +929,7 @@ Yes,
 So that when she, every time he had a problem, she knew about it. Any time he was going to get hurt, she knew about it.
 
 [01:13:09] Art Bell:  
-All right. I have heard. Certainly, it was true with Dannion Brinkley and so many others who have had NDEs. When they come back, they seem to have. They seem to have acquired powers of psychic powers of one sort or another. Very strong at the beginning and according to Dannion, I don't know if this is typical, but over the years, then beginning to fade. Either one of you is that typical?
+All right. I have heard. Certainly, it was true with Dannion Brinkley and so many others who have had NDEs. When they come back, they seem to have acquired powers of psychic powers of one sort or another. Very strong at the beginning and according to Dannion, I don't know if this is typical, but over the years, then beginning to fade. Either one of you is that typical?
 
 [01:13:40] Tricia McGill:  
 Yes. Now, this lady had said to me that in the beginning she had a lot of visionary dreams of things that were going to happen to her and her loved ones. Yes. And they came true.

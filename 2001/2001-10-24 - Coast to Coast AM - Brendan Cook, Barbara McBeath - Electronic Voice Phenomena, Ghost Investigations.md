@@ -2468,7 +2468,7 @@ Oh, there's a good thought. Hi, George. Hi, George. Hi, George. Oh, it does. It 
 Uh-huh.
 
 [02:19:22] Art Bell:  
-Yeah, that's not a bad theory. All right, I want to. I want to warn everybody. We're going to get to phone lines here shortly to let you ask some questions of these two, but the next two don't look too good to me. Were these recorded? Where were these recorded?
+Yeah, that's not a bad theory. All right, I want to warn everybody. We're going to get to phone lines here shortly to let you ask some questions of these two, but the next two don't look too good to me. Were these recorded? Where were these recorded?
 
 [02:19:43] Brendan Cook:  
 Well, the first one, number 17, which will be the next one, right? We were invited to investigate a funeral parlor, and GIS member Barry was the one that recorded this. And on the tape, you are going to hear him say, "I hope there is no bodies down here or down there." And you'll hear the guy say, "Talk to the dead."

@@ -290,7 +290,7 @@ Yes, you. Well, actually, 5,000 would be all right, sir. You need to pressurize 
 I didn't mean to call in on the international line.
 
 [00:33:01] Art Bell:  
-Okay, well in that case, sir, I've got to. I've got to go. Thank you very much. You'll have to call on one of the regular lines. I appreciate the admission, first-time caller line. You're on the air. Hello.
+Okay, well in that case, sir, I've got to go. Thank you very much. You'll have to call on one of the regular lines. I appreciate the admission, first-time caller line. You're on the air. Hello.
 
 [00:33:08] Caller 8 (Iron Mike):  
 Hello, Art.

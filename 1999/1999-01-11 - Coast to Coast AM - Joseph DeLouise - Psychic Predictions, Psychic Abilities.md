@@ -233,7 +233,7 @@ The first one was will there be witnesses called, and the second one was whether
 Yeah.
 
 [00:31:09] Caller 4 (Dee):  
-And also, I was going. I was going to mention the thing with the fungal idea.
+And also, I was going to mention the thing with the fungal idea.
 
 [00:31:17] Art Bell:  
 Yes.

@@ -511,7 +511,7 @@ Yes, ma'am.
 About 50 miles north of the Bay. I'm calling because I've pretty well followed the tragedy of the six-year-old for some time. And you know, there's one thing that a question that I have never been answered. Maybe somebody knows it. Where were the parents and or the caretakers of these children when this happened? It seems strange that a one-month-old child would not would be left unattended and no one heard it cry. No one heard it fall. No one heard of the assault on its little body. I find that.
 
 [00:46:04] Art Bell:  
-Well, you said you've been. You said you've been following this very closely, so you should have those answers for us.
+Well, you said you've been following this very closely, so you should have those answers for us.
 
 [00:46:11] Caller 12:  
 I have never read a thing about that. Never heard a thing about that.

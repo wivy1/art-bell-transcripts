@@ -674,7 +674,7 @@ Yeah. Okay. Well, they just love to bid a proof of concept project, say for the 
 Yeah, but who pays for it, Jim?
 
 [00:53:30] Jim Bell:  
-Well, they invest. They do this in their business right now. They'll come into your factory, they'll come into your hotel complex or whatever, and they'll invest the upfront money to do the retrofit, and then they share in the savings. That's how they. That's how they get their money.
+Well, they invest. They do this in their business right now. They'll come into your factory, they'll come into your hotel complex or whatever, and they'll invest the upfront money to do the retrofit, and then they share in the savings. That's how they get their money.
 
 [00:53:43] Art Bell:  
 And then they share in the savings.

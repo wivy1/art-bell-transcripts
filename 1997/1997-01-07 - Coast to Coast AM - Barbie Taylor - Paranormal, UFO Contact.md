@@ -1622,7 +1622,7 @@ Huh? No.
 No.
 
 [02:09:07] Art Bell:  
-No. As a matter of fact, when I get off the air this morning, I may have. I may have the first clear night to go take a look. We'll see.
+No. As a matter of fact, when I get off the air this morning, I may have the first clear night to go take a look. We'll see.
 
 [02:09:18] Caller 18 (Stu):  
 One other thing. What's a good power? You know, because I'm looking to get a telescope.

@@ -858,7 +858,7 @@ Ooh, I hope we can get him back.
 Doggone it! Doggone it! Anyway, I forgot to push. See, I've got to push a conference button unless I've got a special guest set up, and he would just came in, you know, roaring in on my line. Oh man!
 
 [00:52:48] Caller 6 (Dave):  
-I hope he. I hope he calls back because I'd be real curious to see what Phoenix is all about.
+I hope he calls back because I'd be real curious to see what Phoenix is all about.
 
 [00:52:53] Art Bell:  
 Total bummer. All right, look. When he calls back, I'm confident he will. It may be a while. I will ask that question for you. All right,

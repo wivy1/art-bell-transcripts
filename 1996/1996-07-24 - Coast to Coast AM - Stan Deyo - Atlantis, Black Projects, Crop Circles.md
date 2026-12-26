@@ -314,7 +314,7 @@ Wow!
 Because they were so similar. I mean, if you look at it in the wheat patterns, there are those little grooves just like there are on the end of that piece of aluminium or whatever you've got on that. That
 
 [00:32:24] Art Bell:  
-I'm going to have. I'm going to have to take a look. Also, Stan, I don't know if you've been able to follow the latest on Art’s Parts testing, but there's been some really incredible developments, and I don't know that any of that is yet up on the web page. But Linda Moulton Howe did report on it on Dreamland last Sunday.
+I'm going to have to take a look. Also, Stan, I don't know if you've been able to follow the latest on Art’s Parts testing, but there's been some really incredible developments, and I don't know that any of that is yet up on the web page. But Linda Moulton Howe did report on it on Dreamland last Sunday.
 
 [00:32:46] Stan Deyo:  
 I'll pull it down and have a listen.

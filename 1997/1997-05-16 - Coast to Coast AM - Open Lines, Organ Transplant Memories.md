@@ -1068,7 +1068,7 @@ Ah, see, I'm right. What do they know? I mean, what if it is not distinct in eve
 Yeah, well, you know, and you're asking if is is it moral, you know, to take parts from one body and give to the other?
 
 [01:11:50] Art Bell:  
-And I think my answer is if they're harvested after death, that's really important. And lately, I've been hearing some disturbing news about harvesting prior to death, assuming that it's done after brain death, then I think there is-I think there is a moral stand you could take that would say that if part of me saved the life and continued the life of somebody else, that's a good thing, not a bad thing.
+And I think my answer is if they're harvested after death, that's really important. And lately, I've been hearing some disturbing news about harvesting prior to death, assuming that it's done after brain death, then I think there is a moral stand you could take that would say that if part of me saved the life and continued the life of somebody else, that's a good thing, not a bad thing.
 
 [01:12:18] Caller 14:  
 Uh huh.

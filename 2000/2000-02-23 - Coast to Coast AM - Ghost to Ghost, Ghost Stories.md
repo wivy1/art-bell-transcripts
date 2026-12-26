@@ -28,7 +28,7 @@ Grapevine, Texas. My name is Dean, and I just thank you so much for giving a voi
 Sure.
 
 [00:23:01] Caller 1 (Dean):  
-This is really the first time I'll ever be able to really have ever really told the whole thing, and it started out really when I was four years old. And I've kind of, in the sense, I've had that sixth sense about you know thinking I've seen things that maybe be a tricks of light or shadow like that, and shadow. But as I get older, and as I get a clarity now, I see things for what they truly were. And when I was four years old, let me just take you back quickly to a-I was in Key West, Florida, and it was a time where I didn't have a television or even saw a movie until I was six years old. So I didn't have-I didn't have that whole environment blinding my mind.
+This is really the first time I'll ever be able to really have ever really told the whole thing, and it started out really when I was four years old. And I've kind of, in the sense, I've had that sixth sense about you know thinking I've seen things that maybe be a tricks of light or shadow like that, and shadow. But as I get older, and as I get a clarity now, I see things for what they truly were. And when I was four years old, let me just take you back quickly to a-I was in Key West, Florida, and it was a time where I didn't have a television or even saw a movie until I was six years old. So I didn't have that whole environment blinding my mind.
 
 [00:23:34] Art Bell:  
 Sure.

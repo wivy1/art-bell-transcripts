@@ -630,7 +630,7 @@ Yeah, yeah.
 Now, so anyway, what did you do? Take a pickup truck? Those things are heavy, aren't they?
 
 [00:25:43] Michael Marcum:  
-Yeah, the biggest one I had - the biggest one I had weighed 350 pounds.
+Yeah, the biggest one I had weighed 350 pounds.
 
 [00:25:47] Art Bell:  
 Ooh, well, then you must have had an accomplice.
