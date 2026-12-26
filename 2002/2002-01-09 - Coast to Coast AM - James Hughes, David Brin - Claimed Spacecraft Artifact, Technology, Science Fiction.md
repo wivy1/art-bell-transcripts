@@ -397,7 +397,7 @@ Yes.
 Well, so you obviously then would have cut the deal for that seven and a half million. Right. Sure. Can I ask you? Can I ask you what is your real rock bottom price? I mean, if you were like one of those car dealerships that you go in where you don't they don't have any bargaining and it's just like you get the lowest price and they don't even there's no bargaining that goes on. They started doing that with car dealerships. I mean, you do you have a price like that?
 
 [00:24:47] James Hughes:  
-Yes, I would say a million dollars.
+Yes, I would say $1 million.
 
 [00:24:49] Art Bell:  
 Oh.

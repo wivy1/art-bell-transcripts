@@ -3278,7 +3278,7 @@ That's not too good. You want some sort of digit in front of the zeros?
 Yeah, that's true.
 
 [03:08:11] Art Bell:  
-I've heard people getting like a million dollars in a paycheck. Now, if you got a million dollar paycheck, and you knew you could go to the bank and cash it. Well, now wait a minute. You're an officer of the law, aren't you? I shouldn't be asking you. I shouldn't ask you this. Never mind. Thank you very much for the call.
+I've heard people getting like $1 million in a paycheck. Now, if you got a $1 million paycheck, and you knew you could go to the bank and cash it. Well, now wait a minute. You're an officer of the law, aren't you? I shouldn't be asking you. I shouldn't ask you this. Never mind. Thank you very much for the call.
 
 [03:08:33] Caller 26 (Ed):  
 Okay, Art. Thank you.

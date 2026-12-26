@@ -2551,7 +2551,7 @@ How would they take the whole house? People might raid it, but how are they goin
 I honestly I couldn't tell you. I guess you'll have to put that up to the jury.
 
 [01:44:59] Art Bell:  
-All right, I'll try it. An entire house disappears, half million dollars, but everything gone. I mean, not even so much as a stick of anything left. You think that's truth or trash?
+All right, I'll try it. An entire house disappears, $500,000, but everything gone. I mean, not even so much as a stick of anything left. You think that's truth or trash?
 
 [01:45:15] Caller 55:  
 Oh, I think that's trash.

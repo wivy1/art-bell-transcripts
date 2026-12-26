@@ -1813,7 +1813,7 @@ They did.
 So he's not just pulling rabbits out of a hat, all right? He must have done something pretty spectacular to get that kind of money.
 
 [01:53:38] Art Bell:  
-Yeah, if you could go into like an ABC executive's office, you know, with a bunch of the bigwigs sitting around smoking their cigars, if you can still do that these days, and if he levitated on off the floor for them, I can imagine them writing a million dollar contract right on the spot.
+Yeah, if you could go into like an ABC executive's office, you know, with a bunch of the bigwigs sitting around smoking their cigars, if you can still do that these days, and if he levitated on off the floor for them, I can imagine them writing a $1 million contract right on the spot.
 
 [01:53:55] Caller 26 (Mike):  
 I was wondering if you get to talk to him, can you be in the same room as him when this goes down, or are you in like?

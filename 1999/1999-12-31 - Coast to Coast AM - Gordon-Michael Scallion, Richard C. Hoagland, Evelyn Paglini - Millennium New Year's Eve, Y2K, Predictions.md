@@ -5687,7 +5687,7 @@ You just won $100. Oh, you just ripped me off for $100.
 Thank you very much. I appreciate this.
 
 [05:27:56] Art Bell:  
-All right, hang on the line. I'm going to have to get your name and address. All right. I can't believe it. I can't believe it. In the last minute, I get Mister Genius. There goes a hundred bucks. Well, what the hell? It's a millennium.
+All right, hang on the line. I'm going to have to get your name and address. All right. I can't believe it. I can't believe it. In the last minute, I get Mister Genius. There goes 100 bucks. Well, what the hell? It's a millennium.
 
 [05:28:15] Art Bell:  
 I'll send him a check. You got to admit that. Don't hit me.

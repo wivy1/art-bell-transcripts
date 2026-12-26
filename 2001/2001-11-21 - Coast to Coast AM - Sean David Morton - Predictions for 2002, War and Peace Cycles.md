@@ -1052,7 +1052,7 @@ But here, the reason I posted it on the site is because the realization for me w
 Right.
 
 [01:04:49] Sean David Morton:  
-So, in the circumstance where, as I watched the thing unfold, if you was on that day, if you bet a thousand bucks in Vegas that it was going to be the Yankees and the Arizona Diamondbacks in Yankee Stadium underneath a full moon on Halloween, you'd probably make five to one because it was. And remember the World Series because everything was put back. They were fully expecting the World Series to be played about the first week of November or so because the series with the Mariners was so short,
+So, in the circumstance where, as I watched the thing unfold, if you was on that day, if you bet 1,000 bucks in Vegas that it was going to be the Yankees and the Arizona Diamondbacks in Yankee Stadium underneath a full moon on Halloween, you'd probably make five to one because it was. And remember the World Series because everything was put back. They were fully expecting the World Series to be played about the first week of November or so because the series with the Mariners was so short,
 
 [01:05:21] Art Bell:  
 Right?

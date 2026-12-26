@@ -1084,7 +1084,7 @@ Oh, really?
 And just I don't know. It's just it's strange.
 
 [01:13:08] Art Bell:  
-Well, I understand that the is it the Kokomo City Council or government there in Kokomo is allocating a hundred thousand dollars to try to find
+Well, I understand that the is it the Kokomo City Council or government there in Kokomo is allocating $100,000 to try to find
 
 [01:13:15] Caller 11 (Mark):  
 That way. You know what? I thought maybe well, if I can go find it for them, maybe they'll give me that hundred thousand. But you know, there's people you know that can't hear it, but then there's lots of people that can.
@@ -1105,7 +1105,7 @@ I'm. That's it's got it's something like that. But you know, you can go out. You
 You know, I don't know if geology would find that a sound theory or not, I don't. It just doesn't seem like the Earth could transmit that minor a sound. It seems almost like it would have to be under the Earth to be transmitted that distance. I could be wrong, and maybe you're right. We'll see.
 
 [01:14:30] Caller 11 (Mark):  
-A hundred thousand dollars. You know, somebody better find something.
+$100,000. You know, somebody better find something.
 
 [01:14:35] Art Bell:  
 Yeah, you know that's a good point. I guess politicians have their necks out a little bit on this because, as you point out, for 100 grand, they better find something or they're going to get laughed at.

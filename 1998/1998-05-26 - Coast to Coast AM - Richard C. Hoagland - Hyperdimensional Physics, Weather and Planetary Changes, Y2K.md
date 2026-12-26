@@ -665,7 +665,7 @@ Anyway, they were supposed to conduct their own gravity experiment, and this was
 We're talking about the constant of gravity. For those of you who joined us at midnight, Richard is saying the constant of gravity changed 0.6%, which ain't constant at all.
 
 [00:49:00] Richard C. Hoagland:  
-No, I mean 0.6%. If anybody knows anything about physics, is a humongous change. I mean that's like, well, think of it. You know, in terms of a bank account, that means that mysteriously, you know, you think you got a hundred bucks in there, and you go in one day, and you know, when you take into account all the factors, oh, the ATM card, you know, the fact that your wife may be taking money out, the fact that you have to write checks, and there's little surcharges on each check, you're missing a hefty chunk of change, and you can't account for it.
+No, I mean 0.6%. If anybody knows anything about physics, is a humongous change. I mean that's like, well, think of it. You know, in terms of a bank account, that means that mysteriously, you know, you think you got 100 bucks in there, and you go in one day, and you know, when you take into account all the factors, oh, the ATM card, you know, the fact that your wife may be taking money out, the fact that you have to write checks, and there's little surcharges on each check, you're missing a hefty chunk of change, and you can't account for it.
 
 [00:49:32] Art Bell:  
 Well, sometimes you can. There is a constant of disappearing money. It's called a wife.

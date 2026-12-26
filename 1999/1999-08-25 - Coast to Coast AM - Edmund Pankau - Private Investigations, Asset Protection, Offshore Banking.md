@@ -2968,7 +2968,7 @@ Nothing today. Nothing is risk-free. I mean, we just step out of the car and wal
 Yeah.
 
 [03:18:54] Edmund Pankau:  
-But there's no risk-free banking even in the United States. We like to think there is, but over a hundred thousand dollars.
+But there's no risk-free banking even in the United States. We like to think there is, but over $100,000.
 
 [03:19:02] Art Bell:  
 However, if you look at institutions like we were talking about earlier on the Isle of Man, for example, they have been safely storing money and providing interest accounts for people far longer than any bank in the U.S. has been doing it, right? Right, Ed?

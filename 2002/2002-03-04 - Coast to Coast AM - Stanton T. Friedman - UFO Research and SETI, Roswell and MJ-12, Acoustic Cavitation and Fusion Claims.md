@@ -77,7 +77,7 @@ Well,
 Or is it bubbling at the top of the gray basket? I mean.
 
 [00:13:55] Stanton T. Friedman:  
-Well, look. I would certainly want to follow up on this to find out. The neutron part is particularly of interest. Now, I should stress that in Canada we use heavy water moderated reactors. That's deuterium oxide, D2O. We use a lot of deuterium up here. There's a reactor here in New Brunswick. As a matter of fact, I worked on it. So deuterium, a hundred dollars a pound, maybe something like that. That's not too bad.
+Well, look. I would certainly want to follow up on this to find out. The neutron part is particularly of interest. Now, I should stress that in Canada we use heavy water moderated reactors. That's deuterium oxide, D2O. We use a lot of deuterium up here. There's a reactor here in New Brunswick. As a matter of fact, I worked on it. So deuterium, $100 a pound, maybe something like that. That's not too bad.
 
 [00:14:27] Art Bell:  
 No, no, it isn't.
