@@ -2330,7 +2330,7 @@ All right, thanks a lot. Hey, yeah, I was wanting to talk to a couple aspects re
 Yes, of course.
 
 [02:24:27] Caller 13 (Mars Revealer):  
-And that that that is way more detailed in the April image from that segment than what was given in this high res entire image. If we would have that detailed of the image strip onto this new image, it would be a lot more clearer and a lot more perspective, and it would blow more people away. But for some strange reason, it wasn't done. But not only that, Art. You mentioned earlier that you said that you heard on the net that there seemed to be some kind of discrepancies or dilemmas going on regarding the possibilities of this image not being correct entirely.
+And that is way more detailed in the April image from that segment than what was given in this high res entire image. If we would have that detailed of the image strip onto this new image, it would be a lot more clearer and a lot more perspective, and it would blow more people away. But for some strange reason, it wasn't done. But not only that, Art. You mentioned earlier that you said that you heard on the net that there seemed to be some kind of discrepancies or dilemmas going on regarding the possibilities of this image not being correct entirely.
 
 [02:25:05] Art Bell:  
 No, I haven't heard that.

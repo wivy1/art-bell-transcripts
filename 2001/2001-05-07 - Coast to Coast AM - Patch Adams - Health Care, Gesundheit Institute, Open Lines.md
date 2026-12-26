@@ -1592,7 +1592,7 @@ That doesn't have to be the case all the time, because you know I don't think we
 Well, I'm happy to take your point of view. I just tell you that a lot of people don't agree with you, and I might be one of them.
 
 [02:01:03] Caller 9:  
-Yeah, yeah. Well, that's you know I think that's good, but I just think sometimes people should hear all the good that that that can be done. I mean, I don't believe in throwing medicine at people. I don't believe in
+Yeah, yeah. Well, that's you know I think that's good, but I just think sometimes people should hear all the good that can be done. I mean, I don't believe in throwing medicine at people. I don't believe in
 
 [02:01:15] Art Bell:  
 Well, it's okay. I'll get over on your side for just a second. There are a lot of drugs that children take that are probably overprescribed. However, in a lot of cases, the public never hears about the good they do. They only hear about, you know, the kid who takes a gun and goes to school and kills the teacher, and they say, "Aha! You see, they were on so and so, whatever drug it is." Yeah. And so you know the headlines are all they ever hear. The bad stuff's all they ever hear. They don't hear about the kids who get helped by it. It's true.

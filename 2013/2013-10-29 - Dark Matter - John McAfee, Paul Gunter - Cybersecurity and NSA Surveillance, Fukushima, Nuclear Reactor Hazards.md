@@ -235,7 +235,7 @@ Right?
 It'll get out there,
 
 [00:24:06] John McAfee:  
-Right? I think it's needed. I mean, it annoys me to think that everything that I do, everywhere that I go, even in the privacy of my home, perhaps, that someone could be watching me. I mean, that that that simply is not a pleasant situation for the American citizen to be in, and we're all in that situation.
+Right? I think it's needed. I mean, it annoys me to think that everything that I do, everywhere that I go, even in the privacy of my home, perhaps, that someone could be watching me. I mean, that simply is not a pleasant situation for the American citizen to be in, and we're all in that situation.
 
 [00:24:28] Art Bell:  
 Well, we are, and in fact, is it not possible, John, to remotely turn on cameras, perhaps in computers, perhaps in telephones, or whatever? In other words, are our gadgets possibly our enemies?
@@ -445,7 +445,7 @@ We have the country was founded on the principle: give us your poor, your disenf
 Well, I guess I can read pretty carefully between those lines. Do you think that it would be a good idea for the American people when they're young to, for one reason or another, get the hell out of the country for a while and experience another country before coming home?
 
 [00:44:58] John McAfee:  
-Yeah, absolutely. That's one of the things that that that we do less of than almost any other developed country is travel. You know, we with of course America is a large, beautiful place, and there's a lot to see here: Grand Canyon, Rocky Mountains, two oceans. But really, until we see how other people live in their daily lives, the way their governments are structured, their transportation system, their food, we can't really appreciate or disappreciate our own country. And also, when Americans travel, unlike other countries, we expect everybody to be American and to speak English, and to accommodate to our needs. But the world doesn't work that way. The Japanese don't come over here and expect us to speak Japanese. Neither do the Russians or anyone else. They take the good graces to learn the language and try to speak it, no matter how poorly. We don't do that. We have an arrogance which is not deserved.
+Yeah, absolutely. That's one of the things that we do less of than almost any other developed country is travel. You know, we with of course America is a large, beautiful place, and there's a lot to see here: Grand Canyon, Rocky Mountains, two oceans. But really, until we see how other people live in their daily lives, the way their governments are structured, their transportation system, their food, we can't really appreciate or disappreciate our own country. And also, when Americans travel, unlike other countries, we expect everybody to be American and to speak English, and to accommodate to our needs. But the world doesn't work that way. The Japanese don't come over here and expect us to speak Japanese. Neither do the Russians or anyone else. They take the good graces to learn the language and try to speak it, no matter how poorly. We don't do that. We have an arrogance which is not deserved.
 
 [00:46:08] Art Bell:  
 Do you think we become soft, John? Well, you're the same age I am, so you can kind of look at it and judge for yourself. I again, I go back to Philippines. That's where I was. Those people can be completely flooded. Their families are waist deep or neck deep in water. And John, when the cameras come around, you know, to show the terrible tragedy, they smile and wave at the camera. They're happy people, no matter what.

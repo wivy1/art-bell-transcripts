@@ -1708,7 +1708,7 @@ Hi. Yes. Can you tell me, in your opinion, what a meteor shower? If we had a met
 He's been talking talking about a meteor shower, sir. That would be so serious it would force the shuttle down, possibly even the International Space Station. Right. And it's a big marker to look at. So I guess Ed, this caller is saying, well, could the meteors introduce some biological agent, or would there be further harm from them than just the meteors falling?
 
 [02:29:34] Edward A. Dames:  
-Actually, it's an interesting question because we do have remote viewing sessions to indicate there is something that that that happens to our atmosphere that is totally unprecedented. And yes, it does deal with some type of, for lack of a better word, poison. But it is not biological.
+Actually, it's an interesting question because we do have remote viewing sessions to indicate there is something that happens to our atmosphere that is totally unprecedented. And yes, it does deal with some type of, for lack of a better word, poison. But it is not biological.
 
 [02:29:53] Edward A. Dames:  
 And I don't understand the data, so I don't talk about things I don't understand.

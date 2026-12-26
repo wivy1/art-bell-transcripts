@@ -662,7 +662,7 @@ I know.
 You need a hard wire. You need a space elevator to do it.
 
 [01:05:04] Art Bell:  
-And as you pointed out, it would be made of material that that that would conduct it without loss to speak of. Yes.
+And as you pointed out, it would be made of material that would conduct it without loss to speak of. Yes.
 
 [01:05:14] William R. Forstchen:  
 Yes.

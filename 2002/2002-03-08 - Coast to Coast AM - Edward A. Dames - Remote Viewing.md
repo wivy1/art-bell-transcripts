@@ -2223,7 +2223,7 @@ Could I go to Mel's Holes? Number one, have you well have you thought about espe
 Yes. All right. Mel's holes would be a really good subject to look into. Now
 
 [02:38:39] Edward A. Dames:  
-We did that a couple years ago with the original with the original hole, but yeah, the original hole was a lava tube that's very deep, and there's a river flowing through it right now. But it is a lava tube, a deep lava tube, and you put things in things in Mel's hole, and except if you we can actually sketch the trash that's down there, like you know things that they threw in, heavy stuff, but all the other stuff is taken away down that that that that water that flows to the lava tube. But I don't know about a second hole.
+We did that a couple years ago with the original with the original hole, but yeah, the original hole was a lava tube that's very deep, and there's a river flowing through it right now. But it is a lava tube, a deep lava tube, and you put things in things in Mel's hole, and except if you we can actually sketch the trash that's down there, like you know things that they threw in, heavy stuff, but all the other stuff is taken away down that water that flows to the lava tube. But I don't know about a second hole.
 
 [02:39:08] Art Bell:  
 Yes, we did another show, and I guess I would have to catch you up on all of that. Is there any way of viewing the inner Earth? In other words, finding out if what geologists believe to be true about the Earth, and they really don't know.

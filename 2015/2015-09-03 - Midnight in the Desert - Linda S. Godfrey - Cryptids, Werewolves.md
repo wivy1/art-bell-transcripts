@@ -554,7 +554,7 @@ Yeah, yeah, that's something that it's one of my standard questions when I inter
 I know that smell
 
 [01:09:55] Linda S. Godfrey:  
-Yes and life and very sharp and ammonia like and sometimes with a sulfur tinge to it and then with the bigfoot I'll get they seem to have a range of smells ranging from mildly offensive where it's just like like kind of a smoky grass type of smell with a little bit of musk to it to something that's a little harsher more sulfur like and even more skunk like and I have smelled that smell myself and describe. It's almost like it was exuded in the place where I was. I had just had a 35-foot-long, eight-inch-diameter living oak branch ripped from a tree right in front of me, and the smell was that that that slightly skunky but musty grass smell, very overwhelming.
+Yes and life and very sharp and ammonia like and sometimes with a sulfur tinge to it and then with the bigfoot I'll get they seem to have a range of smells ranging from mildly offensive where it's just like like kind of a smoky grass type of smell with a little bit of musk to it to something that's a little harsher more sulfur like and even more skunk like and I have smelled that smell myself and describe. It's almost like it was exuded in the place where I was. I had just had a 35-foot-long, eight-inch-diameter living oak branch ripped from a tree right in front of me, and the smell was that slightly skunky but musty grass smell, very overwhelming.
 
 [01:10:53] Art Bell:  
 Oof. How many actual encounters have you had? You described the one. I would think if you're out in the field a lot, which I guess you aren't really. You're more of an author than you are a investigator, right?

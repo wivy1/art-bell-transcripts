@@ -1682,7 +1682,7 @@ I think what the discontinuity means to me at this juncture is that I have hit t
 Or it could be spiritual.
 
 [03:21:09] Edward A. Dames:  
-It could be any number of things. All right, any number of things. I just can't, I can't get past that that that wall and see what's happening.
+It could be any number of things. All right, any number of things. I just can't, I can't get past that wall and see what's happening.
 
 [03:21:17] Art Bell:  
 Caller,

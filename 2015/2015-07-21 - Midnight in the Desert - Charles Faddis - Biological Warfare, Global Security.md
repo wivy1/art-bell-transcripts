@@ -1013,7 +1013,7 @@ Well, a lot of people are worried about it, and obviously, you know, for the sam
 That's right. Snowden, hero or traitor?
 
 [01:58:21] Charles Faddis:  
-I'm not a fan of Mister. Snowden. He's a criminal. He's a traitor. You know, I've been on record for a long time that I that doesn't necessarily mean that I support all of NSA's programs. But when you fly off to communist China and then to Russia and sit there and lecture us on democracy and human rights, you know you've kind of lost me. That's. I think that that that there was another option.
+I'm not a fan of Mister. Snowden. He's a criminal. He's a traitor. You know, I've been on record for a long time that I that doesn't necessarily mean that I support all of NSA's programs. But when you fly off to communist China and then to Russia and sit there and lecture us on democracy and human rights, you know you've kind of lost me. That's. I think that there was another option.
 
 [01:58:52] Art Bell:  
 All right, Mojave Valley. I think this is midnight, and you're on the air.

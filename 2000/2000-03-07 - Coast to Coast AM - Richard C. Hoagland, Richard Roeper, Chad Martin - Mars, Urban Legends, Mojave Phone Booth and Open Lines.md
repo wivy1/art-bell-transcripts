@@ -1349,7 +1349,7 @@ Yeah, the Wizard of Oz, and
 Another could be wrong without other than the witch getting crunched under the house.
 
 [01:33:18] Richard Roeper:  
-Yeah, unfairly, you know that witch has been unfairly maligned all these years. Well, the Wizard of Oz is, of course, you know, a beloved film, but also kind of a cult film. There are people who own copies of that movie and study it very, very closely. And there was a story going around, and still goes around, that that that that one of the Munchkin actors hired by the Wizard of Oz hanged himself, himself, committed suicide, and that there's actually a scene where you could see him dangling from a tree. The reality is,
+Yeah, unfairly, you know that witch has been unfairly maligned all these years. Well, the Wizard of Oz is, of course, you know, a beloved film, but also kind of a cult film. There are people who own copies of that movie and study it very, very closely. And there was a story going around, and still goes around, that one of the Munchkin actors hired by the Wizard of Oz hanged himself, himself, committed suicide, and that there's actually a scene where you could see him dangling from a tree. The reality is,
 
 [01:33:52] Art Bell:  
 Yeah, right. I mean, even if that happened, like they're going to really include that in the film,
