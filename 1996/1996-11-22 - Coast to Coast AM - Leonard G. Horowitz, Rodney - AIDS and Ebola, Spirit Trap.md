@@ -3490,19 +3490,49 @@ Hi, my name's Jason. I'm in LA.
 Yes, Jason.
 
 [02:51:45] Caller 25 (Jason):  
-And the thing I wanted to comment is that that type of pest control thing that you're using, Rodney. huh. All right, that thing. If you look on the directions, which on all those types of things are, they only work on insects and small rodents. So, being that your cat is not a rodent, it's not going to affect it. The way, the way with what you're saying that happened is not really going to happen if being that your cat's not a rodent. Right. In short, that's it.
+And the thing I wanted to comment is that that type of pest control thing that you're using, Rodney?
+
+[02:51:52] Rodney:  
+Uh-huh.
+
+[02:51:53] Caller 25 (Jason):  
+All right, that thing. If you look on the directions, which on all those types of things are, they only work on insects and small rodents.
+
+[02:52:00] Rodney:  
+Uh-huh.
+
+[02:52:00] Caller 25 (Jason):  
+So, being that your cat is not a rodent,
+
+[02:52:02] Rodney:  
+Right.
+
+[02:52:02] Caller 25 (Jason):  
+It's not going to affect it. The way, the way with what you're saying that happened is not really going to happen if being that your cat's not a rodent.
+
+[02:52:11] Rodney:  
+Right.
+
+[02:52:11] Caller 25 (Jason):  
+In short, that's it.
 
 [02:52:11] Art Bell:  
 So, in other words, you're suggesting the reaction in the cat had nothing to do with the rid pest lashup.
 
 [02:52:15] Caller 25 (Jason):  
-Exactly, because if you notice, if you look at any of these mechanisms that do this, it'll say on the box, safe for household pets.
+Exactly.
+
+[02:52:17] Art Bell:  
+All right.
+
+[02:52:17] Caller 25 (Jason):  
+Because if you notice, if you look at any of these mechanisms that do this, it'll say on the box, safe for household pets.
 
 [02:52:23] Rodney:  
-That's absolutely right. I remember that. Right.
+That's absolutely right. I remember that.
 
 [02:52:25] Caller 25 (Jason):  
-And the other thing is that, as far as the picture goes, this guy that just called before talking about this night vision camera or whatever this crap that he's talking about. What the thing is is, if you notice, whenever you watch sightings or any of these other shows, when people take pictures of families outside of a house and they'll notice a figure that's in the window that wasn't there. There was no one in the house. Everyone was outside. These were done with regular standard cameras that you buy at the store. So if you have a normal, like a ton of those new $25 Polaroids, those instamatic cameras, or a normal type 35-millimeter camera, if there is such an entity in there, you're going to see it on that average camera. Which again, to emphasize, this is what everyone sees these things with with these average cameras.
+Right. And the other thing is that, as far as the picture goes, this guy that just called before talking about this night vision camera or whatever this crap that he's talking about. What the thing is is, if you notice, whenever you watch sightings or any of these other shows, when people take pictures of families outside of a house and they'll notice a figure that's in the window that wasn't there. There was no one in the house. Everyone was outside. These were done with regular standard cameras that you buy at the store. So if you have a normal, like a ton of those new $25 Polaroids, those instamatic cameras, or a normal type 35-millimeter camera, if there is such an entity in there, you're going to see it on that average camera. Which again, to emphasize, this is what everyone sees these things with with these average cameras.
 
 [02:53:04] Art Bell:  
 All right. What kind of camera do you have, Rodney?

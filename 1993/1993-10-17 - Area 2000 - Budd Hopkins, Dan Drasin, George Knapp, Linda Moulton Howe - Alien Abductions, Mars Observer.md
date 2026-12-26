@@ -702,10 +702,16 @@ And I think that this is the interesting thing, and the in way the terrible thin
 I wonder what that might mean in terms of how many have not come forward, Budd, versus those that have.
 
 [01:05:22] Budd Hopkins:  
-Oh well, there's only a tiny, tiny percentage of those that come forward. That would be my guess.
+Oh well, there's only a tiny, tiny percentage of those that come forward.
+
+[01:05:26] Art Bell:  
+That would be my guess.
+
+[01:05:27] Budd Hopkins:  
+Any percentage?
 
 [01:05:27] Art Bell:  
-Any percentage? Wildcard line three, you're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
+Wildcard line three, you're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
 
 [01:05:31] Caller 2:  
 Tucson, Arizona.
@@ -714,7 +720,13 @@ Tucson, Arizona.
 Tucson, yes, sir.
 
 [01:05:34] Caller 2:  
-I want to ask Budd a question. Huh. I'm going back now, more than 50 years, when I was about seven years old, and there was a phenomenon that happened then that was followed by some strange things later on. But basically, what it was, I was, I remember, I was alone in the living room. I was about six or seven, and it was there was a Christmas tree with presents around it, and this is a memory that persisted all my life.
+I want to ask Budd a question.
+
+[01:05:36] Budd Hopkins:  
+Mm-hmm.
+
+[01:05:38] Caller 2:  
+I'm going back now, more than 50 years, when I was about seven years old, and there was a phenomenon that happened then that was followed by some strange things later on. But basically, what it was, I was, I remember, I was alone in the living room. I was about six or seven, and it was there was a Christmas tree with presents around it, and this is a memory that persisted all my life.
 
 A ball of light came in the window. It must have been about the size of a volleyball or basketball. Came in the window, went around the living room. I watched it, and went back out again. And sometimes I've asked myself, did this really happen? And there's nothing to say that it didn't. You know, it seems to be a very, very extremely vivid recollection. You know.
 
@@ -722,16 +734,34 @@ A ball of light came in the window. It must have been about the size of a volley
 Well, now the two situations here, you could have had an experience which we tend to associate with UFO experiences, conceivably even abductions, but there's also the phenomenon known as ball lightning. Do you know anything about what the weather was doing at the time, or whether this thing made any noise?
 
 [01:06:55] Caller 2:  
-No, it was completely silent. huh. And it was completely round. Uh huh. And glowing. Uh huh. And I thought at first that it had come in a- it had entered in a broken part of the window.
+No, it was completely silent.
 
-[01:07:14] Art Bell:  
-Uh huh.
+[01:06:58] Budd Hopkins:  
+Uh-huh.
+
+[01:06:59] Caller 2:  
+And it was completely round.
+
+[01:07:02] Budd Hopkins:  
+Uh-huh.
+
+[01:07:02] Caller 2:  
+And glowing. And I thought at first that it had come in a- it had entered in a broken part of the window.
+
+[01:07:14] Budd Hopkins:  
+Uh-huh.
 
 [01:07:15] Caller 2:  
 But when I look later on the window was solid.
 
-[01:07:18] Art Bell:  
-Uh huh. You know. What caller? What was the weather at the time outside? Do you know?
+[01:07:18] Budd Hopkins:  
+Uh-huh.
+
+[01:07:19] Caller 2:  
+You know-
+
+[01:07:19] Art Bell:  
+What, caller, what was the weather at the time outside? Do you know?
 
 [01:07:22] Caller 2:  
 I don't recall, but it was not in a place where you'd expect that it was in a place called Holly Drive in a canyon near Hollywood,
@@ -1102,16 +1132,28 @@ Okay. I'm a first-time caller. I'm a second time listener. I was in Ely, Nevada,
 To this day, my father has been listening to you for a long time, and he told me maybe I should call you and ask what it was that I seen because it's bothered me since.
 
 [01:29:09] Budd Hopkins:  
-Yeah, how in what ways did bother you? Just you were you just were curious, or you felt kind of upset by it.
+Yeah, how- in what ways did it bother you? Just, you were-
+
+[01:29:13] Caller 7:  
+Every time-
+
+[01:29:13] Budd Hopkins:  
+You just were curious, or you felt kind of upset by it?
 
 [01:29:15] Caller 7:  
-Well, yeah, because I never really gave UFOs a thought until I seen this. huh. When I had told the camp and some of the guards there, they told me not to say anything. And later that the next day, there was these huge planes, like the ones that carry all the army troops.
+Well, yeah, because I never really gave UFOs a thought until I seen this.
+
+[01:29:21] Budd Hopkins:  
+Uh-huh.
+
+[01:29:22] Caller 7:  
+When I had told the camp and some of the guards there, they told me not to say anything. And later that the next day, there was these huge planes, like the ones that carry all the army troops?
 
 [01:29:34] Budd Hopkins:  
-Mm.
+Mm-hmm.
 
 [01:29:35] Caller 7:  
-They fly. They flew in formation, three in a row, back and forth across the desert, and they were flying low enough and slow enough to where I was standing on a hilltop with some friends of mine, and we could see into the cockpits, and you could see all the way through, and there was nobody in the cockpits flying these planes.
+They fly- they flew in formation, three in a row, back and forth across the desert, and they were flying low enough and slow enough to where I was standing on a hilltop with some friends of mine, and we could see into the cockpits, and you could see all the way through, and there was nobody in the cockpits flying these planes.
 
 [01:29:52] Budd Hopkins:  
 Yeah. Well, that's a very interesting story. We do get situations like that. Did the planes make a tremendous roaring noise?

@@ -1416,10 +1416,16 @@ Yes, sir.
 I told you to look for the fuzzy star last week.
 
 [02:40:35] Art Bell:  
-Well, I told you I had a mountain range, and.
+Well, I told you I had a mountain range, and-
 
-[02:40:40] Caller 14 (Poker Dave):  
-But I went out and I thought, even if you're close to it, you should be able to see it. huh. And I was also wondering, and how your lip is regenerating.
+[02:40:39] Caller 14 (Poker Dave):  
+Yep. But I went out and I thought, geez, even if you're close to it, you should be able to see it.
+
+[02:40:44] Art Bell:  
+Uh-huh.
+
+[02:40:45] Caller 14 (Poker Dave):  
+And I was also wondering, and how your lip is regenerating.
 
 [02:40:49] Art Bell:  
 Slowly, you know, but it does look like it's still sore. I don't want to talk about it. It's a little better.

@@ -331,16 +331,34 @@ I'm calling from Murfreesboro, Tennessee.
 Yes, sir.
 
 [00:14:30] Caller 5:  
-Okay, Mister Goddard. Yes. Okay, I was listening to your show and your discussion on DNA and genetic research. huh. Okay, how far along down the road do you see my one of my instructors at the university was talking about designer babies?
+Okay, Mister Goddard?
+
+[00:14:31] Ken Goddard:  
+Yes.
+
+[00:14:32] Caller 5:  
+Okay, I was listening to your show and your discussion on DNA and genetic research.
+
+[00:14:37] Ken Goddard:  
+Uh-huh.
+
+[00:14:38] Caller 5:  
+Okay, how far along down the road do you see- one of my instructors at the university was talking about designer babies.
 
 [00:14:45] Ken Goddard:  
 Oh, sure.
 
 [00:14:46] Caller 5:  
-People could just go into a lab and design their kids. How far along do you see that down the road? Or or
+Where people could just go into a lab and design their kids. How far along do you see that down the road?
 
 [00:14:52] Ken Goddard:  
-Do we want to open that kind of Pandora's box at all? Looking at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic. Is it
+Or do we want to-
+
+[00:14:53] Caller 5:  
+Right.
+
+[00:14:54] Ken Goddard:  
+To open that kind of Pandora's box at all? Looking at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic. Is it
 
 [00:15:06] Art Bell:  
 Really?

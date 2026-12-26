@@ -166,8 +166,12 @@ All right, I thought so. Now this comes - came to me in a fax from somebody at K
 [00:12:50] Richard C. Hoagland:  
 Well, I know the Russians were supposed to launch this year. In fact, we were kind of hoping that they would get a look at Cydonia, that they may even land one of their mini rovers. And it was delayed. It's been delayed now two years to 1996.
 
-This is part of the ongoing discussion between NASA and the European Space Community, and of course the Russians have now joined the European Space Community for plans after you know '96. The next opportunity is '98. You get an opportunity to go to Mars roughly every two years. So this is part of you know what we get to see in public. What really is driving this? I basically would could speculate, but I have no direct knowledge. right.
+This is part of the ongoing discussion between NASA and the European Space Community, and of course the Russians have now joined the European Space Community for plans after you know '96. The next opportunity is '98. You get an opportunity to go to Mars roughly every two years. So this is part of you know what we get to see in public. What really is driving this? I basically would- could speculate, but I have no direct knowledge.
 
+[00:13:30] Art Bell:  
+All right.
+
+[00:13:31] Richard C. Hoagland:  
 In other words, I don't know whether there is some plan to investigate the Cydonia objects quietly together, or they don't even know they're there, or they're pretending they're not there. In other words, I cannot speculate.
 
 [00:13:44] Art Bell:  
@@ -2644,13 +2648,25 @@ Yeah. Thanks, Richard, for all the work you're doing.
 Thank you.
 
 [02:13:54] Caller 5 (Matt):  
-What I wanted to know is about the space probe Clementine. huh. How it got mysteriously lost and that asteroid it's supposed to photograph in the solar system in August, I believe it is.
+What I wanted to know is about the space probe Clementine.
+
+[02:13:58] Richard C. Hoagland:  
+Ah-ha-ha. Dear Clementine.
+
+[02:13:58] Caller 5 (Matt):  
+How it got mysteriously lost and that asteroid it's supposed to photograph in the solar system in August, I believe it is.
 
 [02:14:05] Richard C. Hoagland:  
 Geographos, right?
 
 [02:14:06] Art Bell:  
-Right. All right. That is a wonderful question. I meant to ask it myself. What's going on? What happened to Clementine?
+Right. All right.
+
+[02:14:07] Caller 5 (Matt):  
+Right.
+
+[02:14:07] Art Bell:  
+That is a wonderful question. I meant to ask it myself. What's going on? What happened to Clementine?
 
 [02:14:12] Richard C. Hoagland:  
 Well, gentlemen, with all due respect, I think you're asking the wrong question. The real question is why Clementine? Why did the Pentagon, the Ballistic Missile Defense Organization, the folks that brought you SDI, that are trying to protect us from the onslaught of Russian missiles, nuclear warheads?

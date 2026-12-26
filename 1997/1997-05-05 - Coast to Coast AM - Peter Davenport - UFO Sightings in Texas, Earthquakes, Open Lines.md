@@ -358,7 +358,13 @@ I don't blame her. I don't blame her.
 Not well, yeah. She understands. She says people make fun of her, but this is if you kind of bear with me again. She went on a trip for two days out driving somewhere, and it looked like for some reason New Mexico.
 
 [00:33:09] Art Bell:  
-Let me guess, she had missing time. huh.
+Let me guess, she had missing time.
+
+[00:33:12] Caller 5:  
+Uh-huh.
+
+[00:33:13] Art Bell:  
+You see?
 
 [00:33:13] Caller 5:  
 There was a trip two days, and there's no memory. She made a trip for two days, but it ended up to be three days, and there was no memory of the third day.
@@ -1666,7 +1672,13 @@ I don't really think it's in Philadelphia. It's a Philadelphia. It's called Twel
 You know, it seems like I remember that too.
 
 [01:45:13] Caller 32:  
-Down the farms in Moorestown, New Jersey. huh. Anyway, a couple nights ago, I heard you talking about the face on Mars.
+Down the farms in Moorestown, New Jersey.
+
+[01:45:16] Art Bell:  
+Uh-huh.
+
+[01:45:17] Caller 32:  
+Anyway, a couple nights ago, I heard you talking about the face on Mars.
 
 [01:45:20] Art Bell:  
 Oh yes.
@@ -2952,19 +2964,79 @@ Oh, yes.
 Because I've heard Wayne Green a number of times, and that's what I was thinking of. I said Bob Green.
 
 [02:36:49] Art Bell:  
-Oh, I see. Did you mean Bob Crane or Wayne Green? Bob Crane. Bob Crane. Yes. Oh, yes. We've had Bob on, and I'm sure I'll have him on again to talk about radio. Heck yeah!
+Oh, I see. Did you mean Bob Crane or Wayne Green?
+
+[02:36:53] Caller 50 (Brad):  
+Bob Crane.
+
+[02:36:54] Art Bell:  
+Bob Crane.
+
+[02:36:55] Caller 50 (Brad):  
+Yeah.
+
+[02:36:55] Art Bell:  
+Yes. Oh, yes. We've had Bob on,
+
+[02:36:57] Caller 50 (Brad):  
+Oh.
+
+[02:36:57] Art Bell:  
+And I'm sure I'll have him on again
+
+[02:36:58] Caller 50 (Brad):  
+Huh.
+
+[02:36:58] Art Bell:  
+To talk about radio. Heck yeah!
 
 [02:36:59] Caller 50 (Brad):  
-Yeah, so I his company that I hear on there, C. Crane Company, and I just have always been interested to hear what he's about and you know how he got his start and this net and everything else. And he just,
+Yeah, so I his company that I hear on there, C. Crane Company, and I just- I've always been interested to hear what he's about and you know how he got his start and this and that and everything else. And he just-
 
 [02:37:13] Art Bell:  
-You know, how he got his start, I can tell you. How's that? He was a listener to talk radio, and you know how radio fades in and out at a big distance. Yeah, he was simply trying to figure out how to hear a talk show that he wanted to hear. Uh huh. And there came the what's called the Select-A-Tenna. Uh huh. And in order to just help people out, he decided to begin selling the Select-A-Tenna. He was a carpenter.
+You know how he got his start? I can tell you.
+
+[02:37:15] Caller 50 (Brad):  
+How's that?
+
+[02:37:17] Art Bell:  
+He was a listener to talk radio,
+
+[02:37:19] Caller 50 (Brad):  
+Uh-huh.
+
+[02:37:20] Art Bell:  
+And you know how radio fades in and out at a big distance?
+
+[02:37:23] Caller 50 (Brad):  
+Yeah.
+
+[02:37:24] Art Bell:  
+He was simply trying to figure out how to hear a talk show that he wanted to hear.
+
+[02:37:28] Caller 50 (Brad):  
+Uh-huh.
+
+[02:37:29] Art Bell:  
+And there came the what's called the Select-A-Tenna.
+
+[02:37:34] Caller 50 (Brad):  
+Uh-huh.
+
+[02:37:35] Art Bell:  
+And in order to just help people out, he decided to begin selling the Select-A-Tenna. He was a carpenter.
 
 [02:37:40] Caller 50 (Brad):  
-Really,
+Really?
 
 [02:37:40] Art Bell:  
-Bob was a carpenter, and he began selling the Select-A-Tenna. yeah, and it took off like a rocket, and the rest is history. In other words, he just formed a company to try and sell the best radios he could find.
+Bob was a carpenter, and he began selling the Select-A-Tenna.
+
+[02:37:43] Caller 50 (Brad):  
+Yeah.
+
+[02:37:44] Art Bell:  
+And it took off like a rocket, and the rest is history. In other words, he just formed a company to try and sell the best radios he could find.
 
 [02:37:52] Caller 50 (Brad):  
 Yeah,
