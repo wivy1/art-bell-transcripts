@@ -224,7 +224,7 @@ Because that's another 2,100 miles.
 Oh my God!
 
 [00:11:47] Susan Meckley:  
-And the Marshall Islands are about 5 to 7 degrees above the equator, so they don't have cyclones, and it's supposed to be a fantastic place. Oh, and Art, you would love mid-Pacific.
+And the Marshall Islands are about 5 to 7 degrees above the equator, so they don't have cyclones, and it's supposed to be a fantastic place. Oh, and, Art, you would love mid-Pacific.
 
 [00:12:00] Art Bell:  
 Well, I love the Pacific. I lived on Okinawa for 10 years.

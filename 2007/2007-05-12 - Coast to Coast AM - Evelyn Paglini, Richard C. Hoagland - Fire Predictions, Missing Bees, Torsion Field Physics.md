@@ -42,7 +42,7 @@ Oh yes, and there is a science to consciousness. In fact, next hour you're going
 That's coming this summer.
 
 [00:11:13] Evelyn Paglini:  
-That's coming this summer, and Art, what I didn't understand is I got it twice. I didn't know if it was two separate heat waves this year, or if it was this year and next year. I'm not sure. I just I'm just not. And yet here we've got flooding going on, and we've got fires going on.
+That's coming this summer, and, Art, what I didn't understand is I got it twice. I didn't know if it was two separate heat waves this year, or if it was this year and next year. I'm not sure. I just I'm just not. And yet here we've got flooding going on, and we've got fires going on.
 
 [00:11:32] Art Bell:  
 Yes.

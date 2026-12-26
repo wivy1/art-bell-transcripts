@@ -1841,7 +1841,7 @@ Yes, sir.
 Yes, but for the purpose of this program, sir, the issue really is is Billy Meier the real thing?
 
 [02:25:54] Michael Horn:  
-Sure, and Art, man, you have to take all of the evidence into consideration. The preponderance, if this is presented to a jury, here's the preponderance of evidence. What are you going to do with it? I mean, the hard evidence is the higher standard of proof. It's the prophetically accurate stuff published before it happened.
+Sure, and, Art, man, you have to take all of the evidence into consideration. The preponderance, if this is presented to a jury, here's the preponderance of evidence. What are you going to do with it? I mean, the hard evidence is the higher standard of proof. It's the prophetically accurate stuff published before it happened.
 
 [02:26:09] Caller 5 (Christopher):  
 Well, from what I've heard, I'm actually I'm convinced that it's legitimate. The you know the prophecy. I mean, the parts that you know he had already said these things that have come about. I mean, we should take into account what he's saying is coming. We don't even need a prophet to see what's coming. These things are pretty obvious, truly. Anyhow,

@@ -446,7 +446,7 @@ Well, of course I have. All I can say is this: that I have, in my life, in deali
 I know this whole thing now is your life, and
 
 [00:40:44] Whitley Strieber:  
-Yeah, but Art, I have to tell you from the depths of my soul, I don't feel controlled at all. What I think that thing is is something that well, like for example, when I get excited and I'm driving down the street, the streetlights start going out, and sometimes the ear turns red and gets hot, and I hear a noise in it, and it's like I'm kind of going, it's going into overdrive, and it seems to be sending out a signal. I think it's telling somebody where I am. Frankly, I think it's-I think that's all it does.
+Yeah, but, Art, I have to tell you from the depths of my soul, I don't feel controlled at all. What I think that thing is is something that well, like for example, when I get excited and I'm driving down the street, the streetlights start going out, and sometimes the ear turns red and gets hot, and I hear a noise in it, and it's like I'm kind of going, it's going into overdrive, and it seems to be sending out a signal. I think it's telling somebody where I am. Frankly, I think it's-I think that's all it does.
 
 [00:41:22] Art Bell:  
 Maybe.

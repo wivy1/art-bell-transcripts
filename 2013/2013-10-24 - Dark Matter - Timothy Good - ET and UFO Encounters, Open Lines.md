@@ -1096,7 +1096,7 @@ Push back here a little bit.
 Okay.
 
 [02:02:08] Caller 10 (Brendan):  
-I'm gonna push away. So you're so important to me, but Art, I think you should have read the book.
+I'm gonna push away. So you're so important to me, but, Art, I think you should have read the book.
 
 [02:02:14] Art Bell:  
 I should have read the book. Here's the thing. I read a lot, sir. Hold on just a second. Hold on a sec. I read a lot of my guests' book. In fact, my guest's book. Excuse me. I've got a signed copy of last night's guest. I didn't know that I had it until after the show. So I do it after I've had the guest on, and the reason is this: I don't want to get a guest on the air who just says, "You know what? It's in my book." If I ask them a question, it's in my book is not a good enough answer for a talk show. When you're doing a talk show, you want actual information, and so even if they've written a book, you want them to be able to tell the audience about whatever the story is, and not just sort of say, "It's in my book."

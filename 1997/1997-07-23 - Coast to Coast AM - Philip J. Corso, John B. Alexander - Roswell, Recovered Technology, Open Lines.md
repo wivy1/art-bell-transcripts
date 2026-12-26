@@ -362,7 +362,7 @@ A master sergeant at that time.
 Yes. So he may or may not still be with us.
 
 [00:32:49] Philip J. Corso:  
-That Art, I can't answer. I don't know.
+That, Art, I can't answer. I don't know.
 
 [00:32:51] Art Bell:  
 All right. So there you saw the this body, and then what?

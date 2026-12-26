@@ -396,7 +396,7 @@ No, not at all, because it's a skill. It's a skill. It takes an innate ability. 
 I would think, you know, as an engineer, you've got analytical abilities, and that would help.
 
 [00:34:29] Caller 1:  
-Okay, and Art, my second part of the question is for you, if I may.
+Okay, and, Art, my second part of the question is for you, if I may.
 
 [00:34:32] Art Bell:  
 Sure.

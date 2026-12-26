@@ -1545,7 +1545,7 @@ I didn't know it till 5 years later when Raymond called me on the phone.
 Raymond Moody.
 
 [01:40:23] Dannion Brinkley:  
-Yeah, Raymond called me up, and the same scenario that I had described to him four or five years before that was on television, and he was telling me about it. So, when all this started, I didn't start this art. You know, I was still just working with it, coming, building centers, like they told me to do it.
+Yeah, Raymond called me up, and the same scenario that I had described to him four or five years before that was on television, and he was telling me about it. So, when all this started, I didn't start this, Art. You know, I was still just working with it, coming, building centers, like they told me to do it.
 
 [01:40:43] Art Bell:  
 Anyway, there was a whole lot.
@@ -3634,7 +3634,7 @@ Yeah.
 In the brain, yet.
 
 [03:49:04] Dannion Brinkley:  
-Yeah, but I, but Art, remember those worlds. What I want to talk about sometime is the worlds that are being created. You know, people look for purgatory in that blue-gray place in the third near-death experience because of prayer, Art. I slowed down. There was a slowing of my vibration, and so as I moved from the blue-gray place to the tunnel, I discovered that there are worlds that exist there. Remember, I used to be so frantic trying to figure out how to say this.
+Yeah, but I, but, Art, remember those worlds. What I want to talk about sometime is the worlds that are being created. You know, people look for purgatory in that blue-gray place in the third near-death experience because of prayer, Art. I slowed down. There was a slowing of my vibration, and so as I moved from the blue-gray place to the tunnel, I discovered that there are worlds that exist there. Remember, I used to be so frantic trying to figure out how to say this.
 
 [03:49:37] Art Bell:  
 I do.

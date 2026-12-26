@@ -1128,7 +1128,7 @@ He needs. Well, that's another problem with George Bush. What he proclaims he wi
 Yeah, you don't like it, and you said there's a lot of unhappiness with the crew exploration vehicle, the crew launch vehicle.
 
 [01:45:18] Howard Bloom:  
-Unhappiness because Art, have you seen the pictures? You must have.
+Unhappiness because, Art, have you seen the pictures? You must have.
 
 [01:45:21] Art Bell:  
 I now, I have seen pictures. Obviously, the shuttle is almost history. I mean, it's very old. We have to move on to whatever's next, and you know why is there so much unhappiness with it?

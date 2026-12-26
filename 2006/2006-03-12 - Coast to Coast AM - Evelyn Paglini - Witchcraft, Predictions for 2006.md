@@ -815,7 +815,7 @@ We have tornadoes going on right now.
 Yes, we do.
 
 [00:48:52] Evelyn Paglini:  
-Well, the severe flooding for the Midwest and the Northeast is only the beginning. As the year progresses, these tornadoes will gain in intensity. I'm seeing clusters of them. I'm looking for, and Art, I don't want this to be right, but I am picking up an F4 or an F5. I mean, very destructive tornadoes with winds in excess of 250 miles an hour. These tornadoes are going to defy the rules. They're going to be doing things they have not done before.
+Well, the severe flooding for the Midwest and the Northeast is only the beginning. As the year progresses, these tornadoes will gain in intensity. I'm seeing clusters of them. I'm looking for, and, Art, I don't want this to be right, but I am picking up an F4 or an F5. I mean, very destructive tornadoes with winds in excess of 250 miles an hour. These tornadoes are going to defy the rules. They're going to be doing things they have not done before.
 
 [00:49:36] Art Bell:  
 Many, many of the weather patterns are right now defying the rules. And I actually want to move backwards: air, earth, fire, and water. You said that you sensed a much higher activity or energy level in these elements. Yeah, they

@@ -547,7 +547,7 @@ Mm-hmm. Yep, and I think you know we've always faced those kinds of possible doo
 Well, then, Jim, I just have to imagine that our digital creators enjoy watching drama.
 
 [01:22:58] Jim Elvidge:  
-They could, but it could also be Art, that they aren't watching. That they're not sentient. That basically, you know, we got created through a self evolving system. In fact, I think it might have even been Hawking that had one of these ideas about how the universe could have been so finely tuned that it kind of reached back in time and corrected itself, and he had I forget what the theory was, but a you know a way to explain how that happened. But-
+They could, but it could also be, Art, that they aren't watching. That they're not sentient. That basically, you know, we got created through a self evolving system. In fact, I think it might have even been Hawking that had one of these ideas about how the universe could have been so finely tuned that it kind of reached back in time and corrected itself, and he had I forget what the theory was, but a you know a way to explain how that happened. But-
 
 [01:23:30] Art Bell:  
 All right, listen, I could keep you to myself, but if I don't start answering phone lines, somebody is going to come and slit my throat. I mean, a lot of people that want to talk to you, so I really need to do that. Robert, hello on Skype.

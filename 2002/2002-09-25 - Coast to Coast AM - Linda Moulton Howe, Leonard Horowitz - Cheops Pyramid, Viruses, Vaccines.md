@@ -959,7 +959,7 @@ And I'm also very concerned that many of our civil rights under the Constitution
 All right, sir.
 
 [01:41:27] Caller 2 (Frank):  
-I'm not going to say anything else beyond that, but Art, I'm glad you're back, and I hope you're feeling better and keep it up.
+I'm not going to say anything else beyond that, but, Art, I'm glad you're back, and I hope you're feeling better and keep it up.
 
 [01:41:32] Art Bell:  
 All right, thank you. And Doctor, hold on-we're at the bottom of the hour. I suspect, Doctor, he was very sound. I agreed with the great majority of that. My guest is Doctor Leonard G. Horowitz, kind of a controversial character. I'm Art Bell. This is Coast.

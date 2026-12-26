@@ -1644,7 +1644,7 @@ Get out of the detach from the outcome.
 All right, Dante in Georgia, you're on with Lynne McTaggart.
 
 [02:29:11] Caller 17 (Dante):  
-Lynne, it's a great honor to hear you speak, and Art, you're a fantastic man.
+Lynne, it's a great honor to hear you speak, and, Art, you're a fantastic man.
 
 [02:29:15] Art Bell:  
 Thank you.

@@ -643,7 +643,7 @@ Oh, really? I guess I'm going to go through that too.
 Where does one look for a 1912 costume? I mean, even Christopher in the movie really had a bit of a problem with that.
 
 [01:03:02] Stephen Simon:  
-You know what? My guess is Art, and I don't know these people, so I'm going to give them a plug, but I don't know anything about them. I don't know if Western Costume is still in business.
+You know what? My guess is, Art, and I don't know these people, so I'm going to give them a plug, but I don't know anything about them. I don't know if Western Costume is still in business.
 
 [01:03:12] Art Bell:  
 Western Costume.

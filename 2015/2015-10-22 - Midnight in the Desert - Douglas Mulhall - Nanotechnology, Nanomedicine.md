@@ -1534,7 +1534,7 @@ Yeah, and it's a major issue with routers in homes because they have to pump out
 Oh, yes.
 
 [02:16:21] Douglas Mulhall:  
-So this is direct exposure, and there's a lot of research right now going into how to effectively shield that by different delivery mechanisms, but Art, you are correct. It is a clear and present risk.
+So this is direct exposure, and there's a lot of research right now going into how to effectively shield that by different delivery mechanisms, but, Art, you are correct. It is a clear and present risk.
 
 [02:16:37] Art Bell:  
 There you go, caller.

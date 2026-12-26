@@ -707,7 +707,7 @@ I get involved with him because when he Ronnie Mound said a man was in trouble a
 Right.
 
 [00:42:24] Dannion Brinkley:  
-Well, I'm doing a real bad job of that art, because I send those photographs off to a Celtic study of ancient language.
+Well, I'm doing a real bad job of that, Art, because I send those photographs off to a Celtic study of ancient language.
 
 [00:42:35] Art Bell:  
 Yes.

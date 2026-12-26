@@ -1426,7 +1426,7 @@ If you could do that, sorry, if you could do that, what would you tell your 20-y
 You know, I would say you know study harder. I would say quit goofing around with you know this stuff and that stuff. But you know, there's also
 
 [01:35:13] Caller 17 (Tom):  
-I don't know. It's just like I just constantly wonder about it, you know. If I could sort of give myself the advice, and what would I give it? And then I, when I think of that art, I think, well, if I do that, and then I do alter myself in the past, will I be in Beijing now? You know, would I have done all the stuff I've done? Would I have had the family I've had? You know, so you know, it's a quandary to think about.
+I don't know. It's just like I just constantly wonder about it, you know. If I could sort of give myself the advice, and what would I give it? And then I, when I think of that, Art, I think, well, if I do that, and then I do alter myself in the past, will I be in Beijing now? You know, would I have done all the stuff I've done? Would I have had the family I've had? You know, so you know, it's a quandary to think about.
 
 [01:35:43] Art Bell:  
 All right. Well, listen, brother, I've got to go. We've got a break, and I've got to go. But Tom, call me again.

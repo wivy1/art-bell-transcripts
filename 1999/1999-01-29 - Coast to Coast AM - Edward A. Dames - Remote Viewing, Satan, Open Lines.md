@@ -1148,7 +1148,7 @@ Yes. Yes. Very interesting. I mentioned already what that felt like emotionally,
 With regard to the project Remote View Satan, that was the moment of truth, more or less. In other words, if something horrible was going to happen, it probably would have occurred there.
 
 [02:25:53] Edward A. Dames:  
-I, you know, there's, I have friends in high places, and I also have a lot of faith, so I was not overly concerned about that art. Okay. This project, this research project, took its toll on me because of the almost sense of hopelessness about the numbers of people who are going to meet a an unsavory fate, many more than I would have ever expected or was aware of, because of choices that they made in their life and are making. I wasn't aware of the number of casualties that we're going that that are going to be realized.
+I, you know, there's, I have friends in high places, and I also have a lot of faith, so I was not overly concerned about that, Art. Okay. This project, this research project, took its toll on me because of the almost sense of hopelessness about the numbers of people who are going to meet a an unsavory fate, many more than I would have ever expected or was aware of, because of choices that they made in their life and are making. I wasn't aware of the number of casualties that we're going that that are going to be realized.
 
 [02:26:44] Art Bell:  
 Can you tell us how this will unfold? The manner of its unfolding. Do you? How much do you know?
@@ -1190,7 +1190,7 @@ Occasionally there, making sure that things go well is as if he was overseeing t
 Is it Iran? Is that where it is?
 
 [02:29:02] Edward A. Dames:  
-I don't know. I actually didn't finish that work art. I know that the assassination that I mention is is is an Iranian at state level, but I don't know where this facility is.
+I don't know. I actually didn't finish that work, Art. I know that the assassination that I mention is is is an Iranian at state level, but I don't know where this facility is.
 
 [02:29:18] Art Bell:  
 I mean, we all imagine Iran or Iraq, perhaps Gaddafi, maybe Syria, which is harboring quite a few terrorists right now. Syria would be probably a pretty good candidate.

@@ -2035,7 +2035,7 @@ Land O'Lakes Butter is now making biofuels from cheese whey. So is a place calle
 All right, then, do you think the president has had a change of mind? In other words,
 
 [02:08:26] Howard Bloom:  
-No, no, not yet. I think Art, as a person who's been editing and writing almost all of his life, I can see in the sentence in which he talked about our addiction to oil.
+No, no, not yet. I think, Art, as a person who's been editing and writing almost all of his life, I can see in the sentence in which he talked about our addiction to oil.
 
 [02:08:39] Art Bell:  
 Yes.

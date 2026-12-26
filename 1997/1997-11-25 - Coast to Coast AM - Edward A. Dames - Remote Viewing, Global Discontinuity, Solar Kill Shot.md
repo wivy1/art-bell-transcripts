@@ -2210,7 +2210,7 @@ Well, it's there's a plan out there. Alla alienation. I mean, there's only so ma
 I'm sorry, I didn't mean to interrupt you. No, go ahead.
 
 [03:10:58] Edward A. Dames:  
-Well, I have to be careful here. Actually, PSI TECH is a junior partner on the Starman project, and it's a very important project because it deals with new life as well as new life forms, and I don't want to place any of those in danger, so I will speak. I will be pretty ambiguous about this Art. It deal. It does deal with other technologies, perhaps tachyon teleportation and things that are far above anything that we've ever seen in the last 12,000 years. And it does deal with the infiltration of another race.
+Well, I have to be careful here. Actually, PSI TECH is a junior partner on the Starman project, and it's a very important project because it deals with new life as well as new life forms, and I don't want to place any of those in danger, so I will speak. I will be pretty ambiguous about this, Art. It deal. It does deal with other technologies, perhaps tachyon teleportation and things that are far above anything that we've ever seen in the last 12,000 years. And it does deal with the infiltration of another race.
 
 [03:11:42] Art Bell:  
 You said. You said this might be our last show. Is it possible we will squeeze one more in, or is it possible that from your new location, you've got to remember I'm as international as you can get. I can interview you from the other side of the world, no problem. That we might get a show in from your new location.

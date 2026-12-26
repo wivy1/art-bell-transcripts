@@ -253,7 +253,7 @@ Right, but wouldn't it? People think it would heat coming through the atmosphere
 [00:15:17] Peter Davenport:  
 Indeed, it does, and that's what leads most people to assume that a fragment of meteorite will be extremely hot. An analogy I would use, however, to illustrate this point is, for example, Apollo 13, or, in point of fact, any capsule coming back from space. You know, they have heat shields that burn away; they evaporate. The process is called ablation, of course. Yes. And anybody who's seen the film Apollo 13 knows that those capsules come back in an envelope of flame and ionization, but of course the contents are safely insulated, thermally insulated from that heat shield. In point of fact, if this was a meteor, it could not have melted the ice around that ring. It probably, more likely, would have frozen water around it and perhaps even floated to the surface. I have no idea, no personal experience with what happens to a cold meteorite when it hits water. 
 
-But whatever this, whatever caused this, is extremely strange, and it is reminiscent of a similar event that occurred, I think, in the Charles River near Boston. I'm going on memory now. I think it was about six or eight years ago, in fact, it made the cover of the MUFON Journal. It was the feature article. People found a very peculiar, perfectly symmetrical, perfectly round, melted ring that had refrozen in the Charles River. This is very reminiscent of that art, and a lot of people are working on it. The local newspaper, newspaper there in Marceline, Missouri, has done an article. We'll get that article to you. You can get it up to your website.
+But whatever this, whatever caused this, is extremely strange, and it is reminiscent of a similar event that occurred, I think, in the Charles River near Boston. I'm going on memory now. I think it was about six or eight years ago, in fact, it made the cover of the MUFON Journal. It was the feature article. People found a very peculiar, perfectly symmetrical, perfectly round, melted ring that had refrozen in the Charles River. This is very reminiscent of that, Art, and a lot of people are working on it. The local newspaper, newspaper there in Marceline, Missouri, has done an article. We'll get that article to you. You can get it up to your website.
 
 [00:16:58] Art Bell:  
 So we're going to get the article on, and we're going to get the photographs as well. If this had come down in a wheat field, what would we be talking about tonight?
@@ -2062,7 +2062,7 @@ What an excellent question. I think it's a spiritual thing and a physical thing,
 So, in other words, you will see it as clearly as the sighted.
 
 [02:05:24] Kathleen A. Keating:  
-I believe that Art, I really do. I don't think God's going to leave anybody out of this one.
+I believe that, Art, I really do. I don't think God's going to leave anybody out of this one.
 
 [02:05:30] Caller 3:  
 And I have a question about the Antichrist. Do you? Could you tell me? Like Jeane Dixon had mentioned that the Antichrist was born around 62. Do you think the person that you saw was around between their 30s and 40s?

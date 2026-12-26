@@ -636,7 +636,7 @@ So the species now-what could that be? Are we going to have a clone come forward
 Let's clarify your prediction a little bit. When you said a new species, do you mean? I mean, there are new species, of course, discovered all the time. Do you mean a major new species?
 
 [01:48:55] Caller 4:  
-Yes. Yes. Look what's happening so fast in our world! Come on, we're within the grasp of anything. Anything. Remember, this man's even saying anything we can observe. So I mean, let's go all the way. Come on, and Art, you may live another 40 years.
+Yes. Yes. Look what's happening so fast in our world! Come on, we're within the grasp of anything. Anything. Remember, this man's even saying anything we can observe. So I mean, let's go all the way. Come on, and, Art, you may live another 40 years.
 
 [01:49:21] Art Bell:  
 That's a terrifying thought.

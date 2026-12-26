@@ -656,7 +656,7 @@ Yeah.
 Not that I really want to be a poltergeist, because-
 
 [00:56:51] Loyd Auerbach:  
-I'll get something to you Art, kind of Martin Caidin's method. I'll get something to you on that.
+I'll get something to you, Art, kind of Martin Caidin's method. I'll get something to you on that.
 
 [00:56:56] Art Bell:  
 I am very interested and I particularly like the visualization part. For a generally lazy person, the visualization part seems so much easier than all that grunting and pushing and trying to tip. And I really didn't work at it.

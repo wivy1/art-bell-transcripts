@@ -2494,7 +2494,7 @@ Now listen. Now I think that the greatest tool or weapon that we have to combat 
 Atomic detonations are good disinfectants too.
 
 [02:24:42] Caller 35:  
-Yeah, but Art, you know the power of the media. You more than anybody, and you know that. Just imagine if our national media outlets, our leaders, international media outlets, began to just objectively, we don't even have to condemn them. We just objectively expose fanatic Islam, and that's what we're not doing. We're not doing it. We're too afraid to do it to a great degree. We're too politically correct. If we just begin to go into, say, you know, you look at Saudi Arabia. You, I know most of our listeners know that Saudi Arabia is just, you know, the Taliban living in luxury. You know, they're producing terrorism. They're sponsoring that.
+Yeah, but, Art, you know the power of the media. You more than anybody, and you know that. Just imagine if our national media outlets, our leaders, international media outlets, began to just objectively, we don't even have to condemn them. We just objectively expose fanatic Islam, and that's what we're not doing. We're not doing it. We're too afraid to do it to a great degree. We're too politically correct. If we just begin to go into, say, you know, you look at Saudi Arabia. You, I know most of our listeners know that Saudi Arabia is just, you know, the Taliban living in luxury. You know, they're producing terrorism. They're sponsoring that.
 
 [02:25:24] Art Bell:  
 And I believe a great deal of their money was behind September 11th.

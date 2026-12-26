@@ -1637,7 +1637,7 @@ Somebody else.
 Okay, thank you, thank you very much for the call and the comment. That's wow, that's really something. What do you think, Gillian? When you dream of murder and you know getting rid of bodies and
 
 [01:51:04] Gillian Holloway:  
-Oh yeah, you know what Art? I'm so glad he shared that one. It was pretty gutsy to do too because that is so common. That is a common recurring dream with personal variations. It's called burying the body, and it is a common nightmare stress dream. And it usually repeats, and you're always trying to hide the evidence. And it's nothing to worry about. It's not doesn't mean you're a serial killer. It's a usually about something in your life that you're tossing out that you should take a second look at to simplify it.
+Oh yeah, you know what, Art? I'm so glad he shared that one. It was pretty gutsy to do too because that is so common. That is a common recurring dream with personal variations. It's called burying the body, and it is a common nightmare stress dream. And it usually repeats, and you're always trying to hide the evidence. And it's nothing to worry about. It's not doesn't mean you're a serial killer. It's a usually about something in your life that you're tossing out that you should take a second look at to simplify it.
 
 [01:51:41] Art Bell:  
 Well, his dreams went pretty far.

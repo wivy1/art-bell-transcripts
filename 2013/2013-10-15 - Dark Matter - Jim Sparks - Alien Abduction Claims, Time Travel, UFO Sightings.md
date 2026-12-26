@@ -1193,7 +1193,7 @@ Well, I mean I know of Travis Walton because being on the lecture circuit, I've 
 Okay, but no elements of his story that you're aware of coincide so much with what you experienced.
 
 [03:17:28] Jim Sparks:  
-Well, I can't say that it's the same, but obviously, you know what I know of, and you probably remember Art. I do my best not to cloud my information that I've gotten directly with other work, even though I have to suffer because I
+Well, I can't say that it's the same, but obviously, you know what I know of, and you probably remember, Art. I do my best not to cloud my information that I've gotten directly with other work, even though I have to suffer because I
 
 [03:17:44] Art Bell:  
 Right. And I really appreciate that, Jim. It adds to your credibility.

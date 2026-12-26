@@ -839,7 +839,7 @@ Yeah. Well, I mean, if they weren't judging me. They were just, they were there.
 Okay. Now here's again where I stopped you. They were going to inform you, or did inform you about events. Would it be Dannion at that moment that it was already predestined that you were going back? Whatever was going to happen, you weren't going forward, Dannion. You were going back, so you were shown all of this for a really specific reason. Yeah. Is that what you conclude?
 
 [01:46:22] Dannion Brinkley:  
-Yes. But remember, there I wasn't smart enough to realize that it was art. If I had caught on to the fact that they were sending me back at any time, I would have had a tough time. I would have been trying to figure out a way to keep from it happening. This is the part about being over there.
+Yes. But remember, there I wasn't smart enough to realize that it was, Art. If I had caught on to the fact that they were sending me back at any time, I would have had a tough time. I would have been trying to figure out a way to keep from it happening. This is the part about being over there.
 
 [01:46:40] Art Bell:  
 No, you didn't want to come back.

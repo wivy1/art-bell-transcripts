@@ -110,7 +110,7 @@ And they can dispatch somebody right there immediately. It's instantaneous feedb
 I wonder how long it took to deploy that system.
 
 [00:28:07] Caller 2:  
-Well, that's a permanent system, but Art, look, with wireless technology today, they could throw to an impromptu system.
+Well, that's a permanent system, but, Art, look, with wireless technology today, they could throw to an impromptu system.
 
 [00:28:14] Art Bell:  
 Yeah, I don't disagree. I don't disagree. You're right.

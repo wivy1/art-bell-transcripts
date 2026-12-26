@@ -836,7 +836,7 @@ Right.
 Point one. Point two. I'm finding it very hard to understand how a project that colonized the moon prior to our, or as our space program was just getting off the ground, could have possibly been dropped, even with budget wars going on, or the you know using that technology to have done all that and then just dropped the project.
 
 [01:49:48] Linda Moulton Howe:  
-Yes, and I'm going to in just a few minutes. I'm going to transfer this back to Mr. Birnes to explain that art, but I want you to hear excerpts from the actual now unclassified by Colonel Corso. This is a paragraph signed by Arthur G. Trudeau.
+Yes, and I'm going to in just a few minutes. I'm going to transfer this back to Mr. Birnes to explain that, Art, but I want you to hear excerpts from the actual now unclassified by Colonel Corso. This is a paragraph signed by Arthur G. Trudeau.
 
 [01:50:07] Art Bell:  
 About one minute, Linda.

@@ -1432,7 +1432,7 @@ I think so. Yeah.
 And you think that this planet could be back as soon as
 
 [01:44:54] Edward A. Dames:  
-When? You know, I'm really sticking my neck out on this art.
+When? You know, I'm really sticking my neck out on this, Art.
 
 [01:45:00] Art Bell:  
 Well, it's not like your neck hadn't been out before.

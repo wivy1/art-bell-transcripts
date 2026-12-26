@@ -1050,7 +1050,7 @@ Well, I don't know. There's got to be thousands of different aliens here. All I 
 There are many types though, and it's hard to know if they're all our friends. It's even hard to know whether they're warring with each other or not.
 
 [01:41:58] Grant Cameron:  
-Okay. Again, this is to me is- this doesn't Make any sense whatsoever. If Art, if you're telepathic, and you can predict the future, and I'm telepathic and I can predict the future, how can you possibly have a war between you and me? If I can tell what you're going to do, and you can tell what I'm going to do, how can you have a war? I know who's going to win the war. I know I'm going to die. Why would I start the war? The idea of telepathic beings-that's the whole idea about telepathy-is that if a politician stands up, you know what he when he's lying. It's very hard to start war if you're telepathic. This doesn't make any sense to me. That
+Okay. Again, this is to me is- this doesn't Make any sense whatsoever. If, Art, if you're telepathic, and you can predict the future, and I'm telepathic and I can predict the future, how can you possibly have a war between you and me? If I can tell what you're going to do, and you can tell what I'm going to do, how can you have a war? I know who's going to win the war. I know I'm going to die. Why would I start the war? The idea of telepathic beings-that's the whole idea about telepathy-is that if a politician stands up, you know what he when he's lying. It's very hard to start war if you're telepathic. This doesn't make any sense to me. That
 
 [01:42:33] Art Bell:  
 Oh, usually with politicians, if they're standing, yeah, they're lying.

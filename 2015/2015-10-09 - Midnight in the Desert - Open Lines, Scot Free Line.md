@@ -1331,7 +1331,7 @@ I call it the Snowden line, and it would be for military and government whistleb
 I like it, the Snowden line.
 
 [01:18:13] Caller 18 (Dale):  
-Yeah, yeah, and Art, I, you know, over the years I've been on the internet and I've tried to get as many archives of yours as I can, you know.
+Yeah, yeah, and, Art, I, you know, over the years I've been on the internet and I've tried to get as many archives of yours as I can, you know.
 
 [01:18:23] Art Bell:  
 Yes.

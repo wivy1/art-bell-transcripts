@@ -1634,7 +1634,7 @@ Some people call it. Yeah, you see, and it's very important to be careful about 
 Maybe our only hope is to be able to actually see at the molecular level.
 
 [02:09:43] Douglas Mulhall:  
-Exactly, and Art, I want to tell you, I think that really, it's a scary thing.
+Exactly, and, Art, I want to tell you, I think that really, it's a scary thing.
 
 [02:09:50] Art Bell:  
 Oh yes.

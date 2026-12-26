@@ -906,7 +906,7 @@ What could I do? Could I go outside the house and scream? I'm overdosed. You kno
 The police cracked your skull and broke ribs.
 
 [01:34:53] Caller 16 (Paul):  
-Yep, and Art, I don't know, you know. I know I was walking, screaming into the sky. You know, God help me. And I thought that maybe just by being out there, that you know, somebody would call the police. Oh, sorry, I'm gargling to keep my mouth wet. Anyway, so I.
+Yep, and, Art, I don't know, you know. I know I was walking, screaming into the sky. You know, God help me. And I thought that maybe just by being out there, that you know, somebody would call the police. Oh, sorry, I'm gargling to keep my mouth wet. Anyway, so I.
 
 [01:35:18] Art Bell:  
 So it was your friend who called the police, right?
@@ -930,7 +930,7 @@ I said, number one, I started off with, "You're a snake," and number two, what?
 At the least.
 
 [01:35:56] Caller 16 (Paul):  
-At least, right? Anyway, but Art, I want to tell you. So, after this, I thought, you know, I was just tripping. It was something that I saw, and my friend invites me to go to Washington State with him, and I'm in the back of a big rig truck. And George had somebody on - I'd never really thought about Coast to Coast before. George had somebody on the radio that said that he saw somebody turn into a reptilian, and when he described it, he said it started by the eyebrow. And I'm sitting in the back of this big rig, going up the 5 Freeway, and it occurred to me I didn't hallucinate. That doesn't happen. There are no pink elephants out there. He really did, you know. And, Art, my life has been so strange since that occurrence.
+At least, right? Anyway, but, Art, I want to tell you. So, after this, I thought, you know, I was just tripping. It was something that I saw, and my friend invites me to go to Washington State with him, and I'm in the back of a big rig truck. And George had somebody on - I'd never really thought about Coast to Coast before. George had somebody on the radio that said that he saw somebody turn into a reptilian, and when he described it, he said it started by the eyebrow. And I'm sitting in the back of this big rig, going up the 5 Freeway, and it occurred to me I didn't hallucinate. That doesn't happen. There are no pink elephants out there. He really did, you know. And, Art, my life has been so strange since that occurrence.
 
 [01:36:44] Art Bell:  
 I see. I'm sure it has.

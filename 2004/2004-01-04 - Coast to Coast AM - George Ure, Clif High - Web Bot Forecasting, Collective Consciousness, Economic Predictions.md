@@ -1256,7 +1256,7 @@ Okay, because see, it's not going to come back and say New York City, but we mig
 All right.
 
 [01:14:47] George Ure:  
-Yeah, and art, if I could, in the original web bot work, we did get some directional indicators. There were actually three that we put up on a map. One of them was an interesting cloud of geographical indicators that was moving over Las Vegas toward California, and that was in late June, which is interesting because that's about the time that the no-goodniks were off partying
+Yeah, and, Art, if I could, in the original web bot work, we did get some directional indicators. There were actually three that we put up on a map. One of them was an interesting cloud of geographical indicators that was moving over Las Vegas toward California, and that was in late June, which is interesting because that's about the time that the no-goodniks were off partying
 
 [01:15:19] Art Bell:  
 In Las Vegas.

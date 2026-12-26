@@ -281,7 +281,7 @@ Then there were probably other pieces out there, and I've got a lab all ready to
 Ah, Stanton, I will do that. I want to stop you for a second, though, and I want to ask you about. You're well aware now; it's been a couple of years or a year and a half of this bismuth magnesium stuff that I have.
 
 [00:57:23] Stanton Friedman:  
-Yeah, you know, I'm truly fascinated by that art. I mean, the aluminum stuff. Well, yeah, forget that. Yeah, and I'm intrigued all the pieces. As you remember, the original letter from the source of that sounded like science fiction. You remember some of the details on that?
+Yeah, you know, I'm truly fascinated by that, Art. I mean, the aluminum stuff. Well, yeah, forget that. Yeah, and I'm intrigued all the pieces. As you remember, the original letter from the source of that sounded like science fiction. You remember some of the details on that?
 
 [00:57:42] Art Bell:  
 Of course, but Linda went through. Oh I mean, every machination you can imagine in getting these pieces tested, and we still are at a point where nobody knows what they are, what it's for. Nobody can duplicate it, and I'll tell you what, Stanton. If we can get together physically, I will arrange for you to have a piece.

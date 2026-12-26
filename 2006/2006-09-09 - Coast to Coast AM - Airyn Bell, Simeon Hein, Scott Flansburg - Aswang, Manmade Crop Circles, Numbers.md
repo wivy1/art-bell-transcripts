@@ -1306,7 +1306,7 @@ Predestination or coincidence, but -
 All right. Bottom of the hour. Scott Flansburg is my guest. We have one more segment to go from Manila in the Philippines. I'm Art Bell. No question about it. The man has a gift. Scott Flansburg is my guest. He's the human calculator, and we're talking, well, about numbers. You're welcome to join us. I'm Art Bell, and this is Coast to Coast AM. Dave from Louisville, Kentucky, Fast Blasts me that, "Hey, I just heard a police siren over Art's mic." No, actually, you didn't. You heard police siren over Scott's telephone, probably coming after him for some numbers violations. Scott,
 
 [02:19:09] Scott Flansburg:  
-I'm at a hotel in downtown Minneapolis, and I have all the windows open because it's like 60 degrees Art, and I live in Phoenix. We haven't seen 60 degrees in five months, so I'm just trying to take it in. And you know, sure enough, something happened down here.
+I'm at a hotel in downtown Minneapolis, and I have all the windows open because it's like 60 degrees, Art, and I live in Phoenix. We haven't seen 60 degrees in five months, so I'm just trying to take it in. And you know, sure enough, something happened down here.
 
 [02:19:25] Art Bell:  
 Okay, Wildcard line, Wildcard line. I think it's from West Virginia. You're on the air.

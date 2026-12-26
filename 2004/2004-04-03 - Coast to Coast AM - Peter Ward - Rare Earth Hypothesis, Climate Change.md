@@ -378,7 +378,7 @@ Well, I'm even curious why we have 12 months. It would be much more logical, act
 Well, yeah, but I mean, do you see any reason why we should have to do this?
 
 [00:49:07] Peter Ward:  
-No, but it's one of those things imposed upon us, and Art, you and I both know there's no way we can get out of this one.
+No, but it's one of those things imposed upon us, and, Art, you and I both know there's no way we can get out of this one.
 
 [00:49:14] Art Bell:  
 I was actually suggesting civil disobedience. You know, just spring forward and stay the hell there. You know, forget about going back altogether. Just civilly, anyway. That'll never happen. So yeah, I know. I'm already setting the clocks. I hate this. Welcome to the program.

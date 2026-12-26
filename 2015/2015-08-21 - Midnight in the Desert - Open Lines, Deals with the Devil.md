@@ -760,7 +760,7 @@ Sure. And I was just curious. I've always been a real big fan of Neil deGrasse T
 Yes? I have plans. Yes, but you know, I can't tell you when. But yes, he's coming.
 
 [00:40:31] Caller 9 (Matt):  
-Well, sure. Great to have you back on Art, and thanks for taking my call.
+Well, sure. Great to have you back on, Art, and thanks for taking my call.
 
 [00:40:35] Art Bell:  
 Right, thank you for making it. And again, if you have made a deal with the devil, then and while I appreciate your well wishes and everything, this is only if you made a deal with the devil. Otherwise, do not call this number. I mean, who knows? Think of it this way: the devil might be out there right now, and if he is, and he knows you're trying to call that line, he might assume you're a candidate for a deal, trying to put you off a little bit. So, if you made a deal with the devil, it's area code 575-208-7787 special number 575-208-7787, but only if you made a deal with the devil. That's all.

@@ -1917,7 +1917,7 @@ Well, I can say the conjecture is that he was one of our own. He was a graduate 
 Can you say anything about the motivation of the person who sent out this poisonous terrorism? Why?
 
 [02:38:16] Edward A. Dames:  
-Yeah, we actually did a profile, a study, a psychological profile of this guy. He there was he was resentful, resentful the fact that he that he was. There's a lot to this art. I really don't want to go into the profile, but it's the profile of a typical disgruntled employee. It's sort of like going postal using another mechanism.
+Yeah, we actually did a profile, a study, a psychological profile of this guy. He there was he was resentful, resentful the fact that he that he was. There's a lot to this, Art. I really don't want to go into the profile, but it's the profile of a typical disgruntled employee. It's sort of like going postal using another mechanism.
 
 [02:38:42] Art Bell:  
 Is it like the occasional bad seed fireman that sets a fire?
