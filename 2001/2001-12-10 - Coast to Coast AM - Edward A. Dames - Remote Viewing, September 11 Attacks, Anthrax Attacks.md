@@ -2084,10 +2084,22 @@ Hi.
 Hi.
 
 [03:49:10] Caller 16:  
-I'd like to thank Major Dames for keeping us appraised of the target. Do the wild thing at 775-727-1295. I'm sure for many others listed. Well, as you know, it was diverted from that. Thank God and thank Major Dames.
+I'd like to thank Major Dames for keeping us appraised of the target.
+
+[03:49:16] Unknown Speaker 1 (recording):  
+Do the wild thing at 775-727-1295.
+
+[03:49:21] Caller 16:  
+I'm sure for many others listeners.
+
+[03:49:23] Art Bell:  
+Well, as, as you know, it was diverted from that for now.
+
+[03:49:26] Caller 16:  
+Yeah, thank God and thank Major Dames.
 
 [03:49:27] Art Bell:  
-Thank God is right.
+Yeah, thank- thank God is right.
 
 [03:49:28] Caller 16:  
 And do you foresee any immediate other targets for the terrorists before the end of the year or early?

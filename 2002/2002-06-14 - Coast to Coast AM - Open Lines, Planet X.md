@@ -650,7 +650,13 @@ Huh. Yeah. Exactly. I got it. That's my philosophy on that. Some would say that 
 And and getting a little metaphysical, I was wondering if a global consciousness might be the one thing that could save us.
 
 [00:58:19] Art Bell:  
-Maybe push away Planet X. You know, a mass consciousness experiment to top them all and just push on Planet X until it finally begins to change orbit, and saves Earth. Well, there's a scenario for you. How about that? First, first time callers, area code 775-727-1222. John, I'm going to have to bleep you out. You're only allowed to give your first name on the air. So, let us begin anew. Your first name is?
+Maybe push away Planet X. You know, a mass consciousness experiment to top them all and just push on Planet X until it finally begins to change orbit, and saves Earth. Well, there's a scenario for you. How about that? First-
+
+[00:58:38] Unknown Speaker 2 (recording):  
+First-time callers, area code 775-727-1222.
+
+[00:58:43] Art Bell:  
+John, I'm going to have to bleep you out. You're only allowed to give your first name on the air. So, let us begin anew. Your first name is?
 
 [00:58:52] Caller 11 (John):  
 John.
@@ -758,10 +764,19 @@ Oh, okay, Bill. Yeah, that's right. Click click.
 Uh huh.
 
 [01:01:24] Art Bell:  
-And in would go Bill. And knock knock. Who's there? Art Bell. Well, you're dead.
+And in would go Bill.
 
-[01:02:15] Unknown Speaker 2:  
-Gotta
+[01:01:26] Caller 11 (John):  
+And-
+
+[01:01:26] Art Bell:  
+Knock knock. Who's there? Art Bell.
+
+[01:01:30] Caller 11 (John):  
+Well-
+
+[01:01:30] Art Bell:  
+You- you're dead.
 
 [01:02:44] Art Bell:  
 You gotta listen to the words here. What a fool believes, and then there's the wise man. I wonder which one we're talking about when we talk about Planet X.

@@ -2481,7 +2481,13 @@ Do the wild thing. It's 702-727-1295.
 Well, I have the tape. I have it in my possession.
 
 [02:12:49] Bruce Rux:  
-Well, whether the driver actually did it or not, the driver shooting the president on television.
+Well, whether the driver actually did it or not,
+
+[02:12:50] Caller 19:  
+Clearly see the driver shooting President-
+
+[02:12:52] Bruce Rux:  
+Cooper did not see it on television.
 
 [02:12:53] Art Bell:  
 All right, we're going back and arguing an old argument that is so tired and so limp at this point that I don't feel like rearguing it. Wildcard line, you're on the air with Bruce Rux. Hi.
