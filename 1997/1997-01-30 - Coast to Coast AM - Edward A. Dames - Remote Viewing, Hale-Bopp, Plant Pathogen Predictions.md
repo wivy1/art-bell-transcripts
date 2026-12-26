@@ -194,10 +194,10 @@ Turned off.
 It was actually irradiated purposely. We have not established the bandwidth and the parameters of the radiation yet.
 
 [00:27:53] Art Bell:  
-Well, one one thing that I have not understood there there is a theory that there was a solar radiation killed it. That's one theory. This
+Well, one one thing that I have not understood there there is a theory that there was a solar radiation killed it. That's one theory.
 
 [00:28:04] Ed Dames:  
-Was a type of we know it was a type of radiation, but we don't know. We have not established a frequency bandwidth.
+No, this was a type of- we know it was a type of radiation, but we don't know. We have not established a frequency bandwidth.
 
 [00:28:10] Art Bell:  
 I understand. No, what I was about to say, Ed, was that if it was solar radiation, it should have affected a lot more than just one satellite.
@@ -221,10 +221,10 @@ Ordinarily we wouldn't, but in this case I think we will. It's a very good. The 
 Accept the results.
 
 [00:30:03] Ed Dames:  
-Accept the results, and of course we'll stand by the results. And if the person is dead, then we're going to locate the body and the conditions under which he died. You
+Accept the results, and of course we'll stand by the results. And if the person is dead, then we're going to locate the body and the conditions under which he died.
 
 [00:30:14] Art Bell:  
-Can locate the body.
+You can locate the body?
 
 [00:30:16] Ed Dames:  
 Yes, and if the person is alive, then we'll locate the present position of the person. Now, are are we are we going to ruffle the feathers of I don't know this man? Are we going? Does he want to disappear? Are we doing something that we shouldn't be doing here?
@@ -640,13 +640,19 @@ An engineered plant pathogen. Mm-hmm. And that plant pathogen will strike down, 
 It will kill everything.
 
 [01:08:39] Ed Dames:  
-All breathe everything that's green, all the plants, including the food. So people will have nothing to eat, and these are airborne pathogens, so they'll spread to all the continents very quickly. And that means lots of green things will disappear. There will be no food for cattle. There will be no food for milk cows. You'll have massive starvation in Africa and other third world countries, and I mean massive. It is very grim. Then the green things in the forest will begin to die, and all of the food that we eat will go away. We'll turn, of course, to the oceans, and we'll fish the oceans out. And we're. I'm going to give you some timelines on this too.
+All breathe everything that's green, all the plants, including the food. So people will have nothing to eat, and these are airborne pathogens, so they'll spread to all the continents very quickly. And that means lots of green things will disappear. There will be no food for cattle. There will be no food for milk cows. You'll have massive starvation in Africa and other third world countries, and I mean massive. It is very grim. Then the green things in the forest will begin to die, and all of the food that we eat will go away. We'll turn, of course, to the oceans, and we'll fish the oceans out. And we're. I'm going to give you some timelines
+
+[01:09:19] Art Bell:  
+Hmm.
+
+[01:09:19] Ed Dames:  
+On this too.
 
 [01:09:20] Art Bell:  
-Timelines, yes. I'm
+Timelines, yes.
 
 [01:09:21] Ed Dames:  
-Going to give you some timelines too, but I just want to let you know that in terms of we're very anthropocentric creatures. We think that we're the center of the universe, but if you back up for a moment and let's assume that the Earth were important to somebody or something.
+I'm going to give you some timelines too, but I just want to let you know that in terms of we're very anthropocentric creatures. We think that we're the center of the universe, but if you back up for a moment and let's assume that the Earth were important to somebody or something.
 
 [01:09:41] Art Bell:  
 Yes.
@@ -703,10 +709,10 @@ That's right.
 For a while and then you replant it. Well, in this case, I think that it's not just that analogy. I think in this case, the Earth is hurting. The we there are some something on the surface of the Earth. Again, I'm still speculating. That's like a cancer, And it's like the cells have have grown out of control, and the Earth needs some help for a disease that it didn't have enough information immunologically to handle. And I think the help is on its way.
 
 [01:13:05] Art Bell:  
-Well, I
+Well, help is on its way.
 
 [01:13:06] Ed Dames:  
-Did an interesting thing as a remote viewer. You know, I've mentioned before to you that I never, I've never looked at my death. I really don't want to do that, actually. But I've walked a fine line and stood right there at the edge, dimensionally speaking, where where death was right behind me, and I looked back so I could assess my life from that perspective in time, from the end of my life, to see if there's anything I'd like to do differently now, so to speak.
+I did an interesting thing as a remote viewer. You know, I've mentioned before to you that I never, I've never looked at my death. I really don't want to do that, actually. But I've walked a fine line and stood right there at the edge, dimensionally speaking, where where death was right behind me, and I looked back so I could assess my life from that perspective in time, from the end of my life, to see if there's anything I'd like to do differently now, so to speak.
 
 [01:13:33] Art Bell:  
 Sure.
@@ -808,10 +814,10 @@ How much confidence do you have in this?
 In the economic collapse and in the pathogen, a hundred percent. Or I wouldn't be talking about it on the show.
 
 [01:18:58] Art Bell:  
-Boy, I didn't have a hint this one was coming, folks. We'll
+Boy, I didn't have a hint this one was coming, folks.
 
 [01:19:02] Ed Dames:  
-Have more information about the pathogen itself. We don't expect it. We we we do expect it to cut a swath across equatorial Africa first, and start there.
+We'll have more information about the pathogen itself. We don't expect it- we we we do expect it to cut a swath across equatorial Africa first, and start there.
 
 [01:19:13] Art Bell:  
 But it's airborne, so it'll be everywhere.
@@ -1195,10 +1201,16 @@ Oh, okay. And future earth changes. That's a good question.
 We haven't turned our attention to that. Remote viewing is a lot of work, as you might know, and projects take some time. For instance, just finding this Mr. Kramer will take us a week to get to guarantee his location, and we can't look at everything. We haven't we we've and we haven't looked at the New Madrid fault area specifically. So I don't have any information on that, nor do I have any information on volcanism in general. Just predominantly other areas of geophysics, weather in particular, and the ozone layer. We haven't looked at volcanism. But when people are trained, they can do that themselves.
 
 [01:54:23] Art Bell:  
-May I ask how you stumbled into this? And was it a slowly growing conviction that you you know were correct about this? No, I'll
+May I ask how you stumbled into this? And was it a slowly growing conviction that you you know were correct about this?
 
 [01:54:33] Ed Dames:  
-Tell you how it happened. A lot of times in training, we look at what we do for our trainees are what we call an optimum personal trajectory. We look at where they should be in life as opposed to where they're going, sort of a sidetrack that can fulfill, make them happier, and lots of recently in the last year or so, many of the so-called optimum trajectories and in advanced courses we teach people how to do this in the tape modules, people are were standing around in places planting plants and living in environments all that were fairly much homogeneous in terms of protection, and they all the optimum trajectories were beginning to look the same, and we were wondering what was going on, and it was that the optimum trajectory is simply if you want to be happy you have to be alive, and these were steps that people were taking in the future to stay alive, and all these trajectories, these personal futures were looking the same, and that's how we started to think, uh-oh, what's going on here in the world? And that's how we stumbled across it.
+No, I'll tell you how it happened.
+
+[01:54:35] Art Bell:  
+All right.
+
+[01:54:35] Ed Dames:  
+A lot of times in training, we look at- what we do for our trainees are what we call an optimum personal trajectory. We look at where they should be in life as opposed to where they're going, sort of a sidetrack that can fulfill, make them happier, and lots of recently in the last year or so, many of the so-called optimum trajectories and in advanced courses we teach people how to do this in the tape modules, people are were standing around in places planting plants and living in environments all that were fairly much homogeneous in terms of protection, and they all the optimum trajectories were beginning to look the same, and we were wondering what was going on, and it was that the optimum trajectory is simply if you want to be happy you have to be alive, and these were steps that people were taking in the future to stay alive, and all these trajectories, these personal futures were looking the same, and that's how we started to think, uh-oh, what's going on here in the world? And that's how we stumbled across it.
 
 [01:55:41] Art Bell:  
 Well, here's a tough question for you. This is for the other 85%, Ed. What's your view of the afterlife?
@@ -1303,7 +1315,7 @@ It would appear to be.
 So, so there really must be that must be the soul. What they call in that article the soul substance.
 
 [02:01:18] Ed Dames:  
-I can't confirm the the study article. I can just tell you that when when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our bandwidth limited in terms of our vision. It's the part that we see that extends into our our vision band.
+I can't confirm the the study article. I can just tell you that when when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our our vision band.
 
 [02:01:44] Art Bell:  
 An angel, another word. Yes, that's word we're using. An entity that is not nor has
@@ -1936,10 +1948,10 @@ The workers that go to work in those plants there are very low salary, and somet
 Yes, I know.
 
 [02:33:54] Ed Dames:  
-The Navy dumps old reactor cores in the Salmon River. The Lost River sinks, and the Lost River sinks. The plumes of radioactivity seep down into the Salmon River, so the Salmon River has become hot since oh since 1950. The Salmon River flows into the Columbia. The Columbia flows past Hanford. So if you're a child growing up along the Columbia River, you might expect some thyroid problems. Let me tell
+The Navy dumps old reactor cores in the Salmon River. The Lost River sinks, and the Lost River sinks. The plumes of radioactivity seep down into the Salmon River, so the Salmon River has become hot since oh since 1950. The Salmon River flows into the Columbia. The Columbia flows past Hanford. So if you're a child growing up along the Columbia River, you might expect some thyroid problems. So take a lot of antioxidants.
 
 [02:34:24] Art Bell:  
-You, anybody who really does study what's going on with the environment right now? Really, even a shallow look and doesn't end up angry, red faced, angry is not paying attention. First time caller line, you're on the air with Ed Dames. Hi.
+Let me tell you, Ed, any- anybody who really does study what's going on with the environment right now? Really, even a shallow look and doesn't end up angry, red faced, angry is not paying attention. First time caller line, you're on the air with Ed Dames. Hi.
 
 [02:34:41] Caller 14 (Bill):  
 Hi, I'm Bill from Washington State, and I live on the Columbia River. So great. I got a question. What's the difference between remote viewing and OBE or astral projection?
@@ -1951,10 +1963,10 @@ All right. Good. I'm glad you asked, Ed.
 Well, we used in the early days of the military team, we attempted to use astral projection or out of body acquisition of information. Remote viewing, technical remote viewing, specifically, we use our minds, we use our our unconscious mind, and we plug into a target as it exists as a pattern of information in sort of a collective unconscious or a global mind. Astral travel is something else. There's a there, and I really don't know what it is. When it happens to you, it's very different. Although I cannot define it, one one experiences it's very different than remote viewing. You really do perceive as if your body is at the site, while in techno remote viewing you always know that it's just your mind. One takes the idea of their body to the site in techno remote viewing, but in astral travel you really feel like you're there. Other than that, I because I'm not familiar enough with it, I can't I can't I can't give you any further descriptions.
 
 [02:36:06] Art Bell:  
-Ed, as you know, over the years, and we've talked about this many times. You know, I've talked about the quickening. It's just a general observation of a non-remote viewer, me, a talk show host who listens to the news every day. Some might argue overexposed to it, but I really do see events accelerating without question in every category: geophysical, political, economic, social. Every single category, events are definitely quickening toward something. It's
+Ed, as you know, over the years, and we've talked about this many times. You know, I've talked about the quickening. It's just a general observation of a non-remote viewer, me, a talk show host who listens to the news every day. Some might argue overexposed to it, but I really do see events accelerating without question in every category: geophysical, political, economic, social. Every single category, events are definitely quickening toward something.
 
 [02:36:37] Ed Dames:  
-Just millennial madness, Art.
+It's just millennial madness, Art.
 
 [02:36:41] Art Bell:  
 No, it's not. No, there's something very real going on, and a lot of people know it, but they don't. They don't know the specifics of it, and that's what remote viewing you're saying.
@@ -2080,16 +2092,16 @@ Holy smokes!
 Yeah, yeah.
 
 [02:46:06] Art Bell:  
-Was that repeated in the three o'clock hour? See,
+Was that repeated in the three o'clock hour?
 
 [02:46:09] Caller 17:  
-I've been on hold. You know, I've been. I have. I didn't listen to the three o'clock hour.
+See, I've been on hold. You know, I've been. I have. I didn't listen to the three o'clock hour.
 
 [02:46:14] Art Bell:  
-All right. We'll try and get some confirmation from others in the audience. Yeah, it would
+All right. We'll try and get some confirmation from others in the audience on this.
 
 [02:46:18] Caller 17:  
-Be interesting. I mean, that is.
+Yeah, it would be interesting. I mean, that is-
 
 [02:46:20] Art Bell:  
 Where was it in the newscast?
@@ -2101,10 +2113,16 @@ It was in the first of the newscast. They have the regular CBS News.
 Yes.
 
 [02:46:27] Caller 17:  
-And then they have the local KFMB news following that, and it was during the local section.
+And then they have the local KFMB news following that,
 
 [02:46:31] Art Bell:  
-Right. Okay.
+Right.
+
+[02:46:31] Caller 17:  
+And it was during the local section.
+
+[02:46:33] Art Bell:  
+Okay.
 
 [02:46:34] Caller 17:  
 But they specifically said JPL.
@@ -2179,19 +2197,19 @@ I have a question. You know about MRSA?
 About what?
 
 [02:49:12] Caller 19 (Jolene):  
-MRSA. What
+MRSA.
 
 [02:49:14] Art Bell:  
-Is that?
+What is that?
 
 [02:49:15] Caller 19 (Jolene):  
 It's micro-resistant staphylococcus.
 
 [02:49:21] Art Bell:  
-Okay. What? It's
+Okay. What-
 
 [02:49:23] Caller 19 (Jolene):  
-A pathogenic disease that is not treatable.
+It's a pathogenic disease that is not treatable.
 
 [02:49:30] Art Bell:  
 I'm sorry I'm not a physician I'm not familiar with it.
@@ -2443,19 +2461,31 @@ Yeah.
 Is not a ship at all. It is it is a it is a projection from a very deep part of from a very distant part of our galaxy. It is a projection through space time. It's an opening through space time, a twisted, contorted opening that people call a vehicle, and yet it's as much a vehicle as a spotlight shining on the clouds. Is it alien induced? You bet. On the other side is a very strange set of creatures. So this is the kind of things you run into, and you have to put it into context. Each frame, each different event has its own contextual information.
 
 [03:09:05] Caller 25:  
-Well, on the next time you're on art show, can you get up a artistic rendition of the inside of an alien that you've remotely viewed?
+Well, on the next time you're on Art's show, can you get up a artistic rendition of the inside of an alien that you've remotely viewed?
 
 [03:09:14] Ed Dames:  
-I think that that would be doable. How
+I think that that would be doable. How about the-
 
-[03:09:17] Caller 25:  
-About
+[03:09:18] Caller 25:  
+Oh, that'd be great.
 
-[03:09:18] Ed Dames:  
-The how about the gray? I think the greys would do well if they marketed the gray diet. That would be the best diet plan I can think of. Okay,
+[03:09:19] Ed Dames:  
+How about a gray?
 
-[03:09:26] Caller 25:  
-Thank you, Art. Thank you, Ed.
+[03:09:20] Caller 25:  
+That would be great.
+
+[03:09:20] Ed Dames:  
+I think the greys would do well if they marketed the gray diet. That would be the best diet plan I can think of.
+
+[03:09:25] Caller 25:  
+Okay, thank you, Art,
+
+[03:09:26] Art Bell:  
+All right.
+
+[03:09:27] Caller 25:  
+And thank you, Ed.
 
 [03:09:27] Art Bell:  
 All right, thank you.

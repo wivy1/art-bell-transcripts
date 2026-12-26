@@ -22,10 +22,10 @@ Hi, Art. I have a possible solution to your cat problem in your radio room.
 There is no solution.
 
 [00:12:08] Caller 1:  
-Well, but let's
+Well-
 
 [00:12:09] Art Bell:  
-Hear it.
+But let's hear it.
 
 [00:12:09] Caller 1:  
 I read a couple of articles where people have built shelf ledges around the upper part of their room because cats love sitting up high where it's warmer.
@@ -592,52 +592,76 @@ No, what this one though?
 No, no. This is a continuation.
 
 [00:35:33] Art Bell:  
-You forget.
+Uh-
 
 [00:35:34] Caller 8 (Robert):  
-You forget. There's a beginning, a middle, and an end.
+You forget, you forget. There's a beginning,
+
+[00:35:36] Art Bell:  
+No, no, no.
+
+[00:35:36] Caller 8 (Robert):  
+A middle, and an end.
 
 [00:35:37] Art Bell:  
-Oh
+No.
 
 [00:35:38] Caller 8 (Robert):  
-Yeah. No, you
+Oh, yeah, Art.
 
 [00:35:38] Art Bell:  
-Can't sell that one here. Come on, you can't sell that. At
+No, you can't sell that one here.
+
+[00:35:40] Caller 8 (Robert):  
+Art, the facts.
+
+[00:35:40] Art Bell:  
+Come on, you can't sell that.
 
 [00:35:41] Caller 8 (Robert):  
-The
+Art, the facts. Facts.
 
 [00:35:42] Art Bell:  
-Facts. Give me a break. Come on. We declared victory and we left.
+Give me a break. Come on. We-
+
+[00:35:43] Caller 8 (Robert):  
+No, no, Art.
+
+[00:35:44] Art Bell:  
+We declared victory and we left.
 
 [00:35:45] Caller 8 (Robert):  
-Ah, ah. The facts.
+Art, Art, the facts. What are the facts?
 
 [00:35:47] Art Bell:  
-What the facts? Sir, the facts are we left.
+Sir, the facts are we left.
 
 [00:35:49] Caller 8 (Robert):  
-No, no.
+No, no. We didn't leave.
 
 [00:35:49] Art Bell:  
-War was over. No, no. The
+War was over. We left.
 
 [00:35:51] Caller 8 (Robert):  
-United Nations.
+No- no, the United Nations.
 
 [00:35:52] Art Bell:  
-Oh
+Um-
 
 [00:35:53] Caller 8 (Robert):  
-Yeah. Remember them.
+Oh, yeah. Remember them?
 
 [00:35:54] Art Bell:  
-Okay. All right. Let's talk about the United Nations. Do you like them? Let's talk about them.
+Okay. All right. Let's talk about the United Nations. Do you like them?
+
+[00:35:57] Caller 8 (Robert):  
+No, no.
+
+[00:35:57] Art Bell:  
+Let's talk about them.
 
 [00:35:58] Caller 8 (Robert):  
-Let's talk about them. Go in.
+Let's talk about them. Go ahead.
 
 [00:35:59] Art Bell:  
 All right. Now the weapons of mass destruction.
@@ -1981,19 +2005,28 @@ I probably could not have done the job because I think I could only really do th
 Very interesting.
 
 [02:07:25] Nick Pope:  
-And with great reluctance, because of course it was a fantastic job. I think if I'd have seen something, I would have had to have placed an official report on the record.
+And with great reluctance, because of course it was a fantastic job. I think if I'd have seen something, I would have had to have placed an official report
+
+[02:07:34] Art Bell:  
+Yes.
+
+[02:07:35] Nick Pope:  
+On the record.
 
 [02:07:35] Art Bell:  
 Oh, absolutely.
 
 [02:07:36] Nick Pope:  
-To ask one of my colleagues to investigate, and then I think I would have had to have asked for a transfer to other duties.
-
-[02:07:44] Art Bell:  
-Well, it
+To- and ask one of my colleagues to investigate, and then I think I would have had to have asked for a transfer to other duties.
 
 [02:07:44] Nick Pope:  
-Was. I think that would have been compromised.
+Because-
+
+[02:07:44] Art Bell:  
+Well, it was not very-
+
+[02:07:45] Nick Pope:  
+I think I would have been compromised.
 
 [02:07:46] Art Bell:  
 It was not very many years, Nick. You know, after I started doing this kind of program, that I had my sighting, and I struggled terribly with whether or not to make it public. And then when I finally did, I dragged my poor wife in front of the microphone as well and made her confirm everything that I was saying. But I, prior to that, I struggled with it terribly because I discussed this kind of subject matter, and I wasn't sure what it would do to me.

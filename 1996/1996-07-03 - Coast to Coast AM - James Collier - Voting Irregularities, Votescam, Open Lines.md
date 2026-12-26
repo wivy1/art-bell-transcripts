@@ -544,10 +544,10 @@ Right? Because that's stability. If you see the the corporate America, local, st
 Well, you don't need that kind of guy in power, or somebody who says I'm going to do an audit and find out how all you crooks ahead of us have been stealing.
 
 [00:36:19] Art Bell:  
-You
+Mm-hmm.
 
 [00:36:20] James Collier:  
-Don't need that guy in power, and so that's been going on in this country for so long that to get anybody honest in government now and let them do all that would just blow this country wide open. Which someday it's going to happen.
+You don't need that guy in power, and so that's been going on in this country for so long that to get anybody honest in government now and let them do all that would just blow this country wide open. Which someday it's going to happen.
 
 [00:36:38] Art Bell:  
 So, well, the implication of what you're suggesting is that both parties, on behalf of their incumbents, are doing this on a regular basis.
@@ -698,13 +698,13 @@ And in the book, I describe it down to every scene, including the dialogue. So, 
 
 And then we went to Cincinnati. We got brought into there by Jim Condit, who you should have on your show too. He he's been doing. He's another investigator like myself, and has done some great work. And we videotaped the League of Women Voters there using tweezers to tweeze out a slate of candidates under threat of arrest. We were there, and we get brought that to the TV station, Channel Nine, the next day, and they ran it. And we went on WCKY radio, the Jan Mickelson show, the next day. And Jan's now on WHO in Des Moines, that big fifty thousand watt. So people can call him and say, " Hey, is it true?" Anyway, he challenged the election supervisor, Alvera Radford, been there twenty years to deny it, and instead she resigned. And then Cincinnati Enquirer didn't write a word.
 
-So and we've gone around the country, but now I'm telling people to go do it themselves. That's why I say get the book because it's like a blueprint of what because everyone said, well, what can we do? I don't want people to despair. What I'm telling people, and I'm now speaking everywhere I can get where people will bring me across this country now, that yes, you can solve this problem, and we can turn America back into what we thought it was anyway. Norman Rockwell was America,
+So and we've gone around the country, but now I'm telling people to go do it themselves. That's why I say get the book because it's like a blueprint of what because everyone said, well, what can we do? I don't want people to despair. What I'm telling people, and I'm now speaking everywhere I can get where people will bring me across this country now, that yes, you can solve this problem, and we can turn America back into what we thought it was anyway. Norman Rockwell was America.
 
 [00:46:25] Art Bell:  
-And
+Mm-hmm.
 
 [00:46:25] James Collier:  
-Get rid of all this because all the problems that we're facing and all the civil rights that we're losing-that people listening to this station, I'm sure, know about-all come from people put into power who are voting our rights away.
+And get rid of all this because all the problems that we're facing and all the civil rights that we're losing-that people listening to this station, I'm sure, know about-all come from people put into power who are voting our rights away.
 
 [00:46:41] Art Bell:  
 We
@@ -719,10 +719,10 @@ Should Bob Dole be the presumptive nominee right now?
 How do you mean that?
 
 [00:46:50] Art Bell:  
-Straight on. Should
+Straight on.
 
 [00:46:52] James Collier:  
-He be in?
+Should he be in- I don't know.
 
 [00:46:53] Art Bell:  
 Should he be the presumptive nominee? In other words, from your perspective, was it rigged?
@@ -792,13 +792,19 @@ And
 [00:51:31] James Collier:  
 Then when you call up the election supervisors in any county in Iowa, and you can do this, anybody listening, and say, " How'd you get the numbers?" They said, " Well, the media gave them to us, and that they whatever the media said is what got recorded, And that was NES, the network pool. Now Buchanan goes to New Hampshire, and we have a story in the book about how Bush rigged the New Hampshire primary to beat Dole in '88, and how Sununu was the beneficiary of that.
 
-Anyway, they run an ad in the New Hampshire newspaper, the Manchester paper, and if you go to Pat Buchanan's page on the internet, you'll see this ad that I'm talking about, and it says, " We've read Votescam." Now I didn't know they were going to do that. They said, " We've read Votescam, and we know you rig elections. Don't do it this time." Full page, and so Buchanan wins. Now the media the next day says it's the last one Pat's ever going to win. You know the moment the momentum in '88 carried the wimp Bush all the way. He loses his wimp status and goes all the way on momentum. But Buchanan's the first guy who has no momentum after winning, so they cream him on all the the Super Tuesdays after that across the country, every primary, and 51% and 62% schematically across the country. And that's another thing to watch for in these elections. You'll see at seven oh one when Brokaw, Rather and Jennings come on and give you the numbers based on a phony exit poll in the East. Those numbers will not change all night. Anyway,
+Anyway, they run an ad in the New Hampshire newspaper, the Manchester paper, and if you go to Pat Buchanan's page on the internet, you'll see this ad that I'm talking about, and it says, " We've read Votescam." Now I didn't know they were going to do that. They said, " We've read Votescam, and we know you rig elections. Don't do it this time." Full page, and so Buchanan wins. Now the media the next day says it's the last one Pat's ever going to win. You know the moment the momentum in '88 carried the wimp Bush all the way. He loses his wimp status and goes all the way on momentum. But Buchanan's the first guy who has no momentum after winning, so they cream him on all the the Super Tuesdays after that across the country, every primary, and 51% and 62% schematically across the country. And that's another thing to watch for in these elections. You'll see at seven oh one when Brokaw, Rather and Jennings come on and give you the numbers based on a phony exit poll in the East. Those numbers will not change all night.
+
+[00:53:12] Art Bell:  
+Mm-hmm.
+
+[00:53:13] James Collier:  
+Anyway-
 
 [00:53:14] Art Bell:  
-It is true. They do seem to stay roughly the
+It is true. They do seem to stay roughly the same.
 
 [00:53:17] James Collier:  
-Same. Yes, everywhere, local elections too, and that's an indication right there of a fraud. Now we go to Arizona. Buchanan, according to the networks, wins, and they have to come on the air the next day and say that for the first time, our exit polls didn't work. Forbes wins.
+Yes, everywhere, local elections too, and that's an indication right there of a fraud. Now we go to Arizona. Buchanan, according to the networks, wins, and they have to come on the air the next day and say that for the first time, our exit polls didn't work. Forbes wins.
 
 [00:53:32] Art Bell:  
 I recall.
@@ -1168,19 +1174,31 @@ All right, thank you, sir. Wildcard line, you're on the air with James Collier. 
 Hello. Hi. Earlier in the interview, you talked about Pat Buchanan and said that you was going to come back to him later.
 
 [01:11:39] Art Bell:  
-Yeah, where are you, sir? St. Louis. St. Louis. All right. Yeah,
+Yeah, where are you, sir?
+
+[01:11:41] Caller 6:  
+St. Louis.
+
+[01:11:41] Art Bell:  
+St. Louis. All right.
 
 [01:11:43] James Collier:  
-Missouri was the only state that had the media did not report on Missouri's primary. Why? Who won that primary in Missouri? That's
+Yeah, Missouri was the only state that had the media did not report on Missouri's primary.
+
+[01:11:49] Caller 6:  
+Right.
+
+[01:11:49] James Collier:  
+Why? Who won that primary in Missouri?
 
 [01:11:51] Art Bell:  
-True. They didn't.
+That's true. They didn't.
 
 [01:11:52] James Collier:  
-Who won that primary? So the
+Who won that primary, sir?
 
 [01:11:53] Caller 6:  
-Caucus level was won by Buchanan.
+The caucus level was won by Buchanan.
 
 [01:11:56] James Collier:  
 Right.
@@ -1279,10 +1297,10 @@ Hi. You have an interesting program tonight.
 That's good. Where are you?
 
 [01:14:55] Caller 8:  
-I'm in
+I'm in Texas.
 
 [01:14:56] Art Bell:  
-Texas. Texas. All right.
+Texas. All right.
 
 [01:14:57] Caller 8:  
 I'm a precinct chairman here in Mitchell County, precinct Four.
@@ -1294,16 +1312,28 @@ Uh huh.
 And I don't know where these guys get their idea, but they are. Well, I don't want to say they're. Well, let's just say they're completely wrong.
 
 [01:15:08] James Collier:  
-What kind of? I have
+What kind of equipment-
 
 [01:15:09] Caller 8:  
-Worked the election here in Mitchell County since 1982.
+I have worked the election here in Mitchell County since 1982.
 
 [01:15:13] James Collier:  
-What kind of equipment do you vote on? Permie. What kind of equipment do you vote on?
+What kind of equipment do you vote on?
+
+[01:15:16] Caller 8:  
+Pardon me?
+
+[01:15:16] James Collier:  
+What kind of equipment do you vote on?
 
 [01:15:19] Caller 8:  
-It's a paper ballot. huh. We print out X number of ballots, and we. It's almost like money. We have to account for every single ballot.
+It's a paper ballot.
+
+[01:15:21] James Collier:  
+Uh-huh.
+
+[01:15:21] Caller 8:  
+We print out X number of ballots, and we. It's almost like money. We have to account for every single ballot.
 
 [01:15:30] James Collier:  
 Do you count it in the precinct?
@@ -1312,7 +1342,13 @@ Do you count it in the precinct?
 We count it there at the precinct.
 
 [01:15:34] James Collier:  
-How? By hand. Right into a computer.
+How?
+
+[01:15:36] Caller 8:  
+By hand.
+
+[01:15:36] James Collier:  
+Run it through a computer?
 
 [01:15:37] Caller 8:  
 By hand. It's a paper ballot, and you count it by hand.
@@ -1333,13 +1369,19 @@ The top is secured by a lock
 Right and then
 
 [01:15:52] Caller 8:  
-It's only opened by one person that's the election judge
+It's only opened by one person that's the election judge.
 
 [01:15:56] James Collier:  
-And
+Uh-huh.
 
 [01:15:57] Caller 8:  
-They count it by hand by three people three different times then it's turned into the county registrar who also counts it
+And they count it by hand by three people,
+
+[01:16:01] James Collier:  
+Uh-huh.
+
+[01:16:01] Caller 8:  
+Three different times, then it's turned into the county registrar who also counts it
 
 [01:16:07] James Collier:  
 And he recorded in the precinct on canvass sheets
@@ -1381,16 +1423,16 @@ All right, east of the Rockies, you're on the air with James Collier. Hi.
 Hi, Art Bell.
 
 [01:17:37] Art Bell:  
-Yes, where are you? Turn
+Yes, where are-
 
 [01:17:37] Caller 9:  
-On my radio.
+Let me turn down my radio.
 
 [01:17:38] Art Bell:  
-Ah, good. And also tell us where you are, please. I
+Ah, good. And also tell us where you are, please.
 
 [01:17:40] Caller 9:  
-Am in Houston.
+I am in Houston.
 
 [01:17:41] Art Bell:  
 Houston. All right.
@@ -1426,25 +1468,31 @@ What makes us think that this is not some liberal conspiracy to convince people 
 Well, did you hear all the other people calling you?
 
 [01:18:35] Caller 9:  
-Of course I did,
+Of course I did, but I thought- I mean, I've tried to get into this show, sir.
 
 [01:18:36] James Collier:  
-But I thought I mean I tried to get into the show. Do you think
+And you think that we all conspired to do- do you think it's all a conspiracy?
 
 [01:18:39] Caller 9:  
-It's all conspiracy? I have Tried
+I have tried to get into this show forever.
 
 [01:18:41] James Collier:  
-To get into the show for. I didn't know I was going to be on this show till today.
+I didn't know I was going to be on this show till today.
 
 [01:18:43] Caller 9:  
-Really? Well, I have tried to get into the show forever, and I find it rather unusual that people
+Really?
+
+[01:18:44] James Collier:  
+Yes.
+
+[01:18:44] Caller 9:  
+Well, I have tried to get into the show forever, and I find it rather unusual that people you know managed to get through.
 
 [01:18:48] James Collier:  
-You know managed to get through. I didn't know you were going to be on the show till a few hours ago, right? That's that's
+Well, Art, it's true, you- I didn't know I was going to be on the show till a few hours ago, right?
 
 [01:18:52] Art Bell:  
-Correct.
+That's- that's correct.
 
 [01:18:52] James Collier:  
 So I didn't conspire with anybody. It's all true, and if you read the book, you'll know it. I think you're doing yourself and people a disservice, ma'am, because reading is really an important thing to do. And if you read the book, Votescam: The Stealing of America, that I bothered to write, you would walk away sick to your stomach about what's going on in this country.
@@ -1480,25 +1528,46 @@ That's a fair challenge.
 I agree. I agree. I'm a teacher, and I seriously thought about you know what you were saying about you know them not letting people follow, and I was thinking, gee, maybe I can take my kids and just say, well, we want to see what the process looks like.
 
 [01:19:50] James Collier:  
-Please, if you do, I'm writing a second book. Call me at Victoria House Press in New York City. Well, if I do it,
+Please, if you do, I'm writing a second book. Call me at Victoria House Press in New York City.
 
-[01:19:55] Caller 9:  
-Yeah, I mean, I'm not sure if I can get away with it, but I
+[01:19:54] Caller 9:  
+Well, if I do it, I- yeah, I mean, I'm not sure if I can get away with it, but I would certainly try.
 
 [01:19:57] James Collier:  
-Would certainly try. But if you're not sure you can get away with it, that should make you sick to your stomach. Every part of the vote count in this country must be open and not secret. You're right. If you have to hide in America because you can't get away with it, already you're buying into my game.
+But if you're not sure you can get away with it, that should make you sick to your stomach. Every part of the vote count in this country must be open and not secret.
+
+[01:20:06] Caller 9:  
+You're right.
+
+[01:20:06] James Collier:  
+And if you have to hide in America because you can't get away with it, already you're buying into my game.
 
 [01:20:11] Caller 9:  
-I understand, and I think my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want to believe
+I understand, and I just-
+
+[01:20:12] James Collier:  
+All right.
+
+[01:20:13] Caller 9:  
+It's- I think my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want to believe that I don't have-
 
 [01:20:20] James Collier:  
-That I don't have. Especially in Houston, my dear. In Houston, you're going to find out it is true what I'm saying.
+Well, you're going to find out it's true. Especially in Houston, my dear.
+
+[01:20:22] Caller 9:  
+A say.
+
+[01:20:22] Art Bell:  
+All right.
+
+[01:20:22] James Collier:  
+In Houston, you're going to find out it is true what I'm saying.
 
 [01:20:25] Art Bell:  
-All right. Well, I'm kind of with that lady. I think I'm hesitant to buy into it. I'm loath to buy into it, James. I don't want to believe it. Where
+All right. Well, I'm kind of with that lady. I think I'm hesitant to buy into it. I'm loath to buy into it, James. I don't want to believe it.
 
 [01:20:34] James Collier:  
-Are you calling? Where are you talking from? What city?
+Well, where are you from? Where are you calling- Where are you talking from? What city?
 
 [01:20:37] Art Bell:  
 A little town called Pahrump, Nevada, west of Las Vegas.
@@ -1723,34 +1792,82 @@ How do they rig them?
 Yeah.
 
 [01:27:33] Caller 10:  
-Okay. We're going back a few years. I was in L.A. at the time. I'm working in the precinct, and when the precinct would close, I was showing how to do it, and we went through the ballots. As we counted them, we looked for ballots that were marked the way we didn't like. Make a few extra marks on them and invalidate them.
+Okay. We're going back a few years. I was in L.A. at the time. I'm working in the precinct, and when the precinct would close, I was shown how to do it, and we went through the ballots. As we counted them, we looked for ballots that were marked the way we didn't like. Make a few extra marks on them and invalidate them.
 
-[01:28:00] James Collier:  
-No invalidation, yes,
+[01:28:01] James Collier:  
+Oh, invalidation, yes.
 
 [01:28:02] Caller 10:  
 Invalidation. And another, the other big way.
 
 [01:28:05] Art Bell:  
-No, wait a minute. Wait a minute. Wait a minute. Wait a minute. Okay, you're saying you worked in L.A. You worked in an election. You took about you took ballots that that you didn't like and changed them. So you right you you were
+No, wait a minute. Wait a minute. Wait a minute. Wait a minute.
+
+[01:28:08] Caller 10:  
+Okay.
+
+[01:28:08] Art Bell:  
+You're saying you worked in L.A.
+
+[01:28:11] Caller 10:  
+Right.
+
+[01:28:11] Art Bell:  
+You worked in an election.
+
+[01:28:13] Caller 10:  
+In a precinct.
+
+[01:28:13] Art Bell:  
+You took- you took ballots that that you didn't like and changed them. So you-
+
+[01:28:17] Caller 10:  
+Right.
+
+[01:28:18] Art Bell:  
+You were- you were-
 
 [01:28:19] James Collier:  
-That's what the League of Women Voters was doing with the computer ballot. If you voted for the wrong person, they punched the other.
+That's what the League of Women Voters was doing with the computer ballot. If you-
 
-[01:28:24] Caller 10:  
-I participated in.
+[01:28:22] Art Bell:  
+You were-
+
+[01:28:23] James Collier:  
+Voted for the wrong person,
+
+[01:28:24] Art Bell:  
+No, no-
+
+[01:28:24] James Collier:  
+They punched the other-
+
+[01:28:25] Caller 10:  
+I participated in-
 
 [01:28:26] Art Bell:  
 Why did you do that?
 
 [01:28:28] Caller 10:  
-Why did I do this? I guess because I thought I could influence the election in a way that I wanted
+Why did I do this? I guess because I thought I could influence the election in a way that I wanted to.
 
-[01:28:36] Art Bell:  
-To. God, maybe I'm wrong. That's horrible. I mean, to hear that from an American makes me sick. Makes me sick.
+[01:28:37] Art Bell:  
+God, maybe I'm wrong. That's horrible. I mean, to hear that from an American makes me sick. Makes me sick.
 
 [01:28:45] James Collier:  
-I want to tell you, Art, that I sat in the middle of Americans who were laughing at doing it, and I know it makes people sick. They don't like to hear this, like the last guy who called. No, I don't like to hear it. But if they go out and investigate it themselves, and that's what I ask them to do, use a video camera, and you check out how the vote is counted. Find out who the computer programmer is who programs your computer in your area. Check it out, and you won't be as smug as that last guy was.
+I want to tell you, Art, that I sat in the middle of Americans who were laughing at doing it, and I know it makes people sick. They don't like to hear this, like the last guy who called.
+
+[01:28:57] Art Bell:  
+No, I don't like to hear it.
+
+[01:28:57] James Collier:  
+They don't like to hear it.
+
+[01:28:58] Art Bell:  
+Right.
+
+[01:28:59] James Collier:  
+But if they go out and investigate it themselves, and that's what I ask them to do, use a video camera, and you check out how the vote is counted. Find out who the computer programmer is who programs your computer in your area. Check it out, and you won't be as smug as that last guy was.
 
 [01:29:14] Art Bell:  
 Well, if nothing more than people going out with video cameras and following the election process comes out of this, and that will be good.
@@ -2342,22 +2459,40 @@ You are. You and I have a rendezvous with destiny after these elections because 
 Get it. You're liable to get exactly that. East of the Rockies, you're on the air with James Collier. Hi.
 
 [01:55:08] Caller 23 (Josie):  
-Hi. Art. This is Josie from Richmond,
+Hi, Art. This is Josie from Richmond, Virginia.
 
 [01:55:11] Art Bell:  
-Virginia. Yes. Okay.
+Virginia? Yes. Okay.
 
 [01:55:13] Caller 23 (Josie):  
-And I used to live in Chicago, Daley
+And I used to live in Chicago, Daley town.
 
-[01:55:16] Art Bell:  
-Town.
+[01:55:18] James Collier:  
+Me too.
 
-[01:55:17] Caller 23 (Josie):  
-Josie. We moved in there the year after the big vote steal on the oh gosh what was it the Kennedy Kennedy and what he called Kennedy and was versus Nixon, where it lost by such a little. Anyway, my husband was publisher of a small newspaper in the far south side, and he knew all of them, the county chairman, Republicans, Democrats, all Sorts of
+[01:55:19] Caller 23 (Josie):  
+We moved in there the year after the big vote steal on the oh gosh, what was it?
+
+[01:55:27] James Collier:  
+Kennedy.
+
+[01:55:27] Caller 23 (Josie):  
+Kennedy and- what do you call it- Kennedy and, it was versus Nixon.
+
+[01:55:33] James Collier:  
+Right.
+
+[01:55:33] Caller 23 (Josie):  
+Where it lost by such a little. Anyway, my husband was publisher of a small newspaper in the far south side, and he knew all of them, the county chairman, Republicans, Democrats, all sorts of people.
+
+[01:55:46] James Collier:  
+Is that the Hyde Park paper?
+
+[01:55:49] Caller 23 (Josie):  
+Excuse me?
 
 [01:55:49] James Collier:  
-People. Excuse me. Was he the Hyde Park paper?
+Was he the Hyde Park paper?
 
 [01:55:51] Caller 23 (Josie):  
 No, of the Daily Calumet.
@@ -2393,28 +2528,46 @@ Right. What bothered me was a man who called a little while ago, who said he par
 I had heard of that happening in Chicago, also, just sort of making little marks on the paper. We had to watch for that, and especially after the 1960 election, there were a number of us. It was called the Oh something like the Eagle Group or a name like that, where we went to all sorts of different precincts all over the city to watch to see that the votes didn't get stolen with the Goldwater election the way it had with the Nixon election, and I think we kept them pretty honest.
 
 [01:58:01] Art Bell:  
-All right. Well, I guess that's what we can hope to come out of all of this. Not a lot of time left. West of the Rockies, you're on the air with James Collier. Hi. Hello. Amazing, I got through. Someone has to. Yeah.
+All right. Well, I guess that's what we can hope to come out of all of this. Not a lot of time left. West of the Rockies, you're on the air with James Collier. Hi.
+
+[01:58:10] Caller 24 (Diane):  
+Hello. Amazing, I got through.
+
+[01:58:13] Art Bell:  
+Someone has to.
 
 [01:58:14] Caller 24 (Diane):  
-It's my
+Yeah! I'll be darned.
 
 [01:58:15] Art Bell:  
-Turn. Where are you?
+Where are you?
 
 [01:58:16] Caller 24 (Diane):  
 This is Diane in Alaska.
 
 [01:58:18] Art Bell:  
-In Alaska, the
+In Alaska. All right.
 
 [01:58:19] Caller 24 (Diane):  
-Far country.
+KFAR country.
 
 [01:58:20] Art Bell:  
 Oh, of course. Way up in Fairbanks. Yes.
 
 [01:58:21] Caller 24 (Diane):  
-Yeah. I worked on the Perot committee, and we did our own polls. And the polls that we were doing when Ross was running conflicted with the polls that you'd see on the evening news every single night. Right, and I tell you, and it blew our minds.
+Yeah. I worked on the Perot committee, and we did our own polls. And the polls that we were doing when Ross was running
+
+[01:58:34] Art Bell:  
+Mm-hmm.
+
+[01:58:35] Caller 24 (Diane):  
+Conflicted with the polls that you'd see on the evening news every single night.
+
+[01:58:40] James Collier:  
+Right, and I tell you, Ross Perot won that election.
+
+[01:58:42] Caller 24 (Diane):  
+And it blew our minds.
 
 [01:58:44] Art Bell:  
 Yep, yep. I too, I voted for Perot. Everybody I knew voted for Perot,
@@ -2583,10 +2736,10 @@ Good. Glad to hear it.
 Where are you?
 
 [02:19:25] Caller 27:  
-The well, eastern, you know, basically the Florida area. there the,
+The- well, eastern, you know, Space Coast, Florida area there, the-
 
 [02:19:30] Art Bell:  
-Florida,
+Florida.
 
 [02:19:32] Caller 27:  
 Yeah make stuff go up and go stuff, yeah you've heard about the new vehicle, the X-33 there
@@ -2752,19 +2905,31 @@ Somehow, I just knew you were going to say that.
 No, the actual truth is there was a wire up at the network that got crossed, and it cut down the audio level for about a minute and a half or something.
 
 [02:26:21] Caller 29 (Raven):  
-Okay, let me ask you this then. Last night on CNN, I was we were listening to you, and we saw some footage of the Federal Reserve with the UN flag flying above that. Can you explain that? no. I was just curious. You
+Okay, let me ask you this then. Last night on CNN, I was we were listening to you, and we saw some footage of the Federal Reserve with the UN flag flying above that. Can you explain that?
+
+[02:26:34] Art Bell:  
+Um, no.
+
+[02:26:36] Caller 29 (Raven):  
+I was just curious.
 
 [02:26:37] Art Bell:  
-Mean the U? What the Federal Reserve? Where?
+You mean the U- what, the Federal Reserve where?
 
 [02:26:40] Caller 29 (Raven):  
-I don't know. We had the volume off, and it was just a massive structure. Got
+I don't know. We had the volume off.
+
+[02:26:43] Art Bell:  
+Well, let's see-
+
+[02:26:43] Caller 29 (Raven):  
+And it was just a massive structure.
 
 [02:26:45] Art Bell:  
-To know that.
+You've got to know that.
 
 [02:26:45] Caller 29 (Raven):  
-And now
+And-
 
 [02:26:46] Art Bell:  
 I would think any Federal Reserve central bank in this country would have the U.S. flag above it.
@@ -2965,10 +3130,10 @@ Yes.
 She looks, except you know, because they never painted any of their totems brown. They always painted them with something. You know, just very much like with long arms, very much like you know those videos that have been shown. No one has ever really said that they could be disproven.
 
 [02:36:36] Art Bell:  
-Well, the
+Well-
 
 [02:36:37] Caller 32:  
-Sasquatch.
+You know, the Sasquatch.
 
 [02:36:37] Art Bell:  
 And then there's all the missing children.
@@ -3226,13 +3391,13 @@ I'm doing pretty good, Art. I wanted to ask you two questions. Them seeds that t
 Yes, the demon seeds.
 
 [02:45:28] Caller 35 (Ron):  
-Yes. Did you ever figure about giving them to Linda and see what she can do with them, or
+Yes. Did you ever figure about giving them to Linda and see what she can do with them, or are you just going to stash them?
 
 [02:45:33] Art Bell:  
-Are you? No, it's my it's my responsibility.
+No, it's my- it's my responsibility.
 
 [02:45:35] Caller 35 (Ron):  
-You're just going to put them away and just.
+You're just going to put them away and just lay them to rest?
 
 [02:45:38] Art Bell:  
 No, we're keeping them in a dry, cool place.
@@ -3241,25 +3406,31 @@ No, we're keeping them in a dry, cool place.
 Uh huh.
 
 [02:45:42] Art Bell:  
-And I I don't know what I'm going to do with
+And I I don't know what I'm going to do with them.
 
 [02:45:45] Caller 35 (Ron):  
-Them.
+Hmm.
 
 [02:45:45] Art Bell:  
 I have no idea. What do you think I ought to do with them?
 
 [02:45:48] Caller 35 (Ron):  
-Well, it's very interesting from the what you said last time about them, with that you know what you read, what that guy said that.
+Well, it's pretty interesting from the- what you said last time about them, with that, you know, what you read, what that guy said, that-
 
 [02:45:54] Art Bell:  
-Can you believe
+Can you believe-
 
 [02:45:54] Caller 35 (Ron):  
-Freaky?
+You know, it's kind of freaky.
 
 [02:45:55] Art Bell:  
-Can you believe they actually put an ad in the Seattle Times? huh. And it got responded to, and then I got this letter. Amazing, huh?
+Can you believe they actually put an ad in the Seattle Times?
+
+[02:45:59] Caller 35 (Ron):  
+Uh-huh.
+
+[02:46:00] Art Bell:  
+And it got responded to, and then I got this letter. Amazing, huh?
 
 [02:46:04] Caller 35 (Ron):  
 Really, that's great. All right, another thing I wanted to ask you too. You did it last time. The space shuttle. When's it supposed to come down? Come back into.
@@ -3352,19 +3523,25 @@ Volcano. Sometimes we're speechless when we talk to you, you know. And anyway, I
 You mean a volcano is like the underground people pooping on us?
 
 [02:49:17] Caller 36:  
-Well, the opposite way, you know. But I'm
+Well, the opposite way, you know. But I'm saying, if they were to-
 
 [02:49:20] Art Bell:  
-Saying. I I get it. It's a horrible picture, but I get it. If
+I I get it. It's a horrible picture, but I get it.
 
 [02:49:23] Caller 36:  
-They were to evacuate the inner things that they are working with, they'd have to do it some way to sur put it through the surface, and it's actually not a foreign or ugly thing to happen to us because it usually feeds our surface earth.
+If they were to evacuate the inner things that they are working with, they'd have to do it some way to sur put it through the surface, and it's actually not a foreign or ugly thing to happen to us because it usually feeds our surface earth.
 
 [02:49:37] Art Bell:  
-But
+I-
 
 [02:49:38] Caller 36:  
-Often think about that wild thing. You know, it has to be reason for that. Where does it come from?
+But I often think about that wild thing, you know.
+
+[02:49:40] Art Bell:  
+I see.
+
+[02:49:41] Caller 36:  
+It has to be a reason for that. Where does it come from?
 
 [02:49:43] Art Bell:  
 I I don't I don't know, ma'am. I don't know. I've got to run. Thank you very much for the call. And that's the first time I've heard volcanic. That was awful. Where did she get that? Where Where did these people get these things? First time caller line. You're on the air. Hello.
@@ -3382,10 +3559,16 @@ How you doing?
 Well, fine.
 
 [02:50:07] Caller 37 (Bill):  
-Great. I had a couple questions for you. Yes. One being, I wondered who was in line if something was to happen to Yeltsin, and the other question being, it'd
+Great. I had a couple questions for you.
+
+[02:50:09] Art Bell:  
+Yes.
+
+[02:50:10] Caller 37 (Bill):  
+One being, I wondered who was in line if something was to happen to Yeltsin, and the other question being-
 
 [02:50:18] Art Bell:  
-Be Lebed, I'm sure.
+It'd be Lebed, I'm sure.
 
 [02:50:19] Caller 37 (Bill):  
 Oh, really?
@@ -3421,7 +3604,13 @@ Got to think about that one a little bit, huh?
 That's right. Well, you have a good night.
 
 [02:51:07] Art Bell:  
-All right. Thank you, and take care. You do have to think about that one a little bit, don't you? I mean, what if they would have gone back to communism, but somebody managed to rig it so that the reforms continued west of the Rockies? You're on the air. Hello.
+All right. Thank you,
+
+[02:51:07] Caller 37 (Bill):  
+Thank you.
+
+[02:51:08] Art Bell:  
+And take care. You do have to think about that one a little bit, don't you? I mean, what if they would have gone back to communism, but somebody managed to rig it so that the reforms continued? West of the Rockies, you're on the air. Hello.
 
 [02:51:23] Caller 38:  
 Hi, Art. Good morning. I haven't heard you do an update lately on Art's Parts, and I was just wondering what's the status of that right now.
@@ -3638,19 +3827,16 @@ But
 I just called to find out about that. I've been thinking about it all night, and the book that I just read-I mean, really touched me. And and he was really, he really was a hero.
 
 [03:02:31] Art Bell:  
-He really was, and
+He really was.
 
 [03:02:32] Caller 41:  
-In his own way. I just thought I'd call to see if you recall that event. And
+And in his own way. I just thought I'd call to see if you recall that event. And
 
 [03:02:36] Art Bell:  
-Well, I'm glad you remembered it to
+Well, I'm glad you remembered it for us.
 
-[03:02:37] Unknown Speaker 3:  
-Tell
-
-[03:02:38] Caller 41:  
-The world that it did happen 20 years ago this evening.
+[03:02:37] Caller 41:  
+To tell the world that it did happen 20 years ago this evening.
 
 [03:02:41] Art Bell:  
 Well, yesterday now, actually.
@@ -3908,25 +4094,25 @@ Of course not. I mean, would you?
 That's always the question that's asked, and because I would come back obviously, obviously, and say no, I wouldn't. That doesn't mean that a lot of people wouldn't.
 
 [03:09:34] Caller 44:  
-Well, the way I look at it, drugs are so available in any city, any town, anywhere you go in America. If you want to do it, you can do it, regardless of whether it's whether it's legal or
+Well, the way I look at it, drugs are so available in any city, any town, anywhere you go in America. If you want to do it, you can do it, regardless of whether it's whether it's legal or not.
 
 [03:09:45] Art Bell:  
-Not, not easily, not without risk. Risk of
+Not easily, not without risk.
 
 [03:09:48] Caller 44:  
-Being arrested, but
+Risk of being arrested, but then-
 
 [03:09:49] Art Bell:  
-Then
+Yes.
 
 [03:09:49] Caller 44:  
-I Mean, what does that help? What's that going to help the situation?
+I mean, what does that help? What's that going to help the situation?
 
 [03:09:53] Art Bell:  
-Well, I mean,
+Well, look-
 
 [03:09:54] Caller 44:  
-How would you feel if the government came in and said, "Okay, now cigarettes are..."
+I mean, how would you feel if the government came in and said, "Okay, now cigarettes are..."
 
 [03:09:59] Art Bell:  
 Well, they may do that.
@@ -4064,16 +4250,28 @@ And I said, I know what you're doing, and it kicked its feet up in the legs and 
 Yes, you can.
 
 [03:14:36] Caller 47:  
-And then it begged. It begged. Begged. Eyes was just begging. It
+And then it begged. It begged.
+
+[03:14:38] Art Bell:  
+It begged?
+
+[03:14:39] Caller 47:  
+Its eyes was just begging.
 
 [03:14:41] Art Bell:  
-Begged.
+It begged?
 
 [03:14:41] Caller 47:  
-Yes, it begged. So I said, okay, I'll talk to mommy in the morning and we'll see. So it jumped up and started to explore the house. Of course. Went into the back room.
+Yes, it begged. So I said, okay, I'll talk to mommy in the morning and we'll see. So it jumped up and started to explore the house.
+
+[03:14:50] Art Bell:  
+Of course.
+
+[03:14:51] Caller 47:  
+Went into the back room.
 
 [03:14:52] Art Bell:  
-Yes. A
+Yes.
 
 [03:14:53] Caller 47:  
 Couple of minutes later, I went in there and looked at, you know, see what it was up to. It had gotten up on my daughter's, my three-year-old daughter's bed, Jean Marie, and it was stretched out longer than a baseball bat.
@@ -4082,7 +4280,13 @@ Couple of minutes later, I went in there and looked at, you know, see what it wa
 Aww,
 
 [03:15:03] Caller 47:  
-Right next to her. So again, the heartstrings are being tugged. Jean Marie eventually woke up, and she's all, "Look, Daddy, look, Daddy." Yes. And it's just the gentlest thing. It's playing paws with her and not extending its claws at all. And and but we can't afford a kitty cat.
+Right next to her. So again, the heartstrings are being tugged. Jean Marie eventually woke up, and she's all, "Look, Daddy, look, Daddy."
+
+[03:15:15] Art Bell:  
+Mm-hmm.
+
+[03:15:16] Caller 47:  
+And it's just the gentlest thing. It's playing paws with her and not extending its claws at all. And and but we can't afford a kitty cat.
 
 [03:15:28] Art Bell:  
 I already have three, so don't talk to me.
