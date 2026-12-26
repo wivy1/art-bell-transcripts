@@ -173,10 +173,16 @@ Oh, isn't that interesting? So it's not psychotherapy, and it's not an exorcism.
 No, no, it's not. It's not. It's a spiritual treatment. See, but I don't want to be plunging into a description of it, which would take us the whole of our five or six hours together. They are really good, but if we have that much time, but I don't think you require that, or the questioner requires that. But no, there's more than hope. There's concrete. There are concrete steps to be taken. But as I say, it's a it's a treatment. It takes time and money and take convenience of location. You understand me?
 
 [00:19:29] Art Bell:  
-Yes, of course I do. Of course I do. It's
+Yes, of course I do.
+
+[00:19:31] Malachi Martin:  
+Mm-hmm.
+
+[00:19:31] Art Bell:  
+Of course I do.
 
 [00:19:32] Malachi Martin:  
-Not an impossible situation at all.
+So it's not an impossible situation at all.
 
 [00:19:34] Art Bell:  
 But the nature, then, the nature of the treatment is of a spiritual understanding.
@@ -581,16 +587,37 @@ But that what I wanted also to say is the connection with God does not go away d
 Further, ultimately.
 
 [00:52:25] Edward A. Dames:  
-But Father, it has been the downfall of a number of people. I've seen it myself. Oh, I know it has. And and yet it's given me it's given me more than I could possibly. It's giving me answers to many different things, and it's allowed me most of all when I wanted to give back the gift. When when I wanted to serve, I prayed for about six months to make sure that I knew I couldn't return the gift that I had been given. Of course not. Answers to all questions. Of course not. Well, I was too naive to know that. By the time I tried to return a gift, I had received dump trucks of gifts back. So I changed my strategy and just asked to serve. And I, and what this tool allowed me to do, was to precisely determine. Well, it took about six months actually to make sure I was correct. How how to serve, and how to serve my God, and that's what this tool gave me-the precise details of what to do, how to serve, rather than just a general sense. And that's why one of the reasons I'm so grateful to Ingo Swann.
+But Father, it has been the downfall of a number of people. I've seen it myself.
+
+[00:52:30] Malachi Martin:  
+Oh, I know it has.
+
+[00:52:31] Edward A. Dames:  
+And and yet it's given me it's given me more than I could possibly. It's giving me answers to many different things, and it's allowed me most of all when I wanted to give back the gift. When when I wanted to serve, I prayed for about six months to make sure that I knew I couldn't return the gift that I had been given.
+
+[00:52:52] Malachi Martin:  
+Of course not.
+
+[00:52:53] Edward A. Dames:  
+The answers to all questions.
+
+[00:52:54] Malachi Martin:  
+Of course not.
+
+[00:52:54] Edward A. Dames:  
+Well, I was too naive to know that. By the time I tried to return a gift, I had received dump trucks of gifts back. So I changed my strategy and just asked to serve. And I, and what this tool allowed me to do, was to precisely determine. Well, it took about six months actually to make sure I was correct. How how to serve, and how to serve my God, and that's what this tool gave me-the precise details of what to do, how to serve, rather than just a general sense. And that's why one of the reasons I'm so grateful to Ingo Swann.
 
 [00:53:34] Malachi Martin:  
-And indeed, let me add in: we all should be grateful that such a thing, because in theological terms, Ed, what you're talking about is a charism. It really is. It's a gift. It's an ability given you. And I still don't want to interrupt you because you have a lot more to say on this matter. I just want to add this one thing or say this one thing, and. it's this: that this is a very precise, well-intentioned, nobly-intentioned effort on your part or performance. You're not doing it for self-glorification, and you're not doing it for self-advantage. You primarily you use the word " serve" s e r v e, which is very angelic, by the
-
-[00:54:26] Art Bell:  
-Way.
+And indeed, let me add in: we all should be grateful that such a thing, because in theological terms, Ed, what you're talking about is a charism. It really is. It's a gift. It's an ability given you. And I still don't want to interrupt you because you have a lot more to say on this matter. I just want to add this one thing or say this one thing, and. it's this: that this is a very precise, well-intentioned, nobly-intentioned effort on your part or performance. You're not doing it for self-glorification, and you're not doing it for self-advantage. You primarily you use the word "serve" s e r v e, which is very angelic, by the way.
 
 [00:54:29] Art Bell:  
-Father, I'm going to have to interrupt. Sure. I'm going to let you continue with this when we get back in a moment. My guests are Dr. Malachi Martin and PSI TECH's Ed Dames. Maybe we'll talk a bit about the nature of the soul itself. I'm Art Bell, and you're listening to the American CBC Radio Network. Stay right where you are. From a spiritual perspective, you would think, indeed, the odd couple, but maybe not. We're going to find out. Back now to Dr. Malachi Martin and Major Ed Dames. And Dr. Martin, I wanted to let you finish what you had started saying, and then perhaps explain to us, if you would, why you think remote viewing is nitroglycerin for the soul.
+Father, I'm going to have to interrupt.
+
+[00:54:31] Malachi Martin:  
+Sure.
+
+[00:54:31] Art Bell:  
+I'm going to let you continue with this when we get back in a moment. My guests are Dr. Malachi Martin and PSI TECH's Ed Dames. Maybe we'll talk a bit about the nature of the soul itself. I'm Art Bell, and you're listening to the American CBC Radio Network. Stay right where you are. From a spiritual perspective, you would think, indeed, the odd couple, but maybe not. We're going to find out. Back now to Dr. Malachi Martin and Major Ed Dames. And Dr. Martin, I wanted to let you finish what you had started saying, and then perhaps explain to us, if you would, why you think remote viewing is nitroglycerin for the soul.
 
 [00:55:23] Malachi Martin:  
 Yes, I will. Hello, is Ed there?
@@ -809,10 +836,16 @@ I didn't know that. That's all right. I'll understand that because I would like 
 I'll make that connection, and Art will be our middleman. I was going to ask you that perhaps we could corroborate in the future, or is there a case that an exorcist case in the past that you found intractable or or or irresolvable that perhaps my company could turn its attention to?
 
 [01:19:03] Malachi Martin:  
-There, there, there, there may well be, and I think we should talk about that between the two of us outside of the public radio. But the an answer to add Bell's question: No, I have no. I'm not. I'm not even chary about entrusting myself to the methods and the technology used because it seems to me, Major Ed, and I'm speaking as a priest here, and as an exorcist, it seems to me that you are overshadowed by a godliness which I can only ascribe to my Savior. Now I'm using my Christian language, and you forgive that. But it's need to
+There, there, there, there may well be, and I think we should talk about that between the two of us outside of the
 
-[01:19:43] Edward A. Dames:  
-Forgive that.
+[01:19:10] Edward A. Dames:  
+Okay.
+
+[01:19:11] Malachi Martin:  
+public radio. But the- an answer to Art Bell's question: No, I have no. I'm not. I'm not even chary about entrusting myself to the methods and the technology used because it seems to me, Major Ed, and I'm speaking as a priest here, and as an exorcist, it seems to me that you are overshadowed by a godliness which I can only ascribe to my Savior. Now I'm using my Christian language, and you'll forgive that. But it's-
+
+[01:19:42] Edward A. Dames:  
+No need to forgive that.
 
 [01:19:43] Malachi Martin:  
 Yeah, but
@@ -821,25 +854,43 @@ Yeah, but
 I'm also a simple Christian.
 
 [01:19:45] Malachi Martin:  
-Yeah, I and basically it's a great simplicity, and and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, art to conclude that my answer to your question? No, I would have really really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
+Yeah, I and basically it's a great simplicity, and and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, Art, to conclude that, my answer to your question? No, I would have really really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
 
 [01:20:30] Art Bell:  
-I find that remarkable. You both apparently agree on the general nature of the middle ground. It's
+I find that remarkable. You both apparently agree on the general nature of the middle ground. With-
 
 [01:20:37] Malachi Martin:  
-That middle plateau we both know. I think we've both been there or are there in that sense in the work we do. Do you agree, Ed?
+That middle plateau we both
+
+[01:20:39] Art Bell:  
+Yes.
+
+[01:20:39] Malachi Martin:  
+know. I think we've both been there or are there in that sense in the work we do. Do you agree, Ed?
 
 [01:20:46] Edward A. Dames:  
 I absolutely do.
 
 [01:20:48] Art Bell:  
-Many many Christians, people who would call this program or send me faxes, would say that what Ed is doing is of the devil. Ambassador
+Many many Christians, people who would call this program or send me faxes, would say that what Ed is doing is of the devil. They would just make that
 
 [01:20:56] Edward A. Dames:  
-Art, may I interrupt you and say that the head of the presidential foreign Intelligence Board, when briefed on the existence of our program, stated, after he went sheep white, that man should not know these things until he
+Art, may I interrupt you
+
+[01:20:57] Art Bell:  
+quick judgment.
+
+[01:20:58] Edward A. Dames:  
+and say that
+
+[01:20:58] Art Bell:  
+Of course.
+
+[01:20:59] Edward A. Dames:  
+the head of the presidential foreign Intelligence Board, when briefed on the existence of our program, stated, after he went sheet white, that man should not know these things until he dies.
 
 [01:21:10] Malachi Martin:  
-Dies. Yeah, you know, it's a funny inversion of what what happened in the garden, according to Genesis. It really is, you know, you shall be as gods, as if it was a temptation. But you see, Art, if I could break in there, I really do think that this is a charism that has been developed in Ed Dames and his associates, if he has them, who are like him, and it is the work of God because it does enlighten us as to the shadowy personages that inhabit the Middle Plateau and that entrap people, so that finally they end up on my doorstep in a pitiable condition. And I remember being approached by some members of the armed forces. Let me put it very vaguely, in the 80s, and their complaint was, and Ed will understand this completely better than I do myself, even. Look, we have trained officers in certain techniques, and we find that they have now developed symptoms that you describe in your last book about possession.
+Yeah, you know, it's a funny inversion of what what happened in the garden, according to Genesis. It really is, you know, you shall be as gods, as if it was a temptation. But you see, Art, if I could break in there, I really do think that this is a charism that has been developed in Ed Dames and his associates, if he has them, who are like him, and it is the work of God because it does enlighten us as to the shadowy personages that inhabit the Middle Plateau and that entrap people, so that finally they end up on my doorstep in a pitiable condition. And I remember being approached by some members of the armed forces. Let me put it very vaguely, in the 80s, and their complaint was, and Ed will understand this completely better than I do myself, even. Look, we have trained officers in certain techniques, and we find that they have now developed symptoms that you describe in your last book about possession.
 
 [01:22:18] Edward A. Dames:  
 It's been my experience, Father Martin, that those individuals who have taken lives in combat,
@@ -863,13 +914,13 @@ And from the from the, could I say this and be understood? Because I want to be 
 Well, Ed, I think we really can't do any more than this. I am surprised at the result that we got between the two of you, and pleased by it. And I would imagine you are too.
 
 [01:23:23] Malachi Martin:  
-I am very surprised, and I'm very pleased, and I've learned so much, and I've been enriched by this. I have really. I want to thank you, Ed Dames. This
+I am very surprised, and I'm very pleased, and I've learned so much, and I've been enriched by this. I have really. I want to thank you, Ed Dames.
 
 [01:23:31] Edward A. Dames:  
-Has been nothing but an honor for me, Father
+This has been nothing but an honor for me, Father Martin.
 
 [01:23:33] Malachi Martin:  
-Martin. May God go with you and give you the grace.
+May God go with you and give you the grace.
 
 [01:23:36] Art Bell:  
 Ed, my friend, thank you.
@@ -974,13 +1025,13 @@ It is, well, it is, yes, early morning. Early
 Morning, and this conversation is so stimulating that I find it difficult to imagine going to sleep. Although I'm sure if you told me to go to sleep, I would do so immediately. In that lovely, that lovely condition.
 
 [01:33:18] Art Bell:  
-All right, well,
+All right.
 
 [01:33:18] Malachi Martin:  
-Let's go on
+Anyway, let's go on, Art.
 
 [01:33:19] Art Bell:  
-Up. Let us do that now. There have been many studies in which rats have been put together in a tight little area. Inevitably, they end up killing each other, eating each other alive, behaving very badly indeed. Our world population, though the planet can hold many people, I'm not sure it can support many people, and we have many, many, many people. What is your position on birth control.
+Let us do that. Now, There have been many studies in which rats have been put together in a tight little area. Inevitably, they end up killing each other, eating each other alive, behaving very badly indeed. Our world population, though the planet can hold many people, I'm not sure it can support many people, and we have many, many, many people. What is your position on birth control.
 
 [01:33:46] Malachi Martin:  
 Well, I'll tell you, first of all, I think that the phrase sustainable development is susceptible of a decent explanation. I mean, I'm sure Hitler would also use sustainable development in a completely different sense, and Stalin would too. I think we we people can use it in a good sense. As regards birth control or the control of population, I'd rather put it in the general plane.
@@ -1001,10 +1052,10 @@ No abortion at any stage. No, is not justified. Even the extreme cases that one 
 Incest.
 
 [01:34:49] Malachi Martin:  
-Incest. No, no. There's no way I can sanction the killing of a human life, in any sense. That applies to capital punishment as well as everything else. Even though I share the indignation, the general of the population, when somebody is really a a killer. You know what I
+Incest. No, no. There's no way I can sanction the killing of a human life, in any sense. That applies to capital punishment as well as everything else. Even though I share the indignation, the general of the population, when somebody is really a a killer. You know what I mean?
 
 [01:35:05] Art Bell:  
-Mean?
+Mm-hmm.
 
 [01:35:05] Malachi Martin:  
 There's this instinct. Let's kill him. Let's get rid of him. But I can't even sanction that.
@@ -1225,16 +1276,16 @@ My guest is Dr. Malachi Martin, and here's the plan. We're going to ask him a li
 I'll tell you. The first thing that strikes me is this, and I've often asked women, very powerful women I know who are leaders in, say, there's a group called Women's Leadership Forum, and I know all the leaders very well personally. I've eaten with them and walked with them and talked with them and discussed things and wobbled with them in a friendly, loving fashion. I've always asked them when they happen to use the expression, "Who wants to be equal to a man?" And if I want to be equal to you, it means that I regard you as superior.
 
 [01:54:13] Art Bell:  
-Uh huh. I
+Uh huh. I-
 
 [01:54:15] Malachi Martin:  
-Mean, that's right. That's
+I mean,
 
 [01:54:16] Art Bell:  
-Right.
+That's right. That's right.
 
 [01:54:17] Malachi Martin:  
-The mentality I started with. First of all, then of course, there comes the fact we must acknowledge the dire effects of male chauvinism. Take medicine alone, Art. I mean, medicine has been created on the male body and for male ailments. And this brought home to me very, very sharply when I had open heart surgery a couple of years ago, and I said to the doctor, Subramanian, a marvelous Indian doctor in Lenox Hill Hospital in New York, is it the same operation for women? And he started laughing. He said, " No, no, this was invented for the male body.
+the mentality I started with. First of all, then of course, there comes the fact we must acknowledge the dire effects of male chauvinism. Take medicine alone, Art. I mean, medicine has been created on the male body and for male ailments. And this brought home to me very, very sharply when I had open heart surgery a couple of years ago, and I said to the doctor, Subramanian, a marvelous Indian doctor in Lenox Hill Hospital in New York, is it the same operation for women? And he started laughing. He said, " No, no, this was invented for the male body.
 
 [01:54:55] Art Bell:  
 Yes,
@@ -1417,10 +1468,19 @@ Hello. Hello. Yes, you're on the air. Hello.
 Yes, I'm on. Am I on the air?
 
 [02:06:35] Art Bell:  
-Yes, you are. Turn your radio off. Got to do that right away. Hold
+Yes, you are. Turn your radio off.
+
+[02:06:37] Caller 1:  
+Oh, okay.
+
+[02:06:37] Art Bell:  
+Got to do that right away.
 
 [02:06:38] Caller 1:  
-On. That's difficult.
+Sorry, hold on.
+
+[02:06:38] Malachi Martin:  
+That's the difficulty.
 
 [02:06:38] Art Bell:  
 All right. If you have your radio on,
@@ -1429,19 +1489,22 @@ All right. If you have your radio on,
 My radio's off.
 
 [02:06:42] Art Bell:  
-Where Where are you coming from?
+Where Where are you calling from?
 
 [02:06:43] Caller 1:  
 San Diego, California. A long way away.
 
 [02:06:46] Art Bell:  
-Okay, absolutely, all right.
+KFMB. All right.
 
 [02:06:48] Caller 1:  
-Yes, first of all, wanted to say that it's fascinating. To I'm a little nervous here. It's fascinating. Don't be nervous at all. We're all nervous from that. Thanks. I just wanted to say this is
+Yes, first of all, I wanted to say that it's fascinating to- I'm a little nervous here. It's fascinating-
 
-[02:07:01] Caller 1:  
-Dr. Malachi Martin. Reminds me of some detective story that he's in New York in the middle of the night, and he's mysterious and very fascinating. And I mean that as a compliment, though.
+[02:06:56] Malachi Martin:  
+Don't be nervous at all. We're all nervous from that.
+
+[02:06:59] Caller 1:  
+Thanks. I just wanted to say this is Dr. Malachi Martin. Reminds me of some detective story that he's in New York in the middle of the night, and he's mysterious and very fascinating. And I mean that as a compliment, though.
 
 [02:07:18] Malachi Martin:  
 Yeah.
@@ -1663,10 +1726,10 @@ Eliza.
 Eliza. Eliza. You have to. You see, it's discernment of spirits. What spirits are moving you? Once you exercise those gifts of the middle plateau, then you need somebody to say, no, that's that's the wrong instinct.
 
 [02:17:05] Caller 2 (Eliza):  
-Yes, because sometimes I don't know, and I get really stressed out. You
+Yes, because sometimes I don't know, and I get really stressed out.
 
 [02:17:08] Malachi Martin:  
-Must get a very very saintly confessor.
+You must get a very very saintly confessor.
 
 [02:17:11] Caller 2 (Eliza):  
 Now, mummification, you know, is like you know, after dying, it mummification. You know, it's like being mummied for you know instead of being buried in the ground. Is that a sin?
@@ -1726,13 +1789,34 @@ How should Christians feel afraid or?
 No, no. And Mike, I must invoke a privilege here. How will I put this? It is dangerous for the mind to pursue the whole idea of beings in on another planet. It is dangerous to the mind for the moment because we haven't we haven't got any. physical basis for it, really, nothing concrete. Christians should look on it immediately as the presence of beings who also, if they're beings with a mind and a will, have been saved also by the blood of Jesus.
 
 [02:19:02] Caller 3 (Mike):  
-Isn't sin just here on earth? The
+Isn't sin just here on earth? Isn't the devil confined to the earth?
 
 [02:19:05] Malachi Martin:  
-Devil is confined to the earth. He said, Jesus said, all power is given me in the heavens and on earth. But the devil is confined to the earth, right? The devil, for the moment, is confined to the earth, but that doesn't mean he would be confined only to the earth. And I'm sure that if we had colonies on the far side of the moon or in Mars, anywhere the far side of the moon, that the devil could be active there. Yes.
+No, because he said, Jesus said, all power is given me in the heavens and on earth.
+
+[02:19:13] Caller 3 (Mike):  
+But the devil's confined to the earth, right?
+
+[02:19:16] Malachi Martin:  
+The devil, for the moment, is confined to the earth, but that doesn't mean he would be confined only to the earth. And I'm sure that if we had colonies on the far side of the moon or in Mars, anywhere the far side of the moon, that the devil could be active there.
+
+[02:19:30] Caller 3 (Mike):  
+Yes.
 
 [02:19:31] Art Bell:  
-All right, Father. Let me interject here. Yes. As you know, there have been recent revelations here and in Europe,
+All right,
+
+[02:19:31] Malachi Martin:  
+Because-
+
+[02:19:32] Art Bell:  
+Father. Let me interject here.
+
+[02:19:33] Malachi Martin:  
+Yes.
+
+[02:19:34] Art Bell:  
+As you know, there have been recent revelations here and in Europe,
 
 [02:19:38] Malachi Martin:  
 Yes.
@@ -1744,7 +1828,13 @@ With regard to at least at the microbial stage, the discovery of life on Mars.
 That's right. There's strong possibility that there was microbial life at that level. There was life.
 
 [02:19:48] Art Bell:  
-And and and kind of like with where there's smoke there's fire, we may eventually discover that there is life elsewhere. It's not unreasonable.
+And and and kind of like with where there's smoke there's fire,
+
+[02:19:51] Malachi Martin:  
+That's right.
+
+[02:19:51] Art Bell:  
+we may eventually discover that there is life elsewhere. It's not unreasonable.
 
 [02:19:56] Malachi Martin:  
 We may. Well, I'll tell you my personal belief. If you want to ask me, you can call me crazy, a crazy Irishman. I firmly believe there is life in other galaxies.
@@ -1753,16 +1843,22 @@ We may. Well, I'll tell you my personal belief. If you want to ask me, you can c
 And then.
 
 [02:20:06] Malachi Martin:  
-Not in our
+Not in our galaxy.
 
 [02:20:06] Art Bell:  
-Galaxy. If if yes, and we must presume that that life may have a technology that one day may allow them to come and see us.
+If if yes, and we must presume that that life may have a technology that one day may allow them to come and see us.
 
 [02:20:15] Malachi Martin:  
-Absolutely. And by the way, listen. You and I know, we all know, but we don't know much more than that. We do know that we have exhausted the means of energy. We have fossil fuel, and we have got nuclear energy. It's a
+Absolutely. And by the way, Art, listen. You and I know, we all know, but we don't know much more than that. We do know that we have exhausted the means of energy. We have fossil fuel, and we have got nuclear energy.
+
+[02:20:32] Art Bell:  
+It's a fi-
+
+[02:20:33] Malachi Martin:  
+But we know-
 
 [02:20:33] Art Bell:  
-Finite supply.
+finite supply.
 
 [02:20:34] Malachi Martin:  
 Yeah. Number one, it's finite, and number two, we know that for what we want to do, travel, galaxy travel, we need another source of energy.
@@ -1822,13 +1918,22 @@ Yes, I have.
 Well, I'll tell you, morning or night, once a day, it's a simple thing, and it's not a trick. It's just simply it's a it's a habit that can produce results. Kneel down, and address God, and say, Look, you want me, as your creature, to adore you and serve you on earth and give you glory. Send me somebody. Send me the means of knowing that. Ask him. Ask him, and he will send it, as sure as I'm speaking to you.
 
 [02:22:12] Caller 4 (Tim):  
-Okay, that's a
+Okay.
+
+[02:22:14] Art Bell:  
+That's a good answer.
 
 [02:22:14] Malachi Martin:  
-Good answer. But you must do it as a child. You must do it trustfully. You must do it knowing that he is your father. Finally.
+But you have to, you must do it as a child. You must do it trustfully. You must do it knowing that he is your father. Finally.
 
 [02:22:20] Art Bell:  
-What if you have not done it? As this gentleman is not a child and wants to know now, same process.
+What if you have not done it? As this gentleman is not a child
+
+[02:22:24] Malachi Martin:  
+Yes.
+
+[02:22:25] Art Bell:  
+and wants to know now, same process?
 
 [02:22:27] Malachi Martin:  
 Same process, but be childlike. Not you must be childlike in your trust, as you would with somebody who loves you dearly.
@@ -1843,10 +1948,10 @@ Ask him as a father and say, "You want me to give you glory. You want me to love
 Okay. Thank you very much.
 
 [02:22:47] Art Bell:  
-Thank you. That's what I would
+Thank you.
 
 [02:22:47] Malachi Martin:  
-Say, Mike.
+That's what I would say, Mike.
 
 [02:22:48] Art Bell:  
 All right. First time caller line. You're on the air with Dr. Martin. Hi.
@@ -2010,34 +2115,46 @@ It was just very beautiful.
 Yeah, this guy he got pretty freaked out there a little bit.
 
 [02:27:50] Malachi Martin:  
-Oh, yeah, he got pretty freaked out. It's right. I
+Oh, yeah, he got pretty freaked out. It's right.
 
 [02:27:54] Caller 6:  
-Don't know how you would explain something like that. I guess he done the best job he could.
+I don't know how you would explain something like that. I guess he done the best job he could.
 
 [02:27:58] Malachi Martin:  
-Yeah, well, it's very hard. I think the things that always struck me about Dante was his relationship to Beatrice, the woman he fell in love with. Right. He never really got to know, and he met her his guide. And there's a famous picture. Do you know it? Of he meeting her on the Bridge of Sighs.
+Yeah, well, it's very hard. I think the things that always struck me about Dante was his relationship to Beatrice, the woman he fell in love with,
+
+[02:28:07] Caller 6:  
+Right.
+
+[02:28:07] Malachi Martin:  
+who he never really got to know,
+
+[02:28:09] Caller 6:  
+Yeah.
+
+[02:28:09] Malachi Martin:  
+and he made her his guide. And there's a famous picture. Do you know it? Of he meeting her on the Bridge of Sighs.
 
 [02:28:16] Caller 6:  
-Right,
+Right, right. I remember that.
 
 [02:28:17] Malachi Martin:  
-Right. I
-
-[02:28:17] Caller 6:  
-Remember
-
-[02:28:17] Malachi Martin:  
-That. And he did meet her on the Bridge of Sighs, holding his heart.
+And he did meet her on the Bridge of Sighs, holding his heart.
 
 [02:28:20] Caller 6:  
 Right.
 
 [02:28:21] Malachi Martin:  
-And he obviously was smitten deeply with a deep love of her. He was a Republican, by the way,
+And he obviously was smitten
+
+[02:28:23] Caller 6:  
+Yeah.
+
+[02:28:23] Malachi Martin:  
+deeply with a deep love of her. He was a Republican, by the way,
 
 [02:28:27] Caller 6:  
-Was
+Was he?
 
 [02:28:27] Malachi Martin:  
 A very active Republican in his native country.
@@ -2051,19 +2168,17 @@ It did.
 [02:28:36] Art Bell:  
 All right, caller, I've got to interrupt. We're headed toward the top of the hour here.
 
-All right,
-
 [02:28:40] Caller 6:  
-Bud, thanks for
+All right, bud, thanks for what-
 
-[02:28:40] Art Bell:  
-What? All right, thank you, my friend, doctor. Hold on, we've got another hour ahead of us. Sure,
+[02:28:41] Art Bell:  
+All right, thank you, my friend. Doctor, hold on, we've got another hour ahead of us.
 
 [02:28:44] Malachi Martin:  
-We have, Art. If you're okay, I'm
+Sure we have, Art. If you're okay, I'm okay.
 
 [02:28:47] Art Bell:  
-Okay. Well, you know, at fifty-one, I'm sitting here wondering about your constitution. I guess I need to ask you about that. I don't know how you do it.
+Well, you know, at fifty-one, I'm sitting here wondering about your constitution. I guess I need to ask you about that. I don't know how you do it.
 
 [02:28:54] Malachi Martin:  
 Oh, listen, here I'll tell you why I do it, Art. First of all, I know I'm in the hands of a master. I'm not flattering you. I'm telling you the truth. There's nobody like you in this profession. Number one, number two, this is a chance to speak to my fellow human beings. And when am I going to get it again?
@@ -2694,16 +2809,16 @@ Dear lady. Thank you. We've got to leave you.
 Thank you. Bye bye, and thank you, doctor.
 
 [02:50:16] Art Bell:  
-Take care. Before I forget it, before it gets away from me, you've got a lot of books out. Latest being Windswept House. That's
+Take care. Before I forget it, before it gets away from me, you've got a lot of books out. Latest being Windswept House.
 
 [02:50:22] Malachi Martin:  
-Right.
+That's right.
 
 [02:50:23] Art Bell:  
-A Doubleday book. People can get that. Any
+A Doubleday book. People can get that.
 
 [02:50:26] Malachi Martin:  
-Normal bookstore.
+Any normal bookstore.
 
 [02:50:27] Art Bell:  
 Any normal bookstore, huh?
@@ -2942,13 +3057,13 @@ It doesn't mean that they're going to be justified that they will go to heaven i
 So in other words, not to worry, you'll know it when you see it.
 
 [02:57:01] Malachi Martin:  
-That's right. The
+That's right.
 
 [02:57:02] Caller 16 (Eugenia):  
-Miracle. I would like to ask,
+The miracle. I would like to ask, could the miracle-
 
 [02:57:04] Malachi Martin:  
-Could the miracle? The miracle is something else. That's going to be a permanent sign.
+The miracle is something else. That's going to be a permanent sign.
 
 [02:57:08] Caller 16 (Eugenia):  
 Okay.
@@ -2962,8 +3077,11 @@ It wouldn't be the rapture, would it?
 [02:57:11] Malachi Martin:  
 No, no, no, no, no, no.
 
-[02:57:13] Malachi Martin:  
-You don't think so? The rapture is something totally different.
+[02:57:13] Caller 16 (Eugenia):  
+You don't think so?
+
+[02:57:14] Malachi Martin:  
+No, the rapture's something totally different.
 
 [02:57:15] Caller 16 (Eugenia):  
 And Fatima Lucia has even said that communism will eventually take over the whole world. It will be all over the whole world.
@@ -3086,7 +3204,19 @@ Think it's probably good and bad, like most everything else.
 Like every human act, it has its negative side.
 
 [03:02:42] Art Bell:  
-Another place that I was blessed to visit was communist China. Ah. They are going through economic changes now that are astounding, dizzy, dizzy, even a little frightening, and inevitably, whether they like it or not, the political changes will follow. So you might mark that down as good, but then of course we can see many negative aspects of it.
+Another place that I was blessed to visit was communist China.
+
+[03:02:46] Malachi Martin:  
+Ah.
+
+[03:02:47] Art Bell:  
+They are going through economic changes now that are astounding, even-
+
+[03:02:51] Malachi Martin:  
+Dizzying, dizzying.
+
+[03:02:53] Art Bell:  
+even a little frightening, and inevitably, whether they like it or not, the political changes will follow. So you might mark that down as good, but then of course we can see many negative aspects of it.
 
 [03:03:05] Malachi Martin:  
 That's right. That's right. But you see, that's that's it's a human situation. It's not paradisiacal.
