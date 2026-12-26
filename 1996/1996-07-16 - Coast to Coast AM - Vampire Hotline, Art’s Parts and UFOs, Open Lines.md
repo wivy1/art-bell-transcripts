@@ -2275,7 +2275,7 @@ Well, I don't know. I think some of this vampire stuff-I haven't heard somebody 
 Yeah, but I mean, uh, what is your reference for the genuine article, sir?
 
 [02:17:18] Caller 29 (Rex):  
-The way the way people talk. You know, you're a talk show host. You've heard people talk for years.
+The way people talk. You know, you're a talk show host. You've heard people talk for years.
 
 [02:17:22] Art Bell:  
 Well, I have thought actually several of them sounded entirely sincere.

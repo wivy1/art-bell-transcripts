@@ -615,7 +615,7 @@ And so you know, would it you know would it show up in that way? And I think the
 Doctor, I'm also tracking a number of other anomalies that might be related. One of them is the Antarctic, where a large chunk of ice, and I mean large, is beginning to crack.
 
 [01:26:44] Nicholas J. Begich:  
-Right, and that'll split that'll split that ice shield in half, and when that half slides into the ocean, they're speculating ocean height rises of up to 300 feet.
+Right, and that'll split that ice shield in half, and when that half slides into the ocean, they're speculating ocean height rises of up to 300 feet.
 
 [01:26:55] Art Bell:  
 That's right,

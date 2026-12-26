@@ -163,7 +163,7 @@ Well, the first thing we need to do is to get the federal government out of ever
 It is true. We have assets, no question about it, that exceed, I believe, our liabilities. Certainly, that's one bright spot.
 
 [00:35:58] Harry Browne:  
-And if it turns out that they don't, then the sooner we know that, the better. The sooner we realize that the federal government is technically bankrupt and fiscally insolvent, then the then the better it is because the sooner we know that, the sooner we can do whatever it is that's necessary to make that whole. But if we put it off, it just gets worse because every year the politicians promise more things for the future and mortgages more to the future and set up more liabilities that we're going to have to pay for while they retire and live off of their pensions.
+And if it turns out that they don't, then the sooner we know that, the better. The sooner we realize that the federal government is technically bankrupt and fiscally insolvent, then the better it is because the sooner we know that, the sooner we can do whatever it is that's necessary to make that whole. But if we put it off, it just gets worse because every year the politicians promise more things for the future and mortgages more to the future and set up more liabilities that we're going to have to pay for while they retire and live off of their pensions.
 
 [00:36:30] Art Bell:  
 National parks, BLM land, gone,

@@ -750,7 +750,7 @@ Well, he's a lowlife. Anyway, but I think what what black people understand in t
 Boy, are you wrong! Boy, is it the other way around! Boy, boy, are blacks across America beginning to realize what total damn frauds liberals are?
 
 [01:30:56] Caller 8 (Charlie Liberal):  
-No, I think what's happening is you look at the black middle class, amount of doctors, amount of lawyers that are in the black middle class right now. As a matter of fact, you had Rush Limbaugh making the argument for liberalism. He didn't even know he was doing it when he said that the reason that blacks aren't joining the military in the numbers that they that they used to is because the black middle class is expanding at an astounding rate.
+No, I think what's happening is you look at the black middle class, amount of doctors, amount of lawyers that are in the black middle class right now. As a matter of fact, you had Rush Limbaugh making the argument for liberalism. He didn't even know he was doing it when he said that the reason that blacks aren't joining the military in the numbers that they used to is because the black middle class is expanding at an astounding rate.
 
 [01:31:18] Art Bell:  
 Well, it is, but no thanks to liberalism.

@@ -1977,7 +1977,7 @@ Oh, you bet.
 I. How long have you been doing this now?
 
 [02:05:39] Chad Martin:  
-You know, actually, Art, I, the first, the first time I've ever been to the desert in my life was for the millennium. I'm always usually at the beach. I like the ocean surf and I ocean kayak and surf and stuff. And I was thinking, not really worst case scenario. I didn't really give a damn if the computers went down, the power went out. You know, I'm still alive. That's cool. What I was worried about was like all the crazy people, you know.
+You know, actually, Art, I, the first time I've ever been to the desert in my life was for the millennium. I'm always usually at the beach. I like the ocean surf and I ocean kayak and surf and stuff. And I was thinking, not really worst case scenario. I didn't really give a damn if the computers went down, the power went out. You know, I'm still alive. That's cool. What I was worried about was like all the crazy people, you know.
 
 [02:06:02] Art Bell:  
 Yeah.

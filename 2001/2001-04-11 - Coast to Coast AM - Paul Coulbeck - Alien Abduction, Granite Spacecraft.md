@@ -3137,7 +3137,7 @@ Absolutely the same engine, Art.
 And and your engine blew up.
 
 [02:58:37] Caller 15 (Daniel):  
-Well, it did. And now we built a different one, and it's got different clutches and brakes in it. Because when we let this sucker go the first the first time down near the Carlsbad Caverns, this sucker went so fast that nothing could sustain that amount of heat and friction. And so we had to build clutches and a brake system in here so that this thing couldn't go at its own free rein.
+Well, it did. And now we built a different one, and it's got different clutches and brakes in it. Because when we let this sucker go the first time down near the Carlsbad Caverns, this sucker went so fast that nothing could sustain that amount of heat and friction. And so we had to build clutches and a brake system in here so that this thing couldn't go at its own free rein.
 
 [02:58:56] Art Bell:  
 All right, Paul. Does that make sense to you as you listen to it?

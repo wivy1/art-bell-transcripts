@@ -500,7 +500,7 @@ Yes, well, that's what I was going to ask, John. What very simply, what were the
 [01:00:21] John Anthony West:  
 Ah, well, again, since they never told us, we have to deduce it. Now, my sense of it is that these really are gigantic technological spiritual instruments. I think that they are designed to facilitate to getting into certain states of higher consciousness, which is, I think, quite frankly, is what I think we're on this earth for. I mean, we're what Schwaller de Lubicz who worked out the what I call the symbolist interpretation of Egypt, which is my basic interest.
 
-We haven't got around to talking much about what this all of this knowledge means and where it leads us. But my sense is that what Egypt was talking was talking about was the attainment of a higher state of consciousness that is, in effect, not subject to time or design. And I think that the pyramid, not just the Great Pyramid, but the other pyramids on the Giza plateau and at Dahshur, are in some way or another designed to put people who've done their homework and are suitably prepared into an altered state of consciousness where they actually have these experiences.
+We haven't got around to talking much about what this all of this knowledge means and where it leads us. But my sense is that what Egypt was talking about was the attainment of a higher state of consciousness that is, in effect, not subject to time or design. And I think that the pyramid, not just the Great Pyramid, but the other pyramids on the Giza plateau and at Dahshur, are in some way or another designed to put people who've done their homework and are suitably prepared into an altered state of consciousness where they actually have these experiences.
 
 [01:01:38] Art Bell:  
 Is your
@@ -822,7 +822,7 @@ There are present estimates of two- to three-thousand-year orbit.
 [01:22:10] John Anthony West:  
 Yeah. Yeah. Yeah. It's not you know it's not impossible. I mean, Pluto is whatever it is, three hundred and sixty some odd years, and they never would have discovered Pluto without you know without fairly major telescopes. So yes, I mean that's not the part of. I have no argument about that. In other words, that's there to be demonstrated. I mean, I can't say yes or no, myself.
 
-Really, as far as Sitchin is concerned, it's his materialistic philosophy that I'm that I'm opposed to. Plus the fact that when it gets to Egypt, he's fudging sometimes. I mean, he's taking data, and it's not difficult to do this in scholarship. And unless you're really deeply involved with the subject, it looks as though it's bona fide. And if you know the text that he's talking about well enough, you can say, well, no, he's twisting it to make it do such and such. Velikovsky does the same sort of thing. But of course, so do the absolutely orthodox people. They're doing it all the time.
+Really, as far as Sitchin is concerned, it's his materialistic philosophy that I'm opposed to. Plus the fact that when it gets to Egypt, he's fudging sometimes. I mean, he's taking data, and it's not difficult to do this in scholarship. And unless you're really deeply involved with the subject, it looks as though it's bona fide. And if you know the text that he's talking about well enough, you can say, well, no, he's twisting it to make it do such and such. Velikovsky does the same sort of thing. But of course, so do the absolutely orthodox people. They're doing it all the time.
 
 [01:23:12] Art Bell:  
 What about - what about John Anthony West?

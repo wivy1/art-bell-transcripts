@@ -1822,7 +1822,7 @@ No, I'm not actually. I'm not. I had one absolute precognitive event in my life.
 And I guess it was good. I mean, I yelled out the window, "Hey, stop! I've got your license plate." So I'm stopping. I'm stopping. But you know, I knew, and it came washing over me in uncontrollable waves.
 
 [01:42:45] Beverly Jaegers:  
-Had you had you known what was occurring, you would have known that that was one of the little warnings that we discussed earlier with my child in the car, and you would have gone out and moved the car.
+Had you known what was occurring, you would have known that that was one of the little warnings that we discussed earlier with my child in the car, and you would have gone out and moved the car.
 
 [01:42:58] Art Bell:  
 Yeah, you're probably right.

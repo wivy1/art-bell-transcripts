@@ -1733,7 +1733,7 @@ Out in the desert, you know what they were doing, and these guys in the military
 Ah.
 
 [01:58:18] Caller 28 (Larry):  
-Kind of kind of undermined them there a little bit, so they infiltrated them, and that's how they found out. So we were real lucky on that.
+Kind of undermined them there a little bit, so they infiltrated them, and that's how they found out. So we were real lucky on that.
 
 [01:58:25] Art Bell:  
 That is lucky. Yeah, it really is. But I bet it shook up a lot of people down there.

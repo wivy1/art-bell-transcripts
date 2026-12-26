@@ -781,7 +781,7 @@ All right. So what we needed, what we had to develop, okay. Again, I'm talking h
 Well, that was what Star Wars was part of. What it was all about.
 
 [01:03:11] Edward A. Dames:  
-Part. But Star Wars was a long time ago, and albeit, it takes a long time for technology to mature. So Star Wars is just now maturing, but actually, some of the original concepts there, the technologies changed and evolved. But let me let me continue with my hypothesis.
+Part. But Star Wars was a long time ago, and albeit, it takes a long time for technology to mature. So Star Wars is just now maturing, but actually, some of the original concepts there, the technologies changed and evolved. But let me continue with my hypothesis.
 
 [01:03:28] Art Bell:  
 By all means.

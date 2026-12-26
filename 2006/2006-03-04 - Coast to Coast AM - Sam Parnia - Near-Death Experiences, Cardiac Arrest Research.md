@@ -1592,7 +1592,7 @@ It probably is very difficult. Depends on what what the gentleman can do. We're 
 Yes,
 
 [02:18:24] Sam Parnia:  
-That's a that's a very interesting question. You're asking a lot of people describe seeing deceased relatives. It's almost as if when they're going through a dying process, as if those relatives are there to comfort them through that experience, almost to welcome them there, and they will often see perhaps say a mother or a father that they were very close to, they may have a conversation with that person.
+That's a very interesting question. You're asking a lot of people describe seeing deceased relatives. It's almost as if when they're going through a dying process, as if those relatives are there to comfort them through that experience, almost to welcome them there, and they will often see perhaps say a mother or a father that they were very close to, they may have a conversation with that person.
 
 [02:18:48] Art Bell:  
 Yes.

@@ -614,7 +614,7 @@ Damnedest thing you ever saw.
 Well, it's. Oh, there. I see it.
 
 [01:16:06] Art Bell:  
-Oh yeah. There you go. Now, take a take a good look at the blow up of the size of that thing, Linda. Compared to you know, it's on the other side of the building, in my opinion.
+Oh yeah. There you go. Now, take a good look at the blow up of the size of that thing, Linda. Compared to you know, it's on the other side of the building, in my opinion.
 
 [01:16:19] Linda S. Godfrey:  
 Mhm.

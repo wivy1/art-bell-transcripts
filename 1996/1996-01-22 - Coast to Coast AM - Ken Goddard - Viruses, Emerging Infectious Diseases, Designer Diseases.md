@@ -1141,7 +1141,7 @@ You're probably asking the wrong person. Although I believe the answer is yes, t
 All right, all right. Or this one here. Hi, Art. Please ask Ken if a virus can ever mutate to our advantage. In other words, instead of destroying a host, help a host, make it stronger in some way.
 
 [00:49:01] Ken Goddard:  
-I don't know. That's a that's a nice one.
+I don't know. That's a nice one.
 
 [00:49:04] Art Bell:  
 Yeah.

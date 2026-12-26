@@ -799,7 +799,7 @@ At the time of the test, there was a total of a 25 personnel, including Duncan a
 So you were several levels of steel protected.
 
 [00:54:31] Al Bielek:  
-At least one, rather heavy, because on the deck the ship had reinforced steel as a protection against shell fire. And the normal, the normal complement of war protection. Consequently, it was well shielded magnetically and electrically.
+At least one, rather heavy, because on the deck the ship had reinforced steel as a protection against shell fire. And the normal complement of war protection. Consequently, it was well shielded magnetically and electrically.
 
 [00:54:53] Art Bell:  
 Where was the ship positioned when they began the test, Al? It was just in the harbor.

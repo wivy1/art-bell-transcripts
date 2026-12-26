@@ -2278,7 +2278,7 @@ That's telling us that somebody is afraid for some reason. Now there would be an
 And what happened is that that overt policy from the exterior bumped up against the natural scientific bubbling enthusiasm within the system from the interior, and this sudden flip flop is where it hit the it basically hit the fan. All right. I can't prove any of this. It's just an idea. And what I found in our investigation, our 15 years, is if we follow the most outrageous ideas, not screen them, not filter them, not say, "Oh no, that can't happen." Yes. Eventually, you find out. Where you don't find out is when you say, "Oh no, that can't possibly happen."
 
 [02:48:46] Art Bell:  
-Right. Well, that's a that's a very dangerous statement, anyway. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+Right. Well, that's a very dangerous statement, anyway. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:48:52] Caller 6 (Mike):  
 Yes, this is Mike in Lexington, Kentucky.
@@ -2349,7 +2349,7 @@ This is a line of pixels.
 Oh,
 
 [02:55:37] Richard C. Hoagland:  
-It's a it's a line of detectors, and the cross motion, the other axis of the image, is created by the orbit motion of the spacecraft. Okay, that's right. So it's what's called a push broom camera in the trade.
+It's a line of detectors, and the cross motion, the other axis of the image, is created by the orbit motion of the spacecraft. Okay, that's right. So it's what's called a push broom camera in the trade.
 
 [02:55:53] Art Bell:  
 All right, and that's why you can get 25 mile long pictures.

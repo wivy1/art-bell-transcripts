@@ -360,7 +360,7 @@ Right before the UFOs disappeared, the launch control panel at the base lit up l
 The the folks, some of the sources that we dealt with, a Colonel Boris Sokolov, who was the head of the Russian UFO study for a 10-year period, was sent in to investigate. They took the panel apart, found that there was nothing wrong. They'd never seen anything like it. No other equipment at the base was affected by whatever this was. They concluded that the UFOs, whatever they were, wherever they were from, were sending some sort of a message - a message such as "This may be your most powerful weapon system, but it doesn't impress us all that much."
 
 [00:28:11] Art Bell:  
-Well, that message came through loud and clear. And you know, I've- I don't know a lot about the Russian chain of command, but I've heard that with regard to their nuclear materials, their command structure is much less independent than ours, and it takes a hell of a lot directly from Moscow to get something in a position where it could launch. So that's an that's an incredible story.
+Well, that message came through loud and clear. And you know, I've- I don't know a lot about the Russian chain of command, but I've heard that with regard to their nuclear materials, their command structure is much less independent than ours, and it takes a hell of a lot directly from Moscow to get something in a position where it could launch. So that's an incredible story.
 
 George, hold on one moment. We'll be right back to you. That really is some story. You're listening to Dreamland.
 

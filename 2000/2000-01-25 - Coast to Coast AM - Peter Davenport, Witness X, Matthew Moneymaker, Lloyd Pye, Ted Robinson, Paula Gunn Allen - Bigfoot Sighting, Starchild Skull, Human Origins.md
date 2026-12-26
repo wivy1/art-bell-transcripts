@@ -1460,7 +1460,7 @@ Yeah, hi. It's been fascinating.
 Indeed, fascinating. Doctor, what is your field of study?
 
 [01:57:52] Paula Gunn Allen:  
-Actually, my degree is in American Studies, and I guess you could say I'm a I'm a sort of archaeologist of old ideas,
+Actually, my degree is in American Studies, and I guess you could say I'm a sort of archaeologist of old ideas,
 
 [01:58:01] Art Bell:  
 Okay,

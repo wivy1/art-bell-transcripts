@@ -98,7 +98,7 @@ Much later,
 Yeah.
 
 [00:19:22] Gordon-Michael Scallion:  
-Now there's other things that are flying. I did a paper on the craft that I believe is flying now, the Aurora. And so you know when that finally becomes knowledge, it'll be something else. It's the same thing with archaeology. Lots of times when discoveries are made, there's a time period before it's released because there's two major factors in releasing information. One is does it does it violate any kind of political agenda, and two does it violate or conflict with any kind of religious structure, and both of these are at play in Egypt
+Now there's other things that are flying. I did a paper on the craft that I believe is flying now, the Aurora. And so you know when that finally becomes knowledge, it'll be something else. It's the same thing with archaeology. Lots of times when discoveries are made, there's a time period before it's released because there's two major factors in releasing information. One is does it violate any kind of political agenda, and two does it violate or conflict with any kind of religious structure, and both of these are at play in Egypt
 
 [00:20:09] Art Bell:  
 Or even archaeological paradigm. You're absolutely right, and to punctuate what you just said, I asked Dr. Hawass when I was at Giza if he made a really major discovery, would we know about it? "Oh, yes," he said. "Right away?" "Oh, no," he said. He admitted that straight out. Yeah.

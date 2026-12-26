@@ -1528,7 +1528,7 @@ All right, now now let me let me ask you to clarify. But first, let me tell you 
 Oh, I don't know about that.
 
 [01:51:32] George Carlin:  
-Well, I have a smattering of information and speculation from people who have agendas. You know, my feeling is that that probably a lot of the larger major systems, at least in this country, have been that the correction will take, or they will have fairly simple corrections to come down the line. But I think there would be a lot of random, you know, like the like the sewers will back up in one place, and the power will go out in another place, and this will overflow there, and that will go out here, and it'll be randomized checkerboard pattern.
+Well, I have a smattering of information and speculation from people who have agendas. You know, my feeling is that that probably a lot of the larger major systems, at least in this country, have been that the correction will take, or they will have fairly simple corrections to come down the line. But I think there would be a lot of random, you know, like the sewers will back up in one place, and the power will go out in another place, and this will overflow there, and that will go out here, and it'll be randomized checkerboard pattern.
 
 [01:52:05] Art Bell:  
 That's right.

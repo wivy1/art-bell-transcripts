@@ -2846,7 +2846,7 @@ Our moral standards are below gutter level. I mean, you can go on and on, and th
 All right. Well, I appreciate your call. I don't disagree with you. I don't know about the timeline. I just know that in the last few years, and I mean very few two, three, four, maybe even five, the situation has been worsening. The tolerance lessening. East of the Rockies, you're on the air.
 
 [02:38:02] Caller 45 (Bob):  
-Yes, Sir. Yes. You know, I'm a I'm a native of this area back here east of the Mississippi.
+Yes, Sir. Yes. You know, I'm a native of this area back here east of the Mississippi.
 
 [02:38:08] Art Bell:  
 Yes, sir.

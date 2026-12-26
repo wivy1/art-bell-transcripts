@@ -3214,7 +3214,7 @@ Yes, Jeff.
 And I heard somebody call in earlier and said something about you being rude on the air. Mm-hmm. And you know sometimes you have to be rude with some people, and that's usually the way it has to go because some people need to be treated that way. But I've called you about three or four times, and the only thing I find bad about any rudeness would you like I hear you say you know thanks for calling or whatever, and you always hang up on me and well, that's it. I never call unless I have something intelligent to add to the program, and I.
 
 [03:09:45] Art Bell:  
-Well, that's the that's the nature of talk radio, sir. I mean, all of talk radio is like that. The call goes along for a while, and then at some point you break off and go to another call.
+Well, that's the nature of talk radio, sir. I mean, all of talk radio is like that. The call goes along for a while, and then at some point you break off and go to another call.
 
 [03:09:56] Caller 46 (Jeff):  
 Well, I just it's just I noticed you usually say thanks for calling, and

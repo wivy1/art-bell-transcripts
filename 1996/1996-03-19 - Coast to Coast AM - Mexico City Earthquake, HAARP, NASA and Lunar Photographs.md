@@ -244,7 +244,7 @@ Let me turn down the radio here. That's good. Yeah, I'm gonna. I'm calling about
 I would I would say the world, you know, I don't know. Look, I don't know that Richard Hoagland is right. I don't know that there are structures on the moon. I know there's the face on Mars structures, but I'm not sure all of this is right. I think the world should have a right to make up its own mind.
 
 [00:33:51] Caller 5 (Brian):  
-Well, you're right. At the same time, I believe that there should be something in writing that allows the world to have the information at hand. Meaning, if I was to ask you, you were saying that the that the world might become unraveled with this kind of knowledge. I just think. Oh, I do.
+Well, you're right. At the same time, I believe that there should be something in writing that allows the world to have the information at hand. Meaning, if I was to ask you, you were saying that the world might become unraveled with this kind of knowledge. I just think. Oh, I do.
 
 [00:34:13] Art Bell:  
 Yeah.

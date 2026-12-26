@@ -941,7 +941,7 @@ Oh, you can imagine because you know they don't have all that much fuel. It's no
 Exactly.
 
 [01:32:15] John Lear:  
-That's their that's their only chance.
+That's their only chance.
 
 [01:32:17] Art Bell:  
 All right. Very quickly, we're short on time this hour. Wildcard line three, you're on the air, Coast to Coast AM with Art Bell and John Lear. Not a lot of time. Go ahead.
@@ -3109,7 +3109,7 @@ I believe so. It has more to do with the spiritual side of these beings, and it 
 All right, element 115, John.
 
 [03:55:53] John Lear:  
-Element 115 is the fuel that they use in an annihilation reaction, which creates the positive voltage and the somehow they get the gravity B wave, which is channeled and amplified to provide the travel that they that they use.
+Element 115 is the fuel that they use in an annihilation reaction, which creates the positive voltage and the somehow they get the gravity B wave, which is channeled and amplified to provide the travel that they use.
 
 [03:56:14] Art Bell:  
 All right. Good morning on the first time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear. Good morning.

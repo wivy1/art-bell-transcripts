@@ -938,7 +938,7 @@ I remember the last time, in fact, we did an interview with you. You could barel
 Yeah, you know, the longer it goes, the easier it is, that you know. But this has taken many years. I mean, it's it still is not easy to talk about.
 
 [01:06:41] Mike Rogers:  
-I sound quite a bit more relaxed and a little a little more able to talk about it as time goes by. I can see that growing.
+I sound quite a bit more relaxed and a little more able to talk about it as time goes by. I can see that growing.
 
 [01:06:48] Art Bell:  
 So can I. So can I. So anyway, they took you in and they put you under. Are you an easy or a hard subject?

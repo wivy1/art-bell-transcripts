@@ -525,7 +525,7 @@ Well, that's remarkable. Just remarkable. Kevin, I would like to expose you to t
 Oh, absolutely. So the last five years, you mentioned how long we've been doing this. Don Schmitt and I've been conducting this investigation almost exclusively for five years. But prior to that, I spent a lot of time researching UFOs. I did a book called The UFO Casebook, which details the history of the UFO phenomenon from Kenneth Arnold's sighting up to 1988, when the book was, had to be submitted. I've done some work on abductions, and I in fact may have done work on the first abduction case where the family suggested the aliens had come into the house, and that was the Pat Roach abduction from Utah in 1973.
 
 [00:46:36] Art Bell:  
-All right, very good. Well, let us let us go to the telephones. Let's talk to a few people out there. And so, if you have questions about the UFO field in general, now is the time, folks. Jump on the lines on the toll-free line. You're on the air with Kevin Randle. Good evening.
+All right, very good. Well, let us go to the telephones. Let's talk to a few people out there. And so, if you have questions about the UFO field in general, now is the time, folks. Jump on the lines on the toll-free line. You're on the air with Kevin Randle. Good evening.
 
 [00:46:50] Caller 1 (David):  
 Ah, yes, I'm David from Palm Desert.

@@ -539,7 +539,7 @@ Okay, this is Chris in Ashland, Oregon. Thanks for taking my call.
 Right.
 
 [01:35:59] Caller 1 (Chris):  
-And you covered some of the material I was interested in already about the behavioral effects and how the heart might act might act as a stressor, a biological stressor on human beings. And just carrying that a little a little further, one of the things that keeps on cropping up in the media over the last I don't know how many years are like the new levels of violence on the part of young children and heinous behavior on the part of young children, and whether there might be some correlation there in terms of younger organisms being more vulnerable to that kind of agitation and that kind of effect.
+And you covered some of the material I was interested in already about the behavioral effects and how the heart might act as a stressor, a biological stressor on human beings. And just carrying that a little further, one of the things that keeps on cropping up in the media over the last I don't know how many years are like the new levels of violence on the part of young children and heinous behavior on the part of young children, and whether there might be some correlation there in terms of younger organisms being more vulnerable to that kind of agitation and that kind of effect.
 
 [01:36:41] Art Bell:  
 Well, that's right. It's not just children either. If you drive the highways these days, there's almost no tolerance. People have almost no tolerance for each other anymore. It's like they're on a hair trigger.

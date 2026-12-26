@@ -1176,7 +1176,7 @@ Well, the atmosphere on the backside of the moon is much thicker than the atmosp
 Excuse me, what atmosphere?
 
 [01:48:56] Sean David Morton:  
-Well, there's atmosphere on the moon. It is not as NASA is telling us that there is just no atmosphere. If there was no atmosphere whatsoever, then the astronauts would not. If it was a complete vacuum, the astronauts would not have been able to left the footprints that they that they left. The backside of the moon has a much thicker atmosphere than the front.
+Well, there's atmosphere on the moon. It is not as NASA is telling us that there is just no atmosphere. If there was no atmosphere whatsoever, then the astronauts would not. If it was a complete vacuum, the astronauts would not have been able to left the footprints that they left. The backside of the moon has a much thicker atmosphere than the front.
 
 [01:49:15] Art Bell:  
 Wait a minute. What I need to understand this. Why could they not have left footprints? There is, I think, on the moon about one eighth the gravity of Earth, and as long as you come down with some oomph, you leave a mark.
@@ -2610,7 +2610,7 @@ The Alice Bailey teachings I think were very interesting because Alice Bailey us
 Yes, they are. The Masons actually do a lot of good, Sean.
 
 [03:12:43] Sean David Morton:  
-And they've done a lot of good, and you know our forefathers were all were all masons, and I think that the masons got involved. The very top level of masonry got involved because they were basically initially fooled by Weishaupt, and then got addicted to the, I guess to the evil of it, and to the economic and social power that they wielded by saying, well, you know, I'll give you a job if you join my group, and you'll help me, and I'll help your kids, and in the long run, we'll eventually conquer the world, and you know they, and I think they're in the process of doing so through international finance, which is you know I doesn't that's not a big leap of faith to take to make that statement.
+And they've done a lot of good, and you know our forefathers were all masons, and I think that the masons got involved. The very top level of masonry got involved because they were basically initially fooled by Weishaupt, and then got addicted to the, I guess to the evil of it, and to the economic and social power that they wielded by saying, well, you know, I'll give you a job if you join my group, and you'll help me, and I'll help your kids, and in the long run, we'll eventually conquer the world, and you know they, and I think they're in the process of doing so through international finance, which is you know I doesn't that's not a big leap of faith to take to make that statement.
 
 [03:13:19] Art Bell:  
 All right, on the toll free line, with time evaporating, Sean Morton is all yours. Hello, you're on the air.

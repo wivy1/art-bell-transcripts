@@ -311,7 +311,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 You know what? You're about to hear a guy who knows more about sorry about bumper music. I couldn't resist more about staying alive than anybody else on the face of the planet. Doctor Ronald Klatz is recognized as a leading authority in the new clinical science of anti-aging medicine. What's going to be possible is going to blow your mind, folks. For over a decade, Doctor Klatz has been integral in the pioneering exploration of new therapies for the treatment and prevention of age-related degenerative diseases. He is the physician founder and president of the American Academy of Anti-Aging Medicine Inc. Doctor Klatz is highly regarded by scientific and academic colleagues for his continuing medical education lectures on the demographics of aging and the impact of biomedical technologies on longevity. A consultant to the biotechnology industry and a respected advisor to several members of the U.S. Congress and others on Capitol Hill, Dr. Klatz devotes much of his time to research and to the development of advanced biosciences for the benefit of humanity. I believe the Bible suggested that man at one time lived in excess of 900 years. In a moment, we'll talk about well, might that be possible again one day? What's being done right now, and what may be done in the foreseeable future, is about to shock you. I, I guarantee you this. Doctor Klatz is a fascinating man. Welcome to the program, Doctor.
 
 [00:46:08] Ronald Klatz:  
-Oh, thanks, Art. It's great to great to be on air with you.
+Oh, thanks, Art. It's great to be on air with you.
 
 [00:46:12] Art Bell:  
 Yeah, it's been a while, huh? A few years or something like that. A few years, I think.
