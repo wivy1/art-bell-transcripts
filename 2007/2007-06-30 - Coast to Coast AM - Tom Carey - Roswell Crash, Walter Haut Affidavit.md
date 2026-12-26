@@ -1529,7 +1529,7 @@ All right. All the way over to the United Kingdom on the international line. Mic
 Hello, Art. This is Oscar, Art.
 
 [02:19:41] Art Bell:  
-No, it isn't, and it's. I don't know how that got screened. I have no idea how that got screened. Diane in Dallas, you're on with Tom.
+No, it isn't, and it's- I don't know how that got screened. I have no idea how that got screened. Diane in Dallas, you're on with Tom.
 
 [02:19:51] Caller 12 (Diane):  
 Oh, hi, Tom and Art. Art, I just got to tell you, I'm a longtime listener for about 10 years, and I really appreciate you and George and Ian. And I wanted to tell you that whenever you received your lifelong achievement award, I downloaded the picture of you three fellas and put you up on my little personal shrine of my greatest, best teachers in the world.

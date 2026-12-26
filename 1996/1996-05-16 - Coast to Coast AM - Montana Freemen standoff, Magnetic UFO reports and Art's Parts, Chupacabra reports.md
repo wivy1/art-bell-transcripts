@@ -1790,19 +1790,25 @@ So, chew up a cobra.
 Yes.
 
 [02:10:12] Caller 31:  
-Okay, and you think we'll see chia tubers by this Christmas?
+Okay, and you think we'll see Chia Chupas by this Christmas?
 
 [02:10:17] Art Bell:  
 Ah yes. I, as you know, I read about those some time ago.
 
 [02:10:21] Caller 31:  
-Oh, okay. I wasn't aware of that. But has anyone mentioned that this thing is is maybe just Quetzalcoatl, the Mexican flying lizard, of myth?
+Oh, okay. I wasn't aware of that. But has anyone mentioned that this thing is is maybe just Quetzalcoatl?
+
+[02:10:27] Art Bell:  
+Uh-
+
+[02:10:27] Caller 31:  
+The Mexican flying lizard of myth?
 
 [02:10:30] Art Bell:  
-It might be the Mexican. Sir, I have no idea what that thing is. Absolutely no idea. So I wouldn't know what to tell you. It could be any one of the above. A wild card line. You're on the air. Good morning.
+It might be the Mexican fl- Sir, I have no idea what that thing is. Absolutely no idea. So I wouldn't know what to tell you. It could be any one of the above. A wild card line. You're on the air. Good morning.
 
 [02:10:44] Caller 32:  
-Oh, good morning. All right. Let's see. I'm calling from Honolulu, and then you were talking about what would why would people want to instigate patriots going against the army.
+Oh, good morning, Art. Let's see. I'm calling from Honolulu, and then you were talking about what would why would people want to instigate patriots going against the army.
 
 [02:11:00] Art Bell:  
 Listen, listen. I've got a break that I have to do right now. I'm on top of it. Do you want to hold?

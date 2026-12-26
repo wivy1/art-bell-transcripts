@@ -38,10 +38,10 @@ I understand that, but on the other hand, you know, there is one good thing to l
 Good night, sir. Have a great night, indeed. And moving on to another wild card line, you are on the air.
 
 [00:15:37] Caller 2:  
-Hi, this is Arthur. Hey.
+Hi, Art. This is Arthur. Hey.
 
 [00:15:42] Art Bell:  
-Well, actually, saying you're on the air is perhaps a bit premature. You have a cell phone connection that is less than usable. Gone, huh? Well, that's life in the new cell phone universe. As you know, cell phones. Ah, well. Why even start? West of the Rockies, you're on the air. Hello.
+Well, actually, saying you're on the air is perhaps a bit premature. You have a cell phone connection that is less than usable. Gone, huh? Hmm. Well, that's life in the new cell phone universe. As you know, cell phones. Ah, well. Why even start? West of the Rockies, you're on the air. Hello.
 
 [00:16:05] Caller 3 (Stephen):  
 Hi, Art. This is Stephen calling you from Mill Valley, California.

@@ -3900,47 +3900,44 @@ But I think that'd only be fair because you know I mean that'd have to be a terr
 [02:51:53] Art Bell:  
 Well my experience with Wayne Green's statements and Richard C. Hoagland's statements and Edgar Mitchell's statements are if you examine them all carefully without quite saying so they're all calling each other liars, right? So I wrote a letter, a little letter that I put up on my I think it's up on my web page. I don't know if it's up there yet or not. However, I said what I feel about all of this, and that is, I don't call anybody a liar. I give people airtime. I gave Richard C. Hoagland a great deal of airtime, and let him say what he wanted to say. Then I gave Edgar Mitchell time and let him say what he wanted to say. And I just now gave Wayne Green time, and let him say what he wanted to say. And that's the way I do interviews. I don't bring people on here to call them liars. I don't do that. I let them come on and say what they want to say, and let you all determine for yourself what the truth is. And that is my style of interviewing. Somebody called me up and said, "Oh, you ought to call him a liar." Well, I don't do that. I don't do that. That's up to you. I allow airtime for the information to be dispensed, and I allow you all to be the judges of that information. So, there you are, east of the Rockies. You're on the air. Hello.
 
-[02:53:20] Caller 29:  
+[02:53:20] Caller 29 (JB):  
 Hello, Art Bell.
 
 [02:53:21] Art Bell:  
 Yes, sir.
 
-[02:53:22] Caller 29:  
+[02:53:22] Caller 29 (JB):  
 It's JB in Central Kentucky.
 
 [02:53:24] Art Bell:  
 Howdy.
 
-[02:53:24] Caller 29:  
-Howdy. I've been thinking about Richard Hoagland and this UFO stuff that we've been you've been talking about lately. And you asked the question, "Why now?" and "What's going on?" and "Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or would you solidify a group of people except by presenting to them
+[02:53:24] Caller 29 (JB):  
+Howdy. I've been thinking about Richard Hoagland and this UFO stuff that we've been- you've been talking about lately. And you asked the question, "Why now?" and "What's going on?" and "Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or- would you solidify a group of people except by presenting to them a common enemy?
 
 [02:53:53] Art Bell:  
 A common threat, a common enemy? Yes, indeed.
 
-[02:53:55] Caller 29:  
-Yeah.
-
-[02:53:56] Caller 29:  
-So
+[02:53:55] Caller 29 (JB):  
+Yeah. So-
 
 [02:53:56] Art Bell:  
 That's true.
 
-[02:53:57] Caller 29:  
+[02:53:57] Caller 29 (JB):  
 Now, now, I'm not suggesting that it's happening this way, but I'm suggesting it could be used this way, and a common enemy presented to the world would cause the world to rush together and form the new world order and solidify the whole thing.
 
 [02:54:10] Art Bell:  
 You're right.
 
-[02:54:11] Caller 29:  
+[02:54:11] Caller 29 (JB):  
 So I thought about that. I want to pass it along to you. Just bounce it off you, see what you thought.
 
 [02:54:15] Art Bell:  
 All right, thank you. Of course, that's possible. Ronald Reagan made many references to it. Many others have made reference to it, and it could either be real or cooked up. Either way, there would be roughly the same effect, wouldn't there? Common enemy, a fight for survival that required the resources of all, and then some. West of the Rockies, you're on the air. Hello.
 
 [02:54:45] Caller 30:  
-Hi, Arabelle. How's it going?
+Hi, Art Bell. How's it going?
 
 [02:54:47] Art Bell:  
 Fine.
