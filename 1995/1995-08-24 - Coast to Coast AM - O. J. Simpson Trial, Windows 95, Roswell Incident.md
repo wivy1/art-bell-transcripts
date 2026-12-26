@@ -307,13 +307,19 @@ No, the alien line. It's right that you would bring this up because it's been a 
 Well, don't open it up tonight, because then I'd want to call it.
 
 [00:57:45] Art Bell:  
-You're trying to tell me you're an
+You're trying to tell me you're an alien?
 
-[00:57:50] Caller 6 (Owen):  
-Well, some would say. Some would say.
+[00:57:48] Caller 6 (Owen):  
+Well, some would say.
 
 [00:57:51] Art Bell:  
-Now you're either. Look, being an alien is not a half kind of thing. You're either an alien or you're not. Or something. Are you? See, you're really not. Are you?
+Some would say. Now you're either- Look, being an alien is not a half kind of thing. You're either an alien or you're not.
+
+[00:57:58] Caller 6 (Owen):  
+Well, some-
+
+[00:58:00] Art Bell:  
+Are you? See, you're really not. Are you?
 
 [00:58:02] Caller 6 (Owen):  
 No, I'm not.
@@ -325,15 +331,27 @@ You're just a strange human.
 But.
 
 [00:58:07] Art Bell:  
-No, that's what it is. I open a line, and only aliens are allowed to call it. And it never wants for callers. Let me tell you. So it's a lot of fun. Maybe I'll do it.
+No, that's what it is. I open a line, and only aliens are allowed to call it.
+
+[00:58:12] Caller 6 (Owen):  
+What-
+
+[00:58:13] Art Bell:  
+And it never wants for callers. Let me tell you. So it's a lot of fun. Maybe I'll do it.
 
 [00:58:20] Caller 6 (Owen):  
 Okay, Art.
 
 [00:58:21] Art Bell:  
-Would Would you want me to do it?
+Would you-
 
-[00:58:22] Caller 6 (Owen):  
+[00:58:21] Caller 6 (Owen):  
+Well-
+
+[00:58:22] Art Bell:  
+Would you want me to do it?
+
+[00:58:24] Caller 6 (Owen):  
 Well, I can't hear you very well tonight. Maybe tomorrow night. You're not coming in very good.
 
 [00:58:28] Art Bell:  
@@ -343,7 +361,7 @@ Why not?
 We're having a big storm here in Minnesota.
 
 [00:58:31] Art Bell:  
-Oh, oh, I All right, all right. Maybe tomorrow night then. Friday night, Saturday mornings are typical good alien line nights. So if you've never heard it, maybe I'll do it tomorrow night. Listen to this prediction. Take it for what it's worth. Ten nineteen p.m. twenty-four August ninety-five. Dear Art, I may be. This is from Charlotte, by the way, who I respect on a lot of levels. Re: earthquake prediction. I may be wrong, but usually am not. Within the next 48 hours from the above time, let me give it to you again: ten nineteen p.m. twenty-four August ninety-five. We can expect significant volcanic and/or earthquake activity. Unfortunately, I am not able to pinpoint locations, but usually I pick up an approximate north-south axis from Portland area until it reaches Southern California, then spreads southeast and southwest in a fan pattern. I have been able to predict volcanic and earthquake activity for 18 years, and it is getting more and more concentrated, with severe physical and different symptoms relating to each type of event. I realize it sounds odd, but I believe you have a mind open to all possibilities. So please note the time and date, and if an occurrence happens, it will be confirmed. If not, I was wrong this time. Okay. There you've got it, Charlotte, on the record. Wildcard line, you're on the air.
+Oh, oh, I see. All right, all right. Maybe tomorrow night then. Friday night, Saturday mornings are typical good alien line nights. So if you've never heard it, maybe I'll do it tomorrow night. Listen to this prediction. Take it for what it's worth. Ten nineteen p.m. twenty-four August ninety-five. Dear Art, I may be. This is from Charlotte, by the way, who I respect on a lot of levels. Re: earthquake prediction. I may be wrong, but usually am not. Within the next 48 hours from the above time, let me give it to you again: ten nineteen p.m. twenty-four August ninety-five. We can expect significant volcanic and/or earthquake activity. Unfortunately, I am not able to pinpoint locations, but usually I pick up an approximate north-south axis from Portland area until it reaches Southern California, then spreads southeast and southwest in a fan pattern. I have been able to predict volcanic and earthquake activity for 18 years, and it is getting more and more concentrated, with severe physical and different symptoms relating to each type of event. I realize it sounds odd, but I believe you have a mind open to all possibilities. So please note the time and date, and if an occurrence happens, it will be confirmed. If not, I was wrong this time. Okay. There you've got it, Charlotte, on the record. Wildcard line, you're on the air.
 
 [01:00:08] Caller 7 (Crystal):  
 Hi, Art. This is Crystal in Seattle.

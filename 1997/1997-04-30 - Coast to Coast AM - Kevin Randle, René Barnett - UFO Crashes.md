@@ -137,16 +137,28 @@ And then the stigma became that if you've seen a flying saucer, then you must be
 Or you're one of those guys with three teeth and bib overalls that sucks down beer all the time. You can't be trusted. But what's interesting, if you take a look at the files, even the Air Force files show this: the higher the level of education, the more qualified the observer. The longer the object is in sight, the less likely they're going to find an explanation for it. So it's just the opposite as of what they had suggested that the lower the educational level, these are fleeting things that you only see for a moment, and it's people who haven't been highly educated or highly trained. And when you look at the Project Blue Book file, you find exactly the opposite.
 
 [00:11:24] Art Bell:  
-René, you you've brought up a million things we could expand on, Kevin. But René's only with us, I think, for an hour. You've got a big segment coming up: top ten, the top ten things that have occurred. When is it going to air?
+René, you've brought up a million things we could expand on, Kevin. But René's only with us, I think, for an hour. You've got a big segment coming up: top ten, the top ten things that have occurred. When is it going to air?
 
 [00:11:37] René Barnett:  
 That's tomorrow night.
 
 [00:11:39] Art Bell:  
-Tomorrow night, May first. May first. That's right. And people want to know. Every time I have somebody on, as a matter of fact, you did a piece on Heaven's Gate Monday.
+Tomorrow night?
+
+[00:11:39] René Barnett:  
+May Day. May 1st.
+
+[00:11:40] Art Bell:  
+May 1st.
+
+[00:11:41] René Barnett:  
+That's right.
+
+[00:11:42] Art Bell:  
+And people ought to know. Every time I have somebody on, as a matter of fact, you did a piece on Heaven's Gate Monday.
 
 [00:11:49] René Barnett:  
-Yeah.
+Yes.
 
 [00:11:49] Art Bell:  
 And people go absolutely nuts trying to find strange universe. I get a million faxes saying, Where is it? Where is it? Where is it? When? When? When? When? And you've got a website That's probably their best bet. Otherwise, what TV guide?
@@ -1126,7 +1138,13 @@ Okay. I can do that. I can do that.
 It is an unusual opportunity. I would really prefer have preferred to have Richard Hoagland or yourself or somebody of your stature here to ask them questions. They don't want to do that. I have to. I have to respect that.
 
 [01:43:45] Kevin Randle:  
-Well, I can kind of understand where they're coming from too, because you do offer us an opportunity to kind of go at them without them having a chance to respond. That's right. And so program, so it's only fair that they get a program to themselves.
+Well, I can kind of understand where they're coming from too, because you do offer us an opportunity to kind of go at them without them having a chance to respond-
+
+[01:43:54] Art Bell:  
+That's right. And so-
+
+[01:43:55] Kevin Randle:  
+During that program, so it's only fair that they get a program to themselves.
 
 [01:43:58] Art Bell:  
 I agree. I found that a very compelling argument. Richard was kind of upset about it.
@@ -1135,7 +1153,13 @@ I agree. I found that a very compelling argument. Richard was kind of upset abou
 I bet he would have loved to confront them.
 
 [01:44:05] Art Bell:  
-Of course he would. Of course he would. And I understand that, but it is a compelling argument, and I do give people their own time here. So maybe we can give them their time and then have them back and perhaps have some form of debate at that point. But if you have any questions, get them to me, and I promise you, I will ask. A wild card line, you're on the air with Kevin Randle. Hi. Hello. Hello.
+Of course he would. Of course he would. And I understand that, but it is a compelling argument, and I do give people their own time here. So maybe we can give them their time and then have them back and perhaps have some form of debate at that point. But if you have any questions, get them to me, and I promise you, I will ask. A wild card line, you're on the air with Kevin Randle. Hi.
+
+[01:44:25] Caller 9 (Richard):  
+Hello?
+
+[01:44:26] Art Bell:  
+Hello.
 
 [01:44:27] Caller 9 (Richard):  
 Yes. My name is Richard.
@@ -1147,31 +1171,46 @@ Where are you?
 I'm calling from L.A. I'm down here on business, but I heard Mr. Randle talking about a letter that he received from Air Force Lieutenant Colonel Hibler. And I'm a retired Air Force person, and happen to know two people whose last name is Hibler that are possibly lieutenant colonels right now in the Air Force. One works for the National Security Agency, and the other works for the OSI.
 
 [01:44:58] Art Bell:  
-Well, let's see if they're the What are their first name?
+Well, let's see if they're the same person. What are their first names?
 
 [01:45:01] Kevin Randle:  
-His name was Hippler.
+No, his name was Hippler.
 
 [01:45:02] Art Bell:  
 Hippler?
 
 [01:45:03] Kevin Randle:  
-H i b l e r. H i p p l e r.
+Hippler.
+
+[01:45:04] Caller 9 (Richard):  
+H-I-B-L-E-R?
+
+[01:45:05] Kevin Randle:  
+H-I-P-P-L-E-R.
 
 [01:45:06] Caller 9 (Richard):  
-Oh, okay. I'm sorry. And he was a lieutenant colonel in 1967. Okay. Yeah. The the two people I'm referring to are named Hitler. They're both psychologists. One works for the National Security Agency. The other works for the Office of Special Investigations.
+Oh, okay. I'm sorry.
+
+[01:45:08] Kevin Randle:  
+And he was a lieutenant colonel in 1967.
+
+[01:45:12] Caller 9 (Richard):  
+Okay. Yeah. The two people I'm referring to are named Hibler. They're both psychologists. One works for the National Security Agency. The other works for the Office of Special Investigations.
 
 [01:45:24] Art Bell:  
-Okay, but they're obviously not.
+Okay, but they're obviously not the same-
 
 [01:45:26] Caller 9 (Richard):  
-No, they're not the same person.
-
-[01:45:27] Caller 9 (Richard):  
-I I just thought maybe that that's what it was. All right.
+No, they're not the same person. I just thought maybe that that's what it was.
 
 [01:45:30] Art Bell:  
-Okay. Thank Thank you very much. Good shot. East of the Rockies. You're on the air with Kevin Randle. Hello.
+All right.
+
+[01:45:30] Caller 9 (Richard):  
+Okay.
+
+[01:45:31] Art Bell:  
+Thank you very much. Good shot. East of the Rockies. You're on the air with Kevin Randle. Hello.
 
 [01:45:36] Caller 10:  
 Yeah, I was wanting to ask Kevin about what he thinks about the Bentwater water incident.

@@ -4744,10 +4744,10 @@ Hello, David.
 A couple hours ago, you had a lady call in talking about the Aurora.
 
 [03:06:06] Art Bell:  
-Mm-hmm. And
+Mm-hmm.
 
 [03:06:07] Caller 68 (David):  
-She said that that her son worked on the CP-140 Aurora.
+And she said that her son worked on the CP-140 Aurora.
 
 [03:06:11] Art Bell:  
 That's right.
@@ -4759,22 +4759,19 @@ That's an actual aircraft. It's a Canadian maritime reconnaissance aircraft base
 Oh, you mean it's not the the Aurora?
 
 [03:06:21] Caller 68 (David):  
-No. Now, obviously, there is something out there causing those sonic booms and everything in California. So. Oh,
+No. Now, obviously, there is something out there causing those sonic booms and everything in California. So-
 
 [03:06:28] Art Bell:  
-You bet.
+Oh, you bet.
 
 [03:06:29] Caller 68 (David):  
-So there actually is an Aurora in use, but it's a foreign turboprop.
-
-[03:06:33] Art Bell:  
-So
+So there actually is an Aurora in use, but it's a four-engine turboprop.
 
 [03:06:34] Caller 68 (David):  
-Either somebody's playing games with names, or everybody's been really confused for a while.
+So either somebody's playing games with names, or everybody's been really confused for a while.
 
 [03:06:39] Art Bell:  
-Well, I fully expect to have an Aurora car pretty soon. mean, they name. Wouldn't that be a good name for a car?
+Well, I fully expect to have an Aurora car pretty soon. I mean, they name- Wouldn't that be a good name for a car?
 
 [03:06:47] Caller 68 (David):  
 I think they already have one.

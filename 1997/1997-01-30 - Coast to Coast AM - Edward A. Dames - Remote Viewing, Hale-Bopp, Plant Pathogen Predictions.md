@@ -2602,10 +2602,16 @@ Good morning.
 You've certainly given all of us a lot to think about.
 
 [03:15:26] Art Bell:  
-All right,
+Mm.
 
 [03:15:27] Caller 27:  
-In reference to what you were saying about people not wanting to know, it has been my experience that you can tell somebody something, and if they don't want to hear it, they won't hear it, or they will deny that that it's real, and and they'll go on. So
+Art, in reference to what you were saying about people not wanting to know, it has been my experience that you can tell somebody something, and if they don't want to hear it, they won't hear it.
+
+[03:15:41] Art Bell:  
+It's true.
+
+[03:15:41] Caller 27:  
+Or they will deny that it's real, and they'll go on. So-
 
 [03:15:46] Art Bell:  
 Or they'll get angry.
