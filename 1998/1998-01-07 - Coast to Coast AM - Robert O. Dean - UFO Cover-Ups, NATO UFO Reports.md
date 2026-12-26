@@ -1738,13 +1738,25 @@ I said, why do you think you're not in jail now?
 Well, I've given that a lot of thought, and a number of others have as well. The only conclusion I can come to is that I seem to be, or I think that I've been doing something that somebody wants me to do. I've got a big mouth, Art. I've been speaking out now for almost four years.
 
 [01:37:41] Art Bell:  
-Yeah, I know. Me too. I've and I said the same question, Bob. The same question could be asked about me. In other words, hey, Art, how come the show is so big? How come it's so successful? How come?
+Yeah, I know. Me too.
+
+[01:37:42] Robert O. Dean:  
+I've put out material and-
+
+[01:37:44] Art Bell:  
+And I said the same question, Bob. The same question could be asked about me. In other words, hey, Art, how come the show is so big? How come it's so successful? How come?
 
 [01:37:52] Robert O. Dean:  
-How are you getting away with that?
+How are you getting away with what you're doing?
 
 [01:37:53] Art Bell:  
-How are you getting away with it? That's right. People ask that all the time, and I, you know what? I come up with about the same answer. Well, maybe somebody wants me to be.
+How are you getting away with it?
+
+[01:37:54] Robert O. Dean:  
+Exactly.
+
+[01:37:54] Art Bell:  
+That's right. People ask that all the time, and I, you know what? I come up with about the same answer. Well, maybe somebody wants me to be.
 
 [01:38:02] Robert O. Dean:  
 Listen, I'm a realist. I spent a lot of years in the army, and I've been places I should never have been, and all that stuff. I'm sure they could shut me in a minute if they wanted to.

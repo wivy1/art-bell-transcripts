@@ -464,7 +464,13 @@ That's it, all right, from Nevada. Dead of night, my little town. But it's not g
 So here is Sean David Morton. Sean, welcome back.
 
 [00:56:34] Sean David Morton:  
-Hey, how are you doing? Thank you. Welcome back to you too. I'm just glad you're okay and back on the radio.
+Hi, Art.
+
+[00:56:35] Art Bell:  
+Hey, how are you doing?
+
+[00:56:35] Sean David Morton:  
+Thank you. Welcome back to you too. I'm just glad you're okay and back on the radio.
 
 [00:56:40] Art Bell:  
 Well, this was only a two-day affair. Thank whoever it is. I guess I thank God. He's the one who gave me this back, right?

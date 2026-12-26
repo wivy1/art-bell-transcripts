@@ -322,10 +322,16 @@ Yes.
 Oh, great program. I have a prediction about tomorrow night with Richard.
 
 [00:31:23] Art Bell:  
-Oh, do you now? All right. Yeah. All right. Make it.
+Oh, do you now? All right.
+
+[00:31:24] Caller 5:  
+Yeah.
+
+[00:31:25] Art Bell:  
+All right. Make it.
 
 [00:31:26] Caller 5:  
-I bet he'll talk about an extraterrestrial colony on Earth, moon.
+I bet he'll talk about an extraterrestrial colony on Earth's moon.
 
 [00:31:31] Art Bell:  
 On Earth's moon.
@@ -1740,22 +1746,37 @@ Okay, and one more word.
 Yes, sir.
 
 [01:34:27] Caller 26 (Chris):  
-On Gulf War syndrome, I've been following this story for a long time. I'm calling from the San Francisco Bay Area, and we have a local station that's been covering this for a long time. The evidence is overwhelming. The the entries of either chemical or biological warfare on.
+On Gulf War syndrome, I've been following this story for a long time. I'm calling from the San Francisco Bay Area, and we have a local station that's been covering this for a long time.
+
+[01:34:36] Art Bell:  
+Yes.
+
+[01:34:36] Caller 26 (Chris):  
+The evidence is overwhelming. The entries of either chemical or biological warfare on.
 
 [01:34:46] Art Bell:  
-May I ask you? May I ask you a question? Yes. Okay. If you were the president, and you had knowledge that chemical and biological weapons were being used on our troops, and you knew that, and you knew that our troops were ordered not to don the gear to protect them, could you live with that?
+May I ask you? May I ask you a question?
+
+[01:34:48] Caller 26 (Chris):  
+Yes.
+
+[01:34:49] Art Bell:  
+Okay. If you were the president, and you had knowledge that chemical and biological weapons were being used on our troops, and you knew that, and you knew that our troops were ordered not to don the gear to protect them, could you live with that?
 
 [01:35:11] Caller 26 (Chris):  
-Well, you know, the president then was Mr. Bush, and he is Bush. I'm asking you: Could you live with it?
+Well, you know, the president then was Mr. Bush, and he is, unfortunately, I think he's-
+
+[01:35:16] Art Bell:  
+Forget Bush. I'm asking you: Could you live with it?
 
 [01:35:20] Caller 26 (Chris):  
-No, personally, I cannot live with it.
+No, personally, I could not live with it.
 
 [01:35:22] Art Bell:  
-And
+Mm-hmm.
 
 [01:35:22] Caller 26 (Chris):  
-You know, one of the main reasons why this was all covered up is that some of those weapons were sold by American.
+And you know, one of the main reasons why this was all covered up is that some of those weapons were sold by American.
 
 [01:35:28] Art Bell:  
 Well, that that would seem to be the case. And look, what I want from somebody out there: I know the photographs of those canisters exist. I was told by Joyce Riley and others that they had markings on them that would show them to be American canisters. Somebody out there, get me that evidence. I will post it. Do you hear me? I will post it on the web. I'm not afraid of anything. I'm not afraid of anybody. If that evidence exists, I'm glad to present it. So somebody out there, somewhere, get me that photographic evidence, and by God, I'll put it on the web, and we'll open this up like a big can. All right? West of the Rockies, you're on the air. Good morning.
@@ -3719,7 +3740,7 @@ You're on.
 Oh yes.
 
 [02:50:03] Caller 51:  
-Geez, when I turn on the radio.
+Geez, when I turn off the radio.
 
 [02:50:04] Art Bell:  
 Yes, do that.

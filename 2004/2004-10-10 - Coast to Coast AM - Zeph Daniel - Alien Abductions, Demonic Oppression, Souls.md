@@ -1837,10 +1837,19 @@ We do know this. Here's this is kind of you know tricky territory, if you will, 
 Hey, Zeph, is life a circle or a straight line? Don't answer that. East of the Rockies, you're on the air with Zeph Daniel. Hello.
 
 [02:26:05] Caller 14:  
-Hi, Art. How you doing? I'm fine. Okay. First off, I just want to make a short statement. Zeph is absolutely correct. I know where you're at with this. I've been going through this all my life. Man,
+Hi, Art. How you doing? Hi, Zeph.
+
+[02:26:07] Art Bell:  
+I'm fine.
+
+[02:26:08] Zeph Daniel:  
+Hi.
+
+[02:26:08] Caller 14:  
+Okay. First off, I just want to make a short statement. Zeph is absolutely correct. I know where you're at with this. I've been going through this all my life.
 
 [02:26:19] Art Bell:  
-You're batting a thousand here, Zeph.
+Man, you're batting a thousand here, Zeph.
 
 [02:26:22] Caller 14:  
 And the thing is, is that this material world is just the material world. It is the spiritual or soul that he's talking about. That is what's real.

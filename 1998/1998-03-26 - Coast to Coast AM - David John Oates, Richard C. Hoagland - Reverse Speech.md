@@ -1195,19 +1195,58 @@ Ah, yes, I do.
 All right. Play the forward one on that, and then we'll play the reversal.
 
 [01:21:12] David John Oates:  
-I actually wasn't going to play that one because I thought it was too metaphoric. So there we go. No, let's go for it. But Rich is quite right. You cannot understand reverse speech fully with understanding the entire metaphoric content of it. And this is primarily the major topic of my classes: is understanding the metaphors of the unconscious.
+I actually wasn't going to play that one because I thought it was too metaphoric. So there we go.
+
+[01:21:16] Richard C. Hoagland:  
+Nope. Nope, let's go for it.
+
+[01:21:17] David John Oates:  
+But Rich is quite right. You cannot understand reverse speech fully with understanding the entire metaphoric content
+
+[01:21:24] Art Bell:  
+All right.
+
+[01:21:24] David John Oates:  
+Of it. And this is primarily the major topic of my classes: is understanding the metaphors of the unconscious.
 
 [01:21:30] Michael Malin (recording):  
-Occurs from about 8 to about 20 minutes after the closest approach to the planet. Now, the latitude at which that heating pulse occurs, that pass through the occurs, started out about 35 degrees north latitude and has been migrating northwards very slowly.
+That occurs from about 8 to about 20 minutes after the closest approach to the planet. Now, the latitude at which that heating pulse occurs, that pass through the atmosphere occurs, started out about 35 degrees north latitude and has been migrating northwards very slowly.
 
 [01:21:53] David John Oates:  
-So all he's doing is just casually describing the mission, and now we hear this exceptionally clear reversal. And I'll play the reversal, then I'll give my brief interpretation of it. Then Rich is going to come in and say something too. This reversal very clearly says the wolf serves the throne. That period of time. Sorry, coming up. Wolf serves the throne. Your throne. Wolf serves the throne. And again. Wolf serves the throne.
+So all he's doing is just casually describing the mission, and now we hear this exceptionally clear reversal. And I'll play the reversal, then I'll give my brief interpretation of it. Then Rich is going to come in and say something too. This reversal very clearly says the wolf serves the throne.
+
+[01:22:10] Michael Malin (recording):  
+That period of time.
+
+[01:22:11] David John Oates:  
+Sorry, coming up.
+
+[01:22:12] Michael Malin (reversed recording):  
+Wolf serves the throne.
+
+[01:22:14] David John Oates:  
+Your throne.
+
+[01:22:14] Michael Malin (reversed recording):  
+Wolf serves the throne.
+
+[01:22:16] David John Oates:  
+And again.
+
+[01:22:17] Michael Malin (reversed recording):  
+Wolf serves the throne.
 
 [01:22:19] Art Bell:  
 Okay.
 
 [01:22:19] David John Oates:  
-Do you hear that? Yep. Now wolf is a very common metaphor in reverse speech. Refers to the part of us that is the hunter and the protector. That is our prime motivator, our motivating force behind behavior, throne is where we seat ourselves. Throne is our importance, our ego. Now, so on that note, Richard, you take over because we discussed this privately.
+Do you hear that?
+
+[01:22:20] Art Bell:  
+Yep.
+
+[01:22:20] David John Oates:  
+Now wolf is a very common metaphor in reverse speech. Refers to the part of us that is the hunter and the protector. That is our prime motivator, our motivating force behind behavior, throne is where we seat ourselves. Throne is our importance, our ego. Now, so on that note, Richard, you take over because we discussed this privately.
 
 [01:22:43] Richard C. Hoagland:  
 Well, when David played this one for me, I had one of those aha experiences. In reference to the two previous ones, her ships will get the dust.

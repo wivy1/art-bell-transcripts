@@ -4481,10 +4481,34 @@ I agree with you completely. You're not very strong here for some reason, but I 
 Yes.
 
 [04:10:40] Art Bell:  
-You're on the yes. Turn your radio off, sir, please. I just did. Thank you.
+You're on the-
+
+[04:10:40] Caller 37 (Dan):  
+Art?
+
+[04:10:41] Art Bell:  
+Yes. Turn your radio off, sir, please.
+
+[04:10:42] Caller 37 (Dan):  
+I just did.
+
+[04:10:43] Art Bell:  
+Thank you.
 
 [04:10:43] Caller 37 (Dan):  
-How are you this morning? Fine. Good. I'm Dan in Dallas. Yes, Dan. In relation to Florida burning.
+How are you this morning?
+
+[04:10:45] Art Bell:  
+Fine.
+
+[04:10:46] Caller 37 (Dan):  
+Good. I'm Dan in Dallas.
+
+[04:10:49] Art Bell:  
+Yes, Dan.
+
+[04:10:51] Caller 37 (Dan):  
+In relation to Florida burning.
 
 [04:10:53] Art Bell:  
 Yes.
@@ -4493,10 +4517,10 @@ Yes.
 And Mexico, and California every year.
 
 [04:11:00] Art Bell:  
-Well, California is a pretty regular thing, you know, but Mexico and Florida, to the degree that we see it now, are not regular at all. Well, it's
+Well, California is a pretty regular thing, you know, but Mexico and Florida, to the degree that we see it now, are not regular at all.
 
-[04:11:11] Caller 37 (Dan):  
-Definitely terrible. My solution is, we have KC-135s that are in mothballs in Arizona. Why can't they be retrofitted with vacuum pumps and sprayers and make it rain over Florida?
+[04:11:09] Caller 37 (Dan):  
+Well, it's definitely terrible. My solution is, we have KC-135s that are in mothballs in Arizona. Why can't they be retrofitted with vacuum pumps and sprayers and make it rain over Florida?
 
 [04:11:32] Art Bell:  
 That's an interesting idea, and actually, there making rain is an interesting subject. Making rain, it is possible, of course, to seed clouds, but I think the returns on cloud seeding have been pretty minimal. Moreover, there's a controversy about it because if you seed clouds in one area, you cause moisture that otherwise would have built into something or another, to dump. In other words, everything comes at a price, and that includes rain. If you take, if you make it rain in one place, you in effect take rain away from another place, and it may be you disturb the balance more than you thought you were going to. Does that make sense? West of the Rockies, you're on the air. Hi.

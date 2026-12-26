@@ -1146,7 +1146,13 @@ Yeah, well, you know, you know Alaska, Art.
 I do.
 
 [01:04:26] Caller 1:  
-Okay, now, Mister Bell, interesting. How you doing? I don't. What's your age, Mister Doctor Bell?
+Okay, now, Mister Bell, interesting.
+
+[01:04:28] Fred Bell:  
+How you doing?
+
+[01:04:29] Caller 1:  
+I don't. What's your age, Mister Doctor Bell?
 
 [01:04:31] Fred Bell:  
 Fifty-three.

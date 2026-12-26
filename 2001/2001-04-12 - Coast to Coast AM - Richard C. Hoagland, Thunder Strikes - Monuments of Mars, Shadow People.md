@@ -2069,7 +2069,13 @@ Okay. I'm trying to move as quickly as I can on the international line. You're o
 Hi, I'm from Saudi Arabia.
 
 [02:13:21] Art Bell:  
-Saudi Arabia. Saudi Arabia. Saudi Arabia.
+Saudi Arabia?
+
+[02:13:22] Caller 7:  
+Saudi Arabia.
+
+[02:13:23] Art Bell:  
+Saudi Arabia.
 
 [02:13:23] Caller 7:  
 Yeah.
