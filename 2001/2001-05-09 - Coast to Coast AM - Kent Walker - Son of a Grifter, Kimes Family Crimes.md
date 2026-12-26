@@ -2705,19 +2705,19 @@ All right. Two things. Number one, my wife is very upset with you.
 Oh. What have I done?
 
 [03:06:44] Caller 20 (Bernard):  
-Well, you see, you get this cat. We got this cat about eight weeks ago, and she did a lot of research before she came out with the name Yeti. Yeah. So
+Well, you see, you get this cat. We got this cat about eight weeks ago, and she did a lot of research before she came out with the name Yeti.
+
+[03:06:52] Art Bell:  
+Really?
+
+[03:06:53] Caller 20 (Bernard):  
+Yeah.
 
 [03:06:53] Art Bell:  
-she liked the name Yeti too. She
+So she, she, she liked the name Yeti too. She had the name Yeti.
 
 [03:06:56] Caller 20 (Bernard):  
-had the name
-
-[03:06:56] Art Bell:  
-Yeti.
-
-[03:06:57] Caller 20 (Bernard):  
-We named the cat Yeti. It's a one of the Malian Persian cat with a flat nose.
+Oh, yeah. We named the cat Yeti. It's a, one of the Himalayan Persian cat with a flat nose.
 
 [03:07:01] Art Bell:  
 Yes.

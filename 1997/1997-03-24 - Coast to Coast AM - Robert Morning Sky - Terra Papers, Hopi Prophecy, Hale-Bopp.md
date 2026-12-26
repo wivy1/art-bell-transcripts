@@ -2350,25 +2350,40 @@ Well,
 Before they became finite and invisible.
 
 [03:13:23] Caller 34 (Mike):  
-Yeah, but to you, they it would appear to move just like light. It would still move at that speed away from you. That's one of the interesting properties of light, though.
+Yeah, but to you, they it would appear to move just like light. It would still move at, at that speed away from you.
 
-[03:13:33] Unknown Speaker 4:  
-All
+[03:13:30] Art Bell:  
+Huh.
+
+[03:13:30] Caller 34 (Mike):  
+That's one of the interesting properties of light, though.
+
+[03:13:33] Art Bell:  
+All right.
 
 [03:13:33] Caller 34 (Mike):  
-Right. And and that's from my college physics books. And as a matter of fact, they use that exact example.
+And, and that's from my, my college physics books. And as a matter of fact, they use that exact example.
 
 [03:13:39] Art Bell:  
 Mm-hmm.
 
 [03:13:40] Caller 34 (Mike):  
-So, anyway, check out the learning channel all week. All right. It's been great stuff.
+So, anyway, check out the Learning Channel all week.
+
+[03:13:45] Art Bell:  
+All right.
+
+[03:13:45] Caller 34 (Mike):  
+It's been great stuff.
 
 [03:13:46] Art Bell:  
-I'll give it a shot. All right. Thanks. Thank you very much for the call. Yeah, I guess it would depend on how close you were to the speed of light. I mean, if you were very close, then your headlight would only shine for a very short amount of distance, and the moment it exceeded the speed of light, it would become infinite, and you would lose track of it. West of the Rockies, you're on the air.
+I'll give it a shot.
 
-[03:14:10] Art Bell:  
-Hi.
+[03:13:47] Caller 34 (Mike):  
+All right. Thanks.
+
+[03:13:48] Art Bell:  
+Thanks. Thank you very much for the call. Yeah, I guess it would depend on how close you were to the speed of light. I mean, if you were very close, then your headlight would only shine for a very short amount of distance, and the moment it exceeded the speed of light, it would become infinite, and you would lose track of it. West of the Rockies, you're on the air. Hi.
 
 [03:14:11] Caller 35 (Brother Bob):  
 Hi. This is Brother Bob, Art. Very good show tonight.

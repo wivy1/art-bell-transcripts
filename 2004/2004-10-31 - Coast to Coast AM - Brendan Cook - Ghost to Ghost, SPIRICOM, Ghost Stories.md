@@ -1643,19 +1643,37 @@ And so I'm holding it by the hair, and I look at it, and it's just a real wrinkl
 Most people would be inclined to drop it like a hot potato.
 
 [02:26:53] Caller 19 (Sandy):  
-Well, I-I fainted actually, but well, anyway, it started. It woke up while it was in my hand, and that's when I
+Well, I-I fainted actually, but well, anyway, it started. It woke up while it was in my hand, and that's when I fainted.
 
 [02:27:02] Art Bell:  
-Was a what? It woke up in your hand,
+Wha- Say what? It
+
+[02:27:04] Caller 19 (Sandy):  
+Yeah.
+
+[02:27:04] Art Bell:  
+Woke up in your hand?
 
 [02:27:05] Caller 19 (Sandy):  
-And so then I came to dog was whimpering and sniffing at me.
+And so then I, I, I came to. My, my dog was whimpering and sniffing at me.
 
 [02:27:14] Art Bell:  
 Well, hey, I'm with you. I'd faint too. I'd faint dead out.
 
 [02:27:16] Caller 19 (Sandy):  
-Yes, I did. Yeah. And I when I woke up, there were a few strands of hair in my hand. Oh my god! And so for a minute there, I wanted to throw them away. You know, to just throw them out and get rid of it right away.
+Yes, I did.
+
+[02:27:17] Art Bell:  
+Yeah.
+
+[02:27:17] Caller 19 (Sandy):  
+And I, when I woke up, there were a few strands of hair in my hand.
+
+[02:27:25] Art Bell:  
+Oh my God!
+
+[02:27:26] Caller 19 (Sandy):  
+And so, for a minute there, I wanted to throw them away. You know, to just throw them out and get rid of it right away.
 
 [02:27:33] Art Bell:  
 At the very least.

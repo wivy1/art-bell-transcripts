@@ -299,7 +299,13 @@ I think that everyone has their own representatives and senators. And I think, i
 Course, you can follow it. Is the money, but in black budget, and and so how do you follow that kind of money?
 
 [00:50:26] Steven Greer:  
-Well, I had a conversation with senior counsel in the Senate Appropriations a couple of years ago, about three years ago now. And what this gentleman told me, who by the way had a top secret clearance and subpoena power on behalf of the Senate, yes, he said that he had looked into this issue because they were trying to figure out where the heck all these billions of dollars in black budget funds were going. And the old adage, you follow the money, and bam, it led him right into this issue. But even though he had a top secret clearance and also had subpoena power, he could not penetrate this entity and these operations. He knew they were there. He absolutely is certain they are there. And he turned to me and he said, " We were sitting in the Senate Appropriations Meeting Chamber when he said this to me. He turned to me and an assistant that was with me, and he says, ' Look, he says, Doctor Greer, you are dealing with the varsity team of black projects. You know, good luck. I couldn't penetrate them. And so there have been efforts, but this thing is like I think it's gotten so out of control and has been managed in such an extraordinary way that people that you would think would know about the subject and that almost every American would assume would know about it do not know about it and really have no access to knowing about it.
+Well, I had a conversation with senior counsel in the Senate Appropriations a couple of years ago, about three years ago now. And what this gentleman told me, who by the way had a top secret clearance and subpoena power on behalf of the Senate-
+
+[00:50:40] Art Bell:  
+Yes.
+
+[00:50:40] Steven Greer:  
+He said that he had looked into this issue because they were trying to figure out where the heck all these billions of dollars in black budget funds were going. And the old adage, you follow the money, and bam, it led him right into this issue. But even though he had a top secret clearance and also had subpoena power, he could not penetrate this entity and these operations. He knew they were there. He absolutely is certain they are there. And he turned to me and he said, " We were sitting in the Senate Appropriations Meeting Chamber when he said this to me. He turned to me and an assistant that was with me, and he says, ' Look, he says, Doctor Greer, you are dealing with the varsity team of black projects. You know, good luck. I couldn't penetrate them. And so there have been efforts, but this thing is like I think it's gotten so out of control and has been managed in such an extraordinary way that people that you would think would know about the subject and that almost every American would assume would know about it do not know about it and really have no access to knowing about it.
 
 [00:51:45] Art Bell:  
 Doctor, how do you delineate, or for the purposes of following the money or anything else, between legitimate national security projects and the kind of thing you're talking about? I mean, you're talking about the fact that we've already got anti-gravity. You said in 1988, anti-gravity was demonstrated at Edwards
@@ -412,28 +418,40 @@ Say to them is that this is a matter about concerning the future of our planet, 
 All right, I agree with you. There is strength and safety in numbers. Nevertheless, as you approach a point where you get to where you want to go, and there is some sort of a critical mass point that you will achieve when the press will grab it. When when you are approaching that point, Doctor, there is going to be danger.
 
 [01:08:31] Steven Greer:  
-Well, there is already, and we know that. But the fact of the matter is, is that you have to understand at least a third, if not approaching half, of the what people would call MJ12 or the control group that's kept this thing under wraps for so long are really hoping this subject comes out. And I have to emphasize that that there's not a monolithic position on this. There are many, many people who are in those positions would like to see this come out the day after this briefing we did for Congress. Ed Mitchell and myself and my military advisor and Shari Adamiak, my chief assistant, went over to the Pentagon, went into a secured area, parked in the area where the Joint Chiefs do, and was escorted into the Pentagon where we met with a very senior staff personnel at the level of the Joint Chiefs and a flag level person, meaning you know someone like a general or an admiral and his staff. And you know we went there, and you know this person said, "Look, I don't have any doubt that this is true, but I've never heard about this." And I'm not at liberty to say who this person is, but I can tell you the man wasn't lying, and he sure as hell should know about this subject. And what he said was, "Why don't you just go to the media and release and let all this come out?" I said, "Well, sir, if we can't get some action from the Congress and from the White House fairly soon, that's what we intend to do." But but you have to understand the stakes here are huge, and I'm the I'm a descendant of people who fought in the American Revolution. I would like to see our elected representatives and our form of government take something this important seriously rather than than running for cover. All right, but but
+Well, there is already, and we know that. But the fact of the matter is, is that you have to understand at least a third, if not approaching half, of the what people would call MJ12 or the control group that's kept this thing under wraps for so long are really hoping this subject comes out. And I have to emphasize that that there's not a monolithic position on this. There are many, many people who are in those positions would like to see this come out the day after this briefing we did for Congress. Ed Mitchell and myself and my military advisor and Shari Adamiak, my chief assistant, went over to the Pentagon, went into a secured area, parked in the area where the Joint Chiefs do, and was escorted into the Pentagon where we met with a very senior staff personnel at the level of the Joint Chiefs and a flag level person, meaning you know someone like a general or an admiral and his staff. And you know we went there, and you know this person said, "Look, I don't have any doubt that this is true, but I've never heard about this." And I'm not at liberty to say who this person is, but I can tell you the man wasn't lying, and he sure as hell should know about this subject. And what he said was, "Why don't you just go to the media and release and let all this come out?" I said, "Well, sir, if we can't get some action from the Congress and from the White House fairly soon, that's what we intend to do." But but you have to understand the stakes here are huge, and I'm the I'm a descendant of people who fought in the American Revolution. I would like to see our elected representatives and our form of government take something this important seriously rather than, than running for cover.
 
 [01:10:21] Art Bell:  
-It may
+All right, but Doctor-
 
-[01:10:22] Steven Greer:  
-Not happen. It
+[01:10:21] Steven Greer:  
+But it may not happen. It may not happen.
 
-[01:10:22] Art Bell:  
-May not
+[01:10:23] Art Bell:  
+Yes.
 
 [01:10:23] Steven Greer:  
-Happen. Yes, and if it doesn't, we have to be prepared to do it in an intelligent, incredible way, and we're asking people to join with us to make that happen. And you'll get those people to join.
+And if it doesn't, we have to be prepared to do it in an intelligent, incredible way,
 
-[01:10:34] Art Bell:  
-But listen, you said they, quotes, all right, want this to come out.
+[01:10:30] Art Bell:  
+Fine.
+
+[01:10:30] Steven Greer:  
+And we're asking people to join with us to make that happen.
+
+[01:10:33] Art Bell:  
+And you'll get those people to join. But listen, you said they, quotes, all right, want this to come out.
 
 [01:10:39] Steven Greer:  
 A number of them do. Yes,
 
 [01:10:40] Art Bell:  
-A number of them do. But clearly, at the top control point of this, they don't, or it would be out. Now, listen, doctor. There are two ways of releasing information. One is to release it yourself if you are the one who has the power and controls the information. Release it yourself and do damage control. The other way is to have somebody like Doctor Greer and Company drag the information out. When that happens, you're in deep doo doo. You're likely to be accused of being a traitor.
+A number of, a number of them do. But clearly,
+
+[01:10:42] Steven Greer:  
+At least a third.
+
+[01:10:43] Art Bell:  
+At the, at the top control point of this, they don't, or it would be out. Now, listen, doctor. There are two ways of releasing information. One is to release it yourself if you are the one who has the power and controls the information. Release it yourself and do damage control. The other way is to have somebody like Doctor Greer and Company drag the information out. When that happens, you're in deep doo doo. You're likely to be accused of being a traitor.
 
 [01:11:15] Steven Greer:  
 Well, we've recommended to the White House and staff that we've met with that actually that there be a general amnesty issued so that anyone involved with this could come forward safely without recriminations and difficulties. And personally, we I feel that there's nothing to be gained from getting into a recriminating and negative thing. What I think we need to do is say, look, the past, whatever has happened, we need to look at the current situation and the future and come together as a people, both nationally and globally, to say, look, we're not alone in the universe. Let's figure out a way to get the information out, but more importantly, do what was really the purpose that I founded CSETI for, and that is try to come together as a global civilization and enter into some kind of communication with these life forms that can lead eventually to peaceful coexistence and mutual benefit, rather than sliding down the slippery slope of tension and conflict, because there's nothing to be gained from that and much to be lost. And I'm afraid that given the way this thing is being managed, that there have not been the thinkers and the statesmen who should have been involved with this involved with it, and in that kind of the darkness of that kind of secrecy, a lot of things can wrong, and I think that is a current and real threat to the national security, but also to global security.

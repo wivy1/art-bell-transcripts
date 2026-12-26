@@ -285,22 +285,22 @@ I think that's maturity, though. But I think it's that we also are aware of our 
 Is interesting. You're doing the. You wrote this book at a very timely moment. NBC ran a story the other night about people turning fifty. There are now 10,000 people in America turning fifty every day, and they're beginning to realize, as you suggested, their own mortality. They're beginning to become, according to NBC and their surveys, spiritual. Not, interestingly, not necessarily with structured religion. Absolutely, they're becoming, according to all the surveys, more spiritual. So your book is out for these people at just the right time.
 
 [00:38:14] Dannion Brinkley:  
-Well, because look, spirit designed so much of what this is art. I spent 20 years my I my entire adult life here, and I changed. And if if there was somebody out there who grew up in the same time frame and who's been through what I've been through, and that person was not writing books and talking, helping me deal with my mortality and dealing with the issues of my friends and neighbors and brothers and sisters got cancer and AIDS, and now my mom and my dad's dying, my aunts and my uncles. If that person wasn't out there helping me, I'd have an opinion about it. Okay, I mean I'd have one, and it's happened to me. I didn't volunteer for it, and the way I learned it was being struck by lightning one day. Everything I was totally against one day I became, and I watched it and looked at it. And then the second time, when they cut my heart out of my chest because of complications from dealing with being struck by lightning, and I just keeled over. I went to the, you know, I just keeled over. All right. And when you get there, when you get there, and you look at it, we are in a place by providing. I believe that the greatest sin and greatest crisis that we are in this country and in this whole world is we allow people to die alone. And it is everybody knows that I'm a closet closet hospice volunteer. That my big thing in my life is that people learn to do hospice work, and I've recruited nearly eight thousand hospice volunteers, and I've helped hospice programs all over this country. And I'm an avid supporter, believer, and I am also a hospice volunteer myself for 17 years. You
+Well, because look, spirit designed so much of what this is art. I spent 20 years my I my entire adult life here, and I changed. And if if there was somebody out there who grew up in the same time frame and who's been through what I've been through, and that person was not writing books and talking, helping me deal with my mortality and dealing with the issues of my friends and neighbors and brothers and sisters got cancer and AIDS, and now my mom and my dad's dying, my aunts and my uncles. If that person wasn't out there helping me, I'd have an opinion about it. Okay, I mean I'd have one, and it's happened to me. I didn't volunteer for it, and the way I learned it was being struck by lightning one day. Everything I was totally against one day I became, and I watched it and looked at it. And then the second time, when they cut my heart out of my chest because of complications from dealing with being struck by lightning, and I just keeled over. I went to the, you know, I just keeled over. All right. And when you get there, when you get there, and you look at it, we are in a place by providing. I believe that the greatest sin and greatest crisis that we are in this country and in this whole world is we allow people to die alone. And it is everybody knows that I'm a closet closet hospice volunteer. That my big thing in my life is that people learn to do hospice work, and I've recruited nearly eight thousand hospice volunteers, and I've helped hospice programs all over this country. And I'm an avid supporter, believer, and I am also a hospice volunteer myself for 17 years.
 
 [00:40:01] Art Bell:  
-I know you do a lot of it, don't you?
+I know. You do a lot of it, don't you?
 
 [00:40:02] Dannion Brinkley:  
 Absolutely. I don't just talk this crap.
 
-[00:40:04] Dannion Brinkley:  
-You
+[00:40:04] Art Bell:  
+You just, you-
 
 [00:40:05] Dannion Brinkley:  
-just, I do it.
+I do it.
 
 [00:40:06] Art Bell:  
-You when you go in and you're working with a dying person, do you come at them just about the way you're coming at us right now?
+You, do you, do you, when you go in and you're working with a dying person, do you come at them just about the way you're coming at us right now?
 
 [00:40:15] Dannion Brinkley:  
 Depends on the person. I come at each person, depending where they come from. Some people that I go that I'm with for a year, I never talk about near death experience. I never deal with the issue. What I deal with is that's what the piece is about. The piece is me having and developing the structure by which to be able to become intuitive and to deal with the issues of closure in the final days.

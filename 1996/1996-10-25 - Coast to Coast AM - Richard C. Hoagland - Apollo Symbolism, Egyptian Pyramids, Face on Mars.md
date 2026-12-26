@@ -137,22 +137,22 @@ Yes.
 Well, one of our associates actually was able to ask the question. Elaine Douglas in the audience there at NASA headquarters asked the question of Dr. Goldin, Dan Goldin, who is the administrator of NASA, and Dr. Wes Huntress, who is the deputy administrator or associate administrator for space science, where are they going to take new pictures of Cydonia? And on our web, you will see the verbatim transcript of their respective replies, which is the most artful example, you know, Bill Clinton notwithstanding, of saying two simultaneous things to two simultaneous audiences, neither of which they think, I guess, will ever talk to each other. Because according to Dr. Goldin, this is not a high priority. In fact, it's not a priority at all. And then he demurred to Dr. Huntress for the details. Dr. Huntress picked up the theme and said, " Well, it's not a priority. It's not a priority at all. I'm paraphrasing, and it's unlikely that we're going to get a picture, but we certainly are going to get better pictures than we got last time, huh? Come again, West. In other words, it began in a paradox and a puzzle because it's not in the database, it's not being prioritized, but they say they're going to get much better pictures than they got last time.
 
 [00:11:34] Art Bell:  
-Can I read you what I've got?
+Can I, can I, can I read you what I've got?
 
 [00:11:36] Richard C. Hoagland:  
 Sure.
 
 [00:11:36] Art Bell:  
-And maybe it's wrong. It comes.
+And maybe it's wrong. It comes-
 
 [00:11:38] Richard C. Hoagland:  
 Well, this is new data.
 
 [00:11:38] Art Bell:  
-There
+It comes-
 
 [00:11:39] Richard C. Hoagland:  
-Was a press conference NASA held on the 16th of October.
+There was a press conference NASA held on the 16th of October.
 
 [00:11:42] Art Bell:  
 Right.
@@ -314,10 +314,10 @@ That latitude in degrees has, if you remember your high school trigonometry, var
 All right.
 
 [00:24:22] Richard C. Hoagland:  
-That cosine latitude equivalent of the Giza pyramids and Sphinx on Earth is precisely the same. Again, round numbers to the tangent of the latitude of the Martian face and the city on Mars at Cydonia. The tangent of 41 degrees north latitude is the cosine of 30 degrees north latitude, and 41 degrees north latitude is the latitude of the collection of objects on Mars. 30 degrees north latitude is the collection of objects on Earth that look eerily similar. Now it was the Russian Vladimir Avinsky, the geologist back in the early 1980s, who wrote a provocative piece in the Moscow News that I spent a lot of time chasing down through the Soviet consulate in San Francisco because it was so eerily similar to our own investigation, which was you know in process at that time. And I discovered to my satisfaction, and I acknowledged him in monuments, that in fact this wasn't an example of Chekhov. Remember Chekhov on Star Trek? Of
+That cosine latitude equivalent of the Giza pyramids and Sphinx on Earth is precisely the same. Again, round numbers to the tangent of the latitude of the Martian face and the city on Mars at Cydonia. The tangent of 41 degrees north latitude is the cosine of 30 degrees north latitude, and 41 degrees north latitude is the latitude of the collection of objects on Mars. 30 degrees north latitude is the collection of objects on Earth that look eerily similar. Now it was the Russian Vladimir Avinsky, the geologist back in the early 1980s, who wrote a provocative piece in the Moscow News that I spent a lot of time chasing down through the Soviet consulate in San Francisco because it was so eerily similar to our own investigation, which was you know in process at that time. And I discovered to my satisfaction, and I acknowledged him in monuments, that in fact this wasn't an example of Chekhov. Remember Chekhov on Star Trek?
 
 [00:25:26] Art Bell:  
-Course.
+Of course.
 
 [00:25:26] Richard C. Hoagland:  
 Where he claimed everything was invented by you know Russians.

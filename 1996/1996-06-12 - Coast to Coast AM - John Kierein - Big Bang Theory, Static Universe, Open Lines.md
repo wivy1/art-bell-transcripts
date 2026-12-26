@@ -1393,31 +1393,28 @@ You'll be back.
 How do we know, Art, that the Art Bell that we see online and we see that go on the cruises and everything is not really Art Bell, but it's just a front? And and maybe that maybe you're the couvichabra.
 
 [02:09:08] Art Bell:  
-That's chupacabras. Well,
+That's chupacabras.
 
 [02:09:10] Caller 23 (Sam):  
-See, I can't even pronounce
+Well, see, I can't even pronounce it.
 
 [02:09:11] Art Bell:  
-It. I could easily be.
+I could easily be, and, and-
 
 [02:09:13] Caller 23 (Sam):  
 You know, you might be sitting there chomping away right now on a lamb chop.
 
 [02:09:15] Art Bell:  
-There may be no real Art Bell. The whole thing may be a-
+There may be no real Art Bell. The whole thing may be a, a myth.
 
 [02:09:19] Caller 23 (Sam):  
-No, this
-
-[02:09:20] Caller 23 (Sam):  
-Might be a front. Here's my proposal.
+You know, you- This might be a front. Here's my proposal.
 
 [02:09:22] Art Bell:  
 I mean, haven't you ever noticed how I hardly ever make public appearances?
 
 [02:09:26] Caller 23 (Sam):  
-Why not? Anyway,
+I know it. Anyway,
 
 [02:09:28] Art Bell:  
 Give strength to your theory.
@@ -2311,13 +2308,13 @@ Yes, I was calling. You know about my name is Ron. I'm calling from Stockton.
 Okay.
 
 [02:47:42] Caller 35 (Ron):  
-And about I'm calling about those metal pieces that you had. I mean. That
+And about- I'm calling about those metal pieces that you had. I mean-
 
 [02:47:48] Art Bell:  
-I
+That I have.
 
 [02:47:50] Caller 35 (Ron):  
-Have. Yes.
+Yes.
 
 [02:47:52] Art Bell:  
 Yes.
@@ -2646,16 +2643,16 @@ Hello, Art.
 Yes.
 
 [03:07:36] Caller 41 (Andrew):  
-I would like to reiterate on something about Reno. It's he's pretty correct in saying there isn't too much to do late, late, late at night, other than lose your money, drink it or smoke it away in that town. You should know you're by Vegas. A
+I would like to reiterate on something about Reno. It's he's pretty correct in saying there isn't too much to do late, late, late at night, other than lose your money, drink it or smoke it away in that town. You should know, you're by Vegas.
 
 [03:07:54] Art Bell:  
-Lot to do in Las Vegas, sir.
+A lot to do in Las Vegas, sir.
 
 [03:07:56] Caller 41 (Andrew):  
-Well, yeah, it's getting to be more and more artificial, but it's really catering.
+Well, yeah, it's getting to be more and more artificial, but it's, it's really catering hard-
 
 [03:08:01] Art Bell:  
-Are you kidding? It's always been artificial. It's Las Vegas. Give me a break.
+Who are you kidding? It's always been artificial. It's Las Vegas. Give me a break.
 
 [03:08:05] Caller 41 (Andrew):  
 Yeah.

@@ -145,10 +145,10 @@ Well, we always reacted to each other. You know, if we thought they were doing i
 Of course, and so I had to start with what was in the science press at the time, '61, '62, and then I had to eventually develop a tap in where I could get some stuff direct from the source.
 
 [00:08:17] Art Bell:  
-What do you mean, the source? It
+What do you mean, the source?
 
 [00:08:19] Beverly Jaegers:  
-Was coming out of Russia itself, and later two gals wrote a book about that.
+It was coming out of Russia itself, and later two gals wrote a book about that.
 
 [00:08:23] Art Bell:  
 Oh, you mean you mean you wanted to know what the Russians were doing and how they were doing?
@@ -316,22 +316,16 @@ Well, you just told me one. Now let me stop you right there. Every psychic, ever
 We do. We are.
 
 [00:16:10] Art Bell:  
-We do, and we are. Is the answer.
+"We do, and we are" is the answer.
 
 [00:16:12] Beverly Jaegers:  
-Yes.
-
-[00:16:14] Art Bell:  
-I
-
-[00:16:16] Beverly Jaegers:  
-Was given.
+Yes. I was given a-
 
 [00:16:17] Art Bell:  
-You know. You know. The answer I get from most of them, most psychics, they say, if you were to use this power, say
+You know, you know the answer I get from most of them? Most psychics, they say, if you were to use this power, say they,
 
-[00:16:26] Art Bell:  
-They,
+[00:16:27] Beverly Jaegers:  
+Mm-hmm.
 
 [00:16:27] Art Bell:  
 In that way, cosmically, ultimately, it wouldn't work out. That there's some sort of, you know, karmic price to pay for greedily using your ability to find out what's going to happen on the Nasdaq or the Dow the next day or the next week, and and or to any single company or something like that, and that the great moral and ethical code of the cosmos won't allow that to occur. I see. So, in other words, that's baloney.
@@ -721,10 +715,7 @@ Huh.
 Because the emotions are still there. The emotion is what we get hold of.
 
 [00:35:44] Art Bell:  
-I've
-
-[00:35:45] Art Bell:  
-Got you. All right, Beverly, hold on. We're at the top of the hour. So in other words, when the emotions are strong and they apparently fade after the event to some degree, when they're stronger, then the information gleaned is stronger.
+I've got you. All right, Bev, hold on. We're at the top of the hour. So in other words, when the emotions are strong and they apparently fade after the event to some degree, when they're stronger, then the information gleaned is stronger.
 
 [00:37:21] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2523,10 +2514,7 @@ Hi. This is a this is Dan from Des Moines.
 Hi, Dan.
 
 [02:13:34] Caller 14 (Dan):  
-I
-
-[02:13:35] Caller 14 (Dan):  
-Got a question about something that happened to me some time ago. Well, it ain't been too long ago, I guess.
+I got a question about something that happened to me some time ago. Well, it ain't been too long ago, I guess.
 
 [02:13:41] Art Bell:  
 Sure.

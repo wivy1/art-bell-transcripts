@@ -386,16 +386,16 @@ Well, here's a basis for the quantum holography gives us a physical basis for wh
 So then, then I've got to bring this down to a level I can understand. Then, what is a ghost?
 
 [00:33:07] Edgar Mitchell:  
-Well, I'm not sure that a ghost really exists, but what we perceive quite often to
+Well, I'm not sure that a ghost really exists, but what we perceive quite often-
 
 [00:33:14] Art Bell:  
-Be a ghost.
+To be a ghost.
 
 [00:33:14] Edgar Mitchell:  
-Yeah, if you see one, it's probably a hologram, a quantum hologram. Now we're just looking at that application to see if that really true.
+Yeah, if you see one, it's probably a hologram, a quantum hologram. Now we're just looking at, at that application to see, is that really true?
 
 [00:33:22] Art Bell:  
-Sourced
+Sourced-
 
 [00:33:22] Edgar Mitchell:  
 Conceivably, it's true.
@@ -2939,16 +2939,16 @@ It's also one of the on you know audio audio tape.
 Yes, sir.
 
 [03:15:53] Caller 30 (Michael):  
-Anyway, I
+Anyway,
 
 [03:15:55] Art Bell:  
-Know because I advertised
+I know because I advertised it.
 
-[03:15:56] Caller 30 (Michael):  
-It. Where
+[03:15:58] Caller 30 (Michael):  
+Anyway-
 
 [03:15:59] Art Bell:  
-Where are you by the way?
+Where, where are you, by the way?
 
 [03:16:00] Caller 30 (Michael):  
 Golden, Colorado.

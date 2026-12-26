@@ -542,10 +542,7 @@ All right.
 I have a question. I've been looking for this woman that's an author. She wrote a book, saying I don't know if she was hypnotized, but Nostradamus came to her and asked her to write down a thousand different interpretations.
 
 [01:05:37] John Hogue:  
-Oh
-
-[01:05:38] Unknown Speaker 2:  
-Yeah.
+Oh, yes.
 
 [01:05:38] Caller 5 (Shirley):  
 Because we were interpreting them wrong.

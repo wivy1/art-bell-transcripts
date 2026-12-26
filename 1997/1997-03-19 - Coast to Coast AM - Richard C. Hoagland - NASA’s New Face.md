@@ -1022,13 +1022,19 @@ But my suitcases with the film, with the slides, with the hard copy, with the at
 All gone,
 
 [01:25:15] Richard C. Hoagland:  
-All gone. And obviously, I was very upset. And I had to do a presentation in New York two days later, and I was hard pressed to scramble among the spares put together a credible visual presentation. So it's a Sunday morning. I'm standing up in front of these people at a hotel here in Manhattan, telling them this sad tale. When from the back of the room, a voice speaks up and says, "Richard, I think we found your stuff." Now remember, we're in Manhattan. There's eight million stories in the Naked City, followed by eight million lives. Right. The idea that somebody coming to my presentation two days after this event had happened could have randomly found
+All gone. And obviously, I was very upset. And I had to do a presentation in New York two days later, and I was hard pressed to scramble among the spares put together a credible visual presentation. So it's a Sunday morning. I'm standing up in front of these people at a hotel here in Manhattan, telling them this sad tale. When from the back of the room, a voice speaks up and says, "Richard, I think we found your stuff." Now remember, we're in Manhattan. There's eight million stories in the Naked City, followed by eight million lives, right?
+
+[01:25:59] Art Bell:  
+Yes.
+
+[01:26:00] Richard C. Hoagland:  
+The idea that somebody coming to my presentation two days after this event had happened could have randomly found-
 
 [01:26:09] Art Bell:  
-Impossible was
+Impossible.
 
 [01:26:09] Richard C. Hoagland:  
-I was. Needless to say, reasonably astonished and impressed.
+Was- I was, I was, needless to say, reasonably astonished and impressed.
 
 [01:26:15] Art Bell:  
 Sure.

@@ -1425,13 +1425,10 @@ Yeah, send it. Send it to to me at Spicewood, Texas.
 Spicewood, Texas.
 
 [01:14:40] Willie Nelson:  
-Yeah, seven eight seven eight six six nine.
-
-[01:14:43] Willie Nelson:  
-It's
+Yeah, seven eight- Seven eight six six nine. It's zip.
 
 [01:14:44] Art Bell:  
-Zip six six nine. Willie, I take it anything shows up in Spicewood with your name on it gets to you.
+Six six nine. Willie, I take it anything shows up in Spicewood with your name on it gets to you.
 
 [01:14:50] Willie Nelson:  
 It'll get there.
@@ -1443,7 +1440,13 @@ I don't know how the postal department does it, but they've come to know me too,
 I bet they have.
 
 [01:14:57] Art Bell:  
-And people can address things to. I've seen actual. I've seen letters come to me that say, "Art Bell in the desert." Yeah. No zip code. In the desert, and somehow it gets to me. It's crazy.
+And people can address things to. I've seen actual. I've seen letters come to me that say, "Art Bell in the desert."
+
+[01:15:05] Willie Nelson:  
+Yeah.
+
+[01:15:05] Art Bell:  
+No zip code. In the desert, and somehow it gets to me. It's crazy.
 
 [01:15:10] Willie Nelson:  
 Yeah.
@@ -1455,7 +1458,7 @@ And I'm sure same with you. But how big is Spicewood?
 It's just a few disturbed people.
 
 [01:15:16] Art Bell:  
-All right, first yes, few disturbed people. First time caller line, you're on the air with Willie Nelson. Well, you would have been, but you're in Dalton, west of the Rockies. You're on the air with Willie Nelson. Hi.
+All right, first yes, few disturbed people. First time caller line, you're on the air with Willie Nelson. Well, you would have been, but you're a dial tone. West of the Rockies, you're on the air with Willie Nelson. Hi.
 
 [01:15:29] Caller 10:  
 Yeah, Willie, I think it's great on your farm aid you do for the farmers and everything.
@@ -2284,28 +2287,43 @@ We have administered the new revelation from the Lord, and you are against the L
 Willie, he thinks I am the Antichrist.
 
 [01:52:34] Caller 23 (J.C.):  
-Well, you've murdered your body count's piling up. You can't say that you this decency, morality.
+Well, you've murdered- Your body count's piling up. You can't say that you're-
+
+[01:52:38] Willie Nelson:  
+You mean you're not?
+
+[01:52:38] Caller 23 (J.C.):  
+This decency and morality-
 
 [01:52:40] Art Bell:  
-He's talking about the Heaven's Gate suicides, and you are trying
+He's, he's talking about the Heaven's Gate suicides.
 
 [01:52:43] Caller 23 (J.C.):  
-To
+And you're trying to dodge that.
 
 [01:52:43] Art Bell:  
-Dodge blaming that on me. You are trying
+Blaming that on me.
+
+[01:52:45] Willie Nelson:  
+Oh.
 
 [01:52:45] Caller 23 (J.C.):  
-To dodge that. You know, I didn't know whether you did it or not, Art. I
+You're trying to dodge that.
 
-[01:52:50] Art Bell:  
-Just
+[01:52:46] Willie Nelson:  
+I- You know, I, I didn't know whether you did it or not, Art.
 
-[01:52:51] Caller 23 (J.C.):  
-Revealed that you were
+[01:52:50] Caller 23 (J.C.):  
+I just revealed that you were at the-
 
 [01:52:52] Art Bell:  
-At the JC JC. JC -
+J.C., J.C.
+
+[01:52:53] Caller 23 (J.C.):  
+What do you want?
+
+[01:52:54] Art Bell:  
+J.C., be ca-
 
 [01:52:55] Willie Nelson:  
 They say you left your motor running.

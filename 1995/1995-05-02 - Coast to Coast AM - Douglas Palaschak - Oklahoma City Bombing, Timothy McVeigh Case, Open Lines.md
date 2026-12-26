@@ -627,16 +627,10 @@ He worked in the Social Security office, sir. He
 Worked. I'm talking about his friends who worked in the BATF and the DEA.
 
 [00:39:27] Art Bell:  
-Now, now it's okay to kill by association. Is that what you're saying, Douglas?
+Now, now it's okay to kill by association. Is that, is that what you're saying, Douglas?
 
 [00:39:30] Douglas Palaschak:  
-I believe that's what they did in Waco.
-
-[00:39:33] Caller 8 (Shelley):  
-The
-
-[00:39:34] Douglas Palaschak:  
-Children certainly didn't order those weapons.
+I believe that's what they did in Waco. The children certainly didn't order those weapons.
 
 [00:39:36] Caller 8 (Shelley):  
 That's true, but you said that these were the children of the ATF agents, also. Well, a lot of them were secretaries. You know, a lot of I knew people that worked around there. This this upset families. It upset all of Oklahoma, Waco. It was a terrible, terrible tragedy. I prayed for the families.
@@ -751,13 +745,13 @@ I think, you know what? I was just waiting for you to say that maybe this was a 
 Exactly.
 
 [00:46:40] Douglas Palaschak:  
-Well, I
+Well, I-
 
 [00:46:43] Art Bell:  
-Would
+Would you- That, that's okay.
 
 [00:46:43] Douglas Palaschak:  
-You that that's okay. Explosives could have done that much damage myself.
+Was wondering how a truckload of explosives could have done that much damage myself.
 
 [00:46:46] Art Bell:  
 All right, that-that's a very, very interesting direction. Is that a direction that you would explore as a defense?

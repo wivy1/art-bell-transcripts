@@ -134,13 +134,19 @@ There was one. There was one, sir, that we didn't cover, and I'm so sorry we did
 And dumped into the fire.
 
 [00:26:20] Art Bell:  
-Yeah, from a from a high altitude.
+Yeah, from a, from a high altitude.
 
 [00:26:23] Caller 2:  
-I
+Huh. I hadn't heard that.
 
 [00:26:25] Art Bell:  
-Hadn't heard that. I hadn't heard that one. Yeah, it's going around. It's called. And you thought you had a bad day.
+Well, it's-
+
+[00:26:25] Caller 2:  
+I hadn't heard that one.
+
+[00:26:26] Art Bell:  
+Yeah, it's going around. It's called "And You Thought You Had a Bad Day."
 
 [00:26:29] Caller 2:  
 No kidding.
@@ -1031,18 +1037,18 @@ See
 Why she knows. She knows all about John Wayne Bobbitt and stuff.
 
 [01:08:34] Art Bell:  
-I wanted to be clear on that, and I'm clear now. So,
+I wanted to be clear on that, and I'm clear now.
 
 [01:08:39] John A. Nolan:  
-So the deal
+So, so the deal is that if you know-
 
 [01:08:41] Art Bell:  
-Is that if you may not be, but
+She may not be, but I am.
 
 [01:08:42] John A. Nolan:  
-I am, she may not. As a matter of fact, that's why she's sleeping upstairs.
+She may not. As a matter of fact, that's, that's why she's sleeping upstairs.
 
-[01:08:46] Art Bell:  
+[01:08:47] Art Bell:  
 These shows are archived.
 
 [01:08:49] John A. Nolan:  
@@ -1217,31 +1223,31 @@ And what are they collecting?
 I don't know. They're collecting economic and personal information now.
 
 [01:17:48] Art Bell:  
-But the
+But the funny part is-
 
 [01:17:48] John A. Nolan:  
-Funny
-
-[01:17:48] Art Bell:  
-Part
-
-[01:17:48] John A. Nolan:  
-Is, and is available for sale.
+And it is, and is available for sale.
 
 [01:17:51] Art Bell:  
-But
+But-
 
 [01:17:51] John A. Nolan:  
-It's available for sale. That's
+It's available for sale. That's the difference.
 
 [01:17:53] Art Bell:  
-Available
+It's available for sale. Great.
 
-[01:17:53] John A. Nolan:  
-For
+[01:17:54] John A. Nolan:  
+Available for sale.
 
-[01:17:53] Art Bell:  
-Sale. Great. Oh, now that's just really spiffy. So, so then, are you telling me that an American citizen, if he knew the right route to go and had the money,
+[01:17:55] Art Bell:  
+Oh, now that's just really spiffy. So-
+
+[01:17:58] John A. Nolan:  
+That-
+
+[01:17:59] Art Bell:  
+So then, are you telling me that an American citizen, if he knew the right route to go and had the money,
 
 [01:18:04] John A. Nolan:  
 Right,
@@ -1931,16 +1937,16 @@ But call me old-fashioned or naive, but I agree with what Ben Franklin said when
 Exactly.
 
 [01:51:59] Caller 10 (John):  
-But I guess we deserve it because we've allowed our government to meddle in everyone's affairs and entangle ourselves in alliances and treaties and world organizations. And in my opinion, most of this activity has done nothing but increase our risk. You know, and it's is it negative to be an isolationist to stay out of world affairs and shun alliances and foreign aid? Thomas Jefferson said, "Peace, commerce, and honest friendship with all nations; entangling alliances with none." And George Washington warned us of this. Even
+But I guess we deserve it because we've allowed our government to meddle in everyone's affairs and entangle ourselves in alliances and treaties and world organizations. And in my opinion, most of this activity has done nothing but increase our risk. You know, and it's is it negative to be an isolationist to stay out of world affairs and shun alliances and foreign aid? Thomas Jefferson said, "Peace, commerce, and honest friendship with all nations; entangling alliances with none." And George Washington warned us of this. You know-
 
-[01:52:33] Art Bell:  
-As recently as Eisenhower, beware of. Do you remember what to beware of?
+[01:52:32] Art Bell:  
+Even as recently as Eisenhower, beware of- Do you remember what to beware of?
 
 [01:52:37] John A. Nolan:  
-The
+The military-industrial complex.
 
-[01:52:37] Art Bell:  
-Military-industrial complex. The military. Right there you are.
+[01:52:39] Art Bell:  
+The military- Right, there you are.
 
 [01:52:40] Caller 10 (John):  
 The military-industrial complex.
@@ -2337,22 +2343,22 @@ Long
 Ago they shut down the system because it went into over.
 
 [02:11:43] Art Bell:  
-Well, wait a minute here. If anything, you know the key words that we were talking about that'll get a conversation tripped, kicked out, and listened to.
+Well, wait a minute here. If anything, you know the key words that we were talking about that'll get a conversation tripped, kicked out,
+
+[02:11:50] John A. Nolan:  
+Sure.
+
+[02:11:50] Art Bell:  
+And listened to.
 
 [02:11:51] John A. Nolan:  
 Right.
 
 [02:11:52] Art Bell:  
-Then obviously the use of a cipher
+Then obviously the use of a cipher-
 
 [02:11:55] John A. Nolan:  
-Is
-
-[02:11:55] Art Bell:  
-Going to
-
-[02:11:56] John A. Nolan:  
-Raise your profile
+Is going to raise your profile.
 
 [02:11:57] Art Bell:  
 In two seconds flat.
@@ -2469,22 +2475,22 @@ Sure.
 Drifts in and out.
 
 [02:16:02] Art Bell:  
-Absolutely. But if the big guys are trying to listen to you, it
+Absolutely.
+
+[02:16:03] John A. Nolan:  
+But-
+
+[02:16:04] Art Bell:  
+But if the big guys are trying to listen to you-
 
 [02:16:06] John A. Nolan:  
-Was
+It was the big guys, you're not going to know it.
 
-[02:16:06] Art Bell:  
-The
-
-[02:16:06] John A. Nolan:  
-Big guys. You're not going to
-
-[02:16:07] Art Bell:  
-Know it. No, that's right. All right. Yeah, Wildcard Line. You're on the air with John A. Nolan.
+[02:16:08] Art Bell:  
+No, that's right. All right. Yeah, Wildcard Line, you're on the air with John A. Nolan. Hi.
 
 [02:16:11] Caller 14 (William):  
-Hi. Hi. Good evening, Art. It's William from Portland.
+Hi. Good evening, Art. It's William from Portland.
 
 [02:16:13] Art Bell:  
 Yes, sir.
