@@ -1389,13 +1389,19 @@ All right. Thank you, Art, for accepting my call. I've spoken with you many time
 Okay.
 
 [02:14:55] Caller 2 (Jessica):  
-Okay. The last name spelled again. Oh, nice meeting you, Stan and Holly. I think you. You're welcome. Is your last name spelled D as in dog, E-Y-O?
+Okay. The last name spelled again. Oh, nice meeting you, Stan and Holly.
 
-[02:15:07] Art Bell:  
-Yes, ma'am. Okay,
+[02:15:01] Stan Deyo:  
+Nice meeting you.
+
+[02:15:01] Caller 2 (Jessica):  
+And, you're welcome. Is your last name spelled D as in dog, E-Y-O?
+
+[02:15:07] Stan Deyo:  
+Yes, ma'am.
 
 [02:15:08] Caller 2 (Jessica):  
-I got that, and I did get the phone number. And I wanted to ask you one quick question. We have a Y2K Monday through Friday for five minutes on 1410 WIZM radio. And the man said about the water. I have 22 bottles now for me and my cat. The boys left the home. Doesn't believe in Y2K. Oh well. Anyway, he says that the water, even though it's sealed, lasts only three months. If this is true, I'm in big trouble.
+Okay, I got that, and I did get the phone number. And I wanted to ask you one quick question. We have a Y2K Monday through Friday for five minutes on 1410 WIZM radio. And the man said about the water. I have 22 bottles now for me and my cat. The boys left the home. Doesn't believe in Y2K. Oh well. Anyway, he says that the water, even though it's sealed, lasts only three months. If this is true, I'm in big trouble.
 
 [02:15:42] Holly Deyo:  
 Well, there is something you can do about that. Actually, all the information we've run across with Red Cross and the other agencies like EPA, if you store tap water, which you assume it's been treated and chlorinated,
@@ -2028,10 +2034,22 @@ West of the Rockies, call toll free 1-800-618-8255.
 Santa Ana, California.
 
 [02:51:17] Art Bell:  
-Ernie, hold it. We have only one rule here, and that is that you cannot give us your last name. So, oh, I'm sorry. Let's try again. You are Ernie.
+Okay, Ernie, hold it. We have only one rule here, and that is that you cannot give us your last name. So-
+
+[02:51:23] Caller 11 (Ernie):  
+Oh, I'm sorry.
+
+[02:51:24] Art Bell:  
+Let's try again. You are Ernie.
 
 [02:51:26] Caller 11 (Ernie):  
-Yeah. Hi, Art. This is Ernie calling from Santa Ana, California, listening to you on KOGO Radio in San Diego. Well said. Well, the question I have for Stan and Holly is what's been happening with our sun? I'm getting the impression that our sun may be going through a period of instability with all the solar flare activity, and I have to admit, while you commented earlier, that the sun looks like it's more white than yellow because I remember the sun looking yellow.
+Yeah. Hi, Art. This is Ernie calling from Santa Ana, California, listening to you on KOGO Radio in San Diego.
+
+[02:51:36] Art Bell:  
+Well said.
+
+[02:51:37] Caller 11 (Ernie):  
+Well, the question I have for Stan and Holly is what's been happening with our sun? I'm getting the impression that our sun may be going through a period of instability with all the solar flare activity, and I have to admit, while you commented earlier, that the sun looks like it's more white than yellow because I remember the sun looking yellow.
 
 [02:52:07] Art Bell:  
 And I know that sounds like a crackpot thing, but when I was young, to me it also looked quite yellow. And when one looks at it in a safe way, hopefully today it looks quite white.

@@ -61,16 +61,7 @@ Of Fox in New York, the secret office of Fox in New York. I mean, what was it? G
 God, that was funny.
 
 [00:22:00] Art Bell:  
-Anyway, we've got a little more work to do here, and then I've got something that will just scare them. You know what? Out of you about Russia, you heard about our problems with Y2K. Apparently, all weekend long we were somewhat, somewhat blind, intelligence-wise, blind. Can you believe that? Of all the problems where you wouldn't expect Y2K to manifest itself, you would think that our ability to look at the other guy's nuclear weapons, you know, would be high on the list of things that you would get taken care of, but now we find out over the whole week they always tell you this later, always later. But virtually the whole weekend we were blind. But if you think that's bad, listen to what I'm about to tell you in a moment about Russia. All right, so I told you that we were virtually blind all weekend long. Something they report to us now after it's over. Our own spy satellite system. Interesting enough, but listen to this. Again, Associated Press, in case you want to check it. Let me read you this. Russia's early warning system is now so decayed
-
-[00:23:13] Unknown Speaker 1:  
-That Moscow is unable to detect United States intercontinental ballistic missile launches for at least seven hours a day, according to U.S. officials and experts. Russia could no longer spot missiles fired from U.S. submarines at all, they said. At most, only four of Russia's 21 early warning
-
-[00:23:42] Art Bell:  
-Satellites were still working. Now that would mean that Russian commanders have no more than 17 hours, and perhaps as little as 12 days
-
-[00:23:54] Unknown Speaker 1:  
-Of daily coverage of the 550 nuclear-tipped ICBM silos in Colorado, Montana, Nebraska, North Dakota, and Wyoming. Against submarines, they basically have no warning. Now, why is this dangerous? It's dangerous because the entire logic of nuclear deterrence requires both sides to launch their missiles before a surprise attack obliterates them. Right? Isn't that what the whole mad principle was-mutual assured destruction?
+Anyway, we've got a little more work to do here, and then I've got something that will just scare them. You know what? Out of you about Russia, you heard about our problems with Y2K. Apparently, all weekend long we were somewhat, somewhat blind, intelligence-wise, blind. Can you believe that? Of all the problems where you wouldn't expect Y2K to manifest itself, you would think that our ability to look at the other guy's nuclear weapons, you know, would be high on the list of things that you would get taken care of, but now we find out over the whole week they always tell you this later, always later. But virtually the whole weekend we were blind. But if you think that's bad, listen to what I'm about to tell you in a moment about Russia. All right, so I told you that we were virtually blind all weekend long. Something they report to us now after it's over. Our own spy satellite system. Interesting enough, but listen to this. Again, Associated Press, in case you want to check it. Let me read you this. Russia's early warning system is now so decayed that Moscow is unable to detect United States intercontinental ballistic missile launches for at least seven hours a day, according to U.S. officials and experts. Russia could no longer spot missiles fired from U.S. submarines at all, they said. At most, only four of Russia's 21 early warning satellites were still working. Now that would mean that Russian commanders have no more than 17 hours, and perhaps as little as 12 days of daily coverage of the 550 nuclear-tipped ICBM silos in Colorado, Montana, Nebraska, North Dakota, and Wyoming. Against submarines, they basically have no warning. Now, why is this dangerous? It's dangerous because the entire logic of nuclear deterrence requires both sides to launch their missiles before a surprise attack obliterates them. Right? Isn't that what the whole mad principle was-mutual assured destruction?
 
 [00:24:39] Art Bell:  
 Now, the fear is that in the heat of a serious crisis, Russian military and civilian leaders could misread a non-threatening rocket launch of some sort or ambiguous data as a nuclear first strike and launch a salvo at the U.S. and Western Europe. This is really, really dangerous. You might think cool.
@@ -542,13 +533,10 @@ Now, again, one of the authors of that letter, the letter of the chief U.S. mete
 And that's been the politically acceptable point of view of the media and so many people up until now. And I think that's what is so very significant about the fact that Dr. James Baker, head of NOAA, and his colleague in London would jointly sign and release a letter with the full intent of trying to make people aware that this is past the political discussion stage.
 
 [01:02:21] Art Bell:  
-Yeah, but what it does is it makes them angry. Not only that, but you say past the political discussion stage. Listen to the presidential debates. When have they brought up this subject so far? Not
-
-[01:02:32] Unknown Speaker 2:  
-Yes.
+Yeah, but what it does is it makes them angry. Not only that, but you say past the political discussion stage. Listen to the presidential debates. When have they brought up this subject so far? Not-
 
 [01:02:32] Linda Moulton Howe:  
-What yes, exactly, and that is true. I do not understand why Al Gore, for example, who has championed global warming as a fact long before his other political counterparts, has not really talked about it at all. What I meant by past political rhetoric is that where it has been only a subject that was considered to be controversial and something that people questioned whether it was real. This is what I mean. It's past that stage.
+Yes. What- yes, exactly, and that is true. I do not understand why Al Gore, for example, who has championed global warming as a fact long before his other political counterparts, has not really talked about it at all. What I meant by past political rhetoric is that where it has been only a subject that was considered to be controversial and something that people questioned whether it was real. This is what I mean. It's past that stage.
 
 [01:03:05] Art Bell:  
 In other words, science is no longer questioned.
@@ -1235,22 +1223,31 @@ Yeah.
 [02:06:36] Caller 11 (Steve):  
 He actually came by. He lives about a block off Times Square.
 
-[02:06:40] Unknown Speaker 3:  
+[02:06:40] Art Bell:  
 Mm-hmm.
 
 [02:06:40] Caller 11 (Steve):  
-So he said it wasn't too far for him, so he went over there and he sent me an email yesterday. He said he had it in the mail, so I ought to have it in a day or two.
+So he said it wasn't too far for him, so he went over there and he sent me an email yesterday. He said he had it in the mail, so I ought to have it in a day or two, I guess.
 
 [02:06:48] Art Bell:  
 So it's on the way, huh?
 
+[02:06:49] Caller 11 (Steve):  
+Yep.
+
 [02:06:49] Art Bell:  
-Well, that's going to be a very rare item because, of course, Whitley and myself are unable to get together to do signings. So you've got a one of a kind thing there.
+Well, that's going to be a very rare item because, of course, Whitley and myself are unable to get together to do signings. So-
+
+[02:06:56] Caller 11 (Steve):  
+Yep.
+
+[02:06:56] Art Bell:  
+You've got a one of a kind thing there.
 
 [02:06:59] Caller 11 (Steve):  
 Yep. Something I would have really loved to have seen y'all do when you were up there, and I guess it'd probably be a long time before you're back in New York. But I watch IMUS most of the time on MSNBC in the morning.
 
-[02:07:08] Unknown Speaker 4:  
+[02:07:08] Art Bell:  
 Right.
 
 [02:07:09] Caller 11 (Steve):  
@@ -1278,13 +1275,13 @@ If you're gonna go on IMUS, you got to get a good night's sleep first.
 Oh yeah, and you got to be prepared for whatever might come up because they get pretty rowdy.
 
 [02:07:37] Art Bell:  
-In fact, you know what I was gonna do? Uh huh. I was gonna go on WABC and I was gonna say, "
+In fact, you know what I was gonna do?
 
-[02:07:41] Art Bell:  
-Thank you, Detroit." You
+[02:07:38] Caller 11 (Steve):  
+Uh huh.
 
-[02:07:44] Art Bell:  
-Know that thing where they say never underestimate a good a good night's sleep?
+[02:07:39] Art Bell:  
+I was gonna go on WABC and I was gonna say, "Thank you, Detroit." You know that thing where they say never underestimate a good night's sleep?
 
 [02:07:48] Caller 11 (Steve):  
 Oh yeah.
@@ -1305,22 +1302,22 @@ That's like the headline item on Drudge right now.
 Is it really?
 
 [02:08:00] Caller 11 (Steve):  
-Yeah, it's right up at the top of his page, right up there. His you know the Drudge Report
+Yeah, it's right up at the top of his page, right up there. His you know the Drudge Report header?
 
 [02:08:04] Art Bell:  
-Header.
+Yep.
 
 [02:08:05] Caller 11 (Steve):  
-Yep. And I thought this might be a good time to have J.R. Nyquist and Colonel Lunev back on.
+And I thought this might be a good time to have J.R. Nyquist and Colonel Lunev back on.
 
 [02:08:11] Art Bell:  
 It would be, wouldn't it?
 
 [02:08:12] Caller 11 (Steve):  
-Yeah, because I know they've been preaching that for years
+Yeah, because I know they've been preaching that for years now.
 
 [02:08:15] Art Bell:  
-Now. Well, we stand at the precipice of a big change, my friend.
+Well, we stand at the precipice of a big change, my friend.
 
 [02:08:21] Caller 11 (Steve):  
 Oh yeah.
@@ -1329,10 +1326,16 @@ Oh yeah.
 And I'm afraid it's not necessarily a good one.
 
 [02:08:24] Caller 11 (Steve):  
-Yeah. And it's a strange situation over there. I had a very good friend I went to high school with that married a guy from overseas and they lived in Moscow for about two years trying to do business over there. Oh yes. It's really screwed up. Yeah.
+Yeah. And it's a strange situation over there. I had a very good friend I went to high school with that married a guy from overseas and they lived in Moscow for about two years trying to do business over there, and it's just-
+
+[02:08:34] Art Bell:  
+Oh yes.
+
+[02:08:35] Caller 11 (Steve):  
+It's really screwed up. Just-
 
 [02:08:36] Art Bell:  
-A lot of people have lost their shirts.
+Yeah. A lot of people have lost their shirts.
 
 [02:08:39] Caller 11 (Steve):  
 Oh yeah.
@@ -1341,7 +1344,13 @@ Oh yeah.
 Trying to do business in Moscow.
 
 [02:08:41] Caller 11 (Steve):  
-The mafia just runs everything over there. Yep. They just death threats the whole nine yards. I mean this.
+The mafia just runs everything over there.
+
+[02:08:43] Art Bell:  
+Yep.
+
+[02:08:44] Caller 11 (Steve):  
+They just- death threats the whole nine yards. I mean this.
 
 [02:08:46] Art Bell:  
 No, you're absolutely right, and that is liable to bring about a demand for the Iron Hand to return. I mean, there's a lot of
@@ -1353,10 +1362,16 @@ Yeah
 Political push for that right now.
 
 [02:08:57] Caller 11 (Steve):  
-Yeah, that people would rather have repression and order than they would freedom and disorder. That's right.
+Yeah, that people would rather have repression and order than they would freedom and disorder.
+
+[02:09:03] Art Bell:  
+That's right.
+
+[02:09:03] Caller 11 (Steve):  
+Apparently.
 
 [02:09:04] Art Bell:  
-That's so it would seem.
+That's- so it would seem.
 
 [02:09:05] Caller 11 (Steve):  
 Yep.
@@ -1773,7 +1788,13 @@ There's a change underway in Russia right now, and they're it's moving in revers
 Yeah, I think you're. I mean, when you get a chance to read the fax, it's right there in black and white.
 
 [02:31:38] Art Bell:  
-All right, I'll look for it. Thank you very much. And you know, I really don't know what to do about Russia's inability to monitor a launch from North America. They're pretty paranoid in Russia, and this is pretty scary stuff. Should we launch satellites and give them the satellites? Well, they wouldn't trust us anyway. Plus, who the hell wants to spend money for Russia's defense against us? But on the other hand, it's really, really, really really dangerous for them not to know that we are not launching. You know, should there be some sort of launch from somewhere, say in Scandinavia, that they misread? Well, you know how it goes. East of the Rocky, do the wild thing at 775-727-1295. Ron, we're not allowed to give last names out on the air.
+All right, I'll look for it. Thank you very much. And you know, I really don't know what to do about Russia's inability to monitor a launch from North America. They're pretty paranoid in Russia, and this is pretty scary stuff. Should we launch satellites and give them the satellites? Well, they wouldn't trust us anyway. Plus, who the hell wants to spend money for Russia's defense against us? But on the other hand, it's really, really, really really dangerous for them not to know that we are not launching. You know, should there be some sort of launch from somewhere, say in Scandinavia, that they misread? Well, you know how it goes. East of the Rocky-
+
+[02:32:31] Unknown Speaker 1 (recording):  
+Do the wild thing at 775-727-1295.
+
+[02:32:37] Art Bell:  
+Ron, we're not allowed to give last names out on the air.
 
 [02:32:41] Caller 19 (Ron):  
 Okay, well.

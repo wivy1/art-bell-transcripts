@@ -1385,8 +1385,17 @@ All right, my friend. Thank you. That should be interesting. East of the Rockies
 [01:45:08] Caller 15:  
 The little metal box turns out to be an engine component.
 
-[01:45:12] Art Bell:  
-Call toll free 1-800-618-8255. Oh, well, I just bleep that out. Goodbye. No telling. No telling the ends of stuff. West of the Rockies, you're on the air.
+[01:45:12] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[01:45:18] Art Bell:  
+Oh, well, I just bleeped that out.
+
+[01:45:21] Caller 15:  
+Oh-
+
+[01:45:24] Art Bell:  
+Goodbye. No telling. No telling the ends of stuff. West of the Rockies, you're on the air.
 
 [01:45:29] Caller 16 (Ed):  
 Hi, Art. This is Ed in Fiddle in California.
@@ -1586,11 +1595,8 @@ One with your, I didn't hear the interview, but I've heard the discussion since 
 [01:53:07] Art Bell:  
 I think. Now I'm trying to think. KVEG on Saturday morning. I'm not sure if they'll repeat that or not because it was in the second hour. Maybe.
 
-[01:53:18] Unknown Speaker 1:  
-Okay.
-
-[01:53:19] Caller 20:  
-Well, I didn't catch it anyway. But if something should happen to that man,
+[01:53:18] Caller 20:  
+Okay. Well, I didn't catch it anyway. But if something should happen to that man,
 
 [01:53:23] Art Bell:  
 Yes, sir,
@@ -2560,14 +2566,20 @@ Yes, sir.
 [02:34:24] Caller 34 (Lynn):  
 I taped that Wayne Green show you had of him and Bob Beck. My
 
-[02:34:28] Art Bell:  
+[02:34:28] Unknown Speaker 1 (recording):  
 First time callers call area 702-727-1222.
 
 [02:34:34] Caller 34 (Lynn):  
-Went from about five up to about fifty-five. His boyfriend also his T count has gone up using that.
+Went from about five up to about fifty-five.
+
+[02:34:39] Art Bell:  
+Okay.
+
+[02:34:39] Caller 34 (Lynn):  
+His boyfriend also his T count has gone up using that.
 
 [02:34:42] Art Bell:  
-You're referring to the the
+You're referring to the elec-
 
 [02:34:45] Caller 34 (Lynn):  
 Blood purifier,

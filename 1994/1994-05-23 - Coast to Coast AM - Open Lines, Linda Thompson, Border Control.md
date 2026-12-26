@@ -1668,7 +1668,7 @@ Fine. That's KPNW.
 [01:18:48] Caller 22 (Conrad):  
 That's KPNW. That's right. Yeah, I misdialed evidently. I was dialing your eight hundred number and I got a record.
 
-[01:18:55] Art Bell:  
+[01:18:55] Unknown Speaker 1 (recording):  
 Do the wild thing at 702-727-1295.
 
 [01:19:01] Caller 22 (Conrad):  
@@ -3032,8 +3032,8 @@ Crystal clear.
 [02:09:54] Caller 40 (Don):  
 Great.
 
-[02:09:55] Unknown Speaker 1:  
-Huh.
+[02:09:55] Art Bell:  
+Uh-huh.
 
 [02:09:55] Caller 40 (Don):  
 I didn't get to listen to it that much because I fell asleep, but it was great that it was there.

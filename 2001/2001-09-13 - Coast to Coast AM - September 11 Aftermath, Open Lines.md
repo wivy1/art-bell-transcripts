@@ -986,13 +986,13 @@ Do the wild thing at 775-727-1295. I can't allow you to give your last name on t
 Don or Buck.
 
 [01:12:13] Art Bell:  
-Okay, Don or Buck. That's fine. Right.
+Okay, Don or Buck. That's fine.
 
 [01:12:15] Caller 21 (Don):  
-And I retired in 1985. Right.
+Right. And I retired in 1985.
 
 [01:12:17] Art Bell:  
-I got that part. We don't have to start all over again. Just with the name, Don. I'll choose Don. You worked on possible terrorist actions.
+Right, I got that part. We don't have to start all over again. Just with the name, Don. I'll choose Don. You worked on possible terrorist actions.
 
 [01:12:27] Caller 21 (Don):  
 Well, a large focus of our we're in areas that were supposedly terrorist.

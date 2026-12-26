@@ -3124,8 +3124,17 @@ We sell the alternative to Viagra, the natural alternative to Viagra.
 [03:09:51] Caller 42 (Darren):  
 Okay. Today I heard that there was this a friend of mine.
 
-[03:09:56] Art Bell:  
-First time callers, area 702-727-1222. I just bleep that out. I'm sorry. I don't allow Viagra jokes to be told on the show.
+[03:09:56] Unknown Speaker 1 (recording):  
+First time callers, area 702-727-1222.
+
+[03:10:01] Art Bell:  
+I just bleeped that out.
+
+[03:10:03] Caller 42 (Darren):  
+I'm sorry.
+
+[03:10:04] Art Bell:  
+I don't allow Viagra jokes to be told on the show.
 
 [03:10:08] Caller 42 (Darren):  
 Okay, I'm sorry.
@@ -3134,7 +3143,13 @@ Okay, I'm sorry.
 They're just gross.
 
 [03:10:10] Caller 42 (Darren):  
-Okay. Okay. A little too extreme. All right, ask Whitley about that. Thank you.
+Okay.
+
+[03:10:11] Art Bell:  
+Okay?
+
+[03:10:12] Caller 42 (Darren):  
+A little too extreme. All right, ask Whitley about that. Thank you.
 
 [03:10:14] Art Bell:  
 All right, take care. Yo, Whitley's going to be on the program Monday. Yeah, no Viagra jokes. Generally, they're just pretty gross, and so I don't allow them here. Go to somebody else's show and tell them there. Just gross. One night we may talk about Viagra, but we'll have a serious talk about it and/or other things that claim to do the same thing as one of our sponsors does. West of the Rockies, you're on the air.

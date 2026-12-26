@@ -1368,17 +1368,17 @@ Yes.
 [01:35:09] Caller 26:  
 Uh-
 
-[01:35:11] Art Bell:  
+[01:35:11] Unknown Speaker 1 (recording):  
 Call the wildcard lines, area 702-727-1295.
 
 [01:35:17] Caller 26:  
-I do not have my radio right now, so I had no idea what's been going on. I've just been.
+I do not have my radio right now, so I had no idea what's been going on. I've just been-
 
 [01:35:22] Art Bell:  
-Well, then you shouldn't call. You should never call.
+Well, then you shouldn't call. You should never call when you-
 
 [01:35:24] Caller 26:  
-Oh, okay. I'm sorry.
+Oh, okay. I'm sorry. I just-
 
 [01:35:24] Art Bell:  
 You should never call when you don't know what's going on. East of the Rockies, you're on the air. Do you think Velma's story was truth or trash?
