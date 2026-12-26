@@ -749,34 +749,76 @@ I wish to to in terms of experience point out something else too.
 Yes.
 
 [01:09:33] Edward A. Dames:  
-In terms of the what one might call the shadow demons and their ilk, I happen to be very afraid of them. I am very. They scare the
+In terms of the what one might call the shadow-
+
+[01:09:35] Malachi Martin:  
+Yes. Yes.
+
+[01:09:36] Edward A. Dames:  
+Demons and their ilk, I happen to be very afraid of them. I am very. They scare the
 
 [01:09:43] Malachi Martin:  
 Thank God you are.
 
 [01:09:44] Edward A. Dames:  
-Out of me.
+Out of me. But-
 
 [01:09:45] Malachi Martin:  
 Thank God you are.
 
 [01:09:46] Edward A. Dames:  
-Yes, but I'm not afraid that they will harm me because of my connection with God and with angels.
+Yes, I- but-
+
+[01:09:47] Malachi Martin:  
+But-
+
+[01:09:48] Edward A. Dames:  
+I'm not afraid that they will harm me-
+
+[01:09:52] Malachi Martin:  
+Uh-huh.
+
+[01:09:52] Edward A. Dames:  
+Because of my connection-
+
+[01:09:54] Malachi Martin:  
+Uh-huh.
+
+[01:09:54] Edward A. Dames:  
+With God-
+
+[01:09:55] Malachi Martin:  
+Uh-huh.
+
+[01:09:56] Edward A. Dames:  
+And with angels.
 
 [01:09:57] Malachi Martin:  
-Yes,
+Yes. Good.
 
 [01:09:58] Edward A. Dames:  
-That's the only reason that I can I I can deal in the areas that I deal in.
+That's the only reason that I can- I can deal in the areas that I deal in.
 
 [01:10:04] Malachi Martin:  
-Ed, could I stop you there and ask you a question, which is pertinent? Of course. You said that you no longer need faith. Ah, uh huh. Now you see where I'm going.
+Ed, could I stop you there and ask you a question, which is pertinent?
+
+[01:10:08] Edward A. Dames:  
+Of course.
+
+[01:10:09] Malachi Martin:  
+You said that you no longer need faith. Ah.
+
+[01:10:14] Edward A. Dames:  
+Uh-huh.
+
+[01:10:15] Malachi Martin:  
+Now you see where I'm going.
 
 [01:10:17] Edward A. Dames:  
-I'm not essentially, but what I said was I I feel that it's I I have absolute trust now. That's
+I'm not essentially, but what I said was I I feel that it's I have absolute trust now.
 
 [01:10:25] Malachi Martin:  
-Right. But faith, therefore, in in on your lips meant something else other than what I mean by faith, because obviously, if you do depend on angelic protection and divine protection, you have what, in classical terms, would be called religious faith. Do you understand me? Yes, but but it's not. My wife, I have no words to describe this, but it is one. You've made several acts of what would be called theological faith throughout your entire discussion of this, and you have a certain almost childlike dependence on their protection. Yeah, to preserve you, because that's why you venture into this field, unafraid. In that sense, you are you are certain peers, or you take care of certain things out of respect for your enemy, or for the things that could deceive you.
+That's right. But faith, therefore, in in on your lips meant something else other than what I mean by faith, because obviously, if you do depend on angelic protection and divine protection, you have what, in classical terms, would be called religious faith. Do you understand me? Yes, but but it's not. My wife, I have no words to describe this, but it is one. You've made several acts of what would be called theological faith throughout your entire discussion of this, and you have a certain almost childlike dependence on their protection. Yeah, to preserve you, because that's why you venture into this field, unafraid. In that sense, you are you are certain peers, or you take care of certain things out of respect for your enemy, or for the things that could deceive you.
 
 [01:11:28] Edward A. Dames:  
 But what I meant was by that was that I can perceive what these things are. They are all the and and and in the past when I was a young man before I was exposed and imbued and learned to be a professional in the techniques that I use, I did not know what these were, and then I needed what I called in my classical terms faith. I had to rely upon a higher power, you know, my God, to protect me from these dark from from the darkness, but now I can see into the darkness. I can shine this light in there and see. Aha, over here is this. Over there is that. Yes,
