@@ -2636,25 +2636,25 @@ Yes, sir.
 Yeah. We're. I can't imagine what those people are going through down there. Like, I find myself to be sensitive, and like I can feel things, and it's just not good. I'm watching the news here. I just got off work. It's unreal.
 
 [03:25:51] Art Bell:  
-Yeah, it's unreal. What's happening is indeed unreal. It looks as though the eye is just about to close on land. It's just now closing on land.
+Yeah, it's unreal. What's happening is indeed unreal. It looks as though the eye is just about to close on land. It's just now closing on land. So, the-
 
-[03:26:01] Caller 23 (Chris):  
-So it was 30 degrees Celsius up here, and I was bitching all day, and now I feel bad.
+[03:26:03] Caller 23 (Chris):  
+It was 30 degrees Celsius up here, and I was bitching all day, and now I feel bad if I-
 
 [03:26:07] Art Bell:  
-Yeah, I hear you're turning on the news. Hear that? All right. Thank you very, very much for the call. First-time caller line, you're on the air.
+Yeah, I hear-
 
-[03:26:11] Caller 24:  
-Hello.
+[03:26:08] Caller 23 (Chris):  
+Turn on the news.
 
-[03:26:13] Art Bell:  
-Hello. Okay. Well, somebody's got their radio on, going once, going twice. Hello. Hello. Let's try it again.
+[03:26:09] Art Bell:  
+Hear that. All right. Thank you very, very much for the call. First-time caller line, you're on the air. Hello. Hello? Okay. Well, somebody's got their radio on, going once, going twice.
 
-[03:26:23] Caller 24:  
-Hello.
+[03:26:21] Caller 24:  
+Hello?
 
-[03:26:24] Art Bell:  
-All right, we lost her. And do we have you? Hello there, Wildcard Line.
+[03:26:21] Art Bell:  
+Go- Hello? Now let's try it again. Hello? All right, we lost her. And do we have you? Hello there, Wildcard Line.
 
 [03:26:30] Caller 25:  
 Hello.

@@ -1441,7 +1441,19 @@ Oh, you had lost your love. I'm sorry. A woman.
 Yes.
 
 [01:39:58] Art Bell:  
-To another man. Yes. You were angry. Mm-hmm. And this man offered you what?
+To another man.
+
+[01:39:59] Caller 18 (Peter):  
+Yes.
+
+[01:40:00] Art Bell:  
+You were angry.
+
+[01:40:01] Caller 18 (Peter):  
+Mm-hmm.
+
+[01:40:02] Art Bell:  
+And this man offered you what?
 
 [01:40:05] Caller 18 (Peter):  
 A chance for revenge and immortality. And I was willing to surrender my soul for it.
@@ -1459,7 +1471,7 @@ You did.
 Yes, I did.
 
 [01:40:22] Art Bell:  
-Killed them.
+Killed them?
 
 [01:40:23] Caller 18 (Peter):  
 Exactly.
@@ -1468,13 +1480,7 @@ Exactly.
 By taking their blood.
 
 [01:40:30] Caller 18 (Peter):  
-As much
-
-[01:40:31] Art Bell:  
-As
-
-[01:40:31] Caller 18 (Peter):  
-I could.
+As much as I could.
 
 [01:40:33] Art Bell:  
 Apparently, sufficiently.

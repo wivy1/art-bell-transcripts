@@ -1811,28 +1811,58 @@ Number of interesting questions. I love your show, Art.
 Thank you.
 
 [02:36:16] Caller 12 (Dan):  
-When I can, the upper tape it. I'm pretty familiar with our friends at Fort Meade. What? How would you go to your school?
+When I can stay up or tape it. I'm pretty familiar with our friends at Fort Meade. What- How would you go to your school?
 
 [02:36:31] Dan Sherman:  
-That's a that's an interesting aspect of the whole experience. I was actually picked up in a van at my hotel at the Holiday Inn in Glen Burnie.
+That's an interesting aspect of the whole experience. I was actually picked up in a van at my hotel at the Holiday Inn in Glen Burnie. And-
 
-[02:36:38] Caller 12 (Dan):  
-And stayed at the. Who in? Huh. Still the Holiday Inn.
+[02:36:40] Caller 12 (Dan):  
+You stayed at the- Who in?
+
+[02:36:43] Dan Sherman:  
+Huh?
+
+[02:36:43] Caller 12 (Dan):  
+Still the Holiday Inn?
 
 [02:36:45] Dan Sherman:  
-Yeah. Oh, I don't know. I don't know if it is now. Right off the exit there. Huh. Right off the exit.
+Yeah. Oh, I don't know. I don't know if it is now. Was-
+
+[02:36:48] Caller 12 (Dan):  
+Right off the exit there?
+
+[02:36:49] Dan Sherman:  
+Huh?
+
+[02:36:50] Caller 12 (Dan):  
+Right off the exit?
+
+[02:36:51] Dan Sherman:  
+Actually-
 
 [02:36:52] Caller 12 (Dan):  
-Actually, Fort Meade. The one right outside of Fort Meade, or no? No.
+At Fort Meade, the one right outside of Fort Meade, or no?
 
 [02:36:55] Dan Sherman:  
-It's actually right down the road from BWI Airport and the annex. Okay. Right. Okay. Right.
+No, uh-uh. It's actually right down the road from BWI Airport and the FANX complex.
+
+[02:37:00] Caller 12 (Dan):  
+Okay, right. Okay, right.
+
+[02:37:02] Dan Sherman:  
+Yeah.
 
 [02:37:02] Caller 12 (Dan):  
-Okay. Over by the annex. Okay. Yeah. Sorry, Glen Burnie. I'm not thinking.
+Okay, over by the annex. Okay.
 
-[02:37:06] Dan Sherman:  
-Sure. I know. Anyway, I was picked up by a van and I was transported to this place and we would end up in a garage looking thing. It. Well, not actually. It didn't look like garage. It just had black walls and the doors were already closed by the time I got out. Actually, the driver controlled the locks on it. So
+[02:37:03] Dan Sherman:  
+Yeah.
+
+[02:37:04] Caller 12 (Dan):  
+Sorry, Glen Burnie. I'm not thinking. Sure. I know.
+
+[02:37:07] Dan Sherman:  
+Anyway, I was picked up by a van and I was transported to this place and we would end up in a garage looking thing. It. Well, not actually. It didn't look like garage. It just had black walls and the doors were already closed by the time I got out. Actually, the driver controlled the locks on it. So
 
 [02:37:29] Caller 12 (Dan):  
 Did the van have windows or not?

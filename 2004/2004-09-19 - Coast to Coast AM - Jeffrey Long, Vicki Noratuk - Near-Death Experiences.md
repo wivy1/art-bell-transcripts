@@ -371,19 +371,25 @@ Yeah, I don't know about that. There were two very different sounds, and what th
 I think they're trying to. I think they're trying to destroy incoming electronics by putting enough garbage in the air that would cover enough bandwidth. Also, what's the bandwidth of the signal?
 
 [00:33:31] Art Bell:  
-It's about like that. Was what you heard received was received on AM? So I would assume pretty much an AM bandwidth, probably nine kilohertz or so.
+It's about like- That was- What you heard received was received on AM. So I would assume pretty much an AM bandwidth, probably nine kilohertz or so.
 
 [00:33:45] Caller 8 (Kevin):  
-They're trying to splatter modems. They can't.
+They're trying to splatter modems. They can't-
 
 [00:33:47] Art Bell:  
-I don't know.
+I don't know about that.
 
 [00:33:48] Caller 8 (Kevin):  
 You know, come on. What are you going to do with tones like that?
 
 [00:33:50] Art Bell:  
-Why look? Why? Why screw with somebody's modem? No, that many billions of dollars. Those towers rising off the Alaskan floor, 70 feet, pumping up to 1 billion watts ultimately into the ionosphere. No, they're not trying to screw with somebody's modem. Uh huh. It's bigger than that. Believe me, it's bigger than that. Whatever it is, we can discuss, and we have discussed what we think it might be, and it's going to be one of those, in all probability, and that's a lot bigger than screwing with somebody's modem. East of the Rockies, you're on the air. Hi.
+Why-
+
+[00:33:51] Caller 8 (Kevin):  
+You're not gonna-
+
+[00:33:51] Art Bell:  
+Look, why, why screw with somebody's modem? No, that many billions of dollars. Those towers rising off the Alaskan floor, 70 feet, pumping up to 1 billion watts ultimately into the ionosphere. No, they're not trying to screw with somebody's modem. Uh-uh. It's bigger than that. Believe me, it's bigger than that. Whatever it is, we can discuss, and we have discussed what we think it might be, and it's going to be one of those, in all probability, and that's a lot bigger than screwing with somebody's modem. East of the Rockies, you're on the air. Hi.
 
 [00:34:23] Caller 9 (Steve):  
 Good morning, Art.
