@@ -1682,7 +1682,7 @@ Well,
 Let me cite some examples here, and let me before I go on. The other aspect of the twofold purpose was this was also simultaneously a sort of parade for the citizens. But the demonstration aspect began to be very clear to me as we saw the number of instances of jets coming out of Luke Air Force Base primarily to intercept these craft. Huh. First off, we look at the orbs that came into the state from the direction of Henderson, and as Peter began to get reports from Kingman and Paulden, just moving down the state, we have a formation of orbs that were described by Prescott witnesses like giant fireflies. They had an organic aspect to them. They were blue-white as they entered that area. As they left the Prescott area, they changed to a shade of yellow. By the time they got to the edge of Phoenix, they were amber, and they're in fact videotaped going across the valley at some distance by a retired military Air Force man who said they were like nothing he'd ever seen before.
 
 [02:00:27] Art Bell:  
-All right, may I just interrupt briefly to ask Peter? Can you confirm that chase aircraft were sent up because I'm wondering why the military would send chase planes up after their own flares.
+All right, may I just interrupt briefly to ask Peter? Can you confirm that chase aircraft were sent up because I'm wondering why the military would send chase planes up after their own flares?
 
 [02:00:41] Peter Davenport:  
 Yeah, isn't that an interesting aspect of all of this?

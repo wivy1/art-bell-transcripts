@@ -568,7 +568,7 @@ But nothing, nothing like you're talking about. I mean, the levitation of metall
 No, it doesn't seem to be any limit to it, and the distance recorded to date by Los Alamos National Laboratories with some kind of configuration of energy is 300 feet away.
 
 [00:57:41] Art Bell:  
-Huh? Is there any relationship between the amount of energy that you're using, the way you're using it, and how much you're able to levitate.
+Huh? Is there any relationship between the amount of energy that you're using, the way you're using it, and how much you're able to levitate?
 
 [00:57:50] John Hutchison:  
 No, the primary energy is about 400 watts and 110 volts coming in, and that was oddly enough brought to Canadian news service when I did a levitation experiment in 1985.

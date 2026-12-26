@@ -908,7 +908,7 @@ Dr. Evelyn Paglini is my guest. Evelyn, welcome back.
 Thank you.
 
 [01:03:22] Art Bell:  
-By the way, do you know that it's true that if you put black salt in little balloons, that it eventually breaks down the little balloons, and so what you have after about two months is a little pile of black salt and a broken down balloon.
+By the way, do you know that it's true that if you put black salt in little balloons, that it eventually breaks down the little balloons, and so what you have after about two months is a little pile of black salt and a broken down balloon?
 
 [01:03:33] Evelyn Paglini:  
 Yes.

@@ -2418,7 +2418,7 @@ Oh yeah, I wanted to tell you about an experience I had.
 With a chupacabra?
 
 [01:57:31] Caller 36 (Felix):  
-Oh no, I. Well, I don't know what it was, but I'm a regular jogger, and as I was, we have a big park in the back of our house that comes right up to our back fence, and as I was jogging along, off in the distance, I could see what looked like deer, and that-that's actually what it was: two deer lying dead, with both of their legs missing in front, both of them.
+Oh no, I. Well, I don't know what it was, but I'm a regular jogger, and as I was, we have a big park in the back of our house that comes right up to our back fence, and as I was jogging along, off in the distance, I could see what looked like deer, and that's actually what it was: two deer lying dead, with both of their legs missing in front, both of them.
 
 [01:57:58] Art Bell:  
 Oh, that's bad.

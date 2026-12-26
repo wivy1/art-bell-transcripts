@@ -826,7 +826,7 @@ Exactly.
 Sure, we do that. We do that.
 
 [00:46:25] Caller 8 (Kurt):  
-Like one of the other callers called us all pampered liberals. I'm not. I'm not anti-war. I have nothing against war. I just want it to be a just war. We were attacked, sure. I understand that, and it was evil, and that-that's exactly what they said today. Our nation saw evil. The only thing is, is we don't get to see the evil that we commit all over the world. We don't see that.
+Like one of the other callers called us all pampered liberals. I'm not. I'm not anti-war. I have nothing against war. I just want it to be a just war. We were attacked, sure. I understand that, and it was evil, and that's exactly what they said today. Our nation saw evil. The only thing is, is we don't get to see the evil that we commit all over the world. We don't see that.
 
 [00:46:43] Art Bell:  
 I believe we do. Okay. What evil have we committed in the world that would justify Osama bin Laden's destruction of?

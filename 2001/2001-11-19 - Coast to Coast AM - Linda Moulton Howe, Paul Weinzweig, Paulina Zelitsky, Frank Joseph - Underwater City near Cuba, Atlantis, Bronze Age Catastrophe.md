@@ -1385,7 +1385,7 @@ Not specifically.
 It's reprinted now by the Stelle Group in the Midwest somewhere. S-T-E-L-L-E. And it's very interesting. It talks about the fact that the oceans used to be less deep. And so I've been doing some research on it. I went to Scripps Institute Library, and I got all the maps they have of the underwater, the exits of various rivers like the Hudson, or the Los Angeles River, or the Amazon. All these rivers continue out underwater, in the ocean, way deep down to 3,000 feet. They're still carving out submarine canyons, and oceanographers don't have any explanation for this, other than they call it turbidites, which supposedly dug out these undersea canyons. But it looks exactly like they were eroded when they were on the surface. So they're like 3,000 feet down, you still have the LA River running out it towards Catalina.
 
 [02:21:38] Linda Moulton Howe:  
-And are you thinking that that kind of phenomena could carve channels that would be confused with megalithic structures.
+And are you thinking that that kind of phenomena could carve channels that would be confused with megalithic structures?
 
 [02:21:48] Caller 15 (Brad):  
 No, no, no. I'm saying that everybody's thinking that this area off of Cuba sank. What I'm saying is that there's a lot of things down about two thousand, three thousand feet that were on that were that was the surface of the ocean. Many, you know, nobody goes back far enough. I don't think. Well, in other words, there's cycles for.

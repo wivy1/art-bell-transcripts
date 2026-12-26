@@ -422,7 +422,7 @@ So you're probably not going to go for the Orgasmatron?
 No.
 
 [00:31:20] Art Bell:  
-Okay. Could you imagine that this device would be implanted in an office, for example, or in a hospital setting, and then for this very purpose, and then somebody would go home and have an incredible ability they didn't have before.
+Okay. Could you imagine that this device would be implanted in an office, for example, or in a hospital setting, and then for this very purpose, and then somebody would go home and have an incredible ability they didn't have before?
 
 [00:31:43] T. Stuart Meloy:  
 Well, I have to say that you know, if it sounds like I haven't gathered a lot of facts or information, that's not entirely true. The pace of interest in this has been meteoric.

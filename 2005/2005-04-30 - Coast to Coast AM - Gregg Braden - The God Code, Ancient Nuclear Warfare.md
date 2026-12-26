@@ -1391,7 +1391,7 @@ Sounds like nuclear conflict to me, or a nuclear accident, or who knows?
 It's the only thing that we know right now. And the question is, if something like this happened five to eight thousand years ago, can we learn from our past? And are we making the same mistakes again?
 
 [02:03:22] Art Bell:  
-Well, wasn't it Einstein who said he didn't know about the third world war, but the fourth would be fought with sticks and stones and sticks and stones.
+Well, wasn't it Einstein who said he didn't know about the third world war, but the fourth would be fought with sticks and stones and sticks and stones?
 
 [02:03:29] Gregg Braden:  
 Yeah, a growing number of scientists now are looking, including Nobel Prize-winning scientists, are looking at whatever it is that happened in the plains of Rajasthan, and they're saying, wait a minute, is it possible that some form of atomic energy has been in our world before? And if so, it behooves us to look at this and see and understand what happened. It was so interesting. People in India know about this. People in this country who were born in India say, "Oh, yeah, you know, people talk about it all the time." It's just something that hasn't been. I don't know why it hasn't made the front page of archaeological journals, you know, all over the world. But and it's not the only place where you find things like this. But this is one that is it is relatively recent.

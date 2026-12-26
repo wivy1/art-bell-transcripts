@@ -482,7 +482,7 @@ In other words, as the sun turns, we keep coming into it again and again. And it
 Yep. Wow. A very, very slight one. It's, it isn't the well pronounced multiple color bands, but the blues are there at least, so it's a, it's a. I would say it's a very very small one.
 
 [01:06:48] Art Bell:  
-Well, surprisingly, even shockingly, I don't know if you caught this story the other day, but the chief U.S. meteorological person and the chief in the United Kingdom both sent out an unprecedented joint joint statement saying climate change has now entered a rapid stage. It's changing rapidly, and that that that's amazing for them to say.
+Well, surprisingly, even shockingly, I don't know if you caught this story the other day, but the chief U.S. meteorological person and the chief in the United Kingdom both sent out an unprecedented joint joint statement saying climate change has now entered a rapid stage. It's changing rapidly, and that's amazing for them to say.
 
 [01:07:13] Gordon-Michael Scallion:  
 It is, and utility companies now, when you get your bills, have little notes with them saying that due to this current sunspot cycle twenty-three, that there may be outages, and and they go on to even tell you why. The last time we had the cycle, the numbers were not, you know, they weren't very high. But the grid network wasn't as interconnected as it is now, and so, you know, we're very vulnerable now. We have we have a lot of, a lot of wire out there strung up like a huge antenna, and so, it's the sun going through a much larger cycle than the than its 22-year cycle, or what is known as the 11-year sunspot cycle.

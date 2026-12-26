@@ -2441,7 +2441,7 @@ It's a wondrous thing when you consider that you know this is the same gene pool
 Yes, I have had both experiences.
 
 [01:44:34] Art Bell:  
-Yeah, don't you? Don't you? I mean, you are rolling over reams of this stuff. Here, we're just exposing people to a few hours of it, but you get to go through it all the time. Doesn't that begin to chip away at your sense of your fellow man? Do you find yourself truly wondering if we could be the same people who just put a robot on Mars.
+Yeah, don't you? Don't you? I mean, you are rolling over reams of this stuff. Here, we're just exposing people to a few hours of it, but you get to go through it all the time. Doesn't that begin to chip away at your sense of your fellow man? Do you find yourself truly wondering if we could be the same people who just put a robot on Mars?
 
 [01:45:03] Leland Gregory:  
 Yeah, it does make me wonder. And then, of course, you know, my therapist says that it's very good for my self-esteem to keep doing what I'm doing.

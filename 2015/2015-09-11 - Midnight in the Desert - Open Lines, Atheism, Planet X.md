@@ -2533,7 +2533,7 @@ Well, I think that's a very fair question. I mean, atheism, in its sense, is the
 All right, so no god. Okay,
 
 [02:03:52] Caller 30:  
-So you believe in no God? Okay. So what do you believe in? Do you believe in any concepts, such anything that you're striving for, so far as you personally achieving a goal, such as bringing more anything into the world, such as more beauty, more truth, more goodness.
+So you believe in no God? Okay. So what do you believe in? Do you believe in any concepts, such anything that you're striving for, so far as you personally achieving a goal, such as bringing more anything into the world, such as more beauty, more truth, more goodness?
 
 [02:04:12] Art Bell:  
 Yeah, caller, you know I'm sorry. Listen, I'm not jumping on you, but he has laid this out to other callers.

@@ -1992,7 +1992,7 @@ Do you, if you were in a position, as I put you in with SETI, to vote for fundin
 I'm actually in favor of building new plants. There's been much new technology that's been developed over the last 20 years, isn't it? And we haven't built anything. We're trying to keep the very old plants alive and maintained and working. There are more, there are safer designs in the books.
 
 [02:40:17] Art Bell:  
-But that sticky question of the waste. Do you yeah. Do you believe, professor, that mankind is sufficiently socially evolved to be the guardians of this poison for tens of thousands or hundreds of thousands of years, or whatever- a long time.
+But that sticky question of the waste. Do you yeah. Do you believe, professor, that mankind is sufficiently socially evolved to be the guardians of this poison for tens of thousands or hundreds of thousands of years, or whatever- a long time?
 
 [02:40:32] Guillermo Gonzalez:  
 Well, I don't- I can't answer that question. The only answer I can give is that we have to.

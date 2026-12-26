@@ -1067,7 +1067,7 @@ I mean, we're talking about the end result, vibratory levels in both cases.
 Yeah, the end result of this way is that you are unseen. But it's something that you do, or the shaman does, or the whomever does, purposely with intent to be unseen, so that they, you know, gurus in India can do this. I mean, they're doing it these days. I mean, this kind of a thing, I think, has been recorded and documented for a great long time. Now, what's happening to the people that I'm working with? They are not using their willpower or intent to do this. This is happening to them, completely spontaneously, out of the blue. They don't want it. They don't know what's going on. It's not really the same phenomenon. The end result looks the same, but I believe it has a different cause. As we go through this,
 
 [01:41:37] Art Bell:  
-Are you aware of the multitude of stories about military people in close quarters battle using invisibility.
+Are you aware of the multitude of stories about military people in close quarters battle using invisibility?
 
 [01:41:51] Donna Good Higbee:  
 Yeah.

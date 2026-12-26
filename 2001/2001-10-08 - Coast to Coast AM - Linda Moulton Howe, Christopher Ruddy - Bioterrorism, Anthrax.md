@@ -842,7 +842,7 @@ Well, I guess that last caller sort of took my question away about the Moscow Be
 Well, no no one knows what's coming. I mean, if we did know the future, we'd all be down at the racetrack. But we do know. You, it is important to watch trends. And you're right. I mean, Russia and China are growing in an alliance that's very fearful. And Art's talked about this and Russia's nuclear weaponry and the militarization there that isn't getting reported. But one of the things that we should notice is that apparently the group that really doesn't really want any of this happening is the Chinese because they're benefiting now. They're getting so much money and they're growing in so much power. And now, who fears that? I believe the Russians would rather start a war sooner than later because if they allow this to continue, China is going to far surpass them very quickly. So that's another dynamic that we need to be aware of.
 
 [01:46:24] Art Bell:  
-The nuclear weapons they have. Do you think it could get to the point with respect to the pressure, the Chinese pressure, that it would be a use them or lose them kind of deal.
+The nuclear weapons they have. Do you think it could get to the point with respect to the pressure, the Chinese pressure, that it would be a use them or lose them kind of deal?
 
 [01:46:35] Christopher Ruddy:  
 Well, I don't think the I think Russia knows it has a great strategic advantage in nuclear weapons now over the U.S. and tactical.

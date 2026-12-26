@@ -26,7 +26,7 @@ Art, I was in my bathtub with all the candles, starting to read about contacting
 Okay. Good.
 
 [00:06:59] Caller 1:  
-By the time I got back, you know, you were talking about it being down, but I want to make a comment before I tell you what the sheriff told me up there. Could you ask your psychic friend to please address the issue that I've come to be very cognizant of, and that is, you know, our government at any level, you know, local, state, what have you, is not going to be telling us about these threats, no matter what the level of reliability is on their end that they attest to this threat.
+By the time I got back, you know, you were talking about it being down, but I want to make a comment before I tell you what the sheriff told me up there. Could you ask your psychic friend to please address the issue that I've come to be very cognizant of, and that is, you know, our government at any level, you know, local, state, what have you, is not going to be telling us about these threats, no matter what the level of reliability is on their end that they attest to this threat?
 
 [00:07:28] Art Bell:  
 Well, yeah, but we can't say in this case that government has any knowledge whatsoever, other than that which Ed Dames might have been might provided.

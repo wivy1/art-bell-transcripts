@@ -1732,7 +1732,7 @@ Yeah, either that or kill them, because they'll try to kill us.
 Well, you know,
 
 [01:50:50] Art Bell:  
-I mean, I hate to be that brutal about it, but that that's kind of what it's going to come down to, Professor. It's happening right now. That's what happened with nine eleven, that's what happened with what's coming up. I mean, we're probably about to face a rash of suicide bombers, homicide bombers, whatever you want to call them here in the U.S. It's going to get worse and worse and worse and worse. So I suppose either we give them what they want, and you're suggesting they want basically what we have.
+I mean, I hate to be that brutal about it, but that's kind of what it's going to come down to, Professor. It's happening right now. That's what happened with nine eleven, that's what happened with what's coming up. I mean, we're probably about to face a rash of suicide bombers, homicide bombers, whatever you want to call them here in the U.S. It's going to get worse and worse and worse and worse. So I suppose either we give them what they want, and you're suggesting they want basically what we have.
 
 [01:51:21] Hank Wesselman:  
 That's right.

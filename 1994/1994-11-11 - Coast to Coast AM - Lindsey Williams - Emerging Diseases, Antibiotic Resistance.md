@@ -672,7 +672,7 @@ Well, it's not going to.
 Well, I think you're right, but we won't talk about politics tonight. That'd be another two hours. But if it does, it is mandatory vaccination for every child in America, and up to a $15,000 fine. And your- take- children can be taken from your home by child services if you do not give them the vaccination. But until this point, there are still forms you can sign and get around it. And as far as I know, every state in the country. But let me warn you: they will harass you, they'll intimidate you, and there is an alternative method: homeschool.
 
 [01:05:46] Art Bell:  
-Well, that's true. There is homeschool, but that that's not an option everybody can exercise, Lindsey.
+Well, that's true. There is homeschool, but that's not an option everybody can exercise, Lindsey.
 
 [01:05:51] Lindsey Williams:  
 Very true.

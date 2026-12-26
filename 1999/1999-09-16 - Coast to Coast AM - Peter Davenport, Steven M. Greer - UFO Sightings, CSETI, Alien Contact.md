@@ -1133,7 +1133,7 @@ You know, you've seen his specials, right?
 Oh, definitely all.
 
 [03:03:49] Art Bell:  
-Do you think he could behave himself enough over a period, say, of two or three hours.
+Do you think he could behave himself enough over a period, say, of two or three hours?
 
 [03:03:56] Caller 2 (Phil):  
 I don't think so, but he staunchly believes in this stuff, and I really would like to hear what he says. Back on the George Carlin show, he even mentioned cattle mutilations as in a joke. So I know he's into it.

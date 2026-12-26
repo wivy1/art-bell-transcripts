@@ -1630,7 +1630,7 @@ And I ask this in all my lectures that I do up and down the coast and into vario
 Yep.
 
 [02:44:38] Albert Taylor:  
-See, being in Southern California, all of us feel bright vibrations out here, but this is more like an oscillation where it's steady, and that that's a clue. Another one is if you hear the loud noises that we spoke of, the buzzing or the roaring. Another one is the paralysis, and this is something that I wasn't aware of and scared me to death: is if you hear your name being called.
+See, being in Southern California, all of us feel bright vibrations out here, but this is more like an oscillation where it's steady, and that's a clue. Another one is if you hear the loud noises that we spoke of, the buzzing or the roaring. Another one is the paralysis, and this is something that I wasn't aware of and scared me to death: is if you hear your name being called.
 
 [02:45:00] Art Bell:  
 Oh, I don't know if I'd like that.

@@ -1967,7 +1967,7 @@ Can we?
 At this point, I would guess not. No, it's you know you yourself.
 
 [02:38:39] Caller 11:  
-Can we challenge the people that are listening, you know, that might have some influence to try to bring that topic up and spread it and push it so that people could maybe have some awareness.
+Can we challenge the people that are listening, you know, that might have some influence to try to bring that topic up and spread it and push it so that people could maybe have some awareness?
 
 [02:38:49] Art Bell:  
 Yes.

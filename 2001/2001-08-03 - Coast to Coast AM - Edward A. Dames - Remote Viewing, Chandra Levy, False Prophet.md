@@ -72,7 +72,7 @@ All right, I got to ask you something. I've been watching the earthquakes for Ne
 Yeah, pretty worse.
 
 [00:23:11] Caller 2 (Kathy):  
-I want to ask you something. Did you ever feel any more tremors or any quakes since that last one that you and Ramona felt that for the first time.
+I want to ask you something. Did you ever feel any more tremors or any quakes since that last one that you and Ramona felt that for the first time?
 
 [00:23:19] Art Bell:  
 No, no, no. The last one we felt was 7.3, and it scared the. You know what?

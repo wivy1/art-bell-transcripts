@@ -242,7 +242,7 @@ I don't know. Well, you know, I don't know. I'm pretty disappointed in the field
 I think. I think. Well, maybe he should start an internet website, a news site, and call it the Flynt Report. And instead of digging up dirt, he could just go broke buying dirt. You know.
 
 [00:34:14] Art Bell:  
-I don't know. Do you think, since we're on the subject, that what people did fifteen, twenty years ago, or something, sexually in their private lives, is the business or should be of the general public.
+I don't know. Do you think, since we're on the subject, that what people did fifteen, twenty years ago, or something, sexually in their private lives, is the business or should be of the general public?
 
 [00:34:29] Caller 4 (John):  
 No, not unless they, you know, sexually harass my sister or something, you know, or rape somebody I know. Then personally,

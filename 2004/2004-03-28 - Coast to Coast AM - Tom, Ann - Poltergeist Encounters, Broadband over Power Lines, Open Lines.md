@@ -2683,7 +2683,7 @@ But you were attacked one way or the other.
 I was, and I was physically being held down. I was unable to call out to my husband or to anybody else in the house, and it was extremely frightening. This is not the first experience we've had. We've, my husband and I together have had very many experiences, so, but this one really struck out because it was the first time I felt I had, well, consciously known that I was being physically attacked by something.
 
 [02:29:01] Art Bell:  
-Yes. May I ask what you did? Did you, other than your husband, did you report this in any way, or was it, you know, so strange and probably unbelievable to a listener that you did not.
+Yes. May I ask what you did? Did you, other than your husband, did you report this in any way, or was it, you know, so strange and probably unbelievable to a listener that you did not?
 
 [02:29:17] Caller 27 (Ann):  
 Oh no, I did not.

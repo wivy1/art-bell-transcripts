@@ -2826,7 +2826,7 @@ Obviously not a conventional aircraft.
 Well, one one comment was made in the DSRV to the little lieutenant commander, who's also a good friend. Was my comment was I don't believe it's Russian, and his comment was, if it is, it's not Russia right now. No joking. And what you know, the best way I can describe it, it was a charcoal gray in color. It had some markings on the sides.
 
 [02:50:54] Art Bell:  
-Sir, sir, listen, I'm coming to a break at the top of the hour. Can you manage to hold on.
+Sir, sir, listen, I'm coming to a break at the top of the hour. Can you manage to hold on?
 
 [02:51:01] Caller 31 (Mark):  
 I can if you'd like, yes.

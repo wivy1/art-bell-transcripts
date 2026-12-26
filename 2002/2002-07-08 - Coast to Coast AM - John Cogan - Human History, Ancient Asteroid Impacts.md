@@ -212,7 +212,7 @@ Ah.
 And the problem is, is that in a mainstream prison, there is more opportunities for, say, rehabilitation. You know, I mean, the point of prison is that we come out, we don't do it again. That's a good prison, you know.
 
 [00:35:13] Art Bell:  
-Might I ask why you went.
+Might I ask why you went?
 
 [00:35:15] Caller 4 (Jacob):  
 Well, I don't want to really go into that because I have victims and I don't want to sort of air their pain.

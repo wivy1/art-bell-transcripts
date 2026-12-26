@@ -166,7 +166,7 @@ And that goes as far as the Geneva Conventions are concerned and the Red Cross. 
 I'm sure it was more or less written as a result of the Geneva Convention accords.
 
 [00:17:45] Caller 3 (Ron):  
-And I have no idea who on the ground level there was responsible, but that-that's the craziest thing I've ever seen.
+And I have no idea who on the ground level there was responsible, but that's the craziest thing I've ever seen.
 
 [00:17:53] Art Bell:  
 It's incompetence across the board that this would have happened. Period.

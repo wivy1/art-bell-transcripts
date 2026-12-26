@@ -201,7 +201,7 @@ Yeah, actually, but that blip is a return of radar. Is that correct?
 That's my understanding. A return, perhaps even from several radars, and when all that data is fed into the computer, the computer processes it, and then it puts an image on the screen that the controller is looking at.
 
 [00:16:12] Art Bell:  
-All right. Well, this is an important point. Bear with us here for a moment, Kim. A very important point because across the United States, we have all of this radar coverage. But am I believing here as I listen to you, Peter, that our radars across the nation might not see UFOs because the computers might filter them out as not part of what the guys are supposed to be watching for.
+All right. Well, this is an important point. Bear with us here for a moment, Kim. A very important point because across the United States, we have all of this radar coverage. But am I believing here as I listen to you, Peter, that our radars across the nation might not see UFOs because the computers might filter them out as not part of what the guys are supposed to be watching for?
 
 [00:16:42] Peter Davenport:  
 Yeah, very good question. The question is whether air traffic controllers see UFOs, and I think the answer to that is sometimes they do. Case in point, over the state of Rhode Island, June 22nd, year 2000, an object was seen by Providence Approach Control to actually reverse its course and follow an aircraft over the shore of Rhode Island. Other times they don't show up at all. I could cite probably 100 cases of that. Why that is, Art, I have no idea.
@@ -1058,7 +1058,7 @@ Do you recall Representative Schiff?
 I certainly do. The late Representative Schiff. Yes.
 
 [01:23:24] Art Bell:  
-And do you recall the search for the Roswell records? And do you recall the answer that was given to Representative Schiff that, son of a gun, all of those records somehow have been mistakenly erased or are missing.
+And do you recall the search for the Roswell records? And do you recall the answer that was given to Representative Schiff that, son of a gun, all of those records somehow have been mistakenly erased or are missing?
 
 [01:23:41] Peter Davenport:  
 Yeah. Absolutely.

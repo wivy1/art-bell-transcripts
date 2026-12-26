@@ -1382,7 +1382,7 @@ Do you now feel his presence really gone? In other words, from where it was when
 Yep, absolutely. And I'm very sad to admit that. And you know, a lot of friends would would would probably say, "Oh, you're you're wrong," and he could never have left you. But yeah, it's not the same. It's not the same as it was in '95. You know, when these things were happening, bang, bang, bang, right after another.
 
 [01:58:32] Art Bell:  
-Were there ever moments when you wished that presence that you felt, those voices that you heard were not happening.
+Were there ever moments when you wished that presence that you felt, those voices that you heard were not happening?
 
 [01:58:39] Joel Rothschild:  
 Yes, absolutely. Another another on the mark question, boy. There was a time when, like that that story with the girl that was pregnant, there was a couple other experiences where I had a message similar to the sixth sense, someone, and after the experience, I was drained, almost felt physically jet lagged, and there was a period of a time where I I I wished it wasn't

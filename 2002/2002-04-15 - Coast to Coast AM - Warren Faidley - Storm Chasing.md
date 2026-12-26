@@ -2057,7 +2057,7 @@ Any possibility there could be something to that?
 Well, you know, I personally haven't heard that. I personally haven't seen anything. Now I've seen contrails that'll fan out depending on what the atmosphere is doing. Sometimes they'll dissipate rather quickly, and sometimes they will fan out and look more like cirrus. Sometimes you'll have a system moving in ahead of that, and the cirrus will blend in with the contrails. You can have, in some cases, it's kind of rare, but you can have contrail shadows where the sun actually hits the contrail and hits a cloud below, say a cirrus cloud, and you actually see a gray shadow below it. But I've never heard a theory of any anything like that.
 
 [02:44:46] Art Bell:  
-You're liable to hear it in the next hour. So, so then, is it fair to say? Do you think that if attempts at weather modification are going on, either in the private sector or in the government sector, they probably wouldn't do a lot of talking about it.
+You're liable to hear it in the next hour. So, so then, is it fair to say? Do you think that if attempts at weather modification are going on, either in the private sector or in the government sector, they probably wouldn't do a lot of talking about it?
 
 [02:45:06] Warren Faidley:  
 Oh, absolutely not. I mean, it's the same stuff going on up there in your neck of the woods. I don't think the government would certainly want to be would be talking about it.

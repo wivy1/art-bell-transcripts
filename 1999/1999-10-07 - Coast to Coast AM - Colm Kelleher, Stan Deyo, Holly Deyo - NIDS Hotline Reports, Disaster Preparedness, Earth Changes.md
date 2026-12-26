@@ -755,7 +755,7 @@ Yeah, yeah, I know. The if it does go ahead and head for its peak and James, in 
 Yes, it's been very odd. I've lived through a few solar cycles and I've watched them, and I have never seen one like this.
 
 [01:16:12] Stan Deyo:  
-No, and if it does throw off dust clouds from ejecta in our direction, and certainly it has come close to doing that already, because the coronal mass ejections are just coming fast and furious. It's like a kettle on the boil. It's just amazing to watch. Have you been getting those animations also off the satellite.
+No, and if it does throw off dust clouds from ejecta in our direction, and certainly it has come close to doing that already, because the coronal mass ejections are just coming fast and furious. It's like a kettle on the boil. It's just amazing to watch. Have you been getting those animations also off the satellite?
 
 [01:16:31] Art Bell:  
 Oh yes.

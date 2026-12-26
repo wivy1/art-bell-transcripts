@@ -894,7 +894,7 @@ I'm so long. He's on. It's next week. Dannion's on.
 Oh, okay. Well, he'll talk about his near-death experience, and a near-death experience is where somebody comes to the point of death, and they have an experience which involves going through a tunnel, meeting up with deceased relatives, seeing a bright light, but they don't cross that boundary. They come back to tell us.
 
 [00:55:26] Art Bell:  
-Do you think that an NDE only qualifies if the person lost all of their life signs, you know, no breathing, no heartbeat, whatever, technically, really dead.
+Do you think that an NDE only qualifies if the person lost all of their life signs, you know, no breathing, no heartbeat, whatever, technically, really dead?
 
 [00:55:39] Carla Wills-Brandon:  
 Well, yes, that's a near-death experience, but people can have experiences like that with meditation. There have been research studies and investigations regarding people having experiences where they were in a state of danger and they had such experiences. But the near-death experience does seem to be a real specific phenomenon. The deathbed vision is a totally different sort of character. That happens specifically with the passing of somebody, and it works sort of like this. I'll share an email that I got today.
@@ -1403,7 +1403,7 @@ Well, it's quite a process. There's usually a reason behind that, and there's un
 But science and religion have been at odds since day one. I mean, they've really always been at odds. But if one can end up supporting the other, why both sides wouldn't be fighting to see if it could be true? The scientists, because they are in search of the truth, supposedly, and the clergy, because it's the ultimate question for them. So why wouldn't both sides be really grabbing at each other, trying to settle on a middle ground and decide? There, my God, there is scientific proof to support this.
 
 [01:43:16] Carla Wills-Brandon:  
-Have you ever considered that science for scientists is their religion, and people who are very, very attached to the tenets of their religion are very attached because there's a security in that, and risking and going outside of those tenets can sometimes be very frightening because then you have to deal with the unknown.
+Have you ever considered that science for scientists is their religion, and people who are very, very attached to the tenets of their religion are very attached because there's a security in that, and risking and going outside of those tenets can sometimes be very frightening because then you have to deal with the unknown?
 
 [01:43:41] Art Bell:  
 Yeah, but for me, scientists, good ones, sitting up there in front of I don't know a congressional committee and on Dan Rather at night saying, look, at the moment of death, three quarters of an ounce is lost. Science cannot tell us why. We have no idea why, but it does indicate, give credence to the thought that there is something that leaves the body at the instant of death. That's really important. Hold on, we're at the bottom of the hour, doctor, and we'll be right back. I'm Art Bell. This is Coast to Coast AM.

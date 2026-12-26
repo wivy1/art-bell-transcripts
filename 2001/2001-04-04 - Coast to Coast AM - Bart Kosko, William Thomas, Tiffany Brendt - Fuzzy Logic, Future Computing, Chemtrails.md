@@ -1916,7 +1916,7 @@ So your heaven in a chip could be exactly that heaven in a chip, or it could be 
 Could be. Could be a constrained heaven in a chip. Could be a well managed, well regulated heaven in a chip. But the alternative, Art, is synaptic obliteration.
 
 [01:59:53] Art Bell:  
-It is. Do you imagine though a time given digital immortality that an entity would choose itself for any reason you can imagine to be terminated.
+It is. Do you imagine though a time given digital immortality that an entity would choose itself for any reason you can imagine to be terminated?
 
 [02:00:05] Bart Kosko:  
 Sure. And again, I'll cite the great Sir Arthur Clarke here. He has a famous novella called The City and the Stars. It takes place a billion years from now. We've been to the stars, come back. We're bored with that, and people basically are information patterns. They get tired of it and they go into the blue flames and, in effect, upload and wait for another time. That could happen. But this is what it ought to be. Death should be purely voluntary. No coercion. No duress. And we live under duress now. As you get older, it gets worse by the day.
@@ -2024,7 +2024,7 @@ Do you teach all this?
 Well, I teach the technology behind it. For example, tonight I gave a lecture on smart machines, on neural networks, on the nature of memory and learning. So the answer is yes.
 
 [02:03:41] Art Bell:  
-Yes. Do you get the same kinds of questions and that you've been getting from me tonight.
+Yes. Do you get the same kinds of questions and that you've been getting from me tonight?
 
 [02:03:48] Bart Kosko:  
 No, I don't, and it's too bad that I don't. Probably because there's just so much to learn. You know, each year we cram more material into a technological advanced degree or undergraduate degree, but and people are just often too busy to raise these issues.

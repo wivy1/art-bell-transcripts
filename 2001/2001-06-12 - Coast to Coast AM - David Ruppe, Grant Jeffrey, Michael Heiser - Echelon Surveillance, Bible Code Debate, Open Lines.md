@@ -224,7 +224,7 @@ How do you weigh it?
 Well, it's not important how I do, but the way the NSA is weighted, the way that their current, let's see, director has weighted when he spoke before. Well, did he actually say it in this one? No. Anyway, basically, their basic view is U.S. law regulates all of this, and the NSA believes that the law strikes a good balance, and they use this term "balance" to describe it. It's a balance between the need for, you know, the privacy, the Fourth Amendment privacy of Americans, and the government's need to have information to be able to do the job that it's supposed to do. It's a balance; it strikes a good balance. Now there was a controversy about I guess it was about a year ago where one of the committees that oversees the NSA's operations was having problems because the NSA wasn't turning over all of the guidance that its legal department was providing to the people out in the field, telling them where to draw the line. This committee wanted all of the guidance given to it because they wanted to review it all and they wanted to see, you know, whether or not Echelon, you know, how far Echelon was pushing it, basically. And so there was sort of a standoff, and I'm not really quite sure how it was resolved or whether it was resolved or not. But you know, there's Congressman Barr, I guess, has still been expressing concerns that you know Echelon may be crossing the line.
 
 [00:37:20] Art Bell:  
-Well, aren't haven't the British, for example, helped with Echelon? Didn't they have a ground station somewhere in Britain or somewhere another, or several of them in Europe with cooperating partners.
+Well, aren't haven't the British, for example, helped with Echelon? Didn't they have a ground station somewhere in Britain or somewhere another, or several of them in Europe with cooperating partners?
 
 [00:37:35] David Ruppe:  
 Right, right. We've got the Brits. Yeah, this is all based upon you know lots of reporting done by you know investigative journalists who've gone out and spoken to people. But basically, it comes down to five partner countries: the U.S., Canada, Britain, Australia, and New Zealand.
@@ -2959,7 +2959,7 @@ Right. Even to our current time, right?
 Mm-hmm. That's oh, even more to figure out to think about.
 
 [04:49:16] Art Bell:  
-Yeah, there would already be time travelers. Mm-hmm. So we only now have to decide what are the rules for the time travelers. Can they mess around with events, or are they just forced by the nature of time travel to observe events, essentially being invisible in any time other than their own.
+Yeah, there would already be time travelers. Mm-hmm. So we only now have to decide what are the rules for the time travelers. Can they mess around with events, or are they just forced by the nature of time travel to observe events, essentially being invisible in any time other than their own?
 
 [04:49:36] Caller 25:  
 Yeah, because if they were happen to do something in a past time, would they eliminate themselves in the future?

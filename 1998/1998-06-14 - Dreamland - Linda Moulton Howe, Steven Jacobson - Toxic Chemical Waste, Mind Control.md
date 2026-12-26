@@ -297,7 +297,7 @@ Many of your listeners may be able to relate to this.
 But Steven, I'm an impulsive buyer, so how would I know?
 
 [00:35:23] Steven Jacobson:  
-Well, gee, that that's the conditioning, the programming to be impulsive, but to be impulsive with a preference for a particular product.
+Well, gee, that's the conditioning, the programming to be impulsive, but to be impulsive with a preference for a particular product.
 
 [00:35:33] Art Bell:  
 Oh yeah.

@@ -614,7 +614,7 @@ I think that
 I think so.
 
 [00:55:45] Monica Rix Paxson:  
-I think so. Yeah. If you find life, all of a sudden geology and geologists are no longer important. Then it switches over to people who are experts at biology, exobiology, botany, and you have a whole different crew. So you have sort of this division between geologists and biologists, and robotics and man missions. So can you see how some of these factions begin to develop their own interests.
+I think so. Yeah. If you find life, all of a sudden geology and geologists are no longer important. Then it switches over to people who are experts at biology, exobiology, botany, and you have a whole different crew. So you have sort of this division between geologists and biologists, and robotics and man missions. So can you see how some of these factions begin to develop their own interests?
 
 [00:56:18] Art Bell:  
 Yes,

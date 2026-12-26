@@ -1519,7 +1519,7 @@ And do what?
 And kill the family members.
 
 [01:20:57] Art Bell:  
-But you're not. Are you talking about family members of the guys who crashed the planes into the World Trade Center and the Pentagon.
+But you're not. Are you talking about family members of the guys who crashed the planes into the World Trade Center and the Pentagon?
 
 [01:21:05] Caller 24:  
 Exactly.

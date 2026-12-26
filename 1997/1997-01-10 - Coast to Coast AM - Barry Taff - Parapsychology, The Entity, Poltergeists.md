@@ -1813,7 +1813,7 @@ Like after it happened.
 Yes.
 
 [02:21:57] Caller 11:  
-The ones that lived in in mental I guess they're in mental institution. He was saying for a while, and it was. I believed him. The way, just the conversation I had with him, it seemed like he was pretty credible person, and that that's pretty much my comment about it.
+The ones that lived in in mental I guess they're in mental institution. He was saying for a while, and it was. I believed him. The way, just the conversation I had with him, it seemed like he was pretty credible person, and that's pretty much my comment about it.
 
 [02:22:15] Art Bell:  
 All right, sir. I appreciate your comment, but there's not a lot that can be said. I've always wondered. I think something really did go on with the Philadelphia experiment. That's clear, but if that many people were injured or killed, you would think that there would be certainly records of some kind. Although I guess our Pentagon can manipulate whatever they want, and people can be reported killed in various ways. I I just I don't know, and I'm sure you don't either, Doctor.

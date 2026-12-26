@@ -3262,7 +3262,7 @@ Yeah. Actually, my main comment was about what these Bigfoots possibly are. For 
 Yes.
 
 [03:18:48] Caller 18:  
-Isn't it remotely possible, particularly as widespread as Bigfoot sightings have been all around the world, particularly in North America, that small patches could have survived.
+Isn't it remotely possible, particularly as widespread as Bigfoot sightings have been all around the world, particularly in North America, that small patches could have survived?
 
 [03:19:00] Art Bell:  
 Yeah, it's entirely reasonable, of course.

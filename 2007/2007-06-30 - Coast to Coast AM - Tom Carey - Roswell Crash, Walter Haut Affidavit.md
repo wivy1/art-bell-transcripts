@@ -1433,7 +1433,7 @@ Hi, Art and Tom. This is Greg from Cape Cod. How are you doing?
 Hi, Greg.
 
 [02:14:43] Caller 10 (Greg):  
-I thought you guys would be interested, and this might be reopened now. Do you remember that special they did on either the Discovery Channel or TLC, where they had General Ramey holding those papers in his hands right in front of the weather balloon lie, but that guy I can't recall his name with the computer, you know, enhanced that and blew it up, and we could actually read what was on the paper.
+I thought you guys would be interested, and this might be reopened now. Do you remember that special they did on either the Discovery Channel or TLC, where they had General Ramey holding those papers in his hands right in front of the weather balloon lie, but that guy I can't recall his name with the computer, you know, enhanced that and blew it up, and we could actually read what was on the paper?
 
 [02:15:10] Art Bell:  
 That's right.

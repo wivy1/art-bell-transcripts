@@ -1525,7 +1525,7 @@ Primary pulmonary hypertension. Primary because there's no known cause. Now ther
 Well, you must have had several significant discussions with your doctor, which must have been very difficult. In other words, at some point, your doctor must have said, "This is terminal."
 
 [01:21:47] Claire Sylvia:  
-No. As a matter of fact, that-that's the irony of it. When I was diagnosed and told that I had this PPH, I believed that it was just a minor condition because he told me I didn't need any heart surgery; I just needed some medication. And I thought, well, it couldn't be that serious.
+No. As a matter of fact, that's the irony of it. When I was diagnosed and told that I had this PPH, I believed that it was just a minor condition because he told me I didn't need any heart surgery; I just needed some medication. And I thought, well, it couldn't be that serious.
 
 [01:22:04] Art Bell:  
 Sure.

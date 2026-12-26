@@ -497,7 +497,7 @@ Yeah, about the attention deficit disorder, like mental illness and things. I wa
 Well, maybe. Maybe it is a real problem.
 
 [00:48:51] Caller 7:  
-Well, I don't know. I just came up with that idea. I was thinking that in some ways people do use it as a crutch, and you know, so that-that's all I had to say about that.
+Well, I don't know. I just came up with that idea. I was thinking that in some ways people do use it as a crutch, and you know, so that's all I had to say about that.
 
 [00:49:02] Art Bell:  
 All right, sir. Thank you. Maybe an awful lot of children now, as you know, are on medication for that particular malady. By the way, I'm going to be here live throughout the holiday. Not going to take a day off. Might as well be here. I'm going to have a vacation in August, so I can wait for that. So I'll be live throughout the weekend, at least through the July Fourth holiday, and then my normal weekend. Dreamland also is going to be live east of the Rockies. You're on the air.

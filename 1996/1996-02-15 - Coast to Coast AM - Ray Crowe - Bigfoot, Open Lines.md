@@ -881,7 +881,7 @@ First thing I want to say is that boy, you can really tell that that Pat has him
 Look, I'm telling you, it's only the beginning. Oh, sure. Everybody knew it. Pat has a long paper, or more likely, audio clip trail behind him, and they're going to dredge it all up and beat him to death.
 
 [01:43:36] Caller 8 (Duke):  
-The thing to remember, though, is that Pat also knew it was going to come, and I think that this is what I have to say about it. I think it's great that it's coming out now, and I only pray and hope that Pat can can still win the nomination with all this out. Because if he does, well, that that's only going to hurt the White House because the liberal Trump card has already been laid.
+The thing to remember, though, is that Pat also knew it was going to come, and I think that this is what I have to say about it. I think it's great that it's coming out now, and I only pray and hope that Pat can can still win the nomination with all this out. Because if he does, well, that's only going to hurt the White House because the liberal Trump card has already been laid.
 
 [01:43:57] Art Bell:  
 Yeah. Did you see the debate?

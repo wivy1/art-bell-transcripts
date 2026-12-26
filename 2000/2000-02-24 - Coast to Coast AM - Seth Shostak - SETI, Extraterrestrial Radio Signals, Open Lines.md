@@ -1328,7 +1328,7 @@ Yes, I now I get it. In other words, they're going to be pointed past us toward 
 Well, it's certainly one of the most interesting places to study in our galaxy. You know, for natural phenomena, and of course, they might pick up our signal. Hey, we're here.
 
 [01:33:35] Art Bell:  
-What interesting reasoning! You're absolutely right. Now, is there are there any interesting star systems that we would reach before 20,000 years doing that.
+What interesting reasoning! You're absolutely right. Now, is there are there any interesting star systems that we would reach before 20,000 years doing that?
 
 [01:33:47] Seth Shostak:  
 Oh yeah, well if you just aim you know, blast it out in the direction opposite the galaxy. It depends on how big an antenna you use. This antenna might be too big for something like that because, you know, it's so big it has a really really narrow beam. So it'd be like shining a

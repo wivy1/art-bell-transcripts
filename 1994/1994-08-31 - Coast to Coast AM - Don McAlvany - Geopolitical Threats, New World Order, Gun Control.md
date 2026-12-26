@@ -434,7 +434,7 @@ Now we all know, 2,500 ATF agents can't disarm 75 million Americans with 200 mil
 Don, they're like the IRS. They operate on the principle of intimidation. You bust a few high-profile people, and you come down real hard, throw the book at them, and you intimidate everybody else into a relative obedience.
 
 [00:53:20] Don McAlvany:  
-But yeah, I understand that, and I understand how that works. But I don't think it's going to work. I think that you've got, you know, guns are a funny thing. I mean, I pay my taxes; I pay way too many taxes, and that that's not been my choke point. That's the choke point with a lot of tax resisters out there and so forth. But let me tell you something: mess with my kids, mess with my guns, and you know, all of a sudden you've got a very angry -
+But yeah, I understand that, and I understand how that works. But I don't think it's going to work. I think that you've got, you know, guns are a funny thing. I mean, I pay my taxes; I pay way too many taxes, and that's not been my choke point. That's the choke point with a lot of tax resisters out there and so forth. But let me tell you something: mess with my kids, mess with my guns, and you know, all of a sudden you've got a very angry -
 
 [00:53:45] Art Bell:  
 That's right.

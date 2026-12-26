@@ -2098,7 +2098,7 @@ Well, it is and it isn't, and it's the same telescope, but it's a different rece
 Nevertheless, there is always the possibility that some SETI@home person could crack the the big one.
 
 [02:48:59] Caller 15:  
-It's possible. There was a further question I had regarding the talking about the planet or burned out sun or whatever that's out there. I read several years ago a book called Nemesis, I believe. It was a guy that worked with, I believe, Shoemaker, the one that co-discovered the string of comets that hit Jupiter. Have you read that, or are you familiar with the Nemesis Theory.
+It's possible. There was a further question I had regarding the talking about the planet or burned out sun or whatever that's out there. I read several years ago a book called Nemesis, I believe. It was a guy that worked with, I believe, Shoemaker, the one that co-discovered the string of comets that hit Jupiter. Have you read that, or are you familiar with the Nemesis Theory?
 
 [02:49:31] Seth Shostak:  
 Yes, I think I am. This is the idea that the sun has a companion star, which they call Nemesis because it might be bad news. That orbits very far out and occasionally shakes up the comets, something that we were talking about earlier in the case of a big planet. And you know those comets rain down on the Earth and they cause mass extinction and other havoc and destruction. Is that what you're speaking of?

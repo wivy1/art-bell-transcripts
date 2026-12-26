@@ -688,7 +688,7 @@ Okay, that really again sounds like a young voice to me. It's simply because the
 Yeah, it's either a woman or a young woman or a child. Like, it sounds female to me.
 
 [01:11:07] Art Bell:  
-Huh. So again, it's your view that as we are in this life, we are on that side, or at least what, and again, let's delineate if we can a little bit. Is it your view that what we're hearing are people that have not yet moved on to their ultimate destination, in other words, to what we would consider to be heaven, or I don't know, whatever, but they're still here on Earth.
+Huh. So again, it's your view that as we are in this life, we are on that side, or at least what, and again, let's delineate if we can a little bit. Is it your view that what we're hearing are people that have not yet moved on to their ultimate destination, in other words, to what we would consider to be heaven, or I don't know, whatever, but they're still here on Earth?
 
 [01:11:32] Barbara McBeath:  
 Yes, I believe that. I don't believe everybody stays as a ghost, but I think the ones that are around that people experience are still in this realm. They're the ones that can make sounds appear when there's no logical explanation for footstep sounds going down a hallway, doors opening and closing by themselves, knocking a picture frame over.

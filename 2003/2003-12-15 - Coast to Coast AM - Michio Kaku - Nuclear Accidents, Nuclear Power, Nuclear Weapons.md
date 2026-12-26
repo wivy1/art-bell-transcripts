@@ -539,7 +539,7 @@ Do you remember in, what was it, Fat Man and Little Boy, or whatever it was, the
 That's right.
 
 [00:53:38] Art Bell:  
-Do you remember that scene in the lab where somehow they made a mistake and they got and I guess this is all a true story and they got critical masses too close together.
+Do you remember that scene in the lab where somehow they made a mistake and they got and I guess this is all a true story and they got critical masses too close together?
 
 [00:53:51] Michio Kaku:  
 That's right.

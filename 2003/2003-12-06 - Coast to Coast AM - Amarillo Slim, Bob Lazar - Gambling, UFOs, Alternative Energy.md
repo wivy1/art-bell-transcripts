@@ -1655,7 +1655,7 @@ And we would do it presumably with a shuttle, which is really yeah, really inter
 How are you going to get the shuttle?
 
 [01:56:14] Art Bell:  
-Don't ask me. I have no idea, but that-that's what I'm hearing. And actually, I've heard Mr. Hoagland say it's possible. I mean, you know, if they used every-in other words, once I think Richard has said or someone said, once you get into orbit, you're halfway to anywhere.
+Don't ask me. I have no idea, but that's what I'm hearing. And actually, I've heard Mr. Hoagland say it's possible. I mean, you know, if they used every-in other words, once I think Richard has said or someone said, once you get into orbit, you're halfway to anywhere.
 
 [01:56:30] Bob Lazar:  
 Well, sure, but if you want to actually get on the moon, it's a different story. You know, the orbiter wasn't designed to do that at all, and in fact, it needs to be replaced with something else.

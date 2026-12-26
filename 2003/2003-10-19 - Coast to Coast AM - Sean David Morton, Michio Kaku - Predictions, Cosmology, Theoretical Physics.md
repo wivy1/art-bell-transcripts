@@ -881,7 +881,7 @@ Good morning from the High Desert. We're riding in this night in light of Profes
 Yeah, I'm right here.
 
 [01:28:26] Art Bell:  
-Has that ever hit you how similar it is when there's everything, and then when you're down into the middle of the tiniest nothing, there's some kind of similarity.
+Has that ever hit you how similar it is when there's everything, and then when you're down into the middle of the tiniest nothing, there's some kind of similarity?
 
 [01:28:36] Michio Kaku:  
 Yes. Well, in the final moments of the movie Men in Black,

@@ -1059,7 +1059,7 @@ Wait a minute, that's like being a little bit pregnant. There's no somewhat in t
 That'd be interesting, but I don't think the grains are hairless.
 
 [02:03:59] Art Bell:  
-All right, but somewhat human is a I guess all right. Are you saying then that it's somewhat human but not fully human.
+All right, but somewhat human is a I guess all right. Are you saying then that it's somewhat human but not fully human?
 
 [02:04:09] Caller 5:  
 No, but I think it's the way of getting people used to the arrival, the watches. I believe they're going to soon reveal themselves to everybody, and this getting everybody used to the idea of this for the you know past ten, twenty years.
@@ -3078,7 +3078,7 @@ Well, I'll look at that Saturday. I'm looking forward to see what it looks like.
 All right, thank you very much. It's all at `artbell.com`. What's up there now? A video, an MPEG of a ghost. It is said by some crossing the street. You make up your own mind. A picture of the new Wiltshire crop circle, 409 circles, and now, as of about three hours ago, three hours ago, a picture of a crop circle also in Wiltshire that absolutely, obviously has a face, and the resemblance to the face on Mars. It's unreal. Wildcard line, you're on the air.
 
 [03:32:49] Caller 34:  
-Hi, Art. Two quick things. Did you get a chance to read about that event that NASA reported on August 16th, where they read the radiation levels around the Earth at a thousand times normal.
+Hi, Art. Two quick things. Did you get a chance to read about that event that NASA reported on August 16th, where they read the radiation levels around the Earth at a thousand times normal?
 
 [03:32:59] Art Bell:  
 Yes,

@@ -329,7 +329,7 @@ All right. Well, if you don't mind, how far did you actually get? Can you descri
 It's in the film. Actually, it's very clearly described how far we got. We got to testing the plasma ignition system that would have been the kind of the heart of the device, and we were doing it in we were trying to get a steady kind of stream of plasma there so we could bend it with the magnets. This is the idea, and it's kind of based on the theory that we have that the universe doesn't run on gasoline. So, so what is it run on? What's it doing? And can we copy that? And that was what Sweet Potato. That's the name that we gave the machine, by the way. That's what Sweet Potato was trying to do. We were trying to imitate the universe, all the galaxy at whichever level you want to understand. Where's all this energy coming from? This this EM.
 
 [00:42:43] Art Bell:  
-Can you give me a sense of the actual hardware that you did put together.
+Can you give me a sense of the actual hardware that you did put together?
 
 [00:42:48] Charles Maxwell:  
 Yeah, so so what we did was we had we used I think twenty between twelve and twenty four neodymium magnets that we had to get actually cut to order.
@@ -1771,7 +1771,7 @@ Would have been interesting to compare the two MRIs.
 [02:13:01] Caller 20:  
 Well, yes, and I don't know what the hospital did. I mean, we just kind of let it go with that. But I've been thinking about it. It's this happened in two thousand, and I have just been wondering about it ever since, and always wanting to approach you with it.
 
-My experience that was in Nebraska, and my experience happened in Sedona, Arizona. And he was waiting out front. He wasn't with me when that happened. I we had got into there, and I had never set my foot on the ground in that state. But we were hungry. It was late at night. We stopped in at a hamburger joint that was very crowded. There was a whole row of registers and lines of people, and the room was very crowded. I walk into that room, and a lot of people turn around and look at me and say, "Well, you're back already. You were just here." Yes. And and that could have been like somebody who looked like me or was dressed like me or whatever. So I mean, I didn't give as much credence to that as I did. You can't be giving people one MRI after another one, and that that's what really stuck with me.
+My experience that was in Nebraska, and my experience happened in Sedona, Arizona. And he was waiting out front. He wasn't with me when that happened. I we had got into there, and I had never set my foot on the ground in that state. But we were hungry. It was late at night. We stopped in at a hamburger joint that was very crowded. There was a whole row of registers and lines of people, and the room was very crowded. I walk into that room, and a lot of people turn around and look at me and say, "Well, you're back already. You were just here." Yes. And and that could have been like somebody who looked like me or was dressed like me or whatever. So I mean, I didn't give as much credence to that as I did. You can't be giving people one MRI after another one, and that's what really stuck with me.
 
 And I know you've touched on a lot of different subjects, but I've often wondered if there aren't really multiple universes, and oftentimes people can slip from one to another without actually realizing it.
 

@@ -860,7 +860,7 @@ What have you actually personally verified? What do you really know to exist, Do
 I know that there are a number of systems right now on this planet that do what these people have claimed, and what we are trying to do is convince them that it is now time to step forward with them. There is a lot of fear, and you know I was talking to Tom Bearden once about this, and there have been people who have absolutely been dropped dead trying to do these things. Now, one of the things that can protect that is to have an enormous network of people who know about what you're doing. I will say right now, without saying where I'm going, but in the next 30 days, I'm going to three separate locations. One is a device that would be a negative resistor. It's a device that's putting out 5 kilowatts of power with no input power through a resonance, magnetic resonance process that is tapping this magnetic flux field in space around us. Another device.
 
 [01:14:54] Art Bell:  
-Are you really? Are you when you go to see this device? Do you think you're actually qualified to judge if it's doing what is claimed.
+Are you really? Are you when you go to see this device? Do you think you're actually qualified to judge if it's doing what is claimed?
 
 [01:15:02] Steven M. Greer:  
 Oh no! I tell people I'm the stupidest person on two legs when it comes to electrical and mechanical systems. I'm the strategic guy. The people I bring with me are top drawer physicists and scientists who can do that vetting.

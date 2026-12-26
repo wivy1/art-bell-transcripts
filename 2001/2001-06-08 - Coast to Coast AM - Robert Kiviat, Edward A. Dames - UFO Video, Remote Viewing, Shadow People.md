@@ -1696,7 +1696,7 @@ All right, character development on a big scale. We'll call it that, whatever. A
 Well, many of the best remote viewers I took and hired and made a company about 1990. So many of these the military team members actually participated in the original projects. But I think that they're loath to talk about the results of it because it's so devastating and demoralizing to a great number of people. And I'm not, you know, I and I'm willing to do that. I'm willing to say, hey.
 
 [02:32:07] Art Bell:  
-So then, would it be your position, Ed, that they have, in fact, seen these things and know these things as well, but they are just loath to talk about it.
+So then, would it be your position, Ed, that they have, in fact, seen these things and know these things as well, but they are just loath to talk about it?
 
 [02:32:16] Ed Dames:  
 That's correct. I feel that they believe they can't do anything about it, and I believe that also. All I'm suggesting is that people don't go into denial about this and realize that hey, this is right here. It's right on the horizon. These things are happening now, and it's going to get worse. Reorder your priorities right now while you have a chance. You know, and at home in your own heart. That's all I'm suggesting is that people really take a hard look at death and on a massive scale, it's grim stuff. And right now, turn around and go inside. That's why this Mindazzle kit is so important to me because it forces people to go inside themselves for the answers.

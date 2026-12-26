@@ -910,7 +910,7 @@ Yeah.
 Your work never involves well wet work, does it?
 
 [00:49:29] Caller 7 (Jay):  
-No, not at all. I occasionally stop a bit of wet work, and yeah, that that's a fair bit of my job actually.
+No, not at all. I occasionally stop a bit of wet work, and yeah, that's a fair bit of my job actually.
 
 [00:49:39] Art Bell:  
 I see. So, so in other words, you prevent wet work, saving lives.

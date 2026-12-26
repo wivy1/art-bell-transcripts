@@ -471,7 +471,7 @@ And they probably thought they were spies, or you know, who knows what they migh
 Well, you never, you never kill the prisoner. You want, you want to keep them for information, right?
 
 [00:36:24] Art Bell:  
-Well, generally, that, that's certainly true. Yes.
+Well, generally, that's certainly true. Yes.
 
 [00:36:27] Caller 6 (Mark):  
 And one more thing, the photographer mentioned that when he left the military, I think he put it in the terms he left the force, and that's a British term. And there's some discrepancies there.

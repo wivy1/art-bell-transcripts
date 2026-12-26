@@ -2285,7 +2285,7 @@ I'm Di. I'm calling from Toronto.
 It was nice. It was a short little one. You know, it wasn't nice when it was happening, mind you, but it was nice that it was short.
 
 [01:46:55] Caller 19 (Di):  
-Were you lying on the floor with your knees up on a bed or on a chair, something higher.
+Were you lying on the floor with your knees up on a bed or on a chair, something higher?
 
 [01:47:00] Art Bell:  
 Yeah, when that happens, I sympathize.

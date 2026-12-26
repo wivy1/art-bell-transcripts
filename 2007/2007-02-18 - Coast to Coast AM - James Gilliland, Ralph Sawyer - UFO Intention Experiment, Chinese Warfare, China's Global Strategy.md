@@ -1600,7 +1600,7 @@ Uh-huh. I was out there on my deck one day, and I have been really into this. An
 Right. Well, welcome to the club. Many of us have seen this triangle. We know it's real. Now, what about Ed Dames?
 
 [02:33:38] Caller 33:  
-Do you remember you did one show where he was talking about some stuff he was aware of, off the coast, and it was messing with animal sea life.
+Do you remember you did one show where he was talking about some stuff he was aware of, off the coast, and it was messing with animal sea life?
 
 [02:33:54] Art Bell:  
 I do recall that. Yes.

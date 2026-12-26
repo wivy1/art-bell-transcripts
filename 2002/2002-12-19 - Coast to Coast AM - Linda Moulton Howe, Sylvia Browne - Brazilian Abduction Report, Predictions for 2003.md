@@ -1901,7 +1901,7 @@ Hold on, Sylvia. We'll be right back. It is bottom of the hour. I'm Art Bell.
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:25:37] Art Bell:  
-Ah, that poor fellow couldn't quite get his question out, but he did get out the issue of the Nephilim. And you know, when you think about it, in an instant, God did change it all, didn't He? He saw what He saw, and it wasn't good, and He didn't like the mix. And in essence, for all at that instant, at that moment, times came to an end. All right, for a final segment here once again is Sylvia Browne. Is there anything Sylvia that we have should have covered tonight that we've somehow missed.
+Ah, that poor fellow couldn't quite get his question out, but he did get out the issue of the Nephilim. And you know, when you think about it, in an instant, God did change it all, didn't He? He saw what He saw, and it wasn't good, and He didn't like the mix. And in essence, for all at that instant, at that moment, times came to an end. All right, for a final segment here once again is Sylvia Browne. Is there anything Sylvia that we have should have covered tonight that we've somehow missed?
 
 [02:26:18] Sylvia Browne:  
 No, I just was you know interested in about my book, but other than that, no. I think we've done a marvelous job, and I'm so sorry that you are. Well, I'm not sorry. I mean, I'm sorry for the people that you're retiring.

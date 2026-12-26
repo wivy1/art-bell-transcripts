@@ -1688,7 +1688,7 @@ You're too easily impressed.
 Not no, listen. Not too many people have figured out that Daniel is the key to understanding Revelation. You got it when you said, you know, the man with the white hair-that's God the Father. Jesus is in the sanctuary as well. He's sitting on a judgment throne. I thought that was brilliant. That's- not too many people have figured that one out.
 
 [02:43:02] Michael Heiser:  
-You know, the key to what you said is the predication. Elohim with the singular verb grammatically-you know-it's singular. Now, let's just take God the Father or the God of Israel out of the picture. In First Kings thirty-three, let me give you another example. There's a list of foreign pagan gods, and it says, "Chemosh, the Elohim of the Moabites." Okay. There's only one name listed there. Elohim clearly is singular, so that- that's a contextual clue. You were bringing up the predicate.
+You know, the key to what you said is the predication. Elohim with the singular verb grammatically-you know-it's singular. Now, let's just take God the Father or the God of Israel out of the picture. In First Kings thirty-three, let me give you another example. There's a list of foreign pagan gods, and it says, "Chemosh, the Elohim of the Moabites." Okay. There's only one name listed there. Elohim clearly is singular, so that's a contextual clue. You were bringing up the predicate.
 
 [02:43:36] Caller 14:  
 Except that the Moabites were pagan. They had multiple gods.

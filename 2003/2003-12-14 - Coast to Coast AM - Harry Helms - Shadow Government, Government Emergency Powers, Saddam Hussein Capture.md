@@ -1454,7 +1454,7 @@ Harry, how close do you think we've been to the invocation of these kind of powe
 It is known that on certain occasions, such as the Los Angeles riots of 1992, we were very close to that. In fact, some military units were used in the latter stages of those riots. We it's known that there was a partial activation of shadow government on September 11, 2001, when Vice President Cheney was taken on that day from Washington to Mount Weather, a large underground facility in western Virginia. Which, if the shadow government has a capital, that's it.
 
 [01:43:10] Art Bell:  
-That's it, huh? Do you think, Harry, that it's possible that a state of emergency could be declared and that the problem or emergency could be handled, and then we would just simply slide back into constitutional government? Or do you think that there is a substantial chance all of this has grown so dire that once we cross that bridge, we well might not come back.
+That's it, huh? Do you think, Harry, that it's possible that a state of emergency could be declared and that the problem or emergency could be handled, and then we would just simply slide back into constitutional government? Or do you think that there is a substantial chance all of this has grown so dire that once we cross that bridge, we well might not come back?
 
 [01:43:36] Harry Helms:  
 I would ask the question: How many times has government ever received an increase in its power or its ability to impact our lives, and has ever voluntarily returned such power to the people? The answer is very seldom.

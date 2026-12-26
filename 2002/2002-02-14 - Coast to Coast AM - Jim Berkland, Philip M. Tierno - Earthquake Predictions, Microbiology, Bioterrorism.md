@@ -817,7 +817,7 @@ So, in other words, Doctor, what you cannot say right now is what you know, and 
 I don't have that information in my hands, but I know that that was done.
 
 [01:11:43] Art Bell:  
-I see. Okay, good enough. Do you believe the public will be made aware of this at some point.
+I see. Okay, good enough. Do you believe the public will be made aware of this at some point?
 
 [01:11:50] Philip M. Tierno:  
 Absolutely. I think it's a matter of FBI domain here. They want sort of a heads up. Why? Why should anybody reveal, you know, all of their hand if they're playing a card game? You don't just

@@ -1770,7 +1770,7 @@ You know the sighting my wife and I had years ago? Now
 I sure do.
 
 [02:56:33] Art Bell:  
-The Big Triangle. I've made reports. I've there have been pictures, or actually paintings of it, that sort of thing, renditions of it. When I saw that, when my wife and I saw it, I had never previously, other than I think maybe in Europe somewhere, heard of triangles. I mean, it was very new. There were not a lot of triangle reports around, or I'm a victim of a certain syndrome which I want to describe. Have you ever noticed when you buy a car, whatever kind of car you buy, a new car, all of a sudden you see them everywhere.
+The Big Triangle. I've made reports. I've there have been pictures, or actually paintings of it, that sort of thing, renditions of it. When I saw that, when my wife and I saw it, I had never previously, other than I think maybe in Europe somewhere, heard of triangles. I mean, it was very new. There were not a lot of triangle reports around, or I'm a victim of a certain syndrome which I want to describe. Have you ever noticed when you buy a car, whatever kind of car you buy, a new car, all of a sudden you see them everywhere?
 
 [02:57:14] Peter Davenport:  
 Yeah.

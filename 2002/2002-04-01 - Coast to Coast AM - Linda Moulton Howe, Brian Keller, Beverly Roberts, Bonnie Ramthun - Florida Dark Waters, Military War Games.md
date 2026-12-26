@@ -653,7 +653,7 @@ I don't think the doctor satellites are. I don't think a satellite that sends me
 And probably the one delivering this program right now is not.
 
 [01:01:19] Bonnie Ramthun:  
-Probably not, and that that's a vulnerability. I would like to see that taken away. I don't want to lose the capability of hearing your show. I don't want to.
+Probably not, and that's a vulnerability. I would like to see that taken away. I don't want to lose the capability of hearing your show. I don't want to.
 
 [01:01:28] Art Bell:  
 How expensive is it to harden a satellite against EMP?

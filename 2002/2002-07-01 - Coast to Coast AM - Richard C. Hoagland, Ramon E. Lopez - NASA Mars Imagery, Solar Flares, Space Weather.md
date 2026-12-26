@@ -755,7 +755,7 @@ So, in order to be a star, it would have to be orders of magnitude yet larger.
 That's right. You'd have to have a hundred-sized Jupiters, and then maybe you could get a small star.
 
 [00:57:58] Art Bell:  
-So then, is it correct that it's the actual mass of the object, and when it's finally massive enough and there's enough pressure, then this hydrogen, this fusion process, automatically begins.
+So then, is it correct that it's the actual mass of the object, and when it's finally massive enough and there's enough pressure, then this hydrogen, this fusion process, automatically begins?
 
 [00:58:13] Ramon E. Lopez:  
 That's right. That's right. And in fact, depending on how massive the star is, we have a pretty good idea of what the life cycle of the star is. Extremely supermassive stars, stars that are let's say a hundred or a thousand times the mass of our sun, don't live for very long. They go through their life cycle fairly quickly.
@@ -2003,7 +2003,7 @@ The last reversal.
 I'm sorry.
 
 [02:42:03] Ramon E. Lopez:  
-Yeah, the last reversal I believe took place. I don't know, somewhere around 700,000 years ago. The evidence seems to be that over the last couple of hundred million years, it's been roughly half million year intervals. Although that that's highly variable, the amount of time it takes.
+Yeah, the last reversal I believe took place. I don't know, somewhere around 700,000 years ago. The evidence seems to be that over the last couple of hundred million years, it's been roughly half million year intervals. Although that's highly variable, the amount of time it takes.
 
 [02:42:23] Art Bell:  
 Wait a minute. Wait a minute. You said the last reversal was about seven hundred thousand years ago, right?

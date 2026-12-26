@@ -1715,7 +1715,7 @@ Like they were fine all the way growing up until they were in their twenties, an
 Mhm.
 
 [02:12:39] Caller 1 (Rich):  
-Now is it easier to take something like that if she would have it also, because it hasn't started to exhibit yet.
+Now is it easier to take something like that if she would have it also, because it hasn't started to exhibit yet?
 
 [02:12:45] Joyce Hawkes:  
 Yes, yes, I would imagine so.

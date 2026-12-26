@@ -1029,7 +1029,7 @@ Dot ... Telus, Telus, T-E-L-U-S dot net.
 Right.
 
 [02:14:21] Art Bell:  
-And so, if anybody wants to come and interview you and actually get the facts, that that's how to get hold of you.
+And so, if anybody wants to come and interview you and actually get the facts, that's how to get hold of you.
 
 [02:14:28] William Thomas:  
 Boy, it would be nice for a change.

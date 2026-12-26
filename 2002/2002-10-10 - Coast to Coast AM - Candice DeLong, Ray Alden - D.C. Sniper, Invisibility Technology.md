@@ -1024,7 +1024,7 @@ It does. Yes. Yes. But not in this cloaking device that you are in the middle of
 Not an issue.
 
 [01:15:38] Art Bell:  
-Now, would this be conceivably so portable that a person could be rendered invisible in three dimensions.
+Now, would this be conceivably so portable that a person could be rendered invisible in three dimensions?
 
 [01:15:50] Ray Alden:  
 Yes, there are some difficulties with doing it on people or any articulated elements. For example, you're not going to have a floppy shirt and spandex suit or something made out of this. It's going to be a rigid structure. So you need a an external body armor type of system, which is what the military is going toward anyway. The military wants a individual warrior that has the firing capability of a helicopter, and the survivability of a tank practically. So if you put this system on a warrior like that, the warrior can be rendered invisible. Invisible. Now the parts that articulate, for example, if I move my forearm up and down,

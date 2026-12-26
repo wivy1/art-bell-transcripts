@@ -1063,7 +1063,7 @@ Oh, I yes, about you being on Japanese TV every month.
 Yeah, big special on Asahi TV Channel 10. I'm pretty well known in Japan now, and that's what look. The Japanese television, the entertainment industry, has paid me to do what I've wanted to do in the states, and that is to locate missing children and to solve child murders. And so that's what I've been able to do in Japan.
 
 [01:41:53] Art Bell:  
-Do you find more cooperation from government officials, local police, you know, agencies of varying sorts in Japan than you do here.
+Do you find more cooperation from government officials, local police, you know, agencies of varying sorts in Japan than you do here?
 
 [01:42:03] Edward A. Dames:  
 I have everything I want there. Really, even the parents are so thankful for anything that my team and I can do anything. The police, the media, everybody in the states. I have to do it clandestinely.
@@ -1132,7 +1132,7 @@ Really,
 That was very fascinating. Dolphin communications. They needed some insight as to how to communicate with dolphins, and that was one of my favorite all time projects.
 
 [01:50:48] Art Bell:  
-Well, does that? Did you determine that a dolphin has a thinking process as we understand it, or are they you know entirely different organisms to the degree that we wouldn't even grasp the way they, in quote, quotes, I guess, think of things.
+Well, does that? Did you determine that a dolphin has a thinking process as we understand it, or are they you know entirely different organisms to the degree that we wouldn't even grasp the way they, in quote, quotes, I guess, think of things?
 
 [01:51:09] Edward A. Dames:  
 No, it was close enough so that there was enough commonality and overlap so that we could fathom what was going on in the little dolphin mind.

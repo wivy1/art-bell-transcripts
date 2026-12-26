@@ -572,7 +572,7 @@ Well, do you believe that EBE-2, as you have depicted here, has been put on a ta
 Oh, absolutely.
 
 [01:11:12] Art Bell:  
-Absolutely. Then have there been leaks as to the results of those dissections and what's inside these guys.
+Absolutely. Then have there been leaks as to the results of those dissections and what's inside these guys?
 
 [01:11:19] William Louis McDonald:  
 Well, there are so many leaks from so many directions that, again, in surveying the information, this is the short gray out of three separate castes that are commonly represented in UFO research of gray alien and are the most common aliens described by abductees and other witnesses. And the only difference between this alien described in SOM1-01's leaked Air Force document that Bob and Ryan Wood are investigating quite diligently, I might add, is that tiny little keel that you see on the crest of the head. Nobody else describes that. In fact, everybody else describes, in lieu of a keel, a transverse line that's sunken in a little bit, giving the head more of a heart shape. Especially Bill Uhouse and a lot of folks out of Las Vegas described the aliens they saw as having a slight depression rather than a keel.

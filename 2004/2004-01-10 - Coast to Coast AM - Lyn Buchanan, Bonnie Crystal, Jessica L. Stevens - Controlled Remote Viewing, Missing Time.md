@@ -1607,7 +1607,7 @@ Exactly.
 Yeah, it's money and politics. You know, some people ask me if the government is still using it, and I my pat answer is, well, I certainly hope so. They quit telling me things when I retired. I certainly hope they are, but you know they would be stupid not to, and of course that changes the question from are they using remote viewers to does our government ever do anything stupid?
 
 [01:52:40] Art Bell:  
-Has it occurred to you that perhaps one reason our government might not be using remote viewers, this might not be a commonly considered reason, would be that in tasking the remote viewers, you would have to give them enough basic information so you might be able to discern some of our government's biggest secrets because what they would task you with would involve their biggest secrets.
+Has it occurred to you that perhaps one reason our government might not be using remote viewers, this might not be a commonly considered reason, would be that in tasking the remote viewers, you would have to give them enough basic information so you might be able to discern some of our government's biggest secrets because what they would task you with would involve their biggest secrets?
 
 [01:53:08] Lyn Buchanan:  
 There was, I believe, some fear along that line. Yeah. In fact, you know, we did get raided a few times for some of the things that, for instance, Joe McMoneagle found out, drew the inside of the absolutely most top secret product that they were building, Area 51 type work, and actually drew an accurate picture of the inside of it.

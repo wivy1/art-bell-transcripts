@@ -1688,7 +1688,7 @@ Well, I recommend the Las Vegas cheerleaders, the XFL cheerleaders now out of wo
 Oh yeah, well hey, that always helps.
 
 [01:56:40] Art Bell:  
-So that's a great way to end this, and hopefully it will end that way. Is there any way for you to calculate through the entire thing from the launch to the recovery, what the odds are of something going wrong.
+So that's a great way to end this, and hopefully it will end that way. Is there any way for you to calculate through the entire thing from the launch to the recovery, what the odds are of something going wrong?
 
 [01:56:58] Brian Walker:  
 Well, yeah, as more test data becomes available, because I don't have any test data right now because I haven't been able to test any of these components.

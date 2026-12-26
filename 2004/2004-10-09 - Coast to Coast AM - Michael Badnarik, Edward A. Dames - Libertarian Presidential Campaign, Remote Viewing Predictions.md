@@ -2017,7 +2017,7 @@ You know, this sounds eerily to me like what was perhaps described generally as 
 Yes.
 
 [02:41:05] Caller 6:  
-Do you believe, sir, that a person's lifestyle, as far as consciousness toward the planet, consciousness toward people, will make a difference in terms of survival.
+Do you believe, sir, that a person's lifestyle, as far as consciousness toward the planet, consciousness toward people, will make a difference in terms of survival?
 
 [02:41:24] Art Bell:  
 Yep.

@@ -607,7 +607,7 @@ Whitley and I are both in possession of a photograph and knowledge about the uni
 Oh sure. If it appears that the system has failed the public completely, and that the man has has been compelled or has decided that that he must remain forever silent, then of course we will.
 
 [00:37:31] Art Bell:  
-And I, I'm not sure when that is. I mean, the tendency is to want to pin a date on it and say, all right, if it isn't done by, you know, next Friday, we're going to release this data.
+And I'm not sure when that is. I mean, the tendency is to want to pin a date on it and say, all right, if it isn't done by, you know, next Friday, we're going to release this data.
 
 [00:37:42] Whitley Strieber:  
 But I think that if we present the amateur data in a credible manner to the science to the professional community, and it still remains silent, and the debunking becomes obviously irrational, then that's when it's time.

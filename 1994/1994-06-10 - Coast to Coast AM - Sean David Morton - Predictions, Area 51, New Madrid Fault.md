@@ -858,7 +858,7 @@ Well, that's because they're made out of fertilizer. That's why they call them c
 Right.
 
 [01:21:40] Sean David Morton:  
-Vallejo, which is directly above San Francisco, it's just the other side of the bridge from Oakland, and at the exact epicenter of the Northridge quake, exact epicenter, and that that's what allowed me to actually call where the epicenter was going to be because it fit right into this triangle where if they were in fact inducing quakes in Southern California, this is where they would do it.
+Vallejo, which is directly above San Francisco, it's just the other side of the bridge from Oakland, and at the exact epicenter of the Northridge quake, exact epicenter, and that's what allowed me to actually call where the epicenter was going to be because it fit right into this triangle where if they were in fact inducing quakes in Southern California, this is where they would do it.
 
 [01:22:00] Art Bell:  
 All right, let me try and pin down exactly how you predicted the quake, Sean. In other words, how did you document? How do you document the fact that you accurately predicted?

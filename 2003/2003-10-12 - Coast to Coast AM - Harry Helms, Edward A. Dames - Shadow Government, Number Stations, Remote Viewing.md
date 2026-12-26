@@ -205,7 +205,7 @@ Have you dabbled with attempting to intercept any traffic out to the test site i
 Unfortunately, they are going toward more and more coded traffic, so it's very difficult to tell what is being said, even when you intercept a transmission.
 
 [00:15:45] Art Bell:  
-Alrighty, that that's a worthwhile topic in itself. Not just those folks, but police departments, the FBI, the different lettered agencies-they're all moving now into this encoded type of radio traffic that people like Harry, who they really don't want listening, can no longer listen to because it's now scrambled, and so there's no way to get it. Right, Harry?
+Alrighty, that's a worthwhile topic in itself. Not just those folks, but police departments, the FBI, the different lettered agencies-they're all moving now into this encoded type of radio traffic that people like Harry, who they really don't want listening, can no longer listen to because it's now scrambled, and so there's no way to get it. Right, Harry?
 
 [00:16:10] Harry Helms:  
 No way that we can decode it. However, there's still a lot of interesting things in the clear. For example, the CIA still and the Cuban intelligence service still transmit a lot of messages, which, while they're encoded, you can receive on a conventional shortwave receiver, as does Israel's Mossad intelligence service.
@@ -1593,7 +1593,7 @@ Aaron Eckhart, the star. I had to train for the movie that I'm in, Suspect Zero.
 [02:00:21] Art Bell:  
 You're hearing. Oh, really?
 
-I thought it was quite good, quite a good piece of science fiction. But I mean, the dynamics, the science behind that, pretty fair in the movie. I'd judge it, and pretty good movie at that. So anyway, are you suggesting that something will go wacky with our magnetic field and open us to something of that sort, or that there's going to be such a large shot from the sun, such a disturbance that our magnetic field simply won't save us.
+I thought it was quite good, quite a good piece of science fiction. But I mean, the dynamics, the science behind that, pretty fair in the movie. I'd judge it, and pretty good movie at that. So anyway, are you suggesting that something will go wacky with our magnetic field and open us to something of that sort, or that there's going to be such a large shot from the sun, such a disturbance that our magnetic field simply won't save us?
 
 [02:00:50] Edward A. Dames:  
 I don't know, Art. I know that two things happen that are catastrophic globally. Number one is that the protons come right down to the deck, not just once but several times. And number two, the Earth rotates on its axis, perhaps as much as 17 degrees. So I don't know which one causes the other yet.

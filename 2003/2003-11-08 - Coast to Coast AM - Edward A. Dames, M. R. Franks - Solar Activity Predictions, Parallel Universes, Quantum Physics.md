@@ -1322,7 +1322,7 @@ Did you prove that to yourself to a satisfactory degree scientifically? Were you
 I didn't do a double-blind experiment, but double-blind experiments, as I indicated, have been done on Christian prayer with people in hospital.
 
 [01:57:37] Art Bell:  
-Yes, I know you are certainly correct about that. Well, did you satisfy yourself that what these people were doing with voodoo was in fact working.
+Yes, I know you are certainly correct about that. Well, did you satisfy yourself that what these people were doing with voodoo was in fact working?
 
 [01:57:47] M. R. Franks:  
 Oh yes, I'm satisfied that it works. I'm not. I mean, I am a member of a conventional, mainstream Christian church, but I satisfied myself that it does work.

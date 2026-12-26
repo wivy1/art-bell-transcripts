@@ -1070,7 +1070,7 @@ Do you agree
 That NASA is doing is fantastically better than anything
 
 [01:05:08] Jon the Morgile:  
-NASA has been lying to everyone. But anyway, do you agree that? Do you agree that even if I was to show you all kinds of irrefutable proof that the Earth was not a spinning globe, that you would agree, that you would never change your mind that it was indeed always going to be a spinning globe, no matter what.
+NASA has been lying to everyone. But anyway, do you agree that? Do you agree that even if I was to show you all kinds of irrefutable proof that the Earth was not a spinning globe, that you would agree, that you would never change your mind that it was indeed always going to be a spinning globe, no matter what?
 
 [01:05:25] Josh Grindlay:  
 No, I only go on the basis of measurement and observation, Jon. It's not...

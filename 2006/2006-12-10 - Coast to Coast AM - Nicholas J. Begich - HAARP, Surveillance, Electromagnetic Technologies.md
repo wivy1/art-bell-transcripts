@@ -496,7 +496,7 @@ What a world! All right, we wanted to cover something called electrosmog. Now, w
 Right?
 
 [01:47:08] Art Bell:  
-Is there is there something associated with electrosmog that's new that we need to understand that's affecting us biologically in some way.
+Is there is there something associated with electrosmog that's new that we need to understand that's affecting us biologically in some way?
 
 [01:47:16] Nicholas J. Begich:  
 Well, yes, and when you start to look at it from the standpoint of stress within the population, you see it dramatically increasing. And electrosmog as a concept, there's actually a paper you can find it on `swissre.com`, which is Swiss Reinsurance, so the people that write reports for underwriters and insurance companies, so they don't take unnecessary risks. They have a report called Electrosmog. It's been out for a number of years, but it basically says to the insurance industry, don't insure these risks. In other words, the risks are so great they say that in the event that the biophysicists are correct and the insurance industry is insured risk, it'll bankrupt the insurance industry. So they do not, even Lloyd's of London, for instance, won't insure cell phone risks based on electromagnetic emissions coming from the phones because the risk is too great. When you start to see the insurance industry say, " Hey, the evidence is in; we're not insuring the risk," even though the scientific community might want to still argue about it, insurance companies don't argue about what they're going to lose money on. They just take the.

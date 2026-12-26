@@ -1698,7 +1698,7 @@ Yes, as a as a probable future. Yeah.
 Yeah.
 
 [02:13:48] Edward A. Dames:  
-And and it's tautological in nature. It's a paradox because by me doing that, if that that's preordained, then I already know what the system knows, what I'm going to do, and what decisions I will make.
+And and it's tautological in nature. It's a paradox because by me doing that, if that's preordained, then I already know what the system knows, what I'm going to do, and what decisions I will make.
 
 [02:14:02] Art Bell:  
 Exactly.

@@ -454,7 +454,7 @@ Well, see, that's the whole thing about the sun and what's going on right now. I
 There's a lot we don't know. That's right. There's a lot we do know, but there's still like you know, why these big sunspots during solar minimum? We don't know. Is you know, in two weeks when this thing is dead on the Earth-Sun line again, is it going to be still another monster? Are we going to get even the bigger flares than the X28? We don't know. Just have to wait and see.
 
 [00:41:09] Art Bell:  
-Good. Is there any way to explain the dynamics that causes the sunspot or the hole itself.
+Good. Is there any way to explain the dynamics that causes the sunspot or the hole itself?
 
 [00:41:18] Ramon E. Lopez:  
 Yeah, people have done a lot of work with trying to understand the nature of sunspots, and it has to do with the differential rotation of the sun. The sun does not rotate with the same speed at or same angular speed at all latitudes. So some latitudes run faster than others, and they twist and that twists up the solar magnetic field, and that twist represent represents stored energy. Any kind of twisted magnetic field, just like a twisted rubber band, represents stored energy. And so sometimes these twisted bundles of magnetic field become actually buoyant and float up through and pop through the surface of the sun, pushing a little bit of the solar gases out of the way at the surface, making that region a little bit cooler. And because it's cooler, it looks darker, and that's the sunspot.
