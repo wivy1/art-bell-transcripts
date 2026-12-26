@@ -398,7 +398,7 @@ Well, and this goes back to listening to your show. Part of it has to do with a 
 Probably a Tesla coil.
 
 [00:39:05] Caller 6 (Patrick):  
-No, it wasn't a Tesla coil. They said it was some kind of proprietary thing. They were selling them for three hundred bucks with no guarantee of whether they're going to work or not.
+No, it wasn't a Tesla coil. They said it was some kind of proprietary thing. They were selling them for 300 bucks with no guarantee of whether they're going to work or not.
 
 [00:39:11] Art Bell:  
 Oh, oh, okay. That's the time travel machine. I know exactly what you're talking about. I've got one of them in the other room, and I've never tried it. We've come very close, but I never have. And it is, it does produce very large magnetic field, but I can assure you, it wouldn't be anything to replace the Earth's magnetic field if we get in trouble with that. If you want to know what would happen, or at least in one great piece of science fiction, I thought it was going to be rather shoddy, but it wasn't. It was called The Core, a movie called The Core, and you know, it's got a little bit of the inevitable stuff they put in science fiction, but basically it was pretty cool. And if you get a chance to see it, it was out not long ago, called "The Core," about what would happen if we lost the Earth's magnetic field. It was a very graphic demonstration in there. And anyway, you will enjoy the movie. East of the Rockies, you're on the air. Hello.

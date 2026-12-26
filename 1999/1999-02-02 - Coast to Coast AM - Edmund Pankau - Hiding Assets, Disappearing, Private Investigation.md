@@ -1027,7 +1027,7 @@ You're kidding.
 Oh no,
 
 [01:04:30] Art Bell:  
-Fifty grand will get you a passport, a name, and citizenship-virtual citizenship
+50 grand will get you a passport, a name, and citizenship-virtual citizenship
 
 [01:04:39] Edmund Pankau:  
 In any name you want.

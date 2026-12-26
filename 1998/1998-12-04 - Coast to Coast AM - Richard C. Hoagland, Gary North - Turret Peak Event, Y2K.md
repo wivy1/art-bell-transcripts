@@ -1017,7 +1017,7 @@ Well, but if you don't report the $10,000 withdrawal, they can prosecute and the
 For what? It's your money.
 
 [00:59:44] Gary North:  
-Well, it sounds good, Art, and I would agree with you. But the reality is, the game is such that you have to report a $10,000 transaction because they say that you may be involved in the drug trade. It's not the ten grand that bothers me. The thing that bothers me most is the fact that this is because not everybody has $10,000.
+Well, it sounds good, Art, and I would agree with you. But the reality is, the game is such that you have to report a $10,000 transaction because they say that you may be involved in the drug trade. It's not the 10 grand that bothers me. The thing that bothers me most is the fact that this is because not everybody has $10,000.
 
 [01:00:05] Art Bell:  
 That's correct.

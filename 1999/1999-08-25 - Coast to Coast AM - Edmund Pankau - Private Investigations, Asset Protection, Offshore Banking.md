@@ -1369,7 +1369,7 @@ What I've heard, yes. But you say again. Now coming back to this, you don't reco
 I really don't, because there's too many opportunities for them to get greedy. And when you let someone else manage your money, they start to think of it as their money.
 
 [01:34:43] Art Bell:  
-Yeah, that's one of the things that really bothered me. And I tried to talk this person out of it, and they went ahead and did it anyway. That's their business. But I wouldn't do such a thing. Now, you're saying though, for example, the Isle of Man. Now I always thought, if you're going to open your own account, do you do that? Because you can't really move more than ten grand at a time or carry it with you, can you? Isn't it something about $10,000 limits now with the IRS?
+Yeah, that's one of the things that really bothered me. And I tried to talk this person out of it, and they went ahead and did it anyway. That's their business. But I wouldn't do such a thing. Now, you're saying though, for example, the Isle of Man. Now I always thought, if you're going to open your own account, do you do that? Because you can't really move more than 10 grand at a time or carry it with you, can you? Isn't it something about $10,000 limits now with the IRS?
 
 [01:35:14] Edmund Pankau:  
 The law allows you to take $10,000 per person per trip out of the country without declaring it. You can carry more, but you've got to say this is for business purposes. I've traveled out of the country many times with hundreds of thousands of dollars in cash.
@@ -3088,7 +3088,7 @@ I'm with you on islands. I lived on islands for a lot of my life, and you get is
 Well, you can always travel. If you deposit $50,000 in the banks of many of these countries, they will give you citizenship and a passport in any name you want. So if you want to not be Art Bell and become Joe Bag of Donuts, no problem.
 
 [03:23:49] Art Bell:  
-Fifty grand, and I've got a passport and a new ID and a new life if I wanted, huh?
+50 grand, and I've got a passport and a new ID and a new life if I wanted, huh?
 
 [03:23:54] Edmund Pankau:  
 Right.

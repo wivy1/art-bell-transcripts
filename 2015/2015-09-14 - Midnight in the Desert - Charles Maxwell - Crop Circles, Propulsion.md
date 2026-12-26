@@ -989,7 +989,7 @@ Yeah, yeah, could be.
 Yeah, yeah. Well, you struck on a very good point, my friend, and I'm not going to just let it go. I think what you're saying, to some extent, is, and I've noticed this. I'm not going to dispute it. Is that crop circles can be something like a Rorschach test? So there is the possibility that you bring your own kind of decoding, as it were. That you see what you want to see, and you could certainly levy that argument against me and say, "Well, he was looking for technology and he found it." I think actually that's a very legit question, and I don't really know how to answer except that we tried very hard by using scientific method to kind of divorce ourselves from that possibility.
 
 [01:30:15] Art Bell:  
-Well, to spend one hundred and fifty grand of your own money, you must have thought pretty hard about it before you took the bite of the apple.
+Well, to spend 150 grand of your own money, you must have thought pretty hard about it before you took the bite of the apple.
 
 [01:30:23] Charles Maxwell:  
 Absolutely, of course, yeah. And the other thing, you know, is that we have to decide, and this is another point that the your question raised is who's actually making them, who is actually behind the real ones? You know, are we assuming that it's aliens? Because I think that's a false assumption. We just have to assume they're real because, and this is the distinction. There's ones that are boarded, where it's the weight of a human being has crushed and killed those plants. They're never coming back up again. They're not going to be 30% stronger the next year. Do you know what I mean?
@@ -1078,7 +1078,7 @@ Yes. So I really don't understand what you can do to literally dump $150,000.
 It's not that hard. That's a lot of money.
 
 [01:34:36] Art Bell:  
-I know it is a lot of money, but it's not that hard. If you start building something like he was talking about, trust me, you can in a blink of an eye you can go through one hundred and fifty grand.
+I know it is a lot of money, but it's not that hard. If you start building something like he was talking about, trust me, you can in a blink of an eye you can go through 150 grand.
 
 [01:34:47] Caller 8:  
 I mean, just I'll just speak on behalf of the majority, and the whole thing is that it just seems like it's a circle, and the only crop circle that's been created is the one that he's created, and he's probably running around in it because I mean, it just come on, Art. I mean, there's you know real stuff out there, but this guy's blowing smoke. I just I can't. Maybe

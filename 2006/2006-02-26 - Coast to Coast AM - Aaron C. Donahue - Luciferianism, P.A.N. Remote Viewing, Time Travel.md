@@ -1820,7 +1820,7 @@ All right, thank you, sir.
 Thank you both. And hold on. Two things before we return to the calls. One, Aaron, I want to give you a chance to plug anything you want to plug. You've got a website, I know, and anything else.
 
 [02:12:05] Aaron C. Donahue:  
-Well, I certainly don't want to sell anything, but we do have classes that we offer to teach all the basics of remote viewing, psychic functioning, on up to PAN, and that will be with Jennifer Sharp, and you can go to ummo.cc, and there we've kept the prices so low, no one can compete. I believe it's under ten bucks.
+Well, I certainly don't want to sell anything, but we do have classes that we offer to teach all the basics of remote viewing, psychic functioning, on up to PAN, and that will be with Jennifer Sharp, and you can go to ummo.cc, and there we've kept the prices so low, no one can compete. I believe it's under 10 bucks.
 
 [02:12:25] Art Bell:  
 Really?
@@ -1835,10 +1835,10 @@ U M. Let me let me get that out. U M M O. Dot C C. Is that correct?
 Yes.
 
 [02:12:34] Art Bell:  
-Dot C C. Okay. and and so for ten bucks or whatever it is,
+Dot C C. Okay. and and so for 10 bucks or whatever it is,
 
 [02:12:39] Aaron C. Donahue:  
-Ten bucks a month. So we're keeping it low, so people all over the world can learn this, and we're doing this through a video conference, so you can connect up through your Skype or any other way, and actually get a video teaching course from Jennifer Sharp, who is a world expert. No one knows more than she does about remote viewing. So she's teaching all the basics, and we're screening people, and for the lucky seven, you get to join me personally for PAN training, and we're hitting the world lottery. We're going there next.
+10 bucks a month. So we're keeping it low, so people all over the world can learn this, and we're doing this through a video conference, so you can connect up through your Skype or any other way, and actually get a video teaching course from Jennifer Sharp, who is a world expert. No one knows more than she does about remote viewing. So she's teaching all the basics, and we're screening people, and for the lucky seven, you get to join me personally for PAN training, and we're hitting the world lottery. We're going there next.
 
 [02:13:06] Art Bell:  
 How is the one of the? I mean, how do you become one of the lucky seven? What's the criterion for

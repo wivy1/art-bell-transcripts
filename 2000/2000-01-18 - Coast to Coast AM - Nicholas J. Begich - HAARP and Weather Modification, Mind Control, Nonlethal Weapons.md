@@ -1013,7 +1013,7 @@ It's all right.
 All right. It's 888-690-1277, and the book is twenty one dollars.
 
 [02:00:35] Art Bell:  
-Twenty one bucks, huh?
+21 bucks, huh?
 
 [02:00:36] Nicholas J. Begich:  
 And

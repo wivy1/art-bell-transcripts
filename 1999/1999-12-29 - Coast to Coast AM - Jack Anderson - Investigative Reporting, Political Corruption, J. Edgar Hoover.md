@@ -873,7 +873,7 @@ You settle it by requiring the loser to pay the costs of the winner, and
 I agree with that.
 
 [01:26:39] Jack Anderson:  
-That, that would dock out— That's what every other country in the world does. That's the reason they don't have so many lawyers. We are the only country foolish enough to stick the winners with the high cost of litigation. The winners I had to pay a million two hundred thousand bucks for my last major lawsuit, and I won. I won. We went all the way to the Supreme Court, and I won in the Supreme Court. And
+That, that would dock out— That's what every other country in the world does. That's the reason they don't have so many lawyers. We are the only country foolish enough to stick the winners with the high cost of litigation. The winners I had to pay 1,200,000 bucks for my last major lawsuit, and I won. I won. We went all the way to the Supreme Court, and I won in the Supreme Court. And
 
 [01:27:13] Art Bell:  
 lost a million dollars.

@@ -1524,7 +1524,7 @@ That's fine. That's fine. That's fine. That's fine.
 I want to send you one of my machines, and it could, yes, it could allow you to take control over some of the things that you've been working on for a while.
 
 [01:15:19] Art Bell:  
-All right. How much difference in function is there between one that you would give away for free, something I find hard to believe, and one that costs a hundred bucks?
+All right. How much difference in function is there between one that you would give away for free, something I find hard to believe, and one that costs 100 bucks?
 
 [01:15:28] Caller 9:  
 Well, it has to do with intricacy, and it has to do with the method of operation. In the cyclical process technology realm, I have developed over 30 different devices that allow a person through mind over matter to achieve the passage of time.
@@ -2783,7 +2783,7 @@ You bet.
 And I found myself in fourth-century England.
 
 [02:09:35] Art Bell:  
-Oh my God! You must have received one of the free fidgets because he said they ranged from free to a hundred bucks.
+Oh my God! You must have received one of the free fidgets because he said they ranged from free to 100 bucks.
 
 [02:09:42] Caller 20 (Christopher):  
 Well, this was obviously free.

@@ -1778,13 +1778,13 @@ What about a night cam? I mean, we have so many cameras with night vision on.
 I don't. I don't. I don't. I don't. My camcorder was bought in '05, and that's about the best I've got. You know, I don't have fancy cameras.
 
 [02:14:29] Caller 18:  
-Listen, I would think if this Bigfoot is a creature that you've been encountering for years, at some point along the way, you would, you know, you could buy something like that for thirty bucks.
+Listen, I would think if this Bigfoot is a creature that you've been encountering for years, at some point along the way, you would, you know, you could buy something like that for 30 bucks.
 
 [02:14:44] Art Bell:  
 You could.
 
 [02:14:44] Elaine:  
-You can't buy something like that for thirty bucks.
+You can't buy something like that for 30 bucks.
 
 [02:14:47] Art Bell:  
 I agree with you. You can't. That was just sort of rude, actually. Again, this Bigfoot is only out at night. That was at the very beginning of the interview. I'm not sure whether you heard that or not, and. is not exactly the Donald Trump of East Texas. In other words, she can't afford to move from where she is. I imagine, Elaine, you mostly live paycheck to paycheck, or whatever it is you get for income. Doesn't sound like a lot, right?

@@ -550,7 +550,7 @@ How would you like an electric car that went 0 to 60 in 3.6 seconds and had a 30
 Oh,
 
 [00:36:17] Caller 12:  
-It is available off the shelf right now. If you have two hundred twenty thousand bucks,
+It is available off the shelf right now. If you have 220,000 bucks,
 
 [00:36:23] Art Bell:  
 $220,000.

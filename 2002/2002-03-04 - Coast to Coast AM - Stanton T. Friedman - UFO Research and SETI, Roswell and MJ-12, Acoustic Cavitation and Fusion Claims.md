@@ -1067,7 +1067,7 @@ I have made copies available, Blue Book Special Report 14, only because there's 
 So the odds are pretty good you're going to be forced to yank it.
 
 [01:22:09] Stanton T. Friedman:  
-Well, yeah, they'll see it on the website. And look, you know, it's not a big money maker. Ten bucks, and that includes first-class postage.
+Well, yeah, they'll see it on the website. And look, you know, it's not a big money maker. 10 bucks, and that includes first-class postage.
 
 [01:22:16] Art Bell:  
 Yeah.
@@ -1355,7 +1355,7 @@ Actually, a question and an experience that made me actual believer in extraterr
 Well, welcome to the club on that one. I think the first question though is a pretty good one. What is the most interesting?
 
 [01:43:23] Stanton T. Friedman:  
-Well, I've been working. I think I would put two that come to mind immediately. On one is the Roswell incident. I'm the original civilian investigator, starting back in the '70s. I'm still working on that case. I'll be speaking again at the Roswell anniversary celebration in early July, the first weekend in July this coming year, this summer, I guess. Maybe I'll be Art's roving Roswell reporter again, right? And that's very exciting. And you know, you can see my book Crash at Corona. It's at the website. Special tonight, all my big stuff, ten bucks each. What the heck?
+Well, I've been working. I think I would put two that come to mind immediately. On one is the Roswell incident. I'm the original civilian investigator, starting back in the '70s. I'm still working on that case. I'll be speaking again at the Roswell anniversary celebration in early July, the first weekend in July this coming year, this summer, I guess. Maybe I'll be Art's roving Roswell reporter again, right? And that's very exciting. And you know, you can see my book Crash at Corona. It's at the website. Special tonight, all my big stuff, 10 bucks each. What the heck?
 
 [01:44:04] Art Bell:  
 Oh, really?

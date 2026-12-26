@@ -1978,7 +1978,7 @@ I have a really bad back. I don't mean a little bit of a bad back. I have a bad 
 Right.
 
 [02:04:56] Art Bell:  
-Okay, so I have tried something, and here it is. I went to a company who sells these LED pads. Very expensive. I paid about a thousand bucks for what I got. It's a pretty good sized pad, doctor, and it has very strong red LEDs on it.
+Okay, so I have tried something, and here it is. I went to a company who sells these LED pads. Very expensive. I paid about 1,000 bucks for what I got. It's a pretty good sized pad, doctor, and it has very strong red LEDs on it.
 
 [02:05:24] Ronald Klatz:  
 Yes,

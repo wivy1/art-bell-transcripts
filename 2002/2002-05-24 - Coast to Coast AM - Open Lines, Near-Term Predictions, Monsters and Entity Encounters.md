@@ -1108,7 +1108,7 @@ You know, I don't know if geology would find that a sound theory or not, I don't
 A hundred thousand dollars. You know, somebody better find something.
 
 [01:14:35] Art Bell:  
-Yeah, you know that's a good point. I guess politicians have their necks out a little bit on this because, as you point out, for a hundred grand, they better find something or they're going to get laughed at.
+Yeah, you know that's a good point. I guess politicians have their necks out a little bit on this because, as you point out, for 100 grand, they better find something or they're going to get laughed at.
 
 [01:14:46] Caller 11 (Mark):  
 Well, if I find something new or something, I'll fax you or email you.

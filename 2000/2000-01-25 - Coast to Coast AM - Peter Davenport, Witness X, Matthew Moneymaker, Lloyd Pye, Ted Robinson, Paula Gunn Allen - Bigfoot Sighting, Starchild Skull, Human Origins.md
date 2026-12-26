@@ -1082,10 +1082,10 @@ So how much money do you need to do that?
 Well, to do the diagnostic, it would be in the range of $20,000, probably to do it right and to do it at the kind of lab level that we would need
 
 [01:17:18] Art Bell:  
-Twenty grand,
+20 grand,
 
 [01:17:19] Lloyd Pye:  
-Twenty grand, yeah.
+20 grand, yeah.
 
 [01:17:19] Art Bell:  
 All right,
@@ -1877,7 +1877,7 @@ No, I wouldn't mind. We would certainly have to look at the at who it is, what t
 Yeah. But if you so, I mean, so what if it's John Gotti?
 
 [02:27:23] Lloyd Pye:  
-Well, because again, when you get up twenty grand, let's just say, let's for a moment say that the answer is positive, that this thing turns out or looks to be, or we announce that it is not entirely human. Right now, if we are sponsored by someone who is standing to gain a huge amount of money from this announcement, then suddenly the critics are going to say, "Oh, well, you can't believe that answer because look, this guy's making a fortune because he got the answer he paid for."
+Well, because again, when you get up 20 grand, let's just say, let's for a moment say that the answer is positive, that this thing turns out or looks to be, or we announce that it is not entirely human. Right now, if we are sponsored by someone who is standing to gain a huge amount of money from this announcement, then suddenly the critics are going to say, "Oh, well, you can't believe that answer because look, this guy's making a fortune because he got the answer he paid for."
 
 [02:27:50] Art Bell:  
 Yeah, but we're talking now about science. We're talking about repeatable, testable science. We're talking about an in-depth genetic examination.

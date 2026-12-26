@@ -1204,7 +1204,7 @@ Three, almost. How time flies! And they were done by, directed by an Academy Awa
 Yes.
 
 [01:40:53] Art Bell:  
-What, forty nine bucks or something?
+What, 49 bucks or something?
 
 [01:40:54] Edward A. Dames:  
 Yes.

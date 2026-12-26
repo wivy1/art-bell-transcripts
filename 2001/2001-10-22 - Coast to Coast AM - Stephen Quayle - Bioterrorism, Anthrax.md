@@ -752,7 +752,7 @@ How much is the book?
 It's 20 bucks.
 
 [01:21:04] Art Bell:  
-Twenty bucks.
+20 bucks.
 
 [01:21:05] Stephen Quayle:  
 Yep.

@@ -1163,7 +1163,7 @@ Yep, and here's a. I did that day. I did that flight the day before, the fortiet
 We'll be right back. My guest is Brian Walker, and he's really gonna do it. You've got to see the photos, all at `artbell.com`. I am Art Bell.
 
 [01:26:20] Art Bell:  
-Brian Walker is my guest, and if you want to know why he wants to go, take a look at the MiG-25 picture that he took at 80,000 feet. For eleven grand, the Russians will let you take a ride, and he did recently, and he took a photo up there. And I can understand why he wants to go. You can see the blue of the atmosphere below and the black of space above, that's where he was. Just imagine where he's going.
+Brian Walker is my guest, and if you want to know why he wants to go, take a look at the MiG-25 picture that he took at 80,000 feet. For 11 grand, the Russians will let you take a ride, and he did recently, and he took a photo up there. And I can understand why he wants to go. You can see the blue of the atmosphere below and the black of space above, that's where he was. Just imagine where he's going.
 
 [01:27:22] Art Bell:  
 All right, once again, back to the rocket guy, Brian Walker. Brian, welcome back.

@@ -1279,7 +1279,7 @@ Right, there's an eight hundred number for credit cards, which is 1-800. Really 
 And it costs 23 bucks.
 
 [01:29:08] Art Bell:  
-Twenty three bucks
+23 bucks
 
 [01:29:09] James Collier:  
 Includes the shipping,

@@ -761,7 +761,7 @@ And you can activate those rods really quickly because they're not used to worki
 Is it, Stuart, a good thing? In other words, to develop this vision would enable you to begin to see things. I don't know that you might not want to see about your friends, about your associates, business partners, that kind of thing.
 
 [01:19:40] Stuart Wilde:  
-Well, you know the things you're going to see, you're going to see. And hey, if your business partner is a you know a dishonest person, you might as well know it now, you know, rather than three months' time when they disappear with a hundred grand of your money.
+Well, you know the things you're going to see, you're going to see. And hey, if your business partner is a you know a dishonest person, you might as well know it now, you know, rather than three months' time when they disappear with 100 grand of your money.
 
 [01:19:54] Art Bell:  
 True, yes.

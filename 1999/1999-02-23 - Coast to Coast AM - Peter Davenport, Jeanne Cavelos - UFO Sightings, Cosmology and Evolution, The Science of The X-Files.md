@@ -422,7 +422,7 @@ I know.
 And not a lot of my money goes into the bank. I get a lot of cash and get a, you know, free roll of coins or a free drink and look at some pretty ladies and make a lot of money orders. Do you think they're going to start tracking my habits? Is it possible to do it through casinos now? You think?
 
 [00:48:20] Art Bell:  
-Well, have you ever won over ten grand?
+Well, have you ever won over 10 grand?
 
 [00:48:24] Caller 3:  
 No.

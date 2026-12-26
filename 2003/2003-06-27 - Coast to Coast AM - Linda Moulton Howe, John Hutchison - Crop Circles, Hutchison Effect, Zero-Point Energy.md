@@ -2233,7 +2233,7 @@ Let me ask you straight out, John. If I were to order one of these tapes or have
 Exactly. All of those videos are solid stuff. Even the TV show.
 
 [02:17:52] Art Bell:  
-Well, then I suppose a hundred bucks isn't too much for that. I mean, if you suddenly became a believer in all of this, a hundred bucks wouldn't be a big investment. And it's that good, huh?
+Well, then I suppose 100 bucks isn't too much for that. I mean, if you suddenly became a believer in all of this, 100 bucks wouldn't be a big investment. And it's that good, huh?
 
 [02:18:02] John Hutchison:  
 It's that good. I guarantee it.

@@ -1879,7 +1879,7 @@ Well, okay. Anyway, what I wanted to really discuss with you just briefly is tha
 That's part of this Dennis Lee.
 
 [03:06:38] Caller 25 (Jack):  
-Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about twelve bucks, I think it was, and they apparently what they what they're what they're saying they're going to do is to go ahead and they're going to produce a 30-kilowatt generator and they.
+Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about 12 bucks, I think it was, and they apparently what they what they're what they're saying they're going to do is to go ahead and they're going to produce a 30-kilowatt generator and they.
 
 [03:06:57] Eugene Mallove:  
 Yeah, but this is this is nonsense.

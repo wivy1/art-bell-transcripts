@@ -296,7 +296,7 @@ That would be true security. Back to IT, though. I must say, I was a bit disappo
 Yeah, I'm with you. I'm kind of disappointed. I'm not exactly surprised because I thought it was going to be just a little twist on the iBOT thing, which is what it is.
 
 [00:27:21] Caller 7 (Gary):  
-Yeah, but I'd rather, you know, for that kind of money, three thousand bucks. And I've heard the initial one's going to be eight thousand to the industries, and they're hoping to get it to three thousand. Right. Doesn't even have tungsten mags on it, for God's sake. I'd rather have a motorcycle for three thousand bucks. You know.
+Yeah, but I'd rather, you know, for that kind of money, 3,000 bucks. And I've heard the initial one's going to be eight thousand to the industries, and they're hoping to get it to three thousand. Right. Doesn't even have tungsten mags on it, for God's sake. I'd rather have a motorcycle for 3,000 bucks. You know.
 
 [00:27:34] Art Bell:  
 Yeah, I don't know that it justifies the hype that came before it.

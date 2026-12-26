@@ -389,7 +389,7 @@ All right, Joyce, is your website up now?
 Yes, it is. To my knowledge, the last time I checked, two days ago, it was up.
 
 [00:38:39] Art Bell:  
-All right, then we have a link if that is the case, and to your website. All people have to do is go to mine, go to yours, or if they want the tape and the report for ten bucks, it's 1-800-201-7892, extension 40. If you're a member of the media with any responsible bone in your body, after hearing this, and want the information, call Joyce at 1-800-231-7631. Is that about right?
+All right, then we have a link if that is the case, and to your website. All people have to do is go to mine, go to yours, or if they want the tape and the report for 10 bucks, it's 1-800-201-7892, extension 40. If you're a member of the media with any responsible bone in your body, after hearing this, and want the information, call Joyce at 1-800-231-7631. Is that about right?
 
 [00:39:14] Joyce Riley:  
 That's correct. And also our website, `www.gulfwarvets.com`, and hit the American Veterans Justice Foundation on their link, and you'll get additional information on anthrax.

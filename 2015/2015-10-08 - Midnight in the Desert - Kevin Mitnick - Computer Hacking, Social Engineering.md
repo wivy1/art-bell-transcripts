@@ -140,7 +140,7 @@ No, no, I they went to take my ticket because of my hacking stuff.
 Yes,
 
 [00:16:23] Kevin Mitnick:  
-But I went to a hearing in D C. It cost me like twenty grand,
+But I went to a hearing in D C. It cost me like 20 grand,
 
 [00:16:28] Art Bell:  
 Right?
@@ -1154,7 +1154,7 @@ If people don't do this, they're not going to get infected.
 Yeah, I get all that. My question was, if you are infected with this and they want money, is there a way to get around it and get your system back, or do you have to pay?
 
 [01:21:27] Kevin Mitnick:  
-Well, I actually had a client call me that was infected with malware and infected with this ransomware. Yes. And what the ransom was five hundred bucks. So I told the client, I said it's much cheaper just to pay the ransom, and that's exactly what they did. They got all their files back. Wow. You know, in some cases, it depends on how much the ransom is, and what people really need to do is start backing up their data. I mean, if they back it up and you know secure that backup, then even if they get infected with ransomware, they could just restore the files and be done with it.
+Well, I actually had a client call me that was infected with malware and infected with this ransomware. Yes. And what the ransom was 500 bucks. So I told the client, I said it's much cheaper just to pay the ransom, and that's exactly what they did. They got all their files back. Wow. You know, in some cases, it depends on how much the ransom is, and what people really need to do is start backing up their data. I mean, if they back it up and you know secure that backup, then even if they get infected with ransomware, they could just restore the files and be done with it.
 
 [01:22:00] Art Bell:  
 Okay, so there might be a way around it, but it might be too expensive depending on how much.

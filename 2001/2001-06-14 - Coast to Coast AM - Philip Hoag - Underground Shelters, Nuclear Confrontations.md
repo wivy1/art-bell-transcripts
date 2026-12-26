@@ -1463,7 +1463,7 @@ I would agree with that.
 And AIDS has
 
 [01:51:57] Art Bell:  
-Not done so well in that category lately. In other words, here in the U.S., we now have the cocktail, right? And it prolongs life almost indefinitely. You've got to take a lot of drugs, but it's expensive, about twenty grand a year. But it prolongs life.
+Not done so well in that category lately. In other words, here in the U.S., we now have the cocktail, right? And it prolongs life almost indefinitely. You've got to take a lot of drugs, but it's expensive, about 20 grand a year. But it prolongs life.
 
 [01:52:11] Philip Hoag:  
 But it makes a lot of money for the big corporations here.

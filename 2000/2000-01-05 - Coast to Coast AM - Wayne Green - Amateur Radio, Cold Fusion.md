@@ -1568,7 +1568,7 @@ Just an oh, one of the things,
 Art, we should point out that if you have a little handy talkie, and how much does it cost?
 
 [01:52:34] Art Bell:  
-Well, I don't know what it is right now, but it's under a couple hundred bucks. It's maybe a hundred and fifty bucks, or I don't know.
+Well, I don't know what it is right now, but it's under a couple hundred bucks. It's maybe 150 bucks, or I don't know.
 
 [01:52:42] Wayne Green:  
 When you travel, if you have one of those with you, you will never be lonely.

@@ -1352,7 +1352,7 @@ Mm-hmm. I doubt that gold will make that kind of a move because I think the cent
 Sure.
 
 [02:48:38] Don McAlvany:  
-And so I think there's a tremendous economic relocation that is taking place, and we've been telling people for a long time, batten down the hatches, reduce yourself to fighting weight, reduce your debts. By the way, one of the important things that people need to do is they need to monitor their bank, their S&L, and their insurance company very closely. And there's a service called Weiss Research, which I think for about fifteen bucks they'll give you a rating on your bank, your insurance company, or your savings and loan. If it comes back C minus, D, E, or F, you want to move out of that and move to a stronger institution. You can call that same eight hundred number, and our guys they probably can't do it tonight, but they can help you get one of those ratings.
+And so I think there's a tremendous economic relocation that is taking place, and we've been telling people for a long time, batten down the hatches, reduce yourself to fighting weight, reduce your debts. By the way, one of the important things that people need to do is they need to monitor their bank, their S&L, and their insurance company very closely. And there's a service called Weiss Research, which I think for about 15 bucks they'll give you a rating on your bank, your insurance company, or your savings and loan. If it comes back C minus, D, E, or F, you want to move out of that and move to a stronger institution. You can call that same eight hundred number, and our guys they probably can't do it tonight, but they can help you get one of those ratings.
 
 [02:49:15] Art Bell:  
 By the way, is that number good 24 hours a day?

@@ -287,7 +287,7 @@ Art. Yes. Oh, okay. I'm on. Well, first, Art, I have something about shadow peop
 All right.
 
 [00:25:47] Caller 2:  
-I live out here in Jersey. Now, there's an entire shopping center that I don't know if it's some kind of focal point for these things or what. I used to work in a theater. Now, these things would burn the film reels, which can cost you about ten grand. Ah, so that's.
+I live out here in Jersey. Now, there's an entire shopping center that I don't know if it's some kind of focal point for these things or what. I used to work in a theater. Now, these things would burn the film reels, which can cost you about 10 grand. Ah, so that's.
 
 [00:26:01] Art Bell:  
 Wait, wait, wait. What do you mean they would burn them?

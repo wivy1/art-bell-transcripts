@@ -728,7 +728,7 @@ For free, and then the public can also get the tape, and the cost is what?
 $20 plus shipping and handling.
 
 [01:17:27] Art Bell:  
-Twenty bucks.
+20 bucks.
 
 [01:17:28] Joyce Riley:  
 Yeah, that's for anyone else. But for Gulf War veterans, you get it free. You've paid the price, and you get the hundred-page document package also that goes with it. And we want to get this video out because that is the evidence. And I will get you all these documents plus the video off tomorrow. And I think you're right. It's time that this come out, and we've got the evidence. Let's go forward with it. And I think this is perfect.

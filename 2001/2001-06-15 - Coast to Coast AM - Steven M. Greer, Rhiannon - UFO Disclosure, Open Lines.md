@@ -2765,10 +2765,10 @@ Wow!
 And when I was in my belly boat out in the middle of the lake just before the derby was launched, I said a little prayer to Buddy. I said, you know, out of all the fish that I've given you from this lake and caught for you and fed to you from this lake, if you're going to give me anything back, you give me the big one. Well, about 20 minutes later, Art, I caught the $10,000 fish.
 
 [03:17:03] Art Bell:  
-Oh my goodness! You won ten grand.
+Oh my goodness! You won 10 grand.
 
 [03:17:06] Caller 31:  
-Ten grand out in here in Elko at the Elko fishing derby that they had here, and I didn't know until the end of the day that it was the $10,000 fish, but I know you've had guests on the past who've talked about animals and spirits,
+10 grand out in here in Elko at the Elko fishing derby that they had here, and I didn't know until the end of the day that it was the $10,000 fish, but I know you've had guests on the past who've talked about animals and spirits,
 
 [03:17:20] Art Bell:  
 Oh yes,
