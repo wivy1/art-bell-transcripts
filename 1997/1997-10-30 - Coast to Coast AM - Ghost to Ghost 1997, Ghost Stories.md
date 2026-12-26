@@ -2002,14 +2002,14 @@ Is the defendant guilty or not guilty? Guilty. Guilty of what? Guilty of murder 
 [03:56:15] Jason Walker:  
 In the death of a baby. She could get life in prison. A jury has been seated in the Oklahoma City bombing trial of Terry Nichols. Marsha Kight lost a daughter in that bombing.
 
-[03:56:27] Marsha Kight:  
-I don't see any problems that I am aware of. I know the defense was really smiling over there at the table. I don't know what that was all about. And I really saw them move around a lot of numbers and confer back and forth. It almost seemed to me like a high-stakes guessing.
+[03:56:27] Marsha Kight (recording):  
+I don't see any problems that I am aware of. I know the defense was really smiling over there at the table. I don't know what that was all about. And I really saw them move around a lot of numbers and confer back and forth. It almost seemed to me like a high-stake chess game.
 
 [03:56:47] Jason Walker:  
 The Pentagon says military action against Iraq remains a definite possibility because Baghdad says it will no longer allow Americans to serve on the UN weapons inspection teams. Among those who quickly support the U.S. the British.
 
-[03:57:00] Derek Fatchett:  
-No, we will not have any options at this stage. And the message to Iraq, and in particular the seventh December, takes these decisions, is that the rest of the world cannot sit by idly while Iraq develops its weapons of mass destruction.
+[03:57:00] Derek Fatchett (recording):  
+Not ruling out any options at this stage, and the message to Iraq, and in particular to Saddam Hussein, who takes these decisions, is that the rest of the world cannot sit by idly while Iraq develops its weapons of mass destruction.
 
 [03:57:12] Jason Walker:  
 British Foreign Office Minister Derek Fatchett. This is USA Radio News. The Senate yesterday voted to overturn President Clinton's use of the line item veto on thirty four military construction projects. That story from USA's Jon Decker.
