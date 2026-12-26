@@ -1346,22 +1346,52 @@ Dr. Long, would you be willing to do that?
 I think a use of a drug for other than its prescribed, approved utility, which happens to be an anesthetic, I think should only be done under a approved investigational study. And there's some very definite criteria for establishment of an investigational study. And I'd really want to see that established before I'd want anybody to take this. Any drug that impairs your consciousness and perception of the world around you. Has hazards, and I would, you know, while I'm certainly very, very interested in to what extent this can reproduce some of the experiences of a near-death experience, I'm very, very concerned for the safety of the individuals using this. So I guess the direct answer to the question would be yes. I would be involved with that, but only under some very kind of rigid circumstances and under an approved investigational protocol.
 
 [01:49:12] Art Bell:  
-Okay, Dr. Long, do you imagine that a board of physicians like yourself reviewing the use of this drug by Dr. McGill or anybody else for the purposes that we're discussing tonight would or could be approved.
+Okay, Dr. Long, do you imagine that a board of physicians like yourself reviewing the use of this drug by Dr. McGill or anybody else for the purposes that we're discussing tonight would or could be approved?
 
 [01:49:32] Jeffrey Long:  
-Yes, absolutely. In fact, National Institute.
+Yes, absolutely. In fact,
+
+[01:49:33] Art Bell:  
+Really?
+
+[01:49:33] Jeffrey Long:  
+National Insti-
 
 [01:49:35] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [01:49:40] Jeffrey Long:  
-On the individuals, and it's a.
+On the individuals, and it's-
 
 [01:49:41] Art Bell:  
-Okay, I'm just hold on a second. I just had to eliminate that. Yes. We are going to call it persistently drug X, and you just use the name of the drug. We don't want to do that. All right. Gotcha.
+Okay, I'm just-
+
+[01:49:43] Jeffrey Long:  
+It's-
+
+[01:49:43] Art Bell:  
+Hold on a second.
+
+[01:49:44] Jeffrey Long:  
+Yes.
+
+[01:49:44] Art Bell:  
+I just had to eliminate that.
+
+[01:49:45] Jeffrey Long:  
+Yes.
+
+[01:49:46] Art Bell:  
+We are going to call it persistently drug X, and you just use the name of the drug. We don't want to do that.
+
+[01:49:53] Jeffrey Long:  
+All right. Gotcha.
+
+[01:49:55] Art Bell:  
+All right.
 
 [01:49:55] Tricia McGill:  
-I thought he was the first one that screwed up.
+I'm glad he was the first one that screwed up.
 
 [01:49:57] Art Bell:  
 Yeah, I understand that both of you are doctors, and that both of you would use the name of the drug by accident, which we just did.

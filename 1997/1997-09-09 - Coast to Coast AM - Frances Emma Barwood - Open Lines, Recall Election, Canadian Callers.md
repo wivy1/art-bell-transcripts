@@ -2728,6 +2728,9 @@ Yeah.
 [02:27:48] Art Bell:  
 I appreciate the call, sir. Thank you. From Vince in Minneapolis, regarding the suitcase-sized nuclear bombs. Again, it's like we have to deal with the world governments like they're children. So let's ask: Where did you have them last? I mean, how the hell do you lose 100 warheads? Where did you have them last? Where did you last see them? Like like keys, you know. Where did you last see them? He's right about that. How do you lose 100? Well, the answer is, you don't lose 100 warheads. They are sold. They are pilfered. They are whatevered. But the used to be Soviet Union and Russia now needs money desperately. Hard currency. The mafia is in control of a major portion of what goes on there, and so that really is the answer to your question. Somebody needed the money. They're small. They're easily concealed, and obviously they were sold. You know what you've got to wonder: how many rubles they went for, and then you've got to wonder who paid for them. Then you've got to wonder whoever got them probably wants to make a profit on them because, really, you can only use a nuclear weapon is, unless you're talking about a terrorist, is only useful as a deterrent. Of course, if you're a terrorist, you have a use for it. Otherwise, you don't. Nearly as I can tell. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
 
+[02:30:09] Ross Mitchell (recording):  
+Art Bell is taking your calls on the wild card line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+
 [02:30:36] Unknown Speaker 2 (recording):  
 And once again, here's Art.
 
