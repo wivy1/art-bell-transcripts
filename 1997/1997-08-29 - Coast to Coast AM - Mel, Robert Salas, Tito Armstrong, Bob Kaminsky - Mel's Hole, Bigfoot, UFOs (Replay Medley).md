@@ -254,7 +254,19 @@ I would.
 You would? Just based on the dog story?
 
 [00:12:43] Mel Waters:  
-It is in my will. What should I meet my demise? That you would be thrown in the well, disposed of into the well.
+It is in my will.
+
+[00:12:46] Art Bell:  
+What?
+
+[00:12:46] Mel Waters:  
+Should I meet my demise, that-
+
+[00:12:48] Art Bell:  
+That you would be thrown in the hole?
+
+[00:12:49] Mel Waters:  
+Disposed of into the well.
 
 [00:12:50] Art Bell:  
 I'm not sure the health department would allow that.
@@ -263,7 +275,13 @@ I'm not sure the health department would allow that.
 Well, you know, one one of the things that we, you know, I thought about later on was, what if this is like contaminating our water, you know, and you know we've had, you know, I'm sure you do this out there in Pahrump too.
 
 [00:13:07] Art Bell:  
-Well, no water checked all the time. Oh yeah, no personal offense to you, Mel, but if there was a possible contamination problem, I'm sure you're a clean guy.
+Well, no person-
+
+[00:13:08] Mel Waters:  
+You have your water checked all the time.
+
+[00:13:09] Art Bell:  
+Oh yeah, no personal offense to you, Mel, but if there was a possible contamination problem, I'm sure you're a clean guy.
 
 [00:13:18] Mel Waters:  
 Yeah.
@@ -272,7 +290,13 @@ Yeah.
 But you know, as you deteriorated, you would possibly produce E. Coli or something horrible in the local water supply.
 
 [00:13:26] Mel Waters:  
-Well, well, again, so far it hasn't. If you weren't resurrected, I mean, the water around that area is absolutely pure water. It is, you know.
+Well, well, again, so far it hasn't.
+
+[00:13:29] Art Bell:  
+If you weren't resurrected.
+
+[00:13:30] Mel Waters:  
+You know, there is- I mean, the water around that area is absolutely pure water. It is, you know.
 
 [00:13:36] Art Bell:  
 And so, nothing thrown down, all the old junk and trash, and nothing has polluted the water.
@@ -281,10 +305,10 @@ And so, nothing thrown down, all the old junk and trash, and nothing has pollute
 No, I mean, you know, I can't speak for everything that's been thrown there, but so, you know, none of that has been showing up in the water that people draw from their wells. I mean, you know, the water is as clean as it's ever been out there. I think we get water that comes off the Cascades or something.
 
 [00:13:59] Art Bell:  
-Yeah,
+Yeah, yeah, yeah.
 
 [00:14:00] Mel Waters:  
-Yeah, yeah. It's just really great. It's really wonderful water.
+It's just really great. It's really wonderful water.
 
 [00:14:02] Art Bell:  
 Mel, Mel, you wouldn't be pulling my leg.
@@ -3032,7 +3056,25 @@ Yes, it's a it's totally possible. And due to the fact that a lot of people have
 That's a good point.
 
 [02:24:15] Tito Armstrong:  
-And especially since there's only been observed maybe two puncture marks in most of the victims, most of the animal victims, then that either means that if it is a bat, it's a very big one, and it's something totally new, and which may exhibit the characteristics of a bat, but could be called a bat per se. But that that definitely enters into the whole, you know.
+And especially since there's only been observed maybe two puncture marks in most of the victims,
+
+[02:24:20] Art Bell:  
+Hmm. Right.
+
+[02:24:21] Tito Armstrong:  
+Most of the animal victims, then that either means that if it is a bat, it's a very big one, and it's-
+
+[02:24:27] Art Bell:  
+Very big.
+
+[02:24:27] Tito Armstrong:  
+Something totally new, and which may exhibit the characteristics of a bat, but couldn't be called a bat per se.
+
+[02:24:33] Art Bell:  
+Hmm.
+
+[02:24:34] Tito Armstrong:  
+But that that definitely enters into the whole, you know.
 
 [02:24:37] Art Bell:  
 How big do you think this creature is?

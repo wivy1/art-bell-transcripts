@@ -266,10 +266,16 @@ But if you had a fatal disease, Mel, would you jump in the hole?
 I would.
 
 [00:11:59] Art Bell:  
-You would?
+You would? Just based on the dog story?
 
 [00:12:00] Mel Waters:  
-Based on the dog's tale. It is in my will that I meet my demise.
+It is in my will.
+
+[00:12:04] Art Bell:  
+What?
+
+[00:12:04] Mel Waters:  
+Should I meet my demise, that-
 
 [00:12:05] Art Bell:  
 That you would be thrown in the hole.
@@ -302,16 +308,22 @@ But you know, as you deteriorated, you would possibly produce E. coli or somethi
 Well, well, again, so far it hasn't.
 
 [00:12:47] Art Bell:  
-If you were resurrecting,
+If you weren't resurrected.
 
 [00:12:48] Mel Waters:  
-I mean, the water around that area is absolutely, absolutely pure water. It is, you know.
+You know, there is- I mean, the water around that area is absolutely, absolutely pure water. It is, you know.
 
 [00:12:54] Art Bell:  
 And so, nothing thrown down, all the old junk and trash, and nothing has polluted the water.
 
 [00:12:59] Mel Waters:  
-No, I mean, you know, I can't speak for everything that's been thrown down there, but so you know, none of that has been showing up in the water that people draw from their wells. I mean, you know, the water's as clean as it's ever been out there. I think we get water that comes off the Cascades or something. Yeah, yeah, it's this really great. It's really wonderful water.
+No, I mean, you know, I can't speak for everything that's been thrown down there, but so you know, none of that has been showing up in the water that people draw from their wells. I mean, you know, the water's as clean as it's ever been out there. I think we get water that comes off the Cascades or something.
+
+[00:13:17] Art Bell:  
+Yeah, yeah, yeah.
+
+[00:13:18] Mel Waters:  
+It's this really great. It's really wonderful water.
 
 [00:13:21] Art Bell:  
 Mel, Mel, you wouldn't be pulling my leg.
@@ -4314,13 +4326,13 @@ I would say that would keep her. Well, she must have smelled the color of the mo
 Basically, I figured.
 
 [02:48:36] Art Bell:  
-She must have known if you were giving her $25,000, there was a lot more.
+She must have known if you were giving her $25,000, there was a lot more-
 
 [02:48:39] Mel Waters:  
-Well,
+Well, someone, I think-
 
 [02:48:39] Art Bell:  
-Someone in that hole.
+In that hole.
 
 [02:48:41] Mel Waters:  
 But, I mean, there is no way that she would have had access to the property, as far as I can tell, and someone had to get to her.

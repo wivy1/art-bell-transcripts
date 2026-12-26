@@ -857,7 +857,13 @@ Out it goes. It never existed. Well, again with the giants, I started collecting
 Well, yeah, wouldn't there, for example, no matter how it came down, wouldn't there, for example, have been probably some period of time where giants met what is now or was a relative of modern man? In other words, where both existed at the same time.
 
 [01:35:41] Brad Steiger:  
-Well, again, the Bible has many such stories, and again, there are on the special. Pardon me, I'm not trying to be horribly horribly gratuitous with the plugs.
+Well, again, the Bible has many such stories, and again, there are on the special. Pardon me, I'm not trying to be horribly gratu-
+
+[01:35:50] Art Bell:  
+No, you can plug-
+
+[01:35:51] Brad Steiger:  
+Horribly gratuitous with the plugs.
 
 [01:35:53] Art Bell:  
 You can plug it all you want.
@@ -1562,13 +1568,31 @@ I just light. If anything, I'd say white or yellow.
 Okay.
 
 [02:13:05] Caller 2 (Lee):  
-No blue, but you know what I attributed to at the time. I had to come back from California a few weeks before that and left my pet dog with a friend in California to keep as their pet. But they had to go to China, and so they had the dog boarded out with a friend of theirs. And when they came back, they told me the dog had escaped. Well, I went crazy calling all the dog pounds, humane society, everything I think of to try to locate my dog. Well, only no, he was never. She was never found. So I thought it just. I just it came to me like, well, maybe it was the spirit of my dog. You know, that's what I thought it was until I started listening to your show, and now everybody's seeing these balls. And you know, the funny thing is, not funny, haha, but
+No blue, but you know what I attributed to at the time. I had to come back from California a few weeks before that and left my pet dog with a friend in California to keep as their pet. But they had to go to China, and so they had the dog boarded out with a friend of theirs. And when they came back, they told me the dog had escaped. Well, I went crazy calling all the dog pounds, humane society, everything I think of to try to locate my dog. Well, only no, he was nev- she was never found.
+
+[02:13:41] Brad Steiger:  
+Mm-hmm.
+
+[02:13:42] Caller 2 (Lee):  
+So I thought it just- I just- it came to me like, well, maybe it was the spirit of my dog.
+
+[02:13:48] Brad Steiger:  
+Could be.
+
+[02:13:48] Caller 2 (Lee):  
+Just, you know, that's what I thought it was until I started listening to your show, and now everybody's seeing these balls. And you know, the funny thing is, not funny, haha, but
 
 [02:14:00] Brad Steiger:  
 Funny, strange.
 
 [02:14:01] Caller 2 (Lee):  
-The when the World Tower buildings went down. Okay, if those were energy balls that could a lot of the, I mean, so many people died at one time.
+The- when the World Tower buildings went down.
+
+[02:14:04] Brad Steiger:  
+Mm-hmm.
+
+[02:14:05] Caller 2 (Lee):  
+Okay, if those were energy balls that could a lot of the, I mean, so many people died at one time.
 
 [02:14:12] Art Bell:  
 All right, now she, ma'am, hold on. She raises a really good point. This is a, you know, it's a very sensitive subject, and I'm not sure if it relates, but it may well relate. At the site of the World Trade Center disaster, a number of police officers and firemen have taken photographs, and some of the most incredible photographs, Brad. These orbs, so called.

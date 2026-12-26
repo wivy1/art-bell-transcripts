@@ -164,7 +164,25 @@ However, I mean, the way that vampire bats work, I mean, they... since they're s
 That's a good point.
 
 [00:17:33] Hector Armstrong:  
-And especially since there's only been observed maybe two puncture marks in most of the victims, most of the animal victims, then that either means that if it is a bat, it's a very big one, and it's something totally new, and which may exhibit the characteristics of a bat, but couldn't be called a bat per se. But that definitely enters into the whole, you know.
+And especially since there's only been observed maybe two puncture marks in most of the victims,
+
+[00:17:39] Art Bell:  
+Hmm. Right.
+
+[00:17:40] Hector Armstrong:  
+Most of the animal victims, then that either means that if it is a bat, it's a very big one, and it's-
+
+[00:17:46] Art Bell:  
+Very big.
+
+[00:17:46] Hector Armstrong:  
+Something totally new, and which may exhibit the characteristics of a bat, but couldn't be called a bat per se.
+
+[00:17:52] Art Bell:  
+Hmm.
+
+[00:17:53] Hector Armstrong:  
+But that definitely enters into the whole, you know.
 
 [00:17:56] Art Bell:  
 How big do you think this creature is?

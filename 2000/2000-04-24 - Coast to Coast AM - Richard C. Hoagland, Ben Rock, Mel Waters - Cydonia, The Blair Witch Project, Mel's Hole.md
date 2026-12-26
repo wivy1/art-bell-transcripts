@@ -1349,10 +1349,16 @@ I would say that would keep her. Well, she must have smelled the color of the mo
 Basically, I figured.
 
 [00:53:37] Art Bell:  
-She must have known if you were giving her $25,000, there was a lot more in that hole.
+She must have known if you were giving her $25,000, there was a lot more-
 
 [00:53:41] Mel Waters:  
-Well, but, I mean, there's no way that she would have had access to the property, as far as I can tell, and someone had to get to her.
+Well, someone, I think-
+
+[00:53:41] Art Bell:  
+In that hole.
+
+[00:53:42] Mel Waters:  
+But, I mean, there's no way that she would have had access to the property, as far as I can tell, and someone had to get to her.
 
 [00:53:49] Art Bell:  
 Well, yeah, but if she's got control of the property now, then she's probably made a deal.

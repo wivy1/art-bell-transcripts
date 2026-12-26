@@ -698,10 +698,16 @@ They deny it now. So many things put up on the shelf have just sort of registere
 Out it goes. It never existed. Well, again, with the giants, I started collecting this material in the '60s, and I'm sitting here now. I have at least 10 pages, single spaced, of where gigantic skeletons, skeletons of giants, have been found. Which, of course, would not make good radio to sit and read it. But again, I'm just continually, and I know you raised it before. Why don't we know more about these?
 
 [01:04:19] Art Bell:  
-Well, yeah, wouldn't there, for example, no matter how it came down, wouldn't not there, for example, have been probably some period of time where giants met what is now, or was relative of modern man. In other words, where both existed at the same time.
+Well, yeah, wouldn't there, for example, no matter how it came down, wouldn't there, for example, have been probably some period of time where giants met what is now, or was relative of modern man. In other words, where both existed at the same time.
 
 [01:04:39] Brad Steiger:  
-Well, again, the Bible has many such stories, and again, there are on the special. Pardon me, I'm not trying to be horribly gratuitous. Horribly gratuitous with the plug.
+Well, again, the Bible has many such stories, and again, there are on the special. Pardon me, I'm not trying to be horribly gratu-
+
+[01:04:49] Art Bell:  
+No, you can plug-
+
+[01:04:50] Brad Steiger:  
+Horribly gratuitous with the plugs.
 
 [01:04:52] Art Bell:  
 You can plug plug it all you want,
@@ -1405,13 +1411,31 @@ Okay. It comes around, goes between us. The my daughter and the neighbor lady we
 What color?
 
 [01:36:05] Caller 2 (Lee):  
-I just light. If anything, I'd say white or yellow, but no blue. But you know what I attributed to at the time. I had to come back from California a few weeks before that, and left my pet dog with a friend in California to keep as their pet. But they had to go to China, and so they had the dog boarded out with a friend of theirs. And when they came back, they told me the dog had escaped. Well, I went crazy calling all the dog pounds, humane society, everything I think of to try to locate my dog. Well, only no, he was she was never found. So I thought it just. I just it came to me like, well, maybe it was the spirit of my dog. Could be, you know. That's what I thought it was until I started listening to your show, and now everybody's seeing these balls. And you know, the funny thing is, not funny, haha. But
+I just light. If anything, I'd say white or yellow, but no blue. But you know what I attributed to at the time. I had to come back from California a few weeks before that, and left my pet dog with a friend in California to keep as their pet. But they had to go to China, and so they had the dog boarded out with a friend of theirs. And when they came back, they told me the dog had escaped. Well, I went crazy calling all the dog pounds, humane society, everything I think of to try to locate my dog. Well, only no, he was nev- she was never found.
+
+[01:36:44] Brad Steiger:  
+Mm-hmm.
+
+[01:36:45] Caller 2 (Lee):  
+So I thought it just- I just- it came to me like, well, maybe it was the spirit of my dog.
+
+[01:36:51] Brad Steiger:  
+Could be.
+
+[01:36:51] Caller 2 (Lee):  
+Just, you know, that's what I thought it was until I started listening to your show, and now everybody's seeing these balls. And you know, the funny thing is, not funny, haha. But
 
 [01:37:03] Brad Steiger:  
 Funny, strange.
 
 [01:37:04] Caller 2 (Lee):  
-The when the World Trade Center buildings went down. Okay, if those were energy balls, that could a lot of the. I mean, so many people died at one time.
+The- when the World Tower buildings went down.
+
+[01:37:07] Brad Steiger:  
+Mm-hmm.
+
+[01:37:08] Caller 2 (Lee):  
+Okay, if those were energy balls, that could a lot of the. I mean, so many people died at one time.
 
 [01:37:15] Art Bell:  
 All right, now she, she, ma'am, hold on. She raises a really good point. This is a you know it's a very sensitive subject, and I'm not sure if it relates, but it may well relate. At the site of the World Trade Center disaster. A number of police officers and firemen have taken photographs, and some of the most incredible photographs, Brad. These these orbs, so-called. Right. We've got entire collections on my website of these orbs, these these these balls of light that show up in photographs. I'm not sure if they relate to the physical balls of light that people are seeing or not, but the suggestion is so obvious that

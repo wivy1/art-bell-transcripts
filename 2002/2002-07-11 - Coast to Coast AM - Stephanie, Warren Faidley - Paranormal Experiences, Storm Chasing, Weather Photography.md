@@ -746,22 +746,34 @@ No, I can't see it. You know what I mean?
 Well, you know, the problem with computers is they don't care whether you like them or not.
 
 [00:29:04] Caller 6 (Joe):  
-Well, how do you record all your shows? You must have an awful.
+Well, how do you record all your shows? You must have an awfully extensive-
 
 [00:29:06] Art Bell:  
-No, no, no, no, no. What do you mean? How do I? I play them. In other words, my show comes up live as it is right now. But it's being recorded. No, no, no, no, no! It is.
+No, no, no, no, no. What do you mean? How do I? I play them. In other words, my show comes up live as it is right now.
+
+[00:29:13] Caller 6 (Joe):  
+But it's being recorded.
+
+[00:29:14] Art Bell:  
+On- No, no, no, no, no! It is-
 
 [00:29:16] Caller 6 (Joe):  
-Does that mean you're recording it at KNYE for later?
+No, I mean you're recording it at KNYE for later?
 
 [00:29:18] Art Bell:  
-No, no, not we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir. That's all.
+No, no, we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir. That's all.
 
 [00:29:26] Caller 6 (Joe):  
 Oh, I thought you were archiving it for your own.
 
 [00:29:28] Art Bell:  
-No, the network archives. Oh. And they do that on hard drives, sir.
+No, the network archives programs.
+
+[00:29:30] Caller 6 (Joe):  
+Oh.
+
+[00:29:31] Art Bell:  
+Uh-huh, and they do that on hard drives, sir.
 
 [00:29:33] Caller 6 (Joe):  
 Oh my God.
