@@ -2279,7 +2279,7 @@ We will discuss when we come back premonitions that's a good question visions pr
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [04:29:39] Art Bell:  
-That sounds all right.
+That's us, all right.
 
 [04:32:36] Art Bell:  
 All right, back to Robert Ghost Wolf. Are you holding up out there, Robert?

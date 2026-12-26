@@ -1015,7 +1015,7 @@ Yes, they're unbelievable.
 You're kidding?
 
 [00:58:52] Caller 15 (Mark):  
-Do we have security over there, or what? He actually didn't have a house or an apartment. He had an RV. I know there's been a lot of cutbacks, but I mean that's kind of impossible to believe. But he had top-level access. He went to Pensacola and he flew a trainer, and then he went to Corpus Christi Naval Air Station and he flew a jet down there, and he just cruised around. And I need you to do a little, you know, follow-up on that. I didn't catch it all on the news tonight, but I wanted you to be the first one to know because I know you got a lot of connections. He was-
+Do we have security over there, or what? He actually didn't have a house or an apartment. He had an RV. I know there's been a lot of cutbacks, but I mean that's kind of impossible to believe. But he had top-level access. He went to Pensacola and he flew a trainer, and then he went to Corpus Christi Naval Air Station and he flew a jet down there, and he just cruised around. And I need you to do a little, you know, follow-up on that. I didn't catch it all on the news tonight, but I wanted you to be the first one to know because I know you got a lot of connections. He was just a scam artist.
 
 [00:59:32] Art Bell:  
 That is weird. Who? I mean, what was the object of the impersonation? Why?
