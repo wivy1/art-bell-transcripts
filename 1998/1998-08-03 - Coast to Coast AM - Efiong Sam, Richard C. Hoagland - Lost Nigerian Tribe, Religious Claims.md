@@ -1088,22 +1088,28 @@ Yes.
 To look at the origins of this ritual calendar, which have a very important date at the end of the year.
 
 [01:35:54] Art Bell:  
-Well, what I recall, Richard, is that in a certain chamber in Egypt, you had a report of a figure of a black man holding an ankh.
+Well, what I recall, Richard, is that in a certain chamber in Egypt, you had a report of a figure of a black man
 
 [01:36:09] Richard C. Hoagland:  
-Right,
+Right.
 
 [01:36:09] Art Bell:  
-Do you remember?
+Holding an ankh. Do you remember? You-
 
 [01:36:11] Richard C. Hoagland:  
-Looking up that shaft toward Orion.
+Looking up that shaft
+
+[01:36:13] Art Bell:  
+Toward-
+
+[01:36:13] Richard C. Hoagland:  
+Toward Orion.
 
 [01:36:13] Art Bell:  
 Orion, that's right.
 
 [01:36:15] Richard C. Hoagland:  
-And one of my visions is to have the right group of people standing on that plateau at the time at the end of the year when these alignments all work, according to the computer calculations we've been doing now for the last couple of years. And out of the blue, as I'm working on this and thinking about who I like to have along, like Graham and you and some people, by maybe Bob Temple, this guy calls Efiong Sam.
+And one of my visions is to have the right group of people standing on that plateau at the time at the end of the year when these alignments all work, according to the computer calculations we've been doing now for the last couple, three years. And out of the blue, as I'm working on this and thinking about who I like to have along, like Graham and you and some people, by maybe Bob Temple, this guy calls Efiong Sam.
 
 [01:36:39] Art Bell:  
 Yeah.

@@ -1057,16 +1057,22 @@ It's really new because people are beginning to get it that money does not trans
 Well, it's a small ray of hope. You remember The Who had a song called Won't Get Fooled Again? Remember that? At the very end of the song, they said, "New boss, same as the old boss." Well, Americans, I think, are starting to figure out that whichever boss from whichever party they elect, that's the way it turns out. New boss, same as the old boss.
 
 [01:12:48] Richard C. Hoagland:  
-Let me give out a phone number here in case people want to support us and show up at this dinner.
+Let me give out a
+
+[01:12:49] Art Bell:  
+No change.
+
+[01:12:49] Richard C. Hoagland:  
+Phone number here in case people want to support us and show up at this dinner.
 
 [01:12:53] Art Bell:  
 Okay,
 
 [01:12:53] Richard C. Hoagland:  
-Monday night, the 20th. Now remember, July 20th, we talked about on your show how. Very important date,
+Monday night, the 20th. Now remember, July 20th, we talked about on your show how important July 20th is.
 
 [01:12:57] Art Bell:  
-I know, I know.
+Very important date. I know, I know.
 
 [01:12:59] Richard C. Hoagland:  
 Well, we picked this specifically just to kind of you know give it to the you know who. So the number for tickets for the Barwood dinner is 602-704-1040. That's 602-704-1040.
@@ -1753,10 +1759,22 @@ Hi, Richard. Sorry if I'm kind of talking too not too loud here. I just want to 
 Sure, where are you?
 
 [01:50:27] Caller 4:  
-I'm calling from Chicago, Illinois. All right. And I was wondering, Richard, this is a question for you. Is there a anything to the isogonic value that changes with the Earth magnetic north? Do you know what I'm talking about when I say the isogonic value? No. It's a variation that pilots use to correct for magnetic disturbance.
+I'm calling from Chicago, Illinois, here.
 
-[01:50:57] Richard C. Hoagland:  
-You know, it's along the idea that true north is a magnetic north is not really at true north. Right, the north magnetic pole is located somewhere around Hudson Bay, as opposed to the actual inertial pole of the rotation of the Earth.
+[01:50:29] Art Bell:  
+All right.
+
+[01:50:30] Caller 4:  
+And, uh, I was wondering, Richard, this is a question for you. Is there a anything to the isogonic value that changes with the Earth magnetic north? Do you know what I'm talking about when I say the isogonic value?
+
+[01:50:48] Richard C. Hoagland:  
+No.
+
+[01:50:49] Caller 4:  
+Uh, it's a- it's a variation that pilots use to correct for magnetic disturbance. You know, it's- it's along the idea that true north is- uh, magnetic north is not really at true north.
+
+[01:51:03] Richard C. Hoagland:  
+Right. The north magnetic pole is located somewhere around Hudson's Bay, as opposed to the actual inertial pole of the rotation of the Earth.
 
 [01:51:11] Art Bell:  
 Right,
@@ -1768,7 +1786,7 @@ And it drifts, doesn't it? Towards the west, slowly drifting.
 Yes, towards west is it, or is it like is is there is excuse me, is there a direction that it is going toward?
 
 [01:51:23] Richard C. Hoagland:  
-It absolutely is, and I don't remember whether it's east or west, but I know that pilots need to do corrections for magnetic compasses based on reports given by the government as to how much the drift is.
+Yeah. It absolutely is, and I don't remember whether it's east or west, but I know that pilots need to do corrections for magnetic compasses based on reports given by the government as to how much the drift is.
 
 [01:51:33] Art Bell:  
 I believe it's to the west. Those have been the majority of the reports we've had, and there are some pretty anomalous moves of magnetic north. I get faxes about it all the time.

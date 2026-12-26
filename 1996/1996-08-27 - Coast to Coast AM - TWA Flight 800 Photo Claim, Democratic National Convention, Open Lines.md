@@ -160,22 +160,28 @@ Okay. You know, tune in for that. You know, back when I guess it was the first d
 Well, it's entirely possible, Pete. Thank you. Again, I you get up there and you take a look at that photograph and you let me know. You tell me what that is, or what kind of chance there is that what you're seeing is a missile, the right place, the right time, the right angle, and it is certainly an anomaly that looks an awful lot like a missile to me. But again, when you're taking a photograph like that, you're taking the photograph of people because they were trying to capture a photograph. You know, they were at a fundraiser, I believe, political fundraiser, and they were trying to get the people in the picture. So, what they got in the sky as a small part of the picture was not the target. It just showed up. What is it? Wildcard line, you're on the air. Hi.
 
 [00:37:01] Caller 5 (Bernard):  
-I have a wildcard question for you from Columbia, South Carolina. This is Bernard, W B O C. Okay,
+I have a wildcard question for you from Columbia, South Carolina. This is Bernard, W B O C.
 
 [00:37:07] Art Bell:  
-Speak up, good and loud.
+Uh, okay. Speak up, good and loud for us.
 
 [00:37:09] Caller 5 (Bernard):  
 Okay, last night you were going to talk. You said you were going to talk about guns and gun control, and I have a gun control question for your listening audience.
 
 [00:37:17] Art Bell:  
-Okay,
+Okay.
 
 [00:37:18] Caller 5 (Bernard):  
-And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out what is the right type of long gun for me to obtain, and what is the right cartridge that should be adopted by the American people when they choose weapons with which to defend themselves. Is it .30-30? Is it maybe the NATO .50-62? Is that it? Which is the equivalent of the .223 Remington? Americans, tell me, what should we choose as the right cartridge based on ammunition availability when we decide to defend ourselves? Since we should all- all the right people should choose the right cartridge. And I want your listeners to start thinking, what should we choose? Maybe we should go back to the M1 Garand and get .308. All right,
+And I want to start a debate that doesn't have to end tonight.
+
+[00:37:22] Art Bell:  
+All right.
+
+[00:37:24] Caller 5 (Bernard):  
+Um, based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out what is the right type of long gun for me to obtain, and what is the right cartridge that should be adopted by the American people when they choose weapons with which to defend themselves. Is it .30-30? Is it maybe the NATO, uh, 5.62? Is that it? The- which is the equivalent of the .223 Remington? Americans, tell me, what should we choose as the right cartridge based on ammunition availability when we decide to defend ourselves? Since we should all- all the right people should choose the right cartridge. And I want your listeners to start thinking, what should we choose? Maybe we should go back to the M1 Garand and get .308.
 
 [00:38:21] Art Bell:  
-Thank you very much. I think that the question you ask is kind of a flippant one, in the sense that you would appear to be asking what is the right equipment to stock up for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
+All right, uh, thank you very much. I think that the question you ask is kind of a flippant one, in the sense that you would appear to be asking what is the right equipment to stock up for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
 
 [00:39:14] Caller 6:  
 Hey, how you doing?

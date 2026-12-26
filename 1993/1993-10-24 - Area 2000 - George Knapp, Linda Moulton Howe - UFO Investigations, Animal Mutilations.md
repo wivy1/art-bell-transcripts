@@ -275,13 +275,25 @@ So they took their chances then.
 [00:32:59] George Knapp:  
 Yeah, the Nellis pilots refer to it as the box because if you fly into that area, your butt is in trouble. Anyway, it's been difficult to prove that there was anything ever going on there. One of my sources who was out there was told there'd never been any programs at Papoose, and in fact that the dry lakebed was still so contaminated from radioactive tests years ago that nothing could go on there, which is just an absolute pack of baloney. There aren't that many hot spots still out at the Nevada Test Site, and I now have documentation to prove that.
 
-Anyway, a company in California associated with a movie studio that wants to produce a story about Bob Lazar's life and experiences at Papoose sprung for Soviet satellite photos, and they went back to 1988, bought this photo at a fairly exorbitant price to zero in on the Papoose Lake area to see what they could see. The photo that I was shown shows a it's a flying saucer, Art. I mean, there's no other way to describe it. It's a big fat flying saucer caught in the air flying over Papoose Lake. That is being analyzed by folks who formerly worked for NASA.
+Anyway, a company in California associated with a movie studio that wants to produce a story about Bob Lazar's life and experiences at Papoose sprung for Soviet satellite photos, and they went back to 1988, bought this photo at a fairly exorbitant price to zero in on the Papoose Lake area to see what they could see. The photo that I was shown shows a- it's- it's a flying saucer, Art. I mean, there's no other way to describe it. It's a big fat flying saucer caught in the air flying over Papoose Lake.
+
+[00:34:04] Art Bell:  
+That is incre-
+
+[00:34:04] George Knapp:  
+It's being analyzed by some folks who formerly worked for NASA.
 
 [00:34:07] Art Bell:  
 Yep,
 
 [00:34:07] George Knapp:  
-I am told that additional analysis is being done on the photos. Additional photos are trying to be obtained, and that not only this disc is caught in the air, but that there are roads leading into the area where Bob Lazar said hangars were. That black buses are parked outside, and what it would suggest is Bob was telling the truth, and somebody has destroyed the hangars, moved the equipment, and try to cover it up,
+I am told that additional analysis is being done on the photos. Additional photos are trying to be obtained, and that not only this disc is caught in the air, but that there are roads leading into
+
+[00:34:19] Art Bell:  
+Mm-hmm.
+
+[00:34:19] George Knapp:  
+The area where Bob Lazar said hangars were. That black buses are parked outside, and what it would suggest is Bob was telling the truth, and somebody has destroyed the hangars, moved the equipment, and try to cover it up,
 
 [00:34:31] Art Bell:  
 George, I've heard a lot about photographic analysis. I've had some experts say that in this day of digital technology, just about anything can be faked. How well do you suppose are they going to be able to nail down the authenticity of this photograph?
@@ -1153,7 +1165,13 @@ Well, the super collider is canceled. You just heard George talk about the SETI 
 There's got to be some reason for that that they're not telling us.
 
 [01:36:01] George Knapp:  
-Well, I think it's just a pinheadedness. I mean, it's pinheadedness taken to the pinnacle. It's you know we are going through tough times. It we do have a deficit to deal with. People don't want to pay higher taxes, but this is drop-in-the-bucket stuff. We're talking about
+Well, I think it's just a pinheadedness. I mean, it's pinheadedness taken to the pinnacle. It's you know we are going through tough times. It we do have a deficit to deal with. People don't want to pay higher taxes, but, uh, this is
+
+[01:36:14] Caller 14:  
+Yeah, but we could- it's so easy for us-
+
+[01:36:15] George Knapp:  
+Drop-in-the-bucket stuff. We're talking about fun-
 
 [01:36:17] Caller 14:  
 It's so easy for the government to cut 20 million to Bosnia or something, you know.
@@ -1161,16 +1179,20 @@ It's so easy for the government to cut 20 million to Bosnia or something, you kn
 [01:36:21] George Knapp:  
 I don't even want to get into that.
 
+[01:36:23] Caller 14:  
+Oh, I know.
+
+[01:36:23] George Knapp:  
 I just think it's important to have fundamental scientific research going on.
 
 [01:36:26] Caller 14:  
 That's the way I feel.
 
 [01:36:27] Art Bell:  
-Yeah,
+Yeah, we-
 
 [01:36:28] Caller 14:  
-We so oh man, oh, what am I going to say?
+Also, Art, um- oh, man, uh, what was I going to say?
 
 [01:36:32] Art Bell:  
 I don't know, sir.

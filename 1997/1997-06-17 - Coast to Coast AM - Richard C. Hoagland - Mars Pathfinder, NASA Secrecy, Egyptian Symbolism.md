@@ -957,10 +957,28 @@ Well, it's really this growing interlinked myriad multiple consciousness of all 
 Yes,
 
 [01:18:53] Richard C. Hoagland:  
-Now the personal computer allows us guys to be equal to them guys because we can use it to figure them out. So we've done that. So in seven months, this spacecraft Pathfinder, leaving on December 4th, is supposed to arrive at Mars. Now seven itself is kind of interesting. It's tetrahedral. Now what do I mean by that? If you take a tetrahedron,
+Now the personal computer allows
+
+[01:18:54] Art Bell:  
+I agree with you.
+
+[01:18:55] Richard C. Hoagland:  
+Us guys to be equal to them guys
+
+[01:18:58] Art Bell:  
+Mm-hmm.
+
+[01:18:58] Richard C. Hoagland:  
+Because we can use it to figure them out. So we've done that. So in seven months, this spacecraft Pathfinder, leaving on December 4th, is supposed to arrive at Mars. Now seven itself is kind of interesting. It's tetrahedral. Now what do I mean by that? If you take a tetrahedron,
 
 [01:19:16] Art Bell:  
-All right, we're not going to have time for this. We're approaching the top of the hour, so we've got a couple of things to do, and when we come back, we will talk in detail about your prediction and why you're saying this will happen. So, Richard, stay right where you are. We will return. All right. Okay. All right. We'll be back. There's a lot to hear, and it's coming up next. You're listening to the CBC Radio Network. I'm Art Bell.
+All right, we're not going to have time for this. We're approaching the top of the hour, so we've got a couple of things to do, and when we come back, we will talk in detail about your prediction and why you're saying this will happen. So, Richard, stay right where you are. We will return. All right?
+
+[01:19:35] Richard C. Hoagland:  
+Okay.
+
+[01:19:35] Art Bell:  
+All right. We'll be back. There's a lot to hear, and it's coming up next. You're listening to the CBC Radio Network. I'm Art Bell.
 
 [01:20:57] Chancellor Broadcasting Staff (recording):  
 A few of us at the network just want to dedicate this little song to you on this special day. Happy birthday to you! Happy birthday to you! Shh. Happy birthday, Art Bell. Happy birthday to you.
@@ -2404,16 +2422,22 @@ But remember, Atlanta is not part of the celestial cartography, and Phoenix is, 
 All right, thank you. So I guess we've got to keep our eyes on Phoenix.
 
 [03:10:40] Richard C. Hoagland:  
-In fact, let me tell you how close I'm going to keep my eyes on. As you know, Art, we are moving. We were out.
+I- in fact, let me tell you how close I'm going to keep my eyes on.
+
+[03:10:43] Art Bell:  
+All right.
+
+[03:10:43] Richard C. Hoagland:  
+As you know, Art, we are moving. We were out seeing-
 
 [03:10:47] Art Bell:  
 Well, I know it, but they don't. Richard is leaving Manhattan area, and he's going to move
 
 [03:10:53] Richard C. Hoagland:  
-In the next two weeks. We are moving all of the Enterprise. We are going to headquarter it in the Southwest, close to Phoenix. I'm not going to tell everyone exactly where yet.
+In the next two weeks. We are moving all of the Enterprise. We are going to headquarter it in the Southwest, close to Phoenix. I'm not going to tell y- everyone exactly where yet.
 
 [03:11:05] Art Bell:  
-All right,
+All right.
 
 [03:11:05] Richard C. Hoagland:  
 But it's going to be close because that part of the country, I think, for a whole bunch of reasons, having to do with this, the Native Hopi traditions, the extraordinary research facilities concentrated in New Mexico, Los Alamos, which is basically controlling the NASA Discovery mission to them, leaving this fall. That part of the country is pivotally important for the next phase of our investigation, and so we're going to leave the wilds of Manhattan for the interesting wilds of the Southwest. Just in time for good weather, by the way. I understand it's getting warmer and

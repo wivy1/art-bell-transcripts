@@ -2195,16 +2195,16 @@ You're absolutely right. Yes. Don't remind me, please.
 [02:23:45] Caller 22 (Cameron):  
 I won't. Well, at any rate, I'm standing there, and all of a sudden I feel these hands on my shoulder, and I knew I just knew that it was my dad, and I could feel him standing there, putting his hands on my shoulder, going, "It's all right, son. You got to grow up." And I could hear this little voice, and I swear to God, I it was right through the music. I even remember the song was playing was was "White Rabbit", and I heard this voice say, "It's okay. It's just okay." And then I felt this light behind me, and he went, and he just leapt, and it kind of brought me.
 
-You know, I've been listening to you talk about this God thing. It you know, how would God let Himself be known? And I and you know, I after that moment, I kind of think that we just know if God was to come here, if we're these humans, we just know it was Him. We wouldn't have to.
+You know, I've been listening to you talk about this God thing. It you know, how would God let Himself be known? And I and you know, I after that moment, I kind of think that we just know if God was to come here, if we're these humans, we just know it was Him. We wouldn't have to have-
 
 [02:24:44] Art Bell:  
-We wouldn't have to wonder, huh?
+We- we wouldn't have to wonder, huh?
 
 [02:24:46] Caller 22 (Cameron):  
-Yeah,
+Yeah. But, uh, the one thing-
 
 [02:24:46] Art Bell:  
-But the one point,
+Good- It's a good point.
 
 [02:24:48] Caller 22 (Cameron):  
 Huh?
@@ -2219,7 +2219,7 @@ Yeah, we got it in us. But since that day, every time I look at my daughter, and
 I understand.
 
 [02:25:12] Caller 22 (Cameron):  
-Every time I look in her eyes, there's somebody I've known for years in there. It, but I don't know. I just thought I'd tell you about that one because it's my favorite.
+That every time I look in her eyes, there's somebody I- I've known for years in there. It, but I don't know. I just thought I'd tell you about that one because it's my favorite.
 
 [02:25:21] Art Bell:  
 I appreciate it, sir, and I appreciate your call. Thank you. I, of course I know what you mean. And to look into your daughter's eyes and to see him. Well, that is one way we live on, isn't it?

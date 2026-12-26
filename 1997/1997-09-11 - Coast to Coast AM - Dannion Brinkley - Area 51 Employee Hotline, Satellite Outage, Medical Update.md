@@ -1175,16 +1175,34 @@ To deep space, and my father's retired now, but he's telling me this, and I do k
 That's the I'm in charge now at the White House, Alexander Haig, right?
 
 [01:12:30] Caller 3:  
-Yes, yes, that's the guy.
+Yes.
+
+[01:12:30] Art Bell:  
+Yes.
+
+[01:12:30] Caller 3:  
+That's- that's the guy.
 
 [01:12:31] Art Bell:  
-Yeah,
+Yeah.
 
 [01:12:32] Caller 3:  
-And he was talking about because they had closed the base back in 1978, he was talking to my father and asking him to go back to Kenitra and see if we you know whatever you know I really am not sure, and I guess I'm not privy to that conversation. But it was very interesting, and I was thinking of Area 51 being something so secretive, and Congress did not know about the base that is still run by American, the American military in North Africa,
+And he was talking about because they had closed the base back in 1978, he was talking to my father and asking him to go back to Kenitra and see if we you know whatever you know I really am not sure, and I guess I'm not privy to that conversation. But it was very interesting, and I was thinking of Area 51 being something so secretive, and Congress did not know about the base that is still run by American, the American military in, uh, in
+
+[01:13:01] Art Bell:  
+Well, you're raising a-
+
+[01:13:01] Caller 3:  
+North Africa,
 
 [01:13:02] Art Bell:  
-Morocco. You're raising a very good point. Thank you very much for a call. In other words, it may well be that Area 51, the one adjacent to me, just over the mountain from me, is not the only place that we're doing this sort of thing. And North Africa would be a really spiffy place when you think about it to do something very secret, because there are large open areas that could be closed off easily, and there wouldn't be a whole lot of tourist travel in those areas. Very interesting point that our government may have secret things going on around the world, not just here. Fascinating. West of the Rockies, you're on the air. Hello.
+Okay.
+
+[01:13:02] Caller 3:  
+Morocco.
+
+[01:13:02] Art Bell:  
+You're raising a very good point. Thank you very much for a call. In other words, it may well be that Area 51, the one adjacent to me, just over the mountain from me, is not the only place that we're doing this sort of thing. And North Africa would be a really spiffy place when you think about it to do something very secret, because there are large open areas that could be closed off easily, and there wouldn't be a whole lot of tourist travel in those areas. Very interesting point that our government may have secret things going on around the world, not just here. Fascinating. West of the Rockies, you're on the air. Hello.
 
 [01:13:42] Caller 4 (Boris):  
 Hello.

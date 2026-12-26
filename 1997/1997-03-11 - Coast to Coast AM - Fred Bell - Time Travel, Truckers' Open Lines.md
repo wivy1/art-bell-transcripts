@@ -1296,7 +1296,16 @@ My- question I have is directly orientated towards the Great Pyramid on the Giza
 All right,
 
 [01:11:21] Caller 4:  
-And what it stands for as a monument, as a previous structure made by a previous civilization. I've been working on some papers pertaining to a technological process that has to do with alignment of the planets, which NASA has now studied and discovered. Has been discovered now for 10 years. That's on five five two thousand. With this discovery, together, combined with the pyramid, and listening to how you constructed your time machine, would the physics involved in the construction of your time machine have implications from previous civilizations like Atlanteans and the possible Ark of the Covenant? All right.
+And what it stands for as a monument, as a previous structure made by a previous civilization. I've been working on some papers pertaining to a technological process that has to do with alignment of the planets, which NASA has now studied and discovered. It has been discovered now for 10 years. That's on five five two thousand. With this discovery, together, combined with the pyramid, and listening to how you constructed your time machine,
+
+[01:12:04] Fred Bell:  
+Right.
+
+[01:12:04] Caller 4:  
+Would the physics involved in the construction of your time machine have implications from previous civilizations like Atlanteans and the possible Ark of the Covenant?
+
+[01:12:19] Art Bell:  
+All right.
 
 [01:12:19] Fred Bell:  
 Yeah, no, that's a good question. Yeah, it definitely does because I was educated. I had a kind of a dual education. I had education on my own school, hard knocks through the University of Michigan and the Air Force and all the government things I did. And then I had became when I became a contactee, I got the Pleiadian side of it, and they began to educate me. Almost they basically started to put together what I sort of intuitively suspected, and and then then process of doing that, he said, during Atlantean times, which is a 25,000-year shift back from where we are now, civilization was much more advanced in technology. Now, this civilization's rise and fall, and the Great Pyramid, for example, the original pyramid there is basically 78,000 years old, and you can verify that by certain growths that go. There are certain kinds of growths that have been carbon-14 dated on the inside between the stones themselves, and the other pyramids came much, much later in Giza. As a matter of fact, even on the Sphinx itself, there is evidence of water erosion, not wind erosion, which means it was there during the Great Flood 6,000 years ago.
@@ -4130,16 +4139,22 @@ They do great work. I really appreciate what we've got because you know it's abo
 Well, listen, my friend, I'm going to move on and wish you good day. It is, I believe.
 
 [03:10:38] Caller 52 (Mark):  
-Yes,
+Yes. G'day.
 
-[03:10:38] Art Bell:  
-Good eye, good eye. All right, take care. And
+[03:10:39] Art Bell:  
+G'day. All right, take- take care.
 
-[03:10:41] Caller 52 (Mark):  
-And good eye, Ramona, as well. And you guys keep up the good work.
+[03:10:40] Caller 52 (Mark):  
+And, and, and g'day to Mona as well. And, uh, you guys keep up the good work.
 
 [03:10:44] Art Bell:  
-Appreciate it. Take care. Very nice. First-time caller line. You're on the air. Good morning.
+Thank you.
+
+[03:10:44] Caller 52 (Mark):  
+Appreciate it.
+
+[03:10:45] Art Bell:  
+Take care. Very nice. First-time caller line. You're on the air. Good morning.
 
 [03:10:50] Caller 53 (Mike):  
 How you doing, Art? This is Mike in Billings, Montana, listening to you on 910 KBLG.

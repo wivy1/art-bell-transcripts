@@ -716,22 +716,22 @@ Well, I
 Can so I I don't don't think that they are expanding. The idea of the music of the spheres here you're talking about the old pre Copernican view of the universe, I guess, that you're bringing up.
 
 [01:17:30] Caller 10:  
-Well, it's based on a personal experience I had, as far as a kind of an awareness, you might say, and it's way beyond what the time constraints of this program would allow to explain how I came at that conclusion. But I just wanted to know if, as far as from your standpoint, if a person could observe what you have determined exists in a static universe, if a person could observe that phenomenon or what you have determined exists in a static universe in a universe where it is expanding. Do you know
+Well, it's based on a personal experience I had, as far as a kind of an awareness, you might say, and it's way beyond what the time constraints of this program would allow to explain how I came at that conclusion. But I just wanted to know if, as far as from your standpoint, if a person could observe what you have determined exists in a static universe, if a person could observe that phenomenon or what you have determined exists in a static universe in a universe where it is expanding. Do you know what I'm saying?
 
-[01:18:09] John Kierein:  
-What I'm saying? Well, I think one thing that that observations have been made, where where when Hubble did his observational approach to cosmology, when he wrote that book, and I referred to this very early on in the program at the very beginning, Hubble measured the distance to these galaxies, and he measured the redshift, and he determined that there was a difference between the redshift from an object that is losing energy than there is from the redshift from an object that's moving away from you, in that the object that's moving away from you should appear dimmer than one that's not moving away from you, because not only does each photon stretched out, but the distance between each photon gets separated, so you receive fewer photons per second from one that's moving away from you, and so there is an observational way to distinguish between these two. and And he felt that the data was more consistent with the idea that the light was losing energy than it was that it was moving away from you.
+[01:18:10] John Kierein:  
+Well, I think one thing that that observations have been made, where where when Hubble did his observational approach to cosmology, when he wrote that book, and I referred to this very early on in the program at the very beginning, Hubble measured the distance to these galaxies, and he measured the redshift, and he determined that there was a difference between the redshift from an object that is losing energy than there is from the redshift from an object that's moving away from you, in that the object that's moving away from you should appear dimmer than one that's not moving away from you, because not only does each photon stretched out, but the distance between each photon gets separated, so you receive fewer photons per second from one that's moving away from you, and so there is an observational way to distinguish between these two. and And he felt that the data was more consistent with the idea that the light was losing energy than it was that it was moving away from you.
 
 [01:19:17] Art Bell:  
-All right, east of the Rockies, you're on the air with John Kierein.
+All right, east of the Rockies, you're on the air with John Kierein. Hi.
 
 [01:19:21] Caller 11:  
-Hi. Hi. I'd like information on how to obtain the paper at AAAS and other writings of your guest.
+Hi. Um, I'd like information on how to obtain the paper at AAAS and other writings of your guest.
 
 [01:19:31] Art Bell:  
-All right,
+All right, um-
 
 [01:19:31] Caller 11:  
-And also would he comment on the astronomer Arp and his doubts about the red shift and Lerner's the Big Bang never happened, and also Paul LaViolette's recent *Beyond the Big Bang*.
+And also, would he comment on the astronomer Arp and his doubts about the red shift and Lerner's the Big Bang never happened, and also Paul LaViolette's recent *Beyond the Big Bang*.
 
 [01:19:48] John Kierein:  
 Sure, I'd be happy to. There's an article that a technical article that was published in an IEEE journal, IEEE Transactions on Plasma Science, Volume 18, Number 1, February 1990, called "Implications of the Compton Effect Interpretation of the Red Shift." That I wrote. It's a pretty good description of all of this stuff. I think you find that quite interesting. Commenting on Arp, Arp, I had some discussions with Arp back in the early '70s when he was at Palomar, and he made some very. He kept making measurements that kept perturbing the heck out of the Big Bang theory people. He discovered some galaxies that were connected to other galaxies, and yet they had different red shifts. And he says, "Hey, these things look like they're clearly attached to each other, yet one's got a bigger red shift than the other one does, and which would mean it would have one of them would be much further away than the other one. How can they be attached and yet be separated in a distance so much?" And he kept persisting in making these measurements. So this is real data that he's been getting, and to the point where he got everybody so mad at him that they fired him from his job and ostracized him from the community. And he wound up having to go to Germany to be able to do any work. He's working at Max Planck Institute in Munich now. It was a very controversial result. And Arp was one of the people who showed me some stuff that an Argentinian physicist had done on the idea that the Compton effect caused the red shift. Back in those days, too, I have reference to him in that paper I told you about.
@@ -2425,7 +2425,7 @@ Yep.
 So I agree with you on that. And also this guy that called up earlier about the he was all his big bang paradigm was all all threatened by your guest earlier.
 
 [02:52:12] Art Bell:  
-Yes,
+Yes, uh-huh.
 
 [02:52:12] Caller 36 (Eric):  
 I think it's hilarious that these guys they can say that about Christianity or something else, but when it comes to their paradigm being confused or challenged in any way, they're as religious, if not more so, than any Christian or any, you know, I mean,

@@ -906,25 +906,25 @@ Begun to take a look at that, and that's kind of an easy target for us. So we're
 With all you have to say about what has occurred to Earth and the insult to Earth, shouldn't we be expanding our space program to look toward other planets possibly that could be inhabited by humans who don't really want to live underground?
 
 [01:38:48] Edward A. Dames:  
-Well, if one thinks that there might be a federation out there, I'm not so sure that the Federation would allow us to go out and trash another planet, aren't? Maybe we might have to take care of our own business here.
+Well, if one thinks that there might be a federation out there, I'm not so sure that the Federation would allow us to go out and trash another planet, Art. Um, maybe we might have to take care of our own business here.
 
 [01:39:09] Art Bell:  
 Yes,
 
 [01:39:10] Edward A. Dames:  
-Actually, there. There, I mentioned an in-house project that Syntek has, Project Starman, and I can't talk about that at this juncture. But
+Actually, there- there, I, I mentioned an in-house project that PSI TECH has, Project Starman, and I can't talk about that at this juncture. But
 
 [01:39:19] Art Bell:  
-Even in a general way,
+Even in a general way?
 
 [01:39:22] Edward A. Dames:  
 Mars.
 
 [01:39:23] Art Bell:  
-Mars. That's
+Mars.
 
 [01:39:24] Edward A. Dames:  
-All I can say. Watch Mars.
+That's all I can say. Watch Mars.
 
 [01:39:27] Art Bell:  
 We'll watch Mars. All right. I do have some really interesting questions for somebody like you. One of them is, do you have anything to say about the nature of our soul? He who looks at the kinds of things you look at might be able to answer that question. Do we, as humans, have a soul? Do we have something that lives past the physical life? Do you believe?

@@ -2571,7 +2571,7 @@ Ah, there absolutely is, and I just every time I look at these other talk show h
 Well, yeah, but there's always temptations, especially when you get as popular as you are. They're going to be firing at you, you know, to have your own daily TV commentary show.
 
 [01:59:31] Art Bell:  
-Yeah, I know. They're talking to me about all that kind of stuff, and I'm I have been resisting, and I've said no more times. And these television people, these movie people, they are very persistent people.
+Yeah, I know. I'm- they're talking to me about all that kind of stuff, and I'm I have been resisting, and I've said no more times. And these peop- these television people and these movie people, they are very persistent people.
 
 [01:59:45] Willie Nelson:  
 Yeah,
@@ -2582,8 +2582,11 @@ I mean, it's like they don't take no. They just keep coming back. And well, how 
 [02:00:00] Caller 26:  
 Good morning, Art and Willie.
 
-[02:00:02] Art Bell:  
-Good morning. Morning. Where are you?
+[02:00:02] Willie Nelson:  
+Good morning.
+
+[02:00:03] Art Bell:  
+Morning. Where are you?
 
 [02:00:04] Caller 26:  
 I'm in Central Texas.

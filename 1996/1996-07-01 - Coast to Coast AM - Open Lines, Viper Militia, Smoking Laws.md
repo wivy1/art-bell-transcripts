@@ -1454,7 +1454,13 @@ Yeah, down here in the middle of town.
 Yes, sir.
 
 [01:45:40] Caller 23:  
-I was just making a point in '92 when Clinton got elected. Mm-hmm. bunch of people. I was in Birmingham at the time, and we had a march for the pro-life, and how they just laughed. All the people were laughing at us because I, you guys, your cause is gone awry. You might as well just forget it and pray, you know. And then when I moved back up here to New England, I met a lot of people my age that in '92 were feeling very discouraged and talking about joining militia groups because of Clinton and them, and just it seemed like everything was just going to pot.
+I was just making a point in '92 when Clinton got elected,
+
+[01:45:44] Art Bell:  
+Mm-hmm.
+
+[01:45:45] Caller 23:  
+Um, bunch of people- I was in Birmingham at the time, and we had a march for the pro-life, and how they just laughed. All the people were laughing at us because I, you guys, your cause is gone awry. You might as well just forget it and pray, you know. And then when I moved back up here to New England, I met a lot of people my age that in '92 were feeling very discouraged and talking about joining militia groups because of Clinton and them, and just it seemed like everything was just going to pot.
 
 [01:46:22] Art Bell:  
 Pot.
@@ -1463,16 +1469,16 @@ Pot.
 Well, I don't smoke it.
 
 [01:46:25] Art Bell:  
-No, but you know what I'm saying.
+No, I-
 
-[01:46:26] Caller 23:  
-Yeah,
+[01:46:25] Caller 23:  
+But you know what I'm saying?
 
 [01:46:26] Art Bell:  
-I know it's
+Yes, I do.
 
-[01:46:27] Caller 23:  
-But he didn't inhale.
+[01:46:26] Caller 23:  
+Yeah, I know what you're talking about. But he didn't inhale.
 
 [01:46:28] Art Bell:  
 Yeah, that's right. He didn't inhale. All right, sir.

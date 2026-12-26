@@ -423,22 +423,40 @@ Let me give you some background. The reason that those of us in Army intelligenc
 Sure, but I'm sure you had to crunch numbers, and they demanded numbers. I mean, how else do you prove it? They're right x number percent of the time and wrong some percent.
 
 [00:49:24] Edward A. Dames:  
-That was not my job to crunch numbers. There were two aspects of this program; it's important to distinguish that two parallel programs. One was a research side of the house that was out in the open. open-that's the kind of thing that was being discussed by the by Keith Harary, and Dale Graf, and yes, the other night. But there was another unit that was very, very secret, and that was the unit for which I was operations officer and training officer. We were actually the intelligence collectors. We did not have to be politically correct. That is, to crunch numbers, to validate the existence of the phenomenon in the eyes of the U.S. Army and people who own the project at DOD level.
+That was not my job to crunch numbers.
+
+[00:49:26] Art Bell:  
+No.
+
+[00:49:26] Edward A. Dames:  
+There were two aspects of this program; it's important to distinguish that two parallel programs. One was a research side of the house that was out in the open. That's the kind of thing that was being discussed by the by Keith Harary, and Dale Graf, and, uh,
+
+[00:49:43] Art Bell:  
+Yes.
+
+[00:49:43] Edward A. Dames:  
+Yeah, the other night. But there was another unit that was very, very secret, and that was the unit for which I was operations officer and training officer. We were actually the intelligence collectors. We did not have to be politically correct. That is, to crunch numbers, to validate the existence of the phenomenon in the eyes of the U.S. Army and people who own the project
+
+[00:50:05] Art Bell:  
+Yes.
+
+[00:50:05] Edward A. Dames:  
+At DOD level.
 
 [00:50:06] Art Bell:  
-Yes,
+Yes.
 
-[00:50:06] Edward A. Dames:  
-The research had to continue in order to justify the continued expenditure of funds for the operational element of which I
+[00:50:07] Edward A. Dames:  
+The research had to continue in order to justify the continued expenditure of funds for op- the operational element of which I led.
 
-[00:50:15] Art Bell:  
-Led. What has made you decide to go public about this?
+[00:50:17] Art Bell:  
+Um, what has made you decide to go public about this?
 
 [00:50:23] Edward A. Dames:  
-A number of things, not the least of which is that the taxpayers spent a lot of money on the development of this program, and I'll talk about what I mean by that. Did
+A number of things, not the least of which is that the taxpayers spent a lot of money on the development of this program, and I'll talk about what I mean by that. It had-
 
 [00:50:33] Art Bell:  
-Did we waste our money?
+Did- did we waste our money?
 
 [00:50:35] Edward A. Dames:  
 No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to how to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we're downloading from collective unconscious raw perceptual information in a very structured way, and when

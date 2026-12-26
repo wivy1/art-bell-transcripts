@@ -418,16 +418,28 @@ He himself wondered when he discovered the breakthrough techniques that we use, 
 You still experience that?
 
 [00:41:43] Edward A. Dames:  
-Yes. Yes, we do. If I attempt to teach someone how to open one's mind up, I'll use a loose loose term.
+Yes. Yes, we do. If I attempt to teach someone how to open one's mind up,
+
+[00:41:50] Malachi Martin:  
+Yes.
+
+[00:41:50] Edward A. Dames:  
+I'll use a- a loose- loose term.
 
 [00:41:52] Malachi Martin:  
 Yes.
 
 [00:41:52] Edward A. Dames:  
-Then and they are not balanced individually, emotionally or mentally stable. We do run into serious problems.
+Then and they are not balanced individually, emotionally or mentally stable,
+
+[00:41:58] Malachi Martin:  
+Yes.
+
+[00:41:58] Edward A. Dames:  
+We do run into serious problems.
 
 [00:42:00] Malachi Martin:  
-Yes,
+Yes.
 
 [00:42:01] Edward A. Dames:  
 And if if that is if partially what you are alluding to as nitroglycerin for the soul,
