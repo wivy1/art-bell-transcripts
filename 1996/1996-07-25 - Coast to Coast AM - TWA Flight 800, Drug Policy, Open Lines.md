@@ -562,10 +562,16 @@ But I think it was one of our missiles by mistake. Well,
 If it was, then we deserve we deserve to have a new government. And we deserve that, anyhow, Art. In other words, they would know it, sir. There is no missile that's going to be fired from either an aircraft or ground that they are not going to be aware of. Correct. And that would mean the military would be aware of it and would be keeping it secret, and that that that would produce a revolution. I don't believe that, and I I I don't want to believe it.
 
 [00:46:10] Caller 7 (Kansas Corn Conservative):  
-Well, I don't want to believe it either. But it's just not going to surprise me if that is what it is, because the government has been giving us so many different stories. I mean, Pataki says one thing, and transportation says something else, and it just looks like there's a shook up. They don't know whether to old southern expression scraps or watch or why they're behind right
+Well, I don't want to believe it either. But it's just not going to surprise me if that isn't what it is, because the government has been giving us so many different stories. I mean, Pataki says one thing, and transportation says something else, and it just looks like there's a shook up. They don't know whether to - old Southern expression - scratch their watch or-
+
+[00:46:29] Art Bell:  
+Yeah.
+
+[00:46:29] Caller 7 (Kansas Corn Conservative):  
+Wind their behind right now.
 
 [00:46:30] Art Bell:  
-Now. I hear you. Look, sir, I appreciate your call. Thank you, but I'm not even at this point. I'm not willing to consider it because the military would be well aware they had shot that plane down. I do not believe our military would cover that up. Oh, how naive you are, Art! Right? Everybody's going to say how naive you are. I don't believe that. I don't believe our military would cover it up. Honestly, folks, I don't. If that adds up to me being naive, fine. I think two things. I think it is either domestic or foreign terrorism. One of the two was either a bomb or a missile, but not one of ours. We'd have owned up by now. Actually, rather quickly. So that's that's my take. I'm sorry if that makes me a naive person. Fine, but I'm still going to believe our government is that honest. So there you are. And I'm going to catch it over that. I know. West of the Rockies, you're on the air. Hello.
+I hear you. Look, sir, I appreciate your call. Thank you, but I'm not even at this point. I'm not willing to consider it because the military would be well aware they had shot that plane down. I do not believe our military would cover that up. Oh, how naive you are, Art! Right? Everybody's going to say how naive you are. I don't believe that. I don't believe our military would cover it up. Honestly, folks, I don't. If that adds up to me being naive, fine. I think two things. I think it is either domestic or foreign terrorism. One of the two was either a bomb or a missile, but not one of ours. We'd have owned up by now. Actually, rather quickly. So that's that's my take. I'm sorry if that makes me a naive person. Fine, but I'm still going to believe our government is that honest. So there you are. And I'm going to catch it over that. I know. West of the Rockies, you're on the air. Hello.
 
 [00:47:47] Caller 8 (Marty):  
 Hi, Art. My name is Marty, Burlington, Washington.

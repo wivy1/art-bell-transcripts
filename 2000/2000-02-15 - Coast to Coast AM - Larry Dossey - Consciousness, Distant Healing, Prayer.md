@@ -1350,7 +1350,7 @@ Oh, that's really weird.
 You know that they they do use they call it transcranial magnetic stimulation or something like that. It's to they're exploring the brain. They're making like muscles twitch and stuff with really high currents for this stuff. They're also using it to as an experimental treatment for epileptics.
 
 [02:06:37] Art Bell:  
-All right. I appreciate it. That is really, really, really interesting. What he just said. I can't imagine that you could modulate an electromagnetic wave with the brain waves of, as he put it, a swami or somebody capable of controlling their own processes, bodily processes. That's really, really, really interesting and pretty far out there too, but interesting. East of the Rockies, you're on the air. Hi.
+All right. I appreciate it. That is really, really, really interesting. What he just said. I can imagine that you could modulate an electromagnetic wave with the brain waves of, as he put it, a swami or somebody capable of controlling their own processes, bodily processes. That's really, really, really interesting and pretty far out there too, but interesting. East of the Rockies, you're on the air. Hi.
 
 [02:07:10] Caller 11 (Bobby):  
 Hi, this is Bobby from Duluth, Minnesota.

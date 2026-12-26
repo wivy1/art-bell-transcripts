@@ -1745,7 +1745,7 @@ The answer is yes. He has gone to government officials.
 And have they responded? And why have we not seen this, or anybody has talked about this except on this show tonight?
 
 [02:09:50] Art Bell:  
-Well, you would honestly expect the government to admit that, would you?
+Well, you wouldn't honestly expect the government to admit that, would you?
 
 [02:09:54] Caller 18:  
 At this point, I don't know what I'm expecting out of my government. In all honesty, you know, and I hope Major Dames does not take it the wrong way. I'm simply playing the other half of the, you know, 30% out there that are saying, you know, what is this guy really about?

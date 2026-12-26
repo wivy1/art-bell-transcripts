@@ -2571,7 +2571,7 @@ Yes, it is. Yes, it is. I can't believe I got through.
 A lot of people say that.
 
 [02:39:58] Caller 9 (Chuck):  
-Not all the time. Anyhow, I've been listening to you for about two years, which is great. Good show tonight. My only thing, I was wondering.
+All the time. Anyhow, I've been listening to you for about two years, which is great. Good show tonight. My only thing, I was wondering.
 
 [02:40:07] Art Bell:  
 I think very controversial tonight.

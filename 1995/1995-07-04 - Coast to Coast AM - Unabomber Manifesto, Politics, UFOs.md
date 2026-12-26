@@ -790,13 +790,13 @@ No, the ones that are the ones are outside. I don't care. Let them be outside.
 Yeah, my my girlfriend discovered a couple days ago that we have a little fellow running around the bedroom, so trying to figure out how to get rid of him without breaking his spine or anything like that.
 
 [01:19:01] Art Bell:  
-Not it's not a good place to have one either.
+It's not- it's not a good place to have one either.
 
 [01:19:05] Caller 11 (Kevin):  
-Yeah, I don't. We don't sleep well.
+Yeah, I don't. We don't-
 
 [01:19:05] Art Bell:  
-I mean, all of a sudden you feel this little wiggly thing. Oh man.
+Sleep well. I mean, all of a sudden you feel this little wiggly thing. Oh man.
 
 [01:19:10] Caller 11 (Kevin):  
 Yeah.
@@ -2386,7 +2386,7 @@ When you had Richard Hoagland a few weeks ago,
 Yes,
 
 [03:34:57] Caller 32:  
-Didn't he suggest that possibly that we've already went and visited Mars with our advanced alien technology that we might have? Was that one of his suggestions?
+Didn't he suggest that possibly that we've already went and visited Mars with our advanced alien technology that we might have? Wasn't that one of his suggestions?
 
 [03:35:11] Art Bell:  
 Well, I don't recall his saying that, but he might have.

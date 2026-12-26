@@ -275,7 +275,7 @@ Stephen, Stephen, our government has now issued some number of non-specific warn
 Yes, it's a lie, because I don't think they can tell the truth, and it's kind of a catch-22. If they tell the truth, let's say, for instance, we'll just pick on LA. And please, for all those you listening in LA, I don't mean this, but let's just pick on LA. If there was a specific threat that they knew of and they started to pass it out, can you imagine what would happen? It would be just total chaos.
 
 [00:28:29] Art Bell:  
-I can't imagine. Yes.
+I can imagine. Yes.
 
 [00:28:31] Stephen Quayle:  
 Yeah, and so I see what they have to do, but again, my whole position with them is that they should have been proactive when this whole issue of biological terrorism was raised at least you know a half a dozen years ago, and then even in the last several years when we've been seeing all the press on it, most of the mainstream press didn't even carry the story about Sam Nunn's little biological exercise that took place, and basically they threw their hands up in the air. That's a very scary scenario, Art. By the way, you asked me last time. We now have my website up, and I want people to be able to go and read the first chapter of the revised edition of Breathe No Evil.

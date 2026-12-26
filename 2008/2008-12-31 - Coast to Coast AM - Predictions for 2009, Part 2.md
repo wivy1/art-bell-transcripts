@@ -1270,7 +1270,7 @@ Well, I'm sure they do, and fear is rampant. As you know, there's been a lot of 
 But that's what the reeducation camps are for. I forgot about that.
 
 [01:06:40] Caller 23:  
-Oh yeah, I forgot about those too. But who are you going to take arms up against? U.S. Steel, Nike? You know, you're going to shut down. Who, what corporation are you going to attack? And let us not forget, these corporations are not defenseless. They have a rather large collection of basically all ex special forces. These are the kind of people you really want to mess with, much. And a lot of them were American soldiers. Who are you going to turn your guns on?
+Oh yeah, I forgot about those too. But who are you going to take arms up against? U.S. Steel, Nike? You know, you're going to shut down. Who, what corporation are you going to attack? And let us not forget, these corporations are not defenseless. They have a rather large collection of basically all ex special forces. These aren't the kind of people you really want to mess with, much. And a lot of them were American soldiers. Who are you going to turn your guns on?
 
 [01:07:04] Art Bell:  
 Yeah.

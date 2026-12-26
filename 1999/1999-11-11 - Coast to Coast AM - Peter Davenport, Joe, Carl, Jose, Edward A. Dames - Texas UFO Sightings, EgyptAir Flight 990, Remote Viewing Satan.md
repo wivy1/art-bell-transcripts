@@ -388,10 +388,10 @@ What what's changed?
 I the safety factor is the main thing I'm concerned with, and I'm sure the pilots are too. You know, something moving that fast, you can't miss it. If it doesn't want to be, you know, as fast as the air carriers are, they're not as fast as what they saw. You don't need something like that up there. They they don't know it's there.
 
 [00:28:12] Art Bell:  
-Is there any way you can judge the relative speed of the object based on what they reported? Not obviously not what you saw because the only
+Is there any way you can judge the relative speed of the object based on what they reported? Not- obviously not what you saw because you didn't see it.
 
 [00:28:20] Joe:  
-The only report I have to go by is what you played two weeks ago from the pilot that called and I believe he said something to the effect of he was going 550 knots across the ground, and it just blew past him. Well, that's 3,000 knots, I would say.
+The only- the only report I have to go by is what you played two weeks ago from the pilot that called and I believe he said something to the effect of he was going 550 knots across the ground, and it just blew past him. Well, that's 3,000 knots, I would say.
 
 [00:28:45] Peter Davenport:  
 Yeah, the there's some disagreement among the the actual eyewitnesses, but certainly one you're correct, Joe. Certainly one of the crew members, his impression was was that this object was moving very fast, going from their 10 o'clock to their 11:30 position in a relatively short period of time. But we'll hear more on that subject from the pilots themselves when they come on after the top of the hour. I'm looking forward to that.
@@ -478,7 +478,7 @@ No, huh?
 That suggests either the object didn't have a transponder or it was turned off, I gather. Is that the case?
 
 [00:34:48] Unknown Speaker 5 (recording):  
-Well, I would guess so. I would, yeah, that's what I would presume.
+Well, I would guess so. I wouldn't- Yeah, that's what I would presume.
 
 [00:34:51] Peter Davenport (recording):  
 I presume he checked radar. Was any? Is there anything?

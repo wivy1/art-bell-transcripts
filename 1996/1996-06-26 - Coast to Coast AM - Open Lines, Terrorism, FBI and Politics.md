@@ -1336,7 +1336,7 @@ Interesting. That would be interesting. Yes.
 Thank you, Art.
 
 [01:40:33] Art Bell:  
-All right. Take care. Yeah, that that would be interesting. I did ask him about that, and I I ought to ask him about Satan too. What do you think? Is there a real Satan, a real true evil force, as real as people believe God to be? It is an intriguing question, isn't it? And I tend to believe there is that there really is an evil force out there. There really is a Satan. I've always thought so. Why can't I get this tape out and not back in again? There. All right. First time caller line. You're on the air.
+All right. Take care. Yeah, that that would be interesting. I did ask him about that, and I I ought to ask him about Satan too. What do you think? Is there a real Satan, a real true evil force, as real as people believe God to be? It is an intriguing question, isn't it? And I tend to believe there is that there really is an evil force out there. There really is a Satan. I've always thought so. Why can I get this tape out and not back in again? There. All right. First time caller line. You're on the air.
 
 [01:41:08] Caller 22 (Joe):  
 Hi, Art Bell.

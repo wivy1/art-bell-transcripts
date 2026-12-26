@@ -826,7 +826,13 @@ No, it wouldn't.
 Well, to me it would.
 
 [01:10:20] Richard C. Hoagland:  
-All it would do is prove that somebody had put a goal. I mean, I was in charge of people who are not as sophisticated as you are. We would have believed it, James. I was in charge of simulations at CBS. We actually made Earth models. We photographed them on TV above models of the lunar landscape as part of our simulations.
+All it would do is prove that somebody had put a goal. I mean, I was in charge of simulations at CBS.
+
+[01:10:25] James Collier:  
+Well, to us people who are not as sophisticated as you are, we would have believed it.
+
+[01:10:29] Richard C. Hoagland:  
+James, I was in charge of simulations at CBS. We actually made Earth models. We photographed them on TV above models of the lunar landscape as part of our simulations.
 
 [01:10:39] James Collier:  
 And did you have a lunar lander in the CBS studio in New York?

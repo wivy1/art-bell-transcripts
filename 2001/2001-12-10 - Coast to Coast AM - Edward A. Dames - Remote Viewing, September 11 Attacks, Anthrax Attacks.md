@@ -704,7 +704,7 @@ Okay. So that data produced information about a single individual working alone,
 Well, people just want to know: was it Al Qaeda? You know, the same people.
 
 [01:35:29] Edward A. Dames:  
-Yes, yes, and it didn't take us long to realize we were dealing with a domestic terrorist, another Timothy McVeigh type who has an axe to grind and is an American. There's not no connection with a terrorist group.
+Yes, yes, and it didn't take us long to realize we were dealing with a domestic terrorist, another Timothy McVeigh type who has an axe to grind and is an American. There's not- no connection with a terrorist group.
 
 [01:35:43] Art Bell:  
 Wow.
@@ -1241,7 +1241,7 @@ Mark of the Beast was an interesting remote viewing topic. All of the topics in 
 Huh. But I guess I don't understand. If it's an AIDS vaccine, why would it even conceptually be thought of as the mark of the beast? An AIDS vaccine would be a good thing, right?
 
 [02:42:24] Edward A. Dames:  
-I don't want to get into it because it's it is such a controversial thing. Are it deals.
+I don't want to get into it because it's it is such a controversial thing, Art. It deals-
 
 [02:42:29] Art Bell:  
 Are you saying it's going to be an AIDS vaccine gone wrong? Is that where you're going?

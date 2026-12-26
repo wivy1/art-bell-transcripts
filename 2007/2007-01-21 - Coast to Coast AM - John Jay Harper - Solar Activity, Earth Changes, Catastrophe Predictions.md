@@ -1262,7 +1262,13 @@ Yeah, aren't you going to take more fuel to reach them?
 Sure. Yeah, absolutely. We might be talking, you know, a few years down the road, but I think it's important that we bring this to the forefront of consciousness. And you know, I think the way we deal with this is we present the facts, we talk about it, we get this out of our system, and maybe just by shifting our consciousness and being aware of this, it will not happen. That really is something that I'm hoping that I think we really can bring this out of the closet, talk a little bit about it, and maybe even do some of these Art Bell experiments where we just consciously decide this is not going to happen.
 
 [02:33:14] Caller 22 (Bob):  
-Right. Right. And the other thing on the taking of the antibiotics are we running a chance with the antibiotics of creating drug resistant?
+Right.
+
+[02:33:14] Art Bell:  
+All right, well-
+
+[02:33:14] Caller 22 (Bob):  
+And the other thing on the taking of the antibiotics, aren't we running a chance with the antibiotics of creating drug resistant?
 
 [02:33:25] John Jay Harper:  
 Yeah, I don't advocate that. I have not taken an antibiotic in decades, and I would certainly if I had a catastrophic infection. But you know, for viral, that's not going to work.

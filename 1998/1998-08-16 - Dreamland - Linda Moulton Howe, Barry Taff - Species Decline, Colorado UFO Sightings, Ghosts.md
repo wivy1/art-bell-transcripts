@@ -1154,7 +1154,13 @@ It's not that uncommon, actually. I've heard many stories over the years of peop
 This is a question that I frequently ask people like yourself. Do you anticipate, doctor, that number one during our lifetimes, this question about life after death will be settled? Do you think that's possible?
 
 [02:11:40] Barry Taff:  
-No, unquestionably not. No, I think it's going to be. And I'll tell you that I wouldn't be surprised that if there are breakthroughs in this area, which is you know problematic at best, but if there were real breakthroughs, that information would probably be withheld or disseminated over a long period of time because it would be very shocking to a lot of people. One way or the other, it's the same thing. Regarding if, let's say, the whole catalog is regarding the UFO phenomena was dumped in you know people's laps. I think it would be extremely destabilizing.
+No, unquestionably not. No.
+
+[02:11:41] Art Bell:  
+Not.
+
+[02:11:42] Barry Taff:  
+I think it's going to be. And I'll tell you that I would be surprised that if there are breakthroughs in this area, which is you know problematic at best, but if there were real breakthroughs, that information would probably be withheld or disseminated over a long period of time because it would be very shocking to a lot of people. One way or the other, it's the same thing. Regarding if, let's say, the whole catalog is regarding the UFO phenomena was dumped in you know people's laps. I think it would be extremely destabilizing.
 
 [02:12:11] Art Bell:  
 Destabilize culture. Mm-hmm. I do too.

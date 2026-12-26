@@ -350,7 +350,7 @@ Huh. If you had to hazard a guess with regard to all these cattle mutilations, w
 I don't know. It has- it's- it has to do with genetic experimentation. Those particular parts of the body, I think they use it, hormones, secretions, that kind of thing, for whatever their experiments are.
 
 [00:33:07] Art Bell:  
-Well, there are people who suggest that it's our own government. You know that our government is somehow doing it, but it wouldn't make sense to me that our government would feel a need or would even have a need to raid anybody's a cattle farm.
+Well, there are people who suggest that it's our own government. You know that our government is somehow doing it, but it wouldn't make sense to me that our government wouldn't feel a need or would even have a need to raid anybody's a cattle farm.
 
 [00:33:22] John Lear:  
 Well, certainly, if it was our own government, they would do it a little bit more discreetly. There's no question in my mind that we do some of that, but the major portion of it is done by someone else.
@@ -1405,7 +1405,7 @@ Well, maybe maybe that was the sighting that saved John Lear's marriage.
 It definitely was the sighting that saved my marriage.
 
 [01:50:20] Art Bell:  
-I really can't understand that, John. And you know where I live out here, and you know what I'm close to.
+I really can understand that, John. And you know where I live out here, and you know what I'm close to.
 
 [01:50:27] John Lear:  
 Yeah.

@@ -322,10 +322,10 @@ All right, listen. We're running out of time. I want to ask you about something 
 That that's been talked about. I don't give it much hope because I think what's important here is people need to be able to hear it.
 
 [00:19:03] Art Bell:  
-Well, it's true, but I mean,
+Well, it's true, but I mean, also-
 
 [00:19:05] Rodger Skinner:  
-Also people aren't going to buy radio. The manufacturers aren't going to make special radios.
+People aren't going to buy radio. The manufacturers aren't going to make special radios.
 
 [00:19:10] Art Bell:  
 Well, they would if there was enough there and enough interest. They would.

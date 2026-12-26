@@ -2696,10 +2696,10 @@ Really?
 Really.
 
 [02:43:01] Art Bell:  
-I'm always embarrassed. I mean, I offer them, and they say, "Hey, I meant a real cigarette." Well,
+I'm always embarrassed. I mean, I offer them, and they say, "Hey, I meant a real cigarette."
 
 [02:43:06] Caller 24 (Josh):  
-Those aren't real cigarettes; they're manly cigarettes.
+Well, those are real cigarettes; they're manly cigarettes.
 
 [02:43:10] Art Bell:  
 No, I'm talking about my Carltons.

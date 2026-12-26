@@ -530,7 +530,7 @@ Well, Art, it happened in June before the outbreak. I had a chance meeting of an
 Did he tell, did he tell you specifically what scared him enough to leave?
 
 [00:57:56] Patty Doyle:  
-Yes, he did. He said mentioned the pathogens that they had, and it it just was very. It was a young man; his wife was expecting, and he was definitely afraid of bringing something home. He didn't mention anthrax. He saw a movie to get the position at Long Island. They didn't do a background check for the you know for the most part, who he was didn't matter. They offered him a good scale of pay, and they showed him a movie what to do should an accident take place, and he just didn't feel the place was all that safe.
+Yes, he did. He said mentioned the pathogens that they had, and it it just was very. It was a young man; his wife was expecting, and he was definitely afraid of bringing something home. He did mention anthrax. He saw a movie to get the position at Plum Island. They didn't do a background check for the you know for the most part, who he was didn't matter. They offered him a good scale of pay, and they showed him a movie what to do should an accident take place, and he just didn't feel the place was all that safe.
 
 [00:58:37] Art Bell:  
 No, William mentioned earlier in the show that they are bio level containment five. That's

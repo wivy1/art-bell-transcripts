@@ -3207,7 +3207,7 @@ Hey, Rittmeister Gerhard, Oakland, California.
 Yes, Hype Meister.
 
 [02:49:56] Caller 55 (Rittmeister Gerhard):  
-I recognize what this last guy was saying. As a pot smoker myself, but not ever a tobacco smoker, I can't attest to the fact that your aim improves considerably after a couple of tokes. You know, I don't know what it does after tobacco, but that guy had a good point, and I think that you know smokers' rights people, no matter what they smoke, we can all sort of join hands and march arm in arm down the street to defeat the fascist police state. Well, you know, remember fascists are leftists to defeat the fascist police state. And hey, I'm also not surprised that this might have something to do with a religion, i.e., the Mormons.
+I recognize what this last guy was saying. As a pot smoker myself, but not ever a tobacco smoker, I can attest to the fact that your aim improves considerably after a couple of tokes. You know, I don't know what it does after tobacco, but that guy had a good point, and I think that you know smokers' rights people, no matter what they smoke, we can all sort of join hands and march arm in arm down the street to defeat the fascist police state. Well, you know, remember fascists are leftists to defeat the fascist police state. And hey, I'm also not surprised that this might have something to do with a religion, i.e., the Mormons.
 
 [02:50:47] Art Bell:  
 Think so?

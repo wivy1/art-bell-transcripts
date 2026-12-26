@@ -783,7 +783,7 @@ What they want? But they are. They're saying they're their own sovereign nation.
 Let me let me read you something, Steve. They've asked for a trial at common law. And Article Seven of our Constitution says, "In suits at common law, where the value in controversy shall exceed $20, the right of trial by jury shall be preserved, and no fact tried by a jury shall be otherwise re-examined in any court of the United States than according to the rules of common law."
 
 [01:06:39] Caller 9 (Steve):  
-All right. Well, then why are these guys willing to come out and have their day in court?
+All right. Well, then why aren't these guys willing to come out and have their day in court?
 
 [01:06:44] Caller 8 (Bob):  
 Because the courts are not common law courts. I mean, what makes them privileged courts that don't operate under the Constitution? They're contract courts. When you go into

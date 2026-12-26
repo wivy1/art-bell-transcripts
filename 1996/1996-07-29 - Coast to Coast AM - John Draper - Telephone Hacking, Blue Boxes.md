@@ -1408,16 +1408,16 @@ I would have worked for them.
 [01:08:51] Art Bell:  
 Technology. I would have certainly helped them get rid of quite a few of their bugs.
 
-Yeah, but but John, wouldn't you have felt poorly, literally busting your old buddy. No,
+Yeah, but but John, wouldn't you have felt poorly, literally busting your old buddy?
 
 [01:09:03] John Draper:  
-Because I wouldn't focus on busting my friends.
+No, because I wouldn't focus on busting my friends.
 
 [01:09:06] Art Bell:  
-You'd go after the the bad guys. I would
+You'd go after the the bad guys.
 
 [01:09:08] John Draper:  
-Agree to work for them under certain conditions, and the conditions are that maybe I fix their system or help them fix their system. I would go out and snitch on my fellow man. Of course not.
+I would agree to work for them under certain conditions, and the conditions are that maybe I fix their system or help them fix their system. I would go out and snitch on my fellow man. Of course not.
 
 [01:09:21] Art Bell:  
 I see. All right. So you would have just you'd have taken down the quote bad guys end quote.

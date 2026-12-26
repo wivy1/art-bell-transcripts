@@ -425,10 +425,10 @@ For 25 years. The government has concealed evidence of lifelike formation on the
 Precisely. So what you're doing is not only making the agency look bad, but you're taking one of your own key consultants and making him look like a fool, because you're saying officially from Disney, this man's a damn liar.
 
 [00:26:47] Art Bell:  
-But why are we saying? That I mean, De Palma, why is he not giving interviews? There are two possibilities. One is that he's not getting his way and he's angry, and that he's not getting the ending that he wants in the movie. That's
+But why are we saying? That I mean, De Palma, why is he not giving interviews? There are two possibilities. One is that he's not getting his way and he's angry, and that he's not getting the ending that he wants in the movie.
 
 [00:27:01] Richard C. Hoagland:  
-True,
+That's true.
 
 [00:27:02] Art Bell:  
 Right? Isn't that possible?

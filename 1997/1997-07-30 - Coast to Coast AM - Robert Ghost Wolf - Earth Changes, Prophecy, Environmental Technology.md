@@ -436,7 +436,7 @@ And goals because they see no vision of the future.
 There was a day in America where we always had something out in front of us. You know, we were we're going to win a war, an important and moral war for the world, and we had a goal. There was a day when we decided, you know, we were going to go to the moon, and it took the better part of a decade, but we did it. Now we don't set goals like that anymore. The biggest goal most Americans seem to have is to get to Friday or Saturday. Yeah, you know, the end of the week, so they can sit down in front of the TV and do whatever they're going to do.
 
 [01:20:28] Robert Ghost Wolf:  
-Would it be great to create a goal where people actually flourished in peace? Wouldn't that be an incredible goal?
+Wouldn't it be great to create a goal where people actually flourished in peace? Wouldn't that be an incredible goal?
 
 [01:20:39] Art Bell:  
 Yeah, that that would be.

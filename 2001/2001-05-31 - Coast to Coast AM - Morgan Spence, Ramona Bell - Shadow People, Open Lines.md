@@ -1277,7 +1277,7 @@ There's really nothing quite like it. Do an all-night radio show, and try to kee
 Once again, my guest, Dr. Morgan Spence. Dr. Spence, welcome back. I want to lead you. Here's what I want to do in this half hour. I want to lead you away from the shadow beings for another subject briefly, and then at the top of the hour, if you're able to stick around, I'd like to take some calls.
 
 [01:53:11] Morgan Spence:  
-I was going to ask you if we can stay on longer. I don't want to end this anytime soon, if possible.
+I was going to ask you if we can't stay on longer. I don't want to end this anytime soon, if possible.
 
 [01:53:17] Art Bell:  
 It's possible. All right, here we go. I want to talk to you. You mentioned it earlier, and I said we would come back to it. Another thing that we've really been heavily thinking about and considering on this program are, I guess, you could say, time disturbances. In other words, there will eventually be time travel. I think most people believe that. If there will, then there are time travelers, and if there are time travelers, then if they're able to physically manifest in any way in time, they could change things. And you mentioned that you sort of sat up straight when we started talking about people with memories of the way things may have been, in other words, people have these memories of things that don't appear to have turned out the way they are in our present timeline. Kind of vague memories, but nagging, strong memories when they hear somebody else say it, like Nelson Mandela died in jail, did not become free and come to lead South Africa, and all the rest of that. That it happened a whole different way, and that might be the way it is if somebody's tampering with time.

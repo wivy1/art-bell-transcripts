@@ -602,7 +602,7 @@ I've only seen this three times. Once in the Indian Ocean for a very short perio
 Are there any photographs on your website of this? What we're discussing right now in the Atlantic.
 
 [01:02:40] Stan Deyo:  
-There are at the moment. I've been waiting to get today's report in because I want to put that on the end of the movie. I'm going to actually put up an animation of that spot over the last month and show people. You can see how it was dancing around, or like the heat was dancing around this cold spot and disappearing into it. So I'll put that up. It'll probably be tomorrow before it goes out because I just got the data today.
+There aren't at the moment. I've been waiting to get today's report in because I want to put that on the end of the movie. I'm going to actually put up an animation of that spot over the last month and show people. You can see how it was dancing around, or like the heat was dancing around this cold spot and disappearing into it. So I'll put that up. It'll probably be tomorrow before it goes out because I just got the data today.
 
 [01:03:05] Art Bell:  
 All right,
