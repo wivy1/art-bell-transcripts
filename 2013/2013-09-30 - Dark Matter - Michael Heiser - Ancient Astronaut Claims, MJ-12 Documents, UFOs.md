@@ -188,19 +188,13 @@ What do you think most people say? In my case, Mike, I had a sighting, right? A 
 Right now, if I saw and you're referring to the triangle, I remember you know you talking about that on the air at length. If I saw one of those, I would. My first thought would be either let's get in the house, or boy, that's really cool. But I've read in this sort of technology, especially the slow-moving ones, is really on the board on on in patents. I mean, I actually blog about this stuff you know with some frequency. Back into the twenties and thirties. In other words, you could have seen a dirigible or a dirigible married to nuclear power. It's harder to talk dirigible when they make you know when they go real fast and make turns and all this sort of thing. What I'm getting to is you think extraterrestrial because of it because it's an unfamiliar technology, and it seems like the technology is something that you know because we haven't experienced. The assumption is that it's not ours or that we couldn't do it. I've actually become more convinced that the technology is a dead end. Again, there the Germans were were making you know craft triangular craft in the forties. They had passed you know all the tests.
 
 [00:39:50] Art Bell:  
-When
+When... What do you mean? What do you mean?
 
 [00:39:50] Michael Heiser:  
-What do you mean? What do you mean? Had nuclear power
+You know, testing... They had nuclear power as a whole thing.
 
 [00:39:53] Art Bell:  
-As a
-
-[00:39:53] Michael Heiser:  
-Whole.
-
-[00:39:53] Art Bell:  
-Mike, what do you mean? It was a day. It's a dead end. Explain that, please.
+Yes. Mike, what do you mean it was a de- it's a dead end? Explain that, please.
 
 [00:39:57] Michael Heiser:  
 I don't think it's gonna. I don't think it's the question to ask. In other words, I don't think it's the thing that will tilt the question one way or the other. To me, the tougher issue is biologicals. Okay, you know the claims of bodies and whatnot. So for me, that's what I would have to have. I would have to have. Let's say that you know we have these pictures or there's some other you know real clear biological evidence. Okay, well that answers question one. Question two is actually a little different, and that involves visitations and then individual sightings, and then you know you sort of have to go from point one to these other points. But for me, the fundamental question of you know are there extraterrestrials, intelligent extraterrestrials out there? I would need a biological entity, because there's so much that you can you know look at and dig out, and people have that have just devoted their life to tracing these exotic technologies. Like even in the majestic documents, there there are majestic documents that actually have the elements in the quote unquote power plant of the craft that you can find were used in technology during World War II to produce.
@@ -398,7 +392,7 @@ I got one of these today, let's use this. Here's a good teaching point here. Thi
 No, it's not unreasonable. But again, when people look at you, they-they
 
 [01:20:49] Michael Heiser:  
-Get irritated.
+They get irritated.
 
 [01:20:50] Art Bell:  
 Well, perhaps a little.

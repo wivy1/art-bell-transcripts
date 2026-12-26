@@ -2555,13 +2555,13 @@ Yes. And they've been years apart, and they're like life reviews of the future, 
 No, I have not heard of that. But what I would suggest you do is to keep a pad by the bed and write down your dreams, date them if you can, and then look back at them six months later and see what's happened, or even a year later.
 
 [02:37:26] Art Bell:  
-That's interesting. That's it's almost like that other lady we're hearing about people that are having these the
+That's interesting. That's it's almost like that other lady we're hearing about people that are having these-
 
 [02:37:32] James Van Praagh:  
-Future.
+The future.
 
 [02:37:32] Art Bell:  
-Yeah, these and that's very interesting. West of the Rockies, you're on the air with James Van Praagh. Hello, hello, going once.
+Yeah, these- that's very interesting. West of the Rockies, you're on the air with James Van Praagh. Hello, hello, going once.
 
 [02:37:42] Caller 10:  
 West of the Rockies.

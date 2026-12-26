@@ -532,10 +532,10 @@ Well, yeah, or it would cause some sort of an explosion as it sucked matter into
 Yikes!
 
 [01:02:04] Richard Berendzen:  
-And maybe we haven't been looking long enough, or maybe the effects are too small for us to detect. But so
+And maybe we haven't been looking long enough, or maybe the effects are too small for us to detect. But so far, no evidence.
 
-[01:02:08] Art Bell:  
-Far, no evidence. Nothing to look forward to, though.
+[01:02:10] Art Bell:  
+Nothing to look forward to, though.
 
 [01:02:12] Richard Berendzen:  
 No, not really. There are a lot of bizarre objects out there. You know, we were talking about black holes earlier. The notch before a black hole, of course, is a neutron star or a pulsar.
@@ -1043,10 +1043,10 @@ Yes,
 We consume huge amounts of water, and water weighs 64 pounds per cubic foot. So that's an awful lot of weight to lift there.
 
 [01:43:50] Art Bell:  
-Yes, it
+Yes, it is.
 
 [01:43:50] Richard Berendzen:  
-Is. On the other hand, if we can extract hydrogen and we can extract oxygen out of the lunar regolith, out of the lunar soil, we could combine the two and make our own water out of the lunar material. So that I think we will do, and I think we will build encased in capsules which will produce our own atmosphere, so the astronauts can walk around without wearing spacesuits. That is a modified form of terraforming in terms of rebuilding the whole place to somehow look like Earth. I don't know.
+On the other hand, if we can extract hydrogen and we can extract oxygen out of the lunar regolith, out of the lunar soil, we could combine the two and make our own water out of the lunar material. So that I think we will do, and I think we will build encased in capsules which will produce our own atmosphere, so the astronauts can walk around without wearing spacesuits. That is a modified form of terraforming in terms of rebuilding the whole place to somehow look like Earth. I don't know.
 
 [01:44:20] Art Bell:  
 Wouldn't glass be? I say again, glass be a natural building material in such a place.
@@ -1082,13 +1082,7 @@ By the way, surprise of the detection of X-rays being emitted by Hyakutake?
 Absolutely, I mean nobody expected anything like that, and moreover, you know this is a very bizarre comet. Its its chemistry is now suggesting to us that either it's of a class of comets that we know virtually nothing about, or even more interesting, it's maybe not a part of our solar system. Maybe this is a comet that got captured by our solar system and was not originally a part of our own.
 
 [01:48:53] Art Bell:  
-What
-
-[01:48:53] Caller 5 (Jerry):  
-About
-
-[01:48:54] Art Bell:  
-The comet yet to come? I think in about a year, less than a year, a comet Hale-Bopp.
+What about the comet yet to come? I think in about a year, less than a year, a comet Hale-Bopp.
 
 [01:49:00] Richard Berendzen:  
 Actually, it's up there right now. It's difficult to see, but it can be seen, and I know you are quite a computer buff. There is a homepage for Hale-Bopp, and also the Sky and Telescope magazine has a homepage, and you can obtain the coordinates for it. And so anyone who's listening, who's an amateur astronomer and would like to take a look, you can find it. It is about seventh magnitude, which means that it is too difficult to be you can't see with your naked eye, but you can see it easily with a pair of binoculars. It is best seen, however, in about six or eight months. It'll be a delight, I think, by January or February of next year. And the current estimates are that it's going to totally outshine Hyakutake, which was pretty spectacular.
@@ -1417,10 +1411,10 @@ That's right. But in your best estimation, the evidence leans heavily, heavily, 
 Well, more than heavily. When you look at all the testimony, and people are attacking now the Air Force. Would you believe that one of the Air Force guys who wrote that was involved in that? It's $52 if you want the report. Incidentally, GPO has to make a buck or two.
 
 [02:15:33] Art Bell:  
-Sure. It's
+Sure.
 
 [02:15:34] Stanton Friedman:  
-About 1,000 pages. It's the Roswell report: Truth versus fiction in the New Mexico desert. Unfortunately, the Air Force provides the fiction.
+It's about 1,000 pages. It's the Roswell report: Truth versus fiction in the New Mexico desert. Unfortunately, the Air Force provides the fiction.
 
 [02:15:44] Art Bell:  
 All right. On that note, hold tight for a minute, Stan. We'll be right back to you, and I have Roswell-related questions, as you might well imagine, coming up next.
@@ -1555,13 +1549,19 @@ That's right, and I don't know whether you know who the guy is. We don't say, of
 No.
 
 [02:31:45] Art Bell:  
-Who it is? But he's a
+Who it is. But-
 
 [02:31:47] Stanton Friedman:  
-Biologist, isn't he?
+He's a biologist, isn't he?
 
 [02:31:48] Art Bell:  
-And he's a very well thought of and qualified. I don't want to say any more than that.
+And he's a very well thought of and, and qualified-
+
+[02:31:52] Stanton Friedman:  
+Yeah.
+
+[02:31:52] Art Bell:  
+I, I don't, I don't want to say any more than that.
 
 [02:31:54] Stanton Friedman:  
 Yeah.
@@ -1603,25 +1603,31 @@ All right.
 Source, if you're out there, give Art a hand here, please.
 
 [02:35:10] Art Bell:  
-Yes, we're up against a real wall here, and we've got interesting anomalous stuff, and you could help us with the source. Now we know you've got a military career, and I'm not sure what to say about that, Stan. Can we
+Yes, we're up against a real wall here, and we've got interesting anomalous stuff, and you could help us with the source. Now we know you've got a military career, and I'm not sure what to say about that, Stan, because-
 
 [02:35:24] Stanton Friedman:  
-Guarantee that source that his name will not be made public or his grandfather's?
+Can we guarantee that source that his name will not be made public or his grandfather's?
 
 [02:35:30] Art Bell:  
 Of course, yes, we can do that. I can do that.
 
 [02:35:33] Stanton Friedman:  
-Okay, because one thing that scares people, of course, they'd be reluctant to come forward if they think, Oh, crips, I'm going to have every ufologist in the world beating the past of my
+Okay, because one thing that scares people
+
+[02:35:36] Art Bell:  
+Of course it's-
+
+[02:35:37] Stanton Friedman:  
+Is they may be reluctant to come forward if they think, "Oh, cripes, I'm going to have every ufologist in the world beating a path to my door."
 
 [02:35:43] Art Bell:  
-Door. Well, worse than that, he could lose a military career.
+Well, worse than that, he could lose a military career.
 
 [02:35:45] Stanton Friedman:  
-Yeah, minor detail, no pension, all that sort of thing. No
+Yeah, minor detail, no pension, all that sort of thing. No job.
 
 [02:35:49] Art Bell:  
-Job. So yes, we will make that guarantee. We certainly will, and I guess we'll finish up this hour. Now we've got a fascinating thing coming up next hour on Brazil, folks. So don't go away. But we'll finish up this hour, Stan. Do you know of anybody right now who has artifacts that are being tested that look as promising or interesting as what we have now.
+That's right. So yes, we will make that guarantee. We certainly will, and I guess we'll finish up this hour. Now we've got a fascinating thing coming up next hour on Brazil, folks. So don't go away. But we'll finish up this hour, Stan. Do you know of anybody right now who has artifacts that are being tested that look as promising or interesting as what we have now.
 
 [02:36:11] Stanton Friedman:  
 Not that I know of. Absence of evidence is not evidence for absence, but I don't know of any, and the Roswell Museum people normally normally tell me about such things. So no, the answer is no.
@@ -1762,10 +1768,10 @@ Right.
 So you could have an alert system, and we undoubtedly have a reward system. Anybody around the planet, hey, if something comes down, ours, theirs, anybody. Remember, you got to recover your own too, because you don't want the other guy to recover it.
 
 [02:48:00] Art Bell:  
-I'm sure we have such a thing, of course, and so we've got it with Brazil, I would imagine. In this
+I'm sure we have such a thing, of course, and so we've got it with Brazil, I would imagine. It's-
 
 [02:48:06] Stanton Friedman:  
-Country,
+It's... big country.
 
 [02:48:06] Art Bell:  
 Sure, if something comes down in Brazil, the following offer stands.

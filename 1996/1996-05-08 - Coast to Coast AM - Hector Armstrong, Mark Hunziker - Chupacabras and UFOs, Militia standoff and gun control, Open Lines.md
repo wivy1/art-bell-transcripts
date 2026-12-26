@@ -1727,19 +1727,25 @@ Hi, Art. This is Ben from Seattle.
 Hello, Ben.
 
 [01:55:03] Caller 23 (Ben):  
-I've just got a quick question. I'm curious. The guest you had on earlier, Tito
+I've just got a quick question. I'm curious. The guest you had on earlier,
+
+[01:55:08] Art Bell:  
+Yes.
+
+[01:55:08] Caller 23 (Ben):  
+Tito-
 
 [01:55:09] Art Bell:  
 Armstrong.
 
 [01:55:10] Caller 23 (Ben):  
-Right, Armstrong. He mentioned that there were some hit songs in Puerto Rico.
+Right, Armstrong. He mentioned that there were some hit songs in Puerto Rico
 
 [01:55:15] Art Bell:  
-That well, as a matter of
+That- well, as a matter of-
 
-[01:55:17] Caller 23 (Ben):  
-Chupacabra.
+[01:55:16] Caller 23 (Ben):  
+About Chupacabra?
 
 [01:55:17] Art Bell:  
 As a matter of fact, if you go to his web page, I believe you can download one of them.

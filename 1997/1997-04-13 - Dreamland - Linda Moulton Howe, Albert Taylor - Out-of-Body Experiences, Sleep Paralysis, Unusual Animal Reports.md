@@ -83,13 +83,13 @@ Three months after the August 29th missile report, now we're at Saturday, Novemb
 All right, it's worth noting here there are two different kind of missiles that we're talking about. One is one that might be fired from say Wallops Island, right, and that would be a missile intended to do whatever military function or weather function or who knows what,
 
 [00:17:24] Linda Moulton Howe:  
-And should be going eastward
+And should be going east, Art,
 
-[00:17:26] Art Bell:  
-Over
+[00:17:25] Art Bell:  
+But-
 
 [00:17:26] Linda Moulton Howe:  
-The Atlantic.
+Over the Atlantic.
 
 [00:17:26] Art Bell:  
 Now, also at any rate, Linda, it would not be a missile designed to bring down anything. In other words, to seek out by radar or heat sinking or whatever method missiles use to actually go and hit an airplane, it would be fired for some other purpose with a trajectory and wouldn't have sensory sensing stuff on board to actually go and seek out and hit an airplane. Correct.
@@ -346,10 +346,10 @@ In order to see an entity, do you see an entity in that same
 Oh yeah
 
 [00:46:38] Art Bell:  
-Physical world? Well, okay. How do you define the difference between seeing an entity and a person? Just you know, a
+Physical world? Well, okay. How do you define the difference between seeing an entity and a person? Just, you know-
 
 [00:46:45] Albert Taylor:  
-Real person.
+A real person?
 
 [00:46:46] Art Bell:  
 Well, yeah. I mean, if you can see a house, then I presume you can see a person.
@@ -358,10 +358,10 @@ Well, yeah. I mean, if you can see a house, then I presume you can see a person.
 Oh yeah, definitely. You can see people. You can see their bodies. That should say.
 
 [00:46:52] Art Bell:  
-You can see their bodies.
+You can see their bodies. Well, then-
 
 [00:46:53] Albert Taylor:  
-Well, then definitely see their bodies.
+Definitely see their bodies.
 
 [00:46:55] Art Bell:  
 Okay, so how do you know the difference between a person's body and a physical entity?
@@ -433,16 +433,22 @@ Yes. Aha!
 Aha!
 
 [00:50:51] Albert Taylor:  
-Aha! But it was self-created, and this is what's interesting. All right, that's a great question, and a lot of people aren't quite aware of this, and I try to describe it as best I could. As as all of a sudden, when you leave the body and you go onto, if you want to call it the astral plane or lower, a lower plane of vibration, whatever, when you're in that state, what you don't know is that it's like instantly becoming a genie, you know, a magic like Aladdin's lamp, and without knowing it. So anything you imagine and wonder or ask for or want to see or even a fearful thought will materialize instantly. So in other
+Aha! But it was self-created, and this is what's interesting. All right, that's a great question, and a lot of people aren't quite aware of this, and I try to describe it as best I could. As as all of a sudden, when you leave the body and you go onto, if you want to call it the astral plane or lower, a lower plane of vibration, whatever, when you're in that state, what you don't know is that it's like instantly becoming a genie, you know, a magic like Aladdin's lamp, and without knowing it. So anything you imagine and wonder or ask for or want to see or even a fearful thought
+
+[00:51:27] Art Bell:  
+Ah.
+
+[00:51:27] Albert Taylor:  
+Will materialize instantly, because you create it.
 
 [00:51:29] Art Bell:  
-Words, this comes under the category of be careful what you wish for.
+So in other words, this comes under the category of be careful what you wish for.
 
 [00:51:33] Albert Taylor:  
-Exactly,
+Exactly, exactly.
 
 [00:51:33] Art Bell:  
-Exactly. Albert, hold on. We're at the top of the hour. My guest is Albert Taylor. His book is Soul Traveler. It is literally an instruction manual, if you will, on how to go beyond your physical body when you sleep from an area near Dreamland. This is Dreamland.
+All right. Albert, hold on. We're at the top of the hour. My guest is Albert Taylor. His book is Soul Traveler. It is literally an instruction manual, if you will, on how to go beyond your physical body when you sleep from an area near Dreamland. This is Dreamland.
 
 [00:52:08] Luke Burbank:  
 It's seven fifty-eight. I'm Luke Burbank. KOMO News One Thousand. 35 people were evacuated from a boarding house on Lower Queen Anne today. Residents of the New Pacific Hotel had to leave because of a high concentration of carbon monoxide throughout the building. Fortunately, there are no reports of injuries or illness. A 16-month-old girl continues to fight for her life in Tacoma. She nearly drowned yesterday at her family's home in Carbonado. Her mom says she was only out of sight for about six minutes. The woman found her daughter floating face down in a man-made pond in the backyard. The girl is in intensive care at Mary Bridge Children's Hospital. A hiker who fell into the Snoqualmie River near North Bend on Friday continues to improve. The 24-year-old man fell about 20 feet from a cliff above the water. His hiking partner pulled him out of the water. Fortunately, he had a cellular phone and was able to call for help. The hiker has improved to satisfactory condition. Tacoma police still aren't saying much about the man they arrested for murdering a 12-year-old babysitter last summer. Authorities say the man was a person of interest in the case from the beginning, but that they didn't have enough evidence to arrest him until late last week. A team of officers arrested him Friday as he visited an apartment complex just a few blocks from the complex where Cassandra Wernley was found stabbed to death last August, 13-month-old boy is still missing today after he was kidnapped by five men who also stabbed his father and two other relatives. The boy was taken Saturday afternoon from an apartment complex in Pasco. The assailants reportedly told the victim they would call later and demand a $50,000 ransom. Here's your traffic with floating bridges. First, things are doing pretty good actually right now on your bridges, 520 and I-90, no problems. To report, the KOMO Weather Center on Cougar Mountain is forecasting clouds overnight. Tomorrow, increasing clouds by afternoon with a chance of showers. I'm Luke Burbank, KOMO News 1000.
@@ -508,10 +514,10 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 My guest is Albert Taylor, and he is author of a fascinating book called Soul Traveler. It is literally an instruction guide on how you can leave your body at night when you sleep and travel for real, not a dream, but in another plane. It begins with your body becoming paralyzed, which is terrifying, and then if you somehow learn to let go, the fun begins, and you travel first class. Believe me. So we'll get back to Albert Taylor in a moment. Alan Greenspan, the man who coined the five hundred point phrase irrational exuberance. I call it the five hundred point phrase because since uttering that, the market has fallen five hundred points. Now, Alan Greenspan is chairman of the Federal Reserve. Federal Reserve is very mystical organization that controls our money, the supply of it, interest rates, and with statements like irrational exuberance, even the stock market. You might want to know more about the Federal Reserve. By the way, it is not federal; it's private. But that is only the beginning of the story. If you really want to know about the Fed, call my sponsor, North American Trading, and without any obligation, they will send you the story of the Fed. Pretty cool, huh? The number is 1-800-359-4255. They sell gold, but I think their thinking is wise indeed. It's simply to let you really know what's going on out there, and when you do, you will come to their product product on natural. It's 1-800-359-4255, and it is free. Now, absolutely fresh flowers. A flower farm in Southern California. All they do is grow miniature carnations. Oh my! When you buy from them, you get the best deal in America, because you're buying wholesale, direct to the American public. And so the size of the shipment of flowers is absolutely astronomical. It comes in a giant triangular box, and inside, with all these miniature carnations, she will find a card from you with your message and your name at the bottom. It's very personal, very emotional, and you can't go wrong. Trust me. 24 hours a day, the number is 1-800-562-6438. That's 1-800-562-6438. Absolutely fresh flowers. All right, Albert Taylor, back on the air again. Albert, I've got something I want to read to you. All right, and see if it clicks. Art and Albert, ancient Hebrew made a distinction between the soul and the spirit. The soul is the force that makes your body live and function. The spirit is who you are yourself. Understanding there is a difference allows you to understand how it works. If these two energy sources are out of sync, there's a kind of buzzing sound. Art in radio terms, your BFO is not properly tuned. Some people report hearing a rushing sound and a pop now and then during a day when they are sick. I know before other symptoms that I've got the flu because my body and my spirit are out of tune with each other, and I hear a kind of a rush or pop every few minutes. I know that day I can have a separation easily. Does that sound right?
 
 [01:05:40] Albert Taylor:  
-Well, yeah. The buzzing sound is definitely part of what I have experienced while leaving the body and while out of body. Now the difference between the spirit and the soul, I don't know. I guess that's up to the individual because you could say the spirit leaves the body. I mean, to me, you know, and the only reason I pick soul is because that seems to be something that's universal. So whether you say now, it's just a
+Well, yeah. The buzzing sound is definitely part of what I have experienced while leaving the body and while out of body. Now the difference between the spirit and the soul, I don't know. I guess that's up to the individual because you could say the spirit leaves the body. I mean, to me, you know, and the only reason I pick soul is because that seems to be something that's universal. So whether you say... Now,
 
 [01:06:06] Art Bell:  
-Name.
+It's just a name.
 
 [01:06:07] Albert Taylor:  
 Kind of confusing to say the spirit and the soul are out of sync. I think more likely, well, in my case, my soul and my body are out of phase because I think my body is at a lower vibration and my soul is at a higher vibration.
@@ -526,10 +532,22 @@ That will help.
 That it'll help.
 
 [01:06:39] Albert Taylor:  
-But
+But that's, that's not-
 
-[01:06:39] Art Bell:  
-That in effect, in effect, giving yourself a subliminal suggestion. All right. All right. Check out this facts.
+[01:06:40] Art Bell:  
+In effect, in effect, giving yourself a subliminal
+
+[01:06:43] Albert Taylor:  
+Right.
+
+[01:06:43] Art Bell:  
+Suggestion. All right?
+
+[01:06:44] Albert Taylor:  
+Right.
+
+[01:06:44] Art Bell:  
+All right. Check out this fax.
 
 [01:06:46] Albert Taylor:  
 Okay.
@@ -685,10 +703,16 @@ And some people are even more like, I mean, James Van Praagh and a number of oth
 Do you?
 
 [01:16:29] Albert Taylor:  
-No, I don't. So God, in a
+No, I don't.
+
+[01:16:31] Art Bell:  
+So-
+
+[01:16:31] Albert Taylor:  
+Thank God.
 
 [01:16:33] Art Bell:  
-Conscious yeah, really. There are some things I'm not sure you would want to see.
+In a conscious st- yeah, really. There are some things I'm not sure you would want to see.
 
 [01:16:37] Albert Taylor:  
 Not all the time. It took me long enough to get used to it. Out of body.
@@ -697,13 +721,19 @@ Not all the time. It took me long enough to get used to it. Out of body.
 How frequently do you travel out of body now?
 
 [01:16:43] Albert Taylor:  
-About once a week. Once a week? Yeah, about once a week. If and that's without trying. It just happens to me once a week. Now, if I wanted to try it, I'm about my average is about eight out of ten times
+About once a week.
+
+[01:16:45] Art Bell:  
+Once a week?
+
+[01:16:45] Albert Taylor:  
+Yeah. Yeah, about once a week. If and that's without trying. It just happens to me once a week. Now, if I wanted to try it, I'm about my average is about eight out of ten times
 
 [01:16:55] Art Bell:  
-Purposely
+All right.
 
 [01:16:55] Albert Taylor:  
-Trying.
+Purposely trying.
 
 [01:16:56] Art Bell:  
 All right, here's one for you. When I go to sleep, I like really to go to sleep. I mean, goodbye, good night, out of here, slice of death. I don't want to remember anything. As a matter of fact, there's a few times Albert, I've had dreams in which I was so busy that I was when I woke up, I was tired.
@@ -909,10 +939,10 @@ Well, we've been we've aired for the last four months on Continental Cable, and 
 Any idea to whom you're going to syndicate?
 
 [01:35:09] Albert Taylor:  
-I well, I'm looking at the Sci Fi Channel. Sci
+I well, I'm looking at the Sci Fi Channel.
 
 [01:35:12] Art Bell:  
-Fi.
+Sci Fi.
 
 [01:35:12] Albert Taylor:  
 Yeah, because our show seems to fit their type of you know market.
@@ -927,7 +957,13 @@ Hello. How are you?
 I'm fine.
 
 [01:35:25] Caller 1:  
-The comment I had was it wasn't necessarily toward Albert or toward you. I just thought I would throw this out. I've been intrigued by this subject for years, and for most of my life had never had an experience. I've had friends that have done it, and I've kind of looked at it tongue in cheek and thought, yeah, right. About three oh, probably four years ago, I was laying in my bed in that state you two have been talking about, kind of asleep, kind of awake. My wife was in the front room nursing a baby, our baby. Anyway, I suddenly noticed that I was I was I was floating out of my body, and my first thought was, wow, this is cool. I finally done it. At that instant, some force hit me. It was like a linebacker or a train or something, and just slammed me. I flew through two walls into another room and landed on the floor, sitting against the wall. Wow! And as I was sitting there, I kind of looked up and I noticed two very malevolent feeling beings descending from the ceiling.
+The comment I had was it wasn't necessarily toward Albert or toward you. I just thought I would throw this out. I've been intrigued by this subject for years, and for most of my life had never had an experience. I've had friends that have done it, and I've kind of looked at it tongue in cheek and thought, yeah, right. About three oh, probably four years ago, I was laying in my bed in that state you two have been talking about, kind of asleep, kind of awake. My wife was in the front room nursing a baby, our baby. Anyway, I suddenly noticed that I was I was I was floating out of my body, and my first thought was, wow, this is cool. I finally done it. At that instant, some force hit me. It was like a linebacker or a train or something, and just slammed me. I flew through two walls into another room and landed on the floor, sitting against the wall.
+
+[01:36:12] Art Bell:  
+Wow!
+
+[01:36:13] Caller 1:  
+And as I was sitting there, I kind of looked up and I noticed two very malevolent feeling beings descending from the ceiling.
 
 [01:36:20] Albert Taylor:  
 Wow!
@@ -935,41 +971,83 @@ Wow!
 [01:36:20] Caller 1:  
 And as they came down toward me, my vision darkened, and they seized me. And we commenced to have, I guess, a battle over my body. They were trying to get in my body, and it was like they were trying to hold me away from getting back.
 
+[01:36:30] Albert Taylor:  
+Wow!
+
 [01:36:30] Art Bell:  
-Wow! And it was the
+Oh, see.
 
 [01:36:31] Caller 1:  
-Most powerless feeling I've ever had in my life. Wow! It was incredible. I couldn't speak. I couldn't budge. They were just. It felt like each one of them was, you know, probably twenty times stronger than I was. How did you end
+And it was the most powerless feeling I've ever had in my life.
 
-[01:36:45] Art Bell:  
-Up getting back?
+[01:36:34] Albert Taylor:  
+Wow!
+
+[01:36:34] Caller 1:  
+It was incredible. I couldn't speak. I couldn't budge. They were just. It felt like each one of them was, you know, probably twenty times stronger than I was.
+
+[01:36:42] Albert Taylor:  
+Mm-hmm.
+
+[01:36:44] Caller 1:  
+I was-
+
+[01:36:44] Art Bell:  
+How did you end up getting back?
 
 [01:36:46] Caller 1:  
 Well, that's what I was just getting ready to mention. I'm, I tend to be rather religious, so I started saying a prayer. It was more in my mind or in my heart because I couldn't say anything. Nothing happened, and so I said it again. I felt as if any minute I was just going to be destroyed or something, and I said a stronger prayer. And I said, Heavenly Father, please help me. And instantly, I was back in my body.
 
 [01:37:07] Caller 1:  
-And my wife came into the room and she goes, "My gosh, what's wrong?" And she goes, "I heard your body thrashing around or whatever." And for the next day, I was just really weirded out. It felt like I'd been violated. I
+And my wife came into the room and she goes, "My gosh, what's wrong?" And she goes, "I heard your body thrashing around or whatever." And for the next day, I was just really weirded out. It felt like I'd been violated.
+
+[01:37:18] Albert Taylor:  
+Mm-hmm.
 
 [01:37:18] Art Bell:  
-Hear you, forcefully
+I hear you, caller.
 
 [01:37:19] Caller 1:  
-Violated.
+Spiritually violated.
 
 [01:37:20] Art Bell:  
-All right, I very much appreciate that. Now, see there, Albert. I'm not saying that it absolutely is so. Right, but and and
+All right, I very much appreciate that. Now, see there, Albert. I'm not saying that it absolutely is so.
 
-[01:37:30] Albert Taylor:  
-And and
+[01:37:27] Albert Taylor:  
+Right.
+
+[01:37:28] Art Bell:  
+But... and, and
+
+[01:37:29] Albert Taylor:  
+It does happen.
 
 [01:37:30] Art Bell:  
-Look, it may
+And, and look, it may be-
 
 [01:37:31] Albert Taylor:  
-Be
+Does happen.
 
 [01:37:31] Art Bell:  
-It may be fair to say Albert that, you know he was a religious man, so he prayed. It may be that the prayer, that you as an individual, not religious, could accomplish the same thing with your will, that he accomplished with prayer. So that doesn't document that it's either one realm or the other for me. Right. But but I understand why what he did worked.
+It, it may be fair to say, Albert that, you know he was a religious man,
+
+[01:37:37] Albert Taylor:  
+Mm-hmm.
+
+[01:37:38] Art Bell:  
+So he prayed. It may be that the prayer, that you as an individual, not religious, could accomplish the same thing with your will, that he accomplished with prayer.
+
+[01:37:53] Albert Taylor:  
+Mm-hmm.
+
+[01:37:54] Art Bell:  
+So that doesn't document that it's either one realm or the other for me.
+
+[01:37:57] Albert Taylor:  
+Right.
+
+[01:37:57] Art Bell:  
+But but I understand why what he did worked.
 
 [01:38:00] Albert Taylor:  
 Right. Right. Well, prayer is important. I mean, I'm not going to say it is not. It is it is very important. And when you pray, you pray for assistance, and usually the assistance comes from your higher self. I'm not talking about guides, but there is a higher self. Robert Monroe, in his book, he also talked about having a struggle with some type of entities. Now, I gotta say this. Excuse me. I gotta say this part. When you go into the astral plane, it's like going into the ocean and expecting not to see fish. There are spirits there. That is where they are. When you when you leave the body, or and when you die, you don't lose a lot of the personality that you have today. So I'm not saying you retain it all, but so it is possible to encounter some entities that are going to play games with you, or are going to try to challenge you. But no matter what you do, even if you do nothing at all, you still will return to the body, almost like an instant automatic recall. Now, if you're having a tough time, prayer does help.
@@ -1079,19 +1157,19 @@ Mm-hmm. Now your guides are going to be communicating with you the whole time, e
 Is there any sort of technique that you do to become more aware of that?
 
 [01:43:34] Albert Taylor:  
-Ah, yes, yes. In my book, in chapter fourteen, that's your question. I have this technique I call the interrupted sleep technique, IST for short. And what that is is that you go to bed about ten o'clock at night, sleep for till about. You set the alarm to wake up about one thirty, maybe two o'clock in the morning. You get up out of the bed, stay up for two or three hours, listen to our bell, then go back to sleep. And then when you go back to sleep, perform your relaxation routine where you would visualize each one of your muscles relaxing. Now what happens is, see, you've interrupted the sleep pattern of the body. The body still requires about four more hours sleep, so it will quickly go back into the dream state. But you won't slip back into that subconscious level that you were in the beginning of the sleep pattern. By
+Ah, yes, yes. In my book, in chapter fourteen, that's your question. I have this technique I call the interrupted sleep technique, IST for short. And what that is is that you go to bed about ten o'clock at night, sleep for till about. You set the alarm to wake up about one thirty, maybe two o'clock in the morning. You get up out of the bed, stay up for two or three hours, listen to Art Bell, then go back to sleep. And then when you go back to sleep, perform your relaxation routine where you would visualize each one of your muscles relaxing. Now what happens is, see, you've interrupted the sleep pattern of the body. The body still requires about four more hours sleep, so it will quickly go back into the dream state. But you won't slip back into that subconscious level that you were in the beginning of the sleep pattern.
 
 [01:44:20] Caller 3:  
-Pulling a cord.
+By pulling a cord.
 
 [01:44:22] Albert Taylor:  
-Yeah,
+Mm-hmm.
 
-[01:44:22] Caller 3:  
-Fascinating. It
+[01:44:22] Art Bell:  
+Yeah. Fascinating.
 
 [01:44:23] Albert Taylor:  
-Works.
+It works.
 
 [01:44:24] Art Bell:  
 All right, I'll tell you. I have a very weird sleep pattern, as follows. I sleep for about three hours in the morning, and then I get up for the day, and then I sleep sometimes like two or three hours, or even four sometimes if I'm really tired in the late afternoon to early evening. And I have noticed a number of things, Albert. My sleep in the morning is much lighter, much less restful than my sleep in the afternoon. My sleep in the afternoon is is much deeper and more comprehensive. I'm probably doing a terrible thing by splitting my sleep patterns this way, but they're definitely different types of sleep. Which type of sleep would lend itself more easily to soul travel?
@@ -1336,13 +1414,13 @@ This is [unclear: Fly] from Kennewick, Washington.
 Yes, sir.
 
 [02:06:12] Caller 5:  
-This is a great show. I'd heard your guest on, I think a few months back or several months back, you had him on one of your shows, and always before that, I'd had the sleep paralysis, but it always scared me awake. I didn't know what to think of it. I
+This is a great show. I'd heard your guest on, I think a few months back or several months back, you had him on one of your shows, and always before that, I'd had the sleep paralysis, but it always scared me awake. I didn't know what to think of it.
 
 [02:06:24] Art Bell:  
-Hear you.
+I hear you.
 
 [02:06:24] Caller 5:  
-But but since I've been listening to your guests, and you know, a few months back, I've been trying to talk myself out of being scared and try to let it ride with it.
+But but since I've been listening to your guest, and you know, a few months back, I've been trying to talk myself out of being scared and try to let it ride with it.
 
 [02:06:33] Art Bell:  
 Good.
@@ -1612,16 +1690,16 @@ So focusing on one thing can cause that to happen. The drug can cause that to ha
 In other words, you don't need chemicals.
 
 [02:18:18] Albert Taylor:  
-No, not at
+No, not at all.
 
 [02:18:19] Art Bell:  
-All. All right.
+All right.
 
 [02:18:20] Albert Taylor:  
-And you repeat it if you do it naturally. All
+And you can repeat it if you do it naturally.
 
 [02:18:22] Art Bell:  
-Right. East of the Rockies. I think we've got time before the bottom of the hour. You're on the air with Albert Taylor. Hi.
+All right. East of the Rockies. I think we've got time before the bottom of the hour. You're on the air with Albert Taylor. Hi.
 
 [02:18:27] Caller 10 (Don):  
 Yes. Good evening, Art.
@@ -1636,25 +1714,34 @@ And Art, this is Don in Tennessee.
 Hello, Don.
 
 [02:18:31] Caller 10 (Don):  
-How are you? Again. I'd like to describe an experience I had about 10 years ago, and I'm familiar with the concept of astral projection, but I'd like to describe something else and get your comment or opinion on it. Okay, it's going to have to be quick. Okay. One time, I had a dream in which I felt my body levitating above the bed, and to make it simple, when I woke up, my head was down at the foot of the bed and my feet were up at the head. Now, what would you make of that?
+How are you?
+
+[02:18:32] Albert Taylor:  
+Pretty good.
+
+[02:18:33] Caller 10 (Don):  
+I'd like to describe an experience I had about 10 years ago. Now I'm, I'm familiar with the concept of astral projection, but I'd like to describe something else and get your comment or opinion on it.
+
+[02:18:43] Art Bell:  
+Okay, it's going to have to be quick.
+
+[02:18:44] Caller 10 (Don):  
+Okay. One time, I had a dream in which I felt my body levitating above the bed, and to make it simple, when I woke up, my head was down at the foot of the bed and my feet were up at the head. Now, what would you make of that?
 
 [02:19:01] Albert Taylor:  
 Your physical head was down at the.
 
 [02:19:03] Caller 10 (Don):  
-Yes, my body was physically turned 180 degrees. I don't know. As far as I can say, if you're out of body, your your
+Yes, my body was physically turned 180 degrees.
 
-[02:19:11] Albert Taylor:  
-Body
+[02:19:07] Albert Taylor:  
+Hmm. I, I don't know. As far as I can say, if you're out of body, your your body is not going to move.
 
-[02:19:12] Caller 10 (Don):  
-Is
+[02:19:13] Caller 10 (Don):  
+Right. I I understand that.
 
-[02:19:12] Albert Taylor:  
-Not
-
-[02:19:12] Caller 10 (Don):  
-Going to move. Right. I I understand that. Yeah.
+[02:19:14] Albert Taylor:  
+Yeah.
 
 [02:19:14] Art Bell:  
 I have a question.
@@ -1792,13 +1879,19 @@ If he told you right now, what was in Area 51?
 Well,
 
 [02:32:26] Art Bell:  
-No, no, no, no. Wait now, if he told you what was in Area 51 right now, Tony, how would you know whether he was right or wrong?
+No, no, no, no. Wait now, if he told you what was in Area 51 right now, Tony,
+
+[02:32:30] Caller 12 (Tony):  
+Yeah.
+
+[02:32:30] Art Bell:  
+How would you know whether he was right or wrong?
 
 [02:32:32] Caller 12 (Tony):  
-I wouldn't, but at
+I wouldn't, but at least...
 
 [02:32:33] Art Bell:  
-Least all right. Well, there you are then. Now I will ask you your first question, Tony, which was more reasonable, and that is a kind of proof of some sort or another. And your answer to that is in your book, and you can go ahead and answer it again right now. You have proven, haven't you?
+All right. Well, there you are then. But now I, I will ask you your first question, Tony, which was more reasonable, and that is a kind of proof of some sort or another. And your answer to that is in your book, and you can go ahead and answer it again right now. You have proven, haven't you?
 
 [02:32:50] Albert Taylor:  
 Well, yes, definitely. The physical things I've been right 100% of the time. Now regarding the UFO thing, when I get out of body, whatever I do has to be something that I'm very, very interested in, because you don't think it's not like I'm thinking right now. Okay, I'm going to walk through this door and I'm going to go out and do this. When you leave the body, you think very differently than you do now. So only the things that have a very strong impression on your consciousness can you even remember, let alone go to investigate.
@@ -1879,31 +1972,25 @@ Mr. Roberts.
 It's Al. Call me Al.
 
 [02:34:27] Caller 13 (Nadja):  
-Thank you. I an experience a couple of weeks ago where I was partly awake and partly, or just coming awake, and it was this. It was as if I was magnetized, and there was a magnet at the end of the foot of the bed, and just whoo, I was out. And I was, I wasn't afraid. I was anxious. I was surprised that I was only anxious, and I kept saying, "Oh no, no, no, no, no, not yet, not yet." And then, zup, I was right back in again. Well,
+Thank you. I an experience a couple of weeks ago where I was partly awake and partly, or just coming awake, and it was this. It was as if I was magnetized, and there was a magnet at the end of the foot of the bed, and just whoo, I was out. And I was, I wasn't afraid. I was anxious. I was surprised that I was only anxious, and I kept saying, "Oh no, no, no, no, no, not yet, not yet." And then, zup, I was right back in again.
 
 [02:35:06] Art Bell:  
-There you are.
+Well, there you are.
 
 [02:35:06] Caller 13 (Nadja):  
-I was that.
+I- was that...
 
 [02:35:08] Art Bell:  
-Oh yes, it was.
-
-[02:35:09] Caller 13 (Nadja):  
-I, I,
-
-[02:35:10] Art Bell:  
-I can answer that for you. Yeah, you
+Oh yes, it was. I, I, I, I can answer that for you.
 
 [02:35:11] Albert Taylor:  
-Can, Art.
+Yeah, you can, Art.
 
 [02:35:13] Art Bell:  
-The answer is yes. You were out of your body, and okay.
+The answer is yes. You were out of your body, and-
 
 [02:35:16] Caller 13 (Nadja):  
-Well, I would like to also say that I am in total agreement with you, Al, in the fact that we are protected and the love forces are around us. And I don't believe that anything happens with us until we're ready.
+Okay. Well, I would like to also say that I am in total agreement with you, Al, in the fact that we are protected and the love forces are around us. And I don't believe that anything happens with us until we're ready.
 
 [02:35:35] Albert Taylor:  
 Right.
@@ -1945,19 +2032,34 @@ I was wondering if you were able to contact the Universal Records or Records or 
 Ah, let's in fact let's extend that question and say, have you had conversations with spirit guides, Albert, about what lies in our future? Anything like that?
 
 [02:36:21] Albert Taylor:  
-Like the quickening? No, well I can tell you this: the Akashic Records usually Edgar Cayce was one of the the sleeping prophet. He was one of the gifted few that could view the Akashic Records of other people. I have viewed my own record, if you want to call it a record, and it's only happened once. And I can tell you, the experience is not like it wasn't like opening a book and looking through the pages. What happened was, is while floating out of body, and this happened back in 1993, I believe. All of a sudden, I felt as if my consciousness had been opened up, and all the information I could possibly want to know about me and a few other things, I knew right away. And not only did I know about Albert Taylor that's talking to you now, but I knew about this particular entity that occupies this body, and what what I was supposed to be doing prior to be get getting here. Some of the lessons that I was supposed to learn, and I also understood that I would definitely consciously survive death after this. Now, when I returned to the body, all of this information quickly slipped away. I mean, I couldn't retain it. It was leaking out rapidly. That's why I tell people, kind of
+Like the quickening? No, well I can tell you this: the Akashic Records usually Edgar Cayce was one of the the sleeping prophet. He was one of the gifted few that could view the Akashic Records of other people. I have viewed my own record, if you want to call it a record, and it's only happened once. And I can tell you, the experience is not like it wasn't like opening a book and looking through the pages. What happened was, is while floating out of body, and this happened back in 1993, I believe. All of a sudden, I felt as if my consciousness had been opened up, and all the information I could possibly want to know about me and a few other things, I knew right away. And not only did I know about Albert Taylor that's talking to you now, but I knew about this particular entity that occupies this body, and what what I was supposed to be doing prior to be get getting here. Some of the lessons that I was supposed to learn, and I also understood that I would definitely consciously survive death after this. Now, when I returned to the body, all of this information quickly slipped away. I mean, I couldn't retain it. It was leaking out rapidly. That's why I tell people-
 
 [02:37:28] Art Bell:  
-Like a dream. Now, if you in the morning, everybody knows.
+Kind of like a dream. Now, if you- in the morning, everybody knows,
+
+[02:37:32] Albert Taylor:  
+Mm-hmm.
 
 [02:37:32] Art Bell:  
-Your dream is very vivid. If you write it down at that moment, you'll get the details.
+Your dream is
+
+[02:37:34] Albert Taylor:  
+Exactly.
+
+[02:37:34] Art Bell:  
+Very vivid. If you write it down at that moment, you'll get the details.
 
 [02:37:38] Albert Taylor:  
 Exactly.
 
 [02:37:38] Art Bell:  
-If you don't, you'll forget it. After your first cup of coffee, it's already on the way out.
+If you don't-
+
+[02:37:39] Albert Taylor:  
+You'll forget it.
+
+[02:37:40] Art Bell:  
+After your first cup of coffee, it's already on the way out.
 
 [02:37:43] Albert Taylor:  
 Exactly. That's why I tell people keep a paper and pen by your your bed and write it down right away. Don't say, "Oh, I'll remember this," because you real you won't. And if I had to write my book over again, there would be so much that I will have would have forgotten and left out of it.
@@ -2071,31 +2173,40 @@ Hi, Albert.
 Good evening, Daryl.
 
 [02:42:15] Caller 17 (Daryl):  
-Hi. Good evening. Have you ever heard of Eckankar? Oh
+Hi. Good evening. Have you ever heard of Eckankar?
 
 [02:42:19] Albert Taylor:  
-Yes.
+Oh yes.
 
 [02:42:20] Caller 17 (Daryl):  
-Would you recommend someone to use that system of study?
+Would you recommend someone to use that
+
+[02:42:22] Albert Taylor:  
+Ooh.
+
+[02:42:23] Caller 17 (Daryl):  
+System of, of study?
 
 [02:42:25] Art Bell:  
 All right, that's Scientology, isn't it?
 
 [02:42:26] Albert Taylor:  
-No, no, no. That's
+Ooh. No, no, no. That's a little bit different.
 
-[02:42:27] Art Bell:  
-A little different. Oh, Eckankar. Another
+[02:42:27] Caller 17 (Daryl):  
+No.
 
-[02:42:30] Albert Taylor:  
-Esoteric group.
+[02:42:28] Art Bell:  
+Oh, Eckankar.
+
+[02:42:29] Albert Taylor:  
+Another esoteric group.
 
 [02:42:31] Art Bell:  
-All right.
+All right. What is it?
 
 [02:42:32] Albert Taylor:  
-What is that? That you know, you're the first one that has asked me that question, and I'm going to be perfectly honest. My experiences with Eckankar has been wonderful at the lower levels of Eckankar, meaning the people that you meet on the street or at the different buildings, you know, the different, yeah, the different locations. But overall, if you read my book, you'll see that I slowly drifted away from Vatican car because they became very materialistic, and I know this is going to irritate a lot of people. I hate to do this, but it became very dollar figure minded. So I left.
+Man, that, that, you know, you're the first one that has asked me that question, and I'm going to be perfectly honest. My experiences with Eckankar has been wonderful at the lower levels of Eckankar, meaning the people that you meet on the street or at the different buildings, you know, the different, yeah, the different locations. But overall, if you read my book, you'll see that I slowly drifted away from Eckankar because they became very materialistic, and I know this is going to irritate a lot of people. I hate to do this, but it became very dollar figure minded. So I left.
 
 [02:43:08] Art Bell:  
 That's right. I irritate people all the time. No problem. Now, what about what about Scientology? Is there anything in Scientology that?
