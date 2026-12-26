@@ -1084,10 +1084,10 @@ Oh, really?
 And just I don't know. It's just it's strange.
 
 [01:13:08] Art Bell:  
-Well, I understand that the is it the Kokomo City Council or government there in Kokomo is allocating $100,000 to try to find
+Well, I understand that the- is it the Kokomo City Council or government there in Kokomo?- is allocating $100,000 to try to find out what-
 
 [01:13:15] Caller 11 (Mark):  
-That way. You know what? I thought maybe well, if I can go find it for them, maybe they'll give me that hundred thousand. But you know, there's people you know that can't hear it, but then there's lots of people that can.
+A hundred thou- You know what? I thought maybe well, if I can go find it for them, maybe they'll give me that hundred thousand. But you know, there's people you know that can't hear it, but then there's lots of people that can.
 
 [01:13:28] Art Bell:  
 Well, let me ask you this, sir: What do you imagine in your wildest dreams that it is?

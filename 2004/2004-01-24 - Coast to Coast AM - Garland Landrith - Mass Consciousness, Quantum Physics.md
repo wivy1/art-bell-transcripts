@@ -2268,7 +2268,13 @@ Well, I think it costs, according to what David Lynch is trying to do. It's real
 People always compare things to a B-1.
 
 [02:29:46] Garland Landrith:  
-A B-1 bomber is a billion dollars. It's like as many people meditating as we want to in one spot.
+A B-1 bomber is $1 billion.
+
+[02:29:48] Art Bell:  
+It's like the gold- It's like-
+
+[02:29:49] Garland Landrith:  
+We could have as many people meditating as we want to in one spot.
 
 [02:29:52] Art Bell:  
 It's like the gold standard. All right, hold it right there. Yeah, I'm sure that for a B-1, you could get you could can get a lot of meditators, one way or the other. From the high desert in the middle of the night, this is Coast to Coast AM. I'm Art Bell.

@@ -572,52 +572,97 @@ Yeah, this is an interesting case, and I, when I make a public presentation, thi
 All right, here we go. This is entitled Adamsville.
 
 [01:15:27] Unknown Speaker 1 (recording):  
-And the entire sky turned really light-colored blue, and all of a sudden, this big white, oh yeah, a big ball of white light, and behind it was like this orange flame stuff, and it just shot across the sky like really fast, and then all of a sudden it disappeared.
+And the entire sky turned really light-colored blue, and all of a sudden, this big white- oh,
+
+[01:15:32] Unknown Speaker 2 (recording):  
+Big ball?
+
+[01:15:33] Unknown Speaker 1 (recording):  
+Yeah, a big ball of white light, and behind it was like this orange flame stuff, and it just shot across the sky like really fast, and then all of a sudden it disappeared.
 
 [01:15:41] Peter Davenport (recording):  
 Okay.
 
 [01:15:42] Unknown Speaker 1 (recording):  
-Like it kind of like ding like that up the entire sky. It just happened like five minutes ago. Oh. So it was like 12:40 our time. About mom. Mom says about 10 seconds.
+Like it kind of like ding like that up the entire sky.
 
-[01:15:56] Unknown Speaker 2 (recording):  
+[01:15:46] Peter Davenport (recording):  
+What-
+
+[01:15:46] Unknown Speaker 1 (recording):  
+Just happened like five minutes ago.
+
+[01:15:48] Peter Davenport (recording):  
+Oh.
+
+[01:15:50] Unknown Speaker 1 (recording):  
+So it was like 12:40 our time. About- Mom, Mom says about 10 seconds.
+
+[01:15:56] Peter Davenport (recording):  
 10 seconds.
 
 [01:15:56] Unknown Speaker 1 (recording):  
-To go, it seemed to go really fast, but yet it was going from north to south.
+To go, it seemed to go really fast, but yet it was-
+
+[01:15:59] Unknown Speaker 2 (recording):  
+North to south.
+
+[01:16:00] Unknown Speaker 1 (recording):  
+It was going from north to south.
 
 [01:16:01] Art Bell:  
-All right, there you go.
+All right, there you go. Wow.
 
 [01:16:03] Peter Davenport:  
-Wow. North to south. That was the first call I received. While I was talking to this young woman in Adamsville, a second call came in, and I asked the gentleman if he would hold for a moment. He said he would, but he'd just seen something very dramatic. He's about I estimate approximately at a hundred miles to the west of the ground track of that object that this young woman just described to us, he was looking to the east across Cleveland, Ohio, and what he saw streak from his left to right, north to south, was so bright and it was flickering so brightly that he thought the nuclear power plant on the east side of Cleveland had gone critical and blown up. And I invite our audience to listen to the tremolo in his voice. He was emotionally upset by what he had just seen about seven minutes earlier. Let's go to the second clip from Cleveland, Ohio.
+North to south. That was the first call I received. While I was talking to this young woman in Adamsville, a second call came in, and I asked the gentleman if he would hold for a moment. He said he would, but he'd just seen something very dramatic. He's about, I estimate, approximately, Art, 100 miles to the west of the ground track of that object that this young woman just described to us, he was looking to the east across Cleveland, Ohio, and what he saw streak from his left to right, north to south, was so bright and it was flickering so brightly that he thought the nuclear power plant on the east side of Cleveland had gone critical and blown up. And I invite our audience to listen to the tremolo in his voice. He was emotionally upset by what he had just seen about seven minutes earlier. Let's go to the second clip from Cleveland, Ohio.
 
 [01:17:08] Art Bell:  
 All right. So we're clear. The first clip described is now seen by the second witness in Cleveland, is that correct?
 
 [01:17:17] Peter Davenport:  
-That's correct. He was watching it while this young the first
+That's correct.
+
+[01:17:18] Art Bell:  
+All right-
+
+[01:17:18] Peter Davenport:  
+He was watching it while this young- the first reporter-
 
 [01:17:20] Unknown Speaker 3 (recording):  
-Reporter five minutes ago. I saw what looked like a nuclear explosion in the sky.
+Approximately five minutes ago, I saw what looked like a nuclear explosion in the sky.
 
 [01:17:28] Peter Davenport (recording):  
 Oh really?
 
 [01:17:28] Unknown Speaker 3 (recording):  
-I mean, it lit up the whole neighborhood. More than one flash. Okay. Like three, maybe four. But the size of it, the mass of it, was so great that it was
+I mean, it lit up the whole neighborhood. More than one flash.
+
+[01:17:31] Peter Davenport (recording):  
+Okay.
+
+[01:17:32] Unknown Speaker 3 (recording):  
+Like three, maybe four. But the size of it, the mass of it, was so great that it was
 
 [01:17:41] Peter Davenport (recording):  
 Yeah
 
 [01:17:41] Unknown Speaker 3 (recording):  
-You know it was blinding. It was I thought for sure that it was a nuclear bomb. Yes.
+You know, it was- it was blinding. It was- I thought for sure that it was a nuclear bomb explosion.
+
+[01:17:48] Peter Davenport (recording):  
+Yes.
 
 [01:17:49] Art Bell:  
-Wow. So sorry, I cut you off at the beginning there by starting that, but there it was. So that quick, a second call from Cleveland, and there you go.
+Wow. So sorry, I cut you off at the beginning there by starting that,
+
+[01:17:52] Peter Davenport:  
+That's right.
+
+[01:17:53] Art Bell:  
+But there it was. So that quick, a second call from Cleveland, and there you go.
 
 [01:17:59] Peter Davenport:  
-Yeah. So he was looking at it in the eastern sky from his vantage point. It was a hundred miles away from him, Art, and he still thought it was so bright that he thought it was a nuclear explosion had just gone off. At the same time, and this is just an aside. This doesn't involve our next audio clip, but there was a there were two couples returning from dinner, very near the so called tri states area, Connecticut, New York, and New Jersey. They were driving home. They were driving to the west. The man who was driving was a Ph.D. in physics, majoring in astronomy, so he's a pretty good observer of the night sky, and they all saw that object going from their right to left, descending at about a ten-degree angle, he estimated. I include his report in my slide presentation on this case. But the next audio clip I would like to have played is from Niles, Ohio. That's up near Cleveland, and this recording was made about three years after the event. A woman called me, and she said, "Have you had any dramatic reports from the northwestern Pennsylvania area?" I knew immediately. I thought what she was talking about. I asked her for the exact date, and she came very close to August 25th, 1995. Let's go and listen to what she has to say about what she and her husband saw that very night, and at the same time, the of the other events.
+Yeah. So he was looking at it in the eastern sky from his vantage point. It was 100 miles away from him, Art, and he still thought it was so bright that he thought it was a nuclear explosion had just gone off. At the same time, and this is just an aside. This doesn't involve our next audio clip, but there was a there were two couples returning from dinner, very near the so called tri states area, Connecticut, New York, and New Jersey. They were driving home. They were driving to the west. The man who was driving was a Ph.D. in physics, majoring in astronomy, so he's a pretty good observer of the night sky, and they all saw that object going from their right to left, descending at about a ten-degree angle, he estimated. I include his report in my slide presentation on this case. But the next audio clip I would like to have played is from Niles, Ohio. That's up near Cleveland, and this recording was made about three years after the event. A woman called me, and she said, "Have you had any dramatic reports from the northwestern Pennsylvania area?" I knew immediately. I thought what she was talking about. I asked her for the exact date, and she came very close to August 25th, 1995. Let's go and listen to what she has to say about what she and her husband saw that very night, and at the same time, the of the other events.
 
 [01:19:36] Art Bell:  
 Okay. All right. Here we go. Listen carefully, everybody. It's coming.

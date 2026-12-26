@@ -1087,7 +1087,7 @@ You could fly in. This would be a real show of support. And for folks who can't 
 I know she's like literally down to $1,000 of campaign money.
 
 [01:13:37] Richard C. Hoagland:  
-She is down to a thousand bucks, but if you just sent $1,
+She is down to about 1,000 bucks, but if you just sent $1-
 
 [01:13:39] Art Bell:  
 It's hardly gas money.

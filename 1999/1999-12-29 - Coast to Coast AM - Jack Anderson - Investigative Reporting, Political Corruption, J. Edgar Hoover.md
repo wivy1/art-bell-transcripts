@@ -807,7 +807,13 @@ That restricts our ability to do our job.
 There's only justice really if you can afford it. I mean that's somewhat sad, but ultimately, in many cases, true.
 
 [01:23:49] Jack Anderson:  
-I can't afford a million dollars to win the lawsuit. I don't have that kind of money. I'm just an individual, and let me tell you something: the big papers, they can't afford it. They don't like to lose a million bucks either.
+Well, I can't afford $1 million to win the lawsuit. I don't have that kind of money.
+
+[01:23:56] Art Bell:  
+Mm-hmm.
+
+[01:23:56] Jack Anderson:  
+I'm just an individual, and let me tell you something: the big papers, they can afford it. They don't like to lose a million bucks either.
 
 [01:24:04] Art Bell:  
 That's right. Yeah, and they you know they have insurance, but their insurance rates go up.

@@ -56,13 +56,19 @@ Well, next March, Art, we'll be there.
 Next March, okay. I'm marking that one down. Okay. All right. How much power did this transmission run?
 
 [00:03:22] Seth Shostak:  
-Well, the transmitter itself is on the order of 1 million watts. I think in '74, probably wasn't quite 1 million watts, but wow! And that's yeah, that's fairly hefty. If you plugged a million watt transmitter into your
+Well, the transmitter itself is on the order of 1 million watts. I think in '74, probably wasn't quite 1 million watts, but-
+
+[00:03:30] Art Bell:  
+Wow!
+
+[00:03:31] Seth Shostak:  
+And that's- yeah, that's fairly hefty. If you plugged a million-watt transmitter into your-
 
 [00:03:35] Art Bell:  
 Oh no, that's a big transmitter.
 
 [00:03:37] Seth Shostak:  
-Your local outlet, yeah, the FCC would want to talk to you, and probably that the power company would as well. But you know, that wasn't a million watts, but the real point is that when you have this huge antenna,
+Into your local outlet, yeah, the FCC would want to talk to you, and probably that the power company would as well. But you know, that was a mega- a million watts, but the real point is that when you have this huge antenna,
 
 [00:03:48] Art Bell:  
 Effective radiated power, it's called.

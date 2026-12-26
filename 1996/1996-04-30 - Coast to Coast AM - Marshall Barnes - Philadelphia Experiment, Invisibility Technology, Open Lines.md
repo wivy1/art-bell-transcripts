@@ -262,7 +262,25 @@ We found a replica of that. We videotaped it, and while the camera was running, 
 So the answer is, it is possible.
 
 [00:25:54] Marshall Barnes:  
-Yeah, which means the Office of Naval Research a lot. I mean, you know, I mean, it's like you know, the only thing we don't know right now is the how intense the how intense the electromagnetic field had to be, what kind of rotation, all that kind of stuff, all the things in terms of like a target, a goal, a methodology, and how to get there. We have all that information right now. All that's taken care of. We just this is a specific detail that needs to be worked out. And when you get that far, that means you're not dealing with science fiction anymore. I mean, you're already at a level where you could start an experiment. If I had like $1 million and a team of you know physicists to work with, we could probably do it. Oh, all right. Like you know, after all, they had John von Neumann and Albert Einstein working on this thing, and you know, just you know, a researcher who you know.
+Yeah, which means the Office of Naval Research a lot. I mean, you know, I mean, it's like you know, the only thing we don't know right now is the how intense the how intense the electromagnetic field had to be, what kind of rotation, all that kind of stuff, all the things in terms of like a target, a goal, a methodology, and how to get there. We have all that information right now. All that's taken care of. We just this is a specific detail that needs to be worked out. And when you get that far, that means you're not dealing with science fiction anymore. I mean, you're
+
+[00:26:24] Art Bell:  
+Well, sure.
+
+[00:26:25] Marshall Barnes:  
+Already at a level where you could start an experiment. If I had like $1 million and a team of you know physicists to work with, we could probably do it.
+
+[00:26:33] Art Bell:  
+Oh-
+
+[00:26:33] Marshall Barnes:  
+You know? I mean,
+
+[00:26:34] Art Bell:  
+All right.
+
+[00:26:34] Marshall Barnes:  
+it's like, you know, after all, they had John von Neumann and Albert Einstein working on this thing, and I'm, you know, just, you know, a researcher who, you know-
 
 [00:26:41] Art Bell:  
 Okay, how do how do you know that? How do you know they had those people working on this?

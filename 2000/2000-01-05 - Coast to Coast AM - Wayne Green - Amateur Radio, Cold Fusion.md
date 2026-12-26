@@ -1049,22 +1049,52 @@ Oh yes. Basically, what it really is is the transmutation of elements, and when 
 Right.
 
 [01:28:18] Wayne Green:  
-In many cases, you lose a little bit of weight, a little bit of mass when you make the change from one to the other. Yes. And if you remember Einstein's equation, E equals MC squared. Right. E is energy, M is mass, and C is the speed of light, which is a humongous number. And that means that a little tiny bit of energy gives you an enormous amount. Pardon me, a little tiny bit of mass gives you an enormous amount of energy.
+In many cases, you lose a little bit of weight, a little bit of mass when you make the tran- when you make the
+
+[01:28:27] Art Bell:  
+Transition.
+
+[01:28:27] Wayne Green:  
+Change from one to the other.
+
+[01:28:28] Art Bell:  
+Yes.
+
+[01:28:29] Wayne Green:  
+And if you remember Einstein's equation, E equals MC squared.
+
+[01:28:35] Art Bell:  
+Right.
+
+[01:28:35] Wayne Green:  
+E is energy, M is mass, and C is the speed of light, which is a humongous number. And that means that a little tiny bit of energy gives you an enormous amount. Pardon me, a little tiny bit of mass gives you an enormous amount of energy.
 
 [01:28:51] Art Bell:  
 Right.
 
 [01:28:52] Wayne Green:  
-So when they do this transmutation of elements in these cells, generates an awful lot of energy, and they've shown cells and they've demonstrated these at some conferences where they'll have one watt of input and give a thousand watts of heat going out.
+So when they do this transmutation of elements in these cells, generates an awful lot of energy, and they've shown cells and they've demonstrated these at some conferences where they'll have 1 watt of input and give 1,000 watts of heat going out.
 
 [01:29:08] Art Bell:  
-A thousand watts. A thousand watts. A thousand watts. Good lord.
+1,000 watts of heat?
+
+[01:29:10] Wayne Green:  
+1,000 watts.
+
+[01:29:11] Art Bell:  
+1,000 watts!
+
+[01:29:12] Wayne Green:  
+Right.
+
+[01:29:12] Art Bell:  
+Good Lord.
 
 [01:29:13] Wayne Green:  
-Right. Right.
+Right.
 
 [01:29:13] Art Bell:  
-One watt in, a thousand watts out. For how long?
+1 watt in, 1,000 watts out. For- for how long?
 
 [01:29:17] Wayne Green:  
 As long as you want to run it.
