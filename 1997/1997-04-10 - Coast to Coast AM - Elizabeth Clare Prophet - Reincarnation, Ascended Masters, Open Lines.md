@@ -137,7 +137,7 @@ Well, the war has been going on a long time. Aliens arrived on planet Earth, acc
 And
 
 [00:15:09] Elizabeth Clare Prophet:  
-That that still is in the minds of of adversaries in the United States and throughout the world. War is still a business in this world.
+That that still is in the minds of adversaries in the United States and throughout the world. War is still a business in this world.
 
 [00:15:18] Art Bell:  
 Certainly is. I have written a book myself. You've got a brand new book. I wrote a book, and I'll just briefly tell you about it and see if I can get a comment from you. It's called The Quickening, Elizabeth. And I've spent about thirteen years in this incarnation of this radio show, and during that time, every day, religiously, I study the news. and I have noticed over the last decade or so that events in every single area of human endeavor-social, political, geophysical, economic-every in every endeavor of human activity, events appear to be accelerating at an exponential rate. And I just call it the quickening. It's just a name I gave to it. But it seems to me that we are headed for an event. I am not a prophet, and I don't know what that event would be. But I see us racing toward something At an ever increasing speed. What might that be?
@@ -254,7 +254,7 @@ Loved ones should pray for them that their souls be taken out of that mansion an
 Elizabeth, when say these thirty-nine, actually in America, in in the last year we had stats for it. Nineteen ninety-five, thirty thousand eight hundred people committed suicide. Now, there are a lot of records of hauntings and spirits seen or heard or felt or poltergeist, or there's a million names for them. Are these beings that, for the reasons we're talking about now, are stuck here in effect?
 
 [00:29:53] Elizabeth Clare Prophet:  
-The soul of of the deceased is is stuck where what is the saying that goes? Wherever we are, that's where we lie. You know, in in a conclusion, after a fashion.
+The soul of the deceased is is stuck where what is the saying that goes? Wherever we are, that's where we lie. You know, in in a conclusion, after a fashion.
 
 [00:30:11] Elizabeth Clare Prophet:  
 So
@@ -818,7 +818,7 @@ And your reason for being here is not so much to refute that. You've stopped doi
 That's right. I have a message for those who want it. I'm not pushing it on anyone. But I have a wonderful message of the Holy Spirit and the Violet Flame, and I want to shout it from the housetops.
 
 [01:18:18] Art Bell:  
-You don't. Your group does not kidnap people. Does not brainwash people. Does not lead them down the path as we hear of of cults like this one with Heaven's Gate and so forth. None of none of that goes on, does it?
+You don't. Your group does not kidnap people. Does not brainwash people. Does not lead them down the path as we hear of cults like this one with Heaven's Gate and so forth. None of none of that goes on, does it?
 
 [01:18:34] Elizabeth Clare Prophet:  
 Nothing of the kind. You're free to come here, enjoy our teachings, read our books, decide you don't want to stay, be on your way with our blessing and love. Come see us again. You know, we just want to help people who want to be helped.
@@ -860,7 +860,7 @@ Exactly. How did that message get removed?
 Well, as we were saying earlier, the Council of Nicaea, the situation of removing reincarnation because it was a threat to the church hierarchy, because the people would not have to toe the line. They knew that they were going to re-embody. So reincarnation is pivotal, and if we don't understand it, we don't know it. What we do is we sin, and we think that somebody else is going to take care of it. So we're non-accountable. we're not accountable, and that's that's a real problem.
 
 [01:21:48] Art Bell:  
-It is a very serious problem, and I've always felt it myself. That gosh, you can't just simply be absolved of of wrongdoing. That whatever good or bad you do in life hangs with you throughout your life, and if one believes in reincarnation, in in future lives,
+It is a very serious problem, and I've always felt it myself. That gosh, you can't just simply be absolved of wrongdoing. That whatever good or bad you do in life hangs with you throughout your life, and if one believes in reincarnation, in in future lives,
 
 [01:22:06] Elizabeth Clare Prophet:  
 Exactly.
@@ -977,7 +977,7 @@ Well, in past years, what has happened is through perhaps not necessarily handli
 There is also a disease problem, isn't there?
 
 [01:30:06] Elizabeth Clare Prophet:  
-Yeah, well, it's brucellosis, and that affects our cattle. And our cattle is on our ranch, and that that cattle produces their young. And if the bison get near them, they get the our cattle can be compromised by the brucellosis of the bison. I think that the herd in Yellowstone Park should be reduced to accommodate all the bison that should be in that park, so they don't need to exit the park and come on private property, and then put that in the hands of of the ranchers that then have to deal with a question when it's not even our problem.
+Yeah, well, it's brucellosis, and that affects our cattle. And our cattle is on our ranch, and that that cattle produces their young. And if the bison get near them, they get the our cattle can be compromised by the brucellosis of the bison. I think that the herd in Yellowstone Park should be reduced to accommodate all the bison that should be in that park, so they don't need to exit the park and come on private property, and then put that in the hands of the ranchers that then have to deal with a question when it's not even our problem.
 
 [01:30:39] Art Bell:  
 Okay. Hard question number two, and I don't really think this one's so hard. On your ranch, it is said you have quite a stock of weapons. Now, I have no problem with that, Elizabeth. I have a fair stock of weapons myself. I live in a very isolated area, and frankly, the authorities who might help me if I got in trouble would arrive probably in time to draw a chalk line around my body on the floor. Not to help me get out of the trouble, I'm going to have to depend on myself to do that, and so I do. But people will, of course, look at your accumulation of weapons and attach really dire meaning to it.
@@ -1226,7 +1226,7 @@ Hi, Julie.
 Hi, Elizabeth. I've just recently been exposed to your teachings, so it's really a joy to talk to you. My question is that it makes sense to me that we're all energy, and so by invoking a vibration or you know or a color to create change within ourselves or outside of ourselves with these kind of affirmations, that makes sense. When I'm you know looking at these decrees, I'm a little overwhelmed with the number of them, and some of the words are unfamiliar. And I I think it's important to come from the heart. How do you know when you're really, you know, when you're really there? And how long does it take, or what do you have to do to make sure that you're really coming from the place that's going to create that transformation in your life or in the lives of, you know, things that are important outside of ourselves?
 
 [01:48:12] Elizabeth Clare Prophet:  
-Well, you can go to the Minneapolis Teaching Center and get some booklets on just on decrees, like angel booklets on how to decree for certain things. How do you know when you've accomplished it? Because you feel the Holy Spirit upon you, because you feel that that that through your prayers and your communion with God, you've come to a new plane of of oneness with that Spirit. And I think you come to recognize it after you've decreed and given the type of science of the spoken word that we do. You get to recognize and you know when you have accomplished that goal,
+Well, you can go to the Minneapolis Teaching Center and get some booklets on just on decrees, like angel booklets on how to decree for certain things. How do you know when you've accomplished it? Because you feel the Holy Spirit upon you, because you feel that that that through your prayers and your communion with God, you've come to a new plane of oneness with that Spirit. And I think you come to recognize it after you've decreed and given the type of science of the spoken word that we do. You get to recognize and you know when you have accomplished that goal,
 
 [01:48:47] Caller 9 (Julie):  
 That self doubt melts away.

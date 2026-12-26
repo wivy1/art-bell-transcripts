@@ -54,7 +54,7 @@ Well, it's not technique. It's basically technology and algorithms. These photog
 Right.
 
 [00:05:44] Richard C. Hoagland:  
-Imagine what has happened in the computer world in a generation. A generation in the world of software, in the world of desktop computers, in the world of microprocessing has been almost you know as much a revolution as from the first Wright brothers airplane to the Apollo spacecraft going to the moon. I mean, we have literally come up factors of thousands in, you know, computer speed. We've gone up factors of of millions in computer storage capability, in the number of image processing operations that can be done per second, MIPS as they're called. Right. Right.
+Imagine what has happened in the computer world in a generation. A generation in the world of software, in the world of desktop computers, in the world of microprocessing has been almost you know as much a revolution as from the first Wright brothers airplane to the Apollo spacecraft going to the moon. I mean, we have literally come up factors of thousands in, you know, computer speed. We've gone up factors of millions in computer storage capability, in the number of image processing operations that can be done per second, MIPS as they're called. Right. Right.
 
 You have more computer power on your desk, Art, now in 1994, and I checked this with an engineer the other day because, as we get into the discussion on the new part of our research, you'll see why this is very very very relevant. An ordinary, let's say, half meg hard disk, 30MHz DOS-based system, is more computer power in one machine on a desk than all of NASA had 30 years ago.
 

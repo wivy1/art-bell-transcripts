@@ -434,7 +434,7 @@ A number of things, not the least of which is that the taxpayers spent a lot of 
 Did we waste our money?
 
 [00:50:35] Edward A. Dames:  
-No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to how to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we we're downloading from collective unconscious raw perceptual information in a very structured way, and when
+No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to how to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we we're downloading from collective unconscious raw perceptual information in a very structured way, and when
 
 [00:51:51] Art Bell:  
 You say target, you mean a specific individual.
@@ -466,7 +466,7 @@ Yes, I'll give you an overview, without going into. The course is a nine-day, ve
 Okay.
 
 [00:54:08] Edward A. Dames:  
-But basically, we we acquire a target. We are able to turn our our conscious attention and our unconscious mind to the target via a series of stages. It takes about 20 minutes for us to go as remote viewers to go through these stages to a point where we can accurately begin to perceive correctly elements about a target, a person, place, a thing, or an event. These stages are there are six stages. Each one is is tantamount to increasingly increasingly greater target contact. First, at first we and this is done in the state of of high attention. It is not like the old days where we use altered states, laid down in a bed in a dark room,
+But basically, we we acquire a target. We are able to turn our our conscious attention and our unconscious mind to the target via a series of stages. It takes about 20 minutes for us to go as remote viewers to go through these stages to a point where we can accurately begin to perceive correctly elements about a target, a person, place, a thing, or an event. These stages are there are six stages. Each one is is tantamount to increasingly increasingly greater target contact. First, at first we and this is done in the state of high attention. It is not like the old days where we use altered states, laid down in a bed in a dark room,
 
 [00:54:54] Art Bell:  
 Right?
@@ -596,7 +596,7 @@ Yeah.
 If that kid was prepared to come with me and start from square one in a training camp, I know I can make an all-star out of him. But if he's not, then I can't do anything with that.
 
 [01:08:39] Art Bell:  
-Of of the two possibilities, would you rather train the untrained and you know the those who have a sort of latent ability that you can bring out, or would you rather have somebody already with a great power in this area come to you?
+Of the two possibilities, would you rather train the untrained and you know the those who have a sort of latent ability that you can bring out, or would you rather have somebody already with a great power in this area come to you?
 
 [01:08:56] Edward A. Dames:  
 I've been training training since 1983, and I think it's split down down the middle, fifty-fifty. About half of the people I have trained who have become all-stars rather than just mere professionals, were said they had no psychic ability to speak of, and it turns out that they they did and didn't know it, and they were superb. The other half were people who had natural psychic ability and and knew it, but were willing to toe the line and submit to the training protocols, which are rigorous.

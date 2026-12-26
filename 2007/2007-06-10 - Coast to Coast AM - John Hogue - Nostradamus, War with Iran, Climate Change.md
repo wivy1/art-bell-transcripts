@@ -779,7 +779,7 @@ And it must be in the next chapter.
 Not not everything that's written in a newspaper in Israel or here or anywhere else is necessarily true.
 
 [01:49:17] John Hogue:  
-That's true, but there are you have a leader of of of the Palestinian people. You had witnesses, and it wasn't just him and the the other man in a closed room. It was stated in public, and he said these things. I'm still looking for it, so we just keep talking about some other things while I'm looking for it.
+That's true, but there are you have a leader of the Palestinian people. You had witnesses, and it wasn't just him and the the other man in a closed room. It was stated in public, and he said these things. I'm still looking for it, so we just keep talking about some other things while I'm looking for it.
 
 [01:49:43] Art Bell:  
 No, I mean that that would indicate a mindset at the top of the U.S. government that is pretty unbelievable.

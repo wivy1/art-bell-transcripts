@@ -178,7 +178,7 @@ And we did not get it in time to make the comparison. So in actuality, Art, I ca
 Well, a lot of things were found just sitting on desks in Washington.
 
 [00:15:57] Richard C. Hoagland:  
-Yeah. In other words, there seemed to be what we would term foot dragging in the extreme, and this is a part of a pattern that we've noticed. I have not seen any overt examples that I can put my finger on in this lunar work of outright retouching or airbrushing or faking of pictures or destruction of data. What I find is a pattern of of deception, a pattern of losing information, of mislabeling it, of of you know publishing catalogs where the photographs appear black, but when you order the picture, the picture is stunning and very good. In other words, I see a a pattern of of you know trying to deter people, trying to dissuade people from getting access to the data. But if you're persistent and you will not be deterred, ultimately the real data can be found, and this gives me reason to believe that someone somewhere in NASA realizes that someday this is going to come out.
+Yeah. In other words, there seemed to be what we would term foot dragging in the extreme, and this is a part of a pattern that we've noticed. I have not seen any overt examples that I can put my finger on in this lunar work of outright retouching or airbrushing or faking of pictures or destruction of data. What I find is a pattern of deception, a pattern of losing information, of mislabeling it, of of you know publishing catalogs where the photographs appear black, but when you order the picture, the picture is stunning and very good. In other words, I see a a pattern of of you know trying to deter people, trying to dissuade people from getting access to the data. But if you're persistent and you will not be deterred, ultimately the real data can be found, and this gives me reason to believe that someone somewhere in NASA realizes that someday this is going to come out.
 
 [00:17:00] Art Bell:  
 All right.
@@ -202,7 +202,7 @@ Well, we have held two press conferences before at the National Press Club on th
 Yes.
 
 [00:18:01] Richard C. Hoagland:  
-So and we had a hundred show up. All right. We had a hundred show up this time. We had eighteen cameras. You know, and we specifically did not reveal Ken's name or Marvin Czarnik's name or the other participants, to simply protect them from undue pressure prior to laying out the data. The fact that everybody else showed up and didn't, you know, claim that we hadn't revealed their names and that we had a track record of of providing a good news story. We had promised them, you know, responsible people formerly with NASA. You know, we we did go to the extent of saying that we did go to the extent of saying it was specifically in terms of photographs that were going to be discussed from inside NASA and what was on them. The idea that you don't provide a name. I mean, in Washington, sources are commonly withheld until the last minute at a press conference. This is not unusual at all. Sure. That, frankly, is an excuse that will not stand the light of day.
+So and we had a hundred show up. All right. We had a hundred show up this time. We had eighteen cameras. You know, and we specifically did not reveal Ken's name or Marvin Czarnik's name or the other participants, to simply protect them from undue pressure prior to laying out the data. The fact that everybody else showed up and didn't, you know, claim that we hadn't revealed their names and that we had a track record of providing a good news story. We had promised them, you know, responsible people formerly with NASA. You know, we we did go to the extent of saying that we did go to the extent of saying it was specifically in terms of photographs that were going to be discussed from inside NASA and what was on them. The idea that you don't provide a name. I mean, in Washington, sources are commonly withheld until the last minute at a press conference. This is not unusual at all. Sure. That, frankly, is an excuse that will not stand the light of day.
 
 [00:18:56] Art Bell:  
 All right. Well, I had to run it by you, Ken. You've looked at these photographs. Do you see the same anomalies? Do you see the same things that Richard C. Hoagland sees?
@@ -289,7 +289,7 @@ He represents the best and the brightest of ordinary folk who are properly motiv
 Yes, correct.
 
 [00:29:31] Richard C. Hoagland:  
-So this represented a significant investment of student personal resources. When he got the frames back, one of the first things he immediately noticed was what he thought was the absolutely lousy quality of this frame 4822, and he called me up and he was kind of bitching and moaning, and I asked him to look on the photograph to see if this structure we call the castle, this glittering glass thing hanging 9 miles above the moon, was present on his version of of this frame.
+So this represented a significant investment of student personal resources. When he got the frames back, one of the first things he immediately noticed was what he thought was the absolutely lousy quality of this frame 4822, and he called me up and he was kind of bitching and moaning, and I asked him to look on the photograph to see if this structure we call the castle, this glittering glass thing hanging 9 miles above the moon, was present on his version of this frame.
 
 [00:30:03] Art Bell:  
 Yes,
@@ -2474,7 +2474,7 @@ Absolutely not.
 Not, not, not when Bob Dole gets in there.
 
 [03:03:51] Caller 25 (Charlie Liberal):  
-I don't think Bob Dole overrides it either. Let me say, let me say, let me say, lastly that that your guest that you had on, he gets a lot of criticism, but I want to say that I think he's from listening to him. He seems to be an extremely intelligent guy. I happen to disagree with him. I personally, I feel that societies probably should be separated, meaning that the best, the greatest thing that God ever did is separate technological societies by hundreds of of light years.
+I don't think Bob Dole overrides it either. Let me say, let me say, let me say, lastly that that your guest that you had on, he gets a lot of criticism, but I want to say that I think he's from listening to him. He seems to be an extremely intelligent guy. I happen to disagree with him. I personally, I feel that societies probably should be separated, meaning that the best, the greatest thing that God ever did is separate technological societies by hundreds of light years.
 
 [03:04:26] Art Bell:  
 So you believe it could be?

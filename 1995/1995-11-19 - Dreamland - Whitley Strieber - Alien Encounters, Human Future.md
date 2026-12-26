@@ -68,7 +68,7 @@ You know, that's my feeling now. I don't know if it was then or not, but that's 
 One of my favorite novels, and I love the genre, was Warday. I really, really loved Warday. And how do you feel about that as part of what you've done? Where does it fit in?
 
 [00:06:05] Whitley Strieber:  
-Well, it fits in an interesting place because Warday was a Jim Kunetka and I. When we concocted the Warday scenario, we did not. And what the scenario was, by the way, was that a limited nuclear war could be a very, very, very dangerous affair for two reasons. One that that a burst of of X rays could be sent out from a nuclear bomb set off high in the atmosphere that could blow out every electrical every electronic circuit in a whole hemisphere,
+Well, it fits in an interesting place because Warday was a Jim Kunetka and I. When we concocted the Warday scenario, we did not. And what the scenario was, by the way, was that a limited nuclear war could be a very, very, very dangerous affair for two reasons. One that that a burst of X rays could be sent out from a nuclear bomb set off high in the atmosphere that could blow out every electrical every electronic circuit in a whole hemisphere,
 
 [00:06:46] Art Bell:  
 EMP pulse.
@@ -223,7 +223,7 @@ Well, there is an acceleration across the board from in the UFO area.
 Yes.
 
 [00:21:13] Whitley Strieber:  
-There is since in the past three or four years. There's been a what I would describe as just an outburst of of sightings and and other phenomena, videotaped, for example, in Mexico, to the point where it's not really disputable that there's something there. I mean, I don't think that it's possible for a sane person to dispute that.
+There is since in the past three or four years. There's been a what I would describe as just an outburst of sightings and and other phenomena, videotaped, for example, in Mexico, to the point where it's not really disputable that there's something there. I mean, I don't think that it's possible for a sane person to dispute that.
 
 [00:21:36] Art Bell:  
 Hundreds of thousands of people seeing them. Yes.

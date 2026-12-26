@@ -1511,7 +1511,7 @@ But the they have found evidence in Russia, like on Wrangel Island, three thousa
 I know, but I know, but Christ was, you know, just right two 2002. Right, so you're talking about 20,000 years, and it was still maybe a blink in cosmic time. But I'm telling you, 20,000 years evolutionary, and in terms of the world's history as we know it, say since Christ, gosh, folks, that's a pretty ancient animal and a pretty modern world. And why do I always think something like this is going to go
 
 [01:23:39] Caller 2 (Chuck):  
-Wrong? Well, it could. It very well could. And you know, I believe that the reason that these animals aren't here anymore is because of man. And I, I, you know, I, I look at it from a Christian perspective that the man that Earth was designed and and very and it was so much more complex and beautiful. And because of of what man has done to it by not taking care of the environment and not following the the rule book, things have gotten the way they are, and we're continuing to lose species, and you know we're really really messing things up.
+Wrong? Well, it could. It very well could. And you know, I believe that the reason that these animals aren't here anymore is because of man. And I, I, you know, I, I look at it from a Christian perspective that the man that Earth was designed and and very and it was so much more complex and beautiful. And because of what man has done to it by not taking care of the environment and not following the the rule book, things have gotten the way they are, and we're continuing to lose species, and you know we're really really messing things up.
 
 [01:24:10] Art Bell:  
 Still, doesn't it slightly give you the heebie-jeebies?
@@ -2612,7 +2612,7 @@ When I was growing up, my best friend was a girl named Janet, and I don't know, 
 Right.
 
 [02:21:30] Caller 13 (Shane):  
-And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to ten years after that, there we had all kinds of of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a a dark figure at the the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
+And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to ten years after that, there we had all kinds of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a a dark figure at the the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
 
 [02:22:12] Art Bell:  
 Oh,

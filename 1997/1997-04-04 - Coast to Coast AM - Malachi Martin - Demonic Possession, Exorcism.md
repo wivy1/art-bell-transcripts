@@ -1646,7 +1646,7 @@ That's right.
 Or something like that.
 
 [02:27:57] Malachi Martin:  
-Yeah, it does. It answers many questions that people are still scratching their heads over in the evolution of man and the evolution of of animals and the evolution of the world from the beginning.
+Yeah, it does. It answers many questions that people are still scratching their heads over in the evolution of man and the evolution of animals and the evolution of the world from the beginning.
 
 [02:28:09] Art Bell:  
 All right, that'll have to do it, caller. Thank you very much, Father. Hold on, we'll be right back from the high desert. You're listening to the CBC Radio Network. I'm Art Bell. And once again, to get a copy of this program, you call 1-800-917-4278.
@@ -2288,7 +2288,7 @@ Well, there there are many astronomers who would say based on the numbers and th
 They might say that, yes. But that they say it actually is teeming with intelligent life, is a violent exaggeration.
 
 [03:02:26] Caller 10 (Bill):  
-Well, if you look at the numbers, obviously, billions, trillions of galaxies, each with billions, billions of of stars, many of them having planets. We've now discovered what eight other planetary systems besides our own solar system. Yeah.
+Well, if you look at the numbers, obviously, billions, trillions of galaxies, each with billions, billions of stars, many of them having planets. We've now discovered what eight other planetary systems besides our own solar system. Yeah.
 
 [03:02:39] Malachi Martin:  
 Yeah.

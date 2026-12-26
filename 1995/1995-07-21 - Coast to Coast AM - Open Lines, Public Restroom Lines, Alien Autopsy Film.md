@@ -1683,7 +1683,7 @@ Yeah.
 [02:17:17] Art Bell:  
 If I was, if I was a cat, I wouldn't get in a boat either. I mean, the only thing around you then is water. All right. Well, thank you very much for the call. Of course, my- as a matter of fact, I have got some of the best. I'm holding back all the good stuff, you know, from my book. Can you blame me? The really good stuff I'm holding back. I, I've got a picture of my 17-pounder actually smiling. It is a gosh darnedest cat picture you've ever seen in your. It's a close-up of his face, and he's smiling. There's an actual cat smile on his face.
 
-There will be photographs of of Shadow, my new cat, who is the most lovable cat I have ever seen in my whole life. God, she wants to make friends with my big cat so badly. She comes up and she does things like lick his face. What does it do? It just ticks him off. He's been in a foul spitty mood ever since she showed up, and she pushes him around. It's really kind of embarrassing.
+There will be photographs of Shadow, my new cat, who is the most lovable cat I have ever seen in my whole life. God, she wants to make friends with my big cat so badly. She comes up and she does things like lick his face. What does it do? It just ticks him off. He's been in a foul spitty mood ever since she showed up, and she pushes him around. It's really kind of embarrassing.
 
 East of the Rockies, you're on the air. Hi.
 

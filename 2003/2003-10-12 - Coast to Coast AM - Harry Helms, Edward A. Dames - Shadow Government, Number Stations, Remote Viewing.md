@@ -787,7 +787,7 @@ Yeah, you can because your your brain is is capacity constrained. If you think o
 All right. Now, with regard to your percentage of hits, this is to some degree controlled by the level of remote viewing. In other words, is it not? If you have several remote viewers independently assigned the same project and they come up with the same result, numerically at some point the same result from x number of people indicates a 100% probability of this being accurate. Is that correct?
 
 [00:55:08] Edward A. Dames:  
-Yeah, correct. A 100% likelihood. If two or more remote viewers, especially if you're using controls against blind targets, the way I use them and my teams, then the mutually corroborating data from remote viewers produce as independent, independent from each other. That's 100%. In other words, the narrative descriptions of a target or the sketches of a target. If they if they if they if they're mutually corroborating, that's that's 100. We know that empirically. Are are a really a really good example of of what we what we can do. You know, I I do a lot of missing children work, especially in Japan, and we have a fugitive and a missing child in the mainland U.S. too. I say mainland because I'm in Polynesia right now.
+Yeah, correct. A 100% likelihood. If two or more remote viewers, especially if you're using controls against blind targets, the way I use them and my teams, then the mutually corroborating data from remote viewers produce as independent, independent from each other. That's 100%. In other words, the narrative descriptions of a target or the sketches of a target. If they if they if they if they're mutually corroborating, that's that's 100. We know that empirically. Are are a really a really good example of what we what we can do. You know, I I do a lot of missing children work, especially in Japan, and we have a fugitive and a missing child in the mainland U.S. too. I say mainland because I'm in Polynesia right now.
 
 [00:55:52] Art Bell:  
 Right.
@@ -843,7 +843,7 @@ Yes. Uh huh. Where the foreign country, for instance, let's say Brazil, somethin
 I had no idea they were tasking you. This well, I don't know this exotic material to look at. I had no idea.
 
 [00:59:41] Edward A. Dames:  
-Art, I I have a a new remote viewing colloquium. It's a series of of colloquia that I'm presenting. The first one in Las Vegas on November 8th at the Imperial Palace. I'm going to go into detail on this stuff that I've never mentioned before. No commercial interruptions. No, nothing. Point by point, all the stuff that the military did and how it was passed to us. If you would like to come and attend that, that would be good.
+Art, I I have a a new remote viewing colloquium. It's a series of colloquia that I'm presenting. The first one in Las Vegas on November 8th at the Imperial Palace. I'm going to go into detail on this stuff that I've never mentioned before. No commercial interruptions. No, nothing. Point by point, all the stuff that the military did and how it was passed to us. If you would like to come and attend that, that would be good.
 
 [01:00:09] Art Bell:  
 Commercials are important, Ed.
@@ -1116,7 +1116,7 @@ Really, really, there wouldn't be that. Oh, it's just that again. The novelty, t
 All right, Ed, I'm still not sure that you answered my question fully. You you talk to me about the gathering of materials and that you've monitored that, but how do you project that it's an extraterrestrial agency that's absolutely responsible for doing the collecting. How do you know that part?
 
 [01:23:18] Edward A. Dames:  
-Here's what we know. They are capable of of at least transdimensional movement. They can move into another dimension. I won't get into all the technicalities that allow us to know that, but they can move into another dimension, in and out that way. That could be time. It could be a space dimension, but they can do that. Number two, the agency is directly connected, directly connected with an underground area on the planet Mars, and that underground area is a real operation center that has been responsible for an untold number of so-called UFO close encounters of the second kind and sometimes third kind, and we know a lot about that underground post. There's most of the things that are moving around in there and are creating these spheres that cut crop circles and project other things down here in terra firma are sentient machines. They are not carbon-based life forms. They they're machines that are extremely intelligent.
+Here's what we know. They are capable of at least transdimensional movement. They can move into another dimension. I won't get into all the technicalities that allow us to know that, but they can move into another dimension, in and out that way. That could be time. It could be a space dimension, but they can do that. Number two, the agency is directly connected, directly connected with an underground area on the planet Mars, and that underground area is a real operation center that has been responsible for an untold number of so-called UFO close encounters of the second kind and sometimes third kind, and we know a lot about that underground post. There's most of the things that are moving around in there and are creating these spheres that cut crop circles and project other things down here in terra firma are sentient machines. They are not carbon-based life forms. They they're machines that are extremely intelligent.
 
 [01:24:27] Art Bell:  
 I remember a number of years ago, Ed, when you said one night something is alive, or something is coming alive,
@@ -1224,7 +1224,7 @@ Okay, but the other reason is less known, and that is because it gives away or t
 Yeah.
 
 [01:34:20] Edward A. Dames:  
-Let's say, for instance, the U.S. had a a secret project to assassinate the leaders of of the the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the or the presidents of those countries. Now you wouldn't want history to know about that, would you?
+Let's say, for instance, the U.S. had a a secret project to assassinate the leaders of the the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the or the presidents of those countries. Now you wouldn't want history to know about that, would you?
 
 [01:34:41] Art Bell:  
 No, but I think it would be more likely France.
@@ -1492,7 +1492,7 @@ Yeah, we have to do that so that when we see that happen, whether it's a an elec
 All right,
 
 [01:51:23] Edward A. Dames:  
-All right. In the case of in the case of of North Korea, about six years ago, in your program, I began to tell you that using that those same search techniques, by looking at the idea, remote viewing the ideas of the next use of a military, the next use of of a nuclear weapon in anger would be on the Korean Peninsula by the North Koreans.
+All right. In the case of in the case of North Korea, about six years ago, in your program, I began to tell you that using that those same search techniques, by looking at the idea, remote viewing the ideas of the next use of a military, the next use of a nuclear weapon in anger would be on the Korean Peninsula by the North Koreans.
 
 [01:51:51] Art Bell:  
 No question, you've said it right along.
@@ -1830,7 +1830,7 @@ Maybe you should.
 I hear it a lot.
 
 [02:16:35] Art Bell:  
-So do I. That's that's why I said perhaps you should. If you want to construct a list of of things that would be good to look at, I'd love to know if there's anything to this whole Illuminati thing.
+So do I. That's that's why I said perhaps you should. If you want to construct a list of things that would be good to look at, I'd love to know if there's anything to this whole Illuminati thing.
 
 [02:16:46] Edward A. Dames:  
 Well, you know, sometimes I'm a smart guy, fairly smart. I'm smart enough to know not, for instance, to look at, let's say, the Cartel's major drug transshipment points in Latin America or something else like that, because my lifespan will be very limited, very short. So if you run up against something that is is going to hurt you real bad, you know, that's this might be one of those things. I've seen it before in other ways. For instance, the Soldaten's Blut, the one that the group of soldiers that escaped from Nazi Germany with a lot of gold and ended up in South America.

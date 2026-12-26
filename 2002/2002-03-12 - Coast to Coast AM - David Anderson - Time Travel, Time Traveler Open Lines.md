@@ -1300,7 +1300,7 @@ All of them. All of them. And this anybody who's been involved in any any any sa
 Well, what did you discover? In other words, why was there this error in an absolute calculation? Do do we now know?
 
 [01:06:27] David Anderson:  
-It's yeah. Actually, actually, it's a it's a phenomenon of of general relativity called frame dragging. What it means is that a massive body that spins has a tendency to twist time and space around it. Even a body the size of the Earth or the Moon, and when we came up with our new mathematical model, it accounted for it. We didn't know exactly how we did it. We knew we accounted for it and solved the problem. It took a few years for us to really understand what was inside.
+It's yeah. Actually, actually, it's a it's a phenomenon of general relativity called frame dragging. What it means is that a massive body that spins has a tendency to twist time and space around it. Even a body the size of the Earth or the Moon, and when we came up with our new mathematical model, it accounted for it. We didn't know exactly how we did it. We knew we accounted for it and solved the problem. It took a few years for us to really understand what was inside.
 
 [01:06:56] Art Bell:  
 Field, frame dragging.
@@ -2263,7 +2263,7 @@ The only, the only, the only. First off, if if it's through relativistic physics
 Ah, so you won't disturb the timeline, the main timeline.
 
 [02:18:44] David Anderson:  
-Yeah, that fact you're affecting now a parallel timeline that is branched off in a different direction. So that's one explanation of of a possible gotcha.
+Yeah, that fact you're affecting now a parallel timeline that is branched off in a different direction. So that's one explanation of a possible gotcha.
 
 [02:18:53] Art Bell:  
 Gotcha for the paradox. Did you see the movie Frequency?

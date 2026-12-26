@@ -268,7 +268,7 @@ All right. Well, it sounds like again the same whatever it is.
 Yeah.
 
 [00:20:13] Art Bell:  
-All right. All right, Peter. Well, we're about out of time for this, but we'll see what develops. With any luck, somebody out there with a camcorder got some footage. I hope so. Of of the reports you get, how many ever turn out to be available on videotape? Kind of like the Phoenix lights.
+All right. All right, Peter. Well, we're about out of time for this, but we'll see what develops. With any luck, somebody out there with a camcorder got some footage. I hope so. Of the reports you get, how many ever turn out to be available on videotape? Kind of like the Phoenix lights.
 
 [00:20:34] Peter Davenport:  
 Very few. Very few. Although the lights down in Phoenix were videotaped by about a dozen people, unfortunately, those tapes are not freely available yet. I don't know why they're holding on to them.

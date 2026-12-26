@@ -131,7 +131,7 @@ Well, I think most criminal lawyers have faced similar kinds of problems. The th
 Well, that was going to be the next question. In your heart, any any doubts, nagging doubts? Now,
 
 [00:18:37] Gerald Uelmen:  
-Not really. I am still convinced that this was the right verdict, and that OJ truly is innocent. I I found myself persuaded by my assessment of of O.J. the man. You know, in in the course of representing him, I I concluded this man is not a sociopath and and he's not a very good actor. And I think you'd have to believe he's he's one or the other to have have performed according to the prosecution scenario.
+Not really. I am still convinced that this was the right verdict, and that OJ truly is innocent. I I found myself persuaded by my assessment of O.J. the man. You know, in in the course of representing him, I I concluded this man is not a sociopath and and he's not a very good actor. And I think you'd have to believe he's he's one or the other to have have performed according to the prosecution scenario.
 
 [00:19:15] Art Bell:  
 How close did the defense team come to putting O.J. Simpson on the stand?
@@ -187,7 +187,7 @@ Well, you know, despite the fact that they they will not have to prove their cas
 What what mistakes did the main mistakes do you think prosecution made?
 
 [00:25:30] Gerald Uelmen:  
-Well, I think that the primary weakness on the prosecution side was an arrogance about the the case that they were presenting in terms of really not anticipating its weaknesses, not digging deep enough to to expose the the potential problems they were going to run into, especially with Detective Fuhrman. There were plenty of of warning signs and signals to them that this is a witness who could blow up in their face, and when that happened, I think they were completely blindsided because they hadn't done the the work that they should have done to investigate his background in advance.
+Well, I think that the primary weakness on the prosecution side was an arrogance about the the case that they were presenting in terms of really not anticipating its weaknesses, not digging deep enough to to expose the the potential problems they were going to run into, especially with Detective Fuhrman. There were plenty of warning signs and signals to them that this is a witness who could blow up in their face, and when that happened, I think they were completely blindsided because they hadn't done the the work that they should have done to investigate his background in advance.
 
 [00:26:19] Art Bell:  
 Okay, the glove, the glove, the glove, the glove, and how important a factor was that the demonstration in court of the glove not fitting and all the rest of it. People called up and complained bitterly on the radio, here and everywhere else, that it was an inaccurate demonstration, that the the whole glove thing was a farce. And how do you respond to that?
@@ -199,7 +199,7 @@ Well, I think the the whole thing has been overemphasized from the perspective o
 Oh, that was your line.
 
 [00:27:08] Gerald Uelmen:  
-Yes. Yeah. Actually, Cochran's closing argument was was a wonderful, like a symphony, pulling together a lot of suggestions from from all of the the lawyers, and that's the way Johnnie works. And and he's very good about acknowledging the the help that other people have given. That that line came to me more from the jury instructions than from the glove experiment. Although I thought it was a wonderful way to kind of of reprise the the glove experiment as well. But but the the real gist of it is that the most important instruction the jury was given on circumstantial evidence told them that they have to put all the pieces of the circumstantial evidence together, and if it points to either guilt or innocence, they must go with the interpretation that points to innocence. In other words, if if it doesn't fit, you must acquit, and it really summed up the the whole approach that we took in the in the closing argument in terms of the circumstantial evidence.
+Yes. Yeah. Actually, Cochran's closing argument was was a wonderful, like a symphony, pulling together a lot of suggestions from from all of the the lawyers, and that's the way Johnnie works. And and he's very good about acknowledging the the help that other people have given. That that line came to me more from the jury instructions than from the glove experiment. Although I thought it was a wonderful way to kind of reprise the the glove experiment as well. But but the the real gist of it is that the most important instruction the jury was given on circumstantial evidence told them that they have to put all the pieces of the circumstantial evidence together, and if it points to either guilt or innocence, they must go with the interpretation that points to innocence. In other words, if if it doesn't fit, you must acquit, and it really summed up the the whole approach that we took in the in the closing argument in terms of the circumstantial evidence.
 
 [00:28:24] Art Bell:  
 The attorneys on your side were so very different. You took a very quiet academic approach, Shapiro, Bailey, very different. Barry Scheck, different again. Johnnie Cochran, yet different again. It is amazing to me that the defense team, with such differences in style, held together so well, seemingly.
@@ -223,7 +223,7 @@ You know, I in the book give Judge Ito an A plus for the jury selection. I thoug
 In Mm. In fact, for me as a viewer, my heart skipped a beat when the day he was prepared to throw television cameras out, and in fact, really had done so, and then reversed himself. Why do you think he did that?
 
 [00:31:45] Gerald Uelmen:  
-Well, actually, the the arguments in favor of keeping the cameras at that point were were quite persuasive arguments. I thought the lawyers representing the media did a did a wonderful job of of really stressing the the level of public interest and public concern with this with this case. Ultimately, though, I think the cameras were a mistake. But I I have to admit we had some benefits from the camera too. People tend to overlook the fact that, but for the television cameras, there's testimony and witnesses that never would have been found in this case. The best example of that from the defense side is is Kathleen Bell, a key witness in impeaching Detective Fuhrman, who recognized him when he was testifying on television and said, "Hey, that's that's the same cop I heard making all those racist comments five years ago."
+Well, actually, the the arguments in favor of keeping the cameras at that point were were quite persuasive arguments. I thought the lawyers representing the media did a did a wonderful job of really stressing the the level of public interest and public concern with this with this case. Ultimately, though, I think the cameras were a mistake. But I I have to admit we had some benefits from the camera too. People tend to overlook the fact that, but for the television cameras, there's testimony and witnesses that never would have been found in this case. The best example of that from the defense side is is Kathleen Bell, a key witness in impeaching Detective Fuhrman, who recognized him when he was testifying on television and said, "Hey, that's that's the same cop I heard making all those racist comments five years ago."
 
 [00:32:51] Art Bell:  
 Post trial, there's been a zillion interviews. Most recently with Chris Darden, who was on with Howard Stern and sort of actively not denying an allegation that he had had a relationship with Marcia Clark, an intimate relationship with Marcia Clark, and laughing it off and suggesting that it well yeah might have happened. What would you say about the professional level of two prosecutors who would become personally involved during the course of the case?
@@ -355,7 +355,7 @@ Ah, it should be in the bookstores. Ask for it if you don't see it. It's publish
 Certainly does. How long did it take you to write this?
 
 [00:42:02] Gerald Uelmen:  
-Actually, I didn't decide to even do a book until after the verdict came in. So I started writing it in November, and it took about three months of writing. When when the verdict came down, I was in the midst of of writing a play, and I'm equally excited about my my play. It's going to open in Omaha on June 13th. It's a one man play on the life of William Jennings Bryan.
+Actually, I didn't decide to even do a book until after the verdict came in. So I started writing it in November, and it took about three months of writing. When when the verdict came down, I was in the midst of writing a play, and I'm equally excited about my my play. It's going to open in Omaha on June 13th. It's a one man play on the life of William Jennings Bryan.
 
 [00:42:28] Art Bell:  
 Wow! Oh, wow! I had no idea you were doing that.
@@ -367,7 +367,7 @@ I'm very excited about it.
 Oh, that is exciting. So you're not exactly retired, are you?
 
 [00:42:38] Gerald Uelmen:  
-Well, I like to write, and and this was a great opportunity to to put it to what I hope is is a useful function of of helping people understand what really went on in this case.
+Well, I like to write, and and this was a great opportunity to to put it to what I hope is is a useful function of helping people understand what really went on in this case.
 
 [00:42:49] Art Bell:  
 Was the O.J. Simpson case, Professor, your the highlight of your career?
@@ -729,7 +729,7 @@ It's real bad. It's real bad. And earlier, you're talking about you know strange
 I know. Well, you know whether it does or does not have something to do with HAARP. People are going to blame it on HAARP. You can be damn sure of that. I mean, weather control was part of what what effect a lot of people believe HAARP could have. So even if it's not responsible, this really weird twist in the weather is definitely going to get blamed on HAARP.
 
 [01:31:52] Caller 8:  
-Well, you know, and that that's good. I mean, blame or no blame, it's that the awareness that's coming about about HAARP, and you need to be really, really congratulated on and all you've done to help that awareness get out, because public knowledge of of things that our government's having control over, and the awareness is the only thing that's going to save us.
+Well, you know, and that that's good. I mean, blame or no blame, it's that the awareness that's coming about about HAARP, and you need to be really, really congratulated on and all you've done to help that awareness get out, because public knowledge of things that our government's having control over, and the awareness is the only thing that's going to save us.
 
 [01:32:17] Art Bell:  
 Well, I thank you, and our wishes and our prayers are with you. Believe me, I I know what your area is like. Thank you. I lived there. I lived actually in Spenard in Anchorage, and worked for the affiliate that now carries me there, KENI. Alaska is a hard place to explain to people who have never lived there. In fact, impossible. Even watching Arctic Blue, which I thought was a really really good movie. Boy, what a sleeper that was. Even that, although it gave you a hint of what Alaska is about, you just cannot imagine what this state is like until you have been there. The wilderness, the majestic, incredible vistas of-it's just an amazing place-and I can't find the words to really explain it to you. Except that I was there, so I know about it. And to imagine an out-of-control wildfire in Alaska this early in the year is scary. West of the Rockies, you're on the air. Hello.

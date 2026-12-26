@@ -211,7 +211,7 @@ Right.
 But would you have done that?
 
 [00:29:41] Vincent Bugliosi:  
-No, no, no. It's okay to vigorously defend someone even though you know that they're guilty of a crime. You can vigorously defend them, but you don't fraudulently inject race into the case as these defense attorneys did. You don't falsely accuse innocent police officers of a conspiracy. These defense attorneys know that Simpson's guilty, and they and they know there was no frame-up. They have to know that. So they went beyond the proper bounds of of advocacy. They went way beyond that.
+No, no, no. It's okay to vigorously defend someone even though you know that they're guilty of a crime. You can vigorously defend them, but you don't fraudulently inject race into the case as these defense attorneys did. You don't falsely accuse innocent police officers of a conspiracy. These defense attorneys know that Simpson's guilty, and they and they know there was no frame-up. They have to know that. So they went beyond the proper bounds of advocacy. They went way beyond that.
 
 [00:30:09] Art Bell:  
 So far, that somebody ought to be taken into the bar.
@@ -388,7 +388,7 @@ Yeah, he did have a chip on his shoulder.
 Boy, I'll tell
 
 [00:49:34] Vincent Bugliosi:  
-That that that's pretty colorful the way you articulated it there. Art, let me give you one one just unbelievable example of of incompetence between the two prosecutors in this case, and it just it just illustrates. And again, the book is 356 pages of this of this type of thing. You're aware of the Van, the Vannatter bringing the vial of blood back to Rockingham. You're aware of that whole that whole issue. Oh
+That that that's pretty colorful the way you articulated it there. Art, let me give you one one just unbelievable example of incompetence between the two prosecutors in this case, and it just it just illustrates. And again, the book is 356 pages of this of this type of thing. You're aware of the Van, the Vannatter bringing the vial of blood back to Rockingham. You're aware of that whole that whole issue. Oh
 
 [00:49:56] Art Bell:  
 Yes.

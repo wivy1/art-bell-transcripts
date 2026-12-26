@@ -202,7 +202,7 @@ Now, as far as I can figure out from his manifesto, he thinks that technology is
 No, well, that's that's not quite accurate. He thinks technology eventually will take us down. In other words, as we advance technologically, socially, we regress.
 
 [00:36:30] Caller 3 (Pete):  
-Well, that is kind of true, but we started it. Remember, a while back we discussed the different modes of of living, like migratory nomadism and agriculture, and building of cities. When you when you build a city, it's almost like a nuclear reactor where you bring uranium atoms together. They exchange particles and produce heat. When you bring people together, get them to set aside some of their freedoms. They exchange information and ideas and produce technology as a product.
+Well, that is kind of true, but we started it. Remember, a while back we discussed the different modes of living, like migratory nomadism and agriculture, and building of cities. When you when you build a city, it's almost like a nuclear reactor where you bring uranium atoms together. They exchange particles and produce heat. When you bring people together, get them to set aside some of their freedoms. They exchange information and ideas and produce technology as a product.
 
 [00:37:05] Art Bell:  
 Okay.

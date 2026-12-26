@@ -544,7 +544,7 @@ Yeah. And right now, that that research is being done specifically for cancer, b
 Yeah, I think that's what kills you. I once said that to you that that cancer is the only thing that reproduces endlessly itself while your other cells are going away. This thing is just wildly reproducing.
 
 [01:00:05] Ronald Klatz:  
-Right, and so what you want to do to stop cancer from reproducing is to is to put into the cancer by a by a a vector like a virus or something into the cancer cell something that slows down the reproductive rate and telomerase and which is an enzyme that it anyway reprograms the telomeres within the cells of of cancer. We can stop the cancer from growing and turns the cancer from being cancerous into being non-cancerous. So there's a lot of work being done with telomeres for cancer. That research also has some spinoff to aging or anti-aging medicine.
+Right, and so what you want to do to stop cancer from reproducing is to is to put into the cancer by a by a a vector like a virus or something into the cancer cell something that slows down the reproductive rate and telomerase and which is an enzyme that it anyway reprograms the telomeres within the cells of cancer. We can stop the cancer from growing and turns the cancer from being cancerous into being non-cancerous. So there's a lot of work being done with telomeres for cancer. That research also has some spinoff to aging or anti-aging medicine.
 
 [01:00:46] Art Bell:  
 Well, that would only make sense since cancer is the out-of-control growth of cells. Once you understand that and/or control the growth of cells, then you control the growth of other cells.
@@ -686,7 +686,7 @@ Mm-hmm. It turns out that again, you know, there's multiple different reasons fo
 Right.
 
 [01:11:59] Ronald Klatz:  
-So we like to take a lot of vitamins, vitamin A, C, E, selenium, things like that, to protect ourselves from these free radicals, scavenge these free radicals that occur, and that does work. And it does work. Yes, people who take vitamins, they we don't know if they live longer, but they certainly have less diseases. They have less instances of of heart disease, less instances of stroke, less instances of cancer, certain forms of cancer. So we know that free radicals are very helpful. As a matter of fact, just last week, something that I never thought would happen in my lifetime is the pharmaceutical company sponsored a study for the for Medicare that actually came out endorsing the use of vitamins in the elderly for reducing the cost of Medicare because it lowers the incidence of hospitalization elderly people.
+So we like to take a lot of vitamins, vitamin A, C, E, selenium, things like that, to protect ourselves from these free radicals, scavenge these free radicals that occur, and that does work. And it does work. Yes, people who take vitamins, they we don't know if they live longer, but they certainly have less diseases. They have less instances of heart disease, less instances of stroke, less instances of cancer, certain forms of cancer. So we know that free radicals are very helpful. As a matter of fact, just last week, something that I never thought would happen in my lifetime is the pharmaceutical company sponsored a study for the for Medicare that actually came out endorsing the use of vitamins in the elderly for reducing the cost of Medicare because it lowers the incidence of hospitalization elderly people.
 
 [01:12:46] Art Bell:  
 Well, Tamara in Los Angeles rightly asks, " What where are we going to put all these extra very old people? Where will they live? How will we feed them if we begin to extend the lifespan of people to 120? Oh my God, so much is going to change. We're going to have so many old people. So it's not just can you make it to that age, but can you make it to that age with a decent, healthy lifestyle?
@@ -919,7 +919,7 @@ Well, I've used it myself, Art, and all I can say is, well, it's like being a te
 Just tell me what you believe. Tell me what believe. It does. It really does work.
 
 [01:28:47] Ronald Klatz:  
-Yeah, it's really an example of of an anti aging drug, and a whole new category of drugs are coming out. Really, in this arena, you have Botox. It essentially eliminates wrinkles almost instantly. You've got minoxidil. It's somewhat effective for male pattern baldness. These are all anti aging drugs, and there'll be many more of them. We have a whole array of of anti Alzheimer's drugs now, and drugs for memory that we never had before. You know, Alzheimer's used to be a death sentence,
+Yeah, it's really an example of an anti aging drug, and a whole new category of drugs are coming out. Really, in this arena, you have Botox. It essentially eliminates wrinkles almost instantly. You've got minoxidil. It's somewhat effective for male pattern baldness. These are all anti aging drugs, and there'll be many more of them. We have a whole array of anti Alzheimer's drugs now, and drugs for memory that we never had before. You know, Alzheimer's used to be a death sentence,
 
 [01:29:16] Art Bell:  
 And they they really work,
@@ -1205,7 +1205,7 @@ I can't wait until I have diabetes, old, you know, diabetes of old age. Can you?
 No, I. About a stroke. Let's hear it for stroke. I really let's hear it for stroke.
 
 [01:46:10] Art Bell:  
-I understand exactly what you're saying, but you know, such an attitude is born of the inevitability or apparent inevitability. Excuse me when speaking to you of of aging. It seems.
+I understand exactly what you're saying, but you know, such an attitude is born of the inevitability or apparent inevitability. Excuse me when speaking to you of aging. It seems.
 
 [01:46:24] Ronald Klatz:  
 And you're right, Art, and that's exactly the way it was until Salk and Sabin came along with polio, with the first poliovirus. Until then, they were celebrating polio.
@@ -1345,7 +1345,7 @@ Well, there are millions and millions of stem cells within the placenta, and so 
 Stem cells in there, huh?
 
 [01:55:47] Ronald Klatz:  
-There are plenty of stem cells in there. There's stem cells circulating in your blood. We can grow them in the laboratory. This whole issue of of a religious issue around stem cells was completely bogus from the beginning. So
+There are plenty of stem cells in there. There's stem cells circulating in your blood. We can grow them in the laboratory. This whole issue of a religious issue around stem cells was completely bogus from the beginning. So
 
 [01:55:59] Art Bell:  
 Fat people might save the world.
@@ -1879,7 +1879,7 @@ And perhaps against some forms of adult onset diabetes.
 Really?
 
 [02:23:32] Ronald Klatz:  
-Again, by the anti-inflammatory process. Now, whether Celebrex will have the same beneficial effect, we don't know. But it stands to reason that if you can lower the the the levels of of circulating inflammatory cytokines,
+Again, by the anti-inflammatory process. Now, whether Celebrex will have the same beneficial effect, we don't know. But it stands to reason that if you can lower the the the levels of circulating inflammatory cytokines,
 
 [02:23:48] Art Bell:  
 Yes,
@@ -2115,7 +2115,7 @@ Well, the planet will, you know, the carrying capacity of the planet we don't kn
 Yeah
 
 [02:37:38] Ronald Klatz:  
-The current projections are at current rates of growth of of population the planet is going to peak out and we'll start heading south after about ten billion people because as the third world develops longer lifespans it becomes economically disadvantageous advantageous to have more and more children and so the longer you live the less children the families tend to have so anti aging tends to be a tends to be a a positive factor towards negative population growth rather than the other way around so even though you're living longer. People have less children, and so
+The current projections are at current rates of growth of population the planet is going to peak out and we'll start heading south after about ten billion people because as the third world develops longer lifespans it becomes economically disadvantageous advantageous to have more and more children and so the longer you live the less children the families tend to have so anti aging tends to be a tends to be a a positive factor towards negative population growth rather than the other way around so even though you're living longer. People have less children, and so
 
 [02:38:18] Art Bell:  
 Maybe so the situation though would still be extreme, and I can't help but shove the obvious in your face, and that that would be that. I don't know. Society would have to change.

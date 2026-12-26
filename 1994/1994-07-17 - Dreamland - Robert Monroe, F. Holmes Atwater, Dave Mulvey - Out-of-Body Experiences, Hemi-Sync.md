@@ -761,7 +761,7 @@ I have very much that. One of the things that I had it all the time and didn't r
 Yes.
 
 [01:07:14] Robert Monroe:  
-And then in working on this further, one of the things that was so utterly fascinating to me that there are portions of this Focus 27 beyond. This is beyond time and space. Believe me, it's the last vestige of, of human, active human thought. But there, there, I was astounded to discover that there is some type of energy field there that lets the human, the human mind, be a creator, and create carbon life. I was astounded to discover that.
+And then in working on this further, one of the things that was so utterly fascinating to me that there are portions of this Focus 27 beyond. This is beyond time and space. Believe me, it's the last vestige of human, active human thought. But there, there, I was astounded to discover that there is some type of energy field there that lets the human, the human mind, be a creator, and create carbon life. I was astounded to discover that.
 
 Moreover, one of my, part of my contract, I guess it was, for the help that I have received, is the idea that going into, going back and looking at the source of this creative process, and I got as far as what is I called the emitter, for lack of making a common term, and the creator or creative process is behind that, and there is an aperture to which one can go, but not until they're complete, as the people waiting are people is not quite the word, the beings waiting to go through there, massive things.
 

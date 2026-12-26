@@ -421,7 +421,7 @@ Oh yes, well they both. One is not necessarily a problem with the other. I mean,
 Wow.
 
 [00:43:15] Bruce Goldberg:  
-But see, the point here is that when you most people don't dream of of splatting or landing, what they do is they simply wake up beforehand. He changed the rules by being a lucid dream, and now you can now you're in a different ballgame. Now you're in a you have you add another gear to the car here. You see, so now he can control that dream anyway he wants to.
+But see, the point here is that when you most people don't dream of splatting or landing, what they do is they simply wake up beforehand. He changed the rules by being a lucid dream, and now you can now you're in a different ballgame. Now you're in a you have you add another gear to the car here. You see, so now he can control that dream anyway he wants to.
 
 You know, there was a great movie called Dreamscape. I don't know if you remember, but it came out about five or six years ago, where people would dream about. Actually, the dreams were reality, and they were dreaming about this plot to kill the president or whatever they were doing. Right. It was a great movie where the dreams were actually real, and they were implanting real dreams into people to to do their thing. Of course, it was science fiction, but again, it's based upon science.
 
@@ -850,7 +850,7 @@ But but basically, you know, you have to determine your own faith. See, the the 
 Yes, but doctor, a lot of Christians out there would say the things you deal with regressions, progressions, you talk of spirits, you talk of spirit levels, and all of that to the average Christian is evil stuff.
 
 [01:11:53] Bruce Goldberg:  
-Well, but so did Jesus talk about that, and so did the apostles. I mean, spirits have been around forever, and the idea of of Easter coming up, you know, if you will, is is nothing but reincarnation. So I mean, it's a question of I think the names that we give it, and maybe the I come across you know me very well. I come across from this from a very scientific perspective.
+Well, but so did Jesus talk about that, and so did the apostles. I mean, spirits have been around forever, and the idea of Easter coming up, you know, if you will, is is nothing but reincarnation. So I mean, it's a question of I think the names that we give it, and maybe the I come across you know me very well. I come across from this from a very scientific perspective.
 
 [01:12:10] Art Bell:  
 Yes.
@@ -915,7 +915,7 @@ A light people regression is actually a very almost like a sensor type of regres
 All right, what, what - I'm sorry, we're very short on time, about 20 seconds. What are the - who are the light people? What are you talking about?
 
 [01:14:35] Bruce Goldberg:  
-The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's that's credible. Alpha Centauri, among others is considered to be one of the sources.
+The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's that's credible. Alpha Centauri, among others is considered to be one of the sources.
 
 [01:14:58] Art Bell:  
 All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll we'll come back and talk more about the light people in a moment. This is CBC. Five
@@ -1149,13 +1149,13 @@ Well, I'll give you this, doctor. If our government was able to keep secret the 
 [01:31:28] Bruce Goldberg:  
 Oh, surely. Well, they could always simply- What they've done is they can simply just do what they did. I'll tell you one thing: the government was very bright. I mean, I'm not very ethical, but very bright. What they did was they fed the news releases to the media and encouraged Hollywood with the '50s movies, you know, the old Space Brothers routine, because they think the more they make fun of it by Hollywood, the more money's made off of it, the less people are going to take it seriously. And in fact, they they were correct.
 
-Now, of course, they lost because now there's so much evidence cropping up, and Linda Howe’s reports and others, and the idea of of things surfacing and people's experiences. When you have ex-presidents who talk about their UFO experiences, you know, what do you do now? You know, do you say it was all swamp gas in Atlanta? I mean, you know, you can't you can't keep the old scams going anymore. So now people are getting are getting a lot more sophisticated, and there are simply too many cases and too much evidence piling up. But again, apparently our society isn't ready for it.
+Now, of course, they lost because now there's so much evidence cropping up, and Linda Howe’s reports and others, and the idea of things surfacing and people's experiences. When you have ex-presidents who talk about their UFO experiences, you know, what do you do now? You know, do you say it was all swamp gas in Atlanta? I mean, you know, you can't you can't keep the old scams going anymore. So now people are getting are getting a lot more sophisticated, and there are simply too many cases and too much evidence piling up. But again, apparently our society isn't ready for it.
 
 [01:32:16] Art Bell:  
 You you sound a lot more sure these days to me of this sort of thing than you were when I first began interviewing you long ago, Doctor. Is that true?
 
 [01:32:25] Bruce Goldberg:  
-Well, I mean it's only been you know a couple of years, a year and a half or so. But I I'm just starting to see as far as I mean I don't have any doubt. I've never doubted the extraterrestrial contact, if you will, because of of my work going back over 20 years, and I have cases of extraterrestrial contact going back about 17 or 18 years ago.
+Well, I mean it's only been you know a couple of years, a year and a half or so. But I I'm just starting to see as far as I mean I don't have any doubt. I've never doubted the extraterrestrial contact, if you will, because of my work going back over 20 years, and I have cases of extraterrestrial contact going back about 17 or 18 years ago.
 
 What I what I have been more more acquainted with with some of my more recent patients have been simply the extent of the government cover up.
 
@@ -1338,7 +1338,7 @@ All right.
 [01:42:34] Bruce Goldberg:  
 Well, the devil really, you know, we don't really have any evidence of a devil other than certain reports and things of theological nature. Basically, what the devil could represent is the negative thoughts people have when they read too many newspaper articles that are negative, or when they watch the eleven o'clock news too many times, or just listen to the naysayers that say the world's going to end and the sky is going to fall and all that kind of stuff. The devil really doesn't exist. The God concept does exist as perfect energy, but I'm not a believer in the demonic aspects or the devil. I've never seen it.
 
-Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of of hell for eternity. I have not seen any evidence of that. So to me, the devil is is just in in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
+Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of hell for eternity. I have not seen any evidence of that. So to me, the devil is is just in in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
 
 [01:43:28] Art Bell:  
 All right. What about what about talk radio, Doctor? Now you didn't mention that, but I'll mention it. Talk radio concentrates mainly on the negative, because we concentrate on the news, and if you read the news, the news is mainly negative, and we talk about these things. Right. Well, then is it is it demonic?

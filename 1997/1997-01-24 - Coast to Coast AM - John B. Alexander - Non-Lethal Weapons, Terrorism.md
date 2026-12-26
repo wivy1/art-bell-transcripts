@@ -790,7 +790,7 @@ Will in Monroe, Louisiana.
 Yes, sir.
 
 [01:36:23] Caller 3 (Will):  
-Quick, quick recap on you's talking about lasers and things like that. I think the main problem with that is one still is cost, packaging, and then of course you would need a large platform, and then the reliability factor, and of course the countermeasures. But what what I kind of leading into some of the other is what are the possibilities of of some sort of electronic system that could induce temporary sickness, change weather patterns, to create you know headaches, disorientations, things like that, i.e., HAARP program.
+Quick, quick recap on you's talking about lasers and things like that. I think the main problem with that is one still is cost, packaging, and then of course you would need a large platform, and then the reliability factor, and of course the countermeasures. But what what I kind of leading into some of the other is what are the possibilities of some sort of electronic system that could induce temporary sickness, change weather patterns, to create you know headaches, disorientations, things like that, i.e., HAARP program.
 
 [01:36:55] Art Bell:  
 All right, HAARP, Doctor, is there any way that you know of that the weather can be controlled?

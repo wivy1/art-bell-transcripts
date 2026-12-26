@@ -1290,7 +1290,7 @@ Pretty heavy drinker. Yeah,
 Yeah,
 
 [01:09:57] Art Bell:  
-I was. So marijuana takes the place of of booze.
+I was. So marijuana takes the place of booze.
 
 [01:10:03] Willie Nelson:  
 For me, it has, and maybe it was a natural progression for me because whenever I used to get too drunk to know what I was doing, well, Paul English, my good friend and drummer, would bring me a big fat joint and say, "Here, smoke this." Next thing, next thing, you know, I'm laying on the floor. So at least I'm controllable. So that's the way I sort of switched over, and and I sort of like Paul's the way Paul was handling it than the way I was handling it. I really wasn't handling alcohol that well.

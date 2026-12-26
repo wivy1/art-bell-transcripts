@@ -923,7 +923,7 @@ Yes, indeed.
 Indeed. Except we're talking. You know, this is emotional and psychological as well.
 
 [00:43:08] Art Bell:  
-Yeah, but the difference is, you sort of told me that in the case of a virus, you wouldn't make it public. You know, in other words, sure, sure. Do you panic people? Yeah, and that's exactly what we're talking about. Well, okay. So then, how is evidence of of alien presence unlike a virus in that in? Well, you know, the off answer is it's not. Yeah, thing. See, so if I stop to think about it,
+Yeah, but the difference is, you sort of told me that in the case of a virus, you wouldn't make it public. You know, in other words, sure, sure. Do you panic people? Yeah, and that's exactly what we're talking about. Well, okay. So then, how is evidence of alien presence unlike a virus in that in? Well, you know, the off answer is it's not. Yeah, thing. See, so if I stop to think about it,
 
 [00:43:34] Unknown Speaker 1:  
 Yeah,

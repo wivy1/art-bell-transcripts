@@ -2264,7 +2264,7 @@ I've heard of people interested in doing it. I have not heard of anybody that ac
 Yeah, yeah. Don't do this at home.
 
 [02:50:10] Jeffrey Long:  
-Yeah, NDErs are very clear that you don't want to, and that would be a form of of getting close to committing suicide, and that is even among near-death experiencers, wisdom they bring back absolutely not what we are supposed to be doing. No, no, no.
+Yeah, NDErs are very clear that you don't want to, and that would be a form of getting close to committing suicide, and that is even among near-death experiencers, wisdom they bring back absolutely not what we are supposed to be doing. No, no, no.
 
 [02:50:22] Art Bell:  
 I'm sure not, but it was an irresistible question. I'm sorry. I mean, if there's such a fascination with this, I guess I could understand, as depicted in that movie, how a group of perhaps young people could become so interested that they might go to that length. And but as you point out, it probably wouldn't be printed. There wouldn't be a story about it. It would never see the light of day.

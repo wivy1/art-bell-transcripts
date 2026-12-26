@@ -444,7 +444,7 @@ And some people will say this is an understandable mistake, and that's all there
 There are a lot of people in America who believe that there is a government behind our government, behind the elected representatives, even behind the president. I know that's a big handful of a question, but you ever wonder about things like that yourself, Congressman?
 
 [00:34:35] Steven Schiff:  
-Well, there's not anyone behind me, and I get one of of 435 votes on the House floor, and I have not seen the evidence of what you're talking about. I've heard people talk about it, but not as far as I can see.
+Well, there's not anyone behind me, and I get one of 435 votes on the House floor, and I have not seen the evidence of what you're talking about. I've heard people talk about it, but not as far as I can see.
 
 [00:34:50] Art Bell:  
 When you guys are together in the now, no doubt, no longer smoke-filled rooms, and just chatting among yourselves, is this ever a subject of conversation?
@@ -568,7 +568,7 @@ Well, that's what that's what originally it's supposed to have been, according t
 Understand? He's in his eighties now.
 
 [00:42:43] Steven Schiff:  
-Well, would be would presumably have to be, and he he's given an explanation that he, particularly at his present age, is not interested in having a great deal of, of of the expected publicity. I don't,
+Well, would be would presumably have to be, and he he's given an explanation that he, particularly at his present age, is not interested in having a great deal of the expected publicity. I don't,
 
 [00:42:54] Art Bell:  
 I don't, I don't blame him.
@@ -844,7 +844,7 @@ Good morning. My guest, my honored guest, is Congressman Steven Schiff. Up now a
 We've discussed Roswell, and now we're going to, in just a moment, get the telephone lines open back right away to Congressman Schiff. You're back on the air again, sir. And you were kind of summarizing two two aspects of Waco.
 
 [01:05:24] Steven Schiff:  
-I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of of potential illegal firearms activity at the at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
+I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of potential illegal firearms activity at the at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
 
 And just one example that demonstrates that is that they got military-type training from the military for their agents for this for this raid by telling the military unit they went to that this was a drug raid, and the reason they had to do that was, this military unit had a this was a special had special operations troops available, but only for training dealing with anti-drug activities.
 
@@ -1718,7 +1718,7 @@ To you people.
 You people are a closet Nazi, just like my kindred. A closet Nazi. Thank you very much, Art Bell. I cannot stomach this son of a bitch any longer.
 
 [02:16:40] Art Bell:  
-All right. Well, I guess that ends the debate there. Well, I guess that could be expected. I wonder if that's a preview of of what we're going to get a little later today on Capitol Hill, maybe without some of the, the epithets. We'll have to wait and see.
+All right. Well, I guess that ends the debate there. Well, I guess that could be expected. I wonder if that's a preview of what we're going to get a little later today on Capitol Hill, maybe without some of the, the epithets. We'll have to wait and see.
 
 Art, regarding Waco hearings, I had high hopes that these so-called hearings would divulge the truth to the American people. Ha! I should have known that all we'd see was a superficial kangaroo court session. The Democrat Party likes to remind us of the Watergate cover-up, but I don't recall any people dying in Watergate. But people did go to prison over it. So there you are. That's Ray in Bellingham, Washington. Was some nice, nice words that would be too self-serving for me to read. So there's a lot going on. A lot going on in the news right now.
 

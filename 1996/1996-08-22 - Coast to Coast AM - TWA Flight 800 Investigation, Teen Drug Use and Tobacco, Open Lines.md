@@ -1555,7 +1555,7 @@ Well, here lately we've had even the police have reported we've had a lot of Mex
 Well, I guess Hawaii is not by itself. It's perhaps lagging a little bit, but here in the continental U.S., it's even worse.
 
 [02:05:35] Caller 23 (Dave):  
-Yeah, I know. I when I go to Los Angeles or San Diego or just about any big city, it's just unbelievable. I think what we might have to do is legalize some of the lesser drugs like marijuana, and we have to start cracking down on these gangs. And whether we like a particular brand of religion or not, you know, it does have an effect of of helping people.
+Yeah, I know. I when I go to Los Angeles or San Diego or just about any big city, it's just unbelievable. I think what we might have to do is legalize some of the lesser drugs like marijuana, and we have to start cracking down on these gangs. And whether we like a particular brand of religion or not, you know, it does have an effect of helping people.
 
 [02:05:59] Art Bell:  
 Sure, it does, but but you can't mandate that. No,

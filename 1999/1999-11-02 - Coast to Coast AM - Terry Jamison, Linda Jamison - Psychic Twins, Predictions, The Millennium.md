@@ -2136,7 +2136,7 @@ Yeah, it's really interesting.
 Okay.
 
 [02:06:48] Caller 27 (Marty):  
-And also for the twins, what do you foresee happening May third of two thousand when seven planets line up in the sign of of Taurus?
+And also for the twins, what do you foresee happening May third of two thousand when seven planets line up in the sign of Taurus?
 
 [02:06:58] Unknown Speaker 63:  
 Okay, good question. Around

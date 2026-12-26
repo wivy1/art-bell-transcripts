@@ -147,7 +147,7 @@ If in fact this is a hoax, it's a hoax that was done a few years ago.
 I, I- why not ask you? You have seen, I guess we the audience should now know, you have seen at least 20 minutes of the film that none of the rest of us have yet seen, including apparent scenes of the wreckage. Is that correct?
 
 [00:07:48] Bob Shell:  
-Well, it's, it's scenes of debris. There's, there's no scenes that I have seen of of the field where where the thing crashed.
+Well, it's, it's scenes of debris. There's, there's no scenes that I have seen of the field where where the thing crashed.
 
 [00:07:57] Art Bell:  
 Right. I understand.
@@ -975,7 +975,7 @@ That's ridiculous from, from the start. He would have known a weather balloon.
 Sure.
 
 [00:57:06] Bob Shell:  
-The debris that we have the film of, of this particular crash did not come from the, the craft itself. The craft itself was completely intact, but there was a, a smaller dish on the bottom of the craft, possibly a communications dish.
+The debris that we have the film of this particular crash did not come from the, the craft itself. The craft itself was completely intact, but there was a, a smaller dish on the bottom of the craft, possibly a communications dish.
 
 [00:57:22] Art Bell:  
 Oh.
@@ -1367,7 +1367,7 @@ No. They came in a highly sophisticated craft, but we don't know if they built t
 [01:20:02] Caller 7:  
 I see. So maybe they're not that intelligent.
 
-Maybe anyway, if they had any reasonable, how do we say reconnaissance of, of the Earth, then they could have. You know, we just had World War II, and, and, you know that was very, very brutal war. Certainly, if they had any reconnaissance of us, they would have known we were brutal individuals.
+Maybe anyway, if they had any reasonable, how do we say reconnaissance of the Earth, then they could have. You know, we just had World War II, and, and, you know that was very, very brutal war. Certainly, if they had any reconnaissance of us, they would have known we were brutal individuals.
 
 Having known that, then it looks like there would have been some sort of contingency for a crash scenario on their part. You know, what to do in this situation? Should we crash? Should we be shot down? It seems to me that merely they're laying up against their ship, crying, clutching something. That would seem to me to be more of a- not a primitive. You know, it seems very primitive to me.
 
@@ -1963,7 +1963,7 @@ We know the actual time by the clock on the wall, which is visible on and off th
 That's right. So you can time, time the- how long it really took. No, I was just wondering though if for the first time you were exposed to the entire autopsy instead of sort of the cut-up segments with the interviews with Stan Winston, very impressive, and all the rest of it, very well done for drama. A lot of people have complained about the way Fox did it, and I wonder if they had seen the film without interruption, whether they would have been more impressed, less impressed, or-
 
 [01:58:21] Bob Shell:  
-I think, I think it would depend on the degree of, of biological knowledge the person has. Because if you don't know what you're looking at, it may not impress you any more to see the whole thing than it does to see pieces of it.
+I think, I think it would depend on the degree of biological knowledge the person has. Because if you don't know what you're looking at, it may not impress you any more to see the whole thing than it does to see pieces of it.
 
 [01:58:34] Art Bell:  
 So then maybe Fox was not so dumb to interrupt it and introduce an expert, pathologists, and all the rest of it that they did.

@@ -62,7 +62,7 @@ Well, Malmstrom has strategic missiles. They they're responsible. Well, they did
 Okay, well, forget what's there now. Let's talk about what was there then.
 
 [00:02:47] Robert Salas:  
-Right. Basically, the Minuteman missile system, and and that was that was the primary mission of of Malmstrom Air Force Base to maintain and and monitor those weapon systems.
+Right. Basically, the Minuteman missile system, and and that was that was the primary mission of Malmstrom Air Force Base to maintain and and monitor those weapon systems.
 
 [00:03:06] Art Bell:  
 All right. What can you tell us about the Minuteman? I know of the Minuteman, but I don't know the details. What is the Minuteman capable of doing?

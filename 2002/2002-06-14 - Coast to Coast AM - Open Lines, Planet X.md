@@ -482,7 +482,7 @@ Not necessarily a Planet X.
 Well, what do you mean? You began thinking about it. You began thinking about something that would essentially end the world, or something big coming our way, or what?
 
 [00:48:53] Caller 8 (Ookie):  
-Right, right. Something that was going to change a feeling that controls the world, but wouldn't destroy the world because I don't believe God would destroy the world. It was just a continuation of of a beginning still going on.
+Right, right. Something that was going to change a feeling that controls the world, but wouldn't destroy the world because I don't believe God would destroy the world. It was just a continuation of a beginning still going on.
 
 [00:49:08] Art Bell:  
 Well, let's think about that a little bit for a second. All right. Wasn't there something about a big flood?

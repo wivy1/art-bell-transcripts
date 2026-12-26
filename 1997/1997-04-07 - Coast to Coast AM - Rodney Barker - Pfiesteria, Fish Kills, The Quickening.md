@@ -773,7 +773,7 @@ Well, I mean, I say go to the newspapers, go to the down on the coast, talk to t
 If we do nothing at all, what'll what'll happen?
 
 [01:13:35] Rodney Barker:  
-I think you're going to have we're going to have more and more of one of the long-standing things is we're talking about healthcare in this country, and I think you're going to have chronic problems. You're going to have acute problems. I think that it's going to have a major, major impact on North Carolina. I think it's going to its economy, its population is going to be affected. I mean, I hate to think about that, Art. I mean, it's only going to get worse and dramatically worse because I mean, point the critical point has been reached in North Carolina. I think it's the first in line for the way a lot of of coastal states are going to be affected by these kinds of problems. And
+I think you're going to have we're going to have more and more of one of the long-standing things is we're talking about healthcare in this country, and I think you're going to have chronic problems. You're going to have acute problems. I think that it's going to have a major, major impact on North Carolina. I think it's going to its economy, its population is going to be affected. I mean, I hate to think about that, Art. I mean, it's only going to get worse and dramatically worse because I mean, point the critical point has been reached in North Carolina. I think it's the first in line for the way a lot of coastal states are going to be affected by these kinds of problems. And
 
 [01:14:14] Art Bell:  
 North Carolina now. The the East Coast as a whole, perhaps later. All right, Rodney, can you hold on?

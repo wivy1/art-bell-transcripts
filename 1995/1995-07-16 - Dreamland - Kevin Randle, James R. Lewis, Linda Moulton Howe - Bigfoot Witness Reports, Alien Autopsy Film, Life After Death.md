@@ -641,7 +641,7 @@ Yeah,
 Within this week. In fact she's listening right now. Yeah, and I'm going to fold this into a question about communicating. Is it possible, doctor, to communicate with those who have passed on?
 
 [00:43:50] James R. Lewis:  
-Well, again, certainly worldwide, that has been a belief that has crossed all cultural boundaries, all boundaries of of area, all all boundaries of religion, and very frequently people report talking to the deceased immediately after they they're dead or shortly thereafter.
+Well, again, certainly worldwide, that has been a belief that has crossed all cultural boundaries, all boundaries of area, all all boundaries of religion, and very frequently people report talking to the deceased immediately after they they're dead or shortly thereafter.
 
 [00:44:15] Art Bell:  
 Yes, that's right.
@@ -797,7 +797,7 @@ Oh, you're you look. We promote the heck out of your book because your book real
 Yes.
 
 [00:57:37] James R. Lewis:  
-Well, I don't. A lot of the the little accoutrements of of magic vary across from one culture to another. I mean, I don't think that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
+Well, I don't. A lot of the the little accoutrements of magic vary across from one culture to another. I mean, I don't think that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
 
 [00:58:22] Art Bell:  
 Okay, okay, we're we're at a break point. We've got a break here, and that's where we'll pick up because that provokes a wonderful question. We'll be back. This is Dreamland.

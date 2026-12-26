@@ -1487,7 +1487,7 @@ No. You too, huh? I'm speaking from my own experience. When I was in Air Force S
 Yeah,
 
 [01:55:07] Bill Hamilton:  
-We had a standard cover story. Now, when it goes into this kind of condition of of readiness or alert, then I don't think you're going to get the straight scoop.
+We had a standard cover story. Now, when it goes into this kind of condition of readiness or alert, then I don't think you're going to get the straight scoop.
 
 [01:55:19] Art Bell:  
 Yeah. Back now to the sightings there in Arizona, and let's talk a little bit about the military response there. What was the chronology of that like? I know at first they said flares. Did the military story change, or what's chronology there? Because obviously you're going to be in contact with the military.
@@ -1514,7 +1514,7 @@ Now I'm not sure.
 That contradicts what what eyewitnesses say they are seeing.
 
 [01:57:05] Art Bell:  
-It also makes me a little angry. You mean if there was an invasion of of our airspace in Arizona by an unknown object, they wouldn't send up an interceptor because it was nighttime?
+It also makes me a little angry. You mean if there was an invasion of our airspace in Arizona by an unknown object, they wouldn't send up an interceptor because it was nighttime?
 
 [01:57:17] Unknown Speaker 8:  
 Well,

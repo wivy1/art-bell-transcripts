@@ -1563,7 +1563,7 @@ I think that's pretty much it. Isn't it? Well,
 Yeah, yes. In other words, that that we continue in this desperate, crazy existence we have right now, and it gets worse. The weather changes, the earth changes, all of it as one possible disastrous future.
 
 [01:51:44] Robert D. Miles:  
-And you know, I don't think that there's everyone out there that wants that outcome. And I think that we, as individuals and as a collective group that is connected up, can make a change in that reality. Because reality, as I've been told and shown, is basically agreement. And that if we can agree to rid ourselves of of these, I won't call them negative impressions, although we're certainly being bombarded with negative impressions all the time. But with those negative possibilities, that we can take back control, we can wrestle back control of our planet and of our future, and we don't have to experience that level now. To say that we won't, you know, I have no idea. That that really hangs in the balance, and and that's one of the reasons I appreciate the opportunity to be on your show, is because the message is we need to change that, and we need to have examples and models, and we need to know about. And thanks to you, and other people like you, we hear about the good things too. We hear about the new types of energy devices, and we experience the changes in society every day that are for the good and for the better, because mankind can work together. This, you know, we can.
+And you know, I don't think that there's everyone out there that wants that outcome. And I think that we, as individuals and as a collective group that is connected up, can make a change in that reality. Because reality, as I've been told and shown, is basically agreement. And that if we can agree to rid ourselves of these, I won't call them negative impressions, although we're certainly being bombarded with negative impressions all the time. But with those negative possibilities, that we can take back control, we can wrestle back control of our planet and of our future, and we don't have to experience that level now. To say that we won't, you know, I have no idea. That that really hangs in the balance, and and that's one of the reasons I appreciate the opportunity to be on your show, is because the message is we need to change that, and we need to have examples and models, and we need to know about. And thanks to you, and other people like you, we hear about the good things too. We hear about the new types of energy devices, and we experience the changes in society every day that are for the good and for the better, because mankind can work together. This, you know, we can.
 
 [01:53:21] Art Bell:  
 And how is this supposed to occur? How is this sudden agreement, where there's been none previously, supposed to happen?
@@ -1698,7 +1698,7 @@ Absolutely. Not only considered the possible possibility, but I've you know I've
 Why?
 
 [02:01:33] Robert D. Miles:  
-Because I I felt like I needed to understand the process of of what these these things that we were going to do as a society we would have to go through, and you know I I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the 60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
+Because I I felt like I needed to understand the process of what these these things that we were going to do as a society we would have to go through, and you know I I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the 60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
 
 [02:02:15] Art Bell:  
 Where is that technology?
@@ -1854,7 +1854,7 @@ And also a lot of love.
 Got that. Can you explain? You say in here that your that our minds are implanted by the Federation. When you when you say implanted, do you mean as we've heard from others, implants, things put in people's brains?
 
 [02:11:15] Robert D. Miles:  
-I think that the brain itself, as a device, is complex enough and capable of of having implants and blocks that don't necessarily have to be physical. That's not to say there aren't physical implants, because many of the alien species that are in contact with the planet are using technology and involving themselves in our society.
+I think that the brain itself, as a device, is complex enough and capable of having implants and blocks that don't necessarily have to be physical. That's not to say there aren't physical implants, because many of the alien species that are in contact with the planet are using technology and involving themselves in our society.
 
 [02:11:49] Art Bell:  
 Yes, but it is actually your position that no matter how the implants occur, this is done by this in quotes federation, right? So, so that not
@@ -2186,7 +2186,7 @@ That I, you know, it it lifted me right out of my logical mind,
 Right
 
 [02:35:52] Robert D. Miles:  
-Into a state of of awe.
+Into a state of awe.
 
 [02:35:55] Art Bell:  
 All right.
@@ -2246,7 +2246,7 @@ In terms of that, and but in the sense of contribution, there's certainly a high
 And what kind of social structure would there be to this rosy new existence? In other words, it does sound like socialism. So would there be some sort of to every society there must come some structure and law and governing and right.
 
 [02:37:35] Robert D. Miles:  
-Well, I think the the bottom line is is love and cooperation. And as far as I, I never got into the detailed plan of of how the whole social mechanism would work, except that I know that within the starship and within their civilization, they they definitely have, they have rank and they have levels of
+Well, I think the the bottom line is is love and cooperation. And as far as I, I never got into the detailed plan of how the whole social mechanism would work, except that I know that within the starship and within their civilization, they they definitely have, they have rank and they have levels of
 
 [02:37:59] Art Bell:  
 Rank
@@ -2428,7 +2428,7 @@ Direct experience where someone has ever come to me and indicated that they're m
 Yes,
 
 [02:43:31] Robert D. Miles:  
-Indirectly, perhaps, but not not to the point that I could say definitely. But I I do believe that the existence of of that network exists.
+Indirectly, perhaps, but not not to the point that I could say definitely. But I I do believe that the existence of that network exists.
 
 [02:43:45] Art Bell:  
 All right, but what what kind of indirect influence or contact have you had? I mean, was someone following you? Did someone tell you you were being followed?

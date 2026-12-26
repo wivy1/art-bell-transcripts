@@ -873,7 +873,7 @@ Yeah. Well, I became radioactive a few times, and that's how I learned about you
 You became radioactive.
 
 [00:50:52] Fred Bell:  
-Yeah, I was overexposed to radiation several times, and I had I had the the proper genetics to be able to. of this, and I was very young when all this was going on, and and you got to realize when I was 16 years old when I was doing some of this stuff, and immediately when I was age of going in the service, they immediately put me in the Air Force and continued my education. So I started when I was 14 years old doing these kinds of things, and my career in the government lasted until I was almost 30. So I mean I had this whole track, this whole time of of taking these ideas and going further and further and further and further.
+Yeah, I was overexposed to radiation several times, and I had I had the the proper genetics to be able to. of this, and I was very young when all this was going on, and and you got to realize when I was 16 years old when I was doing some of this stuff, and immediately when I was age of going in the service, they immediately put me in the Air Force and continued my education. So I started when I was 14 years old doing these kinds of things, and my career in the government lasted until I was almost 30. So I mean I had this whole track, this whole time of taking these ideas and going further and further and further and further.
 
 [00:51:30] Art Bell:  
 What did you do for NASA?
@@ -885,7 +885,7 @@ I was a spacecraft. The final job that I had was spacecraft checkout engineer, m
 What are you trying to do now? I mean, what is your current?
 
 [00:52:40] Fred Bell:  
-My current thing now is to I'm involved with several things. Number one, reverse the aging process in DNA, get rid of of of the effects of radiation in the human body. I formulate super nutritional vitamin formulas for I've done them for over seventy five different companies. I'm and making a and work and making the world a better place to live in. I'm not a full throttle right now on time travel and and and and hyperspace travel because we need to take care of our planet right now. So I'm using my my expertise in environmental issues. I I spent 15 years with the National Health Federation lecturing all over the country on the environment, and I helped start some of the big rainforest things that are going on. I do fundraisers for charities sometimes. I do all kinds of stuff, you know. I produce music, you know. We use what's called Pleiadian sound technology, where we change consciousness with music. For example, you know how there's all these lawsuits going on. These bands go out and they create a music sound, and a kid hears the sound and goes out and kills somebody. You've heard of that, right?
+My current thing now is to I'm involved with several things. Number one, reverse the aging process in DNA, get rid of the effects of radiation in the human body. I formulate super nutritional vitamin formulas for I've done them for over seventy five different companies. I'm and making a and work and making the world a better place to live in. I'm not a full throttle right now on time travel and and and and hyperspace travel because we need to take care of our planet right now. So I'm using my my expertise in environmental issues. I I spent 15 years with the National Health Federation lecturing all over the country on the environment, and I helped start some of the big rainforest things that are going on. I do fundraisers for charities sometimes. I do all kinds of stuff, you know. I produce music, you know. We use what's called Pleiadian sound technology, where we change consciousness with music. For example, you know how there's all these lawsuits going on. These bands go out and they create a music sound, and a kid hears the sound and goes out and kills somebody. You've heard of that, right?
 
 [00:53:46] Art Bell:  
 Yes.
@@ -903,7 +903,7 @@ You can create that into DNA. You know, if that's negative sound techniques, we 
 That's otherwise called mind control.
 
 [00:53:57] Fred Bell:  
-Right. It's more than mind. It's control of everything, and and you can do that through music. We do a positive aspect of that and create healing powers out of it. You know, also we are into a black box technology now, which once again the music. You know, we we started developing sounds from recordings of of extraterrestrial Pleiadian ships, where we got sound impressions. We took them and spectrum analyzers broke down the sound frequencies, and came up with different timber characters. And timbers are you know how if you play a piano and then you play a violin, they're both the middle note C, but they both sound different. That's a timber characteristic. And if you look at the sitar, which is an Indian instrument, it's a consciousness-raising instrument.
+Right. It's more than mind. It's control of everything, and and you can do that through music. We do a positive aspect of that and create healing powers out of it. You know, also we are into a black box technology now, which once again the music. You know, we we started developing sounds from recordings of extraterrestrial Pleiadian ships, where we got sound impressions. We took them and spectrum analyzers broke down the sound frequencies, and came up with different timber characters. And timbers are you know how if you play a piano and then you play a violin, they're both the middle note C, but they both sound different. That's a timber characteristic. And if you look at the sitar, which is an Indian instrument, it's a consciousness-raising instrument.
 
 [00:54:40] Art Bell:  
 Right.
@@ -1194,7 +1194,7 @@ Right souls grow from group oversoul so what what happens is now remember I said
 Yes
 
 [01:08:12] Fred Bell:  
-It's a higher intensity so it's more energy more souls more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it it diagrams a a path of of actual fourth dimensional consciousness or time travel.
+It's a higher intensity so it's more energy more souls more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it it diagrams a a path of actual fourth dimensional consciousness or time travel.
 
 [01:08:31] Art Bell:  
 Did you know Dr. Timothy Leary?
@@ -1248,7 +1248,7 @@ All right,
 And what it stands for as a monument, as a previous structure made by a previous civilization. I've been working on some papers pertaining to a technological process that has to do with alignment of the planets, which NASA has now studied and discovered. Has been discovered now for 10 years. That's on five five two thousand. With this discovery, together, combined with the pyramid, and listening to how you constructed your time machine, would the physics involved in the construction of your time machine have implications from previous civilizations like Atlanteans and the possible Ark of the Covenant? All right.
 
 [01:12:19] Fred Bell:  
-Yeah, no, that's a good question. Yeah, it definitely does because I was educated. I had a kind of a dual education. I had education on my own school, hard knocks through the University of Michigan and the Air Force and all the government things I did. And then I had became when I became a contactee, I got the Pleiadian side of it, and they began to educate me. Almost they basically started to put together what I sort of intuitively suspected, and and then then process of doing that, he said, during Atlantean times, which is a 25,000-year shift back from where we are now, civilization was much more advanced in technology. Now, this civilization's rise and fall, and the Great Pyramid, for example, the original pyramid there is basically 78,000 years old, and you can verify that by certain growths that go. There are certain kinds of growths that have been carbon-14 dated on the inside between the stones themselves, and the other pyramids came much, much later in Giza. As a matter of fact, even on the Sphinx itself, there is evidence of of water erosion, not wind erosion, which means it was there during the Great Flood 6,000 years ago.
+Yeah, no, that's a good question. Yeah, it definitely does because I was educated. I had a kind of a dual education. I had education on my own school, hard knocks through the University of Michigan and the Air Force and all the government things I did. And then I had became when I became a contactee, I got the Pleiadian side of it, and they began to educate me. Almost they basically started to put together what I sort of intuitively suspected, and and then then process of doing that, he said, during Atlantean times, which is a 25,000-year shift back from where we are now, civilization was much more advanced in technology. Now, this civilization's rise and fall, and the Great Pyramid, for example, the original pyramid there is basically 78,000 years old, and you can verify that by certain growths that go. There are certain kinds of growths that have been carbon-14 dated on the inside between the stones themselves, and the other pyramids came much, much later in Giza. As a matter of fact, even on the Sphinx itself, there is evidence of water erosion, not wind erosion, which means it was there during the Great Flood 6,000 years ago.
 
 [01:13:28] Art Bell:  
 That is true.
@@ -2458,7 +2458,7 @@ Did you hear on the news about that about that guy in Europe? And he he is a his
 Yeah.
 
 [02:14:26] Caller 17 (Kate):  
-And so they had studied, or they wanted to do a study to see if anyone in the community, his family has lived there for years and years and years and years, if anyone was related to this guy. So they took some of the DNA out of his jawbone, and they studied the DNA of of those people there that were in the community, and they found one history professor that was a direct descendant. Thought that was really weird.
+And so they had studied, or they wanted to do a study to see if anyone in the community, his family has lived there for years and years and years and years, if anyone was related to this guy. So they took some of the DNA out of his jawbone, and they studied the DNA of those people there that were in the community, and they found one history professor that was a direct descendant. Thought that was really weird.
 
 [02:14:50] Art Bell:  
 It is. It really is weird. Yeah.
@@ -3499,13 +3499,13 @@ Tried to get through earlier. Just, just wanted to say that I break the stereoty
 No.
 
 [02:53:08] Caller 44:  
-I don't listen to the Truckers Network. I hate rock and roll music, and I hate country music even worse than that. So I break the stereotypical mold. I probably also break the stereotypical mold of people who listen to you. I probably believe about 10% of what most of your the people you have on your programs say, but I do listen. I do enjoy listening to your program. It kind of, you know, forearms me and kind of keeps me aware of of what's going on out there. But just wanted to call and and let you know that.
+I don't listen to the Truckers Network. I hate rock and roll music, and I hate country music even worse than that. So I break the stereotypical mold. I probably also break the stereotypical mold of people who listen to you. I probably believe about 10% of what most of your the people you have on your programs say, but I do listen. I do enjoy listening to your program. It kind of, you know, forearms me and kind of keeps me aware of what's going on out there. But just wanted to call and and let you know that.
 
 [02:53:36] Art Bell:  
 Well, thank you. I'm not sure there is a stereotypical trucker anymore. Times are a changin'.
 
 [02:53:42] Caller 44:  
-Well, you'd be surprised. There are stereotypical teachers, which is what I used to do before I was into trucking, and that's kind of the reason I got out. The NEA, the liberalism of of teaching and all that.
+Well, you'd be surprised. There are stereotypical teachers, which is what I used to do before I was into trucking, and that's kind of the reason I got out. The NEA, the liberalism of teaching and all that.
 
 [02:53:52] Art Bell:  
 Oh, I know.

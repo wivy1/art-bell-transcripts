@@ -2237,7 +2237,7 @@ They, yeah, yeah, to a new balloon. They called it a balloon train.
 Okay. Well, all I can... I just wish you'd bring that up because he did say, this caller, not... he said it to Richard Berendzen. He said that he was on the recovery team. It was nothing more than the crash of a B-29.
 
 [02:07:11] Art Bell:  
-Well, that flies in the face of, of all other testimony.
+Well, that flies in the face of all other testimony.
 
 [02:07:16] Caller 30:  
 Might be, but... and, and anyway, as we go along with the campaign coming up, try to figure out what it is about Specter you don't like.
@@ -2459,7 +2459,7 @@ No, I don't think he really cares too much about the story. I mean, we found him
 I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that what you're saying?
 
 [02:25:27] Ray Santilli:  
-Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was was doing to the to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
+Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was was doing to the to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
 
 [02:26:11] Art Bell:  
 You bet.
@@ -2505,7 +2505,7 @@ All right, what about the clock in the film? There were questions, I believe, ab
 [02:29:33] Ray Santilli:  
 Yeah, I, you know, to be honest, I can't. I'm not an expert on clocks or telephones. The only thing I can tell you is that the, you know, the footage comes from 1947 as far as as far as we're aware, and therefore everything on it has to be 1947.
 
-You know, people say to say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
+You know, people say to say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
 
 [02:30:21] Unknown Speaker 5:  
 Well,
@@ -2689,7 +2689,7 @@ Oklahoma City, yes.
 The question I would have is, in one of the still frames, it appears that one of the examiners is wearing a latex glove. Were latex gloves around in that time period?
 
 [02:38:50] Ray Santilli:  
-You've got more information than any of us have got. I mean, I don't think that anybody here has pinpointed the fabric of of either the costumes or or uniforms that are being worn, or of any of the other materials that are there. Yeah, I can't. I'm sorry. You would be able to determine latex glove from, you know, an internet third- or fourth-generation picture. I've got no idea, especially when we have the film. I can't determine that.
+You've got more information than any of us have got. I mean, I don't think that anybody here has pinpointed the fabric of either the costumes or or uniforms that are being worn, or of any of the other materials that are there. Yeah, I can't. I'm sorry. You would be able to determine latex glove from, you know, an internet third- or fourth-generation picture. I've got no idea, especially when we have the film. I can't determine that.
 
 [02:39:20] Art Bell:  
 All right.

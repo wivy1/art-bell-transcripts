@@ -364,7 +364,7 @@ All right. Good. So, you've got photographs, but again, when you took them, none
 [00:26:11] Sharon Gill:  
 I have to admit that this last place we went to, I definitely felt something behind me. It's an, it's an arts and crafts store in Scappoose, Oregon.
 
-And in going up the stairs to investigate where there had been a lot of noise and a lot of the owner had felt a lot of, of eerie sensations and heard creaking floorboards and various things. Going up the stairs, I had a very strong feeling something was behind me. So I began shooting pictures. I got to the top of the stairs, turned around, and just started shooting and picked up this what looks like a tornado.
+And in going up the stairs to investigate where there had been a lot of noise and a lot of the owner had felt a lot of eerie sensations and heard creaking floorboards and various things. Going up the stairs, I had a very strong feeling something was behind me. So I began shooting pictures. I got to the top of the stairs, turned around, and just started shooting and picked up this what looks like a tornado.
 
 [00:26:58] Art Bell:  
 Why? Do you have any sense of why something would be visual to a camera and not the human eye?
@@ -1178,7 +1178,7 @@ You, you do like saying - staying on the positive side of this, don't you?
 Oh, absolutely.
 
 [01:26:35] Sharon Gill:  
-You can see all kinds of, of Freddy Krueger movies on TV. We don't do those kind of stories. We do the kind of stories that you can sit and tell around the campfire, and enjoy getting scared.
+You can see all kinds of Freddy Krueger movies on TV. We don't do those kind of stories. We do the kind of stories that you can sit and tell around the campfire, and enjoy getting scared.
 
 [01:26:49] Art Bell:  
 Well, that's interesting. I do enjoy. Have you studied at all why human beings enjoy scaring themselves so much? I wonder about it.
@@ -1226,7 +1226,7 @@ And not the essence of the soul or the spirit doesn't die.
 Well, if the spirit remains sometimes near the body, as in the case of a graveyard, would the spirit remain near the ashes in the case of an urn,
 
 [01:29:17] Dave Oester:  
-It could very well because perhaps it, it's a resting place for memories, and perhaps that's all they are for the ghost, are memories of, of who they once were.
+It could very well because perhaps it, it's a resting place for memories, and perhaps that's all they are for the ghost, are memories of who they once were.
 
 [01:29:26] Art Bell:  
 That may be.

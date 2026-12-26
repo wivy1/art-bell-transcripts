@@ -263,7 +263,7 @@ And where do I go when I leave here?
 That's a great one.
 
 [00:32:37] Bruce Moen:  
-Well, that's yeah, that's definitely the the third of of my childhood three great questions.
+Well, that's yeah, that's definitely the the third of my childhood three great questions.
 
 [00:32:43] Art Bell:  
 Oh, they are good. Where were you before you were here? That one is answered by many guests that I've had on who claim that we are incarnated again and again and again.
@@ -659,7 +659,7 @@ Or, or you may ask to contact somebody and not realize this person is very stran
 Okay,
 
 [00:58:11] Bruce Moen:  
-And it has to do with the power of of the energy of love. I would suggest, and I as I teach it in my workshop, I would suggest that whenever someone encounters anything that causes them to feel fear, that that fear is either my own fear, my own beliefs. For example, maybe I believe in banshees. Maybe I'm Irish descent, and I believe that there are banshees, and I believe that when I die, one's going to come and get me.
+And it has to do with the power of the energy of love. I would suggest, and I as I teach it in my workshop, I would suggest that whenever someone encounters anything that causes them to feel fear, that that fear is either my own fear, my own beliefs. For example, maybe I believe in banshees. Maybe I'm Irish descent, and I believe that there are banshees, and I believe that when I die, one's going to come and get me.
 
 [00:58:40] Art Bell:  
 Okay.
@@ -836,7 +836,7 @@ Thieves' Hell.
 Thieves' Hell. Yeah, a place that is populated entirely by thieves. Huh.
 
 [01:13:15] Bruce Moen:  
-The description is in my in my fourth book, Voyage to Curiosity's Father, but in the exploration that a friend of mine and I did of this place, it turned out that that being a thief is really a system of beliefs, and we're not talking about someone who just you know steals occasionally. We're talking about a real hardcore thief. And in an exploration, a friend of mine did of of Thief's Hell.
+The description is in my in my fourth book, Voyage to Curiosity's Father, but in the exploration that a friend of mine and I did of this place, it turned out that that being a thief is really a system of beliefs, and we're not talking about someone who just you know steals occasionally. We're talking about a real hardcore thief. And in an exploration, a friend of mine did of Thief's Hell.
 
 [01:13:42] Art Bell:  
 Yes.
@@ -1142,7 +1142,7 @@ Well, it depends on whether we're talking about beings from other other systems 
 Right?
 
 [01:32:16] Bruce Moen:  
-Or whether we're talking about beings who exist. I guess I would say within such a large perspective that human existence it would just be a very very small portion of of their existence that they would know about.
+Or whether we're talking about beings who exist. I guess I would say within such a large perspective that human existence it would just be a very very small portion of their existence that they would know about.
 
 [01:32:35] Art Bell:  
 A lot of people are sending me computer messages suggesting that you are encounter you're being fooled. This would be a Christian perspective that you're being fooled. That these are demons that are painting a picture for you that ain't so, but you're buying it. What do you say to them?

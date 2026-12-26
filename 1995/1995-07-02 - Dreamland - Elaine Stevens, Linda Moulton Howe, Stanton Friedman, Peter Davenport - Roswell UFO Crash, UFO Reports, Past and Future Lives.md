@@ -915,7 +915,7 @@ Thank you. Assuming that we all have had past lives, then I would also have to a
 All right. It's a good question. In other words, why are you doing it, Elaine?
 
 [01:11:07] Elaine Stevens:  
-Well, I do it because I think that we are extremely complex beings, and it gives us a greater understanding of all of the facets of of who we are. People do not remember horrific and horrible things unless, perhaps, they're having that affect their life now. If you have a fear, say, of water, it may be that you have drowned in a past life.
+Well, I do it because I think that we are extremely complex beings, and it gives us a greater understanding of all of the facets of who we are. People do not remember horrific and horrible things unless, perhaps, they're having that affect their life now. If you have a fear, say, of water, it may be that you have drowned in a past life.
 
 [01:11:35] Art Bell:  
 Take an example. Let's say I did drown in my past life.

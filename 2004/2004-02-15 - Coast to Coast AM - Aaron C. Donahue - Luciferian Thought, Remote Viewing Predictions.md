@@ -986,7 +986,7 @@ Gone. The human being is on a pathway of extinction now, and there's no way to t
 If nothing changed, when would this extinction be complete?
 
 [01:20:59] Aaron C. Donahue:  
-I see. Well, I've looked at this, and there are two. There, and we need to get into this because when we go down these these timelines, we get into more complex probabilities. But I see humans alive on the planet, the last human alive on the planet, 300 years from now. And that's if we're very, very careful. We develop cyborg. We develop a cyborg through chip technology, liquid chip technology, trans neuro genetics, and so on, genetic engineering involving integrating your nervous system into a computer matrix like the internet. Everybody's linked up, and eventually you'll be you'll be able to transfer your consciousness through understanding and being in in the matrix itself. Most of the time, you'll be able to transfer your essence into it in terms of, of your conscious awareness and your consciousness, your life, and so on. You'll be able to holographically project your life, in the matrix, and that's the slippery slope. That's where we lose ourselves.
+I see. Well, I've looked at this, and there are two. There, and we need to get into this because when we go down these these timelines, we get into more complex probabilities. But I see humans alive on the planet, the last human alive on the planet, 300 years from now. And that's if we're very, very careful. We develop cyborg. We develop a cyborg through chip technology, liquid chip technology, trans neuro genetics, and so on, genetic engineering involving integrating your nervous system into a computer matrix like the internet. Everybody's linked up, and eventually you'll be you'll be able to transfer your consciousness through understanding and being in in the matrix itself. Most of the time, you'll be able to transfer your essence into it in terms of your conscious awareness and your consciousness, your life, and so on. You'll be able to holographically project your life, in the matrix, and that's the slippery slope. That's where we lose ourselves.
 
 [01:21:59] Art Bell:  
 And how soon might that aspect of it begin?
@@ -1309,7 +1309,7 @@ Democracy daughters, it's failing.
 You see more well, I mean the communists certainly had favors for the party elite, and that's what you're saying will always be.
 
 [01:55:33] Aaron C. Donahue:  
-Well, yes, only this is going to be different because it'll be in the open, and it will be an integration of of the West and Eastern ideas of what a government should be. But again, you have to put it in the context of a dying Earth. We're doing this, and this system is created out of necessity. And I'm saying right now, we can avoid World War III if we go to a one-world government. If the United States government, I'm sorry to cut you off.
+Well, yes, only this is going to be different because it'll be in the open, and it will be an integration of the West and Eastern ideas of what a government should be. But again, you have to put it in the context of a dying Earth. We're doing this, and this system is created out of necessity. And I'm saying right now, we can avoid World War III if we go to a one-world government. If the United States government, I'm sorry to cut you off.
 
 [01:55:58] Art Bell:  
 No, no, that's all right. I mean, do you see this as a benign dictatorship, or would you not venture that word, benign?
@@ -1339,7 +1339,7 @@ Well, the idea of eugenics was actually a good idea. Now, I I thought Hitler was
 Some of our pilots use amphetamine to stay awake.
 
 [01:57:54] Aaron C. Donahue:  
-Well, probably not to the extent that Hitler is using it to stay awake. Probably not. I mean, you can see it in his salute and in his voice and everything. He's definitely burning brain cells. He's destroying his brain cells. Eventually, has a stroke as a result of of using these drugs, and he was combining it with heroin or opiates, if you will. So that's what happened to Hitler. He was insane, drug-induced psychosis. He was not a sociopath. He was drug induced psychotic. Probably had some sociopathic tendencies. You look at the way he dealt with his people and his government, so on, especially towards the end, but that's what happened to Hitler.
+Well, probably not to the extent that Hitler is using it to stay awake. Probably not. I mean, you can see it in his salute and in his voice and everything. He's definitely burning brain cells. He's destroying his brain cells. Eventually, has a stroke as a result of using these drugs, and he was combining it with heroin or opiates, if you will. So that's what happened to Hitler. He was insane, drug-induced psychosis. He was not a sociopath. He was drug induced psychotic. Probably had some sociopathic tendencies. You look at the way he dealt with his people and his government, so on, especially towards the end, but that's what happened to Hitler.
 
 [01:58:33] Art Bell:  
 Well, you know, this is a fairly a Big Brotherish world, being kind here that you're talking about right now, and I don't see how you can be welcoming all this enthusiastically if you really think it's.

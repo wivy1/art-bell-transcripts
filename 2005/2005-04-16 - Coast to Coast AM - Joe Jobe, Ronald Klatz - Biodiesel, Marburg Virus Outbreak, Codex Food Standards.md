@@ -473,7 +473,7 @@ Yeah, it's not pretty, and it's not good news. And you know one has to wonder ho
 It's not a good way to die, is it?
 
 [00:51:57] Ronald Klatz:  
-No, it kills you. Well, I there's really no good news about it. But I suppose if you had to put it in terms of not the worst news is it kills you quick. You know the disease the disease does lead to you know a rapid it has a rapid onset and a rapid you know rate of of killing and you'll people will die within a few days to a week. And the good news of that is is that viruses that are that lethal tend not to spread as readily.
+No, it kills you. Well, I there's really no good news about it. But I suppose if you had to put it in terms of not the worst news is it kills you quick. You know the disease the disease does lead to you know a rapid it has a rapid onset and a rapid you know rate of killing and you'll people will die within a few days to a week. And the good news of that is is that viruses that are that lethal tend not to spread as readily.
 
 [00:52:30] Art Bell:  
 Usually because they burn themselves out. They kill. They kill their victims before their victims can spread.
@@ -822,7 +822,7 @@ For peace.
 Yes, I wonder if we've recognized the threat of a potential terrorist getting hold of a sample of this to the degree that if something like this breaks out this deadly, that we've got the whole area surrounded with troops and not allowing that kind of person in, right?
 
 [01:22:04] Ronald Klatz:  
-Well, I don't think there is any containment going on right now. I don't. I haven't read about any any plans for containment or for screening screening people coming back from Africa. Or, I mean, I don't think that you know to to be to be fair though. I mean, this is you know not to incite panic. This is again, this is a problem that's in its very early stages. This is not a pandemic. This is not a disease that has spread beyond the local environments of you know of a couple of countries in Africa. Not that it can't, not that it couldn't spread, you know, you know, very quickly. But so far, there's no indication of that. And again, because it kills so quickly, and this is not good news. But the you know the the the the not so bad news is is that these types of viruses, these type of of infection of of of infections, tend not to become pandemics. They tend to burn themselves out very quickly. That's why you haven't seen large groups of people dying from Ebola or from other rapidly.
+Well, I don't think there is any containment going on right now. I don't. I haven't read about any any plans for containment or for screening screening people coming back from Africa. Or, I mean, I don't think that you know to to be to be fair though. I mean, this is you know not to incite panic. This is again, this is a problem that's in its very early stages. This is not a pandemic. This is not a disease that has spread beyond the local environments of you know of a couple of countries in Africa. Not that it can't, not that it couldn't spread, you know, you know, very quickly. But so far, there's no indication of that. And again, because it kills so quickly, and this is not good news. But the you know the the the the not so bad news is is that these types of viruses, these type of infection of of of infections, tend not to become pandemics. They tend to burn themselves out very quickly. That's why you haven't seen large groups of people dying from Ebola or from other rapidly.
 
 [01:23:12] Art Bell:  
 Yes, but see, this virus, doctor, is not working right. in other words, it's not working right. Normally, a virus, if I understand the way nature works, if it's too deadly, as you point out, then it's like a little brush fire, and it burns itself out because you know the people get it die very quickly, too quickly. They don't get a chance to spread, so the virus usually adapts by becoming perhaps a little less deadly, so that it can be spread more efficiently. But in this case, we've got two things that I don't understand. One, this is obviously far more deadly than anything we've seen before with Marburg by a gigantic percentage, so it's going in the wrong direction. And number two, it would seem to have not only become more deadly, but also now be possibly spread, you know, through as you pointed out the the air, which is such a horrible thing to even contemplate. So, you know, it's very suspicious.
@@ -864,7 +864,7 @@ The heads of the laboratory are on vacation and were unavailable to comment.
 Well, my goodness,
 
 [01:26:03] Ronald Klatz:  
-Isn't that interesting? It just gets curiouser and curiouser and curiouser. And like so many things that are out there today, it just makes you scratch your head and wonder. And you know, I don't know about you, Art, but I kind of feel like it's the best of of all worlds, and you know, the the best of times and the worst of times, if I can paraphrase, you know, if I can, if I can.
+Isn't that interesting? It just gets curiouser and curiouser and curiouser. And like so many things that are out there today, it just makes you scratch your head and wonder. And you know, I don't know about you, Art, but I kind of feel like it's the best of all worlds, and you know, the the best of times and the worst of times, if I can paraphrase, you know, if I can, if I can.
 
 [01:26:26] Art Bell:  
 You may,
@@ -1116,7 +1116,7 @@ And now we're refining the technology to to make it more targeted. Stem cells ha
 A question, doctor: Are these stem cells just raw stem cells, ununchanged stem cells that are what injected or into a human or a a dog, whatever, or what? What are we talking about here?
 
 [01:45:22] Ronald Klatz:  
-Well, there's many different ways of of preparing stem cells. It's not just one way. If you're treating neurological injuries, you want nerve stem cells. If you're treating bone injuries, you want bone stem cells. If you're treating, if you're trying to repair the heart, you want muscle stem cells.
+Well, there's many different ways of preparing stem cells. It's not just one way. If you're treating neurological injuries, you want nerve stem cells. If you're treating bone injuries, you want bone stem cells. If you're treating, if you're trying to repair the heart, you want muscle stem cells.
 
 [01:45:38] Art Bell:  
 Okay.
@@ -1185,7 +1185,7 @@ So those are valuable because they can sort of treat blank shotgun style any pro
 Almost any problem, yes. Whereas the adult stem cells are much further differentiated. So if you had if you you know if you had adult stem cells for brain tissue, you could use it for brain, but only for brain. You wouldn't be able to use it for
 
 [01:47:57] Art Bell:  
-And and a treatment of of stem cells for the brain would do what, Doctor? You'd actually grow more
+And and a treatment of stem cells for the brain would do what, Doctor? You'd actually grow more
 
 [01:48:03] Ronald Klatz:  
 Tissue, nerve tissue.
@@ -1738,7 +1738,7 @@ Thing that makes you go,
 Well, yeah. So, so the answer is there are indications that you could come up with, but no absolute smoking gun proof, huh?
 
 [02:28:52] Ronald Klatz:  
-Not that I'm aware of. But again, it's beyond my level of of sophistication and expertise. I have a passing knowledge of these things, but not a detailed understanding of forensics. You know, the person who would be great to talk to is Dr. Duesberg.
+Not that I'm aware of. But again, it's beyond my level of sophistication and expertise. I have a passing knowledge of these things, but not a detailed understanding of forensics. You know, the person who would be great to talk to is Dr. Duesberg.
 
 [02:29:08] Art Bell:  
 I have interviewed. I have interviewed Dr. Duesberg, as a matter of fact, and I might reach out and and look for him again, caller. Does that answer your question?
@@ -1828,7 +1828,7 @@ Yes, it is.
 How How do you do that?
 
 [02:36:23] Ronald Klatz:  
-Well, we're a nonprofit organization, the American Academy of Anti-Aging Medicine, where there we're fourteen thousand five hundred physicians from 78 countries around the world, and our mission is really to improve the quality and the quantity of of the human lifespan, and so it's our mission, and so we provide all this for free.
+Well, we're a nonprofit organization, the American Academy of Anti-Aging Medicine, where there we're fourteen thousand five hundred physicians from 78 countries around the world, and our mission is really to improve the quality and the quantity of the human lifespan, and so it's our mission, and so we provide all this for free.
 
 [02:36:43] Art Bell:  
 Okay, if I may ask, Doctor, you certainly, in the prior appearances on this program, have been an extremely optimistic man, and I know that at heart you still are. How many? Although I must say, recently you you seem very concerned, and I wonder how many of your colleagues, privately, share your concerns. Oh,
@@ -1942,7 +1942,7 @@ Right. There's a there's a tremendous amount of information out there because it
 Doctor, is this all for financial motive? In your opinion, in other words, you make things available only through prescription, and then you get a lot more doctor visits. Is that is that the motive behind this, or is there more?
 
 [02:44:24] Ronald Klatz:  
-I think it's a it's a it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on on nutritional therapies, it could be construed as costing the pharmaceutical industry $10 to $20. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of of zinc supplements that would cost $4 here is now selling for $56.
+I think it's a it's a it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on on nutritional therapies, it could be construed as costing the pharmaceutical industry $10 to $20. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of zinc supplements that would cost $4 here is now selling for $56.
 
 [02:45:16] Art Bell:  
 Well, all right. I get the idea. West of the Rockies, you're on the air with Dr. Klatz. Good morning.

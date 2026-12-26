@@ -1695,7 +1695,7 @@ Okay, and one more word.
 Yes, sir.
 
 [01:34:27] Caller 26 (Chris):  
-On Gulf War syndrome, I've been following this story for a long time. I'm calling from the San Francisco Bay area, and we have a local station that's been covering this for a long time. The evidence is overwhelming. The the entries of of either chemical or biological warfare on.
+On Gulf War syndrome, I've been following this story for a long time. I'm calling from the San Francisco Bay area, and we have a local station that's been covering this for a long time. The evidence is overwhelming. The the entries of either chemical or biological warfare on.
 
 [01:34:46] Art Bell:  
 May I ask you? May I ask you a question? Yes. Okay. If you were the president, and you had knowledge that chemical and biological weapons were being used on our troops, and you knew that, and you knew that our troops were ordered not to don the gear to protect them, could you live with that?

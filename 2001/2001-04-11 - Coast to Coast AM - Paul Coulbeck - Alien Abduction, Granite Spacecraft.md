@@ -3467,7 +3467,7 @@ And another person that hit my mind was Father
 Malachi
 
 [03:18:57] Caller 19:  
-Martin, and I think he would have gone to the Book of Ezekiel, and perhaps this makes more sense when it talks about you. You mentioned something about wheels within wheels, but it talks about wherever the spirit was to go was where the wheels were within that, and the spirits were in the wheels. And I mean, somebody back then trying to explain a technical ship of of that type that was being built, it would sound, you know, so much like this. And it was talking about the spirit of the ship. And when you said that the people, it's like their spirit went up into the ship, not their physical body, and they could change into that to the molecular level.
+Martin, and I think he would have gone to the Book of Ezekiel, and perhaps this makes more sense when it talks about you. You mentioned something about wheels within wheels, but it talks about wherever the spirit was to go was where the wheels were within that, and the spirits were in the wheels. And I mean, somebody back then trying to explain a technical ship of that type that was being built, it would sound, you know, so much like this. And it was talking about the spirit of the ship. And when you said that the people, it's like their spirit went up into the ship, not their physical body, and they could change into that to the molecular level.
 
 [03:19:37] Paul Coulbeck:  
 Yep.

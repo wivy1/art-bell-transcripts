@@ -615,7 +615,7 @@ All right.
 They can go visit our our web page at `www.seismo-watch.com`, and they can leave me or our group a a message that they'd like to receive these these bulletins.
 
 [00:38:44] Art Bell:  
-All right, but I really really really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's
+All right, but I really really really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's
 
 [00:39:04] Charles Watson:  
 It.
@@ -1901,7 +1901,7 @@ See.
 Earlier, and my father wound up with custody, and mother. Well, she went through a period of alcoholism, and and you know a lot of problems, and doesn't she remembers less about the time than I do, which is not much. I laugh. It's not. It's not funny. No, it's
 
 [01:52:29] Art Bell:  
-Not. But I, I really appreciate your call, and we will continue with this topic. No, it's not. There's nothing funny about it at all, except the irony of it, to me. With my, no doubt, as some of you would describe, limited understanding of of Christianity, how it would fit together with white supremacist beliefs, I, I just, I don't compute that. I don't think many Christians would. It's an amazing thing that they can mix the two. And apparently believe that God looks on white people in some favorable, superior way. How do you come to believe these things? I wonder. I mean, no matter what you might cite in the way of a study about this or that or the bell curve or anything else, you you would have to look at then the apparent superiority of Asians over whites intellectually. How how would you account for that? I mean, the whole thing is just ridiculous. 
+Not. But I, I really appreciate your call, and we will continue with this topic. No, it's not. There's nothing funny about it at all, except the irony of it, to me. With my, no doubt, as some of you would describe, limited understanding of Christianity, how it would fit together with white supremacist beliefs, I, I just, I don't compute that. I don't think many Christians would. It's an amazing thing that they can mix the two. And apparently believe that God looks on white people in some favorable, superior way. How do you come to believe these things? I wonder. I mean, no matter what you might cite in the way of a study about this or that or the bell curve or anything else, you you would have to look at then the apparent superiority of Asians over whites intellectually. How how would you account for that? I mean, the whole thing is just ridiculous. 
 
 So much time in America now appears to be wasted hating, hating, and for anybody to imagine that they would achieve anything, like in the fax, quote, keeping the niggers in their place, end quote. That's insane. The only thing you do when you burn somebody's place of worship is get them going, and make them very, very, very, very angry. That's you know it's equivalent of stomping on the flag or something to a patriot. You don't you don't do that. It's a it's a war cry. You know you'll end up with a race war. Maybe that's what this is all about. West of the Rockies, you're on the air. Hello.
 
@@ -3224,7 +3224,7 @@ Yes.
 Well, I don't think we've proven who's doing it. Actually, we we blame the white person for the for all the child children that were killed in Atlanta. When they come to find out, it was a black male that was doing it. So I think we need to wait and see what the evidence shows. I don't think it's been proven yet.
 
 [02:56:38] Art Bell:  
-Well, of of those that have been arrested thus far, they're white.
+Well, of those that have been arrested thus far, they're white.
 
 [02:56:41] Caller 38 (Steve):  
 Right. Right. And I think you'll find criminal element in just about any culture or philosophy.

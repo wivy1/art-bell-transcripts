@@ -1373,7 +1373,7 @@ Hi, Elaine. This is Abby. Hi. Hi. I just I'm listening to you, and at the beginn
 I'm afraid of him if he gets mad at me and wants to rip my house down. But that's why I offer him food, and I don't shoot guns around him, and I don't put cameras out there that will flash in his face and make him mad. I have to live here because I'm not financially able to move at this point in time. But I'm afraid of him because I know he's a powerful creature.
 
 [01:49:17] Caller 12 (Abby):  
-So, have you ever considered putting up some type of of cameras that not like you know you know take a picture, but just putting up some type of surveillance camera so that if he came around, it would
+So, have you ever considered putting up some type of cameras that not like you know you know take a picture, but just putting up some type of surveillance camera so that if he came around, it would
 
 [01:49:30] Elaine:  
 Change. He still can. He can sense that.

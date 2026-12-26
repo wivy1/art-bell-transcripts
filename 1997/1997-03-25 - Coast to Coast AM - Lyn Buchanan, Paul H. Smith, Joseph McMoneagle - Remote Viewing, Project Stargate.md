@@ -542,7 +542,7 @@ However, I have right here on the computer a copy of the New York Times from May
 All right, let me let me pull away from this. You guys are going to have too much already having too much fun with this. Let's talk about the past for a second. One obvious target in the past of immense interest to people worldwide is whether there was really a man who walked the earth, who was the son of God called Christ. It must have been for you at some time an inevitably tempting target.
 
 [01:04:05] Lyn Buchanan:  
-This is Lyn. I had done a series of of sessions on Colombian drug lords, Hussein, Qaddafi, and so forth, and was I
+This is Lyn. I had done a series of sessions on Colombian drug lords, Hussein, Qaddafi, and so forth, and was I
 
 [01:04:21] Art Bell:  
 Tell you what, Lyn? May I interrupt you because we're at the bottom of the hour, and I like cliffhangers, so we'll come directly back to this. Lyn Buchanan, Joe McMoneagle, and Paul Smith, all members of Project Stargate, the U.S. military's remote viewing project, are my guests. It is a gathering of eagles, and it's kind of rare. So stick with us. Interesting stuff, and you just heard what's coming.
@@ -569,7 +569,7 @@ Wow, it's very significant. So, you established that there was such a person. Wo
 Oh yes.
 
 [01:11:43] Joseph McMoneagle:  
-I this is Joe. I I would support what Lyn just said. I I have had the experience of, if you could call Jesus a target. Yeah. I have had the experience of of doing some information in that regard, and likewise, I have also had the experience with the other great prophets as well, Muhammad, Buddha, some of the other great religious leaders, and there's a great deal of similarity in most of them, and a great deal of similarity in the original, the original constructs that they delivered. I do find that over history, however, my information has shown that mankind has altered considerably some of those messages.
+I this is Joe. I I would support what Lyn just said. I I have had the experience of, if you could call Jesus a target. Yeah. I have had the experience of doing some information in that regard, and likewise, I have also had the experience with the other great prophets as well, Muhammad, Buddha, some of the other great religious leaders, and there's a great deal of similarity in most of them, and a great deal of similarity in the original, the original constructs that they delivered. I do find that over history, however, my information has shown that mankind has altered considerably some of those messages.
 
 [01:12:32] Art Bell:  
 Do you see all of the ones that you mentioned as being from the same creative source?
@@ -866,7 +866,7 @@ Yes, I did on on several occasions meet a now let me preface this by saying that
 Oh,
 
 [01:41:55] Lyn Buchanan:  
-And actually, over a period of of time, of several meetings, sort of struck up a very good relationship there. However, there's no proof of that. I never got feedback on it because, of course, we never knew anything about the project or if there was a project or who the remote viewers were for China and so forth. Would it be your view there?
+And actually, over a period of time, of several meetings, sort of struck up a very good relationship there. However, there's no proof of that. I never got feedback on it because, of course, we never knew anything about the project or if there was a project or who the remote viewers were for China and so forth. Would it be your view there?
 
 [01:42:23] Art Bell:  
 Right. Would it be your view they are probably still still have a project of that sort, either in China or Russia?
@@ -878,7 +878,7 @@ Oh, this is this is Joe. I can respond to that. I can say most emphatically that
 Be used for. Then, for that reason, above all the others I've heard so far, it again-it's so hard to imagine that our own government would not do it, knowing there are others out there doing it. So, if I had to make a guess, I'd say we're still doing it. But you guys say no.
 
 [01:43:16] Paul H. Smith:  
-Well, this is Paul. Of course, anything is possible. You know, there's quite an extensive security secrecy infrastructure in the government, and it is, of course, feasible that maybe there is still somewhere very deep inside Langley or someplace a program. I also, like Joe, I I've actually made inquiries of of some contacts I have fairly deep in the system, and as far as they've been able to determine, there's nothing going on, and I can actually believe that. Just knowing the attitude of many of the very influential people out there in the government who disapproved heartily of the program, I can believe that that that has been written off, not because it didn't work, but because they were not comfortable with it.
+Well, this is Paul. Of course, anything is possible. You know, there's quite an extensive security secrecy infrastructure in the government, and it is, of course, feasible that maybe there is still somewhere very deep inside Langley or someplace a program. I also, like Joe, I I've actually made inquiries of some contacts I have fairly deep in the system, and as far as they've been able to determine, there's nothing going on, and I can actually believe that. Just knowing the attitude of many of the very influential people out there in the government who disapproved heartily of the program, I can believe that that that has been written off, not because it didn't work, but because they were not comfortable with it.
 
 [01:44:06] Art Bell:  
 Well, then this is a very serious national security question. If China and Russia and Hungary and other countries are doing this, shouldn't we be? Absolutely.
@@ -1046,7 +1046,7 @@ Well, this is Paul. I have, in fact, I did it did that in support of a project t
 Oh, they were. Oh, that was of the the. I think it was a fuel pump assembly or some
 
 [02:02:37] Paul H. Smith:  
-Some kind of of piece of machinery or equipment. Of course, I had not a clue what it was. You know, I just drew it.
+Some kind of piece of machinery or equipment. Of course, I had not a clue what it was. You know, I just drew it.
 
 [02:02:45] Art Bell:  
 So you then would would agree with Major Dames' assessment that was a mechanical malfunction.
@@ -1940,7 +1940,7 @@ All right. Go ahead.
 Okay. I was wondering. Ah, during your research in the Stargate program, did you follow the work being done by Charles Honorton in the Ganzfeld experiment?
 
 [02:58:47] Lyn Buchanan:  
-The Ganzfeld, Ganzfeld experiments. Yeah. We had we had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of of whatever worked to collect information. Now we tried some Ganzfeld work, and and it worked about the same as as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
+The Ganzfeld, Ganzfeld experiments. Yeah. We had we had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and and it worked about the same as as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
 
 [02:59:42] Caller 10 (Aaron):  
 Hyman. He he was on the panel, the evaluation panel.

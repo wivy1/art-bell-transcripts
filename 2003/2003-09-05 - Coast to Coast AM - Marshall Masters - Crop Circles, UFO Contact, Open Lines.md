@@ -974,7 +974,7 @@ Well, I believe that it's a real phenomenon. They exist, and there are beings th
 Any more than you'd open all email attachments, right? I mean, you think before you click.
 
 [01:10:22] Caller 7:  
-I would tend to believe that they also have the capability of of manipulating human beings on various different levels, so
+I would tend to believe that they also have the capability of manipulating human beings on various different levels, so
 
 [01:10:32] Art Bell:  
 I could go for that. I hear from a lot of them on these lines.
@@ -1585,7 +1585,7 @@ Okay, that's your opinion.
 Now, well, it is indeed, but but you're saying that women will lead us down the path to evil and doom and destruction, is what you're saying basically?
 
 [01:40:15] Caller 17 (Mary):  
-I think that they're not aware of of the effect that they have on men, and that their fathers should tell them.
+I think that they're not aware of the effect that they have on men, and that their fathers should tell them.
 
 [01:40:21] Art Bell:  
 Oh, I don't know about that. I think women are generally aware of the effect they have on men.

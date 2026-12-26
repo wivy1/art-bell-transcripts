@@ -689,7 +689,7 @@ Well, I prosecuted felony preliminary hearings, and it was for an academic like 
 Well, since you're now a lawyer and you worked as in a prosecutor's office, do you have any advice for people who get in trouble with the law?
 
 [01:09:49] Bart Kosko:  
-Two things. Number one, I I would keep my mouth shut, and number two, I would call an attorney. In fact, what I recommend that people do, and I'm not trying to plug for legal services, but if you don't have an attorney, and I don't think most people do. You can go to your yellow pages or other device and tear out the page. I can't advise you to photocopy it. Tear out the page, assuming you own the book, of of a good criminal defense lawyer, for example, and fold that up and put it in your wallet. But, Art, if somebody with a badge says you have the right to remain silent, do listen to them.
+Two things. Number one, I I would keep my mouth shut, and number two, I would call an attorney. In fact, what I recommend that people do, and I'm not trying to plug for legal services, but if you don't have an attorney, and I don't think most people do. You can go to your yellow pages or other device and tear out the page. I can't advise you to photocopy it. Tear out the page, assuming you own the book, of a good criminal defense lawyer, for example, and fold that up and put it in your wallet. But, Art, if somebody with a badge says you have the right to remain silent, do listen to them.
 
 [01:10:20] Art Bell:  
 Well, I watch Law & Order. It's one of my favorite shows. And the moment the attorney walks in the room, in the middle of some sort of interrogation, first thing they say is, "Interview’s over. Shut up."

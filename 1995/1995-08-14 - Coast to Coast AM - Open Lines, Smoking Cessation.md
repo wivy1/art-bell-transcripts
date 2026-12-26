@@ -3308,7 +3308,7 @@ Yeah. And I was wondering when he mentioned, or when you guys mentioned Braille 
 Correct. Yes.
 
 [02:48:40] Caller 47 (Marty):  
-Yes, because see, we do have- all the banks here have Braille on the face of of the ATM machine on the- you know, near the panel where you would actually press the button.
+Yes, because see, we do have- all the banks here have Braille on the face of the ATM machine on the- you know, near the panel where you would actually press the button.
 
 [02:48:54] Art Bell:  
 Right. To what end?

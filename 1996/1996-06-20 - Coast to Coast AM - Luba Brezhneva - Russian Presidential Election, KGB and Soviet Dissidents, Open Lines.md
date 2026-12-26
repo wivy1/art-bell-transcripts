@@ -313,7 +313,7 @@ So the Clinton administration didn't ask Yeltsin where is this money. This money
 Well, yeah, there's two things we worry about. One is Russian nuclear warheads getting into the hands of people we don't want to have them, and or a return to communism before we can dismantle all of Russia's nuclear weapons. Will they ever allow us to dismantle all of them?
 
 [00:39:19] Luba Brezhneva:  
-Not all of them. I'm absolutely sure that they'll never, never will get rid of all nuclear weapons. It's absolutely impossible. I know the mentality of of these former or present day communists, and don't forget, any government in Russia, probably except Yeltsin, understand that we don't forget. We always, always had very dangerous neighborhoods. It's China.
+Not all of them. I'm absolutely sure that they'll never, never will get rid of all nuclear weapons. It's absolutely impossible. I know the mentality of these former or present day communists, and don't forget, any government in Russia, probably except Yeltsin, understand that we don't forget. We always, always had very dangerous neighborhoods. It's China.
 
 [00:39:50] Art Bell:  
 Yes.
@@ -334,7 +334,7 @@ Yes. But and I asked him why it's stupid. Why we don't need this? And I remember
 Yeah.
 
 [00:40:34] Luba Brezhneva:  
-But when we'll start to love each other, okay? We'll deliver our missiles just in China, in southern China. It will use it this railroad line. So, and you know, it's true because in some way he was right because for centuries China has had designs on the east part of of Russia.
+But when we'll start to love each other, okay? We'll deliver our missiles just in China, in southern China. It will use it this railroad line. So, and you know, it's true because in some way he was right because for centuries China has had designs on the east part of Russia.
 
 [00:40:57] Art Bell:  
 Yes, indeed they did, Luba. We are at the top of the hour. I would like to let some of my listeners ask you questions when we come back. Would that be okay?
@@ -519,7 +519,7 @@ Yes, it's enough to be killed sometimes.
 That's really frightening.
 
 [00:57:28] Luba Brezhneva:  
-Yeah, because now it's a you know a lot of young people. I mean, even children, children, they are living outside in the streets, for example, in Saint Petersburg. About thirty thousand of of children, from five years old to fifteen years old, they they live in the street. They left their families because the families aren't able to support them anymore. So and very high criminality, criminality,
+Yeah, because now it's a you know a lot of young people. I mean, even children, children, they are living outside in the streets, for example, in Saint Petersburg. About thirty thousand of children, from five years old to fifteen years old, they they live in the street. They left their families because the families aren't able to support them anymore. So and very high criminality, criminality,
 
 [00:58:00] Art Bell:  
 Yes, yes, yes,

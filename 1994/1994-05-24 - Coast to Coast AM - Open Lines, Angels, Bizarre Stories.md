@@ -562,7 +562,7 @@ Well, here in Bakersfield today, our news station put on a segment where an NBC 
 Yeah, that's one of the complaints, and some of the people who file complaints and lawsuits will will get a piece of that money.
 
 [00:47:15] Caller 6:  
-You know, I just I can't believe because there's certain Denny's my husband and I happen to frequent all the time at all hours of the night and him and I actually have a certain amount of of Indian blood in us and I'm sure a lot of people do. I just can't believe that in this day and age this is going on. It shocked me.
+You know, I just I can't believe because there's certain Denny's my husband and I happen to frequent all the time at all hours of the night and him and I actually have a certain amount of Indian blood in us and I'm sure a lot of people do. I just can't believe that in this day and age this is going on. It shocked me.
 
 [00:47:33] Art Bell:  
 It is shocking. I agree with you. It is shocking. And I I too I I kind of wondered, you know, I thought, well, this is an important story, but what angle do I take on it earlier tonight? And what I thought of is, will it ever end, either in America or worldwide? This that you know, we've got enough things that divide us already. Why in the hell do we have to be divided by skin color?

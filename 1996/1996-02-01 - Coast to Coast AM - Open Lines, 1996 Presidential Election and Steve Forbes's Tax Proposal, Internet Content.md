@@ -3622,7 +3622,7 @@ Well, these responsible net citizens will have nothing to fear from a law that p
 Yeah, I agree with that, and and the thing about it though is the
 
 [02:59:11] Art Bell:  
-And and wait a minute, it goes beyond that. So it is a conscious distribution of of porn to children or intentional child intentional. That's right. That means you know what you're doing.
+And and wait a minute, it goes beyond that. So it is a conscious distribution of porn to children or intentional child intentional. That's right. That means you know what you're doing.
 
 [02:59:23] Caller 37 (Mark):  
 That's right.

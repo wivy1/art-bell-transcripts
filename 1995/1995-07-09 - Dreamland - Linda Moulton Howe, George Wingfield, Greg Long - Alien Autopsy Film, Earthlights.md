@@ -480,7 +480,7 @@ What I'm wondering is you might pose to this guest and some of your other guests
 All right, thank you. All right, we're on Bigfoot, so let's stay there for a moment. Are we an improved version of Bigfoot? Is he some sort of relic of what we once were, or what?
 
 [01:00:59] Greg Long:  
-Well, that's beyond me. I'm not. I'm not an anthropologist. You know, Bigfoot up here in the Pacific Northwest, it has been observed Bigfoot in areas where UFOs have been seen. You know, at Yakima, for example. I know Estacada, Oregon, which is east of of Portland. There have been sightings of UFOs as well as Bigfoot sightings too.
+Well, that's beyond me. I'm not. I'm not an anthropologist. You know, Bigfoot up here in the Pacific Northwest, it has been observed Bigfoot in areas where UFOs have been seen. You know, at Yakima, for example. I know Estacada, Oregon, which is east of Portland. There have been sightings of UFOs as well as Bigfoot sightings too.
 
 Bigfoot was also heavily reported in Pennsylvania in the 1970s, and that Bigfoot though is a much different variety. It had fangs and glowing red eyes and extremely vicious and a very violent creature. And it was observed in Rome, Ohio, for example, in Dennis Pilichis, who I'm not sure if he's active in the field anymore, but he had he had documented right in his hometown sightings of this Bigfoot creature and UFOs that were operating over a farmer's farmer's property there.
 
@@ -810,7 +810,7 @@ Well, they thought they that they had just continued on their way. So when I rem
 All right, all right. Thank you, Greg. Are there a lot of reports of disruptions of vehicles operation? In other words, engines stopping that sort of thing associated with the appearance of the balls?
 
 [01:29:57] Greg Long:  
-You know, Mark Rodeghier, who is the scientific director of the Center for UFO Studies, looked at that very question about vehicle interference, and he took a database of several hundred reports and looked at correlations between UFOs and car stoppages. You know, engines going out of that kind of thing. He did notice that there was a subset of ball of light phenomena that seemed to be associated with that, but the preponderance of of car stoppages really were more structured-looking objects.
+You know, Mark Rodeghier, who is the scientific director of the Center for UFO Studies, looked at that very question about vehicle interference, and he took a database of several hundred reports and looked at correlations between UFOs and car stoppages. You know, engines going out of that kind of thing. He did notice that there was a subset of ball of light phenomena that seemed to be associated with that, but the preponderance of car stoppages really were more structured-looking objects.
 
 [01:30:26] Art Bell:  
 Interesting, because Greg, I've been hearing reports lately that scientists have actually developed some sort of device that can produce an EMF type pulse that can stop a car. I mean, they're doing research so that you know, police, in instead of having a high-speed car chase, can point this at a car and stop the engine. So you know it's not outrageous apparently that there would be this sort of energy possible.
@@ -894,7 +894,7 @@ Have you been tempted, Greg, in your years of investigation, or maybe it's happe
 [01:39:29] Greg Long:  
 Yeah, I know what you're saying because they they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
 
-You know, in my study, I did uncover sightings that these fire lookouts had of of some silver shaped cigars and disc shaped objects, and so you have to ask yourself whether these are definitely two distinct phenomena. One of them natural, and one of them that is manufactured. You know, either on this planet or from from another one. And it's very frustrating because when I hear of sightings such as yourself and others others have of boomerangs and triangles and this kind of thing, you tend to want to think. Well, they must be manned by someone. They must be from some other planet.
+You know, in my study, I did uncover sightings that these fire lookouts had of some silver shaped cigars and disc shaped objects, and so you have to ask yourself whether these are definitely two distinct phenomena. One of them natural, and one of them that is manufactured. You know, either on this planet or from from another one. And it's very frustrating because when I hear of sightings such as yourself and others others have of boomerangs and triangles and this kind of thing, you tend to want to think. Well, they must be manned by someone. They must be from some other planet.
 
 But if we're dealing with a phenomenon that at its source is energy, and there is the capability of disguise itself too, and that's the kind of latest thinking that Whitley Strieber has. You know, we have a phenomenon that is vastly more complex and much more frustrating, maybe impossible to be explained. So,
 

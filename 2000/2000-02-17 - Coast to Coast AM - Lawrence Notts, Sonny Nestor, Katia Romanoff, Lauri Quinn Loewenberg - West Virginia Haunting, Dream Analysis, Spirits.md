@@ -1193,7 +1193,7 @@ Yes.
 He would say they're demons. Now, what do you really think they are? Demons? Actually, the spirits of the the Native Americans that were buried there. No. What is what is what is this man encountering?
 
 [01:08:52] Katia Romanoff:  
-Native Americans who have passed on have been disturbed and have unfinished business, and so they have not been stirred up into the ether, the gene pool mixed in and reborn. They are still a cluster of their original life form, their thoughts, their their whole spirit. That almost as though we're still living in the flesh, but it isn't. It's not a demon. Demons and angels are terms that we assign through the centuries as we grapple with these unseen entities, these clusters of of living people that are still left behind, even though they die. They have unfinished business.
+Native Americans who have passed on have been disturbed and have unfinished business, and so they have not been stirred up into the ether, the gene pool mixed in and reborn. They are still a cluster of their original life form, their thoughts, their their whole spirit. That almost as though we're still living in the flesh, but it isn't. It's not a demon. Demons and angels are terms that we assign through the centuries as we grapple with these unseen entities, these clusters of living people that are still left behind, even though they die. They have unfinished business.
 
 [01:09:36] Art Bell:  
 All right. So they're not going to fade away. All right. This man said, compasses would follow them around the room. The dog would chase them, the room would get cold. These things would lift his bed off the off the floor, bouncing it back and forth, grab him, gouge his eyes.

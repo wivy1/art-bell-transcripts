@@ -2047,7 +2047,7 @@ Right?
 And the, if I'm, if I'm correct, I believe the tracheal mite attached itself to the bee, and for lack of better description, kind of drains the blood out of it. This is usually something that occurs during the winter.
 
 [01:50:41] Art Bell:  
-What will happen? Yes, I'm aware of of all this. It sounds like a tracheal mite has attached itself to you. Are Are you okay?
+What will happen? Yes, I'm aware of all this. It sounds like a tracheal mite has attached itself to you. Are Are you okay?
 
 [01:50:51] Caller 35 (Rich):  
 Yes. A little cold. I've got going on here.

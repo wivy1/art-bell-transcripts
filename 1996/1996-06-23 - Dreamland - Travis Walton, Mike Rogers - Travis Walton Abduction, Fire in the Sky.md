@@ -518,7 +518,7 @@ I was trying to stay facing to them, and they started towards me. And when I bum
 Sure,
 
 [00:36:00] Travis Walton:  
-There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, you know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of of escaping.
+There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, you know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of escaping.
 
 [00:36:46] Art Bell:  
 Were these were these short Travis, or were they tall, or a combination? There.
@@ -1082,7 +1082,7 @@ And this tree was almost 40 feet tall, and when I cut it down, I could immediate
 Sure.
 
 [01:12:53] Mike Rogers:  
-And they're not all exactly the same size, but relatively speaking, of the first 57 years of this tree's life, these these rings are all pretty much the same size. They're basically very very small. After 1975, and the way I find 1975 is count back. You know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of of actual volume into it, the formula for for a cone, which is you know, a tree is actually a very tall cone. that you can obtain a volume cubic feet, what we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
+And they're not all exactly the same size, but relatively speaking, of the first 57 years of this tree's life, these these rings are all pretty much the same size. They're basically very very small. After 1975, and the way I find 1975 is count back. You know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of actual volume into it, the formula for for a cone, which is you know, a tree is actually a very tall cone. that you can obtain a volume cubic feet, what we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
 
 [01:13:46] Art Bell:  
 Good Lord!
@@ -1238,7 +1238,7 @@ Well, you know, I guess I would have to describe two separate impressions. One w
 Right.
 
 [01:26:29] Travis Walton:  
-And you know, I I can't come up with anything better than the fact that I was, it was the trauma of seeing them at the time, combined all simultaneously with this, with this pain I was feeling, with this feeling of suffocation, of claustrophobia, of of being trapped, and just the suddenness of it all, you know, and you know, being unable to breathe gives one a panic kind of feeling that just just doesn't go away.
+And you know, I I can't come up with anything better than the fact that I was, it was the trauma of seeing them at the time, combined all simultaneously with this, with this pain I was feeling, with this feeling of suffocation, of claustrophobia, of being trapped, and just the suddenness of it all, you know, and you know, being unable to breathe gives one a panic kind of feeling that just just doesn't go away.
 
 [01:26:55] Art Bell:  
 Yes, indeed. My wife is an asthmatic, and that's exactly what sets in and worsens it. Is a panic, when you can't breathe. There is absolute panic. You pushed one of these creatures, so they had physical form, didn't they?
@@ -1358,7 +1358,7 @@ Yeah, you know, even now, I wish that they would redo certain parts of it and te
 Do you find there are many people, for example, in America now, after having seen JFK, the movie, who are absolutely convinced because it was in the movie that's the way it happened?
 
 [01:33:14] Travis Walton:  
-Well, you know, because of of having a movie made about my own story, I've paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to you know make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was it was entirely their game.
+Well, you know, because of having a movie made about my own story, I've paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to you know make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was it was entirely their game.
 
 [01:33:45] Mike Rogers:  
 You do have to give the movie credit for one thing. Above all, it did allow the audience, the viewing audience, to live what we lived. Even though there were some departures, that it allowed the people to live what we lived through.

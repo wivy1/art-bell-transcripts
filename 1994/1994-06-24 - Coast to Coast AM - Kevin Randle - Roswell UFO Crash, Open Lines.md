@@ -516,7 +516,7 @@ Ridiculous.
 [00:45:44] Kevin Randle:  
 I agree. That's a ridiculous statement. But, but that was, that was his premise, and my response was that there are diseases that are very species-specific, and the fact that we didn't contract some alien bug does not prove that it did or did not happen. All it means is that it did not happen.
 
-We have no evidence that any of the diseases that are affecting human- the human race today are a result of, of something that happened at Roswell 47 years ago.
+We have no evidence that any of the diseases that are affecting human- the human race today are a result of something that happened at Roswell 47 years ago.
 
 [00:46:12] Art Bell:  
 All right, Kevin, I've got a bank full of people who want to talk to you here. Are you ready?

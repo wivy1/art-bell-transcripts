@@ -1396,7 +1396,7 @@ In other words, somewhere, somewhere, all of the species are always existing, bu
 And through what means do they arrive here?
 
 [01:47:12] Michael Cremo:  
-By- sometimes by extraterrestrial means, sometimes by, you might call it, intradimensional means. It gets you into a whole area. We may not even be able to penetrate all the regions of of this Earth. That that is something that we've heard down through history.
+By- sometimes by extraterrestrial means, sometimes by, you might call it, intradimensional means. It gets you into a whole area. We may not even be able to penetrate all the regions of this Earth. That that is something that we've heard down through history.
 
 For example, the Hopi Indians say that they come up from four different levels below the Earth. In other words, there are some subterranean regions there that normally human beings and animals can't penetrate. So, so there may be dimensions even to this Earth that we're not able to penetrate, and perhaps some of these creatures enter and leave the world of our experience from these nearby regions.
 

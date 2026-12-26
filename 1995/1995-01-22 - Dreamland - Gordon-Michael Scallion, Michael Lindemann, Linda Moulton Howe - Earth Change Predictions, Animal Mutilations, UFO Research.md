@@ -55,7 +55,7 @@ It just stopped right in, right in the middle of a presentation. It was about a 
 Oh my!
 
 [00:04:33] Gordon-Michael Scallion:  
-And the client thought I was having a stroke. I didn't know what I was having, and so I was then taken to a hospital. I wasn't in pain. It was more of, of a fear and just being very, very frightened, not knowing what was wrong. And while I was in the hospital, they were going to keep me overnight for observations and do tests in the morning.
+And the client thought I was having a stroke. I didn't know what I was having, and so I was then taken to a hospital. I wasn't in pain. It was more of a fear and just being very, very frightened, not knowing what was wrong. And while I was in the hospital, they were going to keep me overnight for observations and do tests in the morning.
 
 And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And, and the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I looked up and was trying to figure out how I can disconnect these bottles and, and go out into the hallway.
 
@@ -75,7 +75,7 @@ So after the tests, I, I left the hospital, went outside, and I remember there w
 Gordon, just back up for a second. What did the psychiatrist say to you? What was his conclusion?
 
 [00:07:39] Gordon-Michael Scallion:  
-I went to him the next day, the day after I got out, and he, he suggested that I go through at least three-a battery of, of three exams, and then he also thought that I might want to do some other things.
+I went to him the next day, the day after I got out, and he, he suggested that I go through at least three-a battery of three exams, and then he also thought that I might want to do some other things.
 
 And so after the first exam, he said, he said, "I really don't see anything that would indicate, you know, deep stress in your life." And he said, "But I, I really think you should get a drug test," and stuff like that. He said, "I know you don't take drugs, but I really think you should do that to see if there's something that, you know, maybe on your boat because of the fumes or something."
 
@@ -372,7 +372,7 @@ What we also need to know is that with with probably most of your listeners and 
 Sure.
 
 [00:34:32] Gordon-Michael Scallion:  
-And and then and so, for example, at Ground Zero, the the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of of an impact.
+And and then and so, for example, at Ground Zero, the the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of an impact.
 
 I really believe the we're not talking about the San Andreas fault now flipping. I don't see it as as that at all. What I actually see happening is the the tectonic plate itself bulging, and I think we'll have a few warning signs that people can watch for before that happens.
 
@@ -404,7 +404,7 @@ Gordon, what's the range of damage? Can you tell us about that at all? The exten
 [00:38:43] Gordon-Michael Scallion:  
 I'm not sure that I even understand what I see. I can I can only describe what the what the what the the vision that's indelibly marked in my my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
 
-So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
+So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
 
 [00:40:07] Art Bell:  
 Glitter.
@@ -510,7 +510,7 @@ We have this electronic media system that immediately focuses on and shows us ma
 Right.
 
 [00:51:05] Gordon-Michael Scallion:  
-And so I'm aware of so much that's going on that just isn't isn't being published. And right now, unless there is a major loss of of property or a major loss of life, these things just aren't getting published. But they're very significant events.
+And so I'm aware of so much that's going on that just isn't isn't being published. And right now, unless there is a major loss of property or a major loss of life, these things just aren't getting published. But they're very significant events.
 
 [00:51:17] Art Bell:  
 The world is changing.
@@ -535,7 +535,7 @@ What what is going to happen there?
 [00:52:32] Gordon-Michael Scallion:  
 There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the the site there, the structure, is much older than than anybody could could imagine. And it's also going to have prophecies for our days, for the years, for the nineties, literally up to the year 1998. So we're going to have prophecies for our times.
 
-Plus, we're going to have a record of of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and and we've gone through Earth changes before.
+Plus, we're going to have a record of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and and we've gone through Earth changes before.
 
 [00:53:51] Art Bell:  
 You predict twelve volcanoes worldwide are going to go off. Twelve new
@@ -590,7 +590,7 @@ You lose water, and all we have to do is just look at what's going on in Kobe. I
 So much of it came to naught. The earthquake buildings that wouldn't fall down, the highways and railway trestles that wouldn't fall down. Gordon, they all fell down.
 
 [00:59:39] Gordon-Michael Scallion:  
-Yes, they did. It, you know, and the same thing is going to happen in the Bay Area of California, and it's going to happen in New York, and it's going to happen in in L.A., and it's going to happen in San Diego. These things are, these things will happen. We're talking about a whole new type of of earth movement that we haven't seen before,
+Yes, they did. It, you know, and the same thing is going to happen in the Bay Area of California, and it's going to happen in New York, and it's going to happen in in L.A., and it's going to happen in San Diego. These things are, these things will happen. We're talking about a whole new type of earth movement that we haven't seen before,
 
 [01:00:00] Art Bell:  
 Gordon. Short on time, you have a newsletter. All of these predictions and much more. This sort of thing is in the newsletter. Why don't you tell them how to get it?
@@ -858,7 +858,7 @@ Yes,
 [01:26:14] Michael Lindemann:  
 Because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
 
-On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can corroborate going back close to a billion years in terms of what we know about the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
+On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can corroborate going back close to a billion years in terms of what we know about the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
 
 [01:28:17] Art Bell:  
 All right. Having said that, Michael, I'm telling you I don't get nervous that easily, particularly about this kind of thing. But with what just occurred in Japan and a long trail of recent earthquakes, something is going on.
@@ -1045,7 +1045,7 @@ How much credibility he gives to these abduction things?
 [01:44:27] Michael Lindemann:  
 Yes. Yeah. Well, let me say, in in your particular case, sir, we would have to do a lot more talking before I could determine if there was any likelihood that you were that you experienced an abduction. Sometimes people do come up with scars overnight, which have nothing to do with abduction.
 
-But let's just say that in a general way, I have become convinced over a period of of a number of years, starting very skeptical and quite ignorant of the subject. I have become convinced that there is a phenomenon, a legitimate phenomenon, which we call abduction, which seems to involve highly anomalous events in people's lives. They do not invite these events. They are perfectly rational, sane people with nothing to gain by creating this hideous distortion and distraction in their life.
+But let's just say that in a general way, I have become convinced over a period of a number of years, starting very skeptical and quite ignorant of the subject. I have become convinced that there is a phenomenon, a legitimate phenomenon, which we call abduction, which seems to involve highly anomalous events in people's lives. They do not invite these events. They are perfectly rational, sane people with nothing to gain by creating this hideous distortion and distraction in their life.
 
 It appears that it is associated with a with a form of intelligence that is not known to us, and we term that alien. But I think alien has connotations which may be inaccurate. But I would like to say there is a genuine phenomenon. It is affecting many, many thousands of people. That is my personal opinion.
 
@@ -1186,11 +1186,11 @@ Well, the one I just mentioned is in Virginia. But what I am saying is that this
 Okay, and with these underground bases, do you think experimental aircraft be tested from them?
 
 [01:52:05] Michael Lindemann:  
-That is not their principal purpose. Their principal purpose is to ride out times of of grave disaster, such as nuclear war or other grave disaster. But nuclear war was certainly the principal motivating factor.
+That is not their principal purpose. Their principal purpose is to ride out times of grave disaster, such as nuclear war or other grave disaster. But nuclear war was certainly the principal motivating factor.
 
 There are underground laboratories which are needed, which are built specifically to house them or to shield them from, for example, cosmic radiation. If that kind of radiation would cause a problem in the experiments being done and so forth. There are bases that are done that are underground simply because that is the best place to get uniform temperature and humidity, which some laboratories require. So these are other reasons.
 
-Another reason is underground bases are used for the storage of of sensitive materials, currencies, sensitive chemicals, and so forth, as well as underground nuclear waste. There are many reasons to build these bases.
+Another reason is underground bases are used for the storage of sensitive materials, currencies, sensitive chemicals, and so forth, as well as underground nuclear waste. There are many reasons to build these bases.
 
 [01:52:55] Art Bell:  
 Michael, a sociological question here. I had a guest last week talking about underground bases, and what he basically said was he's he's opposed to them. He's opposed to the secrecy surrounding them. He's opposed to the entire concept of them. And as far as he's concerned, it makes a nuclear conflict the more likely. What would be your view of that?

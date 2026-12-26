@@ -1622,7 +1622,7 @@ It is. It's really a sad day in this world when when terroristic, I
 Predicted terrorism to come to this country, and but you know I didn't think it'd be from within.
 
 [02:26:23] Caller 19 (Dave):  
-I didn't think it would have you know jeopardized the people who are behind this aren't thinking of of much. I don't say a whole lot for people with that kind of vengeance in their minds. They don't belong in this world.
+I didn't think it would have you know jeopardized the people who are behind this aren't thinking of much. I don't say a whole lot for people with that kind of vengeance in their minds. They don't belong in this world.
 
 [02:26:41] Art Bell:  
 Well, it's people for whatever reason, whether it's some vengeance against merging banks or railroad companies or some sort of political, more likely motivation behind it all. It's going to tear us to Tear us to pieces.

@@ -475,7 +475,7 @@ Well, it seems that somehow, if if you believe everything that's going on, if yo
 You know, but that's about the last thing I wanted to hear you say.
 
 [00:34:43] Michelle LaVigne:  
-Well, you know, that is one of the things that that is one of the things that's coming up in a lot of these classes. A lot of these classes are being taught about, you know, the the nature of of eternity and things like that. There also seems to be some sort of, like you like you mentioned before, some sort of genetic purpose in all of this. I know people who really believe that somehow the E.T.s are going to conquer our world and replace our human race with the E.T. race. I don't think that they that they're going to do that. If they are in the in the way these people believe they are because they could have done it very efficiently a lot earlier than they are. But it could be, and I do have a feeling that maybe there is some sort of sort of intermixing going on that is eventually going to create a race that isn't exactly us, but isn't exactly them.
+Well, you know, that is one of the things that that is one of the things that's coming up in a lot of these classes. A lot of these classes are being taught about, you know, the the nature of eternity and things like that. There also seems to be some sort of, like you like you mentioned before, some sort of genetic purpose in all of this. I know people who really believe that somehow the E.T.s are going to conquer our world and replace our human race with the E.T. race. I don't think that they that they're going to do that. If they are in the in the way these people believe they are because they could have done it very efficiently a lot earlier than they are. But it could be, and I do have a feeling that maybe there is some sort of sort of intermixing going on that is eventually going to create a race that isn't exactly us, but isn't exactly them.
 
 [00:35:34] Art Bell:  
 Well, the traditional theory I believe is that they have weakened themselves genetically, their entire genetic pool, and they need us to strengthen that.
@@ -1348,7 +1348,7 @@ Well, my husband isn't very pleased about it, to be honest with you. I mean, I d
 Well, exactly.
 
 [01:27:20] Michelle LaVigne:  
-And unfortunately, though, it is a fact of of my life. It is something that has happened to me, and I wouldn't be surprised actually if it's something that may have happened to him because of his possibly having some sort of encounters per association. Have
+And unfortunately, though, it is a fact of my life. It is something that has happened to me, and I wouldn't be surprised actually if it's something that may have happened to him because of his possibly having some sort of encounters per association. Have
 
 [01:27:37] Art Bell:  
 You

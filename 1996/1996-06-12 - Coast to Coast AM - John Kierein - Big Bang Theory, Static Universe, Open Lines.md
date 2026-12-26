@@ -221,7 +221,7 @@ Then you would, if you just had a single mass out there, way, if it had this bri
 Is is gravity then a pull or a push?
 
 [00:36:34] John Kierein:  
-It's a push from the outside by a very long wavelength radiation. People have attempted to quantize you know what the gravity force is, and and just like they quantize light and make photons, they try to quantize gravity and come up with gravitons. And so what you would have if you did that, thinking about this, is that the the unit of of force between objects would be sort of a the absence of a photon or a hole in a photon field sort of thing, like a like a hole in a semiconductor that people talk about when they do semiconductor theory. And so that the graviton then is just sort of the absence of a photon or or a quantization of the shadow that's cast by one mass to the other. And this sort of winds up being a unified field theory. We've made gravity just be an aspect of electromagnetic radiation that's pushing things together.
+It's a push from the outside by a very long wavelength radiation. People have attempted to quantize you know what the gravity force is, and and just like they quantize light and make photons, they try to quantize gravity and come up with gravitons. And so what you would have if you did that, thinking about this, is that the the unit of force between objects would be sort of a the absence of a photon or a hole in a photon field sort of thing, like a like a hole in a semiconductor that people talk about when they do semiconductor theory. And so that the graviton then is just sort of the absence of a photon or or a quantization of the shadow that's cast by one mass to the other. And this sort of winds up being a unified field theory. We've made gravity just be an aspect of electromagnetic radiation that's pushing things together.
 
 [00:37:32] Art Bell:  
 Okay, why then is there push only on a planet, in other words, why doesn't one experience this same push when we're free of the apparent gravitational field? I say apparent of the planet.
@@ -623,7 +623,7 @@ Pretty straightforward, I think. If gravity is caused by radiation pressure from
 It must relate to density.
 
 [01:10:11] John Kierein:  
-Yeah, basically it relates to density. All I've done really is derive Newton's laws, and what this would say is that on a neutron star, the reason the gravity is greater there, even though there's the same amount of of total amount of matter, it's that the radius is smaller, and you're closer to the center. So the closer to the center of the of the mass you are, the the greater the force, the bigger sort of the bigger shadow it casts to you. It's an inverse R squared situation, and and that just follows from that kind of a result, basically. Okay. Does that make sense to you?
+Yeah, basically it relates to density. All I've done really is derive Newton's laws, and what this would say is that on a neutron star, the reason the gravity is greater there, even though there's the same amount of total amount of matter, it's that the radius is smaller, and you're closer to the center. So the closer to the center of the of the mass you are, the the greater the force, the bigger sort of the bigger shadow it casts to you. It's an inverse R squared situation, and and that just follows from that kind of a result, basically. Okay. Does that make sense to you?
 
 [01:10:52] Caller 8 (Matt):  
 Ah, that well, that sounds a lot like what I learned in physics class. Yeah. As I understood from you, however, gravity was caused, according to your theory, from by radiation pressure from the outside rather than the amount of mass under your feet.
@@ -1669,7 +1669,7 @@ Yeah, that would be interesting to hear them be able to discuss both of their co
 Did you get the same feeling I did that they probably, or at least seem to fit together rather well?
 
 [02:22:33] Caller 27 (Rusty):  
-Yeah, I think they would dovetail rather nicely because they both seem to conceptualize a lot of of ideas, or they're common in in a lot of ways. In fact, I think they would support each other.
+Yeah, I think they would dovetail rather nicely because they both seem to conceptualize a lot of ideas, or they're common in in a lot of ways. In fact, I think they would support each other.
 
 [02:22:46] Art Bell:  
 Yes.

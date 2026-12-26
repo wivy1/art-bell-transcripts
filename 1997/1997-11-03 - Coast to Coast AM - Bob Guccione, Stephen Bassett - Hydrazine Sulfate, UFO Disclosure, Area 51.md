@@ -1304,7 +1304,7 @@ So it confirmed their testimony. So what the government did was to classify that
 How did they do that?
 
 [02:28:17] Stephen Bassett:  
-They they basically brought his practice, his briefs, his records, his documents under national security edict. In other words, they sealed his office and said that look, what you've got, all the information you've got, everything basically painting this case is affects national security. If you leak it, if someone comes into your office and takes some documents, if you say something to the press, if you you violate what we consider to be national security, we can indict you for violation of of the Security Act. In other words, we're not talking about a gag order where you get contempt of court.
+They they basically brought his practice, his briefs, his records, his documents under national security edict. In other words, they sealed his office and said that look, what you've got, all the information you've got, everything basically painting this case is affects national security. If you leak it, if someone comes into your office and takes some documents, if you say something to the press, if you you violate what we consider to be national security, we can indict you for violation of the Security Act. In other words, we're not talking about a gag order where you get contempt of court.
 
 [02:28:50] Art Bell:  
 No, we're talking about a threat of a threat of jail.

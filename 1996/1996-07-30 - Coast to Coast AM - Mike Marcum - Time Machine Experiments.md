@@ -1513,7 +1513,7 @@ Half a second later.
 Yeah.
 
 [00:54:06] Caller 1 (Tony):  
-When it disappeared, was it inside a ball of of of plasma or what? I mean,
+When it disappeared, was it inside a ball of plasma or what? I mean,
 
 [00:54:12] Mike Marcum:  
 Okay, you know what the sparkly, you know what heat signature looks like, right? Yeah, like the both sources of heat, you get wavy lines.

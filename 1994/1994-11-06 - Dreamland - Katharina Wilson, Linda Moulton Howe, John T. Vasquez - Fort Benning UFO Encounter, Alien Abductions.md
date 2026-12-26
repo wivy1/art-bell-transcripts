@@ -526,7 +526,7 @@ My hypnosis sessions with with Dan Overlade revealed some new information, but n
 All right, I know that you've done some very interesting work in one rather sensitive area. I guess if we're going to follow on this this business of genetic experimentation, and I know that aliens have been said to collect ovum and sperm and all the rest of it, and you tried to relate the times when you were abducted, or I suppose when others have been abducted, to your menstrual cycle, didn't you?
 
 [00:49:12] Katharina Wilson:  
-Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of of being a female.
+Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of being a female.
 
 And so there was a lot of documentation done, you know, with that for for medical purposes, and and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would would happen.
 
@@ -808,7 +808,7 @@ Well, it didn't seem - well, let's - let me. The way I look at it is, if the sou
 Are you are you a believer in reincarnation?
 
 [01:10:21] Katharina Wilson:  
-I, yes, in that in that respect, that I believe the soul is eternal, and that that part, the life force of of the individual continues, whether you're in this physical body or not.
+I, yes, in that in that respect, that I believe the soul is eternal, and that that part, the life force of the individual continues, whether you're in this physical body or not.
 
 [01:10:36] Art Bell:  
 All right.
@@ -925,7 +925,7 @@ Yeah, I would say increasing numbers and leave it at that because I'm really... 
 What makes you think, Katharina, that we are not being, in effect, slowly - it's a hor- horrible scenario - but we are not being slowly replaced as as the gray replaced or joined the life force of the five-year-old boy you talked about?
 
 [01:16:45] Katharina Wilson:  
-Well, the you know when we when we talk about the existence of a soul, God, you know, can create many many different types of of beings, not just human beings. I think that the mixing is probably you know perhaps there are alien souls incarnating on the planet, you know, into this Earth plane, if you will, and I don't see anything wrong with that.
+Well, the you know when we when we talk about the existence of a soul, God, you know, can create many many different types of beings, not just human beings. I think that the mixing is probably you know perhaps there are alien souls incarnating on the planet, you know, into this Earth plane, if you will, and I don't see anything wrong with that.
 
 I mean, who's to say that I'm not an alien soul? You know, who's to say that I don't really belong here because of where my soul originated? You know, nobody can really, you know, that's not fair.
 
@@ -1088,7 +1088,7 @@ I think it's possible.
 Yeah. All right.
 
 [01:26:18] Katharina Wilson:  
-Why? I would definitely- I mean, look what we're doing. We're manipulating the genetic code of of other plants and animals, and this is nothing new for us.
+Why? I would definitely- I mean, look what we're doing. We're manipulating the genetic code of other plants and animals, and this is nothing new for us.
 
 [01:26:29] Art Bell:  
 Soon, humans. Why are so many aliens here at this time in history, do you think? I guess that goes to the answer you just gave. You think something is about to happen?
@@ -1550,7 +1550,7 @@ Interesting. Interestingly, Katharina, a lot of the best researchers in ufology 
 Well, I think we're a logical resource for information. Now, with the kinds of experiences where you have your classical abduction case, you have teaching dreams, you have visions, theatrical scenarios, teaching dreams, you know, those kinds of things going on, I have always thought that it's important to look at all of those, not just on-the-table examinations. And so, I think that you can learn a lot about the alien psychology and perhaps learn about more about what they're up to by looking at these other kinds of experiences.
 
 [01:56:56] Art Bell:  
-During all of these examinations, probes, pregnancies, or or just removal of of ovum, have have they hurt you?
+During all of these examinations, probes, pregnancies, or or just removal of ovum, have have they hurt you?
 
 [01:57:07] Katharina Wilson:  
 Physically, they hurt me physically, and they hurt me mentally. The physical pain, as any woman who's born a child will tell you, passes, and it does. You know, I don't enjoy physical pain. I have gotten out of bed and fallen to the floor because I couldn't walk. I've had blood on my sheet. I've had puncture wounds in my body. You know, that that doesn't feel good, but it heals.

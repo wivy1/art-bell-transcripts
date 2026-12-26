@@ -22,7 +22,7 @@ Now, O.J., let's see a couple of interesting things going on there. The judge, J
 
 Now, this may be under the category of the quickening, what I call the quickening. Chicago buries heat victims. This is incredible to me. Dozens of victims of July's heat wave in Chicago were buried. Get this, in a mass grave. Friday, the bodies of the 41 victims had been identified but were unclaimed. Authorities were unable to find or contact any friends or any relatives of the victims. Trucks carried the plywood coffins from the county morgue to a suburban cemetery, where they were simply placed side by side in one very long trench. Clergymen offered brief prayers. The July heat, which temperatures reached 106, killed 568 people in Chicago. Now you wouldn't think that possible in modern America, would you?
 
-NASA will try again. NASA says it has replaced potentially problematic insulation on the booster rockets on Endeavour, has set Thursday morning as the big day. Endeavour was to have taken off August 3, but was grounded after inspectors revealed that yet two other space shuttles had been launched with flawed booster rockets. Now, as you know, NASA plans to privatize. In other words, they're going to turn over the shuttle program to a private company. And I still wonder what it would be like to fly in the first shuttle flight. You know, be up there on top of that big, a big piece of explosive. Really, knowing that the job went out to the lowest bidder. I asked people to make up reasons, lists of of ten reasons why they would or would not want to fly on the first privately launched NASA mission.
+NASA will try again. NASA says it has replaced potentially problematic insulation on the booster rockets on Endeavour, has set Thursday morning as the big day. Endeavour was to have taken off August 3, but was grounded after inspectors revealed that yet two other space shuttles had been launched with flawed booster rockets. Now, as you know, NASA plans to privatize. In other words, they're going to turn over the shuttle program to a private company. And I still wonder what it would be like to fly in the first shuttle flight. You know, be up there on top of that big, a big piece of explosive. Really, knowing that the job went out to the lowest bidder. I asked people to make up reasons, lists of ten reasons why they would or would not want to fly on the first privately launched NASA mission.
 
 The FAA has ordered propeller inspections of the type aircraft that recently went down, looking for cracks.
 
@@ -1617,7 +1617,7 @@ Yep.
 That goes into maintaining the work, the, the fabric of society. Just because you wouldn't be working for a wage, doesn't mean you wouldn't be working for your own psychic satisfaction. There are people out there who just would like collect garbage and would collect garbage. There are other people who would.
 
 [01:16:02] Art Bell:  
-Well, it goes to the very heart of of the whole idea of capitalism, the investment and use of capital, and maybe even directly to the heart of it. In other words, Mexicans, Central Americans, South Americans, we could have factories, we could have production, we could have workers, and we could have basically American ownership. And there could indeed be a lot of people ending up just making a lot of money off the sweat of the brow of other people elsewhere.
+Well, it goes to the very heart of the whole idea of capitalism, the investment and use of capital, and maybe even directly to the heart of it. In other words, Mexicans, Central Americans, South Americans, we could have factories, we could have production, we could have workers, and we could have basically American ownership. And there could indeed be a lot of people ending up just making a lot of money off the sweat of the brow of other people elsewhere.
 
 [01:16:35] Caller 20 (Gary):  
 I would prefer they earn their money off the sweat of the brow of the machines. That, that, that's- is precisely what I'm talking about.
@@ -2998,7 +2998,7 @@ All right. Whenever folks have gotten close to UFOs and they notice that in the 
 Okay, mine did was not like skin, and mine I know for the state that the United States government have it. I, I landed mine in Montana near the Black Hills, and I've seen many of my kind be murdered by those who came and take my craft.
 
 [02:10:04] Art Bell:  
-But you are not responding to the question she asked about seamless construction of, of your craft.
+But you are not responding to the question she asked about seamless construction of your craft.
 
 [02:10:11] Caller 34:  
 Well, Mike, my craft wasn't a skin, but it had no seam. It had just the entrance of the door, in which I travel in and out of.
@@ -3122,7 +3122,7 @@ Yeah, well, that's the impression I got on the-I listened to William Cooper on t
 This. You're doing too much of this, sir. It's affecting you.
 
 [02:18:13] Caller 35:  
-Well, actually, it, it gets- it makes a very incisive look at the world and a very clear, clear view of, of things to come. Art, but anyway, and for the aliens out there, perhaps one of them might have transported himself through a gamma ray time transport system using the Wheel of Fortune as a model of translating his ultrasonic language into English.
+Well, actually, it, it gets- it makes a very incisive look at the world and a very clear, clear view of things to come. Art, but anyway, and for the aliens out there, perhaps one of them might have transported himself through a gamma ray time transport system using the Wheel of Fortune as a model of translating his ultrasonic language into English.
 
 [02:18:38] Art Bell:  
 Maybe that's it. Maybe the Wheel of Fortune actually is a portal. Maybe it is. I still like what I heard last week about Chuck best of all. It was absolutely the best, and I wish I'd saved the facts. But basically, to paraphrase it, it was something like, "What do you do when you keep throwing a conspiracy up against the wall and it won't stick?" I mean, you just keep you throw this conspiracy up against the wall and it won't stick, and the answer is, you chuck harder. That was pretty close.
@@ -3285,7 +3285,7 @@ Oh, it was tremendous! I'll tell you, I'm very, very fortunate to have witnessed
 May I ask, did any of your local television stations manage to get video from anybody who happened to have a video camera?
 
 [02:28:35] Caller 38 (Ron):  
-No, they did not. No, they did interview us, but no, they didn't get any live footage of, of the meteor at all.
+No, they did not. No, they did interview us, but no, they didn't get any live footage of the meteor at all.
 
 [02:28:44] Art Bell:  
 Too bad.

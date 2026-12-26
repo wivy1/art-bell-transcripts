@@ -1322,7 +1322,7 @@ So that's how much we to start with, you know, the best material for the fans.
 What about a general comment, Bryce? In I've been doing this sort of thing for many, many, many years. This show for about thirteen, dealing with these kinds of topics. But in the last two years, it has absolutely gone nuts! Absolutely gone nuts! Not just Dark Skies, but so many other series and reports, and the whole genre has exploded. And here you are at just the right time with Dark Skies. Do you agree with that?
 
 [01:32:05] Bryce Zabel:  
-Well, I do think that the time is is certainly right for it. I think a couple of of trends are kind of cresting right now. We are harvesting in the nineties a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the the the fact that there were LSD experiments the CIA was doing to the fact that
+Well, I do think that the time is is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the nineties a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the the the fact that there were LSD experiments the CIA was doing to the fact that
 
 [01:32:29] Art Bell:  
 Look they were feeding plutonium to people they
@@ -4148,7 +4148,7 @@ Implants of knowledge and information.
 Oh, I see. You don't have an actual physical device.
 
 [03:20:53] Caller 54:  
-No. But tell you what I have done. I have deciphered the book of of Ezekiel and the Holy Bible and the Revelation.
+No. But tell you what I have done. I have deciphered the book of Ezekiel and the Holy Bible and the Revelation.
 
 [03:21:05] Art Bell:  
 There's a lot of people that have done that.

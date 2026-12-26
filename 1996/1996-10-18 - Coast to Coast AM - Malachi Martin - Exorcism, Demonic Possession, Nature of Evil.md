@@ -700,7 +700,7 @@ And that's the. It's like a an invisible animal claws, and it wants you dead. It
 Has it happened, Doctor? Has an assistant or an exorcist or anybody present at an exorcism ever been killed?
 
 [01:37:39] Malachi Martin:  
-Well, no, but they have died of heart attack. They've died of some form of of internal health attack. None of them have been killed exactly, except in one case. I wasn't present at it. There was a case in America where the person was flung out a window and defenestrated and killed eight stories down.
+Well, no, but they have died of heart attack. They've died of some form of internal health attack. None of them have been killed exactly, except in one case. I wasn't present at it. There was a case in America where the person was flung out a window and defenestrated and killed eight stories down.
 
 [01:37:59] Art Bell:  
 Well, out a window or a heart attack, it's dead.
@@ -1000,7 +1000,7 @@ And my grandchildren. I, I'm afraid, to people people that I become attached to 
 Yeah.
 
 [02:11:14] Caller 1 (Eva):  
-Bad things happen, and I'm really afraid to be around people. I mean, I'm thinking of of a few deaths in particular, and and
+Bad things happen, and I'm really afraid to be around people. I mean, I'm thinking of a few deaths in particular, and and
 
 [02:11:28] Malachi Martin:  
 I know, I know, stuff happens.
@@ -1054,7 +1054,7 @@ It's terribly serious. You see, there's no doubt about it. A demon can have info
 I've already learned that.
 
 [02:12:56] Malachi Martin:  
-Yeah, they can know things. You you need to be under the protection of of God, and you need the authority of Christ to get rid of any harassing or obsessing angels in your life. Because you don't sound as if you're possessed, but you do sound harassed.
+Yeah, they can know things. You you need to be under the protection of God, and you need the authority of Christ to get rid of any harassing or obsessing angels in your life. Because you don't sound as if you're possessed, but you do sound harassed.
 
 [02:13:16] Caller 1 (Eva):  
 Yes, sir.
@@ -1540,7 +1540,7 @@ Of your life essence or energy.
 Yeah, yeah. You you can't you can't give it to somebody else.
 
 [02:50:02] Malachi Martin:  
-You know, you give something which is of of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
+You know, you give something which is of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
 
 [02:50:28] Art Bell:  
 So then, when it happens to a priest or somebody of great faith or service to God, it is it is harder, it is deeper. It's...
@@ -2197,7 +2197,7 @@ That's about it. You give out something you can't get back. Otherwise, you don't
 Does that help you, caller?
 
 [03:44:17] Caller 9:  
-Well, I I just we can want to humbly say that that there is that one infinite spirit of love that is inexhaustible. That's right. That's right. My but but the question that I had, you know, in my studying of metaphysics, and I try to, I I do, stay within, you know, the the matrix of of Christian principles. Yes, yes. I you know, but I come to realize that throughout Christendom that there is much phenomena to be studied. You know, from the Appalachian people who handle serpents and drink poison in the name of Christ and Gnosticalia and the church of the Demons and these exorcisms and apparitions and...
+Well, I I just we can want to humbly say that that there is that one infinite spirit of love that is inexhaustible. That's right. That's right. My but but the question that I had, you know, in my studying of metaphysics, and I try to, I I do, stay within, you know, the the matrix of Christian principles. Yes, yes. I you know, but I come to realize that throughout Christendom that there is much phenomena to be studied. You know, from the Appalachian people who handle serpents and drink poison in the name of Christ and Gnosticalia and the church of the Demons and these exorcisms and apparitions and...
 
 [03:45:09] Art Bell:  
 So your question is?

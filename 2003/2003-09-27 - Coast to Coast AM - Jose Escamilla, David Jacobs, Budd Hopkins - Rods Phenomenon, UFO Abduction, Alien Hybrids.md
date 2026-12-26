@@ -482,7 +482,7 @@ In one of the cases I deal with in Sight Unseen, there seems to be a kind of nur
 We are now several years down line from when I first interviewed both of you, and so many many abductions have now occurred. Do either one of you have any doubts about the phenomena itself?
 
 [00:55:57] David Jacobs:  
-I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you you just have to go where the evidence leads you, and and it leads you to one place. I think.
+I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you you just have to go where the evidence leads you, and and it leads you to one place. I think.
 
 [00:56:45] Budd Hopkins:  
 Yeah, Art, I've been asked about that same that same question a number of times, and I realized that it's with some regret that I realize that I no longer have the luxury of disbelief about this. It's such a difficult thing to accept. It's so crazy, and it's so outside what we want to be true, and the realm of the possible is was always imagined. It's outside that, and so to have to accept it is somehow a disadvantage.
@@ -566,7 +566,7 @@ Well, her her her she was very very strange person and who didn't know certain b
 Yes
 
 [01:08:47] David Jacobs:  
-And my own research has has led to to the conclusion that what we're going to be seeing is is a lot more of of what Budd has described and and that this ultimately might be a program of integration into the society by by the hybrids and not necessarily by by the aliens, but but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
+And my own research has has led to to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by by the hybrids and not necessarily by by the aliens, but but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
 
 [01:09:15] Art Bell:  
 But they would they would be serving... Wouldn't it be logical to presume they would be serving the aliens' purpose, whatever that might be?
@@ -853,7 +853,7 @@ No? It was nothing of the sort. It was just that we didn't know. What what we le
 Do you think for the simple traditional reason? I mean, humans have always thought that breastfeeding has all kinds of advantages for a child, a breastfed child has advantages over a non-breastfed child. Certain nutrients and protections against viruses and blah blah blah. I don't know. There's supposed to be advantages. We've certainly always thought that. Any any reason to believe that it was any any different with them? In quotes,
 
 [01:35:33] David Jacobs:  
-There probably isn't actually. But but you've come to a that's also another can of worms question because you know how how much are these babies fed? And the question is which ones are actually fed or not? And because as as you as as Bill Hamilton mentioned, then as I talked about in in Secret Life and in *The Threat*, aliens do not ingest food through their mouth, and late stage hybrids, ones who look really human, will ingest food through their mouth. Early stage hybrids, ones who look primarily alien but somewhat human, don't. And so the question then is: is what kind of of babies is she feeding, and how much milk do they actually need, and how how do they get nutrients other than than the milk? And is this woman who is feeding the baby the only woman who will feed that particular baby, or are there is there a succession of women who are feeding the baby?
+There probably isn't actually. But but you've come to a that's also another can of worms question because you know how how much are these babies fed? And the question is which ones are actually fed or not? And because as as you as as Bill Hamilton mentioned, then as I talked about in in Secret Life and in *The Threat*, aliens do not ingest food through their mouth, and late stage hybrids, ones who look really human, will ingest food through their mouth. Early stage hybrids, ones who look primarily alien but somewhat human, don't. And so the question then is: is what kind of babies is she feeding, and how much milk do they actually need, and how how do they get nutrients other than than the milk? And is this woman who is feeding the baby the only woman who will feed that particular baby, or are there is there a succession of women who are feeding the baby?
 
 [01:36:38] Art Bell:  
 How how frequently in abduction stories have you even run into that?
@@ -1009,7 +1009,7 @@ Well, I'm not sure. We might indeed be, but in terms of how old this situation i
 Well, exactly. In other words, that's what I meant when I said the entire human race may be undergoing a change. You know,
 
 [01:51:19] David Jacobs:  
-Right? But but I don't think that that's that's the case. I think that only a small percentage of of humans are are abductees. I think it's probably around 5%, maybe maybe a percent more or less.
+Right? But but I don't think that that's that's the case. I think that only a small percentage of humans are are abductees. I think it's probably around 5%, maybe maybe a percent more or less.
 
 [01:51:31] Art Bell:  
 Huh.
@@ -1330,7 +1330,7 @@ Another thing with medical professionals, they know, and so do police department
 Absolutely, and people learn in grammar school to keep their mouths shut because if they open their mouths and say, well, these little people have been coming in my room and taking me up to their spaceship and so forth, the teasing starts and it never stops, and they become ostracized from their friends and they learn early on this is something you just don't talk about, and they just prefer to put it in the back of their minds and not even think about it. And I've had many, many, many people who have who have been through this route.
 
 [02:26:26] Art Bell:  
-Then, when we're looking at the number of of abductions that are occurring, how do we factor that in and come up with a number that might be so?
+Then, when we're looking at the number of abductions that are occurring, how do we factor that in and come up with a number that might be so?
 
 [02:26:35] David Jacobs:  
 Well, when Budd and I did our Roper poll back in 1991, we asked a random sampling of people around the country a series of questions that abductees answered yes to in very high frequency, and non-abductees answered no to in very high frequency. And so we just did random sampling of 6,000 people, three 2,000 person sweeps. The poll was then repeated in 1998. I 1998, I guess it was by the Bigelow organization.

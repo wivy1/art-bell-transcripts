@@ -2650,7 +2650,7 @@ Right, and the thing about cancer is that it is shielded in a sheath of fat, so 
 Right.
 
 [02:42:47] Caller 29 (Chris):  
-So that's that's exactly what what they'll expect, and also the from yes the the pure food campaign they put out a list of products as you may know that the dairy products that are sold the government federal government does not allow to be advertised as free of of this hormone. However, Pure Food Campaign puts out a list of companies that are committed to not using dairy products with cows that that take the hormone. Would you like me to fax that to you?
+So that's that's exactly what what they'll expect, and also the from yes the the pure food campaign they put out a list of products as you may know that the dairy products that are sold the government federal government does not allow to be advertised as free of this hormone. However, Pure Food Campaign puts out a list of companies that are committed to not using dairy products with cows that that take the hormone. Would you like me to fax that to you?
 
 [02:43:20] Art Bell:  
 I would. How long is it?

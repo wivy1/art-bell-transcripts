@@ -4336,7 +4336,7 @@ Well, that's why I went to the Rainbow Gathering.
 What? What? What was the Rainbow Gathering? And and caller, don't go away. Hold on.
 
 [02:51:29] John Draper:  
-The Rainbow Gathering is a gathering of of all kinds of different people, and they usually wind up gathering at a national park or in a wilderness.
+The Rainbow Gathering is a gathering of all kinds of different people, and they usually wind up gathering at a national park or in a wilderness.
 
 [02:51:42] Art Bell:  
 Right.

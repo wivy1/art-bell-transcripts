@@ -202,7 +202,7 @@ You're dealing with it tonight, whereas last week you didn't.
 Oh yes, I did. Well, last week I was in the middle of trying to figure out why the American people felt that the Clinton administration had done this thing were wrong, and yet still supported Bob or Bill Clinton by 17 percentage points. That has dropped to to 15, but it's still incredible.
 
 [00:33:43] Caller 3:  
-Well, it is incredible, but at the same time, you have to think about the Republican Party record. I mean, you have to think about the prosecutor of of Whitewater is Al D'Amato, who, you know, is not the cleanest politician around.
+Well, it is incredible, but at the same time, you have to think about the Republican Party record. I mean, you have to think about the prosecutor of Whitewater is Al D'Amato, who, you know, is not the cleanest politician around.
 
 [00:33:54] Art Bell:  
 Could have fooled me. I thought the prosecutor was Starr.

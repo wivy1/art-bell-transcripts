@@ -1470,7 +1470,7 @@ Uh-huh.
 That they'll just give up on the whole plan.
 
 [01:43:07] Caller 16 (Mark):  
-Oh, I heard on San Antonio station, too. This is changing the subject, but there was another girl. She was thirteen. She was convicted today of, of suffocating two babies that she was babysitting.
+Oh, I heard on San Antonio station, too. This is changing the subject, but there was another girl. She was thirteen. She was convicted today of suffocating two babies that she was babysitting.
 
 [01:43:26] Art Bell:  
 Oh my god!

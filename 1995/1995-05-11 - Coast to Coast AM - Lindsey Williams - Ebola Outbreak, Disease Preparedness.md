@@ -1438,7 +1438,7 @@ And what about all of these people that panic, that are already living there, wh
 Right.
 
 [02:30:36] Lindsey Williams:  
-Now, were they positive on the airplane on the way to Europe someplace or to America, and became positive after they got on there? Who knows where this could spread to? I hope, I hope this does not happen. I would so much rather deal with this new strain of TB or the new strain of, of strep A. For goodness' sakes, let's stick with something that at least it's reasonable.
+Now, were they positive on the airplane on the way to Europe someplace or to America, and became positive after they got on there? Who knows where this could spread to? I hope, I hope this does not happen. I would so much rather deal with this new strain of TB or the new strain of strep A. For goodness' sakes, let's stick with something that at least it's reasonable.
 
 [02:31:02] Art Bell:  
 All right.
@@ -1530,7 +1530,7 @@ And then, if we destroy nature, you're saying nature in turn reacts.
 Partly that, but also that that these things just happen as part, as part of a cycle of life. And, and we work so hard at controlling things and trying to use technology to, to survive, really, and nature is always one step ahead of us.
 
 [02:36:05] Lindsey Williams:  
-Are you indicating that this possibly might be the nature or the divine method of, of controlling mass population?
+Are you indicating that this possibly might be the nature or the divine method of controlling mass population?
 
 [02:36:17] Caller 10 (Jane):  
 I'm not necessarily saying that, and I'm not necessarily attributing this to any sort of divinity. But I am saying that, that, that we're, we're simply organisms on this planet, and life is just life. You know,

@@ -60,7 +60,7 @@ Why are they doing it? That's very hard to know. Actually, NOVA has been a very 
 
 So when very few people were willing to come forward, John being one of the brave ones who was willing to, they were all assured, " Don't worry, Nova will treat you with great respect, and you will have no nothing to worry about." So, of course, what the message is that Nova is sending out subliminally is, " Look what happens to people who come forward; they become ridiculed and so on." So, if you're out there with abduction experiences and you have, let's say, very heavy-duty credentials in the world and people would take you seriously, don't you dare come forward because this is what's going to happen to you. I regard the program as an attempt, in a certain sense not only to suppress evidence but but to intimidate witnesses and future witnesses in these cases well and it will have that kind of killing effect absolutely because the net effect you're suggesting in the program is going to be ridiculed exactly and the basic thing is if the program is trying to deal with the abduction phenomenon and explain it to the public, you have to actually deal with what the phenomenon is.
 
-You have to deal with all of its irregularities and all of its difficulties of explanation. For instance, one of the typical explanations, so-called, that the program puts forward and it's been done over and over again, there's a teacher of of psychology at a southern university named Baker, who is now retired, and Baker announces this is all sleep paralysis. It's a sleep phenomenon, and you people wake up and they are momentarily paralyzed for a split second or two, and that's what this is all about. It's only that.
+You have to deal with all of its irregularities and all of its difficulties of explanation. For instance, one of the typical explanations, so-called, that the program puts forward and it's been done over and over again, there's a teacher of psychology at a southern university named Baker, who is now retired, and Baker announces this is all sleep paralysis. It's a sleep phenomenon, and you people wake up and they are momentarily paralyzed for a split second or two, and that's what this is all about. It's only that.
 
 [00:13:05] Budd Hopkins:  
 Well, of course, I explained to the NOVA people at the beginning that we have literally thousands upon thousands of abductions that take place in the daytime. That take place when people are driving automobiles. I've had cases where a car with six people in it will suddenly be stopped in the middle of the day. The car engine dies. The people are paralyzed. The two of the people are ejected from the car. The other four are left inside, switched off, that kind of thing. Okay, now that's the kind of case you have to explain. This is what I was saying to go over to the Internet.
@@ -1336,7 +1336,7 @@ Yeah, there's some story that goes along with this, but I think that people poo-
 So the cows fell in. It's not fellow is too funny.
 
 [02:09:47] Charles Watson:  
-Are you saying there's something of of relation there?
+Are you saying there's something of relation there?
 
 [02:09:49] Art Bell:  
 Oh please!
@@ -1389,7 +1389,7 @@ I haven't been there, so I really don't know.
 All right, one more minute to the phones because I promised everybody, and they're all ringing. Art, I thought tectonic plate movement is the technical description of an earthquake. Is Gordon referring to something else now when he says not just earthquakes but serious tectonic movement? Can you delineate in any way the difference for us, or is there a difference, or what?
 
 [02:12:13] Charles Watson:  
-Yeah, well, there isn't a difference. A tectonic movement is an earthquake. That's what I tried to say. Even even a microseismic of of magnitude one is a tectonic movement.
+Yeah, well, there isn't a difference. A tectonic movement is an earthquake. That's what I tried to say. Even even a microseismic of magnitude one is a tectonic movement.
 
 [02:12:21] Art Bell:  
 So then, what do you think he meant?

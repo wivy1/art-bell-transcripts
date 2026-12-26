@@ -227,7 +227,7 @@ So, so, you know there is a good side to this, but I have a million questions. F
 That's correct.
 
 [00:16:45] Art Bell:  
-What effect will it have on the ionosphere, on the various levels of of atmosphere, the weather? Lots of questions.
+What effect will it have on the ionosphere, on the various levels of atmosphere, the weather? Lots of questions.
 
 [00:16:54] David Kagan:  
 We will go into this. I'll take it one point at a time. I'm very very glad you asked this question. The we will take it at one layer of the atmosphere at a time. Let's start with the ionosphere way up there. We're talking about the the ionosphere extends as you know to well with over 10,000 miles above the Earth.
@@ -371,7 +371,7 @@ Exactly, I agree with you 100%.
 Nobody debated it. So same thing here with HAARP or with the solar powered satellite.
 
 [00:28:20] David Kagan:  
-Yes, they are just pressing with it, going ahead with it, and you know why? Why money? Money is involved in the case of the solar powered satellite project and HAARP. I really don't know what's involved as far as finances with HAARP, but in the solar power satellite project event, you know, we're talking about billions of dollars, and who is receiving these billions of dollars from the federal government? Of course, the contractors. It's money, and the defense industry lobby, the U.S. Defense Department, is in on the SPS solar satellite project, and it's money. Money makes the world go round. Money is what's responsible, you know, partly for the pressing of these projects on us, on the public, whether we want them or not. Because these decisions, let's face it, they're made on you know higher levels than than we're living on, and the great sums of of money are involved. Great power is involved, and well, sure we have elected officials. We go and we vote these officials in, but they're under terrific pressure themselves. You know, you really can't blame them too much until the next election. And if you're upset with these decisions, vote them out.
+Yes, they are just pressing with it, going ahead with it, and you know why? Why money? Money is involved in the case of the solar powered satellite project and HAARP. I really don't know what's involved as far as finances with HAARP, but in the solar power satellite project event, you know, we're talking about billions of dollars, and who is receiving these billions of dollars from the federal government? Of course, the contractors. It's money, and the defense industry lobby, the U.S. Defense Department, is in on the SPS solar satellite project, and it's money. Money makes the world go round. Money is what's responsible, you know, partly for the pressing of these projects on us, on the public, whether we want them or not. Because these decisions, let's face it, they're made on you know higher levels than than we're living on, and the great sums of money are involved. Great power is involved, and well, sure we have elected officials. We go and we vote these officials in, but they're under terrific pressure themselves. You know, you really can't blame them too much until the next election. And if you're upset with these decisions, vote them out.
 
 [00:29:35] Art Bell:  
 Okay, but what we're talking about here is something that may easily affect all of mankind. In other words, either broadcasting long distance, broadcasting ham radio, broadcasting commercial broadcasting disappears in effect, or worse yet, the weather changes. And we've already got a lot of suspicious activity going on with weather right now. So certainly
@@ -1592,7 +1592,7 @@ Okay. This is Joe in Phoenix.
 Yes.
 
 [01:59:10] Caller 8 (Joe):  
-I kind of of had a question towards David there. I was kind of interested in the subject, and where could I get more information?
+I kind of had a question towards David there. I was kind of interested in the subject, and where could I get more information?
 
 [01:59:18] David Kagan:  
 I'm glad you asked that question, sir. The I would greatly enjoy corresponding with all of your listeners out there, and I would like to provide them with a free, up to the minute report on the Solar Power Satellite Project, really, and on other government projects. Yes, I would greatly enjoy corresponding and sending real information to your listeners,

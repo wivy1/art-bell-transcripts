@@ -233,7 +233,7 @@ Yes, and if the person is alive, then we'll locate the present position of the p
 I don't have that answer.
 
 [00:30:34] Ed Dames:  
-If this were if he were I mean if you were he or if you wanted to drop off the face of the earth, I'm not sure you want you would want former psychic spies hunting you down and locating you, so I'm not sure about the the ethicalness of of this. We're going to do it, but I'm a little bit questioning.
+If this were if he were I mean if you were he or if you wanted to drop off the face of the earth, I'm not sure you want you would want former psychic spies hunting you down and locating you, so I'm not sure about the the ethicalness of this. We're going to do it, but I'm a little bit questioning.
 
 [00:30:53] Art Bell:  
 How frequently are ethics an issue in remote viewing? In other words, how many time, what percentage of the time when people or companies, individuals come to you and they want you to do a job, how many times does it appear to be an ethical problem to you?
@@ -269,7 +269,7 @@ Yeah. A stolen a stolen nuclear weapon? Yes. Another. another bombs could go on 
 What kind of targets do you like? What are your favorite kind of targets?
 
 [00:35:09] Ed Dames:  
-I had many favorite types of targets, but our our attention has been both riveted and almost entirely turned towards environmental issues now, because we are discerning the loss of many, many lives, and what we want to do is to look at prevention, prophylaxis, treatment, identification of of disease vectors, because we're right around the corner. We're we're dealing with massive loss of life, and I'll have more to say about that.
+I had many favorite types of targets, but our our attention has been both riveted and almost entirely turned towards environmental issues now, because we are discerning the loss of many, many lives, and what we want to do is to look at prevention, prophylaxis, treatment, identification of disease vectors, because we're right around the corner. We're we're dealing with massive loss of life, and I'll have more to say about that.
 
 [00:35:39] Art Bell:  
 Yeah, I know. There's some your words fairly grim news. Is that the way you?
@@ -535,7 +535,7 @@ Of course, it would be a lot of a lot of fun.
 For you, perhaps, but somewhere down line, somebody did something awful, and you know this has, you know how the public is, Ed. Even though technically that photograph, even the hoaxing of it, had nothing to do with remote viewing, the public connects it up together in their mind.
 
 [00:56:06] Ed Dames:  
-That's why I am put in the position to defend remote viewing by default, and I'm not happy about that. And that is I've experienced a great deal of angst on the part of the the so-called Farsight Institute, and and this is this is the epitome of that, I think. Yes, we can we can hunt down the perpetrators like we do any other any other source of of information or any other problem source. But I would like to go after Philip Taylor Kramer first because I think that's a lot more fun. Because we've got a we've got a person, a living breathing person that we can knock whose door we can knock on or whose remains we can dig up, and and there we have. I mean, it's not as titillating as the as the hoax, but it's more practical, I think, and more demonstrative of how powerful these skills are and how rapidly they can be employed.
+That's why I am put in the position to defend remote viewing by default, and I'm not happy about that. And that is I've experienced a great deal of angst on the part of the the so-called Farsight Institute, and and this is this is the epitome of that, I think. Yes, we can we can hunt down the perpetrators like we do any other any other source of information or any other problem source. But I would like to go after Philip Taylor Kramer first because I think that's a lot more fun. Because we've got a we've got a person, a living breathing person that we can knock whose door we can knock on or whose remains we can dig up, and and there we have. I mean, it's not as titillating as the as the hoax, but it's more practical, I think, and more demonstrative of how powerful these skills are and how rapidly they can be employed.
 
 [00:57:08] Art Bell:  
 Well, either one or both would be very important, certainly to the Kramers to know what's happened to their son.
@@ -802,7 +802,7 @@ That's what it's looking at.
 Grim. This is totally bleak, and you're talking of a timeline about a timeline of a year.
 
 [01:17:47] Ed Dames:  
-It starts. It we have an economic collapse a little over a year from now, and then we have very quickly we have deforestation and denudation, denuding of of forest and land, we're looking at a barren earth in in a number of years. People are going to start moving underground and into habitats or strong structures. But food is going to be an extreme problem. Water appears to be okay. We'll probably fish the oceans out quickly within a two or three year period. Food is is really going to become a vital. Art, look at what the weather is doing now to food crops.
+It starts. It we have an economic collapse a little over a year from now, and then we have very quickly we have deforestation and denudation, denuding of forest and land, we're looking at a barren earth in in a number of years. People are going to start moving underground and into habitats or strong structures. But food is going to be an extreme problem. Water appears to be okay. We'll probably fish the oceans out quickly within a two or three year period. Food is is really going to become a vital. Art, look at what the weather is doing now to food crops.
 
 [01:18:27] Art Bell:  
 Yes, I know.
@@ -1957,7 +1957,7 @@ Hi, I'm Bill from Washington State, and I live on the Columbia River. So great. 
 All right. Good. I'm glad you asked, Ed.
 
 [02:35:00] Ed Dames:  
-Well, we used in the in the early days of of the military team, we attempted to use astral projection or out of body acquisition of information. Remote viewing, technical remote viewing, specifically, we use our minds, we use our our unconscious mind, and we plug into a target as it exists as a pattern of information in sort of a collective unconscious or a global mind. Astral travel is something else. There's a there, and I I really don't know what it is. When it happens to you, it's very different. Although I cannot define it, one one experiences it's very different than remote viewing. You you you really do perceive as if your body is at the site, while in techno remote viewing you always know that it's just your mind. One takes the idea of their body to the site in techno remote viewing, but in astral travel you really feel like you're there. Other than that, I because I'm not familiar enough with it, I can't I can't I can't give you any further descriptions.
+Well, we used in the in the early days of the military team, we attempted to use astral projection or out of body acquisition of information. Remote viewing, technical remote viewing, specifically, we use our minds, we use our our unconscious mind, and we plug into a target as it exists as a pattern of information in sort of a collective unconscious or a global mind. Astral travel is something else. There's a there, and I I really don't know what it is. When it happens to you, it's very different. Although I cannot define it, one one experiences it's very different than remote viewing. You you you really do perceive as if your body is at the site, while in techno remote viewing you always know that it's just your mind. One takes the idea of their body to the site in techno remote viewing, but in astral travel you really feel like you're there. Other than that, I because I'm not familiar enough with it, I can't I can't I can't give you any further descriptions.
 
 [02:36:06] Art Bell:  
 Ed, as you know, over the years, and we've talked about this many times. You know, I've talked about the quickening. It's just a general observation of a non-remote viewer, me, a talk show host who listens to the news every day. Some might argue overexposed to it, but I really do see events accelerating without question in every category: geophysical, political, economic, social. Every single category, events are definitely quickening toward something. It's
@@ -2068,7 +2068,7 @@ Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 e
 Is. All right. from Bellevue, Nebraska, Ed. The following: If this is to come to pass, what about the rainforests all over the world? They're a direct link to the weather around the world. And if they didn't exist, we here in the U.S. would not receive much rain. And without rain, the U.S. would be without water. And without water, nothing would grow.
 
 [02:44:36] Ed Dames:  
-That's exactly right. That's one of the reasons we're we're perceiving a barren earth because of that kind of quickening. That's when you when you talk about a quickening, there's a specific example of of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and and atmospherics.
+That's exactly right. That's one of the reasons we're we're perceiving a barren earth because of that kind of quickening. That's when you when you talk about a quickening, there's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and and atmospherics.
 
 [02:45:13] Art Bell:  
 All right, first time caller line. You're on the air with Major Ed Dames and Art Bell. Good morning.
@@ -2242,7 +2242,7 @@ Hi. Fantastic. It is such a privilege to be able to speak with you and with Majo
 All right, all right. Listen, you've got your radio on in the background.
 
 [02:52:38] Caller 21:  
-Oh, sorry, I am so sorry. I should know better. I listen to you religiously, and I again thank you for you because you're a medium that is is we're dependent on this, I believe, for our survival. And again, I thank you. I also wanted to ask Major Dames if he was familiar with what is happening with our meat suppliers and with the as one caller had mentioned, or either it was you, about the condition of our our food source and how that was part of Clinton's campaign this this past one, where he said because we are the most advanced country in the world, that it's only a right that we should have a a means of of inspecting our meat sources more conducive to the the level that we we live at. You know, instead of technically, and this is technically speaking, the method that the government has prescribed and only method prescribed for examination of our meat is called touch and smell.
+Oh, sorry, I am so sorry. I should know better. I listen to you religiously, and I again thank you for you because you're a medium that is is we're dependent on this, I believe, for our survival. And again, I thank you. I also wanted to ask Major Dames if he was familiar with what is happening with our meat suppliers and with the as one caller had mentioned, or either it was you, about the condition of our our food source and how that was part of Clinton's campaign this this past one, where he said because we are the most advanced country in the world, that it's only a right that we should have a a means of inspecting our meat sources more conducive to the the level that we we live at. You know, instead of technically, and this is technically speaking, the method that the government has prescribed and only method prescribed for examination of our meat is called touch and smell.
 
 [02:53:41] Art Bell:  
 Yeah.
@@ -2254,13 +2254,13 @@ And this is without any type of tissue sampling being done. This is without anyt
 All right, well let's let's hold it right there. Ed, has it begun this business with the the milk and the babies?
 
 [02:55:30] Ed Dames:  
-Art, I personally think that if you eat meat, you're crazy. If it's meat and poultry, are pumped so full of it's not just the outside, the bacteria on the outside of meat, but what what is in the meat in terms of of of chemicals. If you if you care to look, you won't eat meat again.
+Art, I personally think that if you eat meat, you're crazy. If it's meat and poultry, are pumped so full of it's not just the outside, the bacteria on the outside of meat, but what what is in the meat in terms of chemicals. If you if you care to look, you won't eat meat again.
 
 [02:55:51] Art Bell:  
 Well, she really is right. You know about the inspection process. For the most part, it's touch and smell, and that's it.
 
 [02:55:57] Ed Dames:  
-There's there's quite the technology is available. As a former biophysics guy, and I'll tell you, it's quite easy to make detectors these days to to to sample, but it's expensive and it's time time-consuming. It eats up a lot of time in the packaging process, and therefore it's not used. It would up the price of of the product by at least five times.
+There's there's quite the technology is available. As a former biophysics guy, and I'll tell you, it's quite easy to make detectors these days to to to sample, but it's expensive and it's time time-consuming. It eats up a lot of time in the packaging process, and therefore it's not used. It would up the price of the product by at least five times.
 
 [02:56:22] Art Bell:  
 The the baby's dying, though, Ed. When will we begin to significantly see that start to occur?

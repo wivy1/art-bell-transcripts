@@ -188,7 +188,7 @@ Well, orders are orders.
 Well, lawful orders are lawful orders, and I consider Michael New to have been lawful. And and certainly putting people in gas chambers, civilians, is not lawful order. Setting fire to villages in in Vietnam is not a lawful order.
 
 [00:08:36] Wayne Green:  
-Well, then that's a matter of of subjective choice. He didn't think that that was a lawful order.
+Well, then that's a matter of subjective choice. He didn't think that that was a lawful order.
 
 [00:08:42] Art Bell:  
 Anyway, I understand that, and he's paying the price. Back to ham radio, safer territory. Why Wayne, should anybody want to be a ham?

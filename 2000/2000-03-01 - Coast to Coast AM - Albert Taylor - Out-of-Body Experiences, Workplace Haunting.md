@@ -1402,7 +1402,7 @@ Right.
 Right. Anyway, if if we had the the technology that you're talking about, then why would we be testing this? Wouldn't this be sort of just like a cover thing for what the real capabilities are?
 
 [01:26:28] Albert Taylor:  
-Well, what's interesting about SDI is multi-layered. So you don't just have one type of vehicle, one type of of thing to knock out a target. You have even like third, fourth, you know, phase vehicles that can actually still do the same job. So we have kinetic kill. We have the particle. We have this part of the kinetic kill would be this this coil-like thing, which is really fascinating. It's this thing that when it gets close to the missile, it it expands to this giant spherical coil, maybe about I don't know, 20 feet in diameter, and it just slices through whatever it's heading toward.
+Well, what's interesting about SDI is multi-layered. So you don't just have one type of vehicle, one type of thing to knock out a target. You have even like third, fourth, you know, phase vehicles that can actually still do the same job. So we have kinetic kill. We have the particle. We have this part of the kinetic kill would be this this coil-like thing, which is really fascinating. It's this thing that when it gets close to the missile, it it expands to this giant spherical coil, maybe about I don't know, 20 feet in diameter, and it just slices through whatever it's heading toward.
 
 [01:27:10] Art Bell:  
 Like a slinky.
@@ -1578,7 +1578,7 @@ Oh, yeah. I mean, there may be other places that angels defined, but that's one.
 No, you're. I mean, you're using that word angel. Right. Now maybe you shouldn't be word using the word angel. If you really think it's an angel, then you've got to accept the possibility that these are, like I said, not the in crowd. I mean, cast off from, you know, from from God. And...
 
 [01:37:40] Albert Taylor:  
-One of the reasons that I use the word angel in this particular context because we because I don't want to say higher self right now because we haven't even touched on that area. Well, see, see. But that's where people can kind of still understand where I'm headed and what what kind of being or entity I'm kind of talking about. I can go into further and really tell you what I really feel this thing is, but I think angel for the amount of of the description that I've given thus far in this conversation here, kind of still, people are still following me, so we can explore that a little more, and we can go back into what I really feel is this angelic-like thing, but not necessarily the angel type of thing that you would see in a lot of religions, the way they describe it. But it still, to me, a rose by any other name, still itself smells of sweet. So it doesn't matter what you call this thing; it still has its particular function, and it's independent of what you believe.
+One of the reasons that I use the word angel in this particular context because we because I don't want to say higher self right now because we haven't even touched on that area. Well, see, see. But that's where people can kind of still understand where I'm headed and what what kind of being or entity I'm kind of talking about. I can go into further and really tell you what I really feel this thing is, but I think angel for the amount of the description that I've given thus far in this conversation here, kind of still, people are still following me, so we can explore that a little more, and we can go back into what I really feel is this angelic-like thing, but not necessarily the angel type of thing that you would see in a lot of religions, the way they describe it. But it still, to me, a rose by any other name, still itself smells of sweet. So it doesn't matter what you call this thing; it still has its particular function, and it's independent of what you believe.
 
 [01:38:35] Art Bell:  
 Okay, but if there is a creator, which you believe, right?
@@ -1716,7 +1716,7 @@ Right? Exactly. She was more. She was in a in her pure pure form, rather than in
 So you're saying she's better than she was?
 
 [01:48:51] Albert Taylor:  
-Oh, definitely, definitely, because you've let go of of a lot of the things that really cause us the most problems in our lives, and that is our ego and and fears and all those things. She wasn't in that state at all. She was in a maybe a super state of consciousness and awareness and actual being. But the thing about it
+Oh, definitely, definitely, because you've let go of a lot of the things that really cause us the most problems in our lives, and that is our ego and and fears and all those things. She wasn't in that state at all. She was in a maybe a super state of consciousness and awareness and actual being. But the thing about it
 
 [01:49:11] Art Bell:  
 All of this sounds so nice, but I mean, what about football, beer, and sex?

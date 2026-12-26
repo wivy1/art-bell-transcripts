@@ -2641,7 +2641,7 @@ Okay, thanks. Bye.
 Bye.
 
 [02:41:23] Art Bell:  
-Take care. Ooh, somebody willing to actually go frame by frame. All right, then we're going to need a little bit of help. Is there anybody out there who knows offhand in the stock footage, which she can get hold of, of the inaugural, where and about when in in all of that that occurred? And I suppose for her in her investigation, it would be perhaps worthwhile if you can go to or get an archive of, say, Crossfire that did a program on that and had the man, then you'd have his face, which you would need for a reference, right? Invisibility. Wildcard line, you're on the air. Hello.
+Take care. Ooh, somebody willing to actually go frame by frame. All right, then we're going to need a little bit of help. Is there anybody out there who knows offhand in the stock footage, which she can get hold of the inaugural, where and about when in in all of that that occurred? And I suppose for her in her investigation, it would be perhaps worthwhile if you can go to or get an archive of, say, Crossfire that did a program on that and had the man, then you'd have his face, which you would need for a reference, right? Invisibility. Wildcard line, you're on the air. Hello.
 
 [02:42:07] Caller 30:  
 Hi. Hi, Art.
@@ -3595,7 +3595,7 @@ Like that instinct is very strong. You know when there's somebody in the room wi
 It. Right. The other thing I wanted to mention was that I think that the same thing can occur with reflections in a pond or in a lake because I've also had experience when I was a kid when I was in front of a lake and saw two figures behind me, but I couldn't see them because it was like in the in nighttime shadows.
 
 [03:38:16] Art Bell:  
-Well, of course you're correct. There have been stories, haven't there, of of reflections in the water.
+Well, of course you're correct. There have been stories, haven't there, of reflections in the water.
 
 [03:38:23] Caller 34:  
 Right. So I think that the reflection part of it, aspect that, like, with the mirror, can also occur in bodies of water. Even

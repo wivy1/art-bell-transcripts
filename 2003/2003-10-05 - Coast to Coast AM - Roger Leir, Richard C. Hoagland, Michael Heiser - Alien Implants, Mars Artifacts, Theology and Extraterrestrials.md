@@ -281,7 +281,7 @@ You'd look like slugs.
 You'd look like slugs.
 
 [00:24:37] Art Bell:  
-So there you have it, ladies and gentlemen. There's the story of of what somebody has to go through to investigate something of this possible magnitude, not a story of one that came out to be extraterrestrial, but nevertheless, that's the kind of thing you've got to go through. So if you've got a sort of a little anomalous something, don't be afraid to get hold of somebody like Dr. Leir or the Bigelow Foundation or somebody who can do the right kind of research, because baby, that's what it takes. Dr. Leir, you have removed implants from people who have been abducted and had things put in them. Are you convinced, doctor? After all, who better to ask than someone who's taken them out? Are you convinced that there really are abductions and that things really are being implanted in people? That's that's a straight out question.
+So there you have it, ladies and gentlemen. There's the story of what somebody has to go through to investigate something of this possible magnitude, not a story of one that came out to be extraterrestrial, but nevertheless, that's the kind of thing you've got to go through. So if you've got a sort of a little anomalous something, don't be afraid to get hold of somebody like Dr. Leir or the Bigelow Foundation or somebody who can do the right kind of research, because baby, that's what it takes. Dr. Leir, you have removed implants from people who have been abducted and had things put in them. Are you convinced, doctor? After all, who better to ask than someone who's taken them out? Are you convinced that there really are abductions and that things really are being implanted in people? That's that's a straight out question.
 
 [00:25:29] Roger Leir:  
 Well, let's take part one. Am I convinced personally there is such a thing as an abduction? Yes, I am. I've been all over the world, and I've talked to people in many, many countries, and the things that they talk about here in the U.S. are the same as what they talk about in South America, or in Israel, or Czechoslovakia. And by the way,
@@ -1349,7 +1349,7 @@ No, no, no, no, no, no, no. No, a Type One trajectory would get there in six to 
 Six to seven. Yeah, that's pretty good.
 
 [01:16:14] Richard C. Hoagland:  
-And you wouldn't leave until you had your basing already there. The the beauty of of Zubrin's idea, which is a refinement of von Braun's idea and a bunch of other ideas, is that you send your supplies and your habitats and your fuel mechanism to come home ahead of you.
+And you wouldn't leave until you had your basing already there. The the beauty of Zubrin's idea, which is a refinement of von Braun's idea and a bunch of other ideas, is that you send your supplies and your habitats and your fuel mechanism to come home ahead of you.
 
 [01:16:30] Art Bell:  
 How many billions of dollars to do it, realistically?

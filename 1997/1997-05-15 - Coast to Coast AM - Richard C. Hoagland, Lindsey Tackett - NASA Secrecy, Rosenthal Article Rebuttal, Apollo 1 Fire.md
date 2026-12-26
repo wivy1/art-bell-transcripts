@@ -555,7 +555,7 @@ That you. That's right. He asked. His exact words were, I wanted, I wanted the a
 His language translating to the most irate.
 
 [00:59:38] Lindsey Tackett:  
-Right. And and then I I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those and those were his exact words. And I mean, as as the thirty minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
+Right. And and then I I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those and those were his exact words. And I mean, as as the thirty minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
 
 [01:00:27] Richard C. Hoagland:  
 Well what were his precise words if you can remember
@@ -786,7 +786,7 @@ A peek? I asked him about the monuments of Mars and the Sphinx of Mars and the D
 They're working for nothing. What does that mean?
 
 [01:17:48] Lindsey Tackett:  
-It means the way that I interpreted it, it meant that that you're inconsequential. All the work that you're doing is is is a waste of time. It's a waste of of the world's time. You're not you're not worth the oxygen you're breathing. That's how I interpreted it. This man hates Richard. This man hates you and everything about you. He hates the fact that you're alive. And
+It means the way that I interpreted it, it meant that that you're inconsequential. All the work that you're doing is is is a waste of time. It's a waste of the world's time. You're not you're not worth the oxygen you're breathing. That's how I interpreted it. This man hates Richard. This man hates you and everything about you. He hates the fact that you're alive. And
 
 [01:18:14] Richard C. Hoagland:  
 I can't. I can't. Let me stop you there. Yes. All right. Now, Art, since Harry Rosenthal and I have literally interacted only once in our entire lives directly, which was in Washington, he was there in the audience. I didn't meet him, and I only talked to him once two days ago for you know a few minutes. What my question would be is where is where is this invective and this deep abiding emotion coming from? In other words, is Harry Rosenthal reflecting the attitudes of people with whom he associates at, i.e., NASA.
@@ -1256,7 +1256,7 @@ Now, however, if we're dealing with ritual magic, if we're dealing with warped a
 Well, I'm not sure what else she could be referring to? We already cover in the first part of this story the fact that Chaffee, ridiculous as it may sound, is not being inducted because he never flew. That does not appear to be what she refers to. Certainly, when she talks about the whole thing being a cover-up from the beginning.
 
 [01:58:48] Richard C. Hoagland:  
-See, the astronaut hall on there is is a is a brand new institution. It was formed in a kind of a private liaison with NASA, and I'm trying to remember. I think it was '88 or '89. It's a relatively new institution. It certainly doesn't go back 30 years, so it is not part of of her indictment. She's talking about something much deeper and bigger and much more significant, which gets to the heart what has our space program really been looking at? Yeah, you're
+See, the astronaut hall on there is is a is a brand new institution. It was formed in a kind of a private liaison with NASA, and I'm trying to remember. I think it was '88 or '89. It's a relatively new institution. It certainly doesn't go back 30 years, so it is not part of her indictment. She's talking about something much deeper and bigger and much more significant, which gets to the heart what has our space program really been looking at? Yeah, you're
 
 [01:59:17] Art Bell:  
 Right. She simply is expressing 30 years of frustration. That's correct over the launch pad fire.

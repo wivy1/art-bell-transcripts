@@ -892,7 +892,7 @@ Now, one of these proposals from a very good group at JPL send an orbiter to Eur
 Right.
 
 [01:21:16] Richard C. Hoagland:  
-And the idea was that after you've gone into orbit, you would release the ball, or maybe you'd release the ball as you're approaching. I think that's what they would crash into one of those cracks, those dark cracks, right? Where the suspicion is, in my model almost 20 years ago, and in NASA's model now, that there's brown gunk, there's orgoo, maybe even little dead beasties coming up from the oceans underneath, and the 22-pound depleted uranium, you know, from your friendly local neighborhood warheads, you know, Gulf War, et cetera, sure, would cause an incredible spray of of of ice and and debris and maybe even water. In other words, it would cause a an explosion, an artificial cratering event.
+And the idea was that after you've gone into orbit, you would release the ball, or maybe you'd release the ball as you're approaching. I think that's what they would crash into one of those cracks, those dark cracks, right? Where the suspicion is, in my model almost 20 years ago, and in NASA's model now, that there's brown gunk, there's orgoo, maybe even little dead beasties coming up from the oceans underneath, and the 22-pound depleted uranium, you know, from your friendly local neighborhood warheads, you know, Gulf War, et cetera, sure, would cause an incredible spray of ice and and debris and maybe even water. In other words, it would cause a an explosion, an artificial cratering event.
 
 [01:22:01] Art Bell:  
 Right.
@@ -984,7 +984,7 @@ And somebody in December wanted us to see the secret space program, and it's our
 It's our spaceships. Okay, let's go with that. Paid for with a black project and a set of data that is not normally privy in the astronomical or scientific or engineering community, then you can easily do the kinds of follow-on experiments using one of those things to zip out to Europa, and
 
 [01:28:17] Art Bell:  
-NASA need not apply. Doctor, do you buy the the premise that Richard just put forth? That is, that we have all kinds of capability, anti-gravity craft, craft capable of of speeds that we can only imagine or hope for in the far distant future. That we have all that right now, and we're using it. And that the present space program is sort of just a big sham.
+NASA need not apply. Doctor, do you buy the the premise that Richard just put forth? That is, that we have all kinds of capability, anti-gravity craft, craft capable of speeds that we can only imagine or hope for in the far distant future. That we have all that right now, and we're using it. And that the present space program is sort of just a big sham.
 
 [01:28:44] Tom Van Flandern:  
 That's all a lot to take in. If the main evidence for that is the STS video, I'm at a disadvantage of not having seen the latest. But well, it it does seem that it's quite a leap of faith to to adopt all of that as more than just a hypothesis.
@@ -1057,7 +1057,7 @@ It's like taking a picture of a bright street light in a London fog.
 Yeah. Okay. I I understand that.
 
 [01:36:36] Richard C. Hoagland:  
-Fog is the coma. The coma is this atmosphere of escaping gas and dust blowing off the object or objects at the center of of this cloud, it's basically a planet outgassing an atmosphere without a gravity field to keep it attached to itself.
+Fog is the coma. The coma is this atmosphere of escaping gas and dust blowing off the object or objects at the center of this cloud, it's basically a planet outgassing an atmosphere without a gravity field to keep it attached to itself.
 
 [01:36:53] Art Bell:  
 Right.
@@ -1084,7 +1084,7 @@ No, but but on the other hand, just talking about the satellite model, I think I
 No, I was thinking the orbit. But you go on to rotation. Well,
 
 [01:39:06] Tom Van Flandern:  
-Yeah, the the period of rotation, the several different numbers arise from the analysis, and they're talking about all kinds of chaotic motion and precessions and so on. What they're actually seeing, of course, is is a mix of of the actual spin of the nucleus and the orbiting of various objects around the nucleus.
+Yeah, the the period of rotation, the several different numbers arise from the analysis, and they're talking about all kinds of chaotic motion and precessions and so on. What they're actually seeing, of course, is is a mix of the actual spin of the nucleus and the orbiting of various objects around the nucleus.
 
 [01:39:26] Richard C. Hoagland:  
 The other problem is that with a short period comet, and people probably think the 75 years is a long time. Well, it is for a human lifetime, but for celestial events, it's just an eye blink. All right. That meant that comet Halley, and we know that it that it has been changed in terms of its orbit, had to have interacted at least once with one of the major planets of the solar system, right, Tom? If it did a Shoemaker-Levy nine, if it came close to Jupiter or Saturn on its way in the first time or the second time or the ten thousandth time, then that close approach could have stripped off most, if not all, of the satellites, leaving just one object. In other words, Halley is not a good example, and it's the only one we went to because of the historical politics of the missions, not the true science of the missions.
@@ -1215,7 +1215,7 @@ To measure, they Don Yeomans at JPL had calculated that Hale-Bopp would cross a 
 Mm-hmm.
 
 [01:45:44] Richard C. Hoagland:  
-And since asteroid satellites have been detected from Earth by that technique long before Galileo photographed Ida and Dactyl, there were some people looking to see whether they could actually measure the size of the nucleus by this occultation technique. Years before the rings of of Neptune were spotted from from a group, I believe what at Smithsonian, was it? Tom?
+And since asteroid satellites have been detected from Earth by that technique long before Galileo photographed Ida and Dactyl, there were some people looking to see whether they could actually measure the size of the nucleus by this occultation technique. Years before the rings of Neptune were spotted from from a group, I believe what at Smithsonian, was it? Tom?
 
 [01:46:09] Tom Van Flandern:  
 Mm-hmm. Yes.
@@ -1263,7 +1263,7 @@ Other words, every piece of data we've got is telling us that Tom could be right
 Well, they would say it wasn't worth the risk. They did say that. That's what they said. Again, I just before leaving Shoemaker Levy Nine. If something the size of Shoemaker Levy Nine plowed into Earth, or whatever pieces we couldn't blow out of their trajectory toward Earth, plowed into Earth, what would have happened, Tom?
 
 [01:48:17] Tom Van Flandern:  
-Well, we would have had a scenario such as the happened supposedly to end the dinosaurs and 70% of the species on Earth at the KT boundary. I think that event was an earlier planetary explosion, the probably the parent planet of Mars. In fact, and we were we got hit here on Earth with quite a number of of chunks of debris right around the same time, but whatever the cause, it was pretty catastrophic for the biology on the surface
+Well, we would have had a scenario such as the happened supposedly to end the dinosaurs and 70% of the species on Earth at the KT boundary. I think that event was an earlier planetary explosion, the probably the parent planet of Mars. In fact, and we were we got hit here on Earth with quite a number of chunks of debris right around the same time, but whatever the cause, it was pretty catastrophic for the biology on the surface
 
 [01:48:57] Art Bell:  
 Of this planet.
@@ -1893,7 +1893,7 @@ No, I was thinking about the well, that that would open a new issue. Just very b
 I asked them last night if we were living on Mars and had an object orbiting Earth, you know, a spacecraft orbiting Earth at the same distance that one orbits Mars, and took photographs of Giza. Would we be able to resolve sufficiently to understand that they were artificial objects at Giza? And they said no.
 
 [02:31:11] Tom Van Flandern:  
-Yeah, it would of course depend on the resolution involved. But if you had the the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have two thousand pixels. and that that implies that each pixel will be of the order of of a meter.
+Yeah, it would of course depend on the resolution involved. But if you had the the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have two thousand pixels. and that that implies that each pixel will be of the order of a meter.
 
 [02:31:41] Art Bell:  
 Uh huh. So it would settle this great question, no question about it, about Cydonia. Dr. Van Flandern, I really want to thank you for being here this morning.
@@ -2393,7 +2393,7 @@ I have your book, Monuments of Mars, in front of me. Between pages 198 and 199, 
 Three-sided, actually, but go ahead.
 
 [02:59:57] Caller 9 (Bill):  
-Okay. Frame 35A74, enlargement of of the cliff on ejecta blanket of ancient Martian impact crater, lack of damage or blast shadow around the cliff, despite major impact event at close range, suggests cliff is of later origin than crater. Now, my point is regarding the five-sided image on you know mass on the on the crater itself and the cliff. I think a chipmunk with it with an intelligence with an IQ of about zero point five looking at that, if he were a chipmunk scientist, would say that I don't think could be caused by natural natural origin, natural effects. It had to be maybe maybe artificially produced, man-made, or in other words, by an intelligence. 
+Okay. Frame 35A74, enlargement of the cliff on ejecta blanket of ancient Martian impact crater, lack of damage or blast shadow around the cliff, despite major impact event at close range, suggests cliff is of later origin than crater. Now, my point is regarding the five-sided image on you know mass on the on the crater itself and the cliff. I think a chipmunk with it with an intelligence with an IQ of about zero point five looking at that, if he were a chipmunk scientist, would say that I don't think could be caused by natural natural origin, natural effects. It had to be maybe maybe artificially produced, man-made, or in other words, by an intelligence. 
 
 So I what I'm trying to say is I'm a little nervous here. Excuse me. I wish you could ask Dan Goldin. Don't you think that alone, looking at it from a natural scientist's point of view, where you have this cliff, where you pointed out the cliff masks the crater to the right of it, those your hypothesis it covers the crater from looking at it from the Martian surface, from the face, and also in other words, so the cliff, which came first, the crater or the cliff? All right.
 

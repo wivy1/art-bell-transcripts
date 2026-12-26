@@ -267,7 +267,7 @@ Yes, maybe God would answer in your absence. I don't know.
 Yeah.
 
 [00:35:23] Richard Sauder:  
-But sure, AT&T has these. I've been told of of another one in correspondence I received from one of the many people who've written me over the last few months. And by the way, I do appreciate those letters and cards. Some of them have come from your listeners, by the way.
+But sure, AT&T has these. I've been told of another one in correspondence I received from one of the many people who've written me over the last few months. And by the way, I do appreciate those letters and cards. Some of them have come from your listeners, by the way.
 
 [00:35:45] Art Bell:  
 That's good.
@@ -785,7 +785,7 @@ Yeah, yeah. I am. You know, there's an anecdote in Whitley Strieber's latest boo
 [01:15:44] Richard Sauder:  
 He and a friend was sitting in in his family's cabin in upstate New York one afternoon or morning a number of years ago, and suddenly blood started pouring out of his friend's forehead. Actually, the forehead was bleeding through the pores. Very unusual. I actually spoke with Lou about this incident on the phone. Actually, he mentioned it to me in the course of very graciously consenting to provide a blurb for the cover of the second printing of my book.
 
-And I'm inclined to believe that that could easily be due to his friend being in the path of an ultrasonic beam, perhaps being employed for a subterranean excavation in the near vicinity of of where Whitley Strieber was living at the time. I do, in my book, indicate that the Defense Nuclear Agency targeted upstate New York as one of the areas where they wanted to build very deep underground military installation back in the 1970s, and they may have done it.
+And I'm inclined to believe that that could easily be due to his friend being in the path of an ultrasonic beam, perhaps being employed for a subterranean excavation in the near vicinity of where Whitley Strieber was living at the time. I do, in my book, indicate that the Defense Nuclear Agency targeted upstate New York as one of the areas where they wanted to build very deep underground military installation back in the 1970s, and they may have done it.
 
 One of the technologies which has been explored by the military industrial complex over the last quarter century for boring tunnels underground is precisely using ultrasound to pulverize the rock. Of course, if ultrasound or pulverized rock, it could fairly easy- easily rupture a capillary membrane as well.
 
@@ -883,7 +883,7 @@ Well, you know, there are an increasing number of these stories filtering out no
 
 In one, in one type of scenario, a person is abducted by special United States military forces and taken underground. And the only beings that they see appear to be terrestrial humans working for the United States military. States military.
 
-In another formulation, the only beings that they see from beginning to end are the little greys and/or the reptilians. And in yet a third formulation, a third form, they interact with both seeming terrestrial humans in the employ of or members of the United States military, and they also see a variety of of extraterrestrial alien beings, including little greys and/or reptilians and/or extraterrestrial humans.
+In another formulation, the only beings that they see from beginning to end are the little greys and/or the reptilians. And in yet a third formulation, a third form, they interact with both seeming terrestrial humans in the employ of or members of the United States military, and they also see a variety of extraterrestrial alien beings, including little greys and/or reptilians and/or extraterrestrial humans.
 
 Now, what you have just related about this coming whatever it is that the alien military getting ready for, I can't say anything about because I don't know what it might be. I can't even prove to you that there are aliens.
 

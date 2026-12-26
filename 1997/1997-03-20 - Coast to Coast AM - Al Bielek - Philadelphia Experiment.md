@@ -550,7 +550,7 @@ I'm sure you did.
 Oh yes, we certainly did in San Francisco. So we return January forty-two. The preparations are nearly complete for the test of the battleship, and Tesla is almost beside himself because he knew with the power levels that we're going to use that there would be a severe personnel problem. He went back to the Navy and says, "I need more time to solve this problem." Says, "I'm sure it can be solved, but it needs some additional work." And
 
 [00:37:38] Art Bell:  
-Okay, so Tesla was concerned about the biological effects of of these various fields, the interacting fields, or what was he mostly concerned about? Do you know?
+Okay, so Tesla was concerned about the biological effects of these various fields, the interacting fields, or what was he mostly concerned about? Do you know?
 
 [00:37:49] Al Bielek:  
 He was concerned about the effects not only of the RF fields but the rotating magnetic field. And as subsequent work proved, the combined effect of the rotating electric and the magnetic field. So I think more the magnetic field than anything else produced severe neurological disturbances in the human nervous system and the human brain.

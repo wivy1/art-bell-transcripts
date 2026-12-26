@@ -1247,7 +1247,7 @@ Okay, with with the with the Princeton information, they actually graph the nois
 Yes.
 
 [01:17:11] Art Bell:  
-And then when things begin to go nonrandom, they they receive that input and it shows up as an actual little rise in a graph of of the conscious collective consciousness doing something coming up way up off the noise floor and either knowing something is about to happen or we're not exactly they're not exactly sure what it is they're seeing but they're seeing these giant responses to events like 9/11 and a lot of others. This work has been going on for some time now, and I'm wondering if you see a similar, for example, on 9/11, did you see a similar spike that you would yell and scream? Was that far above your noise level?
+And then when things begin to go nonrandom, they they receive that input and it shows up as an actual little rise in a graph of the conscious collective consciousness doing something coming up way up off the noise floor and either knowing something is about to happen or we're not exactly they're not exactly sure what it is they're seeing but they're seeing these giant responses to events like 9/11 and a lot of others. This work has been going on for some time now, and I'm wondering if you see a similar, for example, on 9/11, did you see a similar spike that you would yell and scream? Was that far above your noise level?
 
 [01:17:58] Clif High:  
 We did, but it was in June. It was months ahead of schedule.
@@ -1328,7 +1328,7 @@ Oh,
 Probably the original work.
 
 [01:21:48] Art Bell:  
-Based on what you saw as an output, right? Right. Then at two sixty, it's over four hundred now. Well, gee, you're doing very well. Okay, that was one big question. Now we'll proceed into the, I don't know the, I guess the the heart of of what's coming because they will have predictions for us based on what they know.
+Based on what you saw as an output, right? Right. Then at two sixty, it's over four hundred now. Well, gee, you're doing very well. Okay, that was one big question. Now we'll proceed into the, I don't know the, I guess the the heart of what's coming because they will have predictions for us based on what they know.
 
 [01:22:29] Unknown Speaker 1:  
 Once upon a time, did one thousand times before?
@@ -2018,7 +2018,7 @@ All right. Well, yeah. Speaking of that, you're on a national radio program righ
 I wish we had a whopper to make. Yeah,
 
 [02:12:52] George Ure:  
-The run that Clif just did. Yes. One interpretation of of the run that was just posted this afternoon was that, or let's see, this afternoon East Coast time, this morning West Coast time.
+The run that Clif just did. Yes. One interpretation of the run that was just posted this afternoon was that, or let's see, this afternoon East Coast time, this morning West Coast time.
 
 [02:13:08] Art Bell:  
 Yes.
@@ -2222,7 +2222,7 @@ Sure.
 Okay. What ends up happening with web bots is is if we're running a web bot run and do a snapshot while the run is still out there, people pick up things on my website, and like the Gold Anti-Trust Action Coalition or Antitrust Group has a
 
 [02:33:09] George Ure:  
-Bunch of of discussions going on at places like Lymnopole, and so pieces of my post about what the web bots are predicting show up at some of these financial sites,
+Bunch of discussions going on at places like Lymnopole, and so pieces of my post about what the web bots are predicting show up at some of these financial sites,
 
 [02:33:20] George Ure:  
 And then we go out and sweep that same stuff. Then then then we end up getting this this feedback loop going. So we it it it's not really the kind of thing that you can put out there on a hey today here's here's the update on the web bots. You really need to.

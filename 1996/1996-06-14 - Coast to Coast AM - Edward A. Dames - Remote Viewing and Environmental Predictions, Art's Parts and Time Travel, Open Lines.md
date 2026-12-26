@@ -406,7 +406,7 @@ And but their their story is very interesting, and I think I'll illustrate it wi
 Really?
 
 [00:48:00] Edward A. Dames:  
-Yes, I like that. Yeah, it's about eleven or twelve years out there. In fact, we can even become aware of the actual scientists that are working on that today. How's that for a paradox problem? This is a series of vehicles that the military team that I ran started to perceive about 1984, 85. We started to gain information on these things. Now, essentially, let me let me put this put make sure that this picture is is set in your listeners' minds. A group of scientists about 10 years from now, perhaps less, happen to test a prototype design which is spinning, and this is very important. I'll get back to this in a moment of some of the physics of of how this happened. This device, instead of going up and out into space, disappears, and it flies about 200 miles from its test point in the Southwest Desert, and crashes about 50 years earlier in the desert. Now, the people that find this about 1950, the individuals that find it, cordoning off the area, and this was not a Roswell crash, by the way. Roswell was alien. This was not. I'll get to that some other time. They find this these pieces, and they automatically assume because it's probably four generations of technology ahead of anything they had in 1950 that it's alien, must be right. Automatically,
+Yes, I like that. Yeah, it's about eleven or twelve years out there. In fact, we can even become aware of the actual scientists that are working on that today. How's that for a paradox problem? This is a series of vehicles that the military team that I ran started to perceive about 1984, 85. We started to gain information on these things. Now, essentially, let me let me put this put make sure that this picture is is set in your listeners' minds. A group of scientists about 10 years from now, perhaps less, happen to test a prototype design which is spinning, and this is very important. I'll get back to this in a moment of some of the physics of how this happened. This device, instead of going up and out into space, disappears, and it flies about 200 miles from its test point in the Southwest Desert, and crashes about 50 years earlier in the desert. Now, the people that find this about 1950, the individuals that find it, cordoning off the area, and this was not a Roswell crash, by the way. Roswell was alien. This was not. I'll get to that some other time. They find this these pieces, and they automatically assume because it's probably four generations of technology ahead of anything they had in 1950 that it's alien, must be right. Automatically,
 
 [00:49:25] Unknown Speaker 1:  
 Sure.
@@ -1771,7 +1771,7 @@ Yes.
 All right. So I think that that if I know Keith at all, there's already a link there.
 
 [02:29:42] Caller 6 (Dominic):  
-Okay, I'll check it out. Anyway, what I'd like to say is one question for you. Who's got control of of Lake Mead? What happens when things get pushed to shove with California?
+Okay, I'll check it out. Anyway, what I'd like to say is one question for you. Who's got control of Lake Mead? What happens when things get pushed to shove with California?
 
 [02:29:56] Art Bell:  
 I I don't do prophecy. He does, and it's no, that's not even accurate. He doesn't do prophecy. I guess it sounds like prophecy. It's not though. Thank you. I I don't know who's got control of Lake Mead. What do I know? Right now, the government. Later, who knows? East of the Rockies, you're on the air. Top of the morning.

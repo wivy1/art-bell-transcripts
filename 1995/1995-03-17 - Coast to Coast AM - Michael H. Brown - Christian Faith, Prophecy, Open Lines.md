@@ -242,7 +242,7 @@ We have to be careful, Art. I mean, I I know I know parapsychology inside out. I
 Here's a very good- we'll get to that. A very good question for you. If I were to ask you, what is the best evidence that there really, really is a God? What would you say?
 
 [00:24:33] Michael H. Brown:  
-Well, geez, to me, there's so much evidence. I guess life itself is the best indication to me. I mean, to think that all of this organization came out of chaos is is ridiculous. I mean, what are the odds that just a mass of of water and soil would produce the high-level organisms that we see all around us and that we are ourselves?
+Well, geez, to me, there's so much evidence. I guess life itself is the best indication to me. I mean, to think that all of this organization came out of chaos is is ridiculous. I mean, what are the odds that just a mass of water and soil would produce the high-level organisms that we see all around us and that we are ourselves?
 
 Like I said, I did a book called "A Search for Eve," which was on these theories of evolution. I went to Africa, I went to cave sites in Israel, I went to DNA laboratories in Berkeley, out in your neck of the woods, and also out to Hawaii, looking at all this evidence.
 
@@ -314,7 +314,7 @@ Mm-hmm. Sure. And of course, New Orleans is also a great center of voodoo.
 
 There's these manifestations. I even look at things like the what we're seeing with the legal system and the O.J. Simpson case, that sounds nearly trite, but it's not trite. It's a very major thing going on right now.
 
-We're starting to see just how wayward our society has become, and I think, quite frankly, that that when people say, "Well, what what are these prophecies about? What's going to come?" I say that first of all, they're starting to materialize before our eyes. We are already seeing the precursors of events that will probably occur, and I think California right now is the center of of this activity.
+We're starting to see just how wayward our society has become, and I think, quite frankly, that that when people say, "Well, what what are these prophecies about? What's going to come?" I say that first of all, they're starting to materialize before our eyes. We are already seeing the precursors of events that will probably occur, and I think California right now is the center of this activity.
 
 [00:31:22] Art Bell:  
 Oh, boy!
@@ -423,7 +423,7 @@ A disc?
 [00:39:41] Michael H. Brown:  
 Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for ten minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
 
-And I think really the most impressive thing was just this feeling in your heart of of peace. Here you are in the stony hinterlands of of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during the cold months, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
+And I think really the most impressive thing was just this feeling in your heart of peace. Here you are in the stony hinterlands of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during the cold months, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
 
 [00:40:50] Art Bell:  
 When you ask yourself, "Did I really see this, or did I see what I wanted to see?" How do you how do you answer it?
@@ -549,7 +549,7 @@ Yeah, I mean, I think that can happen. I think that anyone from any perspective 
 For example, if extraterrestrials, or what what some would think as extraterrestrials were actually to ever land, and the door opens up, and the little green or gray guys, whatever they are, walk out, I am convinced that enough Christians in this country would be would be absolutely convinced they were devils, that they'd be filled full of lead and they'd never make it to the bottom of the ramp.
 
 [00:55:02] Michael H. Brown:  
-Well, that might be. Again, my - I think I said that I don't discount the possibility of of life on other planets. Matter of fact, it seems to me nearly absurd that Earth would be the only inhabited planet. But I I hasten to add that when you have eight million people claiming these experiences, that -
+Well, that might be. Again, my - I think I said that I don't discount the possibility of life on other planets. Matter of fact, it seems to me nearly absurd that Earth would be the only inhabited planet. But I I hasten to add that when you have eight million people claiming these experiences, that -
 
 [00:55:25] Art Bell:  
 Something's happening.
@@ -648,7 +648,7 @@ And Michael Brown is my guest, and my faxer wants to know if he interprets dream
 Dreams, dreams were a big subject in the O.J. Simpson trial. They came up, in fact, with a witness again the other day, Michael. And your journey, the present forum, was launched with a dream. Do you interpret dreams, or have you attempted to have yours interpreted?
 
 [01:01:59] Michael H. Brown:  
-I, I don't. I'm mainly confused by them. I don't pretend to have a lot of answers that that I wish I did have. I will say that, that the rose petals- There have been cases like in the Philippines where people have have claimed to see the Virgin Mary, and to thousands of people claim to have seen rose petals that fell to the ground with images on them of of Jesus or Mary and and kind of Christian symbols.
+I, I don't. I'm mainly confused by them. I don't pretend to have a lot of answers that that I wish I did have. I will say that, that the rose petals- There have been cases like in the Philippines where people have have claimed to see the Virgin Mary, and to thousands of people claim to have seen rose petals that fell to the ground with images on them of Jesus or Mary and and kind of Christian symbols.
 
 So I don't know if that's relevant at all, but I don't try to interpret dreams because it's just it's just never worked for me, and it's something that I don't feel comfortable with.
 
@@ -678,7 +678,7 @@ All right. Well, it's a good question. Let's frame it this way: evil. Each one o
 [01:03:54] Michael H. Brown:  
 I am, and I- I think there are too many coincidences. Let's start with the the word evil. What does it spell backwards? It spells the word live backwards. And I think that that's really a good definition of what evil is. It twists things around, turns them backwards.
 
-I think there's too much consistency. Whether it's with Charles Manson and all of the symbols associated with him, or going back centuries before to witches in Germany, or like I said, centuries before that to pagan times in old Egypt, a consistent symbols like the swastika that come through old Babylon right to to the Nazis and to current-day skinheads who do a lot of evil deeds. I think that there's just too much consistency to say, oh, it's an artifact of our imagination. It's just a convenient way of of explaining negativity, and that all we need is a positive frame of mind.
+I think there's too much consistency. Whether it's with Charles Manson and all of the symbols associated with him, or going back centuries before to witches in Germany, or like I said, centuries before that to pagan times in old Egypt, a consistent symbols like the swastika that come through old Babylon right to to the Nazis and to current-day skinheads who do a lot of evil deeds. I think that there's just too much consistency to say, oh, it's an artifact of our imagination. It's just a convenient way of explaining negativity, and that all we need is a positive frame of mind.
 
 I think your caller is right that a positive way of looking at things does- can transcend a negative experience. We call positive thinking faith, and I think with faith you can get above that. And I don't think that we should overly dwell on evil, but but you do have to expose certain problems in order to find a remedy.
 
@@ -696,7 +696,7 @@ But in fact, that there's not just one spirit. There are millions of forces out 
 Michael, as as a matter of interest, how many times or how many cases of possession have there ever been of people who are not believers?
 
 [01:07:14] Michael H. Brown:  
-Well, I think that there's I think there's a lot of a lot of cases of that. Whether they're strict atheists or not, I don't know. Agnostics. I think you could argue that a guy like Hitler was was possessed. But I think just calling him a politically evil person or a negative person who created his own reality- well, I mean it's true to a certain extent. But if you look at the Nazis, you will find tremendous occultism in the background of those Nazis. They were practitioners of of witchcraft, of astrology, and things of this nature. So there's a running theme here that goes, I think, way beyond something that's just an artifact of our primitive imagination.
+Well, I think that there's I think there's a lot of a lot of cases of that. Whether they're strict atheists or not, I don't know. Agnostics. I think you could argue that a guy like Hitler was was possessed. But I think just calling him a politically evil person or a negative person who created his own reality- well, I mean it's true to a certain extent. But if you look at the Nazis, you will find tremendous occultism in the background of those Nazis. They were practitioners of witchcraft, of astrology, and things of this nature. So there's a running theme here that goes, I think, way beyond something that's just an artifact of our primitive imagination.
 
 [01:07:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Michael Brown. Good morning.
@@ -801,7 +801,7 @@ Of Gabriel.
 Gabriel, yes.
 
 [01:13:46] Caller 3:  
-Yes, that's it. What exactly is that? Can you explain what that is and the significance here of, of what that meant by, say, the hitchhiker?
+Yes, that's it. What exactly is that? Can you explain what that is and the significance here of what that meant by, say, the hitchhiker?
 
 [01:13:56] Art Bell:  
 Yes, we we absolutely will, sir. Listen on the air. Michael, there is a movie I've seen that I've recommended to people because it was such a shocker. Have you ever seen a movie called The Rapture?
@@ -817,7 +817,7 @@ Now, the trumpets of Gabriel.
 [01:14:18] Michael H. Brown:  
 Well, I mean, biblically, whether it's in the Book of Revelation or elsewhere, the trumpet is, is used to announce something, and of course, Gabriel is, is the angel who announced the coming of Jesus to Mary.
 
-And is there a significance with an announcement of of major events coming? I mean, the- say all these alleged hitchhikers saying that Gabriel is bringing the trumpet to his lips. Does that mean chastisement? Does that mean like what you mentioned with that with events coming in in the world? A lot of people think that we're on the verge of of some type of manifestation of of Christ's power, type of, perhaps, phenomenon that will bring people back. I don't know, but again, this comes- this hitchhiker phenomenon comes right from a- is, is not related at all to Marian apparitions, and yet it's part of of the supernatural episode.
+And is there a significance with an announcement of major events coming? I mean, the- say all these alleged hitchhikers saying that Gabriel is bringing the trumpet to his lips. Does that mean chastisement? Does that mean like what you mentioned with that with events coming in in the world? A lot of people think that we're on the verge of some type of manifestation of Christ's power, type of, perhaps, phenomenon that will bring people back. I don't know, but again, this comes- this hitchhiker phenomenon comes right from a- is, is not related at all to Marian apparitions, and yet it's part of the supernatural episode.
 
 There's so much going on right now, and it's, and it's- and I don't pretend, Art, and I hope I haven't come across pretentiously because I don't pretend to have the answers. I'm just trying to observe and report and and to warn. But something, something's coming down.
 
@@ -835,7 +835,7 @@ Well, at Medjugorje, the Virgin Mary gave these six visionaries nine or ten secr
 
 And she says that when the first secret unfolds, a lot of people will just- and a lot of the media will just explain it away as a natural event. It'll be some type of, well, I take it to be some type of disaster or catastrophe on a regional scale. And we'll hear about it, we'll see it, but we won't, everyone won't experience it at once. And then she says that another event will come, and this time it'll be a lot harder for the scientists and for the media to just ignore it.
 
-And then, then his third great miracle, and then later on, she says that the the especially the ninth and tenth secrets have to do with very grave events for the world. And now again, like you very astutely pointed out, a lot of these prophecies can be conditional, and but these Medjugorje secrets seem to involve something of of rather unprecedented proportion.
+And then, then his third great miracle, and then later on, she says that the the especially the ninth and tenth secrets have to do with very grave events for the world. And now again, like you very astutely pointed out, a lot of these prophecies can be conditional, and but these Medjugorje secrets seem to involve something of rather unprecedented proportion.
 
 [01:17:07] Art Bell:  
 Well, I just know I feel it. I'm not a particularly religious person. I should tell you, Michael. I guess I'm agnostic, but I feel something, and a lot of other people in the audience feel something coming.
@@ -937,7 +937,7 @@ Well, I'll start out by being candid and saying I don't know, but I'll also add 
 
 But I have a chapter in the book about one woman in South America. I went to see her in Ecuador, who claims to be having apparitions of the Virgin Mary and claims - and I say claims - and I emphasize that because I don't know if it's true or not. But she claims that she was told, as part of her message, that the Antichrist is is alive in the flesh, and he's a young man.
 
-Now, this sounds preposterous to a lot of people, and in fact, if you look historically, we've seen claims like this throughout history, especially in the 13th and the 14th centuries. But there certainly is a spirit of of Antichrist rising right now, and one one wonders if perhaps there is going to be a big shakeup. There is going to be this new world order, and there's going to be an attempt at one world religion, and then a lot of things are going to come down, both natural events, societal events like perhaps riots and chaos, and and these spiritual events like perhaps some type of of political leader who will, if not the Antichrist himself, will be some type of precursor. So there's just there's just a lot of battling going on, and it's going to materialize more and more into the physical realm.
+Now, this sounds preposterous to a lot of people, and in fact, if you look historically, we've seen claims like this throughout history, especially in the 13th and the 14th centuries. But there certainly is a spirit of Antichrist rising right now, and one one wonders if perhaps there is going to be a big shakeup. There is going to be this new world order, and there's going to be an attempt at one world religion, and then a lot of things are going to come down, both natural events, societal events like perhaps riots and chaos, and and these spiritual events like perhaps some type of political leader who will, if not the Antichrist himself, will be some type of precursor. So there's just there's just a lot of battling going on, and it's going to materialize more and more into the physical realm.
 
 [01:27:56] Art Bell:  
 All right, economically, politically, I would say the new world order is on the way, Michael. Anybody with any common sense looks at how things develop, and they develop first economically, and we are now hooked up economically, without any doubt, if not interdependent, and the political changes inevitably follow that. So we're headed, you know, toward a one world something. Does it have to be, in your opinion, evil?

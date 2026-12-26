@@ -770,7 +770,7 @@ Well, in either case, I don't believe that I was chosen specifically. I think I 
 Is he willing to go public beyond his communication with you?
 
 [01:05:41] Glenn Campbell:  
-No, and this is the point where we we give him this name of of Jarod. That is not his real name.
+No, and this is the point where we we give him this name of Jarod. That is not his real name.
 
 [01:05:47] Art Bell:  
 Oh, okay.
@@ -840,7 +840,7 @@ It would, but what makes me skeptical of this is if we're talking about solely h
 While we're on the subject of budgets and very expensive aircraft, the report on the B-2 the other day was pretty pathetic from the GAO. It said the B-2 failed tests regarding whether it would be shot down, failed tests regarding whether it was even stealth. In other words, it can be seen on radar, and general generally failed most of its tests according to the GAO.
 
 [01:08:52] Glenn Campbell:  
-This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of of exactly the the sort of thing that we're we're trying to to change here to get more accountability.
+This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the the sort of thing that we're we're trying to to change here to get more accountability.
 
 [01:09:21] Art Bell:  
 Of course, on the other hand, the F-117 is generally considered to be a big success.
@@ -1777,7 +1777,7 @@ Well, I, you know, we don't want to talk about individual people. I think. Yeah,
 Well, that's a good final question. We're about out of time. I sure would like to see a lot of the UFO community heal, and it sort of rips itself apart bit by bit, doesn't it?
 
 [01:51:37] Glenn Campbell:  
-Well, this is the way humans are. I think that if you have any field, especially UFOs, where you have no solid base of of agreement to begin with. No one can agree what UFOs are, never mind on on what we should be doing about them.
+Well, this is the way humans are. I think that if you have any field, especially UFOs, where you have no solid base of agreement to begin with. No one can agree what UFOs are, never mind on on what we should be doing about them.
 
 What you see is is humans doing what they do best, which is arguing with each other. And I think this is inevitable, and there's nothing particularly wrong with that.
 

@@ -2479,7 +2479,7 @@ Do you take on big jobs?
 Yes, I do.
 
 [02:42:55] Art Bell:  
-Without specifics of of what you've done, what's your batting average like, Evelyn?
+Without specifics of what you've done, what's your batting average like, Evelyn?
 
 [02:43:02] Evelyn Paglini:  
 85 to 90%.

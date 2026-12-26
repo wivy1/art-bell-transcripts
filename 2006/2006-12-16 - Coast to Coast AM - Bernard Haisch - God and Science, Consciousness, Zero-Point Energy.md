@@ -110,7 +110,7 @@ I hear you now, John.
 Okay, I don't know what happened there. I'd like to talk to you quickly about quitting smoking. Besides that, Nicorette gum. Did you ever try vitamin therapy now? Because like large quant not even herbs but large quantities of vitamin C, say Ester-C not ascorbic acid, has a calming effect.
 
 [00:31:38] Art Bell:  
-Right, I'm taking that. I'm taking vitamin E. I'm taking large quantities of of C. Yeah, I'm doing all that.
+Right, I'm taking that. I'm taking vitamin E. I'm taking large quantities of C. Yeah, I'm doing all that.
 
 [00:31:46] Caller 4 (John):  
 But the best thing to take overall is calcium and magnesium. Twelve hundred milligrams of calcium a day with 800 milligrams of magnesium has a unbelie It really relaxes the body unbelievably. So that would be the priority there.

@@ -443,7 +443,7 @@ Well, though, even there's some very recent news, Harry, about the 401k plan, wh
 Mm-hmm.
 
 [00:59:02] Art Bell:  
-And there's been all kinds of shenanigans with 401k money, and the government has been prosecuting and going after companies that have been dipping into the 401k plans with excuses like, well, we did this so we we didn't have to lay people off. Why would why would the ethics or the morality of of some sort of retirement plan in the private sector be any better and might arguably be worse than they are with Social Security?
+And there's been all kinds of shenanigans with 401k money, and the government has been prosecuting and going after companies that have been dipping into the 401k plans with excuses like, well, we did this so we we didn't have to lay people off. Why would why would the ethics or the morality of some sort of retirement plan in the private sector be any better and might arguably be worse than they are with Social Security?
 
 [00:59:31] Harry Browne:  
 Well, how would you like to deal with a company that sold you an annuity and sent you a letter that said your money has been put in your own account that is going to be set away for your future, and then you found out that the moment that the company got its hands on your money, it turned around and gave it to somebody else? Which is exactly what the federal government does. If all the stories about the private sector were true, they couldn't be worse than what we're putting up with with Social Security.
@@ -1157,7 +1157,7 @@ Okay, but we was not. We was only involved in like covert operations. The United
 Well, that's pretty much true. We had a lot of CIA types down there.
 
 [02:12:17] Caller 11:  
-That's it. But no, no, no fighting there. I would never compare it in a million years to ten years of of fighting communism in Southeast Asia.
+That's it. But no, no, no fighting there. I would never compare it in a million years to ten years of fighting communism in Southeast Asia.
 
 [02:12:25] Art Bell:  
 How do you feel about Mr. Dole going along with the president on what we're about to do in Bosnia?
@@ -2284,7 +2284,7 @@ And I've been. I'm. I'm still probably don't have very much time, but I wanted t
 Yes.
 
 [03:11:20] Caller 27 (Christie):  
-I'm currently on disability, and this is on the subject of listening to your your guest, and he had a very good point in saying taking the government out of of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people-
+I'm currently on disability, and this is on the subject of listening to your your guest, and he had a very good point in saying taking the government out of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people-
 
 [03:11:48] Art Bell:  
 You mean you make too much money by virtue of the Social Security you get

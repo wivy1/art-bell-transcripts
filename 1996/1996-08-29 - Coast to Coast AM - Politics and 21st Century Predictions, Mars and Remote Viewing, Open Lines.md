@@ -1439,7 +1439,7 @@ This Mark from San Antonio. Hi, Mark. I just wanted to paint a little picture fo
 Yeah, we will.
 
 [01:47:27] Caller 33 (Mark):  
-Okay, picture. Let's say. Can you remember? And I guess it was late forties or fifties. They showed that that bridge wagging in that hurricane's wind. The what? I don't know. I guess it was a Golden Gate Bridge or something like that. There's an old black and white film of of the bridge kind of waving in the wind of a hurricane.
+Okay, picture. Let's say. Can you remember? And I guess it was late forties or fifties. They showed that that bridge wagging in that hurricane's wind. The what? I don't know. I guess it was a Golden Gate Bridge or something like that. There's an old black and white film of the bridge kind of waving in the wind of a hurricane.
 
 [01:47:47] Art Bell:  
 Oh, I think I've seen it. Yes.

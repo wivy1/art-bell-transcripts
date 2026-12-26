@@ -38,7 +38,7 @@ Oh, I'd say at least probably. 60% political, I would guess. I I don't
 I
 
 [00:09:06] Andrew Killgore:  
-Don't think this constitutes any military threat to to anybody at this point, except that Saddam Hussein has a uniquely terrible reputation as a ruthless killer. But the you know what this is not the the Iraqi invasion of of Kuwait. After all, this is Iraqi territory he has moved into, and the no fly zone or this this area where Kurds are supposed to be protected. I don't think it applied to military to ground forces. So far as I can remember, I don't have the resolution, a UN resolution, in front of me.
+Don't think this constitutes any military threat to to anybody at this point, except that Saddam Hussein has a uniquely terrible reputation as a ruthless killer. But the you know what this is not the the Iraqi invasion of Kuwait. After all, this is Iraqi territory he has moved into, and the no fly zone or this this area where Kurds are supposed to be protected. I don't think it applied to military to ground forces. So far as I can remember, I don't have the resolution, a UN resolution, in front of me.
 
 [00:09:54] Art Bell:  
 No, it did not. It applied only to aircraft,
@@ -446,7 +446,7 @@ That was and that was the UN resolution. That was the limit. It it it didn't go 
 Oh,
 
 [00:50:48] Andrew Killgore:  
-Around 20 million people now. I don't know. It would have taken an occupation army. We'd have had to. I think we would have would have invited endless trouble for ourselves if we'd tried that, I realize, as as obviously in the in the mind of the caller from Lubbock, the situation. Looking back on it, it would be tempting to say, well, if we'd just gone, we could have got rid of of Saddam Hussein, and and the situation be much easier than it is now. But we didn't, and I don't think we could at the time.
+Around 20 million people now. I don't know. It would have taken an occupation army. We'd have had to. I think we would have would have invited endless trouble for ourselves if we'd tried that, I realize, as as obviously in the in the mind of the caller from Lubbock, the situation. Looking back on it, it would be tempting to say, well, if we'd just gone, we could have got rid of Saddam Hussein, and and the situation be much easier than it is now. But we didn't, and I don't think we could at the time.
 
 [00:51:20] Art Bell:  
 I I have a straightforward, hard question for you, Mr. Ambassador. If you were the president of the United States, and all options were open to you, and you could sign a paper, the death warrant for Saddam Hussein, order him to be assassinated, would you do that?
@@ -476,7 +476,7 @@ I I I think I would. I think I I couldn't support myself.
 In other words, you couldn't live with yourself after you signed that paper. You couldn't
 
 [00:52:29] Andrew Killgore:  
-Support. I just think the the the consequences of of that that policy ought. I'm thinking about the consequences. The consequences wouldn't just be that you had got that we had got rid of Saddam Hussein.
+Support. I just think the the the consequences of that that policy ought. I'm thinking about the consequences. The consequences wouldn't just be that you had got that we had got rid of Saddam Hussein.
 
 [00:52:45] Art Bell:  
 Okay, well, we were talking about that, and you said you thought the army would take up the power vacuum.
@@ -524,7 +524,7 @@ What what way he's leaning, and that's the way they're going to say they lean. P
 It's true.
 
 [00:54:30] Andrew Killgore:  
-He's he's a he's a he is a very serious killer. I've talked to Iraqis. He's a an Iraqi fellow down in Qatar when I was ambassador there. Said I've got a video which I'll show you if you want to see it, of a meeting of the bot of of the the ruling group in in Baghdad. This is when the war was was going on between Iraq and Iran, and the Iranians were saying, "Well, if Saddam Hussein would step aside, maybe we could come to we could make peace." And Saddam Hussein said to this group, "You know, maybe there's something to that." And the minister of health and maybe another couple ministers said, "Well, you know, that's an idea worth considering." Well, pun, Saddam Hussein, according to this man, I didn't see the the video myself, pulled out a gun and shot them both dead.
+He's he's a he's a he is a very serious killer. I've talked to Iraqis. He's a an Iraqi fellow down in Qatar when I was ambassador there. Said I've got a video which I'll show you if you want to see it, of a meeting of the bot of the the ruling group in in Baghdad. This is when the war was was going on between Iraq and Iran, and the Iranians were saying, "Well, if Saddam Hussein would step aside, maybe we could come to we could make peace." And Saddam Hussein said to this group, "You know, maybe there's something to that." And the minister of health and maybe another couple ministers said, "Well, you know, that's an idea worth considering." Well, pun, Saddam Hussein, according to this man, I didn't see the the video myself, pulled out a gun and shot them both dead.
 
 [00:55:24] Art Bell:  
 Yes.
@@ -2216,7 +2216,7 @@ Ah, no, no, no, Ed, he really didn't. If you want to hold on, we'll continue thi
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:37:40] Art Bell:  
-It certainly is top of the morning, everybody. Good to be here. I'm Art Bell, and we'll get back to Ed in L.A. in a moment. Back now to Ed in L.A. Ed, the way I understand the intelligence developed about Saddam's moves, we did not fully understand what he was doing until several days ago. We understood there were some troop movements going on, but we didn't really understand what he was doing. And frankly, moving troops north is not in violation of of any any agreement. There's there's only an agreement with regard to aircraft in the above the 36th parallel, not ground troops.
+It certainly is top of the morning, everybody. Good to be here. I'm Art Bell, and we'll get back to Ed in L.A. in a moment. Back now to Ed in L.A. Ed, the way I understand the intelligence developed about Saddam's moves, we did not fully understand what he was doing until several days ago. We understood there were some troop movements going on, but we didn't really understand what he was doing. And frankly, moving troops north is not in violation of any any agreement. There's there's only an agreement with regard to aircraft in the above the 36th parallel, not ground troops.
 
 [02:38:23] Caller 25 (Ed):  
 Then why did we stop them now, or why are we?

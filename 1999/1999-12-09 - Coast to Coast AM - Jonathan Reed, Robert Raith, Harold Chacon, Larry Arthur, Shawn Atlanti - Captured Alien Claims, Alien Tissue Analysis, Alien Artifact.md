@@ -1390,7 +1390,7 @@ This is incredibly important information. Art, we are not alone in the universe.
 I admit it's strong evidence. Shawn, anything else that you would like to add?
 
 [01:55:28] Shawn Atlanti:  
-Well, I could add a couple more things. Sure, I I I do know that Jonathan goes through his periods of of paranoia, you know, or what we'd call paranoia. Well, so yes, but
+Well, I could add a couple more things. Sure, I I I do know that Jonathan goes through his periods of paranoia, you know, or what we'd call paranoia. Well, so yes, but
 
 [01:55:40] Art Bell:  
 Some paranoia is justified, and with what he's been through.
@@ -1402,7 +1402,7 @@ And and he he he mentioned, you know, when he when he got to the lecture hall, a
 I understand, and and and these reactions were pretty much shared by the other MUFON members that saw it.
 
 [01:56:26] Shawn Atlanti:  
-Well, they were pretty yeah, they were pretty impressed. Okay, I mean, relatively, but I I I haven't been in touch. I'm in touch with one of them. I didn't get a chance to talk to him today, but they're a little more into the hard evidence and analysis, and that's that's been a little of the problem is that I think a lot of of these type of people wanted to see the video analyzed, the photos analyzed, and the results. Okay.
+Well, they were pretty yeah, they were pretty impressed. Okay, I mean, relatively, but I I I haven't been in touch. I'm in touch with one of them. I didn't get a chance to talk to him today, but they're a little more into the hard evidence and analysis, and that's that's been a little of the problem is that I think a lot of these type of people wanted to see the video analyzed, the photos analyzed, and the results. Okay.
 
 [01:56:54] Art Bell:  
 Of course, we're getting down to that now.
@@ -2261,7 +2261,7 @@ So I popped the lid open, and this thing sat up and screamed at me, and I just l
 Oh my God! It screamed at you.
 
 [02:46:52] Jonathan Reed:  
-It screamed like I've never heard a sound before, except similar to what it did when I hit it in the woods. And I'm thinking, at that moment I'm not thinking, but after I'm in the house in a panic, I'm thinking, how can this happen? This is impossible. I know what I put in. I know what I've been examining. I know what I've taken pieces of of the skin. This thing cannot be moving, but it was.
+It screamed like I've never heard a sound before, except similar to what it did when I hit it in the woods. And I'm thinking, at that moment I'm not thinking, but after I'm in the house in a panic, I'm thinking, how can this happen? This is impossible. I know what I put in. I know what I've been examining. I know what I've taken pieces of the skin. This thing cannot be moving, but it was.
 
 [02:47:24] Art Bell:  
 It was moving. It was moving.
@@ -2678,7 +2678,7 @@ This has this has definitely been an ongoing situation. Jonathan has been abduct
 Shot.
 
 [03:08:16] Robert Raith:  
-He's been shot. All all manner of of terroristic activities. And people say, "Well, why didn't you just run down to the police department and and turn in a report?"
+He's been shot. All all manner of terroristic activities. And people say, "Well, why didn't you just run down to the police department and and turn in a report?"
 
 [03:08:28] Art Bell:  
 Yeah, right.

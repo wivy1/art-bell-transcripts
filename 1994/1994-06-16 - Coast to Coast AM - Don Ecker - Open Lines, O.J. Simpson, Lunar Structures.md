@@ -1717,7 +1717,7 @@ Sure, Art. This is Don Ecker. I'm the director of research for UFO Magazine, whi
 All right, and you were calling to comment on the Richard Hoagland findings on the moon, right?
 
 [01:28:20] Don Ecker:  
-Well, what what basically I wanted to say there is absolutely no doubt in my mind that NASA has a lot to answer for. They have, in fact, been deceptive numerous times in the past concerning various areas. I have a contact. It's a former NASA employee that stated to me off the record that this individual routinely watched NASA technicians airbrush photographs, and I personally have some photographs from the unmanned missions prior to the Apollo landings that show some anomalous objects on the moon. Now, what they are is anybody's guess. But the point that that I want to make is, until this information that Hoagland has been touting has independent verification, there's just no way in the light of of what's gone on in the last year with the Mars Observer mission that he was so public about that many people in the science in the scientific establishment will take him seriously.
+Well, what what basically I wanted to say there is absolutely no doubt in my mind that NASA has a lot to answer for. They have, in fact, been deceptive numerous times in the past concerning various areas. I have a contact. It's a former NASA employee that stated to me off the record that this individual routinely watched NASA technicians airbrush photographs, and I personally have some photographs from the unmanned missions prior to the Apollo landings that show some anomalous objects on the moon. Now, what they are is anybody's guess. But the point that that I want to make is, until this information that Hoagland has been touting has independent verification, there's just no way in the light of what's gone on in the last year with the Mars Observer mission that he was so public about that many people in the science in the scientific establishment will take him seriously.
 
 [01:29:20] Art Bell:  
 As I as I did say, now I want to say it again, since a lot of new stations are here, there has been, and I have copies of one independent investigation of Hoagland's work on the moon. Doctor
@@ -2062,7 +2062,7 @@ those are, though. I think those are fair comments. I too bought off on that bus
 Yes, definitely.
 
 [01:46:51] Art Bell:  
-But, but is the question? Of course, is she trying to correct her name, by doing all this, because of of some sort of personal guilt? I mean, you've got to ask yourself that.
+But, but is the question? Of course, is she trying to correct her name, by doing all this, because of some sort of personal guilt? I mean, you've got to ask yourself that.
 
 [01:47:01] Caller 24 (Marilyn):  
 I think that's. I think she wants her name cleared, but she will also go down in history. She will go down with all the rest of the errors that the president has made, and this is something that, you know, everyone can say in her family. Well, that was my niece. That was my grandchild that they're talking about, or that was that's my grandma. You know, this is one way somebody who could never be anybody can always be in a book.

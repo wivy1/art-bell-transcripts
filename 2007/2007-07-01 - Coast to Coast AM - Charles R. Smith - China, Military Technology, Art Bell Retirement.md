@@ -1349,7 +1349,7 @@ That's right.
 And it wouldn't take much to slip a nuke in a 45-foot container, and bring it in, and either do it in the harbor or distribute it one at a time throughout the trains and trucking system throughout the country. And if something was to go off, there'd be no incoming missile to track the origin of, and nobody would know where it came from.
 
 [02:19:20] Caller 16 (Phil):  
-So who do you retaliate against? So the the threat of of mutually assured destruction isn't there because we don't have the other end.
+So who do you retaliate against? So the the threat of mutually assured destruction isn't there because we don't have the other end.
 
 [02:19:29] Art Bell:  
 Well, there would be ways of tracking if a nuclear weapon went off and it came from a nation state. We would be aware, ultimately, of where that weapon came from.

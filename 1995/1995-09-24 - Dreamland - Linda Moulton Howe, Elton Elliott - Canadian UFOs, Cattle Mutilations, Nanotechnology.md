@@ -464,7 +464,7 @@ Actually, what's really fascinating about this technology is how it snuck up on 
 That's right.
 
 [00:35:25] Elton Elliott:  
-And to a certain extent, until recently, in the scientific community, it it received the same type of of dismissal. That that has changed in the 1990s. As a matter of fact, the toward the end of the Bush administration, Dr. Drexler briefed the CIA. He briefed all sorts of top government agencies about this. And indeed, there were several major generals that were stunned by the military implications and stunned by the fact that nobody knew anything about it. Okay, this is something. This is something where the where the scientists and the thinkers have have really been ahead of, or in this case, Eric Drexler and people like him, theoretical engineers have really been ahead of everybody, including, I might add, the science fiction writers.
+And to a certain extent, until recently, in the scientific community, it it received the same type of dismissal. That that has changed in the 1990s. As a matter of fact, the toward the end of the Bush administration, Dr. Drexler briefed the CIA. He briefed all sorts of top government agencies about this. And indeed, there were several major generals that were stunned by the military implications and stunned by the fact that nobody knew anything about it. Okay, this is something. This is something where the where the scientists and the thinkers have have really been ahead of, or in this case, Eric Drexler and people like him, theoretical engineers have really been ahead of everybody, including, I might add, the science fiction writers.
 
 [00:36:12] Art Bell:  
 Well, except that, of course, we have no way of knowing what's going on in secret underground labs and all this.
@@ -539,7 +539,7 @@ This actually one that's being built. The government is paying Intel $25 million
 That will compute a trillion
 
 [00:43:42] Elton Elliott:  
-Operations per second. What it is actually is using the new the new Pentium Pro chip, and it's going to simply take and align around ten thousand of of these chips in a parallel processing alignment.
+Operations per second. What it is actually is using the new the new Pentium Pro chip, and it's going to simply take and align around ten thousand of these chips in a parallel processing alignment.
 
 [00:44:00] Art Bell:  
 Elton, at some point there or in the future, do you consider it possible that we will, in effect, in effect, create a being, life?
@@ -722,7 +722,7 @@ Yeah, absolutely. It. It. If you know, I mean, I. I don't know. I don't profess 
 I really like the way you explained it in the beginning. Mankind, for all these years, has been taking big things and, in effect, whittling them down to make functional, smaller machines that work. Big to small, nanotechnology is the exact reverse. You say small to big. You take the molecular level and you build to big. It's creation, and that's what that's. I guess what freaks me out. To me, it's it smells like, tastes like, looks like creation.
 
 [00:56:14] Elton Elliott:  
-Well, it one of the things, and if you talk about big things, one of the things that you could make with nanotechnology ultimately is is let's say a a what I would what I would term a large worldlet, okay? Which would be which would be say something the size of North America. You go out under the asteroid belt, whether the one between Mars and Jupiter, the one between Jupiter and Saturn, and take several of the asteroids and essentially with a lot of nano machines and and create a worldlet something the size of North America. Make it mobile with with capabilities of of taking large magnetic bottles with with certain types of mass and forcing it down, you might be able to create an artificial sun, and then you know, essentially, travel places. That's one of the things that one of the things that the human species has has a desire for travel, a desire for expansion, particularly when you go from a culture of death to a culture of life. Exactly. A lot of people.
+Well, it one of the things, and if you talk about big things, one of the things that you could make with nanotechnology ultimately is is let's say a a what I would what I would term a large worldlet, okay? Which would be which would be say something the size of North America. You go out under the asteroid belt, whether the one between Mars and Jupiter, the one between Jupiter and Saturn, and take several of the asteroids and essentially with a lot of nano machines and and create a worldlet something the size of North America. Make it mobile with with capabilities of taking large magnetic bottles with with certain types of mass and forcing it down, you might be able to create an artificial sun, and then you know, essentially, travel places. That's one of the things that one of the things that the human species has has a desire for travel, a desire for expansion, particularly when you go from a culture of death to a culture of life. Exactly. A lot of people.
 
 [00:57:24] Art Bell:  
 So, Elton, you said earlier, and maybe some late audience joined. Do you really believe this? This is the last generation of human beings as we know them now.
@@ -803,7 +803,7 @@ Hi, Owen.
 It seems to me that if this technology is really for real, then we'll have enormous population increase. Am I right? Am I thinking there? All right. Oh, and sorry. And if I am, then don't you think that throughout history good and evil has kind of evened out? And if we have sudden population increases, don't you think that we would have many cataclysmic events?
 
 [01:01:26] Elton Elliott:  
-No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere or globe of of humanity spreading outward into the galaxy.
+No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere or globe of humanity spreading outward into the galaxy.
 
 [01:02:01] Art Bell:  
 Could it be a great jump from the smart brick to the smart spaceship? The spaceship created from seawater?
@@ -815,7 +815,7 @@ No, absolutely, absolutely not. I think that I think one of the things one of th
 Well, explain that.
 
 [01:02:22] Elton Elliott:  
-Okay, well these are these are spacecraft that essentially have that essentially are are self repairing. I mean there was kind of a notion of this, a rather crude notion of this in Star Trek, with with a race of robots called the Borg, or half robot half organic. And in this case though it's in this case it's far more subtle, but it would be it would be something that would essentially be be self repairing, so that that when you go in space at speeds near the speed of light, I mean very very very small particle, I mean very very small pieces of matter, and near the speed of light are are can do tremendous damage to any craft. So consequently, you're going to have to have capabilities of of repairing yourself. You're going to have to have capabilities of generating electromagnetic fields and all these sorts of things if you're going to travel in space in a safe fashion.
+Okay, well these are these are spacecraft that essentially have that essentially are are self repairing. I mean there was kind of a notion of this, a rather crude notion of this in Star Trek, with with a race of robots called the Borg, or half robot half organic. And in this case though it's in this case it's far more subtle, but it would be it would be something that would essentially be be self repairing, so that that when you go in space at speeds near the speed of light, I mean very very very small particle, I mean very very small pieces of matter, and near the speed of light are are can do tremendous damage to any craft. So consequently, you're going to have to have capabilities of repairing yourself. You're going to have to have capabilities of generating electromagnetic fields and all these sorts of things if you're going to travel in space in a safe fashion.
 
 [01:03:14] Art Bell:  
 The future version of the self sealing tire.
@@ -925,7 +925,7 @@ A scanning tunneling microscope.
 Thank you.
 
 [01:08:13] Elton Elliott:  
-Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if you've got a whole bunch of those things able to manipulate individual atoms, if on the other and if at the same time you have a computer, which which is capable of doing which is capable of doing a trillion operations per second, okay, then you immediately have some phenomenal capabilities right there by just meeting those two. Okay, I mean, and the other thing is, is that this this computer technology, in terms of a in terms of of it as a driving force for nanotech, I mean, they're getting a trillion operations by per second just by putting ten thousand of these computers in parallel. What happens if you put a million of them together?
+Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if you've got a whole bunch of those things able to manipulate individual atoms, if on the other and if at the same time you have a computer, which which is capable of doing which is capable of doing a trillion operations per second, okay, then you immediately have some phenomenal capabilities right there by just meeting those two. Okay, I mean, and the other thing is, is that this this computer technology, in terms of a in terms of it as a driving force for nanotech, I mean, they're getting a trillion operations by per second just by putting ten thousand of these computers in parallel. What happens if you put a million of them together?
 
 [01:08:55] Art Bell:  
 On the wildcard line, you're on the air with Elton Elliott. Hi.
@@ -1192,13 +1192,13 @@ Well, one of the things that that over the years, science fiction writers, of wh
 Yes.
 
 [01:28:38] Elton Elliott:  
-This this was a consensus future. Well, nanotechnology has essentially and and and stripped that aside and it stripped it aside by in in one way and that is that nanotechnology offers possibilities in terms of altering the human brain capabilities, for instance, of of directly putting a very very say something the size of a sugar cube or smaller that would contain, for instance, the entire Library of Congress and putting putting it in our heads, giving us access. I mean, wouldn't wouldn't you like to be a world class mathematician or a world class scientist or a world class, you know, whatever.
+This this was a consensus future. Well, nanotechnology has essentially and and and stripped that aside and it stripped it aside by in in one way and that is that nanotechnology offers possibilities in terms of altering the human brain capabilities, for instance, of directly putting a very very say something the size of a sugar cube or smaller that would contain, for instance, the entire Library of Congress and putting putting it in our heads, giving us access. I mean, wouldn't wouldn't you like to be a world class mathematician or a world class scientist or a world class, you know, whatever.
 
 [01:29:17] Art Bell:  
 In other words, in other words, integrating a nanotechnological computer with a biological unit, i.e., human being.
 
 [01:29:28] Elton Elliott:  
-Correct. And if people think that this is once again, if they think it's pie in the sky, recent research has been done, which has directly linked computer chips up with leech neurons. In the past, the only way you could do this is by electrodes, which caused all sorts of problems in terms of of corrosion, electrical damage to the biological systems.
+Correct. And if people think that this is once again, if they think it's pie in the sky, recent research has been done, which has directly linked computer chips up with leech neurons. In the past, the only way you could do this is by electrodes, which caused all sorts of problems in terms of corrosion, electrical damage to the biological systems.
 
 [01:29:47] Art Bell:  
 Yes.

@@ -836,7 +836,7 @@ To save lives, hopefully to save lives, that's what it's all about. You know, he
 Well, when things like that happen, people tend to say, "Where were the remote viewers?"
 
 [01:07:23] Edward A. Dames:  
-We've discussed that over the years on your show. We have to actually look in a certain direction to see things coming. We and we it's not omnidimensional all the time. We have to be able look specifically at something. The next earthquake, let's say, in next earthquake with a massive loss of of life or heavy damage in North America.
+We've discussed that over the years on your show. We have to actually look in a certain direction to see things coming. We and we it's not omnidimensional all the time. We have to be able look specifically at something. The next earthquake, let's say, in next earthquake with a massive loss of life or heavy damage in North America.
 
 [01:07:44] Art Bell:  
 All right. Well, look, here would be an easy one for you. The next time we get a major Cat four or five hurricane that's in the Gulf somewhere, why don't you put together a team? I mean, you've got two or three days once it's in the southern part of the Gulf before it's going to strike any specific land. Nobody knows really two or three days out where the hell it's going to hit. They have sort of general projections and that are very wide. Why don't you put together a team and call it?

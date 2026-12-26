@@ -981,7 +981,7 @@ No, I felt no movement.
 No movement.
 
 [00:58:27] Travis Walton:  
-I didn't hear any sounds, like mechanical sounds in the distance either, you know. I wasn't in the most tuned-in state, but you know, I just don't have any memory of of anything like that.
+I didn't hear any sounds, like mechanical sounds in the distance either, you know. I wasn't in the most tuned-in state, but you know, I just don't have any memory of anything like that.
 
 [00:58:39] Art Bell:  
 All right, let me try this. From the time that you were hit with the light until you began began to raise from consciousness unconsciousness, how much time do you guess passed?
@@ -1430,7 +1430,7 @@ Yeah. There was also the possibility it was just an injury that I'd received at 
 Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it is it a major trauma to your life, or is it?
 
 [01:27:02] Travis Walton:  
-You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of, of this thing happening. It's just, it just changed everything. It's just one of those things, like when you you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You you have no way of knowing what it would been like to have gone down the other road.
+You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You you have no way of knowing what it would been like to have gone down the other road.
 
 [01:27:33] Art Bell:  
 Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?
@@ -1948,7 +1948,7 @@ And the other guys, they didn't seem to be looking back right at first. I looked
 All right, in the in the movie Fire in the Sky, they showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast.
 
 [01:57:37] Mike Rogers:  
-Well, that is a very accurate scene of of all the things that they did in the film to detract a little from the actual reality of what happened. that was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side. And I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too.
+Well, that is a very accurate scene of all the things that they did in the film to detract a little from the actual reality of what happened. that was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side. And I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too.
 
 [01:58:07] Art Bell:  
 How far do you think you got before you stopped?
@@ -2832,7 +2832,7 @@ Pine trees grow extremely slow. To give you an example of that, see, I went back
 Sure.
 
 [03:00:40] Mike Rogers:  
-And they're not all exactly the same size, but relatively speaking, the first 57 years of this tree's life, these these rings are all pretty much the same size. They're basically very very small. After 1975, and the way I find 1975 is count back, you know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of of actual volume into it, the formula for for a cone, which is you know a tree is actually a very tall cone, so that you can obtain a a volume cubic feet. What we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
+And they're not all exactly the same size, but relatively speaking, the first 57 years of this tree's life, these these rings are all pretty much the same size. They're basically very very small. After 1975, and the way I find 1975 is count back, you know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of actual volume into it, the formula for for a cone, which is you know a tree is actually a very tall cone, so that you can obtain a a volume cubic feet. What we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
 
 [03:01:33] Art Bell:  
 Good lord.
@@ -2999,7 +2999,7 @@ You know, I guess I would have to describe two separate impressions. One would b
 Right.
 
 [03:15:49] Travis Walton:  
-And you know, I I can't come up with anything better than the fact that I was, it was the trauma of seeing them at the time, combined all simultaneously with this, with this pain I was feeling, with this feeling of suffocation, of claustrophobia, of of being trapped, and just the suddenness of it all, you know, and you know, being unable to breathe gives one a panic kind of feeling that just just doesn't go away.
+And you know, I I can't come up with anything better than the fact that I was, it was the trauma of seeing them at the time, combined all simultaneously with this, with this pain I was feeling, with this feeling of suffocation, of claustrophobia, of being trapped, and just the suddenness of it all, you know, and you know, being unable to breathe gives one a panic kind of feeling that just just doesn't go away.
 
 [03:16:14] Art Bell:  
 Yes, indeed. My wife is an asthmatic, and that's exactly what sets in and worsens it. Is a panic when you can't breathe. There's absolute panic. You pushed one of these creatures, so they had physical form, didn't they?

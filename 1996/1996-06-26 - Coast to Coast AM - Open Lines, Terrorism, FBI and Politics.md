@@ -187,7 +187,7 @@ I'm from Houston. This is the American Observer from Houston.
 The American Observer.
 
 [00:28:01] Caller 3 (American Observer):  
-Yes, I keep an eye out on the American landscape to to see what's going on. Anyway, I think the American people aren't being given enough credit for realizing that in the great scheme of of crooked political dealings, the so-called Filegate scandal isn't that serious. Republicans and Democrats.
+Yes, I keep an eye out on the American landscape to to see what's going on. Anyway, I think the American people aren't being given enough credit for realizing that in the great scheme of crooked political dealings, the so-called Filegate scandal isn't that serious. Republicans and Democrats.
 
 [00:28:22] Art Bell:  
 Now wait, un momento. The American people, almost seven out of ten, said yes. We think Clinton has done this to get political dirt on his enemies. That's the NBC Wall Street Journal survey last night, sir. So, I don't know what kind of credit you're giving it.
@@ -223,7 +223,7 @@ Yep. The main crime in Washington D.C. is getting caught with what you've done. 
 No, I think you're right, sir. I think you're right.
 
 [00:29:26] Caller 3 (American Observer):  
-I think the American people realize too that the Republicans are just a bunch of of pathetic, desperate people who who they they secure the house. Now they're desperate, so desperate they'll do anything to get the president.
+I think the American people realize too that the Republicans are just a bunch of pathetic, desperate people who who they they secure the house. Now they're desperate, so desperate they'll do anything to get the president.
 
 [00:29:40] Art Bell:  
 I think if you were to ask the American people and poll them, they would say that the the Democrats are every bit as pathetic and worthless and corrupt as the Republicans. Now, what do you think about that?
@@ -1788,7 +1788,7 @@ First of all, is the caller who called in, and you read the fax, I guess, or I g
 Yes,
 
 [02:01:32] Caller 28:  
-And you have back problems. I've had two major back surgeries. There's no question about the fact that the man has suffered and has some physical problems. And I think this is an indication, you know, of of how narrow minded the public is and how they're looking for a candidate for president. That's my comment. But the other one that's more important is I'm really frustrated hearing you say time and time again, and you said several times tonight and the other night about how you're lumping Bob Dole in with and the Republicans with your frustration with politics in general. It's true. Bob Dole has done nothing wrong. The Republicans
+And you have back problems. I've had two major back surgeries. There's no question about the fact that the man has suffered and has some physical problems. And I think this is an indication, you know, of how narrow minded the public is and how they're looking for a candidate for president. That's my comment. But the other one that's more important is I'm really frustrated hearing you say time and time again, and you said several times tonight and the other night about how you're lumping Bob Dole in with and the Republicans with your frustration with politics in general. It's true. Bob Dole has done nothing wrong. The Republicans
 
 [02:02:10] Art Bell:  
 Actually, he's done nothing much at all.
@@ -1824,7 +1824,7 @@ No, I know you aren't. I know you aren't.
 And if there's a candidate in the Republican Party that turns me on, then away I will go on my own. But in the meantime, I don't care what people say. I'm going to say what I think, and what I think right now is that I'm totally disgusted.
 
 [02:04:19] Caller 28:  
-Well, I think that I know there isn't much to get excited about right now. But again, the campaign has not started. They've talked about candidates peaking too soon, and I am I am going to be hopeful, but the last thing that I want to do is see another four years of of Bill Clinton. So I'm not going to continue to bash Bob Dole.
+Well, I think that I know there isn't much to get excited about right now. But again, the campaign has not started. They've talked about candidates peaking too soon, and I am I am going to be hopeful, but the last thing that I want to do is see another four years of Bill Clinton. So I'm not going to continue to bash Bob Dole.
 
 [02:04:37] Art Bell:  
 Well, I I agree with you on that. That's the last thing I want to see too. And I'm not bashing Bob Dole. I'm just telling you what I honestly feel. And I'm going to continue to do that. If it changes, I'll let you know. But as of this morning, one word: disgust. Both sides. We'll be back.

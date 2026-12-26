@@ -350,7 +350,7 @@ I would tend to agree with you, although I'm sure the spiritual teachers would s
 Well, I would even agree with that. But I think that would then take the form of, well, maybe we can ditch the plane and there'll be survivors. You know, if we do the right things. But it would take that kind of form. In other words, I'm saying one way or the other, we're going on to what is next.
 
 [00:36:45] Lori Toye:  
-But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at at all other levels of of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
+But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at at all other levels of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
 
 [00:37:20] Art Bell:  
 Oh, I know.
@@ -536,7 +536,7 @@ Lori, where will be will there be a safe place?
 Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live during the times of changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times of changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be be part of the spiritual awakening that is prophesied during the golden age. So their purpose is is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
 
 [00:52:34] Art Bell:  
-Okay. I I begin to have a hard time grasping why the the people in those areas. Why should those areas be safe? Why are those people of of any higher spiritual apparent value?
+Okay. I I begin to have a hard time grasping why the the people in those areas. Why should those areas be safe? Why are those people of any higher spiritual apparent value?
 
 [00:52:50] Lori Toye:  
 They're not. They're not. It has to do with as the masters have explained with electromagnetics. You're familiar with the with the chakra system on the on the human body.
@@ -707,7 +707,7 @@ That is their choice. That is ultimately their choice of how they're going to de
 Well, sometimes I think that. Sometimes I think that.
 
 [01:03:14] Lori Toye:  
-I think that I think we need to know what is happening. I think that, particularly with this type of information, that there is a duty to explain it in its totality of of what it carries and the potential that it has and holds for humanity. Because not again, and I'll reiterate this, but not only does it, you know, talk about you know the sinking of California, the sinking sinking of the Pacific Northwest, you know, the change on planet Earth as we now know it, with tremendous cataclysmic change. On the other side is the potential for this whole new time.
+I think that I think we need to know what is happening. I think that, particularly with this type of information, that there is a duty to explain it in its totality of what it carries and the potential that it has and holds for humanity. Because not again, and I'll reiterate this, but not only does it, you know, talk about you know the sinking of California, the sinking sinking of the Pacific Northwest, you know, the change on planet Earth as we now know it, with tremendous cataclysmic change. On the other side is the potential for this whole new time.
 
 [01:03:51] Art Bell:  
 What about the East Coast, Lori?
@@ -761,7 +761,7 @@ I I don't know. The masters never indicated anything about that we were too popu
 All right. Here's the classic question. I'd be interested in how you will answer it, Lori. Most of the people who have ever existed are alive right now. So how do you reconcile this fact with the notion of reincarnation? If reincarnation is true, then only a small percentage of the population could ever have been reincarnated. That's from Tom in Missoula, Montana.
 
 [01:08:56] Lori Toye:  
-Well, as I understand it, on the the wheel of of life, death, and and rebirth, is that sometimes we do take breaks, and we might stay in other dimensions or go to other solar systems and reincarnate there, or or stay in the other dimensions, not take physical forms, stay in spirit world, and sometimes we we might wait as long as two to five hundred years before we, you know, reincarnate. Some some people claim that reincarnation is a very fast process. Again, I'm no authority on this topic, so. But but that's just some what I do understand about it. So that might kind of play into that fact that, you know, we're not all here at once.
+Well, as I understand it, on the the wheel of life, death, and and rebirth, is that sometimes we do take breaks, and we might stay in other dimensions or go to other solar systems and reincarnate there, or or stay in the other dimensions, not take physical forms, stay in spirit world, and sometimes we we might wait as long as two to five hundred years before we, you know, reincarnate. Some some people claim that reincarnation is a very fast process. Again, I'm no authority on this topic, so. But but that's just some what I do understand about it. So that might kind of play into that fact that, you know, we're not all here at once.
 
 [01:09:41] Art Bell:  
 Well, you know what, Lori? The last time I did an interview with you, it seemed a difficult notion to grasp because, as far as we were concerned, and this was only a few years ago, and it tells you how we are quickening. We knew of no other life anywhere. The notion was fantastic, and now all of a sudden, oh, gee, microbial life on Mars, so close by, and the very high probability of life on Jupiter's moons. By the way, NASA just went by and took a whole bunch of photographs of Jupiter's moons, and for some unknown reason, they are not releasing those photographs to the public. So the notion of life suddenly elsewhere is common, not uncommon, as it was the last time I talked to you. So then the notion of beings intelligent, perhaps, is not only probable but damn near, in my estimation, absolute. So you can imagine that there would be souls beyond the Earth. That conflicts, I know, with a lot of traditional religion, but it doesn't conflict for me with common sense.
@@ -803,7 +803,7 @@ It's most likely very possible.
 See, I'm outdoing you in the doom and gloom area here. I can actually outdo you. I really think it's coming, and I do believe there will be a better day. And I don't think mankind will be totally wiped out. But the fact of the matter is, I think most of us will.
 
 [01:14:19] Lori Toye:  
-Well, ultimately, good will come from all of it, all all of it. But I I do agree with you. You know that we we do have to be practical too. We have to think about what is ahead, and how how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
+Well, ultimately, good will come from all of it, all all of it. But I I do agree with you. You know that we we do have to be practical too. We have to think about what is ahead, and how how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
 
 [01:14:42] Art Bell:  
 Good. Let's talk about that. A lot of times, you know, I mean, we live in a practical world. You're talking to a lot of people living in Los Angeles right now, Lori. They have jobs, they have families, they have careers. They just can't pick up and move so easily. I mean, what do you say to these people?
@@ -1235,7 +1235,7 @@ Well, you know, we've had people who've written our office who have seen the sam
 Oh, really?
 
 [01:35:29] Lori Toye:  
-So what what she is describing is not unusual at all. We we do get letters along this line, people, you know, who not only see the changes but they also see the rebuilding of of the planet, and they're often very beautiful.
+So what what she is describing is not unusual at all. We we do get letters along this line, people, you know, who not only see the changes but they also see the rebuilding of the planet, and they're often very beautiful.
 
 [01:35:43] Art Bell:  
 So many people are seeing these things, Lori, and I wonder if there's anybody keeping track. I've asked this before, sort of mass dreams of the future, prophecy. I think is not unique to people like yourself. I think
@@ -1247,7 +1247,7 @@ Ted Daniels is doing that work.
 Really?
 
 [01:36:02] Lori Toye:  
-Yes. Very interesting, man. Met him at our prophecy conference in Philadelphia in 1995. New Age Journal did a very interesting article about his work. He does keep track of of as much information as possible. I think I think that you're speaking about something that is is needed. Though I think we need more than one person doing that because we almost need to have someone who's creating a clearinghouse for this type of information.
+Yes. Very interesting, man. Met him at our prophecy conference in Philadelphia in 1995. New Age Journal did a very interesting article about his work. He does keep track of as much information as possible. I think I think that you're speaking about something that is is needed. Though I think we need more than one person doing that because we almost need to have someone who's creating a clearinghouse for this type of information.
 
 [01:36:33] Art Bell:  
 That's what I would like.
@@ -1508,7 +1508,7 @@ Sure. Did they give you any information on, you know, some? I noticed on your ma
 And that was just one location. They said that many of those locations will be located across the planet during and after the times of changes.
 
 [01:53:12] Caller 8 (Albert):  
-Okay, that's that was one of my questions, yeah, because I feel different people want to know about an ascension or maybe even a rapture, and then others will probably will be working within these cities of of being part of the growth.
+Okay, that's that was one of my questions, yeah, because I feel different people want to know about an ascension or maybe even a rapture, and then others will probably will be working within these cities of being part of the growth.
 
 [01:53:24] Lori Toye:  
 Well, you know what's sort of interesting about that Ascension Valley. This is just updated information. It's been discovered that there are. Have you heard of the work of David Hudson? Mm-hmm. And subatomic monatomic monatomic elements and its ability to actually accelerate the the body. Mm-hmm. Anyway, they've discovered that Ascension Valley itself. These are people who write into me all the time.
@@ -1595,7 +1595,7 @@ Well, let me look at an I AM America map. Okay, Minneapolis is is that near the 
 Ah, yes, it is.
 
 [01:55:51] Lori Toye:  
-Well, of course, you're going to see the breaking of of Lower Lake Michigan, which is going to, of course, flood out Chicago and and that area. But
+Well, of course, you're going to see the breaking of Lower Lake Michigan, which is going to, of course, flood out Chicago and and that area. But
 
 [01:56:00] Caller 10:  
 It's north of that.

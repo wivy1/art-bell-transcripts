@@ -1216,7 +1216,7 @@ I don't think anybody would voluntarily go for a you know a hypoxia test.
 Well, those people that experience it accidentally, do they come up with a even a numerically significant number of these experiences,
 
 [01:36:01] Tess Gerritsen:  
-I don't know what the percentage of near-death experiences are in overall in people. But I mean, that is one of the theories: is that is that they are just experiencing, you know, the sense of light, of of seeing a tunnel, of coming out into light, of hearing voices of loved ones. Those very well could be just neurons firing off, or
+I don't know what the percentage of near-death experiences are in overall in people. But I mean, that is one of the theories: is that is that they are just experiencing, you know, the sense of light, of seeing a tunnel, of coming out into light, of hearing voices of loved ones. Those very well could be just neurons firing off, or
 
 [01:36:21] Art Bell:  
 You know what? I could buy that. The ones that grab me are the ones where patients that are dead out, you know, coded, as it were, do come back and repeat things that were said during that period of time. Is there a physiological way to account for that?
@@ -1777,7 +1777,7 @@ Oh, recombinating with with you know that would be a disaster. That would truly 
 Oh, quite yes.
 
 [02:07:42] Tess Gerritsen:  
-Yes, and if it was if you could spread it from human to human, that would sort of add this other level of of lethality to it.
+Yes, and if it was if you could spread it from human to human, that would sort of add this other level of lethality to it.
 
 [02:07:49] Art Bell:  
 How do these things happen, Doctor? I mean, how do they suddenly mix and get a genetic partial code from something else enough to let it jump to that species? How does that happen?

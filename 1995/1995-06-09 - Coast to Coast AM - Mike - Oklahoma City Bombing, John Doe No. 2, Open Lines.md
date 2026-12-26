@@ -1123,7 +1123,7 @@ Just. Well, okay. Every time you say that, of course, everybody in the audience 
 [01:21:23] Mike:  
 And that's not why I'm saying it, Art. I don't want to put any taint whatsoever towards this man's guilt or not. It's just this gentleman looks like number two, there's plenty of eyewitnesses, credible eyewitnesses. Many have been already interviewed by the FBI prior to them knowing who this gentleman was.
 
-You know, I'm not going to- It's not. It's not a thing of of nationality. It's not a thing of country to us. It's. It's bottom line. I don't care if it's my next door neighbor.
+You know, I'm not going to- It's not. It's not a thing of nationality. It's not a thing of country to us. It's. It's bottom line. I don't care if it's my next door neighbor.
 
 [01:21:54] Art Bell:  
 Where it goes doesn't matter.

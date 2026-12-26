@@ -2143,7 +2143,7 @@ And it's gonna. It'll. It'll be soon.
 You are, I think, the second person to mention the sunburst missile thing.
 
 [02:34:08] Caller 52 (John):  
-Yeah. Well, when I saw the vision, I actually saw what looked like the sun come down to the water, and and and everything that was on the water, and the aircraft carrier, and all of its different destroyers and subs and so on were all just obliterated, and that this was going to be a the beginning of of a limited nuclear war.
+Yeah. Well, when I saw the vision, I actually saw what looked like the sun come down to the water, and and and everything that was on the water, and the aircraft carrier, and all of its different destroyers and subs and so on were all just obliterated, and that this was going to be a the beginning of a limited nuclear war.
 
 [02:34:37] Art Bell:  
 People every year predict nuclear something or another, and thank God it has not happened yet.

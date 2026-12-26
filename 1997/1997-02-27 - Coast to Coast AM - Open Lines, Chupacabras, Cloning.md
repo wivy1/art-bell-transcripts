@@ -1053,7 +1053,7 @@ Exactly.
 All right. And so, so you said why, and what did they say?
 
 [01:24:47] Caller 14 (Craig):  
-They just said because of the the pills and to counteract the the possibility or build up your resistance to chemical nerve agents. Yeah, they said there's a possibility of of lingering side effects.
+They just said because of the the pills and to counteract the the possibility or build up your resistance to chemical nerve agents. Yeah, they said there's a possibility of lingering side effects.
 
 [01:25:01] Art Bell:  
 Lingering side effects that should cause you never to give blood again. I would have a lot of questions about that. I a lot of Gulf War vets were told the same thing.
@@ -1705,7 +1705,7 @@ If I were a dictator, if I were a dictator, what I would do is I would look into
 Well, let us define, Put them in check. What do you mean, put them in check? An entire race.
 
 [01:50:18] Caller 35:  
-First of all, if I were dictator, I would have command of of nuclear weapons that would get their respect.
+First of all, if I were dictator, I would have command of nuclear weapons that would get their respect.
 
 [01:50:24] Art Bell:  
 Oh,
@@ -2580,7 +2580,7 @@ I don't think so.
 Okay.
 
 [02:25:51] Caller 61 (Sherry):  
-I, in fact, listening to your callers, I couldn't believe between the animals, you know, and the lack of of caring about life. Period. You know.
+I, in fact, listening to your callers, I couldn't believe between the animals, you know, and the lack of caring about life. Period. You know.
 
 [02:26:03] Art Bell:  
 I'm not sure.
@@ -3791,7 +3791,7 @@ Yeah, and I remember that. And also in 1978, I remember the John Birch Society. 
 My wife was Taylor Caldwell, and of course she called them up and raised the dickens.
 
 [03:10:04] Art Bell:  
-Well, at least your wife, Taylor Caldwell, had the opportunity, Bob, to face her, accuser is not the right word, but the author of of her memorial announcement, pronouncement. Well, I'm afraid that I've killed the chat room. I guess I guess I just can't do that. I announce that I'm in a chat room, and so many people come into it that apparently the server dies. Something I don't know. It just stops working. Anyway, it was fun while it lasted. I was in the sneaker room on my website, and maybe I could try reconnecting or something. But it's like everything froze up; everything stopped. Yeah. Be darned! I think we killed another server west of the Rockies. You're on the air. Hello.
+Well, at least your wife, Taylor Caldwell, had the opportunity, Bob, to face her, accuser is not the right word, but the author of her memorial announcement, pronouncement. Well, I'm afraid that I've killed the chat room. I guess I guess I just can't do that. I announce that I'm in a chat room, and so many people come into it that apparently the server dies. Something I don't know. It just stops working. Anyway, it was fun while it lasted. I was in the sneaker room on my website, and maybe I could try reconnecting or something. But it's like everything froze up; everything stopped. Yeah. Be darned! I think we killed another server west of the Rockies. You're on the air. Hello.
 
 [03:11:12] Caller 81:  
 Yes. Hey, how you doing tonight?

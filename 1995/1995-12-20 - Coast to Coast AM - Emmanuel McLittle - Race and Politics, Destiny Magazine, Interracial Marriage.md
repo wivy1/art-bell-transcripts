@@ -1009,7 +1009,7 @@ Yes,
 It is. I have a question, sir. I respect everything you've done, and I commend you for for making something of yourself. My my question is, I am involved in an interracial marriage. My husband is 45. I'm 37 and Caucasian.
 
 [01:21:27] Caller 4:  
-Yeah. We it is our second marriage. I was 25 when we were married. I was pregnant at the time. We had been seeing each other a couple of years, and I find what you're saying about the naturalness of of non interracial marriages, I don't get the naturalness of it.
+Yeah. We it is our second marriage. I was 25 when we were married. I was pregnant at the time. We had been seeing each other a couple of years, and I find what you're saying about the naturalness of non interracial marriages, I don't get the naturalness of it.
 
 [01:21:51] Emmanuel McLittle:  
 Well, you see, I don't want to get too psychological and talk to you about your personal relationship. Well, I'm just saying it's a decision that you made that I wouldn't make. That's all I have to say about that. I wouldn't do that. But there is sometimes there are conflicts with people of the same race that should not be ran from, should be dealt with. There even ought to be a struggle not to leave. That there is something to learn about each individual during this struggle, and the tendency to run away from it is a dead giveaway that there is something about yourself, not your mate, that you don't want to see. And if life isn't about seeing and developing as a result of progressively more seeing, then it isn't anything. So the reason that I wouldn't do it is because I think that marriage is the second opportunity for us to deal with parents, peers, all over again from a mature point of view.
@@ -1060,7 +1060,7 @@ No. But I understand. But don't you feel? Let me tell you that that I have an 18
 Yes,
 
 [01:24:07] Caller 4:  
-And you know, marriage in at its best is is work, and I think that's true regardless of of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
+And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
 [01:25:02] Unknown Speaker 4:  
 Yeah.

@@ -701,7 +701,7 @@ Moving along,
 Except at a much smaller scale, then you can actually move things up and down this elevator. So this guy foresees that you're going to be able to move these treads up this this 25,000 mile long ribbon, and actually take weights of about 13 tons into space over a period of a week.
 
 [01:12:11] Art Bell:  
-Holy mackerel! So in other words, right now to get into space, we've got to get in a giant rocket and get ourselves going. What about 18,000 miles an hour, something like that, to get away from the pull of of gravity, and then coming back to Earth, we've got to risk these terrible heats with the reentry speed hitting the atmosphere, boom, like a rock. And you're telling me that we could just do it nice and slow and easy and go up until we got there.
+Holy mackerel! So in other words, right now to get into space, we've got to get in a giant rocket and get ourselves going. What about 18,000 miles an hour, something like that, to get away from the pull of gravity, and then coming back to Earth, we've got to risk these terrible heats with the reentry speed hitting the atmosphere, boom, like a rock. And you're telling me that we could just do it nice and slow and easy and go up until we got there.
 
 [01:12:41] Douglas Mulhall:  
 Yeah, and be real heavy. And you know the genius of what he's proposing is interesting, and this has just happened over the last 12 months. What he's proposing is to drop the cable down instead of build it up, and it being so light.
@@ -752,7 +752,7 @@ Yeah, and also, you know, there might be nanotechnology-based defense systems th
 But there's nanomedicine. I'm trying to really stay on the lighter side of this. There is a very dark side to nanotechnology, and we'll get to it. But there's nanomedicine, and basically it is possible, isn't it, Douglas, to make little machines that would go, you know, kind of like one of the old movies where they shrunk down the submarine and injected it into somebody. You could shrink down a machine and literally inject it into somebody, and it would go to work in their body in var in various ways, right?
 
 [01:17:06] Douglas Mulhall:  
-Yes, and in fact, this is already being done. There are little things called gold nanotubes that are being coated with antibodies, an antibody allows you to identify a specific contaminant or pathogen in the body. So these things can go and actually mark, or for diagnosis purposes, a particular pathogen in the body. And the key thing is very fast and very cheap. So this type of of medical diagnostic already exists today, and these nanoscale particles are being used, for example, for blood testing to get very rapid blood test results.
+Yes, and in fact, this is already being done. There are little things called gold nanotubes that are being coated with antibodies, an antibody allows you to identify a specific contaminant or pathogen in the body. So these things can go and actually mark, or for diagnosis purposes, a particular pathogen in the body. And the key thing is very fast and very cheap. So this type of medical diagnostic already exists today, and these nanoscale particles are being used, for example, for blood testing to get very rapid blood test results.
 
 [01:17:56] Art Bell:  
 So well, Douglas, one of the things that medical science has had almost no luck with very little luck are viruses. Viruses are really incredible things. I mean, they just you know mutate at an incredible rate. The AIDS virus, the AIDS is one of those rather, and it just mutates very quickly. Even the common cold virus and the flu virus mutates very quickly. It's very hard to get hold of viruses, but nanotechnology would would be an equal opportunity killer, wouldn't it? I mean, you could set it, you could send it in after a virus, couldn't you?
@@ -800,7 +800,7 @@ Well, it was very comforting because, and they almost found out by accident. Wha
 Yeah.
 
 [01:23:02] Douglas Mulhall:  
-Anyways, they they they poured EDTA on it, and it started acting really weird. And then they started hitting it up with a whole bunch of of drugs, and the drug that seemed to work really well on it was tetracycline. So why did this happen? You know why they they couldn't understand why they had they poured this combination of chemicals on it and
+Anyways, they they they poured EDTA on it, and it started acting really weird. And then they started hitting it up with a whole bunch of drugs, and the drug that seemed to work really well on it was tetracycline. So why did this happen? You know why they they couldn't understand why they had they poured this combination of chemicals on it and
 
 [01:23:23] Art Bell:  
 Tetracycline's an antibiotic.
@@ -1094,7 +1094,7 @@ Because it's the software that makes all of that happen.
 Absolutely, the software, the writers of software in the world are going to be the new kings.
 
 [01:43:28] Douglas Mulhall:  
-Absolutely, and that's why the whole issue that you're you're hearing about with the software monopolies I won't mention any corporate names but everybody knows who they are are so important because the issue of intellectual property and free access to intellectual property in order to be able to develop this stuff and in order for consumers to have affordable access to it is going to become one of the biggest single issues because it's no longer going to become an issue of of the freedom to make money it's going to become a human right to be able to have access.
+Absolutely, and that's why the whole issue that you're you're hearing about with the software monopolies I won't mention any corporate names but everybody knows who they are are so important because the issue of intellectual property and free access to intellectual property in order to be able to develop this stuff and in order for consumers to have affordable access to it is going to become one of the biggest single issues because it's no longer going to become an issue of the freedom to make money it's going to become a human right to be able to have access.
 
 [01:44:04] Art Bell:  
 And so, Douglas, what then is your position on that intellectual property issue when it when when it becomes so important that it's a a virtually a question of mankind's comfort or not, or existence or not, or whatever. When it gets to be that important, then what position do you take on the person that develops all of this and/or company?
@@ -1649,7 +1649,7 @@ I just wanted to know if the diamonds could be made into fibers and then used to
 Aha!
 
 [02:34:36] Douglas Mulhall:  
-Ah, very good question. Actually, diamondoid structures have also been hypothesized for the for the space elevator. So there has been a lot of thinking going into that. The the and the advantage of of nanostructured diamondoid structures in theory is that they're a lot more flexible and a lot less brittle. So there there is a lot of investigation going into precisely what you're talking about. But I don't know that there are any practical applications because these fibers that you're talking about have still have yet to be developed.
+Ah, very good question. Actually, diamondoid structures have also been hypothesized for the for the space elevator. So there has been a lot of thinking going into that. The the and the advantage of nanostructured diamondoid structures in theory is that they're a lot more flexible and a lot less brittle. So there there is a lot of investigation going into precisely what you're talking about. But I don't know that there are any practical applications because these fibers that you're talking about have still have yet to be developed.
 
 [02:35:08] Art Bell:  
 Count the implications of what you've said tonight. I mean, you might as well have come on and said, "Well, I really do know how to turn lead into gold." You might as well have said that. It's pretty close.

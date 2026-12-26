@@ -1014,7 +1014,7 @@ Well, I actually remember the other question. You want to know what they looked 
 Yeah, that's- oh, that's right, that's right.
 
 [01:15:20] Kevin Randle:  
-But, but what, what was the, the time travel aspect? The time travel aspect, I think, is one that is, is fascinating, but it leads to all kinds of, of additional problems, and I think that it's probably unlikely that that's what, what we're dealing with here is, are time traveling. It's just, it's just one of the possibilities, and I think there's a very remote, very remote possibility that's, that's what we're dealing with here. What else would you like to know?
+But, but what, what was the, the time travel aspect? The time travel aspect, I think, is one that is, is fascinating, but it leads to all kinds of additional problems, and I think that it's probably unlikely that that's what, what we're dealing with here is, are time traveling. It's just, it's just one of the possibilities, and I think there's a very remote, very remote possibility that's, that's what we're dealing with here. What else would you like to know?
 
 [01:15:48] Art Bell:  
 Where you think they would be from?
@@ -1065,7 +1065,7 @@ Excellent, Steve.
 I'm wanted to ask him how about the intimidation that seems to go hand in hand with these type of sightings with Roswell, and what, what was the level of government intimidation, and also where- what level of administration, what level have, have people such as yourself advanced the cause, the cause to get this administration to open up the books or Freedom of Information Act.
 
 [01:19:36] Kevin Randle:  
-All right. Well, what we've done, it was Freedom of Information Act. I just counted up the number of, of ones I filed myself just yesterday because I was filing a couple more. Freedom of Information gets you to a point, and then the, the government, if they don't want to answer, they say, "Well, we have no documents." If you feel that this answer is not right, you can appeal. Or, "We can either confirm or deny the existence of these documents," and you have to appeal, and you end up in a court. So they, they can, they can pretty well shut you down if they don't want to talk to you about that.
+All right. Well, what we've done, it was Freedom of Information Act. I just counted up the number of ones I filed myself just yesterday because I was filing a couple more. Freedom of Information gets you to a point, and then the, the government, if they don't want to answer, they say, "Well, we have no documents." If you feel that this answer is not right, you can appeal. Or, "We can either confirm or deny the existence of these documents," and you have to appeal, and you end up in a court. So they, they can, they can pretty well shut you down if they don't want to talk to you about that.
 
  The, the intimidation, clearly, many of the civilians who had some knowledge of it were threatened by the government. If they talked about it, they would be killed. If Frankie Rowe, for example, was alone on that. She was 12 years old when this took place. The government came, the military people came to her house, told her that if she ever talked about it, she'd be taken out in the desert. Now you can say, well, she was 12 years old, she misunderstood what was being said to her, she overreacted to it. But she's not alone. There was Glenn Dennis, who was 22 years old. There's the sheriff's family who remembered these events.
 

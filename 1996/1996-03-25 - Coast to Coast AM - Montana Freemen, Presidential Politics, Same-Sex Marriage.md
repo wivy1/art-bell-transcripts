@@ -832,7 +832,7 @@ Well, as far as I can see, if you're if you're saying that homosexuality is okay
 I profess to be a Christian. I also profess that marriage is not solely a religious ceremony in this country. It is a legal thing, and the fact is that you can get as he said before, you can get married in a courthouse without any legal, without any religious ramifications. You know what I'm saying? I
 
 [01:21:08] Caller 16 (John):  
-Understand that point. I'll go back there because that's your stronger the two. But I'm kind of curious. How do you reconcile the fact of of an abomination as far as I'm going back there? How do you, as a
+Understand that point. I'll go back there because that's your stronger the two. But I'm kind of curious. How do you reconcile the fact of an abomination as far as I'm going back there? How do you, as a
 
 [01:21:19] Caller 15 (Ryan):  
 Christian? I don't. I don't believe that the Bible ever spoke of homosexuality persistently as an abomination.

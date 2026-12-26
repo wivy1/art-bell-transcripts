@@ -563,7 +563,7 @@ Oh yes, I think so. I actually, actually, I'm convinced of it. When I started pr
 Sure.
 
 [00:47:39] Ronald Klatz:  
-This was about 25 years ago, and it was not uncommon 25 years ago to find the intensive care units filled with people who were in their 50s and 60s. In fact, even a few 40 year olds with heart disease, stroke, cancers, lung diseases were quite prominent. I lived in the East Coast, and there was there was still coal miners' lung and coal miner inhalation problems. You know, at that time, today, if you go into most intensive care units, it's rare to find people in there who are under the age of of sixty. Most of the intensive care unit occupants are in their seventies and their eighties today. A few in their sixties, but not a lot. And so, what we're seeing is we're seeing this ratcheting upward of of the diseases of aging. And I think it's very important that we understand that because when the American Academy of Anti Aging Medicine began its message to the public, the message was that aging was not inevitable. That what we consider to be natural aging may in fact simply be a constellation of degenerative diseases that ultimately lead, or degenerative metabolic function that ultimately lead to disease and finally to death. And when we start talking that way, I mean, we raised the we raised the hairs on the back of a lot of our scientific colleagues' neck and took a lot of heat from the media.
+This was about 25 years ago, and it was not uncommon 25 years ago to find the intensive care units filled with people who were in their 50s and 60s. In fact, even a few 40 year olds with heart disease, stroke, cancers, lung diseases were quite prominent. I lived in the East Coast, and there was there was still coal miners' lung and coal miner inhalation problems. You know, at that time, today, if you go into most intensive care units, it's rare to find people in there who are under the age of sixty. Most of the intensive care unit occupants are in their seventies and their eighties today. A few in their sixties, but not a lot. And so, what we're seeing is we're seeing this ratcheting upward of the diseases of aging. And I think it's very important that we understand that because when the American Academy of Anti Aging Medicine began its message to the public, the message was that aging was not inevitable. That what we consider to be natural aging may in fact simply be a constellation of degenerative diseases that ultimately lead, or degenerative metabolic function that ultimately lead to disease and finally to death. And when we start talking that way, I mean, we raised the we raised the hairs on the back of a lot of our scientific colleagues' neck and took a lot of heat from the media.
 
 [00:49:08] Art Bell:  
 Okay, but this is where I have a hard time understanding this. I know that we have conquered many diseases. We probably have a cleaner environment in which to live, he says. In one way, in other words, we have vitamins. We do things that we didn't do way back then. Things that have extended our lives to the the point you just mentioned a moment ago, the average lifespan.
@@ -575,7 +575,7 @@ Right.
 But have we really opened the door? Really opened the door to anti-aging? You you told us where it is. We know where it is now. How far ahead is the door to the first big step? And by that I mean, I don't know, doubling the lifespan, for example, of a human being, or tripling it, or some gigantic step in the lifespan business here.
 
 [00:50:10] Ronald Klatz:  
-You know, we we need to have a historic view of of man, which which really none of us have because we're so much exposed to here and now, thanks to the media that surrounds us, which is good in some ways and perhaps not so good in others. Realize that if you subscribe to the fossil record, man in one form or another has walked this planet for 3.1, 3.2 million years.
+You know, we we need to have a historic view of man, which which really none of us have because we're so much exposed to here and now, thanks to the media that surrounds us, which is good in some ways and perhaps not so good in others. Realize that if you subscribe to the fossil record, man in one form or another has walked this planet for 3.1, 3.2 million years.
 
 [00:50:37] Art Bell:  
 Yes. Some of the audience said yes. Some said no. Just about 13,000 years. But okay. But anyway, I'll go. I'll go with you.
@@ -614,7 +614,7 @@ Tell us about telomeres.
 Well, telomeres are the end caps of DNA, and telomeres are exciting areas of research because they appear to be one of several clocks within the body that wind down as we get older and inhibit the cells from reproducing themselves. And what we're finding is is that these telomeres are immortalized in cancer cells, and that's why cancers don't stop growing; they just keep on going and going and going until they finally eat us alive.
 
 [00:53:54] Art Bell:  
-Yeah, they're actually the exception to the rule. They're out of control growth of of cells, right?
+Yeah, they're actually the exception to the rule. They're out of control growth of cells, right?
 
 [00:53:59] Ronald Klatz:  
 Exactly. Double, double, double again, double again, double again. They don't know when to quit. They don't know when to quit.
@@ -623,7 +623,7 @@ Exactly. Double, double, double again, double again, double again. They don't kn
 But our cells in an in an undiseased human being, they know when to quit. They're told when to quit.
 
 [00:54:12] Ronald Klatz:  
-Yeah, that's right. The but the cancer cells have lost the ability to control their their growth, and one of the controls that is lost. There are several control mechanisms, but one of them is that cancer cells produce telomerase, which is an enzyme that keeps these telomeres growing and growing and growing, so they don't stop the process of cellular growth. Now there are some other cells within the body that produce telomerase. Sperm cells are are some. Some other some other cells of the gut are immortalized. but most of our cells have a finite amount of of this telomere. That as it shortens and shortens and shortens, it stops the growth. It it stops the ability of cells to reproduce. However, as exciting as that is, and as interesting as that is, nobody has died yet because they ran out of telomeres.
+Yeah, that's right. The but the cancer cells have lost the ability to control their their growth, and one of the controls that is lost. There are several control mechanisms, but one of them is that cancer cells produce telomerase, which is an enzyme that keeps these telomeres growing and growing and growing, so they don't stop the process of cellular growth. Now there are some other cells within the body that produce telomerase. Sperm cells are are some. Some other some other cells of the gut are immortalized. but most of our cells have a finite amount of this telomere. That as it shortens and shortens and shortens, it stops the growth. It it stops the ability of cells to reproduce. However, as exciting as that is, and as interesting as that is, nobody has died yet because they ran out of telomeres.
 
 [00:55:07] Art Bell:  
 So it's a complex thing, no doubt. We're in the middle of unraveling the human genome. I think they're due to be done with it. I don't know in the next few years or
@@ -1108,7 +1108,7 @@ Let's let's let's look at this another way. You know, you know, aging and immort
 Well, no matter how long that would be, you live in a really idyllic world. If there was such a pill, doctor, I don't for one second think that it would cost practically nothing. They would absolutely figure out a way to have that pill. I'm sure it would very very expensive.
 
 [01:36:40] Ronald Klatz:  
-I I I agree with you as a matter of politics and and reality. But I'm just trying for the sake of this argument, let's not talk about immortality for a second. Let's talk about cancer. Who would tolerate? Who would tolerate having the knowledge that there was a company that had the cure for cancer, and they were not going to release it to everyone? They were only going to give it to their friends and to the guys in Washington and their buddies at the FDA. But the rest of us poor mortals would have to suffer because, you know, if we eliminate cancer, there might be a population explosion. There certainly would be a ding in the bank account of of the powers that you know live off the cancer industry.
+I I I agree with you as a matter of politics and and reality. But I'm just trying for the sake of this argument, let's not talk about immortality for a second. Let's talk about cancer. Who would tolerate? Who would tolerate having the knowledge that there was a company that had the cure for cancer, and they were not going to release it to everyone? They were only going to give it to their friends and to the guys in Washington and their buddies at the FDA. But the rest of us poor mortals would have to suffer because, you know, if we eliminate cancer, there might be a population explosion. There certainly would be a ding in the bank account of the powers that you know live off the cancer industry.
 
 [01:37:26] Art Bell:  
 At the very least, and that would be a what a multi. multi-billion-dollar hit.
@@ -1162,7 +1162,7 @@ Please.
 Right.
 
 [01:42:58] Ronald Klatz:  
-we'll send them a package of information. It's worth about twenty five dollars if they were to buy the material individually and it includes our magazines, it includes newsletters from the academy. We have a yearbook of of activities of the academy, lists doctors who are practicing this medicine, clinics that are are providing this medicine, and even a physician's desk reference in this package. You know, which lists all the different drugs and the nutrients and the therapies that are available that have anti aging effects. Right now, I only have enough packages for the first probably thousand callers. Okay, five hundred to a thousand. I know there's at least five hundred. I think there may be enough for a thousand callers. So you should give that number a call.
+we'll send them a package of information. It's worth about twenty five dollars if they were to buy the material individually and it includes our magazines, it includes newsletters from the academy. We have a yearbook of activities of the academy, lists doctors who are practicing this medicine, clinics that are are providing this medicine, and even a physician's desk reference in this package. You know, which lists all the different drugs and the nutrients and the therapies that are available that have anti aging effects. Right now, I only have enough packages for the first probably thousand callers. Okay, five hundred to a thousand. I know there's at least five hundred. I think there may be enough for a thousand callers. So you should give that number a call.
 
 [01:43:46] Art Bell:  
 You said it's worth twenty-five. What are you charging?
@@ -1420,7 +1420,7 @@ There you are.
 It very well may be. That's kind of scary, frankly. Why would somebody with that sort of technology name it something they know would inflame the group that we all know we're talking about here, the digital angel?
 
 [01:57:57] Ronald Klatz:  
-Well, maybe it's kind of like those government programs that are kind of like doublespeak. You know, like the government program for freedom of of the media that are in fact, you know, programs that remove your First Amendment rights.
+Well, maybe it's kind of like those government programs that are kind of like doublespeak. You know, like the government program for freedom of the media that are in fact, you know, programs that remove your First Amendment rights.
 
 [01:58:12] Vernon A. Howard:  
 Wasn't it Ronald Reagan who wanted to name a submarine the Corpus Christi?
@@ -1947,7 +1947,7 @@ Yes.
 Yes.
 
 [02:47:50] Vernon A. Howard:  
-One would have time to reflect. One would have time, in particular, I think, to reflect on the patterns of one's or the patterns of one's own life. And so I don't see in this an inherent threat to religiosity or spirituality. I do see a threat, piecemeal, as it were, vis-à-vis certain doctrines and cherished beliefs, particularly in the realm of of what we would commonly call metaphysics, you know, where you think you can properly draw a line between what is proper and right and natural, and what is improper and wrong and unnatural. And those are fierce distinctions in the minds of some people, and they tend to run in the face of of scientific procedure because they're not scientific concepts. And whenever religion and science get into conflict, except in the political way, it's religion that loses. I think the literal interpretation of religious doctrine is a misinterpretation of what religion really is all about. But I won't go into that.
+One would have time to reflect. One would have time, in particular, I think, to reflect on the patterns of one's or the patterns of one's own life. And so I don't see in this an inherent threat to religiosity or spirituality. I do see a threat, piecemeal, as it were, vis-à-vis certain doctrines and cherished beliefs, particularly in the realm of what we would commonly call metaphysics, you know, where you think you can properly draw a line between what is proper and right and natural, and what is improper and wrong and unnatural. And those are fierce distinctions in the minds of some people, and they tend to run in the face of scientific procedure because they're not scientific concepts. And whenever religion and science get into conflict, except in the political way, it's religion that loses. I think the literal interpretation of religious doctrine is a misinterpretation of what religion really is all about. But I won't go into that.
 
 [02:49:02] Art Bell:  
 All right. Well, let's come back to the wallet for a second. Here's a fact, straightforward, from Louise. Thank you, Louise. It just says, "Kids can't wait now till their parents kick the bucket to get their money." Curious. That's probably true, isn't it?

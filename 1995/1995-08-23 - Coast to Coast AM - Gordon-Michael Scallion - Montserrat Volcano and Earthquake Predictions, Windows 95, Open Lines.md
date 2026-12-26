@@ -695,7 +695,7 @@ I'm calling from Denver, Colorado, via KFAB, Omaha.
 Omaha, yes, sir.
 
 [01:19:15] Caller 13:  
-First of all, in my high school studies, we had basic biology, geology, and in geology. And if a person would have a basic knowledge of of how formations are formed, different cataclysmic fissures underneath the the ground, they would come up with the conclusion that the Earth is indeed going through a climactic and traumatic period right now.
+First of all, in my high school studies, we had basic biology, geology, and in geology. And if a person would have a basic knowledge of how formations are formed, different cataclysmic fissures underneath the the ground, they would come up with the conclusion that the Earth is indeed going through a climactic and traumatic period right now.
 
 [01:19:46] Art Bell:  
 I believe it is.
@@ -1011,7 +1011,7 @@ I'll say it right now because Louis Farrakhan represents a conservative black vi
 Well, I think you're I think you're you may be half right. Now I'm willing to suspend my opinion until I interview him. In other words, you're certainly right about his preaching blacks taking responsibility for themselves. You're right about that, but I'm not sure you're right that he doesn't blame whites. He's done some pretty big blaming of whites,
 
 [01:45:32] Caller 18:  
-But just but just to end up a black conservative that's that's conservative like you and conservative like you know the conservative wing of of whatever the Republican Party is is just a puppet that's that's because my brother's conservative and he's black. It's just a puppet that's serving the that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the in the field going really really slow, and then the the the house Negro, which I will use the N word, the house.
+But just but just to end up a black conservative that's that's conservative like you and conservative like you know the conservative wing of whatever the Republican Party is is just a puppet that's that's because my brother's conservative and he's black. It's just a puppet that's serving the that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the in the field going really really slow, and then the the the house Negro, which I will use the N word, the house.
 
 [01:46:14] Art Bell:  
 All right, look, we look, sir. Hold it. We're out of time. at the bottom of the hour. I want you to hold on. Okay. All right, stay where you are. We'll come back to you after the break. We have a couple of questions.

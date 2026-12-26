@@ -3105,7 +3105,7 @@ Right.
 A prophecy, and it's not exactly that way. From the Bible studies, I believe the Bible is 100%. Man's interpretation is up to a lot of question, and certainly, you know, I've had times where I've thought one way about prophecy that I would read, and then another way two years later as I learned more, and I think that's that's healthy growth. If anything, I encourage people to look for answers to the problems today in the good book because it is there, and you may have to actually work at it by studying languages or finding people who are getting translations, new translations of the old data in the modern idiom, because we've missed a lot by not re-translating, you know, since the King James days. And there's a lot of very heavy coding that went on into old prophets' writings, two and three thousand years ago, that deal even with Saddam Hussein and and the and the coming Gulf conflicts and the the Arab consortium that's forming and the the Islamic Jihad that's going to move up through Turkey and into Bosnia and the destruction of Rome. All this is there in the prophecies. And today, more than any time in the history of man, we can sit and see these things happening right under our nose.
 
 [03:15:23] Art Bell:  
-Let me stop you for a second, Stan. There are these incredible peace talks going on now, of of all places, at Wright-Patterson Air Force Base in near Dayton.
+Let me stop you for a second, Stan. There are these incredible peace talks going on now, of all places, at Wright-Patterson Air Force Base in near Dayton.
 
 [03:15:34] Stan Deyo:  
 I know, I know, I can't believe that.

@@ -74,7 +74,7 @@ Well, that's frequently true of BBC reporting. It's very thorough. so how many p
 Dr. Actor is now known to have infected. Somehow, they say, according to the government, it's a mystery. Still, it's no mystery if you read, you know, my material. You read Deadly Innocence, and they say six, and there's very like there's definitely six. There may be as many as a dozen.
 
 [00:07:40] Art Bell:  
-I can understand that you could do a study of Dr. Acker from the perspective of the modus operandi of of a serial killer and come to the conclusion that he had done this in a serial manner. How How did you determine that he had an attitude that he, in effect, had been killed by the government?
+I can understand that you could do a study of Dr. Acker from the perspective of the modus operandi of a serial killer and come to the conclusion that he had done this in a serial manner. How How did you determine that he had an attitude that he, in effect, had been killed by the government?
 
 [00:08:03] Leonard G. Horowitz:  
 That was what launched me into the emerging viruses, AIDS, and Ebola investigation. See, because Dr. Acker's motive was screaming loud and clear in the legal testimonies. In essence, he did what all organized serial killers love to do. You know how they play games with, you know, creating catch-22s for the authorities, like the mail bomber.
@@ -1855,7 +1855,7 @@ Right.
 Tortured by the spirits. What are you going to do with Everett?
 
 [02:07:45] Rodney:  
-Well, I don't want to leave it in the house. I've got kids, and I don't like fooling around with that that sort of thing in the first place. As far as being in the same house, I'd like to find a way to transport it and to get some pictures of of things like a cat going in there. Get some pictures of the thermometers,
+Well, I don't want to leave it in the house. I've got kids, and I don't like fooling around with that that sort of thing in the first place. As far as being in the same house, I'd like to find a way to transport it and to get some pictures of things like a cat going in there. Get some pictures of the thermometers,
 
 [02:08:04] Art Bell:  
 Yeah,

@@ -277,7 +277,7 @@ In, in the Terra Papers that I wrote actually back in college, almost 30 years a
 And that, I guess, is where I should stop and ask you, what was your father's name?
 
 [00:32:46] Robert Morning Sky:  
-My father's name? You know, my father died when I was young, and I did not know him. I was passed on and essentially adopted by another individual. That is one of the mysteries of of my life. I did not know his name. In fact, I can only guess at it.
+My father's name? You know, my father died when I was young, and I did not know him. I was passed on and essentially adopted by another individual. That is one of the mysteries of my life. I did not know his name. In fact, I can only guess at it.
 
 [00:33:07] Art Bell:  
 Then your adopted father, his name. I read in the beginning of the Terra Papers that an individual. I guess I'm going to have to resort to that. had an encounter with what he thought were star people.
@@ -586,7 +586,7 @@ Good evening, gentlemen.
 Hi. Speak up, good and loud for us. Get close to the phone and go ahead.
 
 [01:23:20] Caller 5 (Steve):  
-How's the line? Okay. Well, I said the fax. I think the fax pretty much contains a good sampling of of what I had to rebut to what Mr. Morning Sky had said.
+How's the line? Okay. Well, I said the fax. I think the fax pretty much contains a good sampling of what I had to rebut to what Mr. Morning Sky had said.
 
 [01:23:35] Art Bell:  
 Well, why don't you do it yourself?
@@ -774,7 +774,7 @@ Yes, you were speaking earlier about your step-grandfather, I believe, that had 
 Yeah, the rest of the story. Good good question.
 
 [01:36:52] Robert Morning Sky:  
-Thank you. Yes, I mean the the purpose of my spending this this year in going to the public and telling the story is that I think it's the timing is crucial. It is part of the the ending of the cycle. The the relationship was rather odd in that the star being in communicating, and it's a long story and how it occurred, but in communicating with my grandfather and the other five, essentially began to describe what I would call the warrior discipline, disciplines, the warrior ways of of beings in the stars, and what my grandfather and his friends discovered was that many of the Native American warrior ways, for example, the use of a vision quest, the use of something as simple as a feather, some of the techniques that were used in war were in fact born in the stars. And for my grandfather and the others, this was confirmation that all of the the ancient legends that we were born in the stars and that our ways came down to us from the stars, was confirmation to them.
+Thank you. Yes, I mean the the purpose of my spending this this year in going to the public and telling the story is that I think it's the timing is crucial. It is part of the the ending of the cycle. The the relationship was rather odd in that the star being in communicating, and it's a long story and how it occurred, but in communicating with my grandfather and the other five, essentially began to describe what I would call the warrior discipline, disciplines, the warrior ways of beings in the stars, and what my grandfather and his friends discovered was that many of the Native American warrior ways, for example, the use of a vision quest, the use of something as simple as a feather, some of the techniques that were used in war were in fact born in the stars. And for my grandfather and the others, this was confirmation that all of the the ancient legends that we were born in the stars and that our ways came down to us from the stars, was confirmation to them.
 
 Now, if you then turn around and look at this being who my grandfather and the others in in called the star elder out of respect for his wisdom, and certainly that he came from the stars, the Star Elder, the being, found himself in a primitive society. He found himself in a savage world. Now, if you were to land in the center of the deepest, darkest jungle, and suddenly these primitives walk up to you and using stones they begin to play this little game called Nintendo, certainly you're going to be astonished that where did you get this and how did you know? So there was surprise on both ends because a star being sees primitives practicing star ways, and primitives see a star being confirming that their ways, in fact, are born in the stars.
 

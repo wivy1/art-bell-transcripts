@@ -1034,7 +1034,7 @@ And why did you say wow?
 Because I thought I had seen the light, and it turned out to be just a reflection of a car headlight. But
 
 [01:09:51] Art Bell:  
-Ah, ah, well, that's good and honest. I this is this is such freaky stuff. I don't know. I, I, it makes me question the nature of, of death. It really, it really does. And I guess maybe it should make us all question the nature of death, huh?
+Ah, ah, well, that's good and honest. I this is this is such freaky stuff. I don't know. I, I, it makes me question the nature of death. It really, it really does. And I guess maybe it should make us all question the nature of death, huh?
 
 [01:10:11] Brendan Cook:  
 Well, I'm not sure how freaky it is. It definitely is fascinating, though.

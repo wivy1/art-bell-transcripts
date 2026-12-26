@@ -389,7 +389,7 @@ Very small.
 Yes, sir.
 
 [00:32:52] Larry Wilson:  
-And so we're constantly in this junkyard of of cosmic debris,
+And so we're constantly in this junkyard of cosmic debris,
 
 [00:33:03] Art Bell:  
 Right? But generally, it burns in the atmosphere.
@@ -479,7 +479,7 @@ Yes, yes. My the reason I couched my words is that there is a possibility that I
 Okay, that's that's good, Larry. How do you connect? What what science would you quote? To connect your belief with regard to blowing trumpets.
 
 [00:39:38] Larry Wilson:  
-Well, in 1988, when I came to these conclusions, the following year in 1989, I believe it was, I felt a certain amount of of vindication. I guess is the only word when Clark Chapman and David Morrison concluded and made quite a public announcement that asteroids not only had impacted the Earth in the past, but that we are due in the near future. And in science, you know, in scientific terms, near future can be anywhere from oh, 100 to 300 years. And when they, you know, when they publicly stated that it is conceivable that Earth is due on on the celestial clock a major impact within a 300-year timeline. I figured that. Well, this is wonderful, not in the sense of what we're portending, but that science and the Bible do find some harmony.
+Well, in 1988, when I came to these conclusions, the following year in 1989, I believe it was, I felt a certain amount of vindication. I guess is the only word when Clark Chapman and David Morrison concluded and made quite a public announcement that asteroids not only had impacted the Earth in the past, but that we are due in the near future. And in science, you know, in scientific terms, near future can be anywhere from oh, 100 to 300 years. And when they, you know, when they publicly stated that it is conceivable that Earth is due on on the celestial clock a major impact within a 300-year timeline. I figured that. Well, this is wonderful, not in the sense of what we're portending, but that science and the Bible do find some harmony.
 
 [00:40:48] Art Bell:  
 I see. 300 years is a lot longer, from my point of view as a mere mortal, than sometime before the year 2000.
@@ -922,13 +922,13 @@ Yes, that's right.
 All right. You don't know what you're in for.
 
 [01:04:12] Larry Wilson:  
-Well, we we the book is absolutely free. There's no obligation or any any hidden strings. We we just make it free as a as a way of of saying thanks for listening.
+Well, we we the book is absolutely free. There's no obligation or any any hidden strings. We we just make it free as a as a way of saying thanks for listening.
 
 [01:04:28] Art Bell:  
 Here's the fax. Dear Art. Personally, I believe the writing of the Bible is a warning. We can't let these doom criers-that's you-make us believe there is no hope. There is always hope. We have been getting warnings for a long time. Let's start doing something about it. Tony in Vancouver, Washington. When one listens to you and people like you speak, Larry, it seems there is an inevitability to what you are saying, and but then you sort of qualify it and say, "But maybe it won't happen."
 
 [01:05:05] Larry Wilson:  
-Well, Art, you've only heard one fifth of the story. The whole story is a rather exciting and glorious and all-encompassing story, and it's about a rescue, a dramatic rescue, and the establishment of of a world that will be perfect. It's bad news and good news in that order, if you will.
+Well, Art, you've only heard one fifth of the story. The whole story is a rather exciting and glorious and all-encompassing story, and it's about a rescue, a dramatic rescue, and the establishment of a world that will be perfect. It's bad news and good news in that order, if you will.
 
 [01:05:38] Art Bell:  
 Yeah, well, yeah, that's the problem in that order, and the close-in prediction that you're making about you know a big piece of rock slamming into Earth, the ocean, then the landmass, and a quarter of the the Earth's people dying.
@@ -1729,7 +1729,7 @@ Yeah, if if there really was a God, I seem to think that it well there is. It's 
 Yeah, let me try a little reverse thing with you. Maybe this will help answer it. And anybody else who wants to try this is welcome to too. If you were God, and you looked down on what was going on all around us today, What would you do?
 
 [02:23:38] Caller 17 (Rittmeister Gerhard):  
-I would say there's too many people. I would say that what's going on is kind of like what these scientists, in years gone by, have seen when there was too many rats in the cage. You know, it's just all this goofy stuff starts happening. You know, I would say that if there if there really is a god, it would be more along the lines of what the the Native Americans in the Southwest felt. It most certainly would not be the god of of a band of desert wandering, flea bitten, camel jockey mass murderers that we now call the ancient Hebrews, which through a series of bizarre historical accidents,
+I would say there's too many people. I would say that what's going on is kind of like what these scientists, in years gone by, have seen when there was too many rats in the cage. You know, it's just all this goofy stuff starts happening. You know, I would say that if there if there really is a god, it would be more along the lines of what the the Native Americans in the Southwest felt. It most certainly would not be the god of a band of desert wandering, flea bitten, camel jockey mass murderers that we now call the ancient Hebrews, which through a series of bizarre historical accidents,
 
 [02:24:22] Art Bell:  
 Aren't you being a little rough on them?
@@ -2269,7 +2269,7 @@ All right, now if you're going to get welfare, you have to turn in your TV. Okay
 Yeah.
 
 [03:07:03] Caller 26:  
-And we'll get them to get. All they have to do is get the leader of of the gang.
+And we'll get them to get. All they have to do is get the leader of the gang.
 
 [03:07:09] Art Bell:  
 Huh.

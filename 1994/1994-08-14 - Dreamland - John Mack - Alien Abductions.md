@@ -101,7 +101,7 @@ In other words, the UFO may be observed in the community by, when the abductee h
 Together.
 
 [00:17:52] John Mack:  
-Together, if you're going to account for this, just to single out some sort of psychological aspect of the person misses much of the phenomenon. So, and my critics tend to do that. In other words, they say, "Well, I'm just sort of gullible about believing these people." Well, it's not a matter of believing them. It's a matter of, of the fact that the, the most, the most economical explanation of, of what the person is reporting is that they're telling the truth. And even if the truth isn't supposed to be, the fact that something can't exist doesn't keep it from happening.
+Together, if you're going to account for this, just to single out some sort of psychological aspect of the person misses much of the phenomenon. So, and my critics tend to do that. In other words, they say, "Well, I'm just sort of gullible about believing these people." Well, it's not a matter of believing them. It's a matter of the fact that the, the most, the most economical explanation of what the person is reporting is that they're telling the truth. And even if the truth isn't supposed to be, the fact that something can't exist doesn't keep it from happening.
 
 [00:18:32] Art Bell:  
 Indeed. Speaking of that, and keeping it from happening, I would think that one thing they would desperately want is to prevent it from occurring again, if it scared them or they found it disagreeable, which I assume most do. Is there a way? Is there any way at all to prevent it?
@@ -111,7 +111,7 @@ Well, Ann Druffel and Doctor Hazel Brandman and North Carolina people have tried
 
 And also, you know, one of the most curious things about this - and here again, this is a controversial area within the UFO abduction researchers or, you know, investigators, so we say, themselves - is that the phenomenon, in my experience, changes over time. In other words, that the, as the person goes deep into their experience and acknowledges the reality of it and demands, as in some cases, a more reciprocal, more equal relationship with the alien beings, the experience changes. It becomes more reciprocal. There is an exchange of information.
 
-People are often work alongside the aliens. They feel they're part of some evolutionary process in which this life is being planned for a future after human beings have destroyed the Earth as, as a living system. In other words, this is part. They feel they're part of some larger cosmic evolutionary process, and they themselves undergo some kind of, of spiritual change, and they may participate in this hybrid program much more willingly, and it becomes less of a traumatic kind of experience, hard as that may be to believe.
+People are often work alongside the aliens. They feel they're part of some evolutionary process in which this life is being planned for a future after human beings have destroyed the Earth as, as a living system. In other words, this is part. They feel they're part of some larger cosmic evolutionary process, and they themselves undergo some kind of spiritual change, and they may participate in this hybrid program much more willingly, and it becomes less of a traumatic kind of experience, hard as that may be to believe.
 
 [00:20:12] Art Bell:  
 Kind of like learning to love the bomb.
@@ -171,7 +171,7 @@ And there may be cases where, you know, I, I did hear of one case where a airpla
 No, I don't.
 
 [00:24:19] John Mack:  
-Recollection of, of people that, that studied it, but I don't think it's, it's not well corroborated, and I, I don't really believe that there are, there is any evidence that, that those are abduction cases.
+Recollection of people that, that studied it, but I don't think it's, it's not well corroborated, and I, I don't really believe that there are, there is any evidence that, that those are abduction cases.
 
 [00:24:33] Art Bell:  
 One last, last question, then we'll go to phones. If you were faced with an abduction yourself, Doctor Mack, with all you know about abductions, would you submit to it given choice, or would you run like hell?

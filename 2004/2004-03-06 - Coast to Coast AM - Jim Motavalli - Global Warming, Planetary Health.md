@@ -903,7 +903,7 @@ Well, I I would have to say I don't know what the carrying capacity of the earth
 Yes. Yes.
 
 [01:18:58] Jim Motavalli:  
-Are we really capable of of sustaining ten billion people? And what quality of life will they have?
+Are we really capable of sustaining ten billion people? And what quality of life will they have?
 
 [01:19:05] Art Bell:  
 I I don't know. It's all a very good question. In the United States, we don't have enforced population control. In China, they do.
@@ -1298,7 +1298,7 @@ Oh well,
 And even that is only a very little thing. It's a little thing. It's a start.
 
 [01:47:14] Art Bell:  
-Well, we we didn't do that. We walked away from Kyoto, and moreover, we're continuing in our in our same ways. Now, that's just the way it is, and it's that way because basically of of politics. Listen, stay where you are. We're at the break point. When we come back, that's where we'll pick up. And no, we're ant- not anti-Bush. I kind of like President Bush, but. But we've got to get underway and get moving on certain things, or else.
+Well, we we didn't do that. We walked away from Kyoto, and moreover, we're continuing in our in our same ways. Now, that's just the way it is, and it's that way because basically of politics. Listen, stay where you are. We're at the break point. When we come back, that's where we'll pick up. And no, we're ant- not anti-Bush. I kind of like President Bush, but. But we've got to get underway and get moving on certain things, or else.
 
 [01:47:59] Fleetwood Mac (recording):  
 Break

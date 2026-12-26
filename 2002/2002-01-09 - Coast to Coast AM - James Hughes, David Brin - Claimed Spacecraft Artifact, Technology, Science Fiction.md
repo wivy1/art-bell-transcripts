@@ -226,7 +226,7 @@ Yeah.
 Oh, yeah. Today is a much more common.
 
 [00:16:50] Art Bell:  
-Huh. All right. What about any any measurements of of radiation of any sort from the?
+Huh. All right. What about any any measurements of radiation of any sort from the?
 
 [00:16:57] James Hughes:  
 I I measured radiation and I got nothing. But there's also one thing I should tell you is that we also had it analyzed by EMSL in Collingswood, New Jersey, and EMSL said it was pure antimony.
@@ -610,7 +610,7 @@ And I thought, I mean, this is the country of freedom of speech and and all that
 Sure is.
 
 [00:30:29] James Hughes:  
-Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this this big response, you know, but I just I put that in there because I thought, well, for for one thing, with with the price tag which I placed on it, I I would be able to get involved in airport security, and different types of security, you know, the detection of, of explosives of various types, and
+Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this this big response, you know, but I just I put that in there because I thought, well, for for one thing, with with the price tag which I placed on it, I I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
 
 [00:31:08] Art Bell:  
 So that's what you would do with the money.
@@ -1470,7 +1470,7 @@ Well, it pretty much has to be. For one thing, take a look at time. There is abo
 But how do you know we are considered an idyllic atmosphere by somebody who may live on a planet that has life based on an entirely different, you know, not not like ours at all?
 
 [01:29:51] David Brin:  
-Well, actually, the oxygen atmosphere, the the chlorophyll way of of building up sugars, the
+Well, actually, the oxygen atmosphere, the the chlorophyll way of building up sugars, the
 
 [01:30:00] Art Bell:  
 We think of it as the best, of course.
@@ -2270,7 +2270,7 @@ Well, actually, it is. It's a fascinating notion that's been a lot in the litera
 I've interviewed many of those people
 
 [02:24:03] David Brin:  
-Until some. I know several of them, until some future time when the exact location of every synapse and every neuron in the brain could be and every chemical in the brain could be mapped, and then the personality could be recreated in a computer, and then maybe in a real person. Science fiction has covered a number of these things, and I can recommend on my website. I'll try to post the names of a number of of science fiction stories by very prominent and excellent writers who have done their homework that deal with many of the parameters and many of the interesting thought experiments that have been done on human immortality. I've noticed something very interesting, though. Often when I'm at a at a supermarket or something like that, somebody will say the cashier will say, "That'll be $30.92." And I've I started doing a little survey by saying, "May you live until that year." Somebody says, "$39.40." "May you live until that year." And I find an interesting difference between men and women.
+Until some. I know several of them, until some future time when the exact location of every synapse and every neuron in the brain could be and every chemical in the brain could be mapped, and then the personality could be recreated in a computer, and then maybe in a real person. Science fiction has covered a number of these things, and I can recommend on my website. I'll try to post the names of a number of science fiction stories by very prominent and excellent writers who have done their homework that deal with many of the parameters and many of the interesting thought experiments that have been done on human immortality. I've noticed something very interesting, though. Often when I'm at a at a supermarket or something like that, somebody will say the cashier will say, "That'll be $30.92." And I've I started doing a little survey by saying, "May you live until that year." Somebody says, "$39.40." "May you live until that year." And I find an interesting difference between men and women.
 
 [02:25:10] Art Bell:  
 Oh.

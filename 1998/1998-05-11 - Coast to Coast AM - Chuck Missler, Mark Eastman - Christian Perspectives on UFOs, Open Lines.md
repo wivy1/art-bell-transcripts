@@ -2026,7 +2026,7 @@ Yes, there's apparently.
 I want to remember that.
 
 [02:42:01] Chuck Missler:  
-The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He he he wrote a love letter to us that was written in blood on a wooden cross 2,000 years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical the biblical perspective, we're the
+The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He he he wrote a love letter to us that was written in blood on a wooden cross 2,000 years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical the biblical perspective, we're the
 
 [02:42:38] Art Bell:  
 it is a predicament that he provided.

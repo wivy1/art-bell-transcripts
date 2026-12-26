@@ -599,7 +599,7 @@ Yes.
 And you base that on what the expense to get it there, or the danger?
 
 [00:54:27] Roy Spencer:  
-The danger. Maybe they can get around the danger, but they can't get around the expense. You know, maybe someday they'll put up some test thing. You know, that only covers you know a few hundred square yards or something like that of collector area. I mean, face it, you need to have huge areas covered to get any amount of of energy, you know the the amount of sunlight falling on a square foot of area, even out in outer space, isn't that big. You know you got to have huge areas of collectors to make a dent in our energy needs. I just attended an annual briefing by ExxonMobil, and this is done by all of the petroleum companies, where they predict where they think energy use is going to go in the next 25 years, what countries are going to be growing in their needs, and where that energy is going to come from. And basically, petroleum, coal is are the two major things. The renewables are going to be increasing rapidly. You know, like solar and wind.
+The danger. Maybe they can get around the danger, but they can't get around the expense. You know, maybe someday they'll put up some test thing. You know, that only covers you know a few hundred square yards or something like that of collector area. I mean, face it, you need to have huge areas covered to get any amount of energy, you know the the amount of sunlight falling on a square foot of area, even out in outer space, isn't that big. You know you got to have huge areas of collectors to make a dent in our energy needs. I just attended an annual briefing by ExxonMobil, and this is done by all of the petroleum companies, where they predict where they think energy use is going to go in the next 25 years, what countries are going to be growing in their needs, and where that energy is going to come from. And basically, petroleum, coal is are the two major things. The renewables are going to be increasing rapidly. You know, like solar and wind.
 
 [00:55:31] Art Bell:  
 Yes,
@@ -2193,7 +2193,7 @@ Yeah. Well, anyway, I just I just a lot of people, you know, calling in with the
 I mean, do you really believe that it's unchristian? You know, to eat meat?
 
 [02:22:45] Caller 23:  
-Well, that's just starters. That's that's going to another thing is like a you could say like like to be to gay rights, like gays don't have the right to be married. Well, what's what's the marriage definition of of Christianity? What there wasn't marriage before that? Like, there's many different like there's many different things that come with it. That was
+Well, that's just starters. That's that's going to another thing is like a you could say like like to be to gay rights, like gays don't have the right to be married. Well, what's what's the marriage definition of Christianity? What there wasn't marriage before that? Like, there's many different like there's many different things that come with it. That was
 
 [02:23:02] Art Bell:  
 I mean, we're a Christian nation. Period. We are. Yeah, and you can see the influence all over the place. And if you travel outside the U.S., you can really see it.

@@ -110,7 +110,7 @@ Oh, really?
 Oh, yes.
 
 [00:11:58] Joyce Riley:  
-Okay. Well, then you understand the degree of treatment, or the understand the degree of of training that goes into what we do.
+Okay. Well, then you understand the degree of treatment, or the understand the degree of training that goes into what we do.
 
 [00:12:04] Art Bell:  
 Of course.

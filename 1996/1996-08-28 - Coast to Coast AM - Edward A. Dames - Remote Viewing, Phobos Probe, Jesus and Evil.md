@@ -1007,7 +1007,7 @@ And and that area subsumed under that are studies on the soul. For our company, 
 Major, are there some things that even with remote viewing capability, this may be an example of one of those things that simply will not be known.
 
 [01:28:31] Edward A. Dames:  
-I think that that there probably are. We've run into some some pretty difficult problems. Ideas of of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper paradigms in place to these things. May be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are understand.
+I think that that there probably are. We've run into some some pretty difficult problems. Ideas of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper paradigms in place to these things. May be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are understand.
 
 [01:29:10] Art Bell:  
 All right. Do remote viewers have more difficulty, or is there a degree of difficulty greater or lesser in viewing the present, the future, or the past?
@@ -1211,7 +1211,7 @@ It's really out there. I mean, some of that stuff I have trouble believing mysel
 Sounds like cosmic communism.
 
 [01:45:59] Caller 13 (Ron):  
-Yeah, but it's interesting to note that the on this website, the the Zeta Reticulans have also critiqued Courtney Brown's book and have also said that the data contained therein is a mix and match of of hodgepodge truth and and or mistruth, being to the fact that there are again allegedly good Grays and bad Grays, and both of these entities have attempted to report information to Courtney and have subsequently not gotten their meaning across.
+Yeah, but it's interesting to note that the on this website, the the Zeta Reticulans have also critiqued Courtney Brown's book and have also said that the data contained therein is a mix and match of hodgepodge truth and and or mistruth, being to the fact that there are again allegedly good Grays and bad Grays, and both of these entities have attempted to report information to Courtney and have subsequently not gotten their meaning across.
 
 [01:46:32] Art Bell:  
 All right. Well, let's ask about that. Are there there are ETs? You already said that. Are there, from our perspective, good ones and bad ones?
@@ -1283,7 +1283,7 @@ Indeed, it does. We we spend a lot of time doing that, both in the classroom and
 Really. So you can actually look at somebody internally and and determine where there is a problem. Are you led there automatically, or does it require on the part of the student or the viewer almost a medical knowledge?
 
 [01:53:09] Edward A. Dames:  
-No, it is. It's fairly easy you learn the remote viewing protocols. However, if there is a problem that either biochemically or microbiologically complex, then a physician or someone who has that thesaurus, which armed with that lexicon, really needs to to do the work. However, having said that, as trained remote viewers, we're also we're really trained observers, technical observers. Sure. So, if I not being a virologist, for instance, I could be I could be guided the same way that an unskilled pilot could be guided from the ground into solving a problem just by virtue of of looking at specific things that a technical expert would ask me to look at. They could ask a series of questions, and I could go back into the problem. In this case, being a human body, and answer a question about a molecular action site, whether or not a particular enzyme is is doing something, or or what a particular liquid that someone is supposed to drink tastes like. Those kinds of things.
+No, it is. It's fairly easy you learn the remote viewing protocols. However, if there is a problem that either biochemically or microbiologically complex, then a physician or someone who has that thesaurus, which armed with that lexicon, really needs to to do the work. However, having said that, as trained remote viewers, we're also we're really trained observers, technical observers. Sure. So, if I not being a virologist, for instance, I could be I could be guided the same way that an unskilled pilot could be guided from the ground into solving a problem just by virtue of looking at specific things that a technical expert would ask me to look at. They could ask a series of questions, and I could go back into the problem. In this case, being a human body, and answer a question about a molecular action site, whether or not a particular enzyme is is doing something, or or what a particular liquid that someone is supposed to drink tastes like. Those kinds of things.
 
 [01:54:23] Art Bell:  
 I take it the AMA has not embraced this method just yet.

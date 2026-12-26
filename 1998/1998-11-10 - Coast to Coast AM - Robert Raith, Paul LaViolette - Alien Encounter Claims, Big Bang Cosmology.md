@@ -1413,7 +1413,7 @@ the sounds of… Back to Dr. LaViolette. Doctor, I present on this program all k
 well, that figures.
 
 [02:34:11] Art Bell:  
-And also the Skeptical Inquirer, and so I've sent them back a message accepting accepting the award. Actually, wearing it as a badge of honor from these folks, but I, I mean, it's pretty typical of of of anything that's outside somebody's carefully constructed paradigm, protected nourished with grant dollars and so forth and so on, and is that what's wrong with science in the world today?
+And also the Skeptical Inquirer, and so I've sent them back a message accepting accepting the award. Actually, wearing it as a badge of honor from these folks, but I, I mean, it's pretty typical of anything that's outside somebody's carefully constructed paradigm, protected nourished with grant dollars and so forth and so on, and is that what's wrong with science in the world today?
 
 [02:34:45] Paul LaViolette:  
 Yeah, well, there's various kinds of people. There's people that are imaginative and think up new theories, and then there's other people that are sort of trying to preserve the status quo and sort of just make little itsy bitsy advances. And it's the latter that seems to be in control of the media, like the scientific journals. Part of the problem is with refereed journals. You send your paper in, and then it's usually sent to these people who are the chief honchos of the established views, and

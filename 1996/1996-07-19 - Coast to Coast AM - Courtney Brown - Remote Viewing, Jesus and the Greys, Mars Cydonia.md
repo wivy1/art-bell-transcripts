@@ -97,7 +97,7 @@ It goes back to the beginning of existence. You see, remote viewing is innate in
 You looked at it?
 
 [00:15:22] Courtney Brown:  
-Oh yeah, because it's a very important. We found out that it was a very important thing because, in fact, see the remote viewing done by the early, early seers. They didn't call it remote viewing, of course, but they just had these people who were naturally inclined. They perceived something, but they put it within their own framework of understanding. And these ancient seers perceived in their own trance-like states, that there was a somehow a couple involved in the early days of humanity. That somehow there was a dispute. There was a war of some type. That there was some type of of a betrayal, and that somehow Adam and Eve were somehow involved in the beginning, the genesis of human life, as as the early remote viewers or the early seers knew it. And so, when we actually did the remote viewing for this, we found that in fact the ancient prophets were pretty good. They got most of it right. What they didn't get is things that they could never understand within their culture, within their time. What they didn't get was that the couple Adam and Eve were project managers of a genetic and cultural uplift project. They were ETs. They came here with ships.
+Oh yeah, because it's a very important. We found out that it was a very important thing because, in fact, see the remote viewing done by the early, early seers. They didn't call it remote viewing, of course, but they just had these people who were naturally inclined. They perceived something, but they put it within their own framework of understanding. And these ancient seers perceived in their own trance-like states, that there was a somehow a couple involved in the early days of humanity. That somehow there was a dispute. There was a war of some type. That there was some type of a betrayal, and that somehow Adam and Eve were somehow involved in the beginning, the genesis of human life, as as the early remote viewers or the early seers knew it. And so, when we actually did the remote viewing for this, we found that in fact the ancient prophets were pretty good. They got most of it right. What they didn't get is things that they could never understand within their culture, within their time. What they didn't get was that the couple Adam and Eve were project managers of a genetic and cultural uplift project. They were ETs. They came here with ships.
 
 [00:16:40] Art Bell:  
 Holy mackerel!
@@ -555,7 +555,7 @@ Well, I have a respect for our president as well, so I don't do things like that
 Maybe not all your students will.
 
 [01:24:03] Courtney Brown:  
-Well, actually, to be quite honest, we we do teach them how to enter the minds of of people and training. That's part of the training process. It's called a deep mind probe. And I just had a student the other day.
+Well, actually, to be quite honest, we we do teach them how to enter the minds of people and training. That's part of the training process. It's called a deep mind probe. And I just had a student the other day.
 
 [01:24:15] Art Bell:  
 No Fourth Amendment problems here, eh?
@@ -612,7 +612,7 @@ Our
 Physical side of life, and they have no secrets.
 
 [01:32:59] Art Bell:  
-Yes. Are you sure they are? Well, there are no in your world there are no secrets. Any there are no longer any secrets. That's a frightening prospect. Are you sure they are ETs? I know many have seen beings of light, different beings. How can you be sure these are really extraterrestrials in in the very purest form of of the meaning? They are living on or have been on other planets in other systems. Good
+Yes. Are you sure they are? Well, there are no in your world there are no secrets. Any there are no longer any secrets. That's a frightening prospect. Are you sure they are ETs? I know many have seen beings of light, different beings. How can you be sure these are really extraterrestrials in in the very purest form of the meaning? They are living on or have been on other planets in other systems. Good
 
 [01:33:29] Courtney Brown:  
 Question. Mark, there's no ambiguity about this. With the exact same procedures that are used to put men and women's lives at stake on the battlefield, and the military had a minimum 85% accuracy, 85% of the time. That was better, by the way, than some of their normal spy stuff. Because you know, when you get physical spies out there, a lot of the physical spies are given disinformation. Not everything you get is correct.
@@ -1371,7 +1371,7 @@ I'm certain. Now look, first of all, I'm not a gambler. The only time I've ever 
 Yeah, that's gambling.
 
 [02:42:29] Courtney Brown:  
-- and I put 187 pennies into a slot machine, and lost every one. Now listen: I don't gamble. I'm a very conservative person. I have a pristine reputation in non- linear chaos catastrophe theory type application and social scientific research. I don't need the problems of, of a book on ETs. The reality is, I don't do anything unless I'm certain. I'm certain enough to risk my entire professional career. If there are no Martians, I wouldn't be able to get an article, I wouldn't be able to get a letter published with Dear Abby --
+- and I put 187 pennies into a slot machine, and lost every one. Now listen: I don't gamble. I'm a very conservative person. I have a pristine reputation in non- linear chaos catastrophe theory type application and social scientific research. I don't need the problems of a book on ETs. The reality is, I don't do anything unless I'm certain. I'm certain enough to risk my entire professional career. If there are no Martians, I wouldn't be able to get an article, I wouldn't be able to get a letter published with Dear Abby --
 
 [02:43:06] Art Bell:  
 A point well made, and the last one this hour, looks like we'll go the whole way, stay right there, I'm

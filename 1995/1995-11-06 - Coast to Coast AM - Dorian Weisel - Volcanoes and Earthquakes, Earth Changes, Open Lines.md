@@ -950,7 +950,7 @@ Well, let's let's maybe refer back to your long-winded interview with him, which
 That's correct.
 
 [01:09:22] Dorian Weisel:  
-Okay, with that in mind, and passing that to scientists, dear friends of mine, seismologists, who at the first hearing of of your interview with Gordon said this guy's off the wall, but all of them came back within a week and said, you know, everything he says makes a lot of sense.
+Okay, with that in mind, and passing that to scientists, dear friends of mine, seismologists, who at the first hearing of your interview with Gordon said this guy's off the wall, but all of them came back within a week and said, you know, everything he says makes a lot of sense.
 
 [01:09:41] Art Bell:  
 Really?
@@ -1300,7 +1300,7 @@ Or or maybe we we might think of it in terms of the warmer waters going there. W
 It's true,
 
 [01:41:11] Dorian Weisel:  
-And so we have essentially given this this concept of of an underlying change. Magma is what we know about as lava on the surface of the Earth. Is a process of the Earth cooling over time. The Earth is any other satellite in space. It's in a very cold environment by itself. It has no source of renewable energy, and it is cooling. Any disruption in that in that whole process will will possibly open up the seams, if you will. And so I come at the idea of your quickening from another another vantage point. But I think we're verging on the same thing. I think it's now is the time that we are essentially evened out, if you will.
+And so we have essentially given this this concept of an underlying change. Magma is what we know about as lava on the surface of the Earth. Is a process of the Earth cooling over time. The Earth is any other satellite in space. It's in a very cold environment by itself. It has no source of renewable energy, and it is cooling. Any disruption in that in that whole process will will possibly open up the seams, if you will. And so I come at the idea of your quickening from another another vantage point. But I think we're verging on the same thing. I think it's now is the time that we are essentially evened out, if you will.
 
 [01:42:03] Art Bell:  
 That's what worries me. Everybody coming at it from all these different points of view and reaching the same rough conclusions. West of the Rockies, you're on the air with Dorian. I don't want to say Weisel. Weisel.
@@ -1668,7 +1668,7 @@ All right. You're welcome. Well, those angelic people at USGS. I love it.
 I don't know. How do you feel about that? In other words, they're doing a job. They are being paid by the taxpayers. If they know something, in fact, they're being paid to keep it secret.
 
 [02:05:28] Dorian Weisel:  
-No, I honestly think, and I'll refer back to the experience that I went through with the destruction of the town of Kalapana. There is a understood by people who deal at a very high level of human control and behavior. You know, consider a civil defense administrator who has to cope with the infrastructure and all the police departments and this and arrange all that. There is a a set of of steps to take that are dictated mostly by our court system, more than anything else, by the lawyers, and that that perverts it. I'm sorry to say, I would not hold the people who behave according to our social structure in that sense, in that capacity, as professionals, in a sense, responsible.
+No, I honestly think, and I'll refer back to the experience that I went through with the destruction of the town of Kalapana. There is a understood by people who deal at a very high level of human control and behavior. You know, consider a civil defense administrator who has to cope with the infrastructure and all the police departments and this and arrange all that. There is a a set of steps to take that are dictated mostly by our court system, more than anything else, by the lawyers, and that that perverts it. I'm sorry to say, I would not hold the people who behave according to our social structure in that sense, in that capacity, as professionals, in a sense, responsible.
 
 [02:06:16] Art Bell:  
 Or put another way, the next large earthquake or a volcanic explosion could be Johnnie Cochran's fault.
@@ -1875,7 +1875,7 @@ Absolutely, I don't think there's any way to enter life other than that. I mean,
 I know. I kind of believe that too, and I'm just common old person. And I, but I feel it. I feel it. The hair is on the back of my neck. Every part of my being is telling me Mother Earth is getting ready to do something or another.
 
 [02:16:45] Dorian Weisel:  
-Okay, so I personally am one that believes that all is okay. It's like there's some sense of perfection, even though I can't see it. So I guess you might call that faith. I have faith in perfection, even though I can't achieve a vision of it myself and around me. So I spoke of agony. I spoke of hurt. I spoke of of all sorts of things I see, and somehow I sense that there is. I have this faith that there's a way out of this. There's a there's a gift in this, as you said, some other person might have observed. There's a gift in this.
+Okay, so I personally am one that believes that all is okay. It's like there's some sense of perfection, even though I can't see it. So I guess you might call that faith. I have faith in perfection, even though I can't achieve a vision of it myself and around me. So I spoke of agony. I spoke of hurt. I spoke of all sorts of things I see, and somehow I sense that there is. I have this faith that there's a way out of this. There's a there's a gift in this, as you said, some other person might have observed. There's a gift in this.
 
 [02:17:20] Art Bell:  
 My network person, who is in Medford during the break, I talked to him, and he said, "Magma boldly going where no magma has gone before." There you go.
@@ -2154,7 +2154,7 @@ Myself, no.
 No.
 
 [02:38:06] Dorian Weisel:  
-I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
+I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
 
 [02:39:04] Art Bell:  
 So, in other words, with regard then to virgins, you are in favor of retention of our national resources.

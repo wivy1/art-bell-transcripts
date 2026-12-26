@@ -692,7 +692,7 @@ Mm-hmm.
 And there's a note next to him saying, "Quick, call 911." and he's had a kidney removed. In other words, it was a kidney sting. And when I first read that, I went, "Oh my god!" Right over the hill in Las Vegas, they're taking kidneys now. And that one has gone around the internet like like a virus.
 
 [00:43:01] Richard Roeper:  
-That's probably the single most prevalent urban legend that's out there. And this is classic example, Art, of of a story that definitely has some foundations in truth. Because you know, oh, you're kidding. Well, there absolutely are some cases of gentlemen, if you will, on business conventions or vacations or whatever, who have been slipped Mickeys by women who have robbed them. Yeah,
+That's probably the single most prevalent urban legend that's out there. And this is classic example, Art, of a story that definitely has some foundations in truth. Because you know, oh, you're kidding. Well, there absolutely are some cases of gentlemen, if you will, on business conventions or vacations or whatever, who have been slipped Mickeys by women who have robbed them. Yeah,
 
 [00:43:23] Unknown Speaker 2:  
 I mean, that's
@@ -815,7 +815,7 @@ Down in Florida. Yep, who died, I think, as I recall, before all the trials were
 That's right.
 
 [00:51:10] Richard Roeper:  
-Because patients, yeah, and he, it appeared as if that had actually been the case. There was a case right here in Chicago of of a man who you know had a hypodermic needle with his own AIDS-infected blood, and he was trying to inject people. So again, it's true that there there have existed these monsters who, unfortunately, were infected with the disease and then tried to exact the revenge on the world.
+Because patients, yeah, and he, it appeared as if that had actually been the case. There was a case right here in Chicago of a man who you know had a hypodermic needle with his own AIDS-infected blood, and he was trying to inject people. So again, it's true that there there have existed these monsters who, unfortunately, were infected with the disease and then tried to exact the revenge on the world.
 
 [00:51:30] Art Bell:  
 But this particular story, welcome to the world of AIDS in lipstick on the mirror.
@@ -2923,7 +2923,7 @@ Oh yeah,
 The psychology of both sides. You know, the guy would certainly sit out there in the middle of the desert. You got to really wonder about him.
 
 [02:50:24] Caller 13 (Will):  
-Do anything to get out of of the town and get away from all the crazy stuff.
+Do anything to get out of the town and get away from all the crazy stuff.
 
 [02:50:27] Art Bell:  
 And then you got to wonder about the people who call. But I wonder more about the guy who would be out in the desert. You know, getting getting sunburned and windblown and all that just to talk to people.

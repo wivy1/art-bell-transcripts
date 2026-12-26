@@ -535,7 +535,7 @@ All right, I'll look forward to that, and I'll- I'll make-
 I'll give you those- I'll give you those frequencies because I guess you're right. People ought to know about them. But this is something that we have a number of satellites, for instance, that they're constantly bombarding everything beneath them with a radio signal, and some of it can be harmful and can be persuasive. It can change your behavioral pattern.
 
 [00:47:20] Art Bell:  
-All right, now there there is a great controversy, Mr. McGinnis, in America now about just the the regular carriers of of electricity, and people are suggesting that it it may cause cancer.
+All right, now there there is a great controversy, Mr. McGinnis, in America now about just the the regular carriers of electricity, and people are suggesting that it it may cause cancer.
 
 [00:47:34] J.W. McGinnis:  
 Well, absolutely, you're talking about electromagnetic fields.
@@ -584,7 +584,7 @@ They bring them over in Belgium at the request of the king over there or the que
 
 We find people that are withholding technology under the premise that it could have long-term degenerative effect. Well, if you're not alive, you're not going to worry about that long-term thing. And often, what we're demonstrating is that these people that are on the alternative rim, these people that have been told they're cuckoo, that they just might have something, and that that even the most critical disease can be dealt with with an alternative approach that goes into our diet, into our supplements, and into the electricity around us.
 
-And I, I myself am an advocate of a resonant frequency that would destroy the cancer cell. And there are people out there doing it, and it is something that will be released. I don't know how long, how much longer, they can hold the technology back. It's just one of, of a number of them that are available to us.
+And I, I myself am an advocate of a resonant frequency that would destroy the cancer cell. And there are people out there doing it, and it is something that will be released. I don't know how long, how much longer, they can hold the technology back. It's just one of a number of them that are available to us.
 
 And you know, I think the the cure or control of cancer is about as important as anything. Cancer has torn apart more homes than anything that you can think of.
 
@@ -607,7 +607,7 @@ That's right. So anything that would focus specifically on a particular cellular
 Well, I agree with you there, and I feel that they continually repeat a failure. They continue to go along with this chemotherapy, and then they're using these high doses of radiation that are going to leave the prospective patient worse than they were when they went in. I would just as soon die a pleasant death. You know, I'll I'll just take my time and see how long I last.
 
 [00:51:58] Art Bell:  
-Well, I don't know. Given given a choice of of that technology or nothing at all, I might opt for that technology.
+Well, I don't know. Given given a choice of that technology or nothing at all, I might opt for that technology.
 
 All right, please. Here's here's yet another one. Please ask your guest. Okay. If Tesla dealt with what today is being called subtle energy, that is energies that exist within space and time, but not limited by space and time? Now I'm not sure I know what that means.
 

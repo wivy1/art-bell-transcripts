@@ -630,7 +630,7 @@ Are they and they or they look like some something that is not very tasteful in 
 Mm-hmm.
 
 [00:56:00] Edward A. Dames:  
-But they have good hearts. Let's say metaphorically, we wouldn't be able to get past the superficial surface of of of an intelligent being. We
+But they have good hearts. Let's say metaphorically, we wouldn't be able to get past the superficial surface of an intelligent being. We
 
 [00:56:11] Art Bell:  
 Would definitely we would definitely kill lizards.
@@ -768,7 +768,7 @@ Yes, it was picked up by something not belonging to us down here and went into a
 Yeah.
 
 [01:05:07] Edward A. Dames:  
-Now many mutilations are this way, okay? But here's the clincher. There's two. There's two more parts of this that are important. Now, now let's get into the mechanics of of how this went down.
+Now many mutilations are this way, okay? But here's the clincher. There's two. There's two more parts of this that are important. Now, now let's get into the mechanics of how this went down.
 
 [01:05:20] Art Bell:  
 Sure.
@@ -948,7 +948,7 @@ This next pass will be one of those times, and that's why biblical prophets 2,50
 Saying you're saying the city off the coast of Cuba was once obviously above water, and the last pass or one of the passes put it down there.
 
 [01:16:41] Edward A. Dames:  
-That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of of this this body past this tenth planet, if if if you will, passing in the inner solar system, caused the Earth to not just precess but but wobble and wobbled so badly that it inundated vast tracts of land and and changed the geography tremendously. And in our lifetime, you and I will see this.
+That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of this this body past this tenth planet, if if if you will, passing in the inner solar system, caused the Earth to not just precess but but wobble and wobbled so badly that it inundated vast tracts of land and and changed the geography tremendously. And in our lifetime, you and I will see this.
 
 [01:17:13] Art Bell:  
 Now I know timelines are the most difficult thing for remote viewers to nail down, but in this case, timeline would be really important. Do you have any help there?
@@ -960,7 +960,7 @@ The way we did it this time was not to. Timeline is difficult. Mind is outside o
 So you're saying that everybody's trajectory began looking at the same thing, which was being underground,
 
 [01:18:31] Edward A. Dames:  
-Except for one man. One man. One man. His trajectory was put him in terms of of a very fulfilling optimum life. Put him on essentially a cruise ship, which is something he always wanted to do, and that was his trajectory. And he died six months after the course; he was eighty something years old. So his trajectory, he wasn't going to make it to see this event, and that was that was his optimum life projection, right there.
+Except for one man. One man. One man. His trajectory was put him in terms of a very fulfilling optimum life. Put him on essentially a cruise ship, which is something he always wanted to do, and that was his trajectory. And he died six months after the course; he was eighty something years old. So his trajectory, he wasn't going to make it to see this event, and that was that was his optimum life projection, right there.
 
 [01:18:59] Art Bell:  
 Well, how old or what age range are the people that you look at whose trajectory was common?
@@ -1771,7 +1771,7 @@ It happens to me too. It's the damnedest thing. I've never remote viewed the the
 Well, there you go. There, there is another cute little target for you.
 
 [02:19:41] Edward A. Dames:  
-It is actually an interesting one too. I like it. I like it because it deals with human potential. You know, and and if you can develop a model for something, whether it's one of the beauties of of expert remote viewing, the technique itself is it's a foot in the door. If you if you turn your attention and and your expertise on to other areas of human potential, you can develop a model for what may be going on. If you can develop a model, then you can teach it.
+It is actually an interesting one too. I like it. I like it because it deals with human potential. You know, and and if you can develop a model for something, whether it's one of the beauties of expert remote viewing, the technique itself is it's a foot in the door. If you if you turn your attention and and your expertise on to other areas of human potential, you can develop a model for what may be going on. If you can develop a model, then you can teach it.
 
 [02:20:11] Art Bell:  
 Is this a specific enough thing?

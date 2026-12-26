@@ -887,7 +887,7 @@ In a kind of an eerie foreshadowing about what happened, you know, a year later 
 So you think it's already been done? We've already
 
 [01:09:37] Richard C. Hoagland:  
-Well, we we have an example of how it was done, and I lay out the specifics in Mars in the in the in the last chapter of of my book to how it was done before, and this of course is a red flag and a warning. Again, if the witness can be proven to have lied about one element in a case that is material, then the judge can instruct the jury, and we're the jury, we the American people, to disregard that witness in all subsequent testimony on that same subject.
+Well, we we have an example of how it was done, and I lay out the specifics in Mars in the in the in the last chapter of my book to how it was done before, and this of course is a red flag and a warning. Again, if the witness can be proven to have lied about one element in a case that is material, then the judge can instruct the jury, and we're the jury, we the American people, to disregard that witness in all subsequent testimony on that same subject.
 
 [01:10:03] Art Bell:  
 I heard that in the Simpson trial.

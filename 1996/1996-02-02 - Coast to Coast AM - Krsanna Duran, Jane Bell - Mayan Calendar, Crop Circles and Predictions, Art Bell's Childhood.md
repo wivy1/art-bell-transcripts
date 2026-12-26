@@ -2515,7 +2515,7 @@ Yeah, well, your son's a moron. But here's the thing: I don't. Here's the thing:
 Sure.
 
 [02:26:49] Caller 28 (Charlie the Terrible):  
-I honestly believe that children who grow up and get conservative views really that their parents have been rather mean to them, and that's their psychological way of of taking it out on the rest of society, and that's why they're conservative.
+I honestly believe that children who grow up and get conservative views really that their parents have been rather mean to them, and that's their psychological way of taking it out on the rest of society, and that's why they're conservative.
 
 [02:27:06] Art Bell:  
 In other words, meanness. In other words, meanness translates, is what you're saying.

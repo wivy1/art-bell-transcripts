@@ -2994,7 +2994,7 @@ Okay, I can do that.
 I respect your position, though, that you're interested in the great mysteries of life.
 
 [03:06:52] Art Bell:  
-Well, should we not be, in other words, isn't investigation or continuing and striving to to reach that threshold of of proof that you and I would both like, isn't that important?
+Well, should we not be, in other words, isn't investigation or continuing and striving to to reach that threshold of proof that you and I would both like, isn't that important?
 
 [03:07:08] Caller 41 (Aaron):  
 Absolutely, I would even go so far as to call myself a God seeker. I just have not as yet found anything.

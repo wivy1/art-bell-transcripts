@@ -906,7 +906,7 @@ It's a theory. It's a myth. It won't happen. You you can't define cleanup. You c
 What is the current situation in Chernobyl?
 
 [00:51:05] Harvey Wasserman:  
-Well, they've got several hundred square miles of of area around Chernobyl that people are not supposed to live in. Now you have had people drifting back in, and it's kind of a, you know, it's a Ridley Scott kind of science fiction nightmare where people are drinking radioactive milk and eating radioactive produce. There are a few hundred, maybe a couple thousand people in there, where where there were hundreds of thousands. But it's a dead zone. And how
+Well, they've got several hundred square miles of area around Chernobyl that people are not supposed to live in. Now you have had people drifting back in, and it's kind of a, you know, it's a Ridley Scott kind of science fiction nightmare where people are drinking radioactive milk and eating radioactive produce. There are a few hundred, maybe a couple thousand people in there, where where there were hundreds of thousands. But it's a dead zone. And how
 
 [00:51:32] Art Bell:  
 Long how long is it going to remain a dead zone?
@@ -993,7 +993,7 @@ Because as a world concern, you would think the Security Council would be meetin
 Well, they should. Somebody's got to. But you know, I can't. You know, I've studied this for 30 years, and I can't begin to. You cannot overestimate the amount of damage that would be done to the to the global human population and the environment, and the economies.
 
 [00:55:37] Art Bell:  
-It's hard to know, though, how to approach them because they have an entirely different attitude about this than than we do. They really do. In terms of of the willingness to use these weapons.
+It's hard to know, though, how to approach them because they have an entirely different attitude about this than than we do. They really do. In terms of the willingness to use these weapons.
 
 [00:55:53] Harvey Wasserman:  
 Yeah. Well, maybe they need a hypnotist because this has got to be stopped. I mean, you know, if you have the kind of mentality that flies jets into the World Trade Center, running around with nuclear capacity, then something's got to be figured out very quickly. And you know that's why I'm against operating nuclear plants, and that's why there has to be a whole other order dealing with people who have nuclear weapons and who are serious about the possibility of using them, because they're not killing just their own people and their enemy; they're killing people all over the world. We learned that at Chernobyl. We learned at the Three Mile Island. When you start throwing in Hiroshima and Nagasaki, when you start throwing radiation, and you know, you're bombing your enemy, but you're throwing radiation all over the world. It's like it's like two guys, you know, in a crowd yelling at each other with matches in a room full of gasoline. You know, and they're mad at each other, but they're going to kill everybody else. And that that's that cannot happen. And that's why we can't have nuclear materials floating around this planet. It's much too dangerous. Any war, any nuclear war anywhere on this planet will kill Americans and every and other people all over this planet.
@@ -1107,7 +1107,7 @@ No, no, no. You go. You you you do what you have to do militarily, but the use o
 But let's go back to the Second World War then, for second, Harvey. Yeah, we used nuclear weapons at Hiroshima, Nagasaki, but the projections were that an assault on the Japanese mainland would cost a million American lives, a million American lives, and they made their decision based on that. Was that an incorrect decision, in your view?
 
 [01:06:16] Harvey Wasserman:  
-Well, I have a whole other view of of how and why those weapons were used.
+Well, I have a whole other view of how and why those weapons were used.
 
 [01:06:20] Art Bell:  
 Well,

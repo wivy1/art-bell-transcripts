@@ -1052,7 +1052,7 @@ We figured it at about five years old to six years old. Five
 Or
 
 [01:15:01] Lloyd Pye:  
-The teeth, the baby teeth, and because the suturing of the head was very good and very complete, so we know that it was well past the age of three, and it it just had the look of of a five-year-old. Although, admittedly, to to those that would look at it, the the area between the left rear parietal and the left rear occipital bone, this is the left side of the rear of the head, it has something called islands in there. These are various little pieces of bone that fill in when an area grows a little too quickly on one side or the other. Yes, and these were fairly extensive. They are very extensive, and so people would look at that and say, this looks like it's been around for a little longer than perhaps five or six years, but the teeth always held everybody's estimate in the five to six year range. So we're still holding with that Starchild.
+The teeth, the baby teeth, and because the suturing of the head was very good and very complete, so we know that it was well past the age of three, and it it just had the look of a five-year-old. Although, admittedly, to to those that would look at it, the the area between the left rear parietal and the left rear occipital bone, this is the left side of the rear of the head, it has something called islands in there. These are various little pieces of bone that fill in when an area grows a little too quickly on one side or the other. Yes, and these were fairly extensive. They are very extensive, and so people would look at that and say, this looks like it's been around for a little longer than perhaps five or six years, but the teeth always held everybody's estimate in the five to six year range. So we're still holding with that Starchild.
 
 [01:15:56] Art Bell:  
 Okay. Next thing is you would obviously attempt to do some sort of genetic testing,
@@ -1619,7 +1619,7 @@ I'm sure they'll be here long after us.
 Then, what is their nature that we see them only sporadically in flashes, you know, in the corner of our eyes, we don't really. We very occasionally get photographs. We cannot explain, but we have very little evidence of their presence, save perhaps what we're talking about tonight.
 
 [02:06:14] Paula Gunn Allen:  
-Part of that, what the Mayans were talking about, because they overcame time, they live in more than three dimensions, and so the physical rules that apply to them are not as limiting as the physical rules that apply to us. So any mystic or any ordinary person in a kind of altered state of consciousness will start seeing them very directly, and I think that's because humanity is ready to make that leap into the next, you know, quantum level of of consciousness, and we'll see them a lot more regularly.
+Part of that, what the Mayans were talking about, because they overcame time, they live in more than three dimensions, and so the physical rules that apply to them are not as limiting as the physical rules that apply to us. So any mystic or any ordinary person in a kind of altered state of consciousness will start seeing them very directly, and I think that's because humanity is ready to make that leap into the next, you know, quantum level of consciousness, and we'll see them a lot more regularly.
 
 [02:06:47] Art Bell:  
 All right, I asked you if there was any.

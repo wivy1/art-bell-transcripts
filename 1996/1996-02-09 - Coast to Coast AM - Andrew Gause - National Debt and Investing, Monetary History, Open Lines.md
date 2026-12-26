@@ -835,7 +835,7 @@ You're telling me that they that they that they only use the derivatives market 
 No, no, no. That's not the only tool that they use, but it certainly is a tool that is used.
 
 [00:57:30] Caller 5:  
-Of course. And you're also going to tell me that the the use of of the derivative market is for gambling, and you're no, it has. Linking that to Las Vegas.
+Of course. And you're also going to tell me that the the use of the derivative market is for gambling, and you're no, it has. Linking that to Las Vegas.
 
 [00:57:41] Art Bell:  
 Well, I'm the guy who said that.
@@ -2083,7 +2083,7 @@ Yeah,
 I would I would I I wouldn't be courted by anybody just yet. I'd say I'm sitting back here for about a month or two. We'll let a few of the you know the Iowas and New Hampshires go by, and then we'll decide who to talk to.
 
 [02:12:30] Caller 24 (Steve):  
-Well, you're sort of onto something there. You got to remember though, around here, if you get you know the number one ranking, it's really the kiss of death. It is. I mean, who was that last guy who won Iowa, and the guy before him? So, and the only reason that Dole is is so big in the polls, and I think the latest poll is slightly artificially inflated, is because Dole is from you know the the farming communities down there in Kansas, and you know our governor is big on farming. He's a farmer himself, and so is Senator Grassley, and and it just that that farming mentality of of the past 60 years. Well, we got to get our subsidies from Washington.
+Well, you're sort of onto something there. You got to remember though, around here, if you get you know the number one ranking, it's really the kiss of death. It is. I mean, who was that last guy who won Iowa, and the guy before him? So, and the only reason that Dole is is so big in the polls, and I think the latest poll is slightly artificially inflated, is because Dole is from you know the the farming communities down there in Kansas, and you know our governor is big on farming. He's a farmer himself, and so is Senator Grassley, and and it just that that farming mentality of the past 60 years. Well, we got to get our subsidies from Washington.
 
 [02:13:19] Art Bell:  
 Yeah,

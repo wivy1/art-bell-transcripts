@@ -534,7 +534,7 @@ And we had the one flashlight, but we walked up and down the ridge. We looked fo
 
 The only tracks we could find, which were barely visible in the pine needles, intermittently, a heel mark in the edge of the road that I saw before we got out of the truck, and you know, there was you could see the pine needles were disturbed there where Travis had fallen, where he had stood, and but that was the only sign of him. There was nothing else there, and there were no footprints in the road leading out.
 
-But, you know, from what we saw of of the way that this thing hit him and how he flew backwards and how he hit the ground, it it was pretty unanimous feeling among us that that he wouldn't have gotten up from where he lay, you know.
+But, you know, from what we saw of the way that this thing hit him and how he flew backwards and how he hit the ground, it it was pretty unanimous feeling among us that that he wouldn't have gotten up from where he lay, you know.
 
 [00:26:05] Art Bell:  
 So he had to be taken?
@@ -1114,7 +1114,7 @@ No, I felt no movement.
 No movement.
 
 [00:55:48] Travis Walton:  
-I didn't hear any sounds, like mechanical sounds in the distance either. You know, I wasn't in the most tuned-in state, but, you know, I just don't have any memory of, of anything like that.
+I didn't hear any sounds, like mechanical sounds in the distance either. You know, I wasn't in the most tuned-in state, but, you know, I just don't have any memory of anything like that.
 
 [00:56:01] Art Bell:  
 All right. Let me try this. From the time that you were hit with the light until you began, began to raise from consciousness- unconsciousness, how much time do you guess passed?
@@ -1482,7 +1482,7 @@ It didn't happen like that with me. I wasn't the brother-in-law he called. Again
 Right. No, I understand that, that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?" Right.
 
 [01:15:14] Mike Rogers:  
-Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this this process of of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him.
+Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this this process of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him.
 
 I didn't even know that he was returned for almost a whole day after he had actually been returned. I- nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and-
 
@@ -1603,7 +1603,7 @@ Yeah. There was also the possibility it was just an injury that I'd received at 
 Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it is it a major trauma to your life, or is it?
 
 [01:21:41] Travis Walton:  
-You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of, of this thing happening. It's just, it just changed everything. It's just one of those things, like when you you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You you have no way of knowing what it would been like to have gone down the other road.
+You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You you have no way of knowing what it would been like to have gone down the other road.
 
 [01:22:12] Art Bell:  
 Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?

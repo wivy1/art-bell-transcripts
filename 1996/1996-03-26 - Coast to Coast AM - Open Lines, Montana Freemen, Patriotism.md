@@ -968,7 +968,7 @@ Well, I was there on Sunday, the day before they arrested Schweitzer and Peterso
 Yes, sir.
 
 [01:18:04] Caller 14 (Steve):  
-And didn't see any activity of of military. There are women and some younger folks on the compound out there.
+And didn't see any activity of military. There are women and some younger folks on the compound out there.
 
 [01:18:17] Art Bell:  
 Well, that's been a point of dispute, and I said I'd heard reports there were women there and children, and there may in fact be. I don't know.
@@ -1061,13 +1061,13 @@ Well, that's what the check was. There was one of the of the Freemen that live i
 Well, what is your attitude about what they're doing? Simple, straightforward. They are breaking the law.
 
 [01:24:22] Caller 15:  
-Well, yes. You know, I feel that everyone has the right to their own views and to voice their their views. But when you step out on the on the other side and threaten violence against law enforcement officers or anyone of of authority, then that's stepping over over the line.
+Well, yes. You know, I feel that everyone has the right to their own views and to voice their their views. But when you step out on the on the other side and threaten violence against law enforcement officers or anyone of authority, then that's stepping over over the line.
 
 [01:24:44] Art Bell:  
 What makes this so damn touchy is that there are all these militia groups now, and all of these anti-government or even anti-law enforcement organizations that are kind of on the edge. And I'm not talking about the mainline militias now, but groups that might be inclined to come to the aid of these people. And there's always the possibility of a, you know, of a violent confrontation. And it looks to me like the government, the FBI, law enforcement, is going out of their way to try to avoid that. Maybe even too far out of their way. I don't know. I think that we just can't allow this kind of thing to go on. And yet things are very sensitive today. Buildings are blowing up in our country. People are very upset with the government for some good cause. But I just fear what's going to happen, and I think getting out the truth about what's going on here will prevent such a problem.
 
 [01:25:47] Caller 15:  
-Well, as as far as the local newspapers here and and over in Billings, Montana, I'm reading nothing of of any of the Montana militia moving in to assist these folks at all.
+Well, as as far as the local newspapers here and and over in Billings, Montana, I'm reading nothing of any of the Montana militia moving in to assist these folks at all.
 
 [01:26:00] Art Bell:  
 Right.
@@ -2806,7 +2806,7 @@ Yeah. Yeah. No, not not that not that quite that bad. Anyway. Now, Art, well, yo
 How did the barons get there?
 
 [02:43:30] Caller 30 (Chuck):  
-Well, I think they've got the force of of the government behind them, and we've allowed our government to get out of hand. There's no doubt. I mean, when we have such a pitiful turnout here in California, that it's really the people's fault. However, when something like what happened down there in Texas, when the when the people were absolutely unqualified, they were murdered. They were absolutely slaughtered.
+Well, I think they've got the force of the government behind them, and we've allowed our government to get out of hand. There's no doubt. I mean, when we have such a pitiful turnout here in California, that it's really the people's fault. However, when something like what happened down there in Texas, when the when the people were absolutely unqualified, they were murdered. They were absolutely slaughtered.
 
 [02:43:58] Art Bell:  
 Do you equate what occurred in Texas with what is potentially brewing in Montana?

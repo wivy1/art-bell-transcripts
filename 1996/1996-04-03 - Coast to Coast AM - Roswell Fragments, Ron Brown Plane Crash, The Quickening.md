@@ -1679,7 +1679,7 @@ Well, according to to what I understand about the Antichrist, he's not going to 
 Maybe so, but we wouldn't say it.
 
 [02:07:32] Caller 21 (Joe):  
-Probably not. On the subject of of Christianity and and being a bad Christian or a good Christian and all that,
+Probably not. On the subject of Christianity and and being a bad Christian or a good Christian and all that,
 
 [02:07:41] Art Bell:  
 I'm a bad, bad, bad Christian.

@@ -434,7 +434,7 @@ Right.
 But these photographs. Let us discuss what is in the photographs.
 
 [00:52:15] Prudence Calabrese:  
-Right. First of all, I'd like to mention what what in particular that he has seen, and then we'll get to the photographs because this is just one series of of different things that he has seen and others working with him, and over the past year or so, they have seen an object with Hale-Bopp on several occasions, and it has been photographed several different times.
+Right. First of all, I'd like to mention what what in particular that he has seen, and then we'll get to the photographs because this is just one series of different things that he has seen and others working with him, and over the past year or so, they have seen an object with Hale-Bopp on several occasions, and it has been photographed several different times.
 
 [00:52:41] Art Bell:  
 One of those, by the way, is even on the Hale-Bopp website itself, showing an object next to Hale-Bopp of just about equal, exactly equal brilliance.
@@ -601,7 +601,7 @@ Oh,
 Absolutely amazing!
 
 [01:01:04] Prudence Calabrese:  
-It is amazing. Although, if you look at the the whole body of evidence for all sorts of of strange objects and and UFOs and and similar things, there have been a lot of secrets kept in this country, and this is just one of those secrets that's being kept right now. Although, it seems to me that the evidence for this is growing and growing, and considering that it's an object that's that large, under some apparent intelligent control, and it's headed our way, this is something that the public needs to know about.
+It is amazing. Although, if you look at the the whole body of evidence for all sorts of strange objects and and UFOs and and similar things, there have been a lot of secrets kept in this country, and this is just one of those secrets that's being kept right now. Although, it seems to me that the evidence for this is growing and growing, and considering that it's an object that's that large, under some apparent intelligent control, and it's headed our way, this is something that the public needs to know about.
 
 [01:01:42] Art Bell:  
 Well, I couldn't agree more. You are not a social scientist, so I guess I won't ask you what kind of reaction you think there will be among the public. We'll do that with Whitley Strieber, who will be on later, and who, by the way, has independently, with his own investigation, determined who this professor is.
@@ -1051,7 +1051,7 @@ I'm hoping that that that's available very soon. Now, if this object continues t
 Once they know where to look and once they know what frequency to listen on, there's no question about it.
 
 [01:33:33] Prudence Calabrese:  
-Exactly. So it seems to me that now that that people are aware of of what we're reporting tonight, then you know a lot more telescopes, radio telescopes, all sorts of collection data will be focused on this comet.
+Exactly. So it seems to me that now that that people are aware of what we're reporting tonight, then you know a lot more telescopes, radio telescopes, all sorts of collection data will be focused on this comet.
 
 [01:33:50] Art Bell:  
 All right, that would be incredibly helpful, obviously, Prudence, because we could get that information out and begin other people looking for it.
@@ -1383,13 +1383,13 @@ I'm calling only for the first part to talk about a caller you had before the la
 Yes.
 
 [01:53:57] Caller 8 (Chris):  
-And in her findings, I found them very similar to your previous show that you had, except for one interesting detail. She mentions that she was overcome with overwhelming love, and I distinctly remember Courtney Brown saying that there was a total lack of of any emotion. And and and I recall because it disturbed me that there was no emotion coming from this object. It was a purely intellectual type of of a deal.
+And in her findings, I found them very similar to your previous show that you had, except for one interesting detail. She mentions that she was overcome with overwhelming love, and I distinctly remember Courtney Brown saying that there was a total lack of any emotion. And and and I recall because it disturbed me that there was no emotion coming from this object. It was a purely intellectual type of a deal.
 
 [01:54:21] Art Bell:  
 Oh, that's a very good question, Prudence. Is that accurate? Is the remote viewing data that you have showing that there is an overwhelming lack of emotion, or what?
 
 [01:54:35] Prudence Calabrese:  
-Well, the target for these sessions was the object itself, and not the intelligence behind it, because we weren't sure what this object was when we targeted it, and and so when you target an object, you're going to be focusing on the object itself. Now, if we had targeted the being, then we would have probably gotten whatever emotions that they're carrying. But the object itself, if it's a mechanical structure of some sort, to have a lack of of emotion would would make sense.
+Well, the target for these sessions was the object itself, and not the intelligence behind it, because we weren't sure what this object was when we targeted it, and and so when you target an object, you're going to be focusing on the object itself. Now, if we had targeted the being, then we would have probably gotten whatever emotions that they're carrying. But the object itself, if it's a mechanical structure of some sort, to have a lack of emotion would would make sense.
 
 [01:55:10] Caller 8 (Chris):  
 Okay. Well, I just read the reports and on the website, and also listened, and it said that it was it was like in a matrix of thoughts, and that it was not just an object; it also had a a sentience to it, but that it lacked emotion. But anyway, another point I was going to make is that two things. First off, is that it seems to be going to uncover some type of the truth here, or has knowledge that it wants to reveal?

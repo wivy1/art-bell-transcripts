@@ -511,7 +511,7 @@ No, we would not.
 We wouldn't, eh?
 
 [00:40:01] Alan Hale:  
-Yeah, it would. It would be pretty bad news for the any life forms near Earth. The Cretaceous-Tertiary impact of of 65 million years ago, which most of us have now come to believe was the what caused the dinosaurs to die out, was probably an object quite a bit smaller than Hale-Bopp. I think the the estimates that I've seen usually say something like six miles or so.
+Yeah, it would. It would be pretty bad news for the any life forms near Earth. The Cretaceous-Tertiary impact of 65 million years ago, which most of us have now come to believe was the what caused the dinosaurs to die out, was probably an object quite a bit smaller than Hale-Bopp. I think the the estimates that I've seen usually say something like six miles or so.
 
 [00:40:24] Art Bell:  
 All right, and we're a whole lot smaller than dinosaurs. Doctor, stand by. We'll be back to you. This is CBC.
@@ -970,7 +970,7 @@ It got used up and
 Yeah, there was nothing left once it came back from around the sun. There was nothing there.
 
 [01:12:04] Art Bell:  
-All right, there have been reports of of radio emissions, and I'm not now talking about the unambiguous intelligence signals that once said to be coming from it. I'm talking about in the spectrum certain radio emissions. Is is that is that accurate? Have you heard that?
+All right, there have been reports of radio emissions, and I'm not now talking about the unambiguous intelligence signals that once said to be coming from it. I'm talking about in the spectrum certain radio emissions. Is is that is that accurate? Have you heard that?
 
 [01:12:25] Alan Hale:  
 Yes. And and almost all objects in space emit radio waves. The sun, Jupiter, numerous stars, and and so on, and comets as well. In fact, as the comet is getting closer to the sun and starts to feel sun's heat, we have some physical and chemical activity going on, and some of the emissions that we see are actually in the radio part of the spectrum. In fact, it was observations in that part of the spectrum which were the first indications we had that it was carbon monoxide that was giving and producing the activity. We detected carbon monoxide lines in the radio part of the spectrum.
@@ -1858,7 +1858,7 @@ Sure.
 The whole time.
 
 [01:59:08] Art Bell:  
-So that may account for the many reports of of that being a UFO.
+So that may account for the many reports of that being a UFO.
 
 [01:59:12] Alan Hale:  
 Yeah. In fact, Venus is probably the most commonly reported UFO of any object.

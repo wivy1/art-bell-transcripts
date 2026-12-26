@@ -173,7 +173,7 @@ Right.
 You mentioned a head. What? What do you mean by this head you were talking about?
 
 [00:20:18] Robert Morning Sky:  
-Well, when the Templar Knights were brought before the court in in France and essentially the Pope, one of the accusations was that they had in their possession, if not a real head, at least a symbolic head. Though at the time they were accused of actually having, what I guess would essentially be a mummified bearded head, and the Templar Knights, quite to the surprise of of many of their admirers, admitted to the fact that they did have this head in their possession. But then the accusations began to fly that that they revered the head, that they prayed to it.
+Well, when the Templar Knights were brought before the court in in France and essentially the Pope, one of the accusations was that they had in their possession, if not a real head, at least a symbolic head. Though at the time they were accused of actually having, what I guess would essentially be a mummified bearded head, and the Templar Knights, quite to the surprise of many of their admirers, admitted to the fact that they did have this head in their possession. But then the accusations began to fly that that they revered the head, that they prayed to it.
 
 [00:21:01] Art Bell:  
 I understood. What was the head supposedly of? What?
@@ -394,7 +394,7 @@ Well then, how how will my sins be forgiven?
 All right, that's fair enough. Straight out question.
 
 [00:47:24] Robert Morning Sky:  
-Okay, I with with the grace of respect, sir, I am not a holy man. I'm not a elder. I'm not anyone who is in a position to be able to answer a spiritual question for you. All I can do is, as an average man, say this is what research shows. Could the research be wrong? Yes, but I think if there are a multitude of sources that that say the same thing, then it's something we need to consider. The question of of sin and forgiveness has to do with with one's own faith and one be one's belief. And and I must say that I prefer to have you know something that is very very hardcore real in front of me, and so I do not want to challenge this gentleman's faith or in any way destroy you know whatever belief system he might have. All I can say is that this is what you know the research shows, and again I am not alone in this. There are several noted authors who who have come to the same conclusion with the same information. And if
+Okay, I with with the grace of respect, sir, I am not a holy man. I'm not a elder. I'm not anyone who is in a position to be able to answer a spiritual question for you. All I can do is, as an average man, say this is what research shows. Could the research be wrong? Yes, but I think if there are a multitude of sources that that say the same thing, then it's something we need to consider. The question of sin and forgiveness has to do with with one's own faith and one be one's belief. And and I must say that I prefer to have you know something that is very very hardcore real in front of me, and so I do not want to challenge this gentleman's faith or in any way destroy you know whatever belief system he might have. All I can say is that this is what you know the research shows, and again I am not alone in this. There are several noted authors who who have come to the same conclusion with the same information. And if
 
 [00:48:25] Art Bell:  
 All right, what I want to understand about you, Robert, is I have all my life done a lot of research with respect to religion. I have been in and out of many of them in search of. I still am, and I understand that you have done research into this. What I don't understand is how you have come to embrace this as you seem to have as an article of faith. In other words, you seem to have moved from the researcher, the guy who takes the papers and begins doing the reading and looking into all of this. You move from that across the line to faith.
@@ -1022,7 +1022,7 @@ That's absolutely correct. I do believe, as you know, the opening statement in t
 All right, let's do one more hour. This is something. Stay where you are. Robert Morning Sky is my guest. He'll be back. Now to Robert Ghost Wolf. Robert, I. It's a funny thing. I started out the show this morning, not exactly knowing the direction that we were going, was kind of shocked when I figured out the direction that we were obviously going, and now I'm intrigued by the response, by what you're saying, the way you've said it, by the fact that you've got your neck out a hundred miles, by the fact that you have effectively ended your career, as you have known it, changed your life, may end up being the modern day Salman Rushdie here in America, and it's a tough, it's a rough, tough position to be in, and while I don't necessarily agree with what you're saying, I am intrigued by it, Robert, and I am surprised at the guts that you've got, not the ones we've spread on the table here, the ones to come on the radio and do this.
 
 [01:33:06] Robert Morning Sky:  
-Well, I have to thank you again very much for the opportunity to to share some time with you and to to talk to the public. I think you really do. And pardon me for a moment, but I really do believe you personify individuals who are willing to listen to you know any side of of any issue, regardless of how extreme it might be. And so
+Well, I have to thank you again very much for the opportunity to to share some time with you and to to talk to the public. I think you really do. And pardon me for a moment, but I really do believe you personify individuals who are willing to listen to you know any side of any issue, regardless of how extreme it might be. And so
 
 [01:33:28] Art Bell:  
 I am.
@@ -1703,7 +1703,7 @@ You're referring to the process of crucifixion, right? I think it would be Mr. M
 I'll let him speak for himself.
 
 [02:24:52] Robert Morning Sky:  
-Actually, that's not correct. I do believe that there was a crucifixion. I do believe that he endured the pain and the suffering. We have presented in in the Terra Papers our scenario. I do believe that all of of the stations of the cross, the crucifixion, the nailing, all of those things did occur. Where I differ is that when the body was taken down, that it was not lifeless. In fact, that there was life in the body, and that he did survive the cross.
+Actually, that's not correct. I do believe that there was a crucifixion. I do believe that he endured the pain and the suffering. We have presented in in the Terra Papers our scenario. I do believe that all of the stations of the cross, the crucifixion, the nailing, all of those things did occur. Where I differ is that when the body was taken down, that it was not lifeless. In fact, that there was life in the body, and that he did survive the cross.
 
 [02:25:21] Caller 33:  
 Well, sir, I just you realize how long he was up on the cross.
@@ -2029,7 +2029,7 @@ Sure.
 All right. Thank you very much. And Robert, what to say to you, my friend? You're embarking, obviously, on a new life. Your life is going to change. If you're careful, it will continue. Thank you.
 
 [02:41:35] Robert Morning Sky:  
-Yes, fine. That's that's the consideration again. My family, my daughter, and and of course others that I that I care about, and I will do what I can. This program has gone. I mean, it's played no small part in convincing me that you know my estimation of mankind is true. That that we really are a compassionate race. We really do want the truth, and we're tired of of the garbage that we've been fed. And I thank you very, very much. You you really were the first phone call that I accepted this morning, and I'm so pleased to be able to talk with you and and to share with you. And you do the same. Take care and be very careful. Thank you very, very much from both me and my family.
+Yes, fine. That's that's the consideration again. My family, my daughter, and and of course others that I that I care about, and I will do what I can. This program has gone. I mean, it's played no small part in convincing me that you know my estimation of mankind is true. That that we really are a compassionate race. We really do want the truth, and we're tired of the garbage that we've been fed. And I thank you very, very much. You you really were the first phone call that I accepted this morning, and I'm so pleased to be able to talk with you and and to share with you. And you do the same. Take care and be very careful. Thank you very, very much from both me and my family.
 
 [02:42:13] Art Bell:  
 Take care, Robert, and all of you. Be safe. That's Robert Morning Sky, and that's a wrap for thirty or whatever it is you say.

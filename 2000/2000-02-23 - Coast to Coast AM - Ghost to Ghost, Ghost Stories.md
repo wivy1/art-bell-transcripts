@@ -2225,7 +2225,7 @@ Yes.
 What exactly did they get on film?
 
 [01:58:12] Caller 19:  
-My ex-husband saw it. I didn't view it. It was the form of of a thing.
+My ex-husband saw it. I didn't view it. It was the form of a thing.
 
 [01:58:22] Art Bell:  
 A thing

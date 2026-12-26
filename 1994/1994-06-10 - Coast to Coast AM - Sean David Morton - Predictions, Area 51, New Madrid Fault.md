@@ -1977,7 +1977,7 @@ I have a question to ask you. do you believe that according to the biblical scri
 In other words, will it happen as the Bible says?
 
 [02:38:35] Sean David Morton:  
-Well, you have to. I have to ask you to go back and take a look at the Book of Revelation because I want you to realize that the four squared city of Jerusalem, which descends from the sky, which then sets up the kingdom of of Christ as it's stated in the Book of Revelation, quite specifically, doesn't happen until almost one thousand years after these events.
+Well, you have to. I have to ask you to go back and take a look at the Book of Revelation because I want you to realize that the four squared city of Jerusalem, which descends from the sky, which then sets up the kingdom of Christ as it's stated in the Book of Revelation, quite specifically, doesn't happen until almost one thousand years after these events.
 
 There's a one thousand year period before the true millennium. you have you got to read the scriptures because it talks about we're entering a pre-millennial period now, in which there will be a 500 year period of what is called the Messianic Initiative. Then there'll be 500 years we'll be able to sort of live things on our own, where we won't have spiritual leaders. We'll know how to do it ourselves, and it's not until the pre-millennium at the end of the pre-millennial period, which is still another thousand years, that the four squared city of Jerusalem actually lands and we become part of the Galactic Federation.
 
@@ -2145,7 +2145,7 @@ Oh yeah, well yeah, you're familiar with it. It's not really a one of the. It's 
 Yeah, from supposedly Ra, who was a spirit who came through this lady under certain types of trance and what have you.
 
 [02:48:08] Caller 18 (Brian):  
-Well, you know, yeah, okay. But the point I'm trying to get at is actually the question I had for you is if and that sparked me when I was hearing you talk about the Galactic Federation. Do you believe in total dual duality separation of of mankind into two different distinct directions?
+Well, you know, yeah, okay. But the point I'm trying to get at is actually the question I had for you is if and that sparked me when I was hearing you talk about the Galactic Federation. Do you believe in total dual duality separation of mankind into two different distinct directions?
 
 [02:48:31] Art Bell:  
 All right, it'll have to be a quick answer, Sean.
@@ -2266,7 +2266,7 @@ Yes.
 I guess that, and we address that. All right, Sean. There you've got it. There is one. They think that you're being influenced by dark forces, and I would ask you again, how can you be sure you're not?
 
 [02:55:33] Sean David Morton:  
-I have no answer for that other than the fact that I follow spirit every day. I pray, I meditate every day. I've I've always asked the I've always asked the creation for wisdom every single day, and I certainly hope that the things that I'm saying are more of a warning than anything else. I suppose if I knew these things and and simply didn't talk about them and didn't warn people of them and didn't tell them of of things going on and didn't warn them that they have to change their life and get back to a simpler path and go back to the true laws of creation and and start studying the first five books of the Old Testament and understanding the that they were set up to successfully set up a society set up a society and love one another. I don't I don't know. It's not my job to change anybody's vision, Art. It's not my job to change anybody's religion or anybody's vision. I think that
+I have no answer for that other than the fact that I follow spirit every day. I pray, I meditate every day. I've I've always asked the I've always asked the creation for wisdom every single day, and I certainly hope that the things that I'm saying are more of a warning than anything else. I suppose if I knew these things and and simply didn't talk about them and didn't warn people of them and didn't tell them of things going on and didn't warn them that they have to change their life and get back to a simpler path and go back to the true laws of creation and and start studying the first five books of the Old Testament and understanding the that they were set up to successfully set up a society set up a society and love one another. I don't I don't know. It's not my job to change anybody's vision, Art. It's not my job to change anybody's religion or anybody's vision. I think that
 
 [02:56:28] Art Bell:  
 I understand

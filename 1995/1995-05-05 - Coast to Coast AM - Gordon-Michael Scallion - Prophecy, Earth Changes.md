@@ -130,7 +130,7 @@ Well, he was. I'm sure I was. I was stressful when I first came in. When I first
 Well, I would think if you couldn't speak, you know, if no sounds would come out, the last thing you would suspect would be mental, because it would seem absolutely physical, whether or not it was mental. It would certainly seem physical. So, you know, they did the test. They didn't find anything. I guess then what? They slammed you in the hospital for observation.
 
 [00:10:28] Gordon-Michael Scallion:  
-They they hooked me up, put a couple of IVs in each arm, put some kind of of a monitor on me, and and set me up in a in a bed and turn the TV on. And so it was there, and so I was being monitored. I had these two IVs attached to either arm on either side of the bed, and some other cables on me. And you know, by this time it's probably 11 o'clock or so p.m. in the evening, and I'm just sitting sitting up in bed. And and I don't think I thought that I was having. I mean, it wasn't an original thought that I was going off the deep end until he until the doctor actually started asking questions about my my background, my family, and whether or not I've ever had depression, and you know, and all these questions, you know,
+They they hooked me up, put a couple of IVs in each arm, put some kind of a monitor on me, and and set me up in a in a bed and turn the TV on. And so it was there, and so I was being monitored. I had these two IVs attached to either arm on either side of the bed, and some other cables on me. And you know, by this time it's probably 11 o'clock or so p.m. in the evening, and I'm just sitting sitting up in bed. And and I don't think I thought that I was having. I mean, it wasn't an original thought that I was going off the deep end until he until the doctor actually started asking questions about my my background, my family, and whether or not I've ever had depression, and you know, and all these questions, you know,
 
 [00:11:22] Art Bell:  
 Had, had you, by the way?
@@ -180,9 +180,9 @@ It seemed like this this sphere that I saw.
 Sphere.
 
 [00:13:51] Gordon-Michael Scallion:  
-This it seemed like it was a small sphere, probably the size of of a grapefruit at first, at the end of the room near the door. Which again, I thought I thought was light coming underneath the door, and then it kind of the sphere was at the end of the bed, probably a foot or two from the end of the bed.
+This it seemed like it was a small sphere, probably the size of a grapefruit at first, at the end of the room near the door. Which again, I thought I thought was light coming underneath the door, and then it kind of the sphere was at the end of the bed, probably a foot or two from the end of the bed.
 
-This the sphere, and from that sphere, rays of of purple, violet, indigo colors, mostly in that spectrum, and they were like shafts of light that came out. And as they came out, it was almost like a mist that filled that filled the room.
+This the sphere, and from that sphere, rays of purple, violet, indigo colors, mostly in that spectrum, and they were like shafts of light that came out. And as they came out, it was almost like a mist that filled that filled the room.
 
 So, and I could look around, and even at this stage, I'm still thinking that it's something. You know, my my technical mind is thinking that this is something technical is going on, and and you know, I don't I've been when I've been sailing, I have seen what they call ball lightning.
 
@@ -203,7 +203,7 @@ Yeah. The a few minutes passed by and I just kind of was observing it. At this s
 
 The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but but much different. And they were they were just floating.
 
-And then a series of of shafts of light seemed to disappear beneath the the floor and go up through the ceiling. And at this time, I began to to lose it. I really began to-
+And then a series of shafts of light seemed to disappear beneath the the floor and go up through the ceiling. And at this time, I began to to lose it. I really began to-
 
 [00:16:04] Art Bell:  
 I was about to say, I'd freak out at that point.
@@ -426,7 +426,7 @@ And it also was helping me because what it was saying is that this thing that I 
 Had positive applications. Yeah, and so
 
 [00:37:14] Gordon-Michael Scallion:  
-I immediately changed a lot of my my religious thoughts and beliefs about about negativity. Just kind of vanished because we we literally saw thousands of of people, thousands of them, and perhaps two-thirds of them we were able to to help and improve their life, and, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
+I immediately changed a lot of my my religious thoughts and beliefs about about negativity. Just kind of vanished because we we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to to help and improve their life, and, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
 
 I then started looking at things and saying, "This is not a curse. That this this is this maybe can be a blessing, and and I just need to develop it. I need to learn how to work with it."
 
@@ -491,7 +491,7 @@ Without reference to what has given you this power? Do you think that the the ti
 [00:43:54] Gordon-Michael Scallion:  
 I believe that that's exactly what I have been preparing for. Never knew it. Never. The whole journey was like an E ride at the at Disney World, and and so each each day was a new experience, and it continues to be. And so I never was really able to project where it was going.
 
-I was spending so much time figuring out where I've just come from, but it clearly was doing that, and and then I began to understand a lot more of of why it was happening to me and and what and what the purpose of it was. That was the most important thing. I was searching for purpose.
+I was spending so much time figuring out where I've just come from, but it clearly was doing that, and and then I began to understand a lot more of why it was happening to me and and what and what the purpose of it was. That was the most important thing. I was searching for purpose.
 
 [00:44:33] Art Bell:  
 Sure, of course. When did the specific visions begin? I mean, you go from being able to observe the Earth as a almost living entity, aura wise, to then real and very sharp visions.
@@ -533,7 +533,7 @@ But I have since realized is that there's this thing called free will, and that 
 Okay, well, early on when you began to have those kinds of visions, now obviously, or I would imagine at that time, you didn't go public. You probably watched the visions, and did you begin to keep score in your own mind? In other words, as you saw these things either occur or not occur, you must have been kind of keeping score and trying to figure out in your own mind what the right thing to look at was.
 
 [00:48:15] Gordon-Michael Scallion:  
-I I was when I was doing individuals, I was keenly aware of of imagery because, for example, I would see three screens on a person. It might be showing some kind of a of a unbalance in a person.
+I I was when I was doing individuals, I was keenly aware of imagery because, for example, I would see three screens on a person. It might be showing some kind of a of a unbalance in a person.
 
 [00:48:28] Art Bell:  
 Yes.
@@ -584,7 +584,7 @@ And finally, in 1993, the visions there were three screens up up in the '80s. Wh
 Our fate is sealed.
 
 [00:52:26] Gordon-Michael Scallion:  
-That we're that we're we're fairly locked in in a in a broad sense, and broad sense because what I what I also see is around the country I'm seeing lots of of what I call gold aura colors. You know, if I'm looking in space down at the earth, I can see these pockets of of- Now they're small pockets, but they're pockets of gold energy.
+That we're that we're we're fairly locked in in a in a broad sense, and broad sense because what I what I also see is around the country I'm seeing lots of what I call gold aura colors. You know, if I'm looking in space down at the earth, I can see these pockets of of- Now they're small pockets, but they're pockets of gold energy.
 
 And what I have learned is that it's community being reborn. It's people who through their rightful living who are getting back to the earth. They're cleaning up their environment. They're changing their lives. So there's a lot of positive lights that I'm seeing, and in those areas is where I see potential for some light modification of this pattern.
 
@@ -661,7 +661,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [00:59:27] Art Bell:  
 What you're about to hear may scare you. If if it's going to scare you, if you think it's going to scare you, now would be the time to turn off the radio. You're listening to prophecy. I think he's the best. He's Gordon-Michael Scallion. Now, Gordon, I'm going to take you off course for just a moment because there's a little bit of breaking news.
 
-A few days ago, Gordon, in China, there was an ABC Associated Press report that there were hailstones, Gordon, the size of of basketballs. They actually measured them and weighed them, and they were 33 pounds in size. Then there was a report of softball-size hail down in Texas that ran for a couple of days. Remarkable hail did tremendous damage.
+A few days ago, Gordon, in China, there was an ABC Associated Press report that there were hailstones, Gordon, the size of basketballs. They actually measured them and weighed them, and they were 33 pounds in size. Then there was a report of softball-size hail down in Texas that ran for a couple of days. Remarkable hail did tremendous damage.
 
 And now I got a fax two minutes ago that says killer hail. Yikes! ABC News at the top of the hour reported a killer storm in northern Texas. Listen to this: hail smashed windshields and crashed through roofs as people fled in panic for shelter. Two people are dead, many injured, and great property damage. That's from John in Corvallis, Oregon, and so I can't hold this question off. What the hell's going on, Gordon?
 
@@ -752,7 +752,7 @@ Yeah,
 You're not- I know you're not an expert, but I know you talk to geologists. Briefly, how would that affect Los Angeles?
 
 [01:09:55] Gordon-Michael Scallion:  
-A quake of, of between eight and nine. In in it, you know, the visions have shown me that there will be quakes greater than nine. In fact, in the West Coast by '98, and that could happen any time from now. '98, even, even conventional geologists now are are forecasting quakes this year.
+A quake of between eight and nine. In in it, you know, the visions have shown me that there will be quakes greater than nine. In fact, in the West Coast by '98, and that could happen any time from now. '98, even, even conventional geologists now are are forecasting quakes this year.
 
 [01:10:17] Art Bell:  
 And that we ought to spend a second with that. It's true. You sent me a story, and so have several other people, conventional geologists have begun to make predictions, also about I believe this year.
@@ -893,13 +893,13 @@ But I felt that here was a snapshot of at least what one person's visions were, 
 Yes. You also predict a 6.7 earthquake for Southwest Nevada. I mention that since I'm in Southwest Nevada, plus or minus 0.5, and then a big one on the New Madrid Fault somewhere between '95 and '96. In other words, a little bit later, possibly, but 9.0 earthquake.
 
 [01:26:43] Gordon-Michael Scallion:  
-We're we in the number of of earthquakes that are their sevens and eights has not. I mean, we only have, and we're not really sure of that, as my geologist friends tell me that of how many nine earthquakes we've had in the you know recorded history, we we think that there are are one perhaps two, and but even even an eight earthquake is considered staggering. We had two of those last year.
+We're we in the number of earthquakes that are their sevens and eights has not. I mean, we only have, and we're not really sure of that, as my geologist friends tell me that of how many nine earthquakes we've had in the you know recorded history, we we think that there are are one perhaps two, and but even even an eight earthquake is considered staggering. We had two of those last year.
 
 [01:27:14] Art Bell:  
 Correct.
 
 [01:27:14] Gordon-Michael Scallion:  
-Now, I think we have to rethink. We have to start thinking in terms of earthquakes, not, not in six and seven and eight, but we need to think in terms of of nine, ten, eleven, and more. I really believe that we're going to see-
+Now, I think we have to rethink. We have to start thinking in terms of earthquakes, not, not in six and seven and eight, but we need to think in terms of nine, ten, eleven, and more. I really believe that we're going to see-
 
 [01:27:32] Art Bell:  
 There are- Okay, let me stop you there, Gordon, because whenever you say that, there are always people who say that is impossible. The top of the scale is supposed to be what, ten?
@@ -1023,7 +1023,7 @@ And the operators are probably not standing by; they're no doubt sitting there, 
 All right, Gordon. I'm going to bring you forward now to a couple of contemporary events that demand your attention. One is the horrible bombing in Oklahoma City. I mean, it was a major, catastrophic, horrible event that now, because it apparently was done internally by people in this country, is beginning to socially tear at at a very important fabric. And socially, there seems to be more division, more hatred, more of all of this than I've ever seen in my life. I worry, Gordon. There may be a civil war. Do you see anything in these areas?
 
 [01:37:55] Gordon-Michael Scallion:  
-I I've seen an extensive series of visions dealing with the the infrastructure and the social climate of of the United States. And what several of the things that we have talked about is that terrorist activities in in the United States beginning in '95, and has begun.
+I I've seen an extensive series of visions dealing with the the infrastructure and the social climate of the United States. And what several of the things that we have talked about is that terrorist activities in in the United States beginning in '95, and has begun.
 
 [01:38:16] Art Bell:  
 Yes, it's right down here.
@@ -1035,7 +1035,7 @@ Yeah, the- I do not see civil war based on on a revolt or the Constitution. That
 Would this follow the major Earth changes we've just covered? So, in other words, we would form as as colonies again, literally.
 
 [01:38:50] Gordon-Michael Scallion:  
-It would be several states joining together, and it's mostly because of of Earth changes and economic collapse, which I believe we're about to begin. I believe both those things are going to occur this year, and and it's going to force states to pull their resources together, and and share fire departments, share police departments, schools, things of this nature and resources, and also I believe we'll go back to a gold standard and a commodities standard as a way of commerce and-
+It would be several states joining together, and it's mostly because of Earth changes and economic collapse, which I believe we're about to begin. I believe both those things are going to occur this year, and and it's going to force states to pull their resources together, and and share fire departments, share police departments, schools, things of this nature and resources, and also I believe we'll go back to a gold standard and a commodities standard as a way of commerce and-
 
 [01:39:25] Art Bell:  
 Well, we'll be- well, we'll be a much smaller country.
@@ -1102,7 +1102,7 @@ The Earth actually buckles in the central portion of the United States, but it i
 I have a I have a mother who lives out on the very tip of Long Island. Toward those final changes, where would Long Island be?
 
 [01:45:17] Gordon-Michael Scallion:  
-We have a daughter who went to school in Long Island and was thinking of staying, and and I got her to to leave Long Island, so that probably will tell you. I do not see Long Island or good portions of of any of the islands, Martha's Vineyard or any of the islands surviving at all. I don't see any part of it, in fact.
+We have a daughter who went to school in Long Island and was thinking of staying, and and I got her to to leave Long Island, so that probably will tell you. I do not see Long Island or good portions of any of the islands, Martha's Vineyard or any of the islands surviving at all. I don't see any part of it, in fact.
 
 [01:45:39] Art Bell:  
 All right, the final series of changes will then occur to the East Coast.
@@ -1163,7 +1163,7 @@ About 50% of of Michigan actually becomes two islands. Upper Michigan and Lower 
 
 The southeastern portion of Texas, Houston, is becomes a seaport, and it pushes it all the way back into some 50, 75 miles from San Antonio. So I give you an example down. So even even the southern portion, southeastern portion of Texas becomes.
 
-And then as we look around in the Gulf of Mexico, what we find is that that portions of of Florida, it could be as much as 50% of Florida. That's fairly easy see because Florida is a very flat region, but about 50% of that becomes underwater. Piece of the south, the eastern portion of South Carolina, everything pretty much maybe 20, 50 miles from Columbia, South Carolina, so the coast gets pushed in, and so we begin to lose part of the East Coast. But the relatively small parts, you know, they're they're less than 50 miles of the East Coast. Unfortunately, in our society today, in the world, most of our population is on the coast.
+And then as we look around in the Gulf of Mexico, what we find is that that portions of Florida, it could be as much as 50% of Florida. That's fairly easy see because Florida is a very flat region, but about 50% of that becomes underwater. Piece of the south, the eastern portion of South Carolina, everything pretty much maybe 20, 50 miles from Columbia, South Carolina, so the coast gets pushed in, and so we begin to lose part of the East Coast. But the relatively small parts, you know, they're they're less than 50 miles of the East Coast. Unfortunately, in our society today, in the world, most of our population is on the coast.
 
 [01:50:54] Art Bell:  
 That's right.
@@ -1221,7 +1221,7 @@ Not just them, but but Japan. I see I see I see Japan creating thinking of Japan
 All right, Alaska, Alaska, which of course has experienced a tragic earthquake in its not too distant past. What will happen there?
 
 [01:55:44] Gordon-Michael Scallion:  
-Alaska stays pretty much the the same. There's a there's an inland sea that develops inside of it, so it does lose some of its land mass because of the rising water. But most of of northern Canada and good portions of the central portion of the United States, but Canada, North, and including good portions of Alaska remain geophysically stable.
+Alaska stays pretty much the the same. There's a there's an inland sea that develops inside of it, so it does lose some of its land mass because of the rising water. But most of northern Canada and good portions of the central portion of the United States, but Canada, North, and including good portions of Alaska remain geophysically stable.
 
 [01:56:13] Art Bell:  
 So if you were to- you were to look at what you see for the future of this country, and you wanted to move to one of the safest places, the center of what will be fairly geologically stable, something you could live through, where would you go?
@@ -1334,7 +1334,7 @@ That may be starting now, Gordon. Because of your accuracy record, because of th
 [02:07:41] Gordon-Michael Scallion:  
 Yeah, it was. It was something that I would, on a conscious level, I would have, I would have never done this. There are too many other things that I would have liked to have done, and still have those feelings. Other things, but it was.
 
-You know, what happens is that when you start to see these visions and you see how it disrupts people's lives. I mean, Oklahoma was a classic case for me. I mean, the empathy that that Cynthia and I felt, and just watching that thing unfold, and then also seeing the the outpouring and the the compassion and the the psychic link that went on with with the millions of people who were tuning in, or probably billions of people in the world tuning in, I see I see more of that occurring. I see more of those kind of connections, and it's that those kinds of of connections that I see that that tells me that as difficult as it may be, that there there's still some some really positive things that that come out of anytime there's a crisis or a relationship falls apart or you lose a job, you know, it gives you an opportunity, and I think we're going to be faced with those same kinds of opportunities. Lots,
+You know, what happens is that when you start to see these visions and you see how it disrupts people's lives. I mean, Oklahoma was a classic case for me. I mean, the empathy that that Cynthia and I felt, and just watching that thing unfold, and then also seeing the the outpouring and the the compassion and the the psychic link that went on with with the millions of people who were tuning in, or probably billions of people in the world tuning in, I see I see more of that occurring. I see more of those kind of connections, and it's that those kinds of connections that I see that that tells me that as difficult as it may be, that there there's still some some really positive things that that come out of anytime there's a crisis or a relationship falls apart or you lose a job, you know, it gives you an opportunity, and I think we're going to be faced with those same kinds of opportunities. Lots,
 
 [02:08:55] Art Bell:  
 Lots of opportunities. That's a positive way to look at it. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you, please?

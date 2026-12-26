@@ -1694,7 +1694,7 @@ Yeah, this is Mark calling from KOGO in San Diego.
 Yes, Mark.
 
 [01:55:14] Caller 19 (Mark):  
-Hi, Dr. Turner. I wanted to talk about an off the wall possibility, and that's the possibility that perhaps maybe the - I don't know how to say spiritual, but perhaps the the mental powers of of the collective intelligence of of all the people are perhaps creating this that that it that they're bringing it into being.
+Hi, Dr. Turner. I wanted to talk about an off the wall possibility, and that's the possibility that perhaps maybe the - I don't know how to say spiritual, but perhaps the the mental powers of the collective intelligence of all the people are perhaps creating this that that it that they're bringing it into being.
 
 [01:55:38] Karla Turner:  
 Well, that's a theory that I've heard expressed before. I mean, maybe it is off the wall. I, I think that we would have to then redefine what we call bringing into being because these things are photographed, videotaped, leave landing traces, permanent ones are on radar. They have a real physicality. If we're creating that, then we might as well call ourselves gods.

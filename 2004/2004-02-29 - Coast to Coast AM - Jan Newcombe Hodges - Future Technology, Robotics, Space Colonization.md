@@ -543,7 +543,7 @@ Yes, I don't think that the ones who are being in their face though are having c
 Right.
 
 [00:41:08] Caller 11 (Trinity):  
-I'm very respectful of of other people and and their reactions towards that. I wouldn't. I I don't agree with people being in their face. But then again, I don't think it's right to a lot of people. Define in your face is holding hands or or some simple expression of love. Well, I don't believe whether you're gay or straight, you should be you know having sex in public or making out or actions that's offensive to public in general.
+I'm very respectful of other people and and their reactions towards that. I wouldn't. I I don't agree with people being in their face. But then again, I don't think it's right to a lot of people. Define in your face is holding hands or or some simple expression of love. Well, I don't believe whether you're gay or straight, you should be you know having sex in public or making out or actions that's offensive to public in general.
 
 [00:41:36] Art Bell:  
 Yep, yep.

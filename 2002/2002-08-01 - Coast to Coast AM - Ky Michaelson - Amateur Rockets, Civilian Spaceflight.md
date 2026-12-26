@@ -405,7 +405,7 @@ Really,
 We got to meet him sooner or later, right? So he might as well be sooner.
 
 [00:39:38] Art Bell:  
-In other words, you would have the horns blow, the walls crumble, the world come tumbling down, the return of of God. come here to save us.
+In other words, you would have the horns blow, the walls crumble, the world come tumbling down, the return of God. come here to save us.
 
 The dead beginning to rise. Everybody else, a few people anyway, getting sucked up. The rest of us left around here to watch the carnage.
 
@@ -1263,7 +1263,7 @@ Yeah, sure
 Did.
 
 [01:35:20] Ky Michaelson:  
-Yeah, it sure did. Yeah, you know, probably the most dangerous part of of making a motor itself is when you first when you put when you put the aluminum in because of the of the dust and things like that. But we do it in a very safe very safe you know environment, and we've got experience working with it. We've been we started this project in 1995, building smaller motors and building bigger and bigger and bigger, and now we're up to what's known as an S 20,000, and that's the largest ever built by amateurs. The largest motor, like if you go and buy like an S this motor, you got an A motor. Well, then if you buy a B motor, that's twice as big as an A, and then if you go to C, that's twice as big, so they multiply in size. So, but this is a very, very large motor.
+Yeah, it sure did. Yeah, you know, probably the most dangerous part of making a motor itself is when you first when you put when you put the aluminum in because of the of the dust and things like that. But we do it in a very safe very safe you know environment, and we've got experience working with it. We've been we started this project in 1995, building smaller motors and building bigger and bigger and bigger, and now we're up to what's known as an S 20,000, and that's the largest ever built by amateurs. The largest motor, like if you go and buy like an S this motor, you got an A motor. Well, then if you buy a B motor, that's twice as big as an A, and then if you go to C, that's twice as big, so they multiply in size. So, but this is a very, very large motor.
 
 [01:36:04] Art Bell:  
 Now, how do you get permission to launch something of this magnitude?

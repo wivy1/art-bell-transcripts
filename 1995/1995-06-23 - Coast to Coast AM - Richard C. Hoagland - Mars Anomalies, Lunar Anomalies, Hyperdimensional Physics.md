@@ -2275,7 +2275,7 @@ Right,
 [02:04:01] Richard C. Hoagland:  
 And is accessible by rotating bodies in three dimensions. What we're seeing are physical signatures, indicators of this information transfer between dimensions, and the mathematics says that if that was taking place, it can only appear in accordance with this specific geometry, and that's why, as we look at the NASA data, knowing now from the sun all the way out to Neptune, and we find weird stuff between 20 north and 20 south on the sun, and we find great dark spots and red spots on Jupiter and Neptune at 19.5 north or south.
 
-We find the major volcanic eruptions on the Earth, Hawaii, on Venus, on the Moon, on Mars, at 19.5 north or south. We know we're onto a fundamental dynamic of of reality, of unified physics that will ultimately let us explain all kinds of things that currently we can't explain.
+We find the major volcanic eruptions on the Earth, Hawaii, on Venus, on the Moon, on Mars, at 19.5 north or south. We know we're onto a fundamental dynamic of reality, of unified physics that will ultimately let us explain all kinds of things that currently we can't explain.
 
 And as you go from a theoretical physics to a practical technology, you then are able in this physics to grasp the potential for controlling that which currently eludes us, namely gravity. For one thing, producing anti-gravity spacecraft. No more dinky primitive rockets. You want to get to the Moon takes you two hours in anti-gravity spaceship. You want to get to Mars takes you four or five days.
 

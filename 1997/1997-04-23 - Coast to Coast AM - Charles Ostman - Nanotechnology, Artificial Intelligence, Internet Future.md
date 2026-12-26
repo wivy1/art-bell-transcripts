@@ -2329,7 +2329,7 @@ And I've noticed the last few months that ever since I first heard the term the 
 Oh my yes.
 
 [02:49:50] Caller 20 (Don):  
-I wonder how how quickly someone would say, no, it's wrong, it's bad. Speaking of of nanotechnology, if they were faced with with some kind of deathly illness, you know something that could kill them, and maybe they've lost an arm or something.
+I wonder how how quickly someone would say, no, it's wrong, it's bad. Speaking of nanotechnology, if they were faced with with some kind of deathly illness, you know something that could kill them, and maybe they've lost an arm or something.
 
 [02:50:10] Charles Ostman:  
 Sorry, what you're trying to say is it's very easy to armchair and say, okay, because of these high moral standards, you have to obey laws. But for me personally, well, I want that arm. You know, obviously.

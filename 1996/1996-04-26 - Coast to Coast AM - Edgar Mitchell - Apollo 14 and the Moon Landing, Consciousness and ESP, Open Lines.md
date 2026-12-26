@@ -2187,7 +2187,7 @@ That's exactly the point. The experience is sometimes ineffable, but once you ha
 Yeah, about the only thing I can say is that about the closest I can come to it is like it was almost like every every single cell in my brain just all of a sudden at once understood the whole thing.
 
 [02:50:11] Edgar Mitchell:  
-Just correct. In the book, in my book, I describe this. The classical mystical experience is described in the literature as samadhi. This comes out of the Sanskrit, the ancient language of mysticism, and I describe this in the book as when the entire brain body is in resonance with the zero point field, and it provides a sense of ecstasy, a sense of connectedness, a sense of of this ineffable experience that you're trying to describe, and which I try to describe equally ineffectively, but there is apparently now a physical explanation for this, and we must ask ourselves why did nature provide these feelings at all? And of course, I go into that one in the book too.
+Just correct. In the book, in my book, I describe this. The classical mystical experience is described in the literature as samadhi. This comes out of the Sanskrit, the ancient language of mysticism, and I describe this in the book as when the entire brain body is in resonance with the zero point field, and it provides a sense of ecstasy, a sense of connectedness, a sense of this ineffable experience that you're trying to describe, and which I try to describe equally ineffectively, but there is apparently now a physical explanation for this, and we must ask ourselves why did nature provide these feelings at all? And of course, I go into that one in the book too.
 
 [02:50:58] Art Bell:  
 All right, thank you, man.

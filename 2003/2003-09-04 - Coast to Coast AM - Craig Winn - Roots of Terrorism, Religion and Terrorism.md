@@ -452,7 +452,7 @@ I the morning of nine eleven, the first thing I tried to do is arrange a meeting
 All of that I could understand. In other words, that would be for somebody with a little political clout. That would be possible. I don't see how you get to Al Qaeda.
 
 [00:56:47] Craig Winn:  
-Okay, 10 days of of meeting with all of these politicos. I had a singular agenda. I wanted to ask the terrorists themselves why they were killing us. And after 10 days of meeting with these people, they finally acquiesced to arranging a series of meetings, and the
+Okay, 10 days of meeting with all of these politicos. I had a singular agenda. I wanted to ask the terrorists themselves why they were killing us. And after 10 days of meeting with these people, they finally acquiesced to arranging a series of meetings, and the
 
 [00:57:02] Art Bell:  
 And well now how is it somebody for example from the Knesset or would it be the Palestinian Authority more likely? Palestinian Authority. Oh, okay.
@@ -461,7 +461,7 @@ And well now how is it somebody for example from the Knesset or would it be the 
 Palestinian Authority, and but it had to be done in conjunction with the with the Israeli Mossad knowing about it, or there was no way to arrange the the meetings. So
 
 [00:57:21] Art Bell:  
-Well, usually when when the Mossad knows the location of of an Al Qaeda operative or even more so a kingpin, they dispatch missiles and blow them up.
+Well, usually when when the Mossad knows the location of an Al Qaeda operative or even more so a kingpin, they dispatch missiles and blow them up.
 
 [00:57:33] Craig Winn:  
 That's right. They did not the way this was arranged. They did not know the location or even the name of the people I was going to meet with. They know them now, but they did not know them then.
@@ -476,7 +476,7 @@ What happened was that the Palestinian Authority introduced me to a member of Fo
 Well, now were you ostensibly part of the media, or I mean, how were you representing yourself?
 
 [00:58:21] Craig Winn:  
-I represented myself as a as an author who wanted to tell the story about this this conflict of of international terrorism, and to understand the grievances from the perspective of those who were perpetrating the terror. So I told them the truth. Now I'm sure they didn't hear it that way. They probably heard, "Oh, here's another media guy, and I get a chance to tell my story." And Art, it's not difficult. It's not easy, but it's not impossible to meet with these guys. The difficult part is actually surviving the meeting. They,
+I represented myself as a as an author who wanted to tell the story about this this conflict of international terrorism, and to understand the grievances from the perspective of those who were perpetrating the terror. So I told them the truth. Now I'm sure they didn't hear it that way. They probably heard, "Oh, here's another media guy, and I get a chance to tell my story." And Art, it's not difficult. It's not easy, but it's not impossible to meet with these guys. The difficult part is actually surviving the meeting. They,
 
 [00:58:59] Art Bell:  
 I was going to, attempt to
@@ -506,7 +506,7 @@ Well, unless you really thought that you were called to do it. I felt that I was
 Well, that's right. So you're out of the vehicle. Now what?
 
 [01:00:17] Craig Winn:  
-Oh, I cross what's called no man's land, which is a terrible mix of of barbed wire and fences and and in broken buildings and and armed guards roaming around. And that's about 200 yards long. And there's a van that has been described to me that blinks its lights three times. I see it. We have a series of passwords that we will exchange. I get in this van. We exchange the passwords, and the driver says nothing more. And from that point on, we go through streets that are lined with men and boys carrying automatic weapons.
+Oh, I cross what's called no man's land, which is a terrible mix of barbed wire and fences and and in broken buildings and and armed guards roaming around. And that's about 200 yards long. And there's a van that has been described to me that blinks its lights three times. I see it. We have a series of passwords that we will exchange. I get in this van. We exchange the passwords, and the driver says nothing more. And from that point on, we go through streets that are lined with men and boys carrying automatic weapons.
 
 [01:01:00] Art Bell:  
 And
@@ -617,7 +617,7 @@ And when I came back and was debriefed by the CIA, they said, " Yes, in fact, we
 That's true.
 
 [01:10:04] Craig Winn:  
-And these terrorists are going to need to be trained, and so we provided the training, we provided the guns, and they used them to kill innocent people. So these guys said that we are part of of what is currently the majority in the the Palestinian controlled areas, but he says we will not be the majority very long because the real crazies are growing very very fast, and there is so much money being thrown at them that they will very soon be the majority, and you Americans are so naive. You know so little about them, and when they become the majority here, which they will very very soon, there'll be nothing anyone can do. Now, when a group of people who have just killed at point blank range with automatic weapons 11 women and children, call another group of people crazy.
+And these terrorists are going to need to be trained, and so we provided the training, we provided the guns, and they used them to kill innocent people. So these guys said that we are part of what is currently the majority in the the Palestinian controlled areas, but he says we will not be the majority very long because the real crazies are growing very very fast, and there is so much money being thrown at them that they will very soon be the majority, and you Americans are so naive. You know so little about them, and when they become the majority here, which they will very very soon, there'll be nothing anyone can do. Now, when a group of people who have just killed at point blank range with automatic weapons 11 women and children, call another group of people crazy.
 
 [01:10:54] Craig Winn:  
 You got to be worried, and you also have to be worried when your government, the government. You know, I was not there as a representative of America. I was there as an individual, but when still America is my country, I love America. When you're told that your country trained and equipped men who murdered innocent people, it hurts too. By the way, they said that the majority of their funding comes from America as well.
@@ -767,7 +767,7 @@ Those words, extremely simple.
 Give me a few.
 
 [01:20:11] Craig Winn:  
-Okay, let's let's take a couple of of these and and get an idea what what Muslims are actually told to believe and think.
+Okay, let's let's take a couple of these and and get an idea what what Muslims are actually told to believe and think.
 
 [01:20:22] Art Bell:  
 Go right ahead.
@@ -797,7 +797,7 @@ Interestingly enough, if you're a Christian or a Jew listening to to this, neith
 Nevertheless, with that line, you still managed to offend everybody across the board.
 
 [01:22:54] Craig Winn:  
-I'm certain that's true. Yeah. But but understand the definition of of religion. Religion is not even in the Old Testament. The Old Testament is a covenant, which is a relationship. The New Testament, the Gospels, is a personal relationship with the the Creator of the universe. It is neither is a religion. In fact, Christ Himself was anti-religious. Now, Islam was founded as a religion. The Quran uses religion throughout, and Muhammad says that he has that Allah chose the religion named submission for man. So in Islam, there is no choice. The only choice that exists is the choice that Allah makes. In fact, all Muslims, all people on the planet, according to the Hadith and the Quran, are born predestined to heaven and hell, and they say that 999 out of every 1,000 people are predestined born to be the faggots for hell's fires.
+I'm certain that's true. Yeah. But but understand the definition of religion. Religion is not even in the Old Testament. The Old Testament is a covenant, which is a relationship. The New Testament, the Gospels, is a personal relationship with the the Creator of the universe. It is neither is a religion. In fact, Christ Himself was anti-religious. Now, Islam was founded as a religion. The Quran uses religion throughout, and Muhammad says that he has that Allah chose the religion named submission for man. So in Islam, there is no choice. The only choice that exists is the choice that Allah makes. In fact, all Muslims, all people on the planet, according to the Hadith and the Quran, are born predestined to heaven and hell, and they say that 999 out of every 1,000 people are predestined born to be the faggots for hell's fires.
 
 [01:23:45] Art Bell:  
 Listen, we're coming up in a break very quickly. With what you know about Islam, is a war between Islam and Christianity, or Islam and the West, inevitable?
@@ -947,7 +947,7 @@ I would, and what I would make certain is that 100% of the money for that oil go
 Well, then, are you proposing we invade Saudi Arabia, for example?
 
 [01:39:02] Craig Winn:  
-Well, invade is a very different thing when you're talking about oil facilities versus countries. What we did in Iraq, I believe, was was totally wrong for a hundred important reasons. And occupying a country is a very wrong thing to do. To to surround, to take over, and and control the the most important points of contact in terms of of oil production and shipment is an extremely easy thing to do by comparison to trying to occupy a country. So I don't want us to occupy these countries. All I want us to do is to use our forces to surround the largest of the oil distribution facilities, so that we can assure.
+Well, invade is a very different thing when you're talking about oil facilities versus countries. What we did in Iraq, I believe, was was totally wrong for a hundred important reasons. And occupying a country is a very wrong thing to do. To to surround, to take over, and and control the the most important points of contact in terms of oil production and shipment is an extremely easy thing to do by comparison to trying to occupy a country. So I don't want us to occupy these countries. All I want us to do is to use our forces to surround the largest of the oil distribution facilities, so that we can assure.
 
 [01:39:47] Art Bell:  
 Well, yeah, but they're going to regard that as an act of war now.
@@ -1163,7 +1163,7 @@ They don't want us there. Why are we spending?
 I definitely don't feel welcome there, and I don't think most of the listeners think that we're welcome there. We're not welcome there. It's obvious.
 
 [01:55:33] Craig Winn:  
-And you know what's interesting is is yesterday the former Secretary of the Army was was on a number of the of the network television shows, and he was talking about the reaction of of George Bush and and Cheney as to how this war would be fought, and that it would be very quick. We would liberate Iraq, and that the Iraqi people would throw flowers at the Americans and be so excited that we had liberated them. That as soon as we had taken out the Ba'ath Party regime, that it would be over. We would be able to leave, and they would be ecstatic.
+And you know what's interesting is is yesterday the former Secretary of the Army was was on a number of the of the network television shows, and he was talking about the reaction of George Bush and and Cheney as to how this war would be fought, and that it would be very quick. We would liberate Iraq, and that the Iraqi people would throw flowers at the Americans and be so excited that we had liberated them. That as soon as we had taken out the Ba'ath Party regime, that it would be over. We would be able to leave, and they would be ecstatic.
 
 [01:56:06] Art Bell:  
 That was absolutely my impression. That we were going to go in and liberate it. Then there'd be a little period of time, and then we'd say, here you go, have democracy or whatever you want. See you later.
@@ -1217,7 +1217,7 @@ Well, the dirty bomb is the easiest, and and we have misreported the nature of a
 Folks, you better listen very carefully to this because he's right. The American public don't understand the implications of a real dirty bomb. Man, I have heard this played down in the American media as you wouldn't believe. When we were worried about it not too long ago, really worried about it, they huffed and they huffed and they said, "Oh, a dirty bomb would kill," you know, to be very localized, it wouldn't be a real problem. Tell them the truth, Craig.
 
 [01:59:51] Craig Winn:  
-Okay, this is this will be shocking. They're going to use the daughter products of a nuclear reactor. That's the reason why Iran has twenty of them, built by the French and the Russians. You've got to ask yourself a question: Why does a country that floats on oil and natural gas need atoms to boil water? That's all a nuclear reactor is: is a giant steam engine. And the reason is that the daughter products of of those the spent fuel rods, which are called daughter products, form two things that are extremely valuable to them. One is uranium-235, which can be then conditioned into the fuel for a fission bomb.
+Okay, this is this will be shocking. They're going to use the daughter products of a nuclear reactor. That's the reason why Iran has twenty of them, built by the French and the Russians. You've got to ask yourself a question: Why does a country that floats on oil and natural gas need atoms to boil water? That's all a nuclear reactor is: is a giant steam engine. And the reason is that the daughter products of those the spent fuel rods, which are called daughter products, form two things that are extremely valuable to them. One is uranium-235, which can be then conditioned into the fuel for a fission bomb.
 
 [02:00:31] Art Bell:  
 Refined, if you
@@ -1340,7 +1340,7 @@ Yeah, daughter products.
 There’s going to be no shortage. Daughter products, whatever relative of this stuff. It's going to kill a lot of people. And is it going to be possible for them to get that close without detection, or is the great homeland security that's going to has been created going to protect us by detecting these nasty things as they come.
 
 [02:05:16] Craig Winn:  
-No, that's counterproductive. First, depending on the whether it's an alpha or beta wave, the radioactive nature of of those isotopes can either be contained in a very thin wall of aluminum or in a fairly thick wall of of lead.
+No, that's counterproductive. First, depending on the whether it's an alpha or beta wave, the radioactive nature of those isotopes can either be contained in a very thin wall of aluminum or in a fairly thick wall of lead.
 
 [02:05:35] Art Bell:  
 Without detection.
@@ -1382,7 +1382,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 It's a complicated, scary world we live in, isn't it? Craig Winn is my guest, and we're talking about terrorists because he's talked to terrorists. Went right into their lair and literally interviewed them, and knows some of the answers to some of the questions that I've wanted to know about: why we went to war, why we're occupying that country, what it is that many who believe in very fundamentalist Islamic principles believe about us that makes them want to dispatch us collectively, and what they'll do toward those goals. And I can't think of any issue in America right now more weighty than that. We'll get back to. By the way, we're going to open the phone lines this hour, and you can ask any sort of question you want related to all of this. Stay right where you are. Good morning. Kind of ominous sound, and it kind of fits really when you're talking about what we're talking about. And I, I don't know how in America you cannot talk about it. Things certainly have changed, haven't they, from prior to the war to the war to now the aftermath of the war, in which I believe more Americans have been killed. By the way, now in the period of time since combat has been called as was said to have halted. Now I think we all know that terrorists of the type that you no doubt talk to in their lair are pouring into Iraq from all over the Middle East, probably from all over the world. I would think as far away as Indonesia and I suppose the Philippines and who knows Afghanistan and wherever they are, they're making their way to Iraq now, aren't they?
 
 [02:11:23] Craig Winn:  
-By the tens of thousands, and they're coming from all of those countries, plus Jordan, Egypt, Saudi Arabia. In fact, the the largest number of of jihadists that we found in Afghanistan were actually from Kuwait, the country, of course, that we liberated. We're killing Americans, and literally from all over the Islamic world, they're coming for jihad because the only guaranteed way into this brothel that Allah speaks of in the Quran is to die a martyr, killing infidels. It's the only guaranteed way in. By the way, so that so that we don't we dissuade Muslims from doing so. Muhammad said that only seventy thousand of his followers would be admitted into this paradise altogether, and there have been lots more than seventy thousand Islamic martyrs. So paradise is full. Yeah, stop stop killing. Paradise is full. Not not worth it.
+By the tens of thousands, and they're coming from all of those countries, plus Jordan, Egypt, Saudi Arabia. In fact, the the largest number of jihadists that we found in Afghanistan were actually from Kuwait, the country, of course, that we liberated. We're killing Americans, and literally from all over the Islamic world, they're coming for jihad because the only guaranteed way into this brothel that Allah speaks of in the Quran is to die a martyr, killing infidels. It's the only guaranteed way in. By the way, so that so that we don't we dissuade Muslims from doing so. Muhammad said that only seventy thousand of his followers would be admitted into this paradise altogether, and there have been lots more than seventy thousand Islamic martyrs. So paradise is full. Yeah, stop stop killing. Paradise is full. Not not worth it.
 
 [02:12:19] Art Bell:  
 So all you'd end up is in a big waiting line.
@@ -1553,7 +1553,7 @@ They do negotiate. I I know friends who negotiate with them in this manner. Chri
 But what does that have to do with the price of tea in Palestine?
 
 [02:19:59] Caller 9 (Michael):  
-They embrace no. They embrace any gesture of of moral and cultural acceptance.
+They embrace no. They embrace any gesture of moral and cultural acceptance.
 
 [02:20:09] Art Bell:  
 Okay, fine. But you see, Craig admits that a good 90 or 95% would be of the persuasion you're discussing. We're talking about, you know, a small percentage of fundamentalists who have, I will use the word, interpreted the Koran in in a way that suggests that infidels should simply be killed. Those are the folks that I'm talking about, caller.
@@ -1811,7 +1811,7 @@ Yes.
 Yeah. But what I'm concerned about is I think the press is very controlled. I know we're not getting the news correctly.
 
 [02:37:12] Craig Winn:  
-Yeah, it's not actually controlled, but the the press all belongs to. They share a common sense that's that's part of this religion of of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their their their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
+Yeah, it's not actually controlled, but the the press all belongs to. They share a common sense that's that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their their their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
 
 [02:37:54] Art Bell:  
 Okay. Well, you haven't just stepped out of it. You've taken a giant leap.
@@ -1928,7 +1928,7 @@ What happens is that the that about two thirds of the Quran is based upon a twis
 So you don't you're not you're no friend of religion, huh?
 
 [02:42:18] Craig Winn:  
-No, I'm no friend of religion. I think religion has has done a lot to harm man. But you know, for the the atheist listening out there, the the religions of man, communism has killed more people in the last hundred years than any of the false religions have. I believe that the the Bible is is the word of of Yahweh, and I do think it is a prophetic book. As a matter of fact, the Bible itself predicts that all of the the Islamic nations are going to join together, and they're going to wage war against Israel in the last days, and that as a result of that war, five out of every six Muslims are going to die, and and another totally one quarter of the Earth's population is wiped out in that war.
+No, I'm no friend of religion. I think religion has has done a lot to harm man. But you know, for the the atheist listening out there, the the religions of man, communism has killed more people in the last hundred years than any of the false religions have. I believe that the the Bible is is the word of Yahweh, and I do think it is a prophetic book. As a matter of fact, the Bible itself predicts that all of the the Islamic nations are going to join together, and they're going to wage war against Israel in the last days, and that as a result of that war, five out of every six Muslims are going to die, and and another totally one quarter of the Earth's population is wiped out in that war.
 
 [02:42:57] Art Bell:  
 Do you think all of this prophecy is accurate?
@@ -1973,7 +1973,7 @@ Well, 80% of mosques in America are funded by and staffed by the Fahd family fou
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?
 
 [02:45:17] Craig Winn:  
-Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of of hatred and indoctrination. And so I think that that what you'll see is that is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a in a grand act of martyrdom.
+Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that that what you'll see is that is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a in a grand act of martyrdom.
 
 [02:45:56] Caller 14:  
 What is this fourth political reason you mentioned? My radio faded out while ago. The main reason we went the political reason.

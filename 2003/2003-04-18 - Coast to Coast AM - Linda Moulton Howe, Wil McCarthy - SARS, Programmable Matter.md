@@ -1589,7 +1589,7 @@ Oh, absolutely! You see that? You see that already with nano anything. You've go
 Quantum.
 
 [02:24:14] Wil McCarthy:  
-The quantum thing is not very far away from catching on in the same way. I've been approached by venture capitalists myself. Having one of the things that I did, being an engineer, as I got more and more into this technology, as I realized the material science implications, I started to think about how it could actually work. And so, in conjunction with my business partner, Dr. Gary Snyder, we came up with a design, a practical way of of producing this programmable matter, and we took out a patent on it.
+The quantum thing is not very far away from catching on in the same way. I've been approached by venture capitalists myself. Having one of the things that I did, being an engineer, as I got more and more into this technology, as I realized the material science implications, I started to think about how it could actually work. And so, in conjunction with my business partner, Dr. Gary Snyder, we came up with a design, a practical way of producing this programmable matter, and we took out a patent on it.
 
 [02:24:48] Art Bell:  
 Oh,

@@ -744,7 +744,7 @@ Oh, I'm sorry. I'm first time caller. I don't know the. I'm calling from Wash, B
 All right. Very good.
 
 [01:11:33] Caller 7:  
-And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of of a weight being lifted off. I and many friends have been so depressed for the last six months. It's hard to describe.
+And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of a weight being lifted off. I and many friends have been so depressed for the last six months. It's hard to describe.
 
 [01:11:56] Charles Duke:  
 Well, we have cause to to feel that way, and and I'm really happy that it's helping you as it has helped us.
@@ -1175,7 +1175,7 @@ Well, we're we're you know a member of the union. We're not. I don't think the o
 Yes.
 
 [01:36:23] Charles Duke:  
-I think the other states would rally to our defense. I'm hoping they would. I know that in the case of of California and and New Jersey, they're ready to stand with us, and I think other states might be willing to do that as well. I think they'd have a hard time putting any unreasonable pressure on Colorado. I think there will be pressure at some point, and we just have to hold firm on what what is our constitutional right.
+I think the other states would rally to our defense. I'm hoping they would. I know that in the case of California and and New Jersey, they're ready to stand with us, and I think other states might be willing to do that as well. I think they'd have a hard time putting any unreasonable pressure on Colorado. I think there will be pressure at some point, and we just have to hold firm on what what is our constitutional right.
 
 This is not something that we're claiming that is beyond. I think that's the one of the beauties of it. People say, "Gosh, isn't that confrontational?" But it is our Constitution, and we live under that, and it is the document that should be guiding all legislation from Washington to your state capitals. And so, you're really not claiming anything that doesn't belong to you.
 
@@ -1195,7 +1195,7 @@ God bless and keep you both, gentlemen. Thank you. From the People's Republic of
 Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a a special problem all all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there. Okay, I'm sure that most legislates. We have a lot of Indian reservations here in Colorado.
 
 [01:39:02] Caller 14:  
-Oh, I know you do. I and and I don't mean to cast aspersions on the on the Indian reservations or the people on them. Right. These are different. A number of the of the Indian tribes are trying to establish Vegas-style casino gambling as a as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of of the states within which their reservations lie.
+Oh, I know you do. I and and I don't mean to cast aspersions on the on the Indian reservations or the people on them. Right. These are different. A number of the of the Indian tribes are trying to establish Vegas-style casino gambling as a as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of the states within which their reservations lie.
 
 [01:39:35] Art Bell:  
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
@@ -1294,7 +1294,7 @@ Right.
 And they clearly said that the states are sovereign, and they supported the Tenth Amendment completely. And her opinion covers about six or eight pages, and it's quite excellent. It's a complete review of the constitutionality of state sovereignty.
 
 [01:45:42] Charles Duke:  
-Yeah, that was really one of the. impetus for this resolution is the fact that the court was willing to reaffirm, in the case of New York, the state sovereignty or essentially state exemption from a federal mandate. The court ruled that the state, the federal government, may not commandeer the resources of of the state.
+Yeah, that was really one of the. impetus for this resolution is the fact that the court was willing to reaffirm, in the case of New York, the state sovereignty or essentially state exemption from a federal mandate. The court ruled that the state, the federal government, may not commandeer the resources of the state.
 
 [01:46:08] Unknown Speaker 2:  
 Yes,
@@ -2923,7 +2923,7 @@ They are.
 Well, when major newspapers
 
 [03:04:07] Art Bell:  
-Until until somebody is convicted of of something, a violation of of the law, until there is actually conviction, then they are allegations. Unless you have some definition of that that word that I'm not aware of.
+Until until somebody is convicted of something, a violation of the law, until there is actually conviction, then they are allegations. Unless you have some definition of that that word that I'm not aware of.
 
 [03:04:20] Caller 43:  
 Well, what about Waco and and Randy Weaver? Those were allegations until they were proven.

@@ -249,7 +249,7 @@ Maybe they have good reason to be afraid of you.
 So, you know, it's it hurts. I haven't changed my religious beliefs. I still have my beliefs. I don't see why it has to make a difference in your beliefs.
 
 [00:30:44] Art Bell:  
-Well, because they're not tolerant. They're not tolerant of any divergence of of belief, and it's not all Christians. I mean, there are a lot of Christians who loosely can believe that there are others elsewhere that they may be visiting or may have visited, without being threatened. And then there are Christians that are not at all tolerant of that kind of thought, and they're all demons, and they don't they don't still burn people at the stake down there and make them, do they?
+Well, because they're not tolerant. They're not tolerant of any divergence of belief, and it's not all Christians. I mean, there are a lot of Christians who loosely can believe that there are others elsewhere that they may be visiting or may have visited, without being threatened. And then there are Christians that are not at all tolerant of that kind of thought, and they're all demons, and they don't they don't still burn people at the stake down there and make them, do they?
 
 [00:31:12] Caller 3:  
 No, but they can make you feel like they are.
@@ -691,7 +691,7 @@ Yeah, control, control, control. Only 65% of the people get some some recovery, 
 Devastated by the side effects. Well, as opposed to what? Dying.
 
 [00:49:08] Caller 10 (Terrence):  
-Well, actually, there's there there are a couple of cures. I'm an author. I have a couple of of proven cures demonstrated by decades of of testing that actually fully control AIDS without the the side effects. Fully control it.
+Well, actually, there's there there are a couple of cures. I'm an author. I have a couple of proven cures demonstrated by decades of testing that actually fully control AIDS without the the side effects. Fully control it.
 
 [00:49:21] Art Bell:  
 So

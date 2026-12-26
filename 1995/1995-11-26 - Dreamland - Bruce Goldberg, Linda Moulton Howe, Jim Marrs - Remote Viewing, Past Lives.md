@@ -1061,7 +1061,7 @@ Well, I was referring to was on July fifteenth of ninety four. He was on Encount
 Okay, two things. What does Armageddon mean?
 
 [01:32:13] Bruce Goldberg:  
-Well, I'm just referring to the biblical reference of of the world ending and whatever the of course I'm not trying to get to the the theological aspect of the Antichrist. I'm not going into all that. I'm just talking about the major calamities of the geophysical disasters, the earthquakes, the tornadoes, the floods, the the major major geophysical disasters that will significantly impair civilization as we
+Well, I'm just referring to the biblical reference of the world ending and whatever the of course I'm not trying to get to the the theological aspect of the Antichrist. I'm not going into all that. I'm just talking about the major calamities of the geophysical disasters, the earthquakes, the tornadoes, the floods, the the major major geophysical disasters that will significantly impair civilization as we
 
 [01:32:35] Art Bell:  
 Know it. Well, on the other hand, though biblically, Doctor, it does describe such events prior to the return of right. Of
@@ -1213,7 +1213,7 @@ Well, first of all, the process of hypnosis is you can identify driving in your 
 Get all that?
 
 [01:45:34] Caller 10:  
-Absolutely. I just want to make one one more quick comment. I found it very interesting when you were talking a little while ago about how possibly there could be a of the scientist to the to the observable phenomenon in relating natural science to social science. There's a book that I'm reading right now that talks about that exact thing. It's relating quantum physics to to other types of social science in the process of of testing and how social science social science areas such a participatory bias. So I thought that was
+Absolutely. I just want to make one one more quick comment. I found it very interesting when you were talking a little while ago about how possibly there could be a of the scientist to the to the observable phenomenon in relating natural science to social science. There's a book that I'm reading right now that talks about that exact thing. It's relating quantum physics to to other types of social science in the process of testing and how social science social science areas such a participatory bias. So I thought that was
 
 [01:46:12] Bruce Goldberg:  
 Well. Also, don't forget, social sciences as in behavioral sciences are really not really scientific because that you can't. They're not repeatable. They don't have the same fault rules that physics and chemistry and medicine and pharmacology do. So, but the point is that even when you take a really ultra hard no science like physics and let's say biology, if you will, it doesn't mean anything because if I'm not there to watch you dissect a frog when you were in high school, it never happened.

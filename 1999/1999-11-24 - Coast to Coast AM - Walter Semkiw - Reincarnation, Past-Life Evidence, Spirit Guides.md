@@ -868,7 +868,7 @@ And so then, but then after we reach a certain level of maturity where we don't 
 That's right. And
 
 [01:15:58] Walter Semkiw:  
-And I think basically that's that's the whole process of of incarnating into Earth in a nutshell.
+And I think basically that's that's the whole process of incarnating into Earth in a nutshell.
 
 [01:16:05] Art Bell:  
 I know, but where is the progression? That's what is missing for me in in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, "The hell with this! Who needs them?"
@@ -1133,7 +1133,7 @@ And her name is Nadia. And if she's listening, I love you. But basically, we bot
 In other words, you would never have married her. You'd, you'd have said, I don't need this.
 
 [01:40:36] Walter Semkiw:  
-Or no, no. Or, or during the relationship, if I knew that this was a process of of karmic, you know, payback, and that I wasn't supposed to be married to her forever, then I wouldn't have suffered emotionally. I wouldn't have felt the same rejection. Whereas now, since Nadia and I, I think we don't have any bad karma. We just have good karma.
+Or no, no. Or, or during the relationship, if I knew that this was a process of karmic, you know, payback, and that I wasn't supposed to be married to her forever, then I wouldn't have suffered emotionally. I wouldn't have felt the same rejection. Whereas now, since Nadia and I, I think we don't have any bad karma. We just have good karma.
 
 [01:41:02] Art Bell:  
 Right, right now, though. I mean, by your own, by your own description of how this works, you may have a blissful year or two. I mean, I don't want to suggest this to you as a possibility, but you've got to admit it's a possibility.
