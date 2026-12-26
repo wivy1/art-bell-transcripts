@@ -1463,7 +1463,7 @@ Capacity constrained, sure, and we do business like any other business, and ther
 Yes,
 
 [02:03:42] Edward A. Dames:  
-We would we would devote our corporate resources to that for about two months.
+We would devote our corporate resources to that for about two months.
 
 [02:03:49] Art Bell:  
 Art, please recap any statements made by Major Dames with regard to life on Mars, especially in comparison or contrast to statements made previously by Courtney Brown. So let's come out and ask you that with respect to what Courtney has said and written about Mars, where do you differ with him, if at all?

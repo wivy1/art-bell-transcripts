@@ -401,7 +401,7 @@ When I was in Vietnam back in the late '60s, as a soldier, I remember at night w
 Yes, I have. I'm out here in the middle of the desert, and we see them like that here. There are many, as you point out, even at times of non-meteor showers, there are many, but they're small, and as long as they burn up, they're harmless. The ones we're talking about, or the ones you're talking about, are big and very harmful.
 
 [00:33:45] Larry Wilson:  
-Yes, in fact, they're called civilization-threatening, and I come I come at this from the on the basis that the Bible predicts these events are going to take place because God has something He really wants to tell all six billion of us on this planet, and this is God's way of getting the attention of every human being everywhere.
+Yes, in fact, they're called civilization-threatening, and I come at this from the on the basis that the Bible predicts these events are going to take place because God has something He really wants to tell all six billion of us on this planet, and this is God's way of getting the attention of every human being everywhere.
 
 [00:34:21] Art Bell:  
 All right, let's come back to Earth for a second. We're probably in the middle of what is going to be, in all times of keeping records, the biggest hurricane season, period.

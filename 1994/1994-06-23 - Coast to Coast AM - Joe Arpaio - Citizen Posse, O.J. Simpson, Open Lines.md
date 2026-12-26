@@ -1403,7 +1403,7 @@ Right.
 He has a theory about what happened with O.J. He thinks that somebody was following that guy around, you know, like he had some kind of lover or something.
 
 [01:34:32] Art Bell:  
-You mean, you mean following Goldman around?
+You mean following Goldman around?
 
 [01:34:35] Caller 20 (Mike):  
 Yeah, and you know Nicole Simpson was just a witness, and because that guy got stabbed 22 times.

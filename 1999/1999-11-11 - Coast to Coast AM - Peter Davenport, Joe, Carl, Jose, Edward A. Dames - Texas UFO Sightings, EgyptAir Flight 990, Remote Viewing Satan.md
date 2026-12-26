@@ -711,7 +711,7 @@ Or your my impression was they appear to be what I would characterize as as tank
 Except they weren't.
 
 [00:50:19] Captain Carl:  
-Well, who knows what they were? They started they started what appeared to me to be a left turn, and it was just like what I was used to seeing in a rejoin for a refueling operation. And they just the lights just faded from view, consistent with what I've seen for years.
+Well, who knows what they were? They started what appeared to me to be a left turn, and it was just like what I was used to seeing in a rejoin for a refueling operation. And they just the lights just faded from view, consistent with what I've seen for years.
 
 [00:50:38] Art Bell:  
 Wouldn't these kind of aircraft have a transponder operating in that kind of busy airspace? They

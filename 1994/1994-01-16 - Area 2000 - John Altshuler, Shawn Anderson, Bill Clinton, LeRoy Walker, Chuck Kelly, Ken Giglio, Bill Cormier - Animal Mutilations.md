@@ -86,7 +86,7 @@ And the examples, or a number of them, would include, would include one that the
 Is that typical, Doctor? More so than not, that they're found in every case?
 
 [00:10:50] John Altshuler:  
-I have I have checked in a number of cases where clearly the cause of death in the animal has been predator attack. I mean, just it's obvious. It doesn't take a lot of imagination to figure that out.
+I have checked in a number of cases where clearly the cause of death in the animal has been predator attack. I mean, just it's obvious. It doesn't take a lot of imagination to figure that out.
 
 [00:11:04] Art Bell:  
 Right.

@@ -395,7 +395,7 @@ Right?
 You know what the conditions were. But solar flares seem to have a higher positivity rate than full moons, and to me that makes a lot of sense because when there's a sun storm, what does that affect electromagnetic systems? What does the human body? What are animal bodies? We are electro. We generate our own electromagnetic fields. That's what we are. The electromagnetic field holds all these atoms together that make up our body.
 
 [00:51:51] Art Bell:  
-Well, look at our brains, Linda. Have you ever watched an operation where they're doing they're doing brain surgery on a guy?
+Well, look at our brains, Linda. Have you ever watched an operation where they're doing brain surgery on a guy?
 
 [00:51:58] Linda S. Godfrey:  
 Yeah.

@@ -1225,4 +1225,4 @@ So I appreciate what you said about the book, and that was very, very kind of yo
 Yes, it's a strange experience.
 
 [01:22:59] Art Bell:  
-Now, what I would like to do in a few moments is broaden the discussion a little bit after the bottom of the hour, and I wanna I wanna talk about Heaven's Gate.
+Now, what I would like to do in a few moments is broaden the discussion a little bit after the bottom of the hour, and I wanna talk about Heaven's Gate.

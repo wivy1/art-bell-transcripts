@@ -151,7 +151,7 @@ What do you mean, the source?
 It was coming out of Russia itself, and later two gals wrote a book about that.
 
 [00:08:23] Art Bell:  
-Oh, you mean you mean you wanted to know what the Russians were doing and how they were doing?
+Oh, you mean you wanted to know what the Russians were doing and how they were doing?
 
 [00:08:30] Beverly Jaegers:  
 Yeah, if they were going to teach ordinary people, I wanted to know just what did you have to do, you know? Take off your clothes and dance around a candle, or what? And it turned out not to be bad at all. And after a little while, I got intrigued and tried to learn some of these things myself.

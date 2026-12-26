@@ -4623,7 +4623,7 @@ God bless America and happy birthday.
 First-time caller line, you're on the air.
 
 [03:03:23] Caller 186:  
-Yeah, they fired they fired up HAARP the other day for 2.3 seconds, which caused the power failure and we lost all satellite feed.
+Yeah, they fired up HAARP the other day for 2.3 seconds, which caused the power failure and we lost all satellite feed.
 
 [03:03:30] Art Bell:  
 Well, as a matter of fact, I have a fax from a pilot who lost his navigational system, as as did all of them. East of the Rockies, you're on the air.

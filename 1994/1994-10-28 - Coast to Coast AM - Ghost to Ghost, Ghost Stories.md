@@ -195,7 +195,7 @@ No, that makes sense, and it's - I'm sure the one thing that any spirit, thank y
 
 It's got the ghost photograph in it, and I may read you the letter that is connected to that ghost photograph. It is very good. A lot of people have had comments on it, the one taken by the stonemason. Thank goodness we managed to get it into the newsletter, and I hounded them to be able to do that, and so it is in there.
 
-If you'd like to order our newsletter called After Dark, the Art Bell newsletter, you can you can do so by picking up the telephone and calling right now or throughout the weekend. I might add, 1-800-917-4278. Now this is for people with Visa and Master Charge and such. To get the newsletter, it's only $29.95 for a year. It's 1-800-917-4278. On the toll-free line, you're on the air. Good morning.
+If you'd like to order our newsletter called After Dark, the Art Bell newsletter, you can do so by picking up the telephone and calling right now or throughout the weekend. I might add, 1-800-917-4278. Now this is for people with Visa and Master Charge and such. To get the newsletter, it's only $29.95 for a year. It's 1-800-917-4278. On the toll-free line, you're on the air. Good morning.
 
 [00:24:12] Caller 4:  
 So, it's Art Bell.
