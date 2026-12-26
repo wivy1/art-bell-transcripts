@@ -614,7 +614,7 @@ All right. Well, let me reach out to the other side. What do you think of Sam Nu
 Sam Nunn, I think was was in many respects a creature of the old order that I'm talking about. I think he was a highly intelligent and disciplined man. But you know, early on in the going, Sam Nunn had some of the same conflicts of interest in Georgia that we're talking about with the Clintons. I don't think he was a paragon by any means.
 
 [01:16:58] Art Bell:  
-All right. From Craig in Oklahoma, he says your book is so hot that a lot of people refuse to have anything to do with it, and those would include 60 Minutes, Primetime Live, Larry King, Nightline, Dateline, Today Show, C-SPAN, Booknotes, and so forth. Is is that what you're running into?
+All right. From Craig in Oklahoma, he says your book is so hot that a lot of people refuse to have anything to do with it, and those would include 60 Minutes, Primetime Live, Larry King, Nightline, Dateline, Today Show, C-SPAN, Booknotes, and so forth. Is that what you're running into?
 
 [01:17:16] Roger Morris:  
 That's what I've run into. I think it's been too hot to handle. I think that a lot of the so-called mainstream heavy hitters in the media have have cowered from it. I'm hoping that that being on the bestseller list, the kind of populist reception, word of mouth, the popularity the book has enjoyed, and and from shows like this, that they'll take another look because those are still powerful institutions. I think they have a an obligation to tell their listeners, their viewers, what's going on. But he's quite right. It's been rejected and sort of ignored. Looked, they've been looking the other way.

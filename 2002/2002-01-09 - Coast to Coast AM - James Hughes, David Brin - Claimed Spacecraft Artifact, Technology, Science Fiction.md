@@ -553,7 +553,7 @@ Just send it to Art Bell at mindspring. dot com.
 Okay.
 
 [00:28:12] Art Bell:  
-Could could you do that?
+Could you do that?
 
 [00:28:13] Paul:  
 I'll write that down right now.

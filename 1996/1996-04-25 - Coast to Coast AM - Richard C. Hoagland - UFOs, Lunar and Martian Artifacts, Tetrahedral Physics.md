@@ -2106,7 +2106,7 @@ Yes, I know exactly where you're going, and it really is kind of a good question
 Yeah, I have to be careful when I drink water. I leak all all over the carpet.
 
 [02:18:48] Art Bell:  
-Exactly. How do you keep going? And are there moments when you get discouraged and depressed, and where you feel like you're fighting an uphill battle that you can't get, you know, you're not going to prevail in.
+Exactly. How do you keep going? And are there moments when you get discouraged and depressed, and where you feel like you're fighting an uphill battle that you can't get, you know, you're not going to prevail in?
 
 [02:19:01] Richard C. Hoagland:  
 Well, you know, this is a very important question because an awful lot of people. How do I do this gently? We we depend so much for our day to day existence, for the reaffirmation of people around us, and a lot of times I think we pay too much attention to a lot of people that we should not pay that much attention to.

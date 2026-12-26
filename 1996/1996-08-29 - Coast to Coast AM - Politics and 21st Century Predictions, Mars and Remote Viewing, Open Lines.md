@@ -1812,7 +1812,7 @@ It sounded to me like Ross Perot on acid. But I want to talk about that 800 flig
 He did sound a little that way. Now that you mention it. He always and the funny the fun part about him is, see, I didn't have enough time to really let him go. If you really let him go, he winds up faster and faster and faster, and he gets more frantic as you go. He's really fun to listen to, and I only wish I had had more time.
 
 [02:04:04] Caller 39 (Joe):  
-Yeah, he sounded like he needed his medication. But wasn't there a story a few years ago about Russians trying to sell the Iranians submarines.
+Yeah, he sounded like he needed his medication. But wasn't there a story a few years ago about Russians trying to sell the Iranians submarines?
 
 [02:04:14] Art Bell:  
 Well, it's more than that. They did sell them submarines.

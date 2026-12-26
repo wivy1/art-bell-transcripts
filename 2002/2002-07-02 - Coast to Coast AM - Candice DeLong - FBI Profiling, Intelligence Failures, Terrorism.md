@@ -1058,7 +1058,7 @@ Politicians.
 Now they do, yeah. So, and I think, in many ways, this case is the anthrax case is very much like the Unabomber case.
 
 [01:45:29] Art Bell:  
-Well, all right, yeah, okay. Let me stop you. Are do you not believe in the coincidence of the 9/11 occurrences and the anthrax attacks? Is is that too much coincidence?
+Well, all right, yeah, okay. Let me stop you. Are do you not believe in the coincidence of the 9/11 occurrences and the anthrax attacks? Is that too much coincidence?
 
 [01:45:43] Candice DeLong:  
 I at first. when Daschle and Brokaw, and the guy down in Florida, when they were the only ones that had received the anthrax, I was not convinced that it was not state-sponsored, that it wasn't phase two of a terrorist attack from an outside source.

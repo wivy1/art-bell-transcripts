@@ -1202,7 +1202,7 @@ We've got about 30 seconds.
 Right. Okay. So we're towing this, and the thermistor V-fin, an alarm went off, and the thermistor V-fin came flipping up to the surface. So the scientists came running up from the computer room, and by that time the array went over the spot.
 
 [01:21:40] Art Bell:  
-Okay. Listen to me. Listen to me. Can can you hold through the news? That's all I can do. I've got news. I've got to go to it. I want to hear the rest.
+Okay. Listen to me. Listen to me. Can you hold through the news? That's all I can do. I've got news. I've got to go to it. I want to hear the rest.
 
 [01:21:47] Caller 10 (John):  
 I understand. Okay.

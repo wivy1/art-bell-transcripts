@@ -946,7 +946,7 @@ Mmm.
 And it'll start to slow down again.
 
 [01:10:26] Art Bell:  
-Are there any estimates on how much mass Hale-Bopp is losing per unit of time.
+Are there any estimates on how much mass Hale-Bopp is losing per unit of time?
 
 [01:10:31] Alan Hale:  
 Oh, I've seen some of those, and offhand, off the top of my head, I don't have those. It's in the number of several tons per second.
@@ -1132,7 +1132,7 @@ Hi, I'm Bob from Minneapolis. Good morning, Art. Morning, Dr. Hale.
 Good morning.
 
 [01:23:31] Caller 1 (Bob):  
-I have an interest in comets, and I'd like to ask you a question, basically little about cometary theory. Did the impact of the comet Shoemaker-Levy 9 into Jupiter last year the many pieces that were all strung out? Would that be a result of a single nucleus being broken up by the gravitational forces on its previous orbit, or could that possibly be a demonstration of Thomas Van Flandern's theory that the nucleus may be composed of many pieces that are all gravitationally attracted each other.
+I have an interest in comets, and I'd like to ask you a question, basically little about cometary theory. Did the impact of the comet Shoemaker-Levy 9 into Jupiter last year the many pieces that were all strung out? Would that be a result of a single nucleus being broken up by the gravitational forces on its previous orbit, or could that possibly be a demonstration of Thomas Van Flandern's theory that the nucleus may be composed of many pieces that are all gravitationally attracted each other?
 
 [01:24:02] Art Bell:  
 Oh, good question.

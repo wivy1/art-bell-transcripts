@@ -329,7 +329,7 @@ Is it reasonable to ask you what, when a human being is possessed by a demon, wh
 The destruction of that individual's soul to such a point that it must end up in hell. Hell being a place, a location, an existence which is totally separate from God. The belief is that everybody was created to be happy forever, and God wants everybody to enjoy heaven, the joys of heaven, the perpetuity of heaven, the peace of heaven, and the ecstasy of heaven. The demons excluded from that and barred from it because of their rebellion want to make sure that as many human beings as possible don't attain it, and that is done by possession. And possession is a funny thing; it's a funny operation. It never starts suddenly. You don't wake up in the morning say, "Gee, who is I possessed?" You know, it doesn't happen like that. It's like any addiction. It's like anything that happens slowly. It's bit by bit, bit by bit. I cede control of my will and my intellect to a demon, and one day the possession is complete.
 
 [00:41:54] Art Bell:  
-Is this a fight, Doctor, between an individual's will and that of the demon.
+Is this a fight, Doctor, between an individual's will and that of the demon?
 
 [00:42:02] Malachi Martin:  
 Well, usually, Art, to be more accurate, it's a fight between the will of the exorcist and the will of the demon.

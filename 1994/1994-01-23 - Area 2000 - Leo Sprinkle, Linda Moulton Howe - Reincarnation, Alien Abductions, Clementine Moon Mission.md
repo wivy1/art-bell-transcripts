@@ -406,7 +406,7 @@ And so it may well be that there are various races, various civilizations who ar
 Or it may be that they're like teachers. I like the educational model, being a professor, and I think that some people hate their teachers, and some love their teachers, and some are bored and apathetic to their teachers. It may well be that that could be an explanation for why we have different kinds of UFO encounters.
 
 [00:42:42] Art Bell:  
-Do you lecture on these subjects at the university in Wyoming.
+Do you lecture on these subjects at the university in Wyoming?
 
 [00:42:46] Leo Sprinkle:  
 Well, I'm no longer associated with the university. I left in 1959. The pressures on me to keep quiet were getting fairly strong. So when the pressures affected my relationships with my graduate students, then that was too much for me.
@@ -1006,7 +1006,7 @@ and finally, if you have never called this program, you're welcome in as a first
 There, the mechanics are done. Let's do it. Wildcard line three, you're on the air. Good evening, with Doctor Leo Sprinkle.
 
 [01:34:05] Caller 1:  
-Yes, good evening, Doctor Sprinkle. This question is about abductions, as opposed to UFO sightings, which which may be accompanied by photo evidence or multiple witnesses. Is there any reason to take seriously or at face value the thousands of so called abduction reports? Is there any reason to believe that ET entities, rather than psychological aberrations, are involved.
+Yes, good evening, Doctor Sprinkle. This question is about abductions, as opposed to UFO sightings, which which may be accompanied by photo evidence or multiple witnesses. Is there any reason to take seriously or at face value the thousands of so called abduction reports? Is there any reason to believe that ET entities, rather than psychological aberrations, are involved?
 
 [01:34:34] Leo Sprinkle:  
 Thank you for the question. I think so because there are so many people who report not only multiple abductions, but also there are multiple witnesses, along with the internal attitudes. There can be marks on the body. There can be missing time. There are a variety of things that would be considered circumstantial evidence by the skeptic, but nevertheless, which would fit in with the overall pattern.

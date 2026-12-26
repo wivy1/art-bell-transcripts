@@ -651,7 +651,7 @@ Why not here?
 Because for whatever reason, and this has been going on as we know for a number of years, and it's getting worse and worse as time goes on. And you know, we began the show, Art, with talking about the good old Apollo days when we had goals and visions and we united in common purpose. And right now we have two very big cosmic questions that are on our platter. One is the question of extraterrestrial or interdimensional intelligence, and the other is the question of supplanting our polluting energy infrastructure and creating a clean Earth through the use of some of these new energy technologies.
 
 [01:09:33] Art Bell:  
-By the way, do you have a favorite of the two theories? These beings, assuming for the sake of our discussion, they exist. Would you think be more likely to say they're interdimensional, or actually have come here through space.
+By the way, do you have a favorite of the two theories? These beings, assuming for the sake of our discussion, they exist. Would you think be more likely to say they're interdimensional, or actually have come here through space?
 
 [01:09:49] Dr. Brian O'Leary:  
 Well, I think it's both. I think it's both of the above. It seems like there's enough information that that is so, and I think that also interdimensionality is a concept which is getting more and more popular among even mainstream physicists who are positing that that is absolutely necessary to unify the known physical laws. But then put on top of that the phenomena of consciousness and psychokinesis and so forth, and then we really are coming up with a unified field theory that that makes sense. And so I think that that's part of what I'm very excited about is unifying all the sciences.

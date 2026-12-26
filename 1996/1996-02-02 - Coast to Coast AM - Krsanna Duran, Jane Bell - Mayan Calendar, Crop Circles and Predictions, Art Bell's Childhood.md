@@ -3889,7 +3889,7 @@ Well, thank you, my friend, and take care. I still want to know that, guys. Ther
 I. It had something to do with your birth.
 
 [03:02:16] Art Bell:  
-Oh, yeah, yeah, that's right, that's right. Did did that end your Marine career?
+Oh, yeah, yeah, that's right, that's right. Did that end your Marine career?
 
 [03:02:19] Jane Bell:  
 Yes, it ended my Marine career. I was discharged for the convenience of the government when I knew that I was going to have, uh, Art.
@@ -4069,7 +4069,7 @@ New Orleans? All right.
 Long time no see.
 
 [03:09:29] Art Bell:  
-Is is it not too cold in New Orleans?
+Is it not too cold in New Orleans?
 
 [03:09:32] Caller 53 (Sky):  
 Not for me. As the way I look at it, as long as it doesn't rain, I don't care how cold. You know, I just hate the wet. I hear.

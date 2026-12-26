@@ -397,7 +397,7 @@ Really good.
 That's great.
 
 [00:34:02] Caller 4 (Ivan):  
-I'll tell you. Sometimes I feel really stupid as far as computers go. I go to a local copy center, and I rent them quite a bit to do desktop. And so I'm thinking about getting a Macintosh. My biggest fear is getting something that's going to be outdated real quickly. But you've kind of talked, said a little bit about that. What do you? Can you tell me a little bit about the new PowerPCs, Macintoshes.
+I'll tell you. Sometimes I feel really stupid as far as computers go. I go to a local copy center, and I rent them quite a bit to do desktop. And so I'm thinking about getting a Macintosh. My biggest fear is getting something that's going to be outdated real quickly. But you've kind of talked, said a little bit about that. What do you? Can you tell me a little bit about the new PowerPCs, Macintoshes?
 
 [00:34:30] Brian Hammerstein:  
 If you can afford one, I'd buy one.

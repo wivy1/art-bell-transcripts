@@ -1315,7 +1315,7 @@ Well, yeah, for life.
 But it doesn't really matter. What's the judge going to do? I'm, you know, the more controversy, the more confrontations. Great, you know, I'm going to create a media event when I go into court there. In other words, I have Corso. He holds the key to what's going on right now. As long as he's alive, if he dies, we got a problem.
 
 [03:06:40] Stephen Bassett:  
-He does. He does. And Ted Koppel, could almost as well turn that key as you could in a courtroom, and it's interesting to wonder if Mr. Koppel has ever considered Mr. Corso on. Is is he not of every bit the same stature as a hundred other individuals that have been on that show discussing topics of importance?
+He does. He does. And Ted Koppel, could almost as well turn that key as you could in a courtroom, and it's interesting to wonder if Mr. Koppel has ever considered Mr. Corso on. Is he not of every bit the same stature as a hundred other individuals that have been on that show discussing topics of importance?
 
 [03:06:59] Peter Gersten:  
 I'm going to make Corso a star. Everybody's going to know about him.

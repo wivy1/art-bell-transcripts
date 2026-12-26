@@ -1764,7 +1764,7 @@ The obelisk.
 Yep.
 
 [02:09:37] Art Bell:  
-All the rest of it. As you reflect, Doctor, on what it all means or how we came to be, and that's what we're all asking. Do you consider that a possibility that that life here on Earth was, in effect, jump started, one way or the other, obelisk or otherwise, by folks from elsewhere.
+All the rest of it. As you reflect, Doctor, on what it all means or how we came to be, and that's what we're all asking. Do you consider that a possibility that that life here on Earth was, in effect, jump started, one way or the other, obelisk or otherwise, by folks from elsewhere?
 
 [02:10:00] Edgar Mitchell:  
 I doubt if it really started that way, but there's some interesting speculation by. Oh, I think blocked his name. It just blocked his name. He wrote The Twelfth Planet.
@@ -1845,7 +1845,7 @@ Well, that goes to the nature of my question, and that is, now we're talking abo
 Well, I think we're probably doing a lot of the right things right now. But in due course, we will do all of these things. We will go back to the moon. We'll go to Mars. We will go out to the solar system. We will even go beyond the solar system in due course, sometime the next century or so, or beyond. But right now, I think we need to get our act together here on Earth. And the space technology is absolutely marvelous for surveying the Earth, seeing our how to get ourselves better organized here. Get get things pulled together. It's quite apparent when you look at Earth from space that this thin, thin, thin little biosphere that we have is is rather in jeopardy. You know, we spotted the burning forests, the pollution from space. It's very easy to see, and it's causing people to be very concerned. So, getting ourselves organized, recognizing who and what we are, what is our place in the cosmos, making laying our plans for the future, is it's an appropriate thing to do now. We've only been in space about thirty some years, and that's just nothing. And we're just really starting to understand what this environment's all about.
 
 [02:18:53] Art Bell:  
-Does that overview, seeing the Earth that way, cause you to become an environmentalist.
+Does that overview, seeing the Earth that way, cause you to become an environmentalist?
 
 [02:18:59] Edgar Mitchell:  
 It certainly causes you to become far to ask questions in a different way, and most of the people who have been in space, I would say, are now, if not ardent environmentalists, certainly very sensitive to the environmental issues. It's very obvious from the space overview.

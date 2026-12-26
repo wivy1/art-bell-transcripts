@@ -3186,7 +3186,7 @@ So, can you think you can get his number and get him to come on the show?
 He will absolutely. I'm sure.
 
 [03:09:39] Art Bell:  
-Would would that make you happy?
+Would that make you happy?
 
 [03:09:40] Caller 54:  
 Absolutely. I would be exhilarated. I'm just waiting for that.

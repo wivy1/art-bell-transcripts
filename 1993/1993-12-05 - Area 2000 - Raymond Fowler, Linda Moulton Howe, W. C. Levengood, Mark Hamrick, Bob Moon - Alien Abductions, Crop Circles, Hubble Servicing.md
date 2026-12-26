@@ -300,7 +300,7 @@ I believe. I believe I just heard that not long ago.
 Yeah, so that's very interesting. I guess all you can say it right now is that they seem to be interested in the reproductive systems of male and female. They take sperm and ova, and they seem to be doing what we might call a genetic engineering program of some some kind. If you accept at face value the surrogate mother and removal of fetuses, then you probably could go all the way and say yes that what Betty witnessed on board a craft of these the woman two fetuses taken from a woman and put in tanks and so forth. You know it could be true.
 
 [00:36:28] Art Bell:  
-That Ray, that sounds as though if you take it as you say at face value, they have some sort of proprietary interest in us. And you can choose not to answer this question if you wish. But would you think that might mean that they would be our creators or interested in us after the fact.
+That Ray, that sounds as though if you take it as you say at face value, they have some sort of proprietary interest in us. And you can choose not to answer this question if you wish. But would you think that might mean that they would be our creators or interested in us after the fact?
 
 [00:36:48] Raymond Fowler:  
 I claim, and again, you see, as an investigator, I'm more or less a reporter. What they told Betty, since we're talking about Betty, that they have been around since our beginning, and that would probably imply

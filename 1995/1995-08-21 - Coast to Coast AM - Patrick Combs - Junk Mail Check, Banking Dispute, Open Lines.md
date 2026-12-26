@@ -1104,7 +1104,7 @@ That's quite an attitude from a mom. Mm-hmm. So in other words, she's actually b
 She is. She just worries for me.
 
 [01:26:12] Art Bell:  
-Do you have a long history, Patrick, of doing things like this.
+Do you have a long history, Patrick, of doing things like this?
 
 [01:26:18] Patrick Combs:  
 I'm an adventurous person, but I don't have a long. I have no history of doing things like this.

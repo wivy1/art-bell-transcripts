@@ -1664,7 +1664,7 @@ Sure,
 Who come off as calm and smooth, and we know what we're doing. And when you remove the lid, you find that they're really very fearful and apprehensive of things that are taking place. Well, now go to the guys behind them that really know. What is their fear level? What agenda have they structured for the last ten, twenty, thirty, forty years, based on fear of the unknown as opposed to an embracing of an extraordinary future connected to an extraordinary past?
 
 [02:13:27] Art Bell:  
-All right. What happens when Mars Pathfinder lands at Cydonia. Is that the moment chosen to? Is that the aha moment, the Brookings moment, when suddenly it is going to be revealed to us that indeed these structures at Cydonia are not natural.
+All right. What happens when Mars Pathfinder lands at Cydonia. Is that the moment chosen to? Is that the aha moment, the Brookings moment, when suddenly it is going to be revealed to us that indeed these structures at Cydonia are not natural?
 
 [02:13:50] Richard C. Hoagland:  
 Well, it will be undeniable if this is the plan that when you look from the surface with those cameras, you're going to see you know things like the lawn furniture, and that gets back to the structure of the mission itself. If you were to design a spacecraft to get down into Cydonia and survive, because it's a tight space, you've got targeting errors, you don't know what other junk there is in the sand that we're not seeing at the level of the Viking data, it's a very dangerous place to try to land anything.

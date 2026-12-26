@@ -815,7 +815,7 @@ But that begins to suggest there is a profile. Or or does it mean that the poor 
 No no. But then no. But then we have a whole galaxy of ordinary people working clerical workers, blue collar workers, factory workers, road workers, construction workers, of all types, faiths, and description. No, there's no profile. We tried it. We tried every possible balancer, and we had a statistician working with us, and she was great. She knew exactly what to do with statistics and database facts. The the. That's the first thing. Why me? Is it's your particular fault? Because by the way, nobody is ever possessed or obsessed unless they say yes.
 
 [01:11:47] Art Bell:  
-Well, that's what I was. That was where I was going to go next. No, no. Is is this most times invited or does it ever occur without invitation?
+Well, that's what I was. That was where I was going to go next. No, no. Is this most times invited or does it ever occur without invitation?
 
 [01:11:55] Malachi Martin:  
 It always occurs through invitation. Now, by the way, Art, there's more than one way to skin a cat, and there's more than one way to say yes. Well, let me tell you, give you sort of variations on that. For instance, I, at the age of 28, working very hard, teaching little boys Greek and French, I had to stay awake at night, work. I had to stay up at night working and get up early in the morning to prepare my lectures and prepare the papers and correct the exams, etc. And I needed to, so I took up smoking. And I said, no, it'll keep me awake. I became addicted. Did I say yes? Not formally, but yes, I did. Actually,

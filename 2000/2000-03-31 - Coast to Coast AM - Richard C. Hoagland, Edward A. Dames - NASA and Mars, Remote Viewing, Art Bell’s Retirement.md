@@ -95,7 +95,7 @@ Well, speaking of bad hair days from going to Mars, NASA has not had a lot of lu
 That is an understatement. As you said the other night, the closest they've come to Mars recently is in funding and backing, you know, Mission to Mars. That great bomb of film.
 
 [00:07:41] Art Bell:  
-That's the closest. Yeah. Anyway, look, I the latest report, the official report from NASA, seems to suggest that the rockets that were fired were not fired at an appropriate moment or long enough, and that the spacecraft may have bashed itself into Mars. The one thing that I don't get is that it would have already discharged its two little friends by that time, or should have. Yeah, the space probes one and two. Is is that not correct?
+That's the closest. Yeah. Anyway, look, I the latest report, the official report from NASA, seems to suggest that the rockets that were fired were not fired at an appropriate moment or long enough, and that the spacecraft may have bashed itself into Mars. The one thing that I don't get is that it would have already discharged its two little friends by that time, or should have. Yeah, the space probes one and two. Is that not correct?
 
 [00:08:15] Richard C. Hoagland:  
 That's correct. And so upstairs, as it was approaching the atmosphere.

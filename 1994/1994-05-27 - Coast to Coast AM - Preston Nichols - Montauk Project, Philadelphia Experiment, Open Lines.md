@@ -525,7 +525,7 @@ Well, wouldn't it be now?
 Also,
 
 [00:29:11] Art Bell:  
-Well, wait a minute. Wouldn't it be possible, Preston, literally follow the power lines and find out if and where they go underground.
+Well, wait a minute. Wouldn't it be possible, Preston, literally follow the power lines and find out if and where they go underground?
 
 [00:29:21] Preston Nichols:  
 Well, the one power line goes under the ground at the place where the maintenance garage is.

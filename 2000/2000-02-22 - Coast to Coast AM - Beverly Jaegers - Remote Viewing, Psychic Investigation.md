@@ -1174,7 +1174,7 @@ I guess that, yeah, that says you're not there.
 With that, in the quality, you can get a cup of coffee, but nevertheless, that really isn't part of what we're doing. I'm very much a theorist, but not in that particular area. That's one reason I write books and try to keep people's thoughts focused on what they have that they're not using.
 
 [01:11:15] Art Bell:  
-Would would you say that a person who is going to begin to learn to do what you do needs to be a stable, emotionally stable person?
+Would you say that a person who is going to begin to learn to do what you do needs to be a stable, emotionally stable person?
 
 [01:11:25] Beverly Jaegers:  
 The more stable, the better. Yes, sir. Also, the higher the intelligence, the better, because what we do involves logic and analysis. There's nothing you have to take on faith. You don't have to believe this. Now, now I'll tell you the story about the psychic.

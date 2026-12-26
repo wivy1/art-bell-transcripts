@@ -942,7 +942,7 @@ All right, thank you, fellow.
 And, Art, that just tells me another thing: question everything people tell you.
 
 [01:38:02] Art Bell:  
-Yes, thank you. Again, that seems to be the path to follow, and then to force some hands. Do you think with good solid scientific evidence that the majority of the mainstream scientists would ignore it or would embrace it, and I mean with good evidence.
+Yes, thank you. Again, that seems to be the path to follow, and then to force some hands. Do you think with good solid scientific evidence that the majority of the mainstream scientists would ignore it or would embrace it, and I mean with good evidence?
 
 [01:38:27] Stanley McDaniel:  
 I think the majority would be willing to embrace it if they were given a fair shot. As it stands, the balance is tilted the other way because of the ridicule. So I think if the data were really got out, for example, if a journal like Icarus would be willing to print this material.

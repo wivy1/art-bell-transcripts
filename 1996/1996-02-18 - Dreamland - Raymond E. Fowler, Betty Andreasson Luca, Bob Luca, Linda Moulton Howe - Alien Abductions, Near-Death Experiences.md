@@ -796,7 +796,7 @@ No.
 I know it does.
 
 [01:38:03] Linda Moulton Howe (recording):  
-No. No. No, it doesn't. You saw the color of the fur, or the blue. Can you describe the color of what it was that suddenly formed in the air, out of which this wolf with the horns and the out in the tail came.
+No. No. No, it doesn't. You saw the color of the fur, or the blue. Can you describe the color of what it was that suddenly formed in the air, out of which this wolf with the horns and the out in the tail came?
 
 [01:38:16] Unknown Speaker 4 (recording):  
 Well, it's like it didn't have any color. I would, to me, it's like probably in the old days when you would watch a black and white television. Mm. It's it's.

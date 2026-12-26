@@ -61,7 +61,7 @@ It's good to be here.
 Let's see. It dawns on me that Hillary Clinton will make Bill Clinton her vice presidential candidate.
 
 [00:12:09] Art Bell:  
-Could could she really do that? I guess
+Could she really do that? I guess
 
 [00:12:11] Caller 2 (Ryan):  
 I believe she can. He would not be running for president.

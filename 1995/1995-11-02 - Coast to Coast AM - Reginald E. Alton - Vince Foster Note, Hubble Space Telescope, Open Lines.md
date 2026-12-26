@@ -1372,7 +1372,7 @@ Now, I would like to ask you this,
 Which is odd - an odd thing for Foster to do if he tore up this manuscript before it suddenly appeared a week late. I believe a briefcase was searched after three days, which alone is a bit late to search something after a violent death, a suicide, an alleged suicide. Then it was searched again about several days later. Then all of a sudden, these little bits were found.
 
 [01:34:02] Art Bell:  
-Now there you are. Was it possible, or is it possible for you as a handwriting expert to determine whether this was done slowly and deliberately, or whether it was a rather fast attempt at a forgery? Is, is it possible?
+Now there you are. Was it possible, or is it possible for you as a handwriting expert to determine whether this was done slowly and deliberately, or whether it was a rather fast attempt at a forgery? Is it possible?
 
 [01:34:19] Reginald E. Alton:  
 It was done slowly and deliberately. In my opinion, it is just like somebody copying a picture. The forger copies what he sees. He makes quite deliberate strokes, and then he deliberately adds little bits where it... where he's not got it quite right first time. It doesn't look written to me, which Foster's writing, which is open and easy and moves freely. Does. I don't think, by the way, that these differences are because the writer was under stress. They're not. I've seen many documents, many pieces of handwriting written under stress. I've seen a lot of handwriting by undergraduates who are under stress of various kinds: work stress, or emotional stress, or sexual stress, or something.

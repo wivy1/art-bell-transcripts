@@ -1577,7 +1577,7 @@ Well, you just lost a big account.
 Well, I didn't lose it.
 
 [01:54:34] Caller 15:  
-Yeah, you did because it's a job that's not there for someone to pick up. I also understand. You know, you could cut your nose off to spite your face if you want to. Can I ask you a quick question? Is Is it true that the number of packages on a route affects the driver's income?
+Yeah, you did because it's a job that's not there for someone to pick up. I also understand. You know, you could cut your nose off to spite your face if you want to. Can I ask you a quick question? Is it true that the number of packages on a route affects the driver's income?
 
 [01:54:50] David Bowden:  
 No, not unless they're on incentive, and if they're on incentive, I. Well, what do you care anyway? You're not going to use this anyway.

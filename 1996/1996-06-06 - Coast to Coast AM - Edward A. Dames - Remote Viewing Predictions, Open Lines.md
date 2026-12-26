@@ -2675,7 +2675,7 @@ Yeah, but you're missing my point. Who legally orders the suspension?
 Well, yeah, I know we don't have a commissioner, but Bud Selig would obviously have to be that person.
 
 [02:26:53] Art Bell:  
-Okay. Well, by what authority does he do that? Has she signed something that that binds her to a conduct of a certain sort.
+Okay. Well, by what authority does he do that? Has she signed something that that binds her to a conduct of a certain sort?
 
 [02:27:04] Caller 37:  
 You know, baseball just happens to be one of those sports that happen to have those little in-between-the-line rules. And between the owners themselves, it seems like they pretty much put themselves in a position to have power over each other. So you get a majority of the owners.

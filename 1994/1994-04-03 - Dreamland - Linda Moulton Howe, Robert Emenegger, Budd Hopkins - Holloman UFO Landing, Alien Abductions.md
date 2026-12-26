@@ -1773,7 +1773,7 @@ I'm calling from Reno.
 Reno, Nevada. Yes.
 
 [01:59:50] Caller 21:  
-Budd. Mm-hmm. Is there any other technique of remembering an abduction experience other than hypnosis that you know of.
+Budd. Mm-hmm. Is there any other technique of remembering an abduction experience other than hypnosis that you know of?
 
 [02:00:02] Art Bell:  
 All right, thank you.

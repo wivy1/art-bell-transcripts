@@ -334,7 +334,7 @@ Too speculative, and and that's how you'd answer-way too speculative. Oh,
 Of course. I mean, we don't even know there's life on Mars. All right,
 
 [00:22:11] Art Bell:  
-All right. Then let's try the easier one, sir. Does does this mean life is likely on Mars now or then?
+All right. Then let's try the easier one, sir. Does this mean life is likely on Mars now or then?
 
 [00:22:19] Richard C. Hoagland:  
 It increases the probability. That's why we have a very comprehensive program.

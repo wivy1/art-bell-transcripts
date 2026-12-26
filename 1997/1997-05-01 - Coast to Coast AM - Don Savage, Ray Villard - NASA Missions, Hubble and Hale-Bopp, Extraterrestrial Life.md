@@ -614,7 +614,7 @@ All right, gentlemen. Gentlemen, we're at the end of the second hour. It's not e
 Sure, I'm happy to stay with you.
 
 [01:23:13] Art Bell:  
-Is is that both?
+Is that both?
 
 [01:23:14] Don Savage:  
 That's both of us. of us. Yeah, and in fact I'd like to comment on that question if you come back.

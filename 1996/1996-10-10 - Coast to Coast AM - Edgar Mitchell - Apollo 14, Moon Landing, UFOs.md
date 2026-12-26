@@ -767,7 +767,7 @@ A little over seven million.
 Come down, and I'll take you to a shuttle launch one of these days.
 
 [01:06:28] Art Bell:  
-Oh, I would love that. God, I would love that. Anyway, you traveled in a very physical way, atop millions of pounds of thrust, to escape the atmosphere and get to the moon. Is it possible that one day we may learn to travel without all those millions of pounds of thrust, and by that I mean travel out of body.
+Oh, I would love that. God, I would love that. Anyway, you traveled in a very physical way, atop millions of pounds of thrust, to escape the atmosphere and get to the moon. Is it possible that one day we may learn to travel without all those millions of pounds of thrust, and by that I mean travel out of body?
 
 [01:06:52] Edgar Mitchell:  
 Well, there's. Let me answer it in two ways. I'm not sure what goes out of body, Art. That's a part of this work we've been doing. If we are truly non-local, if matter is both here and everywhere simultaneously, which is a hard idea to get your head around,
@@ -875,7 +875,7 @@ Yes,
 We can do a lot more than we have done with the mental machinery we have.
 
 [01:12:41] Art Bell:  
-And that's the next step. Would you think that it would be possible that a being could exist that would not be in the physical; that there could be an entity or an existence of a sentient being of some sort that did not possess a physical form.
+And that's the next step. Would you think that it would be possible that a being could exist that would not be in the physical; that there could be an entity or an existence of a sentient being of some sort that did not possess a physical form?
 
 [01:12:56] Edgar Mitchell:  
 Well, this is the great question, Art, and that's the whole issue between our current models in mysticism and religion and our versions in science. The model that I present in The Way of the Explorer is to say, no, we need the physical body, or if we didn't need it, nature, why why would nature have evolved it? Now, that's not the final, definitive answer. We're still searching for this because our mystical systems think that quote what we are essentially, our spiritual self, can exist separate of the physical body. We haven't found a way for that to happen yet. That doesn't mean it can't, but it just means the model that we're using right now, or that I'm using, says mind and matter are a part of the same structure, and they need each other. Then that's what this particular dietetic model suggests.

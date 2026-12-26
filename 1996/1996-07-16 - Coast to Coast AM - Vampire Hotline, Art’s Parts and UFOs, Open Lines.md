@@ -763,7 +763,7 @@ I believe that's right. Yes.
 That's exactly true. If folklore is right.
 
 [01:14:58] Art Bell:  
-Did you hear the man though who called earlier and said that he had been in a certain club there in New Orleans.
+Did you hear the man though who called earlier and said that he had been in a certain club there in New Orleans?
 
 [01:15:04] Caller 13 (Robert):  
 As a matter of fact, that's what I'm going to tell you about. I had my bachelor party there.
@@ -2551,7 +2551,7 @@ All right. Well, I appreciate your call, but I'm not exactly sure that you're my
 Yeah, I think you should be asking these vampires this question: What types of people they can and cannot do this to?
 
 [02:23:20] Art Bell:  
-Would would you want to be a vampire?
+Would you want to be a vampire?
 
 [02:23:22] Caller 31:  
 No.

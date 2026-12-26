@@ -1542,7 +1542,7 @@ First, I believe that there are certain parts of our governments, and it transce
 All right. That being said, what questions do you have?
 
 [02:19:03] Caller 6:  
-Is is he aware of any research in Russia about the rains of human flesh and blood and body parts from clear blue skies?
+Is he aware of any research in Russia about the rains of human flesh and blood and body parts from clear blue skies?
 
 [02:19:14] Paul Stonehill:  
 No.

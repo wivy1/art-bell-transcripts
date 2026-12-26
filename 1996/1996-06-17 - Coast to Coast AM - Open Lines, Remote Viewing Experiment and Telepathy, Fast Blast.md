@@ -2355,7 +2355,7 @@ Thank you.
 Even though you're a Gemini, I still like you a lot.
 
 [01:51:45] Art Bell:  
-What do you mean? What do you mean by even though? Does does this indicate normally you don't get along with Geminis?
+What do you mean? What do you mean by even though? Does this indicate normally you don't get along with Geminis?
 
 [01:51:52] Caller 36:  
 Not really.

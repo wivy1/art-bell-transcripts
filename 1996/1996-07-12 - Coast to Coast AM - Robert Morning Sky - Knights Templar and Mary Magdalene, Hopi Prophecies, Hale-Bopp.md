@@ -1158,7 +1158,7 @@ I have a couple of questions.
 Fire away.
 
 [01:41:44] Caller 17:  
-I read an article in Perceptions magazine by Morning Sky, and he referred to a group of beings from Sirius that were a dog like race. And I wanted to know the first in the first question, I wanted to know how does this connect with Sitchin saying that they were from Nimro and looking more like human beings? Was was that symbolic or was that an actual likeness in your article that they look like dog-like beings? Okay,
+I read an article in Perceptions magazine by Morning Sky, and he referred to a group of beings from Sirius that were a dog like race. And I wanted to know the first in the first question, I wanted to know how does this connect with Sitchin saying that they were from Nimro and looking more like human beings? Was that symbolic or was that an actual likeness in your article that they look like dog-like beings? Okay,
 
 [01:42:18] Robert Morning Sky:  
 Number one, the article that was in Perceptions magazine, and I am an admirer. The magazine was I did not write it; it was written by a lady who I have respect for up in the Northwest.
@@ -1951,7 +1951,7 @@ I didn't call him ghost though.
 No, don't call him ghost.
 
 [02:34:10] Caller 38:  
-But what really amazes me is if it's like Roswell. If the people that want to hide Roswell give you all kinds of false truth. If during Jesus's time they put out people to change the story to get him against the people, so they would crucify. And wouldn't you think at that time that they would have people writing erroneous stories so it would go down that they didn't want to be the people that had killed this person if he was really who this person was, and they would be putting out misinformation like that.
+But what really amazes me is if it's like Roswell. If the people that want to hide Roswell give you all kinds of false truth. If during Jesus's time they put out people to change the story to get him against the people, so they would crucify. And wouldn't you think at that time that they would have people writing erroneous stories so it would go down that they didn't want to be the people that had killed this person if he was really who this person was, and they would be putting out misinformation like that?
 
 [02:34:46] Art Bell:  
 It's an awfully good bet. If I had to answer the question, what do you think, Robert?

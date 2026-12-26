@@ -1432,7 +1432,7 @@ Yeah.
 Microbial life, everything.
 
 [01:49:42] George Carlin:  
-Would would this allow for a good fossil record to be left? Because I don't know how the fossil record that we have matches that scenario as well as it might match the one.
+Would this allow for a good fossil record to be left? Because I don't know how the fossil record that we have matches that scenario as well as it might match the one.
 
 [01:49:52] Art Bell:  
 Well, we might be future fuel.

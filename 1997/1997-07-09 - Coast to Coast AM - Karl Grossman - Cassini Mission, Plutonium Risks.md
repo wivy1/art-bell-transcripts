@@ -1967,7 +1967,7 @@ Disinformation. I thought as much. Well, there you are.
 But the sun does weaken you, just like anyone else. And people who do thrive on blood and other bodily fluids are affected even more by the sun. And the moon does energize people. And people who are in the vampire lifestyle do know of this, and that's why they do travel by night.
 
 [02:13:56] Art Bell:  
-Well, let us hit the bottom line here. Do do you actually drink blood?
+Well, let us hit the bottom line here. Do you actually drink blood?
 
 [02:14:03] Caller 20:  
 Yes, Mister Bell, I do.

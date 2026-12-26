@@ -71,7 +71,7 @@ All right. Is the fourth dimension a is simply is it additional sight? In other 
 Exactly. It is the fourth dimension. Is always right. All dimensions are within us. It's a matter of attunement to those dimensions. Mental attunement. We can be trained to do that. That's how the Easterners do. They train us to attune to those dimensions through various yogic exercises and Mantras and so forth.
 
 [00:10:33] Art Bell:  
-Okay, is this dimension, Doctor, the same? Is is it connected with those who have had after near death experiences? That is sort of thing.
+Okay, is this dimension, Doctor, the same? Is it connected with those who have had after near death experiences? That is sort of thing.
 
 [00:10:43] Wendy Lockwood:  
 Okay, that is the borderland. We call that the borderland astral. It's not all the way into the fourth dimension. If it would extend all the way into the fourth dimension, they would not come back. So that's the borderland astral, where they have the near death experiences. But it's very inspiring and very uplifting, and many of us do astral projects there, and we meet great souls who help us, the angelic beings and so forth.

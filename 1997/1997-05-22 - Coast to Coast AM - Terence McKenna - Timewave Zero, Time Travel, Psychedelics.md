@@ -584,7 +584,7 @@ Five minutes.
 Five minutes.
 
 [01:07:19] Art Bell:  
-The effects. Could you describe them to much of my audience that I know can recall the effects of LSD or various mushrooms.
+The effects. Could you describe them to much of my audience that I know can recall the effects of LSD or various mushrooms?
 
 [01:07:31] Terence McKenna:  
 It's very different.
@@ -1372,7 +1372,7 @@ Hi. Quick question, Terence. Yeah. In your book, Food of the Gods, talked about 
 Right.
 
 [02:17:09] Caller 11 (Dan):  
-And that, you know, being sort of the catalyst for this, you know, incredible leap of human consciousness. What about the next step in our evolution? Do you see it coming through some sort of psychoactive substance that we either have yet to develop or encounter.
+And that, you know, being sort of the catalyst for this, you know, incredible leap of human consciousness. What about the next step in our evolution? Do you see it coming through some sort of psychoactive substance that we either have yet to develop or encounter?
 
 [02:17:27] Terence McKenna:  
 Well, I think that we have encountered these things. I think the enormous creativity of the last half of the twentieth century is a direct consequence of the rise of psychedelic chemistry and the breakdown of barriers between cultures. In other words, most of the people designing and building the internet have psychedelics in their past. Most of the people in the music business, in fashion, in media, in scientific research, medical research, architecture, the dirty little secret about the creativity of 20th century civilization, at least in the last half of the 20th century, is that it rests so firmly on a psychedelic base, and yet we deny that.

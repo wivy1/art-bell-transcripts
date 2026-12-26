@@ -223,7 +223,7 @@ Right, Linda. Earlier, you mentioned the Freedom of Information Act, and I'd lik
 Exactly.
 
 [00:18:58] Art Bell:  
-And wouldn't you think, generally, that you could submit Freedom of Information Act requests after request, and until they're ready for you to get something, the odds of your getting it are kind of small.
+And wouldn't you think, generally, that you could submit Freedom of Information Act requests after request, and until they're ready for you to get something, the odds of your getting it are kind of small?
 
 [00:19:11] Linda Moulton Howe:  
 Generally, I think that's true, especially in the alien lifeform category. I was told in 1983 that all the really sensitive information was buried in the Atomic Energy Commission files under the Manhattan Project, and all of that would still be classified under a national security concern, and none of that would be released under FOIA requests.
@@ -351,7 +351,7 @@ That's a lot of sightings. Did you have the opportunity, Marc, to see any photog
 Yes, we saw some astounding videotape for a couple of hours last evening that the people here showed us, and some of it was quite dramatic. And they saw these things from a number of different locations. They were able to triangulate and find out how high the objects were, and so forth.
 
 [00:30:37] Art Bell:  
-Does anybody in Gulf Breeze have any good reason for why Gulf Breeze, as opposed to anywhere else.
+Does anybody in Gulf Breeze have any good reason for why Gulf Breeze, as opposed to anywhere else?
 
 [00:30:45] Marc Davenport:  
 Well, it's all speculation, of course. People have speculated many different reasons. One of the reasons why they appear to be is the

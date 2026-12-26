@@ -514,7 +514,7 @@ Right.
 You know, there's things that like spirit encounters, things like that that were to me at the time frightening. I mean, and it was happening every night, sometimes three times a night. And after a period of time, where it's been years now, you start to believe if you experience this several times a week.
 
 [00:44:51] Art Bell:  
-Are you able to discern when you're out of body? Are you able to discern between that which you observe in the physical world and say an encounter with another traveler.
+Are you able to discern when you're out of body? Are you able to discern between that which you observe in the physical world and say an encounter with another traveler?
 
 [00:45:04] Albert Taylor:  
 Oh, definitely. You know, this is what's interesting about traveling OBE because, see, as you touched on it before, you're in the spirit body or the soul body, and you have far more awareness than you do right now in the physical body. You're open to a lot of things, and you understand a lot of things. And there's some things that you just know. You just, it just, it's like almost like tapping into like Dr. Joseph Murphy called it, a universal consciousness. It's like what psychics do. They just know things, and they don't they're not worried about convincing anybody else because they're very sure inside. And that's what happens while you're OBE. It's almost as if your consciousness opens up, and you just understand a lot of things that would baffle you in the physical.

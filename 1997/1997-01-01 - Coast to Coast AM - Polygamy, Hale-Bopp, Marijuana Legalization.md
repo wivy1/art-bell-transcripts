@@ -292,7 +292,7 @@ Yeah, this is Les from St. Paul. How you doing?
 Fine.
 
 [00:29:18] Caller 6 (Les):  
-See, I got a little scenario. I've been listening to your show for a while now, and I got this little scenario. I thought it would be okay. I've heard, you know, through all the television shows have been on in the last few years, all the science fiction stuff that's been on, and I'm kind of into that kind of stuff. But how about this? How about this scenario? How about like Gene Roddenberry, for instance, and a lot of other writers and stuff that are out there? Could could it possibly be that these people were kind of like preempting us a little bit for what is for actually what is going to happen in this world? I mean, you know,
+See, I got a little scenario. I've been listening to your show for a while now, and I got this little scenario. I thought it would be okay. I've heard, you know, through all the television shows have been on in the last few years, all the science fiction stuff that's been on, and I'm kind of into that kind of stuff. But how about this? How about this scenario? How about like Gene Roddenberry, for instance, and a lot of other writers and stuff that are out there? Could it possibly be that these people were kind of like preempting us a little bit for what is for actually what is going to happen in this world? I mean, you know,
 
 [00:29:53] Art Bell:  
 You mean science fiction writers preparing us for what is coming?

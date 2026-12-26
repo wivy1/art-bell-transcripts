@@ -1043,7 +1043,7 @@ Well, first of all, we were talking about whether an experiment has been perform
 Yes.
 
 [01:39:45] John Ronner:  
-Some people have argued that the gradual raising of spiritual consciousness on the part of politicians and the peace that seems to be breaking out all over the world. Although you know, some will take issue with me. They'll point to Bosnia and so on, but I'm talking about things like the fall of communism, the formation of the United Nations coalition to police Iraq and so on. Peace really is breaking out in a lot of countries, and if you follow the international news, for example, Angola just recently ended a long-standing war. Some people have said that that all of this meditation is having a subtle effect on the politicians and just on the planet at large.
+Some people have argued that the gradual raising of spiritual consciousness on the part of politicians and the peace that seems to be breaking out all over the world. Although you know, some will take issue with me. They'll point to Bosnia and so on, but I'm talking about things like the fall of communism, the formation of the United Nations coalition to police Iraq and so on. Peace really is breaking out in a lot of countries, and if you follow the international news, for example, Angola just recently ended a long-standing war. Some people have said that all of this meditation is having a subtle effect on the politicians and just on the planet at large.
 
 [01:40:23] Art Bell:  
 I suppose it would be bad karma to try and get together and meditate on causing a blood vessel to break in Saddam's head, eh?

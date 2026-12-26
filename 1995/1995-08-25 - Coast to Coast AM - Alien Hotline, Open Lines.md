@@ -2646,7 +2646,7 @@ Well, that's- it's quite a leap from a sock going across Vega Six's aquatic oppo
 To get to Earth? Oh, well, we got a- there's a thing called the corridor network, and you just ride along that.
 
 [01:56:26] Art Bell:  
-See, now that makes some sort of sense. The corridor network. Could, could you define that? I mean, what is it? Is it?
+See, now that makes some sort of sense. The corridor network. Could you define that? I mean, what is it? Is it?
 
 [01:56:32] Caller 28:  
 Well, it's like a

@@ -1391,7 +1391,7 @@ So to be fair here, if there's anybody out there with a negative OBE, I would li
 Email me or send your mouse to the to the discussion. But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to—believe me, I'm more than willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
 
 [01:17:13] Art Bell:  
-Do you think that you should devise a name that is more attractive than conscious dying.
+Do you think that you should devise a name that is more attractive than conscious dying?
 
 [01:17:20] Bruce Goldberg:  
 Well, it's a name that people can relate to, and I understand the idea of public relations. And I don't. My philosophy, you know me well enough, Art. You know that I'm a straight shooter. I believe in calling it like it is.

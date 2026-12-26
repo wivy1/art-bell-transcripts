@@ -724,7 +724,7 @@ Of course.
 And I mean, the cases of people who have sort of near-death experiences who are coded and but still feel they can hear things and still and see white lights and see the hallucinations that are aren't not unusual for near-death experiences, that's still brain function. I mean, it just means that some neurons are firing, and maybe you're awakening memories in the brain. But it just means that you are still conscious on some level, even though you're undergoing CPR.
 
 [01:05:28] Art Bell:  
-And you attribute that. I've got a very good friend, Dannion Brinkley, struck by lightning, declared dead. By the way, had an incredible NDE. A couple of them, actually. And where does that stuff come from? Is is that NDE, according to what you believe, scientifically occurring either just as they're going down or just as they're coming back up, but not in that bottomless pit we call death?
+And you attribute that. I've got a very good friend, Dannion Brinkley, struck by lightning, declared dead. By the way, had an incredible NDE. A couple of them, actually. And where does that stuff come from? Is that NDE, according to what you believe, scientifically occurring either just as they're going down or just as they're coming back up, but not in that bottomless pit we call death?
 
 [01:05:56] Tess Gerritsen:  
 There is a theory that it's all related to lack of oxygen-that it's a hypoxic brain that comes up with what seems to be very consistent sorts of things: seeing lights, seeing a bright light, seeing people who you love who have died or passed on.

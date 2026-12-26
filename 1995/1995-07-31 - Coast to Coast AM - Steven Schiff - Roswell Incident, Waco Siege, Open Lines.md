@@ -1387,7 +1387,7 @@ Did that just come in, Art?
 Yes, ma'am.
 
 [01:59:17] Caller 9 (Susan):  
-Oh, want to talk about The Celestine Prophecy? Talking about things and coincidental things. That's a little more than a gut feeling. Just, just real quick here too. How, how is your cat doing? Is, is he adjusting any better?
+Oh, want to talk about The Celestine Prophecy? Talking about things and coincidental things. That's a little more than a gut feeling. Just, just real quick here too. How, how is your cat doing? Is he adjusting any better?
 
 [01:59:30] Unknown Speaker 3:  
 Oh.

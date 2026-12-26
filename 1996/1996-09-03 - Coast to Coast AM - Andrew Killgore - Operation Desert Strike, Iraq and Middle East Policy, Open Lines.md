@@ -1037,7 +1037,7 @@ Sorry about that. This is Sandy calling from east of St. Louis.
 Yes, sir.
 
 [01:35:41] Caller 9 (Sandy):  
-Did Ed Dames? It seems to me you mentioned that he was going to tell us how the pyramids were built. Did did he say anything about that? I caught most of it, and I missed like the first hour.
+Did Ed Dames? It seems to me you mentioned that he was going to tell us how the pyramids were built. Did he say anything about that? I caught most of it, and I missed like the first hour.
 
 [01:35:55] Art Bell:  
 Well, I read a fax from somebody who claimed to have remotely viewed how it was done, and I read that fax, but Ed, the major did not did not tackle that. Now,

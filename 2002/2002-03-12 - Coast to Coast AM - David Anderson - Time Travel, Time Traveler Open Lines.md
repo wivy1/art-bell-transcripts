@@ -1357,7 +1357,7 @@ All of them.
 All of them. And this anybody who's been involved in any any any satellite research, any astrophysics knows this: is that satellite positions. There was this mystery surrounding them that that they knew every year that they were going to be off in position by one or two meters, and it was not due to error of equipment; it was due to some phenomenon we didn't understand. Well, anyway, we created a mathematical model to help resolve the discrepancy. And after after I left the Air Force and further investigation to that, we discovered a new relationship between time and energy that became the building block of what we're doing today.
 
 [01:06:19] Art Bell:  
-Well, what did you discover? In other words, why was there this error in an absolute calculation? Do do we now know?
+Well, what did you discover? In other words, why was there this error in an absolute calculation? Do we now know?
 
 [01:06:27] David Anderson:  
 It's yeah. Actually, actually, it's a phenomenon of general relativity called frame dragging. What it means is that a massive body that spins has a tendency to twist time and space around it. Even a body the size of the Earth or the Moon, and when we came up with our new mathematical model, it accounted for it. We didn't know exactly how we did it. We knew we accounted for it and solved the problem. It took a few years for us to really understand what was inside.

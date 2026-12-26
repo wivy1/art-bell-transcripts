@@ -560,7 +560,7 @@ Well, a guy who they even changed his name in the movie. His real name is Ken Pe
 Had you guys made a decision, all of you, that you would call? I mean, you knew.
 
 [00:27:39] Mike Rogers:  
-No, that was the problem. I would have called normally, but I was against it. I didn't believe that that we would be believed. I thought that we should report it as a person in our crew missing. Somebody got lost, and and try to get somebody to help us search for him. In fact, I didn't even want to notify the authorities. I thought we ought to just get some people. I didn't have a deliberate plan in mind, or just-
+No, that was the problem. I would have called normally, but I was against it. I didn't believe that we would be believed. I thought that we should report it as a person in our crew missing. Somebody got lost, and and try to get somebody to help us search for him. In fact, I didn't even want to notify the authorities. I thought we ought to just get some people. I didn't have a deliberate plan in mind, or just-
 
 [00:28:05] Art Bell:  
 Go up and find Travis.

@@ -200,7 +200,7 @@ Wait a minute, stop. Gelware.
 Yes.
 
 [00:23:12] Art Bell:  
-Are you talking about a biological entity now.
+Are you talking about a biological entity now?
 
 [00:23:16] Charles Ostman:  
 Well, in its ultimate extension, yes. In the interim, it'll be using traditional silicon and only something called FPGAs and SPGs, which are read-writeable. They're like memory in a sense, except that you have functionality matrices that sort of rewrite themselves on a per instruction cycle or several instruction cycles basis. And now you have an intelligence out there. Right now, you have Java applets and Java code that can actually go into your machine, if you will, and sort of rewrite the machine's identity, if you want to call it that, on a per function as needed basis. There's another whole world out there called CORBA, and CORBA is a virtual state machine or in software residing in the ubiquitous functionality fabric of all these interconnected nodes out there, you have a virtual bus structure. You have virtual code engines, if you will, that are surrounded by a prophylactic-like wall of of identity tags.

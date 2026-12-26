@@ -449,7 +449,7 @@ Gentlemen, hold on. We're at a break point. We'll be right back. This is CBC.
 Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:42] Art Bell:  
-That it is. Good morning or good evening, as the case may be. My guests are Dr. John Alexander from Las Vegas, as well as Colonel Philip J. Corso, author of The Day After Roswell, which is a book shaking everybody up. More in a moment. Now back to Dr. John Alexander and Colonel Philip Corso in Las Vegas. We were talking about a secret war, and one in which the United States was, I guess, flying airplanes, incursions into Soviet border areas to try to get them to turn on their Radars and so forth, so we could decide what they have and what they don't have. Is is that about correct?
+That it is. Good morning or good evening, as the case may be. My guests are Dr. John Alexander from Las Vegas, as well as Colonel Philip J. Corso, author of The Day After Roswell, which is a book shaking everybody up. More in a moment. Now back to Dr. John Alexander and Colonel Philip Corso in Las Vegas. We were talking about a secret war, and one in which the United States was, I guess, flying airplanes, incursions into Soviet border areas to try to get them to turn on their Radars and so forth, so we could decide what they have and what they don't have. Is that about correct?
 
 [00:40:39] John B. Alexander:  
 Well, we were trying to map out our paths in. So if we did go to a full up war, we would know where it would be safe to fire planes and where we could not.

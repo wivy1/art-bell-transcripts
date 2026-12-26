@@ -2971,7 +2971,7 @@ Ooh, you really think so?
 Yeah, I think so. I think it's about time they start standing up for themselves again.
 
 [03:59:15] Art Bell:  
-All right. Well. Are Are you trying to organize that by saying this, or are you actually just predicting it?
+All right. Well. Are you trying to organize that by saying this, or are you actually just predicting it?
 
 [03:59:25] Caller 22 (Todd):  
 Ah, I don't know. Probably kind of both.
@@ -3559,7 +3559,7 @@ Oh, I had a prediction for the new year.
 All right, number sixty. What is it?
 
 [04:21:36] Caller 28:  
-Are are you familiar with the rock group Milli Vanilli?
+Are you familiar with the rock group Milli Vanilli?
 
 [04:21:39] Art Bell:  
 Oh, Milli Vanilli, yes.

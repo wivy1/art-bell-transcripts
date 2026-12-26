@@ -188,7 +188,7 @@ And this would even apply to crimes, for example, the building blown up or that 
 It took place in New York City, and if the New York City police needed help, they could get it from any police department in the country, and they would undoubtedly be agencies that would be developed not by the federal government, but by the states themselves or by private enterprises to assist in things that cross state lines and tracking down fugitives. We have that today. The only difference is that when private companies track down fugitives, they can't abuse anybody's rights the way the federal government can. But having the federal government involved with such things as the BATF and and the DEA and the FBI and all of these things is just asking for trouble. It's asking for things like Waco and Ruby Ridge and places like that.
 
 [00:31:25] Art Bell:  
-Yeah, actually, I agree with a lot of that. Let me take a jump though. If you don't want the FBI, what about the CIA? That's a question that comes closer to the military in a lot of ways. Would would you maintain a CIA?
+Yeah, actually, I agree with a lot of that. Let me take a jump though. If you don't want the FBI, what about the CIA? That's a question that comes closer to the military in a lot of ways. Would you maintain a CIA?
 
 [00:31:41] Harry Browne:  
 Well, I think that we have to take a step back and look at the whole question of national defense. The problem is that so much of national defense is based on how do we retaliate against some country that attacks us. We have to have long range bombers that can bomb Moscow. We need to have intelligence to know what countries in Europe, governments in Europe, are doing, or Africa, or Asia, or the Middle East, or whatever it is. And all of this is based on the idea that we're going to fight wars overseas. What we need is a military that will defend this country. And the one thing that we need for defense then is the one thing that our government has strenuously avoided, and that is a missile defense. So that any two-bit dictator in North Korea or Iran or Iraq or any place else who wanted to lob a missile in this country, either by design or by accident, that that could be fended off. And then the only other thing we need is something to defend the border against those rampaging Canadians who are going to come running across the country here to try to take us over. But we don't need to be able to retaliate in all of these places of the world if we are able to protect our own borders. But because our country, our government, not our country, our government has gone looking for trouble all over the world, messing in all kinds of places. We have built resentments. We have people who want to attack us, and because we have no defense, then we have to say that the only reason you shouldn't attack us is because we're going to retaliate and bomb your cities. You bomb some of our innocent civilians; we'll bomb your innocent civilians. And this is not the purpose of a government. The only purpose the government should have is to keep us out of war, to protect our borders, to protect us from being attacked, not to show that we can attack anybody in the world and that we can bomb anybody into oblivion.
@@ -599,7 +599,7 @@ Mm-hmm. Okay, I had a one last comment. All right. That was I like a lot with a 
 Sure.
 
 [01:17:46] Caller 3 (Tom):  
-So, and you're trying to go there as Harry Browne, not Mr. Smith, professional politician. And do you really think you can accomplish a lot of what you're talking about within only four years.
+So, and you're trying to go there as Harry Browne, not Mr. Smith, professional politician. And do you really think you can accomplish a lot of what you're talking about within only four years?
 
 [01:18:01] Art Bell:  
 All right, good question.
@@ -1538,7 +1538,7 @@ Didn't have too much use for his politics.
 No.
 
 [02:36:01] Caller 16 (Phil):  
-I was going to ask you a question about him. Was he proposing that we take the power from the federal government and give it back to the states.
+I was going to ask you a question about him. Was he proposing that we take the power from the federal government and give it back to the states?
 
 [02:36:13] Art Bell:  
 He was proposing, ah, generally yes, that the power be taken from the federal government. Period.

@@ -107,7 +107,7 @@ Well, I don't really agree with those figures. But what I really, really don't w
 You're damn right.
 
 [00:28:29] Caller 1 (Bryce):  
-And I think people need to really let Senator Dole know that that we want the new Congress, the new Senate, to vote on this important issue, also to get it out of fast track. So if there are some bad things in there that we can't amend them, and you know, and work on it because there's no hurry on it, we don't have to implement it till July '95.
+And I think people need to really let Senator Dole know that we want the new Congress, the new Senate, to vote on this important issue, also to get it out of fast track. So if there are some bad things in there that we can't amend them, and you know, and work on it because there's no hurry on it, we don't have to implement it till July '95.
 
 [00:28:47] Art Bell:  
 You are correct again. The same Time magazine article I read said the reason that Bill Clinton is in such a hurry for GATT is that the real spendable income of the average U.S. citizen was reduced by something in the order of about $200 this last year, and you see it goes to the reason why I think this president is in so much trouble. They say the economy is okay, but individually, people in the country don't feel okay, and it's because, in fact, they are not okay. They're just, they're barely treading water and maybe losing a little bit of ground, and that's the real truth, and that's the reason that Mr. Clinton wants to hurry GATT on along.

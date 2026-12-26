@@ -266,7 +266,7 @@ Really?
 Yeah. And my son saw me. He said, "Did you unplug the camera?" I said, "No." And he said, "Well, it keeps getting unplugged." And if there's and he doesn't come around either. You know, I've sat up all night trying putting food out there, trying to see him. I never see him. I he was. I had a puppy that was an aggressive dog, and she would bark and when he would come around. And so one night, my son and I saw the dog run towards the road and turn around and come back and run under the house. I said he's out there. So I told my son, I said, "Don't shine the light out there until we open the door and we're on the front porch." And so we opened the door, went on the front porch, shined the light straight ahead with a million power light, and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the light. Right. And he just slowly, slowly sank down behind the hay bale.
 
 [00:25:23] Art Bell:  
-Do Do you think of this creature as gentle in any way?
+Do you think of this creature as gentle in any way?
 
 [00:25:31] Elaine:  
 I think this creature has many emotions. As much as I have tried to befriend him and gain his confidence and all, he got mad at me last week when I went outside with the camera and I wasn't even trying to film him. I was looking at something in the sky, and he screamed at me, and it scared me to death. And I came running in the house as fast as I could and raised the kitchen window. And he screamed about three or four times at me, and he was mad.
@@ -782,7 +782,7 @@ Well, no, the Sierra sounds are actually a very popular Bigfoot sound. It sounds
 Yeah, sometimes he'll whistle, and sometimes he'll chirp, sometimes he'll quack. I hear him go quack, quack, quack, quack. You know? Really? And oh yeah, he'll quack, and you can hear him running. He's very fast, and he'll quack as he runs, and you can hear the sound traveling across the back of my field.
 
 [01:09:54] Caller 1 (Scott):  
-Can can you gauge how fast he's running by the sound of the footsteps in the woods? He's
+Can you gauge how fast he's running by the sound of the footsteps in the woods? He's
 
 [01:10:03] Elaine:  
 He's very fast. He covered an acre of land in about four seconds.

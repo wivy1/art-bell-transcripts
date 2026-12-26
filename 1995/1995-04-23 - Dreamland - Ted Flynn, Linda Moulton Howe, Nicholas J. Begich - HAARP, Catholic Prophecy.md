@@ -608,7 +608,7 @@ Totally agree. Lenin's a very good example of that, and then they grow into very
 Is there a big clash that is probably about to occur?
 
 [01:01:34] Ted Flynn:  
-I- boy, it's interesting. We've been talking about that that situation because if you took a look at somebody very conservative that holds a lot of the same views, and you know, you don't have to be a rocket scientist to know that that our freedoms are basically being eroded bit by bit. You know, the world will not perish with a bang, but it will go inch by inch.
+I- boy, it's interesting. We've been talking about that that situation because if you took a look at somebody very conservative that holds a lot of the same views, and you know, you don't have to be a rocket scientist to know that our freedoms are basically being eroded bit by bit. You know, the world will not perish with a bang, but it will go inch by inch.
 
 And that the very conservative movement in the churches throughout the land basically believe a lot of the same things as the militia in philosophy, but not necessarily in execution.
 

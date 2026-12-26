@@ -1144,7 +1144,7 @@ And incidentally, I just got a fax here, which just came through. And if you hav
 Good morning. Yes, I have a cup of coffee.
 
 [01:23:45] Art Bell:  
-Ah, well, good. I'm glad to know that that you're okay. It's what after a little after four o'clock in the morning in Atlanta.
+Ah, well, good. I'm glad to know that you're okay. It's what after a little after four o'clock in the morning in Atlanta.
 
 [01:23:52] Al Bielek:  
 That's right.
@@ -2662,7 +2662,7 @@ Yes, Mr. Bielek. Please correct me if I'm confusing you with someone else. But d
 Yes, that's true, and that was in the Montauk project.
 
 [03:04:12] Caller 23:  
-Okay. Could you please speak a little to that, especially as to what, if anything, was found, and also the nature of the crafts that got people to Mars.
+Okay. Could you please speak a little to that, especially as to what, if anything, was found, and also the nature of the crafts that got people to Mars?
 
 [03:04:23] Art Bell:  
 You bet. We'll ask about it, caller. Where where are you from?

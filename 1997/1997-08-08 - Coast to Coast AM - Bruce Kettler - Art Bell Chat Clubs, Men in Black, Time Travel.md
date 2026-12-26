@@ -783,7 +783,7 @@ Congratulations.
 I didn't. I really didn't want it. I'm one of the few of them that apparently gets merit, loyalty merits, by supposedly acting like they don't deserve the promotion. But in my rare exception, I really didn't want it because when you get promoted, you have more responsibilities.
 
 [00:50:47] Art Bell:  
-Is is there a choice? I mean.
+Is there a choice? I mean.
 
 [00:50:49] Caller 5:  
 Oh no! Absolutely not.

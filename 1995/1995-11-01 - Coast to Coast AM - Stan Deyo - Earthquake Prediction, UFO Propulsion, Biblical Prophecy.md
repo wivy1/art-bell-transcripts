@@ -777,7 +777,7 @@ Continues this litigation, lawyers on average take about what 25%, 30%, sometime
 If there's like something like say a personal injury case or a case on contingency, I would say probably 30% to a third was probably standard. Yeah.
 
 [00:49:44] Art Bell:  
-Yeah. Right. So wouldn't it follow that eventually, it may take a generation, but eventually, lawyers will have all the money.
+Yeah. Right. So wouldn't it follow that eventually, it may take a generation, but eventually, lawyers will have all the money?
 
 [00:49:54] Caller 9:  
 Well, assuming they don't spend it on fast cars, loud sport jackets, and the fast women. Yes. Whatever. Yeah.
@@ -924,7 +924,7 @@ Yeah, I see exactly where you're coming from, Art. But no, the only high crime t
 Water bills, yes.
 
 [00:56:09] Caller 10:  
-Have you had anybody ever when they call in on your 800 lines? Have you noticed that after so many rings, you have a recording that comes in and kicks you off, and you have to redial again.
+Have you had anybody ever when they call in on your 800 lines? Have you noticed that after so many rings, you have a recording that comes in and kicks you off, and you have to redial again?
 
 [00:56:28] Art Bell:  
 Happens to everybody on every line.

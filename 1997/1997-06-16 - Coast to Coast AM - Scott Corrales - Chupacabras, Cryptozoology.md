@@ -608,7 +608,7 @@ You remember you were joking a little while ago about the chupacabra not going a
 That's correct. Yes.
 
 [00:56:58] Art Bell:  
-Is it also possible that that same toxic level might be producing these aberrations.
+Is it also possible that that same toxic level might be producing these aberrations?
 
 [00:57:09] Scott Corrales:  
 Well, if we're going to move into the realm of toxins, and we should also talk about radiation.

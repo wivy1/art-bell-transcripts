@@ -452,7 +452,7 @@ Now, this kind of thing doesn't happen very often, but Thomas Kuhn, in this bril
 He wrote it back in the fifties, and basically what he said was, when this happens, most the job of the established authorities is to resist it with all their might. They resist it with all their might, and it is almost as if they are genetically wired to defend the consensus against the hordes of heathen who are going to overturn everything we call real.
 
 [00:37:12] Art Bell:  
-I'm curious, Michael. Has there ever been an experiment where they have taken people and convinced them that the aliens have landed or the aliens are here, other than George Orwell's radio presentation? Has there been a modern apparent parallel to that, in which we've had an opportunity to observe exactly how a small body of people might react.
+I'm curious, Michael. Has there ever been an experiment where they have taken people and convinced them that the aliens have landed or the aliens are here, other than George Orwell's radio presentation? Has there been a modern apparent parallel to that, in which we've had an opportunity to observe exactly how a small body of people might react?
 
 [00:37:41] Michael Lindemann:  
 That's a really neat question, and I wish I knew the answer.

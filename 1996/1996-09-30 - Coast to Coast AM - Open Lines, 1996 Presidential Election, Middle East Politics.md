@@ -2406,7 +2406,7 @@ Good morning, everybody. I'm Art Bell. Back now to Queensland, Australia, and yo
 Yeah, I'm here.
 
 [02:26:02] Art Bell:  
-Yes, back on the air. Listen, would you do me a big favor? Would would you record one of those gun commercials down there and send me an audio tape?
+Yes, back on the air. Listen, would you do me a big favor? Would you record one of those gun commercials down there and send me an audio tape?
 
 [02:26:15] Caller 35:  
 I could do that, yeah.

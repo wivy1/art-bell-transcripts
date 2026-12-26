@@ -1627,7 +1627,7 @@ Well, worse than that, he could lose a military career.
 Yeah, minor detail, no pension, all that sort of thing. No job.
 
 [02:35:49] Art Bell:  
-That's right. So yes, we will make that guarantee. We certainly will, and I guess we'll finish up this hour. Now we've got a fascinating thing coming up next hour on Brazil, folks. So don't go away. But we'll finish up this hour, Stan. Do you know of anybody right now who has artifacts that are being tested that look as promising or interesting as what we have now.
+That's right. So yes, we will make that guarantee. We certainly will, and I guess we'll finish up this hour. Now we've got a fascinating thing coming up next hour on Brazil, folks. So don't go away. But we'll finish up this hour, Stan. Do you know of anybody right now who has artifacts that are being tested that look as promising or interesting as what we have now?
 
 [02:36:11] Stanton Friedman:  
 Not that I know of. Absence of evidence is not evidence for absence, but I don't know of any, and the Roswell Museum people normally normally tell me about such things. So no, the answer is no.

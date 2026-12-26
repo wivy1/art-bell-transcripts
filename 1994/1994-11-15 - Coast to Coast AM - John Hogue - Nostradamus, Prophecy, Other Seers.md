@@ -615,7 +615,7 @@ I have never had such an accident. So I've got to stop you and ask you. Go back 
 Well, that's the funny thing about these events. Time really gets warped, and it did play slowly. It's almost like it stood still, and yet at the same, it was even- It was paradoxical, too. It's- it's where- it's where in- in not only in the accident, but even in that golden space.
 
 [01:04:21] Art Bell:  
-Did- did you have time?
+Did you have time?
 
 [01:04:22] John Hogue:  
 I could live a million years-

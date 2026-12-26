@@ -1379,7 +1379,7 @@ I really can't get on the establishment media because every time, every time I s
 Well we're hamstrung in this country by old old fashioned paradigms you realize that
 
 [01:56:46] Sean David Morton:  
-Well but it's also because of the fact that that I've got this girl who runs the news desk at Channel Nine, and I send her stuff all the time, and I say, look, this is when it's going to happen. She says, look, I can't get you on the air because the lady who edits me is scared to death of this type of thing, and they feel that they have a responsibility to not panic the public.
+Well but it's also because of the fact that I've got this girl who runs the news desk at Channel Nine, and I send her stuff all the time, and I say, look, this is when it's going to happen. She says, look, I can't get you on the air because the lady who edits me is scared to death of this type of thing, and they feel that they have a responsibility to not panic the public.
 
 My attitude is is that the more we start talking about this, the more we start talking about not only the predictions and and let me talk. Let me boil down to what's really important.
 
@@ -1590,7 +1590,7 @@ He swore in front of a national audience that he would go with me to Area 51. He
 We tried to put the trip together three times. He canceled all three times. The last time was the fifth of May. I put off a talk I was doing in Las Vegas. I was walking out the door with my airplane ticket in my hand, and his producer called and said, " Look, this has never happened before, but Montel has called. He's canceled. I didn't even get the call from him. This is what the producer was saying. It came from his assistant, and I said, ' I don't know, Alex. It sounds to me like he's being got to.' And he says, ' All I can tell you is just I've never seen this happen before.'
 
 [02:05:56] Art Bell:  
-Was it was it was it Montel? Was it Montel that was going to go storming into Area 51 was threatening to do that.
+Was it was it was it Montel? Was it Montel that was going to go storming into Area 51 was threatening to do that?
 
 [02:06:03] Sean David Morton:  
 Well, not storming in. I mean, we were going to take him on top of the hill, maybe, and show him the base. I mean, if he wanted to go up to the gate, you know, I would, you know, I was sure going to let him.
@@ -1971,7 +1971,7 @@ Ah, Kate.
 Hi, Kate.
 
 [02:38:04] Caller 14 (Kate):  
-I have a question to ask you. Do you believe that according to the biblical scriptures In the Bible, that when it's all when after all the battle Armageddon, that Jesus Christ will set up his theocracy on Earth and reign 1,000 years.
+I have a question to ask you. Do you believe that according to the biblical scriptures In the Bible, that when it's all when after all the battle Armageddon, that Jesus Christ will set up his theocracy on Earth and reign 1,000 years?
 
 [02:38:33] Art Bell:  
 In other words, will it happen as the Bible says?
@@ -2162,7 +2162,7 @@ Well, I've always wondered about that.
 [02:49:09] Sean David Morton:  
 That's what I was talking about. Is that is it supposedly everyone who has either who has ever lived will be here now for this particular phase?
 
-And as far as increasing in our numbers goes, I mean you have to understand that that we have had a super technology civilization on this planet for for I think at least the better part of forty thousand years, and possibly as far back as ninety to about a hundred thousand years or so.
+And as far as increasing in our numbers goes, I mean you have to understand that we have had a super technology civilization on this planet for for I think at least the better part of forty thousand years, and possibly as far back as ninety to about a hundred thousand years or so.
 
 [02:49:32] Art Bell:  
 So toward the end, or the change, the gang's all here.
@@ -2254,7 +2254,7 @@ My name is Bill, and I'm from Grants Pass, Oregon.
 Oh yes, a very hot area.
 
 [02:55:06] Caller 20 (Bill):  
-Well, quite frank to tell you the truth, I just think that that your guest has been severely misled in life.
+Well, quite frank to tell you the truth, I just think that your guest has been severely misled in life.
 
 [02:55:15] Art Bell:  
 Ah, no doubt being led down the path by the devil.

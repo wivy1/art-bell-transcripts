@@ -569,7 +569,7 @@ So that whether whether one whether one wants to believe in a devil doing that o
 The ethics of somebody else, one would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as ethical. I don't know.
 
 [00:37:04] James R. Lewis:  
-Well, I mean, if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that that there's a higher ethic that requires you to do that. But I don't think that our ordinary-
+Well, I mean, if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that there's a higher ethic that requires you to do that. But I don't think that our ordinary-
 
 [00:37:20] Art Bell:  
 That's true.

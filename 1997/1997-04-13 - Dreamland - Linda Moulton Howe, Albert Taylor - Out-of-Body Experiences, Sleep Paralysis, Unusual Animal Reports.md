@@ -397,7 +397,7 @@ Yeah.
 It definitely feels different. Definitely. All
 
 [00:48:47] Art Bell:  
-Right. Is this God or this spirit? Do Do you know it to be, at one time, a human being, who who has passed on, or is this, in the sense of an angel, or is it in the sense of an extraterrestrial, or what category?
+Right. Is this God or this spirit? Do you know it to be, at one time, a human being, who who has passed on, or is this, in the sense of an angel, or is it in the sense of an extraterrestrial, or what category?
 
 [00:49:07] Albert Taylor:  
 Well, I would say, yeah. See, that's and when we talk about angels, I wouldn't say it's an extraterrestrial, not not to my knowledge. But when we talk about angels, that's kind of a belief system thing. And yes, it could be classified as an angel. A lot of people, if you saw this entity when you came out of body or were in an altered state and saw it at the end of your bed, because they are very beautiful to the eyes, not beautiful in the sense of nice features, but just pleasant to look at and to be with and to experience. Yes, a lot of people would experience this as an angel.
@@ -535,7 +535,7 @@ It's just a name.
 Kind of confusing to say the spirit and the soul are out of sync. I think more likely, well, in my case, my soul and my body are out of phase because I think my body is at a lower vibration and my soul is at a higher vibration.
 
 [01:06:20] Art Bell:  
-Huh. All right. Here's one more for you. Do you remember you said last hour that the way to have a to to be able to cast aside the terror of being paralyzed is to tell yourself before you sleep that it's going to be okay.
+Huh. All right. Here's one more for you. Do you remember you said last hour that the way to have a to to be able to cast aside the terror of being paralyzed is to tell yourself before you sleep that it's going to be okay?
 
 [01:06:37] Albert Taylor:  
 That will help.

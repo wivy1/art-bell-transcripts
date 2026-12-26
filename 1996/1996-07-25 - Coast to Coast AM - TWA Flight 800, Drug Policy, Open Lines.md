@@ -1836,7 +1836,7 @@ Don't, don't, no, no, let people play with it. Don't tell people how to do it.
 Okay, I won't.
 
 [01:48:37] Art Bell:  
-All right. So we got it figured out. Is is that cool or what?
+All right. So we got it figured out. Is that cool or what?
 
 [01:48:42] Caller 25 (Kevin):  
 Yeah, it was pretty neat, actually.

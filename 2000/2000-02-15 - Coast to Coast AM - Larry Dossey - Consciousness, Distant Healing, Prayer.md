@@ -305,7 +305,7 @@ Well, in the 1800s, you know, you'd have been put on a rack and they'd have turn
 Yeah, I would have gone up in smoke a long time ago. I'm afraid.
 
 [00:38:16] Art Bell:  
-That's right. Did Did you see the movie Contact?
+That's right. Did you see the movie Contact?
 
 [00:38:20] Larry Dossey:  
 Yes, many times.

@@ -2390,7 +2390,7 @@ Well, I would think that they'd be unlikely to print a whole lot without getting
 Well, that we don't know. Apparently, it's a group of people. She's just appears to be the spokeswoman for another party of people as well, and there's great interest in the Western Australian deserts. If people do have a map or have access to a map, you find Perth in Western Australia, and you traverse in about 1,500 kilometres to the east, or around 1,000 miles thereabouts, and you find a place called Kalgoorlie. That's K A L G W O R L I E, and it's between halfway between the South Australian border and Kalgoorlie, and on the eastern side of the Great Victorian Desert, one of the most inhospitable places on the planet.
 
 [03:19:27] Art Bell:  
-Does does she give any information about when this occurred? How long ago?
+Does she give any information about when this occurred? How long ago?
 
 [03:19:35] Caller 23 (Ross):  
 About three weeks ago. That's what she says. Now, apparently, she says they need a non magnetic welder, which is a MIG welder, and some lifting equipment and some water, and that's all they require. They don't. She also said that they don't want to get involved in a Roswell situation. So obviously, they've been watching the internet, and they just want to be able to get some help so they can get back on their way. According to this woman.

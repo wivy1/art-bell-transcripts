@@ -47,7 +47,7 @@ Okay.
 So all I can say is soon.
 
 [00:22:18] Caller 1:  
-Okay. Do Do you know if they will be filter type purifiers or might they be distillers?
+Okay. Do you know if they will be filter type purifiers or might they be distillers?
 
 [00:22:24] Art Bell:  
 Well, I don't know. We'll look at both.

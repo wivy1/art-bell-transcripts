@@ -2165,7 +2165,7 @@ Right.
 And see, I've since I was eight, I've been in touch with my spiritual guide. But recently, in the past year, I've not had no feelings or nothing from this spiritual guide. And I just wondered, Evelyn was saying that you can lose your spiritual guide, or they can move on.
 
 [02:02:17] Caller 17 (Emry):  
-Is is that correct?
+Is that correct?
 
 [02:02:18] Evelyn Paglini:  
 That is correct. But you can always get another one, and I just gave the technique out for you to be able to get it.

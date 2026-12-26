@@ -179,7 +179,7 @@ There are a lot of people who believe that, as a matter of fact.
 Yes.
 
 [00:10:52] Art Bell:  
-There's been a prior civilization. Uh, interesting. Though. Is it not possible, do you not concede that those who study and read the Bible are able to pretty much interpret it to fit what they wish to believe.
+There's been a prior civilization. Uh, interesting. Though. Is it not possible, do you not concede that those who study and read the Bible are able to pretty much interpret it to fit what they wish to believe?
 
 [00:11:12] Frank E. Stranges:  
 This is what has been done in the past, but with the release of some of the information of the Dead Sea Scrolls I've come up with a different story. I've come up with the whole chapter of, the first chapter of Ezekiel taken apart in the Aramaic language where Ezekiel is trying, attempting so hard to explain what he saw using the own technical language of his generation. He saw a wheel within the wheel. He said the eyes are high and terrible. That word eyes is interpreted windows. So you've got a wheel going one direction and another one counter clockwise. And he said the thing landed and a portion of the Dead Sea Scrolls that I've been able to get a hold of, much to the dismay of the authorities in Israel, they claim, the scrolls claim that Ezekiel came aboard the silver bridge, walked over the silver bridge into this craft and sat down and he saw the earth disappear in between his knees.
@@ -566,7 +566,7 @@ Well, we're famous for doing things like that. So, in other words, you're saying
 No. No. If you recall the history of the Central Intelligence Agency, it was first known as the OSS? And when Truman changed it over to the Central Intelligence Agency the first object, the first point on their agenda was to investigate unidentified flying objects. Now all of that truth has been lost in the maze of uh, all kinds of documents that have been lost and stolen and what have you. And back then, they were interested, during the Truman years and in the Roosevelt years and way back as far as 1938 our government was involved in UFO investigation but it never came to the forefront.
 
 [00:47:18] Art Bell:  
-Do you believe the man you met in the Pentagon.
+Do you believe the man you met in the Pentagon?
 
 [00:47:25] Frank E. Stranges:  
 I believe every word he says.
@@ -938,7 +938,7 @@ Biannual meetings?
 That's right.
 
 [01:09:14] Caller 3 (Rick):  
-Does he, does this being allow other people to participate in this experience.
+Does he, does this being allow other people to participate in this experience?
 
 [01:09:22] Frank E. Stranges:  
 He has in the past depending on their background and, uh, as our government says, "their need to know."

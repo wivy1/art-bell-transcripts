@@ -232,7 +232,7 @@ Mm-hmm.
 But in fact, we don't see what's going on. What astronomers' predictions, their mathematical predictions, against the light curves, the spectra, the other sensor data that comes in, and it's usually the best guess. It's incredibly imprecise, which is why you need more good data, and why not having Hubble data from Hale-Bopp is a tragedy in the making before our very eyes.
 
 [00:21:23] Art Bell:  
-All right. Last night, I did indeed question Mr. Savage and Villard, particularly on this subject, Mr. Villard, about Hubble's ability to look at Comet Hale-Bopp either at the closest approach or as it leaves. His comment was that we thought about it, we considered it, but the risk to the multibillion-dollar telescope was too great. What is wrong? Is is that is that an incorrect assessment? Is is there no risk? Some risk? How would you gentlemen characterize that that reply?
+All right. Last night, I did indeed question Mr. Savage and Villard, particularly on this subject, Mr. Villard, about Hubble's ability to look at Comet Hale-Bopp either at the closest approach or as it leaves. His comment was that we thought about it, we considered it, but the risk to the multibillion-dollar telescope was too great. What is wrong? Is is that is that an incorrect assessment? Is there no risk? Some risk? How would you gentlemen characterize that that reply?
 
 [00:22:05] Richard C. Hoagland:  
 Tom,

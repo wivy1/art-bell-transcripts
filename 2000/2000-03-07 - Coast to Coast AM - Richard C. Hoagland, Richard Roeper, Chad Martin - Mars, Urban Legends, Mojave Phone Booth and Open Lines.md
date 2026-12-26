@@ -2985,7 +2985,7 @@ Yeah.
 C k o n. Right. Press link of the American Indian Program website.
 
 [02:52:08] Caller 14 (Dave):  
-And there's a and there's the website addresses follow. Did did that come through on the fax?
+And there's a and there's the website addresses follow. Did that come through on the fax?
 
 [02:52:13] Art Bell:  
 It's hard to read.

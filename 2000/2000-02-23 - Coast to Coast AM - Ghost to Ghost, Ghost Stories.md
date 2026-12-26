@@ -496,7 +496,7 @@ Yeah.
 So meanwhile, I'm trying to convince people, and I'm getting so upset and so distraught that my aunt starts paying attention to me. Within an hour, my grandmother was over at the house, and a friend of hers had called her to let her know that my father had been in an accident. They didn't know that he'd been shot. That he'd been in some sort of accident. And I'm trying to convince them he's dead. And immediately, of course, you know they think I'm overreacting. I know he's been shot; he's dead. And sure enough, right around that same time that I got the phone call, a little bit after eleven, is right around the time that he died. And to this day, my uncle knows that I did call him to tell him that my father was dead. But no one else can, you know, confirm the fact that I heard the phone ring that I picked up the phone.
 
 [00:48:25] Art Bell:  
-Doesn't matter. Obviously, obviously, it happened. Did did you recognize the voice on the phone?
+Doesn't matter. Obviously, obviously, it happened. Did you recognize the voice on the phone?
 
 [00:48:31] Caller 4 (Letty):  
 No, I didn't.
@@ -580,7 +580,7 @@ Yes.
 I got a story that goes. Oh, by the way, I'm looking at your website. Yeah, that that photo is very frightening.
 
 [00:51:33] Art Bell:  
-Is is that something or what? I mean,
+Is that something or what? I mean,
 
 [00:51:35] Caller 5 (George):  
 You can see the horns. My God.

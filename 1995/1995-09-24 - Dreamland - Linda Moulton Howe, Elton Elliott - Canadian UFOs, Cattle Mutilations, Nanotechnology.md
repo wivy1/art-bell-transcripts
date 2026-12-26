@@ -1384,7 +1384,7 @@ I am calling from Liberal, Kansas.
 All right, go ahead.
 
 [01:38:23] Caller 15:  
-And I was beginning to think you could only get on by invitation only. Oh my goodness, your guest is marvelous. I wanted to know this technology that's come through. Is is it all human oriented, or has any of it come from alien technology?
+And I was beginning to think you could only get on by invitation only. Oh my goodness, your guest is marvelous. I wanted to know this technology that's come through. Is it all human oriented, or has any of it come from alien technology?
 
 [01:38:39] Art Bell:  
 All right, that is. Hold on. Hold your answer for a second.

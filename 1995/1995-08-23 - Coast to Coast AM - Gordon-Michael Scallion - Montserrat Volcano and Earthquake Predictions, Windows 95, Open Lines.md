@@ -1318,7 +1318,7 @@ Is do you know what the format on that's going to be? Is that going to be a docu
 No, no, and I don't know. And I think it's you know they're not telling. And I think it's very critical. I would I would advise them, not that they're going to listen to me, to try to be neutral, to try to make it simply a presentation of here it is, you decide for yourself. Maybe have a sit down discussion afterward with some scientists or pathologists or various sorts of people. And I hope they don't whoop it up. I hope they don't laugh at it, chuckle at it. I hope they just as as they do in England, present it and allow people to decide for themselves. That's what I hope.
 
 [02:09:57] Caller 24 (Quadraphonic Ross):  
-Is is it going to be a BBC production?
+Is it going to be a BBC production?
 
 [02:10:00] Art Bell:  
 No, it'll be well. Of course, the BBC has their own thing, but it's going to be done by Fox.

@@ -3229,7 +3229,7 @@ Really?
 Okay.
 
 [03:05:26] Art Bell:  
-It has been a few days. Do Do you think the horn should be played? I mean, are we really that close to?
+It has been a few days. Do you think the horn should be played? I mean, are we really that close to?
 
 [03:05:33] Caller 51 (James):  
 Yep, I think so.

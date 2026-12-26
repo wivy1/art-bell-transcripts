@@ -1089,7 +1089,7 @@ Exactly. What I want to know is, first of all, Art had mentioned that that he-
 This is- sir, this is Art.
 
 [01:04:04] Caller 15:  
-Art, Art, you had mentioned that that you had stolen some towels yourself.
+Art, Art, you had mentioned that you had stolen some towels yourself.
 
 [01:04:08] Art Bell:  
 Oh yeah, I copped one from a hotel in Paris.

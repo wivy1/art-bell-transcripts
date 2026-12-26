@@ -221,7 +221,7 @@ Would you lead them if it comes to that?
 Well, it's not a question of me leading them. I think I would want to demonstrate with the people, and I have been demonstrating, but not too many of them bothered to come out with us, and that's why it is really sad. When I was in Washington D.C. last week or two weeks ago, I was asked whether we in Hong Kong have ever heard of Belgrade, where the people demonstrated for 80, 90 days nonstop. And of course, Hong Kong is not Belgrade, but I think the Hong Kong people must learn that they have to stand up for their rights.
 
 [00:29:40] Art Bell:  
-Well, isn't it true, Emily, that sometimes you don't know what you have lost until it is gone, and that the current generation of young people in Hong Kong have never known anything but freedom, and so they may not know what they have lost until it is gone.
+Well, isn't it true, Emily, that sometimes you don't know what you have lost until it is gone, and that the current generation of young people in Hong Kong have never known anything but freedom, and so they may not know what they have lost until it is gone?
 
 [00:29:57] Emily Lau Wai-hing:  
 Well, if that's the case, it's very sad, and we have actually even a cruder expression. It's "Your tears only come out when you see the coffin." I mean that's terrible, and that's what we are doing, urging them not to wait until they see the coffin, but stand up now because it is not that difficult to envisage losing our freedoms. All they have to do is look across the border, and they know what to expect. And sometimes I get a bit exasperated with the people saying, "Oh well, oh well, there's not much we can do." I said, "What do you mean? Come on, stand up and fight."

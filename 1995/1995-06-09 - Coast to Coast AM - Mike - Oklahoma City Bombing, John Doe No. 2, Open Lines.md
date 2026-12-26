@@ -2763,7 +2763,7 @@ I know.
 And he, he is a brilliant man.
 
 [03:03:35] Art Bell:  
-I know, sir. You're, you're absolute- Look, you're absolutely right. But do you doubt for one second that if Pat Buchanan, with political miracles on his side, caught fire, became- was nominated, became the nominee, they'd do a job on Pat Buchanan that would curl your hair.
+I know, sir. You're, you're absolute- Look, you're absolutely right. But do you doubt for one second that if Pat Buchanan, with political miracles on his side, caught fire, became- was nominated, became the nominee, they'd do a job on Pat Buchanan that would curl your hair?
 
 [03:03:53] Caller 32 (Mike):  
 I, I think, I think you're absolutely right on that. But, but what I fear will happen is that as soon as Newt decides to run, Ross Perot is going to be able to get up on a stump and proclaim, "Look, all the things I said about- talked about in the last election have occurred. I'm right, and here we've got two internationalists running for president. The American people do not have a choice. They have no protection against this. This plan-"

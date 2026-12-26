@@ -151,7 +151,7 @@ I haven't seen the report on CNN. I've only heard what you've told about it.
 It's been running. It ran at the nine o'clock main CNN newscast.
 
 [00:32:41] Caller 3 (Alan):  
-Yeah. Is is this a kind of a work of God here? Do you think?
+Yeah. Is this a kind of a work of God here? Do you think?
 
 [00:32:51] Art Bell:  
 I don't. I don't have that answer. I'm sorry.

@@ -1221,7 +1221,7 @@ Boy, would I love to talk with Mike Mazurkiewicz.
 Yeah, yeah.
 
 [01:02:35] Art Bell:  
-Or some of the others that you have sold these machines to. Do you generally have- now, when you sell a machine, do you find there's a lot of customer satisfaction, or is it kind of like the doctors who, well, you know, when the patient dies, they can't bitch about the service.
+Or some of the others that you have sold these machines to. Do you generally have- now, when you sell a machine, do you find there's a lot of customer satisfaction, or is it kind of like the doctors who, well, you know, when the patient dies, they can't bitch about the service?
 
 [01:02:56] Steven Gibbs:  
 I generally don't get that many complaints.

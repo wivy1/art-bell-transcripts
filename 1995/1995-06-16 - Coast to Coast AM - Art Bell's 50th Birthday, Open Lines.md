@@ -3246,7 +3246,7 @@ Yeah, Art. This is Bob from Tuscaloosa.
 Tuscaloosa, Alabama. Yo, Bob.
 
 [02:51:39] Caller 46 (Bob):  
-Don't you think this is a nice time, especially since you're just having the birthday, to all of us say the Pledge of Allegiance if we can say it in good faith.
+Don't you think this is a nice time, especially since you're just having the birthday, to all of us say the Pledge of Allegiance if we can say it in good faith?
 
 [02:51:52] Art Bell:  
 Well, I think everybody who can say it ought to go right ahead and say it. You betcha. Absolutely. And I know a lot of people out there remember it well. Because there was a day when you used to say it in school every morning. Remember that?

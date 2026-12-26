@@ -1473,7 +1473,7 @@ All right. Well, I don't know what that means, but Kevin, it is a good question 
 My personal belief is it's more likely they are from another planet in our dimension in our galaxy. I think it is less plausible, less likely that they are interdimensional. I think it's less likely than that that they might be time travelers from our future. It just seems to me the evidence seems to suggest they are from our dimension outside of our solar system. But these other answers, until we have a final explanation for what UFOs are, can't be ruled out. Can't be ruled out. They're just not as likely as the extraterrestrial hypothesis.
 
 [02:02:07] Art Bell:  
-Do you think it likely there are dimensions that we will eventually discover that are that we're not aware of now.
+Do you think it likely there are dimensions that we will eventually discover that are that we're not aware of now?
 
 [02:02:15] Kevin Randle:  
 I that that's when I really don't know. I can see the possibility, and as a big fan of science fiction, I've actually written science fiction novels. Things like that, we postulate a lot of things in science fiction. Science fiction supposedly is predicated upon our science. We just move it to the next level. Projection. And and we're always talking in science fiction about interdimensional travel or parallel universes or things of that nature. But I don't I just I don't know if that is reality. I just don't see that really as being reality. I but there's always that possibility, I guess, out there.

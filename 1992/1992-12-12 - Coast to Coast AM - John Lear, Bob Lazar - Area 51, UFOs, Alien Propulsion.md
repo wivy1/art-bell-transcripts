@@ -2918,7 +2918,7 @@ Well, the question is about the possibility of a coming catastrophe. It's really
 I'm a terrible prophet.
 
 [03:44:17] Art Bell:  
-Is the answer again? Okay. What about the question on atmosphere? Is is it possible that our atmosphere is utterly hostile, even poisonous to ones who don't normally breathe this mix of oxygen and such?
+Is the answer again? Okay. What about the question on atmosphere? Is it possible that our atmosphere is utterly hostile, even poisonous to ones who don't normally breathe this mix of oxygen and such?
 
 [03:44:33] John Lear:  
 Probably, probably hostile to some life forms. That's where that's why you see them wearing helmets and masks and different things and old carvings and other kinds of documents like that.

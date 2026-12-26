@@ -3072,7 +3072,7 @@ Very close. Clark Air Base. Yes.
 Yeah. Yeah. I was working on radios over there, and I was going to ask you if you remember the old R-390.
 
 [03:13:06] Art Bell:  
-Of course. Did, did you spend more time on Clark or in Angeles City?
+Of course. Did you spend more time on Clark or in Angeles City?
 
 [03:13:11] Caller 38 (John):  
 More time on Clark. Very few times I ever.

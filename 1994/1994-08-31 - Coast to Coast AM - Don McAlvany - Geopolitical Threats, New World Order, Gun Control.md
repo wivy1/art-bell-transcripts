@@ -110,7 +110,7 @@ I have no-
 Yeah, we pull out here. We do this. We do that. We supply aid, all the rest of it, and that that amounts to a sort of an agreement.
 
 [00:12:40] Don McAlvany:  
-Well, yeah, I would say the leaders of the West have agreed to certain things because allegedly the communists have died and gone away. This is strategic deception. Look, we need to understand that that this is not the first time in history there's been strategic deception. That the greatest master of all who wrote about this in his book, or The Art of War, was, was Sun Tzu. He wrote about it in 500 BC. He said, “We advance through retreat.” He said, “When in our pinnacle of strength, feign weakness.”
+Well, yeah, I would say the leaders of the West have agreed to certain things because allegedly the communists have died and gone away. This is strategic deception. Look, we need to understand that this is not the first time in history there's been strategic deception. That the greatest master of all who wrote about this in his book, or The Art of War, was, was Sun Tzu. He wrote about it in 500 BC. He said, “We advance through retreat.” He said, “When in our pinnacle of strength, feign weakness.”
 
 [00:13:09] Art Bell:  
 Well, then, what is Yeltsin, a useful idiot?
@@ -408,7 +408,7 @@ In my new newsletter that we mentioned in the last hour, America at the Crossroa
 It's the truth.
 
 [00:50:21] Don McAlvany:  
-But what he can't get through the Congress, they'll just do with executive orders, and they may use executive orders to put the national ID card through. But if you examine the executive orders that have been floated over the last few years, you realize that that the dictatorship is there. They have given ironclad control over every aspect of the economy with a stroke of a pen. I believe that some excuse for a state of national emergency could be launched in the next - I don't know - I, maybe this fall, sometime in the next three, six, nine, twelve months, it could be rioting.
+But what he can't get through the Congress, they'll just do with executive orders, and they may use executive orders to put the national ID card through. But if you examine the executive orders that have been floated over the last few years, you realize that the dictatorship is there. They have given ironclad control over every aspect of the economy with a stroke of a pen. I believe that some excuse for a state of national emergency could be launched in the next - I don't know - I, maybe this fall, sometime in the next three, six, nine, twelve months, it could be rioting.
 
 Let's you know. Let's just take an example. What? The L.A. riots were classic. L.A. riots were not spontaneous. There were there were there were circulars circulated two weeks in advance before anybody knew whether Rodney King's - the police in the Rodney King case were going to be acquitted or found guilty. They were already preparing for the riots. Either way, they were going to have the riots. I think those riots were a test case, and I strongly suspect that the government and the establishment were very much involved in those to test martial law, see how the people would react when the federal troops were called in, et cetera, et cetera.
 

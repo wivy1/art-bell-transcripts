@@ -994,7 +994,7 @@ Up here in KOMO country.
 Yes, sir.
 
 [01:16:15] Caller 13:  
-Yes, to Stan. Back to a little bit earlier, talking about ideas that he got. Do you feel that those ideas that you get in the morning time frames might have been something that you've started gleaning from your training that you received for remote viewing.
+Yes, to Stan. Back to a little bit earlier, talking about ideas that he got. Do you feel that those ideas that you get in the morning time frames might have been something that you've started gleaning from your training that you received for remote viewing?
 
 [01:16:33] Stan Deyo:  
 It's possible. As I said, I never like knew that I was in anybody's mind or anything like that. It was like it was a huge database without personality, and it was like three dimensional color movies that you could move in by command. And certainly, this could have been some kind of a post hypnotic or a post indoctrination or training event. I don't know how to separate the two unless we go back in with hypnosis again and dig it out. And I have never been that keen to do it again.
@@ -1890,7 +1890,7 @@ I had tried to call earlier before the caller from Anchorage called a few minute
 Yes,
 
 [01:57:42] Caller 27:  
-And is that part of his pattern that he's talking about.
+And is that part of his pattern that he's talking about?
 
 [01:57:49] Stan Deyo:  
 My pattern you're talking about?

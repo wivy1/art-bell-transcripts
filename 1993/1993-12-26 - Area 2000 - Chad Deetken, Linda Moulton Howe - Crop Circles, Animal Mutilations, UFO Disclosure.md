@@ -246,7 +246,7 @@ Not really. We get many, many reports from people that we can't substantiate. We
 I would say 99.5%, at least, of all the ones that have been reported to us have been in crops, which is a very interesting phenomenon in itself. Because I look at the, I don't know what the intelligence is that's making these, but I know it's not an earthly intelligence. It's something alien. Why? Whatever, whatever it is, if I were them and I were trying to leave traces on Earth to get people's attention, I couldn't think of a better canvas than wheat fields or any kind of planted crop. Because if nobody sees it at the time that it's created, it will certainly be found by the farmer at harvest time. It's an absolute guarantee that it will be found, and you can't put it anywhere else on this planet where you get an absolute guarantee it will be seen.
 
 [00:41:01] Art Bell:  
-All right, let's say it is that an alien intelligence is behind it. Chad, what have we made of them so far? Do we see any message? Do we see? Are we able to decipher any meaning in any of them so far.
+All right, let's say it is that an alien intelligence is behind it. Chad, what have we made of them so far? Do we see any message? Do we see? Are we able to decipher any meaning in any of them so far?
 
 [00:41:18] Chad Deetken:  
 Well, there have been tantalizing meanings. We have seen it. Some astrological signs, such as the sign for Venus, Mars, Mercury, but not that often. We have seen tantalizing hints at ancient languages, such as ancient Hebrew, Egyptian hieroglyphics, et cetera, et cetera. But nothing that we can really put a finger on, or nothing that will spell out a message to us. It seems more like these are symbols.
@@ -650,7 +650,7 @@ Well, coming back to the sun cycle, I of course spots, what we call sunspots, ar
 Simply that the period around 1990 was the height in sunspot activity, and that coincides with the sheer numbers of crop circles seen.
 
 [01:14:07] Art Bell:  
-Yes, and has there been a decline that coincides roughly with the decline in the sunspot cycle count.
+Yes, and has there been a decline that coincides roughly with the decline in the sunspot cycle count?
 
 [01:14:17] Chad Deetken:  
 Apparently, yes. It is now in a decline, and we're seeing a decline in the numbers of the crop circles. But again, the complexity is picking up. They're much, much more complex than ever before.

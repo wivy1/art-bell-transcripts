@@ -950,7 +950,7 @@ Boy, if you think you'd be killed just for you know getting the lottery numbers,
 But we all manipulate our future. We all create our own future. It's just knowing how we do it can make all the difference because then you can find stability.
 
 [01:15:10] Art Bell:  
-Okay, again, we're on break. Are are you actually talking about physical transportation into the past?
+Okay, again, we're on break. Are you actually talking about physical transportation into the past?
 
 [01:15:17] Aaron C. Donahue:  
 I'm talking about information systems of information. You will never be able to take your body. We're not smart enough to create technology to travel physically in the past.

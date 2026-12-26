@@ -326,7 +326,7 @@ And you have been, and you have been accurate.
 When I say that, I say that it's gonna be a big one.
 
 [00:34:35] Art Bell:  
-Huh. Are, are you saying now that there is going to be one within 24 hours? A big one?
+Huh. Are you saying now that there is going to be one within 24 hours? A big one?
 
 [00:34:39] Caller 6:  
 Not now, but I just had it in the past. I just wanted to share that I do have this ability. Unfortunately, I never got any feeling when the big earthquake hit in India in western part. It and it was in fact in my own city where I'm from. I never got feeling, but otherwise, the last one in Japan, whatever seven point something. Before that, six point something. Like I and whenever I worked in Toronto in Canada, my brother-in-law, friends, wife, son, everybody is a witness that I told them that be watchful for next 48 hours for a big event of an earthquake.

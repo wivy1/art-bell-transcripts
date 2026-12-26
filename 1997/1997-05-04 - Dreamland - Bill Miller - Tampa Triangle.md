@@ -119,7 +119,7 @@ So you kept a very meticulous entry. There must have. So what what happened in y
 My final entry was coming to the dock in Long Island.
 
 [00:04:09] Art Bell:  
-Wow. Do you have? Was was there anything at all that you can recall that occurred before this or during the trip that was particularly unusual? I mean, had for example you went through the Bermuda Triangle? Did you get the normal compass spinning business or haze or anything like that on that trip?
+Wow. Do you have? Was there anything at all that you can recall that occurred before this or during the trip that was particularly unusual? I mean, had for example you went through the Bermuda Triangle? Did you get the normal compass spinning business or haze or anything like that on that trip?
 
 [00:04:30] Robert Bodell:  
 Well, there was one stretch there for about a three or four hours that I just felt strange.

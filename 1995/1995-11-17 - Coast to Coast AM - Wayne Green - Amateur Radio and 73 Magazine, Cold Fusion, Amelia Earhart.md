@@ -1321,7 +1321,7 @@ Okay.
 As a matter of fact, I get letters just with my picture on it and the zip code.
 
 [01:24:54] Art Bell:  
-All right. Is is there a telephone number people can call to order things or?
+All right. Is there a telephone number people can call to order things or?
 
 [01:25:00] Wayne Green:  
 Yes, you can order through 800-274-7373.

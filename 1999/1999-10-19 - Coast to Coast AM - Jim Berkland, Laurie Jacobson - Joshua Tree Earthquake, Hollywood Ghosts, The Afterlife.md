@@ -387,7 +387,7 @@ Yeah. Now we've had one in Southern California.
 Yeah. And these. New Mexico.
 
 [00:28:16] Art Bell:  
-Yeah, these things tend to march north. It seems like Mexico, then Southern California, and then north from there. Is is that something that is normal?
+Yeah, these things tend to march north. It seems like Mexico, then Southern California, and then north from there. Is that something that is normal?
 
 [00:28:29] Jim Berkland:  
 Well, sometimes they bounce. Like 1899, the huge one in southern southeastern Alaska, two big, about 8.5, and then one down in South America, an 8.9, and that's when the seismologist Omori in Japan, at a meeting in this country, speculated that the next one would fill the gap, probably in Mexico or more likely in California, and he made that prediction in early April.

@@ -3495,7 +3495,7 @@ Okay. What do you think your cat has any concept that you're broadcasting, or yo
 I would have no idea what my cat thinks about it.
 
 [02:44:50] Caller 49:  
-Do you think it's possible that your cat would have a concept of what you do.
+Do you think it's possible that your cat would have a concept of what you do?
 
 [02:44:57] Art Bell:  
 Look, I wouldn't pretend to know what's in a cat's mind.

@@ -693,7 +693,7 @@ Yeah. Okay. And is the last time he was on art show. I I believe I heard that th
 Yes, it's configured differently. As we understand it, it may be under some some condition of retrofitting to more closely parallel the capability of HAARP, but it's been there for a good number of years. It's at Arecibo, Puerto Rico. It is referenced in the HAARP documents as a similar transmitter, although in the documents they also reference it as less capable. Although we do know it's going through some retrofitting, and we have heard that it is being retrofitted to have this focusing capacity as well.
 
 [02:06:24] Caller 4:  
-Huh. Okay, and I'll try to limit it just a couple questions here. Do Do you think, in your opinion, that HAARP was used in Kuwait?
+Huh. Okay, and I'll try to limit it just a couple questions here. Do you think, in your opinion, that HAARP was used in Kuwait?
 
 [02:06:36] Art Bell:  
 Oh, that that is a very interesting question, and I'm going to add to it. Not just HAARP. Do you think that other weapons, non lethal weapons that would be in the category of HAARP, were used or abused in that war?

@@ -626,7 +626,7 @@ Yeah, yeah, that that could be one of the problems. Do you ever get the Jim Lehr
 Of course.
 
 [00:55:44] Caller 9 (Pete):  
-Did Did you see tonight?
+Did you see tonight?
 
 [00:55:46] Art Bell:  
 No.

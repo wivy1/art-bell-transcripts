@@ -430,7 +430,7 @@ Okay, I know there's a very great deal of worry here in the Philippines about th
 Right.
 
 [01:31:58] Art Bell:  
-So there's a lot of forgery going on, no question about it. Okay, that's interesting. So eventually, you see cell phones actually activating RFID tags, and then see here's the part I don't understand: If it's for marketing purposes, I cannot imagine. Let's say a large chain being able to go out and massively activate cell phones, activate RFID tags, and get marketing information by the millions and millions and millions. Which otherwise, I just don't see companies getting that kind of technology in their hands, or our government allowing that to occur. Is is that what you see?
+So there's a lot of forgery going on, no question about it. Okay, that's interesting. So eventually, you see cell phones actually activating RFID tags, and then see here's the part I don't understand: If it's for marketing purposes, I cannot imagine. Let's say a large chain being able to go out and massively activate cell phones, activate RFID tags, and get marketing information by the millions and millions and millions. Which otherwise, I just don't see companies getting that kind of technology in their hands, or our government allowing that to occur. Is that what you see?
 
 [01:32:41] Nicholas J. Begich:  
 No, I see it the other way. I see the providers collecting data and then marketing that data in terms of you know in terms of what whatever they can collect. I mean, already you're looking at data banking, and when you start to think about you know what do companies have to sell? They sell their mailing lists.

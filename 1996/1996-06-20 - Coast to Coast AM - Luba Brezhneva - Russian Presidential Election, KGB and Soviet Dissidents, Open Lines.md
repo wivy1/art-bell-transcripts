@@ -1552,7 +1552,7 @@ Well, they could.
 And so all we have to do is make individuals.
 
 [02:16:40] Art Bell:  
-Do Do you think there is more conscience in America now? Do you think people are are more likely to have this pure moment of insight, or less likely than when that headline was printed oh so long ago?
+Do you think there is more conscience in America now? Do you think people are are more likely to have this pure moment of insight, or less likely than when that headline was printed oh so long ago?
 
 [02:16:58] Caller 24 (Barb):  
 I think there's.

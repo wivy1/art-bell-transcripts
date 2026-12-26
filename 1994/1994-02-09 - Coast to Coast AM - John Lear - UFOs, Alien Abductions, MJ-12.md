@@ -644,7 +644,7 @@ The reason for Apollo, Gemini, Mercury, the shuttle, the space lab, Mars Observe
 All right, wildcard line three. You're on the air with John Lear. Good morning.
 
 [01:04:26] Caller 2:  
-Good morning, John. Do you think the extraterrestrials could could be using the human DNA structure or reproductive system to manifest themselves on the face of the earth.
+Good morning, John. Do you think the extraterrestrials could could be using the human DNA structure or reproductive system to manifest themselves on the face of the earth?
 
 [01:04:36] Art Bell:  
 All right, thank you.
@@ -1816,7 +1816,7 @@ And I think that's what he's talking about when he says, "Go on and live your li
 That's right. You get to do what you want. You get to make your life and have fun and do whatever you want.
 
 [01:58:29] Caller 25 (Susan):  
-Right. Can Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality?
+Right. Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality?
 
 I'm not talking about religion here at all, but of a of a separate spirituality or more intense spirituality or just different or
 

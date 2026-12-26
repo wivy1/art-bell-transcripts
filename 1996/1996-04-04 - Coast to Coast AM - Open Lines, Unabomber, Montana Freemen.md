@@ -938,7 +938,7 @@ But there is a valid argument, don't you think, to be or at least a controversy 
 Sure, I think it's evolutionary. You know, we must evolve to adapt to keep up with what's going on, and, um, I think it's just a response to the society and changings of the human body and things like that.
 
 [01:22:12] Art Bell:  
-Okay, try this one out. Are are we evolving intellectually as quickly as science and technology is advancing? In other words, are we keeping up with science?
+Okay, try this one out. Are we evolving intellectually as quickly as science and technology is advancing? In other words, are we keeping up with science?
 
 [01:22:26] Caller 14 (Brett):  
 Some of us are. Sadly to say, probably the majority of us aren't. So I'm thinking, well, you know, the education system and things, public schools and things like that, aren't preparing our young folks for keeping up with how fast we are evolving. And I think there's some of us. I'm not saying me or you or you or anybody, but there are a few people that aren't keeping up with it. I think maybe some of the things that Hoagland and some of the other people NASA got going on, they need to keeping up with it. I downloaded your pictures from the internet about.

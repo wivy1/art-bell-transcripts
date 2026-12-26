@@ -257,7 +257,7 @@ Yes, you remember that TV show called Twilight Zone? That signpost up ahead.
 There you go. That's exactly right.
 
 [00:46:51] Art Bell:  
-All right. So to catch everybody up, what will follow if prophecy about Hale-Bopp, as we've been discussing, it is correct? What will follow will be within seven years another comet. Is is that the right word, comet?
+All right. So to catch everybody up, what will follow if prophecy about Hale-Bopp, as we've been discussing, it is correct? What will follow will be within seven years another comet. Is that the right word, comet?
 
 [00:47:09] Robert Morning Sky:  
 It's a word that I would use. See, I'm not sure that Hale-Bopp is a comet of ballin, and it's a ball of ice. I think there is an iron or metal content to it, which is making it act the way that it does. So, I will use the word comet because I think it conveys what we're trying to say, though it's probably technically incorrect.

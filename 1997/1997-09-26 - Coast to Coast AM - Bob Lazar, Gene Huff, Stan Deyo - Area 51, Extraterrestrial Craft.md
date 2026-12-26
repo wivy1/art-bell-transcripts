@@ -1472,7 +1472,7 @@ A distortion. Now.
 A gravitational distortion.
 
 [02:38:09] Art Bell:  
-Is is that like sort of creating a well in effect?
+Is that like sort of creating a well in effect?
 
 [02:38:13] Bob Lazar:  
 Exactly. It would create a little distortion, a divot in time-space, if you want to call it that. A well is a good analogy too, to where the craft would actually. This is kind of the low-performance mode, if you want to give it a name, but where the craft would actually continuously slide downhill.

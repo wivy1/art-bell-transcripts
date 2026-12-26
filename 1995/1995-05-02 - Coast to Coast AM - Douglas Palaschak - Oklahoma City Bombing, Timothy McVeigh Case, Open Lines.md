@@ -142,7 +142,7 @@ Well-
 A lot. The-
 
 [00:13:34] Art Bell:  
-I- and yeah. Well, look. Would, would that be a legal defense? In other words, could you go into court, Douglas, and argue that this man is a prisoner of war? And would you try to argue that war began with Waco? Is that the defense?
+I- and yeah. Well, look. Would that be a legal defense? In other words, could you go into court, Douglas, and argue that this man is a prisoner of war? And would you try to argue that war began with Waco? Is that the defense?
 
 [00:13:53] Douglas Palaschak:  
 Well, one man's terrorist is another man's freedom fighter. There, there are- this sort of thing happens in most of the countries around the world at one time or another. Somebody disagrees with the established power. In fact, that's how this country got started. So- and rebellion is nothing new.
@@ -2306,7 +2306,7 @@ Are you really ready to lose your country? You people out there that are calling
 
 Do a little travel, get a life, find out what the rest of the world is like. Travel's good for you in that regard. Try going to a few other countries where they really don't have the freedoms that we still have, despite the real erosion that is occurring. Go find out what it's like in a land where you don't have freedom of travel or movement, or where they can arrest you and take you down, beat the holy hell out of you until you confess to something that you didn't commit. Try visiting one of those countries before you decide to take to arms to try to change this one into God knows what.
 
-I'm beginning to feel a little sad because I'm beginning to feel that that there may not be any way to stop this except perhaps by this kind of an appeal. Before you in such a cavalier way decide to cast everything this country stands for aside, you better go take a look at place that you might end up with after you start firing your gun, so you think damn hard before you do it. America ought to be a place where people don't have to think about things like that.
+I'm beginning to feel a little sad because I'm beginning to feel that there may not be any way to stop this except perhaps by this kind of an appeal. Before you in such a cavalier way decide to cast everything this country stands for aside, you better go take a look at place that you might end up with after you start firing your gun, so you think damn hard before you do it. America ought to be a place where people don't have to think about things like that.
 
 West of the Rockies, you're on the air.
 

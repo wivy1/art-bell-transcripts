@@ -530,7 +530,7 @@ If you if you're lucky enough to be among the 1 or 2 or 5% that doesn't die, and
 Well, it's these are hemorrhagic fevers. These viruses get into the bloodstream, and they cause a consumption of the coagulating factors in the blood, the platelets, the things that keep you from bleeding to death, and in fact, you do bleed to death. The organs start to bleed within themselves, and people will actually bleed through the you know the eyes, the rectum, through their skin. I mean, it's not a pretty sight.
 
 [00:55:42] Art Bell:  
-God, so you're saying that's what it does is take away the clotting factor in your blood? Is is that the extent of it?
+God, so you're saying that's what it does is take away the clotting factor in your blood? Is that the extent of it?
 
 [00:55:49] Ronald Klatz:  
 Well, that's just part of it. Also, attacks other organs as well. But the reason why it's called the hemorrhagic fever is because you essentially bleed to death from the inside out.

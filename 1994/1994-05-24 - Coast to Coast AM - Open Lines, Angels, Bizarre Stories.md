@@ -2383,7 +2383,7 @@ That's very true. And if you have that problem, then maybe you should shut your 
 Yeah, basically, I agree with that.
 
 [02:18:37] Caller 28:  
-And also on the Denny's thing, I think that that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the bottom line or the profit, and if you hit them there, then that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
+And also on the Denny's thing, I think that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the bottom line or the profit, and if you hit them there, then that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
 
 [02:18:59] Art Bell:  
 Well, I don't concede that our agreement in those areas makes me one. I rather would like to believe it makes him a conservative.

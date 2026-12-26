@@ -527,7 +527,7 @@ I know, but see, they use all these flowery words. Gordon does it. Other visiona
 Do the math. That's a lot of dead people. Now, now you can say, well, yes, but they're going on to a better spiritual existence, and maybe they are. If that should occur, but it's still a lot of dead people, and I think serving it up with these words of, but it'll be a good change, and we should all want it. I don't know if I'm in that place. See,
 
 [00:32:01] Caller 5:  
-Well, that's what surprises me. Right? Are are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I'm excited too.
+Well, that's what surprises me. Right? Are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I'm excited too.
 
 [00:32:15] Art Bell:  
 Well, I don't know what you mean by excited. I'm not in a hurry to move on spiritually. I like I kind of enjoy my life here on Earth at the moment, and so if you ask me, would I like it to occur tomorrow? My answer is no.

@@ -542,7 +542,7 @@ For instance, now I'm not going to get into Darwin, although we could get into i
 Mankind was asexual and a primal glob of ooze.
 
 [00:40:09] Lori Toye:  
-And this was during a time, and we're going to call this time Lemuria. And and at that particular time, I'm not saying that that the body represented the consciousness because the consciousness was very full. It was in essence divine.
+And this was during a time, and we're going to call this time Lemuria. And and at that particular time, I'm not saying that the body represented the consciousness because the consciousness was very full. It was in essence divine.
 
 And but the body itself had to devote all of its mind, mind power, mind energy to just the running and the working of the body, so that the body could actually, the heart would beat, the liver would work.
 

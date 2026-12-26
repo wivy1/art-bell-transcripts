@@ -211,7 +211,7 @@ Yes.
 And weren't they? It wasn't with Lindbergh, was it? I thought it was with the Haymarket bombings or something like that. And they were anarchists, and that was the reason they were put to death.
 
 [00:31:07] Art Bell:  
-Okay. Well, I know of. Look, I don't. I forget who was the perp in the Lindbergh case, but that person or persons were executed. I recall that now. With regard to the case you're talking about, I don't know. Do you have evidence that somebody has been executed, and then later there has been evidence showing conclusively they were innocent.
+Okay. Well, I know of. Look, I don't. I forget who was the perp in the Lindbergh case, but that person or persons were executed. I recall that now. With regard to the case you're talking about, I don't know. Do you have evidence that somebody has been executed, and then later there has been evidence showing conclusively they were innocent?
 
 [00:31:30] Caller 4:  
 Well, I think it was Sacco and Vanzetti.
@@ -671,7 +671,7 @@ I understand. Okay, I want you to give us an opportunity to read between your wo
 Yep.
 
 [01:11:50] Art Bell:  
-And is that what you're doing right now? Are you giving us an opportunity to read between your words, what you cannot say versus what you would say if Timothy had not asked you not to.
+And is that what you're doing right now? Are you giving us an opportunity to read between your words, what you cannot say versus what you would say if Timothy had not asked you not to?
 
 [01:12:03] Paul Davids:  
 I think you have to read between my words. Between my words, I think in terms of the death itself, it was reported as a death of natural causes. CNN released it that way. That's what you heard on the news. Right now, a year ago, it was May 31st. A year ago, however, many people were gathered around the bedside, waiting in attendance, just as Timothy had planned it. At least thirty farewell party.
@@ -1489,7 +1489,7 @@ Wherever you're coming up with these scenarios,
 No, no, ma'am, I'm not. This happens on rape cases many a times, many a times.
 
 [02:14:08] Caller 11 (Karen):  
-Well, then does that not mean that our justice system needs to be revised rather than to say that these are the only options we have available to us, and therefore we must live with the ones that we have.
+Well, then does that not mean that our justice system needs to be revised rather than to say that these are the only options we have available to us, and therefore we must live with the ones that we have?
 
 [02:14:19] Caller 9 (George):  
 With those kind of people, ma'am, that is the only justice that they deserve. That is the only justice.

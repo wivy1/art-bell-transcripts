@@ -1093,7 +1093,7 @@ All right, I would say you're a candidate for regression.
 He's definitely a candidate for more study. I think he should document these things and write them down. He should, you know, I mean, regression isn't something you should rush into. You know, that's something you really should.
 
 [01:12:35] Art Bell:  
-Well, that's you know that brings us to another good point, Michelle. Is it good for all people to know what they've gone through, or would you say in a lot of cases, it's frankly better they don't know.
+Well, that's you know that brings us to another good point, Michelle. Is it good for all people to know what they've gone through, or would you say in a lot of cases, it's frankly better they don't know?
 
 [01:12:48] Michelle LaVigne:  
 Well, some people don't have the urge to know, okay? And you know, sometimes you know that there's a person who's an experiencer. They may have something that leads you to believe that they're an experiencer, but they don't really have that burning to know. And it's not really good to push them at that point. Hypnotherapy isn't a piece of cake. It isn't easy by any means, and it isn't something that's a lot of fun. And it isn't something that's necessary for a lot of people either.
@@ -1150,7 +1150,7 @@ I'm calling from Madison, Wisconsin.
 Yes, sir.
 
 [01:15:28] Caller 7:  
-I just had a thought that had just occurred to me the other day, and I don't know if it's really a brilliant thought or comment, but I just thought I'd ask your guest. A lot of the scientists say that the there's when they investigate the possibility of alien life on other planets, they just go from a real scientific point of view and check atmospheric conditions to see if the weather is not the climate there is suitable for somebody to live, and they always seem to compare things to us. Isn't that kind of an arrogant way to approach things when you may want to consider that there might possibly be alien life that could live in a climate that say is 300 below zero, that or 400 degrees above zero, or something like that.
+I just had a thought that had just occurred to me the other day, and I don't know if it's really a brilliant thought or comment, but I just thought I'd ask your guest. A lot of the scientists say that the there's when they investigate the possibility of alien life on other planets, they just go from a real scientific point of view and check atmospheric conditions to see if the weather is not the climate there is suitable for somebody to live, and they always seem to compare things to us. Isn't that kind of an arrogant way to approach things when you may want to consider that there might possibly be alien life that could live in a climate that say is 300 below zero, that or 400 degrees above zero, or something like that?
 
 [01:16:08] Art Bell:  
 All right, a fair question. Scientists the other day announced, Michelle, they found two planets 35 light years from here that they believe can sustain or capable of sustaining life. However, these planets are larger than Jupiter. That would mean the kind of life they would sustain would have to be. Well, it's hard for us to imagine. And should that life ever come here, it would it'd be like Superman coming from Krypton. In other words, they would be so dense, so strong, probably so short, they'd be horrors.

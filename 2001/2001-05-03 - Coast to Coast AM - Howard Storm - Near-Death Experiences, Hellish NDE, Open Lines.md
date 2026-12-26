@@ -2030,7 +2030,7 @@ What would he actually have said? What he say?
 Well, he probably wouldn't have said that. I'm saying it.
 
 [02:46:05] Caller 20 (Bill):  
-Well, what would he? Did you ask him? All right, I wish you'd ask him. People who are non-believers, who but are nice, decent people, loving, caring people, they just don't believe that there is a God or a devil, for that matter, or a heaven or a hell. Would Would they end up in hell?
+Well, what would he? Did you ask him? All right, I wish you'd ask him. People who are non-believers, who but are nice, decent people, loving, caring people, they just don't believe that there is a God or a devil, for that matter, or a heaven or a hell. Would they end up in hell?
 
 [02:46:18] Art Bell:  
 Well, they'll get their ears ripped off and stuff like that, Bill. So, I mean, nobody is perfect. You know, there was only the one perfect one, right? And then, so nobody else is perfect. And if I guess you don't believe at all and just think it's all a bunch of hooey, then then it seems to me you're ear fodder. And too bad you don't know what that is because you weren't listening. West of the Rockies, you're on the air.

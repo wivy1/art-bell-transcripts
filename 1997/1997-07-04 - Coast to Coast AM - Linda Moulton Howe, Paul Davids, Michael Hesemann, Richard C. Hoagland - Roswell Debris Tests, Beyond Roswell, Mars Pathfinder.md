@@ -2003,7 +2003,7 @@ Sure. If you could just tell me where to mail it to, Art.
 Send it to me.
 
 [02:50:35] Caller 11 (Chad):  
-Is is it on the web page that I have here, your address?
+Is it on the web page that I have here, your address?
 
 [02:50:39] Art Bell:  
 My look. Do you have a pencil?

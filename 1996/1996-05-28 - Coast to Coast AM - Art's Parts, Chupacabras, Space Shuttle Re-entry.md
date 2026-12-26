@@ -2256,7 +2256,7 @@ Yeah, how'd you know?
 Well, because Area Two Thousand aired only from the Las Vegas affiliate.
 
 [02:02:54] Caller 37 (Sheldon):  
-Yeah, that's why I listen to it. I lived in Las Vegas for a while. Anyway, have you ever heard of this show called UFOs Tonight with Don Ecker.
+Yeah, that's why I listen to it. I lived in Las Vegas for a while. Anyway, have you ever heard of this show called UFOs Tonight with Don Ecker?
 
 [02:03:02] Art Bell:  
 Ah, yes, I have.

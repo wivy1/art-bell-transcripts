@@ -815,7 +815,7 @@ I had a question concerning Velikovsky's theory of reverse polarity. Was that? D
 Yes, he did, as I recall, and I believe that he suggested that an electrical discharge passing between the comet Venus and the planet Earth was involved in a reversal of polarity, and and he he suggested also a tilting of the axis of the Earth. In fact, a tipping over of the Earth.
 
 [01:18:31] Caller 10 (Eugene):  
-Okay. Was was this a phenomena caused by a large comet, or was it a potential scenario that could occur again? Did he predict it?
+Okay. Was this a phenomena caused by a large comet, or was it a potential scenario that could occur again? Did he predict it?
 
 [01:18:43] Dave Talbott:  
 Well, I guess as Art himself was emphasizing, if it happened once, why couldn't it happen again? I don't have any reason to say that it will happen again, but I couldn't say that it never will.
