@@ -746,7 +746,7 @@ In a vacuum, the speed of light is always the same. Einstein has the last laugh.
 So the New York Times article headline was really full of it.
 
 [00:51:06] Michio Kaku:  
-That's right. However, this is very interesting for what is called quantum computers. One day we may be able to replace silicon with light beams, and if we can then stop a light beam by having it absorbed by a gas molecule, then we can use it to compute. You see, and so this may usher in something called the post-silicon era, an era 20, 30 years down the line when silicon power is exhausted and silicon Valley becomes a rust belt. And so when Silicon Valley becomes a rust belt, we're going to have to go to the next generation beyond silicon, and that's where we may be able to use optical computers and quantum computers.
+That's right. However, this is very interesting for what is called quantum computers. One day we may be able to replace silicon with light beams, and if we can then stop a light beam by having it absorbed by a gas molecule, then we can use it to compute. You see, and so this may usher in something called the post-silicon era, an era 20, 30 years down the line when silicon power is exhausted and Silicon Valley becomes a rust belt. And so when Silicon Valley becomes a rust belt, we're going to have to go to the next generation beyond silicon, and that's where we may be able to use optical computers and quantum computers.
 
 [00:51:46] Art Bell:  
 How far? Do you have any idea how far they're going to be able to go with silicon? In other words, about every what is it? Six, eighteen months they double. They double the speed, right?

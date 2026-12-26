@@ -971,7 +971,7 @@ I have a lot of listeners in Canada. What will happen there? Briefly.
 Well, we're going to see the melting of the polar ice cap, which is going to cause significant changes, primarily the widening of the St. Lawrence River. You'll also see a lot of the northern lands of Canada are broken up into islands. In the Freedom Star map, they can see that with pretty great detail of what is going to happen during the times of changes. There are also five protected areas in Canada.
 
 [01:23:58] Art Bell:  
-Well, all right. So if somebody wants to know, call and ask. Listen, I've got a question. One more question. Then I want to ask you about how to get the map. And the question comes from Hawaii. You're being heard in all of the Hawaiian islands. They want to know what's going to occur in Hawaii. Give it to them straight.
+Well, all right. So if somebody wants to know, call and ask. Listen, I've got a question. One more question. Then I want to ask you about how to get the map. And the question comes from Hawaii. You're being heard in all of the Hawaiian Islands. They want to know what's going to occur in Hawaii. Give it to them straight.
 
 [01:24:15] Lori Toye:  
 Well, it's going to be rough during the times of changes there because they're going to have, of course, water that's going to flood completely over those islands. When you start getting the ring of fire going off, I'm sure they're going to have volcanic explosions, as well as tremendously high ocean waves that are just going to cover the islands. But the masters have said that there will be three islands that will survive the changes: their Kauai, Maui, and and Hawaii. But the other islands will all be covered up after the time of changes.

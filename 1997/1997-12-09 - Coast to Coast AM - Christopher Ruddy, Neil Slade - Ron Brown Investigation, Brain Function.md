@@ -2504,7 +2504,7 @@ Yes, I am.
 Okay.
 
 [02:58:17] Caller 16:  
-I live right in between two great lakes in a little place called Lewiston, New York.
+I live right in between two Great Lakes in a little place called Lewiston, New York.
 
 [02:58:22] Art Bell:  
 Right.

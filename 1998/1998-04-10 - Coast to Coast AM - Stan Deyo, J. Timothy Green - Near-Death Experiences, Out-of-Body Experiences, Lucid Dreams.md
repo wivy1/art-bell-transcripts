@@ -2810,7 +2810,7 @@ And and I said, “Hey, wait a minute! I booked this flight three months ago.”
 Oh man, I'm thinking it'd be great for you to come down during Ghost to Ghost time and do your show in Hawaii.
 
 [03:35:07] Art Bell:  
-You know the Hawaiian islands are just chock full of ghosts, aren't they?
+You know the Hawaiian Islands are just chock full of ghosts, aren't they?
 
 [03:35:11] Caller 22 (Paul):  
 Yeah.
