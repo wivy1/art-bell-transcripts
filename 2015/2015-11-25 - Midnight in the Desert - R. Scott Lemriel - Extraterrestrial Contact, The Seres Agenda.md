@@ -410,13 +410,19 @@ Okay, so you acknowledge that these other races you just mentioned that a lot of
 Yeah, they are definitely looking over this planet right now, and in more ways than it ever existed before in history, in galactic history, and this has only started three or four years ago, because of something that changed in their consciousness out there about this planet, which hadn't occurred before. There's a treaty that goes back half a million years, Art, that was signed between the vast majority of benevolent races in our galaxy and a few of the spacefaring tyrant races, imperial bloodline races.
 
 [00:43:59] Art Bell:  
-And this treaty applies what to us, or it's between?
+And this treaty applies what, to us, or it's between-
 
 [00:44:02] R. Scott Lemriel:  
-No, it involves Earth as far as the way they view it under treaty.
+No, it involves Earth as far as the way they view it-
+
+[00:44:05] Art Bell:  
+Okay.
+
+[00:44:05] R. Scott Lemriel:  
+Under treaty.
 
 [00:44:06] Art Bell:  
-All right,
+All right.
 
 [00:44:06] R. Scott Lemriel:  
 But it involved keeping this tyrant races from going in and raiding other worlds and taking over human beings and doing what they were doing back there, and there was a big war.

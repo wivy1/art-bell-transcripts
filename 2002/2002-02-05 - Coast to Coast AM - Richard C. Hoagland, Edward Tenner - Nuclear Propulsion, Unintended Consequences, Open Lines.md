@@ -284,13 +284,19 @@ There are treaties forbidding the blowing up of little A-bombs in space. To whic
 How would that work out for the occupants of the spaceship?
 
 [00:21:40] Richard C. Hoagland:  
-Well, you'd have a well. Actually, when I first heard it, you know, I was astonished somebody even could conceive of this, but I actually have talked with Dr. Taylor who invented the concept with Freeman Dyson.
+Well, you'd have a- well, actually, when I first heard it, you know, I was- I was astonished somebody even could conceive of this, but I actually have talked with Dr. Taylor, who invented the concept-
+
+[00:21:52] Art Bell:  
+Yes.
+
+[00:21:52] Richard C. Hoagland:  
+With Freeman Dyson.
 
 [00:21:53] Art Bell:  
-Yes,
+Yes.
 
 [00:21:53] Richard C. Hoagland:  
-I worked with a guy in at Raytheon many many years ago when I was at the museum in Springfield. Bob Enzmann, who worked on Orion.
+I worked with a guy in- at Raytheon many, many years ago when I was at the museum in Springfield, Bob Enzmann, who worked on Orion.
 
 [00:22:02] Art Bell:  
 How would that work out for the occupants?

@@ -682,19 +682,19 @@ Well, actually, good to hear from you since you called.
 Great. Actually, just wanted to comment on the wildfires happening right now.
 
 [00:32:42] Art Bell:  
-God, it's awful,
+God, it's awful.
 
 [00:32:43] Caller 5:  
 Isn't it?
 
-[00:32:44] Art Bell:  
-Yeah, awful.
+[00:32:43] Art Bell:  
+Yeah. Yeah, awful.
 
 [00:32:45] Caller 5:  
-Yeah,
+Man, it's-
 
 [00:32:45] Art Bell:  
-It's. It's part of our changing weather. I'm telling you, it's part of the weather change. Okay, I'm gonna have to turn. I'm gonna go to the next call if you won't turn your radio off, sir.
+It's part of our changing weather. I'm telling you, it's part of the weather change. Okay, I'm gonna have to turn- I'm gonna go to the next call if you won't turn your radio off, sir.
 
 [00:32:55] Caller 5:  
 Okay, no, it's off right now.

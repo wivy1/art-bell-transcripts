@@ -1163,13 +1163,19 @@ Good morning, Reverend Bob Larson is my guest, and we're about to go to the phon
 It's rare. I have seen it happen. It's not common. Satan seems to be somewhat limited in that realm. The movie was a little bit of an exaggeration, but it was a composite of a number of things. I have seen it, but it's rare.
 
 [01:44:48] Art Bell:  
-I understand actually that that exorcism was, in other words, it was based though on one real story that I think occurred in Missouri, perhaps.
+I understand actually that that exorcism was, in other words, it was based though on one real story that I think occurred in Missouri, perhaps?
 
 [01:44:58] Bob Larson:  
-Yes,
+Yes.
 
 [01:44:58] Art Bell:  
-That's true. All right, right, we have one more that I would like to get to that occurred apparently in Anchorage with Brent.
+Yeah.
+
+[01:44:59] Bob Larson:  
+That's true.
+
+[01:44:59] Art Bell:  
+Missouri. All right, we- we have one more that I would like to get to that occurred apparently in Anchorage with Brent.
 
 [01:45:06] Bob Larson:  
 Well, excuse me. I mentioned this a little earlier. This was the young man dressed in a suit and tie, church usher, Bible school student, who had no idea. Neither did anybody in the church have any idea that there could have been anything like this in him. And he was just seated comfortably in the aisle of the church. And I felt this strong spiritual impression to go to him to pray for him. And I thought, well, he's a very unlikely person. And I usually carry with me when I pray, anointing oil. And anointing oil represents the presence of the Holy Spirit. And I often when I approach people, I will make the sign of the cross in the name of the Father, the Son, and the Holy Spirit on their head. I reached over to do that. He exploded, flew out of the pew. This is a heavily edited excerpt. The F word was just pouring out of his mouth, and in this sedate Baptist church, the place was in a state of shock.

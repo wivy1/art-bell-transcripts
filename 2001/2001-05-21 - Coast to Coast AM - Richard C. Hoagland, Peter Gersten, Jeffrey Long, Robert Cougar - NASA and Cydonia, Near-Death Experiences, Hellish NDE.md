@@ -683,19 +683,25 @@ Atlantis.
 Atlantis. And today, as a separate string to Linda's efforts in Washington, we have opened up a front, courtesy of Robin, who had a brilliant idea and is follow through on it, and it looks like it's going to pay off. And in the next few days, Art, we will be able to report to you possibly new input from a major underwater exploration outfit that is independent of the Cuban government, the National Geographic, the U.S. government, etc., and they may weigh in with their own ideas and opinions and maybe data on this remarkable find.
 
 [00:40:43] Art Bell:  
-It is. It's remarkable, Peter Gersten.
+It is. It's remarkable. Peter Gersten?
 
 [00:40:46] Richard C. Hoagland:  
-And the coincidence of all this happening with the Mars story.
+And the coincidence of all this happening with the Mars story-
 
 [00:40:48] Art Bell:  
-Yes,
+Yes.
 
 [00:40:48] Richard C. Hoagland:  
+Is-
+
+[00:40:50] Art Bell:  
+I- I know.
+
+[00:40:50] Richard C. Hoagland:  
 Should not be lost on everybody.
 
 [00:40:51] Art Bell:  
-It's the workload, Peter Gersten. What are you doing these days? You're a defense attorney now. Everybody asks, what's happened to CAUS?
+It's the workload. Peter Gersten, what are you doing these days? You're a defense attorney now. Everybody asks, what's happened to CAUS?
 
 [00:41:00] Peter Gersten:  
 The CAUS website is temporarily offline. We're switching. The Alien Zoo went out of business, and they were the host. So we're finding another server. We found one, but because of some administrative problems, we're having a difficult time transferring.
@@ -2881,10 +2887,16 @@ Why can't something be installed on a Los Angeles freeway system that would gene
 A road that absorbs the energy from the cars that are on it and transfers it into electricity.
 
 [03:30:53] Caller 19 (Dale):  
-Correct. Is that feasible, or am I talking off the wall or up the?
+Correct.
+
+[03:30:55] Art Bell:  
+Hmm.
+
+[03:30:55] Caller 19 (Dale):  
+Is that feasible, or am I talking off the wall or up the-
 
 [03:30:58] Art Bell:  
-Well, it's off the wall.
+Well, it's off the wall, all right.
 
 [03:30:59] Caller 19 (Dale):  
 Did I fall out of the tree or what?
@@ -2893,10 +2905,16 @@ Did I fall out of the tree or what?
 Well, I don't know. Only you can tell me that. Have you recently fallen out of a tree?
 
 [03:31:06] Caller 19 (Dale):  
-No,
+No, never have.
 
 [03:31:06] Art Bell:  
-Near your house? Okay. But I'm not sure how that energy transferal would take place.
+Okay.
+
+[03:31:10] Caller 19 (Dale):  
+But I just want to know-
+
+[03:31:10] Art Bell:  
+I'm not sure how that energy transferal would take place.
 
 [03:31:13] Caller 19 (Dale):  
 Yes.

@@ -1447,22 +1447,28 @@ I understand, but again, playing the devil's advocate, this is what the NASA guy
 Well, you've got a good point, or I think you have a great point. But I also, I think some people at NASA have figured out what I figured out, and I'll tell you again. You've had Richard Hoagland, a profound space research scientist, on your show, and two incidences he reported that really got my attention. Again, I've been in the business of detection with physicists, and I understand how we make detections on a vast level. In night, I think it was called the Pegasus incident. Remember the Pegasus incident?
 
 [02:16:17] Art Bell:  
-I remember it very.
+I remember it very-
 
 [02:16:18] David B. Sereda:  
-Remember the giant disc that showed up on radar, but didn't show up in the visible spectrum.
+Remember the giant disc that showed up on radar-
+
+[02:16:21] Art Bell:  
+Yes.
+
+[02:16:21] David B. Sereda:  
+But didn't show up in the visible spectrum?
 
 [02:16:23] Art Bell:  
-Yes,
+Yes.
 
 [02:16:23] David B. Sereda:  
 That's exactly what I'm looking for. You're looking for a high energy signal of something that isn't appearing in lower dimensions.
 
 [02:16:32] Art Bell:  
-Well, I don't think there's a big argument. I
+Well, I don't think there's a big argument. I think-
 
 [02:16:33] David B. Sereda:  
-Those were two to three hundred mile wide circles, and they were moving, and they showed up on radar, but we couldn't see them. That is exactly what we should be looking for in regards to considering Einstein's law that a solid craft can't do the speed of light, but if you turn into pure energy, you can. That's what we should be looking for.
+Those- those were two to three hundred mile wide circles, and they were moving, and they showed up on radar, but we couldn't see them. That is exactly what we should be looking for in regards to considering Einstein's law that a solid craft can't do the speed of light, but if you turn into pure energy, you can. That's what we should be looking for.
 
 [02:16:52] Dan Aykroyd:  
 How does that happen? How do we take mass and turn it into light? And how is it possible that from eight and a half light years away, these craft are able to make this journey in much less time than that?
@@ -1489,16 +1495,22 @@ So with reference to gravity.
 So what ends up happening is you're seeing when I looked at the UFOs and I see these high frequency waves pulsating through their mass. They're telling me how they're levitating and moving their craft, Hutchison proves the point by in his experiments he's pulsating a 70-pound cannonball with high-frequency waves. Eventually, the solid structure of the cannonball becomes so high in frequency that it starts to defy gravity and levitates.
 
 [02:19:47] Art Bell:  
-All right, maybe you can answer this. So many of the reports we've had, Dan mentioned it a little while ago, are of craft that come into the visual spectrum for a period of time and then to us anyway, virtually wink out and then may appear later an impossible distance away.
+All right, maybe you can answer this. So many of the reports we've had, Dan mentioned it a little while ago, are of craft that come into the visual spectrum for a period of time and then to us anyway, virtually wink out and then may appear later an impossible distance away suddenly.
 
 [02:20:06] David B. Sereda:  
-I can completely explain that with what I'm explaining to you.
+That's- I can completely explain that with the- with-
+
+[02:20:08] Art Bell:  
+Please.
+
+[02:20:08] David B. Sereda:  
+What I'm explaining to you.
 
 [02:20:09] Art Bell:  
-Yes,
+Yes.
 
 [02:20:09] David B. Sereda:  
-Actually, in the NASA UFO documentary, we have footage from the space shuttle looking down at the Earth. You'll see UFO materialize suddenly in front of the space shuttle cameras, as if from another dimension. Again, when we consider the space shuttle cameras looking into, say, the near ultraviolet light spectrum of energy that's too high in frequency for us to see.
+Actually, in the NASA UFO documentary, we have footage from the space shuttle looking down at the Earth. You'll see a UFO materialize suddenly in front of the space shuttle cameras, as if from another dimension. Again, when we consider the space shuttle cameras looking into, say, the near ultraviolet light spectrum of energy that's too high in frequency for us to see.
 
 [02:20:30] Art Bell:  
 Right.

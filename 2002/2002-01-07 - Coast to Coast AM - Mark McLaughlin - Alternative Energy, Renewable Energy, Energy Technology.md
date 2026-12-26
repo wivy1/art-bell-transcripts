@@ -1349,19 +1349,31 @@ And the Middle East will keep pumping for a while. Yeah. You know, there's Russi
 That's right.
 
 [01:28:24] Art Bell:  
-So, I mean, there still is oil around. I just, I'm sorry.
+So, I mean, there still is oil around. I just- I'm sorry, maybe it's just-
 
 [01:28:28] Mark McLaughlin:  
-Maybe this is like crying wolf about the how important this is.
+You think this is like crying wolf about the- the- how important this is?
 
 [01:28:34] Art Bell:  
 No, I don't.
 
 [01:28:35] Mark McLaughlin:  
-Okay,
+Okay.
 
 [01:28:35] Art Bell:  
-I just want to get to the grit there. No, I don't. Okay, I think your wolf cry is absolutely justified. I just think you're a howl in the night.
+No, no, no.
+
+[01:28:36] Mark McLaughlin:  
+I just wanted to get to the grit there.
+
+[01:28:37] Art Bell:  
+No, I don't.
+
+[01:28:38] Mark McLaughlin:  
+Okay.
+
+[01:28:38] Art Bell:  
+I think your wolf cry is absolutely justified. I just think you're- you're a howl in the night.
 
 [01:28:45] Mark McLaughlin:  
 Tell them, tell me about it. I feel like I'm just spitting in the wind.

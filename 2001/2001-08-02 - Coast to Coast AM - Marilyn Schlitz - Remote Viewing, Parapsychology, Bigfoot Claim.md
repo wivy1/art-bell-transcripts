@@ -2849,7 +2849,7 @@ Do you think, doctor? Do you feel guilty about it?
 Yeah, I felt real guilty about it. I was like, I couldn't believe I actually hurt the guy thinking about it.
 
 [02:44:53] Art Bell:  
-All right,
+All right. Doc-
 
 [02:44:53] Caller 16 (Greg):  
 Something happened to him.

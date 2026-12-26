@@ -2116,13 +2116,25 @@ Variety of creatures, many of them obviously very different than Earth, but and 
 What do they seem to describe when they go after the largest living thing? What do you get?
 
 [02:11:25] Edward A. Dames:  
-Again, it sketches of you know. I should put some of these sketches on your website.
+Again, it's sketches of- you know, I should put some of these sketches on-
+
+[02:11:30] Art Bell:  
+You should.
+
+[02:11:30] Edward A. Dames:  
+On your website.
 
 [02:11:31] Art Bell:  
-Yes,
+Yes.
 
 [02:11:31] Edward A. Dames:  
-It sketches a think of a an a spiral, a helix, but a spongy, springy type of a thing. And that's just one creature. That's the largest one. But we found many, many others.
+It's sketches of- think of a- an- a spiral, a helix, but a spongy, springy type of a thing. It's-
+
+[02:11:43] Art Bell:  
+Huh.
+
+[02:11:44] Edward A. Dames:  
+And that's just one- one creature. That's the largest one. But we found many, many others.
 
 [02:11:49] Art Bell:  
 How interesting, indeed. You know, where there's water, then there's all sorts of things that come with water. And where there's volcanic venting, there's heat, and so there's every reason to believe that Europa has what it takes to produce life. And of course,

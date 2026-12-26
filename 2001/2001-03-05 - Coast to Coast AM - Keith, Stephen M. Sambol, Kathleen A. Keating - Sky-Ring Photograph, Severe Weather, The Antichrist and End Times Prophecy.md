@@ -1487,7 +1487,19 @@ It did?
 It did, but it should be back up. And I've given enough clues in *The Final Warning* as to who it is. At the time when I wrote it, I couldn't name him, but there are enough clues that anybody looking for him could find.
 
 [01:27:05] Art Bell:  
-You have not. You have now done so, and you know it's interesting. The person that you name was to be. You're not going to believe this. That person was promised to me as a guest.
+You have not- you have now done so.
+
+[01:27:07] Kathleen A. Keating:  
+Mm-hmm.
+
+[01:27:07] Art Bell:  
+And, you know, it's interesting. The person that you name-
+
+[01:27:11] Kathleen A. Keating:  
+Mm-hmm.
+
+[01:27:11] Art Bell:  
+Was to be- you're not going to believe this. That person was promised to me as a guest.
 
 [01:27:20] Kathleen A. Keating:  
 I believe it.
@@ -1496,7 +1508,7 @@ I believe it.
 Do you believe it?
 
 [01:27:22] Kathleen A. Keating:  
-Yes,
+Yes, because you're-
 
 [01:27:22] Art Bell:  
 It's true.

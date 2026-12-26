@@ -1714,7 +1714,7 @@ Logarithmic. In other words, at what point? Since he had a controlled sample goi
 Well, remember the pyramid is wider at the bottom.
 
 [01:40:54] Art Bell:  
-Yes,
+Yes. Of course.
 
 [01:40:54] Richard C. Hoagland:  
 It's not just altitude.
@@ -1723,7 +1723,7 @@ It's not just altitude.
 Yeah, I know.
 
 [01:40:56] Richard C. Hoagland:  
-Also, the spacing. Well, I to make a long story short, when I looked at all this, I thought, bingo! I've got them, because the one thing that would skew the whole radiation curve. Because remember, the dating is from cosmic rays bombarding the straw.
+Also the spacing- well, I- to make a long story short, when I looked at all this, I thought, bingo! I've got- I've got them, because the one thing that would skew the whole radiation curve. Because remember, the dating is from cosmic rays bombarding the straw.
 
 [01:41:13] Art Bell:  
 Yes.
@@ -2467,22 +2467,34 @@ If you'll notice, the glow stops basically at the western tip,
 It does. Yes,
 
 [02:04:32] Richard C. Hoagland:  
-It does not extend around to the northwest tip.
+It does not extend around to the northwestern part of it.
 
 [02:04:35] Art Bell:  
 That's right, which tells us exactly where the sun was. Yes.
 
 [02:04:38] Richard C. Hoagland:  
-And the sun, the green arrow, is where the sun would have been coming from on the 24th.
+And the sun, the green arrow, is where the sun would have been coming from-
+
+[02:04:42] Art Bell:  
+Mm, obviously.
+
+[02:04:43] Richard C. Hoagland:  
+On the 24th.
 
 [02:04:44] Art Bell:  
-Yeah,
+Yeah.
 
 [02:04:44] Richard C. Hoagland:  
 This picture cannot, repeat, not have been taken on October 24th.
 
 [02:04:50] Art Bell:  
-All right, I'm going to repeat myself. All right, let's say that you've proven this and that they didn't take the picture when they said they took it.
+All right, I'm-
+
+[02:04:51] Richard C. Hoagland:  
+No way.
+
+[02:04:51] Art Bell:  
+I'm going to repeat myself. All right, let's say that you've proven this and that they didn't take the picture when they said they took it.
 
 [02:04:57] Richard C. Hoagland:  
 Yep.

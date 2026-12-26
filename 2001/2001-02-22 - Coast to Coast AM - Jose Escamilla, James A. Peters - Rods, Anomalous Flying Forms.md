@@ -1622,19 +1622,25 @@ Yeah, it came in two stages really. One was there were there was a few shots tha
 Yep.
 
 [01:44:09] James A. Peters:  
-You know, and a bird comes through and you can actually see the parting of the wingtip feathers. You bet. And then a rod comes through.
+You know, and a bird comes through and you can actually see the parting of the wingtip feathers.
+
+[01:44:14] Art Bell:  
+You bet.
+
+[01:44:14] James A. Peters:  
+And then a rod comes through.
 
 [01:44:15] Art Bell:  
 You bet.
 
 [01:44:16] James A. Peters:  
-Okay,
+Okay.
 
 [01:44:16] Art Bell:  
-And so there is absolutely such a thing as rods, not to be confused with insects or birds.
+And so there is absolutely such a thing as rods, not to be confused with insects or birds, correct?
 
 [01:44:21] James A. Peters:  
-Correct. And then about three or four months, and then there's a visual acuity thing that you know we talk about being able to see them with the naked eye.
+Right. And then about three or four months, and then there's a visual acuity thing that you know we talk about being able to see them with the naked eye.
 
 [01:44:29] Art Bell:  
 All right, we'll get to that in a moment. Have you also determined in your own mind that a rod is a life form?

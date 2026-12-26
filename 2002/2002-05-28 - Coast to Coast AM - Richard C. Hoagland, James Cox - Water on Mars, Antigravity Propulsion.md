@@ -443,16 +443,22 @@ Yeah,
 And in their wildest imaginings, they can't imagine how you could have water for billions of years at the equator of Mars. So they're claiming, oh, the hydrogen has to be locked up in something else, but that undercuts the simple, you know, Occam's razor model.
 
 [00:17:05] Art Bell:  
-You have the most reasonable explanation. Is this water? Is it there?
+You have the most reasonable explanation-
+
+[00:17:07] Richard C. Hoagland:  
+Is this water.
+
+[00:17:08] Art Bell:  
+Is it- there it is.
 
 [00:17:09] Richard C. Hoagland:  
-It is. So if it has been there billions of years, then it means boys and girls in NASA that it wasn't there billions of years ago, it's only been there for a few million years since Mars went through this incredible catastrophe.
+So if it has been there billions of years, then it means, boys and girls in NASA, that it wasn't there billions of years ago. It's only been there for a few million years since Mars went through this incredible catastrophe-
 
 [00:17:20] Art Bell:  
-Yeah,
+But- yeah, some of the things this could-
 
 [00:17:20] Richard C. Hoagland:  
-Some of the things that Tom and I and others have talked about.
+That Tom and I and others have talked about.
 
 [00:17:22] Art Bell:  
 Some of the things this could mean, Richard, would be, for example, you know, if we're talking about billions and billions of years. Yes. To use a Saganism, then there could have been intelligent life on Mars. Of course. That intelligent life perhaps saw a catastrophic event coming, and if it had evolved far enough, it would have come to Earth.
@@ -1664,13 +1670,25 @@ And there's a trick. There's a trick or secret in how you design this oscillator
 That's a centrifuge of its right.
 
 [01:26:04] James Cox:  
-It's a platform that rotates around. You spin it manually. You push on it, then you jump on it, and you got these handlebars. Yep. If you walk as it's spinning, as you walk, of course you experience the centrifugal force that throws you out.
+It's a platform that rotates around. You spin it manually. You push on it, then you jump on it, and you got these handlebars.
+
+[01:26:12] Art Bell:  
+Yep.
+
+[01:26:12] James Cox:  
+If you walk, as it's spinning, as you walk, of course you experience the centrifugal force that throws you out.
 
 [01:26:18] Art Bell:  
-Yes,
+Yes.
 
 [01:26:18] James Cox:  
-That wants to throw you off the merry-go-round. Right. And if you start walking towards the center of the merry-go-round, there's a sideways force that tends to knock you over as you move radially.
+That wants to throw you off the merry-go-round.
+
+[01:26:20] Art Bell:  
+Right.
+
+[01:26:20] James Cox:  
+And if you start walking towards the center of the merry-go-round, there's a sideways force that tends to knock you over as you move radially.
 
 [01:26:31] Art Bell:  
 Right.

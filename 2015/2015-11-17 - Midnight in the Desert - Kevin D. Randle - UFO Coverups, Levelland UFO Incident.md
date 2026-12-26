@@ -1394,16 +1394,19 @@ Let me refer you to even recent incidences where either the police have shot a s
 Yeah, the memory is a funny old thing, and I think that people can potentially think they're remembering something else. It can be almost like remembering a dream, I guess, in some circumstances.
 
 [02:13:46] Art Bell:  
-Yeah,
+Mm-hmm.
 
 [02:13:46] Caller 12 (Mario):  
-Now, I do have another question for you.
+Um, yeah, now, I do have another question for you.
+
+[02:13:51] Kevin D. Randle:  
+But- but-
 
 [02:13:51] Art Bell:  
 Go ahead.
 
 [02:13:52] Kevin D. Randle:  
-You've just now eliminated witness testimony.
+But you've- you've just now eliminated witness testimony.
 
 [02:13:54] Art Bell:  
 I know. I don't mean to do so. I'm just saying that witness testimony has been traditionally not very reliable.
