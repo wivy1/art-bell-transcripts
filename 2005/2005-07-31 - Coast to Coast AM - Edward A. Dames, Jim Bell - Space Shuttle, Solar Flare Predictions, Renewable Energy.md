@@ -1643,13 +1643,19 @@ That's a no.
 It's not going to matter. It's not going to matter who, and I mean, even if we got it, I mean, even if everything you know turned perfect tomorrow and we got it, you know, it still ain't going to really matter who. And you know, it may give us a couple more years or something like that. It's like the Arctic, you know, reserve if they drill that, which will take them 11 years from what I understand. You know, it's a it's you know a few months of oil. You know for the you know in terms of our consumption level,
 
 [01:34:12] Art Bell:  
-A few months of oil, and then too we're in competition now with China of course you know on the world oil market, right?
+A few months of oil, and then too we're in competition now with China
+
+[01:34:17] Jim Bell:  
+Yeah.
+
+[01:34:17] Art Bell:  
+Of course you know on the world oil market, right?
 
 [01:34:20] Jim Bell:  
 Yeah
 
 [01:34:21] Art Bell:  
-So all of these things, Iraq-
+So all of these things, Iraq, perhaps a little bit bigger.
 
 [01:34:24] Jim Bell:  
 Well let me back up a second and give you what I think is be the succinct view of this is, you know, first of all, if we'd been doing what we should have been doing to become more you know just forget about the renewable development, just energy efficient, we would have basically pulled all the energy economic energy out of the Middle East that can be used for war. I mean, this was reported by the Rocky Mountain Institute you know all kinds of different groups reported this. You know like even if we made cars an average of 32 miles per gallon.

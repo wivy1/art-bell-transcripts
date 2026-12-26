@@ -316,7 +316,7 @@ Hi, Art. How are you doing?
 It's great to have you back. I read something which I understand, sort of the way things do, made it around the internet back to you, and you thought was perhaps exaggerated. What I actually read on the air is what you have sent on top or below your bio here, word for word. Now you know the internet begins to, I guess, you know, blow things up. Whisper in one ear and another. That's what the internet is. But this is serious enough as it is. As we all know, there's a threatened nuclear war between Pakistan and India. The news tonight on that front is not so good. Incidentally, the tensions are increasing because Pakistan jets just shot down an unmanned Indian spy plane, and you know it's just it's not good. And so you have had alien contact apparently. On this subject, is that correct?
 
 [00:24:39] Phillip H. Krapf:  
-I've had contact. There's kind of a tenuous. tenuous link that's kind of opened up. It's not really. I'm not really dealing directly with them, but I I do have a. I am receiving information from them, although it's not as I say. It's a tenuous link, so I'm not actually in direct communication. But I am. I have received some information, and I'm not pushing it because I don't know how quickly it'll close down. That's.
+I've had contact. There's kind of a tenuous link that's kind of opened up. It's not really. I'm not really dealing directly with them, but I I do have a. I am receiving information from them, although it's not as I say. It's a tenuous link, so I'm not actually in direct communication. But I am. I have received some information, and I'm not pushing it because I don't know how quickly it'll close down. That's.
 
 [00:25:16] Art Bell:  
 Do you regard this information, as we have it here, to be probably accurate?
@@ -547,7 +547,7 @@ I was taken aboard a ship, as many thousands of other people also have been.
 Taken from your bed?
 
 [00:44:07] Phillip H. Krapf:  
-Yeah. Well, from my bedroom.
+Yeah. Well, from my bedroom. Yeah.
 
 [00:44:09] Art Bell:  
 Bedroom. Okay.
@@ -2605,7 +2605,7 @@ The Russians have one. There's some in Scandinavia, and of course, there's the b
 Right. So anyway, I went on the internet and looked up woodpecker slash Russia.
 
 [02:33:41] Art Bell:  
-Woodpecker is no longer used. The woodpecker was used by the Soviet Union, ma'am. was so that you know it was an attempt at over-the-horizon radar. The woodpecker was an annoying. We called it the woodpecker because on shortwave, it that's exactly what it sounded like. Sounded like woodpecker. Like, oh maybe this fast. Listen, just what it sounded like on shortwave, and what it was was that it was incredibly powerful pulses that were sent bouncing off the ionosphere, returning to Earth, going back to the ionosphere, back to Earth, and in this manner traversing the Earth itself. Now, these were so powerful that the concept was, and we don't know how far the Russians got with it, but the concept was that just like a radar return, the signal would be so strong that if a missile was launched or an airliner was in the air, you would, in essence, have radar that went around the world. You know, looking for, for obviously for strategic reasons. Now, after the Cold War, the Russians discontinued the Woodpecker. Now we're into more interesting things like heating the ionosphere. My God, that's dangerous, in my opinion. We're trying to heat or even blow a hole right through the ionospheric layer. That's one of the things they're going to do. Maybe it'll be all right. Maybe it won't. And then, of course, there's a lot of other baggage that Harp may, in fact, carry with it. Wildcard line, you're on the air. Hello.
+Uh-huh. Woodpecker is no longer used. The woodpecker was used by the Soviet Union, ma'am. It was, so that you know, it was an attempt at over-the-horizon radar. The woodpecker was an annoying. We called it the woodpecker because on shortwave, it that's exactly what it sounded like. Sounded like woodpecker. Like, oh maybe this fast. Listen, just what it sounded like on shortwave, and what it was was that it was incredibly powerful pulses that were sent bouncing off the ionosphere, returning to Earth, going back to the ionosphere, back to Earth, and in this manner traversing the Earth itself. Now, these were so powerful that the concept was, and we don't know how far the Russians got with it, but the concept was that just like a radar return, the signal would be so strong that if a missile was launched or an airliner was in the air, you would, in essence, have radar that went around the world. You know, looking for, for obviously for strategic reasons. Now, after the Cold War, the Russians discontinued the Woodpecker. Now we're into more interesting things like heating the ionosphere. My God, that's dangerous, in my opinion. We're trying to heat or even blow a hole right through the ionospheric layer. That's one of the things they're going to do. Maybe it'll be all right. Maybe it won't. And then, of course, there's a lot of other baggage that Harp may, in fact, carry with it. Wildcard line, you're on the air. Hello.
 
 [02:35:31] Caller 26 (Lou):  
 Hello, Art.

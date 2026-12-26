@@ -1895,7 +1895,13 @@ Yeah, but you're forgetting Dr. Christensen, who emailed this back on several te
 I have no doubt it was him. I mean, whether it was him or not, I have no doubt it was him and his buddy Dan Smythe, whoever that is.
 
 [01:17:38] Richard C. Hoagland:  
-Now there is some question about who the Smythe character is. He also showed up very knowledgeable in infrared multispectral processing, but he claims not to be the Dan Smythe who is a leader in the field at MIT. It gets deeper and deeper, doesn't it, my friend?
+Now there is some question about who the Smythe character is. He also showed up very knowledgeable in infrared multispectral processing, but he claims not to be the Dan Smythe who is a leader in the field at MIT.
+
+[01:17:50] Art Bell:  
+Huh.
+
+[01:17:52] Richard C. Hoagland:  
+It gets deeper and deeper, doesn't it, my friend?
 
 [01:17:54] Art Bell:  
 Well, I just know this, Richard. I know that there are a lot of people out there who would like to set your

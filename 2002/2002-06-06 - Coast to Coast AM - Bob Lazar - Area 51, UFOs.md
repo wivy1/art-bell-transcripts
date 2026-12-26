@@ -1625,10 +1625,16 @@ Uh-huh.
 But that was not permitted. What they did is they had a buddy system. You had one person who you worked with who you could talk to. There was no communication with anybody else. Not even if you sat down for lunch.
 
 [01:25:40] Art Bell:  
-Now, how interesting is that, Bob? Because you were talking about the atomic bomb earlier and Teller, and they had the same arguments in the development of the atomic bomb that they weren't
+Now, how interesting is that, Bob? Because you were talking about the atomic bomb earlier and Teller,
+
+[01:25:46] Bob Lazar:  
+Mm-hmm.
+
+[01:25:46] Art Bell:  
+And they had the same arguments in the development of the atomic bomb that they weren't
 
 [01:25:51] Bob Lazar:  
-Exactly
+Exactly. Exactly.
 
 [01:25:52] Art Bell:  
 That they were not allowed to sit around and throw ideas back and forth, and that it was holding the whole damn project up.

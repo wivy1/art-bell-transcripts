@@ -1604,10 +1604,10 @@ You're welcome.
 Appreciate that very much. And one of the few places we can get, you know, here's a full story. I wanted to go back to the issue you both of you discussed earlier about the Iraq being kind of a magnet for all these various
 
 [02:39:26] Art Bell:  
-Yes
+Yes, I-
 
 [02:39:26] Caller 15:  
-Groups coming in.
+Groups coming in. And-
 
 [02:39:27] Art Bell:  
 I postulated that yes,

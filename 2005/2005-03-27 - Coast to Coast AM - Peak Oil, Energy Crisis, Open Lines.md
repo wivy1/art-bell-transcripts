@@ -1666,10 +1666,10 @@ No I'm well I'm not intending to, otherwise I wouldn't have phoned.
 But I mean, that is what you're saying in a more—
 
 [01:53:01] Caller 20:  
-I can take it a step further.
+Well, I can take it a step further.
 
 [01:53:03] Art Bell:  
-Oh, no doubt.
+Oh.
 
 [01:53:04] Caller 20:  
 Okay

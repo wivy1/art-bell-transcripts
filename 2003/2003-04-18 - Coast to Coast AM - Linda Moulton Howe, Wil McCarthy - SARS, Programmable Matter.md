@@ -900,7 +900,13 @@ Oh, sure. You can change the color of your window too. You can make it a stained
 The problem with this is that I see. Well, we're going to be so enamored of this, we're going to love it so much that we're going to end up living in this damn matrix. This matrix that's not quite real. It's not the original atomic structure. Is that our future? Is that where we're headed? I mean, we're going to be headed toward this matrix of not quite reality as we used to know it.
 
 [01:34:23] Wil McCarthy:  
-Well, I don't think it's quite the matrix because in the matrix, you're looking at something that's entirely imaginary. It's being sort of projected into your brain.
+Well, I don't think it's quite the matrix because in the matrix, you're looking at something that's entirely imaginary.
+
+[01:34:30] Art Bell:  
+Mm, yeah.
+
+[01:34:30] Wil McCarthy:  
+And it's being sort of projected into your brain.
 
 [01:34:32] Art Bell:  
 Right

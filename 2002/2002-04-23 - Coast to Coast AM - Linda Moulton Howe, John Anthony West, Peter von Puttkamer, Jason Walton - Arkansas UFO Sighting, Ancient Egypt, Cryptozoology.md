@@ -2608,13 +2608,7 @@ I have no idea.
 So who? Well, you wanted what kind of pizza?
 
 [03:26:35] Caller 11 (recording):  
-Oh, I don't want any pizza.
-
-[03:26:38] Art Bell (recording):  
-No
-
-[03:26:38] Caller 11 (recording):  
-Thanks.
+Oh, I don't want any pizza. No thanks.
 
 [03:26:38] Art Bell (recording):  
 You did order one, anchovies, right?

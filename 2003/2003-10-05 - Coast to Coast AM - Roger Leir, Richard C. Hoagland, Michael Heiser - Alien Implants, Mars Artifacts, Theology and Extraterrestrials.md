@@ -665,7 +665,13 @@ No, no, no. This is exactly as they have given it to us.
 You've got to be kidding!
 
 [00:52:05] Richard C. Hoagland:  
-And there are five bands represented from the near infrared
+And there are five bands represented
+
+[00:52:08] Art Bell:  
+Yeah.
+
+[00:52:08] Richard C. Hoagland:  
+From the near infrared
 
 [00:52:10] Art Bell:  
 Right

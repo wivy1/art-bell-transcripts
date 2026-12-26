@@ -1697,7 +1697,7 @@ Oh, really? Why?
 Well, for various reasons. First of all, the space station is limited in what it can do, and I know a moon base is much more difficult to get to. It doesn't have to be large, but you can at least try some and test out some technology on, you know, on trying to manufacture fuel, do some small refining, see what you can get from the surrounding environment. You know, there have been reports. I think the, I don't know, was it the Cassini, some radar mapping craft over the past four or five years detected that there were supposedly large frozen areas of water.
 
 [01:58:50] Art Bell:  
-That's correct
+That's correct, yes.
 
 [01:58:51] Bob Lazar:  
 On the moon.

@@ -163,16 +163,19 @@ Just received a my latest issue of let's just say it's an astronomy magazine.
 Yes.
 
 [00:29:47] Caller 3 (Willie):  
-And inside is an ad from NASA. They're looking for some people, just like me and you, go down there and volunteer. I guess they're going to pay for a long duration testing on their centrifuge. want to test people up to two G's for as long as 22 hours nonstop.
-
-[00:30:04] Art Bell:  
-Now,
+And inside is an ad from NASA. They're looking for some people, just like me and you, go down there and volunteer. I guess they're going to pay for a long duration testing on their centrifuge. They want to test people up to two G's for as long as 22 hours nonstop.
 
 [00:30:06] Caller 3 (Willie):  
-Why would they need to do that?
+Now, why would they need to do that?
 
 [00:30:07] Art Bell:  
-Well, I mean, for sure. That's a you know that's a tremendous point you're making. I'm not so sure that I'd do that though, but I'm sure there are a lot of people who will.
+Well,
+
+[00:30:08] Caller 3 (Willie):  
+I mean, for sure.
+
+[00:30:09] Art Bell:  
+That's a you know that's a tremendous point you're making. I'm not so sure that I'd do that though, but I'm sure there are a lot of people who will.
 
 [00:30:18] Caller 3 (Willie):  
 Oh, I certainly wouldn't. I mean, I'd love to ride on the-love to ride on the centrifuge, but not for 22 hours straight and have them poking and prodding on me.

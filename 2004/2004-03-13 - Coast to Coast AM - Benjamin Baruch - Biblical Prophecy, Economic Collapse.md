@@ -1025,7 +1025,7 @@ Rather long, and from the back of the auditorium, some young man stood up, start
 Yeah.
 
 [01:11:15] Benjamin Baruch:  
-Of course
+And of course, you know, I had a whole different audience.
 
 [01:11:16] Art Bell:  
 Southern Baptists?

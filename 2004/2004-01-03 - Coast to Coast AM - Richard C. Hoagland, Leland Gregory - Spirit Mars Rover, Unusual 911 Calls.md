@@ -4143,13 +4143,19 @@ Yeah,
 So you're at work now on the workplace. How far through that are you?
 
 [02:36:49] Leland Gregory:  
-I'm getting right now. I'm in the research mode. My the the book is due April 1st. I usually have my books due April 1st just to
+I'm getting right now. I'm in the research mode. My the the book is due April 1st. I usually have my books due April 1st just to, you know, keep me on top of things. It's also my wedding anniversary, so it's kind of a fun fun time to do it.
 
-[02:36:59] Art Bell:  
-Yeah
+[02:37:05] Art Bell:  
+Congratulations on that.
 
-[02:36:59] Leland Gregory:  
-Keep me on top of things. It's also my wedding anniversary, so it's kind of a fun fun time to do it. So I'm doing a lot of research and trying to find stories, and that's why I'm kind of asking people to go to the website and go to `realwacky.com`. Send me your stories.
+[02:37:06] Leland Gregory:  
+So I'm doing a lot of research and trying to find stories, and that's why I'm kind of asking people to
+
+[02:37:12] Art Bell:  
+Submit.
+
+[02:37:12] Leland Gregory:  
+Go to the website and go to `realwacky.com`. Send me your stories.
 
 [02:37:16] Art Bell:  
 All right, give us one to go out with here. Pick one to go out with here.
