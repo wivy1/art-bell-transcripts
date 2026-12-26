@@ -420,7 +420,7 @@ And concerning the autopsy,
 Yes.
 
 [00:34:46] Caller 6 (Mark):  
-Have you heard the the actual letter from the photographer?
+Have you heard the actual letter from the photographer?
 
 [00:34:50] Art Bell:  
 Portions of it, yes.

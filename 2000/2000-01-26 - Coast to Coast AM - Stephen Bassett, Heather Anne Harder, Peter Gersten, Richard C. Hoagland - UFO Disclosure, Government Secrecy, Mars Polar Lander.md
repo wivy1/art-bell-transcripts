@@ -2073,7 +2073,7 @@ And with great resistance, they claim they were sticking to the original plan, e
 Right?
 
 [02:47:06] Richard C. Hoagland:  
-Because of some other reason. And this faxer obviously is onto what we've been onto. We published this you know months ago on our website that this choice of the one nine five longitude was absolutely nineteen point five. So he's absolutely right. There is a reasonable suspicion based on the the Denver Post, you know, story.
+Because of some other reason. And this faxer obviously is onto what we've been onto. We published this you know months ago on our website that this choice of the one nine five longitude was absolutely nineteen point five. So he's absolutely right. There is a reasonable suspicion based on the Denver Post, you know, story.
 
 [02:47:26] Art Bell:  
 Sure.

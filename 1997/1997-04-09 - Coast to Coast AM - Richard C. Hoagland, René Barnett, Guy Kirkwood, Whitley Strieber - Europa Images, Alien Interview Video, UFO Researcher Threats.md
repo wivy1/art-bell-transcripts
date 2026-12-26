@@ -862,7 +862,7 @@ Yeah, absolutely. And I sold it a second time to another publisher who published
 That's called shelving it. They do that with radio programs sometimes. For example, in a market where they don't where where they don't want the competitive edge, my program, the Art Bell program, is acquired by somebody. They sign a contract and they never run the show. They just put it up on the shelf so that nobody else can get it in the market.
 
 [00:58:23] Whitley Strieber:  
-Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was unrelated persecution. but there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
+Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was unrelated persecution. But there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
 
 [00:58:53] Art Bell:  
 Yeah, well, the gasoline and what we've heard so far tonight. This is really it sounds.

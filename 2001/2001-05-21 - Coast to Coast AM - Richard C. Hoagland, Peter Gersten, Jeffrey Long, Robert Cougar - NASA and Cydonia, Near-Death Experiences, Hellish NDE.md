@@ -1786,7 +1786,7 @@ I think it's one of the most fantastic radio talk shows I've ever heard in my li
 Well, it is what it is.
 
 [02:33:53] Caller 4 (Todd):  
-Okay, and this experience actually took place back in nineteen 1988, September 3rd, about 11 days before my birthday, and kind of incidentally, you played that song about the the fiddler, right?
+Okay, and this experience actually took place back in nineteen 1988, September 3rd, about 11 days before my birthday, and kind of incidentally, you played that song about the fiddler, right?
 
 [02:34:08] Art Bell:  
 That's right.

@@ -1271,7 +1271,7 @@ It was enough for me. I stood up and I took the microphone off because we had an
 Yes.
 
 [01:52:59] Brian L. Weiss:  
-The show stopped. There was a live studio audience. A lot of people. A lot of money goes into this, but we had a very clear agreement: no skeptics. and the producer comes running out and says, "What are you doing?" And I said, "I'm leaving." He said, "You can't leave." I said, "Why not? I don't work for you. You broke this agreement that we had, and we were very clear about that." He said, "Well, I'll take the skeptic off, and we'll just retape from there." I said, "No, I'm leaving anyway. I can't trust you now."
+The show stopped. There was a live studio audience. A lot of people. A lot of money goes into this, but we had a very clear agreement: no skeptics. And the producer comes running out and says, "What are you doing?" And I said, "I'm leaving." He said, "You can't leave." I said, "Why not? I don't work for you. You broke this agreement that we had, and we were very clear about that." He said, "Well, I'll take the skeptic off, and we'll just retape from there." I said, "No, I'm leaving anyway. I can't trust you now."
 
 [01:53:28] Art Bell:  
 Good for you. Good for you. I have on my wall a Snuffed Candle Award. I was given that award by the CSICOP people one year, and I wanted it so badly. I've you know, it's in a beautiful wood frame. They sent it to me, and it's up on the wall, and I put it up there proudly. I consider that a badge, you know, of something or another. I'm proud that I got it.

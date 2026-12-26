@@ -2172,7 +2172,7 @@ I doubt that would pass legal muster.
 I was just curious. I it just seemed like it would.
 
 [02:28:23] Art Bell:  
-I, well, all right. I would think they might regard that as a legitimate investigatory tool. Investigative tool. Um, I, I don't know. Blood is a little bit... a little bit different, and you make you make a very good point. It'd be an interesting legal argument to see pursued. On the wild card line, you're on the air. Hello.
+I, well, all right. I would think they might regard that as a legitimate investigatory tool. Investigative tool. Um, I don't know. Blood is a little bit... a little bit different, and you make you make a very good point. It'd be an interesting legal argument to see pursued. On the wild card line, you're on the air. Hello.
 
 [02:28:45] Caller 31 (Virginia):  
 Hi, Art. It's Virginia in Tucson.

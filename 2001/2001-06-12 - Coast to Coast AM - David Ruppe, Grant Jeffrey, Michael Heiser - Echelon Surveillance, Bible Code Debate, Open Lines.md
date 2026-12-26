@@ -2272,7 +2272,7 @@ Mm-hmm.
 But I wanted your opinion because you knew the man.
 
 [04:08:38] Art Bell:  
-Yes, I, I believe it.
+Yes, I believe it.
 
 [04:08:39] Caller 12 (Tom):  
 Yeah. Oh boy.

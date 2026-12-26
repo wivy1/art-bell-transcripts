@@ -527,7 +527,7 @@ It's unbelievable.
 Well, that is not caused by global warming. I mean, I mean, it's just-it's just not even physically possible. If you study the satellite photos, you see that that the melt-off is coming beneath it, not above it. So, I believe what's happened is that the Earth's core itself has shifted its position relative to the mantle of the Earth.
 
 [01:12:19] Art Bell:  
-Well, now you're right about that because they said the thickness of the ice at the Arctic is 40% less than two decades ago. Now, that-that's incredible. That's an incredible amount of fresh water suddenly going into the the Arctic Ocean. That's just incredible amount. And
+Well, now you're right about that because they said the thickness of the ice at the Arctic is 40% less than two decades ago. Now, that-that's incredible. That's an incredible amount of fresh water suddenly going into the Arctic Ocean. That's just incredible amount. And
 
 [01:12:38] Gordon-Michael Scallion:  
 That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
@@ -1656,7 +1656,7 @@ Oh, that's true, isn't it?
 Yes, it is.
 
 [03:01:54] Art Bell:  
-And and then and then I really loved the New York ball going down and hitting the the Discover Card sign.
+And and then and then I really loved the New York ball going down and hitting the Discover Card sign.
 
 [03:02:00] Richard C. Hoagland:  
 Oh, don't get me started on the New York ball.
@@ -4561,7 +4561,7 @@ Oh brother!
 All it takes is one person.
 
 [04:44:41] Art Bell:  
-Yeah, apparently so. I take it that no bomb has been found. It's just somebody wanted apparently to ruin the the night.
+Yeah, apparently so. I take it that no bomb has been found. It's just somebody wanted apparently to ruin the night.
 
 [04:44:48] Caller 37:  
 Ah, probably. Yeah, they haven't said anything more about it.

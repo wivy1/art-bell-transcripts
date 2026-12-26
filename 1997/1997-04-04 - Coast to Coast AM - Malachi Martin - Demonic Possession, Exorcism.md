@@ -89,7 +89,7 @@ Sure. Sure.
 And have you ever tried to clean 300 glasses by hand? No dishwasher. This is all done by hand.
 
 [00:10:52] Malachi Martin:  
-And in the middle of that labor, it was a labor. The a young novice, like me, but a second year man, came in and said, "Brother Martin, you need it outside in the garden." So, usefully, I went outside in the garden, and I was given a hoe. And the paths were grown with moss, and I was ordered to clean paths. in the middle of that, Brother Walsh, the master of works, the other novice, came and said, "Brother Martin, what are you doing here?" I said, "I'm hoeing the moss." He said, "Didn't I tell you to clean the glasses this morning?" I got my first reaction was, "Yes, but."
+And in the middle of that labor, it was a labor. The a young novice, like me, but a second year man, came in and said, "Brother Martin, you need it outside in the garden." So, usefully, I went outside in the garden, and I was given a hoe. And the paths were grown with moss, and I was ordered to clean paths. In the middle of that, Brother Walsh, the master of works, the other novice, came and said, "Brother Martin, what are you doing here?" I said, "I'm hoeing the moss." He said, "Didn't I tell you to clean the glasses this morning?" I got my first reaction was, "Yes, but."
 
 [00:11:33] Art Bell:  
 Yes,
@@ -890,7 +890,7 @@ That's right. I've got to make it fit. I know a Baptist minister. He's an old ma
 So there may be many channels to the same source.
 
 [01:17:15] Malachi Martin:  
-Of course, there are. But once you get, once you come in contact with the source, Jesus, the Lord Jesus, and His life and His Church, then you have the obligation in conscience to search and ask, because you know it's like the rich young man in the Gospels that he came to Jesus and said, "Look, I've observed the commandments all my life, Jewish commandments, the Torah, and the six hundred and thirteen precepts. What else need I do?" And Jesus looked on him and loved him. The Gospel says, and said, "Okay, sell what you have, give it to the poor, and come follow me." And the young man went away sad because he had many possessions. and it's a mirror of what does happen with a lot of people. They see what they should do, but they can't give up that particular thing they love. They can't renounce what is bad in their lives, what is repellent, and therefore they can't accept his grace.
+Of course, there are. But once you get, once you come in contact with the source, Jesus, the Lord Jesus, and His life and His Church, then you have the obligation in conscience to search and ask, because you know it's like the rich young man in the Gospels that he came to Jesus and said, "Look, I've observed the commandments all my life, Jewish commandments, the Torah, and the six hundred and thirteen precepts. What else need I do?" And Jesus looked on him and loved him. The Gospel says, and said, "Okay, sell what you have, give it to the poor, and come follow me." And the young man went away sad because he had many possessions. And it's a mirror of what does happen with a lot of people. They see what they should do, but they can't give up that particular thing they love. They can't renounce what is bad in their lives, what is repellent, and therefore they can't accept his grace.
 
 [01:18:20] Art Bell:  
 Father, we talked about something last time that has left a chill down my spine.
@@ -1112,7 +1112,7 @@ And that's the reference to the Green Bomb experiments. That's right. Father, wh
 Well, I'll tell you, it's a question of usage. Art, the soul is this: that we're not merely flesh and blood; that we're not merely matter, dimensional matter, sensible and tactile and olfactory.
 
 [01:37:26] Malachi Martin:  
-But there's something else. We are something else in addition to that. it's the old story of the British cartoon in Punch, you know. I adore your body, and she says, "Well, what about my soul?"
+But there's something else. We are something else in addition to that. It's the old story of the British cartoon in Punch, you know. I adore your body, and she says, "Well, what about my soul?"
 
 [01:37:39] Malachi Martin:  
 It's no thing in Punch magazine. Yes, but that's the so it's generally it's the idea that I am more than my mere flesh and blood. Spirit, we use it's talking again about soul, but it's talking about soul as a thinking, willing, and remembering faculty. The soul has three main faculties. They're called, by the way, the Trinitarian faculties, and one is thinking to reason, which is so human, and one is willing, formally saying, "I will do this, I won't do that," and then the faculty of remembering, recalling, because those three are trinitarian powers. They call them because they resemble the Father, Son, and the Holy Ghost, and the Holy Spirit. I'm getting old-fashioned. I'm still old-fashioned about the Holy Ghost.

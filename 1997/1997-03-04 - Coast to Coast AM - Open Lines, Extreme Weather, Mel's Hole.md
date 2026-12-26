@@ -2424,7 +2424,7 @@ Oh no, I. Well, I don't know what it was, but I'm a regular jogger, and as I was
 Oh, that's bad.
 
 [01:57:59] Caller 36 (Felix):  
-Yeah, I-I never ran the next mile so fast in my life.
+Yeah, I never ran the next mile so fast in my life.
 
 [01:58:03] Art Bell:  
 I'll bet. All right, well, you watch yourself down there, because there have been some fairly impressive recent reports in the San Antonio area. That, of course, being Whitley Strieber's home. First time caller line, you're on the air. Hello.
@@ -3406,7 +3406,7 @@ Ventura by the sea. First of all, I want correct a mistake that I made when I ta
 You made a mistake.
 
 [02:31:33] Caller 50 (Magic Christian):  
-Oh, I don't know what came over me. I got the call letters of your local affiliate here in town, KVEN, where your friend Jerry works, right? But I gave the the wrong dial location.
+Oh, I don't know what came over me. I got the call letters of your local affiliate here in town, KVEN, where your friend Jerry works, right? But I gave the wrong dial location.
 
 [02:31:45] Art Bell:  
 Well, that's that is unforgivable.
@@ -4756,7 +4756,7 @@ That's right.
 That's an actual aircraft. It's a Canadian maritime reconnaissance aircraft based on the P-3 Orion.
 
 [03:06:17] Art Bell:  
-Oh, you mean it's not the the Aurora?
+Oh, you mean it's not the Aurora?
 
 [03:06:21] Caller 68 (David):  
 No. Now, obviously, there is something out there causing those sonic booms and everything in California. So-

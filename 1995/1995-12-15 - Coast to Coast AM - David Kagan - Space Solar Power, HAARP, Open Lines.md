@@ -896,7 +896,7 @@ Right. The astronomers in Sonstburg got all upset about the the this incident sp
 I do.
 
 [01:12:22] David Kagan:  
-Yes. Okay. Did you see them? Did you see how bright they were when they passed overhead? Okay. A solar power satellite will be many, many times brighter than an echo balloon. For the simple fact, it's a much larger echo balloon. The the final size that they did inflate was 100 feet in diameter, and that's enormous. That was a sensational feat. Imagine something just like that at the flick of a button, expanding to 100 feet. It was sent up on a small scout rocket to an altitude of approximately 100 miles above the Earth. Very small package, inflated to 100 feet.
+Yes. Okay. Did you see them? Did you see how bright they were when they passed overhead? Okay. A solar power satellite will be many, many times brighter than an echo balloon. For the simple fact, it's a much larger echo balloon. The final size that they did inflate was 100 feet in diameter, and that's enormous. That was a sensational feat. Imagine something just like that at the flick of a button, expanding to 100 feet. It was sent up on a small scout rocket to an altitude of approximately 100 miles above the Earth. Very small package, inflated to 100 feet.
 
 [01:12:59] Art Bell:  
 This

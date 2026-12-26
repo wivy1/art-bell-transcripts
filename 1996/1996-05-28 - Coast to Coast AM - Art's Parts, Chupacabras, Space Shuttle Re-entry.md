@@ -3641,7 +3641,7 @@ I was wanting to comment to our first lady that if she wished to get pregnant an
 Well, I
 
 [03:09:03] Caller 57 (Steve):  
-And I think it's further delineated by the fact that you know the militia movement is distancing itself from you know the the Justus Township people.
+And I think it's further delineated by the fact that you know the militia movement is distancing itself from you know the Justus Township people.
 
 [03:09:15] Art Bell:  
 Well, it seems to be now, but it certainly was not in the beginning. I appreciate your comments, and to some degree, you're correct. And I am glad that the militia movement is waking up, and I think the longer this goes on, the more facts that are known about the Freeman, the less danger there is. So I think the FBI, in a way, is right to have waited, and to have allowed the news and the media to catch up with what these freemen really are all, what they're all about. How it occurred: had the FBI moved quickly, there would not have been an education out there, and there would have been a lot of militia movements. It would have, sort of, as a reactionary thing, responded and gone to the rescue of the freemen, and there would have been real trouble. So, time is on the side of peace, in my opinion. On my shuttle reporting line, you're on the air.

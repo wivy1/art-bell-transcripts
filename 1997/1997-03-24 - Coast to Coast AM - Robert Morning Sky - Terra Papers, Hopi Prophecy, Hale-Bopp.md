@@ -614,7 +614,7 @@ If it occurred a year ago, then it was very likely the comet Hyakutake that she 
 Right.
 
 [01:34:33] Robert Morning Sky:  
-There, there are two parts to it. One is delicate. But first, I, I got to say, I was on the circuit for a full year. I did 48 appearances in 52 weeks.
+There, there are two parts to it. One is delicate. But first, I got to say, I was on the circuit for a full year. I did 48 appearances in 52 weeks.
 
 [01:34:45] Art Bell:  
 Right.
@@ -626,7 +626,7 @@ And I found myself extremely disappointed with the posturing and the way in whic
 Would you say self-aggrandizing, money, money-grubbing slugs?
 
 [01:35:39] Robert Morning Sky:  
-I will tell you that there there are some producers who I my last appearance was well over a year and a half ago, and I still haven't gotten paid for an appearance that I was promised. In most cases, people don't realize that the speakers generally have to cover their own expenses. They have to cover their own hotel. They have to give up a portion of their speakers' fees. they generally produce an audio tape for which the speakers do not receive one penny. And it's an outrageous circus out there. And I know people are going for the right intent, but I am extremely disappointed with the bulk of the promoters that are out there. The second aspect, very quickly, I did about a year and a half ago. I received some information that I passed on. I wrote a report based on some brand new information that I received from Europe in regards to some. How do I say this? There was a secret society, and I don't like-
+I will tell you that there there are some producers who I my last appearance was well over a year and a half ago, and I still haven't gotten paid for an appearance that I was promised. In most cases, people don't realize that the speakers generally have to cover their own expenses. They have to cover their own hotel. They have to give up a portion of their speakers' fees. They generally produce an audio tape for which the speakers do not receive one penny. And it's an outrageous circus out there. And I know people are going for the right intent, but I am extremely disappointed with the bulk of the promoters that are out there. The second aspect, very quickly, I did about a year and a half ago. I received some information that I passed on. I wrote a report based on some brand new information that I received from Europe in regards to some. How do I say this? There was a secret society, and I don't like-
 
 [01:36:36] Art Bell:  
 And it almost got you killed.

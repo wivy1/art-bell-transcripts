@@ -1528,7 +1528,7 @@ Okay, you know that's what I call it.
 Yeah, it's the same thing. Thank you, thank you, dear. It's the same thing, and there are, and I would suggest some reading to you, Adair, with regard to the experiments going on at Princeton. I mean, we all like science. With respect to this, it's kind of hush-hush stuff to some degree, but it is-it is in fact going on. There have been a number of studies, very scientific studies, about the power of prayer. Some of those, I would imagine, you'd be aware of or would have heard of, using control groups and that sort of thing. How, in what manner, would you dismiss those?
 
 [02:29:41] Adair Butchins:  
-Well, the one I've heard of is the one given by Stannard, in which you have a control group who are being prayed for and another group that wasn't being prayed for. Well, I-I would discount that entirely. This is not quite the same as trying to make things happen by your will, by your electricity.
+Well, the one I've heard of is the one given by Stannard, in which you have a control group who are being prayed for and another group that wasn't being prayed for. Well, I would discount that entirely. This is not quite the same as trying to make things happen by your will, by your electricity.
 
 [02:30:04] Art Bell:  
 Why is it not the same?

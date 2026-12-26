@@ -1588,7 +1588,7 @@ This is Gary in San Diego.
 Hi, Gary. I'm having a strange night because I, I'm just I'm very uneasy.
 
 [02:07:08] Caller 15 (Gary):  
-Well, I know you were when you read my fax about the the CO2 gas leaking out by Mammoth Mountain. You became even more uneasy.
+Well, I know you were when you read my fax about the CO2 gas leaking out by Mammoth Mountain. You became even more uneasy.
 
 [02:07:14] Art Bell:  
 Well, oh, this just the latest. I mean, I there's a whole litany. I bet I could, you know, you could make a quickening list. Why doesn't somebody do it out there and save me the trouble? you know, but this story, this latest story from L.A.

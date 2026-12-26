@@ -478,7 +478,7 @@ No, and you don't need to learn a computer language to make business from using 
 See, that that really is it. That's what I'm trying to do here. Is I'm trying to remove some of the fear that so many people who actually they have a prejudice. I guess you've run into them, Brian. They have a prejudice against computers, and it's born of an ignorance and almost a fear, and so they're almost anti-computer, Brian. Do you know those kind of people?
 
 [00:38:17] Brian Hammerstein:  
-Well, my mother used to be one of those people, and I-I sent her a PowerBook, an Apple PowerBook, against her will, and I-I said I really love you to try this, so you can understand the kinds of things that I do. And she was extremely reluctant. Now, my father is complaining because he can't tear her away from it. She just loves it, and she's just doing word processing and spreadsheets and so on. She's organized all of her financial affairs on it. And this is a woman who taught elementary school for 20 years.
+Well, my mother used to be one of those people, and I sent her a PowerBook, an Apple PowerBook, against her will, and I-I said I really love you to try this, so you can understand the kinds of things that I do. And she was extremely reluctant. Now, my father is complaining because he can't tear her away from it. She just loves it, and she's just doing word processing and spreadsheets and so on. She's organized all of her financial affairs on it. And this is a woman who taught elementary school for 20 years.
 
 [00:38:51] Art Bell:  
 So a lot of times, it's really an irrational fear.
@@ -1873,7 +1873,7 @@ I have a little starter antenna kit hooked up. even the radio outside to see if 
 
 Would you give me the number to your BBS? Yes, it is area code 702-727-7091 7091.
 
-Were you a DJ in Okinawa around '69 through '72 on KSBK. Yes, Mark, I was. You bet I was. I was there for several years. lived as a civilian there, almost as a Japanese person, actually, for years and years and years. And did a radio show on the only commercial broadcast station in the Far East, and that was indeed KSBK.
+Were you a DJ in Okinawa around '69 through '72 on KSBK. Yes, Mark, I was. You bet I was. I was there for several years. Lived as a civilian there, almost as a Japanese person, actually, for years and years and years. And did a radio show on the only commercial broadcast station in the Far East, and that was indeed KSBK.
 
 And on the wild card line, you're on the air. Hello.
 
@@ -2429,7 +2429,7 @@ Yes.
 The person that set that up-it's got to be a publicity ploy, or somebody's gone off their nut.
 
 [02:09:08] Art Bell:  
-Well, I guess I-I take the same rough view of it. I don't think it's a good idea.
+Well, I guess I take the same rough view of it. I don't think it's a good idea.
 
 [02:09:14] Caller 31 (The Hawk):  
 No, that would be just sheer stupid. The other thing on that poll that you mentioned earlier.

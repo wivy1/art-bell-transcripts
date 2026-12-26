@@ -2593,7 +2593,7 @@ Apparently so.
 If we could get the energy cost down. That's exactly right.
 
 [02:50:38] Art Bell:  
-Charles, let me ask you kind of an overall question, and I-I was sort of joking at the bottom of the hour, but it's really not a joke. If-if I want an absolute honest guess here, across the private sector and across the government sector, what percentage of nanotechnology development is public information versus secret information.
+Charles, let me ask you kind of an overall question, and I was sort of joking at the bottom of the hour, but it's really not a joke. If-if I want an absolute honest guess here, across the private sector and across the government sector, what percentage of nanotechnology development is public information versus secret information.
 
 [02:51:05] Charles Ostman:  
 Boy, that's a tough question. I'm trying to give you an honest answer. I'm not sure I have one exactly, but I would say.

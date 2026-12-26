@@ -2376,7 +2376,7 @@ Aren't computers wonderful?
 Yeah, well, that's my next step, and I've been listening to you really closely, but I had to save up for this, and well, I have to keep a certain amount of money, you know, in front of me.
 
 [03:33:55] Art Bell:  
-I, I hear you. All right, all right, sir. Thank you. I'll tell you. People who are confined as a result of an accident or a disability of some sort are these days able to make a living with a computer, and that will be more and more true as time goes on.
+I hear you. All right, all right, sir. Thank you. I'll tell you. People who are confined as a result of an accident or a disability of some sort are these days able to make a living with a computer, and that will be more and more true as time goes on.
 
 So, you know, Mister Unabomber and people like you, the information age is not just one side. The new science, the scientific advances, and the scientific world we live in is not all bad. It's a double-edged sword, like most things. Information and power and science and knowledge bring good and bring bad. It is only man that steers the knowledge one way or the other.
 

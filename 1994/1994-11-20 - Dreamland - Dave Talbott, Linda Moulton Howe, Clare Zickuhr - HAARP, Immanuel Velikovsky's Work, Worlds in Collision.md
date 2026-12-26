@@ -275,7 +275,7 @@ You bet. I get asked that question a lot, and I guess I would have to say my per
 And Velikovsky again, how many years BC was he suggesting all this occurred?
 
 [00:32:46] Dave Talbott:  
-Well, the the great Venus catastrophe he argued in Worlds in Collision occurred around 1500 BC.
+Well, the great Venus catastrophe he argued in Worlds in Collision occurred around 1500 BC.
 
 [00:32:54] Art Bell:  
 1500 BC. Yeah, interesting. It's hard to imagine that any celestial event of that sort would be a one-time affair, that that would have occurred that recently, then stabilized and without a- without the possibility of recurrence.

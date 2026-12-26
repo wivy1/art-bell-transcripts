@@ -1070,7 +1070,7 @@ And put them through an inkjet printer, you can print circuits, and you can do i
 Ah.
 
 [01:42:22] Douglas Mulhall:  
-And and so these organic electronics are now being used to print circuits in a desktop printer.
+And so these organic electronics are now being used to print circuits in a desktop printer.
 
 [01:42:32] Art Bell:  
 Ah.

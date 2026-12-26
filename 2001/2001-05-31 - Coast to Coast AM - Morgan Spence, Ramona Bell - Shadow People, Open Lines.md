@@ -557,7 +557,7 @@ Yes.
 Well, it sounds like we've got a couple of things we're going to be talking about tonight. Then,
 
 [00:48:47] Morgan Spence:  
-Absolutely, and of course, this sort of- I was sitting on the floor for over an hour, just unable to move at that point, because it almost sort of put me into shock, realizing, you know, that someone else had realized this, and it sort of struck a chord, literally. And then, what happened after that was that I-I reached the point where I had to listen to your show every night. So if I was on the internet, I would listen, and of course, my schedule is strange anyway, and so
+Absolutely, and of course, this sort of- I was sitting on the floor for over an hour, just unable to move at that point, because it almost sort of put me into shock, realizing, you know, that someone else had realized this, and it sort of struck a chord, literally. And then, what happened after that was that I reached the point where I had to listen to your show every night. So if I was on the internet, I would listen, and of course, my schedule is strange anyway, and so
 
 [00:49:14] Art Bell:  
 Compelled to listen.

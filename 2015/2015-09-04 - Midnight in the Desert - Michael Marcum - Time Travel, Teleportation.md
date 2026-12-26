@@ -86,7 +86,7 @@ And that arc was about how big?
 Well, it's 20,000 volts at about 100 milliamps. So, probably at the at the longest at the top before it extinguished, probably seven or eight inches long.
 
 [00:13:03] Art Bell:  
-All right. Now, with that early experiment, Mike, was there that little thing appearing above the the Jacob's ladder?
+All right. Now, with that early experiment, Mike, was there that little thing appearing above the Jacob's ladder?
 
 [00:13:13] Michael Marcum:  
 Yeah, it didn't exactly work as I expected it would. Basically, what happened was when I fired the laser, the spark stuck where the laser was, and right above it there was like a little shimmering, like shimmering mirage effect, like anything, like a road in the desert, I guess you could say.

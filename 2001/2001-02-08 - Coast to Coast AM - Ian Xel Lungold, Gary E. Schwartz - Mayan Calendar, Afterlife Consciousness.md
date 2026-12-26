@@ -2114,7 +2114,7 @@ Well, I've heard this many times, but not as beautifully as what you've shared. 
 Sure, sounds delighted.
 
 [02:45:21] Art Bell:  
-Yeah, sounds like you ought to talk to him. Thank you, caller. You bet. Take care. Thank you. That-that is very interesting, and I-I had never even considered that before. And for somebody to be dreaming that is at least highly unusual.
+Yeah, sounds like you ought to talk to him. Thank you, caller. You bet. Take care. Thank you. That-that is very interesting, and I had never even considered that before. And for somebody to be dreaming that is at least highly unusual.
 
 [02:45:33] Gary E. Schwartz:  
 It is.

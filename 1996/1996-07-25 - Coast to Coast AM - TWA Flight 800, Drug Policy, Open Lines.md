@@ -2410,7 +2410,7 @@ Yeah, I was kind of surprised. I'd never heard anyone mention the Biefeld-Brown 
 Well, I don't know if anything is obvious. It is a trail to follow.
 
 [02:07:23] Caller 31 (Don):  
-Well, the the Biefeld-Brown effect has been known since the '30s, and you know the the first tests were done with X rays, and a lot of the first landing sites quote unquote UFOs had radiation at the at the landing sites, high levels of it. Which I think that might have something to do with it. I think that possibly many of these are our own.
+Well, the Biefeld-Brown effect has been known since the '30s, and you know the the first tests were done with X rays, and a lot of the first landing sites quote unquote UFOs had radiation at the at the landing sites, high levels of it. Which I think that might have something to do with it. I think that possibly many of these are our own.
 
 [02:07:54] Art Bell:  
 It's entirely possible. It's entirely possible. I just don't rule that out at all.

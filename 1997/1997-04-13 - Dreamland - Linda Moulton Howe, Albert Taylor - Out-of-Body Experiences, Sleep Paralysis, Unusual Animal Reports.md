@@ -1747,7 +1747,7 @@ Your physical head was down at the.
 Yes, my body was physically turned 180 degrees.
 
 [02:19:07] Albert Taylor:  
-Hmm. I, I don't know. As far as I can say, if you're out of body, your your body is not going to move.
+Hmm. I don't know. As far as I can say, if you're out of body, your your body is not going to move.
 
 [02:19:13] Caller 10 (Don):  
 Right. I I understand that.

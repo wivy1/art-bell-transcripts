@@ -360,7 +360,7 @@ It is bad now. I feel so sorry for the parents.
 No respite. We have no.
 
 [00:58:51] Art Bell:  
-Yeah, no, no rest. I, I know the parents are just totally frazzled. Bill,
+Yeah, no, no rest. I know the parents are just totally frazzled. Bill,
 
 [00:58:56] William Louis McDonald:  
 I could be making tons of money traveling, like I did last year for Steve Alten's publisher, but I can't do that because my wife, Laurie, absolutely needs a break. So I have to take a shift. She has to take a shift, and I work graveyards in order to work outside the home,

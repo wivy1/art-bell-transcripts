@@ -2556,7 +2556,7 @@ Yeah.
 Yeah, and we took a whack at things, and oh my God, I got a million things to tell you.
 
 [02:40:04] John Lear:  
-Well, you're right in the middle of the action down there in San Diego because that's where the Navy has a lot of their operations, and I could tell you some real weird stories about stuff that goes on down there. But, but you are right in the center of operations. I doubt if you could ever penetrate it, but if you could, you'd see a lot of real interesting stuff.
+Well, you're right in the middle of the action down there in San Diego because that's where the Navy has a lot of their operations, and I could tell you some real weird stories about stuff that goes on down there. But you are right in the center of operations. I doubt if you could ever penetrate it, but if you could, you'd see a lot of real interesting stuff.
 
 [02:40:25] Caller 31:  
 Well, here's what we got. We're looking at times ten to the minus thirty third, and we're looking at instead of black holes, we're looking at wormholes.

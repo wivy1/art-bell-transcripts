@@ -2619,7 +2619,7 @@ All right, on the toll free line, with time evaporating, Sean Morton is all your
 Yes, good morning, Sean. I would like to know if you know the Richter number of the Colombian earthquake?
 
 [03:13:34] Sean David Morton:  
-The the Richter scale number was eight point eight point one. Okay. The surface wave sensor, the SWS, was seven four, and it was 400 miles beneath the earth crust in Bolivia.
+The Richter scale number was eight point eight point one. Okay. The surface wave sensor, the SWS, was seven four, and it was 400 miles beneath the earth crust in Bolivia.
 
 [03:13:48] Caller 27:  
 Yes.

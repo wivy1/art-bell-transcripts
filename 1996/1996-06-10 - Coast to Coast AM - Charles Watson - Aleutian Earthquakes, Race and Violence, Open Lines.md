@@ -75,7 +75,7 @@ Yeah, no, it's pretty brutal weather out there, and most of these islands are vo
 How unusual is this?
 
 [00:07:25] Charles Watson:  
-Well, there's been quite a few earthquakes in the last in this century out there, mostly beginning about 1957 with the great Aleutian 9.1 quake. This this was the mother of all quakes, aside from the the Alaska 64 quake.
+Well, there's been quite a few earthquakes in the last in this century out there, mostly beginning about 1957 with the great Aleutian 9.1 quake. This this was the mother of all quakes, aside from the Alaska 64 quake.
 
 [00:07:43] Art Bell:  
 Did you say 9.1?
@@ -333,7 +333,7 @@ Ah.
 I really, they can. I'll tell you what I'm going to do. I don't know why I'm going to do it, but I'm going to try. I'm going to open my West of the Rockies line and restrict it to the Aleutians. Oh. Now I've never even had. Well, maybe I have had a call from the Aleutians, but it would be interesting, wouldn't it?
 
 [00:23:24] Charles Watson:  
-Yeah, I would love to get some firsthand reports from people that are out on the the Aleutians.
+Yeah, I would love to get some firsthand reports from people that are out on the Aleutians.
 
 [00:23:29] Art Bell:  
 This would have been felt. How far away?
@@ -2852,7 +2852,7 @@ Well, I can't think of anything that'll more quickly promote it-burn down people
 Yeah, I think you know when government's basically rotted from the top to the bottom. Bill Clinton, Bob Dole, Gingrich-all of them are messed. What else? What else are we going to do?
 
 [02:38:33] Art Bell:  
-It is-it is a very good question, and I-I don't know. I guess the only way we prevent something from occurring that is catastrophic, is to take individual action and hope there are enough of us left to do that.
+It is-it is a very good question, and I don't know. I guess the only way we prevent something from occurring that is catastrophic, is to take individual action and hope there are enough of us left to do that.
 
 [02:38:48] Caller 34 (David):  
 Nobody seems to want to do anything right now. Everybody just sits around watching television. They don't even want to take care of their own children anymore.
@@ -3537,7 +3537,7 @@ You know, meat prices are going to go up.
 It's a good point. I'll hold the seeds.
 
 [03:17:07] Caller 44 (Gary):  
-Okay, and I wanted to talk about the the Christian supremacists.
+Okay, and I wanted to talk about the Christian supremacists.
 
 [03:17:11] Art Bell:  
 Yes.

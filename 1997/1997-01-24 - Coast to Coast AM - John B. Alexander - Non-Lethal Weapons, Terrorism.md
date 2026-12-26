@@ -1102,7 +1102,7 @@ That's quite a hypothetical question.
 Yes, it is.
 
 [02:10:52] John B. Alexander:  
-Let me answer it this way. I think the government certainly has the right to keep secrets, and they do. Having said that, some this is going to get back to the educational issue, and I guess I'd be willing to take on that teacher again. I think he's just hasn't gone out and looked at the graduate schools and who's doing hard science there. But, but more directly, large conspiracies tend not to work. If you had, let's hypothetically say you had magic dust, or whatever it is. Let's just just call it magic dust.
+Let me answer it this way. I think the government certainly has the right to keep secrets, and they do. Having said that, some this is going to get back to the educational issue, and I guess I'd be willing to take on that teacher again. I think he's just hasn't gone out and looked at the graduate schools and who's doing hard science there. But more directly, large conspiracies tend not to work. If you had, let's hypothetically say you had magic dust, or whatever it is. Let's just just call it magic dust.
 
 [02:11:32] Art Bell:  
 Fine.

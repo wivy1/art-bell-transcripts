@@ -1730,7 +1730,7 @@ Boy, it has to be coming from somewhere because it's real, Jan.
 Yes, it is.
 
 [01:37:38] Art Bell:  
-It's all real. I've experienced it, so it has to be happening at some level that we can't yet measure. And maybe you're on to it. I-I don't know where. You even have some something to say about ghosts, don't you?
+It's all real. I've experienced it, so it has to be happening at some level that we can't yet measure. And maybe you're on to it. I don't know where. You even have some something to say about ghosts, don't you?
 
 [01:37:50] Jan Newcombe Hodges:  
 Yeah, I do. For those of you that have a computer, can get on my site and go to the Coast to Coast material. There's a actual picture that one of my associates in Singapore had sent me about two months ago from a monastery. And what you're looking at basically is a phase shift. Something is existing in a moment in time that we're not part of, but with our digital cameras, because the 256 or the 3 meg or whatever we're using in that lens do not fire all at once. Okay, it would totally drain the battery and wouldn't make any sense to the system. They're firing in a sequence, and one of those pixels or ten of those pixels pick up something within nanosecond, a femtosecond, or something that we can't see.

@@ -3944,4 +3944,4 @@ You know what you're doing. All right, my friend. Thank you.
 Thank you.
 
 [02:54:28] Art Bell:  
-That I think is going to do it. We will be back tomorrow night, and don't forget tomorrow night, Richard Hoagland, and I'm not exactly sure what he's going to talk about. It is a bit of a mystery. And when I pressed him, he said, "Well, it'll make you ask good questions." All right. so that's what we'll be doing tomorrow night. I suspect it has something to do with Egypt and possibly. Well, I won't say anymore. We'll let him say it. Good night, America. Good night, Canada.
+That I think is going to do it. We will be back tomorrow night, and don't forget tomorrow night, Richard Hoagland, and I'm not exactly sure what he's going to talk about. It is a bit of a mystery. And when I pressed him, he said, "Well, it'll make you ask good questions." All right. So that's what we'll be doing tomorrow night. I suspect it has something to do with Egypt and possibly. Well, I won't say anymore. We'll let him say it. Good night, America. Good night, Canada.

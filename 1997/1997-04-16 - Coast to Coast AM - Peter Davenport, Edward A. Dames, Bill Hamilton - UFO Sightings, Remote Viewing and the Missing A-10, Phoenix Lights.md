@@ -371,7 +371,7 @@ All right, good, Peter. All right, folks. Here's the deal. Please, unless you ha
 All right, my guest is Peter Davenport, and there is some pretty high strangeness going on out there. Peter Davenport heads the UFO Reporting Center in Seattle, and we'll try and catch everybody up because I know a lot of you join the program at midnight. So stand by and buckle in. This one's really weird. Now, back to the material at hand. This is all very odd. NORAD is on alert. Cheyenne Mountain, NORAD. Now, my understanding of NORAD, and I may be corrected shortly, is that it can it concerns itself with things in space and strategic matters. In other words, incoming ICBMs, that kind of awful scenario. They've gone to a higher stage of alert. CNN reported that they say it is not connected to the stolen or crashed A10. That it is not connected to the coming anniversary of Waco on the 19th. I'm going to ask Peter one more time to explain a conversation Peter Davenport that he had with a government employee. We're not going to identify this person so as not to get them in trouble. About two photographs now posted on my website, very anomalous photographs that would appear to show a very large object, so large that it makes it hard to talk about, frankly. But let us once again, if you wouldn't mind, Peter. Sorry to retrench, but tell everybody about your conversation with this man.
 
 [00:44:38] Peter Davenport:  
-I'd be glad to, Art. I think it deserves repeating, and even for those people who may have heard the the recounting of it the first time, they can test me and see whether I do an accurate job of it the second time.
+I'd be glad to, Art. I think it deserves repeating, and even for those people who may have heard the recounting of it the first time, they can test me and see whether I do an accurate job of it the second time.
 
 [00:44:51] Art Bell:  
 All right.
@@ -1556,7 +1556,7 @@ Sure. So, to sum up, something very strange is going on at the moment, and it se
 Well, you know, I had a report that on May 22nd at five o'clock in the morning there was a V-shaped formation of 30 lights seen moving north. Then just received a report earlier tonight that Saturday night there were lights seen in Tucson and jets went up to chase them.
 
 [01:58:51] Art Bell:  
-Yeah, that's in your fax. Right. And is that the one where the the jets got near and the object went straight up?
+Yeah, that's in your fax. Right. And is that the one where the jets got near and the object went straight up?
 
 [01:58:59] Bill Hamilton:  
 No, no, that was over here in Phoenix on the 13th. This is more recent.

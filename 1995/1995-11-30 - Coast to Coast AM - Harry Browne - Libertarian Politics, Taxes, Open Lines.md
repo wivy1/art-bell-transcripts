@@ -2086,7 +2086,7 @@ Well, that's true, but the treaty that we signed for NATO did not include this.
 Well, yeah, but either either NATO gets a mission or NATO will rot. Well, and that you know, I'm not saying I'm not justifying it. I'm simply saying that is a fact, and they know it.
 
 [03:02:29] Caller 24:  
-Well, they know it, but they're not bringing it out very well. In the when we come up with this either or position of if we don't go in, then the whole area will collapse. I I keep hearing echoes of the the Vietnam domino theory.
+Well, they know it, but they're not bringing it out very well. In the when we come up with this either or position of if we don't go in, then the whole area will collapse. I I keep hearing echoes of the Vietnam domino theory.
 
 [03:02:47] Art Bell:  
 Oh yeah, that's absolute crap.

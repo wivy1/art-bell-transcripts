@@ -2210,7 +2210,7 @@ We Are the Earthquake Generation.
 Yep.
 
 [02:23:06] Caller 14 (John):  
-And one of the the theories that Dr. Goodman put forth was that earthquakes happened around the globe in a reciprocal fashion. In other words, when we had something happen in Japan, a short time later, essentially on the other side of the globe, perhaps Europe or Africa, something would happen, and then next thing you knew, something in Siberia would happen, and then it would jump back over to the other side, and something would happen in the United States. And and I'm sure I'm not doing the man justice in explaining it this way, but that was that's the core of what I remember. I was wondering if you subscribe to that or saw any substantiation to that in your research.
+And one of the theories that Dr. Goodman put forth was that earthquakes happened around the globe in a reciprocal fashion. In other words, when we had something happen in Japan, a short time later, essentially on the other side of the globe, perhaps Europe or Africa, something would happen, and then next thing you knew, something in Siberia would happen, and then it would jump back over to the other side, and something would happen in the United States. And and I'm sure I'm not doing the man justice in explaining it this way, but that was that's the core of what I remember. I was wondering if you subscribe to that or saw any substantiation to that in your research.
 
 [02:23:53] Jim Berkland:  
 Well, the problem is with the Ring of Fire having 80% of our major quakes and happening about once a month. You're always bouncing around the Ring of Fire, and you can always say, "Aha, that one was a result of this one."

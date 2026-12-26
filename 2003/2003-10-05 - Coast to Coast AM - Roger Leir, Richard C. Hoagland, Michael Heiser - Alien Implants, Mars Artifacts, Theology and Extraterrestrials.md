@@ -653,7 +653,7 @@ Below the horizon, three tenths of a degree below the horizon.
 All right, so then what in the hell is the story with this picture? I mean, obviously the entire eastern side of the face is lit up like it's made out of damned aluminum foil. I mean, it's impossible, or not? I guess. Has anybody toyed with this photograph in any way or so? In what way?
 
 [00:51:44] Richard C. Hoagland:  
-This is from what's called the official archive. You know, there's a whole procedure for putting things into the planetary data system, and when when they when things pop up on these websites, we're not supposed to believe the the PR versions.
+This is from what's called the official archive. You know, there's a whole procedure for putting things into the planetary data system, and when when they when things pop up on these websites, we're not supposed to believe the PR versions.
 
 [00:51:58] Art Bell:  
 You're telling me this hasn't been toyed with?
@@ -2635,7 +2635,7 @@ Richard, if and Mike, if if Brookings, just for the sake of discussion, if Brook
 Mike, you want me to do something, or you want to do it?
 
 [02:33:22] Michael Heiser:  
-Well, I'll speak for the the Christian community.
+Well, I'll speak for the Christian community.
 
 [02:33:25] Art Bell:  
 Sure.

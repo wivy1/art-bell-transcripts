@@ -1609,7 +1609,7 @@ The price.
 What is the name of the book?
 
 [02:17:03] Robert Raith:  
-The the name of the book is Link: An Extraterrestrial Odyssey, written of course by Dr. Jonathan Reed and myself.
+The name of the book is Link: An Extraterrestrial Odyssey, written of course by Dr. Jonathan Reed and myself.
 
 [02:17:11] Art Bell:  
 All right, 1-800-905-8367.

@@ -1741,7 +1741,7 @@ Well, it's win win win win for people. Say in Hollywood, people who are doctors,
 I don't know how to address that, Art.
 
 [02:26:25] Art Bell:  
-Well, that's the problem. You don't know how to address that, and these people are just-they-they have unshakable faith, and I-I don't ever try to get it in the way of that. I know better, and anybody who has a debate knows better than to try to argue somebody away from their faith.
+Well, that's the problem. You don't know how to address that, and these people are just-they-they have unshakable faith, and I don't ever try to get it in the way of that. I know better, and anybody who has a debate knows better than to try to argue somebody away from their faith.
 
 [02:26:46] Ronald Klatz:  
 Well, after all, the patriarchs were living quite prodigious lifespans. Certainly before the flood, if you know if you believe in the literal translation, you know the pre-flood patriarchs were living. You know, Noah lived nine hundred and something years. Methuselah lived 969 years. Moses was another nine hundred and something years. Even after the flood, the patriarchs were living a hundred and twenty years. So maybe maybe we're not that far apart after all. What do you think, Vernon?

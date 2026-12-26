@@ -27,7 +27,7 @@ Well -
 I didn't realize it was confirmed. So, so glad to be on tonight.
 
 [00:03:11] Art Bell:  
-I'm glad to have you. And I know it's a particular stress because I know you're on the Waco hearings committee. And I, I think they, they on occasion go all night. Congress goes all night, and so it's rough.
+I'm glad to have you. And I know it's a particular stress because I know you're on the Waco hearings committee. And I think they, they on occasion go all night. Congress goes all night, and so it's rough.
 
 All right, Congressman. Let's go back a little bit before we get to what's happened. And one of the reasons I want to have you on: How in the world did you get involved in the beginning in all of this? In other words, why call for an investigation into what happened in Roswell? What piqued your interest?
 
@@ -244,7 +244,7 @@ Again, as I understand it, and and in September of 1994, the Air Force said, you
 Right.
 
 [00:19:07] Steven Schiff:  
-The the article in the Albuquerque Journal stated that I concluded that it was the this second balloon, and and the headlines is, "Schiff, the, the crash was a balloon." Flat wrong. What I did say was, and the only conclusion I've ever stated is that I didn't believe the weather balloon story. That is not the same as saying, "Therefore, I do believe the new explanation."
+The article in the Albuquerque Journal stated that I concluded that it was the this second balloon, and and the headlines is, "Schiff, the, the crash was a balloon." Flat wrong. What I did say was, and the only conclusion I've ever stated is that I didn't believe the weather balloon story. That is not the same as saying, "Therefore, I do believe the new explanation."
 
 [00:19:33] Art Bell:  
 Did the Journal contact your office or talk to you prior to the article?

@@ -1351,7 +1351,7 @@ At the bottom of the hour break here, you better check.
 I can do that right now while we're talking. So.
 
 [01:35:37] Art Bell:  
-All right. you know, you sort of stopped when you got toward the end there, and you said, "I wrote about what this comment means to me." So that sounds like an awfully good question. Phones, I'm coming to you in a second. Hold tight. The question is, Doctor. You know, on a personal level, what what does this mean to you?
+All right. You know, you sort of stopped when you got toward the end there, and you said, "I wrote about what this comment means to me." So that sounds like an awfully good question. Phones, I'm coming to you in a second. Hold tight. The question is, Doctor. You know, on a personal level, what what does this mean to you?
 
 [01:35:59] Alan Hale:  
 It's given me a chance to actually make a career out of science. I guess if I could put it in a nutshell. I think we talked about this a little bit earlier. That I was one of those who was inspired by Apollo and so on to go pursue a career in science. And there were quite a few of us in our generation that were inspired to do just that. And so we went through all the rigors of college and majoring in one of the sciences and going through graduate school. And let me tell you, graduate school is no picnic. It's a definitely a lot of work.

@@ -1077,7 +1077,7 @@ I'll give you. I mean, I have a kind of nice story of how karma works and why we
 All right, fire away.
 
 [01:37:17] Walter Semkiw:  
-And and it kind of has to do with relationships. We were talking about that before.
+And it kind of has to do with relationships. We were talking about that before.
 
 [01:37:20] Art Bell:  
 Yes.

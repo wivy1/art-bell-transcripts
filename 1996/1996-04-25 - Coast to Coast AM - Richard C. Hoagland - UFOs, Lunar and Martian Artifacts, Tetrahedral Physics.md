@@ -1947,7 +1947,7 @@ Well, good. They're very slippery, and half the lunar regolith, half the soil, t
 Yes,
 
 [02:06:41] Richard C. Hoagland:  
-Was glass beads. Now, where did the glass beads come from? the conventional crowd, the geology crowd will say, "Oh, when you have meteors bombarding the moon, it makes glass." The Hoagland crowd, you know, the crowd that says there's stuff there, is basically saying, "Look, this is the shattered fragments of the domes." Dummies.
+Was glass beads. Now, where did the glass beads come from? The conventional crowd, the geology crowd will say, "Oh, when you have meteors bombarding the moon, it makes glass." The Hoagland crowd, you know, the crowd that says there's stuff there, is basically saying, "Look, this is the shattered fragments of the domes." Dummies.
 
 [02:07:00] Art Bell:  
 Help me out with this, Richard. When we first went to the moon, wasn't there some school of thought that the lunar module would disappear into the deep dust on the moon's surface?

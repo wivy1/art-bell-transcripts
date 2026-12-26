@@ -3417,7 +3417,7 @@ All right, and your question.
 Okay. The planet that crashed, or the heavenly body that crashed Earth and gave us the seeds of life, according to Sitchin, that was Marduk, and in the Bible, we're told that a star is in the end time is going to be hurled back at us, and the name is Wormwood. Now people are tying Marduk in with Wormwood, and also in Native American traditions, the Native American bear dance, they use Wormwood switches to get rid of all negative and all bad things. It's a cleansing plant. So if Wormwood, the star coming back at us, is to do a cleansing, would that not tie in biblical and, and everything?
 
 [03:00:23] Art Bell:  
-Well, it is interesting, and I know you went and visited the the Hopi.
+Well, it is interesting, and I know you went and visited the Hopi.
 
 [03:00:28] Richard C. Hoagland:  
 Yeah, that's a long and complex answer that I would have to give because when you begin to deal in mythologies, and you know, Sitchin is decoding Sumerian stuff. She's making allusions to the Hopi and and the and the Wormwood reference in biblical traditions is, of course, Judeo-Christian. Things get murky. I mean, we're, we're- I am dealing with things that stand still. We can kick the tires. We can see the structures. We can see the geometry. We've got umpteen photographs now to confirm what's there. In terms of meaning, I would prefer to leave that alone for the time being because we don't have time to do it justice.

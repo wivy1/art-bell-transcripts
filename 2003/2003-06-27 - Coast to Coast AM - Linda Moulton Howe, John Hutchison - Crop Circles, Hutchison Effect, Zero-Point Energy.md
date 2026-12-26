@@ -1810,7 +1810,7 @@ What did the police do?
 Oh, well, this time they okay would be two thousand and one, I believe.
 
 [01:57:19] Art Bell:  
-I know I have an article here about the the government raid.
+I know I have an article here about the government raid.
 
 [01:57:23] John Hutchison:  
 Yeah.

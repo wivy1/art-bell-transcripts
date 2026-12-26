@@ -1568,7 +1568,7 @@ Listen, I- at that time, call-in programs were almost all hosted by liberals.
 I was doing a call-in program then, ma'am.
 
 [02:13:47] Caller 23 (Mickey):  
-Well, I, I didn't get you at that time.
+Well, I didn't get you at that time.
 
 [02:13:50] Art Bell:  
 Well, but, yeah, but I'm telling you the way it was, and I'm telling you what, liberals came on and called Ronald Reagan everything in the book.

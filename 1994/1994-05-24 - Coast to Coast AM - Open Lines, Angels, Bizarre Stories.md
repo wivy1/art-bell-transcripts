@@ -589,7 +589,7 @@ Well, yeah, but I mean, the boss is a big guy.
 Yeah.
 
 [00:48:53] Art Bell:  
-All right, thank you very much for the call. Thanks, bye. I, I don't know. I'm searching my feelings about it. I am so intrigued by it, and so pulled to it. That's why we're doing Dreamland. Dreamland is kind of a pet of mine because these are areas that I'm really struggling with, and I have been for years. And there are areas that are fascinating to me. There must be something after this life. On balance, I believe there is. It's evidence certainly that demands a verdict, isn't it? All of these areas, things that we don't know about, things that we may not know about only because of the great noise level of the day every day. But that doesn't mean they're not there. On the toll-free line, you're on the air. Hi. Hello there. Going once, twice, gone. On the first-time caller line, you're on the air. Good morning.
+All right, thank you very much for the call. Thanks, bye. I don't know. I'm searching my feelings about it. I am so intrigued by it, and so pulled to it. That's why we're doing Dreamland. Dreamland is kind of a pet of mine because these are areas that I'm really struggling with, and I have been for years. And there are areas that are fascinating to me. There must be something after this life. On balance, I believe there is. It's evidence certainly that demands a verdict, isn't it? All of these areas, things that we don't know about, things that we may not know about only because of the great noise level of the day every day. But that doesn't mean they're not there. On the toll-free line, you're on the air. Hi. Hello there. Going once, twice, gone. On the first-time caller line, you're on the air. Good morning.
 
 [00:50:00] Caller 7 (Jerry):  
 Art.
@@ -2292,7 +2292,7 @@ At any rate, the local gentleman who was really investigating a lot of the backg
 Yes.
 
 [02:13:00] Caller 27:  
-But this gentleman was investigating a lot of the, I guess you'd say, the allegations made by Linda Thompson regarding the the Waco debacle.
+But this gentleman was investigating a lot of the, I guess you'd say, the allegations made by Linda Thompson regarding the Waco debacle.
 
 [02:13:12] Art Bell:  
 Right.

@@ -2503,7 +2503,7 @@ All right.
 Do you have the number?
 
 [02:45:45] Caller 38:  
-I have the the one eight hundred number.
+I have the one eight hundred number.
 
 [02:45:47] Art Bell:  
 Okay.

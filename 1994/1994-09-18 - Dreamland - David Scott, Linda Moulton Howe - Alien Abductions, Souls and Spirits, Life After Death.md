@@ -654,7 +654,7 @@ Yes, sir. I just have one question. I'm calling from Fairbanks, Alaska.
 Fairbanks, Alaska. All right.
 
 [00:58:37] Caller 2:  
-And I, I sort of believe the way he does, but I have a question that's bothered me for eons that I need to answer to, and that is, if this is true about we have afterlife, and that we come here to learn, how is it that today there is more people alive on Earth than there was 500 years ago?
+And I sort of believe the way he does, but I have a question that's bothered me for eons that I need to answer to, and that is, if this is true about we have afterlife, and that we come here to learn, how is it that today there is more people alive on Earth than there was 500 years ago?
 
 [00:59:00] Art Bell:  
 All right, that's a very good question.

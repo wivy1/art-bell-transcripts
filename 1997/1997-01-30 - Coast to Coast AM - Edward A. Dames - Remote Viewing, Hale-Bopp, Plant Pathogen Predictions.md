@@ -835,7 +835,7 @@ The seat of our birth, Homo sapiens, Africa.
 The religious people will definitely view this as wormwood.
 
 [01:19:52] Ed Dames:  
-I think so, particularly the the Catholic Church.
+I think so, particularly the Catholic Church.
 
 [01:20:02] Art Bell:  
 You really just are going to set a lot of people off here, Ed. What do you? I guess we ought to talk a little bit about what the individual should do to prepare, and I mean really at the individual level, Ed, a lot of us can't go out and create our own personal greenhouse. We can't move underground easily.

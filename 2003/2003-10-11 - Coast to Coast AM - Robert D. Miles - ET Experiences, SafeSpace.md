@@ -2300,7 +2300,7 @@ Rank.
 They have rank. So.
 
 [02:38:09] Caller 8 (Leah):  
-So does the the People's Republic of China and their army.
+So does the People's Republic of China and their army.
 
 [02:38:12] Art Bell:  
 Well said. Thank you very much. You see where that lady was was driving you, and I do too. It sounds, on the face of it, though we don't have a lot of details because you say you don't know what the social and government structure is like, but it really does sound like the kind of society that scares the hell out of people. You know, sort of a ruled, monolithic.

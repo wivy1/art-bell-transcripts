@@ -392,7 +392,7 @@ Well, I've never been in a circumstance like that. So, on the other hand, I am g
 Well, before you do that, I want to issue my normal warning. So, let's begin with something a little easier. As I said, the Phoenix lights-I'm dying to know.
 
 [00:49:42] Edward A. Dames:  
-Okay. Actually, I-I told you that this would be a piece of cake, and indeed it was. It took about six remote viewing sessions done by professionals, and about four hours of analysis. So, a total of about 12 hours of work to be able to produce the following knowledge about what so-called Phoenix lights were.
+Okay. Actually, I told you that this would be a piece of cake, and indeed it was. It took about six remote viewing sessions done by professionals, and about four hours of analysis. So, a total of about 12 hours of work to be able to produce the following knowledge about what so-called Phoenix lights were.
 
 [00:50:03] Art Bell:  
 I'm not sure. I'd call that a piece of cake. 12 hours of work by a bunch of people-that's quite a bit of work.

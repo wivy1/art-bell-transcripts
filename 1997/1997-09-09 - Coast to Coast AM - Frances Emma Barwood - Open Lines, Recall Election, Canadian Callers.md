@@ -3017,7 +3017,7 @@ Be a horrible footnote in the history books, wouldn't it?
 Yeah, and it's-I remember the picture in Time magazine, you know, as if it was yesterday, because I saved it for the longest time. I thought, “People aren’t going to believe this.”
 
 [02:44:17] Art Bell:  
-I hardly believe it on hearing it, but I-I suspect you're right.
+I hardly believe it on hearing it, but I suspect you're right.
 
 [02:44:20] Caller 32:  
 Ask Hoagland, or ask anybody from NASA.

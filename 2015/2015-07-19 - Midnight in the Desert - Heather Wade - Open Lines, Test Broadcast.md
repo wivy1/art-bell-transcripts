@@ -1906,7 +1906,7 @@ We've got to hear that. That'd be great.
 The last I heard, he made a couch disappear from the warehouse he was building time machines in.
 
 [02:04:57] Art Bell:  
-Oh, you know I-I hadn't heard that. Seriously?
+Oh, you know I hadn't heard that. Seriously?
 
 [02:05:01] Heather Wade:  
 Yes, he made an entire couch disappear, and there were other people in the room that saw that the couch was no longer there.

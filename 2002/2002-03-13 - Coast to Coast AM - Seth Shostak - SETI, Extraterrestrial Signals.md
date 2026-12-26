@@ -1778,7 +1778,7 @@ And that will lead them toward the ability to get an address and so forth.
 Absolutely.
 
 [02:26:42] Art Bell:  
-Okay, good. there's an interesting question here that you submitted, and I don't know why. It says, "Can I use a radio from the C. Crane Company to try to listen for extraterrestrials?" Why did you put that in there?
+Okay, good. There's an interesting question here that you submitted, and I don't know why. It says, "Can I use a radio from the C. Crane Company to try to listen for extraterrestrials?" Why did you put that in there?
 
 [02:26:55] Seth Shostak:  
 I guess I put it in there to see if you were going to read those questions.
@@ -2095,7 +2095,7 @@ Even though the source is the same,
 Well, it is and it isn't, and it's the same telescope, but it's a different receiver, and they can't point at particular stars.
 
 [02:48:53] Art Bell:  
-Nevertheless, there is always the possibility that some SETI@home person could crack the the big one.
+Nevertheless, there is always the possibility that some SETI@home person could crack the big one.
 
 [02:48:59] Caller 15:  
 It's possible. There was a further question I had regarding the talking about the planet or burned out sun or whatever that's out there. I read several years ago a book called Nemesis, I believe. It was a guy that worked with, I believe, Shoemaker, the one that co-discovered the string of comets that hit Jupiter. Have you read that, or are you familiar with the Nemesis Theory?

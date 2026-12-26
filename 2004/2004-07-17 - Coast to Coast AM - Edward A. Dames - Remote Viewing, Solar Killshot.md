@@ -731,7 +731,7 @@ Huh? That's understandable, I guess.
 It is, and I just deal-I deal with police officers all the time, police chiefs. I just got through briefing one yesterday, and he said, "Look, I'm skeptical, but I need help, and I-and you know, I'm desperate." Willing to take any leads that I can. I said, "Look-"
 
 [01:07:48] Art Bell:  
-Probably the word is desperate. I-I don't think they get psychics and remote viewers until they get to the D word, desperate.
+Probably the word is desperate. I don't think they get psychics and remote viewers until they get to the D word, desperate.
 
 [01:07:55] Edward A. Dames:  
 That may change someday, but right now, that's the way it is.
@@ -752,7 +752,7 @@ I have indeed.
 And you gained this reputation not on my program, although I'm sure it got considerably enhanced here, but it actually began back during the program itself when you had some-what would be the right word for it-recreational targets.
 
 [01:09:16] Edward A. Dames:  
-I-I think let's call them enigmatic or anomalous rather than recreational.
+I think let's call them enigmatic or anomalous rather than recreational.
 
 [01:09:22] Art Bell:  
 Well, they weren't ordered to be looked at.

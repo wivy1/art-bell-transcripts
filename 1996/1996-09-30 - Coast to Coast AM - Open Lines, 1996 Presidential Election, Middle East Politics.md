@@ -1078,7 +1078,7 @@ Rave. R A V E.
 What do they do at rave parties?
 
 [01:16:25] Caller 17 (Matt):  
-Well, they seems it's a band of individuals that go and they rent out certain spaces, and basically they play this type of music that's called techno music, and they do a lot of the the ecstasy kind of drugs there, a lot of acid, and what it comes down to is that there's a little problem that's happening, and it's a lot of these kids are starting to flip on some of the drugs that they're serving here at the rave parties, and it seems like none of the authorities around here seem to catch on to a lot of this, and it's so highly publicized, I just don't understand why it doesn't get busted. How how
+Well, they seems it's a band of individuals that go and they rent out certain spaces, and basically they play this type of music that's called techno music, and they do a lot of the ecstasy kind of drugs there, a lot of acid, and what it comes down to is that there's a little problem that's happening, and it's a lot of these kids are starting to flip on some of the drugs that they're serving here at the rave parties, and it seems like none of the authorities around here seem to catch on to a lot of this, and it's so highly publicized, I just don't understand why it doesn't get busted. How how
 
 [01:17:09] Art Bell:  
 Old are

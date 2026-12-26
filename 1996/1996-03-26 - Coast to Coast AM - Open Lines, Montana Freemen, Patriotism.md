@@ -171,7 +171,7 @@ Yeah.
 It doesn't have anything to do with the quickening or anything.
 
 [00:28:16] Art Bell:  
-No, I'm kidding with you. I-I don't think so. It is ostensibly a scientific experiment to redeposit sediment along the Colorado River banks, going through the Grand Canyon and further on down to restore ecologically what has been lost by the damming. So I don't know. I don't. I don't at this point have a problem with it. I don't see any problem with it.
+No, I'm kidding with you. I don't think so. It is ostensibly a scientific experiment to redeposit sediment along the Colorado River banks, going through the Grand Canyon and further on down to restore ecologically what has been lost by the damming. So I don't know. I don't. I don't at this point have a problem with it. I don't see any problem with it.
 
 [00:28:43] Caller 3 (Stephen):  
 Me either. I was just curious because I didn't hear anything about it prior to it, and all of a sudden it's on the news. It's like somebody just thought it up and did it.

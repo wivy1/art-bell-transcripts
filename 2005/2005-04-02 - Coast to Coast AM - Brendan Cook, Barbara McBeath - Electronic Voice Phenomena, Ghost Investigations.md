@@ -370,7 +370,7 @@ Good morning. I think I've had you two on now. Are you keeping count?
 Actually, we just talked about this the other day. I want to say it's close to 20 shows now.
 
 [00:48:39] Art Bell:  
-20 shows. a caller called in the first hour and said, "Hey, Art, why do you, why do you believe so much in what these two are doing?" And it's really more than two of you. The GIS is made up of how many? It's a pretty small group, right?
+20 shows. A caller called in the first hour and said, "Hey, Art, why do you, why do you believe so much in what these two are doing?" And it's really more than two of you. The GIS is made up of how many? It's a pretty small group, right?
 
 [00:48:56] Barbara McBeath:  
 Five of us.
@@ -433,7 +433,7 @@ We've got to teach Barbara to project. I don't know, Barbara. Say a few words.
 Is this better?
 
 [00:50:44] Art Bell:  
-Yes, I think it is. All right, all right. So something started this out. I mean, you don't just get together with somebody and say, "Hey, you know, why don't we all get together and see if we can record voices of the dead?" You don't do that, right? so how did that happen?
+Yes, I think it is. All right, all right. So something started this out. I mean, you don't just get together with somebody and say, "Hey, you know, why don't we all get together and see if we can record voices of the dead?" You don't do that, right? So how did that happen?
 
 [00:51:04] Brendan Cook:  
 Well, with me, you know, I always believed in ghosts, but as far as EVP goes and recording voices of the dead, I was skeptical of it. I mean, nothing sounded crazier to me than going out into a cemetery at 1 o'clock in the morning and you know, basically, in essence, talking to yourself.

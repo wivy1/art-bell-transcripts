@@ -94,7 +94,7 @@ They found essentially that it was above 99% aluminum, which is essentially a ki
 I've heard nine nine nine nine.
 
 [00:12:40] Linda Moulton Howe:  
-Yeah, the the Alcoa aluminum people will refer to it as four nines aluminum. Now, one of the small rectangles with the tiny slits in it showed about 1% manganese. So it was at least it had a trace of another element in it.
+Yeah, the Alcoa aluminum people will refer to it as four nines aluminum. Now, one of the small rectangles with the tiny slits in it showed about 1% manganese. So it was at least it had a trace of another element in it.
 
 And there were some very small grains of silicon, about 1 to 2 microns in diameter, attached to two of the metal fragments. But they were not alloyed within the aluminum. It was perhaps contact. This might come into contact if if the pieces had been on the ground. And
 
@@ -2543,7 +2543,7 @@ That's right. Listen, hopefully for the last time about Egypt, the gentleman in 
 All right. Well, let's let it end here, Rittmeister. All right.
 
 [03:17:05] Caller 44 (Rittmeister Gerhardt):  
-Well, the the Hyksos invasions were somewhere on the mid second millennium BC, and Ramses was like mid third millennium BC, so we just have to end it by saying that the racial composition. I mean, hey, we have the mummies. All you got to do is go and look at the mummies and see the hair on their heads, and that's all that you know that is necessary. By the way, the largest collection of Egyptian mummies in North America is, believe it or not, in Niagara Falls, Ontario.
+Well, the Hyksos invasions were somewhere on the mid second millennium BC, and Ramses was like mid third millennium BC, so we just have to end it by saying that the racial composition. I mean, hey, we have the mummies. All you got to do is go and look at the mummies and see the hair on their heads, and that's all that you know that is necessary. By the way, the largest collection of Egyptian mummies in North America is, believe it or not, in Niagara Falls, Ontario.
 
 [03:17:40] Art Bell:  
 All right, well then maybe he or you or both of you can go there and stare at hair. East of the Rockies, you're on the air.
@@ -2659,7 +2659,7 @@ I've been trying to get you for two weeks. I've got this-the solution to your Ar
 Oh, do you now? You-you must be a nuclear scientist.
 
 [03:20:28] Caller 47:  
-I am a scientist, but I-I think I'm also from some other planet. I'm always experimenting. I have the damnedest curiosity you've ever seen anybody have. Life is the most interesting thing there is. Now, I'll go out to it real quick, Art. I-I build things, and I had occasion to make. I've been working with aluminum for 50 years, in all phases of it: machining it, casting it, and everything. And I had occasion to make a special form, and I wasn't into sand casting as on, on, on, on. Anyway, it ended up this way.
+I am a scientist, but I think I'm also from some other planet. I'm always experimenting. I have the damnedest curiosity you've ever seen anybody have. Life is the most interesting thing there is. Now, I'll go out to it real quick, Art. I build things, and I had occasion to make. I've been working with aluminum for 50 years, in all phases of it: machining it, casting it, and everything. And I had occasion to make a special form, and I wasn't into sand casting as on, on, on, on. Anyway, it ended up this way.
 
 [03:21:05] Art Bell:  
 I don't know what you're talking about.

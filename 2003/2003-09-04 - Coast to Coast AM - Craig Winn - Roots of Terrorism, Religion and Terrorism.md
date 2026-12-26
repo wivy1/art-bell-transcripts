@@ -707,7 +707,7 @@ And now I probably know more than any American about Islam.
 Right. Did you know enough about Islam at that point to understand that you were hearing perversions in in the quotes?
 
 [01:15:44] Craig Winn:  
-I I did, and and unfortunately, my what I knew was that I was not hearing perversions in the the quotes. What I expected to hear was.
+I I did, and and unfortunately, my what I knew was that I was not hearing perversions in the quotes. What I expected to hear was.
 
 [01:15:56] Art Bell:  
 Oh really? No, that's a very important point. You're saying that what you were quoted is no perversion, meaning, and that said, in the American press, you always you hear that everywhere. There's an Islamic specialist on. They will say, well, this is all because of perversion of belief, and so there's a big difference from what you're saying. You're saying, oh no, no, no, no, it's not a perversion in belief. This is what was written.
@@ -1982,7 +1982,7 @@ What happens is that the that about two thirds of the Quran is based upon a twis
 So you don't you're not you're no friend of religion, huh?
 
 [02:42:18] Craig Winn:  
-No, I'm no friend of religion. I think religion has done a lot to harm man. But you know, for the atheist listening out there, the religions of man, communism has killed more people in the last 100 years than any of the false religions have. I believe that the the Bible is the word of Yahweh, and I do think it is a prophetic book. As a matter of fact, the Bible itself predicts that all of the Islamic nations are going to join together, and they're going to wage war against Israel in the last days, and that as a result of that war, five out of every six Muslims are going to die, and and another totally one quarter of the Earth's population is wiped out in that war.
+No, I'm no friend of religion. I think religion has done a lot to harm man. But you know, for the atheist listening out there, the religions of man, communism has killed more people in the last 100 years than any of the false religions have. I believe that the Bible is the word of Yahweh, and I do think it is a prophetic book. As a matter of fact, the Bible itself predicts that all of the Islamic nations are going to join together, and they're going to wage war against Israel in the last days, and that as a result of that war, five out of every six Muslims are going to die, and and another totally one quarter of the Earth's population is wiped out in that war.
 
 [02:42:57] Art Bell:  
 Do you think all of this prophecy is accurate?

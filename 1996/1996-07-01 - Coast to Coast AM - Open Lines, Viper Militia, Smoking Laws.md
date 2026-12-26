@@ -178,7 +178,7 @@ Hey, how's it going, Art?
 Fine.
 
 [00:32:55] Caller 3:  
-I really dug your show the other night about the the Berkeley earthquake stuff.
+I really dug your show the other night about the Berkeley earthquake stuff.
 
 [00:33:01] Art Bell:  
 Yes.

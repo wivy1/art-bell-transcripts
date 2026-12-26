@@ -551,7 +551,7 @@ Yeah, I remember you flew on Alaska Airlines. We arranged that.
 That's correct
 
 [00:55:39] Caller 8 (Hank Mann):  
-Through their Anchorage and their Seattle office. But it was in conjunction with the the Anchorage JCs.
+Through their Anchorage and their Seattle office. But it was in conjunction with the Anchorage JCs.
 
 [00:55:46] Art Bell:  
 That's right.

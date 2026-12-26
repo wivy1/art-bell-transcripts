@@ -1018,7 +1018,7 @@ Yes, I understand, and so then you actually seek out people. I mean,
 Yes, and the cowards. Well, I don't call myself a coward, but the more timid amongst us will do it by asking and finding people that want to give their blood. But there are those that enjoy taking it by force, and I-
 
 [01:21:40] Art Bell:  
-Now, how many? All right, let me stop you there. there's a lot of jokes about guys who go up to women on the street, you know, and say, "Hey, let's have sex," right? Usually, it it gets them a slap in the face. I would think going up to somebody, or even in a social circumstance, and saying something like, "Hey, how about a little blood?" just wouldn't go over. I mean, how do you get somebody to agree to that?
+Now, how many? All right, let me stop you there. There's a lot of jokes about guys who go up to women on the street, you know, and say, "Hey, let's have sex," right? Usually, it it gets them a slap in the face. I would think going up to somebody, or even in a social circumstance, and saying something like, "Hey, how about a little blood?" just wouldn't go over. I mean, how do you get somebody to agree to that?
 
 [01:22:08] Caller 15:  
 Well, there's like a mutual attraction, or on some level, you can see who's you can sense who's into that.

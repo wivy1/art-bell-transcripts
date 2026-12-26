@@ -2741,7 +2741,7 @@ I thought. Why? I thought. When I saw that show, I thought, "Man, cheesy! Really
 Well, when you see a bunch of women parading up and answering questions in bikinis and all this, it's no better than going into an auction of a bunch of cattle.
 
 [02:23:39] Art Bell:  
-Well, yes, it is. I mean, you know, if they were just cattle, you'd be looking at their teeth and I-I guess judging their weight and trying to figure out whether they'd have tender steaks or tough steaks or whatever. That doesn't much to do with a woman. I mean, they-I grant you, it was pretty surface stuff, but. I don't know. It was an intriguing concept that turned out to be a total disaster.
+Well, yes, it is. I mean, you know, if they were just cattle, you'd be looking at their teeth and I guess judging their weight and trying to figure out whether they'd have tender steaks or tough steaks or whatever. That doesn't much to do with a woman. I mean, they-I grant you, it was pretty surface stuff, but. I don't know. It was an intriguing concept that turned out to be a total disaster.
 
 [02:24:05] Caller 16:  
 But you know what would be better?

@@ -869,7 +869,7 @@ All right, all right, good enough. I appreciate that. Now, now, I want to ask yo
 I don't know. I know that they have the right; they can break down your door and all sorts of things. But I'm not an expert. I don't really know.
 
 [01:16:29] Art Bell:  
-Where does the the legal support for such a thing come from?
+Where does the legal support for such a thing come from?
 
 [01:16:33] Alexander Jason:  
 Well, my understanding-you might talk to someone who's more qualified than I-but my understanding is that you sign it away when you get a bail bond from that agency. You sign a agreement saying I'm letting these people come into my home any time, day or night, unannounced. They can search through my stuff if I don't show up. So you've already agreed to this, and then they're serving a warrant from the courts, arrest warrant, failure to appear. So they have a lot of powers, but it's a very unique situation. That's what I was describing the process of. But Mr. Dobbs,

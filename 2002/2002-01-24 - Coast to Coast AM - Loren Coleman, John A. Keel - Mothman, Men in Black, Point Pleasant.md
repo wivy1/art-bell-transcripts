@@ -1559,7 +1559,7 @@ Of course, there were a lot of hoaxes too. At one point, college kids were tryin
 Yes, and those are obvious and they're easily detectable. But then a lot of them are not. And you've had to really do the same thing. You did all the reporting on this kind of thing. How did you separate hoaxes, or did you try to?
 
 [02:12:31] John A. Keel:  
-Well, I-I would find a lot of hoaxes, you know, as I traveled around, and there were a lot of hoaxes where people claimed to see something just for the hell of it, and it would turn out that it was a couple of guys, you know, just having fun. But we do have a lot. One of the mysteries that I got involved in was the mysterious holes in the ground that appear, and these are very deep holes.
+Well, I would find a lot of hoaxes, you know, as I traveled around, and there were a lot of hoaxes where people claimed to see something just for the hell of it, and it would turn out that it was a couple of guys, you know, just having fun. But we do have a lot. One of the mysteries that I got involved in was the mysterious holes in the ground that appear, and these are very deep holes.
 
 [02:13:02] Art Bell:  
 Yes.

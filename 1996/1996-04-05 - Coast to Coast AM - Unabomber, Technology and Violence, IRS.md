@@ -2727,7 +2727,7 @@ All the things we're hearing now. So
 That's correct.
 
 [02:46:27] Caller 46 (Tim):  
-So it's just a matter, and and our founding fathers would have been jailed, and they would have gone down in history as a bunch of Timothy McVeighs had they lost the the Revolutionary War.
+So it's just a matter, and and our founding fathers would have been jailed, and they would have gone down in history as a bunch of Timothy McVeighs had they lost the Revolutionary War.
 
 [02:46:40] Art Bell:  
 Actually, if you look at those who penned the Declaration of Independence, you'll find that many of them ended up hung, swinging from trees, and ruined financially, and had their careers and lives destroyed.

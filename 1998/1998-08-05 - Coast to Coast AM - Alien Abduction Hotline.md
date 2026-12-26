@@ -2230,7 +2230,7 @@ Okay, and then I-that's night. This, I don't know if I passed out or what, but w
 Yeah.
 
 [02:55:20] Caller 21:  
-And I saw my floor lamp was on the floor, so I-I lost like about three hours there.
+And I saw my floor lamp was on the floor, so I lost like about three hours there.
 
 [02:55:27] Art Bell:  
 What do you think happened?

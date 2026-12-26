@@ -300,7 +300,7 @@ And 25 passengers aboard died along with the bus driver. And many people have wh
 Wait, wait, wait. You mean they died because they plunged into the water?
 
 [00:17:07] Bill Miller:  
-Yes, the the Greyhound bus plunged over the abyss where the center span of the bridge was knocked down, and the bus plunged 150 feet to the water, and all aboard were killed. But people have seen the ghost of the Greyhound bus. Fishermen have been fishing out on the Skyway Bridge out there early in the morning. It's foggy. They hear the high-pitched sound of rubber tires, big truck tires, on the pavement, and they turn to look, and they see the bus coming. It's a Greyhound bus, and as it approaches closer, they can see the driver, and he's his hands are gripping the wheel, and he's looking straight ahead, and he looks scared. And then as the bus goes past, they see all the passengers in the bus, and they're sitting in their seats, and they're all staring straight ahead, except for the last window, the last window on the side of the bus. There's a woman looking out, and she's smiling, and she's waving her hand mechanically, and then the bus is gone.
+Yes, the Greyhound bus plunged over the abyss where the center span of the bridge was knocked down, and the bus plunged 150 feet to the water, and all aboard were killed. But people have seen the ghost of the Greyhound bus. Fishermen have been fishing out on the Skyway Bridge out there early in the morning. It's foggy. They hear the high-pitched sound of rubber tires, big truck tires, on the pavement, and they turn to look, and they see the bus coming. It's a Greyhound bus, and as it approaches closer, they can see the driver, and he's his hands are gripping the wheel, and he's looking straight ahead, and he looks scared. And then as the bus goes past, they see all the passengers in the bus, and they're sitting in their seats, and they're all staring straight ahead, except for the last window, the last window on the side of the bus. There's a woman looking out, and she's smiling, and she's waving her hand mechanically, and then the bus is gone.
 
 [00:18:06] Art Bell:  
 You know, you can't imagine how that freaks me out. I it launches me into a discussion about what a ghost is. I mean, we all imagine we have a soul, and that when we die, it you know it moves somewhere else, hopefully in an up direction. But I hear stories like this, and it sounds like a place of the damned. You know, having to relive some horrible, horrible end again and again and again,
@@ -1348,7 +1348,7 @@ Seminole, Florida, and of course I'm about 20 minutes from Clearwater. I first h
 Sure.
 
 [01:22:33] Caller 14:  
-First, the the Mary picture that's on the finance building in Clearwater,
+First, the Mary picture that's on the finance building in Clearwater,
 
 [01:22:37] Art Bell:  
 Yes,

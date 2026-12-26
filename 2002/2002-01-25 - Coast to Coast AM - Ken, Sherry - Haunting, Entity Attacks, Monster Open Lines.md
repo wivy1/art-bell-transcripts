@@ -1451,7 +1451,7 @@ And this this guy, you know, I talked to his secretary, and he's a professor, an
 So this this was a good money-making venture for you.
 
 [01:20:31] Caller 2 (Chuck):  
-Well, I-I had the time of my life because I carved bone and ivory, and I-I got some just tons of neat material to work. And I did. I made it. I made a no. I made a couple thousand dollars, and I got some really good contacts. But I got word of mouth from my friend who is the fossil collector that they there were some the meat had been frozen and thawed, but they were able to inside one of the bones get some of these spore cells and cultivate them. So I just thought it was kind of going along. I tried to call you a couple times when you were talking about cloning, but
+Well, I had the time of my life because I carved bone and ivory, and I-I got some just tons of neat material to work. And I did. I made it. I made a no. I made a couple thousand dollars, and I got some really good contacts. But I got word of mouth from my friend who is the fossil collector that they there were some the meat had been frozen and thawed, but they were able to inside one of the bones get some of these spore cells and cultivate them. So I just thought it was kind of going along. I tried to call you a couple times when you were talking about cloning, but
 
 [01:21:07] Art Bell:  
 Yeah how how how do you feel about being part of this? I mean,

@@ -685,7 +685,7 @@ Even if it's the dinkiest bar on Bourbon Street, you'll find everyone heading to
 That's a city I've got to make, and I have been to most, but not that one. Anyway, so what's up? You want to make a prediction?
 
 [00:33:45] Caller 8 (James):  
-Yes, sir, and I-I was going to do what you suggested with a blank in my mind, and I think I just had a couple of things sent to me where I didn't even have to do that.
+Yes, sir, and I was going to do what you suggested with a blank in my mind, and I think I just had a couple of things sent to me where I didn't even have to do that.
 
 [00:33:56] Art Bell:  
 That will do. That's fine.

@@ -1654,7 +1654,7 @@ And I chose not to talk to protect my family.
 I I do understand that. All right, then let's go back to what you can talk about. You say the one that there was one you could talk about.
 
 [02:41:23] Caller 2 (Mary):  
-Yes, the the most vivid one I have is waking up in the middle of the night with light all over in the room, and little people standing at the foot of my bed, and not and feeling paralyzed and not being able to get up. Then when I was able to get up, I went outside and looked for the light, and I couldn't find where it was coming from.
+Yes, the most vivid one I have is waking up in the middle of the night with light all over in the room, and little people standing at the foot of my bed, and not and feeling paralyzed and not being able to get up. Then when I was able to get up, I went outside and looked for the light, and I couldn't find where it was coming from.
 
 [02:41:47] Art Bell:  
 Now.

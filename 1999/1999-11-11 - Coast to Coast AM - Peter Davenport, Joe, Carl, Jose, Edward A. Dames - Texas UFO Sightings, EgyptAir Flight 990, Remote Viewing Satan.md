@@ -1241,7 +1241,7 @@ Our decompression is a desensitization to prepare the public for such such a sce
 Not your show. That's really interesting. Oh, I don't know about that. Ed, I mean, people find ways to get information to me from credible sources that want to remain anonymous, and I really mean credible. I get these reports, and I I just I guess I'm at a point in my life where I don't give a damn anymore. So I usually report them to the audience. I mean, if I hear it, I report it, and then something turns out to be true. So more times than not. So I-I think they use my program. Ed, I'm used. I-I have no doubt about it.
 
 [01:34:03] Edward A. Dames:  
-Well, the the West Nile virus variant appears to be of natural origin. The etiology is the same as basically any other virus. It just the aircraft flies so fast and so often and carries so many people. That's
+Well, the West Nile virus variant appears to be of natural origin. The etiology is the same as basically any other virus. It just the aircraft flies so fast and so often and carries so many people. That's
 
 [01:34:25] Art Bell:  
 True.

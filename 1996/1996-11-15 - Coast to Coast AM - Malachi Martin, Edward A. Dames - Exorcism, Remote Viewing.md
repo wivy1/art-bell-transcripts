@@ -1711,7 +1711,7 @@ I know. I'll tell you. My advice to you is this. My advice to you is this. If yo
 Yeah.
 
 [02:16:28] Malachi Martin:  
-That's one thing. if you were to use it to guide your life or to guide others' lives in a very active interventionist way, then you need guidance.
+That's one thing. If you were to use it to guide your life or to guide others' lives in a very active interventionist way, then you need guidance.
 
 [02:16:40] Caller 2 (Eliza):  
 How do I get that?
@@ -3210,7 +3210,7 @@ And then ultimately global.
 Obviously, Art. I mean, but the job of this gentleman-it's not a-it's whether it's good or bad. It's here, you know.
 
 [03:02:36] Art Bell:  
-Well, I, I think it's probably good and bad, like most everything else.
+Well, I think it's probably good and bad, like most everything else.
 
 [03:02:39] Malachi Martin:  
 Like every human act, it has its negative side.

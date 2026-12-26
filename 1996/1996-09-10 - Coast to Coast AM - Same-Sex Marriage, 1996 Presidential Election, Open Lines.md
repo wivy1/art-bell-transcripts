@@ -520,7 +520,7 @@ Right.
 So that the people out there that want to watch that sort of thing can, if they choose to. That's the whole premise of being free. Freedom to do what you choose.
 
 [00:50:16] Art Bell:  
-Yeah, and I'll tell-I will tell you this. I-I think it rather unlikely this legislation will stand the test at the Supreme Court.
+Yeah, and I'll tell-I will tell you this. I think it rather unlikely this legislation will stand the test at the Supreme Court.
 
 [00:50:26] Caller 7 (Cindy):  
 Well, I don't know what the government's doing in people's bedrooms anyway. That's a place that they definitely should not be. Well,
@@ -2350,7 +2350,7 @@ Hi, Arthur. This is Sandy in Phoenix.
 Yes, Sandy.
 
 [02:56:35] Caller 34 (Sandy):  
-You know, the the Supreme Court can refuse to hear it at all. Well, and that may be the out. They do it all the time.
+You know, the Supreme Court can refuse to hear it at all. Well, and that may be the out. They do it all the time.
 
 [02:56:43] Art Bell:  
 Maybe they will once, or maybe they will twice, but I guarantee you, eventually, they will hear it.

@@ -1489,7 +1489,7 @@ Yeah, but wobbling the planet is right up there on the scale of really big thing
 It's there. It's catastrophic. I agree, but not as catastrophic as let's say, you know, let's say a three mile.
 
 [01:50:20] Art Bell:  
-Well, then you add to it the the Earth's magnetic field. You said collapsing, allowing a blast from the sun, which would be forthcoming, a really big one, and so you've got shake, bake, and sterilize, basically.
+Well, then you add to it the Earth's magnetic field. You said collapsing, allowing a blast from the sun, which would be forthcoming, a really big one, and so you've got shake, bake, and sterilize, basically.
 
 [01:50:35] Edward A. Dames:  
 Shake and shake and bake. I don't know necessarily about sterilize, but shake and bake, yes.

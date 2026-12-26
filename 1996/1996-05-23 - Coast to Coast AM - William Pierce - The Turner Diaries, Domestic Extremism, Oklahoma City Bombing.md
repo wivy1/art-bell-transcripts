@@ -223,7 +223,7 @@ There is currently in the news the story of the Freemen in Montana. Are you keep
 Yes, I've been following that with some interest.
 
 [00:24:09] Art Bell:  
-Yes, so have we. Been a hot subject here on the radio lately. What is your view of their situation? How do you view the the Freemen?
+Yes, so have we. Been a hot subject here on the radio lately. What is your view of their situation? How do you view the Freemen?
 
 [00:24:19] William Pierce:  
 Well, you know, I don't know these folks up there in Montana either individually or as a group. From what I have seen, they have some pretty wacky religious ideas and some even wackier economic ideas. They believe that a certain amendment to the Constitution wasn't properly ratified, and therefore the Federal Reserve system is illegal, and therefore they are entitled print their own money, or something to that effect.

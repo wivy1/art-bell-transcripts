@@ -2357,7 +2357,7 @@ All right.
 Yes, sir.
 
 [02:46:12] Caller 40:  
-Here, the Arctic Circle. A beautiful day, and this old man, William Oquilluk, tribe historian for the Mary's Igloo tribe, quite a famous Eskimo and a young man. We took skiff, went about 30 miles out of Teller to snipe for gold up a little creek at an abandoned gold mine, I was walking along the creek and I saw something I couldn't believe-a track of a human footprint, left foot, barefoot, in the sand. The creek had just dropped, and this was very, very fresh. And I-I couldn't believe it. My foot's exactly 12 inches long. This was four inches longer than mine. One human footprint in a place where you had to walk carefully, or you'd cut your rubber boots on the sharp rocks. A lot of quartz there.
+Here, the Arctic Circle. A beautiful day, and this old man, William Oquilluk, tribe historian for the Mary's Igloo tribe, quite a famous Eskimo and a young man. We took skiff, went about 30 miles out of Teller to snipe for gold up a little creek at an abandoned gold mine, I was walking along the creek and I saw something I couldn't believe-a track of a human footprint, left foot, barefoot, in the sand. The creek had just dropped, and this was very, very fresh. And I couldn't believe it. My foot's exactly 12 inches long. This was four inches longer than mine. One human footprint in a place where you had to walk carefully, or you'd cut your rubber boots on the sharp rocks. A lot of quartz there.
 
 I called William and his cousin over. What is this? He took one look, turned, and started walking away. Both of them about a mile back down to the skiff, and I couldn't figure out what's wrong with him. He acted afraid. I went down, and after a lot of persuasion, he told me a story of the most famous shaman.
 

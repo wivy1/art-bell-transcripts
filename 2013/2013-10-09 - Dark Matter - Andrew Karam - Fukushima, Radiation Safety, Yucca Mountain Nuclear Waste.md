@@ -289,7 +289,7 @@ Oh, I know. For in the for what it's worth category, I used to work for the stat
 Indeed, none.
 
 [00:36:24] Andrew Karam:  
-You know, I-I know that there's always a temptation to let standards slide, and I also know that there's not as many ex-navy nukes as there used to be because the navy's been downsizing, and you know that's another entirely different subject.
+You know, I know that there's always a temptation to let standards slide, and I also know that there's not as many ex-navy nukes as there used to be because the navy's been downsizing, and you know that's another entirely different subject.
 
 [00:36:38] Art Bell:  
 Okay, well let's look at Japan for a second. Now, the Daiichi plant was in an interesting place. Now I don't know what kind of oversight there was there during the, where are we going to put this nuclear plant talks, but obviously they didn't take into account, you know, an earthquake of this the magnitude that they had, and the resulting you know what would happen with the wave, at all because it got destroyed, so, you know, there's a what happened to regulation there.

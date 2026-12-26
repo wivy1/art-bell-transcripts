@@ -872,7 +872,7 @@ Oh!
 That- but, you know, it turned out that that just wasn't true. It just- it was just simply a- you know, a feeling that we had, that maybe this guy had been bought off, and he, you know, we were all going to fail these tests even though we were telling the truth.
 
 [00:43:37] Art Bell:  
-Well, that's what I would have been worried about. That, you know, I-I would feel intimidated, probably like Kato Kaelin in front of Marcia Clark or something, and my pulse would start racing, and the machine would say I'm lying.
+Well, that's what I would have been worried about. That, you know, I would feel intimidated, probably like Kato Kaelin in front of Marcia Clark or something, and my pulse would start racing, and the machine would say I'm lying.
 
 [00:43:51] Mike Rogers:  
 Huh. Yeah.

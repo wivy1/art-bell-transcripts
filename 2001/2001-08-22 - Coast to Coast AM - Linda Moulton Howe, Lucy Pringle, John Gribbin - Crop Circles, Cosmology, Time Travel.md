@@ -1629,7 +1629,7 @@ Yeah. Very unique. There, we not only share this planet with other people. You k
 Okay, let's go back to the very first hour tonight when we had Linda Moulton Howe and the other gal from England, and we were talking about what crop circles are, and they said they think that the thinking of what crop circles are has evolved to some degree. That no, no longer, I think Linda said, do we think it's little green men necessarily-that it is-it represents some sort of consciousness, perhaps from the planet, perhaps some just sort of disincarnate intelligence of some kind. Why would such an intelligence be sending us faces?
 
 [02:36:37] Caller 13 (Tiffany):  
-To probably warn us that you know that they're actually here, but you-we don't know much about them. But they're just giving us clues, maybe. You know, I-I talked to this one.
+To probably warn us that you know that they're actually here, but you-we don't know much about them. But they're just giving us clues, maybe. You know, I talked to this one.
 
 [02:36:51] Art Bell:  
 So you really saw the face. It. Yeah. No mistaking it, right? It's a face.

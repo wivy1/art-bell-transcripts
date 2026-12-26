@@ -317,7 +317,7 @@ Well, the tragedy is that it's already occurring. There are many many tribes on 
 No, I'm sure it's true. What is the blue kachina?
 
 [00:33:10] Robert Morning Sky:  
-Well, the the Blue Star Kachina is one of the most fascinating of all the kachinas in the Hopi way of life. A kachina has three forms. It is the spirit of the things that are around us. It is the spirit of the wind, the trees, the plants, the animals. The kachina is also the dancer, a human being who dances, personifies, dresses, and becomes the spirit. And then you have the third variation, which is the actual carving, a carving that represents in three-dimensional form the figure. The Blue Star Kachina is perhaps one of the most mysterious. It there is not a great deal of information on the Blue Star Kachina. Its name is Nangasahu. It's sometimes called the Chasing Star or the Meteor Kachina. But one of the most dramatic aspects of the carving of the figure is that it has a four-pointed black star on its face. The rest of the face is blue. There is a long trailing headdress of feathers that go, pardon me, that go down its back and trail down onto the floor. It is said that this represents the long tail of the meteor of the Blue Star.
+Well, the Blue Star Kachina is one of the most fascinating of all the kachinas in the Hopi way of life. A kachina has three forms. It is the spirit of the things that are around us. It is the spirit of the wind, the trees, the plants, the animals. The kachina is also the dancer, a human being who dances, personifies, dresses, and becomes the spirit. And then you have the third variation, which is the actual carving, a carving that represents in three-dimensional form the figure. The Blue Star Kachina is perhaps one of the most mysterious. It there is not a great deal of information on the Blue Star Kachina. Its name is Nangasahu. It's sometimes called the Chasing Star or the Meteor Kachina. But one of the most dramatic aspects of the carving of the figure is that it has a four-pointed black star on its face. The rest of the face is blue. There is a long trailing headdress of feathers that go, pardon me, that go down its back and trail down onto the floor. It is said that this represents the long tail of the meteor of the Blue Star.
 
 [00:34:26] Art Bell:  
 A couple of amateur astronomers, one named Hale and one named Bopp, and one, as a matter of fact, from Arizona, have discovered this thing out beyond the orbit of Jupiter called now Hale-Bopp. It's coming this way. Will miss Earth, they say, by one to one point five AU or astronomical units. Is it possible? Everybody wants to know, Mr. Morning Star, whether that might be blue Kachina.
@@ -455,7 +455,7 @@ Yes, sir.
 All right. Just before I pick up the first line, I've got a fax here from somebody who simply asks: One of the most important elements of your work, Mr. Sky's work, Morning Sky, is your translation or translations of Orion and Sirius words. Please ask him about these words, the ones covered in your papers.
 
 [00:55:02] Robert Morning Sky:  
-Are we talking about the decipherment of the the Santilli tape?
+Are we talking about the decipherment of the Santilli tape?
 
 [00:55:07] Art Bell:  
 I believe so. Yes.

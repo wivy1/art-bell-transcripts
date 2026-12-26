@@ -1332,7 +1332,7 @@ Oh yeah, the worst way to accomplish anything is to let the federal government d
 Did you during your career, and I haven't even realized how you got started, Jack? Did you? I just saw the HBO movie on Walter Winchell. You know, people people have accused you of dirt dishing all your life, and I was wondering if your career at any point ran parallel with, or did you know Walter at all?
 
 [01:56:18] Jack Anderson:  
-Yeah, I, I knew Walter. What happened is that he and Drew worked together quite often, and that put me when I worked for Drew Pearson.
+Yeah, I knew Walter. What happened is that he and Drew worked together quite often, and that put me when I worked for Drew Pearson.
 
 [01:56:29] Art Bell:  
 Right.

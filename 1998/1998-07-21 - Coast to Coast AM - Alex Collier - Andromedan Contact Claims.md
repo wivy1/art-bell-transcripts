@@ -595,7 +595,7 @@ Well, certainly the North Pole would be primarily affected. All northern latitud
 Yes, it is.
 
 [00:49:18] Art Bell:  
-And they're going to end that. I mean, I just-it's-it's so stupid. How could they possibly do this unilaterally? This is the kind of thing that the UN ought to be doing. We ought to take them to the damn World Court and sue them. I-I don't know what to do about this, but it's stupid.
+And they're going to end that. I mean, I just-it's-it's so stupid. How could they possibly do this unilaterally? This is the kind of thing that the UN ought to be doing. We ought to take them to the damn World Court and sue them. I don't know what to do about this, but it's stupid.
 
 [00:49:35] Alex Collier:  
 Yeah, well, the U.N. the you know that's a political issue, and the U.N. World Court is not something that's going to ever benefit us.

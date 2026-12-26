@@ -1506,7 +1506,7 @@ There was probably a chasm underground that, when that rumbling was going on, th
 But but the thing about Yellowstone is you've got written down here that it would be the perhaps biggest volcanic eruption the Earth has seen in 50 million years. Now that 50 million years that seems like a really big explosion.
 
 [01:45:50] James McCanney:  
-That yeah that is a big explosion. So around the surrounding states, the answer to your question is it would it would cover it would blow material into that 50 state or that probably 10 state region completely surrounding the the Yellowstone Caldera.
+That yeah that is a big explosion. So around the surrounding states, the answer to your question is it would it would cover it would blow material into that 50 state or that probably 10 state region completely surrounding the Yellowstone Caldera.
 
 [01:46:08] Art Bell:  
 And how severe would the consequences of that be for those states?

@@ -887,7 +887,7 @@ Well, Zecharia's been on the show oh a number of times, and I know his story rea
 Yeah, William Bramley came up with the same idea in The Gods of Eden, where he hypothesized that we were being bred as slaves. It doesn't mean slaves to dig gold, but that was part of the hypothesis.
 
 [01:56:42] Art Bell:  
-There is something special about gold, John. I-I don't know what, but maybe as a gold miner, you can comment on that. Do you feel it when you hold gold? Is there something abnormally special about it?
+There is something special about gold, John. I don't know what, but maybe as a gold miner, you can comment on that. Do you feel it when you hold gold? Is there something abnormally special about it?
 
 [01:56:55] John Lear:  
 Well, of course, my gold is lode, and you know it passes. All we're doing is passing across the table once, and we get a concentrate, and we take that somewhere else to get them doing refining. So actually, I don't get to feel gold.

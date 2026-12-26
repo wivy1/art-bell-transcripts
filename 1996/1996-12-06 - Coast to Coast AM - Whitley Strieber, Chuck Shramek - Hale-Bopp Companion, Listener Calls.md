@@ -766,7 +766,7 @@ Yeah,
 And it's going to be very frustrating. So here we are, stuck with all this. Caller, I appreciate that. I do agree with the premise that we don't necessarily need these people that don't want to have anything to do with speaking out publicly. It can be done elsewise, and I think you've commented on that as well, Whitley.
 
 [00:49:49] Whitley Strieber:  
-But but what we mustn't let the scientific community do is hide its head in the sand and abandon this. They would like to just pretend it isn't there, and that's what they do a lot.
+But what we mustn't let the scientific community do is hide its head in the sand and abandon this. They would like to just pretend it isn't there, and that's what they do a lot.
 
 [00:49:58] Art Bell:  
 That's exactly what they're doing right now.

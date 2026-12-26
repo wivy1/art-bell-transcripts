@@ -1473,7 +1473,7 @@ Yep, that's what I think too.
 They just do not catch fire and fall out of the sky.
 
 [03:04:38] Art Bell:  
-Well, this was not just catching fire. This was blowing up and falling out of the sky. And that they-they, I-I don't think they do that at all. I-I can't think of any case now. I'm not an expert in the area, but I can't recall any case of a seven forty-seven short of explosive devices blowing up and falling out of the sky. It just doesn't happen.
+Well, this was not just catching fire. This was blowing up and falling out of the sky. And that they-they, I-I don't think they do that at all. I can't think of any case now. I'm not an expert in the area, but I can't recall any case of a seven forty-seven short of explosive devices blowing up and falling out of the sky. It just doesn't happen.
 
 [03:05:04] Caller 17:  
 No, most of the accidents that involve seven forty-sevens have always been human error. And as far as engines go, they're just basically a strapped-on separate entity of the airplane. If something happened to that, they just shut it off, fill it up with foam, and that would be it.

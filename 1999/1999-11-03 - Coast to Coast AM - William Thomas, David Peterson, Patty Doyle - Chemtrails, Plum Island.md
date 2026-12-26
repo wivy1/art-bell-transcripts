@@ -374,7 +374,7 @@ Well, that's a loaded question.
 Yeah, it sure is.
 
 [00:42:26] David Peterson:  
-Yeah, I mean, my intention here in Aspen, since we're getting sprayed so heavily, has always been to raise the awareness, and I believe I've been successful in that. The press has been very friendly to me, covering Will's visit here with some follow-up articles, and in fact, they're going to be doing an an article coming up in the next week or so about this letter. People are using the word chemtrail and spray day in their language, which tells me a critical mass has been reached.
+Yeah, I mean, my intention here in Aspen, since we're getting sprayed so heavily, has always been to raise the awareness, and I believe I've been successful in that. The press has been very friendly to me, covering Will's visit here with some follow-up articles, and in fact, they're going to be doing an article coming up in the next week or so about this letter. People are using the word chemtrail and spray day in their language, which tells me a critical mass has been reached.
 
 [00:43:00] Art Bell:  
 I guess so. Now your communication with this pilot has now ceased.

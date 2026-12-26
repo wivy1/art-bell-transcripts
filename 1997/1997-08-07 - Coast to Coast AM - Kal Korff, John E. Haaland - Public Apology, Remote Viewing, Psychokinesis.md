@@ -1772,7 +1772,7 @@ I thought so too.
 It is a good one. You know, it's interesting because the there's a whole host of phenomena that are like that, you know, and most of them are. We are not a large enough point source to make impacts on things.
 
 [02:29:50] Art Bell:  
-Or, or let us take the formation of a thundercloud. I've had a lot of very undesirable experience recently with formations of thunderclouds, and you watch them build in the morning. I wonder if a person might not try and actually affect the formation, or the intensifying, or the lessening of a thundercloud. You know, they start as little little clouds, and they build, and they build, and they build, and they build for various reasons, and I wonder if one might concentrate on that and either lessen its intensity or increase its intensity. Now I know we're getting way out on a limb here, but it's really all the same thing. Isn't it?
+Or let us take the formation of a thundercloud. I've had a lot of very undesirable experience recently with formations of thunderclouds, and you watch them build in the morning. I wonder if a person might not try and actually affect the formation, or the intensifying, or the lessening of a thundercloud. You know, they start as little little clouds, and they build, and they build, and they build, and they build for various reasons, and I wonder if one might concentrate on that and either lessen its intensity or increase its intensity. Now I know we're getting way out on a limb here, but it's really all the same thing. Isn't it?
 
 [02:30:35] John E. Haaland:  
 It is. You know, those are just a good friend of mine, Charlie Tart, used to talk about these phenomena. There's what's called microphenomena and macrophenomena.

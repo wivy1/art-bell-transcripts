@@ -341,7 +341,7 @@ Huh?
 Think bigger, though. I don't know whether you're an aficionado of John Huston or John Ford films with John Wayne, but back during World War II and during the Korean War and even up through the Vietnam War, film companies, major studios would go to the Defense Department, would go to the government, and basically get millions, if not tens of millions of dollars of stuff contributed for free.
 
 [00:23:36] Art Bell:  
-Big time. Vietnam. Remember the the final Wayne picture.
+Big time. Vietnam. Remember the final Wayne picture.
 
 [00:23:40] Richard C. Hoagland:  
 Yep. The Green Beret picture.

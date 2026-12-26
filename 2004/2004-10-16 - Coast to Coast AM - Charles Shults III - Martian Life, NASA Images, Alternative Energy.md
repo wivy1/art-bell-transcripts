@@ -520,7 +520,7 @@ All right, I'm looking now at your website. Let's stick with the sea urchin for 
 Yes, it's a little magnified, and I believe it became somewhat blurry in the magnification. There's a much better image of it just below, and on a page showing a whole gallery of urchins in comparison to terrestrial urchins.
 
 [01:09:20] Art Bell:  
-Okay. On the other hand, the sand dollars, boy, these are sand dollars. I-I don't know what else they could be. And-and that's what convinced me when we did the last program, and I looked at the sand dollars. Yes, they really do look just about irrefutable to me.
+Okay. On the other hand, the sand dollars, boy, these are sand dollars. I don't know what else they could be. And-and that's what convinced me when we did the last program, and I looked at the sand dollars. Yes, they really do look just about irrefutable to me.
 
 [01:09:43] Charles Shults III:  
 Right.

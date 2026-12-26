@@ -3236,7 +3236,7 @@ Will there be danger when the chamber of the Sphinx is opened? Will there be dan
 Yes, there there is danger.
 
 [02:50:38] Art Bell:  
-Will they turn into dust and drop to the the Egyptian floor?
+Will they turn into dust and drop to the Egyptian floor?
 
 [02:50:44] Caller 38:  
 It will be beams. That will be. They will not drop to dust. It will be what in the traditions of your ancient of looking back and turning into salt.

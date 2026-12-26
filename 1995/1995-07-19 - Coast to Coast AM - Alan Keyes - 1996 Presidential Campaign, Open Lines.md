@@ -47,7 +47,7 @@ Well, more than a little shaky, I think. But, but at the moment, entirely unclea
 All right. Well, you're cutting up the pro-life pie right now with Pat Buchanan. How would you define a difference between your position and his on pro-life?
 
 [00:04:55] Alan Keyes:  
-I don't know that there is one. I think we're both strongly committed to keeping the pro-life plank in the Republican platform. And I think that that's been important to me. I do think that Pat may have gotten a little shy at first about this issue because in the first stages of the campaign he wasn't articulating it. When I stood up, for instance, in Louisiana, I was the only candidate who was putting this forward at the time, and, and in, I think, Arizona after that it was still the case. But gradually, I think others came to realize, one, that this issue itself, pro-life, is very important, and I'm glad to see that Pat has put it back, I guess, in a position of prominence.
+I don't know that there is one. I think we're both strongly committed to keeping the pro-life plank in the Republican platform. And I think that that's been important to me. I do think that Pat may have gotten a little shy at first about this issue because in the first stages of the campaign he wasn't articulating it. When I stood up, for instance, in Louisiana, I was the only candidate who was putting this forward at the time, and in, I think, Arizona after that it was still the case. But gradually, I think others came to realize, one, that this issue itself, pro-life, is very important, and I'm glad to see that Pat has put it back, I guess, in a position of prominence.
 
 And others like Phil Gramm and others are now beginning to recognize that the grassroots people of the Republican Party are insisting that the real moral crisis of this country be put front and center, and that we have to address it, or we're not going to be able to deal with most of the other problems that we're facing.
 
@@ -1037,7 +1037,7 @@ Means don't understand that concept. I know that's over your head. I know that y
 Really?
 
 [01:39:09] Caller 8 (Charles):  
-But the the bottom line is this: if there is racism out there, then then certainly people who are applying for jobs, we certainly should be able to open some doors so those people can get through. And it's how do we do that?
+But the bottom line is this: if there is racism out there, then then certainly people who are applying for jobs, we certainly should be able to open some doors so those people can get through. And it's how do we do that?
 
 [01:39:22] Art Bell:  
 Hello, how do we do that?

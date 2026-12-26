@@ -447,7 +447,7 @@ But if they could create a clone that essentially didn't have a brain, or had su
 No, I would not.
 
 [00:35:13] Art Bell:  
-Okay, well, your position is clear, and I thank you very much for the call. I think there are going to be many, many, many people like that lady, and I-I mean no disrespect at all, but I wonder how many of these people, if actually faced with death and the option of continuing to live with a apart from a clone, would then really refuse? It's really hard to know until you really got a person in that position. It's very easy to sit back on the moral high ground when you're not ill, not fatally ill, but would you maintain that moral high ground if you were really pressed? I don't know. We're going to answer a lot of very interesting questions about ourselves as this continues. Don't you think? West of the Rockies, you're on the air. Hello.
+Okay, well, your position is clear, and I thank you very much for the call. I think there are going to be many, many, many people like that lady, and I mean no disrespect at all, but I wonder how many of these people, if actually faced with death and the option of continuing to live with a apart from a clone, would then really refuse? It's really hard to know until you really got a person in that position. It's very easy to sit back on the moral high ground when you're not ill, not fatally ill, but would you maintain that moral high ground if you were really pressed? I don't know. We're going to answer a lot of very interesting questions about ourselves as this continues. Don't you think? West of the Rockies, you're on the air. Hello.
 
 [00:36:01] Caller 7:  
 Good evening, Mister Bell.

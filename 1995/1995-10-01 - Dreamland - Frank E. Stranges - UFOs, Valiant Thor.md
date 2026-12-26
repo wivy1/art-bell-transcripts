@@ -680,7 +680,7 @@ Alright. This should be very interesting. Dr., are you there?
 I'm here.
 
 [00:55:23] Art Bell:  
-Alright. good. Let's rock 'n roll. Let us begin here. East of the Rockies, you're on the air with Dr. Stranges. Hi.
+Alright. Good. Let's rock 'n roll. Let us begin here. East of the Rockies, you're on the air with Dr. Stranges. Hi.
 
 [00:55:39] Caller 1:  
 Good evening, Art and good evening Dr. Stranges.

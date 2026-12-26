@@ -342,7 +342,7 @@ Yes.
 He is trying to let people know that they're not trying to strip Pluto. They're trying to peg it with a number out there in those transneptunian belt objects that are icy. They know that they can never take away its status as the ninth planet. That's it. They know that that's firm. But they also are frustrated by the fact that Pluto is not like any of the other planets in the system. It is has a very loopy orbit. Appears to be more of an icy object, and so they're trying to come up with a number that will place it in the sequence of those Neptunian objects out there, as well as forever being the ninth planet. While it may very well still be a comet.
 
 [00:38:26] Art Bell:  
-Well, the way CNN is reporting it is that they're considering stripping it of its planetary status, and I-I thought that was a little outrageous.
+Well, the way CNN is reporting it is that they're considering stripping it of its planetary status, and I thought that was a little outrageous.
 
 [00:38:34] Linda Moulton Howe:  
 Well, I think that Brian Marsden and other astronomers that they got tired of all the flap over it, and so you will hear Monday night on Coast that he is saying, "No, we are really just trying to give it a social security number out there, and getting across the idea that it really is quite different."

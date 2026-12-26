@@ -1163,7 +1163,7 @@ I think for me, it's probably when I was about five years old. It's about early 
 Yes.
 
 [00:58:45] Caller 14 (Matt):  
-And you'll-you'll never guess what happened today. It's been on the news over here already, but I don't know if it already made the national news. But one of the Japanese aircraft had an accident today, and it was right, right in front of the control tower here at the naval air station. But the oddity of oddities is the squadron that lost the aircraft to the Japanese-their airplanes were parked right in front of where the aircraft hit the ground. so that was really a strange thing. It was almost like a sacrifice, saying, "Okay, here you can have this." You know, sorry about that. You can have this.
+And you'll-you'll never guess what happened today. It's been on the news over here already, but I don't know if it already made the national news. But one of the Japanese aircraft had an accident today, and it was right, right in front of the control tower here at the naval air station. But the oddity of oddities is the squadron that lost the aircraft to the Japanese-their airplanes were parked right in front of where the aircraft hit the ground. So that was really a strange thing. It was almost like a sacrifice, saying, "Okay, here you can have this." You know, sorry about that. You can have this.
 
 [00:59:23] Art Bell:  
 One for one, huh?

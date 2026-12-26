@@ -1471,7 +1471,7 @@ Yeah, but but John, wouldn't you have felt poorly, literally busting your old bu
 No, because I wouldn't focus on busting my friends.
 
 [01:09:06] Art Bell:  
-You'd go after the the bad guys.
+You'd go after the bad guys.
 
 [01:09:08] John Draper:  
 I would agree to work for them under certain conditions, and the conditions are that maybe I fix their system or help them fix their system. I would go out and snitch on my fellow man. Of course not.

@@ -473,7 +473,7 @@ So you've talked to a lot of people about this.
 Yes, I have.
 
 [00:23:30] Art Bell:  
-Oh, what are the things? I mean, your mom, for goodness' sake. what specifically do you think scared her so much she finally left? I mean, why?
+Oh, what are the things? I mean, your mom, for goodness' sake. What specifically do you think scared her so much she finally left? I mean, why?
 
 [00:23:41] Lawrence Notts:  
 Well, I'd experienced it being them things that didn't like light because during a lightning storm, lightning flash, it'd let loose of ying under the bed and raise the bed up and down.

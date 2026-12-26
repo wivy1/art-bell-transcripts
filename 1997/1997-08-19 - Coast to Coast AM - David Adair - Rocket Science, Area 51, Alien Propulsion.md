@@ -1064,7 +1064,7 @@ Right. As far, whoever did that movie, they got somebody come out to talk becaus
 Yes.
 
 [01:29:53] David Adair:  
-And all the workshop bay doors were closed when I was going through there. So I-I really didn't see anything other than a couple interesting aircraft. I did see an SR-71 sitting there. The XB-70 was there. Do you remember that?
+And all the workshop bay doors were closed when I was going through there. So I really didn't see anything other than a couple interesting aircraft. I did see an SR-71 sitting there. The XB-70 was there. Do you remember that?
 
 [01:30:07] Art Bell:  
 Yes.
