@@ -1067,7 +1067,7 @@ Yeah, yes, it did. It gave us a night of hallucinations, actually, but the next 
 Sure.
 
 [01:49:53] Caller 5 (Joy):  
-And it-it cleared it out of our system really, really fast. But we were really sick.
+And it cleared it out of our system really, really fast. But we were really sick.
 
 [01:49:59] Art Bell:  
 Well, it bothers me that he would react just when you give him the symptoms and already know exactly what it was and know exactly what to prescribe. That's undoctor-like.

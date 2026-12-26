@@ -1066,7 +1066,7 @@ That's what Gordon suggests.
 That's what he suggests, and that
 
 [01:17:57] Dorian Weisel:  
-And that is what drives the plate. And he's right about that. That force is the core of why everything's moving around on the surface the way it does. So if it shifts slightly, it it will cause a rapid change in the direction of all the plates on the surface of the Earth, and the associated changes in the climate, changes in the weather, and we like I said, science. Go to school, become a geologist. They teach you that geologic changes come dramatically.
+And that is what drives the plate. And he's right about that. That force is the core of why everything's moving around on the surface the way it does. So if it shifts slightly, it will cause a rapid change in the direction of all the plates on the surface of the Earth, and the associated changes in the climate, changes in the weather, and we like I said, science. Go to school, become a geologist. They teach you that geologic changes come dramatically.
 
 [01:18:30] Art Bell:  
 Now I would like I'm trying to this is a theater of the mind radio, and so here we've got this iron core, and if it shifts to one side, then it puts pressure on the magma universally or specifically.
@@ -1737,7 +1737,7 @@ Yeah, I know.
 That's the area you're talking about, there, right?
 
 [02:10:12] Dorian Weisel:  
-Well, you have to understand you you live in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what drives that?
+Well, you have to understand you live in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what drives that?
 
 [02:10:24] Art Bell:  
 All right, look, we're at the top of the hour. I think I get the picture. So today we'll be back with Dorian next hour. Stay right where you are.

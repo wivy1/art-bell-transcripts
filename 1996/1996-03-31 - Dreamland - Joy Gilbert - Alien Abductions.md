@@ -1486,7 +1486,7 @@ And the best way I can describe this, Joy, I'm a little nervous. Excuse me.
 Oh, very fine.
 
 [01:27:03] Caller 10 (David):  
-It was a man, probably about five four, very stocky, very muscular. And later on in life, after seeing the statue of the thinking man, it it just struck me as the same thing. And my question to you would be, what, will it ever be my time to remember?
+It was a man, probably about five four, very stocky, very muscular. And later on in life, after seeing the statue of the thinking man, it just struck me as the same thing. And my question to you would be, what, will it ever be my time to remember?
 
 [01:27:24] Joy Gilbert:  
 Yes, absolutely.

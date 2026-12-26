@@ -1234,7 +1234,7 @@ Well, if they could even make them, maybe the U.S. Mint can make them.
 You know, nobody. Yeah, that's right. Nobody has yet made this that we know of, so it's a good point. But what do you think? I mean, wouldn't what a flying saucer? Wouldn't that be good?
 
 [01:17:22] Caller 17:  
-I think it would be great. Now, I don't know what you put on the other side. I think you you mentioned it earlier, but well, we'll have to come up with something good there.
+I think it would be great. Now, I don't know what you put on the other side. I think you mentioned it earlier, but well, we'll have to come up with something good there.
 
 [01:17:29] Art Bell:  
 Well, I suppose it would be too. The only

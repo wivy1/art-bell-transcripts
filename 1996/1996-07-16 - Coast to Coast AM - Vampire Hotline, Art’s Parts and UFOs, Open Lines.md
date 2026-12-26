@@ -1042,7 +1042,7 @@ Oh, oh my goodness! I hadn't thought of that aspect. But in other words,
 Oh yes, there's many ways when you get desperate.
 
 [01:22:51] Art Bell:  
-In other words, if you're really in need, you you just order up a pint of whole, type O, whatever.
+In other words, if you're really in need, you just order up a pint of whole, type O, whatever.
 
 [01:22:58] Caller 15:  
 I wouldn't order it up. I would get it.

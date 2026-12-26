@@ -1194,7 +1194,7 @@ Right souls grow from group oversoul so what what happens is now remember I said
 Yes
 
 [01:08:12] Fred Bell:  
-It's a higher intensity so it's more energy more souls more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it it diagrams a a path of actual fourth dimensional consciousness or time travel.
+It's a higher intensity so it's more energy more souls more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it diagrams a a path of actual fourth dimensional consciousness or time travel.
 
 [01:08:31] Art Bell:  
 Did you know Dr. Timothy Leary?

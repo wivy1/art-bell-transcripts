@@ -377,7 +377,7 @@ Yes.
 And you have to be careful because everyone has their own ideas, and I have to. People send these scripts all the time and ideas. I have, you know, it's as I said, it's sort of a Gordian knot. You know, you're, you know, you, it's half of half of this and half of the other. But you want to talk to everybody and you want to be open, but then you have to be very careful because you get a lot of material that's similar from a lot of different people. And what do you do?
 
 [00:32:03] Art Bell:  
-So here's another thing I want to ask about. I heard that involved was H.G. Wells’ progeny. I mean, a connection, a family connection, the current Wells descendant. Now, they they suggested this occurred very early in the process that it was not a cooked up deal. It just happened, and some one day somebody realized, oh look who we've got! Did it really happen that way?
+So here's another thing I want to ask about. I heard that involved was H.G. Wells’ progeny. I mean, a connection, a family connection, the current Wells descendant. Now, they suggested this occurred very early in the process that it was not a cooked up deal. It just happened, and some one day somebody realized, oh look who we've got! Did it really happen that way?
 
 [00:32:31] Arnold Leibovit:  
 It's true.

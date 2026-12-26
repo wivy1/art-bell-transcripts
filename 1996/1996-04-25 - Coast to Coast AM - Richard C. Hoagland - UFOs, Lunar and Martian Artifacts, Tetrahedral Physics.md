@@ -1731,7 +1731,7 @@ If you go back and look at the UN tape, where I show the De Palma experiment bet
 Right.
 
 [01:51:25] Richard C. Hoagland:  
-Apollo thirteen was a projectile flying back to Earth without anything spinning in it, and it it acted as if the equations for gravity were different than for any other spacecraft, which had active spinning inertial platforms, gyroscopes in them. That's the solution to the mystery of Apollo 13, and that's by the way how I know Apollo 13 had a problem, because nobody in the right mind could create such an elegant hoax or fake with such a subtle detail that can only be explained now by application of this physics.
+Apollo thirteen was a projectile flying back to Earth without anything spinning in it, and it acted as if the equations for gravity were different than for any other spacecraft, which had active spinning inertial platforms, gyroscopes in them. That's the solution to the mystery of Apollo 13, and that's by the way how I know Apollo 13 had a problem, because nobody in the right mind could create such an elegant hoax or fake with such a subtle detail that can only be explained now by application of this physics.
 
 [01:52:05] Art Bell:  
 Fascinating.

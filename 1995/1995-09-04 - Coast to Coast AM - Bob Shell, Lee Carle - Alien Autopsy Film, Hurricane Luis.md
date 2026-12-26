@@ -1206,7 +1206,7 @@ No, he's dead, but he did exist.
 He did exist. We have confirmed that.
 
 [01:12:11] Bob Shell:  
-Yeah, and he, he was a military pathologist who would have been at a high enough level of security clearance to be involved in something like this.
+Yeah, and he was a military pathologist who would have been at a high enough level of security clearance to be involved in something like this.
 
 [01:12:23] Art Bell:  
 My God, Bob, you've got so many details that Fox has not aired. So many corroborating, important pieces of evidence that Fox has not aired. Why aren't they doing this?

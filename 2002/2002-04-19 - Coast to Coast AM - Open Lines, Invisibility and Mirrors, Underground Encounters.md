@@ -877,7 +877,7 @@ Yeah, yeah. Now that is
 Totally awesome.
 
 [01:09:11] Caller 9 (Mike):  
-Oh, it is! It's a great effect, and not only in infinity. If you take-if you roll tape while you're doing this, play it back and capture still frames, you-you will see some of the most incredible imagery. And I'm not just talking, you know, a cool-looking graphic, but I'm talking faces, entities, and anyone with a camera and a monitor can try this.
+Oh, it is! It's a great effect, and not only in infinity. If you take-if you roll tape while you're doing this, play it back and capture still frames, you will see some of the most incredible imagery. And I'm not just talking, you know, a cool-looking graphic, but I'm talking faces, entities, and anyone with a camera and a monitor can try this.
 
 [01:09:35] Art Bell:  
 Ho ho ho ho ho! My friend, hold on. Have you captured any of these still images and kept them?
@@ -2686,7 +2686,7 @@ But you know, and
 We are infinite.
 
 [02:43:15] Art Bell:  
-But you know, the man is right. When you take a camera and you get close to a monitor, especially a high definition monitor, I've done it, and you you get close enough, you zoom all the way in. Then you're looking down this long, incredible tunnel. Now, obviously, with today's technology, we can't get to infinity. In other words, we get down to the smallest pixels, and then to our eyes, it disappears. But in fact, it keeps going. It really is infinite. So, the higher resolution we get, the further down the road of infinity we can go.
+But you know, the man is right. When you take a camera and you get close to a monitor, especially a high definition monitor, I've done it, and you get close enough, you zoom all the way in. Then you're looking down this long, incredible tunnel. Now, obviously, with today's technology, we can't get to infinity. In other words, we get down to the smallest pixels, and then to our eyes, it disappears. But in fact, it keeps going. It really is infinite. So, the higher resolution we get, the further down the road of infinity we can go.
 
 [02:43:56] Caller 30:  
 Well, I've been leaving my body and traveling, and these voices inside the people have been talking about. This has been like the time I've been a child. It's been a very familiar thing, and I've learned over time that it can be a protective mechanism. It's some, it's something that I controls me rather than me controlling it, but

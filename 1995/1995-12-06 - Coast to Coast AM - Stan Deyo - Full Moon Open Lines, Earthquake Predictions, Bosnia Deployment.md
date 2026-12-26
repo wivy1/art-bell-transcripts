@@ -1967,7 +1967,7 @@ Well, on my web page is a good place place to start. I have the addresses on the
 Okay, there's now a link between my web page, I understand, and yours. Correct.
 
 [02:16:24] Stan Deyo:  
-That's correct. They can go to your web page for people that have appeared on your show who have web pages. Click my name. That takes in my web page, and on my front page, there is a thing that says, well, down about three quarters of the way down, it says "Current Quakes," "Thermal Changes," and "Wave Height Changes." U.S. Naval Center, and you just click on those, and it takes you straight in, and then you have to pull those images down. And if you don't know how to kind of process them, you can write to me on email because my address is on the page, and I'll tell you how you you do it.
+That's correct. They can go to your web page for people that have appeared on your show who have web pages. Click my name. That takes in my web page, and on my front page, there is a thing that says, well, down about three quarters of the way down, it says "Current Quakes," "Thermal Changes," and "Wave Height Changes." U.S. Naval Center, and you just click on those, and it takes you straight in, and then you have to pull those images down. And if you don't know how to kind of process them, you can write to me on email because my address is on the page, and I'll tell you how you do it.
 
 [02:16:58] Art Bell:  
 All right, Stan, I gave everybody my web page address. I'll do it again. All

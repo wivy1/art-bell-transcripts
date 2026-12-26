@@ -1238,7 +1238,7 @@ So you think you might have been in the future then?
 Oh yes, definitely.
 
 [01:34:39] Lori Toye:  
-If you were in the future, well, you know, you-you could be perhaps in one of the Golden City vortex areas because, as I understand it, according to the prophecies, they will be quite beautiful after the times of changes that they will be rebuilt with sort of a temple-like feeling to them.
+If you were in the future, well, you know, you could be perhaps in one of the Golden City vortex areas because, as I understand it, according to the prophecies, they will be quite beautiful after the times of changes that they will be rebuilt with sort of a temple-like feeling to them.
 
 [01:34:59] Caller 4:  
 Well, I saw

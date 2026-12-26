@@ -480,7 +480,7 @@ That was the night I got the picture of the entity behind me.
 So.
 
 [00:33:59] Dave Oester:  
-Yeah, I walked up those same stairs with the EMF meter, found absolutely nothing. It's kind of like they, they can come and go as they want, and I think the only time we, we can find them is when they want us to be found.
+Yeah, I walked up those same stairs with the EMF meter, found absolutely nothing. It's kind of like they can come and go as they want, and I think the only time we, we can find them is when they want us to be found.
 
 [00:34:12] Art Bell:  
 When they want to be found. When they want to be found. Do you think they, they enjoy people like Dave and Sharon and ah some ghost investigators? Let's have some fun here.

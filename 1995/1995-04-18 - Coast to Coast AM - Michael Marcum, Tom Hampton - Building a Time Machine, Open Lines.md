@@ -196,7 +196,7 @@ Well, it was like a little bit touch- it was, like, kind of touchy because it's 
 Right.
 
 [00:09:15] Michael Marcum:  
-And where the spark starts, if they're too close together, the spark will stick. But if they're too far apart, it, it won't arc at all. So it's, it's like, I was like, it was, like, real touchy. If I move it a fraction of a millimeter, the thing stuck. And if I move it too far apart, it didn't do anything. So what I did was set out to do is, like, use a laser, like use the heat from a laser to, to-
+And where the spark starts, if they're too close together, the spark will stick. But if they're too far apart, it won't arc at all. So it's, it's like, I was like, it was, like, real touchy. If I move it a fraction of a millimeter, the thing stuck. And if I move it too far apart, it didn't do anything. So what I did was set out to do is, like, use a laser, like use the heat from a laser to, to-
 
 [00:09:38] Art Bell:  
 Get it started.

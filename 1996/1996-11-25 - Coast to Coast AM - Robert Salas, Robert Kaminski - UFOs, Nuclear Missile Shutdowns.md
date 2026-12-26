@@ -356,7 +356,7 @@ Well, well, we didn't really panic. We went ahead and followed our procedures, w
 Wait a minute. This was at another launch site?
 
 [00:19:30] Robert Salas:  
-Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
+Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our missiles shut down, we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
 
 The Echo Flight crew called, and or we called them. I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the loss of 10 missiles at Echo Flight.
 

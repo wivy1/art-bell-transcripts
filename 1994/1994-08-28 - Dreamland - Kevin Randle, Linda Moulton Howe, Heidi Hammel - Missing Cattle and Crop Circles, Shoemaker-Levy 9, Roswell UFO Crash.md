@@ -298,7 +298,7 @@ That's right.
 [00:24:58] Kevin Randle:  
 Or are they telling us what they actually observed, and how can we corroborate this? And what, what it turns out is, we kept a lot of the information to ourselves before the publication of the book for that very reason.
 
-One of the first-hand witnesses we identified was Steve MacKenzie in the book, because he asked us not to use his real name because he valued his privacy. But, but he, he led us down a number of roads that we had not gone before.
+One of the first-hand witnesses we identified was Steve MacKenzie in the book, because he asked us not to use his real name because he valued his privacy. But, but he led us down a number of roads that we had not gone before.
 
 The, the crash site being- the impact site being much closer to Roswell, not the debris field found by Mac Brazel, but the impact site. The shape of the craft, not being a classic flying saucer with a dome on it, but something more heel-shaped. The number of bodies, what they looked like. He told us all this stuff, and it varied from the conventional wisdom. And we thought, well, this is wonderful. This is what we want. But, but is this guy feeding us a line?
 

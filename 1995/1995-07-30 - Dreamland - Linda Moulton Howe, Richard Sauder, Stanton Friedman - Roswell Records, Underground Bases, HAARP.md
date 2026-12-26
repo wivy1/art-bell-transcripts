@@ -522,7 +522,7 @@ A few years ago, back in the '70s, I read a book called The Hollow Earth. Yes. A
 All right, thank you.
 
 [00:58:37] Richard Sauder:  
-Yeah, sure. The hollow earth theory has been around for many years. It's had many different proponents and a number of different formulations. Essentially, it it holds that the earth is hollow, that there is an outer shell of maybe several hundred miles or maybe a couple thousand miles of thickness, and that inside there is another habitable realm, much as we know on the surface, which with some kind of internal sun. On the face of it, it seems like a nice bit of science fiction.
+Yeah, sure. The hollow earth theory has been around for many years. It's had many different proponents and a number of different formulations. Essentially, it holds that the earth is hollow, that there is an outer shell of maybe several hundred miles or maybe a couple thousand miles of thickness, and that inside there is another habitable realm, much as we know on the surface, which with some kind of internal sun. On the face of it, it seems like a nice bit of science fiction.
 
 I don't presume to know the truth of this matter, not having ever been inside the earth and not knowing anyone who has, nevertheless-
 
@@ -1089,7 +1089,7 @@ I get the- I get feeling that you're trying to tell us something that you can't 
 Well, this is true. There is one thing that the military does do. They plan ahead of time. In particular, they do plan in case of emergency and our basin unit happened to be stationed in the basin. We always went up over the mountain to our duty station, preassigned locations.
 
 [01:44:28] Art Bell:  
-All right. Well, I'm going to leave it right there before you say something you, you might regret, or I push you into it, Doctor Sauder. Interesting. A lot of- I've got a lot, whole stack of faxes here. People who have been in the military and are probably saying things they ought not be saying about underground bases. There really is a lot to this, isn't there?
+All right. Well, I'm going to leave it right there before you say something you might regret, or I push you into it, Doctor Sauder. Interesting. A lot of- I've got a lot, whole stack of faxes here. People who have been in the military and are probably saying things they ought not be saying about underground bases. There really is a lot to this, isn't there?
 
 [01:44:50] Richard Sauder:  
 There is, and even if you can't read all the faxes on the air, since I assume they sent them to you for my feedback, if you don't mind sending them along to me or copies of them to me, I would appreciate it. Sure, there are, there are many, many underground installations, some of them very sophisticated and deep, all over the country, and they have been very carefully constructed, very carefully maintained, and kept very secret for the most part.

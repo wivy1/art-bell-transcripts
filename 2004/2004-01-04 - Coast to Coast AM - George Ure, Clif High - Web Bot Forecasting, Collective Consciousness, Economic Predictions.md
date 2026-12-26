@@ -1931,7 +1931,7 @@ Sure, sure, absolutely, absolutely. But but on the longer timescale, one of the 
 It has.
 
 [02:00:54] George Ure:  
-I'm just just noticing, you know, you you had the thing from that gold group. We've had the price of gold trading just here in the time your show's been on. We're only a buck twenty away from four twenty gold.
+I'm just just noticing, you know, you had the thing from that gold group. We've had the price of gold trading just here in the time your show's been on. We're only a buck twenty away from four twenty gold.
 
 [02:01:09] Art Bell:  
 Wow.

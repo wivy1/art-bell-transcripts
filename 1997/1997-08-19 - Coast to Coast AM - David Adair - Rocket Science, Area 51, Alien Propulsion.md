@@ -1046,7 +1046,7 @@ Right. It went down, and I was looking at the worm screws. They're huge. They mu
 Wow.
 
 [01:28:17] David Adair:  
-And so we get down, and boy, the floor flushes out. Which and there's this hangar bay down there. It is so huge. It's like a rainbow roof design. But the walls kind of-they don't really curve. They-they taper at a like an oblique angle, and all the labs and the shops and workbays are built into the to the mountain underneath. So the center bays are open and they're not obstructed by anything. It's huge.
+And so we get down, and boy, the floor flushes out. Which and there's this hangar bay down there. It is so huge. It's like a rainbow roof design. But the walls kind of-they don't really curve. They taper at a like an oblique angle, and all the labs and the shops and workbays are built into the to the mountain underneath. So the center bays are open and they're not obstructed by anything. It's huge.
 
 [01:28:47] Art Bell:  
 Sounds just like ID4. Independence Day.

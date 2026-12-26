@@ -1282,7 +1282,7 @@ I know you are
 Working on now. I have some things to say about that if you're interested.
 
 [01:46:37] Art Bell:  
-I, oh, of course I am. But let me just finish my question, then then we'll launch into what. You know, the Ark of the Covenant, for example, we might imagine could perhaps affect the outcome of a Middle East war or something like that. If it should be found, it it would be a sort of a catalytic artifact. And if you found it, and if you knew it would have some gigantic catalytic catalytic effect, like the outcome of a war, what are the considerations that go into releasing that kind of information,
+I, oh, of course I am. But let me just finish my question, then then we'll launch into what. You know, the Ark of the Covenant, for example, we might imagine could perhaps affect the outcome of a Middle East war or something like that. If it should be found, it would be a sort of a catalytic artifact. And if you found it, and if you knew it would have some gigantic catalytic catalytic effect, like the outcome of a war, what are the considerations that go into releasing that kind of information,
 
 [01:47:17] Edward A. Dames:  
 Art. My experience, I can now say, my experience is that if if there would be a problem like that, if if the responsibility of if information about something like that were to catalyze a war, generally, from my experience, it would not be. We would not be able to effectively remote view to gain the information at all. We wouldn't be able to do it. And

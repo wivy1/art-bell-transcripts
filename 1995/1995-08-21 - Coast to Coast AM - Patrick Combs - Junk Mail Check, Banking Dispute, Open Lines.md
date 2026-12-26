@@ -834,7 +834,7 @@ Okay.
 And I want to tell Patrick that he should fight for this money till the end, because it sounds like he's got three different legal claims to it. You know, I'd have a lot more fun with 95,000 smacks than a lot of other people. You know, if he wants a good time, fight this thing, get a good lawyer, because you know. All
 
 [01:15:27] Art Bell:  
-Right, let's let's try this approach, Patrick. Suppose you did as he said, even because you're angry at the treatment they're giving you, and you you fought this right down to the bitter end, and you won. In other words, there it is, the final decision. The money actually is yours. Besides changing all of America's junk mail forevermore, would you at that point, when they said the money is yours, then would you give it back?
+Right, let's let's try this approach, Patrick. Suppose you did as he said, even because you're angry at the treatment they're giving you, and you fought this right down to the bitter end, and you won. In other words, there it is, the final decision. The money actually is yours. Besides changing all of America's junk mail forevermore, would you at that point, when they said the money is yours, then would you give it back?
 
 [01:15:54] Patrick Combs:  
 No, sir. At that point, I would give it all to charity.

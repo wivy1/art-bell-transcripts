@@ -308,7 +308,7 @@ Well, it is, and if you know follow what the Bible tells us, then that ought to 
 Well, we're moving that way, no doubt in my mind.
 
 [00:33:46] Art Bell:  
-Well, in fact, a rocket hitting Israel for the first time recently in a very long time-not necessarily the end of the world, thank you-but continuing to point at a very difficult part of the world. And certainly, it's true that while we have our eyes on our domestic problems, which, by the way, is kind of nice for a change, I'm glad to see the country focusing on itself for a change. You-you just never know what might kind of pop up elsewhere when you least expect it. First-time caller line, you're on the air. Hi,
+Well, in fact, a rocket hitting Israel for the first time recently in a very long time-not necessarily the end of the world, thank you-but continuing to point at a very difficult part of the world. And certainly, it's true that while we have our eyes on our domestic problems, which, by the way, is kind of nice for a change, I'm glad to see the country focusing on itself for a change. You just never know what might kind of pop up elsewhere when you least expect it. First-time caller line, you're on the air. Hi,
 
 [00:34:19] Caller 6:  
 Art.

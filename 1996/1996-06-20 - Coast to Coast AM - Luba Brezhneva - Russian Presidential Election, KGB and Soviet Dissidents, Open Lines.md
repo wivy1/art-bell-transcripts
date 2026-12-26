@@ -513,7 +513,7 @@ Yes, anti-American feelings are becoming, you know, more aggressive. And unfortu
 Well, maybe it's because they got everything too fast.
 
 [00:55:36] Luba Brezhneva:  
-Yes, more we cannot ignore the fact that it was American, particular that was urging Russia to adapt, for example, radical economic reforms too quickly, and the privatization, they and the denationalization carried out over the last three years have led to great deal of criminality, and you know, it it seems to me that Russia right now Russian people, most of Russian people, especially poor, average people-they don't trust America anymore.
+Yes, more we cannot ignore the fact that it was American, particular that was urging Russia to adapt, for example, radical economic reforms too quickly, and the privatization, they and the denationalization carried out over the last three years have led to great deal of criminality, and you know, it seems to me that Russia right now Russian people, most of Russian people, especially poor, average people-they don't trust America anymore.
 
 [00:56:18] Art Bell:  
 No, are they? You know, I'm going, as you know, to Moscow. What advice would you give me? Going to Moscow.
@@ -1740,7 +1740,7 @@ Art. Phil in Downey, California.
 Hi, Phil.
 
 [02:29:30] Caller 27 (Phil):  
-I was going to just preface my main point by just suggesting that maybe your company could provide you with a couple of bodyguards going over there. I mean, you know, you you must have made your company a couple of zillion dollars over the years. I think they could afford to give you a couple of bodyguards. Bodyguards. Bodyguards to you know to Moscow or to.
+I was going to just preface my main point by just suggesting that maybe your company could provide you with a couple of bodyguards going over there. I mean, you know, you must have made your company a couple of zillion dollars over the years. I think they could afford to give you a couple of bodyguards. Bodyguards. Bodyguards to you know to Moscow or to.
 
 [02:29:54] Art Bell:  
 Yeah, I don't want to walk around with bodyguards. I you know I could do that. I had them up at the book signing, and I don't generally like that. I'll try to be. I mean, in Moscow, I am nobody. They're not going to know who I am. I'm an American, and look, I'll just take my chances and I'll play it safe. So,

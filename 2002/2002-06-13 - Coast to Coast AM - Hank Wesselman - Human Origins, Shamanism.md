@@ -1930,7 +1930,7 @@ Well, you know, I thought of him
 Because he's probably with you.
 
 [02:05:06] Hank Wesselman:  
-Yeah, you know, it it has been proposed that this quantum hologram may tie the phenomenal universe of quantum, micro, macro, and cosmic-sized phenomena together, and that this hologram, this grid, may be the mechanism through which nature actually learns.
+Yeah, you know, it has been proposed that this quantum hologram may tie the phenomenal universe of quantum, micro, macro, and cosmic-sized phenomena together, and that this hologram, this grid, may be the mechanism through which nature actually learns.
 
 [02:05:24] Art Bell:  
 All right,

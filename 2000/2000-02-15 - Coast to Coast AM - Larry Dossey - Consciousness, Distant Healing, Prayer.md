@@ -2304,7 +2304,7 @@ And where's the young bucks that are out bringing home the bacon? You know, they
 That's right.
 
 [02:40:57] Caller 26:  
-You know, and and you you go on with this concept here, you know, how the guys who had a better concept about death weren't as depressed as much, so they were better providers and and and better breeders, you know.
+You know, and and you go on with this concept here, you know, how the guys who had a better concept about death weren't as depressed as much, so they were better providers and and and better breeders, you know.
 
 [02:41:12] Art Bell:  
 Listen, before we go any further down this trail, which we shouldn't anyway. The show is over. Tell everybody out there good night.

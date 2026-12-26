@@ -561,7 +561,7 @@ Oh yeah,
 I hadn't read any. That was just a guess. In the
 
 [00:34:22] Charles Watson:  
-No, they call it cascade theory, and it's kind of like a zipper happening. Is that the fault kind of zips? You know, it it kind of chugs and goes, and one quake kind of spurs on the next quake, that spurs on the next quake that that gets the big one going, and after a while, after it's all over and done with, you've got 300 miles of rupture.
+No, they call it cascade theory, and it's kind of like a zipper happening. Is that the fault kind of zips? You know, it kind of chugs and goes, and one quake kind of spurs on the next quake, that spurs on the next quake that that gets the big one going, and after a while, after it's all over and done with, you've got 300 miles of rupture.
 
 [00:34:44] Art Bell:  
 Yeah.
@@ -1573,7 +1573,7 @@ How do you know?
 Just a wild guess. You
 
 [01:31:55] Caller 14 (Bear Paw):  
-Know, I I was never feel disappointed in our local government. I mean, the guys that I thought, you know, were in touch with you-they they didn't do such a good job. But when those federal guys came and those National Guard, I mean, it was just unbelievable how friendly. I've never met friendlier people. I mean, you know, you you can't get into town to save your house. They're stopping you at the road and stuff. But
+Know, I I was never feel disappointed in our local government. I mean, the guys that I thought, you know, were in touch with you-they they didn't do such a good job. But when those federal guys came and those National Guard, I mean, it was just unbelievable how friendly. I've never met friendlier people. I mean, you know, you can't get into town to save your house. They're stopping you at the road and stuff. But
 
 [01:32:21] Art Bell:  
 That's to save your life.

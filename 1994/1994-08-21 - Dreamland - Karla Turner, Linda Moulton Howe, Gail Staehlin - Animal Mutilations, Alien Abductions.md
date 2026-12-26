@@ -596,7 +596,7 @@ All right. We use cows for food. While you don't rule that out with regard to ho
 [00:43:41] Karla Turner:  
 Well, they're doing a variety of things with us, and this is what makes it hard, Art. We know they're taking certain kinds of substances from us. They take sperm. They take ova. They may well be taking fetuses, if we can trust the perceptions of the people who've reported this. They take body fluids. They add body fluid, add fluids to our system. They take flesh samples, hair samples. They take energy.
 
-In fact, one of the more common things that I began to run into when I was making connections with many other cases of abduction reports was a phenomenon that some people call being vacuumed, where you are in a totally normal physical energy state, and then as if a switch were thrown, and a vacuum sucks all your energy out. You totally are without any energy. It's more than exhaustion. When it's happened to me, I couldn't even move my lips to talk, and it, it took a, you know, fifteen, twenty minutes of recovery time to regain energy. So they certainly are taking energy in some way.
+In fact, one of the more common things that I began to run into when I was making connections with many other cases of abduction reports was a phenomenon that some people call being vacuumed, where you are in a totally normal physical energy state, and then as if a switch were thrown, and a vacuum sucks all your energy out. You totally are without any energy. It's more than exhaustion. When it's happened to me, I couldn't even move my lips to talk, and it took a, you know, fifteen, twenty minutes of recovery time to regain energy. So they certainly are taking energy in some way.
 
 [00:44:42] Art Bell:  
 All right, I've talked to a lot of people who call up who think they have been abducted or tampered with in some way, and they have awakened in the middle of the night to a paralyzed state. Is that a common report?
@@ -654,10 +654,10 @@ The book I'm working on now, that should be available by December, concerns one 
 All right. And by the way, there are very few, by number, women who are UFO investigators or investigators in your field. Most of the people investigating in this field seem to be men. Have you noticed that?
 
 [00:49:11] Karla Turner:  
-Of course, yes. And it's not been easy to be one of the few women in this field. I'll have to say that. Although some people have made it, made very good efforts toward me, but still, I think not only do I have that strike perhaps against me considering the numbers of women who aren't in this field, but also I have a strike in some people's eyes against me because I have had personal experiences that that, in some people's thinking, is a contamination. That means I shouldn't research, and I guess I could see your point of view. But I think, on the other hand, it, it gives me additional advantage in research.
+Of course, yes. And it's not been easy to be one of the few women in this field. I'll have to say that. Although some people have made it, made very good efforts toward me, but still, I think not only do I have that strike perhaps against me considering the numbers of women who aren't in this field, but also I have a strike in some people's eyes against me because I have had personal experiences that that, in some people's thinking, is a contamination. That means I shouldn't research, and I guess I could see your point of view. But I think, on the other hand, it gives me additional advantage in research.
 
 [00:49:45] Art Bell:  
-Well, if you really have the experience, and I went 48 years of my life, Doctor Turner, without seeing a UFO, and then finally saw one almost a year ago, it, it compels you, and so I can easily understand why you would dive into this research. It's not easy. What have your colleagues said?
+Well, if you really have the experience, and I went 48 years of my life, Doctor Turner, without seeing a UFO, and then finally saw one almost a year ago, it compels you, and so I can easily understand why you would dive into this research. It's not easy. What have your colleagues said?
 
 [00:50:05] Karla Turner:  
 Academic colleagues?

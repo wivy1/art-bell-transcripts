@@ -1349,7 +1349,7 @@ Okay. Yeah. Didn't know that I'm borrowing this phone, but I wanted to say somet
 Yeah, they do. You know, because my neighbor had some guineas, and they were down here in my yard making all kinds of noise. And we turned on the camera; they shut up and walked away.
 
 [01:47:36] Caller 11:  
-Well, if I'm still on here, I'd like to say one more thing about it is, I've seen what people, you know, what they do when you tell them that you're documenting very specific information through audio recordings with animals, and they-they roll their eyes. And sometimes they can't hear it as well as me, but when they do hear it, that's when they really go away. That's all I want to say.
+Well, if I'm still on here, I'd like to say one more thing about it is, I've seen what people, you know, what they do when you tell them that you're documenting very specific information through audio recordings with animals, and they roll their eyes. And sometimes they can't hear it as well as me, but when they do hear it, that's when they really go away. That's all I want to say.
 
 [01:47:59] Art Bell:  
 All right. Well, listen, you've heard her whole story. I take it you believe her.

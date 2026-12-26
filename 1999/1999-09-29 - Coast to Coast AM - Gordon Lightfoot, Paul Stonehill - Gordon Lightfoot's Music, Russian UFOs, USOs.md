@@ -661,7 +661,7 @@ And so he doesn't want what happened to Gorbachev to happen to him.
 No. He if Gorbachev's problem was that he did not have enough cajones, as they say in Spanish, to get rid of Yeltsin and the other two conspirators and keep the Soviet Union intact on the way to democracy through slow reforms.
 
 [00:49:14] Art Bell:  
-There were two things that amazed me about Russia. One was I was standing in Red Square, and we heard a big boom noise, and we were told after we left that that was an assassination attempt. A little bomb had gone off-and somebody thought they had blown up Yeltsin, but he was not where the bomb was. But we-we actually heard that in Red Square. Heard about that later. They tried to kill Yeltsin, so he's got a lot of enemies there, I guess, huh?
+There were two things that amazed me about Russia. One was I was standing in Red Square, and we heard a big boom noise, and we were told after we left that that was an assassination attempt. A little bomb had gone off-and somebody thought they had blown up Yeltsin, but he was not where the bomb was. But we actually heard that in Red Square. Heard about that later. They tried to kill Yeltsin, so he's got a lot of enemies there, I guess, huh?
 
 [00:49:44] Paul Stonehill:  
 He's got a lot of enemies. But one thing I see: the more anarchy there is in Russia, the more behind-the-scenes control is being exercised.

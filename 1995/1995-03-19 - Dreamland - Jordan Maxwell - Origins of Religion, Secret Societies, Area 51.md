@@ -122,7 +122,7 @@ Jordan, what do you know about Area 51, aside from the sighting that you just ha
 [00:12:20] Jordan Maxwell:  
 Well, I really don't know that much about it. Its history. I, as I said, I talked with my friends up there and they gave me a little bit of the background.
 
-I'll tell you what I feel. My gut feeling about Area 51 and that area where we call the Little A'Le'Inn is located. Once you go up there, you, you have to be there yourself to understand what I'm saying. There is a definite, definite feeling there that there's something going on, and that there's definitely something spiritual happening there. And so I am totally sure that there's something going on up there, and, but I just don't know what yet.
+I'll tell you what I feel. My gut feeling about Area 51 and that area where we call the Little A'Le'Inn is located. Once you go up there, you have to be there yourself to understand what I'm saying. There is a definite, definite feeling there that there's something going on, and that there's definitely something spiritual happening there. And so I am totally sure that there's something going on up there, and, but I just don't know what yet.
 
 [00:13:02] Art Bell:  
 All right.

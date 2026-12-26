@@ -372,7 +372,7 @@ Right,
 And that simply didn't happen.
 
 [00:37:12] Art Bell:  
-And well, as a matter of fact, my understanding is, Doctor, that they fought it tooth and nail. In other words, they did not. They they specifically said they would not go back and look at it again, and that seemed odd because they didn't have any other things that looked like faces on Mars.
+And well, as a matter of fact, my understanding is, Doctor, that they fought it tooth and nail. In other words, they did not. They specifically said they would not go back and look at it again, and that seemed odd because they didn't have any other things that looked like faces on Mars.
 
 [00:37:30] Dr. Brian O'Leary:  
 Yeah, there was a political process where they were in denial for a while, and then were provoked into saying, "Well, okay, we'll look at it." But then, you see, one of the ironies of this is, of course, when Mars Observer, two days out of orbit from Mars, a couple of years ago, when it was coming into Mars, totally lost the signal. So we got nothing.
@@ -971,7 +971,7 @@ Yes. Yes, I And
 Could that, rather than being a space creature, be a genetically altered creature? Do you suppose?
 
 [01:32:21] Dr. Brian O'Leary:  
-That's a possibility. I certainly wouldn't eliminate that by any means. You know, we're really dealing with a very exotic phenomenon here, and obviously, if you start to get into the data, the abduction data and so forth, you you come up with a very strong thread, common thread of genetic engineering that we as a species may have been genetically engineered. Now, this seems to violate our scientific, materialistic, and and religious worldviews, but it seems to make sense, and it could be consistent with our spiritual and scientific tradition if we just hypothesize that we have a soul, and that that soul is what's really important, and that we embody in these bodies, which are physically, just basically,
+That's a possibility. I certainly wouldn't eliminate that by any means. You know, we're really dealing with a very exotic phenomenon here, and obviously, if you start to get into the data, the abduction data and so forth, you come up with a very strong thread, common thread of genetic engineering that we as a species may have been genetically engineered. Now, this seems to violate our scientific, materialistic, and and religious worldviews, but it seems to make sense, and it could be consistent with our spiritual and scientific tradition if we just hypothesize that we have a soul, and that that soul is what's really important, and that we embody in these bodies, which are physically, just basically,
 
 [01:33:06] Art Bell:  
 Genetically engineered. West of the Rockies, you're on the air with Doctor O'Leary. Hello.

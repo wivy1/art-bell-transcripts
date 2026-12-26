@@ -293,7 +293,7 @@ Addiction, drugs. Form of possession in our culture is through sexual violation,
 Father Martin said to me frequently that there is a very large body of people walking in our population who are what he called perfectly possessed, and by that he meant he said I know them when I pass them on the street; they have in effect made their deal with the devil, and frequently they are successful people. They are politically powerful people. They're very well-to-do people, and they are in fact perfectly possessed. They just made some kind of compact at some point with the dark side, and they're doing well here, but may not do so well ultimately.
 
 [00:25:51] Bob Larson:  
-I would agree with that completely. And I encounter the same individuals, and they-they seem to be those folks who don't have a sense of moral conscience, who are absolutely detached from their actions. Well, Timothy McVeigh is maybe quite obviously the most perfect example in front of us.
+I would agree with that completely. And I encounter the same individuals, and they seem to be those folks who don't have a sense of moral conscience, who are absolutely detached from their actions. Well, Timothy McVeigh is maybe quite obviously the most perfect example in front of us.
 
 [00:26:10] Art Bell:  
 No compass at all.

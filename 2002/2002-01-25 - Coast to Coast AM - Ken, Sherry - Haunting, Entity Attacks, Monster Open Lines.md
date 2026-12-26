@@ -815,7 +815,7 @@ Yes.
 Uh huh. Okay.
 
 [00:47:42] Ken:  
-So you go down in this basement, and when you you go down these stairs, and you turn right at the bottom, and it opens up. It's an unfinished basement. It's all dirt floor, but somebody put like plywood up on the right side that goes down and angles over, making a room like an old storage room or something.
+So you go down in this basement, and when you go down these stairs, and you turn right at the bottom, and it opens up. It's an unfinished basement. It's all dirt floor, but somebody put like plywood up on the right side that goes down and angles over, making a room like an old storage room or something.
 
 [00:47:57] Art Bell:  
 Right.

@@ -634,7 +634,7 @@ Still is, by the way.
 Yes.
 
 [01:12:55] Art Bell:  
-John, a very, very intelligent man, who obviously has done everything he's told us about, and a whole lot more, definitely gets behind the concept of remote viewing being valid, and so do a lot of other, of a very great number of other people. Now, a lot of those people, even within the remote viewing community, are not exactly what we could call Ed Dames fans. On the other hand, they're not much a detractor either. It seems a very closed community, and at most people would say, well, you know, I don't want to comment on Ed. Well, I don't really have anything to say. You know, I've asked a number of other high-profile remote viewers, and they-they just don't have a whole lot to say about you, Ed. It's not as though
+John, a very, very intelligent man, who obviously has done everything he's told us about, and a whole lot more, definitely gets behind the concept of remote viewing being valid, and so do a lot of other, of a very great number of other people. Now, a lot of those people, even within the remote viewing community, are not exactly what we could call Ed Dames fans. On the other hand, they're not much a detractor either. It seems a very closed community, and at most people would say, well, you know, I don't want to comment on Ed. Well, I don't really have anything to say. You know, I've asked a number of other high-profile remote viewers, and they just don't have a whole lot to say about you, Ed. It's not as though
 
 [01:13:42] Edward A. Dames:  
 I'm not conservative, Art.

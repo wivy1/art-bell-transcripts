@@ -605,7 +605,7 @@ That's right.
 And I was wondering if that could be linked to taking the power of the world. If this wave does hit the Earth, we're going to have planes falling out of the sky, motors may stop because of magnetic fluctuations, things like that.
 
 [01:31:03] Art Bell:  
-Well, I don't know. I guess it it could be. I appreciate the call and the comment. We did indeed have a guest who said something exactly like that. All right, Robert. What I would like to do is concentrate as much as we're able on the phones and see what people have to say. See how carefully they are listening. So when we come back, we'll do exactly that. My guest is Native American, Robert Morning Sky, half Hopi, half Apache.
+Well, I don't know. I guess it could be. I appreciate the call and the comment. We did indeed have a guest who said something exactly like that. All right, Robert. What I would like to do is concentrate as much as we're able on the phones and see what people have to say. See how carefully they are listening. So when we come back, we'll do exactly that. My guest is Native American, Robert Morning Sky, half Hopi, half Apache.
 
 [01:31:29] Art Bell:  
 Briefly, here's a question from Linda, in Riverside, California. Art, could you please have Robert Morning Sky tell the audience the name or names of his books and the publisher? I don't even know whether you've written anything, Robert. Have you?

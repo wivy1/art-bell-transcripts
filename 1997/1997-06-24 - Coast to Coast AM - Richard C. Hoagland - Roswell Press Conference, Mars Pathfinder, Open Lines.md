@@ -2787,7 +2787,7 @@ My name is Tom. I'm in Chicago, Illinois.
 Yes, Tom.
 
 [02:54:56] Caller 42 (Tom):  
-You know, it's funny. It it shook up the Pentagon enough that when they have the fiftieth anniversary of Roswell, New Mexico, the Pentagon feels the need to send somebody out to the press and say, "Oh no, it was nothing but a bunch of crash dummies."
+You know, it's funny. It shook up the Pentagon enough that when they have the fiftieth anniversary of Roswell, New Mexico, the Pentagon feels the need to send somebody out to the press and say, "Oh no, it was nothing but a bunch of crash dummies."
 
 [02:55:16] Art Bell:  
 I know.

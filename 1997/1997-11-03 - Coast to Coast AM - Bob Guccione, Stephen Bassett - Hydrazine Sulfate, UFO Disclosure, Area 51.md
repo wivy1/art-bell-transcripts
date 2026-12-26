@@ -1298,7 +1298,7 @@ As as these guys were treated so badly, more people got angry, and they came for
 Sure.
 
 [02:27:19] Stephen Bassett:  
-One of them leaked a manual to the attorney Turley, which was a fire fighting manual, which was not classified as secret or not marked as secret, and in fact had been gotten around. It was already public. It had been posted on the internet, and they leaked it, and it it essentially confirmed some of the essence of the case. The government was notified of this, did nothing. Five days before he's about to take this to court, they classified that document, and demanded it back.
+One of them leaked a manual to the attorney Turley, which was a fire fighting manual, which was not classified as secret or not marked as secret, and in fact had been gotten around. It was already public. It had been posted on the internet, and they leaked it, and it essentially confirmed some of the essence of the case. The government was notified of this, did nothing. Five days before he's about to take this to court, they classified that document, and demanded it back.
 
 [02:27:46] Art Bell:  
 Well, since we know what it is, what was in that document that was revealing?

@@ -1511,7 +1511,7 @@ And the electrode being the spirit, the android, the movement, the device that m
 All right, it may be the last answer we have time for. Go ahead, Michael.
 
 [01:53:42] Michael Cremo:  
-Yes, Joe. I think you you mentioned something that's very important. It seems like if we want a good metaphor for the entire universe and our place in it, it may be like a virtual reality system on a computer.
+Yes, Joe. I think you mentioned something that's very important. It seems like if we want a good metaphor for the entire universe and our place in it, it may be like a virtual reality system on a computer.
 
 Now, if you know how those operate, that means you take somebody who's outside the computer and you hook up different devices to their senses, like you put little, what they call EyePhones, over their eyes, small video monitors.
 

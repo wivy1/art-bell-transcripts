@@ -1653,7 +1653,7 @@ Yeah, even if the picture has been made by somebody, it's still a wonderful accl
 All right. One of the things that you said in the email that you sent me about this photograph was that there were certain things about the Greys, and and we all know if you've read Communion, you've had experience with these creatures, that you have never intentionally, never told anybody that are that's apparent in this photograph.
 
 [02:26:32] Whitley Strieber:  
-Well, that was one of them. We just got one of them out. That was the main one. Actually, was about this strange thing about, and this gentleman I can see has noticed this and has seen that the photograph bears a record of this strange reflectivity. Exactly as I thought it it did.
+Well, that was one of them. We just got one of them out. That was the main one. Actually, was about this strange thing about, and this gentleman I can see has noticed this and has seen that the photograph bears a record of this strange reflectivity. Exactly as I thought it did.
 
 [02:26:52] Art Bell:  
 All right, here's a question for you: If the Hale-Bopp companion object is associated with the Greys and other aliens that are reported to have been hanging around the earth for centuries now, and should by now know our languages. And if their intent is actually to communicate with us, then why are they broadcasting to us in code?

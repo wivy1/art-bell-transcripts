@@ -544,7 +544,7 @@ Well, right now, my sister who plays piano in the band and is here, and she has 
 I see. How does it work in such close quarters all the time? I mean, you got to be almost well. Actually, some of some people are your family, but aside from that, it's got to be almost like a family, doesn't it?
 
 [00:38:51] Willie Nelson:  
-It has to be. Yeah. When you live this close, it's like living in a submarine. You know, you you really got to have people who know how to live close together.
+It has to be. Yeah. When you live this close, it's like living in a submarine. You know, you really got to have people who know how to live close together.
 
 [00:39:03] Art Bell:  
 Does it always work, or like all families, do you guys sometimes get in fights?

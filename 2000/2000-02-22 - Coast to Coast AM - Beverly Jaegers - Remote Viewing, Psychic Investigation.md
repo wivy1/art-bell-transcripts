@@ -733,7 +733,7 @@ The emotions begin to sort of fade from wherever they're held.
 It doesn't mean you can't do it. I hear you. It's hot at the time. It's like yesterday's pancakes. If it goes too long, that we can do it, but it just is better if we get in when right after something happens.
 
 [00:39:39] Art Bell:  
-I want to talk to you because you you objected to the word psychic, and I kind of don't blame you. I mean, most Americans' exposure to psychics is late-night TV, where they got three or four girls sitting around, you know,
+I want to talk to you because you objected to the word psychic, and I kind of don't blame you. I mean, most Americans' exposure to psychics is late-night TV, where they got three or four girls sitting around, you know,
 
 [00:39:53] Art Bell:  
 And the screen says "certified psychics."
@@ -868,7 +868,7 @@ But I mean, in some ways, it's a blessing. But in some ways, I'll bet it's a bur
 You have to learn to shut it off when you're not using it. Mm-hmm. It's like your radio. When you're done with your show, you shut it off and you go do the yum.
 
 [00:49:11] Art Bell:  
-I've never been good at shutting things off. That's why I did not stay a dispatcher in Monterey County, because I kept taking it home with me. I couldn't stop thinking about it. If it, you know, if somebody was killed, no matter how good a job you do in getting the response there and the rest of it, it weighs so heavily on you, and you you sit and you dissect whether you did the right thing, whether if you'd done something else you could have saved somebody's life. Too much responsibility, way too much responsibility, Beverly. That's how I reacted to it.
+I've never been good at shutting things off. That's why I did not stay a dispatcher in Monterey County, because I kept taking it home with me. I couldn't stop thinking about it. If it, you know, if somebody was killed, no matter how good a job you do in getting the response there and the rest of it, it weighs so heavily on you, and you sit and you dissect whether you did the right thing, whether if you'd done something else you could have saved somebody's life. Too much responsibility, way too much responsibility, Beverly. That's how I reacted to it.
 
 [00:49:44] Beverly Jaegers:  
 Well, it does happen to people that would like to be part of the group, and for that very reason, they may drop out because they can't handle that kind of. There is an adrenaline rush when you're working a case, especially a big case, and it carries you. You don't sleep, you don't eat until you've got something you can give them.

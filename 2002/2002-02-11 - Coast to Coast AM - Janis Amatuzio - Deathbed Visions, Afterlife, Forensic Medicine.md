@@ -1619,7 +1619,7 @@ Well, I think that we, I think we as a society have, and you know, have kept dea
 That's interesting. Wildcard line, you're on the air with Dr. Janis Amatuzio.
 
 [02:33:11] Caller 13 (James):  
-Hi. Hi, Art. Hi, Doctor. This is James from Phoenix. Art, you're just asking how often that is practiced. Well, that just happened to me a couple months ago. They told me I'm off the terminal list. They changed my medication because I keep going and going. But anyway, I had an ordeal with a scorpion a few years ago in the mid-'90s. It stung me in my jugular vein, and it just-I couldn't get to the vet hospital. I finally had to stop at one closer, and they-they didn't know what to do. I mean, I had to force myself to breathe, and come to find out later, it was a scorpion that was extinct in North America for 10 years. It got shipped up on a package from South America.
+Hi. Hi, Art. Hi, Doctor. This is James from Phoenix. Art, you're just asking how often that is practiced. Well, that just happened to me a couple months ago. They told me I'm off the terminal list. They changed my medication because I keep going and going. But anyway, I had an ordeal with a scorpion a few years ago in the mid-'90s. It stung me in my jugular vein, and it just-I couldn't get to the vet hospital. I finally had to stop at one closer, and they didn't know what to do. I mean, I had to force myself to breathe, and come to find out later, it was a scorpion that was extinct in North America for 10 years. It got shipped up on a package from South America.
 
 [02:33:57] Art Bell:  
 Holy smokes!

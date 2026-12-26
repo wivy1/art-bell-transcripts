@@ -680,7 +680,7 @@ I've never lived in town. I always knew there was something, something out there
 And
 
 [00:32:58] Stan Johnson:  
-I asked them if that was good to eat, and they said yes. It was hanging right pretty down to the ground, and I said they asked me if I wanted them to pick me one. I said absolutely not. I want to pick it. I picked and ate it, and it it did taste like a honeydew melon.
+I asked them if that was good to eat, and they said yes. It was hanging right pretty down to the ground, and I said they asked me if I wanted them to pick me one. I said absolutely not. I want to pick it. I picked and ate it, and it did taste like a honeydew melon.
 
 [00:33:14] Art Bell:  
 All right.

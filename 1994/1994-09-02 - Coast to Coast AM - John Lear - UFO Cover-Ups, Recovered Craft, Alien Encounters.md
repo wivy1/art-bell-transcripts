@@ -2747,7 +2747,7 @@ Yeah. Do you like that? Do you like that analogy, John?
 That sounds good to me.
 
 [02:50:39] Art Bell:  
-The moths go toward the light, huh? And they're grabbed or they, they fry themselves.
+The moths go toward the light, huh? And they're grabbed or they fry themselves.
 
 On the first-time caller line, you're on the air with John Lear. Good morning.
 

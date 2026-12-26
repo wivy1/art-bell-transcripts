@@ -534,7 +534,7 @@ And we had the one flashlight, but we walked up and down the ridge. We looked fo
 
 The only tracks we could find, which were barely visible in the pine needles, intermittently, a heel mark in the edge of the road that I saw before we got out of the truck, and you know, there was you could see the pine needles were disturbed there where Travis had fallen, where he had stood, and but that was the only sign of him. There was nothing else there, and there were no footprints in the road leading out.
 
-But, you know, from what we saw of the way that this thing hit him and how he flew backwards and how he hit the ground, it it was pretty unanimous feeling among us that that he wouldn't have gotten up from where he lay, you know.
+But, you know, from what we saw of the way that this thing hit him and how he flew backwards and how he hit the ground, it was pretty unanimous feeling among us that that he wouldn't have gotten up from where he lay, you know.
 
 [00:26:05] Art Bell:  
 So he had to be taken?
@@ -881,7 +881,7 @@ Huh. Yeah.
 That- is that about right?
 
 [00:43:53] Mike Rogers:  
-Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he he was being too skeptical. He was acting extremely skeptical, and he popped me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he said, "You're not lying, are you?" And popped me on the shoulder, you know,
+Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he was being too skeptical. He was acting extremely skeptical, and he popped me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he said, "You're not lying, are you?" And popped me on the shoulder, you know,
 
 [00:44:34] Art Bell:  
 Boy, boy, you know, I'd be thinking he's trying to get the graph to spike.
@@ -1499,7 +1499,7 @@ Well, you know, it was one theory after another. You know, of course, right at f
 I'm sure they tested you for drugs.
 
 [01:16:45] Travis Walton:  
-Yeah, the medical tests revealed no trace of any drug in my system, and all my psychiatric tests were perfectly normal scores. But, you know, it was no end to the sorts of accusations, however baseless, and you know, it, it turned into, you know, a long series of attempts to try to set the record straight.
+Yeah, the medical tests revealed no trace of any drug in my system, and all my psychiatric tests were perfectly normal scores. But, you know, it was no end to the sorts of accusations, however baseless, and you know, it turned into, you know, a long series of attempts to try to set the record straight.
 
 [01:17:08] Art Bell:  
 So they got you in Phoenix. They put you in a hospital in Phoenix, huh?

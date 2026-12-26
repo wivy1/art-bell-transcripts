@@ -122,7 +122,7 @@ We have since hence continued to do surveillance on number two as of today, or n
 I'm sure that would be true. Yes.
 
 [00:15:24] Mike:  
-I'd like to correct a couple little things you you mentioned in your brief little summary here at the beginning.
+I'd like to correct a couple little things you mentioned in your brief little summary here at the beginning.
 
 [00:15:30] Art Bell:  
 Okay.
@@ -462,7 +462,7 @@ Does he act as though he knows?
 From the onset, he's a very suspicious individual. He appears to be soldier-like. He's very wary. He's very cautious where he goes. I don't- I assume he doesn't know he is under surveillance. We've been very careful with that.
 
 [00:36:45] Art Bell:  
-Well, there must be dual surveillance going on because you are surveilling as you, you say the FBI is.
+Well, there must be dual surveillance going on because you are surveilling as you say the FBI is.
 
 [00:36:53] Mike:  
 I assume they are.
@@ -1513,7 +1513,7 @@ And right now, the truth, as your investigation has shown, is leading in a very,
 [01:53:24] Mike:  
 I tell you, it's beyond strong. It's as far as we're going on our investigation, Art. You just do the investigation and keep an unbiased, you know, objective view. And then, you know, after a day, you're looking and you're looking at all your sources. And as an investigator, I kind of have to step back once in a while and regroup in my thoughts and my thinking for this.
 
-I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the scope and and the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we were very thorough. Fine, if it goes the way, you know, it it looks to be going to me, then you know, I just can't imagine the scope,
+I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the scope and and the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we were very thorough. Fine, if it goes the way, you know, it looks to be going to me, then you know, I just can't imagine the scope,
 
 and you know, I was trying to compare it to something, you know, relative to this, and the only thing I can almost think of would be like the Bernstein and Woodward Watergate deal, I mean, and I would think this is a hell of a lot higher in scope, you know. Personally, in my mind,
 

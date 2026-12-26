@@ -194,7 +194,7 @@ This is a small town of mobile homes, and I lived there for over two years befor
 So what did you do? You just went out there and bought a mobile home and settled in for the watch.
 
 [00:21:02] Glenn Campbell:  
-I rented a mobile home and I settled in to pursue the mystery as I thought it it should be pursued. I do not. I did not spend all of my time looking in the sky for things in the sky because, quite frankly, I think that's not the most productive way to approach this.
+I rented a mobile home and I settled in to pursue the mystery as I thought it should be pursued. I do not. I did not spend all of my time looking in the sky for things in the sky because, quite frankly, I think that's not the most productive way to approach this.
 
 The question is, if you see a light in the sky and it's maybe not earthly, where do you go with that information and how do you pursue it further? It's kind of a dead end. The most you can do is is write it down and perhaps report it to others.
 

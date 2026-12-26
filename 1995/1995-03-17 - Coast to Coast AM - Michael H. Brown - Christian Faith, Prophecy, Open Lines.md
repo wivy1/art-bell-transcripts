@@ -2160,7 +2160,7 @@ No.
 And you know, I thought about this years ago. You know, where people just get desperate and don't even care about, you know, offing somebody for nothing.
 
 [02:55:54] Art Bell:  
-Well, I, sir, listen, on the air I mentioned him, and I'll mention to you again. Certain things, I guess, stick in your mind. You know, they, they just stand out. And God, I, I can't forget the face. He was a Black man, and I can't even remember the program it was on. Now I don't think it matters. It may have been a news. I'm sure it was a news show of some kind.
+Well, I, sir, listen, on the air I mentioned him, and I'll mention to you again. Certain things, I guess, stick in your mind. You know, they just stand out. And God, I, I can't forget the face. He was a Black man, and I can't even remember the program it was on. Now I don't think it matters. It may have been a news. I'm sure it was a news show of some kind.
 
 But they were interviewing this guy in the inner city, and he just looked into the camera and he said, "You know, I really, I don't give a damn for my life. I really, it's to the point now where I don't care whether I live or die. I really don't." And he meant it, and you could tell he meant it, and he finished up by saying, "And so, if that's the way I feel about my life, imagine the way I feel about yours." And for some reason, that stuck with me. You know, it just, it keeps rolling around in my head.
 

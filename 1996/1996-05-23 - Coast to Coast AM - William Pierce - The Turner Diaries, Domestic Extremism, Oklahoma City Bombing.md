@@ -366,7 +366,7 @@ What flashed through my mind?
 Your book, that explosion. I mean, didn't at that moment when you began seeing the news coverage. What were your thoughts?
 
 [00:42:03] William Pierce:  
-Well, you know, it it took a while for me to understand what had happened there. As I think, that's the case with most other people. You know, I watched a lot of that that early newsreel coverage of the bombing, and one of the things that struck me was that this was within, say, the first hour after the bombing.
+Well, you know, it took a while for me to understand what had happened there. As I think, that's the case with most other people. You know, I watched a lot of that that early newsreel coverage of the bombing, and one of the things that struck me was that this was within, say, the first hour after the bombing.
 
 They were reporting that other unexploded bombs had been found in the building.
 

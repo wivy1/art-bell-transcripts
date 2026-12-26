@@ -283,7 +283,7 @@ Well, the interesting thing is I've talked to a number of doctors who've seen th
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
 
 [00:17:05] Kevin Randle:  
-What I would like to do, I think what's critical is we get a number of experts in there, and and you you spoke of one, a pathologist, to see if the procedures are proper for an autopsy.
+What I would like to do, I think what's critical is we get a number of experts in there, and and you spoke of one, a pathologist, to see if the procedures are proper for an autopsy.
 
 [00:17:15] Art Bell:  
 But I mean, any other questions for Ray Santilli?

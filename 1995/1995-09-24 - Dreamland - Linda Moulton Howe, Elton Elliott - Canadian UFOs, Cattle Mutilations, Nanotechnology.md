@@ -464,7 +464,7 @@ Actually, what's really fascinating about this technology is how it snuck up on 
 That's right.
 
 [00:35:25] Elton Elliott:  
-And to a certain extent, until recently, in the scientific community, it it received the same type of dismissal. That that has changed in the 1990s. As a matter of fact, the toward the end of the Bush administration, Dr. Drexler briefed the CIA. He briefed all sorts of top government agencies about this. And indeed, there were several major generals that were stunned by the military implications and stunned by the fact that nobody knew anything about it. Okay, this is something. This is something where the scientists and the thinkers have really been ahead of, or in this case, Eric Drexler and people like him, theoretical engineers have really been ahead of everybody, including, I might add, the science fiction writers.
+And to a certain extent, until recently, in the scientific community, it received the same type of dismissal. That that has changed in the 1990s. As a matter of fact, the toward the end of the Bush administration, Dr. Drexler briefed the CIA. He briefed all sorts of top government agencies about this. And indeed, there were several major generals that were stunned by the military implications and stunned by the fact that nobody knew anything about it. Okay, this is something. This is something where the scientists and the thinkers have really been ahead of, or in this case, Eric Drexler and people like him, theoretical engineers have really been ahead of everybody, including, I might add, the science fiction writers.
 
 [00:36:12] Art Bell:  
 Well, except that, of course, we have no way of knowing what's going on in secret underground labs and all this.

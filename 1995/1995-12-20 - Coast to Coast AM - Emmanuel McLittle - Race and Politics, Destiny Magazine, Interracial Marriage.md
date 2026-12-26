@@ -736,7 +736,7 @@ It was almost, you know, one thought a town. And in my estimation, it became alm
 Self-destructed.
 
 [01:12:06] Caller 2:  
-Yes, and you know, had you any idea that that you were going to somehow break out of the mold or get away from Detroit in a way which allowed yourself to be free thinking? You know, it it was almost impossible to do it there. So I can understand where you come from by going to Oregon. You know.
+Yes, and you know, had you any idea that that you were going to somehow break out of the mold or get away from Detroit in a way which allowed yourself to be free thinking? You know, it was almost impossible to do it there. So I can understand where you come from by going to Oregon. You know.
 
 [01:12:37] Emmanuel McLittle:  
 Well, I didn't come to Oregon right away. I have gradually moved, and I wasn't leaving blacks. I was leaving pathology that I observed from my front porch. The crime, the hell, the stealing, the kinds of things that no individual, regardless of color, wants to live around. And let me tell you, one of the most threatening things, it seems to me, one of the most threatening things, especially to white liberals, is a black who's free thinking.
