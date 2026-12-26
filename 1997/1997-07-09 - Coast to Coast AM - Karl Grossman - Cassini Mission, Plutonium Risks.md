@@ -428,7 +428,7 @@ This is November 17th, and warning him. Turns out that Clinton was going to go t
 I remember that very specifically in Western Australia. Karl, hold on, we'll be right back to you. My guest is Karl Grossman. I'm Art Bell.
 
 [01:01:00] Art Bell:  
-Good morning. My guest is Karl Grossman. We're talking about the Cassini launch, which, by the way, is this coming October 6. It is a date you're going to want to remember. Hopefully, only for a short time, and then you're going to want to remember it because Cassini's coming back our way at about 42,000 miles an hour. It'll graze the atmosphere. It will do that to gain speed to launch itself. Toward its final intended target, the Saturn system, and it's a great adventure. And indeed, there are risks with the space program, but it seems to me the American public has a right to know that the risks they're talking about this time are not just to the astronauts, but to all of us. We'll get back to Mr. Grossman in a moment. By the way, Karl Grossman, my guest in the first two hours on Cassini, has a website, and we have a link to it on ours. So, in addition to being able to see the live cams tonight, everybody keeps writing to me and saying, "How about putting a cam outside?" Well, I'm thinking of doing that. I've got a number of cameras, and I could put one outside. I think I would have to bring it in. It's not weatherproof, but on a good night, I could take a camera outside and point it at the desert sky. I will have to experiment a little bit, and see what I can see what I can do, and see how well you would see something out there. Now, this is a full moon, maybe. Even better, I could couple one to my telescope. Ah, boy. The quake apparently has been upgraded in Venezuela to a 6.7. Now that would explain a lot of correct. This is from Carol in Mesa. That is quite a hefty quake, she says, and it is. Remember when Sean David Morton said he gets headaches in his right eye before earthquakes? This morning, I awoke with a pain in my right eye, an incredible pain, not like a headache, but something different. My first thought was, "Oh my God, there's going to be a very large earthquake today somewhere." And sure enough, a big mudslide in Kyushu, Japan. Believe they said there are several injured, perhaps some dead from that. Kyushu, of course, is a geologically active area. It should be an interesting month this month, and it isn't even the twentieth yet. That's right. West of the Rockies. You're on the air. Hi.
+Good morning. My guest is Karl Grossman. We're talking about the Cassini launch, which, by the way, is this coming October 6. It is a date you're going to want to remember. Hopefully, only for a short time, and then you're going to want to remember it because Cassini's coming back our way at about 42,000 miles an hour. It'll graze the atmosphere. It will do that to gain speed to launch itself. Toward its final intended target, the Saturn system, and it's a great adventure. And indeed, there are risks with the space program, but it seems to me the American public has a right to know that the risks they're talking about this time are not just to the astronauts, but to all of us. We'll get back to Mr. Grossman in a moment. By the way, Karl Grossman, my guest in the first two hours on Cassini, has a website, and we have a link to it on ours. So, in addition to being able to see the live cams tonight, everybody keeps writing to me and saying, "How about putting a cam outside?" Well, I'm thinking of doing that. I've got a number of cameras, and I could put one outside. I think I would have to bring it in. It's not weatherproof, but on a good night, I could take a camera outside and point it at the desert sky. I will have to experiment a little bit, and see what I can see what I can do, and see how well you would see something out there. Now, this is a full moon, maybe. Even better, I could couple one to my telescope. Ah, boy. The quake apparently has been upgraded in Venezuela to a 6.7. Now that would explain a lot, if correct. This is from Carol in Mesa. That is quite a hefty quake, she says, and it is. Remember when Sean David Morton said he gets headaches in his right eye before earthquakes? This morning, I awoke with a pain in my right eye, an incredible pain, not like a headache, but something different. My first thought was, "Oh my God, there's going to be a very large earthquake today somewhere." And sure enough, a big mudslide in Kyushu, Japan. Believe they said there are several injured, perhaps some dead from that. Kyushu, of course, is a geologically active area. It should be an interesting month this month, and it isn't even the twentieth yet. That's right. West of the Rockies. You're on the air. Hi.
 
 [01:03:54] Caller 1:  
 Yes, Art.
@@ -467,19 +467,25 @@ Yes. Well, this was the first time you did it. I have a atrium in my condominium
 Yep.
 
 [01:04:49] Caller 1:  
-And it almost fell in, and it was making a noise almost like air coming out of a balloon. And you know, I thought, oh my God, so what is it? The other thing that flies and bites and draws blood out.
+And it almost fell in, and it was making a noise almost like air coming out of a balloon. And you know, I thought, oh my God, it's a- what is it? The other thing that flies and bites and draws blood out?
 
 [01:05:03] Art Bell:  
 Chupacabra.
 
 [01:05:05] Caller 1:  
-Yeah. The chupacabra. Yes. So it was.
+Yeah. I thought, well, that's what it is.
+
+[01:05:06] Art Bell:  
+The chupacabra.
+
+[01:05:07] Caller 1:  
+Yes. So it was-
 
 [01:05:09] Art Bell:  
-My.
+My, my.
 
 [01:05:10] Caller 1:  
-It was so funny, and
+It was so funny, and, uh-
 
 [01:05:12] Art Bell:  
 Well, there are a couple things though about what we did. Thank you, That are not so funny. One is, as you point out, the first time we did this. I mean, everybody says it. Everybody that these creatures, if they exist, communicate telepathically. So I thought, what the heck? Have millions of people telepathically try and contact whoever they are and have them show themselves. The first time we did it, within two weeks, Phoenix. The second time we did it, within a few days, Las Vegas. So dare I do it again? Dare we do it again? I don't know. I'm not saying that we caused those massive sightings, but there is a lot of coincidence there. So I may pick a third time. I mean, the third time they say is the charm, right? First time caller line, you're on the air.
@@ -542,7 +548,13 @@ All right, thank you.
 You bet.
 
 [01:07:22] Art Bell:  
-That's Missoula, Montana. A river runs through it. I love that movie. Have you seen it? A river runs through it. What a great movie! Actually, not filmed in Missoula, but representing it was Missoula. But then again, Mars Attacks was supposed to be destroying my little town, and they did that in Arizona. West of the Rockies, you're on the air. Hi. Howdy. Howdy.
+That's Missoula, Montana. A river runs through it. I love that movie. Have you seen it? A river runs through it. What a great movie! Actually, not filmed in Missoula, but representing it was Missoula. But then again, Mars Attacks was supposed to be destroying Pahrump, my little town, and they did that in Arizona. West of the Rockies, you're on the air. Hi.
+
+[01:07:46] Caller 3 (Chris):  
+Howdy.
+
+[01:07:46] Art Bell:  
+Howdy.
 
 [01:07:46] Caller 3 (Chris):  
 This is Chris from Salem, Oregon.
@@ -590,7 +602,13 @@ Well, they've got to get in there quickly because usually people go tromping in 
 Right. They weren't letting people into the field when I went out there.
 
 [01:08:40] Art Bell:  
-Uh huh. Which is perfectly understandable. Yes.
+Uh huh.
+
+[01:08:41] Caller 3 (Chris):  
+Um, which is perfectly understandable.
+
+[01:08:44] Art Bell:  
+Yes.
 
 [01:08:44] Caller 3 (Chris):  
 But I'm trying to keep in touch with her and waiting for the pictures to come back.
@@ -1184,7 +1202,7 @@ Okay. Thank you.
 Take care. Wow, in Britain, huh? That'd be so cool. I'd love to be on the air in Britain, and we are working on it now. Now that I'm thinking international, let me give out the international number. Something I never do, because you know I have this little phone number bumper, and I should be giving it out, but I don't. So look, if you're in a foreign country-England, New Zealand, Australia-I'm thinking mainly of English-speaking countries here, but anywhere else in Europe, Asia, South America, wherever you can call us toll free. Here's the deal. Our toll free international number is. What you do is get hold of the AT&T operator in your area. Call and ask to speak to the AT&T operator. When you get her, ask her to call in the U S. Toll free 800-893-0903. We will pay for the call from anywhere in the world. The number again is 800-893-0903. Now there is another way to do it if you have the AT&T U S A direct country code, you can dial that, and then simply dial 800-893-0903. It's a lot of fun to hear from the people listening on AudioNet in all of these far flung places. And I'll tell you, the new AudioNet program-I don't know if any of you with computers have downloaded it-but the four point oh version, and then they've got one with streaming video as well. The four point oh version is absolutely stupendous. I mean, it really does give pretty decent audio. So I would imagine more and more people worldwide are beginning to glom on to real audio and more computers. So I don't care, China, Japan, anywhere in Europe, anywhere in the world, really, outside the USA and Canada. The number is 800-893-0903. I'm Art Bell.
 
 [01:43:00] Art Bell:  
-From Keith, again in Magnetic Volcano, the top ten reasons to launch Cassini: Ten, to test the reliability of the Titan IV. Nine, NASA deep space tracking job security. Eight, get rid of our plutonium stockpiles. Seven, to see if the emergency broadcast systems actually will work. Six, Dan Goldin wants to see the old. What is this? Oh, I see the old archived duck and cover public information films again. Five good science. Four keeps NASA in the news. Three, more food for Art's show. Two, urban renewal, and the number one reason to launch Cassini to create more construction jobs, notwithstanding demolition jobs. By the way, Karl Grossman, my guest in the first two hours on Cassini, has a website and we have a link to it on ours. So, in addition to being able to see the live cams tonight, everybody keeps writing to me and saying, "How about putting a cam outside?" Well, I'm thinking of doing that. I've got a number of cameras and I could put one outside. I think I would have to bring it in. It's not weatherproof, but on a good night, I could take a camera outside and point it at the desert sky. I will have to experiment a little bit and see what I can see what I can do and see how well you would see something out there. It was a full moon, maybe. Even better, I could couple one to my telescope. Oh boy! The quake apparently has been upgraded in Venezuela to a 6.7. Now that would explain a lot of correct. This is from Carol in Mesa. That is quite a hefty quake, she says, and it is. Remember when Sean David Morton said he gets headaches in his right eye before earthquakes? This morning, I awoke with a pain in my right eye-an incredible pain, not like a headache, but something different. My first thought was, "Oh my God, there's going to be a very large earthquake today somewhere." And sure enough, a big mudslide in Kyushu, Japan. Believe they said there are several injured, perhaps some dead from that. Kyushu, of course, is a geologically active area. It should be an interesting month this month, and it isn't even the twentieth yet. That's right. West of the Rockies. You're on the air. Hi.
+From Keith, again in Magnetic Volcano, the top ten reasons to launch Cassini: Ten, to test the reliability of the Titan IV. Nine, NASA deep space tracking job security. Eight, get rid of our plutonium stockpiles. Seven, to see if the emergency broadcast systems actually will work. Six, Dan Goldin wants to see the old. What is this? Oh, I see the old archived duck and cover public information films again. Five good science. Four keeps NASA in the news. Three, more food for Art's show. Two, urban renewal, and the number one reason to launch Cassini to create more construction jobs, notwithstanding demolition jobs. By the way, Karl Grossman, my guest in the first two hours on Cassini, has a website and we have a link to it on ours. So, in addition to being able to see the live cams tonight, everybody keeps writing to me and saying, "How about putting a cam outside?" Well, I'm thinking of doing that. I've got a number of cameras and I could put one outside. I think I would have to bring it in. It's not weatherproof, but on a good night, I could take a camera outside and point it at the desert sky. I will have to experiment a little bit and see what I can see what I can do and see how well you would see something out there. It was a full moon, maybe. Even better, I could couple one to my telescope. Oh boy! The quake apparently has been upgraded in Venezuela to a 6.7. Now that would explain a lot, if correct. This is from Carol in Mesa. That is quite a hefty quake, she says, and it is. Remember when Sean David Morton said he gets headaches in his right eye before earthquakes? This morning, I awoke with a pain in my right eye-an incredible pain, not like a headache, but something different. My first thought was, "Oh my God, there's going to be a very large earthquake today somewhere." And sure enough, a big mudslide in Kyushu, Japan. Believe they said there are several injured, perhaps some dead from that. Kyushu, of course, is a geologically active area. It should be an interesting month this month, and it isn't even the twentieth yet. That's right. West of the Rockies. You're on the air. Hi.
 
 [01:46:05] Caller 11:  
 Yes, Art.
@@ -1223,19 +1241,25 @@ Yes. Well, this was the first time you did it. I have a atrium in my condominium
 Yep.
 
 [01:46:59] Caller 11:  
-And it almost fell in, and it was making a noise almost like air coming out of a balloon. And you know, I thought, oh my God, it's a what is it? The other thing that flies and bites and draws blood out?
+And it almost fell in, and it was making a noise almost like air coming out of a balloon. And you know, I thought, oh my God, it's a- what is it? The other thing that flies and bites and draws blood out?
 
 [01:47:14] Art Bell:  
-Chupa Chupacabra.
+Chupacabra.
+
+[01:47:15] Caller 11:  
+Yeah. I thought, well, that's what it is.
+
+[01:47:16] Art Bell:  
+The chupacabra.
 
 [01:47:18] Caller 11:  
-Yes. So it was.
+Yes. So it was-
 
 [01:47:20] Art Bell:  
-My.
+My, my.
 
 [01:47:20] Caller 11:  
-It was so funny, and
+It was so funny, and, uh-
 
 [01:47:22] Art Bell:  
 Well, there are a couple things though about what we did. Thank you, that are not so funny. One is, as you point out, the first time we did this. I mean, everybody says it, everybody, that these creatures, if they exist, communicate telepathically. So I thought, what the heck? Have millions of people telepathically try and contact whoever they are and have them show themselves. The first time we did it, within two weeks. Phoenix. The second time we did it, within a few days, Las Vegas. So dare I do it again? Dare we do it again? I don't know. I'm not saying that we caused those massive sightings, but there is a lot of coincidence there. So I may pick a third time. I mean, the third time they say is the charm, right? First time caller line, you're on the air.
@@ -1298,13 +1322,13 @@ All right, thank you.
 You bet.
 
 [01:49:33] Art Bell:  
-That's Missoula, Montana. A river runs through it. I love that movie. Have you seen it? A river runs through it. What a great movie! Actually, not filmed in Missoula, but representing it was Missoula. But then again, Mars Attacks was supposed to be destroying my little town, and they did that in Arizona. West of the Rockies, you're on the air.
+That's Missoula, Montana. A river runs through it. I love that movie. Have you seen it? A river runs through it. What a great movie! Actually, not filmed in Missoula, but representing it was Missoula. But then again, Mars Attacks was supposed to be destroying Pahrump, my little town, and they did that in Arizona. West of the Rockies, you're on the air. Hi.
 
 [01:49:56] Caller 13 (Chris):  
-Hi.
+Howdy.
 
 [01:49:56] Art Bell:  
-Howdy. Howdy.
+Howdy.
 
 [01:49:58] Caller 13 (Chris):  
 This is Chris from Salem, Oregon.
@@ -1352,10 +1376,16 @@ Well, they've got to get in there quickly because usually people go tromping in 
 Right. They're they weren't letting people into the field when I went out there.
 
 [01:50:52] Art Bell:  
-Uh huh. Which is perfectly understandable. Yes.
+Uh huh.
+
+[01:50:52] Caller 13 (Chris):  
+Um, which is perfectly understandable.
+
+[01:50:54] Art Bell:  
+Yes.
 
 [01:50:55] Caller 13 (Chris):  
-But I'm trying to keep in touch with her and wait for the pictures to come back.
+But I'm trying to keep in touch with her and waiting for the pictures to come back.
 
 [01:51:03] Art Bell:  
 Well, look, if you're in touch with her, have her contact me.
