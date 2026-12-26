@@ -968,19 +968,43 @@ Willie and I are. We've been friends for 35 years. We've played a lot of five ca
 Well, he had a real serious run in with the IRS, as you well know. Have you had any similar problems with the federal people?
 
 [01:41:51] Merle Haggard:  
-Well, I'm in the process of, as we speak, of after working my tail off for years in this fine America of being somewhere near paying the IRS off. You know there was a lot of cattle buys that didn't really exist that were only on paper during the '70s. Willie Nelson, people like me and Tennessee Ernie, a lot of people were taken in on big scams that turned out to be scams, and they came back on us for a lot of IRS money. And you know when you're talking about 12 million dollars, a lot of money. You know the cowboys don't make that much money, you know. That's a lot of money to me. We're talking about back when twelve million was still twelve million, you know, like ten, twelve years ago.
+Well, I'm in the process of, as we speak, of after working my tail off for years in this fine America of being somewhere near paying the IRS off. You know there was a lot of cattle buys that didn't really exist that were only on paper during the '70s. Willie Nelson, people like me and Tennessee Ernie, a lot of people were taken in on big scams that turned out to be scams, and they came back on us for a lot of IRS money.
+
+[01:42:37] Art Bell:  
+Mm.
+
+[01:42:37] Merle Haggard:  
+And you know when you're talking about $12 million-
+
+[01:42:40] Art Bell:  
+A lot of money.
+
+[01:42:41] Merle Haggard:  
+You know the cowboys don't make that much money, you know. That's a lot of money to me. We're talking about back when twelve million was still twelve million, you know, like ten, twelve years ago.
 
 [01:42:54] Art Bell:  
 It's still twelve million to me.
 
 [01:42:56] Merle Haggard:  
-You know what I'm saying? But it like now you'd have to be talking about sixty or seventy million to be really talking about a lot of money on the same scale.
+You know what I'm saying? But it like now you'd have to be talking about 60 or 70 million to be
+
+[01:43:04] Art Bell:  
+Really talking about a lot of money?
+
+[01:43:05] Merle Haggard:  
+On the- on the same rule, you know, scale.
 
 [01:43:09] Art Bell:  
-I suppose so. But anyway, you don't find it in an empty bag. In other words, you wanted money, you got money, and you use it.
+I suppose so.
+
+[01:43:11] Merle Haggard:  
+But, uh-
+
+[01:43:12] Art Bell:  
+Anyway, you don't find it in an empty bag. In other words, you wanted money, you got money, and you use it.
 
 [01:43:17] Merle Haggard:  
-Like I said a while ago, money has never been the point of it all for me.
+I- money- it- like I said a while ago, money has never been the point of it all for me.
 
 [01:43:21] Art Bell:  
 Yeah, that's right.

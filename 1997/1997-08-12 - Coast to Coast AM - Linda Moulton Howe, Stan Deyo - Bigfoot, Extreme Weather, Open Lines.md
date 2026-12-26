@@ -3497,13 +3497,25 @@ If you want to look across the border, it'll tell you what things were like befo
 Hey, you know I'm hearing, I'm getting messages. I didn't read them, but I'm getting email now and faxes saying that people are starting to cross lines here in Nevada, up in Sparks, and in quite a few different areas now. I don't know if it's true, but that's what I'm hearing, and that's what I expect. I'll tell you something. I know you're the union side, but you know if this union ends up getting busted, and it might if this goes on for another week, because people are going to start crossing, you know, and then the union's going to fall apart. If they lose this battle, it's kind of over. And I would think even the union at this point should be hoping that there'll be some sort of intercession by the president.
 
 [03:22:31] Caller 30:  
-Well, the thing is, what other point I wanted to make is even a lot of people that are not in the union are benefiting from the existence of the union because there's a lot of companies that pay you know like between eighty five percent of the union scale because they don't want to deal with the union.
+Well, the thing is, what other point I wanted to make is even a lot of people that are not in the union are benefiting from the existence of the union.
+
+[03:22:38] Art Bell:  
+Yep.
+
+[03:22:38] Caller 30:  
+Because there's a lot of companies that pay, you know, like between 80, 85% of the union scale because they don't want to deal with the union.
 
 [03:22:44] Art Bell:  
 I know.
 
 [03:22:44] Caller 30:  
-So the point is, if the union goes down the tubes, everybody's going to take cuts. Even non union people are going to take cuts.
+So the point is, if the union goes down the tubes, everybody's going to take cuts.
+
+[03:22:49] Art Bell:  
+I-
+
+[03:22:49] Caller 30:  
+Even non-union people are going to take cuts.
 
 [03:22:51] Art Bell:  
 Well, that that may or may not be. I think though that if the strike goes on, everybody's going to get hurt. Everybody.
@@ -3515,10 +3527,16 @@ Right. And another one last comment I wanted to make was, it's a good it's a tac
 I know. I don't. I don't disagree with you, sir, and I understand what the issues are, particularly with regard to the pension and all the rest of it. But anyway, on my international line, you're on the air. Hello.
 
 [03:23:23] Caller 31 (Nathaniel):  
-Hello. Is this Sir Bill?
+Hello. Is this Art Bell?
 
 [03:23:25] Art Bell:  
-Yes, it is. Where are you?
+Yes, it is. Where are-
+
+[03:23:26] Caller 31 (Nathaniel):  
+Hi, uh-
+
+[03:23:26] Art Bell:  
+Where are you?
 
 [03:23:27] Caller 31 (Nathaniel):  
 I can't believe I'm on. I'm Nathaniel from Nanaimo.
@@ -3527,13 +3545,19 @@ I can't believe I'm on. I'm Nathaniel from Nanaimo.
 You're where?
 
 [03:23:33] Caller 31 (Nathaniel):  
-I'm Nathaniel from Nanaimo, British Columbia. It's on Vancouver Island, right near Vancouver. All right. And you know
+I'm Nathaniel from Nanaimo, British Columbia. It's on Vancouver Island, right near Vancouver.
+
+[03:23:38] Art Bell:  
+All right.
+
+[03:23:39] Caller 31 (Nathaniel):  
+And you know what?
 
 [03:23:39] Art Bell:  
 What?
 
 [03:23:39] Caller 31 (Nathaniel):  
-What? I've loved your show, and before your show, I never listened to radio. My friend and Anika introduced it, and I learned so much. I'm 16, and I.
+I've loved your show, and before your show, I never listened to radio. My friend and Anika introduced it, and I learned so much. I'm 16, and I.
 
 [03:23:48] Art Bell:  
 What are you doing up at quarter to three in the morning?

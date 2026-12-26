@@ -1290,7 +1290,7 @@ Wow.
 [01:07:56] John Hutchison:  
 Yeah. Yeah. It sounds crazy, but it's more scree- Well, I shouldn't use that word, but I was.
 
-[01:08:06] Art Bell:  
+[01:08:06] Unknown Speaker 1 (recording):  
 East of the Rockies, call toll free 1-800-825-5033.
 
 [01:08:12] John Hutchison:  
@@ -1303,16 +1303,34 @@ All right, wait a minute.
 I'm kind of running around.
 
 [01:08:15] Art Bell:  
-Don't name the company. Okay, sorry, I took that out. But you were coerced. You said by some agents of a company,
+Don't- don't name, uh-
+
+[01:08:16] John Hutchison:  
+Names?
+
+[01:08:17] Art Bell:  
+The company.
+
+[01:08:18] John Hutchison:  
+Okay, sorry.
+
+[01:08:18] Art Bell:  
+I took that out. But you were coerced, you said, by some agents of a company?
 
 [01:08:27] John Hutchison:  
-Canadian Security Intelligence. Coerced, coerced. How? That they wanted me to work with them. That they paid me three hundred dollars. This is stepping back a couple of years prior to the stealing of the lab.
+Canadian Security Intelligence.
+
+[01:08:30] Art Bell:  
+Coerced, coerced how?
+
+[01:08:32] John Hutchison:  
+That they wanted me to work with them. That they'll pay me $300. This is stepping back a couple of years prior to the stealing of the lab.
 
 [01:08:39] Art Bell:  
-Three hundred dollars. What
+Three- $300 what?
 
 [01:08:41] John Hutchison:  
-Per week to be the first to have their first options with me to work with them? Sorry, I'm jumping back and forth.
+Per week. To be the first- to have their first options with me to work with them. Sorry, I'm jumping back and forth.
 
 [01:08:48] Art Bell:  
 That's quite all right. And you told them what?
