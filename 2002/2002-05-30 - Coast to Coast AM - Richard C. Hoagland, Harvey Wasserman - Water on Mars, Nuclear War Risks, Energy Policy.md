@@ -155,22 +155,40 @@ Of course, yes.
 So NASA serves at the pleasure of the White House, and if the White House has something up its sleeve and doesn't want to be upstaged, as our sources have told us, remember, and science is nothing if it's not prediction, because any other scenario makes no sense at all. I mean, here you have a huge, and you can't overestimate what this means-huge discovery. Enough water on Mars. By the way, I misspoke the other night. It's not a thousand feet; it's fifteen hundred feet.
 
 [00:12:16] Art Bell:  
-Fifteen hundred feet, according
+Fifteen hundred feet.
 
 [00:12:17] Richard C. Hoagland:  
-To the current estimates, and that's only a lower limit.
+According to the current estimates, and that's only a lower limit.
 
 [00:12:20] Art Bell:  
-That would raise the level of water on the entire planet. Fifteen hundred feet to fifteen hundred feet. So you could draw your land masses from there. Everything above fifteen hundred feet
+That would raise the level of water on the entire planet
+
+[00:12:25] Richard C. Hoagland:  
+Fifteen hundred feet.
+
+[00:12:26] Art Bell:  
+To fifteen hundred feet. So
+
+[00:12:27] Richard C. Hoagland:  
+Yep.
+
+[00:12:27] Art Bell:  
+You could draw your land masses from there. Everything
+
+[00:12:29] Richard C. Hoagland:  
+Absolutely.
+
+[00:12:29] Art Bell:  
+Above fifteen hundred feet would be landmass.
 
 [00:12:30] Richard C. Hoagland:  
-Would be landmass. So this is enormous. All right.
+So this is enormous. All right.
 
 [00:12:32] Art Bell:  
-Yeah.
+Yeah. That would be-
 
 [00:12:32] Richard C. Hoagland:  
-That would be. Everybody except NASA is looking at this, and I'm going to give you some quotes in a second. All right. And saying basically, this this opens the door to everything we've ever speculated on-life, up to and including intelligence, everybody. The only people who are not willing to say that on the record is our friendly local neighborhood space agency called NASA. So if you were planning to have this press conference, you want to make a big splash.
+Everybody except NASA is looking at this, and I'm going to give you some quotes in a second. All right. And saying basically, this this opens the door to everything we've ever speculated on-life, up to and including intelligence, everybody. The only people who are not willing to say that on the record is our friendly local neighborhood space agency called NASA. So if you were planning to have this press conference, you want to make a big splash.
 
 [00:12:59] Art Bell:  
 Well, everybody knows that. I can't avoid those. Everybody knows that water probably, water and underground tectonic or volcanic action will make life. Yeah, probably.

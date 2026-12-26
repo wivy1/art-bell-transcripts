@@ -2304,7 +2304,13 @@ I'm about twenty miles south of it.
 Twenty miles.
 
 [02:06:06] Caller 10 (John):  
-But the thing you have to remember is that the Clintons' new home is probably maybe ten miles east. Ten miles east. Right, Pound Ridge. Well, I say, I say, in terms of east northeast, they're about ten to fifteen miles away from it. They're inland from the Hudson River, where this nuclear plant is located.
+But the thing you have to remember is that the Clintons' new home is probably maybe ten miles east.
+
+[02:06:12] Art Bell:  
+Ten miles east?
+
+[02:06:13] Caller 10 (John):  
+Right, Pound Ridge. Well, I say, I say, in terms of east northeast, they're about ten to fifteen miles away from it. They're inland from the Hudson River, where this nuclear plant is located.
 
 [02:06:22] Art Bell:  
 I was very close to Three Mile Island when it occurred, and I remember the BS they put out in the media to us, even locally, in the beginning. I mean, what a bunch of BS!

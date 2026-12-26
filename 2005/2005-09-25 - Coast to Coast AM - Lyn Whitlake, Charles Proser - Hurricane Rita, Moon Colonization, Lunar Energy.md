@@ -1802,16 +1802,34 @@ Well, if they don't start now, they may be the companies that fall behind. It ma
 Maybe we should begin. Maybe we can finance it all by selling moon now.
 
 [02:20:00] Charles Proser:  
-There is a guy, and he's in your neighborhood, that has the Lunar Embassy, and apparently he's sold a lot of.
+There is a guy, and he's in your neighborhood, that has the Lunar Embassy,
+
+[02:20:06] Art Bell:  
+Uh-huh. Uh-huh.
+
+[02:20:06] Charles Proser:  
+And apparently he's sold a lot of-
 
 [02:20:08] Art Bell:  
 He has a Lunar Embassy?
 
 [02:20:09] Charles Proser:  
-He has the Lunar Embassy and sold various. He tells me he sold - million dollars worth of moon.
+He has the Lunar Embassy and
+
+[02:20:11] Art Bell:  
+The Lunar Embassy.
+
+[02:20:11] Charles Proser:  
+Sold various- He tells me he sold $2 million worth of
 
 [02:20:18] Art Bell:  
-Moon, but how does he give deed legally to somebody who buys some moon?
+Moon?
+
+[02:20:19] Charles Proser:  
+Moon.
+
+[02:20:19] Art Bell:  
+But how does he give deed legally to somebody who buys some moon?
 
 [02:20:26] Charles Proser:  
 He gives. He has a you know, and I'm not saying to go and do this, but people have apparently done it.
