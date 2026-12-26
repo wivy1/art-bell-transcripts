@@ -53,16 +53,16 @@ How likely is that? Because the pieces I gave you, Linda, were not all shaped th
 That's right. The five squares are exactly
 
 [00:03:27] Art Bell (recording):  
-Perfect
+Exactly.
 
 [00:03:28] Linda Moulton Howe (recording):  
-Squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when you look at, and this comes to your question, he used a scanning electron microscope, which is used with a scanning electron microscope, is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is 6 millimeters wide, which is just a little bit over a quarter of an inch,
+Perfect squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when you look at, and this comes to your question, he used a scanning electron microscope, which is used with a scanning electron microscope, is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is 6 millimeters wide, which is just a little bit over a quarter of an inch.
 
 [00:04:11] Art Bell (recording):  
-And
+Mm-hmm.
 
 [00:04:12] Linda Moulton Howe (recording):  
-They can go down to the surface, and they can keep going down and down, and get down to 1 to 2 microns. And to show you how small that is, if you could take and isolate a single blood cell out of your blood stream, it would be about 7 microns in diameter. A blood cell. They're going down to 1 to 2 microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can a ratchet change into a particular kind of a switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, you're on a spot. This will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were 6 millimeters wide.
+And they can go down to the surface, and they can keep going down and down, and get down to 1 to 2 microns. And to show you how small that is, if you could take and isolate a single blood cell out of your blood stream, it would be about 7 microns in diameter. A blood cell. They're going down to 1 to 2 microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can a ratchet change into a particular kind of a switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, you're on a spot. This will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were 6 millimeters wide.
 
 [00:05:15] Art Bell (recording):  
 I'm going to ask you to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there?
@@ -80,7 +80,13 @@ Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a 
 Yes.
 
 [00:06:48] Linda Moulton Howe (recording):  
-Now I'm going to have some other detailed remarks to make about the, we'll call it the blade and the vent. But first, I want to go to a sentence that is from the second communication that you now have out on the computer, and this is from the source who says, Granddad stated their own analysis. He's talking back in that he came in possession of these in 1974 from his grandfather who got them from the, I guess, the 1947 crash is what he's alleging. Granddad stated their own analysis of the sample indicated it as pure extract aluminum as a conductor for the electromagnetic fields created in the propulsion system. Unquote. And we'll stop there for a second. That sentence certainly seems to hold up. And they took the electron dispersive spectroscopy to every single one of the ten pieces and several parts of them. Now what they're doing in the EDS, you bombard with electrons and it knocks out electrons, kind of punches out the electrons. And those electrons have a very characteristic wavelength. They put out an X-ray when they fly out, and that X-ray has a very characteristic wavelength. And then you can tell exactly what the element is. Well, over and over and over again in every one of these, it was, and this is the phrase that is correct to use: greater than 99% aluminum, and could not detect any other element. Because scientists are reluctant to say that anything is 100% anything, because even putting your fingerprints or brushing it on soil can add something that might be picked up at one hundredth of a percent. If you understand what I mean.
+Now I'm going to have some other detailed remarks to make about the, we'll call it the blade and the vent. But first, I want to go to a sentence that is from the second communication that you now have out on the computer, and this is from the source who says, Granddad stated their own analysis. He's talking back in that he came in possession of these in 1974 from his grandfather who got them from the, I guess, the 1947 crash is what he's alleging. Granddad stated their own analysis of the sample indicated it as pure extract aluminum as a conductor for the electromagnetic fields created in the propulsion system. Unquote. And we'll stop there for a second. That sentence certainly seems to hold up. And they took the electron dispersive spectroscopy to every single one of the ten pieces and several parts of them. Now what they're doing in the EDS, you bombard with electrons and it knocks out electrons, kind of punches out the electrons. And those electrons have a very characteristic wavelength. They put out an X-ray when they fly out, and that X-ray has a very characteristic wavelength. And then you can tell exactly what the element is.
+
+[00:08:11] Art Bell (recording):  
+Okay.
+
+[00:08:11] Linda Moulton Howe (recording):  
+Well, over and over and over again in every one of these, it was, and this is the phrase that is correct to use: greater than 99% aluminum, and could not detect any other element. Because scientists are reluctant to say that anything is 100% anything, because even putting your fingerprints or brushing it on soil can add something that might be picked up at one hundredth of a percent. If you understand what I mean.
 
 [00:08:41] Art Bell (recording):  
 I do. Now, what does that mean? Now, for example, is there much terrestrial production done in pure aluminum, or is it usually for strength and alloy?
@@ -98,13 +104,19 @@ Yes.
 Right,
 
 [00:10:33] Linda Moulton Howe (recording):  
-On that and on what we're calling the little vent were granules that were different. These turned out to be 10% manganese, 10% iron, and 80% aluminum. I'm talking now only in little granules. It seemed to somehow be attached or also embedded. Now, what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished and they may have been exposed to other things. That part's hard to know. Well, the a question still hanging is even if they are all aluminum on the outside. Could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had, with your permission, Art, he had cut into one of the little five squares that we talked about.
+On that and on what we're calling the little vent were granules that were different. These turned out to be 10% manganese, 10% iron, and 80% aluminum. I'm talking now only in little granules. It seemed to somehow be attached or also embedded. Now, what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished and they may have been exposed to other things. That part's hard to know. Well, the a question still hanging is even if they are all aluminum on the outside. Could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had, with your permission, Art, he had cut into one of the little five squares
 
 [00:11:34] Art Bell (recording):  
 Yes.
 
 [00:11:34] Linda Moulton Howe (recording):  
-Yes. And he said it was pure silver, shiny, appeared to have no other structural details. And at this point, it appears that that at least is just aluminum, aluminum, aluminum, aluminum. And he said to me, in this universe, where as far as we look, when we look at all of the elements and we look at the stars and the galaxies, we keep seeing the same spectrum of the same element. So if it is aluminum and aluminum and aluminum over and over and over again, what we do not know is function. We know we have aluminum on this planet. There must be aluminum throughout the universe and other places. But what are the function of these? And to this date, there is nothing about any of this that, to the scientist or even some of the people he has worked with and they have discussed, there is nothing that even indicates any kind of function from these pieces at this point.
+That we talked about.
+
+[00:11:34] Art Bell (recording):  
+Yes.
+
+[00:11:34] Linda Moulton Howe (recording):  
+And he said it was pure silver, shiny, appeared to have no other structural details. And at this point, it appears that that at least is just aluminum, aluminum, aluminum, aluminum. And he said to me, in this universe, where as far as we look, when we look at all of the elements and we look at the stars and the galaxies, we keep seeing the same spectrum of the same element. So if it is aluminum and aluminum and aluminum over and over and over again, what we do not know is function. We know we have aluminum on this planet. There must be aluminum throughout the universe and other places. But what are the function of these? And to this date, there is nothing about any of this that, to the scientist or even some of the people he has worked with and they have discussed, there is nothing that even indicates any kind of function from these pieces at this point.
 
 [00:12:34] Art Bell (recording):  
 In other words, no earthly use they can discern.
@@ -113,10 +125,10 @@ In other words, no earthly use they can discern.
 Not at this point, and the other question comes back to this fourth strange sentence about used as a conductor for the electromagnetic fields created in the propulsion system, will aluminum might conduct some electricity. But what would the relationship be specifically to an electromagnetic field? We're also going to talk with metallurgists and some other people about that.
 
 [00:13:03] Art Bell (recording):  
-Answer is, of course, it's not magnetic. Aluminum is not magnetic. That's
+Answer is, of course, it's not magnetic. Aluminum is not magnetic.
 
 [00:13:07] Linda Moulton Howe (recording):  
-Right. So by next weekend, we may have a little bit more at least professional information about some of these questions. But at this point, Art, there is nothing that we can say that would confirm or deny that they are in fact extraterrestrial, other dimensional, time travel, or anything. It's aluminum, aluminum, aluminum, in shapes that appear to have definitely been machined. Could they have been machined on the Earth? I am assuming definitely in this day and age they could have been 1947. Could that be a source? We do not know, and all we've got to go by at this point are this man's two letters.
+That's right. So by next weekend, we may have a little bit more at least professional information about some of these questions. But at this point, Art, there is nothing that we can say that would confirm or deny that they are in fact extraterrestrial, other dimensional, time travel, or anything. It's aluminum, aluminum, aluminum, in shapes that appear to have definitely been machined. Could they have been machined on the Earth? I am assuming definitely in this day and age they could have been 1947. Could that be a source? We do not know, and all we've got to go by at this point are this man's two letters.
 
 [00:13:51] Art Bell (recording):  
 All right, and there's some chance that they impacted on something.

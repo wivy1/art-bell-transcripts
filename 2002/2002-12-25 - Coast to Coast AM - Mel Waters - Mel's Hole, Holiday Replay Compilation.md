@@ -2933,22 +2933,58 @@ All right,
 That would be-is it Nevada or Nevada?
 
 [02:03:11] Art Bell:  
-Well, I say Nevada. You know, I don't. I wonder about that. So, just try either one. We'll answer to it. Whatever.
+Well, I say Nevada. You know, I don't.
+
+[02:03:15] Mel Waters:  
+I wonder about that sometimes.
+
+[02:03:16] Art Bell:  
+Just try either one. We'll answer to it.
+
+[02:03:17] Mel Waters:  
+Okay.
+
+[02:03:18] Art Bell:  
+Whatever.
 
 [02:03:18] Mel Waters:  
-Anyway, the one in your state here. I told you that we had lowered a bucket of ice into the hole there in your state, and that
+Anyway, the one in your state here.
+
+[02:03:20] Art Bell:  
+Yes.
+
+[02:03:21] Mel Waters:  
+I told you that we had lowered a bucket of ice into the hole there in your state, and that
 
 [02:03:28] Art Bell:  
 You don't want to tell us any more about where the hole is.
 
 [02:03:31] Mel Waters:  
-I think that might end up coming out here, or I think people will be able to discern where it is in your state. All right, I think a lot of people have got a very good idea, and I'm going to tell you that the location where the hole is at has been under helicopter surveillance. Almost not. I mean, I don't mean constantly, like 24 hours a day.
+I think that might end up coming out here, or I think people will be able to discern where it is in your state.
+
+[02:03:40] Art Bell:  
+All right.
+
+[02:03:40] Mel Waters:  
+I think a lot of people have got a very good idea, and I'm going to tell you that the location where the hole is at has been under helicopter surveillance. Almost not. I mean, I don't mean constantly, like 24 hours a day.
 
 [02:03:57] Art Bell:  
 Yeah.
 
 [02:03:58] Mel Waters:  
-But there have been flyovers of that area. Frequently. Like weekly. Frequently. Yeah. And but there's been no contact with the Basques that are there that are encamped around there.
+But there have been flyovers of that area.
+
+[02:04:03] Art Bell:  
+Frequently?
+
+[02:04:03] Mel Waters:  
+Like weekly, frequently.
+
+[02:04:05] Art Bell:  
+Yeah.
+
+[02:04:06] Mel Waters:  
+And but there's been no contact with the Basques that are there that are encamped around there.
 
 [02:04:11] Art Bell:  
 That's pretty odd, considering the military cordon that was thrown around the hole in Washington.
@@ -2966,10 +3002,22 @@ Yeah, but one thing that you-I said they have had flyovers of the hole there in 
 Yeah,
 
 [02:04:46] Mel Waters:  
-You can see the encampment of people. You could see the Basque if you're standing there, say on the hillside, but you cannot see the flange around the hole. I told you that in with this hole, there was like a metal collar, right? A flange around. You cannot see that from a certain distance. You can see everything else, and the flange is huge. It's a very large metallic structure, you know, that provides like a collar for this thing.
+You can see the encampment of people. You could see the Basque if you're standing there, say on the hillside, but you cannot see the flange around the hole. I told you that in with this hole, there was like a metal collar,
+
+[02:05:02] Art Bell:  
+That's right.
+
+[02:05:03] Mel Waters:  
+A flange around. You cannot see that from a certain distance. You can see everything else, and the flange is huge. It's a very large metallic structure, you know, that provides like a collar for this thing.
 
 [02:05:14] Art Bell:  
-Mel, your opinion. Yeah. Does this hole go down somewhere near the center of the earth? I mean, how far?
+Mel, your opinion.
+
+[02:05:16] Mel Waters:  
+Yeah.
+
+[02:05:17] Art Bell:  
+Does this hole go down somewhere near the center of the earth? I mean, how far?
 
 [02:05:23] Mel Waters:  
 I well, of course you know people know what my experience with it was lowering all that fishing line into it, and I have I'm absolutely certain that I got fifty- 80,000 feet of line into it, which is I don't know, 15 miles or so of line. It's I mean that's a crazy thing to do, but I did. I'm just one of those people that are determined to get to the bottom of things.
@@ -2984,7 +3032,13 @@ No, no, no. That's where that's when I was at that level. That was my first cont
 The ice caught fire.
 
 [02:06:31] Mel Waters:  
-The ice caught fire, was burning, and it was a kind of a strange fire, but it generated heat. I don't know. I still to this. Well, I might be getting ahead of myself, but it must have been some sort of chemical reaction. Somehow, the water was changed. Yeah, we actually touched the ice. You know, and it felt like ice, but not cold. And when we came, that's when we took it. You know, before we set it on fire.
+The ice caught fire, was burning, and it was a kind of a strange fire, but it generated heat. I don't know. I still to this. Well, I might be getting ahead of myself, but it must have been some sort of chemical reaction. Somehow, the water was changed.
+
+[02:06:47] Art Bell:  
+Yeah.
+
+[02:06:47] Mel Waters:  
+We actually touched the ice. You know, and it felt like ice, but not cold. And when we came, that's when we took it. You know, before we set it on fire.
 
 [02:06:58] Art Bell:  
 Like ice, like ice, but not cold.
@@ -3071,13 +3125,25 @@ Yeah.
 And you know to make have hot water for coffee and to humidify the air.
 
 [02:09:03] Art Bell:  
-Sure, whatever. You know, it dries out the air terribly.
+Sure, whatever.
 
-[02:09:06] Mel Waters:  
-Well, this Basque fellow, he just did just that there, and he noticed there that the air was like really, really dry. He was always thirsty, and his skin was like flaking. I mean, this was like, I don't know, he must have been living in humidity low lower than what you face out there in the desert, you know. And so, you know, he's got this kettle up on top there, you know, trying to humidify the air. And one night, he notices that, I don't know, might have been the angle of the light or just whatever was, but the steam from the kettle looked like it was being absorbed into the stove. And we're not saying like through the vents or you know through the door or whatever.
+[02:09:05] Mel Waters:  
+You know, it dries out the air terribly. Well, this Basque fellow, he just did just that there, and he noticed there that the air was like really, really dry. He was always thirsty, and his skin was like flaking. I mean, this was like, I don't know, he must have been living in humidity low lower than what you face out there in the desert, you know. And so, you know, he's got this kettle up on top there, you know, trying to humidify the air. And one night, he notices that, I don't know, might have been the angle of the light or just whatever was, but the steam from the kettle looked like it was being absorbed into the stove. And we're not saying like through the vents or you know through the door or whatever.
 
 [02:09:43] Art Bell:  
-Wait a minute, the steam from the kettle, which would have been going up, would be it was would be coming back down and then absorbed by the stove.
+Wait a minute, the steam from the kettle,
+
+[02:09:46] Mel Waters:  
+Yeah.
+
+[02:09:46] Art Bell:  
+Which would have been going up, would be-
+
+[02:09:50] Mel Waters:  
+It was being drawn-
+
+[02:09:50] Art Bell:  
+Would be coming back down and then absorbed by the stove.
 
 [02:09:54] Mel Waters:  
 Yeah, it would. It was like dispersing and then coming around and just like, linger. I guess the word to describe is lingering around. But it looked like it was being absorbed by the stove. That's the. I think that's the best picture.
@@ -3131,7 +3197,13 @@ Yeah.
 And you know he's kind of living in this cabin with this you know stove.
 
 [02:11:38] Art Bell:  
-You mean he's still using the stove? Yeah. Yeah. Yeah. He just extended the pipe.
+You mean he's still using the stove?
+
+[02:11:41] Mel Waters:  
+Yeah, yeah, yeah.
+
+[02:11:41] Art Bell:  
+You mean he just extended the pipe?
 
 [02:11:43] Mel Waters:  
 Yes, that's exactly what he did. You know, he just kind of lowered it down there, and as far as I could tell, though, it doesn't give off any gas or any smoke, no smoke or anything.
@@ -3148,14 +3220,17 @@ What around the whole thing?
 [02:12:15] Mel Waters:  
 The whole thing, everything has collapsed around it. In fact, all there is around the site of the cabin is piles of wood dust.
 
+[02:12:25] Mel Waters:  
+Wood dust.
+
 [02:12:26] Art Bell:  
 Wood dust.
 
 [02:12:27] Mel Waters:  
 Wood dust.
 
-[02:12:27] Art Bell:  
-Wood dust. So, in other words, his cabin disintegrated.
+[02:12:28] Art Bell:  
+So, in other words, his cabin disintegrated.
 
 [02:12:30] Mel Waters:  
 It basically looked like all of the moisture that was in the wood had been sucked out of it completely to the point that it could no longer exist as wood.
@@ -3164,7 +3239,13 @@ It basically looked like all of the moisture that was in the wood had been sucke
 Wow. Now this is pretty interesting because so far it's pretty consistent. That's for sure. This thing reabsorbed its own moisture. It absorbed so much moisture this man had terrible skin troubles. Still, he kept it going, and now he absorbed it absorbed all. I get it all the moisture out of the wood.
 
 [02:13:02] Mel Waters:  
-He had wood furniture in there, you know, his bed and a chair or whatever. Yep. Wood dust. You know, you could see the different colors of wood dust. And at that point, he abandons the cabin, gets the heck out of there.
+He had wood furniture in there, you know, his bed and a chair or whatever.
+
+[02:13:06] Art Bell:  
+Yep.
+
+[02:13:07] Mel Waters:  
+Wood dust. You know, you could see the different colors of wood dust. And at that point, he abandons the cabin, gets the heck out of there.
 
 [02:13:13] Art Bell:  
 Understood.
@@ -3191,10 +3272,10 @@ And still going.
 And you know, at that point, all the dust had blown away, and you know, you got a few nails around there. And what you have is a rectangular hole, just a little bit bigger than a stove. So can you imagine a you know a rectangular wood stove sinking into the ground, leaving its imprint? And there's a little bit of room around it, but not a lot. And he described that the hole that it made was also like really, really, really, really smooth all around it. You think of a hole in dirt,
 
 [02:14:09] Art Bell:  
-Like it's burning its way through, like it's maybe like it's
+Like it's burning its way through, like it's, maybe it's-
 
 [02:14:12] Mel Waters:  
-Melted into some sort of glassy type.
+Like it's melted into some sort of glassy type.
 
 [02:14:14] Art Bell:  
 Maybe it's doing the same thing, and it's taking away all the moisture in the soil below it as it goes.
@@ -3209,10 +3290,10 @@ Something like holy smokes?
 Well, yeah, that would be it.
 
 [02:14:37] Art Bell:  
-Holy smokes.
+Uh-huh.
 
-[02:14:39] Mel Waters:  
-And then I did something which I thought I would never do, and that is I contacted one of the people that were my contacts when I was in Australia.
+[02:14:37] Mel Waters:  
+Holy smokes. And then I did something which I thought I would never do, and that is I contacted one of the people that were my contacts when I was in Australia.
 
 [02:14:51] Art Bell:  
 Okay.
@@ -3296,13 +3377,13 @@ And I don't know if this is what happened, but this is what I assumed happened: 
 Yeah.
 
 [02:18:16] Mel Waters:  
-Eventually, they were able to get this thing out of the ground and hoist it up, and they were using more than one crane at this point. Now, I don't know a lot about cranes, but usually they could pick up a lot of stuff. They had several cranes working on getting this thing out, so it must have weighed some huge amount. Talking
+Eventually, they were able to get this thing out of the ground and hoist it up, and they were using more than one crane at this point. Now, I don't know a lot about cranes, but usually they could pick up a lot of stuff. They had several cranes working on getting this thing out, so it must have weighed some huge amount. Talking like-
 
 [02:18:35] Art Bell:  
-Like ask me what? Well, okay, so the weight alone would have broken it through the floor. The weight certainly initially,
+God, that's fascinating. What? Well, okay, so the weight alone would have broken it through the floor. The weight certainly
 
 [02:18:43] Mel Waters:  
-Yeah,
+Initially, yeah,
 
 [02:18:44] Art Bell:  
 Wouldn't have dug the hole though. Oh, isn't that fascinating?
@@ -3383,22 +3464,28 @@ A lot of people, of course, probably haven't heard this whole story, and I'll te
 Well, I'm going to tell you something, Art, and that is why I sure got a lot of heat about the sheep and that.
 
 [02:25:09] Art Bell:  
-Yeah, you want to briefly tell that again very quickly.
+Yeah, you want to briefly tell that again very quickly?
 
 [02:25:12] Mel Waters:  
-Well,
+Well, yeah.
 
 [02:25:13] Art Bell:  
 It is a central core,
 
 [02:25:14] Mel Waters:  
-But this is good. Maybe I can lead into some more of this because there has been some more contact with
+But this is good, and maybe I can lead into some more of this because there has been some more contact with
 
 [02:25:20] Art Bell:  
 Good.
 
 [02:25:20] Mel Waters:  
-Okay, what we did is some of the Basques were really like crazy, and they one of the you know some of the wanted to be actually lowered into the hole, and that's after we brought that burning ice up to the ground, yeah. And I said that hey, you don't want to do this, you know. You don't want to send a human being down there, so they decided to lower sheep.
+Okay, what we did is some of the Basques were really like crazy, and they one of the you know some of them wanted to be actually lowered into the hole, and that's after we brought that burning ice up to the ground.
+
+[02:25:31] Art Bell:  
+Yeah.
+
+[02:25:32] Mel Waters:  
+And I said that hey, you don't want to do this, you know. You don't want to send a human being down there, so they decided to lower sheep.
 
 [02:25:39] Art Bell:  
 Yeah.

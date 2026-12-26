@@ -47,10 +47,22 @@ All right. Can you before we get to that tell us what kind of tests were done on
 Yes. The you gave him 10 pieces, and the 10 pieces broke down into five small what turn out to be. This is very interesting. They are perfect squares. They've been measured, and they are exactly 6 millimeters by 6 millimeters square and less than 1 millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
 
 [00:03:14] Art Bell:  
-How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.
+How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some
+
+[00:03:23] Linda Moulton Howe:  
+Right.
+
+[00:03:23] Art Bell:  
+Oblongs, and some squares.
 
 [00:03:24] Linda Moulton Howe:  
-That's right. The five squares are exactly perfect squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares. When they looked at, and this comes to your question, he used an scanning electron microscope, which is used with the scanning electron microscope is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch.
+That's right. The five squares are exactly
+
+[00:03:27] Art Bell:  
+Exactly.
+
+[00:03:28] Linda Moulton Howe:  
+Perfect squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares. When they looked at, and this comes to your question, he used an scanning electron microscope, which is used with the scanning electron microscope is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch.
 
 [00:04:11] Art Bell:  
 Mm-hmm.
@@ -92,10 +104,10 @@ Yes.
 Now I'm going to have some other detailed remarks to make about the. We'll call it the blade and the vent. But first, I want to go to a sentence that is from the second communication that you now have out on the computer, and this is from the source who says, "Granddad stated their own analysis. He's talking back in that he came in possession of these in 1974 from his grandfather, who got them from the. I've guessed the 1947 crash is what he's alleging. Granddad stated their own analysis of the samples indicated it as pure extract aluminum as a conductor for the electromagnetic fields created in the propulsion system. Unquote, and we'll stop there for a second. That sentence certainly seemed to hold up when they took the electron dispersive spectroscopy to every single one of the ten pieces on several parts of them. Now, what they're doing in the EDS, you bombard with electrons, and it knocks out electrons, kind of punches out the electrons, and those electrons have a very characteristic wavelength. They put out an X-ray when they fly out, and that X-ray has a very characteristic wavelength, and then you can tell exactly what the element is.
 
 [00:08:10] Art Bell:  
-Well,
+Okay.
 
 [00:08:10] Linda Moulton Howe:  
-Over and over and over again, in every one of these, it was, and this is the phrase that is correct to use. Greater than 99% aluminum and could not detect any other element, because scientists are reluctant to say that anything is 100% anything, because even putting your fingerprints or brushing it on soil can add something which might be picked up at one hundredth of a percent, if you understand what I mean.
+Well, over and over and over again, in every one of these, it was, and this is the phrase that is correct to use. Greater than 99% aluminum and could not detect any other element, because scientists are reluctant to say that anything is 100% anything, because even putting your fingerprints or brushing it on soil can add something which might be picked up at one hundredth of a percent, if you understand what I mean.
 
 [00:08:40] Art Bell:  
 I do. Now, what does that mean? Now, for example, is there much terrestrial production done in pure aluminum, or is it usually for strength an alloy?
@@ -113,12 +125,15 @@ Yes.
 That's right.
 
 [00:10:32] Linda Moulton Howe:  
-On that and on what we're calling the little vent were granules that were different. These turned out to be 10% manganese, 10% iron, and 80% aluminum. I'm talking now only in little granules that seemed to somehow be attached or also embedded. Now, what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished and they may have been exposed to other things. That part's hard to know. Well, the a question still hanging is, even if they are all aluminum on the outside? Could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had, with your permission, Art, he had cut into one of the little five squares that we talked about.
+On that and on what we're calling the little vent were granules that were different. These turned out to be 10% manganese, 10% iron, and 80% aluminum. I'm talking now only in little granules that seemed to somehow be attached or also embedded. Now, what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished and they may have been exposed to other things. That part's hard to know. Well, the a question still hanging is, even if they are all aluminum on the outside? Could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had, with your permission, Art, he had cut into one of the little five squares
 
 [00:11:33] Art Bell:  
 Yes.
 
-[00:11:34] Unknown Speaker 1:  
+[00:11:33] Linda Moulton Howe:  
+That we talked about.
+
+[00:11:34] Art Bell:  
 Yes.
 
 [00:11:34] Linda Moulton Howe:  

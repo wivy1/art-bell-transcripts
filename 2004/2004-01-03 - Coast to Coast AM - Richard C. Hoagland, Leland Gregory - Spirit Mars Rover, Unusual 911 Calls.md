@@ -1376,10 +1376,10 @@ Did you open it up where the batteries go in?
 Yes.
 
 [01:05:40] Unknown Speaker 4 (recording):  
-Okay. Is there any directions as far as which one? Because you see where the plus is.
+Okay. Is there any directions as far as which one? Because do you see where the plus is?
 
 [01:05:44] Caller 8 (recording):  
-I see where. it's a little round, little round wires.
+I see where it's a little round, little round wires.
 
 [01:05:50] Unknown Speaker 4 (recording):  
 Okay. Are you having trouble putting them in the right way?
@@ -1388,7 +1388,7 @@ Okay. Are you having trouble putting them in the right way?
 Yes, I am. I don't know how to put them in.
 
 [01:05:57] Unknown Speaker 4 (recording):  
-Okay. Well, why don't you try putting them in? Make sure that the see the part where the bump is.
+Okay. Well, why don't you try putting them in? Make sure that the- see the part where the bump is?
 
 [01:06:03] Caller 8 (recording):  
 Right.
@@ -1424,7 +1424,13 @@ Okay. Well, the plus is referring to the side of the battery, like the top part 
 I see.
 
 [01:06:37] Unknown Speaker 4 (recording):  
-Okay. Put them in the same way. Put them in exactly the same way. If that doesn't work, take them out and switch them around and see if that works.
+Okay.
+
+[01:06:37] Caller 8 (recording):  
+Put them in the same way?
+
+[01:06:38] Unknown Speaker 4 (recording):  
+Put them in exactly the same way. If that doesn't work, take them out and switch them around and see if that works.
 
 [01:06:43] Caller 8 (recording):  
 Okay.
@@ -1433,18 +1439,21 @@ Okay.
 Okay.
 
 [01:06:44] Caller 8 (recording):  
-Thank Thank you, ma'am.
+All right. Thank you, ma'am.
 
 [01:06:46] Unknown Speaker 4 (recording):  
-You're so welcome.
+Well, you're so welcome.
 
 [01:06:47] Caller 8 (recording):  
 God bless you.
 
 [01:06:48] Unknown Speaker 4 (recording):  
-Okay. God bless you too. Okay. Bye bye.
+Okay. God bless you too.
 
 [01:06:49] Caller 8 (recording):  
+Okay. Bye bye.
+
+[01:06:50] Unknown Speaker 4 (recording):  
 Bye bye.
 
 [01:06:51] Art Bell:  
@@ -1508,13 +1517,19 @@ Really? Okay, let's take a listen.
 Nine one one emergency.
 
 [01:09:55] Caller 9 (recording):  
-Okay, mostly you people are a bunch of bull. But if you'd like to do something that's really worthwhile, get it on to under the TV news stations at six o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough?
+Okay, mostly you people are a bunch of bull. But if you'd like to do something that's really worthwhile, get it on TV, onto the TV news stations at six o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough?
 
 [01:10:21] Unknown Speaker 5 (recording):  
 Butterflies?
 
 [01:10:22] Caller 9 (recording):  
-Yes. Where did they come from? Where did they come from?
+Yes.
+
+[01:10:24] Unknown Speaker 5 (recording):  
+Where did they come from?
+
+[01:10:26] Caller 9 (recording):  
+Where did they come from?
 
 [01:10:28] Unknown Speaker 5 (recording):  
 Do you have a problem that police officers can help you with, sir?
@@ -1526,13 +1541,13 @@ What's that?
 Do you have a problem that police officers can help you with?
 
 [01:10:36] Caller 9 (recording):  
-Yeah, well, no. I just want to know where all, and so does everybody else, where did all the butterflies come from today? Do you know little butterflies that fly through the air?
+Hell no. I just want to know where all, and so does everybody else, where did all the butterflies come from today? Do you know little butterflies that fly through the air?
 
 [01:10:49] Unknown Speaker 5 (recording):  
 I have no idea, sir.
 
 [01:10:51] Caller 9 (recording):  
-Well, get on TV news people and tell them they're supposed to know. But try and get into a news station. You can't do it. You can't do it.
+Well, get on TV news people and tell them they're supposed to know. But try and get into a news station. You can't do it. You can't do it. Goodbye.
 
 [01:11:06] Art Bell:  
 Doesn't that make you just want to rush right down and apply for a job as a 911 operator?
@@ -1588,8 +1603,11 @@ The next call is a very interesting question that a mother proposes to the nine 
 [01:13:17] Art Bell:  
 I see. Here we go.
 
-[01:13:19] Unknown Speaker 6 (recording):  
-Nine one one. Dispatch.
+[01:13:19] Leland Gregory:  
+She called nine one one.
+
+[01:13:20] Unknown Speaker 6 (recording):  
+Dispatch.
 
 [01:13:21] Caller 10 (recording):  
 Oh, are you an officer?
@@ -1624,8 +1642,11 @@ No, it's not.
 [01:13:52] Caller 10 (recording):  
 If they had sex, would it be against the law?
 
+[01:13:55] Art Bell:  
+What?
+
 [01:13:55] Unknown Speaker 6 (recording):  
-No. No.
+No.
 
 [01:13:56] Caller 10 (recording):  
 It wouldn't?
@@ -1634,10 +1655,7 @@ It wouldn't?
 Uh-uh. Not if they both agree.
 
 [01:13:58] Caller 10 (recording):  
-Oh,
-
-[01:14:02] Art Bell:  
-That's great, boy.
+Oh, that's great. Bye!
 
 [01:14:07] Leland Gregory:  
 What a great, what a great mom.
