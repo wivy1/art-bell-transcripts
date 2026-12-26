@@ -2093,13 +2093,13 @@ You know, you're not the only one to say this.
 Within a year and a half,
 
 [02:40:13] Art Bell:  
-I know
+I know.
 
 [02:40:13] Caller 21 (Val):  
 A guy died.
 
 [02:40:14] Art Bell:  
-I know
+I know.
 
 [02:40:15] Caller 21 (Val):  
 From a little spot on his ear.

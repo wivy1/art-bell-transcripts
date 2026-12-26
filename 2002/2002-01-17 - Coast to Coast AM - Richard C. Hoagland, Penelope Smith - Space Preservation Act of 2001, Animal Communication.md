@@ -123,7 +123,7 @@ He was. So people have been what emailing RKO?
 Oh, they've been emailing tons of emails to him because we gave out his name, and people are sharp. They basically went to the RKO website and found Thom's email address, and bingo!
 
 [00:09:10] Art Bell:  
-I see
+I see.
 
 [00:09:11] Richard C. Hoagland:  
 He's on his way in at 6:45 the other morning. He says, you know, and his ritual, he told me, is to stop at this little place somewhere in Beverly Hills and pick up a Danish or something with coffee to take it into the office where he gets. I guess about seven o'clock. So he's standing there, ready to pay for his Danish, and the guy across the counter looks at him and says, "And I kid you not, what's this project you and Hoagland are doing?" I mean, here is this top Hollywood movie executive.

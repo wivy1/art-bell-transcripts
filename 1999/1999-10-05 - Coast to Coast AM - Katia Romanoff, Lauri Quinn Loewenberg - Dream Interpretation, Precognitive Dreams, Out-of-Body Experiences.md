@@ -198,7 +198,7 @@ There was a substance, a texture, if you want to call it that. There really was 
 Well, no, no panel lines or
 
 [00:35:10] Art Bell:  
-No
+No.
 
 [00:35:11] Caller 3:  
 Anything there with

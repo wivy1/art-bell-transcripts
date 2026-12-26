@@ -1129,7 +1129,7 @@ Therefore, paradox questions are baloney. To even
 No, well, no, paradox questions are not baloney because if I go from the year 3002
 
 [01:22:26] Art Bell:  
-Yes
+Yes.
 
 [01:22:26] J. Richard Gott III:  
 Back to the year 3001

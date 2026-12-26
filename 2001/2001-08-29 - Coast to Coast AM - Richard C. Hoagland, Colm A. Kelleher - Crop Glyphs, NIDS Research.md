@@ -739,7 +739,7 @@ How was the rancher after this?
 Rancher was extremely upset and paranoid because he had been 300 yards away during this whole thing.
 
 [01:17:53] Art Bell:  
-Exactly
+Exactly.
 
 [01:17:54] Colm Kelleher:  
 During broad daylight in 45 minutes, it scared him enough to make a phone call very quickly.

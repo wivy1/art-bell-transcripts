@@ -2263,7 +2263,7 @@ Now that flies in the face, of course, of what your second guest said, Lloyd.
 That's no. What I'm saying is it could. Though there are many, many reports of that, yes, of sexual union, and some are do indeed produce hybrids, but others could be produced by in vitro by by manipulation by genetic manipulation because many stories about greys many stories about greys and there are other kinds of of aliens understand
 
 [02:52:41] Caller 4:  
-Sure
+Sure.
 
 [02:52:41] Lloyd Pye:  
 But in talking about greys many many stories say that there are no outward genitalia to be seen, whether male or female. Now, if that's the case then they're probably going to have some other kind of reproductive means and so to produce a hybrid with us it would almost I believe almost have to be done in vitro in a lab, where the female egg is taken, it is manipulated in some way, the grey sperm would be inserted and then you would have a hybrid from that and then that would be reinserted exactly like we do in vitro fertilization

@@ -1979,7 +1979,7 @@ I know, but still, in all, if the field were to stop, I would be instantly back,
 No, the no, the no, no, no. The answer is once you move inside that field, you're those you know you you once you're inside the field, an object that experiencing a faster time rate
 
 [01:47:58] Art Bell:  
-Yes
+Yes.
 
 [01:47:58] David Anderson:  
 Is is moving is is moving through time faster than outside or slower time rate? If we put you in that field and retard the time rate, so in two days, three years passes on the outside, yes, you're going to come out aged two days.

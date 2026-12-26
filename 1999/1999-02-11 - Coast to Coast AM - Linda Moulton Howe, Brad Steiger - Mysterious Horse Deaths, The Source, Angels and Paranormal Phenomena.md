@@ -1323,7 +1323,7 @@ Submitted, and because it doesn't fit into somebody's paradigm, whatever it is, 
 Exactly, and paradigm is the word. Now, Michael Cremo presented me with a copy of the book. He was kind enough to quote my Mysteries of Time and Space and Worlds Before Our Own and actually give me credit, which I thank him for. But I said in those books exactly the same thing, which we repeat with another theme in The Source.
 
 [01:56:37] Art Bell:  
-Exactly
+Exactly.
 
 [01:56:38] Brad Steiger:  
 Is that it is threatening, and this is in The Source. We get into this as well. That if you cannot find an entire strata, if you cannot find an entire civilization to go with an out-of-place anomaly or artifact, and we must understand this, the sciences of archaeology, anthropology cannot give them credence. They are literally the artifacts of the damned.

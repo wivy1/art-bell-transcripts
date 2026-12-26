@@ -878,7 +878,7 @@ So you began lowering fishing line into the hole from this centerpiece, right?
 Yeah. Yeah. First, I used to do a lot of shark fishing, so I had a couple of big fishing poles with a lot of line on them, and what was cur what I was curious about is to find out if there was any water down there. You know what the heck? So I lowered
 
 [00:52:32] Art Bell:  
-Sure
+Sure.
 
 [00:52:32] Mel Waters:  
 A big reel full of line into it and had a roll of lifesavers on the bottom. The roll of lifesavers was simply because if it hit water, the lifesavers would dissolve.

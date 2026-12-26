@@ -611,7 +611,7 @@ Well, since you were researching this so painstakingly and actually doing transl
 Basically, it was the package. It was a delivery system that I thought you know I could write a book like this, and it would get too technical. So I had to come up you know and just too dry you know
 
 [01:01:20] Art Bell:  
-Sure
+Sure.
 
 [01:01:21] Michael Heiser:  
 You know that sort of thing. So I thought hey, I'll distill it to the point where people can still get it, and I just, you know, I know I can write a great story with this, and I know it's going to come. My first bad review is going to come someday, but I haven't gotten it yet. So I mean, the story works. And then I thought, hey, anything more technical I can put on a website. I can follow it up, you know, do something like that. Or I've published some articles already. At least one of them I've gotten permission to post on the website about the divine council. But I could do that. But for the populace, the most people, I wanted to have a good delivery system.

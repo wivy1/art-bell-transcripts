@@ -600,7 +600,7 @@ You know, if you look at the processes of how people say we reincarnate, it does
 That's right. What have we learned? Nothing. Just down here and play the game again.
 
 [01:04:05] Peter Novak:  
-Right
+Right.
 
 [01:04:05] Art Bell:  
 From the start. But I'm not quite certain what you're saying here. You say creation myths. Do you believe that there was an Adam and Eve? You obviously do not, apparently.

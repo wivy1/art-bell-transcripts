@@ -2204,7 +2204,7 @@ All right, let's get everybody there. It's the second page of pictures. One, two
 The equipment is GPR equipment, but the image that big white space there
 
 [02:02:35] Art Bell:  
-Yes
+Yes.
 
 [02:02:36] Glenn Kimball:  
 Is a reflection off of a reflective surface. This image is holding up its arms. In my opinion, we're probably looking at a funeral bier.

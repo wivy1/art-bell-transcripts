@@ -1165,7 +1165,7 @@ Yeah, very close. Very close. Getting back though to population, which is really
 Well, I would probably give incentives for people rather than to enlarge their families. I would give more incentives for people to shorten, to lower the size of their families. The other side of it too is that first world nations may have to start before the third world, because as Worldwatch has reported, one American child will consume true 150 Indian children's worth.
 
 [01:55:59] Art Bell:  
-That's right
+That's right.
 
 [01:55:59] John Hogue:  
 Of the energy of the world. So if anything, Americans should be the first ones doing single children.

@@ -1611,7 +1611,7 @@ What he thinks about it.
 Yeah, because he did the intro into the show.
 
 [01:59:57] Art Bell:  
-I know
+I know.
 
 [01:59:57] Caller 19 (Sully):  
 It was taped, and he did an intro and brought him on. Basically, announced him on stage.

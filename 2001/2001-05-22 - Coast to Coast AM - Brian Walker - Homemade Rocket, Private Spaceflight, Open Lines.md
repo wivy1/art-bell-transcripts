@@ -1748,7 +1748,7 @@ Really,
 Their little tubes. Now, this may have changed from the earlier days, but the point is, they were so well insulated they kept all the body heat in, and the little undergarment they wore had cooling tubes all through it that they ran cold water through to keep the body temperature
 
 [01:58:57] Art Bell:  
-Right
+Right.
 
 [01:58:57] Brian Walker:  
 Because vacuum is not the best conductor for heat.

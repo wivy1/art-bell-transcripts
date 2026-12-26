@@ -800,7 +800,7 @@ That's correct. That way they will know that this is a lot of hard work, very ef
 When do they call?
 
 [02:55:48] Edward A. Dames:  
-Anytime or they can hit our website. Patrick Duda, our webmaster, is on duty 24 hours a day. We chain him to his position. We have one of the best websites on the Net. All of our media is there. If people want to see what remote viewing looks like, they can see us at work, there. They can see examples of our high level work. against very important targets.
+Anytime or they can hit our website. Patrick Duda, our webmaster, is on duty 24 hours a day. We chain him to his position. We have one of the best websites on the Net. All of our media is there. If people want to see what remote viewing looks like, they can see us at work, there. They can see examples of our high level work against very important targets.
 
 [02:56:32] Art Bell:  
 That's right, the links are up there tonight if you go to my website, folks. You know where it is, www.artbell.com. Just scroll down to the guest area, you'll see the name, Ed Dames, then you can over to PSI TECH's website and read, in depth, about what you're hearing tonight So, that would be one move, if you have a computer. If you don't, the first RV tape is the one to get. Ed, how much is that first tape?

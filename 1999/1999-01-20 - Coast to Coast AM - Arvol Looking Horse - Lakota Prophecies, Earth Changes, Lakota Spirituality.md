@@ -1843,7 +1843,7 @@ I know.
 That all have links to those places that
 
 [02:27:19] Art Bell:  
-I know
+I know.
 
 [02:27:20] Caller 21 (Paul):  
 That wouldn't be you know as prominent as some of the others. And

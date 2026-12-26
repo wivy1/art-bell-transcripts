@@ -3323,7 +3323,7 @@ But all the things they could have called it. I mean, five minutes on any chat s
 Well, I catch you every once in a while when I'm up late on the weekend, but on Friday nights.
 
 [03:43:55] Art Bell:  
-I see
+I see.
 
 [03:43:55] Caller 26:  
 Here in Houston, but I have enjoyed listening to you, and I appreciate you taking the time to talk with me.

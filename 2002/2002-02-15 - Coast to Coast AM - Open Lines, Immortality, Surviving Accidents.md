@@ -2254,7 +2254,7 @@ That they would you know flip the genetic switch that would not allow you to rep
 Yeah. It also seems as though if scientists could live longer, many of them that are on the verge of doing certain technological advances would live long enough to do that, and we could maybe start to colonize space. We could colonize other planets, or we could maybe build space stations and
 
 [02:19:17] Art Bell:  
-Oh yes
+Oh yes.
 
 [02:19:18] Caller 28:  
 And control the population on this planet that way.

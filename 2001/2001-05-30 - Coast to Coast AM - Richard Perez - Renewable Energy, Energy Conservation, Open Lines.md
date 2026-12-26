@@ -47,7 +47,7 @@ Yes, I've heard of it.
 It's been turning up in kids. TV shows, the one example is the Digimon, which is being aired right now,
 
 [00:15:05] Art Bell:  
-Right
+Right.
 
 [00:15:06] Caller 1:  
 On a Fox network.

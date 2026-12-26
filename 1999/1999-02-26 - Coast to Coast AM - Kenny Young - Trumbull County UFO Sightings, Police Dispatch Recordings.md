@@ -185,7 +185,7 @@ But you're saying that mainstream type reporters were there. They covered the st
 We're gonna hear a Youngstown area television station, which is a channel thirty three,
 
 [00:15:31] Art Bell:  
-Right
+Right.
 
 [00:15:32] Kenny Young:  
 In Youngstown, a reporter that's in the newsroom, and in some cases, I think this is pretty widespread, where they have police scanners in newsrooms and radio stations and so forth.
@@ -785,7 +785,7 @@ Yeah. Oh, absolutely.
 I think as we go along here, we can maybe take a little take some notes about what we hear in this part, we're getting the picture that the 911 center is being alerted to a situation that's being called in by citizens in the area.
 
 [00:40:39] Art Bell:  
-Right
+Right.
 
 [00:40:39] Kenny Young:  
 Now, twinkling stars. Yeah, some people could maybe mistake them for UFOs. This is a you know it's kind of a stretch to think that you're going to get a lot of people in the area that's going to go out and see twinkling.
@@ -1661,7 +1661,7 @@ What's he smoking? I want some. I mean, I you know for anything out there. I mea
 You can say it or
 
 [01:15:44] Caller 2 (Mike):  
-Oh yeah
+Oh yeah.
 
 [01:15:45] Art Bell:  
 Possibly somebody can even pay you to say it.

@@ -1577,7 +1577,7 @@ Sure.
 You know, even in my case, which I you know, and I hate to keep you know harping on my case because I'm sure there's much more interesting stuff to talk about. But it really bothered me because the court system or the judicial system, based on fear and hyperbole, turned a blind eye to certain constitutional rights I felt that I had. And this was not just my personal feelings. This is where the feelings of my attorney. For example, I was the only defendant in U.S. history, according to my defense team, that was held without a bail hearing. Normally, when you're arrested for commission of you're accused of a crime, you're entitled to have a hearing to determine whether there's a condition or
 
 [02:16:22] Art Bell:  
-Absolutely
+Absolutely.
 
 [02:16:23] Kevin Mitnick:  
 A condition or combination of conditions that will reasonably assure your presence or that you're not a danger to the community.

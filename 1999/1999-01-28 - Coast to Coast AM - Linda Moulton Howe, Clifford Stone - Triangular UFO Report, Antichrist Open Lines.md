@@ -2080,7 +2080,7 @@ Uh huh. And it'll be a computer-generated vision or image. No one will realize i
 Well, you know, I've got it all worked out. It you may be exactly right. I mean, I have actually considered what you were saying. The Antichrist
 
 [01:55:26] Caller 16:  
-Right
+Right.
 
 [01:55:26] Art Bell:  
 Will be a computer.
@@ -2803,7 +2803,7 @@ If you knew how much communication I had after that show, you would be shocked. 
 Well, I hope there's some follow up to it, and I think that you know, just demanding from our congressmen, you know, what are they doing if they're testing the way the winds are going and they think they're dumping something mundane on us. Fine, but we want to know about it, and I think that there's enough paper trails out there to where they can't hide something that is documented. When you had people calling in from all of the country with their same stories, that tends to certify, you know what the call what your guest was saying.
 
 [02:13:47] Art Bell:  
-I know
+I know.
 
 [02:13:47] Caller 21 (Larry):  
 It removes all doubt. But keep up the good work, because like I said, I think that you're truly the modern global campfire leader in enabling people from all parts of the globe at one time to be able to talk and communicate alternative ideas.

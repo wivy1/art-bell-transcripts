@@ -1451,7 +1451,7 @@ All right. Sure.
 Okay. Hold hold. Just a second.
 
 [02:07:39] Art Bell:  
-All right. I'd be glad to. I have a little bit of a problem with where you've been on this, Richard. on the murder aspect of it. I understand what you're saying when you say, "What else could it be?"
+All right. I'd be glad to. I have a little bit of a problem with where you've been on this, Richard, on the murder aspect of it. I understand what you're saying when you say, "What else could it be?"
 
 [02:07:51] Richard C. Hoagland:  
 No, I no. There are two data points. We have figured out the accident was on a clock. That immediately implies planning.

@@ -2744,7 +2744,7 @@ Exactly.
 A source of power that might be clean and efficient,
 
 [03:02:04] Art Bell:  
-Exactly
+Exactly.
 
 [03:02:05] David Anderson:  
 Non-polluting. Right now, we don't know the answer to that question, but it's certainly something that we are very interested in pursuing as our research continues.

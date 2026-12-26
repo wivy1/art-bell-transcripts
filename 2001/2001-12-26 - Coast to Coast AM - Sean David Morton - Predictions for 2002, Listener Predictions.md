@@ -1174,7 +1174,7 @@ What do you say about that?
 Well, my prediction, and going all the way back to August of 1994, and I actually reprinted it because I felt it was important enough to send out to everybody in something called the Vajra Chronicles. So we reprinted it and sent it out to
 
 [01:25:54] Art Bell:  
-Yes
+Yes.
 
 [01:25:55] Sean David Morton:  
 All the Delphi subscribers in October in 1994. I said that the opening of World War III would occur when Pakistan attacks India with troops and nuclear weapons. Now, of course, this was 94. The Pakistanis had as much chance of getting nuclear weapons as monkeys typing Shakespeare at that time. And now we're looking at two nuclear superpowers across the border of each other. I still believe that. Of course, the Indians are now blaming the Pakistanis for the attack on.
@@ -1340,7 +1340,7 @@ Yeah, I can see all that, but I can't see Asia getting together. They're nowhere
 Because what will happen is that the Chinese yuan is going to be the currency that they want to be able to adapt there. And you know, once again, we're talking about with 2002, the Rockefellers and the Kissingers and these guys were bragging that they would have complete economic control of the world by 2002. Whether or not that's really happened yet, I can't really say. But that's the overall plan is to have the Chinese yuan dominate the foreign currencies in Asia, have the Federal Reserve note for all of North and South America, and then have the ECU, and then of course then merge that into kind of a one world
 
 [01:42:32] Art Bell:  
-Sure
+Sure.
 
 [01:42:33] Sean David Morton:  
 Economic money state.

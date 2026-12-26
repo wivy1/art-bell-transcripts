@@ -1390,7 +1390,7 @@ Oh, absolutely not. You know, Art, in my life over the past seven or so years si
 Of course. But in your case, you're a mainstream physician, radiation oncology.
 
 [01:22:40] Jeffrey Long:  
-Yes
+Yes.
 
 [01:22:41] Art Bell:  
 Oncologist, I guess, and so I want to hear your story. I want to hear what happened to you because it's hard for me to rationalize in my own mind a physician who will come to every possible conclusion other than what Sarah just said being fact or what happened to you, which I haven't yet heard, being real, as opposed to every physical explanation a physician would certainly come up with.

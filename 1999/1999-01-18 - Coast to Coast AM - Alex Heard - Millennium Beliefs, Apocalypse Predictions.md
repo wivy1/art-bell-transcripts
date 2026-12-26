@@ -140,7 +140,7 @@ Right. Right.
 I don't see how it could be much of anything. Could be worse than that. People that go through that really suffer. You remember the Quebec and
 
 [00:07:43] Art Bell:  
-Of course
+Of course.
 
 [00:07:44] Alex Heard:  
 New York State ice storm last year.

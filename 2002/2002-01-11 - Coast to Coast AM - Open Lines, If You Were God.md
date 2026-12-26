@@ -1071,7 +1071,7 @@ I guess so, but I mean, he was a healthy, you know, thoroughbred dog. I mean, he
 It's not the part of it that's supposed to break your heart, though.
 
 [00:58:20] Caller 18:  
-No
+No.
 
 [00:58:21] Art Bell:  
 Actual cost.

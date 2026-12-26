@@ -2246,7 +2246,7 @@ So whatever the hell it was, it disappeared.
 It disappeared. As soon as I you know how when you take a bite of cotton candy how it just
 
 [03:29:00] Art Bell:  
-Yes
+Yes.
 
 [03:29:00] Caller 16:  
 Well it was like that. As soon as I moved my fingers to get a to sort of.

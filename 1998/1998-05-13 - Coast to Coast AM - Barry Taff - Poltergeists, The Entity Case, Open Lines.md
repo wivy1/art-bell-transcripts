@@ -2780,7 +2780,7 @@ Yes.
 You know, I think that it's a another case of, you know, the president, you know, is advocating we have to go reassure the Pakistanis not to start their own development, and I think that
 
 [03:31:19] Art Bell:  
-if I were a Pakistani, I'd tell Clinton to get stuffed. If somebody next to me blew up five. bombs in two days. I'd be taking my own measures.
+if I were a Pakistani, I'd tell Clinton to get stuffed. If somebody next to me blew up five bombs in two days. I'd be taking my own measures.
 
 [03:31:30] Caller 30 (Mike):  
 And the thing is, is that what he wants to do with the Pakistanians now is what he should have been doing to India six months a year ago, finding out what their concerns are, rather than having them play the role of subordinate to the U.S. until they have to get their attention. And I think that the whole overreaction on our part. I think that they're nuts and these tests. But to say, well, we don't like it. You're going to subordinate to our viewpoints of how things should be. We're not going to listen to what you people have to say. We're going to do this and we're going to do that. And none of our European allies are very interested in embargoes with India.

@@ -2132,7 +2132,7 @@ Go ahead.
 Even though it's an unproven method, has anybody thought of the utilization of Kirlian photography in trying to locate the possible energy residue in the asteroid belt of the planet that merits demise?
 
 [02:40:11] Art Bell:  
-Let me convert that question. Kirlian photography is interesting. I wonder if it might have any any any application, Richard, toward looking toward the energy that you talk about. this this energy that you speak of.
+Let me convert that question. Kirlian photography is interesting. I wonder if it might have any any any application, Richard, toward looking toward the energy that you talk about, this this energy that you speak of.
 
 [02:40:29] Richard C. Hoagland:  
 You mean the hyperdimensional physics.

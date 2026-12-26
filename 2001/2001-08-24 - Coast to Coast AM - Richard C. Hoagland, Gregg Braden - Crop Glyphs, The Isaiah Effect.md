@@ -1028,7 +1028,7 @@ Yes,
 And they were appearing at the rate of 10 to 12 a night.
 
 [00:53:11] Art Bell:  
-Right
+Right.
 
 [00:53:11] Gregg Braden:  
 In fields where they hadn't been only six hours earlier, over 500 per month in England alone.

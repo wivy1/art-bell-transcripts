@@ -1356,7 +1356,7 @@ They just- death threats the whole nine yards. I mean this.
 No, you're absolutely right, and that is liable to bring about a demand for the Iron Hand to return. I mean, there's a lot of
 
 [02:08:55] Caller 11 (Steve):  
-Yeah
+Yeah.
 
 [02:08:56] Art Bell:  
 Political push for that right now.

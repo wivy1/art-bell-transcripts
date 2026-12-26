@@ -1464,7 +1464,7 @@ What does that do? That sets off a signal light for our guys. Oh, good. They tho
 Yeah, but if a credit card company got some application
 
 [01:27:21] John A. Nolan:  
-Right
+Right.
 
 [01:27:22] Art Bell:  
 That was all messed up, crumpled up, and obviously scotch taped together,

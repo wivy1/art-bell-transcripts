@@ -2765,7 +2765,7 @@ Well, I've seen meteorologists say the jet stream touched down. That has been ha
 Well, I don't think technically that would be the correct way to phrase it because you know the jet stream is a term again used for those winds generally around you know 30,000 feet. What? Although there's different levels, but
 
 [03:42:37] Art Bell:  
-Right
+Right.
 
 [03:42:38] Warren Faidley:  
 When you have winds at the surface that strong, you could say you know maybe the better terminology would be jet stream type winds or something. But it's not as though the atmosphere has suddenly, you know, something's changed where the jet stream has

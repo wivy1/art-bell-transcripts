@@ -805,7 +805,7 @@ That's all you can do. Your name is very important, especially
 You know, Art. Especially when you have children. Remember, you your kids go to school, and sometimes these newspapers and some of the stories that are out there by skeptics can really influence your children.
 
 [01:14:36] Art Bell:  
-I know
+I know.
 
 [01:14:37] Uri Geller:  
 It's the worst thing that can happen to a family. But that's it. But I'm over it now because I mean, you know, Art. Let's face it, the skeptics are really losers. They're a tiny minority. Sooner or later, 10,000 years from now, spoon bending and telepathy is going to be a joke. Everybody will be doing it. I mean, you cannot today avoid the fact that extrasensory perception happens to all of us every day. Look at the spirituality. Look at the healing that is happening around the world. Look at the awakening. I mean, you know, there's a movie called The Matrix.

@@ -746,7 +746,7 @@ Okay, as I bring Hal Lindsey on, I want to. I really want to read you. No, I'm n
 Ah, boy, that's a curveball. Listen, that is really you know it's happening in many places. It's
 
 [01:10:49] Art Bell:  
-I know
+I know.
 
 [01:10:50] Hal Lindsey:  
 It's awesome when it happens right in your hometown.
@@ -983,7 +983,7 @@ Larsen B.
 Yeah, but it says that within about three decades, there's some islands they believe that will almost disappear because
 
 [01:50:00] Art Bell:  
-That's right
+That's right.
 
 [01:50:00] Hal Lindsey:  
 The level of the water is raising as these icebergs melt. You know, I didn't know the Larsen B was bigger than the island of Sicily.

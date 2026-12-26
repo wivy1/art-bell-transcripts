@@ -761,7 +761,7 @@ Yeah yeah, that's incredible, Doctor. We're at the bottom of the hour. Hold on, 
 Well, I haven't heard about this experiment. However, there have been some experiments done at the Princeton Mechanical Engineering Department where they've tried to see whether or not human consciousness or people's thinking
 
 [00:51:41] Art Bell:  
-Yes
+Yes.
 
 [00:51:42] Michio Kaku:  
 Can influence the outcome of mechanical events

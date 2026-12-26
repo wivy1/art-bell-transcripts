@@ -1010,7 +1010,7 @@ Right.
 In addition, she was given the task of attempting to contact medium number one, who of course was physically alive but located obviously in a different
 
 [01:43:21] Art Bell:  
-Right
+Right.
 
 [01:43:21] Gary E. Schwartz:  
 Area. And of course, medium one did not know when medium two was doing this, and then medium two attempted to get information about the picture that was drawn by medium one. Okay, and further that we had this was actually done twice, so we could get information on two separate occasions when Medium Two made these contacts. Then, after this information was obtained, summary information from the videotapes about the shapes and the colors for each of the pictures were summarized, and then Medium One and Medium Two were brought together for the first time.

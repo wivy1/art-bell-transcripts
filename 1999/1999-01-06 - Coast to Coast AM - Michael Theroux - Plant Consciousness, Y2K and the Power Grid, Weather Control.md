@@ -1139,7 +1139,7 @@ Maybe some people don't know. You want to describe some of the anomalies SOHO ha
 Well, I've seen things like fireballs racing toward the sun, side by side. There's something I can't remember exactly what it was referred to, but I believe they said it was either Mars or Saturn, and it moves in and out of
 
 [01:26:06] Art Bell:  
-That's right
+That's right.
 
 [01:26:07] Michael Theroux:  
 Of the picture. And there's no explanation for that as far as I'm concerned.

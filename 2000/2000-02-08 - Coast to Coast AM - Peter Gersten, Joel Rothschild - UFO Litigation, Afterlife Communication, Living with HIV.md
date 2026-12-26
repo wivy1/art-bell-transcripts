@@ -1805,7 +1805,7 @@ Yeah.
 Okay. Sorry. I don't want this to sound silly or flighty or anything, but I had a cat whose name was Kitten Fuzzy Paw, and I loved him a lot. Of course, he loved me. He was my kitty cat, and he was at my mom's house. I had just moved to Oregon from San Francisco, and he was at my mom's house, and I was moving into a house, a whole new town where I didn't know anyone, and I had met a few people, and I met this person, this guy, who was in my life, and but I'd only just met him. Oh God, I'm kind of embarrassed. Anyhow, he was at my mom's house, and I had had a dream. I was asleep. I had had this dream that I was holding kitten Fuzzy Paw and rubbing his stomach like I always did, and he was introducing me to this guy Trace, okay? And then I woke up from the dream, and I sleep on my stomach, and I woke up on my stomach, and it was sunrise, and it was like an early summer morning, and I could see the brick wall outside my window, and I could hear birds chirping and whatever. But I had this really pleasant feeling all over, and then about 10 minutes later, I started dozing off again. And my mom called me, and she had called just about 20 minutes earlier. She had let Kit and Fuzzy Paws out to run around, and he got hit by a car and was killed. And that was like right when I was dreaming the dream. And then this person that I had met-I'm not going to say his name-but he was in my life for five and a half years, and it was a pretty intense love. And I just-I don't know. I've always-
 
 [02:26:13] Art Bell:  
-I know
+I know.
 
 [02:26:13] Caller 10 (Gemma):  
 Wanted to tell people that, and I tell people that, but

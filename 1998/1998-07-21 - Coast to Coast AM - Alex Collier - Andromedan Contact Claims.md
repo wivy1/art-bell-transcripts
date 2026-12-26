@@ -202,7 +202,7 @@ I guess.
 Does anybody know?
 
 [00:22:48] Art Bell:  
-Yeah, I guess that they feel there would be more productivity. you know, that that people would be able to work around the clock.
+Yeah, I guess that they feel there would be more productivity, you know, that that people would be able to work around the clock.
 
 [00:22:56] Caller 4 (Jessie):  
 Oh, what the hell! We don't need sleep.
@@ -394,7 +394,7 @@ Well, I appreciate the call. Thank you.
 Thank you.
 
 [00:29:33] Art Bell:  
-He's got a good point. Maybe if there's enough psychic. focusing. We can blow that damn thing up in the ascent stage, or worst case, once it gets up there, apply our collective talents to putting a big crack right down the middle of it. Like the Russians really need more bad luck. West of the Rockies, you're on the air. Hi.
+He's got a good point. Maybe if there's enough psychic focusing. We can blow that damn thing up in the ascent stage, or worst case, once it gets up there, apply our collective talents to putting a big crack right down the middle of it. Like the Russians really need more bad luck. West of the Rockies, you're on the air. Hi.
 
 [00:29:58] Caller 7 (Jed):  
 Wow. Hey, Art. This is Jed. Listening on KNST in Tucson, Arizona.

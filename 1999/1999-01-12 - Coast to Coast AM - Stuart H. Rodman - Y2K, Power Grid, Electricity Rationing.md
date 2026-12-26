@@ -1499,7 +1499,7 @@ Right?
 They've done an excellent job. I feel compared to you know the other many of the other major media. Unfortunately, they don't rise to the level of a Brokaw or a
 
 [01:21:26] Stuart H. Rodman:  
-Right
+Right.
 
 [01:21:27] Art Bell:  
 Jennings or whatever.
@@ -1718,7 +1718,7 @@ What happened?
 Well, instead of actually getting more heat, we actually wound up getting less. We experienced the exact scenario that we spoke about earlier tonight when we discussed the practices involved in the generating capacity planning stages. We were unable by planning, and I should probably sort of just a little bit, if I can. I want to mention that if you think back a few moments ago, we talked about how NERC, in the electric power industry, believes that their plan to ration power during the upcoming Christmas holidays, that's prior to the Millennium Day, is well founded, in part because statistics show, believe this or not, and I was surprised, frankly, statistics show that demand for power is low during the holiday period. And I guess this is attributed to the fact that industries, for the most part, are working at skeletal levels, or people are off. And actually, according to NERC, the statistics show that demand is almost at an annual low during Christmas and into New Year's. And so they're thinking, well, if we have this rationing plan, people probably will have a less, a lower likelihood of needing to have power transferred into their municipalities because their demand is going to be low, so it's more likely that the local utilities will be able to meet that demand. Well, that's what they thought in 1989, and we live in Florida, which is a relatively mild,
 
 [01:40:43] Art Bell:  
-Sure
+Sure.
 
 [01:40:43] Stuart H. Rodman:  
 Place.
@@ -3050,7 +3050,7 @@ Yes.
 I work with computers all day long, and most people just don't realize how much is going to be affected. I mean, it's going to be-they can't go to a restaurant and run their credit card.
 
 [02:49:09] Art Bell:  
-I know
+I know.
 
 [02:49:10] Caller 22:  
 Because their cash machines aren't going to work. These POS point of sale systems-they ain't going to work.
