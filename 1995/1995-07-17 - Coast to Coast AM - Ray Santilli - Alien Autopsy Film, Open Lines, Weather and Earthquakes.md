@@ -1497,7 +1497,7 @@ Well, remember that in San Francisco, you've got a lot of humidity that Las Vega
 [01:32:19] Caller 20 (Rick):  
 Yeah, but not as bad.
 
-Number two, being that I have been up for two, I have been up here for two years. Correct me if I'm wrong, but there have been no earthquakes. I have not felt an earthquake since I've been up here, and I really, and I talked to some other people been here longer. It's been dead up here. There's absolutely nothing going on up here.
+Number two, being that I have been up for two, I have been up here for two years. Correct me if I'm wrong, but there have been no earthquakes. I have not felt an earthquake since I've been up here, and I really, and I've talked to some other people been here longer. It's been dead up here. There's absolutely nothing going on up here, and I wonder-
 
 [01:32:41] Art Bell:  
 My, my view would be that's bad.

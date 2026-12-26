@@ -2572,8 +2572,11 @@ Right.
 [02:01:11] Art Bell:  
 Oh, retina. Is that what you said? Retina.
 
+[02:01:13] Caller 34 (Lydia):  
+Retina, right.
+
 [02:01:13] Art Bell:  
-Right. Retina.
+Retina.
 
 [02:01:14] Caller 34 (Lydia):  
 I'm sorry, I probably don't pronounce it right.
@@ -2585,10 +2588,16 @@ Where Where are you from?
 I'm from Ukraine.
 
 [02:01:19] Art Bell:  
-Ukraine.
+Ukraine?
 
 [02:01:20] Caller 34 (Lydia):  
-Yes. But I've been in the United States for the last 37 years. I'm American citizen, and I lived in South America also for about 10 years.
+Yes.
+
+[02:01:21] Art Bell:  
+Ah.
+
+[02:01:21] Caller 34 (Lydia):  
+But I've been in the United States for the last 37 years. I'm American citizen, and I lived in South America also for about 10 years.
 
 [02:01:31] Art Bell:  
 No, I'm going to visit Russia next month.

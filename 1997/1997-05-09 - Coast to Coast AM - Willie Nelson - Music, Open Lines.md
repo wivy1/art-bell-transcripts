@@ -110,13 +110,19 @@ She's a great. She's beautiful. Yeah.
 Oh, she certainly is. And so I guess that's right. Word. I've got a lot of admiration for women too. All right. You're doing a lot of work for the American farmers. What really is the situation now with a small family farmer, I mean things are really changing, aren't they?
 
 [00:08:18] Willie Nelson:  
-Well, yeah. Let me give you an example of what they once were. We used to have over 8 million small family farmers, and this was like 40 years ago. Now we're down to less than 2 million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're everybody's losing land.
+Well, yeah. Let me give you an example of what they once were. We used to have over 8 million small family farmers, and this was like 40 years ago. Now we're down to less than 2 million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're all- everybody's losing land.
 
 [00:08:54] Art Bell:  
 Yeah.
 
 [00:08:54] Willie Nelson:  
-There's a big land grab going on. That was that was what it was all about from the beginning, is to get the land. A lot of the farmers were talked into. A lot of the young, you know, farmers just getting into it, were talked into. At one point, a few years ago, and things were looking great overseas to plant from fence post to fence post, and they were encouraged to come in to the banker, the friendly banker who was going to loan them the money. They needed maybe five thousand. The banker would give them twenty thousand, right? So then, when he'd come due, and they didn't have the money to pay for it, it wasn't the same friendly banker. The land now belongs to the bank. It's not the way it used to be, where they'll give you more time. Now they want the land. The old friendly banker is gone.
+There's a big land grab going on.
+
+[00:08:59] Art Bell:  
+Uh-
+
+[00:08:59] Willie Nelson:  
+And that was, that was what it was all about from the beginning, is to get the land. A lot of the farmers were talked into. A lot of the young, you know, farmers just getting into it, were talked into. At one point, a few years ago, and things were looking great overseas to plant from fence post to fence post, and they were encouraged to come in to the banker, the friendly banker who was going to loan them the money. They needed maybe five thousand. The banker would give them twenty thousand, right? So then, when he'd come due, and they didn't have the money to pay for it, it wasn't the same friendly banker. The land now belongs to the bank. It's not the way it used to be, where they'll give you more time. Now they want the land. The old friendly banker is gone.
 
 [00:09:48] Art Bell:  
 Yeah, you think that was a large orchestrated movement?
@@ -1823,10 +1829,19 @@ Fine. Hello there,
 [01:28:40] Caller 14 (Marcus):  
 Heidi.
 
-Well, I had the opportunity, Willie, and Art. I just wanted to say may the God and Goddess bless you both for the work that you've done in the cause of human freedom. There are a few things in my canon that are as important. No, I'll amend that. The cause of freedom is the most holy thing that I can conceive of in the realm of human experience, and I think you both have done yeoman service in that cause, and everybody knows it. And long may your flags fly. Well, thank. Thank you. That being said, Willie, I also wanted to thank you again for a piece of work you did in a movie called The Electric Horseman. Oh
+Well, I had the opportunity, Willie, and Art. I just wanted to say may the God and Goddess bless you both for the work that you've done in the cause of human freedom. There are a few things in my canon that are as important. No, I'll amend that. The cause of freedom is the most holy thing that I can conceive of in the realm of human experience, and I think you both have done yeoman service in that cause, and everybody knows it. And long may your flags fly.
+
+[01:29:07] Willie Nelson:  
+Well, thank you.
+
+[01:29:08] Art Bell:  
+Thank you.
+
+[01:29:08] Caller 14 (Marcus):  
+That being said, Willie, I also wanted to thank you again for a piece of work you did in a movie called The Electric Horseman.
 
 [01:29:16] Willie Nelson:  
-Yes, sir. Thank you.
+Oh, yes, sir. Thank you.
 
 [01:29:18] Caller 14 (Marcus):  
 That was a brilliant piece of down-to-earth leavening that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
@@ -1841,7 +1856,7 @@ What What is your sense of the pulse of America? Where do you think we are as a 
 Oh, that's a good question.
 
 [01:30:29] Willie Nelson:  
-Well, I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and are and the people who called in tonight have the ability to be here tonight and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
+Well, I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and Art and the people who've called in tonight have the ability to be here tonight and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
 
 [01:30:58] Art Bell:  
 What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater?

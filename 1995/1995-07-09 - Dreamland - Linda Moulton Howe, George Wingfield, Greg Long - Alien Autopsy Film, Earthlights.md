@@ -529,13 +529,13 @@ Yes.
 And we seen up ahead what we thought was a truck coming the other direction on the highway. And when we got closer, it wasn't a truck. It was just one big light hovering over the highway. It just was a round globe of bright light where you had to squint your eyes. And it got to the point where we had to stop the car to a dead stop, and then it just blinked out and disappeared. The light had taken up three lanes in a highway. It was just hovering in the air. Was it wasn't moving anything, and it was in the desert. There was no buildings or any reflection.
 
 [01:05:25] Art Bell:  
-Interesting, you would say that. You say it just poofed out.
+Interesting, you would say that. You say it just poofed out?
 
 [01:05:27] Caller 2 (Jim):  
-It just blinked out. Just blinked
+It just blinked out.
 
 [01:05:29] Art Bell:  
-Out. All right.
+Just blinked out. All right.
 
 [01:05:29] Greg Long:  
 Yes, that is that is interesting, Art, because the balls of light that were observed on the Yakama Indian Reservation were either hovering or moving slowly, and typically went out like a light switch being thrown.

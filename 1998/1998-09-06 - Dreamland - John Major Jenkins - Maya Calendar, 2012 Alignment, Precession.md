@@ -521,7 +521,13 @@ Yeah, and also there's a strange parallel between the most recent discoveries of
 Oh yes,
 
 [00:58:16] John Major Jenkins:  
-Some kind of rift in space time that can affect a channeling between dimensions, you know, beyond the normal space time route. That's fascinating material. I've traveled quite a bit in Mexico and Central America, you know, exploring the temples, and I've met up with many people that tell me stories of encounters with some kind of transdimensional beings.
+Some kind of rift in space time that can affect a channeling between dimensions, you know, beyond the normal space time route. That's fascinating material. I've traveled quite a bit in Mexico and Central America, you know, exploring the temples, and I've met up with many people that tell me stories of encounters with-
+
+[00:58:43] Art Bell:  
+I know.
+
+[00:58:43] John Major Jenkins:  
+Some kind of transdimensional beings.
 
 [00:58:46] Art Bell:  
 Yes.

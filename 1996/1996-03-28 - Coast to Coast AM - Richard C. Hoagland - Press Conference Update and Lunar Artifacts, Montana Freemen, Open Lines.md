@@ -2495,10 +2495,10 @@ Well, it depends on what condition the band is in, but that's a pretty long haul
 What do you think about Bob Dole? You think he's going to make it?
 
 [02:42:17] Art Bell:  
-I'd give it not quite even money right now. I Tell you what,
+I'd give it not quite even money right now.
 
-[02:42:22] Caller 22:  
-I think Bill will beat him in a debate.
+[02:42:21] Caller 22:  
+I tell you what, I think Bill will beat him in a debate.
 
 [02:42:24] Art Bell:  
 Yeah.
@@ -2507,16 +2507,28 @@ Yeah.
 The guy can't win. It's impossible.
 
 [02:42:27] Art Bell:  
-I I. I'm afraid I agree. He's so dry;
+I I. I'm afraid I agree with that.
 
-[02:42:31] Caller 22:  
-His humor is just not there.
+[02:42:30] Caller 22:  
+I mean, how- he's so dry. His humor is-
+
+[02:42:32] Art Bell:  
+Yeah.
+
+[02:42:32] Caller 22:  
+Just not there.
 
 [02:42:33] Art Bell:  
-No, that's not true. Well, that's not quite true. In other words,
+No, that's not true.
+
+[02:42:35] Caller 22:  
+Well-
+
+[02:42:35] Art Bell:  
+That's not quite true. In other words-
 
 [02:42:36] Caller 22:  
-It just seems that he's so dry. He doesn't. To me, he doesn't seem like he's got the spunk that Bill Clinton's got.
+Well, it just seems that he's so dry. He doesn't. To me, he doesn't seem like he's got the spunk that Bill Clinton's got.
 
 [02:42:41] Art Bell:  
 Well, maybe he'll rise to the occasion. Listen, I've got to run. You bring back memories. I'll yeah I'll jump on 38.85 here. You give me about 5 or 10 minutes after the show and I'll come up on frequency. I have no idea what kind of condition the band is in, but that brought back memories. An NCX three I think is what I had. That's a long time ago. I was KR6BK on the island of Okinawa. I was considered to be rare DXN and I had an NCX three that I operated on the island and talked back stateside all the time with that thing. Great little radios. It's all ham radio talk. I'll jump on there 38.85 after the show, but you've got to give me a few minutes to get prepared. All right, let me see where am I going. Let's do it again. East of the Rockies, you're on the air. Good morning.

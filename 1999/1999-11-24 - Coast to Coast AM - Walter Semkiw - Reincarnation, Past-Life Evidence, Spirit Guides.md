@@ -577,10 +577,16 @@ Yes, I'm on the service right now.
 Oh, come on!
 
 [00:41:20] Caller 6 (Joe):  
-I'm not kidding. Hey, it sounds good.
+I'm not kidding you.
+
+[00:41:21] Art Bell:  
+Hey, you're- it sounds good!
+
+[00:41:22] Caller 6 (Joe):  
+I'm not-
 
 [00:41:23] Art Bell:  
-Your your connection is excellent.
+Your, your connection is excellent.
 
 [00:41:24] Caller 6 (Joe):  
 No, I'm not using it now, but I'd say for local long distance.

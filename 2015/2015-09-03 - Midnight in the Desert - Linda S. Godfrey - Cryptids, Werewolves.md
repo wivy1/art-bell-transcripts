@@ -407,7 +407,13 @@ By the way, who is awake while they're doing it? Because you don't really have f
 Well, you know, there have been some pioneering researchers. Persinger and Lafreniere have this book, Transient. I'm blanking on the name of it, but people will understand what it is. And Janet and Colin Bord have both done studies where they've looked up spots of major known strange creature or anomalous creature sightings, and then tried to see where there might be some deviation in the electromagnetic field of the area. And they found a correlation between natural geological features such as quartz formations, granite formations, that kind of thing, and hot spots of these creature flaps.
 
 [00:53:18] Art Bell:  
-What what's out there that's likely to? I mean, we get these reports of ripped out throats, and again, I guess I'm headed toward the chupacabra. But these things are so real, Linda. You know, they empty the blood of the victim, whether it's a goat or whatever it is. They come out bloodless. What do we know about creatures that drink that drain the blood of their victim and otherwise leave them alone? That.
+What, uh-
+
+[00:53:19] Linda S. Godfrey:  
+So-
+
+[00:53:21] Art Bell:  
+What's out there that's likely to- I mean, we get these reports of ripped out throats, and again, I guess I'm headed toward the chupacabra. But these things are so real, Linda. You know, they empty the blood of the victim, whether it's a goat or whatever it is. They come out bloodless. What do we know about creatures that drink that drain the blood of their victim and otherwise leave them alone? That.
 
 [00:53:51] Linda S. Godfrey:  
 Yeah, that's a good question, and these. It's true that these things are found. The place where I have, and that happens a lot in the cattle mutilations that have been occurring around the country. I know there are bigger experts on that than me, Linda Moulton Howe, you know, for one. And they find these animals bloodless. There's no blood splattered around the area. Things are surgically removed.

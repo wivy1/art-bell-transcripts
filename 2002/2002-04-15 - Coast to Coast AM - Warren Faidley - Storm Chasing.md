@@ -2372,10 +2372,16 @@ All right, I appreciate that information. I'll remember it too. First-time calle
 Good evening, sir. Good morning. Actually, it'd be now here in Iowa. Warren, I got a first time experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and was dissipating pretty good, we started following it, and it was heading you know along the river, and as we were going through it, my dad decided you know we better remove the coax off our two-meter antenna, our radio off the pickup truck we were driving there.
 
 [03:13:44] Art Bell:  
-That's a that's a ham antenna, folks.
+That's a- that's a ham antenna, folks.
 
 [03:13:47] Caller 18:  
-Yeah, yeah, ham radio antenna, two meters. So we undid the coax off the radio and laid it on the floor. Well, we didn't realize the coax is very close to the seat post where it bolts into the floor, and as we were driving into the storm, there was a weird ticking noise inside the vehicle. We couldn't figure out what was coming from. I happened to look down by my foot and see this blue arc. That if anybody knows what a blue arc spark from a spark plug to a something grounding looks like, the way it looked. It start out really slow, and within just a couple seconds, it start arcing very rapidly.
+Yeah.
+
+[03:13:47] Art Bell:  
+Yeah.
+
+[03:13:47] Caller 18:  
+Yeah, ham radio antenna, two meters. So we undid the coax off the radio and laid it on the floor. Well, we didn't realize the coax is very close to the seat post where it bolts into the floor, and as we were driving into the storm, there was a weird ticking noise inside the vehicle. We couldn't figure out what was coming from. I happened to look down by my foot and see this blue arc. That if anybody knows what a blue arc spark from a spark plug to a something grounding looks like, the way it looked. It start out really slow, and within just a couple seconds, it start arcing very rapidly.
 
 [03:14:20] Art Bell:  
 Oh, that's really.

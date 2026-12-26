@@ -3081,7 +3081,7 @@ Well, you know, I was agreeing with what you said earlier. You know, I don't thi
 That's another question. I think he might get the sentence, but I don't think that America could pull the switch.
 
 [02:45:31] Caller 42 (E.G.):  
-Yeah, yeah, that's what I- and I also agree. I think there's some dope involved too. I do. I think that's going to come out somewhere.
+Yeah, yeah, that's what I- and I also agree. I think there's some dope involved too. I do. I think that's going to come out somewhere in there.
 
 [02:45:38] Art Bell:  
 I just- yeah, I've got some things that I know about that that I can't say. I- I've got some things that have got feelings. I think dope's really involved. We'll find out.

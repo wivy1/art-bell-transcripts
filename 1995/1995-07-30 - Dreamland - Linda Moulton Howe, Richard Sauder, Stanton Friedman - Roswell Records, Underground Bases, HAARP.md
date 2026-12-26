@@ -495,7 +495,7 @@ All right, to the phones east of the Rockies. You're on the air with Richard Sau
 Yes, Doctor.
 
 [00:57:58] Art Bell:  
-Where Where are you, ma'am? By the way,
+Where- where are you, ma'am, by the way?
 
 [00:57:59] Caller 1:  
 I'm in Albuquerque.
@@ -516,7 +516,13 @@ Oh well, I didn't see the paper today because I wasn't here, so I don't know.
 All right, fair, fair answer. Anyway, your question.
 
 [00:58:22] Caller 1:  
-A few years ago, back in the '70s, I read a book called The Hollow Earth. Yes. And I was wondering, are you familiar with that? And if that might have anything to do, you're talking about underground bases and things. If, if maybe they're trying to find out information about that.
+A few years ago, back in the '70s, I read a book called The Hollow Earth.
+
+[00:58:26] Richard Sauder:  
+Yes.
+
+[00:58:26] Caller 1:  
+And I was wondering, are you familiar with that? And if that might have anything to do, you're talking about underground bases and things. If, if maybe they're trying to find out information about that.
 
 [00:58:36] Art Bell:  
 All right, thank you.

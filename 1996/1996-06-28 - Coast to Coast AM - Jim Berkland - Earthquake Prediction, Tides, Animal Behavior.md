@@ -1376,7 +1376,13 @@ And he found a tremendous correlation with the phase of the moon, especially ful
 Mm-hmm.
 
 [01:32:22] Jim Berkland:  
-And as soon as he published on it, he was attacked rather viciously by his colleagues. And it turns out they weren't even arguing about what he was doing. They were arguing about what they were doing. They were arguing about the time of death of the victim, rather than the time of the attack. Yes, the death is sort of random. Sometimes drags out for months.
+And as soon as he published on it, he was attacked rather viciously by his colleagues. And it turns out they weren't even arguing about what he was doing. They were arguing about what they were doing. They were arguing about the time of death of the victim, rather than the time of the attack.
+
+[01:32:36] Art Bell:  
+Yes.
+
+[01:32:36] Jim Berkland:  
+The death is sort of random. Sometimes drags out for months.
 
 [01:32:39] Art Bell:  
 Sure.

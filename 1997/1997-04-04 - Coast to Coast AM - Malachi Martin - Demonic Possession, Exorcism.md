@@ -2666,28 +2666,61 @@ I would think they were, but have patience, Shane. People are funny.
 They're grasping. As Art says, there's a quickening going on, and people are getting panicky.
 
 [03:13:44] Caller 13 (Shane):  
-Yeah. Well, just one more question. Sure. I was told that there's a great resurgence of Christianity in Ireland at the moment.
+Yeah. Well, just one more question.
+
+[03:13:49] Malachi Martin:  
+Sure.
+
+[03:13:49] Caller 13 (Shane):  
+I was told that there's a great resurgence of Christianity in Ireland at the moment.
 
 [03:13:55] Malachi Martin:  
 No, on the contrary, it's going downhill.
 
 [03:13:55] Caller 13 (Shane):  
-It's going downhill. It's going downhill. Well, I was told that it's gone the other way.
+It's going downhill?
+
+[03:13:57] Malachi Martin:  
+It's going downhill.
+
+[03:13:58] Caller 13 (Shane):  
+Well, I was told that it's gone the other way.
 
 [03:14:02] Malachi Martin:  
-As an organisation, it is collapsing completely.
+No. As an organisation, it is collapsing completely.
 
 [03:14:05] Caller 13 (Shane):  
-Yeah.
+Yeah. But-
 
 [03:14:06] Malachi Martin:  
-But now that faith is still alive, I'm no doubt it is. Faith doesn't die out as easily as that. No.
+Now that faith is still alive, I'm no doubt it is.
+
+[03:14:09] Caller 13 (Shane):  
+Yeah.
+
+[03:14:09] Malachi Martin:  
+Faith doesn't die out as easily as that.
+
+[03:14:11] Caller 13 (Shane):  
+No.
 
 [03:14:11] Malachi Martin:  
 But against the organisation, Shane.
 
 [03:14:13] Caller 13 (Shane):  
-Yeah. It's in shambles. Yeah. And and what what's the chances? I remember hearing down through history Christianity, you know, the keeper of the faith and all that kind of stuff. Is it going to be restored again?
+Yeah.
+
+[03:14:13] Malachi Martin:  
+It's in shambles.
+
+[03:14:14] Caller 13 (Shane):  
+Yeah. And and what- what's the chances? I remember down- hearing down through history Christianity, you know, the keeper of the faith and all that kind of stuff.
+
+[03:14:22] Malachi Martin:  
+Yes, yes, yes.
+
+[03:14:23] Caller 13 (Shane):  
+Is it going to resurge again?
 
 [03:14:26] Malachi Martin:  
 Yes, at a later time, in another form. At all, at a later time, in another form, and more strong than ever. Shane, here's the point: we have outwaited everybody who came to destroy us.
@@ -2702,7 +2735,13 @@ We will outwait this too.
 All right, Shane.
 
 [03:14:46] Caller 13 (Shane):  
-Yeah, sounds good. Well, keep up your work. You're doing a terrific job, and God bless you and Art also.
+Yeah, sounds good. Well, keep up your work. You're doing a terrific job, and-
+
+[03:14:51] Malachi Martin:  
+God bless, Shane.
+
+[03:14:51] Caller 13 (Shane):  
+God bless you and Art also.
 
 [03:14:53] Art Bell:  
 Thanks, brother. Well, west of the Rockies. You're on the air with Doctor, actually Father, Both Malachi Martin. Hi,
