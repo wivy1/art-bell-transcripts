@@ -1435,16 +1435,16 @@ Yes.
 Number two, suppression. We haven't raised the ugly word, or the S word, or the C word about a group of people who do not want you to have this physics and technology because if you did, they would lose power. And power groups are nothing new. Machiavelli talked about them. The history of the human race is filled with them. Knowledge is power, and this is the ultimate power in knowledge.
 
 [01:31:06] Art Bell:  
-But as you are not inclined to jump to the C word, and I agree with you on that score with regard to the death, untimely, sad death of John Holliman, I'm not inclined to jump to it here until I see something. I mean, what would stop?
+But as you are not inclined to jump to the C word, and I agree with you on that score with regard to the death, untimely, sad death of John Holliman, I'm not inclined to jump to it here until I see something. I mean, what would stop...
 
 [01:31:19] Richard C. Hoagland:  
-Tom can give you a stunning example. Tom can list for you if we have the rest of the evening.
+But Tom can give you a stunning example. What Tom can list for you if we have the rest of the evening...
 
 [01:31:23] Art Bell:  
 But I don't understand.
 
 [01:31:24] Richard C. Hoagland:  
-But he can list for you umpteen laboratory experiment after laboratory experiment which demonstrates unequivocally.
+Wait, wait, wait. But he could list for you umpteen laboratory experiment after laboratory experiment which demonstrates unequivocally.
 
 [01:31:32] Art Bell:  
 I know.
@@ -1547,7 +1547,7 @@ Now, if you go to particle physics, see, sometimes the disciplines don't talk to
 So you see, science has got a lot of holes in it in the foundations, and that's the problem that's really stopped free energy machines. They keep beating you on the head with all these holes in there. You have to first turn around and sort out the models that they put on your head that will not allow any such machine to be built if you built it by that model, and find out what's wrong with that model. Now it turns out the models do have the holes and they do have the errors. I've got one chart with 32 major errors in electrodynamics in it that's being taught from the platform and all the universities and foundations. Physicists have been pointing this out for decades that this stuff needs overhaul and needs redoing. My goodness, that stuff got started during the American Civil War, 1864, is when the basic paper was done and the basic equations haven't been changed since then. Even though we've learned an awful lot and we've learned a lot of that stuff is not exactly that way, but we've never gone back and changed the equations.
 
 [01:39:00] Richard C. Hoagland:  
-Right, let me try another example that may bring it down to home. You're sitting there at the console tonight down there in front, right?
+All right, let me try another example that may bring it down to home. You're sitting there at the console tonight down there in Pahrump, right?
 
 [01:39:08] Art Bell:  
 Right.

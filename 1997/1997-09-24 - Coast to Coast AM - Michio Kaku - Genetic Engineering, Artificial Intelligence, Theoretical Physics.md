@@ -1166,10 +1166,28 @@ Right,
 And you're in effectively a car or a spaceship, and flip on your headlights, right, what happens?
 
 [01:59:30] Michio Kaku:  
-Okay, the headlights in front of you also travels at the speed of light. Okay, now of course you may say to yourself, well, that's impossible because I'm going near the speed of light myself. I should see this thing, you know, going very slow. The problem is, your brain also slows down, and because your brain slows down, okay, light then travels at the speed of light no matter where you move, where you're from, because whenever you try to catch up to a speed of light, catch up to a light beam, your brain slows down, so it always seems to move away from you at the speed of light. And that was the key observation, by the way, Einstein made. Up to that point, people didn't want to play with space. I mean, time. They thought that time was speed uniformly throughout the universe. You know, a second on the moon is a second on the Earth, yes. A second on Mars, yes. Einstein disproved that. And we can actually measure it, by the way. A clock on the moon beats faster than a clock on the Earth, and a clock in space beats a little bit faster than a clock on the Earth, depending on its velocity. We've measured these things now, so it's no longer speculation. We do know that time does slow down the faster you move, and that explains the paradox of how light can go at the same speed no matter what speed you are moving.
+Okay, the headlights in front of you also travels at the speed of light. Okay, now of course you may say to yourself, well, that's impossible because I'm going near the speed of light myself. I should see this thing, you know, going very slow. The problem is, your brain also slows down, and because your brain slows down, okay, light then travels at the speed of light no matter where you move, where you're from, because whenever you try to catch up to a speed of light, catch up to a light beam, your brain slows down, so it always seems to move away from you at the speed of light. And that was the key observation, by the way, Einstein made. Up to that point, people didn't want to play with space. I mean, time. They thought that time was speed uniformly throughout the universe. You know, a second on the moon is a second on the Earth,
+
+[02:00:15] Art Bell:  
+Yes.
+
+[02:00:15] Michio Kaku:  
+A second on Mars,
+
+[02:00:16] Art Bell:  
+Yes.
+
+[02:00:16] Michio Kaku:  
+Einstein disproved that. And we can actually measure it, by the way. A clock on the moon beats faster than a clock on the Earth, and a clock in space beats a little bit faster than a clock on the Earth, depending on its velocity. We've measured these things now, so it's no longer speculation. We do know that time does slow down the faster you move, and that explains the paradox of how light can go at the same speed no matter what speed you are moving.
 
 [02:00:45] Art Bell:  
-I'm able to travel at or near just near the speed of light for 10 or 20 years, and then do the same thing and return to Earth with a total travel time of 40 years, or covering nearly 40 light years.
+Suppose I'm able to travel at or near just near the speed of light for 10 or 20 years,
+
+[02:00:52] Michio Kaku:  
+Right.
+
+[02:00:52] Art Bell:  
+And then do the same thing and return to Earth with a total travel time of 40 years, or covering nearly 40 light years.
 
 [02:00:59] Michio Kaku:  
 Right.
@@ -1958,10 +1976,10 @@ That's good to hear. Well, anyway, do you have a question?
 Yes, for Mr. Okaku, for Dr. Okaku. I know that in the center of our galaxy there is a black hole. From Scientific American, I read it. That is true? How is the truth? Thank you very much, Art.
 
 [02:51:54] Art Bell:  
-All right. He's saying, is it true? First, there is a black hole in the center of our galaxy.
+All right. He's saying, is it true, first, there is a black hole in the center of our galaxy?
 
 [02:51:58] Michio Kaku:  
-There is great evidence that there is. The Hubble Space Telescope has now peered into the center of our galaxy, and we find gases swirling in a circle. Now, by calculating the velocity of the gas, we can calculate how much mass there is at the center, and it does obey the equation for a black hole. The equation for a black hole says the escape velocity is the speed of light. Therefore, we have indirect evidence that even in our own backyard, just 30,000 light years away, or so, at the center of our galaxy, there is in fact a black hole. So there is good evidence. It's not 100% yet. People are not crowing about it yet that they bagged a black hole in the Milky Way galaxy. But the Hubble Space Telescope gives us a lot of independent checks now that there is in fact a black hole right in our own backyard. You don't have to go 50 million light years to M87 or NGC 4268. Right in our own backyard, we seem to have one of these things.
+Okay. There is great evidence that there is. The Hubble Space Telescope has now peered into the center of our galaxy, and we find gases swirling in a circle. Now, by calculating the velocity of the gas, we can calculate how much mass there is at the center, and it does obey the equation for a black hole. The equation for a black hole says the escape velocity is the speed of light. Therefore, we have indirect evidence that even in our own backyard, just 30,000 light years away, or so, at the center of our galaxy, there is in fact a black hole. So there is good evidence. It's not 100% yet. People are not crowing about it yet that they bagged a black hole in the Milky Way galaxy. But the Hubble Space Telescope gives us a lot of independent checks now that there is in fact a black hole right in our own backyard. You don't have to go 50 million light years to M87 or NGC 4268. Right in our own backyard, we seem to have one of these things.
 
 [02:52:59] Art Bell:  
 All right, I've got a wonderful question for you about black holes. When we get back, in a second. Now, Dr. Kaku, it has been speculated for a long time that there may be such a thing as a miniature black hole, even a little tiny, tiny black hole.

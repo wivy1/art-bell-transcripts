@@ -1445,10 +1445,19 @@ I cannot believe.
 When you dream that when you dream that you're driving, do you see the car or do you just feel the sensations that you are used to experiencing in life?
 
 [01:57:28] Caller 7 (Faith):  
-I guess I feel the sensations.
+I guess I feel the sensation of driving.
 
 [01:57:30] Katia Romanoff:  
-She's been blind since birth, and it is believed that blind people do not see in their dreams unless they were sighted for a time in childhood. Then they do see in their dreams. Oh, you do see.
+Yeah, she's been blind since birth, and it is believed that blind people do not see in their dreams unless they were sighted for a time in childhood. Then they do
+
+[01:57:41] Caller 7 (Faith):  
+No, I do.
+
+[01:57:42] Katia Romanoff:  
+See in their dreams.
+
+[01:57:43] Lauri Quinn Loewenberg:  
+Oh, you do see?
 
 [01:57:44] Caller 7 (Faith):  
 I do.
@@ -1487,10 +1496,19 @@ Let's see. That's about it, really.
 What's your first name, caller?
 
 [01:58:19] Caller 7 (Faith):  
-Faith. Faith.
+Faith.
+
+[01:58:20] Art Bell:  
+Faith.
+
+[01:58:20] Katia Romanoff:  
+Faith.
+
+[01:58:21] Caller 7 (Faith):  
+Mm-hmm.
 
 [01:58:21] Katia Romanoff:  
-The car is a symbol of our body. So when you dream that you are driving the car, that's actually a very good symbol because it means you're in control of your life. You're in control of your body. If we ever dream that someone else is driving us around, that's not good. That means that person is trying to take control of your life or running your life. So this is very good for your self confidence because being a person who's never driven, it would be very common. It would be expected for you to dream of being a passenger, but yet you're still dreaming of being in the driver's seat. You are in control of your life, safe. That's very good.
+The car is a symbol of our body. So when you dream that you are driving the car, that's actually a very good symbol because it means you're in control of your life. You're in control of your body. If we ever dream that someone else is driving us around, that's not good. That means that person is trying to take control of your life or running your life. So this is very good for your self confidence because being a person who's never driven, it would be very common. It would be expected for you to dream of being a passenger, but yet you're still dreaming of being in the driver's seat. You are in control of your life, Faith. That's very good.
 
 [01:59:00] Caller 7 (Faith):  
 Wow.

@@ -116,13 +116,13 @@ Yeah, this is pretty scary, and the people are just really perplexed about it be
 All right, all right, all right. Wait, let's backtrack a little bit. Has there, what reports have there been of this? There was some sort of newspaper report.
 
 [00:09:08] Joyce Murphy:  
-Yeah, I think there was probably more than one newspaper. There were several every day. There's been an article in, I believe, the Harrison newspaper, and then I talked to a leading researcher, UFO researcher in Springfield, which is about 70 miles away, Springfield, Missouri, and she said that it had been in the Springfield paper. But as far as anybody knew, it has never made any national news, and the people just can't believe that you know it's a huge problem and a huge situation to them. A serious situation. They can't believe that they think they're being neglected by national.
+Yeah, I think there was probably more than one newspaper. There were several every day. There's been an article in, I believe, the Harrison newspaper, and then I talked to a leading researcher, UFO researcher in Springfield, which is about 70 miles away, Springfield, Missouri, and she said that it had been in the Springfield paper. But as far as anybody knew, it has never made any national news, and the people just can't believe that you know it's a huge problem and a huge situation to them. A serious situation. They can't believe that they think they're being neglected by national news.
 
 [00:09:43] Art Bell:  
-Well, it is a huge situation. It says the area is sealed off, and the Atlanta CDC is there.
+Well, it is a huge situation. It says the area is sealed off, and the Atlanta CDC is there. Are you...
 
 [00:09:48] Joyce Murphy:  
-Yeah,
+Yeah.
 
 [00:09:49] Art Bell:  
 Is that so?
@@ -1741,10 +1741,10 @@ You should have asked her if she had any information about that UFO sighting in 
 You know, no. Well, the UFO sighting in Wilmington, and then the falling from the sky of a 1950s automobile. I've yet to follow up on that one that occurred just before I went on vacation. I'll see if I can make some calls tomorrow on that.
 
 [01:37:21] Caller 13:  
-That would have been something. I'm here in Orange County.
+Boy, that would have been something to see. I'm here in Orange County.
 
 [01:37:25] Art Bell:  
-Well, don't get meningococcemia if you can avoid. I A. If you can avoid it.
+Well, don't get M-E-N-I-N-G-O-C-O-C-C-E-M-I-A if you can avoid it.
 
 [01:37:31] Caller 13:  
 Believe me, I haven't been sick in 10 years.

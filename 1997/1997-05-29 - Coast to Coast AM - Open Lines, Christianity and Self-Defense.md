@@ -771,10 +771,16 @@ Oh, you got a letter?
 Yeah, it was. He said it was supposed to be out in April, and I haven't heard anything since April.
 
 [01:04:57] Art Bell:  
-That's right. So it was delayed. I know that. I'll try and contact Ed, or Ed, send me something telling me when it is going to be out, and I'll put out the information.
+That's right. So it was delayed. I know that. I'll try and contact Ed, or Ed, send me something telling me when it is going to be out, and I'll put out the information on that.
 
 [01:05:05] Caller 12 (Michael):  
-Guys out here at work, we work shift work. We all went in together and bought the first tape. We were still waiting on it.
+Those guys out here at work, we work shift work. We all went in together and bought the first tape.
+
+[01:05:09] Art Bell:  
+Aha.
+
+[01:05:09] Caller 12 (Michael):  
+We were still waiting on it.
 
 [01:05:11] Art Bell:  
 What- I want to ask you a question?
@@ -798,7 +804,13 @@ I have no earthly idea.
 See, that's what scares me.
 
 [01:05:29] Caller 12 (Michael):  
-Yeah, I understand that, but I listen to your show all the time, and I listened to that show that night, and it just really interested me that somebody could do something like that. I know. Have any idea what I would do with it?
+Yeah, I understand that, but I listen to your show all the time, and I listened to that show that night, and it just really interested me that somebody could do something like that.
+
+[01:05:38] Art Bell:  
+I know.
+
+[01:05:38] Caller 12 (Michael):  
+I don't have any idea what I would do with it.
 
 [01:05:42] Art Bell:  
 Well, then do this for me. After you get the tape, and if you're able to do it, call me and tell me what you did with it.
@@ -807,10 +819,10 @@ Well, then do this for me. After you get the tape, and if you're able to do it, 
 Surely.
 
 [01:05:50] Art Bell:  
-All right.
+All right?
 
 [01:05:50] Caller 12 (Michael):  
-Yes.
+Yes, sir.
 
 [01:05:51] Art Bell:  
 In the meantime, we'll get word from Ed, and when I do, I will get it on the air. Yeah, I've wondered about that. All of those remote viewers out there, all of those disembodied people floating about, looking at this and that. West of the Rockies, you're on the air. Good morning.

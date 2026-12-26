@@ -369,7 +369,7 @@ Well, they're saying, like, I think... My memory serves me, it's about 30 degree
 Thirty degrees. All right. Well, listen, everybody. Again, we're talking about radiation in frequencies between 1 and 30 hertz, which has a distinct biological effect on human beings. It confuses them. It we really don't quite altogether know what it does, but it affects the biological human being. Physiologically affects you.
 
 [00:47:58] Nicholas J. Begich:  
-I think we do know what it is. I mean, it will definitely disrupt mental function. There's no question. The literature is clear, and we lay that literature out in a very pragmatic way as we approach it. And we only cite military documents and mainstream science, mainstream media, because that's all you need. There's enough.
+I think we do know what it is. I mean, it will definitely disrupt mental function. There's no question. The literature is clear, and we lay that literature out in a very pragmatic way as we approach it. And we only cite military documents and mainstream science, mainstream media, because that's all you need. There's enough things.
 
 [00:48:18] Art Bell:  
 All right. What have you got? Have you got confusion? What actually happens to a person subjected at what power levels, at these frequencies? What happens to that person?

@@ -527,7 +527,7 @@ Yes.
 Doctor, has there ever been anything discovered at Giza that does not fit with the four or five thousand years of Egypt history, as you and your colleagues know it? In other words, anything that would prove or show that anything there is older than four or five thousand years?
 
 [00:47:50] Zahi Hawass:  
-You know, art really until this moment. For the last 10 years, since I came from University of Pennsylvania in 1987, excavating everywhere, and I'm starting again my excavation in February 1st. I did not find until this moment no one single piece of evidence to prove the existence of any pre civilization than what we know until this moment of the day.
+You know, Art, really until this moment. For the last 10 years, since I came from University of Pennsylvania in 1987, almost excavating everywhere, and I'm starting again my excavation in February 1st. I did not find until this moment no one single piece of evidence to prove the existence of any pre civilization than what we know until this moment of the day.
 
 [00:48:27] Art Bell:  
 And what at this moment?
@@ -662,7 +662,13 @@ I presume also very empty.
 It was empty, but people have started to come back again, and in fact, there was a beautiful Christmas celebration over at on the West Bank for Christmas, and people are starting to come back. It as Dr. Hawass said earlier, the difference between four thousand and seven hundred in the Great Pyramid is very obvious. So the difference between hotels being packed full for the opera and having maybe you know 20% capacity for Christmas, it's glaringly obvious that tourism is down. But as far as being safe there, I usually travel alone or with small groups, and I had no problem there right after. So and if anyone they can call me at my home, and I can tell them that I'm perfectly okay with being there and recommending it to people as well. The thing I did want to ask you, Dr. Zahi, was that when I was in Egypt, I read an article in Egypt Today, the December issue, and they talked about there's an American Egyptian production company that wants to put on musical concerts at the Sphinx in '98, '99, and in particular, rock music concerts. Is there any? And in the article, you did say that that would probably not happen.
 
 [00:55:52] Zahi Hawass:  
-Yeah, you know, Mary, I still. It's like what's happening between me and this fight. It's like it's going another fight to happen. You know, I feel the pyramid should have dignity and respect. We cannot have this thing on the pyramid, and we have 20,000 young people coming and dancing in front of the Great Pyramid. This will kill- The pyramid has to have dignity and power and magic, and therefore I believe that we should have respected the type of for year 2000 for the millennium. We should have someone like a famous operno. We have we should have you know a singer with like you know maybe Whitney Davis, Whitney Houston. You know something with romantic with love to be shown in front of the pyramid with respected people coming all over the world, and we are really planning even to put a capstone made of gold up the Great Pyramid.
+Yeah, you know, Mary, I still. It's like what's happening between me and this fight. It's like it's going another fight to happen. You know, I feel the pyramid should have dignity and respect. We cannot have this thing on the pyramid, and we have 20,000 young people coming and dancing in front of the Great Pyramid. This will kill me.
+
+[00:56:15] Art Bell:  
+I see.
+
+[00:56:15] Zahi Hawass:  
+The pyramid has to have dignity and power and magic, and therefore I believe that we should have respected the type of for year 2000 for the millennium. We should have someone like a famous operno. We have we should have you know a singer with like you know maybe Whitney Davis, Whitney Houston. You know something with romantic with love to be shown in front of the pyramid with respected people coming all over the world, and we are really planning even to put a capstone made of gold up the Great Pyramid.
 
 [00:56:57] Art Bell:  
 So you don't want, doctor, you don't want anything without class there, is what you're saying.
@@ -914,7 +920,7 @@ All right. Have they settled? In other words, have they? A much as when you get 
 What do you mean by settling?
 
 [01:14:30] Art Bell:  
-Well, in other words, moving or shifting a little.
+Well, in other words, moving or shifting a little bit.
 
 [01:14:34] Zahi Hawass:  
 No, no, no, no. You know the plateau is 100 feet above the level of the water, and that's the reason when the Egyptian pick up a site, they pick up a site full of limestone to build the pyramid, and therefore they level the site completely before building the pyramid. They and they when they make the base of the pyramid, they cut on the solid rock, and the base become a part of the solid rock.

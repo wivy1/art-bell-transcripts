@@ -2148,10 +2148,16 @@ The same night as the debates.
 Right. It's no wonder that they won't let him in the debates. He would show them up for the pathetic excuses they are for presidential candidates.
 
 [02:08:15] Art Bell:  
-Listen. Don't be afraid to say what you really feel.
+Now, listen. Don't be afraid to say what you really feel.
 
 [02:08:17] Caller 27 (Cindy):  
-I won't. Yeah.
+I won't. Ever.
+
+[02:08:20] Art Bell:  
+Yeah.
+
+[02:08:20] Caller 27 (Cindy):  
+Well, listen...
 
 [02:08:20] Art Bell:  
 Well, I'm going to do it. I'm going to take him up on it. Why not?
@@ -2454,10 +2460,10 @@ In Kentucky?
 In Kentucky, well, across the whole United States.
 
 [02:17:56] Art Bell:  
-Well, of course, he had an absolute landslide, so I guess it was declared.
+Well, of course, he had an absolute landslide, so I guess it was declared winner.
 
 [02:17:59] Caller 30 (John):  
-Well, it kind of made me mad. I couldn't even cast my vote, and this man was declared winner. And Jimmy Carter, as far as I'm concerned, was one of the best presidents we ever had in the office.
+Well, it kind of made me mad. I couldn't even cast my vote, and this man done... was declared winner. And Jimmy Carter, as far as I'm concerned, was one of the best presidents we ever had in the office.
 
 [02:18:11] Art Bell:  
 Well, he was mostly a good ex-president more than he was a good president.
@@ -2860,13 +2866,19 @@ If you grow up someday to to make to be a millionaire, you're going to think, oh
 Money comes from work. Period. If I do the work and I earn it, it's mine. There should be no reason why I should have to pay it. I'm not making it. You were born. You or other socialist people that believe that the government needs it. I don't think the government needs my wages and my money. Why should they? If people, if it weren't welfare, maybe there is a hard time. They could stand welfare for a couple years, but then they ought to get out and try to find a job and work. It's not that hard. There are jobs everywhere.
 
 [02:36:26] Caller 32 (Socialist from Kansas City):  
-What do you mean? Most of people. This is the hardest working country in the world. Most of these poor people out here working two jobs, sometimes three jobs, and they're doing it because because the man, the man won't won't hire him part time. The reason why they have to work two and three jobs
+What do you mean? Most of people. This is the hardest working country in the world. Most of these poor people out here working two jobs, sometimes three jobs, and they're doing it because because the man, the man won't won't hire him part time. The man...
 
-[02:36:40] Caller 33 (Ben):  
-Is because half their money goes to taxes. Don't you understand that if they have taxes, you
+[02:36:38] Caller 33 (Ben):  
+No, the reason why they have to work two and three jobs is because half their money goes to taxes.
+
+[02:36:43] Caller 32 (Socialist from Kansas City):  
+Oh, bull.
+
+[02:36:43] Caller 33 (Ben):  
+Don't you understand that? If they wouldn't have taxes...
 
 [02:36:46] Caller 32 (Socialist from Kansas City):  
-Grocery shop for a family. My tax bill isn't anything compared to what I have to spend on food.
+Do you grocery shop for a family? My tax bill isn't anything compared to what I have to spend on food.
 
 [02:36:51] Caller 33 (Ben):  
 Oh, no kidding. Neither is mine. But if I had 32% more of my money, if we didn't have any taxes, that's 32% of my money.

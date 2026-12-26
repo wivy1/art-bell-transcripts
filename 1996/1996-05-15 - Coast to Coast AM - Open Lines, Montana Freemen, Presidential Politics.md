@@ -1912,7 +1912,7 @@ Hi. Yeah, I better turn down the stereo.
 Oh, you've got to do that. Yes.
 
 [02:01:17] Caller 34:  
-Yep. Okay. Well, I want to talk about Chupacabra real quick.
+Yep. Okay. Well, I want to talk about Chupacabra real quick here.
 
 [02:01:22] Art Bell:  
 All right.
@@ -1924,7 +1924,13 @@ Has anyone asked about a noise that it might make or a voice that it might have?
 Well, its most notable noise is.
 
 [02:01:34] Caller 34:  
-Oh, there's a strange noise. Kind of a sucking noise. Okay, I've had a recent experience near my house. I live in the woods in Washington State, and I'm hearing a voice or a noise coming from the woods near my house.
+Oh, there's a strange noise. Kind of a sucking noise. Okay, I've had a recent experience near my house. I live in the woods
+
+[02:01:42] Art Bell:  
+Yes.
+
+[02:01:42] Caller 34:  
+In Washington State, and I'm hearing a voice or a noise coming from the woods near my house.
 
 [02:01:49] Art Bell:  
 That's bad.
@@ -1942,10 +1948,16 @@ Yeah.
 Very bad.
 
 [02:01:56] Caller 34:  
-The noise that I'm trying to find is.
+The noise that I'm trying to find is the...
 
 [02:02:00] Art Bell:  
-Well, I can tell you how to test, sir. What you do is you solicit the assistance of a good-looking woman with large breasts. You put her in something very low-cut and send her into the woods.
+Well, I can tell you how to test, sir.
+
+[02:02:02] Caller 34:  
+Mm-hmm.
+
+[02:02:03] Art Bell:  
+What you do is you solicit the assistance of a good-looking woman with large breasts. You put her in something very low-cut and send her into the woods.
 
 [02:02:14] Caller 34:  
 Yeah, I've seen this happen a couple times.
@@ -3502,7 +3514,13 @@ Yeah, I'm not saying that they did do something wrong. I'm not saying that they 
 No, I'm just saying, would you would you feel cheated if that happened?
 
 [03:14:56] Caller 56:  
-Probably. Uh huh. But you know, I've been studying the Declaration of Independence.
+Probably.
+
+[03:14:58] Art Bell:  
+Uh huh.
+
+[03:14:58] Caller 56:  
+But you know, I've been studying the Declaration of Independence.
 
 [03:15:02] Art Bell:  
 Well, that's Good, sir. You should continue to do that and also read our laws. Listen, the program is over, so you you get the honors. All right. You know how to do it. Say. Do you know? Do know how to do it?

@@ -497,13 +497,25 @@ May I ask a question about hot fusion?
 Yeah.
 
 [01:10:03] Art Bell:  
-With fission, as you pointed out, there's not really a great danger of explosion, of course there could be the China syndrome. There could be meltdowns and so forth. But generally, there is not the risk of a gigantic explosion. There certainly could be the poisoning of people if materials were. Yeah, sure, noble. With the hot fusion process, assuming that you could get a plant going, would there be a danger that would exceed the fission process?
+With fission, as you pointed out, there's not really a great danger of explosion, of course there could be the China syndrome. There could be meltdowns and so forth. But generally, there is not the risk of a gigantic explosion. There certainly could be the poisoning of people if materials were re-
+
+[01:10:21] Eugene Mallove:  
+Chernobyl, right.
+
+[01:10:22] Art Bell:  
+Yeah, Chernobyl. With the hot fusion process, assuming that you could get a plant going,
+
+[01:10:31] Eugene Mallove:  
+Mm-hmm.
+
+[01:10:31] Art Bell:  
+Would there be a danger that would exceed the fission process?
 
 [01:10:38] Eugene Mallove:  
 No, a hot fusion plant, in the if one were to be built, and I'm sure they will never be built at this point, will would not be danger a danger of meltdown or explosion. There would be highly radioactive materials. That's something that the hot fusion people don't ordinarily advertise.
 
 [01:10:54] Art Bell:  
-The magnetic containment failed. What would occur?
+Suppose the magnetic containment failed. What would occur?
 
 [01:10:57] Eugene Mallove:  
 Nothing in particular. There would be the escape of the radioactive tritium fuel, which wouldn't be good, but it is. It wouldn't be nearly as bad, in my opinion, from what I understand, as a fission plant problem.
@@ -2138,7 +2150,7 @@ I've seen it in [unclear] seven times.
 Wow.
 
 [03:01:46] Caller 25 (Anthony):  
-And I'm not, you know, I'm not a kid, but with the kids, I've seen it. The other thing I wanted to comment on was Atlas- Do you remember Rand's story of John Galt?
+And I'm not, you know, I'm not a kid, but with the kids, I've seen it. The other thing I wanted to comment on was Atlas Shrugged. Do you remember Rand's story of John Galt?
 
 [03:01:56] Art Bell:  
 Yes.

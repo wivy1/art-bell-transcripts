@@ -94,10 +94,10 @@ That's a big bat.
 And the yes, and there was these descriptions of whatever these flying things are, is not typical with anything that is known to inhabit Puerto Rico, and it also is not the same description of the alleged chupacabras, which is supposed to be sort of humanoid-like. It's a very, very continuing, puzzling story, and it continues to occur.
 
 [00:12:28] Art Bell:  
-This is driving me nuts, and I'm sure it's driving you nuts.
+This is driving me nuts, and I'm sure it's driving you nuts too.
 
 [00:12:32] Linda Moulton Howe:  
-Well, and also to realize that the same kinds of puncture holes have been occurring over in the nation of Mexico, across the water from Puerto Rico, and south of us. shows that a lot of places may be having the similar phenomena, but it's simply not reaching us in the media.
+Well, and also, Art, to realize that the same kinds of puncture holes have been occurring over in the nation of Mexico, across the water from Puerto Rico, and south of us. shows that a lot of places may be having the similar phenomena, but it's simply not reaching us in the media.
 
 [00:12:52] Art Bell:  
 Well, something else to bear in mind. Now, I had not heard about Mexico, but if it's in Mexico, when it's in Puerto Rico, you might imagine this is something that crawled up out of the swamp there, some new breed, or you might imagine a lot of things. But if it's in Mexico, then it could be here, right?

@@ -1233,7 +1233,7 @@ Oh my God!
 Punctuated by the soggy sounds of cracking bones and ripping flesh, as the grizzly literally tore her apart. And most of her agonized wails were unintelligible, but "My arm is gone" was one utterance all agreed on.
 
 [01:23:05] Art Bell:  
-Oh my!
+Oh my God!
 
 [01:23:06] Don Zaidle:  
 Everyone was relieved when her suffering ended, and her final sobbed words were, "Oh God, I'm dead," echoing faintly off the granite bluffs.
