@@ -2235,7 +2235,7 @@ Oh, it's very good. Yes.
 And I had I, and I had said it was a. exe, and he said he only got four quick, like, pictures. Is that it, or?
 
 [02:32:14] Art Bell:  
-I'm I'm I'm I'm not exactly sure what you meant. It's an. exe file. That means executable file. And no, you can take your mouse and you can move around the surface of Mars, as in a
+I'm I'm I'm I'm not exactly sure what you meant. It's an .exe file. That means executable file. And no, you can take your mouse and you can move around the surface of Mars, as in a
 
 [02:32:32] Caller 24 (Tim):  
 like you're in a plane or something.

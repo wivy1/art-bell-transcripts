@@ -301,7 +301,7 @@ Well, it's completely unenforceable. All you could do is pick off somebody here 
 This one's 75 years old, Harry.
 
 [01:00:30] Harry Browne:  
-Yeah. Well, every once in a while, a local sheriff drags up an old law that has never been enforced and suddenly enforces it. Maybe because it was his niece or somebody else who was involved. But of course, I'm running for a federal office, so I'm. primarily concerned this year about what the federal government does. But libertarians everywhere, of course, would reject such a law.
+Yeah. Well, every once in a while, a local sheriff drags up an old law that has never been enforced and suddenly enforces it. Maybe because it was his niece or somebody else who was involved. But of course, I'm running for a federal office, so I'm primarily concerned this year about what the federal government does. But libertarians everywhere, of course, would reject such a law.
 
 [01:00:53] Art Bell:  
 So you would then find yourself probably agreeing with the ACLU on that.

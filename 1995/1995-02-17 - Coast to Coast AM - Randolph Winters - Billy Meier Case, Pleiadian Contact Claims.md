@@ -435,7 +435,7 @@ Did they at one time have a technological society similar to ours?
 [00:36:52] Randolph Winters:  
 Yes, historically, he says they have records showing tens of thousands of years of their ancestors going through the cycles just like we are, where they had wars, they fought, they blew up planets, they destroyed themselves, they went through all the same things that we've been doing until a certain point where a large enough number of their society gained in spiritual awareness strong enough that eventually the people that were seeking spiritual consciousness overcame the more material grounded people on the planet, and they made a shift in their society. They became a more spiritual society and laid down their guns and quit fighting.
 
-but it took a long time, and they see us going through still a few cycles too before we get there, and I think this is one of the reasons that they kind of observe us and don't want to get too involved.
+But it took a long time, and they see us going through still a few cycles too before we get there, and I think this is one of the reasons that they kind of observe us and don't want to get too involved.
 
 [00:37:40] Art Bell:  
 Do we know- have any way of knowing how far along in that cycle we have come and how far we have to go before they consider us to be civilized by their standards?

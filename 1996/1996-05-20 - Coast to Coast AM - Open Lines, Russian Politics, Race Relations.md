@@ -2319,7 +2319,7 @@ I don't see how he doesn't get the Christ message of unconditional love. Uncondi
 No, I think his conditional love is that he would like, he would love to have people go somewhere else.
 
 [02:10:27] Caller 34 (Mike):  
-Yeah. Well, and and to suggest. hanging people, oh
+Yeah. Well, and and to suggest hanging people, oh
 
 [02:10:32] Art Bell:  
 Yes,

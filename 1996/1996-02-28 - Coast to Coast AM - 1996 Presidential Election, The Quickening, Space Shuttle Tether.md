@@ -549,7 +549,7 @@ Oh yeah.
 But you're a VE7, yeah, I'm sure you are.
 
 [00:50:48] Caller 9:  
-Right. Right on. now about, oh boy, oh boy, I'm just suddenly on the air here. I've been dialing for so long, and I just can't remember what I wanted to say. except oh, have you got a date or something on maybe one you might be on the air up here in Vancouver or what?
+Right. Right on. Now about, oh boy, oh boy, I'm just suddenly on the air here. I've been dialing for so long, and I just can't remember what I wanted to say. except oh, have you got a date or something on maybe one you might be on the air up here in Vancouver or what?
 
 [00:51:03] Art Bell:  
 No, I have no such date. I know the talks are underway, so

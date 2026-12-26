@@ -2434,7 +2434,7 @@ I think they do too. But you know, the physics. This is post-Biblical physics, p
 Yes.
 
 [02:22:15] Caller 38 (Elizabeth):  
-And I don't think I honestly don't think that Christianity can withstand this because Christianity is based on a single level, three-dimensional, linear scenario, and also a very limited and constricted view of history that serves its. you know, its ends. But
+And I don't think I honestly don't think that Christianity can withstand this because Christianity is based on a single level, three-dimensional, linear scenario, and also a very limited and constricted view of history that serves its, you know, its ends. But
 
 [02:22:32] Art Bell:  
 Well, it's all-it's also the hard sciences, archaeology.

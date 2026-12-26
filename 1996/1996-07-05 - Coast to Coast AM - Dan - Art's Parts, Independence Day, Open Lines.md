@@ -2768,7 +2768,7 @@ No,
 But we're talking about people becoming aware of something that's being hidden from us at this point.
 
 [02:39:37] Art Bell:  
-Yeah, but what's coming will be a big enough change that if you talk to those who predict and prophesize and see. and you really pin them to the wall. They will tell you, millions will not make it through the change.
+Yeah, but what's coming will be a big enough change that if you talk to those who predict and prophesize and see and you really pin them to the wall, they will tell you, millions will not make it through the change.
 
 [02:39:52] Caller 35 (Mike):  
 Well, that's that may be. I hope my grandchildren or or some that do and and see a brighter tomorrow.

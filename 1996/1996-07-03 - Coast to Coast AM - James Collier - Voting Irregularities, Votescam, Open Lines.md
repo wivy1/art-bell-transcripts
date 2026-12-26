@@ -1462,7 +1462,7 @@ I am in Houston.
 Houston. All right.
 
 [01:17:43] Caller 9:  
-The gentleman that just called, I tend to agree with him. I'm really surprised I got through to you. Number one. also, Art, I'm not sure why you're even buying into this. I have a lot of problem with this.
+The gentleman that just called, I tend to agree with him. I'm really surprised I got through to you. Number one. Also, Art, I'm not sure why you're even buying into this. I have a lot of problem with this.
 
 [01:17:56] Art Bell:  
 What makes you think I have?

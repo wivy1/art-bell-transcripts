@@ -1224,7 +1224,7 @@ Okay.
 We don't allow PSAs, so not without clearing them first, because we can't have any way of knowing the information you're giving out is accurate.
 
 [01:32:41] Caller 20 (Mark):  
-Okay, sir. Sunday's event. sorry, Sunday's program was quite interesting.
+Okay, sir. Sunday's event. Sorry, Sunday's program was quite interesting.
 
 [01:32:48] Art Bell:  
 A Sunday's program. Oh, you mean Dreamland?
