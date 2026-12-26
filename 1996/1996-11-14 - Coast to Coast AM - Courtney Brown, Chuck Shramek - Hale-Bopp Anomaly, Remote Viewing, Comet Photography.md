@@ -83,7 +83,7 @@ On.
 That's a good cliffhanger. For an example, is where we'll pick it up. It's the bottom of the hour already because of so many announcements that I had to get on. My web page is `www.artbell.com`. You're going to want to go up there and take a look based on what we're about to talk about. We'll be right back.
 
 [00:20:09] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at seven o two seven two seven one two nine five. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:33] Art Bell:  
 Once again, here I am. Good morning, everybody. Professor Courtney Brown from Emory is my guest. The subject: remote viewing, and there is some hot information on the way. Part of it is going to have to do with Hale Bopp. There's a new photograph just taken tonight of Hale Bopp, and maybe something big is out there with it. It's in the photograph. Go take a look. It's on my webpage: `www.artbell.com`. And we'll get to that. We're talking about what remote viewing is, and we'll get back to it in a moment. One addition, thank you, Deborah. Somebody will always do this. "Art, KTKK, Salt Lake City, is 630 on the dial in Salt Lake. Thanks, Art. We'll hear you much better now." That'll begin tomorrow night. Thank you very much for the information, Deborah. It's back now to Professor Courtney Brown, Professor,

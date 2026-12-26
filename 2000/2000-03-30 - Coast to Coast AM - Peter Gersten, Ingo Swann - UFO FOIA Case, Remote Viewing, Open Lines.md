@@ -1559,7 +1559,7 @@ Okay.
 Stay right where you are. I'm Art Bell. This is Coast to Coast AM.
 
 [01:57:58] Ross Mitchell:  
-West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:58:30] Art Bell:  
 And at last, Ingo Swann, the father of remote viewing, and probably one of our nation's greatest. He said it himself, psychics, but a word that probably doesn't travel too well. So, whatever word you want to put to it, do that. Mental telepathy, intuitive ability-I don't think it matters. You know what we're talking about. I know I've never heard that sound, and I never want to hear that sound. Back now to our guest, Ingo Swann. Ingo, you know, one of the great interests in my life has been the concept, the idea of time travel. And I have been told by many, if not all, the remote viewers, that remote viewing, the present, is only one of the things you can do. That, in effect, time travel, or viewing into the future or into the past, is equally possible. Is would you agree with that?

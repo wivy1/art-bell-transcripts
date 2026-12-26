@@ -1642,7 +1642,7 @@ For it. You paid for it. You are paying for the fax paper.
 Right.
 
 [02:13:53] Richard C. Hoagland:  
-Two zero two three five eight two eight one zero. All
+202-358-2810. All
 
 [02:13:58] Art Bell:  
 Right, I'll give it again, Richard. He said because of the public interest. The debate that I would like to have here with you, reason fellows, is not public interest, but scientific reasoning, and in other words, a reason, scientifically. Forget the public interest. The face looks cool. Everybody wants to know more about it, whether it's real or artificial, whatever. But I asked Tom Van Flandern a little while ago: Is there any place more interesting on Mars to go to or to look at? And he said no. So that's a scientific answer. It has nothing to do right now with public interest. It's science. So if we have a debate, let's have it about science with Dan Goldin. Does that make sense?

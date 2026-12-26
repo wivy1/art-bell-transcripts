@@ -977,7 +977,7 @@ It's like you know. In other words, this is big stuff, and big stuff is going to
 All right, now hold on, you two. We're at the top of the hour. I can almost envision now not only the face ride. I mean, in a Disney theme park about Mars, there'd be a face ride, and probably there'd be a, you know the Abe Lincoln that has motion? They'd probably have a Richard C. Hoagland that would have motion, you know, he'd move around, maybe point toward Mars, or Osiris, or his arm would it, you know, it'd be at 19.5 or something. I'm Art Bell.
 
 [01:14:21] Ross Mitchell (recording):  
-To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:14:38] Art Bell:  
 That's right, that's who I am. Richard C. Hoagland is here, and so is Stephen Bassett. It's all right. They've been calling me that for years. Problem. Listen to this. This sax wail. Oh boy, do I like sax! Anyway, we're back into it in about a minute. Once again, Richard C. Hoagland, along with Stephen Bassett in Washington D.C. Stephen, let's bring Stephen up if we can here. I think he's here. Stephen, yes. Okay, Stephen. The whole controversy that we've been discussing tonight, is this, in your view, some sort of part of disclosure?
