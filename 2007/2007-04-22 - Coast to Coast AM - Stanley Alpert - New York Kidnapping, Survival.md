@@ -418,7 +418,7 @@ Hey, how you doing, Art Bell? This is Hector calling from Ontario, Canada.
 Hi, Hector.
 
 [00:36:29] Caller 10 (Hector):  
-I'm right near Detroit. There, I'm a Streamlink member. I just want to say that it's a wonderful thing, and all you coast-to-coast member people out there should really look into that if you can't catch the show.
+I'm right near Detroit. There, I'm a Streamlink member. I just want to say that it's a wonderful thing, and all you Coast to Coast member people out there should really look into that if you can't catch the show.
 
 [00:36:39] Art Bell:  
 It is wonderful.

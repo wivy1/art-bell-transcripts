@@ -212,7 +212,7 @@ Yeah, this is really an extraordinary story from that standpoint, and I'm curiou
 All right.
 
 [00:21:32] Linda Moulton Howe:  
-I'd like to know if anybody would, and if they do, could you please fax me information? It can-I don't need to use names. I just am curious if anybody has information, to Linda Howe at area code 215-491-9842. Again, my fax is 215-491-9842. And for people who would prefer to correspond with me, it is Linda Howe H O W E at post office box three hundred Jamison J A M I S O N Pennsylvania abbreviated P A and the zip code is 18929. And I also have had letters inquiring from people who had heard me talk on coast to coast a few weeks ago about the remaining Glimpses of Other Realities, Volume One, that I have, that is still 300 images, mostly in four color, and that future editions may have to be more in black and white for cost.
+I'd like to know if anybody would, and if they do, could you please fax me information? It can-I don't need to use names. I just am curious if anybody has information, to Linda Howe at area code 215-491-9842. Again, my fax is 215-491-9842. And for people who would prefer to correspond with me, it is Linda Howe H O W E at post office box three hundred Jamison J A M I S O N Pennsylvania abbreviated P A and the zip code is 18929. And I also have had letters inquiring from people who had heard me talk on Coast to Coast a few weeks ago about the remaining Glimpses of Other Realities, Volume One, that I have, that is still 300 images, mostly in four color, and that future editions may have to be more in black and white for cost.
 
 [00:22:39] Art Bell:  
 Right.

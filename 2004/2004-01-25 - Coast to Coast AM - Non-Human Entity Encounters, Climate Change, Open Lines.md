@@ -360,7 +360,7 @@ I'll tell you why I think it's a good thing. Because as in the case with Gary No
 Not everybody feels that way about Gary North. Even though you are absolutely correct, the billions of dollars spent on Y2K prevented a disaster. But people don't buy that because it didn't happen. Anyway, go ahead.
 
 [00:40:30] Caller 4 (Michael):  
-Well, $500 billion is not the kind of money that corporate America likes to spend, and the only reason they did it is because coast to coast listeners bombarded their banks and their governments and everybody that has anything to do with power in this country, and they had to spend the money. It's as simple as that. We would have had disaster, so they're laughing at you for being a success. And I hope you'll be a success again. Last night's guest, coupled with Fred Alan Wolf, tells us why with mass consciousness we could prevent a coming global superstorm, which is inevitable. The scripture talks about it.
+Well, $500 billion is not the kind of money that corporate America likes to spend, and the only reason they did it is because Coast to Coast listeners bombarded their banks and their governments and everybody that has anything to do with power in this country, and they had to spend the money. It's as simple as that. We would have had disaster, so they're laughing at you for being a success. And I hope you'll be a success again. Last night's guest, coupled with Fred Alan Wolf, tells us why with mass consciousness we could prevent a coming global superstorm, which is inevitable. The scripture talks about it.
 
 [00:41:22] Art Bell:  
 All right, listen, we're very short on time, and I don't want you to miss out here.

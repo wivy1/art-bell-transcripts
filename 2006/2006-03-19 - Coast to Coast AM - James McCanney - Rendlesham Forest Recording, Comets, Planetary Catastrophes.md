@@ -1695,7 +1695,7 @@ Oh yes.
 Oh really?
 
 [01:53:50] James McCanney:  
-Oh yeah. But it's `www.jmccanneyscience.com`. That's the website, and I always have a little special for the coast-to-coast audience for people who like to use mail order. And tonight the book we're talking about is Principia Meteorologia, the physics of sun-Earth weather, and that's kind of a long title, but it's written for the general public, so you understand how our solar system weather works and how it affects us on Earth. And that book typically retails for $35, but tonight for the audience that'd be $25, and that includes shipping and handling.
+Oh yeah. But it's `www.jmccanneyscience.com`. That's the website, and I always have a little special for the Coast to Coast audience for people who like to use mail order. And tonight the book we're talking about is Principia Meteorologia, the physics of sun-Earth weather, and that's kind of a long title, but it's written for the general public, so you understand how our solar system weather works and how it affects us on Earth. And that book typically retails for $35, but tonight for the audience that'd be $25, and that includes shipping and handling.
 
 [01:54:36] Art Bell:  
 Oh, you really love them,

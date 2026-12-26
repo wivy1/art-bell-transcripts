@@ -899,7 +899,7 @@ It's girls without razors.
 Oh my God! All right, Terence, hold on. It's a great place to break while I try and catch my breath. Terence McKenna is my guest. You ought to see his website. I'm Art Bell. This is Coast to Coast AM.
 
 [02:23:56] Art Bell (recording):  
-This is Art Bell inviting you to join me every weeknight for interesting and controversial talk from Area 51 in Nevada, UFOs, time travel, the paranormal. Look, if you're talking about it, possibly just even thinking about it, you can guarantee we'll be covering it. It's coast to coast with me, Art Bell.
+This is Art Bell inviting you to join me every weeknight for interesting and controversial talk from Area 51 in Nevada, UFOs, time travel, the paranormal. Look, if you're talking about it, possibly just even thinking about it, you can guarantee we'll be covering it. It's Coast to Coast with me, Art Bell.
 
 [02:24:26] Unknown Speaker 3 (recording):  
 Take a flight into strange airspace. Explore a world of mystery and supernatural phenomena. Don't take a wrong turn, though; you might run into the monsters of your dreams. This week on Dreamland, Mark Smith, author of Auras: See Them in Only 60 Seconds.

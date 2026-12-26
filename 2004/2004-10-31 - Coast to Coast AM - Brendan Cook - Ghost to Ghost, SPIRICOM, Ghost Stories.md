@@ -1145,7 +1145,7 @@ And it would come towards you and get bigger and bigger until it just like encom
 Yes.
 
 [01:53:05] Caller 13 (Dwight):  
-And I would go through the kitchen, and there's this little face of a sailor boy. It's a like a ceramic piece, and every time you looked at it, there was it was almost like it was somebody, and just the other night I was just sitting here going through the well, the your coast to coast website.
+And I would go through the kitchen, and there's this little face of a sailor boy. It's a like a ceramic piece, and every time you looked at it, there was it was almost like it was somebody, and just the other night I was just sitting here going through the well, the your Coast to Coast website.
 
 [01:53:26] Art Bell:  
 Yes,

@@ -950,7 +950,7 @@ Well, okay, I'm back on your main page.
 Right.
 
 [01:19:08] Art Bell:  
-Should I be clicking again on the coast to coast notes?
+Should I be clicking again on the Coast to Coast notes?
 
 [01:19:11] James McCanney:  
 No, no. Just scroll down. Just grab the scroll bar and scroll down.

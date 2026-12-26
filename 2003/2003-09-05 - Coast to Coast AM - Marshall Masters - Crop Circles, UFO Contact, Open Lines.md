@@ -665,7 +665,7 @@ Okay. I live in San Francisco and in the inner city, and it drives me crazy. And
 You're trying. You're wait a minute. You're out there trying to contact extraterrestrials, right?
 
 [00:55:35] Caller 4:  
-And I have I have my own unique method. I am not going to reveal to coast to coast land because I don't want your vast audience to be aping my own special way of getting in touch with the space brethren.
+And I have I have my own unique method. I am not going to reveal to Coast to Coast land because I don't want your vast audience to be aping my own special way of getting in touch with the space brethren.
 
 [00:55:47] Art Bell:  
 Well darn.
@@ -2653,7 +2653,7 @@ Hi.
 Hi.
 
 [02:32:29] Caller 31:  
-I have a sound clip of hell. I want to play to you and coast-to-coast listeners.
+I have a sound clip of hell. I want to play to you and Coast to Coast listeners.
 
 [02:32:32] Art Bell:  
 It's a sound clip of what?

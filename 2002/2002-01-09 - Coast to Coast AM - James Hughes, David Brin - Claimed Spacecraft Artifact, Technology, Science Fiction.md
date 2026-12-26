@@ -2237,7 +2237,7 @@ What's the Senate doing? Well, turns out the work of the American people has gro
 Steve Kass and Rush Limbaugh, back to back on AM six thirty WPRO.
 
 [02:17:58] Unknown Speaker 3 (recording):  
-This is coast to coast with Art Bell
+This is Coast to Coast with Art Bell
 
 [02:18:01] Unknown Speaker 4 (recording):  
 Afternoons at three. It's the Dan Yorke Show on WPRO. Give him a week and you'll be hooked on AM six thirty WPRO.

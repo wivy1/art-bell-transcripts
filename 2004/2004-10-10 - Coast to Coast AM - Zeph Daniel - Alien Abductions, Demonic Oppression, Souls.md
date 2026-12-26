@@ -2314,7 +2314,7 @@ It is off.
 Okay.
 
 [02:50:24] Caller 20:  
-Now, yes. Hi. I just wanted to ask you a question. I have a friend that has MPD, and she is a Christian, and she and I've been friends for about eight years. However, because of the other personality, sometimes I'm dealing with one or dealing with the other. I had an experience one night where I spent the night with her, and coincidentally, I had also been looking on coast to coast on the internet at ghosts and you know all of the pictures on there. But before I went to bed, I just posed the question of you know what am I dealing with her? What? What is this?
+Now, yes. Hi. I just wanted to ask you a question. I have a friend that has MPD, and she is a Christian, and she and I've been friends for about eight years. However, because of the other personality, sometimes I'm dealing with one or dealing with the other. I had an experience one night where I spent the night with her, and coincidentally, I had also been looking on Coast to Coast on the internet at ghosts and you know all of the pictures on there. But before I went to bed, I just posed the question of you know what am I dealing with her? What? What is this?
 
 [02:51:03] Art Bell:  
 All right, it's going to have to. I'm sorry to cut you short, but it's going to have to be a pretty quick answer. We're about out of time, Zeph. What would you say to her?
