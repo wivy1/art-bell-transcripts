@@ -563,7 +563,7 @@ And he got the body of Christ, like the little wafery things.
 Huh.
 
 [00:40:38] Caller 7 (Grids):  
-He had a whole stack of them, and we would bring them into our high school, and we would drip the LSD on them and sell them for like fifteen bucks a piece. That is money.
+He had a whole stack of them, and we would bring them into our high school, and we would drip the LSD on them and sell them for like 15 bucks a piece. That is money.
 
 [00:40:48] Art Bell:  
 That's truly horrible. Horrible. You took communion wafers and put LSD on them.

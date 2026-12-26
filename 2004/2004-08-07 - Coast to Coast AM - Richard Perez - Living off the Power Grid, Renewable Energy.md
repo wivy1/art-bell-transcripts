@@ -2511,7 +2511,7 @@ Yes.
 Okay.
 
 [02:49:58] Caller 20:  
-Don't run your refrigerator where it's beneath 50 or 60 degrees. You'll violate the warranty and destroy the compressor. About six hundred bucks.
+Don't run your refrigerator where it's beneath 50 or 60 degrees. You'll violate the warranty and destroy the compressor. About 600 bucks.
 
 [02:50:07] Art Bell:  
 Is that right, Richard?

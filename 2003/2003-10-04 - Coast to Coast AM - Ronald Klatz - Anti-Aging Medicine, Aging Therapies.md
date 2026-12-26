@@ -1474,7 +1474,7 @@ And free shipping.
 And free shipping.
 
 [02:02:30] Ronald Klatz:  
-You save thirteen bucks.
+You save 13 bucks.
 
 [02:02:31] Art Bell:  
 And how do you get this great buy?

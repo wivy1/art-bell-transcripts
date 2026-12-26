@@ -47,7 +47,7 @@ No, he's not.
 Yeah, well, listen. He doesn't want to cut gas prices down to what they were.
 
 [00:30:54] Art Bell:  
-No, he's going to let the price of gas float, and it's going to float up to about three bucks is what's going to happen, but he is not the Antichrist.
+No, he's going to let the price of gas float, and it's going to float up to about 3 bucks is what's going to happen, but he is not the Antichrist.
 
 [00:31:01] Caller 1 (Jeremy):  
 Ah, why not? He's the all the stuff that's been going on lately is the

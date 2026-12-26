@@ -845,7 +845,7 @@ I have no evidence that he didn't.
 Why did you even want to go into the FBI?
 
 [00:46:20] Candice DeLong:  
-Well, Art, I had been a psychiatric nurse for almost a decade, and I had spent most of my nursing career in maximum security, and I had eventually become head nurse of a major metropolitan psychiatric hospital. At one, and you know, psych nursing's pretty draining, very stressful job. And in 1978, I met an FBI agent, and he introduced. We became friends, and he introduced me to his partner one day, and his partner was a little teeny gal, about 5 feet tall, hundred pounds, hair down to her waist, really cool suede boots.
+Well, Art, I had been a psychiatric nurse for almost a decade, and I had spent most of my nursing career in maximum security, and I had eventually become head nurse of a major metropolitan psychiatric hospital. At one, and you know, psych nursing's pretty draining, very stressful job. And in 1978, I met an FBI agent, and he introduced. We became friends, and he introduced me to his partner one day, and his partner was a little teeny gal, about 5 feet tall, 100 pounds, hair down to her waist, really cool suede boots.
 
 [00:46:53] Art Bell:  
 Man, were you jealous?

@@ -1724,7 +1724,7 @@ I'm a ham operator.
 Yep.
 
 [02:14:25] Art Bell:  
-And I operate a kilowatt rig over here, thousand watts.
+And I operate a kilowatt rig over here, 1,000 watts.
 
 [02:14:29] Kevin Warwick:  
 Yeah.

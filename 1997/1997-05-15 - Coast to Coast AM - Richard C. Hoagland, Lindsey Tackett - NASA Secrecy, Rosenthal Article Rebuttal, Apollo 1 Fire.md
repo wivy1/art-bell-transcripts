@@ -891,7 +891,7 @@ Really?
 What is it?
 
 [01:23:39] Lindsey Tackett:  
-His fax number is two zero two seven seven six nine five seven zero, and I'll say it again. His fax number is two zero two seven seven six nine five seven zero.
+His fax number is 202-776-9570, and I'll say it again. His fax number is 202-776-9570.
 
 [01:23:58] Art Bell:  
 Really? This should be interesting. I think it would
@@ -912,7 +912,7 @@ There you are, Richard. We'll be back to you shortly. Once again, Mr. Rosenthal'
 Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:25:29] Art Bell:  
-Is what we're discussing this morning important? You bet your butt it is. Is it important whether something written as news or proffered as news, meaning an objective reporting of facts, is in fact an editorial? In other words, something prepared to disseminate a specific agenda-driven opinion, or is it news? That's what we're talking about here. It goes way beyond Richard Hyde or my Hyde or anything else. It has to do with agendas. I I also this is the second example, personal example that I can refer to. The first was the coverage of the Heaven's Gate suicides themselves. agenda-driven, not not not for the least bit concerned were they for the facts. They were going to tell that story the way they wanted to tell it. The facts, be damned! Don't let the facts get in the way. And if the press in America generally, and I have only these two examples personally to go by, has come to that point, then we should all know it and know it for what it is. And that's pretty sad. I will get back to Richard C. Hoagland, and I want to talk a little bit about a Betty Grissom. You might recall who Betty Grissom is. We'll ask Richard about that. Perhaps you would be willing to send Mr. Rosenthal a fax after hearing what you have just heard with regard to Mr. Rosenthal and the method used to collect the information for the story he wrote. You would be willing to ask Mr. Rosenthal on our behalf if he would like to come on the air. I tried to do that myself, as did Richard, with no luck. But perhaps you in the audience would be so kind as to jot a quick note off to Mr. Rosenthal by fax. His number is area code two zero two seven seven six five seven zero. That would be at the Washington Bureau of the Associated Press, and perhaps you would like to invite Mr. Rosenthal to a reasoned discussion with regard to the preparation of that story here on the air in an open forum, where there actually exists a two-way conversation. Because I, angry as I am, I extend and continue to extend that invitation to Mr. Rosenthal. So if you're going to send him a fax, please a be reasonable, and b please invite him to a two-way discussion on the matter of which he has written. Area code two zero two seven seven six nine five seven zero. Does that sound reasonable, Richard?
+Is what we're discussing this morning important? You bet your butt it is. Is it important whether something written as news or proffered as news, meaning an objective reporting of facts, is in fact an editorial? In other words, something prepared to disseminate a specific agenda-driven opinion, or is it news? That's what we're talking about here. It goes way beyond Richard Hyde or my Hyde or anything else. It has to do with agendas. I I also this is the second example, personal example that I can refer to. The first was the coverage of the Heaven's Gate suicides themselves. agenda-driven, not not not for the least bit concerned were they for the facts. They were going to tell that story the way they wanted to tell it. The facts, be damned! Don't let the facts get in the way. And if the press in America generally, and I have only these two examples personally to go by, has come to that point, then we should all know it and know it for what it is. And that's pretty sad. I will get back to Richard C. Hoagland, and I want to talk a little bit about a Betty Grissom. You might recall who Betty Grissom is. We'll ask Richard about that. Perhaps you would be willing to send Mr. Rosenthal a fax after hearing what you have just heard with regard to Mr. Rosenthal and the method used to collect the information for the story he wrote. You would be willing to ask Mr. Rosenthal on our behalf if he would like to come on the air. I tried to do that myself, as did Richard, with no luck. But perhaps you in the audience would be so kind as to jot a quick note off to Mr. Rosenthal by fax. His number is area code two zero two seven seven six five seven zero. That would be at the Washington Bureau of the Associated Press, and perhaps you would like to invite Mr. Rosenthal to a reasoned discussion with regard to the preparation of that story here on the air in an open forum, where there actually exists a two-way conversation. Because I, angry as I am, I extend and continue to extend that invitation to Mr. Rosenthal. So if you're going to send him a fax, please a be reasonable, and b please invite him to a two-way discussion on the matter of which he has written. Area code 202-776-9570. Does that sound reasonable, Richard?
 
 [01:28:37] Richard C. Hoagland:  
 Yeah, yeah. I've just discovered an interesting mystery, and I think maybe Lindsey tripped over it earlier. I have a letter here from Mr. James, who was a listener in I believe Bellmore, New York. He is sending a letter, you know, ordinary what we used to call snail mail,
@@ -987,7 +987,7 @@ Fax here from the Gators at the University of Florida. The college station wants
 Right. So I'd rule that one out, frankly. Now I want to shift subjects very quickly. Before we do, though, I want to give out Mr. Rosenthal's fax number one more time, and I predict he'll get at least 20 faxes. At least.
 
 [01:35:18] Art Bell:  
-Area code two o two, seven seven six nine five seven zero. Richard, I want to ask you about something. I from the Los Angeles Times, May ninth, Florida.
+Area code 202-776-9570. Richard, I want to ask you about something. I from the Los Angeles Times, May ninth, Florida.
 
 [01:35:32] Richard C. Hoagland:  
 Oh, before we do that, we have to read Mr. James' letter.
@@ -1268,7 +1268,7 @@ And this, she said, was the last straw. Last straw. Yeah. Last straw because the
 Well, I don't know. I think we need to talk to Betty Grissom, and I hope she responds to my invitation to speak to us. She may not. I hate these statements of sort of you know a cover up from the beginning. Well, that doesn't certainly doesn't can't refer doesn't can't refer to Roger Chaffee. It's got to refer to something else, and I hope, I pray, it's nothing as horrible as what you talked about here.
 
 [02:00:11] Art Bell:  
-Huh? All right, look. We're going to go to the phones. We're at the bottom of the hour. Sit tight, Richard. Nobody ever said this would be a rose garden, and whoever it was who told me that all those years ago when I began doing talk radio, sure was correct. And by the way, Mister Rosenthal, Harry Rosenthal's fax number, if it's out of paper by now, try tomorrow. Is area code two o two seven seven six nine five seven zero. That's two o two seven seven six nine five seven zero.
+Huh? All right, look. We're going to go to the phones. We're at the bottom of the hour. Sit tight, Richard. Nobody ever said this would be a rose garden, and whoever it was who told me that all those years ago when I began doing talk radio, sure was correct. And by the way, Mister Rosenthal, Harry Rosenthal's fax number, if it's out of paper by now, try tomorrow. Is area code 202-776-9570. That's 202-776-9570.
 
 [02:01:05] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1400,7 +1400,7 @@ Yep, I agree. Number
 Three, the actual cause of the fire is listed on the books as unknown.
 
 [02:08:24] Art Bell:  
-All right, caller. My fax number is area code seven zero two seven two seven eight four nine nine. You get me information, I'll follow up.
+All right, caller. My fax number is area code 702-727-8499. You get me information, I'll follow up.
 
 [02:08:37] Caller 5:  
 All right. Do you get that? I I can barely hear you. Okay. One quick thing. At the when when Dennis went down there, they they he couldn't. They wouldn't let him inside. They had the hearse come to the gate with his son. I'd forget if it was in a casket and body bag. Okay, look. Got it that far. Gave it to him, and that was it.

@@ -1620,7 +1620,7 @@ He. I'm an attractive, successful, master's degree woman up here, and...
 Well, let's make a match. All right, uh, let's find out about you. How tall are you?
 
 [02:27:09] Caller 29 (Crystal):  
-I'm five-three, hundred and ten pounds.
+I'm five-three, 110 pounds.
 
 [02:27:11] Art Bell:  
 Hundred and ten. That's about right.

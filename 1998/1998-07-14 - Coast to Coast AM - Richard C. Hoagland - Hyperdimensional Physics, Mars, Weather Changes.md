@@ -793,7 +793,7 @@ They produce heat as well.
 They produce heat and light, and most of your light bulbs produce far more heat than they produce light. The efficiency is what?
 
 [00:58:17] Art Bell:  
-If you doubt that, go touch your hundred watt light bulb after it's been on for about 10 minutes.
+If you doubt that, go touch your 100 watt light bulb after it's been on for about 10 minutes.
 
 [00:58:21] Richard C. Hoagland:  
 Okay. Many many years ago, maybe 100 years ago, there was a he wasn't Swedish. He was I think Norwegian, a guy named Kamerlingh Onnes was a physicist in Scandinavia, who discovered by cooling mercury, just the liquid metal mercury,

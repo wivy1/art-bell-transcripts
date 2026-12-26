@@ -2559,7 +2559,7 @@ And I will send you back my article, and I'll tell you how to get my little book
 Well, tell me now how to get your book. Well,
 
 [02:39:19] Harvey Wasserman:  
-Actually, they should write people who want my book, The Last Energy War. It's only six bucks. It's about utility deregulation. Can write me at Solar Business at dot com, and I will I'll tell you how I'll write you back, and if you got a credit card or want to send me a check, that'd be great. And it's only six bucks, and it's a good little book on.
+Actually, they should write people who want my book, The Last Energy War. It's only 6 bucks. It's about utility deregulation. Can write me at Solar Business at dot com, and I will I'll tell you how I'll write you back, and if you got a credit card or want to send me a check, that'd be great. And it's only 6 bucks, and it's a good little book on.
 
 [02:39:37] Art Bell:  
 So you're distributing this yourself?

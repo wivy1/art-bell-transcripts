@@ -855,7 +855,7 @@ Well, and that's another thing that again research will prove out what happens w
 What about the effect on biologics?
 
 [01:28:59] David Pares:  
-We have taken measurements or radiation measurements off the motor, and it's negligible. It's like seven tenths of one thousandths of a rem of radiation, so we've done the measurements. It's nothing. The background radiation is like eight to twelve, and then during the strong side of the sun during the day, you can get up to twenty five microrems. So there's a thousand microrems in one rem, and so we're seven tenths of one thousandths of a microrem. So it's negligible. As and here's the other thing, where a lot of people say, "Well, you're heating the air." Well, we have infrared temperature sensors, and we look at the ambient temperature between the arrays. Tell them,
+We have taken measurements or radiation measurements off the motor, and it's negligible. It's like seven tenths of one thousandths of a rem of radiation, so we've done the measurements. It's nothing. The background radiation is like eight to twelve, and then during the strong side of the sun during the day, you can get up to 25 microrems. So there's 1,000 microrems in one rem, and so we're seven tenths of one thousandths of a microrem. So it's negligible. As and here's the other thing, where a lot of people say, "Well, you're heating the air." Well, we have infrared temperature sensors, and we look at the ambient temperature between the arrays. Tell them,
 
 [01:29:52] Art Bell:  
 So does lightning.

@@ -3146,7 +3146,7 @@ All right. How much are the videotapes?
 They're $20 each.
 
 [03:04:28] Art Bell:  
-Twenty bucks each. And what are they? The titles of each.
+20 bucks each. And what are they? The titles of each.
 
 [03:04:31] David Adair:  
 The titles are Challenger, and Apollo 13, Helium 3, and Space Technology Spinoff, which is space of water for use.

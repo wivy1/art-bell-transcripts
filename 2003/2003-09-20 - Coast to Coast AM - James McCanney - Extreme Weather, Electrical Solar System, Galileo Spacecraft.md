@@ -1355,7 +1355,7 @@ And so you're getting, let's say, 100,000 volts at the top of your coil.
 Mm-hmm.
 
 [02:03:07] James McCanney:  
-And then when it comes back down, it drops down to a negative hundred thousand volts.
+And then when it comes back down, it drops down to a negative 100,000 volts.
 
 [02:03:12] Art Bell:  
 Mm-hmm.

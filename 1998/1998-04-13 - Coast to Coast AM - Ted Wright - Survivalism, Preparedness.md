@@ -1064,7 +1064,7 @@ And what is considered to be a fatal dose?
 Well, you can take that same dose, seventeen to twenty, and if you're out in it, exposed in it for 20 hours, that's a fatal dose. You've just absorbed enough.
 
 [01:15:27] Art Bell:  
-All right. What about a really high dose, like fifty to a hundred mR?
+All right. What about a really high dose, like 50 to 100 mR?
 
 [01:15:35] Ted Wright:  
 You have about three minutes to get out of it or to take cover or put on a suit.

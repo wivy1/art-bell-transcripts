@@ -1498,7 +1498,7 @@ But you know what I would like to take you to.
 All right, what?
 
 [02:02:20] Ronald Klatz:  
-I'd love to take you to our 12th international congress in Chicago, because there are going to be thousands of doctors there from all over the world who know all about stem cells and nanotechnology and regenerative medicine and latest cosmetic surgical procedures and bioidentical hormones and DNA and mitochondrial repair. I mean, all the latest technology. You come for free. Any of your listeners, I'm going to let them in for nineteen bucks at least into the exhibit hall, and there's going to be hundreds of exhibitors and thousands of doctors. How's that for a deal?
+I'd love to take you to our 12th international congress in Chicago, because there are going to be thousands of doctors there from all over the world who know all about stem cells and nanotechnology and regenerative medicine and latest cosmetic surgical procedures and bioidentical hormones and DNA and mitochondrial repair. I mean, all the latest technology. You come for free. Any of your listeners, I'm going to let them in for 19 bucks at least into the exhibit hall, and there's going to be hundreds of exhibitors and thousands of doctors. How's that for a deal?
 
 [02:02:52] Art Bell:  
 Well, it sounds interesting. I guess what people will stand up and deliver the latest of what they.

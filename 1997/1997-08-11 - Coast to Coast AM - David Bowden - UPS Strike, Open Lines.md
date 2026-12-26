@@ -575,7 +575,7 @@ They start at $8 an hour.
 Eight bucks an hour.
 
 [00:47:39] Caller 6:  
-Eight bucks an hour. That's correct. And then they work their way up. They have to go through a progression. In, I think we have a few drivers that are pre-loaders that also drive air routes, and they're working. I mean, we have five of them, and they work an average of 41 hours a week, and they're part time, and they're drawing part time benefits. And also, there's a few things on this contract that I think a lot of people don't realize on this new contract that they're offering.
+8 bucks an hour. That's correct. And then they work their way up. They have to go through a progression. In, I think we have a few drivers that are pre-loaders that also drive air routes, and they're working. I mean, we have five of them, and they work an average of 41 hours a week, and they're part time, and they're drawing part time benefits. And also, there's a few things on this contract that I think a lot of people don't realize on this new contract that they're offering.
 
 [00:48:10] Art Bell:  
 Yes.
@@ -1913,7 +1913,7 @@ And I'm a part timer also.
 Yes, sir.
 
 [02:15:41] Caller 20 (Sean):  
-And you know, there's just a couple things that I'd like to point out, when they talk about the average wage being $11.90 an hour, you have to remember that people start out at eight bucks an hour, correct? And they are working there for many many years before they get to $11.90 an hour.
+And you know, there's just a couple things that I'd like to point out, when they talk about the average wage being $11.90 an hour, you have to remember that people start out at 8 bucks an hour, correct? And they are working there for many many years before they get to $11.90 an hour.
 
 [02:15:59] Art Bell:  
 Well, that no, that's an average. There are people who make more than that, $17 an hour. So the eleven something an hour.

@@ -1758,7 +1758,7 @@ But and I think I've just had a fascination for it ever since. And it's remarkab
 Yeah, I think there were some real serious ones down in Florida recently, weren't there?
 
 [01:23:54] Pat Murphy:  
-Oh well, there was one. In fact, it was Tampa's Party Pirate in Tampa, where they used SWAT team of U.S. marshals to go in, which certainly is overkill. The guy had a hundred watt station. Most of these stations are twenty watt.
+Oh well, there was one. In fact, it was Tampa's Party Pirate in Tampa, where they used SWAT team of U.S. marshals to go in, which certainly is overkill. The guy had a 100 watt station. Most of these stations are twenty watt.
 
 [01:24:09] Art Bell:  
 That's pretty good size. A hundred watts, what on FM?
@@ -1773,7 +1773,7 @@ Oh, that's pretty serious.
 Well, sure.
 
 [01:24:15] Art Bell:  
-A hundred watt FM station gets out pretty well. Now, I have an affiliate in Tampa, WFLA.
+A 100 watt FM station gets out pretty well. Now, I have an affiliate in Tampa, WFLA.
 
 [01:24:19] Pat Murphy:  
 Yeah,
@@ -2801,7 +2801,7 @@ I would say that would be the sticking point.
 Yeah. So it's sort of a shame that he hasn't broken that up into separate rulemaking possibilities. Anyway, I'll ask him about that. I've got several questions for you that are very relevant. Number one, please ask your guest Art how much radiated power can you generate now without a license?
 
 [02:19:45] Pat Murphy:  
-Hundred milliwatts.
+100 milliwatts.
 
 [02:19:47] Art Bell:  
 And the antenna?

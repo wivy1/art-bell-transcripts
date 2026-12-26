@@ -792,7 +792,7 @@ Probably gone already.
 Yeah, that's my point. So we can certainly give out your address so they can contact you for any other reason. But I'm saying all the manuscripts are going to be gone before the show's over.
 
 [02:33:40] Robert Ghost Wolf:  
-Well, let's just have a little patience and dial at five zero nine four six five one six zero six. We don't have a lot of people there,
+Well, let's just have a little patience and dial at 509-465-1606. We don't have a lot of people there,
 
 [02:33:47] Art Bell:  
 Yeah. So if they want to communicate with you otherwise, go ahead and give your address.

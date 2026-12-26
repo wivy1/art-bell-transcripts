@@ -2221,7 +2221,7 @@ You sell you sell the tapes for four hour tapes. How much are they?
 Well, they're reduced down to a hundred each.
 
 [02:17:22] Art Bell:  
-A hundred bucks a piece.
+100 bucks a piece.
 
 [02:17:24] John Hutchison:  
 Yeah. There's the Hutchison effect tapes, and then there's the one on all the television shows.

@@ -401,7 +401,7 @@ If I understand correctly, you're suggesting the operation of the unit itself. A
 Absolutely. In fact, that's been in the very beginning, planning documents of this facility, it was designed to be operated remotely and designed modularly so they could continue to add to it without losing any of the previous investment. And you know, I mean, at least they're prudent about that side of it. But in terms of, as a practical matter, here you have this unprecedented amount of energy. They want to convince the world is safe, and yet, as you said, ham operators now can't even operate safely at 1,000 watts. What makes them they can believe they can operate safely at 1 billion watts is well beyond me and well beyond many of the specialists that we've had on this.
 
 [00:56:48] Art Bell:  
-Or a hundred times that, the ultimate hundred billion watt figure.
+Or a hundred times that, the ultimate 100 billion watt figure.
 
 [00:56:53] Nicholas J. Begich:  
 Exactly.

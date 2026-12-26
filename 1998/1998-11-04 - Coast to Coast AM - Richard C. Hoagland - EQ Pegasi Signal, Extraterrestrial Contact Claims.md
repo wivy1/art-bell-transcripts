@@ -2427,7 +2427,7 @@ Absolutely. Area code 505-771-0820.
 Okay. One more time.
 
 [02:30:46] Richard C. Hoagland:  
-Five zero five seven seven one zero eight two zero.
+505-771-0820.
 
 [02:30:52] Art Bell:  
 And I think we should also issue a general call for anybody with an azimuth elevation dish and the ability to listen in the right area.

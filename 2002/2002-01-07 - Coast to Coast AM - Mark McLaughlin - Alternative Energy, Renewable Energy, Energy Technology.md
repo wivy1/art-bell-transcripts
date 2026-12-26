@@ -2384,7 +2384,7 @@ So how do you harness this? Well, you let this 15 horsepower engine run continuo
 Right.
 
 [02:21:41] Caller 18:  
-A lot of the time, you're only using half that, so you're charging the batteries, right? If you suddenly need the hundred horsepower, that comes out of the battery. Oh, well. As the electric motors, you run the battery down a little bit, but you've stored a lot of energy there, and then you keep adding to that.
+A lot of the time, you're only using half that, so you're charging the batteries, right? If you suddenly need the 100 horsepower, that comes out of the battery. Oh, well. As the electric motors, you run the battery down a little bit, but you've stored a lot of energy there, and then you keep adding to that.
 
 [02:22:00] Art Bell:  
 Yeah. So you have not really yet told us anything that we discuss the hybrid car, and quite obviously it seems like a pretty viable option. I

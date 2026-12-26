@@ -1211,7 +1211,7 @@ Close up.
 Yes, sir.
 
 [01:32:23] Richard C. Hoagland:  
-Then you see the wide angle shot. Usually, they switch the camera, and you see those two huge solids on each side, which have one and a half million pounds of thrust per each side. All right. Right. That's 3,000,000 pounds of thrust, straining upward to lift this sucker into the air.
+Then you see the wide angle shot. Usually, they switch the camera, and you see those two huge solids on each side, which have 1.5 million pounds of thrust per each side. All right. Right. That's 3,000,000 pounds of thrust, straining upward to lift this sucker into the air.
 
 [01:32:41] Art Bell:  
 Right.

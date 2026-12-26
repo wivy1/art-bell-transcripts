@@ -521,7 +521,7 @@ Well, if you think in terms of the intensity, normal sunlight, say midday, this 
 Sure.
 
 [01:14:51] John C. Mankins:  
-The intensity of the beam that's been looked at would be normally about 10% of that, and only in the very center, and so during a normal day, you know, let's suppose it was four o'clock in the afternoon. The sun's a little low in the sky. You're not getting a kilowatt per square meter. You're getting a couple of three hundred watts. You'd get an extra hundred watts from the power beam.
+The intensity of the beam that's been looked at would be normally about 10% of that, and only in the very center, and so during a normal day, you know, let's suppose it was four o'clock in the afternoon. The sun's a little low in the sky. You're not getting a kilowatt per square meter. You're getting a couple of three hundred watts. You'd get an extra 100 watts from the power beam.
 
 [01:15:19] Art Bell:  
 Boy, that's not much. I would have imagined much more. I mean, with the amount of power you're talking about transferring.

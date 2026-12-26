@@ -2138,7 +2138,7 @@ You and a couple of buddies, huh?
 Yeah, pretty much. We all contributed a little money. We got a.
 
 [02:21:31] Art Bell:  
-And what does this hundred-pound jewel do up there now?
+And what does this 100-pound jewel do up there now?
 
 [02:21:36] Caller 11:  
 Well, it spins around and takes pictures pretty much. It's not no high tech. It's just a camcorder, digital camcorder, and a shortwave transmitter.

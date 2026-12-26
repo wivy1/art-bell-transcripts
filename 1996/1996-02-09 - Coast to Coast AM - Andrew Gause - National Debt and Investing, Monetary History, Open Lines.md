@@ -2099,7 +2099,7 @@ Well, they make money when they sell you the spread, and he admitted that he was
 Okay.
 
 [02:04:13] Art Bell:  
-A very little amount of difference. There is a small margin there when you buy perhaps even a you know a circulated coin, but yet a collectible coin. You've got one ounce of solid, real twenty-four karat, honest God, gold.
+A very little amount of difference. There is a small margin there when you buy perhaps even a you know a circulated coin, but yet a collectible coin. You've got one ounce of solid, real 24 karat, honest God, gold.
 
 [02:04:28] Caller 22 (Tim):  
 Sure.

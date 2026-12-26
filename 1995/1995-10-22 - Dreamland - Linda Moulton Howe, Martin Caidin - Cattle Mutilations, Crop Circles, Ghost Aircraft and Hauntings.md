@@ -1387,7 +1387,7 @@ If nobody filed a complaint, there wouldn't be anything happening to it. Was the
 No, it was not.
 
 [02:03:24] Martin Caidin:  
-Okay, that means that nobody complained. See, it's like being-it's like living where we are down here in Florida. We're accustomed to sonic booms all the time. Every time the shuttle comes back from space, half our place gets knocked silly. You've got a hundred and twenty-ton ship coming down through us at about 1,100 to 1,400 miles an hour, and we get the triple, we get the double booms all the time, from the leading and trailing edge of the machine. So most of the complaints that take place take place only because we've got some unhappy people out there.
+Okay, that means that nobody complained. See, it's like being-it's like living where we are down here in Florida. We're accustomed to sonic booms all the time. Every time the shuttle comes back from space, half our place gets knocked silly. You've got a 120-ton ship coming down through us at about 1,100 to 1,400 miles an hour, and we get the triple, we get the double booms all the time, from the leading and trailing edge of the machine. So most of the complaints that take place take place only because we've got some unhappy people out there.
 
 [02:03:55] Art Bell:  
 I understand.

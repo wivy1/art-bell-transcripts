@@ -638,7 +638,7 @@ Well, that's exactly right too. Except in this case, you know, the it's funny be
 Yes,
 
 [00:48:37] Steve Grohman:  
-But you know, in the case of the Bible, if you take a look at a, we have a seminar notebook that we have for five bucks, got a lot of neat stuff in it. One of them is one page is a longevity chart, and it shows taking the time elements that are given in scripture for you know various individuals that are given there, and the lifespans of all the heavy hitters in the Bible, if you will, their lifespans all intersect each other.
+But you know, in the case of the Bible, if you take a look at a, we have a seminar notebook that we have for 5 bucks, got a lot of neat stuff in it. One of them is one page is a longevity chart, and it shows taking the time elements that are given in scripture for you know various individuals that are given there, and the lifespans of all the heavy hitters in the Bible, if you will, their lifespans all intersect each other.
 
 [00:49:03] Art Bell:  
 What people once lived to be what three hundred or better?

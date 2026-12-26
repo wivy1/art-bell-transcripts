@@ -419,7 +419,7 @@ Okay. Thank you.
 Obviously, if anybody else in Columbia, Missouri has seen this, we'd love to have you contact the National UFO Reporting Center. Very little time, only time enough to tell you they operate on donations up there, and so let us give you both the address and the phone number. The address, Peter.
 
 [00:35:09] Peter Davenport:  
-The address is P. O. Box four five six two three four five six two three University Station, Seattle, Washington, and our zip code is nine eight one four five. And our telephone number, Art. Our UFO reporting hotline is area code two zero six seven two two three thousand. Again, that is area code two zero six seven two two three thousand.
+The address is P. O. Box four five six two three four five six two three University Station, Seattle, Washington, and our zip code is nine eight one four five. And our telephone number, Art. Our UFO reporting hotline is area code 206-722-3000. Again, that is area code 206-722-3000.
 
 [00:35:33] Art Bell:  
 That operates from 8 a.m. to midnight most days. All right, Peter. Bless your heart. Thank you for bringing this report to us tonight.

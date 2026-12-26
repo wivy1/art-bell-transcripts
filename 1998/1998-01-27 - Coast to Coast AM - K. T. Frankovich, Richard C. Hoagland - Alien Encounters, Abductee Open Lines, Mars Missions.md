@@ -23,7 +23,7 @@ It wasn't permanent.
 No.
 
 [00:00:39] Art Bell:  
-Well, that was one definite medical effect, and during that time, could you see? For example, well, I've got to have some reference in a lighted room with a hundred watt light bulb. Could you go outside where it's dark, and would you see things as well as if it were lit, say, with a hundred watt bulb where you walked?
+Well, that was one definite medical effect, and during that time, could you see? For example, well, I've got to have some reference in a lighted room with a 100 watt light bulb. Could you go outside where it's dark, and would you see things as well as if it were lit, say, with a 100 watt bulb where you walked?
 
 [00:00:59] Caller 1:  
 Well, it felt different than that. I mean, there was definitely a feeling of things being dark. It's not like everything lit up, but well, let's say this: in a light with, in a room with no light except stray light coming into perhaps even an adjacent room from a street light. Oh yes, something outside. Yes, I could read a book.

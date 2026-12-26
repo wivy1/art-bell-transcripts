@@ -1675,7 +1675,7 @@ And I've heard all kinds of stories that this is my first experience with it.
 But now you know for yourself.
 
 [01:44:01] Caller 20:  
-Yep. They were unmarked. They were flying about 500 foot elevation, flying east at about a hundred and ten degree heading.
+Yep. They were unmarked. They were flying about 500 foot elevation, flying east at about a 110 degree heading.
 
 [01:44:07] Art Bell:  
 Uh huh. And what did they do?

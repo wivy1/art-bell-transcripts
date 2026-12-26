@@ -158,7 +158,7 @@ Should I fax it to you? I don't have a fax.
 Oh no, I believe you. Sort of.
 
 [00:18:44] Caller 3:  
-I swear to God. Okay. It used to be it used to be $14, but it's gone up six bucks.
+I swear to God. Okay. It used to be it used to be $14, but it's gone up 6 bucks.
 
 [00:18:52] Art Bell:  
 Well, all right, there you are. So that's your percentage of increase, even though.

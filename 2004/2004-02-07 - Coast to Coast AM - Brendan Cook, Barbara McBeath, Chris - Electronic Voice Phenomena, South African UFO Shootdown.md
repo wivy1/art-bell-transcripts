@@ -476,7 +476,7 @@ Yes, I put my attention to it. He says, I don't know if it. I hope there's no ho
 How many of you were there?
 
 [00:26:05] Chris:  
-We were approximately. There was the patrols. They normally go out on what we call patrols, the border patrols. The people who do the footwork. The actual fact is, I lift my hat up for those guys because they had a hundred-pound backpack to carry, and they had some of them had to walk around about 600 miles in 30 days, patrol the border.
+We were approximately. There was the patrols. They normally go out on what we call patrols, the border patrols. The people who do the footwork. The actual fact is, I lift my hat up for those guys because they had a 100-pound backpack to carry, and they had some of them had to walk around about 600 miles in 30 days, patrol the border.
 
 [00:26:29] Art Bell:  
 About how many, General?

@@ -1586,10 +1586,10 @@ It's called the mindset problem. People have a mindset, and it's very difficult 
 Yeah, but even your experiment thus far, the one in which you started out with a weight of, I'm sorry, how much?
 
 [01:21:37] James Cox:  
-Hundred and fifty pounds.
+150 pounds.
 
 [01:21:38] Art Bell:  
-Hundred fifty pounds. You reduced. You said that weight by 60 pounds just with a partial small model hooked up, you reduce that weight by 60 pounds. Now, right there, flying or not, that ought to be enough to convince any physicist, shouldn't it?
+150 pounds. You reduced. You said that weight by 60 pounds just with a partial small model hooked up, you reduce that weight by 60 pounds. Now, right there, flying or not, that ought to be enough to convince any physicist, shouldn't it?
 
 [01:22:00] James Cox:  
 Well, Dean's complaint was that he couldn't get anybody to look at his device. Nobody, nobody would look. Would show up at the door to look at his. He never had the opportunity to present the data. They refused to look at it.

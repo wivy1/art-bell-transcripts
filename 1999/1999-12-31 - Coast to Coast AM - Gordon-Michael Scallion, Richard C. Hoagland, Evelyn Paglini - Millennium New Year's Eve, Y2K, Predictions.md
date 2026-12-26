@@ -1012,10 +1012,10 @@ It is true. And last year when I was on, all the stores, the Barnes and Nobles, 
 Want to give out that number?
 
 [02:09:47] Gordon-Michael Scallion:  
-Sure. This is a Monday through Friday, 9 to 5 Eastern. The office will be closed until Monday, and it's six zero three three six three four one six four. And the royalties from this book goes to charities. My prime one is American Red Cross.
+Sure. This is a Monday through Friday, 9 to 5 Eastern. The office will be closed until Monday, and it's 603-363-4164. And the royalties from this book goes to charities. My prime one is American Red Cross.
 
 [02:10:09] Art Bell:  
-The American Red Cross. Notes from the Cosmos. Area code six zero three three six three four one six four. Or in bookstores, no doubt across America. All right, to the phones we go. First time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
+The American Red Cross. Notes from the Cosmos. Area code 603-363-4164. Or in bookstores, no doubt across America. All right, to the phones we go. First time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
 
 [02:10:28] Caller 1 (Donna):  
 Well, Happy New Year to you too.
@@ -1173,7 +1173,7 @@ Because, well, given its proximity to the coast of Australia, it's only about 50
 I believe so. All right. Thank you very much.
 
 [02:24:27] Art Bell:  
-Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code six zero three three six three four one six four. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the the Midwest time zone in a few moments. Anything you want to tell everybody?
+Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code 603-363-4164. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the the Midwest time zone in a few moments. Anything you want to tell everybody?
 
 [02:25:11] Gordon-Michael Scallion:  
 I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the potential for personal growth will be greater than it's ever been in our lifetime.

@@ -1205,10 +1205,10 @@ Yeah, but it's not below the level at which photographic film is affected.
 And where would that be?
 
 [01:20:12] Marcus Allen:  
-That would be around five to ten rem.
+That would be around 5 to 10 rem.
 
 [01:20:15] Art Bell:  
-Five to ten rem.
+5 to 10 rem.
 
 [01:20:16] Marcus Allen:  
 Yep. Okay. That's when photographic film, if it's unprotected,

@@ -1607,7 +1607,7 @@ Mm-hmm. Yeah, I don't know what to say. That's right. And to explain how that's 
 Exactly. Exactly. Well, I'm sorry I didn't get to ask him that. You know, listening to your show tonight, it sure reminds me back when I was over the road and everything. It sounds like art is back.
 
 [03:02:20] Art Bell:  
-Okay, well I am. Thank you very much for the call and take care. I guess Sirius XM is a very very serious blessing. If you're an over the road trucker, being able to you know just remain on one station all the way from Boston to L.A. That's got to be nice. I remember the old days of terrestrial radio and the big fifty kW stations when they were there would fade in and out, fade in and out, and you'd have to sort of switch from one to the other. And now with satellite radio, Boston to L.A. no problem. Seattle to Miami, no problem. Amazing stuff. By the way, if you get the opportunity, go to `artbell.com`. You've really got to do this, and click on the how to listen. And when you do, you're going to see a little moving GIF. I think it is of exactly how the Sirius satellites are deployed. I guess would be the right word, and they go all the way up into southern Canada, and then do a kind of a broad figure eight going down, near as I can see, all the way down to the South Pole, and then back up again. Now the ones that loiter over southern Canada, they do the actual broadcasting, and so they take turns broadcasting. It's an amazing, amazing thing. The Soviets actually invented the orbit; just incredible. Hello there, you're on Dark Matter with Art Bell.
+Okay, well I am. Thank you very much for the call and take care. I guess Sirius XM is a very very serious blessing. If you're an over the road trucker, being able to you know just remain on one station all the way from Boston to L.A. That's got to be nice. I remember the old days of terrestrial radio and the big 50 kW stations when they were there would fade in and out, fade in and out, and you'd have to sort of switch from one to the other. And now with satellite radio, Boston to L.A. no problem. Seattle to Miami, no problem. Amazing stuff. By the way, if you get the opportunity, go to `artbell.com`. You've really got to do this, and click on the how to listen. And when you do, you're going to see a little moving GIF. I think it is of exactly how the Sirius satellites are deployed. I guess would be the right word, and they go all the way up into southern Canada, and then do a kind of a broad figure eight going down, near as I can see, all the way down to the South Pole, and then back up again. Now the ones that loiter over southern Canada, they do the actual broadcasting, and so they take turns broadcasting. It's an amazing, amazing thing. The Soviets actually invented the orbit; just incredible. Hello there, you're on Dark Matter with Art Bell.
 
 [03:03:58] Caller 11 (Carl):  
 Hi, Art. This is Carl from Wisconsin.
@@ -1685,7 +1685,7 @@ Gotcha.
 Well, Art, I mean, I started following you on Facebook before you made your announcement, so I guess Facebook has a lot to do with this gig that you have now. So it's that's pretty awesome.
 
 [03:06:56] Art Bell:  
-Well, in the sense that Jeremy Coleman found me on Facebook and paid five bucks to send me a message.
+Well, in the sense that Jeremy Coleman found me on Facebook and paid 5 bucks to send me a message.
 
 [03:07:03] Caller 12:  
 Yeah.

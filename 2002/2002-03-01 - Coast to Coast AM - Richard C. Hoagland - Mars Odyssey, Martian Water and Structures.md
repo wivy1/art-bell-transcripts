@@ -173,10 +173,10 @@ It was incomparable. The low frequency sound, the infrasound, the sound you don'
 What was, Richard- What was the thrust developed by the Saturn V?
 
 [00:38:09] Richard C. Hoagland:  
-Seven and a half million pounds.
+7.5 million pounds.
 
 [00:38:11] Art Bell:  
-Seven and a half million pounds of thrust. Yeah,
+7.5 million pounds of thrust. Yeah,
 
 [00:38:13] Richard C. Hoagland:  
 About twice the shuttle.

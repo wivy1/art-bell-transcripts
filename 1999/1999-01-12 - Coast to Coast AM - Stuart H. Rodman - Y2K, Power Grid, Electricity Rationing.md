@@ -2093,7 +2093,7 @@ Well, it's rather interesting. I live in a rural community outside the municipal
 Really, and so you're telling me you work for a power company, and you're saying the same thing these other callers have said.
 
 [01:58:02] Caller 10:  
-All six people in our office have all bought six to twelve kW generators for our homes.
+All six people in our office have all bought 6 to 12 kW generators for our homes.
 
 [01:58:09] Art Bell:  
 Great.

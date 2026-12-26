@@ -380,10 +380,10 @@ I've been off painkillers since for a couple of months at least.
 Why is this such a great secret?
 
 [00:17:34] Kathy Keeton:  
-Because the NCI doesn't want people to know about it. They don't want to know them to know about a cheap drug out there that's going to cure people. I mean, look at the business it's going to take away. I'll give you an example. I have one pill for nausea, which is nausea caused by the radiation. It's fifty bucks a pill. It's just one thing.
+Because the NCI doesn't want people to know about it. They don't want to know them to know about a cheap drug out there that's going to cure people. I mean, look at the business it's going to take away. I'll give you an example. I have one pill for nausea, which is nausea caused by the radiation. It's 50 bucks a pill. It's just one thing.
 
 [00:17:58] Art Bell:  
-Fifty bucks a pill.
+50 bucks a pill.
 
 [00:17:59] Kathy Keeton:  
 Yes, and it's simply to get rid of the nausea that sometimes I still get from the radiation.
@@ -737,7 +737,7 @@ Well, let's check that one out.
 Ether and a million other things that people are talking about.
 
 [00:33:20] Kathy Keeton:  
-Well, as soon as I get what I want with hydrazine, I'll concentrate on the rest. But in the meantime, I want the one that costs three bucks a week. Out there. That has got a 65% cure rate, and has been the subject of 76 tests already. All of them successful.
+Well, as soon as I get what I want with hydrazine, I'll concentrate on the rest. But in the meantime, I want the one that costs 3 bucks a week. Out there. That has got a 65% cure rate, and has been the subject of 76 tests already. All of them successful.
 
 [00:33:34] Art Bell:  
 A 65% cure

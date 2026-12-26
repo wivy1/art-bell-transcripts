@@ -2499,7 +2499,7 @@ Yeah. Yeah, I'm quite sure.
 Well, thanks for sharing that. That was great.
 
 [03:11:53] Art Bell:  
-Thank you very much. And Brad, it looks like we have done it again. Now we have the birth of the book. That's what this day is-the birth of the book, and it's The Source by Brad Steiger and Art Bell. That's the way it ought to be listed. So, Brad, the baby's out. You can get a copy of it by calling one eight hundred eight six four seven nine nine one. Even at this hour, operators are probably sitting. I don't think they ever stand by. They sit and they wait for calls at one eight hundred eight six four seven nine nine one. Now it's really busy. If you can't get through now, just jot the number down. Call it tomorrow.
+Thank you very much. And Brad, it looks like we have done it again. Now we have the birth of the book. That's what this day is-the birth of the book, and it's The Source by Brad Steiger and Art Bell. That's the way it ought to be listed. So, Brad, the baby's out. You can get a copy of it by calling 1-800-864-7991. Even at this hour, operators are probably sitting. I don't think they ever stand by. They sit and they wait for calls at 1-800-864-7991. Now it's really busy. If you can't get through now, just jot the number down. Call it tomorrow.
 
 [03:12:34] Brad Steiger:  
 Yes, and congratulations, co-father.

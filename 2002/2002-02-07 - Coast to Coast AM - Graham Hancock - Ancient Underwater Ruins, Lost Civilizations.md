@@ -1943,7 +1943,7 @@ No, another thing I was going to get into was in China with the giant pyramid an
 Yeah.
 
 [03:03:21] Caller 27 (David):  
-They seem to attract or concentrate kinetic or magnetic energies. Now, if you knew something was going to happen and you were able, or if the magnetic pull of the planet was in flux and you could lift up a thousand pound block of stone and maneuver it where you wanted to, could this not, if the planet was in flux, when the planet was in flux, could not that centralized magnetic field draw up from the planet? I don't know if you.
+They seem to attract or concentrate kinetic or magnetic energies. Now, if you knew something was going to happen and you were able, or if the magnetic pull of the planet was in flux and you could lift up a 1,000 pound block of stone and maneuver it where you wanted to, could this not, if the planet was in flux, when the planet was in flux, could not that centralized magnetic field draw up from the planet? I don't know if you.
 
 [03:03:49] Graham Hancock:  
 I'm getting into an area that's out of my depth here.

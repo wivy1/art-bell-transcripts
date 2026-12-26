@@ -398,7 +398,7 @@ No, yeah, I sort of sidetracked. I started talking about nuclear power plants in
 Okay.
 
 [00:51:50] Steven Starr:  
-You have to have about a hundred kiloton weapon for the fireball to go above the troposphere or where the weather takes place up into the stratosphere where it's above cloud level and it can't get rained out. That's where the term fallout came from. When they we had all these big, you know, in the South Pacific we detonated all those hydrogen bombs and they were enormous. You know, the largest one was 15 million tons of TNT.
+You have to have about a 100 kiloton weapon for the fireball to go above the troposphere or where the weather takes place up into the stratosphere where it's above cloud level and it can't get rained out. That's where the term fallout came from. When they we had all these big, you know, in the South Pacific we detonated all those hydrogen bombs and they were enormous. You know, the largest one was 15 million tons of TNT.
 
 [00:52:13] Art Bell:  
 Wow.

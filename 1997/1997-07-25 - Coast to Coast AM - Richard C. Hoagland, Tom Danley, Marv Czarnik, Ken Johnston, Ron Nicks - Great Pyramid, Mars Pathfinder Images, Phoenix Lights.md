@@ -857,7 +857,7 @@ We have it, and there are lots and lots of people listening tonight, Art. And wh
 Give it out now.
 
 [01:21:36] Richard C. Hoagland:  
-Which is five zero five seven seven one zero eight two zero.
+Which is 505-771-0820.
 
 [01:21:43] Art Bell:  
 Better say it again.
@@ -2198,7 +2198,7 @@ People should send copies of their Goldin faxes to Koppel and to Holliman. If th
 That's true.
 
 [02:49:31] Richard C. Hoagland:  
-So Holliman's number is 404-681-3578, 404 in Atlanta, 681-3578 and Ted Koppel's fax number is 202-222-7976 two o two two two two seven nine seven six.
+So Holliman's number is 404-681-3578, 404 in Atlanta, 681-3578 and Ted Koppel's fax number is 202-222-7976 202-222-7976.
 
 [02:49:56] Art Bell:  
 All right. I think it would be worthy to get somebody with some technical expertise with regard to the amount of power being run, the antenna heights, the line of sight capability, so that we could make a judgment about whether this thing really could get over there without losing signal. As you point out, we've had two experts say yes, they believe it could. I would like to have some more technical details and to know that for sure. All right, first time caller line, you're on the air with Richard Hoagland. Hello. Hello there. Going once, twice, gone. Wildcard line, you're on the air with Richard C. Hoagland. Hi.

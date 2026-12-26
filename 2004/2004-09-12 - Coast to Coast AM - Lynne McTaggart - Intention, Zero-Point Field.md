@@ -619,7 +619,7 @@ The RAV4. Are you familiar with the RAV4 EV?
 I am.
 
 [00:37:58] Caller 12:  
-It is as efficient as the Prius, maybe more so, and it weighs another thousand pounds more.
+It is as efficient as the Prius, maybe more so, and it weighs another 1,000 pounds more.
 
 [00:38:04] Art Bell:  
 It is amazing, isn't it?

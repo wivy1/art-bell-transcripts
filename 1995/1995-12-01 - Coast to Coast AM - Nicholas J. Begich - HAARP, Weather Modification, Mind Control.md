@@ -778,7 +778,7 @@ Ah, okay.
 So you don't create the effect. But here's the other part of that equation: at the same time, they're saying they're guarding against it. In the documents that we found that they produced, they're looking to create what they're describing as a runaway effect in the ionosphere, where there's a huge energy effect. And then the question is, can they shut it off? And that's a really, really important question for pilots to be asked.
 
 [01:42:28] Art Bell:  
-It is. In addition, when they go to this hundred billion watt mode, and you're talking about a 30 degree beam width coming back to Earth. How do you control aircraft in such a wide zone as that?
+It is. In addition, when they go to this 100 billion watt mode, and you're talking about a 30 degree beam width coming back to Earth. How do you control aircraft in such a wide zone as that?
 
 [01:42:40] Nicholas J. Begich:  
 Exactly. And that 100 billion watt, again, I want to emphasize, that was the desired level in Technical Memorandum 195 by the government. The absolute required level is up to 10 billion watts, which is where they're headed with this project. All right.

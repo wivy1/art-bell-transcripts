@@ -1838,7 +1838,7 @@ And that's not natural.
 Not natural. No, it is not natural. You're right about that.
 
 [01:19:39] Preston Nichols:  
-And it goes up about thirty to forty dB.
+And it goes up about 30 to 40 dB.
 
 [01:19:42] Art Bell:  
 I've actually heard it myself.

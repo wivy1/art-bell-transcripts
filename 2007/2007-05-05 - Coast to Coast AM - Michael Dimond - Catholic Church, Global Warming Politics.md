@@ -168,7 +168,7 @@ Well, some of it's coming right by our door. Fortunately, we've just had some he
 My God, that place was! I saw the pictures on CNN. Virtually gone.
 
 [00:25:14] Caller 4 (Jeff):  
-95% of the city is what they're saying now. Yeah, it's about 1,800 people. There was a place called the world's deepest hand-dug well, and all the thing. And they had a thousand-pound meteorite, and they say it's somewhere underneath all the stuff,
+95% of the city is what they're saying now. Yeah, it's about 1,800 people. There was a place called the world's deepest hand-dug well, and all the thing. And they had a 1,000-pound meteorite, and they say it's somewhere underneath all the stuff,
 
 [00:25:30] Art Bell:  
 I have not seen any reports yet on the F rating of that tornado, which was said to be about a mile wide. Have you?

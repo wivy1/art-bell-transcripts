@@ -2388,7 +2388,7 @@ I want to give your number out, and it's good until what? 10 o'clock Pacific tim
 10 p.m. Oh yeah.
 
 [02:09:29] Art Bell:  
-All right. Is area code three two three five one two five four two four? That's three two three five one two five four two four. Do you ladies have any plans to get on the internet?
+All right. Is area code 323-512-5424? That's 323-512-5424. Do you ladies have any plans to get on the internet?
 
 [02:09:44] Unknown Speaker 60:  
 We've been on and off a couple times. We just we're still getting the website to get back on. When we have the web number, we will give it to you. The web

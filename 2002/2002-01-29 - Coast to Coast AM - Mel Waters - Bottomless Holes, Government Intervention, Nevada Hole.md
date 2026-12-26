@@ -1073,7 +1073,7 @@ I, you know, I have a hard time figuring out what led around here. But basically
 Oh, my God!
 
 [01:00:52] Mel Waters:  
-Yeah, that's three million bucks a year.
+Yeah, that's 3 million bucks a year.
 
 [01:00:54] Art Bell:  
 That's a lot of money.

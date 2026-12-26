@@ -1259,7 +1259,7 @@ They'd love to have a lot more. They would love to have a gigawatt.
 Of course.
 
 [00:58:16] David B. Sereda:  
-They're nowhere near that. They're in the hundred megawatt range. You know, down in that range right now. So a gigawatt is a dream. And further, Van Landingham said that you could use the reactor and you could open a iris, open and closing iris at the back of the reactor, and he said, "18 MeV protons-that's 18 million electron volt protons-could, as an antiproton propulsion system, could send spacecraft up to one tenth the speed of light, which is 67 million miles an hour. And today we can only do the space shuttle does 18,000 miles an hour.
+They're nowhere near that. They're in the 100 megawatt range. You know, down in that range right now. So a gigawatt is a dream. And further, Van Landingham said that you could use the reactor and you could open a iris, open and closing iris at the back of the reactor, and he said, "18 MeV protons-that's 18 million electron volt protons-could, as an antiproton propulsion system, could send spacecraft up to one tenth the speed of light, which is 67 million miles an hour. And today we can only do the space shuttle does 18,000 miles an hour.
 
 [00:58:51] Art Bell:  
 So now you're telling me we've got a energy source and a propulsion.

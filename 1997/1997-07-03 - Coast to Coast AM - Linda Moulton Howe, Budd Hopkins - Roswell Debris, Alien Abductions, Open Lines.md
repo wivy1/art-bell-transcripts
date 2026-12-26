@@ -1531,7 +1531,7 @@ In Los Angeles. The actual location they need to call the Los Angeles chapter an
 Wait, wait, wait, wait. Do they have the L.A. Do you have the L.A. number?
 
 [02:22:14] Caller 16 (Tim):  
-Oh, sure. The Los Angeles chapter is area code two one three nine six five five five three seven.
+Oh, sure. The Los Angeles chapter is area code 213-965-5537.
 
 [02:22:25] Art Bell:  
 Okay.

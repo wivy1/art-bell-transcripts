@@ -497,7 +497,7 @@ Yes, yes.
 But it turns out that if you take the most powerful lasers we've got, and probably the most powerful laser we've got is over at the Lawrence Livermore Laboratory, is not too far from where I am here in the Bay Area. That laser is really designed for, you know, thermonuclear fusion experiments. We're trying, you know, heat up a bit of hydrogen and turn it into helium, to produce some clean power. But maybe the lasers are what you need to get the whole thing going. So they've got a really powerful laser. Then this laser, when it's on, that beam is something like 1,000 trillion watts. It's powerful.
 
 [00:31:54] Art Bell:  
-Thousand trillion watts?
+1,000 trillion watts?
 
 [00:31:55] Seth Shostak:  
 But it's only on for a trillionth of a second. You see.

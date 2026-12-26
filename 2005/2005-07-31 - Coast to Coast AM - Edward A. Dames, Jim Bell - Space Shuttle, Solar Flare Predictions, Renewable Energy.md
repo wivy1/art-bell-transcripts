@@ -1160,7 +1160,7 @@ Well, I mean, they're footnotes to validate the calculations that were done, and
 All right. I - here's a question for you, out of left field. You heard what I said at the bottom of the hour, Jim. I actually went out and bought all the stuff I needed. You know, solar panels, wind energy, inverters, battery banks. Oh my God, I went crazy.
 
 [01:12:57] Jim Bell:  
-And probably when you did it, a solar panel was costing maybe ten bucks a peak watt. Plus you're kind of out there, sort of remote, so somebody had to haul everything out there.
+And probably when you did it, a solar panel was costing maybe 10 bucks a peak watt. Plus you're kind of out there, sort of remote, so somebody had to haul everything out there.
 
 [01:13:07] Art Bell:  
 All of that's true.
