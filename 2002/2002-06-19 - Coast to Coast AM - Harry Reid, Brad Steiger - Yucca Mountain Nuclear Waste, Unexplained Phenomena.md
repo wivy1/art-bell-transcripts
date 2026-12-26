@@ -38,10 +38,10 @@ Well, I just feel that if we go back and look at the election, George Bush came 
 All right, well that's the obvious next question: How is the science on this? What do you know?
 
 [00:07:22] Harry Reid:  
-Well, from the time that he made that statement till today, the science has been turned on its head. For example, the General Accounting Office, which is the watchdog of Congress, certainly no one can ever accuse them of being anything but unbiased. They said that it was not ready to have a recommendation made because, as we speak, there's 292 scientific investigations that the DOE is waiting for. In addition to that, the Nuclear Waste Technical Review Board, which is an entity set up to review nuclear waste, again independent. This one is led by former dean of the Yale School of Forestry. He's now president of Carnegie Mellon in Pennsylvania, one of the finest schools in America. He through and his group said the science at Yucca Mountain is poor. We have we we know that a big law firm that was giving legal advice to the Department of Energy, and the their own Inspector General found there was a conflict of interest because that law firm was also representing the Nuclear Energy Institute at the same time was giving advice to the Department
+Well, from the time that he made that statement till today, the science has been turned on its head. For example, the General Accounting Office, which is the watchdog of Congress, certainly no one can ever accuse them of being anything but unbiased. They said that it was not ready to have a recommendation made because, as we speak, there's 292 scientific investigations that the DOE is waiting for. In addition to that, the Nuclear Waste Technical Review Board, which is an entity set up to review nuclear waste, again independent. This one is led by former dean of the Yale School of Forestry. He's now president of Carnegie Mellon in Pennsylvania, one of the finest schools in America. He through and his group said the science at Yucca Mountain is poor. We have we we know that a big law firm that was giving legal advice to the Department of Energy, and the their own Inspector General found there was a conflict of interest because that law firm was also representing the Nuclear Energy Institute at the same time was giving advice to the Department of Energy.
 
 [00:08:32] Art Bell:  
-Of Energy. Oh, great!
+Oh, great!
 
 [00:08:33] Harry Reid:  
 So President Bush simply should not have done this. We learn we learn in the and Time Magazine that came out today that he was you know we're trying to get rid of soft money you know corporate money
@@ -242,13 +242,19 @@ Ah, but by the way, are you blessed with having a computer separate from your te
 Not at the moment.
 
 [00:27:55] Art Bell:  
-Okay, well,
+You're not. Okay, well,
 
 [00:27:56] Brad Steiger:  
 But I will check it at another computer when we take a break.
 
 [00:28:00] Art Bell:  
-Yeah, I oh good. Okay, you're able to do. Yeah, please do that. It's under what's new. The Issaquah, Washington photograph. It's a classic, Pleiadian type craft. This looks like a really genuine photo to me. And when you see, I just would like to get your personal reaction after you've seen it. So when we go to a break, by all means, do that. All right.
+Yeah, I oh good. Okay, you're able to do. Yeah, please do that. It's under what's new. The Issaquah,
+
+[00:28:05] Brad Steiger:  
+Mm-hmm.
+
+[00:28:05] Art Bell:  
+Washington photograph. It's a classic, Pleiadian type craft. This looks like a really genuine photo to me. And when you see, I just would like to get your personal reaction after you've seen it. So when we go to a break, by all means, do that. All right.
 
 [00:28:19] Brad Steiger:  
 Right.
@@ -698,19 +704,19 @@ Well, again, the Bible has many such stories, and again, there are on the specia
 You can plug plug it all you want,
 
 [01:04:54] Brad Steiger:  
-But we have a rabbinical scholar, you know, again saying that this is very much and very solidly stated in the writings of the Hebrew that. Well, and we mentioned the Anakim. We mentioned the Gittite. We mentioned the difference you know, the Nephilim and the Rephaim. Well,
-
-[01:05:18] Art Bell:  
-Well,
-
-[01:05:18] Brad Steiger:  
-One we think of very often is when Moses, when they're leaving Egypt in that traditional story, and he sends Joshua and some other scouts on to Hebron, and remember they come back and they say, they're huge.
+But we have a rabbinical scholar, you know, again saying that this is very much and very solidly stated in the writings of the Hebrew that. Well, and we mentioned the Anakim. We mentioned the Gittite. We mentioned the difference you know, the Nephilim and the Rephaim. Well, well, one we think of very often is when Moses, when they're leaving Egypt in that traditional story, and he sends Joshua and some other scouts on to Hebron, and remember they come back and they say, they're huge.
 
 [01:05:33] Art Bell:  
 Yes,
 
 [01:05:34] Brad Steiger:  
-We're like grasshoppers. Yes, and so we have a number of such accounts.
+We're like grasshoppers.
+
+[01:05:35] Art Bell:  
+Yes.
+
+[01:05:36] Brad Steiger:  
+And so we have a number of such accounts.
 
 [01:05:40] Art Bell:  
 You also found giant skeletons somewhere in graves in Minnesota. What what's that all about?
@@ -773,7 +779,19 @@ Usually basketball players,
 Right?
 
 [01:09:58] Art Bell:  
-7 feet. I mean, you know, like up around 7 feet, right? We've got human beings on Earth right now,
+7 feet. I mean, you know,
+
+[01:09:59] Brad Steiger:  
+Mm-hmm.
+
+[01:09:59] Art Bell:  
+Like up around 7 feet, right?
+
+[01:10:01] Brad Steiger:  
+Right.
+
+[01:10:01] Art Bell:  
+We've got human beings on Earth right now,
 
 [01:10:03] Brad Steiger:  
 Right?
@@ -1019,10 +1037,22 @@ And I don't know how many times I've seen a documentary or an examination of it.
 Right.
 
 [01:22:28] Brad Steiger:  
-And it's just continually fascinating. Fascinating, and you know he was no giant, was he? Oh, he was a very small man.
+And it's just continually fascinating. And you know he was no giant, was he?
+
+[01:22:33] Art Bell:  
+Oh, no!
+
+[01:22:33] Brad Steiger:  
+I mean, he was a very small man.
 
 [01:22:35] Art Bell:  
-Oh, absolutely, and you know he really did build that, and yes, this is not millions of years ago, folks. This is just you know fairly recent.
+Oh, absolutely, and you know he really did build that, and
+
+[01:22:40] Brad Steiger:  
+Yes.
+
+[01:22:41] Art Bell:  
+This is not millions of years ago, folks. This is just you know fairly recent.
 
 [01:22:47] Brad Steiger:  
 Yes,
@@ -1051,14 +1081,23 @@ I call it technology, but it's you know not technology as we know it.
 [01:23:17] Brad Steiger:  
 No, no. Or he tapped in as we're just talking to that great unconscious which has all secrets.
 
-[01:23:28] Art Bell:  
-That's right. He did.
+[01:23:27] Art Bell:  
+Oh, yeah.
 
-[01:23:29] Art Bell:  
+[01:23:28] Art Bell:  
 That's right.
 
+[01:23:28] Brad Steiger:  
+But he did it.
+
+[01:23:29] Art Bell:  
+That's right. Which has-
+
 [01:23:30] Brad Steiger:  
-Which has. See, there we have the physical proof.
+See, there we have the physical proof.
+
+[01:23:32] Art Bell:  
+Which has-
 
 [01:23:32] Brad Steiger:  
 We're not just talking hypothetically. Could it be done? Could a man tap into the ancient secrets and build a huge castle where all the rocks, the huge boulders, are balanced?
@@ -1082,7 +1121,13 @@ But you know something interesting to wonder about? The proof aside, you know we
 Here again, I'm going to give a cornball answer. I think it was love. He built it for love. I think that was his raison d'être. I think that was why he did it, and that was complete for him. He did it as a paean to the woman he was never able to marry, and it was a complete gift then to the world. And that's, I think, he was satisfied.
 
 [01:24:42] Art Bell:  
-But the real gift to the world, yeah, would not have been another wonderment in some from the way some people would think about this. They would think, look, if he had discovered that, why didn't he give the power to do that to the world instead of just giving the world a sort of another Giza plateau, you know, and another reason to say we don't understand this. Here's the physical proof it was done. We don't know how to do it, and we don't understand it. So there must have been something he could have given us the secret. I wonder what kind of thought process he went through before he died in deciding not to give it to us.
+But the real gift to the world,
+
+[01:24:44] Brad Steiger:  
+Yeah.
+
+[01:24:44] Art Bell:  
+Would not have been another wonderment in some from the way some people would think about this. They would think, look, if he had discovered that, why didn't he give the power to do that to the world instead of just giving the world a sort of another Giza plateau, you know, and another reason to say we don't understand this. Here's the physical proof it was done. We don't know how to do it, and we don't understand it. So there must have been something he could have given us the secret. I wonder what kind of thought process he went through before he died in deciding not to give it to us.
 
 [01:25:24] Brad Steiger:  
 Well, one can only wonder. But again, I think what he did will continually provoke thought, and provoke people to ask why, and someone is going to tap into what he did and replicate it.
@@ -1097,19 +1142,40 @@ No. Maybe not.
 Maybe the truth is that in the wrong hands, that power that he knew about, that he discovered, that he manipulated. Obviously, he was concerned that we were already on a self-destructive course with our own technology, and what would we do with something as outlandish as that?
 
 [01:26:03] Brad Steiger:  
-Well, remember, he was literally beaten to death by someone who wanted to get that secret.
+Well, remember, he was literally beaten to death
+
+[01:26:06] Art Bell:  
+Yeah.
+
+[01:26:06] Brad Steiger:  
+By someone who wanted to get that secret.
 
 [01:26:07] Art Bell:  
 That's exactly right. Yes.
 
 [01:26:10] Brad Steiger:  
-And that may have been exactly it, Art. He felt, if these brutes are beating me to find this final secret,
+And that may have been exactly it, Art. He felt, if these brutes are beating me
+
+[01:26:16] Art Bell:  
+Yeah.
+
+[01:26:16] Brad Steiger:  
+To find this final secret,
+
+[01:26:17] Art Bell:  
+Yeah.
 
 [01:26:18] Brad Steiger:  
 They're not ready yet.
 
+[01:26:18] Art Bell:  
+Exactly.
+
+[01:26:19] Brad Steiger:  
+They're not ready.
+
 [01:26:19] Art Bell:  
-They're not ready. Exactly. Exactly. Exactly. So maybe he was right, and you have to ask yourself: if you knew that secret, if you had within your grasp that power, considering the present state of our society, could you safely let it loose yourself? Could you?
+Exactly. Exactly. Exactly. So maybe he was right, and you have to ask yourself: if you knew that secret, if you had within your grasp that power, considering the present state of our society, could you safely let it loose yourself? Could you?
 
 [01:26:44] Brad Steiger:  
 I would be exceedingly cautious and very reluctant.
@@ -1184,10 +1250,16 @@ Okay, but I mean, did the doctors actually go that far out on a limb to say it w
 Yeah, yeah, yeah. And my, I remember my father explaining to me that you know this did happen from time to time.
 
 [01:29:35] Art Bell:  
-Not that it was just some abnormal growth, but that it was actually a residual tail. Yeah, yeah, right. Big difference there.
+Not that it was just some abnormal growth, but that it was actually a residual tail.
+
+[01:29:42] Brad Steiger:  
+Yeah, yeah, right.
+
+[01:29:42] Art Bell:  
+Big difference there.
 
 [01:29:45] Brad Steiger:  
-That's why when I see these you know giants and and I and we have in our collection a photograph of the skeletons and you know the tail buttons and so forth, I accept that you know this was part of the evolutionary structure for at least some of the humanid and hominid species, and then the big thing is, did it all just disappear? Did did you know the various hominid species, or some say they couldn't possibly have interbred, and then others say, well, of course they did.
+Mm-hmm. That's why when I see these you know giants and and I and we have in our collection a photograph of the skeletons and you know the tail buttons and so forth, I accept that you know this was part of the evolutionary structure for at least some of the humanid and hominid species, and then the big thing is, did it all just disappear? Did did you know the various hominid species, or some say they couldn't possibly have interbred, and then others say, well, of course they did.
 
 [01:30:20] Art Bell:  
 My guest is Brad Steiger, and as I mentioned a moment ago, if you have any stories in this arena, we want to hear from you tonight. And it's kind of a continuation of last week when we were talking about this and or the Giants. We're open for business. Phone lines next with Brad Steiger. I'm Art Bell. This is Coast to Coast AM.
@@ -1294,19 +1366,40 @@ Hello, Lee.
 Hi, Lee.
 
 [01:34:12] Caller 2 (Lee):  
-I'm in Indianapolis, and I've been listening a long time, but I had to call because recently I've been hearing a lot about the spheres or the ball.
+I'm in Indianapolis, and I've been listening a long time, but I had to call because recently I've been hearing a lot about the spheres or the
+
+[01:34:20] Art Bell:  
+Yes.
+
+[01:34:21] Caller 2 (Lee):  
+The ball.
 
 [01:34:22] Art Bell:  
-Yes. Yes.
+Yes.
+
+[01:34:22] Brad Steiger:  
+Mm-hmm.
 
 [01:34:22] Caller 2 (Lee):  
-Okay, about 10 years ago, when I was living in Washington D.C., right on 16th Street, about 24 blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18-year-old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window Because I didn't spot it till it was actually in the room. You see what I'm saying?
+Okay, about 10 years ago, when I was living in Washington D.C., right on 16th Street, about 24 blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18-year-old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right?
 
-[01:35:19] Unknown Speaker 4:  
+[01:35:04] Brad Steiger:  
+Mm-hmm.
+
+[01:35:05] Caller 2 (Lee):  
+It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window Because I didn't spot it till it was actually in the room. You see what I'm saying?
+
+[01:35:19] Brad Steiger:  
 Right.
 
 [01:35:19] Caller 2 (Lee):  
-My back was to it. Right. Okay. It comes around, goes between us. The my daughter and the neighbor lady were across from me in our conversation. We were only a few feet apart, and I'm on one side. It's like it circled around me and then went out the kitchen window. And as we were talking, we all just stopped talking, kind of looked at it, looked at each other, and followed it with our eyes as it went out the kitchen window and said, "What was that?" I mean, it was like, but it didn't give us fear or anything. I didn't notice anything bluish, and I didn't see any monkeys in it. I saw an energy of light, a ball of energy and light.
+My back was to it.
+
+[01:35:20] Brad Steiger:  
+Right.
+
+[01:35:20] Caller 2 (Lee):  
+Okay. It comes around, goes between us. The my daughter and the neighbor lady were across from me in our conversation. We were only a few feet apart, and I'm on one side. It's like it circled around me and then went out the kitchen window. And as we were talking, we all just stopped talking, kind of looked at it, looked at each other, and followed it with our eyes as it went out the kitchen window and said, "What was that?" I mean, it was like, but it didn't give us fear or anything. I didn't notice anything bluish, and I didn't see any monkeys in it. I saw an energy of light, a ball of energy and light.
 
 [01:36:03] Brad Steiger:  
 What color?
@@ -1333,16 +1426,28 @@ You know, so many died there, and that it has something to do with the people wh
 Mm-hmm.
 
 [01:38:10] Art Bell:  
-And again, so they're energy from the other side of the veil, and that's the way they're manifesting, and not so different than the physical balls that people are.
+And again, so they're energy from the other side of the veil,
+
+[01:38:15] Brad Steiger:  
+Right.
+
+[01:38:15] Art Bell:  
+And that's the way they're manifesting,
+
+[01:38:17] Brad Steiger:  
+Mm-hmm.
+
+[01:38:17] Art Bell:  
+And not so different than the physical balls that people are describing.
 
 [01:38:21] Brad Steiger:  
-Now we must, at this point, mention the phenomena of ball lightning, which I'm sure you have.
+No. Now we must, at this point, mention the phenomena of ball lightning, which I'm sure you have.
 
 [01:38:26] Art Bell:  
-Oh yes.
+Oh, sure. Oh yes.
 
 [01:38:27] Brad Steiger:  
-Yes. Yes. And it is distinctly different because if one of the ladies in her story would have got too close, I mean, there would have been burned hair and so.
+Yeah. Yes. And it is distinctly different because if one of the ladies in her story would have got too close, I mean, there would have been burned hair and so.
 
 [01:38:39] Art Bell:  
 Absolutely.
@@ -1375,7 +1480,13 @@ Good morning.
 Hi.
 
 [01:40:16] Caller 3:  
-Hi, Brad. Hi. Hi, Art. You're talking about people with tails. I have a pair of extra nipples, and they're only teeny tiny, like way even littler than baby size. I bet they're quarter inch across, maybe. But they're just 2 inches under regular ones, and they never grew, thankfully. But they're there.
+Hi, Brad.
+
+[01:40:16] Brad Steiger:  
+Hi.
+
+[01:40:17] Caller 3:  
+Hi, Art. You're talking about people with tails. I have a pair of extra nipples, and they're only teeny tiny, like way even littler than baby size. I bet they're quarter inch across, maybe. But they're just 2 inches under regular ones, and they never grew, thankfully. But they're there.
 
 [01:40:40] Art Bell:  
 And as for example, a dog would have a whole line of nipples, right?
@@ -1518,7 +1629,13 @@ Hello. This is John from Orlando.
 Yes, John.
 
 [01:47:42] Caller 5 (John):  
-Yes. Hello. I've been down to Coral Castle and I took a bunch of pictures. He actually, before you even brought it up on the show, I was a big fan of his, so I went down there and took pictures. And he actually created a magnetic wheel. Nobody talks about this. One of the main things, if you go down there right now, it's still there right now in the museum.
+Yes.
+
+[01:47:42] Brad Steiger:  
+Hi, John.
+
+[01:47:43] Caller 5 (John):  
+Hello. I've been down to Coral Castle and I took a bunch of pictures. He actually, before you even brought it up on the show, I was a big fan of his, so I went down there and took pictures. And he actually created a magnetic wheel. Nobody talks about this. One of the main things, if you go down there right now, it's still there right now in the museum.
 
 [01:48:02] Art Bell:  
 A magnetic wheel.
@@ -1563,13 +1680,13 @@ Okay,
 That's under Coral Castle Answer.
 
 [01:48:37] Art Bell:  
-All right, you got it.
+Oh, all right. You got it?
 
 [01:48:39] Caller 5 (John):  
-Under your Mindspring.
+Under your Mindspring. Your mind-
 
 [01:48:41] Art Bell:  
-Your mind, my mind, `artbell@mindspring.com`.
+My mind, `artbell@mindspring.com`.
 
 [01:48:43] Caller 5 (John):  
 But I have many more pictures if you want them. After that, you let me know.
@@ -1605,10 +1722,16 @@ But hold on, hold on, hold on. Your attachment did not come through.
 Ah.
 
 [01:49:37] Art Bell:  
-So send it as coral. Just call it coral.jpg or something like that. I don't know how you send it. It looks like Winmail of some sort or something. All right. Can you do that?
+So send it as coral. Just call it coral.jpg or something like that. I don't know how you sent it. It looks like Winmail of some sort or something.
+
+[01:49:49] Caller 5 (John):  
+All right.
+
+[01:49:50] Art Bell:  
+Can you do that?
 
 [01:49:51] Caller 5 (John):  
-Yeah, I will send it again.
+Again. Yeah, I will send it again.
 
 [01:49:52] Art Bell:  
 All right. That's probably why I didn't get it before because it didn't come through as an attachment.
@@ -1644,7 +1767,13 @@ A piece of rock that he used for, you know, that big stone door that opens with 
 Right.
 
 [01:51:11] Caller 5 (John):  
-You can push it with a finger. It's huge. That he used that special rock that he found to make that bearing system in the bottom of that because the first one wore out.
+You can push it with a finger.
+
+[01:51:13] Brad Steiger:  
+Right.
+
+[01:51:13] Caller 5 (John):  
+It's huge. That he used that special rock that he found to make that bearing system in the bottom of that because the first one wore out.
 
 [01:51:21] Art Bell:  
 Oh my God! I renamed your file, sir, and I've got the photograph.
@@ -1734,7 +1863,19 @@ Good morning, sir. Hi. I'm just fascinated by what you're talking about, and I b
 Where did you see this? Where were you?
 
 [01:54:32] Caller 6:  
-I'm in Gainesville, Georgia here, and this happened. And I live like out in a rural part, out on a chicken farm. Okay. And was coming home one night and saw a small craft with red light blinking in the middle of it, and two white orbs, which looked like an airplane, off in the distance. And as I went down a hill, the craft went down the hill also. So when I got to the top of the hill, I stopped the automobile, and the craft stopped. And in the moonlight, I could see this.
+I'm in Gainesville, Georgia here.
+
+[01:54:35] Brad Steiger:  
+Okay.
+
+[01:54:35] Caller 6:  
+And this happened. And I live like out in a rural part, out on a chicken farm.
+
+[01:54:38] Brad Steiger:  
+Okay.
+
+[01:54:39] Caller 6:  
+And was coming home one night and saw a small craft with red light blinking in the middle of it, and two white orbs, which looked like an airplane, off in the distance. And as I went down a hill, the craft went down the hill also. So when I got to the top of the hill, I stopped the automobile, and the craft stopped. And in the moonlight, I could see this.
 
 [01:55:03] Brad Steiger:  
 Did you feel it was observing you?
@@ -1755,19 +1896,43 @@ Yeah, you didn't want to go through what they've gone through.
 Slid into the driveway and telling them I seen a UFO up the street, and when I turned around and said, "There it is right there," and it sit out over our pasture over a pine tree for twenty two to half a minute or so, and then just took off just like that. Just boom.
 
 [01:55:49] Art Bell:  
-All right, sir. Thank you very much. Great story. Thank you. John in Toronto asked an interesting question going back to the Giants and then I've really got something for you he asks have DNA screenings been done on any of the North American Giants and if so have comparisons been done with Giants of other parts of the world?
+All right, sir. Thank you very much.
+
+[01:55:51] Brad Steiger:  
+Great story.
+
+[01:55:51] Art Bell:  
+And welcome to the club.
+
+[01:55:52] Brad Steiger:  
+Thank you.
+
+[01:55:52] Art Bell:  
+John in Toronto asked an interesting question going back to the Giants and then I've really got something for you he asks have DNA screenings been done on any of the North American Giants and if so have comparisons been done with Giants of other parts of the world?
 
 [01:56:08] Brad Steiger:  
-That's a very interesting question and I can't give a complete answer to that. I think that some people are trying to do that now. It's there are bits of hair on some of these skeletal remains.
+That's a very interesting question and I can't give a complete answer to that. I think that some people are trying to do that now. It's there are bits of hair on some of these skeletal remains. There are other things.
 
 [01:56:24] Art Bell:  
-That would be that would that'd be plenty for DNA, wouldn't it?
+That would be, that would, that'd be plenty for DNA, wouldn't it?
 
 [01:56:27] Brad Steiger:  
-Yeah, it would. It would. And I hope that someone is doing that as we speak. But I certainly will follow through on that.
+Yeah, it would. It would. And I hope that someone is doing that as we speak.
+
+[01:56:33] Art Bell:  
+All right.
+
+[01:56:33] Brad Steiger:  
+But I certainly will follow through on that.
 
 [01:56:36] Art Bell:  
-You know this man who we just talked to, who took the picture at Coral Castle. Yes. Well, we live in an amazing electronic age. Even though I couldn't bring the picture up, I renamed it, brought it up, got it going, and sent it to Keith. And Keith has it on the website right now.
+You know this man who we just talked to, who took the picture at Coral Castle?
+
+[01:56:39] Brad Steiger:  
+Yes.
+
+[01:56:40] Art Bell:  
+Well, we live in an amazing electronic age. Even though I couldn't bring the picture up, I renamed it, brought it up, got it going, and sent it to Keith. And Keith has it on the website right now.
 
 [01:56:48] Brad Steiger:  
 Already?
@@ -1860,13 +2025,25 @@ No. No, not a Contact.
 Sherry saying it looks like the Lutz that we have in Rainbow Conspiracy, this incredible huge artifact that was found on government land, and the picture was given to us, and as some kind of device that has little hieroglyphics all over it.
 
 [02:02:03] Art Bell:  
-Yeah, we've just got to remember this is inside a building that was impossible to build. Right. A man went to the grave, as you pointed out, with a secret after being beaten. But look at this thing. Good Lord.
+Yeah, we've just got to remember this is inside a building that was impossible to build.
+
+[02:02:09] Brad Steiger:  
+Right.
+
+[02:02:09] Art Bell:  
+A man went to the grave, as you pointed out, with his secret after being beaten. But look at this thing. Good Lord.
 
 [02:02:16] Brad Steiger:  
 Yeah,
 
 [02:02:17] Art Bell:  
-It's the best picture I've ever seen. I've heard about Coral Castle and I've seen pictures of the outside of it, but I've never no, I haven't seen anything like this. That's amazing.
+It's the best picture I've ever seen. I've heard about Coral Castle and I've seen pictures of the outside of it, but I've never,
+
+[02:02:23] Brad Steiger:  
+No, I haven't seen that.
+
+[02:02:23] Art Bell:  
+Ever seen anything like this. That's amazing.
 
 [02:02:25] Brad Steiger:  
 Wasn't in the documentary we just saw.
@@ -1881,7 +2058,13 @@ It should have been.
 All right, west of the Rockies. You're on the air with Brad Steiger and Art Bell. Good morning.
 
 [02:02:36] Caller 8 (Michael):  
-Good morning, Art and Steiger. How you doing? This is really an honor. You know, I've been listening to you for almost 10 years now. This is Michael in Phoenix. Yes, Michael. And you know the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and especially our evolution, our genetic evolution, which which might you know bring to mind the question, why do we have different races of human beings, and where are we going in evolution, and and
+Good morning, Art and Mr. Steiger. How you doing? This is really an honor. You know, I've been listening to you for almost 10 years now. This is Michael in Phoenix.
+
+[02:02:44] Art Bell:  
+Yes, Michael.
+
+[02:02:45] Caller 8 (Michael):  
+And you know the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and especially our evolution, our genetic evolution, which which might you know bring to mind the question, why do we have different races of human beings, and where are we going in evolution, and and
 
 [02:03:30] Art Bell:  
 I well, I mean that's a lot to answer. Yeah. How are they influencing us? In a way, we answered that toward the beginning of the program, or just after the beginning of the program, in that we are more than just physical beings and connected to more, but that's that's a pretty non-specific.
@@ -2118,7 +2301,7 @@ Well, first of all, I have a brother that lives in Amargosa Valley, and he's con
 Right.
 
 [02:27:42] Harry Reid:  
-The we. know that from the work that's been done at the Nevada Test Site that there is movement of water. We know that from some of the work that's been out there, which has been a lot of the work. So we are concerned about that, and we have to be. I don't know if it takes a great deal of understanding. They say you don't have to be a rocket scientist to know that if you have the most poisonous substance known to man, put it in the ground, and something happens. You talked about earthquakes. Yes, we have had earthquakes. In fact, if we could view now earthquake zones in the United States, there's only one other place in the whole United States that has more earthquakes than we do here, where the test site is, the Yucca Mountain is. They're very close together. We've had eleven during the last three years. Eleven earthquakes right at the Yucca Mountain. So I don't. I think this is kind of a well. And let me just say one other thing, Art. That originally you were going to have to have three different sites the president would look at. They would characterize three sites, different rock formations. 1987, they decided to get rid of Texas and Washington and just stick with Nevada. But the scientists have determined, the DOE scientists determined, that it cannot be geologically placed in Yucca Mountain. So what they're going to do, ninety percent of the Yucca Mountain will be a something to hold the nuclear waste. I'm saying it won't be in the ground because the ground's not safe. So most people say, "Well, if that's the case, why do you need to do it there? You build it in the middle of New York City if you're going to put it in a case and store it away." So they've got all kinds of problems, but they're sticking their head in the sand like the ostrich and saying these problems don't exist. But American people are not going to let this stuff travel to 43 different states.
+The we know that from the work that's been done at the Nevada Test Site that there is movement of water. We know that from some of the work that's been out there, which has been a lot of the work. So we are concerned about that, and we have to be. I don't know if it takes a great deal of understanding. They say you don't have to be a rocket scientist to know that if you have the most poisonous substance known to man, put it in the ground, and something happens. You talked about earthquakes. Yes, we have had earthquakes. In fact, if we could view now earthquake zones in the United States, there's only one other place in the whole United States that has more earthquakes than we do here, where the test site is, the Yucca Mountain is. They're very close together. We've had eleven during the last three years. Eleven earthquakes right at the Yucca Mountain. So I don't. I think this is kind of a well. And let me just say one other thing, Art. That originally you were going to have to have three different sites the president would look at. They would characterize three sites, different rock formations. 1987, they decided to get rid of Texas and Washington and just stick with Nevada. But the scientists have determined, the DOE scientists determined, that it cannot be geologically placed in Yucca Mountain. So what they're going to do, ninety percent of the Yucca Mountain will be a something to hold the nuclear waste. I'm saying it won't be in the ground because the ground's not safe. So most people say, "Well, if that's the case, why do you need to do it there? You build it in the middle of New York City if you're going to put it in a case and store it away." So they've got all kinds of problems, but they're sticking their head in the sand like the ostrich and saying these problems don't exist. But American people are not going to let this stuff travel to 43 different states.
 
 [02:29:46] Art Bell:  
 About gosh, I don't know, Senator. It might have been a year ago on Good Morning America. They had this incredible, incredible demonstration. A man took some really awful nuclear waste, put it through process while they were actually on the air on Good Morning America. Within 30 minutes, had cut the amount of radiation coming from it by half. You wonder what happens to things like this. I mean, that was pretty high profile on Good Morning America. Do you know anything about that?
