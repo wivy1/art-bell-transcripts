@@ -313,7 +313,7 @@ Yes. Well, not only orbs. No, we're talking about a lot of variety of things.
 Okay.
 
 [00:37:15] Michael Lynch:  
-And that's where we're going to go. Now, orbs are generally 90- I'm going to say 90%, 80%, of basic consciousness in its basic state, because it has to meet some type of three-dimensional standard, and that term orb or globe has been around for a long time. A Dave Oester coined that phrase. We just kept it, and so the orb is a three dimensional sphere, and that sphere is basically energy in a wave packet. It's a packet of energy.
+And that's where we're going to go. Now, orbs are generally 90- I'm going to say 90%, 80%, of basic consciousness in its basic state, because it has to meet some type of three-dimensional standard, and that term orb or globe has been around for a long time. A Dave Oester coined that phrase. We just kept it, and so the orb is a three-dimensional sphere, and that sphere is basically energy in a wave packet. It's a packet of energy.
 
 [00:37:54] Art Bell:  
 All right, Doctor. So what you and I are going to tangle a little bit on orbs, I think, or maybe not. Yeah, well, maybe you can prove to me that I'm wrong. Let's back up. How do you know, or do you know that ghosts are real? And let's define it so that we know what we're talking about. When I say ghost, I mean an entity that has once been alive as a human being and is now presenting itself in a different form. That is what I mean by ghost.
@@ -637,7 +637,7 @@ Yes.
 All right. The next photograph down, you see this. I must admit, it is unlike anything I've ever seen. The orbs that I've talked about in the past that I kind of don't believe in so much are these just single points of light. But what you've got here, there's a construction to this thing. I don't know what it is, but-
 
 [00:56:44] Michael Lynch:  
-Right, correct, yeah, it's a three dimensional object just being squished into a two dimensional surface. But whatever shape it took, and whatever shape it took, it could scratch individual marks on this gentleman.
+Right, correct, yeah, it's a three-dimensional object just being squished into a two-dimensional surface. But whatever shape it took, and whatever shape it took, it could scratch individual marks on this gentleman.
 
 [00:57:02] Art Bell:  
 Now, in the next photograph, it's even brighter, or else you enhanced it. I'm not sure.

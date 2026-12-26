@@ -293,7 +293,7 @@ What?
 I think that's going to happen for the third dimension. I think that we're going to shift five dimensions eventually.
 
 [00:21:52] Art Bell:  
-You think we are, and so even though that will happen here on good old three dimensional Earth, you think that we'll just sort of skip out to the fifth dimension.
+You think we are, and so even though that will happen here on good old three-dimensional Earth, you think that we'll just sort of skip out to the fifth dimension.
 
 [00:22:01] Caller 4 (Nathaniel):  
 I think so.

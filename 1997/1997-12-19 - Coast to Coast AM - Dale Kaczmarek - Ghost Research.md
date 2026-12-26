@@ -389,7 +389,7 @@ That's correct.
 So technically, one could imagine constructing a device that if you could cause a manifestation within it, and turn on a strong electromagnetic field. If you're crazy enough to try this, you might actually, if the movement is electromagnetic, you might somehow manage to trap an entity. What do you think?
 
 [01:06:21] Dale Kaczmarek:  
-Well, if that was to be done, it probably would have to be a concentric circle. In other words, totally not just. It'd have to be three dimensional. In other words, the ghost would not be able to escape by going up, by going down. Right. It'd have to be totally encompass this ghost or this being.
+Well, if that was to be done, it probably would have to be a concentric circle. In other words, totally not just. It'd have to be three-dimensional. In other words, the ghost would not be able to escape by going up, by going down. Right. It'd have to be totally encompass this ghost or this being.
 
 [01:06:39] Art Bell:  
 We could do that. I mean, I know enough about electronics to know that you could create a field, a very strong 360-degree magnetic field, and that's what we're talking about here. And that you could activate it at the flip of a switch. Now, I don't know if it would be a good idea to try it. I'm just saying that technically, it seems to me that if the mode of travel or manifestation is electromagnetic, that you might trap it in that manner. Would you do that kind of an experiment, or would you say that doesn't sound like such a good idea?

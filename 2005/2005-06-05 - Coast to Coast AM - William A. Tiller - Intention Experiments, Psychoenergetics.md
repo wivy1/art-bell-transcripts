@@ -1457,7 +1457,7 @@ Well, and the issue you see that's important to for people to come to grips with
 Okay.
 
 [01:29:17] William A. Tiller:  
-Okay. And that's one point to keep in mind. The second one is there is information entanglement between different places in three dimensional space. But if you've converted time into a fourth spatial dimension, as we do mathematically for relativity theory, then it turns out information entanglement occurs in time, both backwards and forwards.
+Okay. And that's one point to keep in mind. The second one is there is information entanglement between different places in three-dimensional space. But if you've converted time into a fourth spatial dimension, as we do mathematically for relativity theory, then it turns out information entanglement occurs in time, both backwards and forwards.
 
 [01:29:49] Art Bell:  
 So information entanglement is not bound by time. Might be another way to put it.

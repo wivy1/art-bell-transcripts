@@ -727,7 +727,7 @@ Well, that's a long discussion about who wrote what when, and I don't want to go
 Well, no, but my question was the creator. In other words, is this a power enabled through their creator, or only in a much broader sense?
 
 [01:25:02] Richard C. Hoagland:  
-I think it's the power inherent in any conscious mind. Given that we're not limited to this three dimensional existence.
+I think it's the power inherent in any conscious mind. Given that we're not limited to this three-dimensional existence.
 
 [01:25:09] Art Bell:  
 Okay, look. Well, then let me try it another way. Oh, we're in such tough territory here. You know, I've always believed that God helps those who help themselves, right? And so maybe it's some of both. Maybe my grandmother used to say. Let me ask you this way, Richard: Is it does it work for the same reason that prayer works? You know the experiments that have gone on with prayer, right? When somebody is prayed, when they have a control group of people who are prayed for who have an illness, the same illnesses in on the other side, and they pray for the control group and or for the target group, and they come out with much, much higher cure rates. Now, how is this concentration in any way different from prayer to God for something like this?

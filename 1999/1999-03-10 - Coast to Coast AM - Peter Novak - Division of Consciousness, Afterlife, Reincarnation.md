@@ -1371,7 +1371,7 @@ Oh hi, yeah, I'm calling from Honolulu, KHVH.
 Oh yes,
 
 [01:52:59] Caller 11:  
-Yeah. And then it sounds like we are in a three dimensional world with time. So when before we're born, I guess we're in an infinite time. Well, there's no time.
+Yeah. And then it sounds like we are in a three-dimensional world with time. So when before we're born, I guess we're in an infinite time. Well, there's no time.
 
 [01:53:14] Art Bell:  
 A place where there is no time. Yes, I quite agree with you, and I think that Peter does as well.

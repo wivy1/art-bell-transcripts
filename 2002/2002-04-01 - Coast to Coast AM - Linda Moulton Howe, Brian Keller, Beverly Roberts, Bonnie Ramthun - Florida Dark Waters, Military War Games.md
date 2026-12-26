@@ -539,7 +539,7 @@ Yeah.
 I'm sure your bosses, ex-bosses, were real happy about that.
 
 [00:54:37] Bonnie Ramthun:  
-Yeah. Well, especially because the scenarios that we ran, I had such fun with the scenarios. There was one scenario that we ran that I mention in the book, where England tried to take us back as a colony. We would play all sorts of different games, and the world that we created was a essentially think of it as a three dimensional chess board. This was not a canned scenario where you just sit around and look at a computer screen.
+Yeah. Well, especially because the scenarios that we ran, I had such fun with the scenarios. There was one scenario that we ran that I mention in the book, where England tried to take us back as a colony. We would play all sorts of different games, and the world that we created was a essentially think of it as a three-dimensional chess board. This was not a canned scenario where you just sit around and look at a computer screen.
 
 [00:55:05] Art Bell:  
 Actually, it's much like chess wargaming, isn't it?

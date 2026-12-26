@@ -143,7 +143,7 @@ And showing them this data. And one of the key things we need to do is we need t
 Well, especially with regard to the first picture and the missing on the sec a third picture.
 
 [00:23:06] Richard C. Hoagland:  
-Not satisfied. There are things that we would like. There are things that we would like to have. For instance, we'd like to have the east side of the face or a view from the top if we had that companion view, even at this lighting, even at you know ten o'clock in the morning, it would allow Carlotto to do his very brilliant shape from shading 3D algorithm and create the most stunning three dimensional model of the face that you can imagine.
+Not satisfied. There are things that we would like. There are things that we would like to have. For instance, we'd like to have the east side of the face or a view from the top if we had that companion view, even at this lighting, even at you know ten o'clock in the morning, it would allow Carlotto to do his very brilliant shape from shading 3D algorithm and create the most stunning three-dimensional model of the face that you can imagine.
 
 [00:23:32] Art Bell:  
 Well, I really, really would like to have good. I mean, these late, for example, the photograph that came in today is stunningly clear.
@@ -1181,7 +1181,7 @@ The line is drawn.
 I recall.
 
 [02:05:35] Edward A. Dames:  
-Okay, it's a two dimensional type of a pictographic toy. Think of a television set does the same thing. There's an electron gun and it scans and raps back and forth. You think that you're seeing a moving picture, but all you're seeing are these lines that are moving very rapidly back and forth, creating the illusion of a flat moving picture, right?
+Okay, it's a two-dimensional type of a pictographic toy. Think of a television set does the same thing. There's an electron gun and it scans and raps back and forth. You think that you're seeing a moving picture, but all you're seeing are these lines that are moving very rapidly back and forth, creating the illusion of a flat moving picture, right?
 
 [02:06:01] Art Bell:  
 Right.

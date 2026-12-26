@@ -451,7 +451,7 @@ Yes. They are mainly in Wiltshire, and in that area, let's say 80-mile circumfer
 So, you're connecting this to the pyramids.
 
 [00:56:13] Doug Ruby:  
-Well, yes, the pyramids do have something to play with this, especially with the energy, as we talked about before, geometry equals frequency. Frequency equals energy. Put those in any way you any sequence you want. I don't care. I'm just telling you that what we call sacred geometry or platonic geometry in a three D state. And if you take stop drawing them on paper, pick them up in three dimensional form. When these are spun and you place them within each other in specific in a specific manner, they will create energy.
+Well, yes, the pyramids do have something to play with this, especially with the energy, as we talked about before, geometry equals frequency. Frequency equals energy. Put those in any way you any sequence you want. I don't care. I'm just telling you that what we call sacred geometry or platonic geometry in a three D state. And if you take stop drawing them on paper, pick them up in three-dimensional form. When these are spun and you place them within each other in specific in a specific manner, they will create energy.
 
 [00:56:48] Art Bell:  
 Well, without your going back to the beginning, the first crop circles to begin to try to decipher them in the manner that you have now obviously, you know, I don't want to say stumbled into. And in fact, we'll get I guess into that. How you were driven into this, weren't you? I mean, you remember, folks, Close Encounters of the Third Kind, when the fellow sat there making the image of the mashed potato with the mashed potatoes. Just about everybody remembers that, and he was compelled to do it. You were in the same way compelled to try and decipher crop circles. How did that begin?
@@ -619,7 +619,7 @@ Now, in all but the first one, you're spinning one one one formation. This is a 
 Yes, sir.
 
 [01:15:37] Doug Ruby:  
-And this makes a little model, and it's on a dowel. It's on a central post, and I would spin this. And when I do spin it becomes three dimensional. And because there are spheres located about the model and about the vertical post, when they spin, they form fields, and sometimes fields within fields. In other words, you can see right through them, but they look. In other words, it's a blur, but you can, as I said, it looks almost electromagnetic. In nature, they become. It's eerie to watch these things
+And this makes a little model, and it's on a dowel. It's on a central post, and I would spin this. And when I do spin it becomes three-dimensional. And because there are spheres located about the model and about the vertical post, when they spin, they form fields, and sometimes fields within fields. In other words, you can see right through them, but they look. In other words, it's a blur, but you can, as I said, it looks almost electromagnetic. In nature, they become. It's eerie to watch these things
 
 [01:16:20] Art Bell:  
 In the final model that you got that became a ship. How many of these were involved?

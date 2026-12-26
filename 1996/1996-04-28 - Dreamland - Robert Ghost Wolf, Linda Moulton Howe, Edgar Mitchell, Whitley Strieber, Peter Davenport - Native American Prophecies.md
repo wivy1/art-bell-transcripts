@@ -1200,7 +1200,7 @@ How you doing? Maddy, Louisiana, yes, sir.
 [01:43:39] Caller 11 (Mark):  
 Okay, look, sorry, let me ask this question. It's a two-part question, and then I'll hang up and let Robert answer for me. If there are higher dimensions, or what I like to term them as higher levels of existence, are there also lower dimensions or lower levels of existence? Talk about you know physical existence, not spiritual. I understand.
 
-And secondly, these other these other we'll recall dimensions, but these other levels of existence in those other dimensions or those other level of existence are they are there three dimensional worlds?
+And secondly, these other these other we'll recall dimensions, but these other levels of existence in those other dimensions or those other level of existence are they are there three-dimensional worlds?
 
 [01:44:14] Art Bell:  
 All right, that's a good question. Both of them, good. Yes, we talk frequently of higher levels. Are there lower levels?
@@ -1224,10 +1224,10 @@ All right.
 It's the mergence of all things that's causing these things to reappear. I mean, I was just reading in the plane. I think it was Time Magazine about they they they have discovered living giant sloths in the Brazilian jungle. I mean, so these are not phenomenon anymore.
 
 [01:44:58] Art Bell:  
-All right, these lower levels or the higher ones, for that matter, are they as we understand them three dimensional worlds?
+All right, these lower levels or the higher ones, for that matter, are they as we understand them three-dimensional worlds?
 
 [01:45:05] Robert Ghost Wolf:  
-Some of them are, yes. Anything lower than a fourth dimensional world is a three dimensional world.
+Some of them are, yes. Anything lower than a fourth dimensional world is a three-dimensional world.
 
 [01:45:11] Art Bell:  
 All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.

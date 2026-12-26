@@ -1160,7 +1160,7 @@ And then you have fourth dimension would be you know another perpendicular.
 Mm-hmm.
 
 [01:14:07] Rob Riggs:  
-Well, the idea of the Riemann surfaces is that you have three-dimensional universes that are parallel, as it were, but that have what they call multiple connectivity, and that is that these parallel three dimensional universes can actually have places where they connect.
+Well, the idea of the Riemann surfaces is that you have three-dimensional universes that are parallel, as it were, but that have what they call multiple connectivity, and that is that these parallel three-dimensional universes can actually have places where they connect.
 
 [01:14:32] Art Bell:  
 Ah, portals. Yeah. Points of power and yeah, connection points. The exact thing that we've been talking about that Mr. Bigelow documented in well in the ranch at the ranch. I didn't want to say this.
@@ -1184,7 +1184,7 @@ Right. Well, yeah, at least to the lights and to the creatures, yes.
 So, do you think we're talking about the energy itself actually being an intelligence, or do you think that there is some separate intelligence organizing this occurrence or creating this portal that we're talking about?
 
 [01:16:01] Rob Riggs:  
-Well, that's interesting. Jacques Bergier wrote a book. Now, he was the co-author of *Morning of the Magicians*, which is a classic paranormal investigative book that came out in the '70s. He wrote a book called secret portals, *Secret Doors of the Earth*, in which he discussed these Riemann surfaces and so on. And his idea was that the doors, doorways, could be made from one, and I hesitate to use the word dimension because they're both three dimensional. You follow me?
+Well, that's interesting. Jacques Bergier wrote a book. Now, he was the co-author of *Morning of the Magicians*, which is a classic paranormal investigative book that came out in the '70s. He wrote a book called secret portals, *Secret Doors of the Earth*, in which he discussed these Riemann surfaces and so on. And his idea was that the doors, doorways, could be made from one, and I hesitate to use the word dimension because they're both three-dimensional. You follow me?
 
 [01:16:38] Art Bell:  
 To us, though, to perceptually, dimension probably is an all right word.

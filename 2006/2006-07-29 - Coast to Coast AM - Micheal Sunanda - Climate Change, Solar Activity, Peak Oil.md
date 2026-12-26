@@ -398,7 +398,7 @@ Right.
 So this goes up and down. So it actually measures the vertical magnetic waves. Now, some the really hard scientists would say these waves are theoretical. We can't prove it. Well, this little compass proves it on a constant basis.
 
 [00:53:16] Art Bell:  
-All right. Well, explain to me what you're getting. You say you have a compass which is three dimensional. Now, again, folks, normally a compass just goes around. This one is capable of pointing up and pointing down at the same time. So, Michael, what are you observing?
+All right. Well, explain to me what you're getting. You say you have a compass which is three-dimensional. Now, again, folks, normally a compass just goes around. This one is capable of pointing up and pointing down at the same time. So, Michael, what are you observing?
 
 [00:53:31] Micheal Sunanda:  
 Well, I went to Australia and to do permaculture and to observe the Earth grids. And I was at Byron Bay and Nimbin and the that area, which is very permaculturey. And the compass points up in the Southern Hemisphere in Bali and in New Zealand. It points up to the north. Now, the needle always, well, not always, but usually goes toward the north, and that's what the science says. And since the '50s, they've been saying the magnetic waves go from the south to the north pole, and that was intuited by Kristian Birkeland a century ago. When Einstein came out with the relativity theory, and he said somewhere in there that after that, that gravity bends light. Well, Birkeland proved it with his model, and he was ignored. But Einstein was, you know, honored and revered. But it took him decades to kind of prove it.

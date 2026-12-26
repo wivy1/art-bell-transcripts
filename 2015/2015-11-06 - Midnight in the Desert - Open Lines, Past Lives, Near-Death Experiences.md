@@ -2212,7 +2212,7 @@ And in my mind, though, I wonder when we observe death from an outside perspecti
 Right.
 
 [01:55:47] Caller 32 (Sharky):  
-But in my mind, I wonder, us as three dimensional beings, right? We experience space. We observe it. Our mind is inside of reality, and I wonder to their perspective, if they have one, the person who passes is time suddenly over to them? Because you know that's the fourth dimension we have is time, and I wonder if to them is it all over instantly? Like might as well the universe have ended.
+But in my mind, I wonder, us as three-dimensional beings, right? We experience space. We observe it. Our mind is inside of reality, and I wonder to their perspective, if they have one, the person who passes is time suddenly over to them? Because you know that's the fourth dimension we have is time, and I wonder if to them is it all over instantly? Like might as well the universe have ended.
 
 [01:56:19] Art Bell:  
 Final great mystery, isn't it? We don't know the answer, and that's what causes me to explore things like reincarnation. It's just one possible answer. There are very few absolutes, right? Why we're here, what our mission is on Earth, and what comes after-these are questions that probably are not going to be answered in this lifetime. So, nevertheless, the urge is to try, so whether it's reincarnation, or it's ghosts, or it's NDEs, or it's so many other things, it's all looking in the same direction, and that's kind of you know what's next. Going to Laguna Beach, I believe. Hello, hello, hello. Going once, going twice. Go on to New Salem. Hi.

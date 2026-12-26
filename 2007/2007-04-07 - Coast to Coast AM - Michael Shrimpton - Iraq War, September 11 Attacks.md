@@ -26,7 +26,7 @@ Yeah, I was wondering if people realize there's different meanings to you know 6
 Okay. So you think it? Do you think that it still is the you know the number of the beast?
 
 [00:23:03] Caller 1 (Blair):  
-Well, I think there's a general term there. It could be a godless technological society or an evolutionary process that we have to go through when we stumble and bumble in our three dimensional bodies until we allow the spirit to guide us again. This is a big schoolroom, probably.
+Well, I think there's a general term there. It could be a godless technological society or an evolutionary process that we have to go through when we stumble and bumble in our three-dimensional bodies until we allow the spirit to guide us again. This is a big schoolroom, probably.
 
 [00:23:21] Art Bell:  
 Well, I kind of look at it the same way, Blair. I think we're in some kind of big schoolroom, and I'm not at all sure that I'm ready to graduate. How about yourself?

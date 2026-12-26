@@ -631,7 +631,7 @@ Right. Well, the thing about invisibility is making every point on a structure o
 Right.
 
 [00:51:03] Ray Alden:  
-So that's a three dimensional definition of invisibility. Whereas in the prior art, there's examples of cloaking objects that are two dimensional, where there's a let's say a screen or something in front of an asset, and as you move relative to the screen, your view of what's on the screen never changes. So invisibility is the act of sending many trajectories of electromagnetic radiation in multiple directions concurrently, such that an observer looking at an asset from any perspective cannot see the asset but sees through the asset
+So that's a three-dimensional definition of invisibility. Whereas in the prior art, there's examples of cloaking objects that are two-dimensional, where there's a let's say a screen or something in front of an asset, and as you move relative to the screen, your view of what's on the screen never changes. So invisibility is the act of sending many trajectories of electromagnetic radiation in multiple directions concurrently, such that an observer looking at an asset from any perspective cannot see the asset but sees through the asset
 
 [00:51:43] Art Bell:  
 From any perspective,
@@ -658,7 +658,7 @@ You would, yes.
 The architecture, there are systems that can operate in parallel processing mode. If it's an electronic version, for example, so that there is no processing involved. So, whereas prior art signature management or cloaking devices are using a camera and then trying to simulate a view based on a camera and knowing where the enemy's position is, and trying to process an image, this technology here connects sensors directly to emitters in the electronic embodiment, and so there's no processing; it's all real time.
 
 [00:53:27] Art Bell:  
-Boy, are you going to have to explain this? I'm. I can understand again how 2D is done. In other words, you have a fixed object at some point, and you would have like a screen, and then you could take a picture of what's behind that object and project that picture to a screen. And so, to the viewer who's looking straight on, it's like that isn't even there. You're looking at what you would be seeing if that object was not there. Hence, optical invisibility. But that's got to be a million miles from what you're talking about right now, and I can't picture in my mind that technical way you would achieve three dimensional invisibility. So, kind of lay it out for me again. If you can you talk about all of this technically without blowing a patent away or you know getting in trouble or whatever?
+Boy, are you going to have to explain this? I'm. I can understand again how 2D is done. In other words, you have a fixed object at some point, and you would have like a screen, and then you could take a picture of what's behind that object and project that picture to a screen. And so, to the viewer who's looking straight on, it's like that isn't even there. You're looking at what you would be seeing if that object was not there. Hence, optical invisibility. But that's got to be a million miles from what you're talking about right now, and I can't picture in my mind that technical way you would achieve three-dimensional invisibility. So, kind of lay it out for me again. If you can you talk about all of this technically without blowing a patent away or you know getting in trouble or whatever?
 
 [00:54:22] Ray Alden:  
 Well, it's important to realize that I can only talk about what information is already in the public domain, and that would be patent applications that have been published, or basically patent applications that have been published.
@@ -769,7 +769,7 @@ If I have a blue sky above, nearly any vantage point on the ground that's lookin
 Well, you know, there's a lot of that running around right now. I mean, I've had I can't tell you how many reports of people who hear a jet very strongly directly above them, and even leading them a little bit as we normally look for jets. There is nothing. So isn't it probable? That's a good word to use here. That the military already has this, and in fact is using it right now, and they have invisible airplanes. Isn't that probable?
 
 [01:01:53] Ray Alden:  
-I can't I don't know firsthand of any information like that. I would say certainly on a two dimensional level, I would agree that there's lots of stuff in the public domain about two dimensional things where you can change color and the chameleon type of approach.
+I can't I don't know firsthand of any information like that. I would say certainly on a two-dimensional level, I would agree that there's lots of stuff in the public domain about two-dimensional things where you can change color and the chameleon type of approach.
 
 [01:02:07] Art Bell:  
 Yes. All right. Hold on, Ray. While we're at the bottom of the hour, we'll be right back from the High Desert. This is Coast to Coast AM. I'm Art Bell.
@@ -1051,7 +1051,7 @@ Right. That gets you into problems of speed now.
 Uh huh.
 
 [01:17:18] Ray Alden:  
-The pro the processing right now, if you look at any display, you're basically looking at a two dimensional display.
+The pro the processing right now, if you look at any display, you're basically looking at a two-dimensional display.
 
 [01:17:26] Art Bell:  
 Right.
@@ -2038,7 +2038,7 @@ No, that could be too.
 Yeah, that's right, Ray.
 
 [02:31:30] Ray Alden:  
-Yeah, well, the first part of the question about the History Channel recently ran something on camouflage, and they had a animated soldier running and changing colors. That's a two dimensional type of approach. So that soldier, each pixel on that soldier's outfit can only be one color at a time. It can't be two colors at the same time. So if one pixel is colored black, and I'm in front of a white building, you know, I have a black building on one side and a white building on the other side, both of which observers could see me against.
+Yeah, well, the first part of the question about the History Channel recently ran something on camouflage, and they had a animated soldier running and changing colors. That's a two-dimensional type of approach. So that soldier, each pixel on that soldier's outfit can only be one color at a time. It can't be two colors at the same time. So if one pixel is colored black, and I'm in front of a white building, you know, I have a black building on one side and a white building on the other side, both of which observers could see me against.
 
 [02:32:00] Art Bell:  
 You'd be dead.
@@ -2050,7 +2050,7 @@ I can only be cloaked against one.
 Right.
 
 [02:32:04] Ray Alden:  
-So a three dimensional approach allows me to be black to one people one side of the field and white to the other side of the field at the same time.
+So a three-dimensional approach allows me to be black to one people one side of the field and white to the other side of the field at the same time.
 
 [02:32:14] Art Bell:  
 Truly invisible.
@@ -2233,7 +2233,7 @@ Well, we have a link to two patents pending that goes directly to the U.S. Paten
 Gotcha.
 
 [02:40:11] Ray Alden:  
-And then we have two illustrations that are illustrating the three dimensional nature of the cloaking process, and then we have an invitation for investors, angel investors, or venture capital, or defense contract people, or even DOD, to contact us to receive a white paper that describes the technology in greater detail.
+And then we have two illustrations that are illustrating the three-dimensional nature of the cloaking process, and then we have an invitation for investors, angel investors, or venture capital, or defense contract people, or even DOD, to contact us to receive a white paper that describes the technology in greater detail.
 
 [02:40:37] Art Bell:  
 My guess is you'll hear from somebody, and

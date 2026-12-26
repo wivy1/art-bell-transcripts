@@ -1286,7 +1286,7 @@ You know, if you want to put it that way, it could be a waiting room. It could b
 You believe there is no hell as in the biblical hell?
 
 [01:16:10] James Van Praagh:  
-Oh God, no, no, no, no, not at all. That's like harps, you know, angels with harps and wings and flying around. I don't believe in that either. I believe that the hell is created by what we, how we live our life on Earth, and we have to relive what we did to each other. And that could be hell. We have, you know, just imagine this Earth, the three dimensional world. This Earth, we have trouble sometimes. How we behaved with someone, how we treated someone. Imagine when you have eternity, when there is no time.
+Oh God, no, no, no, no, not at all. That's like harps, you know, angels with harps and wings and flying around. I don't believe in that either. I believe that the hell is created by what we, how we live our life on Earth, and we have to relive what we did to each other. And that could be hell. We have, you know, just imagine this Earth, the three-dimensional world. This Earth, we have trouble sometimes. How we behaved with someone, how we treated someone. Imagine when you have eternity, when there is no time.
 
 [01:16:34] Art Bell:  
 Well, at least if it's an ongoing process with reincarnation and it's a schoolroom and we're supposed to improve, then at least the process has meaning.

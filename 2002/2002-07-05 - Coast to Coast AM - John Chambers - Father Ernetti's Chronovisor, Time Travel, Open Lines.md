@@ -726,7 +726,7 @@ What was called the Merovingians were the first thaumaturges or sorcerer kings o
 But I mean, how do you know affirmatively there was time travel? You haven't told me that
 
 [01:11:37] Caller 3:  
-Affirmatively because for one there is no time. The universe is a basic crystallography. All right, what that means is if we look two dimensionally upon it, it looks something like a honeycomb, okay, and therefore bees were considered sacred in ancient time, and so on and so forth. So that what you see on a two dimensional level, as is expounded upon by those people such as Carl Sagan, who, in contact, created a machine that was a rhomboid dodecahedron.
+Affirmatively because for one there is no time. The universe is a basic crystallography. All right, what that means is if we look two dimensionally upon it, it looks something like a honeycomb, okay, and therefore bees were considered sacred in ancient time, and so on and so forth. So that what you see on a two-dimensional level, as is expounded upon by those people such as Carl Sagan, who, in contact, created a machine that was a rhomboid dodecahedron.
 
 [01:12:10] Art Bell:  
 Yes, but you still have not explained to me how you know yourself personally. It's true.

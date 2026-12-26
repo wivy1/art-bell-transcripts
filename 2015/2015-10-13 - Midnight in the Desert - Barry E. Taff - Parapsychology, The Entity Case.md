@@ -275,7 +275,7 @@ And you know we smelled it. We didn't. We smelled it. We didn't. We brought in a
 Can I ask you when you say pops? I actually have a couple questions. When you say pops of light, what do you mean?
 
 [00:32:58] Barry E. Taff:  
-Like just like a light popped on real quickly, and it popped on, it popped off, popped on. But the lights began to move. We called them. I called them corpuscular masses because they looked like gelatinous in nature, and they were clearly three dimensional, very dynamic, and flying around the room. And they were always lime green in color. Do not ask me why, because I have no idea.
+Like just like a light popped on real quickly, and it popped on, it popped off, popped on. But the lights began to move. We called them. I called them corpuscular masses because they looked like gelatinous in nature, and they were clearly three-dimensional, very dynamic, and flying around the room. And they were always lime green in color. Do not ask me why, because I have no idea.
 
 [00:33:20] Art Bell:  
 Okay, but what I will ask is, take you back one other question, then you can go on, and that is, you said you encountered witnesses to corroborate this woman's story before you really got into it. What did they see, and how many witnesses?

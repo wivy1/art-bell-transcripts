@@ -1091,7 +1091,7 @@ Things take on a whole new meaning, and it doesn't seem that what you do tomorro
 Do you know? It's a it's kind of a backwards question, but are you very aware of how they, meaning the dead, see us? Do they see us in real time as we see each other, or do they see us in some very different way?
 
 [01:10:02] James Van Praagh:  
-They see us in a very different way, as they see the world in a different way. It seems to me that when they leave the limitations of this three dimensional world, there is an opening, an awareness, if you will, of the consciousness and a larger expansion of consciousness, where they see the soul not just in this lifetime but many lifetimes as one, and they see the limitations they place on themselves. They see the lessons that they've come back on this earth to learn. They see the gifts that that soul has, their strengths, their weaknesses, and I can't tell you nine times out of ten they come back in their with the readings and communication, and they say, Oh gosh, if only I knew now what I you know knew then, but I know now. If only I loved more. If only I used that element of love, I could have brought so much more powerful things into my life, in my life, in everyone's I touched. They talk about that quite often.
+They see us in a very different way, as they see the world in a different way. It seems to me that when they leave the limitations of this three-dimensional world, there is an opening, an awareness, if you will, of the consciousness and a larger expansion of consciousness, where they see the soul not just in this lifetime but many lifetimes as one, and they see the limitations they place on themselves. They see the lessons that they've come back on this earth to learn. They see the gifts that that soul has, their strengths, their weaknesses, and I can't tell you nine times out of ten they come back in their with the readings and communication, and they say, Oh gosh, if only I knew now what I you know knew then, but I know now. If only I loved more. If only I used that element of love, I could have brought so much more powerful things into my life, in my life, in everyone's I touched. They talk about that quite often.
 
 [01:10:55] Art Bell:  
 All right, Bob in Minneapolis asks, please ask James about the interactions between dead humans, E.T.s, and interdimensional beings, being able to talk to the other side. Have you become aware of entities other than human?
@@ -2105,7 +2105,7 @@ And one thing that I've been told is time is not linear. It is a circle.
 Mm-hmm.
 
 [02:18:52] Caller 15:  
-And not only is it a circle, that's two dimensional. It's also three dimensional. It's a sphere.
+And not only is it a circle, that's two-dimensional. It's also three-dimensional. It's a sphere.
 
 [02:18:58] James Van Praagh:  
 Mm-hmm.

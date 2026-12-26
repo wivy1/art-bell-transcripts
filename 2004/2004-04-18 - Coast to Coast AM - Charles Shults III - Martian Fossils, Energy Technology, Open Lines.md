@@ -71,7 +71,7 @@ Well, certainly yes, and the findings were actually kind of natural. One of the 
 So you agree it's sort of a sand dollar, then?
 
 [00:10:15] Charles Shults III:  
-Absolutely, there's no question about it. In fact, we have some three dimensional views that you can see if you have red and blue glasses. They're called anaglyphs, right? And they will show you the dimensions of them, so you can see that it is flattened actually, and it looks exactly like a sand dollar.
+Absolutely, there's no question about it. In fact, we have some three-dimensional views that you can see if you have red and blue glasses. They're called anaglyphs, right? And they will show you the dimensions of them, so you can see that it is flattened actually, and it looks exactly like a sand dollar.
 
 [00:10:28] Art Bell:  
 I can clearly see that. Is there any way? Sir Charles sounds right. What should I call you?

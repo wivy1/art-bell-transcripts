@@ -402,7 +402,7 @@ Yeah, the way air traffic control radar works, and this is something that's alwa
 Because they're actively transmitting.
 
 [01:16:43] Ben Chertoff:  
-That's how transponders work exactly, and it'll tell you the altitude because remember you're looking on a two dimensional screen, so you'll see the altitude, you'll see where the flight's coming from, where it's going to, what flight number it is, what the airline is, and some other information. When you turn off the transponder, you have to rely on primary radar, and the way radar systems work that day at most of the air traffic control systems is that you couldn't see primary radar returns, which is actually radar from bouncing out the plane and coming back.
+That's how transponders work exactly, and it'll tell you the altitude because remember you're looking on a two-dimensional screen, so you'll see the altitude, you'll see where the flight's coming from, where it's going to, what flight number it is, what the airline is, and some other information. When you turn off the transponder, you have to rely on primary radar, and the way radar systems work that day at most of the air traffic control systems is that you couldn't see primary radar returns, which is actually radar from bouncing out the plane and coming back.
 
 [01:17:13] Art Bell:  
 Yeah.

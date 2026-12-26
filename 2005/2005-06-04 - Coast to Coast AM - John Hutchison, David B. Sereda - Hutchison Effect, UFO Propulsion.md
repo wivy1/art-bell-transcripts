@@ -746,7 +746,7 @@ Hundreds of hours of film, Art, and it hasn't aired yet on TLC. I don't know why
 Good Lord, John, David, are you aware of all this?
 
 [01:02:49] David B. Sereda:  
-Well, no, actually, I didn't know that this was something new that John was doing, but he did tell me something, and I remember looking at actual photos in the energy field. He could see entities actually appearing inside of the fields, that were almost angelic looking. From what I remember when I saw them, and possibly, I mean, that is a way to you know when you think of Star Wars and these three dimensional images of Princess Leia appearing out of R2-D2.
+Well, no, actually, I didn't know that this was something new that John was doing, but he did tell me something, and I remember looking at actual photos in the energy field. He could see entities actually appearing inside of the fields, that were almost angelic looking. From what I remember when I saw them, and possibly, I mean, that is a way to you know when you think of Star Wars and these three-dimensional images of Princess Leia appearing out of R2-D2.
 
 [01:03:18] Art Bell:  
 Right.

@@ -1685,7 +1685,7 @@ Yeah, yeah.
 Can it be anything else?
 
 [01:48:05] James A. Peters:  
-Well, that's just one of the things. If you only had a two dimensional way of trying to draw this for a friend, let's say you were sitting down and trying to explain rods to somebody,
+Well, that's just one of the things. If you only had a two-dimensional way of trying to draw this for a friend, let's say you were sitting down and trying to explain rods to somebody,
 
 [01:48:13] Art Bell:  
 Oh no, that's what I draw.

@@ -1439,7 +1439,7 @@ Above the eastern horizon. Now, do you know what the hieroglyph for Isis and or 
 What?
 
 [01:42:26] Richard C. Hoagland:  
-It is an equilateral triangle. It is the two dimensional form of the three D tetrahedron circumscribed within the sphere, and it means in the Egyptian translation a doorway. And as I said at the UN, how did the Egyptians know? Because the doorway metaphorically is the gate, the doorway between hyper-dimensional dimensions.
+It is an equilateral triangle. It is the two-dimensional form of the three D tetrahedron circumscribed within the sphere, and it means in the Egyptian translation a doorway. And as I said at the UN, how did the Egyptians know? Because the doorway metaphorically is the gate, the doorway between hyper-dimensional dimensions.
 
 [01:42:50] Art Bell:  
 You think they were engaging in an ancient ceremonial something toast moment achievements.

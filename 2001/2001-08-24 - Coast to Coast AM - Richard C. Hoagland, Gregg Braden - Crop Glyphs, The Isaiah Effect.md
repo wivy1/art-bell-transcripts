@@ -1445,7 +1445,7 @@ Because yes, in the holographic principle, when you have a portion of the whole,
 That's right.
 
 [01:45:10] Gregg Braden:  
-Okay, NASA has a device called a Victor VP-8 Analyzer, and this is the machine that takes the two-dimensional images from the satellites, the Viking images of Mars, or the satellites, the Magellan that went to Venus. It renders them in three dimensions and makes them look very alive because they are. And if they were simply painted images, it would not happen. Well, the next image that you're going to see when you scroll down, they took George De La Warr's two-dimensional image. Sue Benford did this, ran it through the NASA VP-8 analyzer, and that is the way that the VP-8 analyzer renders that fetus. And what you can see is it is very three dimensional. The information is not truncated, it is not hoax, it's not painted, it's not an X-ray. There is so much information contained, even the traces of the subatomic particles that look like scratches are rendered in that three dimension.
+Okay, NASA has a device called a Victor VP-8 Analyzer, and this is the machine that takes the two-dimensional images from the satellites, the Viking images of Mars, or the satellites, the Magellan that went to Venus. It renders them in three dimensions and makes them look very alive because they are. And if they were simply painted images, it would not happen. Well, the next image that you're going to see when you scroll down, they took George De La Warr's two-dimensional image. Sue Benford did this, ran it through the NASA VP-8 analyzer, and that is the way that the VP-8 analyzer renders that fetus. And what you can see is it is very three-dimensional. The information is not truncated, it is not hoax, it's not painted, it's not an X-ray. There is so much information contained, even the traces of the subatomic particles that look like scratches are rendered in that three dimension.
 
 [01:46:14] Art Bell:  
 They sure are. Oh my! Hold on.
@@ -1997,7 +1997,7 @@ Do you believe that the ether itself is conscious? And if so, what kind of evide
 I believe that it is. It is. We're now defining consciousness. It is a shimmering, pulsating, glimmering field of energy. It's not out there somewhere. It's what's right in front of your face and my face right now that mirrors back to us everything that we have become from within. And these are huge concepts.
 
 [02:44:31] Caller 3:  
-So another way of looking at it is basically it's the three dimensional fabric of space time reality.
+So another way of looking at it is basically it's the three-dimensional fabric of space time reality.
 
 [02:44:35] Gregg Braden:  
 Precisely, and it is living a living consciousness.

@@ -1709,7 +1709,7 @@ And look at us in a spiritual sense. Look at us as one human species, one family
 But all of our history is filled with bloodshed and murder and violence, and it was in the Bible. I mean, it's always been with us.
 
 [01:39:18] Robert O. Dean:  
-I know, I know. You know, Art. I don't have an answer. If I did, I'd win a Nobel Prize. I simply have learned over the years in my 76 years that I am an immortal soul and I am I live forever and I'm finishing up a 76-year educational experience inside of a three dimensional human body, and once I leave here, I will go off to another schoolroom somewhere else, or I might come back. You know, reincarnation is a reality that I learned to accept years and years ago.
+I know, I know. You know, Art. I don't have an answer. If I did, I'd win a Nobel Prize. I simply have learned over the years in my 76 years that I am an immortal soul and I am I live forever and I'm finishing up a 76-year educational experience inside of a three-dimensional human body, and once I leave here, I will go off to another schoolroom somewhere else, or I might come back. You know, reincarnation is a reality that I learned to accept years and years ago.
 
 [01:39:56] Art Bell:  
 You believe so?

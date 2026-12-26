@@ -599,7 +599,7 @@ Well, that's what tradition teaches, and in fact, let me make maybe be clear wha
 Well, you know what? Now I think I finally understand exactly what you're saying, and I must say, in my own mind, from a common sense point of view, your interpretation of this code makes more sense to me than Mr. Drosnin's interpretation, which seems to suggest it was some sort of Nostradamus-like predictive tool.
 
 [01:15:41] Stan Tenen:  
-That's right. That's a flattening of the idea. It's on the right track, but it's a two dimensional interpretation of something much richer.
+That's right. That's a flattening of the idea. It's on the right track, but it's a two-dimensional interpretation of something much richer.
 
 [01:15:49] Art Bell:  
 Much richer, indeed. And it is attainable, and it certainly is not in conflict. So the anger expressed by those who read the Bible and say, ah, baloney, it means exactly what it says. They're right, and you may be right too.

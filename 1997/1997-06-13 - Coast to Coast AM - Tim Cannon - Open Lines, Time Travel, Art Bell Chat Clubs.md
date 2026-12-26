@@ -3178,7 +3178,7 @@ And this is happening about 1970. 19. During the Nixon administration.
 Wow, really? Yes. A very turbulent time. I remember that, and you were in 1970. And how did you get into this MIT time experiment?
 
 [02:58:32] Caller 33:  
-Well, it kind of follows a line of prophecy. Prophecy. And we went from just a two dimensional prophecy thing to into a three dimensional prophecy, where we actually walked in the future, but people couldn't see us visually, but we could do things physically, like touch somebody and they would feel it.
+Well, it kind of follows a line of prophecy. Prophecy. And we went from just a two-dimensional prophecy thing to into a three-dimensional prophecy, where we actually walked in the future, but people couldn't see us visually, but we could do things physically, like touch somebody and they would feel it.
 
 [02:58:57] Art Bell:  
 Oh, you'd be regarded as a poltergeist or something then.

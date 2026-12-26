@@ -1454,7 +1454,7 @@ We have a what I would call a small virtual team of people. I work full time on 
 Do you need mathematicians or no?
 
 [02:10:15] Gregg Braden:  
-No, the math is so simple, Art. That's the simplest part right now. It's in rethinking the way that we've always believed that the DNA structure works. We can think of DNA literally as is a three dimensional map, just the way Drosnin is looking at the Torah. It's the same thing, a continuous string of characters with no punctuation, and every one of those characters can be converted into a number, and every one of those numbers can be converted into a letter.
+No, the math is so simple, Art. That's the simplest part right now. It's in rethinking the way that we've always believed that the DNA structure works. We can think of DNA literally as is a three-dimensional map, just the way Drosnin is looking at the Torah. It's the same thing, a continuous string of characters with no punctuation, and every one of those characters can be converted into a number, and every one of those numbers can be converted into a letter.
 
 [02:10:45] Art Bell:  
 And I believe you said that every known language can, when written, can be converted to meaningful numbers.

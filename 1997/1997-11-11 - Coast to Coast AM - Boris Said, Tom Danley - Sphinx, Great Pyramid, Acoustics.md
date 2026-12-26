@@ -1856,7 +1856,7 @@ Of course. Of course, because it hasn't been proved to me yet that dying is anyt
 Okay.
 
 [02:58:33] Boris Said:  
-I mean, I've lived my whole life not so much in, you know, with no regard for the possibility of dying. But I think that death is only a catastrophe in a three dimensional world. And if we're in a three dimensional world, then I might just as well be dead because it can't be a three dimensional world. Ask Michio.
+I mean, I've lived my whole life not so much in, you know, with no regard for the possibility of dying. But I think that death is only a catastrophe in a three-dimensional world. And if we're in a three-dimensional world, then I might just as well be dead because it can't be a three-dimensional world. Ask Michio.
 
 [02:58:56] Art Bell:  
 Well, that that is absolutely correct. West of the Rockies, you are on the air with the fearless Boris Said.

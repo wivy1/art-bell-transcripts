@@ -257,7 +257,7 @@ But they're rocks.
 They're rocks, yeah.
 
 [00:19:32] Art Bell:  
-Thank you, thank you very much, and take care. I don't I just don't see anything else yet. Attributed generally to my only two dimensional vision. East of the Rockies, you're on the air. Hello.
+Thank you, thank you very much, and take care. I don't I just don't see anything else yet. Attributed generally to my only two-dimensional vision. East of the Rockies, you're on the air. Hello.
 
 [00:19:43] Caller 6:  
 Hi, Art.

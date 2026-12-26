@@ -1955,7 +1955,7 @@ It's a miss in terms of time. There's still that. There, we're talking. If we're
 All right, it's a thing you've had the most trouble with, isn't it? The timelines.
 
 [02:47:05] Ed Dames:  
-Yes, absolutely. Because mind's outside of time. It's like flatlanders trying to perceive you know a two dimensional being trying to perceive a third dimension. It's just a very difficult thing to do. We, when you, all that we know as remote viewers that we accurately know, whether something is in the future, the past, and the present, we can always discern that. That's why we qualify our searches with qualify a present time when we're looking for something, because if we don't do that, if we, if say we're looking for an individual, and we don't qualify it with present time, our mind can go to that individual at any time in the past.
+Yes, absolutely. Because mind's outside of time. It's like flatlanders trying to perceive you know a two-dimensional being trying to perceive a third dimension. It's just a very difficult thing to do. We, when you, all that we know as remote viewers that we accurately know, whether something is in the future, the past, and the present, we can always discern that. That's why we qualify our searches with qualify a present time when we're looking for something, because if we don't do that, if we, if say we're looking for an individual, and we don't qualify it with present time, our mind can go to that individual at any time in the past.
 
 [02:47:47] Art Bell:  
 All right. So you did say earlier, though, that you're beginning to refine something of a method for nailing down timelines, or at least you can begin to tell when one of these events is getting truly close.

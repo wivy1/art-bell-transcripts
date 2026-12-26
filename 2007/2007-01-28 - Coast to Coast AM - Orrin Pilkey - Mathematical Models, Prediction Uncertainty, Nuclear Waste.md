@@ -419,7 +419,7 @@ Oh, it actually it is. If you know what you're looking at, it's quite clear. And
 Okay, great. Hey, the let's see, National Geographic had a show titled "The Womb" and it shows the new 3D high resolution views of a you know child being developed.
 
 [00:35:09] Art Bell:  
-That's what I've got. I've got a high res color three dimensional picture. If I can snap it off the DVD.
+That's what I've got. I've got a high res color three-dimensional picture. If I can snap it off the DVD.
 
 [00:35:17] Caller 9 (David):  
 That's amazing. Technology is so incredible. But you know, one thing I was concerned about, I was worried about that with the ultrasound. What it does is it creates a vibration. That's how you get an image from an echo. I was wondering if that hurts the child since it's in liquid, and that vibration may hurt its ears. I don't know if it could.

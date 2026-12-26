@@ -1664,7 +1664,7 @@ Yes,
 Yes, sir.
 
 [02:23:23] Caller 4 (Jason):  
-Hey, I was wondering if you're you were talking earlier about like the universe is static. Now, have you ever considered that the universe might be a holograph? Because, like you know, like you look at a hologram and it captures a three dimensional image on a two dimensional surface, and that image is static, but yet our consciousness perceives that image as three dimensional or motion. Now, what I'm thinking is that I've also come up with this theory earlier about that our consciousness moves through these parallel universes at a certain speed, but that the speed is sort of like you know extraction of the past events are based on future events which flow through our consciousness and that since we occupy space, I hope I'm not sounding too crazy.
+Hey, I was wondering if you're you were talking earlier about like the universe is static. Now, have you ever considered that the universe might be a holograph? Because, like you know, like you look at a hologram and it captures a three-dimensional image on a two-dimensional surface, and that image is static, but yet our consciousness perceives that image as three dimensional or motion. Now, what I'm thinking is that I've also come up with this theory earlier about that our consciousness moves through these parallel universes at a certain speed, but that the speed is sort of like you know extraction of the past events are based on future events which flow through our consciousness and that since we occupy space, I hope I'm not sounding too crazy.
 
 [02:24:28] Art Bell:  
 I'm not quite getting all this.

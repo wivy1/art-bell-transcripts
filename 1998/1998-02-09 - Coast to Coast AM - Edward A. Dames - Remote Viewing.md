@@ -227,7 +227,7 @@ We remote viewed a pod of dolphins off the coast of Florida, specific dolphins t
 Right.
 
 [00:34:19] Ed Dames:  
-We wanted to discern the way that dolphins were processing information, and so we, as remote viewers, we were in the minds of the dolphins, particularly when they would awaken in the morning, how they would begin to process things, and what we found was that they're extremely visually oriented and they're extremely perceptive to changes in the water and advice that changes in their environment, even the most minute change. What we did with this team was to suggest that they do the following: they take photographs, water, and put them in a waterproof case of themselves on the boat. Drop the photographs under the water so the dolphins can study the photograph. The dolphin would then stick their head above the water, look at the researcher, and then compare that with the flat two dimensional picture.
+We wanted to discern the way that dolphins were processing information, and so we, as remote viewers, we were in the minds of the dolphins, particularly when they would awaken in the morning, how they would begin to process things, and what we found was that they're extremely visually oriented and they're extremely perceptive to changes in the water and advice that changes in their environment, even the most minute change. What we did with this team was to suggest that they do the following: they take photographs, water, and put them in a waterproof case of themselves on the boat. Drop the photographs under the water so the dolphins can study the photograph. The dolphin would then stick their head above the water, look at the researcher, and then compare that with the flat two-dimensional picture.
 
 [00:35:09] Art Bell:  
 Wow!
@@ -1820,7 +1820,7 @@ Yeah, you'll have no problem. You just need somebody to because I demonstrate in
 Would the sightless person actually visualize what they're transferring to paper?
 
 [02:54:30] Ed Dames:  
-Yeah. Yes, in a way they would. Particularly, someone who has not been congenitally blind. For people who have been blind since birth, will not be able to do that. They'll have idea. The ideas will be transferable in terms of words, but the sketches will have to be because their thesaurus is limited in terms of experiencing the three dimensional world. Someone else will have to interpret their sketches.
+Yeah. Yes, in a way they would. Particularly, someone who has not been congenitally blind. For people who have been blind since birth, will not be able to do that. They'll have idea. The ideas will be transferable in terms of words, but the sketches will have to be because their thesaurus is limited in terms of experiencing the three-dimensional world. Someone else will have to interpret their sketches.
 
 [02:55:01] Art Bell:  
 So it is going to be difficult, but possible.

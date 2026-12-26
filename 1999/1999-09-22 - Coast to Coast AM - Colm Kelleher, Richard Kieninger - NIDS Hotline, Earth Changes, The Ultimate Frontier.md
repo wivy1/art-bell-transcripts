@@ -1750,7 +1750,7 @@ Okay. On October, no, excuse me, September 1st, I did an experiment. I turned on
 What were you projecting? What image were you projecting?
 
 [02:37:46] Caller 9:  
-It's a laser, and it does a holographic design. That means the light twists and turns in a three dimensional way, so that it can be seen from or picked up by sensors from three dimensions. You follow me?
+It's a laser, and it does a holographic design. That means the light twists and turns in a three-dimensional way, so that it can be seen from or picked up by sensors from three dimensions. You follow me?
 
 [02:38:10] Art Bell:  
 Yes, I do. And so you're saying military jets responded?

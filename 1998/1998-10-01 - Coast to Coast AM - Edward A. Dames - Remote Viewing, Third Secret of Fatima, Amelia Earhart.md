@@ -1503,7 +1503,7 @@ Yes. A rotor.
 And so those are shapes. Those and this lady's question I think is relevant. How do you impart the concept of shapes to one who has never seen shapes?
 
 [01:58:01] Caller 4 (Sarah):  
-What do you mean by shapes? I mean you mean two dimensional shapes?
+What do you mean by shapes? I mean you mean two-dimensional shapes?
 
 [01:58:06] Art Bell:  
 Or even three, but two at least. Yes.

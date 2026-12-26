@@ -752,7 +752,7 @@ That's right. Yeah, and it sounds really, really terrible and really cheesy, and
 But it really happened.
 
 [01:41:39] Caller 8:  
-It really happened, and also they were semi-transparent. In other words, you could see things through them, but they did seem to have a sort of three dimensional quality.
+It really happened, and also they were semi-transparent. In other words, you could see things through them, but they did seem to have a sort of three-dimensional quality.
 
 [01:41:50] Art Bell:  
 And they were dressed in what manner? Do you recall? I mean, was it a period? Could you identify a period of dress?

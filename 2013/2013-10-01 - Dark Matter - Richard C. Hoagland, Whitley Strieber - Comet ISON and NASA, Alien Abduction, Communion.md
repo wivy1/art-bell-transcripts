@@ -458,7 +458,7 @@ Unless they're running on inside info, which raises all kinds of questions. We'l
 I'm there.
 
 [00:40:12] Richard C. Hoagland:  
-Okay, this is an exquisite ISON Simulation. Company name is right on the page, and then you click on the link below the image, below the thumbnail, and that will take you to this really cool three dimensional simulation where you can run the solar system forward and back, you can look at this thing from any angle. You can zoom in. You can rotate around. The comet, of course, is totally fake. It's a big, huge, spectacular comet. But that's on the schematic, so people can see what the comet is supposed to be looking like at that moment.
+Okay, this is an exquisite ISON Simulation. Company name is right on the page, and then you click on the link below the image, below the thumbnail, and that will take you to this really cool three-dimensional simulation where you can run the solar system forward and back, you can look at this thing from any angle. You can zoom in. You can rotate around. The comet, of course, is totally fake. It's a big, huge, spectacular comet. But that's on the schematic, so people can see what the comet is supposed to be looking like at that moment.
 
 [00:40:47] Art Bell:  
 Right.

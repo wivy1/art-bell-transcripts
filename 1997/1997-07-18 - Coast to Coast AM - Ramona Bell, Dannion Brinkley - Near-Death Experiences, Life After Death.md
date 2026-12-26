@@ -599,7 +599,7 @@ Well, I encountered a being of light. I think what I'm about to say is the singl
 How did that occur? I mean, how did it come to you?
 
 [01:12:48] Dannion Brinkley:  
-It was three dimensional. It was like a hologram. I was living it. Every aspect of it, from the leaves on the tree outside the window to the conversations to the books that were in the room, anywhere that I would focus, I knew everything about that event. And as I did that, I watched it from a second person. All this happened at the same time, Art, and it's really hard. I've taken years to try to create a language that describes what really happened. Sure. It's just the best that I can do.
+It was three-dimensional. It was like a hologram. I was living it. Every aspect of it, from the leaves on the tree outside the window to the conversations to the books that were in the room, anywhere that I would focus, I knew everything about that event. And as I did that, I watched it from a second person. All this happened at the same time, Art, and it's really hard. I've taken years to try to create a language that describes what really happened. Sure. It's just the best that I can do.
 
 [01:13:17] Art Bell:  
 Sure. No, I understand.

@@ -901,7 +901,7 @@ Not metaphorically. They go in different directions. The 99% of the unaccounted 
 You know, I've talked earlier tonight about my career. What about yours, Ed? I'd like to get a kind of a bead on where you're going from here. What you see. What lies ahead for Ed Dames? What projects? I certainly know that you're on the medical aspect of AIDS and cancer, a worthy endeavor indeed. What else lies ahead for you? You think?
 
 [02:02:22] Ed Dames:  
-I honestly don't know, Art. I know that the most important thing in an individual's life is one's soul. That I it's been a long road to get to that knowledge, and knowledge stops there. There's no more need for knowledge for me after I've you know after I personally have reached that point. What good is knowledge? The growth of one's soul is important in terms of down where the rubber meets the road in a three dimensional world, you know how do you foster the development and the growth of the soul, and that is that's where I'm at now. And I don't know what the rules are necessarily. So, but it doesn't deal with knowledge.
+I honestly don't know, Art. I know that the most important thing in an individual's life is one's soul. That I it's been a long road to get to that knowledge, and knowledge stops there. There's no more need for knowledge for me after I've you know after I personally have reached that point. What good is knowledge? The growth of one's soul is important in terms of down where the rubber meets the road in a three-dimensional world, you know how do you foster the development and the growth of the soul, and that is that's where I'm at now. And I don't know what the rules are necessarily. So, but it doesn't deal with knowledge.
 
 [02:03:23] Art Bell:  
 It's not a clear picture for you then.

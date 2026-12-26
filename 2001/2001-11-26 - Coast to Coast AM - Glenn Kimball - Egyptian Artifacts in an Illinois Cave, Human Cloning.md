@@ -977,7 +977,7 @@ On a hill.
 Gotcha. So instead of going straight down, you're looking to some degree sideways. Probably that's right. All right.
 
 [01:11:45] Glenn Kimball:  
-And part of the problem, our original problem in finding a site to begin with, was all of our detection equipment was straight down through the earth, and so we had a two dimensional map.
+And part of the problem, our original problem in finding a site to begin with, was all of our detection equipment was straight down through the earth, and so we had a two-dimensional map.
 
 [01:11:54] Art Bell:  
 Right.
