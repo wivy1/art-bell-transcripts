@@ -2334,7 +2334,13 @@ It's a brave new world.
 West of the Rockies, you might be the last caller for Major Ed Dames. Hello.
 
 [02:25:23] Caller 27 (Mike):  
-Hello, Art. This is Mike calling from Auburn, Washington. Hello, Major Dames. Hi. Yes, I had a question for you. You had mentioned last summer on this program that you had remote viewed some type of new humanoids that were some kind of hybrids of humans that were probably being experimented with by a lot of these abductions, that kind of thing, and that they would show up after the kill shot to help with the reconstruction of the planet.
+Hello, Art. This is Mike calling from Auburn, Washington. Hello, Major Dames.
+
+[02:25:27] Edward A. Dames:  
+Hi.
+
+[02:25:28] Caller 27 (Mike):  
+Yes, I had a question for you. You had mentioned last summer on this program that you had remote viewed some type of new humanoids that were some kind of hybrids of humans that were probably being experimented with by a lot of these abductions, that kind of thing, and that they would show up after the kill shot to help with the reconstruction of the planet.
 
 [02:25:49] Edward A. Dames:  
 No, no, no, no, no. That's not what I said. I said that over the after this Mad Max scenario, that that succeeds that the kill shots, there would be another race that actually lands and they do look like us. But I said I did not connect them with any dots that dealt with hybrids or things like that. I said perhaps I said what I think these are are not. I didn't say hybrids. I said that they looked like they were raised off planet. You might assume they're hybrids, but these look like humans that were actually raised somewhere else and are used to facilitate repair, damage, reconstruction on our planet after the Mad Max scenario is over.

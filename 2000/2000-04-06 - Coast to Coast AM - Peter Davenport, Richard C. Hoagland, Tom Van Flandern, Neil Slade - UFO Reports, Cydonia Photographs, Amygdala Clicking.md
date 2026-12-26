@@ -1048,16 +1048,16 @@ They apparently have been taken in the series of windows between April of 1998, 
 Yes.
 
 [00:54:31] Richard C. Hoagland:  
-And a few days ago. But he's been accumulating. He's been sitting on.
+And a few days ago. But he's been accumulating them. He's been sitting on them.
 
 [00:54:35] Art Bell:  
-So then we don't know when the hell they took.
+So then we don't know when the hell they took 'em.
 
 [00:54:37] Richard C. Hoagland:  
-He's been hoarding them.
+He's been hoarding them. Well, we actually-
 
 [00:54:38] Art Bell:  
-Well, there's no date really on the photos.
+There's no date really on the photos.
 
 [00:54:40] Richard C. Hoagland:  
 Well, if you go to a separate part of Malin's website, which is linked to Enterprise and linked to your site, and you scan down to a section toward the bottom called ancillary data.

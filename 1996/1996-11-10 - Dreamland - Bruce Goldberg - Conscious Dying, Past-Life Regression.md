@@ -456,22 +456,16 @@ Okay, well, again, by our definition, technically the chicken without the head, 
 Instantly.
 
 [00:33:03] Bruce Goldberg:  
-But you see, but
+But you see, but the heart-
 
 [00:33:04] Art Bell:  
-The neural activity would. But the
+The neural act- the neural activity would instantly-
 
 [00:33:06] Bruce Goldberg:  
-Heart
-
-[00:33:06] Art Bell:  
-Is
-
-[00:33:07] Bruce Goldberg:  
-Still beating. See, so so it's
+But the- but the heart is still beating. See, so so it's not-
 
 [00:33:08] Art Bell:  
-Not. Yeah, but forget about the heart because the head
+Yeah, but forget about the heart because the head
 
 [00:33:10] Bruce Goldberg:  
 Okay.
@@ -915,19 +909,25 @@ Oh.
 Did you do any purposeful traveling, ma'am? Did you purposely want to go somewhere? And
 
 [00:55:17] Caller 2:  
-Yeah, one time I went out to see a nephew I hadn't been able. Oh, okay. And
+Yeah, one time I went out to see a nephew I hadn't been able to see.
 
 [00:55:20] Bruce Goldberg:  
-Did you? Would you able
+Oh, okay. And did you- Would you able to communicate with the neph-
 
 [00:55:21] Caller 2:  
-To communicate diarrhea from head to toe?
+And he was having diarrhea from head to toe.
 
 [00:55:24] Bruce Goldberg:  
-Did
+Did you?
 
 [00:55:24] Caller 2:  
-You? And it confirmed that the next day. Okay. And that same night, I went to the Great White Light, and they told me I couldn't come in.
+And I confirmed that the next day.
+
+[00:55:26] Bruce Goldberg:  
+Okay.
+
+[00:55:27] Caller 2:  
+And that same night, I went to the Great White Light, and they told me I couldn't come in.
 
 [00:55:31] Bruce Goldberg:  
 Okay, couldn't come in, meaning where now? Couldn't come into the white light itself?

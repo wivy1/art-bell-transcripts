@@ -338,10 +338,28 @@ Absolutely.
 Would you be willing- Yeah. Would you be willing to tell that again?
 
 [00:45:32] Budd Hopkins:  
-I certainly will. But you know, just one final statement on what we were talking about, and that is, Art. I think that the effectiveness of people like you and me and Linda and a number of other people, in presenting this material, presenting the idea that the evidence exists and had better darn well be looked at and taken seriously. That the UFO phenomenon is a real phenomenon, which is altering our basic understanding of the entire universe. Your effectiveness, and I know about the popularity of your program, how many people it reaches. I've just found that my last book, Intruders, is coming out now in mainland China. It's in really ten or eleven or twelve languages. It's now being reissued as a trade paperback, as well as a mass market book, but it's in very strange languages like Romanian, and you would think small countries, Norwegian, etc. But the books have reached out. Of course, Intruders was a mini series on CBS, which has been shown several times, and that reaches millions and millions of people. Your program's enormous listening audience, the success of a number of other books, and the effectiveness of the presentations, I think, is giving the powers that be something to worry about.
+I certainly will. But you know, just one final statement on what we were talking about, and that is, Art. I think that the effectiveness of people like you and me and Linda and a number of other people, in presenting this material, presenting the idea that the evidence exists and had better darn well be looked at and taken seriously. That the UFO phenomenon is a real phenomenon, which is altering our basic understanding of the entire universe. Your effectiveness, and I know about the popularity of your program, how many people it reaches. I've just found that my last book, Intruders, is coming out now in mainland China. It's in really ten or eleven or twelve languages. It's now being reissued as a trade paperback, as well as a mass market book, but it's in very strange languages like Romanian, and you would think small countries, Norwegian, etc. But the books have reached out. Of course, Intruders was a mini series on CBS, which has been shown several times, and that reaches millions and millions of people. Your program's enormous listening audience, the success of a number of other books, and the effectiveness of the presentations, I think, is giving the powers that be-
 
 [00:47:02] Art Bell:  
-The creeps here. I'm particularly surprised. We can start patting ourselves on the back a little bit here. Intruders is going into mainland China. Yes, fascinating.
+Something to worry about.
+
+[00:47:02] Budd Hopkins:  
+The creeps here.
+
+[00:47:03] Art Bell:  
+I'm particularly surprised-
+
+[00:47:04] Budd Hopkins:  
+I think we deserve patting ourselves on the back a little bit here.
+
+[00:47:08] Art Bell:  
+Intruders is going into mainland China?
+
+[00:47:10] Budd Hopkins:  
+Yes. Mm-hmm.
+
+[00:47:11] Art Bell:  
+Fascinating.
 
 [00:47:11] Budd Hopkins:  
 In Japanese, and it's been in Taiwan. Chinese on Taiwan, but the mainland Chinese are taking it now. So it's literally been a worldwide book, and of course, I just negotiated to have Ballantine continue issuing *Missing Time*, which is now 16 years old. So these books have had a tremendous readership, and I think that all of these things collectively have added up to a situation where the government or whatever the powers are or the more conservative side is are really having trouble putting this all away.
@@ -830,7 +848,19 @@ Incidentally, one quick thing: Allen Hynek used to have a cartoon which he showe
 Fire?
 
 [01:38:39] Budd Hopkins:  
-Fire its missiles, the plane disintegrated. Which would seem to be, from the point of view of the UFO, a where did that defensive? Yeah. Now,
+Fire its missiles, the plane disintegrated. Which would seem to be, from the point of view of the UFO, a-
+
+[01:38:48] Art Bell:  
+Where did that repor-
+
+[01:38:48] Budd Hopkins:  
+Defensive-
+
+[01:38:49] Art Bell:  
+Yeah.
+
+[01:38:50] Budd Hopkins:  
+Op- Now-
 
 [01:38:50] Art Bell:  
 Where did you get that report, Budd?

@@ -1925,13 +1925,13 @@ Yes.
 Very loud, Cydonia.
 
 [02:39:27] Art Bell:  
-Yeah, we're involved with Cydonia. I mean that the chances of that randomly coming in reverse have got to be. Oh, Cydonia is not a word that comes up forward randomly.
+Yeah, we're involved with Cydonia. I mean that the chances of that randomly coming in reverse have got to be in-
 
-[02:39:37] Richard C. Hoagland:  
-It certainly is not.
+[02:39:33] Richard C. Hoagland:  
+Oh, Cydonia is not a word that comes up forward randomly.
 
-[02:39:39] Art Bell:  
-That's well put, Richard.
+[02:39:38] Art Bell:  
+It is- It certainly is not. That's well put, Richard.
 
 [02:39:41] David John Oates:  
 I've never heard the word Cydonia in reverse ever, except for this current tape on the Mars mission, now here's one of the reversals about the weapons.

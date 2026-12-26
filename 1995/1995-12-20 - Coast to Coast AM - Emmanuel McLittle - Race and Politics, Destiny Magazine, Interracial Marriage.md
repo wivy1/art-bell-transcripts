@@ -281,10 +281,10 @@ Yeah, but wouldn't we also be arrogant to prevent that change? In other words, a
 I don't believe it's occurring naturally. I believe it's forced on us. It's being pushed on us. It is just now happening in the last 40 years that we have crossed each other's lines and don't get the impression that I am advocating that we don't deal with each other in different races. I think it's quite possible for you and I to work in the same marketplace, that we do business together, that we be great friends, and that we sit and have and break bread together. But it is my view that I should not mix with your wife, and that you should not mix with my sister. That if you carry that mixing to its ultimate conclusion, then the races do disappear, and it would be an odd thing for it to happen for human beings, as well as for it to happen to trees and or animals, this great variety that exists in everything else on Earth, ought to exist in the human race as well. And I am suspicious and have been suspicious for 20 years about this ongoing effort to get rid of it.
 
 [00:35:32] Art Bell:  
-But something
+But-
 
 [00:35:33] Emmanuel McLittle:  
-Wrong.
+There's something wrong with it.
 
 [00:35:33] Art Bell:  
 But but what is to say that a black man and white woman, or the other way around, or any other combination of colors and ethnicities, can't mix and have as nurturing and loving a family?

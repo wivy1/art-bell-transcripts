@@ -3547,13 +3547,19 @@ Really?
 It's like a sixth sense.
 
 [03:35:48] Art Bell:  
-Oh, I can do that. Can do that? Yeah, but I have the Valentine One radar detectors.
+Oh, I can do that.
+
+[03:35:49] Caller 33:  
+Can you do that?
+
+[03:35:49] Art Bell:  
+But, but I- Yeah, but I have the Valentine One radar detectors.
 
 [03:35:52] Caller 33:  
-No,
+No! I don't have that luck.
 
-[03:35:52] Art Bell:  
-I have that locked. Thank you very much.
+[03:35:55] Art Bell:  
+Thank you very much.
 
 [03:35:56] Caller 33:  
 Hi, thanks, Art.

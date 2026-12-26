@@ -1881,7 +1881,13 @@ But see, what you're really preaching, though, Al, is...
 Well, I hope I'm not preaching.
 
 [01:53:38] Art Bell:  
-Well, well, you know, just saying. What you're really saying is that look, if you have a bad experience, it's all in your head. There's no such real thing as a bad experience. In other words, not really. If if you had have had a bad experience, it's because you brought it on yourself, or because the conditions were bad. There is no such thing as a real bad experience.
+Well, well, you know, just saying.
+
+[01:53:42] Albert Taylor:  
+Uh-huh.
+
+[01:53:42] Art Bell:  
+Right. What you're really saying is that look, if you have a bad experience, it's all in your head. There's no such real thing as a bad experience. In other words, not really. If if you had have had a bad experience, it's because you brought it on yourself, or because the conditions were bad. There is no such thing as a real bad experience.
 
 [01:54:00] Albert Taylor:  
 Well, I don't want to imply that I'm painting with a broad brush, because that place is not devoid of life. There are entities there at multiple levels of awareness, and some at lower levels of, especially the astral plane and the physical, who can play tricks and games with you. So I can't say that all experiences, if they're if you if you interpret it to be negative, are self created. So

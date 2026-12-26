@@ -850,16 +850,16 @@ Right.
 India would be very happy that now Pakistan has lost all its- you know, if this is a chessboard, you just lost your queen.
 
 [01:05:47] Art Bell:  
-Well, yeah, I understand, but that's what I'm
+Well, yeah, I understand, but-
 
-[01:05:53] Edward A. Dames:  
-Saying, Art, is that this is just we are just not going to
+[01:05:52] Edward A. Dames:  
+That's- what I'm saying, Art, is that this is just- we are just not going to allow a nucle-
 
 [01:05:55] Art Bell:  
-Allow. How flat out, Ed? How sure are you we actually have that capability. Just a
+How- flat out, Ed, how sure are you we actually have that capability?
 
 [01:06:01] Edward A. Dames:  
-Hypothesis, aren't? But I will tell you, you live close to a really interesting place. Things come and go out of that area a lot. At Mach 17, Mach 20, that's pretty fast. That's enough to be, you know, that's bad out of hell fast. That's enough to be someplace really quick. So that enough so that if you see something being fueled on the other side of the world, it may not reach. You know, they may not reach. They may not be able to top that baby off before it's destroyed on the ground. So by destruction, what I mean is, you know, we're not detonating the weapon in place because that would be just as stupid as us allowing a slugfest. So we're destroying the capability to detonate the weapon in situ. Now, of course, the Pakistanis, if we did that, would be very upset, but-
+Just a hypothesis, Art. But I will tell you, you live close to a really interesting place. Things come and go out of that area a lot. At Mach 17, Mach 20, that's pretty fast. That's enough to be, you know, that's bad out of hell fast. That's enough to be someplace really quick. So that enough so that if you see something being fueled on the other side of the world, it may not reach. You know, they may not reach. They may not be able to top that baby off before it's destroyed on the ground. So by destruction, what I mean is, you know, we're not detonating the weapon in place because that would be just as stupid as us allowing a slugfest. So we're destroying the capability to detonate the weapon in situ. Now, of course, the Pakistanis, if we did that, would be very upset, but-
 
 [01:06:55] Art Bell:  
 Well, let me ask you this: look at India, look at Pakistan. Remember the United States and the Soviet Union in the standoff, the Cold War. Certainly, I think it was pretty clear that if the Russians, Soviets, excuse me, so long ago, had thought we were defenseless, they would have erased this country in a New York second. They would have launched on this country, and that would have been that. I mean, if they knew we were we could not fight back with nuclear weapons, so what makes you think that India wouldn't take advantage immediately of the situation, take not only Kashmir, but perhaps take over Pakistan as well?
