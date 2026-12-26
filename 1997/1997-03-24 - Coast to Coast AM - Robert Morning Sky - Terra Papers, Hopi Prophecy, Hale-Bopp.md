@@ -854,7 +854,7 @@ Okay. Now, during what times?
 Usually, there is someone who is in the office, which is really in my home, anywhere from 7 or 8 in the morning through about midnight. We put in horrendously long hours, and if nobody is here, there is an answering machine on both lines so that people can reach us. We have a fax number if they want to reach us in that regard. But the Morning Sky Prophesies book, again, we just released, and then this new one, which is going to, I think, this really disturb a lot of people, is the world's oldest religion, in which we begin to define this is what it was, and this is where we have been in the past.
 
 [01:50:32] Art Bell:  
-All right, and again, area code six zero two four zero four eight zero five zero, or area code six zero two four zero four eight zero nine four. Call between 8 in the morning and midnight Pacific time.
+All right, and again, area code 602-404-8050, or area code 602-404-8094. Call between 8 in the morning and midnight Pacific time.
 
 [01:50:52] Robert Morning Sky:  
 I'm Mountain
@@ -1465,7 +1465,7 @@ Give me the phone numbers, please, one more time, where people can get those, an
 Right. We keep horribly long hours. Thank you. Yes, they can reach us at area code six zero two four zero four eight zero five zero or area code six zero two four zero four eight zero nine four.
 
 [02:35:28] Art Bell:  
-Okay, I'm going to repeat those because otherwise I go crazy trying to give them to everybody. It's area code six zero two four zero four eight zero five zero or area code six zero two four zero four eight zero nine four. Is there anything else that you want to get out real quick before we end all this?
+Okay, I'm going to repeat those because otherwise I go crazy trying to give them to everybody. It's area code 602-404-8050 or area code 602-404-8094. Is there anything else that you want to get out real quick before we end all this?
 
 [02:35:55] Robert Morning Sky:  
 Two things very quickly. I have released the prophecies book, which was released in Zurich, and then I do have one tonight that I want to make start making available tomorrow. That's based on the world's oldest religion, and I thank you very much for the opportunity. And the last thing I'd like to say, besides thank you, is in your new venue up in Window Rock, Navajo Land.
