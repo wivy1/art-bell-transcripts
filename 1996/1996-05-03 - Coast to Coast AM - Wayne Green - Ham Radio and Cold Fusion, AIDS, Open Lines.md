@@ -599,7 +599,7 @@ The size of a bread box, Wayne.
 Right.
 
 [00:49:07] Art Bell:  
-What is this cell that was generating thirteen hundred watts?
+What is this cell that was generating 1,300 watts?
 
 [00:49:10] Wayne Green:  
 Was about a half inch in diameter.

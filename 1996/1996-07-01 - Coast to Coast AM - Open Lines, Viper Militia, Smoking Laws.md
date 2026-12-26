@@ -1825,7 +1825,7 @@ But in this particular case, sir, they have a videotape detailing exactly how to
 I'll tell you, using 400 pounds of ammonium nitrate to bring down the buildings mentioned is sort of like saying, let's take out an M1A1 tank with a .22.
 
 [02:01:10] Art Bell:  
-Oh, I agree with you, and I'm not saying that they could have or would have taken out all of those buildings. That was their target list, and they were obviously intent on taking out some of them. It was also an instructional videotape, so that other people might learn how to take down buildings, so that's right. I mean, that four hundred pounds, as far as I know, would not have done the job, but it would have made a big bang. Four hundred pounds be a big bang.
+Oh, I agree with you, and I'm not saying that they could have or would have taken out all of those buildings. That was their target list, and they were obviously intent on taking out some of them. It was also an instructional videotape, so that other people might learn how to take down buildings, so that's right. I mean, that 400 pounds, as far as I know, would not have done the job, but it would have made a big bang. 400 pounds be a big bang.
 
 East of the Rockies, you're on the air. Hi.
 

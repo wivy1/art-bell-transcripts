@@ -302,10 +302,10 @@ Okay, doctor, hold that thought. We're at the bottom of the hour again. We'll be
 All right, now we they're up there, many of them looking at that antenna array. Now comes the really scary part about all of this. As a ham radio operator, I've got a station here next to me. I love it, as a matter of fact, and I run 1,000 watts of RF energy, and that gets me around the world quite handily. Thank you very much. Then you might look to commercial broadcasting, and I've got AM radio stations scattered all over the country. Many of them running as much as the legal maximum, 50,000 watts. That enables people to hear, literally sometimes all the way to New Zealand and Australia and all over the world. So it gives people a sense of what we're about to talk about. I run 1,000 watts. The big stations run 50,000 watts. What watts? What are the plans for this HAARP project?
 
 [00:43:28] Nicholas J. Begich:  
-The first phase is for one billion watts.
+The first phase is for 1 billion watts.
 
 [00:43:31] Art Bell:  
-One billion watts.
+1 billion watts.
 
 [00:43:33] Nicholas J. Begich:  
 That's correct. The second phase goes four to ten billion, depending on which of their documents you read, and these are. This is effective radiated power.

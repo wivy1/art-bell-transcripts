@@ -1422,7 +1422,7 @@ That's right. And again, we come back to the same thing. You could do all sorts 
 Right.
 
 [02:39:48] Michio Kaku:  
-But it takes energy-an enormous concentration of energy-and Professor Guth at MIT has calculated it would take about a trillion degrees of energy concentrated into a little ball to create one of these bubbles, right, in your own basement. Okay, and again, this is something that a Type II civilization would consider easy, but for us, it's mind-boggling. I mean, who can create a trillion degrees in your basement? Right, that's hotter than a supernova, for example.
+But it takes energy-an enormous concentration of energy-and Professor Guth at MIT has calculated it would take about 1 trillion degrees of energy concentrated into a little ball to create one of these bubbles, right, in your own basement. Okay, and again, this is something that a Type II civilization would consider easy, but for us, it's mind-boggling. I mean, who can create 1 trillion degrees in your basement? Right, that's hotter than a supernova, for example.
 
 [02:40:16] Art Bell:  
 Oh yes.

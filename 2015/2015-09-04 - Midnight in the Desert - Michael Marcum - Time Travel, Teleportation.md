@@ -740,10 +740,10 @@ Well, is what I ended up using was a bunch of cascaded transformers.
 Cascaded transformers. So, how much at that point? How much voltage were you producing?
 
 [00:47:14] Michael Marcum:  
-Three million volts at one amp, but there was 24 phases, so...
+3 million volts at one amp, but there was 24 phases, so...
 
 [00:47:20] Art Bell:  
-Three million volts at an amp.
+3 million volts at an amp.
 
 [00:47:22] Michael Marcum:  
 Yep.
@@ -839,7 +839,7 @@ So. Ah. Okay.
 So yeah, and that was the long commutes. I most of the time I just hung out. I just hung out the where I most of the time I just ate and slept at the warehouse. So.
 
 [00:49:59] Art Bell:  
-Right. Got it. Three million volts at an amp. So you've got these rotating magnetic fields, and then you've got you set a cylinder inside a cylinder.
+Right. Got it. 3 million volts at an amp. So you've got these rotating magnetic fields, and then you've got you set a cylinder inside a cylinder.
 
 [00:50:14] Michael Marcum:  
 Yeah. Instead of just two metal rods, spark in between. Basically, well, at any one time, there's actually 23 sparks because there it's actually each one of those 3 million volts.
@@ -905,7 +905,7 @@ Oh yeah, I think in the electric chair it's like 2,500 volts, something like tha
 Yeah.
 
 [00:51:37] Art Bell:  
-This is three million volts at an amp. Oh god. All right, so it took you how long to build this thing to the point where you're ready to test.
+This is 3 million volts at an amp. Oh god. All right, so it took you how long to build this thing to the point where you're ready to test.
 
 [00:51:47] Michael Marcum:  
 Oh, geez, I would say probably 18 months, I guess.
@@ -1025,13 +1025,13 @@ Oh, it was basically, going from memory, I would say about the outer diameter of
 Really.
 
 [00:56:04] Michael Marcum:  
-35 feet off the ground, basically. Well, three million volts is difficult to insulate. Now, basically, having the... That was actually part of the reason for the 24-phase stuff, because basically adjacent phases are a lot less voltage than three million.
+35 feet off the ground, basically. Well, 3 million volts is difficult to insulate. Now, basically, having the... That was actually part of the reason for the 24-phase stuff, because basically adjacent phases are a lot less voltage than three million.
 
 [00:56:18] Art Bell:  
 Sure.
 
 [00:56:18] Michael Marcum:  
-But in reference to ground, it's still three million volts. So and three million volts would jump twenty feet, twenty seven feet. So.
+But in reference to ground, it's still 3 million volts. So and 3 million volts would jump twenty feet, twenty seven feet. So.
 
 [00:56:24] Art Bell:  
 Oh my God! So thirty, thirty five feet, you say above?
@@ -1193,7 +1193,7 @@ Yeah. But ended up, I don't know. I guess I thought of it about a minute or two.
 So, well, why not? I mean, this is an obvious question to me. I would have some kind of cushioning, you know, like they do with stuntmen, where they have cardboard boxes and other stuff, so that if you did hit the floor, you might live.
 
 [01:09:30] Michael Marcum:  
-Well, keep well. Keep in mind, the only thing insulating the bottom of this was air. If I stuck anything below, there's between the between the top, the bottom of that thing, and the floor is basically three million volts trying to get to ground. It basically burned anything you set under. basically. You put it underneath it.
+Well, keep well. Keep in mind, the only thing insulating the bottom of this was air. If I stuck anything below, there's between the between the top, the bottom of that thing, and the floor is basically 3 million volts trying to get to ground. It basically burned anything you set under. basically. You put it underneath it.
 
 [01:09:46] Art Bell:  
 Oh, that's right.

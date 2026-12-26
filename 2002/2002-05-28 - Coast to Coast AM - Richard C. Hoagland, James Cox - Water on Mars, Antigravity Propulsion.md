@@ -2651,7 +2651,7 @@ Oh, sixty. Okay, I thought.
 Was it sixty?
 
 [02:10:25] James Cox:  
-It was almost 50%. It weighed one hundred fifty pounds, so it was about 70 pounds.
+It was almost 50%. It weighed 150 pounds, so it was about 70 pounds.
 
 [02:10:30] Art Bell:  
 Okay,

@@ -690,7 +690,7 @@ We don't seem to change much in the U.S. or in the world until we're forced to c
 Oh, I know the easiest way. Just put $5 a gallon tax on gasoline. You're going to see a big change. We'll never do it. I mean, anybody who suggested it would be lined up in the dawn and shot. Nevertheless, look what the Europeans do. I mean, they have most of their fiscal money comes from gasoline tax. They spend at least two to three times more per gallon equivalent gallon than we do. You put 5 bucks a gallon on it, and all those trips to the store all by yourself you didn't do anyway they're gone. Right? You're going to start doing rapid transit. We're going to stop sucking so much oil out of the ground. That's going to be a big change.
 
 [01:56:48] Art Bell:  
-You know what? I think you're right. I mean, you actually hit on something. If you were to make add five bucks a gallon to gas,
+You know what? I think you're right. I mean, you actually hit on something. If you were to make add 5 bucks a gallon to gas,
 
 [01:56:56] Peter Ward:  
 Absolutely.

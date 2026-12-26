@@ -1657,7 +1657,7 @@ Okay, you're going to have to do that again.
 Okay, Hobby Broadcasting, Post Office Box 642, Mont Alto, Pennsylvania 17237.
 
 [02:05:37] Art Bell:  
-And three bucks, huh?
+And 3 bucks, huh?
 
 [02:05:39] Andrew Yoder:  
 Yep.

@@ -572,7 +572,7 @@ All right. You're on the air with another employee. Okay. Why do you guys suppor
 They start at $8 an hour.
 
 [00:47:38] Art Bell:  
-Eight bucks an hour.
+8 bucks an hour.
 
 [00:47:39] Caller 6:  
 8 bucks an hour. That's correct. And then they work their way up. They have to go through a progression. In, I think we have a few drivers that are pre-loaders that also drive air routes, and they're working. I mean, we have five of them, and they work an average of 41 hours a week, and they're part time, and they're drawing part-time benefits. And also, there's a few things on this contract that I think a lot of people don't realize on this new contract that they're offering.
