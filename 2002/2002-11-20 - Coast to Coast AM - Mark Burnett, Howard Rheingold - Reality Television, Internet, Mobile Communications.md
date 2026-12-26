@@ -1539,13 +1539,13 @@ It does now that I know how closely I'm being monitored.
 I appreciate the call. Thank you. See, so that man now understands. A lot of truckers, perhaps even don't, although I think most of them do these days, how closely they're tracked. But they know every little thing. I don't know. Is it a better world, Howard?
 
 [02:21:31] Howard Rheingold:  
-Well, you know, people voluntarily trade our privacy for not only security but convenience. How many?
+Well, you know, people voluntarily trade our privacy for not only security but convenience. How many people-
 
 [02:21:40] Art Bell:  
-Well, how about a paycheck?
+Well, how about a paycheck? I mean-
 
 [02:21:41] Howard Rheingold:  
-I mean, yes, or simply make it easier to shop.
+Yes, or simply make it easier to shop.
 
 [02:21:45] Art Bell:  
 I mean, what do you think if that trucker goes in and says, "Look, this crap's going to stop. I'm not going to be monitored like this. You can take the transponder out of my truck. You can do this. You can do that. I'm out there on the highway and I want to be free." How long do you think he's going to have his job?

@@ -343,7 +343,13 @@ Money. Well, as I said, there were a number of Republican administrations, and a
 I'd give anything if he'd inhale.
 
 [00:28:43] Art Bell:  
-You think it'd be a different country, right? I think it'd be. Oh well, yeah, yeah. So maybe it'll happen eventually. I don't know what what it takes. I think, is people speaking the truth about it, and combating the image that they put on TV and and everywhere else, and at least telling the truth. That's all I ask is tell the truth.
+You think it'd be a different country right now?
+
+[00:28:43] Willie Nelson:  
+I think it'd be. Oh well.
+
+[00:28:49] Art Bell:  
+Yeah, yeah. So maybe it'll happen eventually. I don't know what what it takes. I think, is people speaking the truth about it, and combating the image that they put on TV and and everywhere else, and at least telling the truth. That's all I ask is tell the truth.
 
 [00:29:09] Willie Nelson:  
 Well, you know, it's such a politically suicidal issue, politicians. believe that they don't want to take a stand on it. That's the reason that I'm sure our president doesn't admit that he might have inhaled because at the time he felt like it might have cost him an election. And there's a lot of other politicians out there who would not come out of the closet for the same reason. They don't want to lose voters.

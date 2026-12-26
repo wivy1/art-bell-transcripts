@@ -268,6 +268,9 @@ Oh yes.
 [00:27:25] Lori Toye:  
 And that would set off a multitude of explosions throughout the Ring of Fire, and that would send tremendous ash up into the air, and I imagine there would be ash too from the impact of the meteor asteroid, and that that would bring a tremendous amount of rain to the planet.
 
+[00:27:46] Art Bell:  
+Rain.
+
 [00:27:46] Lori Toye:  
 Tremendous rain, and that after we went through, they said almost two years of rain that there would be a melting of the ice caps, which would throw off the equilibrium of the rotation of the Earth around its axis, and that that is what would start the devastating earthquakes that would sink California, sink the Pacific Northwest, and also as we've learned would also sink other lands all across the globe. It's not just one thing. It's sort of a combination of many things. It's a series of events that they say that we must look for.
 

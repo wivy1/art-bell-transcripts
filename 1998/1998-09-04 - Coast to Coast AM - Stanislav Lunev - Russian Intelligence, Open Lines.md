@@ -1538,7 +1538,7 @@ I know, I know.
 We have many many reports of objects that fly very quickly, very strangely, and people believe the government does not tell the truth about these things.
 
 [02:25:02] Stanislav Lunev:  
-Yes, and I remember Russian newspapers publications during last several weeks, and in all these publications, Russian specialists or people who pretend to be specialists, they are talking about that American military established contact with unknown flying objects with aliens came to our ears from space system, and keeping them in very secret camp in Nevada or somewhere.
+Yes, and I remember Russian newspapers publications during last several weeks, and in all these publications, Russian specialists or people who pretend to be specialists, they are talking about that American military established contact with unknown flying objects with aliens came to our ears from another system, space system, and keeping them in very secret camp in Nevada or somewhere else.
 
 [02:25:37] Art Bell:  
 No, it is Nevada. It is Nevada, and maybe this is even better than Star Wars, huh?
@@ -1577,10 +1577,10 @@ Well, allow him. Allow him to make it. You make the accusation. Let him make the
 I like to respond. Yes.
 
 [02:28:10] Art Bell:  
-Yeah. All right, Stan.
+Yeah. All right, Stan?
 
 [02:28:12] Stanislav Lunev:  
-If I understand right, it's not question, statement.
+Art, if I understand right, it's not question, statement.
 
 [02:28:16] Art Bell:  
 Well, yeah, it's accusation. He says

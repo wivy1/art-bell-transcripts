@@ -808,7 +808,7 @@ It appears to be a cyclic thing. The idea of Nibiru or Planet X with a period of
 Incidentally, there's been a recent, I don't know, sort of like someone dropped the ball. There hasn't been any news about that geological discovery now in months and months, maybe a year. I mean, just no talk about it at all. It's really strange.
 
 [01:13:43] Ed Dames:  
-Think of the implications of an announcement. There can be only one reason why that city is down, and we'll talk about Atlantis too momentarily. There can be only one reason, only one cause for something to be that's let's say less a city-size structures to be less that are less than 20,000 years old.
+Think of the implications of an announcement. There can be only one reason why that city is down, and we'll talk about Atlantis too momentarily. There can be only one reason, only one cause for something to be that's let's say less a city-size structures to be less that are less than 20,000 years old, possibly.
 
 [01:14:09] Art Bell:  
 You know, I hate to tell you this, Ed, but your phone is terrible. You bought a new phone and it's terrible. It's as bad as the other ones.
@@ -1654,7 +1654,7 @@ I'm from Edmonton, Alberta.
 And what's your first name?
 
 [02:17:15] Caller 1 (Mike):  
-Name is Mike.
+My name is Mike.
 
 [02:17:15] Art Bell:  
 Okay, Mike. Fire away.

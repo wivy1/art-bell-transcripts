@@ -110,10 +110,10 @@ Yes, sir.
 Yeah, I just I've been trying to get in forever because I've been looking on the internet. Something I heard about on 60 Minutes about the Cheyenne Mountain incident. I think it was February 8th.
 
 [00:28:23] Art Bell:  
-What incident do you? I'm not sure.
+What incident do you refer to?
 
 [00:28:25] Caller 3:  
-I missed the show and I heard it. You were talking about it one night. I think you mentioned it with Ed Dames.
+I'm not sure. I had missed the show and I heard it. You were talking about it one night. I think you mentioned it with Ed Dames.
 
 [00:28:30] Art Bell:  
 Well, there I asked Ed about it, and there are let's see stories going around that a number of Cheyenne Mountain employees Without notice and all together, left their employment at Cheyenne Mountain, took their families and moved to South America. Now, why would you imagine that might happen?

@@ -87,7 +87,7 @@ Okay.
 George, the apparatus that you were describing, the control board, was this sort of a piece of wreckage, or were you looking at a larger part of a craft? I don't quite understand.
 
 [00:06:48] George Wingfield:  
-It was a piece of wreckage. It was. It appeared to be broken off, and it was part of some console, maybe something of this kind.
+No, it was a piece of wreckage. It was. It appeared to be broken off, and it was part of some console, maybe something of this kind.
 
 [00:06:57] Art Bell:  
 Wow.

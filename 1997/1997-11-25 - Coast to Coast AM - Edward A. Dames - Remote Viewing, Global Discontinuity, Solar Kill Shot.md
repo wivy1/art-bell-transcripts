@@ -2168,10 +2168,10 @@ Good morning, Art. Good morning, Ed. This is John up in Oregon.
 Yes, sir.
 
 [03:16:01] Caller 25 (John):  
-Ed, a couple questions for. I like to get right to it. First of all, I just like to say that I hope all people who are listening to this take you very seriously, because a lot of times when people put out this kind of stuff, people don't take them seriously, and that's a sad thing, because when this does happen, no one will be ready for it. But anyway, I'd like to talk a little bit about the specifics about the timing of the second event, the big one. And you say that's around 1999,
+Ed, a couple questions for. I like to get right to it. First of all, I just like to say that I hope all people who are listening to this take you very seriously, because a lot of times when people put out this kind of stuff, people don't take them seriously, and that's a sad thing, because when this does happen, no one will be ready for it. But anyway, I'd like to talk a little bit about the specifics about the timing of the second event, the big one. And you say that's around 1999, correct?
 
 [03:16:30] Art Bell:  
-Actually, he's much more specific than that, Ed.
+Actually, he's much more specific than that. Ed?
 
 [03:16:34] Edward A. Dames:  
 We're thinking around April of '99. That's our best shot so far.

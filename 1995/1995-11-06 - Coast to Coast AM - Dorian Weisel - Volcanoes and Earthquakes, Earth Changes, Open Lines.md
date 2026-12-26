@@ -424,7 +424,13 @@ Absolutely.
 Really? How are we to know that you didn't cut the deal?
 
 [00:23:12] Caller 4 (Jeff):  
-Well, let me tell you. Let me finish the story. I was confused. You know, feel like I was, like I'd just been awakened rather than I was in a dream, and it was the dream seemed too real to me. I guess is why it confused me so much. And it was like I had no control of the subject matter or anything, because I tried to wake up at that point because I had a bad feeling and I couldn't wake up. He repeated his offer, and all the time moved closer. And about this time, he was maybe ten or fifteen feet away, and I just got a real bad feeling about it. And since I couldn't wake up, I just started saying no, never, absolutely not. And when I did, he started to change and started to grow much taller, and horns did appear.
+Well, let me tell you. Let me finish the story.
+
+[00:23:14] Art Bell:  
+Okay.
+
+[00:23:16] Caller 4 (Jeff):  
+I was confused. You know, feel like I was, like I'd just been awakened rather than I was in a dream, and it was the dream seemed too real to me. I guess is why it confused me so much. And it was like I had no control of the subject matter or anything, because I tried to wake up at that point because I had a bad feeling and I couldn't wake up. He repeated his offer, and all the time moved closer. And about this time, he was maybe ten or fifteen feet away, and I just got a real bad feeling about it. And since I couldn't wake up, I just started saying no, never, absolutely not. And when I did, he started to change and started to grow much taller, and horns did appear.
 
 [00:24:00] Art Bell:  
 Ah,

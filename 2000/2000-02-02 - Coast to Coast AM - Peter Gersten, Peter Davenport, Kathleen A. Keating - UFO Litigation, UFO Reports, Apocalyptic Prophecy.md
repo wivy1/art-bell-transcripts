@@ -1984,7 +1984,19 @@ And it wasn't the Catholic people of their time; it's the Catholic people of the
 Yes.
 
 [02:02:07] Caller 2:  
-I believe the Antichrist is going to come through this Catholic Church in the last days.
+I believe the Antichrist is going to come through this-
+
+[02:02:10] Kathleen A. Keating:  
+Yes.
+
+[02:02:11] Caller 2:  
+Catholic Church-
+
+[02:02:11] Kathleen A. Keating:  
+Absolutely.
+
+[02:02:11] Caller 2:  
+In the last days.
 
 [02:02:13] Kathleen A. Keating:  
 Right.

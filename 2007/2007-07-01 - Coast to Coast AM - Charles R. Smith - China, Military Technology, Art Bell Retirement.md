@@ -575,10 +575,16 @@ Well, once again, you have to keep in mind one of the reasons why we got involve
 Well, I think that the ten or twenty to one or a hundred to one ratio that you say they can absorb, they would be absorbing that and more if they let it escalate too far. You know, I'm pointing out that they're you know in an end game, there there are no competition.
 
 [01:08:54] Charles R. Smith:  
-This is where again we have to be very careful about what is their capabilities. Keep in mind, the Chinese are fielding the DF-31, which is a road mobile intercontinental ballistic missile. We also have the wonderful event that followed 1996, where General Zong Gang Kai, then the number two commander of the PLA, said basically, you would not want to lose Los Angeles if you get with get into a scrap with us.
+This is where again we have to be very careful about what is their capabilities. Keep in mind, the Chinese are fielding the DF-31, which is a road mobile intercontinental ballistic missile. We also have the wonderful event that followed 1996, where General Zong Gang Kai, then the number two commander of the PLA, said basically, you would not want to lose Los Angeles if you get with get into a scrap with us over-
 
 [01:09:25] Art Bell:  
-Yeah, I remember that. I remember that.
+Yeah, I remember that.
+
+[01:09:26] Charles R. Smith:  
+Right.
+
+[01:09:26] Art Bell:  
+I remember that.
 
 [01:09:27] Charles R. Smith:  
 Now,
@@ -1553,13 +1559,13 @@ Now the ASAT was launched in February. That was a definitive test. It was one of
 I thought so. Also, aren't they developing a six engine bomber?
 
 [02:33:45] Charles R. Smith:  
-Now, their unmanned vehicles and UAV programs are fairly early on, but they have been able to make dramatic improvements in both the range and size of their systems. I would still say that we're a good ten years, fifteen years ahead of them.
+Right now, their unmanned vehicles and UAV programs are fairly early on, but they have been able to make dramatic improvements in both the range and size of their systems. I would still say that we're a good ten years, fifteen years ahead of them.
 
 [02:34:04] Art Bell:  
 Okay, very quickly, Steve in Orange County, you're on with Charles, and not a lot of time.
 
 [02:34:08] Caller 25 (Steve):  
-Yes, sir. Congratulations. Best wishes to you always. Obviously, I have your email address. What I'd like to mention: I live half the year in San Diego and half the year in Orange County. And at the beginning of June, one of our local network affiliate TV stations in San Diego had a Homeland Security story on UAVs, and over Lindbergh Field, where they're going to launch these, and then a half dozen other major airports around the country, O'Hare, etc. They're going to have UAVs and quote unquote from the news story with a particle type weapon. And I just wanted to bring that up because it all touches on what we're talking about this morning. And I haven't heard any. It was on one day and never heard anything about it after that.
+Yes, sir. Congratulations. Best wishes to you always. Obviously, I have your email address. What I'd like to mention: I live half the year in San Diego and half the year in Orange County. And at the beginning of June, one of our local network affiliate TV stations in San Diego had a Homeland Security story on UAVs, and over Lindbergh Field, where they're first going to launch these, and then a half dozen other major airports around the country, O'Hare, etc. They're going to have UAVs and quote unquote from the news story with a particle type weapon. And I just wanted to bring that up because it all touches on what we're talking about this morning. And I haven't heard any. It was on one day and never heard anything about it after that.
 
 [02:34:56] Art Bell:  
 A lot of stories like that. You know anything about it, Charles?

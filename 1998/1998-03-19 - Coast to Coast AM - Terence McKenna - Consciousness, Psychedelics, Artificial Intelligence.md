@@ -1670,7 +1670,7 @@ No, I don't think you have to be as sensitive to perceive that the Big Island is
 And then you like being there because, like I was looking at the map, the Big Island is 180 degrees, almost exactly the other side of the world from the pyramids of Giza, which is another energy vortex.
 
 [04:44:15] Terence McKenna:  
-What interests me about the Big Island is that it's at 19 degrees 30 minutes north, which is the critical place to study the skies of Mexico. That means that the skies off my front porch are the same skies I see when I go to Palenque and Uxmal and all the Mayan sites. So I love that.
+No, what interests me about the Big Island is that it's at 19 degrees 30 minutes north, which is the critical place to study the skies of Mexico. That means that the skies off my front porch are the same skies I see when I go to Palenque and Uxmal and all the Mayan sites. So I love that.
 
 [04:44:38] Art Bell:  
 All right, east of the Rockies, you're on the air with Terence McKenna. Where are you, please?

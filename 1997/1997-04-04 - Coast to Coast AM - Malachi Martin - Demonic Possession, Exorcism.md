@@ -1262,7 +1262,7 @@ Yes,
 But we should enter it. That's another question. Let's not. That's a side issue at the present moment. And there was a war, and one third of the angels revolted, and were condemned, of course, because they couldn't defeat God. And God's war was symbolically and metaphorically conducted by a chief angel called Michael, who said to Lucifer, "Michael, who can be like God?" Because Lucifer said, "I'm going to be like God. I will not adore. I will I will be like unto God, and Michael says his name means in ancient Semitic and in Hebrew, who is like unto God? Mechael, who can be like God? So the angels, therefore the bad angels, were therefore expelled from God's presence, but they still had a function. They were still by nature destined to work with men and women, and they still are tied to the destiny of this cosmos and this earth in particular, this particular planet. They are tied to that by destiny, but now the destiny is to try and snatch man's allegiance, woman's allegiance from Christ, from God, and hence we have this entire battle of good and evil.
 
 [02:00:00] Art Bell:  
-We do.
+Yes, we do.
 
 [02:00:01] Malachi Martin:  
 And there's no doubt about it. Between you and me and the Holy Spirit, we invoke that saying again. That in this world, as adults, we finally know, it's either Christ or Lucifer. By the way, I use the word Lucifer, the name Lucifer, much more than Satan. Satan is a general term, by the way. It means in Hebrew, it means adversary. That's all it means. Whereas when you do exorcisms, you find out that there are two demons. There are many other demons, but there are two demons. One who responds to the name of Lucifer, and he's the big huncher. He's the big banana. And there's another one who's not as big, but very important, called Satan. They're distinct demons, and they're very distinct difference. And you know their touch. Lucifer. His symbol, by the way, is the scorpion. It kills. The symbol of Satan is the snake.
@@ -2510,7 +2510,49 @@ All right, Father. The the Vatican has a very, very great deal of power.
 That's right.
 
 [03:08:29] Art Bell:  
-We've talked about it. They have, whether they admit it or not, a great deal of political power all around the world. Mm-hmm. One of the things that they did fairly recently was they muscled, and I do intend to use that word. Sure. They muscled their way onto a mountain in Arizona, Mount Graham, and they built an observatory on Mount Graham in connection with an Arizona university. However, the Vatican has the larger part of the control of this observatory, looking at deep space things.
+We've talked about it. They have, whether they admit it or not, a great deal of political power-
+
+[03:08:36] Malachi Martin:  
+Mm.
+
+[03:08:36] Art Bell:  
+All around the world.
+
+[03:08:37] Malachi Martin:  
+Mm-hmm.
+
+[03:08:38] Art Bell:  
+One of the things that they did fairly recently was they muscled, and I do intend to use that word.
+
+[03:08:47] Malachi Martin:  
+Sure.
+
+[03:08:47] Art Bell:  
+They muscled their way onto a mountain in Arizona, Mount Graham-
+
+[03:08:53] Malachi Martin:  
+Mm.
+
+[03:08:53] Art Bell:  
+And they built an observatory on Mount Graham-
+
+[03:08:55] Malachi Martin:  
+Mm-hmm.
+
+[03:08:56] Art Bell:  
+In connection with an Arizona university.
+
+[03:08:58] Malachi Martin:  
+Yeah.
+
+[03:08:58] Art Bell:  
+However, the Vatican has the larger part of the control of this observatory-
+
+[03:09:04] Malachi Martin:  
+Yes.
+
+[03:09:04] Art Bell:  
+Looking at deep space things.
 
 [03:09:06] Malachi Martin:  
 That's right.

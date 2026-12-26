@@ -1927,7 +1927,13 @@ I mean, I've always had cats. I love cats, and but oh. His name is Shamu, and he
 Why would you name a cat with a whale's name?
 
 [02:12:51] Caller 29:  
-Because his coloring, you know, he's got the classic black and white combination, and then this cute spot on his nose. And my husband hates him, even though it was originally his cat.
+Because his coloring, you know, he's got the classic black and white combination.
+
+[02:12:57] Art Bell:  
+Yeah.
+
+[02:12:57] Caller 29:  
+And then this cute spot on his nose. And my husband hates him, even though it was originally his cat.
 
 [02:13:04] Art Bell:  
 I see.

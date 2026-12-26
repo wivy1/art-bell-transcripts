@@ -3494,7 +3494,7 @@ Sure.
 They were not connected in that way.
 
 [02:54:45] Art Bell:  
-That would make absolute sense.
+No, that would make absolute sense.
 
 [02:54:46] Robert Salas:  
 Right.

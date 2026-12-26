@@ -1640,7 +1640,13 @@ Kathleen, if I were to tell you that in recent days I've had a lot of email and 
 I say this is the sign of the times. I think that's just another clue that we are approaching an interesting situation. A lot of people saw beautiful sunsets or red skies right before World War II.
 
 [01:32:15] Art Bell:  
-I haven't mentioned this to anybody on the air, but I've been getting from separate sources a lot of people who have been seeing a reddened sky, a red sky behind clouds, or just plain red sky. Now we are having aurora from time to time, and maybe that accounts for some of it. I have no idea, but I thought I would drop that on you just because I've been getting the faxes.
+I haven't mentioned this to anybody on the air, but I've been getting from separate sources a lot of people who have been seeing a reddened sky.
+
+[01:32:26] Kathleen Keating:  
+Yes.
+
+[01:32:26] Art Bell:  
+A red sky behind clouds, or just plain red sky. Now we are having aurora from time to time, and maybe that accounts for some of it. I have no idea, but I thought I would drop that on you just because I've been getting the faxes.
 
 [01:32:40] Kathleen Keating:  
 Well, I've heard a lot of that too, and Father Martin talked about that about the supposed aurora borealis in 1938 that was visible, and people actually thought in Europe that the mountainside was on fire in Switzerland, and they sent out crews and they thought Windsor Castle was burning because of this red glow in the sky, but that was foretold in Fatima that that would happen as a sign of another great war.
@@ -1760,7 +1766,13 @@ No, no, he looks so frail.
 Right, and if they feign an accident of a plane going down or something, and declare him dead, or whatever. Or if he's missing, then they can say, "Well, we can have the conclave of cardinals and the election of the new pope."
 
 [01:39:52] Art Bell:  
-So then, you're really suggesting that there is evil all about him, all around him, waiting, plotting, planning.
+So then, you're really suggesting that there is evil all about him, all around him.
+
+[01:39:57] Kathleen Keating:  
+Yes.
+
+[01:39:58] Art Bell:  
+Waiting, plotting, planning.
 
 [01:39:59] Kathleen Keating:  
 Yes.
