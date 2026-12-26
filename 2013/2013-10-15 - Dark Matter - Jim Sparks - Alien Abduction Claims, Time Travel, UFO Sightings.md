@@ -395,13 +395,13 @@ And there was an opening to my right, and I when I went to the right, I looked i
 Oh yes, yes, yes, yes.
 
 [01:16:55] Jim Sparks:  
-Yeah, yeah. Well, you know, I later learned what the purpose of that was, and it's going to as gruesome as this is going to sound is that they do take, you know, the material from men and women to work on things and to create, well, an insurance policy, so to speak. And these are some of the things that are going to be hard, you know, to digest. But you know, they see that we, as humans, are caught in this vicious cycle, where we start off basically as a prime, primeval era, where basically we're tribal people and villages and such. And then, as hundreds or thousands of years go by, we civilize, and then we create, we have our technology, and then we're at the brink of you know self destruction. And this is something they seem to know about our nature. So there was a campaign in those years to create, put together, in case we did self destruct.
+Yeah, yeah. Well, you know, I later learned what the purpose of that was, and it's going to as gruesome as this is going to sound is that they do take, you know, the material from men and women to work on things and to create, well, an insurance policy, so to speak. And these are some of the things that are going to be hard, you know, to digest. But you know, they see that we, as humans, are caught in this vicious cycle, where we start off basically as a prime, primeval era, where basically we're tribal people and villages and such. And then, as hundreds or thousands of years go by, we civilize, and then we create, we have our technology, and then we're at the brink of you know self destruction. And this is something they seem to know about our nature. So there was a campaign in those years to create, put together, in case we did self-destruct.
 
 [01:18:00] Art Bell:  
 Well, apparently they've been watching our Congress here in the U.S.
 
 [01:18:06] Jim Sparks:  
-Well, you know, I mean, you know, they created, they worked on creating a better human being. So in case we did self destruct, it would be one that's more intelligent, more environmentally concerned.
+Well, you know, I mean, you know, they created, they worked on creating a better human being. So in case we did self-destruct, it would be one that's more intelligent, more environmentally concerned.
 
 [01:18:22] Art Bell:  
 Well, let's elect one of them.

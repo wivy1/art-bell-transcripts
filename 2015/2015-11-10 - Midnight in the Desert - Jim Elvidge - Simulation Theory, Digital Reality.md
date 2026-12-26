@@ -339,7 +339,7 @@ Well, it gets a little bit far away from my arguments.
 I know it does, but why not? I mean, you're already far away from a lot of standard stuff anyway, so take the jump.
 
 [01:01:16] Jim Elvidge:  
-Yeah, I guess I don't. I mean, the ethical argument is, you know, let's not destroy the planet, and so if we can, you know, create something that is self sufficient that works in a holistic way with the rest of the planet. I don't see a problem with it. Yes, there are going to be dangers to that kind of thing. You know, somebody may subvert the program and create a Skynet. But-
+Yeah, I guess I don't. I mean, the ethical argument is, you know, let's not destroy the planet, and so if we can, you know, create something that is self-sufficient that works in a holistic way with the rest of the planet. I don't see a problem with it. Yes, there are going to be dangers to that kind of thing. You know, somebody may subvert the program and create a Skynet. But-
 
 [01:01:44] Art Bell:  
 No, but this might be so small, Jim, that it would be something you wouldn't even really see. I mean, it would be digital. It would be not real in a way.

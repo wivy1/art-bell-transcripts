@@ -2020,7 +2020,7 @@ I'm calling from Hutchinson, Kansas.
 Okay. Middle of the country.
 
 [02:30:31] Caller 6:  
-Oh yes. Yes. My question was: Was you aware of the military working on suits? That I was watching a thing on TV about the history of camouflage, and they were showing the suits on a computer animation of a you know troops running through an urban city, and their suit would change color, and so no matter where they went, like if they were in the winter time with snow, or in foliage, it would change automatically. This is kind of along the lines of what you're working on, but a little bit different. The polymers would be in the fabric, I guess. And then I guess really my other question is, what kind of power source is your device going to work off from? It is it self sufficient?
+Oh yes. Yes. My question was: Was you aware of the military working on suits? That I was watching a thing on TV about the history of camouflage, and they were showing the suits on a computer animation of a you know troops running through an urban city, and their suit would change color, and so no matter where they went, like if they were in the winter time with snow, or in foliage, it would change automatically. This is kind of along the lines of what you're working on, but a little bit different. The polymers would be in the fabric, I guess. And then I guess really my other question is, what kind of power source is your device going to work off from? It is it self-sufficient?
 
 [02:31:19] Art Bell:  
 Very good question.

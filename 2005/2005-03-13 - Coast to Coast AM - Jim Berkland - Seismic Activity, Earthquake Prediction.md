@@ -2122,7 +2122,7 @@ And I will send them a sample copy of my newsletter.
 All right. Well, where do you send a couple bucks?
 
 [02:31:38] Jim Berkland:  
-Easy enough. Jim Berkland. Spell it any way you want. P.O. Box 1926 in the little town of Glen Ellen. Two words: G-L-E-N E-L-L-E-N, California, and the zip code is 95442. A business sized, self addressed, stamped envelope with a couple dollars in it, and I'll be happy to send them a sample copy of my newsletter.
+Easy enough. Jim Berkland. Spell it any way you want. P.O. Box 1926 in the little town of Glen Ellen. Two words: G-L-E-N E-L-L-E-N, California, and the zip code is 95442. A business sized, self-addressed, stamped envelope with a couple dollars in it, and I'll be happy to send them a sample copy of my newsletter.
 
 [02:32:07] Art Bell:  
 All right. Well, that's certainly fair enough. And also, there are going to be many people who just heard that and said, "Damn it! I didn't have a pencil or something." So I'll tell you what, folks. We'll take a break right here, and when we come back, we'll repeat that information for you. So that will give you an opportunity to go and get a pen, pencil, and paper because I know you didn't have it ready. Now you will have no excuse. Get that pencil. Get that paper right now.

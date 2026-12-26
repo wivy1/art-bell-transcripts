@@ -1631,7 +1631,7 @@ So I mean, it's like I'm a fan of these alternatives, and like I was saying in t
 It's already too late.
 
 [02:08:36] Matt Savinar:  
-Yeah, for the civilization as a whole, it's too late. Now, for you as an individual or individual families or whatnot, you know, you can try and get yourself as self sufficient as sustainable as possible. But look, civilizations rise and civilizations fall. Every great civilization has.
+Yeah, for the civilization as a whole, it's too late. Now, for you as an individual or individual families or whatnot, you know, you can try and get yourself as self-sufficient as sustainable as possible. But look, civilizations rise and civilizations fall. Every great civilization has.
 
 [02:08:52] Art Bell:  
 And our fall is going to be oil.

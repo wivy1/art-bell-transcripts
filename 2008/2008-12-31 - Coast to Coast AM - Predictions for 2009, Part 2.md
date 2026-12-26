@@ -2929,7 +2929,7 @@ No, no, no.
 Okay.
 
 [02:17:41] Caller 49 (Missy):  
-Like a group of people will have a self sustaining community, a society, and they will also work within the framework that we have now, like money and selling things that they create because they're self sustaining. They don't need to go outside, but they will have to because of taxes and stuff with the land.
+Like a group of people will have a self-sustaining community, a society, and they will also work within the framework that we have now, like money and selling things that they create because they're self-sustaining. They don't need to go outside, but they will have to because of taxes and stuff with the land.
 
 [02:18:07] Art Bell:  
 Right. Okay. And you think that'll happen starting this year?

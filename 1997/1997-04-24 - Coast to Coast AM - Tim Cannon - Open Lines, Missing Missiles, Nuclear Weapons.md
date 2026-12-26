@@ -2089,7 +2089,7 @@ Okay. Well, I'll tell you what. Do you have an address? And give me about five m
 All right. I'll try and remember to give it out. All right.
 
 [01:28:22] Caller 28:  
-I'll send you a self addressed stamped envelope.
+I'll send you a self-addressed stamped envelope.
 
 [01:28:27] Art Bell:  
 Anna.

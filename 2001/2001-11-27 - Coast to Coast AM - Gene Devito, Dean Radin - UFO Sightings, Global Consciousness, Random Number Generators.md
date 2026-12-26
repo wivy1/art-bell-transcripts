@@ -299,7 +299,7 @@ The well, we'd power down at the end of night, turn off all the breakers and all
 Sure.
 
 [00:26:09] Caller 2:  
-Well, also we'd find movies on. Also, films would just burn for no reason, like the film would basically self destruct.
+Well, also we'd find movies on. Also, films would just burn for no reason, like the film would basically self-destruct.
 
 [00:26:16] Art Bell:  
 Do you mean burned ashes? I mean, what are you talking about?

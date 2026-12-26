@@ -1580,7 +1580,7 @@ I saw a special on tsunamis that scared the hell out of me, and they covered and
 Some 30-foot waves came into Hilo for people. The thing is, it doesn't isn't just one wave. It's often in a series of waves, one of which may be larger than the others. If you're near the seashore and it suddenly withdraws and you see fish flopping, get the heck out of there. Head for high like high ground.
 
 [01:52:12] Art Bell:  
-Well, I hear you. Listen, we're coming toward the end of this. I want to do an hour is allow you. I mean, it really is an incredibly generous offer to send people a free copy of your newsletter. Certainly give them the address again. If you send a self addressed stamped envelope, that means put the stamp on it, folks.
+Well, I hear you. Listen, we're coming toward the end of this. I want to do an hour is allow you. I mean, it really is an incredibly generous offer to send people a free copy of your newsletter. Certainly give them the address again. If you send a self-addressed stamped envelope, that means put the stamp on it, folks.
 
 [01:52:31] Jim Berkland:  
 Business size.

@@ -308,7 +308,7 @@ Well, that's very interesting too, because you know I don't have this in my hand
 Very dark scenario.
 
 [00:32:24] Philip Hoag:  
-Right. You know, I I really see I don't really cover the totalitarian threat in my book to any great detail for a number of reasons. One, I try to make my book as broad based as possible so that it doesn't turn off a great deal of people. But I think this is a real concern, and I think what I try to convey into the book is being self sufficient, not being dependent. And you know, I think the worst case scenario would be our nation's government becoming a totalitarian government. I'd rather face nuclear war, quite frankly.
+Right. You know, I I really see I don't really cover the totalitarian threat in my book to any great detail for a number of reasons. One, I try to make my book as broad based as possible so that it doesn't turn off a great deal of people. But I think this is a real concern, and I think what I try to convey into the book is being self-sufficient, not being dependent. And you know, I think the worst case scenario would be our nation's government becoming a totalitarian government. I'd rather face nuclear war, quite frankly.
 
 [00:33:08] Art Bell:  
 Or some sort of civil disruption. I absolutely don't rule that out. It doesn't take many people to get something like that started, and we went through a rash of it. Now it's calmed down a bit, but you know the whole militia movement, that business.

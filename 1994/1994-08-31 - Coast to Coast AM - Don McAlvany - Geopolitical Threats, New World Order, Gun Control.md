@@ -592,9 +592,9 @@ Yes, and it's going to be essential for people as the world destabilizes. By the
 
 Medical self-sufficiency. Look, the medical system right now can't cure cancer, it can't cure AIDS, it can't cure the flesh-eating disease, and it can't cure a lot of these viruses that I believe, and I can, I believe I can back it up, are coming out of various government laboratories. I think a lot of these viruses are designer viruses, and they're coming fast and furious. But just take the traditional degenerative diseases and traditional medicine just runs into a brick wall. We know that alternate medicine has got a lot of things, from ozone therapy to chelation therapy to enzymatic therapy. You name it. And so, I think you need to learn medical self-sufficiency. Now, all of this was before Hillary takes over and quote unquote bastardizes the whole medical system. So once she socialized it, she and her comrades in quotation marks, it's going to get real nasty.
 
-My wife and daughter are taking a an herbal medicine correspondence course. A guy named David Christopher out in Utah. He'll be at the survival preparedness conference. He offers this correspondence course as part of our homeschooling curriculum. But you need to become medically self sufficient.
+My wife and daughter are taking a an herbal medicine correspondence course. A guy named David Christopher out in Utah. He'll be at the survival preparedness conference. He offers this correspondence course as part of our homeschooling curriculum. But you need to become medically self-sufficient.
 
-Food, food self sufficiency. You want to be able. I think you ought to have at least a year's supply of dehydrated food. You ought to be able to grow some food. Learn something about organic gardening. Easier if you live in the country. Not impossible in the city. Just a lot harder.
+Food, food self-sufficiency. You want to be able. I think you ought to have at least a year's supply of dehydrated food. You ought to be able to grow some food. Learn something about organic gardening. Easier if you live in the country. Not impossible in the city. Just a lot harder.
 
 [01:09:57] Art Bell:  
 If you could get out of- now, I'm speaking to a lot of people in a lot of cities, Don. If you were in the city and you could get out, I take it you would.

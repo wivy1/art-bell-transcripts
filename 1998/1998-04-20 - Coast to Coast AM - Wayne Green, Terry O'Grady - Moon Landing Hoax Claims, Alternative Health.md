@@ -1560,7 +1560,7 @@ Because as far as I know, I have never seen anybody else write this anywhere, an
 All right. So you've got that. You've got your list of books, and if people want all of this, how do they get it? What do they do? What does it cost?
 
 [01:21:45] Wayne Green:  
-List of my stuff is costs a self addressed stamped envelope.
+List of my stuff is costs a self-addressed stamped envelope.
 
 [01:21:50] Art Bell:  
 That's it.

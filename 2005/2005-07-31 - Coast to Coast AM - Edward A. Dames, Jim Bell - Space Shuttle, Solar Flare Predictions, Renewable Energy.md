@@ -644,7 +644,7 @@ Well, if well, I'm you know I'm planning to you know live out my life here, so I
 It doesn't matter. And the so this is
 
 [00:51:15] Jim Bell:  
-And the whole idea behind the Apollo Project is to put the same kind of muscle we did in trying to get somebody to the moon into making our country renewable energy self sufficient. You know, starting community by community.
+And the whole idea behind the Apollo Project is to put the same kind of muscle we did in trying to get somebody to the moon into making our country renewable energy self-sufficient. You know, starting community by community.
 
 [00:51:27] Art Bell:  
 I'm with you. I mean, if the situation is as we have described, then why isn't there some kind of Manhattan-style emergency project to make America, not just San Diego, but America, energy sufficient? To put solar cells and wind machines up everywhere. I don't see that happening yet. Do you?
@@ -890,7 +890,7 @@ Maybe there's some energy service person out there in that business listening wh
 Yeah, people aren't necessarily doubting you, Jim. They just want specifics. How much you know, that kind of thing.
 
 [01:03:19] Jim Bell:  
-You know, the best. I think the best thing is just you know listen to what I'm saying. Is you know like you know when I say we could be completely energy renewable energy self sufficient in San Diego County by covering only 18% of existing buildings and parking lots. I'm assuming, and you know I've got data for this 500 square miles of parking lot of buildings and parking lots, and two square meters per day per kilowatt hour of energy produced, and then basically doing the math.
+You know, the best. I think the best thing is just you know listen to what I'm saying. Is you know like you know when I say we could be completely energy renewable energy self-sufficient in San Diego County by covering only 18% of existing buildings and parking lots. I'm assuming, and you know I've got data for this 500 square miles of parking lot of buildings and parking lots, and two square meters per day per kilowatt hour of energy produced, and then basically doing the math.
 
 [01:03:49] Art Bell:  
 No, I had to eliminate that.
@@ -1946,7 +1946,7 @@ Yeah.
 So -
 
 [01:52:44] Jim Bell:  
-And I talk about becoming water and food self sufficient as well in this region.
+And I talk about becoming water and food self-sufficient as well in this region.
 
 [01:52:48] Art Bell:  
 You do.
@@ -2075,13 +2075,13 @@ Yeah, they were you know the whole issue with trying to buy Unocal.
 So as bad as the situation may be in the rest of the world, this whole China thing is coming up faster than anybody thought, having more of an effect than anybody thought, and driving up the price like crazy. So I suppose from your point of view, it'll just hasten the development of everything you've been talking about this morning. Yes.
 
 [02:02:40] Jim Bell:  
-Well, you know, if it happens too fast, it'll we won't have time. I mean, even you know, in the book, I lay out a very aggressive plan to make the San Diego County renewable energy self sufficient, and even that plan would take 27 years. I mean, it's and that's spending you know spending more money than would really make sense to spend initially, and we don't even have enough trained workers.
+Well, you know, if it happens too fast, it'll we won't have time. I mean, even you know, in the book, I lay out a very aggressive plan to make the San Diego County renewable energy self-sufficient, and even that plan would take 27 years. I mean, it's and that's spending you know spending more money than would really make sense to spend initially, and we don't even have enough trained workers.
 
 [02:03:02] Art Bell:  
 Do we have 20, 25 years, Jim?
 
 [02:03:05] Jim Bell:  
-Well, I'm hoping we do. You know, it's like the way I look at it is the closer any region or country becomes comes to becoming renewable energy self sufficient, the better able they're going to be able to withstand whatever comes our way on the energy front.
+Well, I'm hoping we do. You know, it's like the way I look at it is the closer any region or country becomes comes to becoming renewable energy self-sufficient, the better able they're going to be able to withstand whatever comes our way on the energy front.
 
 [02:03:18] Art Bell:  
 All right, west of the Rockies, you're on the air with Jim Bell. Good morning.

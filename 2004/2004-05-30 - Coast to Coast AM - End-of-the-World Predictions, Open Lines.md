@@ -3064,7 +3064,7 @@ And fire, of course, we would experience huge collater or huge colossal raging f
 Now we're getting there.
 
 [02:24:33] Caller 41 (Patrick):  
-Yeah, and then the last one I figure is Earth itself. I think the Earth itself would self destruct, such as a burnout or shutdown of the inner core, or combination of the three air, water, and fire elements, thus destroying the earth.
+Yeah, and then the last one I figure is Earth itself. I think the Earth itself would self-destruct, such as a burnout or shutdown of the inner core, or combination of the three air, water, and fire elements, thus destroying the earth.
 
 [02:24:50] Art Bell:  
 Maybe the 6,543,647,431st person gets here, and that's it.

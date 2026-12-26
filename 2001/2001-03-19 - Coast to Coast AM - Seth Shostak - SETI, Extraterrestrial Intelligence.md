@@ -2258,7 +2258,7 @@ Well, what do you say to your wife? You say, "Gee, honey, they obliterated thems
 Well, you don't disagree all that much then with the theory, really. It's just that he's got the half-empty glass, you've got the half-full glass. He thinks that during this 200 years, this critical 200 years, you all agree on that, that we're not going to make it, or that the odds, let's put it this way, are against us. And you think the odds are with us?
 
 [02:20:05] Seth Shostak:  
-Yeah. Well, let's say it's 50-50. Let's just split the middle there. So 50-50, that will self-destruct. But if it's 50-50, then it means there are a lot of civilizations out there, presumably, who didn't self destruct, and so that's okay.
+Yeah. Well, let's say it's 50-50. Let's just split the middle there. So 50-50, that will self-destruct. But if it's 50-50, then it means there are a lot of civilizations out there, presumably, who didn't self-destruct, and so that's okay.
 
 [02:20:18] Art Bell:  
 Might not be good for us. Well, you know, here's a side of the argument for you. You've been looking for 40-plus years, haven't found anything yet. That might argue on the side of implosion. Might it?

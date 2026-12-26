@@ -413,7 +413,7 @@ Yeah, I mean, what makes us think that we are so arrogant that they're going to 
 There is one other somewhat negative possibility, though, Professor, and that is that nobody ever gets to be a Type One.
 
 [01:04:20] Michio Kaku:  
-Yeah. The other flip side of this is that perhaps Type Zero civilizations are common like us, but they never make it to Type One. They self destruct. So when we have starships and visit these planets one day, we may see atmospheres that are radioactive, atmospheres that are super hot, atmospheres with germs in them, because they had warfare and they polluted their planet, and perhaps that's a warning that we are now on the verge of becoming Type One. We're making the historic transition, the first time in civilization, from one type to another type, and we may not make it.
+Yeah. The other flip side of this is that perhaps Type Zero civilizations are common like us, but they never make it to Type One. They self-destruct. So when we have starships and visit these planets one day, we may see atmospheres that are radioactive, atmospheres that are super hot, atmospheres with germs in them, because they had warfare and they polluted their planet, and perhaps that's a warning that we are now on the verge of becoming Type One. We're making the historic transition, the first time in civilization, from one type to another type, and we may not make it.
 
 [01:04:59] Art Bell:  
 I, you know, at best, you're giving us 50-50 to make it to Type One now, and that's pretty good compared to what you were giving.

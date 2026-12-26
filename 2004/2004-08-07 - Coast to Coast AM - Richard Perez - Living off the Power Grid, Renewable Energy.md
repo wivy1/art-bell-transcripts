@@ -1350,10 +1350,10 @@ The grid needs you. You remember the thing with Uncle Sam? You know they still h
 No, I'm dead serious. The grid needs you. It needs all of us.
 
 [01:29:23] Art Bell:  
-I don't get it. I mean, a guy who runs Home Power Magazine ought to be urging people to be energy completely self sufficient. You would think.
+I don't get it. I mean, a guy who runs Home Power Magazine ought to be urging people to be energy completely self-sufficient. You would think.
 
 [01:29:31] Richard Perez:  
-Oh, oh, you can be energy self sufficient and still be on grid.
+Oh, oh, you can be energy self-sufficient and still be on grid.
 
 [01:29:34] Art Bell:  
 Yeah.

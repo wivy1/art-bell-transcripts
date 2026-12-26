@@ -331,7 +331,7 @@ It's no joke. There are eleven hundred that are hot, and there are one hundred a
 My God. Well, thanks for considering Las Vegas first, because in every movie I've ever seen, Las Vegas is the first to go. Okay.
 
 [00:42:23] Robert Bigelow:  
-Maybe they just think we'll self destruct on our own and not waste the nuclear arsenal. You know.
+Maybe they just think we'll self-destruct on our own and not waste the nuclear arsenal. You know.
 
 [00:42:30] Art Bell:  
 Maybe. At any rate, soon another one is used. Soon another one goes into orbit. Now you have plans that go all the way out to the year 2013. Now this is all reasonably within your lifetime and my lifetime, right?
@@ -349,7 +349,7 @@ I do. I definitely do.
 What year would you go?
 
 [00:42:56] Robert Bigelow:  
-Oh, I don't. I don't know about. I guess just so I don't wait too long and I can still crawl on board. You know, I don't actually have a particular year in mind, but I think it's a function of being prepared and knowing that something is in place in terms of structure where when that time occurs, I'm not leaving something behind that can't be self sustaining.
+Oh, I don't. I don't know about. I guess just so I don't wait too long and I can still crawl on board. You know, I don't actually have a particular year in mind, but I think it's a function of being prepared and knowing that something is in place in terms of structure where when that time occurs, I'm not leaving something behind that can't be self-sustaining.
 
 [00:43:26] Art Bell:  
 Right. Right. So you're out to 2013. Guess at a year when you might feel comfortable. Now the modules start going up. Sundancer in 2010, right?

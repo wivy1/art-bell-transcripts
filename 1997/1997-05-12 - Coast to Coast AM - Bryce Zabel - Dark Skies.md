@@ -410,7 +410,7 @@ A couple of things.
 Where are you, sir?
 
 [00:29:40] Caller 3 (David):  
-Oh, I'm sorry. I'm my name is David, and I'm calling from St. Louis. Okay. First things first. The for those of us who have email but not web access, is it possible to get this document via email, or is there an address to get it with a self addressed stamped envelope?
+Oh, I'm sorry. I'm my name is David, and I'm calling from St. Louis. Okay. First things first. The for those of us who have email but not web access, is it possible to get this document via email, or is there an address to get it with a self-addressed stamped envelope?
 
 [00:29:56] Bryce Zabel:  
 Very good point. You know what, Art? Is it committing suicide if I give my email address out?

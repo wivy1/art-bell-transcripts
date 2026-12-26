@@ -317,7 +317,7 @@ You mean Mike Heiser?
 That's correct.
 
 [00:31:49] Richard C. Hoagland:  
-Okay, Mike and I are old, old friends. Haven't heard the show yet because I was kind of watching the government self destruct.
+Okay, Mike and I are old, old friends. Haven't heard the show yet because I was kind of watching the government self-destruct.
 
 [00:31:55] Art Bell:  
 He doesn't believe in that kind of stuff.
