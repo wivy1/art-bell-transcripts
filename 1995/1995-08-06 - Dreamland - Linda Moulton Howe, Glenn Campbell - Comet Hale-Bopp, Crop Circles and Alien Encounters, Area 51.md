@@ -352,7 +352,7 @@ Right.
 Not really.
 
 [00:33:44] Glenn Campbell:  
-And there are there are a few exceptions, however, and from time to time I will run into someone who tells me more than just a wink and a nod, and of course I have only their word to take for it. But there is a coherent story.
+And there are a few exceptions, however, and from time to time I will run into someone who tells me more than just a wink and a nod, and of course I have only their word to take for it. But there is a coherent story.
 
 [00:33:59] Art Bell:  
 All right, we will explore that option with Glenn Campbell in just a moment. That is to say, those who have given him more than a wink and a nod, which is all I managed to get here in Pahrump. We'll be right back. You don't have to put up. 
@@ -546,7 +546,7 @@ And
 You're probably there for an hour or so until they call the local sheriff, who eventually hauls you off and charges you.
 
 [00:51:13] Art Bell:  
-All right, you, I'm a scanner nut. I love scanners, and I've got the BC 2500XLT unit in Bearcat. It has the advantage of, you know, covering lots of military frequencies, and I notice it in your book. You list the military frequencies up in that area. Even one called Dreamland Control. Are those are those accurate frequencies?
+All right, you, I'm a scanner nut. I love scanners, and I've got the BC 2500XLT unit in Bearcat. It has the advantage of, you know, covering lots of military frequencies, and I notice it in your book. You list the military frequencies up in that area. Even one called Dreamland Control. Are those accurate frequencies?
 
 [00:51:44] Glenn Campbell:  
 They are probably not accurate as printed in the book because they were changed recently. Whenever the frequencies get published, of course they change. But many of these frequencies are in the clear. You can trace. You can pick up the the Groom Lake Tower, for example, or the Dreamland Control frequency, which would be controlling a military aircraft in and out.
@@ -746,7 +746,7 @@ Roswell, etc. Maybe there's some that we don't know about that we're effectively
 
 He says that in fact there were, we did make, we picked up hardware, we picked up bodies, and we also picked up a few live ones, a few live aliens. And these resulted. These were the. This was the basic story that resulted in our a portion of our government having contact with the aliens. So it makes a great story, true or false. It makes a great story that could make its way into Hollywood at some point, you know.
 
-But it's this is the sort of thing I pursue, and I pursue it by a different tack than most people would say. Most people would say the moment you mentioned a story like that, well, have you checked his credentials? Have you have you nailed down everything about his past? And I've done some basic work there, but no, I haven't. I look at the man himself and say, is this somebody I trust? Do I understand how his mind works?
+But it's this is the sort of thing I pursue, and I pursue it by a different tack than most people would say. Most people would say the moment you mentioned a story like that, well, have you checked his credentials? Have you nailed down everything about his past? And I've done some basic work there, but no, I haven't. I look at the man himself and say, is this somebody I trust? Do I understand how his mind works?
 
 [01:04:48] Art Bell:  
 Why did he come forward? Did he tell you that?
@@ -828,7 +828,7 @@ Yeah. All right, that's a good one. What about it? Is the Aurora real?
 [01:07:19] Glenn Campbell:  
 Ah, there's another big UFO story. I don't know if it's real. What we're talking about is a hypersonic aircraft, presumably the fastest the world. Mach, anywhere from Mach 4 to Mach 7. That was supposedly under development by the Air Force to replace the SR-71, which was mysteriously retired earlier in the nineties.
 
-The question is, does the government have such a plane? And to this day, I do not know. There was there was certainly a project in the works to build such a plane. Whether it got off the ground, whether it was flown at Groom Lake, I just don't know.
+The question is, does the government have such a plane? And to this day, I do not know. There was certainly a project in the works to build such a plane. Whether it got off the ground, whether it was flown at Groom Lake, I just don't know.
 
 [01:08:00] Art Bell:  
 Would you think it would represent the next logical generation?

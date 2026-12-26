@@ -425,7 +425,7 @@ When you sat down and watched that, was it a big laugh? Was some of it accurate?
 Well, no, I think it was a job well done. I think the events as depicted in 1947 were pretty accurate. You know, with exception of them showing me keeping a piece that my dad had to go back and recoup. That didn't happen. But I think by and large, it was pretty accurate, at least in 1947.
 
 [00:24:44] Art Bell:  
-Were you were you all consulted about the movie?
+Were you all consulted about the movie?
 
 [00:24:47] Jesse Marcel Jr.:  
 Oh, you know, I guess they had I talked with Paul Davids, some of the people with this, and they you know kind of shot the breeze about this. Yeah,
@@ -1708,7 +1708,7 @@ Um.
 So I don't know. I.
 
 [01:37:16] Art Bell:  
-Well, are you are you asking whether I would shoot somebody over over a tailgate? No.
+Well, are you asking whether I would shoot somebody over over a tailgate? No.
 
 [01:37:21] Caller 13 (Tim):  
 No, no, no. I'm talking. Would you just drive away and and what would you do if he followed you? For for an amount.
@@ -1813,13 +1813,13 @@ Yes, sir. I wanted to talk about that guy who just called a little while ago. He
 Yes. Who built a structure with stones and nobody can figure out how he did it?
 
 [01:40:04] Caller 14:  
-Out of coral. Yeah, I saw that on In Search of. I don't remember the name either, but I remember it was it was pretty remarkable looking. And the guy was they said he was about 105 pounds. He's a very frail old man and
+Out of coral. Yeah, I saw that on In Search of. I don't remember the name either, but I remember it was pretty remarkable looking. And the guy was they said he was about 105 pounds. He's a very frail old man and
 
 [01:40:18] Art Bell:  
 Right
 
 [01:40:19] Caller 14:  
-And he somehow got this stuff to. I mean, some people said that he actually had this stuff levitating. I mean, it was it was some amazing stuff.
+And he somehow got this stuff to. I mean, some people said that he actually had this stuff levitating. I mean, it was some amazing stuff.
 
 [01:40:28] Art Bell:  
 Well, maybe he built the blocks in place. Anybody consider that? That's been suggested about the pyramids as well. If you could not carry or move the blocks, and nobody today can figure out how they did That, Maybe they built them literally poured them in place.
@@ -1900,7 +1900,7 @@ Right.
 And then maybe even in Alaska got quite a quite a show. It probably came right up above them.
 
 [01:45:05] Caller 15 (Jonathan):  
-Right, it was it was my time. It was 4:42, and then I followed the CNN report from NASA, and it landed exactly 35 minutes later in Florida.
+Right, it was my time. It was 4:42, and then I followed the CNN report from NASA, and it landed exactly 35 minutes later in Florida.
 
 [01:45:19] Art Bell:  
 Well, I got to see it once, and it was incredible. I it began in the on the western horizon, about oh 20 degrees above the horizon, as kind of an orange blur.
@@ -1942,7 +1942,7 @@ So you're up in Alberta, eh?
 Yes, sir.
 
 [01:49:37] Art Bell:  
-All right. Did you did you go out and take a look?
+All right. Did you go out and take a look?
 
 [01:49:40] Caller 16:  
 I did. I'm not into the astrological things, but after talking to you, I just had to see it.

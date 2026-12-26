@@ -222,7 +222,7 @@ John, there've been a couple times during your long investigative years when I k
 [00:25:28] John Lear:  
 What leads to that shutdown is it's so overwhelming. The truth of it all, the hugeness of it, the reality of it. When it hits you that it's all so real, sometimes you can't handle it.
 
-Like there have been several people that I've talked to at the test site that have worked up there, and there's very very few of them that are that are in to the extent where they know about the government's dealing with the extraterrestrials.
+Like there have been several people that I've talked to at the test site that have worked up there, and there's very very few of them that are in to the extent where they know about the government's dealing with the extraterrestrials.
 
 They'll quit the program and they'll say, I don't want anything more to do with it. I don't want to hear about it. I don't want to see anything. I want to retire and live out my life in peace. It just becomes so overwhelming what's going on, and that's essentially what happened to me.
 
@@ -1125,7 +1125,7 @@ Settled or fatalistic?
 All right, fatalistic.
 
 [01:31:35] John Lear:  
-Yeah, I never in my wildest dreams when I started getting into this had any remotest hope of finding out as much as I did, and when I found out as much as I did, it was just it was it was very interesting, and it was it was in one way extremely satisfying, but I didn't think that I'd find out much more than I did.
+Yeah, I never in my wildest dreams when I started getting into this had any remotest hope of finding out as much as I did, and when I found out as much as I did, it was just it was very interesting, and it was in one way extremely satisfying, but I didn't think that I'd find out much more than I did.
 
 So you know, I continued on my life, and like I say, there's a lot of guys that just keep plugging along.
 
@@ -1870,7 +1870,7 @@ I'm in San Francisco.
 San Francisco. All right, John. You've said it before. Vessels, containers for the soul.
 
 [01:59:50] John Lear:  
-Well, we're speculating for the soul. It wasn't it wasn't described in the documents that Bob read exactly what we were containers of.
+Well, we're speculating for the soul. It wasn't described in the documents that Bob read exactly what we were containers of.
 
 We could be containers of hormones, enzymes, or whatever.
 

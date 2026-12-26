@@ -290,7 +290,7 @@ That's very sad. That's very sad.
 That's also a fact, isn't it?
 
 [00:38:02] Art Bell:  
-Yes, many people in America ask such sad questions about their own military, and it is it is very sad to contemplate. So, you think they might carry enough of them would carry out the orders that the Chinese would not have to bring in their own police or even their military to proceed with this crackdown.
+Yes, many people in America ask such sad questions about their own military, and it is very sad to contemplate. So, you think they might carry enough of them would carry out the orders that the Chinese would not have to bring in their own police or even their military to proceed with this crackdown.
 
 [00:38:26] Emily Lau Wai-hing:  
 No, I think that's possible. And anyway, I was arrested last December.
@@ -521,7 +521,7 @@ Don't get me started on that. Miss Lau, it's a pleasure to talk to you. And as a
 Taiwan?
 
 [01:01:42] Caller 3:  
-Yes, sir, on Taiwan. You know, we had a couple cruisers that maybe went through the straits, but the carriers were on the other side, and it was it was only a show, you know, tit for tat or something. We're going to show it, but when when Communist China, mainland China, I don't know the right terms, when they come in, they you're going to get some words, and as I don't know anything about Miss Albright, but she is a a administrative appointment, probably a fine woman, probably has deep convictions, but she will do what the administration wants. And right now, all they're going to do is to say, "Well, we abhor this and we abhor that." And if you would go back to 1992, when President Clinton said we are going to reduce the deficits or the trade deficits between Japan and the United States, it never happened. A year ago, two years ago, I believe in our local newspaper, just today or yesterday, our trade deficit with China was the thirty thirty or thirty six billion dollars. A year later, it was like $3 billion more.
+Yes, sir, on Taiwan. You know, we had a couple cruisers that maybe went through the straits, but the carriers were on the other side, and it was only a show, you know, tit for tat or something. We're going to show it, but when when Communist China, mainland China, I don't know the right terms, when they come in, they you're going to get some words, and as I don't know anything about Miss Albright, but she is a a administrative appointment, probably a fine woman, probably has deep convictions, but she will do what the administration wants. And right now, all they're going to do is to say, "Well, we abhor this and we abhor that." And if you would go back to 1992, when President Clinton said we are going to reduce the deficits or the trade deficits between Japan and the United States, it never happened. A year ago, two years ago, I believe in our local newspaper, just today or yesterday, our trade deficit with China was the thirty thirty or thirty six billion dollars. A year later, it was like $3 billion more.
 
 [01:02:58] Art Bell:  
 Well, all right. The man makes an interesting point, and let me ask you this, Emily. Traditionally, in United States politics, conservative administrations have pushed human rights as an issue and linked it to trade with countries. Now, surprisingly, this administration, a Democrat administration, you would expect very strong words, even very strong actions, and this administration is weaker than any in my memory. Do you agree with that?

@@ -1824,7 +1824,7 @@ No, I know you aren't. I know you aren't.
 And if there's a candidate in the Republican Party that turns me on, then away I will go on my own. But in the meantime, I don't care what people say. I'm going to say what I think, and what I think right now is that I'm totally disgusted.
 
 [02:04:19] Caller 28:  
-Well, I think that I know there isn't much to get excited about right now. But again, the campaign has not started. They've talked about candidates peaking too soon, and I am I am going to be hopeful, but the last thing that I want to do is see another four years of Bill Clinton. So I'm not going to continue to bash Bob Dole.
+Well, I think that I know there isn't much to get excited about right now. But again, the campaign has not started. They've talked about candidates peaking too soon, and I am going to be hopeful, but the last thing that I want to do is see another four years of Bill Clinton. So I'm not going to continue to bash Bob Dole.
 
 [02:04:37] Art Bell:  
 Well, I I agree with you on that. That's the last thing I want to see too. And I'm not bashing Bob Dole. I'm just telling you what I honestly feel. And I'm going to continue to do that. If it changes, I'll let you know. But as of this morning, one word: disgust. Both sides. We'll be back.
@@ -2274,7 +2274,7 @@ Sounds like Superman suit.
 Yeah.
 
 [02:36:29] Art Bell:  
-All right, sir. Thank you. Remember that it couldn't be couldn't be cut, couldn't be harmed. In fact, really, was it not the thing that conveyed part of the powers to Superman? I can't remember. Maybe it wasn't. That was merely the difference between living on the planet Krypton and Earth. There was something about that suit, though, wasn't there? East of the Rockies, you're on the air. Hello.
+All right, sir. Thank you. Remember that it couldn't be cut, couldn't be harmed. In fact, really, was it not the thing that conveyed part of the powers to Superman? I can't remember. Maybe it wasn't. That was merely the difference between living on the planet Krypton and Earth. There was something about that suit, though, wasn't there? East of the Rockies, you're on the air. Hello.
 
 [02:36:54] Caller 37 (Mark):  
 Hey, Art.

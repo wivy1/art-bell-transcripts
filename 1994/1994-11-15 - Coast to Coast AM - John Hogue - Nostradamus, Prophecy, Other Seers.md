@@ -134,7 +134,7 @@ I've been watching it build for about 10 years, and I've also tried to find corr
 The expanding on this theme, there are not only the Christian millennial timekeepers coming to an end of the thousand years that always comes in Christian thought, but most of the time cycles of the ancients are all coming to an end and resuming again around this time, and that only happens every 26,000 years. So this is very significant time. The millennial hysteria of the 990s was a very localized experience. The millennial hysteria that we're about to enter will, will I probably not be experienced again in known human history. It's quite significant crossroads at the end of time as we know it.
 
 [00:14:18] Art Bell:  
-Could it be the end of time? Is that is that anybody's prediction?
+Could it be the end of time? Is that anybody's prediction?
 
 [00:14:23] John Hogue:  
 Well, it is in the book. The- I have a chapter called "Crossroads at the End of Time," where the bottom of the page runs a timeline of all fulfilled prophecies that are dated in the 20th century, and then it goes off into the future millennia. That is one of the hardest disciplines to be good at. There's only a handful of prophets in history who can say on this day, on this year, this will happen. You know, and say it's centuries before it happened. This is one of the things Nostradamus was very good at, and so I've listed them, and they're quite dense in the timeline for the first few pages as we go through the 20th century.
@@ -321,7 +321,7 @@ I had them?
 Yeah, if you had them, would you go to the world and offer them up, or would you keep your mouth shut?
 
 [00:34:21] John Hogue:  
-Well, it is from my own personal experience because it has happened sometimes- that I think, in- to adequately study this rather fringy, subjective subject as prophecy, you have to have one foot firmly grounded in scholarship, and you have the have the other one extended out into the more subjective sides of one's consciousness, and experiment with these things.
+Well, it is from my own personal experience because it has happened sometimes- that I think, in- to adequately study this rather fringy, subjective subject as prophecy, you have to have one foot firmly grounded in scholarship, and you have the other one extended out into the more subjective sides of one's consciousness, and experiment with these things.
 
 I can say for myself that it is definitely- it takes a grounding in a certain discipline of self-awareness to not get identified with what is seen to the extent that one takes it so seriously that one becomes almost pathologically responding to what one sees. Given it must have taken a tremendous centeredness of a man like Nostradamus to foresee his own death, to foresee the death of loved ones and the passage of time.
 

@@ -742,7 +742,7 @@ Or to come out with another cover story, and their cover stories have so far not
 Well, to me, it's a little like the Fuhrman tapes. They first said it's a saucer, Major Jesse Marcel. Then, what, twenty minutes, forty minutes later, they said, "Oh no, it's a weather balloon." And that story was the, the one they stuck to for all those years. And here recently, they came out and said, "Wrong, it wasn't a weather balloon. We lied. We admit it. It was a weather balloon. It was a, a special balloon train or something to detect Russian nuclear testing or whatever. Sort of a it wasn't a balloon. It was a different kind of balloon story."
 
 [00:40:41] Bob Shell:  
-And as of last week, they were, they were thinking about releasing a new story, claiming it was a crashed B-26 carrying an A-bomb.
+And as of last week, they were thinking about releasing a new story, claiming it was a crashed B-26 carrying an A-bomb.
 
 [00:40:49] Art Bell:  
 Oh, really?
@@ -1942,7 +1942,7 @@ All right, good. Thank you very much. Did you also notice that, Bob?
 What that is, is what I mentioned earlier- the density variation in the film because it was hand processed.
 
 [01:56:52] Art Bell:  
-You have seen something we have not seen. You have seen the uninterrupted version. Now Fox, of course, cut it up and made it dramatic and did interviews and sort of pieced it out. And a lot of people have complained about that. When you see the film in an uninterrupted version, as you have seen it, does it, does it add credibility or detract credibility? Did Fox take things out that might make people say, "Gee, what a fake"? Or when you see the whole film, are you more impressed?
+You have seen something we have not seen. You have seen the uninterrupted version. Now Fox, of course, cut it up and made it dramatic and did interviews and sort of pieced it out. And a lot of people have complained about that. When you see the film in an uninterrupted version, as you have seen it, does it add credibility or detract credibility? Did Fox take things out that might make people say, "Gee, what a fake"? Or when you see the whole film, are you more impressed?
 
 [01:57:26] Bob Shell:  
 I think you're more impressed, although watching the whole autopsy several times, after a while, it gets quite boring because it is an 18-minute sequence.
@@ -3416,7 +3416,7 @@ Right. Well, it works good if you have a lateral earthquake zone, but the vertic
 Yeah, it was just sort of an off the cuff dumb idea, probably, but you know.
 
 [03:12:16] Caller 28 (Dwayne):  
-Well, you know, they are they are testing it in Japan.
+Well, you know, they are testing it in Japan.
 
 [03:12:18] Art Bell:  
 All right. Well, that's fascinating. Thank you.
@@ -3530,7 +3530,7 @@ Okay. Okay.
 There's no space between Art and Bell. All right.
 
 [03:15:06] Caller 29 (Ed):  
-Okay. Can I can I give you online the reference that somebody can find in the library?
+Okay. Can I give you online the reference that somebody can find in the library?
 
 [03:15:11] Art Bell:  
 Hell yes.

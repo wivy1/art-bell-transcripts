@@ -1976,7 +1976,7 @@ Ah, so well, the thing, the thing of it is, is that that's a negative to our sys
 I thought you were talking about the president there.
 
 [02:01:34] Caller 7 (Charlie):  
-Let me say. Let me say. Lastly, though, is that we have to be concerned. You know, and this is this is a major difference between we liberals and you conservatives. We are concerned about the environment and concerned about the future. You guys are concerned with big bucks and making money. Period.
+Let me say. Let me say. Lastly, though, is that we have to be concerned. You know, and this is a major difference between we liberals and you conservatives. We are concerned about the environment and concerned about the future. You guys are concerned with big bucks and making money. Period.
 
 [02:01:52] Art Bell:  
 You know what? I really wish that I thought President Clinton did that for environmental reasons, but you and I both know better, don't we?

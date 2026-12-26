@@ -3035,7 +3035,7 @@ One of the things he also says is just how how the moon is a bad idea as as a la
 You don't remember how much all this would cost?
 
 [03:14:57] Caller 22 (Chris):  
-Oh, I wish I have the book right here, but to look up the numbers would take too much time. But it was it was so much cheaper. The original plan was some outrageous number, but they were taking into account huge space platforms and Mar our moon landings. All this stuff is unnecessary. You can go straight to Mars.
+Oh, I wish I have the book right here, but to look up the numbers would take too much time. But it was so much cheaper. The original plan was some outrageous number, but they were taking into account huge space platforms and Mar our moon landings. All this stuff is unnecessary. You can go straight to Mars.
 
 [03:15:14] Art Bell:  
 I mean, was was were his numbers in the millions or?

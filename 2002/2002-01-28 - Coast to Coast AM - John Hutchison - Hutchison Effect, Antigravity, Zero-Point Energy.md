@@ -858,7 +858,7 @@ So, you know, you're maybe the third or fourth person who's been playing with th
 Died, or
 
 [00:46:25] Art Bell:  
-Well, we don't know. He rented a gigantic warehouse. He had been. he had been arrested for stealing some power company transformers, and he was using them in reverse to create very large amounts of voltage. And then he was he was using that to fire some gigantic electromagnets, and was creating a field. And you know he noticed with a small scale model that he put a little screw, I believe it was, through the field, and the screw literally disappeared. And so then he wanted to make a large model.
+Well, we don't know. He rented a gigantic warehouse. He had been. he had been arrested for stealing some power company transformers, and he was using them in reverse to create very large amounts of voltage. And then he was using that to fire some gigantic electromagnets, and was creating a field. And you know he noticed with a small scale model that he put a little screw, I believe it was, through the field, and the screw literally disappeared. And so then he wanted to make a large model.
 
 [00:47:04] John Hutchison:  
 Okay.

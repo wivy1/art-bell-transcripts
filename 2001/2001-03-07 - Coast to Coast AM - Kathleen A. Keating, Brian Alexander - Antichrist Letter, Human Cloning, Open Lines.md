@@ -4148,7 +4148,7 @@ No. Okay. The answer is we don't have any shortwave yet. It's something we've al
 Oh yes.
 
 [03:23:34] Art Bell:  
-In Great Britain and we are we are working on that.
+In Great Britain and we are working on that.
 
 [03:23:37] Caller 39:  
 You are.
@@ -4184,7 +4184,7 @@ Hello.
 You still have the best voice on radio. Wasn't there a contest a few years ago that you didn't win and should have?
 
 [03:24:12] Art Bell:  
-When they rated them. Oh, there was there was a contest. I think it was the sexiest voice or something like that.
+When they rated them. Oh, there was a contest. I think it was the sexiest voice or something like that.
 
 [03:24:17] Caller 40:  
 Oh, was it the sexiest? Well, that too.

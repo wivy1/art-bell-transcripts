@@ -1216,7 +1216,7 @@ I don't think anybody would voluntarily go for a you know a hypoxia test.
 Well, those people that experience it accidentally, do they come up with a even a numerically significant number of these experiences,
 
 [01:36:01] Tess Gerritsen:  
-I don't know what the percentage of near-death experiences are in overall in people. But I mean, that is one of the theories: is that is that they are just experiencing, you know, the sense of light, of seeing a tunnel, of coming out into light, of hearing voices of loved ones. Those very well could be just neurons firing off, or
+I don't know what the percentage of near-death experiences are in overall in people. But I mean, that is one of the theories: is that they are just experiencing, you know, the sense of light, of seeing a tunnel, of coming out into light, of hearing voices of loved ones. Those very well could be just neurons firing off, or
 
 [01:36:21] Art Bell:  
 You know what? I could buy that. The ones that grab me are the ones where patients that are dead out, you know, coded, as it were, do come back and repeat things that were said during that period of time. Is there a physiological way to account for that?
@@ -1510,7 +1510,7 @@ Because he's in the lab, he has your lab slip. He knows where you live. He knows
 Of course.
 
 [01:53:53] Tess Gerritsen:  
-So that was that was the basis for the first serial killer novel, *The Surgeon*, which is about a man who does the same thing that Jack the Ripper did-he cuts open women and removes their sexual organs-but he does it while they're still alive and awake.
+So that was the basis for the first serial killer novel, *The Surgeon*, which is about a man who does the same thing that Jack the Ripper did-he cuts open women and removes their sexual organs-but he does it while they're still alive and awake.
 
 [01:54:07] Art Bell:  
 Oh my God!

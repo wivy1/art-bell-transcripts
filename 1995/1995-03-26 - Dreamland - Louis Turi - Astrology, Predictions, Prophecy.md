@@ -284,7 +284,7 @@ All right.
 [00:21:27] Louis Turi:  
 Now I'm giving I'm giving you the energy, and the energy will come down to Earth and will manifest into either bad weather, earthquakes, a tornado. This is the same energy. It's the magnetic field which is coming down, which combined with other forces, including the weather, the geographical location of some states and so forth do produce nature actions, okay?
 
-And some of this energy is strong enough to reach to the bottom or the heart of the earth and affect the fault. Thus, they are they are producing earthquakes. But the energy is the same.
+And some of this energy is strong enough to reach to the bottom or the heart of the earth and affect the fault. Thus, they are producing earthquakes. But the energy is the same.
 
 [00:22:00] Art Bell:  
 All right, Doctor, hang loose one second. We'll be right back to you. Dr. Louis Turi is my guest. He'll be right back.

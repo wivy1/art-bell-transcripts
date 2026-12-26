@@ -434,7 +434,7 @@ I remember it was kind of interesting because when I was in North Carolina, I wa
 Yeah, we should be clear. The audience should be clear on what you did and how you got arrested. So yeah, you've told it a million times, but a lot of people, you know, tonight will not have heard. So let's tell it.
 
 [00:50:13] Kevin Mitnick:  
-Sure. Well, since I was a young kid, I was fascinated with CB radios, and then went into amateur radio. Then, then I got into a hobby called phone phreaking, which was kind of like hacking the phone system. It was like exploring the telephone network. You heard of things called blue boxes. I didn't actually directly work with blue boxes. My interest was learning about switching and and stuff like this. And then when the phone company went computerized, because at the time I started this, it was electromatic electromechanical switching. When they went to ESS, that's when I you know became interested in computers. And I took a class in high school. And one of the first programs that you learned to write, or one of the first assignments, was finding the first you know hundred Fibonacci numbers. But I was I was really a prankster as a kid. I love magic and I love fooling my friends,
+Sure. Well, since I was a young kid, I was fascinated with CB radios, and then went into amateur radio. Then, then I got into a hobby called phone phreaking, which was kind of like hacking the phone system. It was like exploring the telephone network. You heard of things called blue boxes. I didn't actually directly work with blue boxes. My interest was learning about switching and and stuff like this. And then when the phone company went computerized, because at the time I started this, it was electromatic electromechanical switching. When they went to ESS, that's when I you know became interested in computers. And I took a class in high school. And one of the first programs that you learned to write, or one of the first assignments, was finding the first you know hundred Fibonacci numbers. But I was really a prankster as a kid. I love magic and I love fooling my friends,
 
 [00:51:03] Art Bell:  
 Family. Stop. Stop. The the first what numbers?
@@ -1334,7 +1334,7 @@ No, I don't know. I don't have that information because I don't know who's on th
 Right.
 
 [01:46:40] Kevin Mitnick:  
-Just stuff that's available in the public domain, and they were able to compromise numerous governmental computer systems just with this publicly available information. So that was that was quite eye opening. So you have to think about well, what about people that are much more sophisticated that aren't using off the shelf exploits? You know, how how dangerous are they? What are they into?
+Just stuff that's available in the public domain, and they were able to compromise numerous governmental computer systems just with this publicly available information. So that was quite eye opening. So you have to think about well, what about people that are much more sophisticated that aren't using off the shelf exploits? You know, how how dangerous are they? What are they into?
 
 [01:47:05] Art Bell:  
 Is this you know this supposed giant? What the hell is it called that monitors everything? So
@@ -1916,7 +1916,7 @@ Okay.
 Mr. Like I was saying, my wife and I drive trucks, and obviously, you know, we use a computer for balancing checkbooks and whatever, and so we're running the broadband card, wireless card. How vulnerable is that? Like when we're out in the middle of nowhere, checking our bank account.
 
 [02:17:29] Kevin Mitnick:  
-I'll tell you a quick little story. I was I was at a Starbucks in Los Angeles about two months ago, and I ran in there just to grab my email really quick. I mean, I must have been in there five minutes, and I grabbed a latte because I was on the road. And then a month later, I get this call from this guy going, " Are you are you the famous Kevin Mitnick?" I go, " I go, you mean the guy who used to be a hacker?" And he goes, " Yeah." And I go, " Yeah, that's me." He goes, " Were you in a Starbucks in Los Angeles about a month, a month a month and a half ago, and I go, I don't know why. He goes, because I was in a Starbucks and I was, I was capturing everybody's emails, you know, that were going over the wireless network, and I think I got your email password.
+I'll tell you a quick little story. I was at a Starbucks in Los Angeles about two months ago, and I ran in there just to grab my email really quick. I mean, I must have been in there five minutes, and I grabbed a latte because I was on the road. And then a month later, I get this call from this guy going, " Are you are you the famous Kevin Mitnick?" I go, " I go, you mean the guy who used to be a hacker?" And he goes, " Yeah." And I go, " Yeah, that's me." He goes, " Were you in a Starbucks in Los Angeles about a month, a month a month and a half ago, and I go, I don't know why. He goes, because I was in a Starbucks and I was, I was capturing everybody's emails, you know, that were going over the wireless network, and I think I got your email password.
 
 [02:18:11] Art Bell:  
 Oh man!
@@ -2084,7 +2084,7 @@ Okay, so my question to you is: What got you? I mean, what what kind of got you 
 The same thing that had you listening to a scanner, brother, and you know it.
 
 [02:24:33] Kevin Mitnick:  
-It was it was my interest in technology, especially with telephones, especially with what they called phone phreaking and manipulating telephone systems.
+It was my interest in technology, especially with telephones, especially with what they called phone phreaking and manipulating telephone systems.
 
 [02:24:42] Caller 10:  
 Okay.
@@ -2144,7 +2144,7 @@ And people are always scaring me. Oh, don't get a credit card because then you'r
 Oh yeah, well yeah. Every time you use your credit card, there's an audit trail created, of course. But I mean, if unless you have something to be concerned about creating an audit trail, you know, using a credit card is pretty safe because if somebody obtains the number and defrauds you, actually the bank takes the loss, and it takes some time. Just you probably fill out a form, an affidavit, claiming that you didn't make the transaction.
 
 [02:26:00] Art Bell:  
-All right, look, that that gets me down. To I live out here in the country. I said it earlier. I don't think I could reasonably live without the internet. I do all my searches, find my products, do my purchases on the internet. And frankly, we're getting very close now to considering internet banking. It seems reasonable on the one hand. I mean, sure, somebody could steal your credit card or something, but you know they can do that anyway. I mean, it's going through all kinds of databases. If you walk into a store and the guy swipes your credit card, then I suppose something dials something, and that information is transferred. So why not do it over your own computer in the right conditions? I don't think the risk is any greater than if you go into a store and let the guy swipe it. Am I am I wrong?
+All right, look, that that gets me down. To I live out here in the country. I said it earlier. I don't think I could reasonably live without the internet. I do all my searches, find my products, do my purchases on the internet. And frankly, we're getting very close now to considering internet banking. It seems reasonable on the one hand. I mean, sure, somebody could steal your credit card or something, but you know they can do that anyway. I mean, it's going through all kinds of databases. If you walk into a store and the guy swipes your credit card, then I suppose something dials something, and that information is transferred. So why not do it over your own computer in the right conditions? I don't think the risk is any greater than if you go into a store and let the guy swipe it. Am I wrong?
 
 [02:26:50] Kevin Mitnick:  
 No, you're absolutely correct.
@@ -2366,7 +2366,7 @@ Los Alamos,
 Yeah, and Sandia and White White Sands, and I have had friends that are in the computer industry. I am too, but that's I'm not working there now. That I've been sort of shocked that you know the earliest level clearance is just credit check, and a lot of those guys get in there, and I'm surprised of what what's going on with some of the servers. I was curious if you had followed that whole scandal that had happened. I guess at one point with scientists walking out with a hard drive and from the hacker.
 
 [02:39:59] Art Bell:  
-Yeah, there was there was a lot of news about that, Kevin, and you know a lot of stories about leaks and that sort of thing down in that part of the country.
+Yeah, there was a lot of news about that, Kevin, and you know a lot of stories about leaks and that sort of thing down in that part of the country.
 
 [02:40:09] Kevin Mitnick:  
 Yeah, the Wen Ho Lee case. I remember all that.
@@ -2465,7 +2465,7 @@ You're a Mac user, and you've got your security updated.
 Yep, and my operating system's updated and everything, and everything coming in is fine. But if when I use my credit card, is it secure, or is there a way that I could make sure that you know when I hit the return key that my information is still secure from my-
 
 [02:44:05] Kevin Mitnick:  
-I mean, are you are you talking about using your credit card over a browser?
+I mean, are you talking about using your credit card over a browser?
 
 [02:44:08] Art Bell:  
 Yeah. That's right.

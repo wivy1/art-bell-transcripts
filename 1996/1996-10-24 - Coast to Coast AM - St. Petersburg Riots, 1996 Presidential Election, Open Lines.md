@@ -3004,7 +3004,7 @@ Exactly. Hence the riots. There you go.
 Hence the riots. Yes.
 
 [02:28:43] Caller 44 (Nate):  
-Yeah. Well, hey, I guess I mean didn't have much to say. I think I should have should have thought a little bit longer before I gave you the call because here I am and not a word to say. So I really enjoy your show, and I'll
+Yeah. Well, hey, I guess I mean didn't have much to say. I think I should have thought a little bit longer before I gave you the call because here I am and not a word to say. So I really enjoy your show, and I'll
 
 [02:28:55] Art Bell:  
 You did very well, sir.

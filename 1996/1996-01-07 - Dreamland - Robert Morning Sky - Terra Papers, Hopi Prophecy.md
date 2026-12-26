@@ -344,7 +344,7 @@ My guest is Robert Morning Sky, Native American Hopi and Apache, I believe, and 
 Yes, sir.
 
 [00:40:04] Art Bell:  
-And when the other arrives, I think I was at the point of asking you how Zecharia Sitchin might pronounce it. Is it is it the rogue planet that Zecharia Sitchin imagines is going to come back?
+And when the other arrives, I think I was at the point of asking you how Zecharia Sitchin might pronounce it. Is it the rogue planet that Zecharia Sitchin imagines is going to come back?
 
 [00:40:20] Robert Morning Sky:  
 I believe so. Zecharia Sitchin is I would consider one of the most unrecognized scholars. His work is absolutely fantastic. I wish I'd had it when I was in college years ago. But the name which he assigns to the twelfth planet, to the black rogue, is Nibiru. What is most interesting about Nibiru, a Sumerian term, is that I suggest it's directly related to an ancient Egyptian word for the sun disk or the Aten, which in fact was called Neb Hru. Neb Hru literally meant Lord of the Sun. And then, if we refer to one more ancient society in ancient Babylon, the guardian and protector of the skies of a city called Lagash was named Ninurtsu. And I am again going to suggest that Nibiru, Neberu, Ningenirsu, and the Hopi Nangasohu, the Blue Star Kachina, are all one and the same, and that again, should the data of the Hale-Bopp comet be accurate, and at this point I'm relying on the experts, it has every appearance of being the visitor that we will see in early '97. Hopi prophecy, however, if all of this is accurate, Hopi prophecy suggests that approximately 7 years later we will be visited by its second older big brother. The the curious phenomena of Hale-Bopp, if the Hopi prophecies apply, I am going to suggest that there will be a blue face, a blue corona, a blue aura. There will be some blue factor to the appearance of Hale-Bopp, and Big Brother, which will appear in about seven years after ninety-seven, will probably have a white face. It will have a white aura or a white corona.
@@ -647,7 +647,7 @@ Yeah, that's when the crops froze.
 Oh, on a personal level, I was very fortunate. I was on the road. I was not here. However, we deal with the cards that we are given. We will survive. It is one of those maxims that I think all primitives, the savage peoples of this world, I love the word savage. We adhere to is that regardless of the freeze, the heat, the drought, or the famine, that we will endure because we are not dependent on the light switch on the wall.
 
 [01:07:27] Art Bell:  
-Ah, no, but we are dependent on Mother Earth, absolutely. And I know that Native American peoples believe that Mother Earth is, in fact, a living organism. Is that is that going too far? Is that about right?
+Ah, no, but we are dependent on Mother Earth, absolutely. And I know that Native American peoples believe that Mother Earth is, in fact, a living organism. Is that going too far? Is that about right?
 
 [01:07:44] Robert Morning Sky:  
 Oh no, that that is again part of the very basic existence daily. Mother Earth is a living thing; she she is teeming with life. She does take a breath. She grows. There are parts that are regenerated, and I would suggest, along with other Native Americans who have gone out and said, Mother Earth is in pain. She is crying. She is hurting.
@@ -860,7 +860,7 @@ I have a problem with the word "governing." I would prefer to use the word "shar
 I guess.
 
 [01:31:26] Art Bell:  
-Are there are there too many of us on Earth?
+Are there too many of us on Earth?
 
 [01:31:30] Robert Morning Sky:  
 Too many of us?

@@ -1363,7 +1363,7 @@ In other words, a real time machine.
 A real time machine, but the amount of energy required might be beyond anything we could comprehend, and you know, it's- I think we have a better chance of build it- building interstellar starships than we do time.
 
 [02:00:10] Art Bell:  
-Well, do you do you recall the stories of the experiments that allegedly took place called the Philadelphia Experiment?
+Well, do you recall the stories of the experiments that allegedly took place called the Philadelphia Experiment?
 
 [02:00:20] Barry Taff:  
 Oh yes.

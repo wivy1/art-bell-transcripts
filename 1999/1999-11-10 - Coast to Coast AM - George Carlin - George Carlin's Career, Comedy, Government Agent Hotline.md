@@ -523,7 +523,7 @@ Yeah, but they're interconnected at a level that is unseen. In other words, ever
 You mean something bigger than the Federal Reserve systems?
 
 [00:52:24] Caller 4 (Steve):  
-Oh yes. It is called the City of London, and Register Bank, and it is it is off the record. No one knows of its existence, and I'm not even supposed to tell about it. But I can because the Supreme Commandant has told me to reveal these things.
+Oh yes. It is called the City of London, and Register Bank, and it is off the record. No one knows of its existence, and I'm not even supposed to tell about it. But I can because the Supreme Commandant has told me to reveal these things.
 
 [00:52:40] Art Bell:  
 All right, Stephen. Well, listen, I appreciate the update. So it sounds like the British are still, have been, always have been, and still are running things. I don't think I buy that, Steve. We're very rebellious here. At least we were. We'd never let the British run things. The British are okay, but have you ever heard their radio? For example, do you know what they have on the radio over there? Gardening shows. It's like the most exciting thing that you can hear in Britain. If you're a Brit, is a show about gardening. My God, they take those shows seriously. Now, how could a country like this take over the U.S.? Come on, or have some secret control over us? More worried about their begonias. West of the Rockies, you're on the air.
@@ -1132,7 +1132,7 @@ Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God 
 But you think there is something. In other words, there is some sort of order, and that means there has to be something, right?
 
 [01:29:50] George Carlin:  
-Well, I wouldn't say I think it. I'd say it would not surprise me. You know, I'm a questioner, and I'm in some ways credulous too. And it just seems, though, as if that there is there is a kind of order that we can't explain, that is, you know, beyond our ken. Well, how how can we ever expect, as this lowly clay that rose to this level, to understand something that that beyond? I'd rather just stand here and wonder and not try to put a name on it.
+Well, I wouldn't say I think it. I'd say it would not surprise me. You know, I'm a questioner, and I'm in some ways credulous too. And it just seems, though, as if that there is a kind of order that we can't explain, that is, you know, beyond our ken. Well, how how can we ever expect, as this lowly clay that rose to this level, to understand something that that beyond? I'd rather just stand here and wonder and not try to put a name on it.
 
 [01:30:25] Art Bell:  
 Do you wonder about after you die, whether there will be anything or nothing?
@@ -1696,7 +1696,7 @@ Well, I spent 20 years with the IRS trying to recover from a bad old tax bill th
 Millions and millions, huh?
 
 [02:03:24] George Carlin:  
-But they were they were sufficient that with penalties and interest, I had a lien on my house for 20 years until I sold it about about six months ago, and and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little of this money now. But I'm not sitting on a big pile somewhere.
+But they were sufficient that with penalties and interest, I had a lien on my house for 20 years until I sold it about about six months ago, and and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little of this money now. But I'm not sitting on a big pile somewhere.
 
 [02:03:58] Art Bell:  
 So you're telling me you really couldn't quit right now?
@@ -1987,7 +1987,7 @@ Yeah, and by the way, this makes a wonderful First Communion gift.
 Oh?
 
 [02:29:22] George Carlin:  
-Yes. Now this is this is the box set. The albums I talked about earlier from the 1970s. We took all six of them and put them in a CD box set.
+Yes. Now this is the box set. The albums I talked about earlier from the 1970s. We took all six of them and put them in a CD box set.
 
 [02:29:31] Art Bell:  
 Oh my God.

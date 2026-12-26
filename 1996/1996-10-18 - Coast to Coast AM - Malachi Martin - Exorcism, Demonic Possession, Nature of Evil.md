@@ -718,7 +718,7 @@ Or else you are pursued by that demon.
 You are pursued. The exorcist.
 
 [01:35:39] Malachi Martin:  
-That's right, and everybody in that room has troubles, and the troubles can be can be extraordinary. I mean, I've seen assistants trying to hold somebody down and dropping the person and looking at each other because the person, the possessed person, starts telling the telling one man the other man did to his wife.
+That's right, and everybody in that room has troubles, and the troubles can be extraordinary. I mean, I've seen assistants trying to hold somebody down and dropping the person and looking at each other because the person, the possessed person, starts telling the telling one man the other man did to his wife.
 
 [01:36:02] Art Bell:  
 Oh boy!
@@ -1066,7 +1066,7 @@ Yes.
 And I gave my name and my my my age and so on. And she said, you know, she said, there's a very strong presence of a man who's been with you for about 10 years, and you really need to do something about that.
 
 [02:12:18] Malachi Martin:  
-And was it was it accurate?
+And was it accurate?
 
 [02:12:21] Caller 1 (Eva):  
 I yeah.
@@ -1144,7 +1144,7 @@ Important man he was.
 Well, yes, you want to put it like that, but let's leave it at that, Emma. But I'll be praying for you. That's a promise.
 
 [02:14:45] Art Bell:  
-All right, Doctor, I just got the following, and maybe you can tell me the kind of person that this came from. Dear Art, your present conversation with the priest is not without dangerous complications and consequences. I don't have to tell you just how many minds are listening to you on the radio. Minds that can be in turmoil. Minds unknowledgeable of the subject and the danger. I beg you to end this conversation without delay. This is this is somebody who is afraid of what they're hearing.
+All right, Doctor, I just got the following, and maybe you can tell me the kind of person that this came from. Dear Art, your present conversation with the priest is not without dangerous complications and consequences. I don't have to tell you just how many minds are listening to you on the radio. Minds that can be in turmoil. Minds unknowledgeable of the subject and the danger. I beg you to end this conversation without delay. This is somebody who is afraid of what they're hearing.
 
 [02:15:18] Malachi Martin:  
 Yes, I can imagine that it would to certain minds represent a danger. But I, it can suggest things to people, and I'm sorry if it does. There's no suggestive ness in what you're saying or what I'm saying, but the outlining of a reality in our lives, the presence of evil is surely something that we must admit and acknowledge, and not be blind. So I, I appreciate their fears, but I think they're ill-founded.
@@ -1780,7 +1780,7 @@ Oh, that's a good question.
 It is. Unless you have special authority. Don't touch it with a bud. Don't touch it. Keep away from it. Protect yourself. Don't don't attempt to deal with it.
 
 [03:12:26] Art Bell:  
-Is that is that clear enough for you, caller?
+Is that clear enough for you, caller?
 
 [03:12:28] Caller 5:  
 Yeah, that's fine.
@@ -2275,7 +2275,7 @@ It doesn't matter. You're a human being, all right. You were redeemed by Christ,
 So seek proper help. That's right, Doctor. The nature of suicide. Yes. What happens to a soul that commits suicide?
 
 [03:39:43] Malachi Martin:  
-Well, you know, it's called Satan's eighth sacrament, suicide. There are seven satanic sacraments, apparently, but the suicide is the is the eighth one. The what happens is briefly this:
+Well, you know, it's called Satan's eighth sacrament, suicide. There are seven satanic sacraments, apparently, but the suicide is the eighth one. The what happens is briefly this:
 
 [03:40:03] Malachi Martin:  
 That by my own hand I cut myself off from leading a life according to God's will, who is the master of life and of death. And by doing that, I violate a fundamental commandment of His, which is "Do not kill yourself." It's a fundamental law in my nature.
@@ -2473,7 +2473,7 @@ Lucifer. Listen, Doctor, we are at the end of another hour.
 Okay.
 
 [03:50:47] Art Bell:  
-Are you are you willing to stay for the final one?
+Are you willing to stay for the final one?
 
 [03:50:50] Malachi Martin:  
 Yes.

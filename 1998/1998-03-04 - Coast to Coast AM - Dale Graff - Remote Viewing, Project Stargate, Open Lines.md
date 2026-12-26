@@ -287,7 +287,7 @@ No, I don't think it deals with that.
 Right. There's there's one of two. I don't remember which one it was, but I just read it recently. Oh, it doesn't matter. Let
 
 [00:30:24] Art Bell:  
-us discuss it anyway. Now, do you do you think that they are suppressing this story?
+us discuss it anyway. Now, do you think that they are suppressing this story?
 
 [00:30:32] Caller 4 (Steve):  
 Yeah, to some extent.
@@ -1574,7 +1574,7 @@ I think so. I think fundamental truths can be sensed at some level within our ps
 Did you ever target a remote, give a remote viewer a target of that sort, or have you ever yourself attempted to divine these sorts of questions?
 
 [02:19:20] Dale Graff:  
-No, this was this was certainly not part of anything that would ever be done in the program. Definitely not.
+No, this was certainly not part of anything that would ever be done in the program. Definitely not.
 
 [02:19:26] Art Bell:  
 Oh, I understand.
@@ -2000,7 +2000,7 @@ But I assume, for the moment, that the initial event did did in fact represent s
 The Russians did many of that of those sorts of experiments. Videotaped many of them.
 
 [02:44:14] Dale Graff:  
-Yeah, and I've seen some of those. I believe some of them can be can be attributable to static electricity that's generated in the nearby vicinity, particularly when people get very excited. The controls are not very good in some of the video demonstrations that I've seen come out of Russia. On the other hand, I've also been aware of reports where the controls did seem to be reasonably good, where they were able to achieve results and suggested a mental interaction with a device like some kind of photographic emulsion or some object. So there there is that possibility that they were able to do that sort of thing.
+Yeah, and I've seen some of those. I believe some of them can be attributable to static electricity that's generated in the nearby vicinity, particularly when people get very excited. The controls are not very good in some of the video demonstrations that I've seen come out of Russia. On the other hand, I've also been aware of reports where the controls did seem to be reasonably good, where they were able to achieve results and suggested a mental interaction with a device like some kind of photographic emulsion or some object. So there there is that possibility that they were able to do that sort of thing.
 
 [02:44:48] Art Bell:  
 My God, we live in a remarkable world. We really do. First time caller line, you're on the air with Dale Graff. Hi.
@@ -2027,7 +2027,7 @@ I think if you don't have a balanced lifestyle, you can let your fantasies get i
 Monsters from the id.
 
 [02:45:48] Dale Graff:  
-Yeah, right. And in fact, what usually what happens, I think. Now I can't speak this with absolute certainty because I don't believe there's a careful study done on this. But I've seen evidence in the literature, not from anything on the program, but in the literature, where it's like a dream figure. You stir up dream symbolisms, and these are these are meant more as warnings, as concerns, you know, telling you to slow down, get off the fast track for a while.
+Yeah, right. And in fact, what usually what happens, I think. Now I can't speak this with absolute certainty because I don't believe there's a careful study done on this. But I've seen evidence in the literature, not from anything on the program, but in the literature, where it's like a dream figure. You stir up dream symbolisms, and these are meant more as warnings, as concerns, you know, telling you to slow down, get off the fast track for a while.
 
 [02:46:12] Art Bell:  
 I've got you.
@@ -2051,7 +2051,7 @@ Okay, I know there are a number of people out there, particularly some of the fo
 All right, Dale. I have interviewed people who practice the craft, witchcraft. They say that many of them say that having three or three or four people participating increases the effect. Now, whether or not you believe that, my question is, with respect to remote viewing, particularly the type done by the Department of Defense, would they do this with? Were there teams? In other words, would you take the results of six or seven or eight remote viewers in order to increase the accuracy?
 
 [02:48:00] Dale Graff:  
-Okay, I think the school is out on that. I've seen evidence going either way. Ideally, it would be nice to think that if you take three, four people and consolidate the input, then the overlapping material is more likely to be correct. I've seen that happen, yes, and I've seen it not happen, so I really can't say. I think it's it depends on the mix of people you have on the team and the kind of project you're working with. For example, if you're trying to find a fugitive, I would want to work with people on the team that are that are more person-related and not so much in the neutral geometric drawing kind of thing. Because I don't believe they generally do as well with people. So, so you have to if you select the people properly, then I think you have a better chance of having overlapping features coming coalesce around a target. I think it's a possible technique. Yes.
+Okay, I think the school is out on that. I've seen evidence going either way. Ideally, it would be nice to think that if you take three, four people and consolidate the input, then the overlapping material is more likely to be correct. I've seen that happen, yes, and I've seen it not happen, so I really can't say. I think it's it depends on the mix of people you have on the team and the kind of project you're working with. For example, if you're trying to find a fugitive, I would want to work with people on the team that are more person-related and not so much in the neutral geometric drawing kind of thing. Because I don't believe they generally do as well with people. So, so you have to if you select the people properly, then I think you have a better chance of having overlapping features coming coalesce around a target. I think it's a possible technique. Yes.
 
 [02:48:52] Art Bell:  
 All right. Wildcard line, you're on the air with Dale Graff and Art Bell. Hi.
@@ -2096,7 +2096,7 @@ All right. Now, so I don't think we're going to get into that. We could start sl
 No, no. I just not not a not a negative or a positive thing. I was just I was just wondering about his opinion of or his. Well,
 
 [02:49:45] Art Bell:  
-I'll leave. I'll look. I'll leave it up to him. Do you Do you want to lay out opinions on people?
+I'll leave. I'll look. I'll leave it up to him. Do you want to lay out opinions on people?
 
 [02:49:50] Dale Graff:  
 I do not. One of the things I have really striven very, very, very diligently on since I retired is to stay out of the personality stuff, and I will not make any comment about any former colleague one way or another. So I will pass on that question.

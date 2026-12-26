@@ -671,7 +671,7 @@ That was going to be my question, Graham, might along with whatever else may be 
 We think that this is precisely what the monuments are. They are a gateway to the stars. They are a gateway to this region of the heavens that the ancient Egyptians called the Duat. They're an interface between this material life and the life beyond death that the ancient Egyptians believed was experienced in that region of the sky through which the soul had to dwell, to travel. A physical interface, extraordinary monuments with a transformative capacity on the human mind that can lift the mind out of the body, lift spirit out of matter, help us to realize what we really are. Yes, they are a gateway to the stars.
 
 [01:34:35] Art Bell:  
-Should we, should we have such a thing, Graham?
+Should we have such a thing, Graham?
 
 [01:34:38] Graham Hancock:  
 Well, we do have such a thing, and it was created with extraordinary intelligence and skill, and it was created for a purpose. And those chambers, so cleverly and cunningly concealed beneath the Sphinx and inside the Great Pyramid, were meant to be found, so that every younger age of cosmic time might seek for them, as the ancient texts say.

@@ -1020,7 +1020,7 @@ Absolutely if they were going to push if if I knew someone was going to push the
 You would kill them first.
 
 [00:59:00] Harvey Wasserman:  
-I would I would kill them first. It is it is an absolute crime against humanity. And once that cat is out the bag, people will die all over the planet, including my children. And you know, it's one thing, Slobodan Milosevic. You know you can put him on trial. Idi Amin, all these other guys who committed crimes against humanity, they need to go on trial. But they did not use nuclear weapons. Nuclear weapons are a crime against all of humanity, not just the hundreds of thousands they may have killed in their own backyard. And it's an it's on another level, and it's got to be stopped. And that's why you know, as we'll get to it, I'm so opposed to nuclear power plants because their operation is equally irresponsible in many ways. There you go, Art. And what do you want? What do I really think, right?
+I would I would kill them first. It is an absolute crime against humanity. And once that cat is out the bag, people will die all over the planet, including my children. And you know, it's one thing, Slobodan Milosevic. You know you can put him on trial. Idi Amin, all these other guys who committed crimes against humanity, they need to go on trial. But they did not use nuclear weapons. Nuclear weapons are a crime against all of humanity, not just the hundreds of thousands they may have killed in their own backyard. And it's an it's on another level, and it's got to be stopped. And that's why you know, as we'll get to it, I'm so opposed to nuclear power plants because their operation is equally irresponsible in many ways. There you go, Art. And what do you want? What do I really think, right?
 
 [00:59:50] Art Bell:  
 Yeah. What do you really think? Okay, well that's just fine. I cannot say as I disagree with you. I have looked at the present war on terror, and by the way, most of these rats are hiding in Kashmir. It's now thought the exact area they'd be fighting over. Huh. And of course we we've had this has virtually stopped. By the way, the war on terrorism over there. In other words, we're not even we we don't even have people in the field at the moment hunting for Al Qaeda because of the threat of what's going on. I mean, that's how serious it is.
@@ -1125,7 +1125,7 @@ No, I don't think those were alternatives, but that that remains of, and I and I
 Well, yeah, but we had this war; we had to finish one way or the other, and we had to either finish it by conquering Japan or doing what we did.
 
 [01:06:42] Harvey Wasserman:  
-Right, but there are there are those who believe that the Japanese were trying to surrender anyway. There are those who believe that the use of the nuclear weapons were not necessary; that in fact they were, as they are still listed as announced nuclear tests. And there are those who believe that they actually, in fact, they were used against the Russians rather than the Japanese. It's still, and I've heard both sides of this debate. I've been involved in this debate quite a bit.
+Right, but there are those who believe that the Japanese were trying to surrender anyway. There are those who believe that the use of the nuclear weapons were not necessary; that in fact they were, as they are still listed as announced nuclear tests. And there are those who believe that they actually, in fact, they were used against the Russians rather than the Japanese. It's still, and I've heard both sides of this debate. I've been involved in this debate quite a bit.
 
 [01:07:06] Art Bell:  
 Well, it's
@@ -1134,7 +1134,7 @@ Well, it's
 It's really no clear answer.
 
 [01:07:08] Art Bell:  
-But you see, it's a pretty good analogy to the use of biologicals on us. We've already been attacked once with mass death, and we are we are threatened now again with either the possibility of a dirty nuclear bomb, or a real nuclear bomb, or biological.
+But you see, it's a pretty good analogy to the use of biologicals on us. We've already been attacked once with mass death, and we are threatened now again with either the possibility of a dirty nuclear bomb, or a real nuclear bomb, or biological.
 
 [01:07:26] Harvey Wasserman:  
 Well, actually, I think the most serious threat we have is the an attack on a nuclear power plant?

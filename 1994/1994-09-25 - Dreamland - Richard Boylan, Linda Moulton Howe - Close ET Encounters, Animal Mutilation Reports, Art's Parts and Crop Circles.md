@@ -669,7 +669,7 @@ Seattle, Washington.
 Seattle. All right. Go ahead. Go ahead, sir.
 
 [01:09:55] Caller 4:  
-Yes. In the 7:30 hour, Doctor Boylan, he asked Doctor Boylan a question. He said, "I think are the aliens or the extraterrestrials among us?" And then he went into a long explanation of what he's going to talk about, but he never answered the question. So, are they, are they here now?
+Yes. In the 7:30 hour, Doctor Boylan, he asked Doctor Boylan a question. He said, "I think are the aliens or the extraterrestrials among us?" And then he went into a long explanation of what he's going to talk about, but he never answered the question. So, are they here now?
 
 [01:10:14] Art Bell:  
 Well, that, that was all right. That was kind of a composite question. I was simply trying to ask you what you have concluded, Doctor. In other words, are they really here? And so, let's get specific. Are they here among us on an everyday basis?

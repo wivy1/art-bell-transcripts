@@ -220,7 +220,7 @@ Exactly, exactly.
 But not here, not in your country, not even in Mexico. And yet you're telling me this is happening all over the world.
 
 [00:14:40] Ann N. Martin:  
-Yeah, and that's what I say. It's shocking, really. I was physically ill when I realized what was happening. I mean, my own dogs and cats is this is this what has happened to them over the last 20 years? Every time I've had to have one put to sleep.
+Yeah, and that's what I say. It's shocking, really. I was physically ill when I realized what was happening. I mean, my own dogs and cats is this what has happened to them over the last 20 years? Every time I've had to have one put to sleep.
 
 [00:15:01] Art Bell:  
 Well, Ann, that's what I was going to ask next. Is there any documentable effect that that you can conclude as you look at this practice of this horrible practice? Is there any documentable effect that you can you think you can prove or you can suggest?
@@ -1404,7 +1404,7 @@ Okay.
 When you went to them with this book, what did they say?
 
 [01:20:21] Ann N. Martin:  
-Well, let's put it this way: a very good friend of mine, who has a number of books published, was very enthusiastic about this book, and they are his publishers. Dr. Michael Fox, he's vice president of the Humane Society of the U.S., and he has written a foreword to the book. And they were they were very pleased.
+Well, let's put it this way: a very good friend of mine, who has a number of books published, was very enthusiastic about this book, and they are his publishers. Dr. Michael Fox, he's vice president of the Humane Society of the U.S., and he has written a foreword to the book. And they were very pleased.
 
 [01:20:43] Art Bell:  
 They weren't afraid of it.
@@ -1500,7 +1500,7 @@ Yeah.
 Okay. What about turkey and chicken?
 
 [01:39:33] Art Bell:  
-I would presume so. Yes, food that you would consider, you know, for yourself would be would be good for your animals.
+I would presume so. Yes, food that you would consider, you know, for yourself would be good for your animals.
 
 [01:39:39] Caller 11 (Tina):  
 Okay, and that book is coming out in September.
@@ -1826,7 +1826,7 @@ Well, I don't know. Like I said, I caught about the first 20 minutes, so I had t
 They may have they may have gone near Area 51.
 
 [01:57:54] Caller 17 (Charlie):  
-They were they were showing pictures inside, yes, and they showed them going down an elevator, way down underground, and whatnot.
+They were showing pictures inside, yes, and they showed them going down an elevator, way down underground, and whatnot.
 
 [01:58:00] Art Bell:  
 Really?

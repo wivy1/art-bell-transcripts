@@ -1178,7 +1178,7 @@ Hi, Art. Bob from Illinois.
 Hi, Bob.
 
 [01:56:39] Caller 19 (Bob):  
-Just a comment about Mr. Clinton. I don't have the audio clips from the 6 o'clock news, but bear with me. I think this will ring a bell. Remember, shortly after Oklahoma, the president said at a nationwide broadcast that no American has the right to criticize any federal law enforcement official. Remember anything like that? The media didn't play it up as big as they should, but he was he was basically telling us we didn't have any right to free speech or to criticize our government.
+Just a comment about Mr. Clinton. I don't have the audio clips from the 6 o'clock news, but bear with me. I think this will ring a bell. Remember, shortly after Oklahoma, the president said at a nationwide broadcast that no American has the right to criticize any federal law enforcement official. Remember anything like that? The media didn't play it up as big as they should, but he was basically telling us we didn't have any right to free speech or to criticize our government.
 
 [01:57:07] Art Bell:  
 I recall something. I don't know if that was the exact context.
@@ -2894,7 +2894,7 @@ I've been in a bar and it was a gay bar, and I didn't know that. And I'm serious
 I thought you said it was a lesbian bar.
 
 [03:11:59] Caller 41:  
-Well, it was both. We thought it was, but we found out once we got in there that it was kind of a both type thing, and that's why we went in numbers like that. We were, we were afraid to be approached.
+Well, it was both. We thought it was, but we found out once we got in there that it was kind of a both type thing, and that's why we went in numbers like that. We were afraid to be approached.
 
 [03:12:09] Art Bell:  
 Why did you go there in the first place?

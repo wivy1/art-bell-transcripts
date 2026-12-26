@@ -29,7 +29,7 @@ I'm pretty well pleased about it myself.
 Well, the reason why is because we have more years to look forward to your entertainment.
 
 [00:12:25] Art Bell:  
-Well, it is it is kind of neat, and I'll tell you a little bit about how it works. It's not that Dreamland is a drag to do in any way, but any program that you do on the air requires that you prepare for it, that you mentally prepare for it, that you know there are several hours prior to doing the show, and so in effect, doing Dreamland, even though it's only a three-hour show on Sunday, requires the entire day, and to be able to do it on Friday afternoon for airing on Sunday suddenly frees me up. That means I can get my car, I can take a drive, I can actually have something that resembles a life.
+Well, it is kind of neat, and I'll tell you a little bit about how it works. It's not that Dreamland is a drag to do in any way, but any program that you do on the air requires that you prepare for it, that you mentally prepare for it, that you know there are several hours prior to doing the show, and so in effect, doing Dreamland, even though it's only a three-hour show on Sunday, requires the entire day, and to be able to do it on Friday afternoon for airing on Sunday suddenly frees me up. That means I can get my car, I can take a drive, I can actually have something that resembles a life.
 
 [00:13:15] Caller 1 (Fred):  
 Well, I'll tell you what, you know, I just hope that you know it doesn't concern me that you don't have any calls or anything like that on Dreamland. I'd just like to have you and a guest one on one.
@@ -485,7 +485,7 @@ Mm-hmm.
 And what is that for?
 
 [00:28:39] Caller 6:  
-Well, that is that is for the two level living arrangement, which I'm going to be living in.
+Well, that is for the two level living arrangement, which I'm going to be living in.
 
 [00:28:45] Art Bell:  
 No, I mean, what are you anticipating?

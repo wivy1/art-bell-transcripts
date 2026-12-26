@@ -2957,7 +2957,7 @@ The voting public—
 What exactly, what exactly is it that's frustrating you? Let's be specific.
 
 [03:16:45] Caller 32:  
-Gosh. Well, how about how about our national bank account is in is in a shambles, you know, and our commander in chief is a is is basically an ethicsless transient politician that never ever owned his own trailer house.
+Gosh. Well, how about how about our national bank account is in a shambles, you know, and our commander in chief is a is is basically an ethicsless transient politician that never ever owned his own trailer house.
 
 [03:16:59] Art Bell:  
 And so then, by God, we've got the right to go out and capture public officials and make our own license plates and say to hell with driver's licenses and take network cameras and steal them at gunpoint. And yes, sir, things are frustrating. So let's go out and steal a little, huh?

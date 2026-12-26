@@ -234,7 +234,7 @@ May I stop you? Is there a way to induce a gigantic pulse, for example, into a n
 Sure, and one of the things we have now, of course, is with precision weapons, you can fly very close to your target, so that electrical pulse can be produced, you know, by standard explosives as well as by nuclear. It's just more exaggerated in the nuclear one. And that, of course, we found out after World War II as kind of an unexpected side effect. But you get a huge footprint. One of the problems, excuse me, with such systems is that you got to be quite a ways away from them yourself, or you have this tremendous fratricide issue because your equipment can be as subjected to the pulse as is the adversaries.
 
 [00:27:56] Art Bell:  
-Is there work being done on the ability to produce a directed pulse of the kind we're talking about, short of a nuclear explosion or a conventional iron bomber smart bomb, you know, dropped on transformers? In other words, are we are we close to beam weapons?
+Is there work being done on the ability to produce a directed pulse of the kind we're talking about, short of a nuclear explosion or a conventional iron bomber smart bomb, you know, dropped on transformers? In other words, are we close to beam weapons?
 
 [00:28:15] John B. Alexander:  
 The whole field of directed energy has, in fact, been looked at for several decades, and pulse power is one of the systems in there. Of course, we have lasers and particle beams. We have been able to get power levels up. You can do some things in directionality. It's a fairly sophisticated and difficult task.
@@ -727,13 +727,13 @@ I've got a couple things I'd like to say. One, it needs to be addressed to you, 
 Everybody, everybody suffers the same.
 
 [01:32:03] Caller 2:  
-Need to get that off your line, but now, Doctor Alexander, for you, you at the top of the program, you were talking about they were they were experimenting with this device to disable a motor vehicle.
+Need to get that off your line, but now, Doctor Alexander, for you, you at the top of the program, you were talking about they were experimenting with this device to disable a motor vehicle.
 
 [01:32:15] John B. Alexander:  
 Right.
 
 [01:32:15] Caller 2:  
-Okay. Now this is this is getting a little farfetched, but I've seen a flying saucer or two in my lifetime. I'm 47 years old, but one phenomenon that is associated very greatly with flying saucers is car failures. The electrical goes dead.
+Okay. Now this is getting a little farfetched, but I've seen a flying saucer or two in my lifetime. I'm 47 years old, but one phenomenon that is associated very greatly with flying saucers is car failures. The electrical goes dead.
 
 [01:32:34] John B. Alexander:  
 Right.
@@ -1445,7 +1445,7 @@ Hey, I called you a while back and told you I was having trouble with the web pa
 Yes.
 
 [02:39:01] Caller 13:  
-It was it was operator error. I kept forgetting to hit the return button.
+It was operator error. I kept forgetting to hit the return button.
 
 [02:39:07] Art Bell:  
 Well, you see, it's the same with most aircraft crashes. Actually, cockpit error. Where are you calling from?
@@ -1634,7 +1634,7 @@ And I had some trouble getting them, but I got the exact figures down to the pen
 Mm-hmm.
 
 [02:54:38] Caller 17:  
-And it was it was three trillion, two billion. And now it is five trillion, three hundred billion.
+And it was three trillion, two billion. And now it is five trillion, three hundred billion.
 
 [02:54:48] Art Bell:  
 Do you understand the difference between the deficit and the debt?
@@ -1766,7 +1766,7 @@ Well, if you're if you're going to accept the premise of time travel, then you'v
 Well, I don't know because I don't know that anybody has ever done it. I'm fascinated by it, but I don't I don't know enough about it to make any absolute statements. You're welcome to make them as you like.
 
 [03:00:51] Caller 19 (Dave):  
-Well, now, now, the theory of relativity tells us that with a massive gravitational field akin to a black hole, that that once you reach that critical mass, and what you would actually have to have is a is a spinning singularity.
+Well, now, now, the theory of relativity tells us that with a massive gravitational field akin to a black hole, that that once you reach that critical mass, and what you would actually have to have is a spinning singularity.
 
 [03:01:16] Art Bell:  
 A what?

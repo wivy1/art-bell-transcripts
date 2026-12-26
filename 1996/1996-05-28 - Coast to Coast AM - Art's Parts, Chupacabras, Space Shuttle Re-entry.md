@@ -2100,7 +2100,7 @@ And the neck alone.
 Yup.
 
 [01:53:21] Caller 34:  
-So if I got one, you know those collars that you can get for fighting dogs that are that are like 3 inches wide with spikes on them.
+So if I got one, you know those collars that you can get for fighting dogs that are like 3 inches wide with spikes on them.
 
 [01:53:28] Art Bell:  
 Yes.
@@ -2208,7 +2208,7 @@ Hi. This is Art.
 Yes.
 
 [01:59:55] Caller 36 (Art):  
-Hey, Art. Listen, I'm fed up with politics too. I am I am totally disgusted with the way that that the Republican Party has disintegrated within itself.
+Hey, Art. Listen, I'm fed up with politics too. I am totally disgusted with the way that that the Republican Party has disintegrated within itself.
 
 [02:00:12] Art Bell:  
 I know.

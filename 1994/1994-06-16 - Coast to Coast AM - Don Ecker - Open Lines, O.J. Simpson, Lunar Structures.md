@@ -3356,7 +3356,7 @@ Well, what about the patriotism? Now, you can impugn the patriotism by saying so
 Or you can ask her, "Are you- what are you going to do with this money that we think you're going to get out of all this?" To imply that there's money behind it, but the object is to impugn the motive of the person. They know his character is indefensible. You know they know it.
 
 [02:43:29] Art Bell:  
-Are you are you are you trying to get Bill Clinton?
+Are you trying to get Bill Clinton?
 
 [02:43:32] Caller 37:  
 Exactly. Did you see- well, and then the second tactic is, when that fails, then they say, "Well, it really doesn't matter anyway. Even if these things are true, we have to look at the way he's doing his job."

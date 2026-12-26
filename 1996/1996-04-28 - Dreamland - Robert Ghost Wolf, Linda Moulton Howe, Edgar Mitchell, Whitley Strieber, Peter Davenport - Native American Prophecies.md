@@ -269,7 +269,7 @@ The American dream.
 I've had some experiences out in the Southwest with native teachers who are teaching me what is what I do today, and I have had some experiences in the lodges that made me realize that perhaps things weren't as I had been told.
 
 [00:24:40] Art Bell:  
-How exactly are things? I know that you deal a lot with prophecy, and we'll get into that. But you've got a little pamphlet here that's called the Quickening, which causes my jaw to drop. I've been using that for a couple of years now. Just kind of a, you know, I'm a talk show host, so I deal with people, I deal with news, I deal with current events, and I began noticing a couple of years ago, three years ago, that events are quickening, political, social, economic. They're all quickening. Things are happening more rapidly at a faster pace. And I guess is that is that the meaning that you attach to this?
+How exactly are things? I know that you deal a lot with prophecy, and we'll get into that. But you've got a little pamphlet here that's called the Quickening, which causes my jaw to drop. I've been using that for a couple of years now. Just kind of a, you know, I'm a talk show host, so I deal with people, I deal with news, I deal with current events, and I began noticing a couple of years ago, three years ago, that events are quickening, political, social, economic. They're all quickening. Things are happening more rapidly at a faster pace. And I guess is that the meaning that you attach to this?
 
 [00:25:12] Robert Ghost Wolf:  
 That's precisely the meaning behind the quickening. Where what I am working with now is trying to help people understand what it is that's occurring. We are going through a shifting of the metabolic rate, if you would, of the Earth, Where where time itself is speeding up. This is due to many things. It's due to the shifting of the poles, which isn't a shifting that would cause things to fall over to one side of the earth and everything fall off. It's more like electrical poles that are moving and shifting like waves, and this is causing many things to change in relation to what we have been existing under in what we would call the old paradigm. The old paradigm is basically what we have existed under say for the last 5,000 years.
@@ -408,7 +408,7 @@ Well, science. I thought it was rather funny watching TV as all the scientists w
 Hyakutake is what you refer to.
 
 [00:46:07] Robert Ghost Wolf:  
-Yes, I am. And basically, the way the Hopi look at that is that was that was the fertilization of the egg. It was the fertilization of Jupiter to become the new sun. And this blue comet is referred to as the Blue Kachina, and the Blue Kachina is bringing forth the transformation. It's the announcement that the transformation, The end time is here. Now, what I'm going to tell you about the blue blue comet is that it's not a comet at all. It's a ship. It's a mothership, and it's a ship from Andromeda. And the ship from Andromeda is here to make sure that others don't interfere with what we're trying to accomplish on this globe.
+Yes, I am. And basically, the way the Hopi look at that is that was the fertilization of the egg. It was the fertilization of Jupiter to become the new sun. And this blue comet is referred to as the Blue Kachina, and the Blue Kachina is bringing forth the transformation. It's the announcement that the transformation, The end time is here. Now, what I'm going to tell you about the blue blue comet is that it's not a comet at all. It's a ship. It's a mothership, and it's a ship from Andromeda. And the ship from Andromeda is here to make sure that others don't interfere with what we're trying to accomplish on this globe.
 
 [00:46:48] Art Bell:  
 Interesting. Scientists for the first time ever detected a strong X-ray emissions from that comet.
@@ -485,7 +485,7 @@ All right, Robert, we've got to hold it there. Stand by. We'll be right back to 
 All right, I'm going to give you a brief rendition of the phone numbers. We're going to open the lines for Robert Ghost Wolf here in a moment. The first time caller line is area code 702-727-1222. The wildcard lines are area code 702-727-1295. West of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Art from Jody in Hawaii. Great start to your show tonight. It's a little unnerving, isn't it? You coined the quickening phrase, and as I observe the world and listen to your guests, I have no doubt something is going on. It can be somewhat disconcerting. From Mary, listening in San Francisco, dear Art, please ask your guest about the meaning of a ceremony for quote dissolving the boundaries end quote that is supposed to take place within the Navajo Nation in the Four Corners area in the next couple of months, do you know anything about that, Robert?
 
 [00:57:05] Robert Ghost Wolf:  
-I don't know enough about it to speak intelligently. I've been asked to go down there, but my work in that area is with the Hopi, and unfortunately, they don't communicate that well with each other sometimes. But there are there are ceremonies also going on on the Hopi reservation to do this, and amongst the other nations to ease this shifting through, so that humanity does not go through this emotional pain and resort to self destruction, resort to the only way to solve the confusion is through violence.
+I don't know enough about it to speak intelligently. I've been asked to go down there, but my work in that area is with the Hopi, and unfortunately, they don't communicate that well with each other sometimes. But there are ceremonies also going on on the Hopi reservation to do this, and amongst the other nations to ease this shifting through, so that humanity does not go through this emotional pain and resort to self destruction, resort to the only way to solve the confusion is through violence.
 
 [00:57:42] Art Bell:  
 This piece of comet that you expect break off, you said, and hit Earth. Do you have any idea where?
@@ -844,7 +844,7 @@ Well, we have two distinct views. One is going to be repeated tonight. I ran the
 [01:24:33] Robert Ghost Wolf:  
 My view is that it's a total artificial satellite.
 
-It was it was brought here many many many years ago, and there was there are many many stories in our history in Native American history, of when there were two moons, and one of those moons is now orbiting Mars. Well, one of the original moons from here is now orbiting Mars.
+It was brought here many many many years ago, and there was there are many many stories in our history in Native American history, of when there were two moons, and one of those moons is now orbiting Mars. Well, one of the original moons from here is now orbiting Mars.
 
 [01:24:55] Art Bell:  
 Wouldn't be Phobos, would it?
@@ -896,7 +896,7 @@ No it's not. And by the year 2009, you can expect most of your Earth predictions
 The white buffalo, the birth of the white buffalo. What can you tell us about that? What does that mean?
 
 [01:28:21] Robert Ghost Wolf:  
-Is the fulfillment of a promise is the fulfillment of a promise of the calf woman who again brought the sacred rights to the Lakota Nation. There are many, many stories of the Indian messiahs which have yet to be publicized. The Messiah was not just an occurrence that happened in one place. Over here, the Messiah has many names. Also, Amaru down Peru, Deganawida with the Iroquois Buffalo Calf Woman. It was a woman. There, there is not. Let's just say that Native Americans had sacred women before the rest of the world allowed them to be sacred. We, we, the fulfillment of the promise is is the return of the ending of this time. We don't look at this time as doom and gloom, and everyone will die. It is it is not about that. It is about that everyone has the chance now to walk over the bridge, and walking over the bridge is a very simple matter of respecting the spirituality of all things-from the plant to the stone to the human. If we're having problems trying to figure out why we're not communicating with extraterrestrials, perhaps first we should change our judgments of people of different color and different creed. We can't even accept each other. It's hard to accept each other in one family. Never mind accept an alien who might have blue skin because he comes from a place that has a blue sun.
+Is the fulfillment of a promise is the fulfillment of a promise of the calf woman who again brought the sacred rights to the Lakota Nation. There are many, many stories of the Indian messiahs which have yet to be publicized. The Messiah was not just an occurrence that happened in one place. Over here, the Messiah has many names. Also, Amaru down Peru, Deganawida with the Iroquois Buffalo Calf Woman. It was a woman. There, there is not. Let's just say that Native Americans had sacred women before the rest of the world allowed them to be sacred. We, we, the fulfillment of the promise is is the return of the ending of this time. We don't look at this time as doom and gloom, and everyone will die. It is not about that. It is about that everyone has the chance now to walk over the bridge, and walking over the bridge is a very simple matter of respecting the spirituality of all things-from the plant to the stone to the human. If we're having problems trying to figure out why we're not communicating with extraterrestrials, perhaps first we should change our judgments of people of different color and different creed. We can't even accept each other. It's hard to accept each other in one family. Never mind accept an alien who might have blue skin because he comes from a place that has a blue sun.
 
 [01:29:47] Art Bell:  
 Yes, I do. East of the Rockies, you're on the air with Robert Ghost Wolf. Good evening.
@@ -1135,7 +1135,7 @@ All right, he just answered your question.
 You usually have a choice if it was if it was good.
 
 [01:39:12] Caller 9:  
-Okay. Okay. Gotcha. Number two. Where is that now? Okay. Is it is it we the people on this planet that are causing a lot of this quickening to happen?
+Okay. Okay. Gotcha. Number two. Where is that now? Okay. Is it we the people on this planet that are causing a lot of this quickening to happen?
 
 [01:39:28] Robert Ghost Wolf:  
 We the people are causing it by our refusal to let down our attitudes. We're causing it by our refusal to acknowledge our connection with the earth, with the mother, with each other. We're causing a situation situation that basically can it cannot exist anymore. We're causing our own ending.
@@ -1177,7 +1177,7 @@ Hi, this is Rafael from Bakersfield.
 Yes, sir.
 
 [01:41:58] Caller 10 (Rafael):  
-Yeah, apparition of the Virgin Mary in Fatima. Some people may believe that they are UFOs too, right? Now there were some writings that were given, and they say the Vatican talked about what's going to happen in the Earth. And now they say that the Vatican decided that those writings we weren't we weren't prepared for them, so they hide them. Do you know anything about that? The same also with Easter Island. They found some tablets with all writings, and they say that we weren't prepared to listen to them, and they hide them. Do you know anything about that?
+Yeah, apparition of the Virgin Mary in Fatima. Some people may believe that they are UFOs too, right? Now there were some writings that were given, and they say the Vatican talked about what's going to happen in the Earth. And now they say that the Vatican decided that those writings we weren't prepared for them, so they hide them. Do you know anything about that? The same also with Easter Island. They found some tablets with all writings, and they say that we weren't prepared to listen to them, and they hide them. Do you know anything about that?
 
 [01:42:34] Robert Ghost Wolf:  
 Yeah, I do. I don't know about those specific documents. I'm going to call them documents where they were written in stone. I know that there's so much hidden in the Vatican that it would literally shock the world what they know and what they've been holding back from us. I'm going to be in St. Louis in May and in Wichita, Kansas in May, and I'll be talking a lot about that. There's even complete documentation of all the herbal cures that were used by the Mayan and the Aztec people. These documents are still locked up in the catacombs of Rome.
@@ -1221,7 +1221,7 @@ The lower levels of existence, things that we have evolved beyond, that that the
 All right,
 
 [01:44:40] Robert Ghost Wolf:  
-It's the emergence of all things that's causing these things to reappear. I mean, I was just reading in the plane. I think it was it was Time Magazine about they they they have discovered living giant sloths in the Brazilian jungle. I mean, so these are not phenomenon anymore.
+It's the emergence of all things that's causing these things to reappear. I mean, I was just reading in the plane. I think it was Time Magazine about they they they have discovered living giant sloths in the Brazilian jungle. I mean, so these are not phenomenon anymore.
 
 [01:44:58] Art Bell:  
 All right, these lower levels or the higher ones, for that matter, are they as we understand them three dimensional worlds?

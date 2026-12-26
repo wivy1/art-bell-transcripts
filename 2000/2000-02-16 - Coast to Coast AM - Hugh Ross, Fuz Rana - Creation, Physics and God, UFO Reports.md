@@ -117,7 +117,7 @@ But as I recall from the paper, it was not definitive enough to actually break i
 Right.
 
 [00:11:24] Art Bell:  
-He was he was giving us some very late results, and
+He was giving us some very late results, and
 
 [00:11:27] Hugh Ross:  
 I haven't seen anything published that actually breaks it down into different groups or tries to attribute the fervor with which people pray. The study I saw just simply said that they would ask people to pray. It was here in America asking people to pray, so presumably most of them would be coming from a Christian persuasion.

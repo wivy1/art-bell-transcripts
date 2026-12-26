@@ -1781,7 +1781,7 @@ Good night, and looking forward to see you once more.
 You bet.
 
 [02:55:57] Art Bell:  
-Well, that was that was certainly something, wasn't it? I'm, you know, I'm I'm very sensitive to what the caller who called himself Mr. X, or who I dubbed Mr. X after he was gone, said. In other words, that what we could be hearing is essentially right-wing industrial military complex propaganda. But it didn't really come across that way, and a lot of the questions that I asked Stan-if that's what, in fact, we were being fed-he gave the wrong answers all the way down the line. Well, not all the way down the line, but pretty far down the line. I would have expected a very reactionary answers to a lot of the questions regarding the control of nuclear weapons, the present political situation in Russia, and many other items. If I was being fed that kind of propaganda, you might suggest, well, it is more subtle, and maybe it is. You never know what you're hearing for sure. But if it was propaganda, it was not particularly obvious. It's open lines, straight ahead. Anything you want to talk about is fair game. If you want to reflect on what you've heard, fine. If you want to bring up another subject, fine. Open lines, no screeners. Rip and roar time. East of the Rockies, you're on the air. Hi. Rip and Rory says, and he doesn't get anybody. Are you there? Going once, going twice, gone. West of the Rockies, you're on the air. Good morning. We've got a radio. That's a beginning. Yes, hello.
+Well, that was certainly something, wasn't it? I'm, you know, I'm I'm very sensitive to what the caller who called himself Mr. X, or who I dubbed Mr. X after he was gone, said. In other words, that what we could be hearing is essentially right-wing industrial military complex propaganda. But it didn't really come across that way, and a lot of the questions that I asked Stan-if that's what, in fact, we were being fed-he gave the wrong answers all the way down the line. Well, not all the way down the line, but pretty far down the line. I would have expected a very reactionary answers to a lot of the questions regarding the control of nuclear weapons, the present political situation in Russia, and many other items. If I was being fed that kind of propaganda, you might suggest, well, it is more subtle, and maybe it is. You never know what you're hearing for sure. But if it was propaganda, it was not particularly obvious. It's open lines, straight ahead. Anything you want to talk about is fair game. If you want to reflect on what you've heard, fine. If you want to bring up another subject, fine. Open lines, no screeners. Rip and roar time. East of the Rockies, you're on the air. Hi. Rip and Rory says, and he doesn't get anybody. Are you there? Going once, going twice, gone. West of the Rockies, you're on the air. Good morning. We've got a radio. That's a beginning. Yes, hello.
 
 [02:57:38] Caller 14 (Kevin):  
 Hey, Art. This is Kevin from Rancho Cordova, California.
@@ -1886,7 +1886,7 @@ Okay. Well, anyway, I have one more question, real quick. You had the what's his
 What's his name? Stan.
 
 [03:00:58] Caller 14 (Kevin):  
-Yeah, I was I was in my rig and I wasn't listening. I couldn't listen to everything all at once, but he was talking about suitcase bombs.
+Yeah, I was in my rig and I wasn't listening. I couldn't listen to everything all at once, but he was talking about suitcase bombs.
 
 [03:01:08] Art Bell:  
 Yeah.
@@ -2507,7 +2507,7 @@ Right.
 But every single Saturday, and not only did they put it on once, they would continually put it on. I believe it was Channel Five. They would show UFO photographs of UFOs occurring over Washington D.C. in 1952.
 
 [03:28:05] Art Bell:  
-That's because it really happened. They were they were over the White House, over the Capitol.
+That's because it really happened. They were over the White House, over the Capitol.
 
 [03:28:10] Caller 25:  
 And the but the videos, it wasn't video; it was film. They were so explicit, and they reversed it. I know. And they did experiment, but I haven't ever seen that before in any of the other media. Haven't seen those films, and I haven't seen any information about it. Well,

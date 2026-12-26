@@ -1351,7 +1351,7 @@ Had this been occurring frequently?
 No, it actually hadn't. It happened a few times, and it quit happening. We found out from Mike that he moved his experiment to later at night, when people wouldn't notice it.
 
 [00:53:17] Art Bell:  
-Aha! Wise decision. Well, this is, this is quite a story, officer. I'm absolutely glad you called. Michael, is there anything you'd like to ask him, or the other way around?
+Aha! Wise decision. Well, this is quite a story, officer. I'm absolutely glad you called. Michael, is there anything you'd like to ask him, or the other way around?
 
 [00:53:31] Caller 2 (Tom Hampton):  
 Yeah.
@@ -1798,7 +1798,7 @@ Yes, John.
 It's a great program. Did he have Tesla research information before he started this?
 
 [01:12:02] Art Bell:  
-That's good point. Have you, have you looked into Tesla at all, Michael?
+That's good point. Have you looked into Tesla at all, Michael?
 
 [01:12:06] Michael Marcum:  
 Yeah. Science in general is like, really - that's, I don't know. I guess you could call that my hobby. I read all sorts of books. Let's see, I've read Tesla. Right now, I'm reading - there's this book. I forget who it's by, but it's like the string theory of the universe. So-
@@ -3002,7 +3002,7 @@ And then this: "Hi, Art. I really like your guest tonight. I've always been a ph
 
 A couple of things are apparent. One, in order to experience time dilation, one must reach the speed of light, at which point the person's momentum and hence mass become infinite. Two, the speed of light is an absolute maximum. It can't be exceeded. Not to say that these concepts from special relativity are absolute, but they do seem to preclude time travel unless some grossly unobserved physical law exists. Time travel is a cool concept worth studying, but I'd love to hear from someone more educated in physics than myself comment on this. Tom, Columbia, Missouri."
 
-Well, I'm not sure of what I'm saying, but I believe that there was, there was some theory or even possible proof that quarks have exceeded the speed of light, or a theory that they might exceed the speed of light, and I think that that's one of the things they were going to look at with a gigantic accelerator they were trying to build down in Texas. But I'm certainly not a physics person myself, so it's open for comment if anybody out there wants comment.
+Well, I'm not sure of what I'm saying, but I believe that there was some theory or even possible proof that quarks have exceeded the speed of light, or a theory that they might exceed the speed of light, and I think that that's one of the things they were going to look at with a gigantic accelerator they were trying to build down in Texas. But I'm certainly not a physics person myself, so it's open for comment if anybody out there wants comment.
 
 "Art, a little information on the Palmdale Bulge. It is an anomaly, also known as an uplift. It is literally the ground surging upward. This particular uplift was discovered about 1980, and thought it was developed during the late 1960s or early '70s. But most seismologists agree that it has been rising continually ever since."
 
@@ -4336,7 +4336,7 @@ The Louisiana FBI department and-
 Even they might not know.
 
 [03:09:35] Caller 39 (Nan):  
-No, they said they didn't know, but it was it was kind of strange, and it's just kind of a different twist from the black helicopter.
+No, they said they didn't know, but it was kind of strange, and it's just kind of a different twist from the black helicopter.
 
 [03:09:41] Art Bell:  
 Well, I appreciate it. Is- It is a new story, sir, and I appreciate it.

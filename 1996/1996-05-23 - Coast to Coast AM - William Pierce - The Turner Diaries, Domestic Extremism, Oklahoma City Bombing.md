@@ -298,7 +298,7 @@ Yes.
 Now, again, asking you, would you, in other words, your personal preference? Would you see this as inevitable, or even something that you would want to happen?
 
 [00:34:21] William Pierce:  
-Well, I've Always been a peaceful man. I've been been sort of a scholar, a nature lover. I've never really been a warrior, except you know I went to military school when I was a was a teenager. But aside from that, I've not been a warlike a person. I've never been a violent person. I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
+Well, I've Always been a peaceful man. I've been been sort of a scholar, a nature lover. I've never really been a warrior, except you know I went to military school when I was a teenager. But aside from that, I've not been a warlike a person. I've never been a violent person. I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
 
 [00:34:55] Art Bell:  
 But while you suggest that about yourself, you're saying you will not practice what you in essence preach. That we must become. Hold on a second. That we must become participants in in change.
@@ -374,7 +374,7 @@ They were reporting that other unexploded bombs had been found in the building.
 I recall that, yes.
 
 [00:42:35] William Pierce:  
-And so that was that was very interesting to me. I was trying to figure out well, just what has gone on here, what what caused this explosion? Other unexploded unexploded bombs in the building. That must mean it was an inside job. And then later on, there was there was never an explanation of this. They just stopped talking about these other bombs that they had found. And this, of course, has fueled all sorts of wild speculation. A lot of people that are speculating that the government blew up the building themselves, to serve as a pretext for cracking down on the militias and for outlawing fire. I don't believe that. I don't believe the government blew up the building themselves. But I always wondered what what happened to these unexploded bombs that they were talking about early in the newsreel coverage of this thing.
+And so that was very interesting to me. I was trying to figure out well, just what has gone on here, what what caused this explosion? Other unexploded unexploded bombs in the building. That must mean it was an inside job. And then later on, there was never an explanation of this. They just stopped talking about these other bombs that they had found. And this, of course, has fueled all sorts of wild speculation. A lot of people that are speculating that the government blew up the building themselves, to serve as a pretext for cracking down on the militias and for outlawing fire. I don't believe that. I don't believe the government blew up the building themselves. But I always wondered what what happened to these unexploded bombs that they were talking about early in the newsreel coverage of this thing.
 
 [00:43:25] Art Bell:  
 Oh, I don't know. Any large event like that gets conspiracy theories wound into conspiracy theories, right? I've heard them all. The
@@ -493,7 +493,7 @@ Are you a religious
 Man? I am a religious person. I'm, I guess, what you would call a nature worshiper.
 
 [00:53:29] Art Bell:  
-Do you do you believe in a creator?
+Do you believe in a creator?
 
 [00:53:32] William Pierce:  
 Yes, I do. But I see the creator not as some big daddy up in the sky, sitting on the clouds, and and keeping his finger on everything going on below. I see God as immanent in nature, an indwelling God.

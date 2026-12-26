@@ -201,7 +201,7 @@ Maybe from a- you know, something the hospital was doing. I could imagine that y
 [00:15:07] Gordon-Michael Scallion:  
 Yeah. The a few minutes passed by and I just kind of was observing it. At this stage, I was nervous. But I wasn't panicky. But I was nervous. It was just the amount of mist.
 
-The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but but much different. And they were they were just floating.
+The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but but much different. And they were they were just floating.
 
 And then a series of shafts of light seemed to disappear beneath the floor and go up through the ceiling. And at this time, I began to lose it. I really began to-
 
@@ -589,7 +589,7 @@ That we're that we're we're fairly locked in in a in a broad sense, and broad se
 And what I have learned is that it's community being reborn. It's people who through their rightful living who are getting back to the earth. They're cleaning up their environment. They're changing their lives. So there's a lot of positive lights that I'm seeing, and in those areas is where I see potential for some light modification of this pattern.
 
 [00:53:17] Art Bell:  
-Having said that, can you can you relate those golden aura areas to changes in the map?
+Having said that, can you relate those golden aura areas to changes in the map?
 
 [00:53:24] Gordon-Michael Scallion:  
 They, I believe that that they are. There's a variable in the map of about fifty to a hundred miles of where these lines draw, and I never could figure out you know what that variable was.
@@ -882,7 +882,7 @@ That's what the visions indicate. The first waves create tent cities along the C
 One of the visions I had showed, and it was a nighttime scene where I saw cars that were somehow who had made it east of San Bernardino. They made it that far, and also further up, you know, towards east of Fresno, that area. Somehow they were cars that were bumper to bumper, just just winding over the mountain into Nevada and into into Phoenix, heading towards Phoenix. Thousands upon thousands of cars. It looked like a an amusement kind of a ride. Was just as far as I could see. I could just see the headlights and taillights of cars. Everybody trying to get out that could get out. Most were unable to, and literally found themselves, you know, ended up in these in these what I call tent cities. And in '91, I we talked about this this occurring by '97, and of course with Hurricane Andrew, we actually got a chance to see tent cities, the- what they really are like.
 
 [01:24:54] Art Bell:  
-Do you do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if if and when this occurs?
+Do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if if and when this occurs?
 
 [01:25:06] Gordon-Michael Scallion:  
 I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I when I when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
@@ -1003,7 +1003,7 @@ So so it's so it's even better than just a map. In other words, it is a map, but
 [01:35:24] Gordon-Michael Scallion:  
 Correct, and it gives you the stages, and it actually shows you with insets. This is what happens first. This is what happens second, and seventh, and third. So you can see see that. And we've been talking about the West Coast, but there's also going to be changes in the in the in the central portions of the states and the East Coast. That map I've made it affordable for people just to get it out. It's $12 plus a shipping charge.
 
-And the other item is to keep people informed is our is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in some post office because of bulk mail demands.
+And the other item is to keep people informed is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in some post office because of bulk mail demands.
 
 [01:36:05] Art Bell:  
 Right.
@@ -1169,7 +1169,7 @@ And then as we look around in the Gulf of Mexico, what we find is that that port
 That's right.
 
 [01:50:56] Gordon-Michael Scallion:  
-So herein is where is where we have massive movements of people. A lot of these changes are going to give advance warnings because we're going to watch these things unfold. One of the things about our technological marvels today is it's like your show tonight is is being broadcast through satellite. It's traveling around the world, and people instantly are in communication. Fax machines tell us what's going on. Video cameras show us what's going on. We watched Kobe. We watched Oklahoma. We all participate in that in some emotional and spiritual ways. And these things, I think, are going to actually aid us in many ways.
+So herein is where we have massive movements of people. A lot of these changes are going to give advance warnings because we're going to watch these things unfold. One of the things about our technological marvels today is it's like your show tonight is is being broadcast through satellite. It's traveling around the world, and people instantly are in communication. Fax machines tell us what's going on. Video cameras show us what's going on. We watched Kobe. We watched Oklahoma. We all participate in that in some emotional and spiritual ways. And these things, I think, are going to actually aid us in many ways.
 
 And so the variable that I see is even though these landmasses are occurring, they're still. I think it's still out for judgment how we play it out, and a lot of people may very well be saved because of our technology today, and because more and more people are beginning to listen within. You know, I tell people don't listen to what I say, watch and and track what I say, and then if if it makes some sense to you and it can and it can help you, then then it's a valuable thing. If not, then just put it away for another day.
 
@@ -1292,7 +1292,7 @@ Well, now there's a very good question. You've given us a map of our country, Go
 [02:03:25] Gordon-Michael Scallion:  
 Yeah, that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I as I get enough information. I'm assuming that because I live in the United States and and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
 
-I have, I have done audio tapes on the world. They're available. And to do the do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on what I can do for this country, and I'm trusting that other futurists and other countries will will be somehow guided to do what they have to do.
+I have, I have done audio tapes on the world. They're available. And to do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on what I can do for this country, and I'm trusting that other futurists and other countries will will be somehow guided to do what they have to do.
 
 [02:04:39] Art Bell:  
 All right, Gordon, if you could snap- this is probably a hard question, but if you could snap your fingers right now and make all of this, all of the visions stop, would you?

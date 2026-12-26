@@ -4027,7 +4027,7 @@ Yeah, I like that.
 Oh, geez. You know, do you ever get to follow up and find out, for example, what the hell he was talking about?
 
 [02:35:24] Leland Gregory:  
-They, yeah, the police on that one, you know, like they're local. He was, he was on something pretty substantial,
+They, yeah, the police on that one, you know, like they're local. He was on something pretty substantial,
 
 [02:35:32] Art Bell:  
 You know,

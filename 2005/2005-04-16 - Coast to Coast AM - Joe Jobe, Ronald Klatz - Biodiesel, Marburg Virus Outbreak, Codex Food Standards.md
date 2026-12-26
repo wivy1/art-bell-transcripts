@@ -488,7 +488,7 @@ Oh my God!
 That's how it becomes airborne, and that is not a good thing.
 
 [00:53:03] Art Bell:  
-So would you then officially classify this as airborne? Is that is that what this means?
+So would you then officially classify this as airborne? Is that what this means?
 
 [00:53:10] Ronald Klatz:  
 I I you know it's not to me to classify these things. I'm not really you know, I'm not in that that particular specialty of infectious disease. But you know, from all intents and purposes, if you can spread this by droplet infection, which is a sneeze will do it, you know, it'll kill you as quick as you know somebody you know giving you a deep kiss.
@@ -656,7 +656,7 @@ Right, there are two
 Possibilities. One case of Ebola could ruin your entire life extension program.
 
 [01:10:34] Art Bell:  
-There are there are two possibilities. One is nature, and that because the world is so populated now, and we have so much adjacency to animals, I don't know. I'm reaching here, but one possibility is nature is generating these increasingly horrid little viruses, and the other possibility, of course, is that man is taking them into the lab, sequencing them, and figuring out how to make them even more horrible, and then testing them. Which one do you lean toward?
+There are two possibilities. One is nature, and that because the world is so populated now, and we have so much adjacency to animals, I don't know. I'm reaching here, but one possibility is nature is generating these increasingly horrid little viruses, and the other possibility, of course, is that man is taking them into the lab, sequencing them, and figuring out how to make them even more horrible, and then testing them. Which one do you lean toward?
 
 [01:11:08] Ronald Klatz:  
 I'm you know all right. I the trouble is I just don't know, and I wish I knew. And if anybody really knows what is going on out there, I would really appreciate if they give me a call. I promise to keep it all very confidential. But you know, I'm not sleeping well at nights these days because I just don't know. And the world is getting to be a very strange place because straightforward things that you would think, you know, should be done with regard to limiting pollution, with regard to energy, with regard to global peace, they just don't seem to be happening.
@@ -1095,7 +1095,7 @@ Are you referring, just for the record, to fetal stem cells in this case, or are
 Really, when I talk about stem cells, I'm talking about the whole the whole spectrum, but the argument between fetal stem cells and non-fetal stem cells, I believe, is a is is a non-issue because almost everything that you can do with fetal stem cells, you can do with adult stem cells if you modify the cells properly, or you can certainly do with placental stem cells, which are just as good as fetal stem cells for almost all applications. So you don't have to ever touch a fetus. You don't ever have to destroy a human being.
 
 [01:43:59] Art Bell:  
-Well, if I had a fatal leukemia, could I could I go and get that treatment as a last resort?
+Well, if I had a fatal leukemia, could I go and get that treatment as a last resort?
 
 [01:44:09] Ronald Klatz:  
 If you could find a research center that was doing it, you certainly could. We've been doing stem cell therapy for the last 30 years, it was called bone marrow transplants. Because guess what, the bone marrow is-it's all stem cells.
@@ -1350,7 +1350,7 @@ Well, the world has changed in a very profound way in the last last five, six, s
 Yes,
 
 [01:59:31] Ronald Klatz:  
-I mean everything was go go go. You know, you know everything was looking good. The world was a was a very bright place seven years ago, and for some reason, for some very strange reason, the world is not quite as I'm not quite as optimistic today. Because mostly because the world events.
+I mean everything was go go go. You know, you know everything was looking good. The world was a very bright place seven years ago, and for some reason, for some very strange reason, the world is not quite as I'm not quite as optimistic today. Because mostly because the world events.
 
 [01:59:51] Art Bell:  
 It really is strange. I mean, think of it. We went from the celebration of the end of the Cold War. The Berlin Wall comes tumbling down.
@@ -1416,7 +1416,7 @@ One, one would think so. Art, and it's just that's just one example of things th
 Well, what doesn't make sense to me, Doctor, is that we're not. This is such a gigantic. It's such a mountain of a story that it's not sufficient for you to tell me the investigators are finding the people responsible for this are on vacation. That doesn't work.
 
 [02:04:31] Ronald Klatz:  
-But that is that is the state of the reporting that we are given here in this country today.
+But that is the state of the reporting that we are given here in this country today.
 
 [02:04:37] Art Bell:  
 Well, that's horrible.
@@ -1912,7 +1912,7 @@ Well, it's a pretty hard thought, isn't it? That's really not it, you know. That
 Yeah, but you just talked to a guy who thinks, and he sounded reasonably intelligent. Obviously, believes very strongly that a culling of the population is in order. So, so that that kind of thinking, it may not be public a lot, but it's out there. Obviously,
 
 [02:42:25] Ronald Klatz:  
-Well, there are there are those who there are those who have suggested that the planet should should have a few billion less people on it than it does today. I'm not a proponent of that, and I would hate to think that there are there are forces at work trying to consciously achieve that goal.
+Well, there are there are those who there are those who have suggested that the planet should should have a few billion less people on it than it does today. I'm not a proponent of that, and I would hate to think that there are forces at work trying to consciously achieve that goal.
 
 [02:42:47] Art Bell:  
 Well, I would think at the very least that people who would have that goal might not become, or perhaps shouldn't become, microbiologists in this modern day and age. Or at least there ought to be a psychological test, as the caller mentioned, for people into that field.
@@ -1939,7 +1939,7 @@ All right, that would be C O D E X.
 Right. There's a tremendous amount of information out there because it's being pushed very very heavily by the European pharmaceutical companies, and the suggestion is is that almost everything that's in the GNC or health food store down the block is would be converted into a drug status.
 
 [02:44:09] Art Bell:  
-Doctor, is this all for financial motive? In your opinion, in other words, you make things available only through prescription, and then you get a lot more doctor visits. Is that is that the motive behind this, or is there more?
+Doctor, is this all for financial motive? In your opinion, in other words, you make things available only through prescription, and then you get a lot more doctor visits. Is that the motive behind this, or is there more?
 
 [02:44:24] Ronald Klatz:  
 I think it's a it's a it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on nutritional therapies, it could be construed as costing the pharmaceutical industry $10 to $20. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of zinc supplements that would cost $4 here is now selling for $56.

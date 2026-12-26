@@ -471,7 +471,7 @@ Was. Yes, probably knowing some of the lethal types of disease vectors they had,
 That, you certainly want to destroy them. Suppose the virus was loose, and since I got such good ratings news today, we'll pick Phoenix, okay? A couple million people in Phoenix. Yeah. Now, now it's a couple of million people. Same same decision. It's
 
 [00:23:38] Ken Goddard:  
-It's a decision. Do you do you save the larger and sacrifice the smaller? I mean, this is a common decision at that level on all kinds of things. Do you do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
+It's a decision. Do you save the larger and sacrifice the smaller? I mean, this is a common decision at that level on all kinds of things. Do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
 
 [00:23:59] Art Bell:  
 Well,
@@ -1316,7 +1316,7 @@ I
 Mean, because the virus is is really a pretty simple creature. It's a you know kind of protein sheath with some genetic material in the middle that you know attaches on.
 
 [01:14:16] Art Bell:  
-Can you can you think of one we've cured?
+Can you think of one we've cured?
 
 [01:14:21] Ken Goddard:  
 No,

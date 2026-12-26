@@ -1070,7 +1070,7 @@ Late last year, I had a job where I was a delivery person, and I lived here in L
 Sure.
 
 [00:51:59] Caller 25 (Roger):  
-So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was $40. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept $20 to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then. Sure. And they had one of the one of their slot machines was a was a progressive quarter machine, and the jackpot was was up to like $72,000. Wow! So I went in there and I got $20 in quarters, and on the third, my third pull, I hit the progressive jackpot $72,000. Wow! No kidding. Okay, now this is only the first part of the story.
+So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was $40. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept $20 to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then. Sure. And they had one of the one of their slot machines was a progressive quarter machine, and the jackpot was was up to like $72,000. Wow! So I went in there and I got $20 in quarters, and on the third, my third pull, I hit the progressive jackpot $72,000. Wow! No kidding. Okay, now this is only the first part of the story.
 
 [00:52:56] Art Bell:  
 All right. So you hit a $72,000 jackpot, right? With found with found money.
@@ -3463,7 +3463,7 @@ Well, I collect old books. For years, I've been going to bookstores and mainly, 
 Sure.
 
 [02:25:21] Caller 95 (Seth):  
-And yeah, one of the books that I bought, and it was you know these books oftentimes they're you know they're not very good condition. But I and I was looking at this book and in the don't know quite how to describe it, but the spine of the book between where the back cover and the binding is, there's a little space, and as I was looking at this book, I looked in that space, kind of looking at the binding. I noticed there was a piece of paper in there, so I went and got a pair of tweezers and I pulled the piece of paper out, and it was a note. And I opened it up, and the note described well. It was it was written by a guy named Jason McFarley.
+And yeah, one of the books that I bought, and it was you know these books oftentimes they're you know they're not very good condition. But I and I was looking at this book and in the don't know quite how to describe it, but the spine of the book between where the back cover and the binding is, there's a little space, and as I was looking at this book, I looked in that space, kind of looking at the binding. I noticed there was a piece of paper in there, so I went and got a pair of tweezers and I pulled the piece of paper out, and it was a note. And I opened it up, and the note described well. It was written by a guy named Jason McFarley.
 
 [02:26:12] Art Bell:  
 You don't have to give us the names.
@@ -3655,7 +3655,7 @@ This croaking sound.
 Okay.
 
 [02:31:46] Caller 99 (Ralph):  
-And the motor started losing a little power. We had to had to land rather quickly. And wondered what was causing all the problems. Come to find out, look in the air intake. There's a big old frog leg stuck in there.
+And the motor started losing a little power. We had to land rather quickly. And wondered what was causing all the problems. Come to find out, look in the air intake. There's a big old frog leg stuck in there.
 
 [02:32:05] Art Bell:  
 Oh no!
@@ -3781,7 +3781,7 @@ Not unless you're on LSD.
 All right, Ben, you're not on LSD, are you?
 
 [02:37:29] Caller 101 (Ben):  
-I'm not. This was, this was just part of the family story here.
+I'm not. This was just part of the family story here.
 
 [02:37:33] Art Bell:  
 All right, all right, all right. One more. Let's check it again. Wildcard line. Wildcard line. You're on the air.

@@ -553,7 +553,7 @@ No, just head wounds. In the report, it was said that they died of head wounds.
 Head wounds. Again, that's a lot of relatives who are going to be requiring explanations and that sort of thing. How was it all explained?
 
 [00:52:53] John Lear:  
-Well, now remember, this is this is just you know speculation of how they handled it. We've realized now that that most of the people that get in this program do not have relatives for one reason or another. Either they're orphans, or or their or their family is passed away, or whatever. And it's essential that this kind of thing happen or kind of go this way because they don't want to have to take the time to explain away the death of a relative.
+Well, now remember, this is just you know speculation of how they handled it. We've realized now that that most of the people that get in this program do not have relatives for one reason or another. Either they're orphans, or or their or their family is passed away, or whatever. And it's essential that this kind of thing happen or kind of go this way because they don't want to have to take the time to explain away the death of a relative.
 
 [00:53:21] Art Bell:  
 So the people, the people who do these things are screened specially for this kind of work, which includes not specially-
@@ -594,7 +594,7 @@ All right. In 1983, you have written second attempt at public disclosure, Linda 
 [00:56:43] John Lear:  
 This was when Linda Howe was contacted by MJ-12 in order to do a documentary, and they said that they would make available to her many many thousands of feet of saucers and whatnot, and they wanted her to write a documentary that would be presented on HBO, and she contacted HBO, and HBO said, "We'll do it, but before we air it, we want we want filmed interview with the president, his chief of staff, and his National Security Council saying that this is true."
 
-And MJ-12 essentially led her on a round robin, so to speak, of different bases and different facilities and all kinds of things for about eight months. At the end of which, it was it was just terminated. She never heard anything more.
+And MJ-12 essentially led her on a round robin, so to speak, of different bases and different facilities and all kinds of things for about eight months. At the end of which, it was just terminated. She never heard anything more.
 
 [00:57:37] Art Bell:  
 Well, that must have been very frustrating. I'm going to have to ask her about that.
@@ -748,7 +748,7 @@ And it was then that one of the guys who attended the lectures wanted to borrow 
 San was it San Dieg?
 
 [01:09:19] John Lear:  
-No, not San Dieg. I don't know how I could forget that name. But he worked there as a scientist, and he just didn't believe in UFOs at all. I mean, it just it was it was a joke to him.
+No, not San Dieg. I don't know how I could forget that name. But he worked there as a scientist, and he just didn't believe in UFOs at all. I mean, it just it was a joke to him.
 
 And we watched some tapes, and I loaned him some tapes, and over a period of a few months, he became more and more suspicious, not so much of the evidence of the existence of UFOs, but of the strange ways in which the government tried to cover up or suppress some of the information.
 
@@ -1019,7 +1019,7 @@ Somebody.
 Yeah, would eat you alive, I suppose. John, just before we go to the phones you have said, and this really is very different than a lot of ufologists today, that you've come to the conclusion that while you were digging in earlier years, so that the world might know, you now don't think we ought to know, or that we have a right to know, or that it would be good for us to know, or - how do you explain that and why?
 
 [01:29:26] John Lear:  
-Well, it has to do with religion, and and no, people should not know this. This is this is something that is irritating as might be. It's none of their business. There's nothing they can do to influence or modify it in any way. It's best they just go on with their lives and pay their taxes, find something they enjoy - boating, sailing, growing lawn, or something like that - and get on with their life because there's there's no reason to know this. 
+Well, it has to do with religion, and and no, people should not know this. This is something that is irritating as might be. It's none of their business. There's nothing they can do to influence or modify it in any way. It's best they just go on with their lives and pay their taxes, find something they enjoy - boating, sailing, growing lawn, or something like that - and get on with their life because there's there's no reason to know this. 
 
 And if they knew the true ramifications of this, it would bother them. It would eventually, it would eventually result in the breakdown of society. So
 
@@ -2634,7 +2634,7 @@ I'm in San Francisco.
 San Francisco. All right, John. You've said it before. Vessels, containers for the soul.
 
 [02:45:37] John Lear:  
-Well, we're speculating for the soul. It wasn't it wasn't described in the documents that Bob read exactly what we were containers of. We could be containers of hormones, enzymes, or whatever. My own speculation is that we are containers of souls.
+Well, we're speculating for the soul. It wasn't described in the documents that Bob read exactly what we were containers of. We could be containers of hormones, enzymes, or whatever. My own speculation is that we are containers of souls.
 
 [02:45:53] Art Bell:  
 Well, it's the, I guess it's a good one, and I hope I hope we do contain souls.

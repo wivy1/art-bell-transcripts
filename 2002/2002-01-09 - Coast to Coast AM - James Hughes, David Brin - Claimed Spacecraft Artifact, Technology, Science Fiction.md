@@ -334,7 +334,7 @@ Radical.
 You know, don't know how they arrived at the the reduction by ten percent.
 
 [00:22:34] Art Bell:  
-Now, is that is that every week they reduce it that much?
+Now, is that every week they reduce it that much?
 
 [00:22:36] James Hughes:  
 No, they don't. They've been very honest so far. They they just keep running it.
@@ -913,7 +913,7 @@ So they have a volatile memory then.
 That's right. And at the end of the day, you simply download the golem's memory. Well, you've been in two places, or three, or four.
 
 [00:47:56] Art Bell:  
-Does the does the resulting short-term memory have self-awareness.
+Does the resulting short-term memory have self-awareness.
 
 [00:48:06] David Brin:  
 Oh yes, in fact, as a matter of fact, in the novel, I take the detective. It's a it's a it's a detective story. It's it has all the rhythms of a noir murder mystery. I love those. The detective basically makes three or four copies at the beginning of the day, and I follow several of them. And he notes wryly that a number of his dittos have been shot and killed and drowned over the years.
@@ -1288,7 +1288,7 @@ Oh, oh, it's worthy to argue the point.
 No, no, no, no. Forget arguing. Although it's fun, I was thinking, isn't it worthy to pursue the knowledge of when it actually does begin?
 
 [01:14:22] David Brin:  
-But, but we honestly don't know. There is a huge ambiguity during gestation, during the development of the fetus. For instance, two thirds of embryos that are that are created by fertilization inside a human woman self abort. I mean, you know, if if if this was such a terrible thing, why would that be allowed to happen? It's because there's an editing process that goes on during the first three months. In any event, there's a choice that the mother makes. Well, this one's this one's not working out. I don't want this.
+But, but we honestly don't know. There is a huge ambiguity during gestation, during the development of the fetus. For instance, two thirds of embryos that are created by fertilization inside a human woman self abort. I mean, you know, if if if this was such a terrible thing, why would that be allowed to happen? It's because there's an editing process that goes on during the first three months. In any event, there's a choice that the mother makes. Well, this one's this one's not working out. I don't want this.
 
 [01:14:57] Art Bell:  
 Kind of a quality, natural quality control process.
@@ -1488,7 +1488,7 @@ Well, it's likely. It might look in my science fiction. I wear two hats when I t
 You don't believe that?
 
 [01:30:59] David Brin:  
-Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in two billion years that that means automatically that we're the first. But there are about forty or fifty explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, some very entertaining short stories. One of them, one of the short stories, is about a late night talk radio host who taunts UFO aliens on the air.
+Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in two billion years that that means automatically that we're the first. But there are about forty or fifty explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, some very entertaining short stories. One of them, one of the short stories, is about a late night talk radio host who taunts UFO aliens on the air.
 
 [01:31:54] Art Bell:  
 Oh, taunts them?
@@ -1722,7 +1722,7 @@ I thought I found it depressing.
 Depressing?
 
 [01:43:43] David Brin:  
-Yeah, they just certainly didn't put their first team forward. They were, but they were a bunch of publicity hacks. They were, they were excruciatingly dumb and boring to listen to, and I wonder if it was on purpose.
+Yeah, they just certainly didn't put their first team forward. They were, but they were a bunch of publicity hacks. They were excruciatingly dumb and boring to listen to, and I wonder if it was on purpose.
 
 [01:43:55] Art Bell:  
 You do.

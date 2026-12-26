@@ -591,7 +591,7 @@ Right. Okay. I really, really like your show, there, Art. Thank you, my friend. 
 Called they're called devil dialers, sir.
 
 [00:51:53] Caller 9:  
-Yeah. Do they do they sell them or anything?
+Yeah. Do they sell them or anything?
 
 [00:51:57] Art Bell:  
 Of course. C. Crane
@@ -1183,7 +1183,7 @@ Yeah, I've got a friend of mine called you about two weeks ago, and just a real 
 Saw a movie called Barbarians at the Gate. It was about the about a leverage takeover of a company.
 
 [01:27:07] Caller 17 (Dennis):  
-Yeah, he was he was talking about the quickening and the barbarians being within and that sort of thing. James Garner.
+Yeah, he was talking about the quickening and the barbarians being within and that sort of thing. James Garner.
 
 [01:27:13] Art Bell:  
 Thank you.

@@ -701,7 +701,7 @@ Chapters 7 through 13?
 I think that's what he said.
 
 [00:45:55] Art Bell:  
-Mm-hmm. All right, let's go back to the exorcism that you did do. Was there were there any surprises for you in it? Did you did you feel or see or hear anything during this exorcism that you could tell us about?
+Mm-hmm. All right, let's go back to the exorcism that you did do. Was there were there any surprises for you in it? Did you feel or see or hear anything during this exorcism that you could tell us about?
 
 [00:46:22] Rama P. Coomaraswamy:  
 Well, actually, it was pretty boring. I read the ritual, and Someone who was very close to Malachi brought a statue of Saint Michael, the archangel, which I blessed. Which probably had more to do with the subsequent aspect of the story, because I met the individual three years later, and they said that it was very successful.
@@ -986,7 +986,7 @@ I think actually it's interesting. Max Mueller, who mistranslated a passage, tal
 Well, the last survivors, they say. So, when you write about something as as controversial as The Destruction of the Christian Tradition, how do your colleagues respond? What kind of response have you had?
 
 [01:05:03] Rama P. Coomaraswamy:  
-Well, I can tell you that the first edition, which I put out, oh, must be twenty twenty five years ago. I was I was told by the bishop's associate that they were going to put me under interdict.
+Well, I can tell you that the first edition, which I put out, oh, must be twenty twenty five years ago. I was told by the bishop's associate that they were going to put me under interdict.
 
 [01:05:21] Art Bell:  
 What is that?
@@ -2159,7 +2159,7 @@ Yes, sir.
 Good morning.
 
 [02:11:58] Caller 24 (Kevin):  
-Father, I was just wondering, since you were a surgeon for quite many years, if you'd ever heard of any of the MRI studies on the schizophrenics, where they actually, when they hear the voices, it's actually active in the part of their brain where, like you and I are talking right now. Whereas, you know, if I think in my brain of like my mother's voice or art's voice or anyone else's voice, it's in the frontal part of the brain which accesses memories. And since I'm a police officer, I see this sort of thing all the time. And well, I can also vouch for the fact that there's evil out there. I've stared it in the face. But I was I was mainly curious if you'd heard about that MRIs.
+Father, I was just wondering, since you were a surgeon for quite many years, if you'd ever heard of any of the MRI studies on the schizophrenics, where they actually, when they hear the voices, it's actually active in the part of their brain where, like you and I are talking right now. Whereas, you know, if I think in my brain of like my mother's voice or art's voice or anyone else's voice, it's in the frontal part of the brain which accesses memories. And since I'm a police officer, I see this sort of thing all the time. And well, I can also vouch for the fact that there's evil out there. I've stared it in the face. But I was mainly curious if you'd heard about that MRIs.
 
 [02:12:41] Rama P. Coomaraswamy:  
 Oh yes, in fact, the psychiatric literature is full of reports about MRI studies on schizophrenics, and it might interest you to know that the Cappadocian Fathers had a theory about schizophrenia, and they thought it was in the linings of the ventricles, and that's where the very name comes from, because those are called the the frenia, and schizophrenia. They thought the illness lay in that location, so they didn't have MRIs, but they knew something was wrong.
@@ -2332,7 +2332,7 @@ Hi.
 Hi. I have a question for both of you. Maybe you both can help me. This tends to run on the women's side of the family. We tend to see spirits and stuff like that. I am a paper a paper route carrier. I do deliver door to door. Now, there is this one particular street that I deliver on, and I almost want to say it's the Grim Reaper. I don't know what it is, but it's like it torments me on this particular street. This thing has grabbed my shoulder one night as I was trying to get into my truck, and I dodged it. It made the whole left side of my body tingle for about a half hour after that, and I still see him from time to time. I don't know what it is, but I've seen him. He doesn't run; he leaps.
 
 [02:23:07] Art Bell:  
-All right, Father, are there are there demons that conduct the kind of attacks this lady is talking about?
+All right, Father, are there demons that conduct the kind of attacks this lady is talking about?
 
 [02:23:14] Rama P. Coomaraswamy:  
 Well, it's very hard to say because there are disturbed people, and you know, one one has to be very careful not to call everything due to a demon.

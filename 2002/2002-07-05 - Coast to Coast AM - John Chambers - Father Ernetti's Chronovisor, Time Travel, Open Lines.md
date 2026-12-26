@@ -1849,7 +1849,7 @@ Hold on a sec. All right, we're. Yeah. By the way, Ian Gomm, who sings this song
 All the way from Great Britain. I just kind of like the words. This thing. A frequent worry I have is the following: I know that a lot of you think that a lot of what we talk about is crazy stuff, and it is. You know, it really is. The problem with it is that a lot of what we've talked about on this program, while initially people label, you know, label it as crazy, a year, a two, or three years down line, proves to be exactly what's going on. It's just that you hear such a leading edge here that it sounds implausible, impossible, even silly or laughable. But then, in two or three years, we're all talking about it. That's the problem. You know, when you chuckle and laugh and say, "Whoa, crazy stuff on that program! Crazy today, true tomorrow." You're back on the air again, up in Washington, and so you see, I've been getting all these emails and all these contacts about dying birds, and so then hearing about feathers, black and white feathers dropping from the air out of nowhere, that's a troublesome, troublesome thing for me.
 
 [02:09:14] Caller 16 (Debra):  
-Yeah, it was, it was really kind of creepy. I keep, I keep having to kick my mother out, you know, because she wants to listen to the radio in here, and I tell her no.
+Yeah, it was really kind of creepy. I keep, I keep having to kick my mother out, you know, because she wants to listen to the radio in here, and I tell her no.
 
 [02:09:23] Caller 16 (Debra):  
 So she's huddling in the back room, and she pointed out,

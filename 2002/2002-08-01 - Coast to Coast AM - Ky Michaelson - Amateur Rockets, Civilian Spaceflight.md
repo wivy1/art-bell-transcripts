@@ -1086,7 +1086,7 @@ Well, you got to realize that he just. Cathy Lee Crosby said to him right after 
 So it's like it sounds like the crew thought he was going to die too.
 
 [01:20:41] Ky Michaelson:  
-It was it was a scary deal, and so anyways, the CN Tower's big curved building up on top, and the director hollers action, and Dar and I start coming into the frame of the camera, and before we got there, Dar grabs me by the shoulder, and he says to me, " Ky, if I bounce, I want every camera out there busted. I don't want to be on the front page of nobody's paper. And I says, Dar, what are you saying? What are you saying, Dar? And I stand. And of course, that director's going action, action, because they're rolling film and it's very expensive. So, anyways, I take about two more steps, and he says, " I'll tell you what. If performing a autopsy on me if I hit, they're going to find sand in my eyes. Going to keep my eyes open till I hit the ground." And when he told me that, by the time we came into the the camera frame, I mean, I was shaking. I was shaking more than him. And he sat on the edge of the building, and he says, " Ky, I love you guys." And he jumped. I didn't think he was going to jump, and he jumped. And what had happened was, is this device, this cam device that I told you.
+It was a scary deal, and so anyways, the CN Tower's big curved building up on top, and the director hollers action, and Dar and I start coming into the frame of the camera, and before we got there, Dar grabs me by the shoulder, and he says to me, " Ky, if I bounce, I want every camera out there busted. I don't want to be on the front page of nobody's paper. And I says, Dar, what are you saying? What are you saying, Dar? And I stand. And of course, that director's going action, action, because they're rolling film and it's very expensive. So, anyways, I take about two more steps, and he says, " I'll tell you what. If performing a autopsy on me if I hit, they're going to find sand in my eyes. Going to keep my eyes open till I hit the ground." And when he told me that, by the time we came into the the camera frame, I mean, I was shaking. I was shaking more than him. And he sat on the edge of the building, and he says, " Ky, I love you guys." And he jumped. I didn't think he was going to jump, and he jumped. And what had happened was, is this device, this cam device that I told you.
 
 [01:21:43] Art Bell:  
 Yes.
@@ -2538,7 +2538,7 @@ To the Rockies, call toll free 1-800-825-5033.
 I've had a lot of broken bones, but those are my younger days.
 
 [02:46:04] Art Bell:  
-How many? How many of your bones actually have you have you broken?
+How many? How many of your bones actually have you broken?
 
 [02:46:09] Ky Michaelson:  
 Well, I've broken both arms, both wrists, collarbone, three brain concussions, a lot of broken toes, a lot of broken fingers, ribs, you know, a number of ribs.
@@ -2592,7 +2592,7 @@ How much money? I'm just being really bottom line here. I mean, if a person goes
 Well, you know, it's a really specialized thing. There's some deals out there. I mean, you can live very well. I mean, you could become a millionaire from being a stunt man. You know, I mean, these full time guys, they make a tremendous amount of money that are locked in there.
 
 [02:47:39] Art Bell:  
-Have you have you become a millionaire?
+Have you become a millionaire?
 
 [02:47:42] Ky Michaelson:  
 Yeah, yeah, I've become a millionaire and I've spent it too. So I've spent a lot of money. Actually, I've had way too much fun in my life, and you know, I have all the toys. You know, the Corvette and you know all the stuff in the driveway. You know, hot rods and you know all the toys. I'm still a big kid with a lot of toys.

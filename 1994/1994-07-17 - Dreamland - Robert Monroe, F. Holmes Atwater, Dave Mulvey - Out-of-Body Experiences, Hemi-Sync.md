@@ -51,7 +51,7 @@ Much better. Anyway, welcome. It sure is an honor to have you here, Mr. Monroe.
 Well, I don't know what's going to happen after all that meteor stuff.
 
 [00:04:06] Art Bell:  
-Yes, isn't that isn't that quite the occurrence?
+Yes, isn't that quite the occurrence?
 
 [00:04:09] Robert Monroe:  
 That was very, very interesting,
@@ -77,7 +77,7 @@ Oh my!
 So I turned with utter astonishment, rolled over, and as in that bumping against the ceiling, I looked down, and there, in the bed below, there I was in the bed below, and there was my wife lying in bed beside me. Except that, as I saw it at first, I didn't think that I didn't recognize myself because I here I was bouncing against the ceiling. What was that? So my first thought was, what a dream! I wonder who I'm dreaming is in my bed with my wife. And after a sudden little poster look, and I'm still against the ceiling, I realized this-the man in bed with my wife was I. So I fight, and I said, "I'm dying. This is the dying process, and I'm not ready to die yet." So I fought my way vigorously, swimming down through the air, as it were, and somehow popped back in my body. And I sat up and looked around, and there's my wife soundly asleep. And I looked up, and there's the ceiling with a chandelier. And I obviously didn't get to sleep that night.
 
 [00:08:48] Art Bell:  
-What an incredible experience! Now, you said that you were experimenting with some sounds or some audio in order to assist you with sleep. Can you can you amplify on that? What were you doing, and
+What an incredible experience! Now, you said that you were experimenting with some sounds or some audio in order to assist you with sleep. Can you amplify on that? What were you doing, and
 
 [00:09:01] Robert Monroe:  
 Well, this was a pattern that we had we had developed, but I hadn't I hadn't done anything with it for over a year, and nobody else had had anything remotely like this particular effect.
@@ -341,7 +341,7 @@ All right. When somebody achieves this state and is in fact traveling, as Mr. Mo
 Yeah.
 
 [00:36:18] Art Bell:  
-What changes do you do you document?
+What changes do you document?
 
 [00:36:22] F. Holmes Atwater:  
 People usually start out with what we call the alpha state, where in the back of the head there is high amplitude alphas. They're just laying there resting before moving into this state. That pattern changes as they move into what the sleep researchers call stage four sleep, and what the consciousness researchers would call a dissociative state of consciousness, or dissociating from the physical awareness of the body. That results in a high amplitude delta frequency happening right on the top of the head.
@@ -491,7 +491,7 @@ Well, not head exactly, but I am one of the trainers for the educational program
 Fine, David. Yeah. Now you take the science, and you apply it. How do you do that?
 
 [00:45:48] Dave Mulvey:  
-Well, that's correct. We have four basic programs. And well, one is a is a basic introductory program for people, and then we have three graduate programs. And we use this Hemi-Sync technology to give people a set of mental tools. There's a understandable conception, perhaps a misconception out there, oftentimes, that the programs are about the out-of-body experience. That's what Mr. Monroe is so well noted for. However, the programs are much more detailed than that, and much more about a personal exploration of oneself.
+Well, that's correct. We have four basic programs. And well, one is a basic introductory program for people, and then we have three graduate programs. And we use this Hemi-Sync technology to give people a set of mental tools. There's a understandable conception, perhaps a misconception out there, oftentimes, that the programs are about the out-of-body experience. That's what Mr. Monroe is so well noted for. However, the programs are much more detailed than that, and much more about a personal exploration of oneself.
 
 [00:46:23] Art Bell:  
 All right. Why might I come to you? What trouble might I have? Or symptom might I have that I might want to explore or help with all of you?
@@ -1007,7 +1007,7 @@ And it was an incredible experience.
 Well, I can tell you the most common illustration of this other energy field of which we have a part and we manipulate a part, but we don't know we're doing it. And that is that you will maybe of an evening say, well, I ought to call Bill tonight. And five minutes after you think of that, the phone rings and says, "Hello, John. This is Bill. I thought I'd just give you a ring." And how many thousand times a day that happens in the human this human civilization?
 
 [01:20:58] Art Bell:  
-Well, is that is that precognition, or did you cause Bill to call you?
+Well, is that precognition, or did you cause Bill to call you?
 
 [01:21:01] Robert Monroe:  
 You caused him to call. You were thinking on his on in his energy field, and you imprinted him. And I must have had that happen, oh, at least five hundred times in the last 50 years.
@@ -1109,7 +1109,7 @@ I can appreciate that. You see, that's the thing. I went through some very many 
 Mr. Monroe, again referring for a second to the near death experience, there are so many parallels. There are a number of doctors now who say that the classic vision that people have, that is of a very bright light with surrounding darkness, is merely a product of the dying synapses of the brain. That the synapses will die from the out moving inward, and that that's what that white light is.
 
 [01:26:26] Robert Monroe:  
-That's as good a definition as any. What we call Focus 22 is that is that tunnel.
+That's as good a definition as any. What we call Focus 22 is that tunnel.
 
 [01:26:34] Art Bell:  
 Is that tunnel?

@@ -178,7 +178,7 @@ Yes, not going. I get it. Oh, I, yeah, well, I've got a kidney stone, and the li
 Well, there are several ways to handle. Number one, I've heard that a kidney stone is the most painful thing that a human being can face in life and death, and that that probably isn't very comforting for you to hear right now. But actually, that is the truth. Many ways of dying are less painful than what you go through with a kidney stone, is yours that bad, Stan?
 
 [00:21:31] Stan Deyo:  
-At the moment, it's not. But when I was taken into emergency, I was laying there on the slab with this nurse putting things in my arm and whatever, and she managed to tell me then that this was equal to having childbirth pain, and I thought, well, thanks for that. Can we get on with the medicine or something? Because I was I was ready to climb the walls.
+At the moment, it's not. But when I was taken into emergency, I was laying there on the slab with this nurse putting things in my arm and whatever, and she managed to tell me then that this was equal to having childbirth pain, and I thought, well, thanks for that. Can we get on with the medicine or something? Because I was ready to climb the walls.
 
 [00:21:51] Art Bell:  
 Well, one other thing they can do for kidney stones is to try and shatter them with sound. I take it they've already given that a shot, huh?

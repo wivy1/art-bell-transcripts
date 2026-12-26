@@ -2867,7 +2867,7 @@ And that crimson, and then there was a white, and then a gold, like a little blu
 Yeah.
 
 [03:15:42] Dannion Brinkley:  
-I mean, it was it was something I noticed more dramatic than the building itself. You know, I'm looking at the what looks like plexiglass brick, and they had each of them had its own nuclei. It had its own energy field, and I was looking at the structure. And then when the being merged with me, which I can't say for sure that's what happened, but I believe that's what happened. Then these fields opened like it was the gateway for me to be able to enter into the Crystal City.
+I mean, it was something I noticed more dramatic than the building itself. You know, I'm looking at the what looks like plexiglass brick, and they had each of them had its own nuclei. It had its own energy field, and I was looking at the structure. And then when the being merged with me, which I can't say for sure that's what happened, but I believe that's what happened. Then these fields opened like it was the gateway for me to be able to enter into the Crystal City.
 
 [03:16:08] Caller 19 (Eric):  
 Interesting. Now let me ask you a very pointed question here. What is your greatest challenge as far as meeting your mission? I mean, anywhere from a day to day basis to the overall picture in general. What do you think is your greatest challenge?
@@ -3166,7 +3166,7 @@ You don't have to nail me. I'm with you.
 I said I'm not. I'm not.
 
 [03:37:19] Dannion Brinkley:  
-Well, let's let's say we were nailing me. I mean, you know, I could nail me, watch, because I missed stuff. I was I was 25 years old,
+Well, let's let's say we were nailing me. I mean, you know, I could nail me, watch, because I missed stuff. I was 25 years old,
 
 [03:37:28] Caller 23:  
 Right?

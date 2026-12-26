@@ -272,7 +272,7 @@ Oh, they are good. Where were you before you were here? That one is answered by 
 Well, and in fact, about the same time in my childhood, I had a recurring daydream that later, probably in my mid twenties, I began to wonder about that. The elements of this recurring daydream were the sort of thing that a five or six year old boy would have no knowledge of. And in my mid twenties, I began to wonder just how it was possible that that happened. And read a stack of books and discovered that other people talked about this thing called reincarnation. And I'd have to say that that for me, reincarnation became part of my truth.
 
 [00:33:32] Art Bell:  
-Is it is it still part of your truth?
+Is it still part of your truth?
 
 [00:33:35] Bruce Moen:  
 Yes, I would say that with the explorations I've done since then, that it's gotten a little trickier to talk about. But I would I would continue to agree that we come to this physical world more than once.
@@ -359,7 +359,7 @@ That's accurate. I. That is accurate. I have absolutely no doubt at this point i
 No doubt. Are you a big time religious person?
 
 [00:38:04] Bruce Moen:  
-No. No. No, I'm not. At least not in any organized religion way. I was I was raised in a church, although I didn't see the inside of one until I was about thirteen.
+No. No. No, I'm not. At least not in any organized religion way. I was raised in a church, although I didn't see the inside of one until I was about thirteen.
 
 [00:38:15] Art Bell:  
 What kind?
@@ -377,13 +377,13 @@ Yeah,
 Yeah,
 
 [00:38:19] Bruce Moen:  
-Yeah. I was I was raised as a Lutheran, but you know, somewhere in my teens, I had questions, and the answers they had were just a little strange.
+Yeah. I was raised as a Lutheran, but you know, somewhere in my teens, I had questions, and the answers they had were just a little strange.
 
 [00:38:29] Art Bell:  
 I know. I ran into the same problem, so now I'm an exiled Lutheran. So so you're not, but you so you're not religious particularly. You're certainly not a fundamentalist religious person. You just really want to know about the afterlife.
 
 [00:38:43] Bruce Moen:  
-Yeah, that was that was certainly my purpose in exploring it. As as one of those critical minded engineer types, it would be it'd be pretty hard to swallow most of what most religions teach.
+Yeah, that was certainly my purpose in exploring it. As as one of those critical minded engineer types, it would be it'd be pretty hard to swallow most of what most religions teach.
 
 [00:38:55] Art Bell:  
 Right. Well, I'm into a lot of that too. I mean, I'm I've been in electronics all my all my life since I was a child, and there are specific answers to specific questions and specific things that you can do, and everything follows, good solid scientific logic. And so, how does an engineer who practices the same sort of thing approach trying to prove the afterlife? How do you do that? How do you make that from an engineering point of view? I mean, you're into I do A and it and and B occurs, right?
@@ -746,7 +746,7 @@ It always brings me back to reality when a bullet hits bone. Morning everybody. 
 Yes.
 
 [01:10:14] Art Bell:  
-So, is that is that essentially what it boils down to?
+So, is that essentially what it boils down to?
 
 [01:10:18] Bruce Moen:  
 Well, we were talking about this place called the belief system territory.
@@ -1502,7 +1502,7 @@ Okay.
 And it was kind of an emotional reunion. Still skeptical, and then she asked me if I would just follow her somewhere. And all of a sudden, I'm in territory that you know this wasn't my plan. I didn't have the intention to follow anybody.
 
 [02:01:18] Art Bell:  
-Yeah, this is this is really the moment that Bruce was talking about when what you have created suddenly surprises you, and something happens that is not from your imagination, and it takes over. In other words, the unexpected, something unexpected that suddenly enters into the scene. That happened to you?
+Yeah, this is really the moment that Bruce was talking about when what you have created suddenly surprises you, and something happens that is not from your imagination, and it takes over. In other words, the unexpected, something unexpected that suddenly enters into the scene. That happened to you?
 
 [02:01:39] Caller 1 (Jenny):  
 Yes. And so I decided to follow her. Why not? My thinking was, well, if I am making this up, so what? Let's let's just follow.

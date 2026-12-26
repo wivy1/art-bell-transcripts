@@ -1474,7 +1474,7 @@ I'm in Sacramento, California.
 Sacramento. All right.
 
 [01:25:16] Caller 1:  
-Yeah. Why I'm calling is I'm interested in knowing how to do this, and for the reasons that I'm a college student, I'm biochemistry major, and I'm interested in biological functions and and so how do you do you see that there could be a relationship that would would help with my studies? I mean, would it give me, you know, some sort of insight on, you know, where to search, you know, and and maybe how how to detect, you know, viruses and diseases and would would it be beneficial for me to sort of use it as sort of something in my studies?
+Yeah. Why I'm calling is I'm interested in knowing how to do this, and for the reasons that I'm a college student, I'm biochemistry major, and I'm interested in biological functions and and so how do you see that there could be a relationship that would would help with my studies? I mean, would it give me, you know, some sort of insight on, you know, where to search, you know, and and maybe how how to detect, you know, viruses and diseases and would would it be beneficial for me to sort of use it as sort of something in my studies?
 
 [01:25:59] Art Bell:  
 As an adjunct, yes. Yeah,
@@ -2993,7 +2993,7 @@ And it's right there. Oh, cool. Yeah,
 What it is is a pattern. I would imagine how they designed it was a pattern of faint stars in the background. But when you look at the bottom of how when it comes together, Art, I'm telling you, you're going to love this image.
 
 [02:33:29] Art Bell:  
-Now, as you consider the demonic image, was it was it looking more toward Bradley or more toward Gore? Could you tell?
+Now, as you consider the demonic image, was it looking more toward Bradley or more toward Gore? Could you tell?
 
 [02:33:37] Caller 21:  
 It was looking straight ahead.

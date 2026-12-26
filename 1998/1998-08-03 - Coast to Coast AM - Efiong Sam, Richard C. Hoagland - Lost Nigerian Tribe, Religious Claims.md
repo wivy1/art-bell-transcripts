@@ -1712,7 +1712,7 @@ Yes.
 And there's a program called the Brotherhood of the Cross and Star.
 
 [02:16:23] Art Bell:  
-That's what you know. What I got another fax like that, and I had a lady, and I don't know what happened to her, but she said what I was hearing was the Brotherhood of the Cross and Star. Is that is that correct?
+That's what you know. What I got another fax like that, and I had a lady, and I don't know what happened to her, but she said what I was hearing was the Brotherhood of the Cross and Star. Is that correct?
 
 [02:16:35] Caller 12:  
 There's a program, right? That's a group here in Omaha. I guess they're a denomination or followers of, and it's Olumba Olumba Obu.
@@ -1793,7 +1793,7 @@ Well, I didn't hear the whole hour. I heard most of the hour. Right. Not until y
 I hear you
 
 [02:18:48] Caller 12:  
-on Cox Cable, and it's been going every Saturday. They were they were on at Thursday nights at first, but basically they've been on every Saturday, and they've been doing this for the last about three years, an hour a week.
+on Cox Cable, and it's been going every Saturday. They were on at Thursday nights at first, but basically they've been on every Saturday, and they've been doing this for the last about three years, an hour a week.
 
 [02:19:02] Art Bell:  
 There is something to this, then,
@@ -2018,7 +2018,7 @@ Hi, Phyllis.
 Hi.
 
 [02:28:56] Art Bell:  
-Do they do they let you call talk show like this and speak English?
+Do they let you call talk show like this and speak English?
 
 [02:29:00] Caller 15 (Phyllis):  
 You know the story, I guess.
@@ -2900,7 +2900,7 @@ Correct.
 I don't know what else would do it.
 
 [03:06:13] Caller 27:  
-Would that would that clear your mind if you saw a miracle? I mean, you asked the question. You put the question to us. If you were in the presence of
+Would that clear your mind if you saw a miracle? I mean, you asked the question. You put the question to us. If you were in the presence of
 
 [03:06:26] Art Bell:  
 God.

@@ -502,7 +502,7 @@ And so you could come up with the Same aluminum, but different atomic structure,
 Right. Right.
 
 [00:50:19] Art Bell:  
-Yeah, anything's possible. I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
+Yeah, anything's possible. I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
 
 [00:51:18] Caller 11 (Dave):  
 Hi.
@@ -2169,7 +2169,7 @@ Okay.
 8499.
 
 [02:09:20] Art Bell:  
-8499. And there is there is a three page limit.
+8499. And there is a three page limit.
 
 [02:09:24] Caller 33:  
 Yeah, I know. Okay, thanks.

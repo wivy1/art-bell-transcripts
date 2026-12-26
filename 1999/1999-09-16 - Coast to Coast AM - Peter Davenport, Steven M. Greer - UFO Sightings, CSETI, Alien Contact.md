@@ -1616,7 +1616,7 @@ Yes.
 We dine on blood and violence.
 
 [03:31:48] Art Bell:  
-We are we are the leading producer and distributor of firearms and weapons of war.
+We are the leading producer and distributor of firearms and weapons of war.
 
 [03:31:54] Caller 7:  
 Yeah, you know, it's just it's. I don't know. You know, people have their own.

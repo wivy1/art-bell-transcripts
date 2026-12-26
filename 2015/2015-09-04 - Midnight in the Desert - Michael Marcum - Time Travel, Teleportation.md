@@ -77,7 +77,7 @@ Oh yeah, it wasn't all that powerful. I mean, it was. I mean, I used clothes han
 Couple of kilowatts. Okay.
 
 [00:12:37] Michael Marcum:  
-Yeah. And I had I had no way to measure the laser power, but it was it was hot enough. I mean, it was it was hot enough to where it lowered the resistance of the air to get an arc started. So,
+Yeah. And I had I had no way to measure the laser power, but it was hot enough. I mean, it was hot enough to where it lowered the resistance of the air to get an arc started. So,
 
 [00:12:46] Art Bell:  
 And that arc was about how big?
@@ -170,7 +170,7 @@ This is the way great experiments are formed. You know, it starts off like this.
 Yeah.
 
 [00:17:21] Art Bell:  
-Obviously, you know the screw had to had to have gone somewhere. I mean, did you even begin to theorize and think, well, where in the hell did that thing go?
+Obviously, you know the screw had to have gone somewhere. I mean, did you even begin to theorize and think, well, where in the hell did that thing go?
 
 [00:17:30] Michael Marcum:  
 Yeah. I mean, at first I think maybe I just made it invisible, but then thought, well, if it was just invisible, I'd still hear it hit the table. See, this thing, this whole contraption was basically sitting on a makeshift table, four-by-eight sheet plywood.
@@ -329,7 +329,7 @@ Yeah, I mean, kind of, sort of. Basically, one of them I couldn't use with the r
 Well, now tell people a transformer of this sort that goes on a pole typically converts. It's about fourteen thousand, fifteen thousand volts. You know, it depends on what kind of pole it is.
 
 [00:24:19] Michael Marcum:  
-Yeah, well, that's why. Yeah, I mean, that's the reason I couldn't use one of them, so I ended up converting it into a piggy bank. So. Because it was it was an old one. I mean, it was only rated at twenty four hundred volts, and I had twenty four hundred volt lines in forever.
+Yeah, well, that's why. Yeah, I mean, that's the reason I couldn't use one of them, so I ended up converting it into a piggy bank. So. Because it was an old one. I mean, it was only rated at twenty four hundred volts, and I had twenty four hundred volt lines in forever.
 
 [00:24:32] Art Bell:  
 Yeah.
@@ -929,7 +929,7 @@ You know what? I bet, I bet, I bet the people that donated to once I ended up di
 We are a little bit. But honestly, I thought you were dead. I thought you were gone. I was pretty sure you'd fried yourself, or that you had been. And I thought about this too, Mike. That you might have been successful, and you might be in a different time. And anyway, let's continue. So the big test comes. All these people are watching. You fire the generators up. You've got the incoming power. And what was your test going to be?
 
 [00:53:33] Michael Marcum:  
-Well, at first I was I was tossing basically hamsters and guinea pigs in it. So
+Well, at first I was tossing basically hamsters and guinea pigs in it. So
 
 [00:53:41] Art Bell:  
 Really,
@@ -1316,7 +1316,7 @@ Yeah, yeah, well, yeah. Eventually, I made myself to the homeless shelter in Cin
 So at this point, you've got to either figure, no, there's only one thing you can figure, and that that is that you in fact traveled in time, because otherwise the things I just talked about would have been true. You would have been shaggy. You would have been had giant long fingernails, and and so you did travel in time. And I'm I'm. When did that hit you? That my God, I really did it.
 
 [01:22:57] Michael Marcum:  
-It took actually. I've seen that. Well, the time travel movies don't really, basically, they don't really depict it accurately, like the reactions of people when they realize they've done that. So I mean I was I was in shock for a while so
+It took actually. I've seen that. Well, the time travel movies don't really, basically, they don't really depict it accurately, like the reactions of people when they realize they've done that. So I mean I was in shock for a while so
 
 [01:23:18] Art Bell:  
 Well you know movies need a little romance and drama and stuff like that so you have to expect they're going to mess with things but but it must have it dawned on you that my God I actually did it I traveled in time and then I guess so you began to establish yourself you got ID again. Did you get a job? Did you stay in the area?
@@ -1479,7 +1479,7 @@ In a small town in the middle of western Tokyo, there sits a patch of green. It'
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
 
 [01:39:48] Art Bell:  
-All right. So what we're gonna do is open the lines. Well, actually, let me note two things. Number one, I am now on Periscope. I promise that. And frequently on Fridays we do a sort of a Periscope session. So hello there, if you're watching. Generally seeing the back of my head can't be very exciting, but you can see the show kind of in motion from that that angle. So I set it up that way rather than facing me and my ugly mug. No point in that. So we have classic stuff here. Mike Madman Marcum. You have now heard his story. I think to date, I'm sure there's much more to say. For example, Mike, here's a question. Somebody wants to know why, for example, weren't the police there or somebody to stop you from jumping through? They had to know that you were you were building up to it, right?
+All right. So what we're gonna do is open the lines. Well, actually, let me note two things. Number one, I am now on Periscope. I promise that. And frequently on Fridays we do a sort of a Periscope session. So hello there, if you're watching. Generally seeing the back of my head can't be very exciting, but you can see the show kind of in motion from that that angle. So I set it up that way rather than facing me and my ugly mug. No point in that. So we have classic stuff here. Mike Madman Marcum. You have now heard his story. I think to date, I'm sure there's much more to say. For example, Mike, here's a question. Somebody wants to know why, for example, weren't the police there or somebody to stop you from jumping through? They had to know that you were building up to it, right?
 
 [01:40:50] Michael Marcum:  
 Well, that's the thing. I kind of after all the publicity, I basically the only people that knew about it is the people that donated. So I never told anybody else, not the people at work, nobody. So.

@@ -2102,7 +2102,7 @@ Yeah. Okay. Okay. Well, that that is truly twisted, and I appreciate your call. 
 I will.
 
 [02:09:23] Art Bell:  
-Right, but but God, that's terrible. But it is it is in a dark sort of way intriguing. Two cats and duct tape them together, then drop them. Which cat? Maybe the midair gravitational cat pull of each cat would even out, and they both fall on their sides and get hurt. See, don't try that. West of the Rockies, you're on the air. Hello.
+Right, but but God, that's terrible. But it is in a dark sort of way intriguing. Two cats and duct tape them together, then drop them. Which cat? Maybe the midair gravitational cat pull of each cat would even out, and they both fall on their sides and get hurt. See, don't try that. West of the Rockies, you're on the air. Hello.
 
 [02:09:50] Caller 35:  
 Well, hello.

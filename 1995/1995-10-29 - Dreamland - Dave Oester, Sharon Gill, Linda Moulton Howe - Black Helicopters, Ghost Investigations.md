@@ -317,7 +317,7 @@ Gee, I wonder if that's when warm spirits and cold spirits come together.
 You sure can't see them with a human eye, but the film picked it up very clearly. The other one that we got was a mist, and the thing that was unusual about that one is that there was a mirror on the wall, and you can see the figure of a woman in the mirror, but in front of the mirror, all you can see is a mist with a pinkish tint.
 
 [00:25:07] Art Bell:  
-No, that's really interesting. Do you, do you have these photos scanned into a computer format?
+No, that's really interesting. Do you have these photos scanned into a computer format?
 
 [00:25:13] Dave Oester:  
 Yes, I scanned them in, and I've been people who've requested an email. I've been sending copies.
@@ -477,7 +477,7 @@ So.
 Yeah, I walked up those same stairs with the EMF meter, found absolutely nothing. It's kind of like they, they can come and go as they want, and I think the only time we, we can find them is when they want us to be found.
 
 [00:34:12] Art Bell:  
-When they want to be found. When they want to be found. Do you, do you think they, they enjoy people like Dave and Sharon and ah some ghost investigators? Let's have some fun here.
+When they want to be found. When they want to be found. Do you think they, they enjoy people like Dave and Sharon and ah some ghost investigators? Let's have some fun here.
 
 [00:34:24] Dave Oester:  
 I think sometimes they like attention. They just they're like like, like you and I. That's why you like to have attention given to you.
@@ -725,7 +725,7 @@ I see. Well, that would make sense. All right. Now I asked you prior to the brea
 Would it individually?
 
 [00:57:28] Sharon Gill:  
-Well, I can honestly say that the most hair-raising experience I had was at the Liberty Theatre in Astoria, and the manager told us that she would take us on a tour under the stage. Now this building opened for their first opera in 1925, so it's quite old, and it's like stepping back in time when you go through the front doors. The air is different; the atmosphere is, is totally different, like you stepped into another dimension or something. And going under the stage, the walls are signed by people like Al Capone. It was, it was quite a prominent theater in its time, and there were a lot of a famous people that that attended various shows. But going under the stage, it was not only dark, it was eerie. The air was heavy. It, it was a real strange feeling. A place that the further down you went, the more you didn't feel like you wanted to be there.
+Well, I can honestly say that the most hair-raising experience I had was at the Liberty Theatre in Astoria, and the manager told us that she would take us on a tour under the stage. Now this building opened for their first opera in 1925, so it's quite old, and it's like stepping back in time when you go through the front doors. The air is different; the atmosphere is, is totally different, like you stepped into another dimension or something. And going under the stage, the walls are signed by people like Al Capone. It was quite a prominent theater in its time, and there were a lot of a famous people that that attended various shows. But going under the stage, it was not only dark, it was eerie. The air was heavy. It, it was a real strange feeling. A place that the further down you went, the more you didn't feel like you wanted to be there.
 
 As you go further under the stage, there are tunnels that run like a maze under the town. It's like a town built on a town because the town is actually burned to the ground a couple of times. But it was a place that made me feel very uncomfortable, and I told Dave that I felt like we probably need to go back upstairs because it, it didn't make me feel good at all.
 

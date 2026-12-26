@@ -1096,7 +1096,7 @@ Oh, what about it?
 Well, a guy called up and said if we impeach Clinton, Al Gore should go with him. Do you know if both of them are impeached? Who is next in line?
 
 [01:16:31] Art Bell:  
-He said if we ask the president to resign and he resigns, that Al Gore ought to have to go with him. Now, here's the way it works. If the president goes and the vice president goes, it'll be the speaker of the House would be president. So Newt Gingrich would be would be president of the United States. But that would take the president and Al Gore leaving, and that is not going to happen.
+He said if we ask the president to resign and he resigns, that Al Gore ought to have to go with him. Now, here's the way it works. If the president goes and the vice president goes, it'll be the speaker of the House would be president. So Newt Gingrich would be president of the United States. But that would take the president and Al Gore leaving, and that is not going to happen.
 
 [01:16:56] Caller 18:  
 Oh yeah. Well, I suppose I can dream. Yeah, and I'm really happy that I was able to take the pictures of Tom Foley and Jim Sasser off my dartboard. And I'm looking forward to the day where I can take Clinton off as well.
@@ -1365,7 +1365,7 @@ That's right. And without them, none of this would be possible here.
 Well, and the word was spread basically through talk radio and other grassroots levels as well. But talk radio, I'll tell you what, really, no wonder they were thinking about coming after us, it really has begun to have an effect.
 
 [01:25:41] Caller 23:  
-Yes, and the NRA was helpful. There were there were many other groups: the Christian Coalition, the Citizens Taxpayers Alliance, and of course, as you say, talk radio. One of our local hosts here, Todd Herman, who you've had on your show.
+Yes, and the NRA was helpful. There were many other groups: the Christian Coalition, the Citizens Taxpayers Alliance, and of course, as you say, talk radio. One of our local hosts here, Todd Herman, who you've had on your show.
 
 [01:25:55] Art Bell:  
 Yeah, oh yes.
@@ -1815,7 +1815,7 @@ I tried to get through Tuesday night. I know that Doc got through, and I was ama
 I did not hear any humble pie eating there at all.
 
 [01:51:08] Caller 30 (the Representative Republic):  
-Well, you know what I'm saying. You you got to understand one thing. One thing for sure, the Republicans are going to do a number. And what I'm looking forward to is the is the Watergate hearings. And I know that D'Amato is going to do something about that.
+Well, you know what I'm saying. You you got to understand one thing. One thing for sure, the Republicans are going to do a number. And what I'm looking forward to is the Watergate hearings. And I know that D'Amato is going to do something about that.
 
 [01:51:21] Art Bell:  
 Well, sir, the Watergate hearings occurred back in the Nixon administration.

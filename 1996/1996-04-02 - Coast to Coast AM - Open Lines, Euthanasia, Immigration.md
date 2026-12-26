@@ -393,7 +393,7 @@ Yes.
 And what is their view of the Holocaust?
 
 [00:39:21] Caller 5 (Jeff):  
-Well, that it that most of it's a lie. There were there were not six million Jews in Germany at the time.
+Well, that it that most of it's a lie. There were not six million Jews in Germany at the time.
 
 [00:39:30] Art Bell:  
 Do you think that it makes any difference whether it was two million, even one million, or six million that were killed?
@@ -1427,7 +1427,7 @@ Joy. Yes.
 Yeah. Well, I think that was a very, you know, very good program.
 
 [01:38:11] Art Bell:  
-Happy, happy, joy, joy. She was, she was very much enjoying her experience.
+Happy, happy, joy, joy. She was very much enjoying her experience.
 
 [01:38:20] Caller 19:  
 Yeah, yeah. She's a very articulate person. Hey, and
@@ -2452,7 +2452,7 @@ No, we're going to circumvent it.
 I hope so.
 
 [02:43:07] Caller 29 (Elizabeth):  
-But I do want to say that you know people don't understand the skinheads. In my opinion, these are these are young guys generally that have a concern. They're just not expressing it in the right way, you know. They understand, I believe, that we have lost our culture. It's not about color; it's about culture, and they should not be, you know, thinking about race. Race is a racism is a very fairly recent idea in human history. It's only a few centuries old. There was no racism in the classical world. In fact, Europeans are the most racially mixed people on the planet because the Roman Empire was like a great big Cuisinart. You know, people came in from North Africa, from Germany, from the Middle East, and you know there were Persian soldiers stationed in Great Britain. All Europeans are very, very racially mixed. It's always been that way, but they've not been intolerant until about three or four centuries ago, when it became sort of a ideological movement, what the skinheads are supposed to be doing, you know, this is what Robert Morning Sky said, what Richard Hoagland has said. The cultures are coming to the table now. The native people all over the world are regaining their old cultures. They're revisiting their old traditions. We're supposed to be doing that too. That's you know, we're going to be at the, we won't be brought to the table. We don't have a culture right now.
+But I do want to say that you know people don't understand the skinheads. In my opinion, these are young guys generally that have a concern. They're just not expressing it in the right way, you know. They understand, I believe, that we have lost our culture. It's not about color; it's about culture, and they should not be, you know, thinking about race. Race is a racism is a very fairly recent idea in human history. It's only a few centuries old. There was no racism in the classical world. In fact, Europeans are the most racially mixed people on the planet because the Roman Empire was like a great big Cuisinart. You know, people came in from North Africa, from Germany, from the Middle East, and you know there were Persian soldiers stationed in Great Britain. All Europeans are very, very racially mixed. It's always been that way, but they've not been intolerant until about three or four centuries ago, when it became sort of a ideological movement, what the skinheads are supposed to be doing, you know, this is what Robert Morning Sky said, what Richard Hoagland has said. The cultures are coming to the table now. The native people all over the world are regaining their old cultures. They're revisiting their old traditions. We're supposed to be doing that too. That's you know, we're going to be at the, we won't be brought to the table. We don't have a culture right now.
 
 [02:44:28] Art Bell:  
 All right. Well, why is it that people fear that our culture will be subverted by the addition of others? I don't have that fear. I really don't have that fear. I'm not even sure exactly what our culture is. Were many of us of European stock? many not. I think Ronald Reagan had it right, and it's my vision of America. I share that with him. He said, “You can go to Japan, and you can live there, or Germany, and live there, but you can never be German, and you can never be Japanese. Only in America can you come here, and no matter who you are and where you're from, you can eventually be an American.” Where else in the world is that true? Nowhere. So, it almost requires a definition of what our culture is. It's not just our heritage from Europe. It's not just our Lily White heritage from Europe. We are a nation of immigrants. I think we always have been. This is not justifying, nor am I trying to condone illegal immigration in the levels that we're suffering now. It's horrible. But basically and profoundly, Ronald Reagan had it right. This is America. It is the only place in the world where you can come and live under the auspices of this great Constitution of ours and be and become an American. Anyway, that's the way I guess I think about it. First-time caller line, you're on the air. Hello.
@@ -2629,7 +2629,7 @@ Sure.
 You know, I've been raised a Christian, and I still have Christian views. I'm not. I don't go to church actively, but I'm fairly versed in the Bible. And we don't live in a perfect world, and when we don't live in a perfect world, it's really hard to, how do I want to say it? You know, come to these conclusions. But you know, we keep people alive when you play God in the beginning, then it almost forces us to play God in the end. And I think Jack Kevorkian is right on.
 
 [02:54:08] Art Bell:  
-Well, all right. I think that his cause is right on. I don't think Jack Kevorkian is right on. I think that is not the way to do it. I think that we must have a conversation with ourselves about the end of life and people's rights and people's individual choice. It's not the same argument as the abortion argument. The abortion argument involves, for those who oppose abortion, the taking of a life because they believe it is that of a human being that is not part of that choice. That delineates very clearly for me the argument about the end of life only that individual making the choice. There is there is an easy and very large gap to be seen there in the arguments. They are separate arguments, as far as I'm concerned. We'll be right back.
+Well, all right. I think that his cause is right on. I don't think Jack Kevorkian is right on. I think that is not the way to do it. I think that we must have a conversation with ourselves about the end of life and people's rights and people's individual choice. It's not the same argument as the abortion argument. The abortion argument involves, for those who oppose abortion, the taking of a life because they believe it is that of a human being that is not part of that choice. That delineates very clearly for me the argument about the end of life only that individual making the choice. There is an easy and very large gap to be seen there in the arguments. They are separate arguments, as far as I'm concerned. We'll be right back.
 
 "Hello, Art. A patriot is one who loves and zealously supports his country. That's Webster's definition. However, the question then arises: What is his country? Is it the government? Is it the people? Is it family and friends? Is it a compound in Montana? Apparently, we're becoming a nation of many countries, each with its own patriots. It's all very scary, my friend." That's Dennis in Kansas City. Right on, Dennis. Very scary.
 
@@ -2828,7 +2828,7 @@ Well, it's a good attempt. I know that some people want to stay ignorant. I know
 It is, however, revealing. And if they stay on the line long enough to reveal what they're really all about, then you know, Dan, I don't have to do anything. I just have to draw them out, and what they're about is obvious to even a casual observer.
 
 [03:08:01] Caller 36 (Dan):  
-Yeah, yeah, and the same with these, you know, people who go off the deep end with the religious stuff. It's really anyway. You're doing good, and I and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you did you know that the Roswell Daily Record ran a couple stories on that metal sample?
+Yeah, yeah, and the same with these, you know, people who go off the deep end with the religious stuff. It's really anyway. You're doing good, and I and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you know that the Roswell Daily Record ran a couple stories on that metal sample?
 
 [03:08:26] Art Bell:  
 I have both.

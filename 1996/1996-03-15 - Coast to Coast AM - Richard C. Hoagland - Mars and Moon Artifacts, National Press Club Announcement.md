@@ -397,7 +397,7 @@ Okay.
 If you get to the point.
 
 [00:35:59] Richard C. Hoagland:  
-Oh, I absolutely understand the point, and it is a is a crucial question. And part of it has to do with semantics. When I say glowing, all right, don't think of this thing as sitting in the midnight sky, glowing like a neon sign, all right. And in our previous programs, we didn't have time to explain the physics of what's going on here, all right.
+Oh, I absolutely understand the point, and it is a crucial question. And part of it has to do with semantics. When I say glowing, all right, don't think of this thing as sitting in the midnight sky, glowing like a neon sign, all right. And in our previous programs, we didn't have time to explain the physics of what's going on here, all right.
 
 [00:36:18] Art Bell:  
 Sure.
@@ -678,7 +678,7 @@ Yep.
 Well, that's going to really blow up a lot of things, Richard. I understand the National Press Club called you and changed rooms. There apparently was so much interest in what's about to happen.
 
 [00:57:34] Richard C. Hoagland:  
-Yeah. Originally, we were booked into the Edward R. Murrow Room, which, for someone who is a you know CBS graduate like I am, really warmed the cockles of my heart, and what they've done is because of the demand they have now asked if we would mind for the same you know arrangement to be put in the main ballroom, where there will be unobstructed visual access to the screens and the computers and the other things that we are assembling. We have a very complicated, sophisticated presentation to put on. We have physical props, we have actual electronic you know media available, both video and computer. This is a non-trivial event. This is this is taking a great deal of time and effort by a lot of very creative and talented people to put this on and make it work.
+Yeah. Originally, we were booked into the Edward R. Murrow Room, which, for someone who is a you know CBS graduate like I am, really warmed the cockles of my heart, and what they've done is because of the demand they have now asked if we would mind for the same you know arrangement to be put in the main ballroom, where there will be unobstructed visual access to the screens and the computers and the other things that we are assembling. We have a very complicated, sophisticated presentation to put on. We have physical props, we have actual electronic you know media available, both video and computer. This is a non-trivial event. This is taking a great deal of time and effort by a lot of very creative and talented people to put this on and make it work.
 
 [00:58:29] Art Bell:  
 All right, Richard, hang tight. I'll let you finish with your upload. He's getting photographs up for you on the website as we speak. All of what we're talking about is up there to be viewed. My website address is `www.artbell.com`. Get up there and take a look. You're listening to Richard C. Hoagland and the CBC Radio Network.
@@ -1567,7 +1567,7 @@ This is how dumbness works. And now I have to tell a personal story, which I'm g
 Yes, I.
 
 [01:58:51] Richard C. Hoagland:  
-I mean, it was it was an extraordinarily heady experience for me. I learned so much about how the world works and how media shapes and controls every facet of our lives, defines our reality. The people who nameless what people producers choose to put on television, who tell you what happened after an election, who tell you what the president said, who tell you what the candidates really meant to say? Who tell you who's going to win? Who tells you who's going to lose? Who tells you who's up, who's down? They are defining your reality day in and day out, and you never get to see these people who pick the people who appear on television.
+I mean, it was an extraordinarily heady experience for me. I learned so much about how the world works and how media shapes and controls every facet of our lives, defines our reality. The people who nameless what people producers choose to put on television, who tell you what happened after an election, who tell you what the president said, who tell you what the candidates really meant to say? Who tell you who's going to win? Who tells you who's going to lose? Who tells you who's up, who's down? They are defining your reality day in and day out, and you never get to see these people who pick the people who appear on television.
 
 [01:59:27] Art Bell:  
 Sure,

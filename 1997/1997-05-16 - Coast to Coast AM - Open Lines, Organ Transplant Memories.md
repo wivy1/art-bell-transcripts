@@ -136,7 +136,7 @@ Hi, Art. In the spring of 2047, the president will be apologizing for the atroci
 You mean we were not kind to the Canadians?
 
 [00:18:16] Caller 2:  
-Well, it was it was going fairly well until about June when things got out of hand and they nuked Moose Jaw and well, it was pretty much downhill from there.
+Well, it was going fairly well until about June when things got out of hand and they nuked Moose Jaw and well, it was pretty much downhill from there.
 
 [00:18:25] Art Bell:  
 So you think Perot, elected in the next major election, would? Why would he take Canada, first of all, and how would he take it? I've always wondered about that.

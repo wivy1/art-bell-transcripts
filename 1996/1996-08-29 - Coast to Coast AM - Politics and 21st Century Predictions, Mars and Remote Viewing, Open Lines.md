@@ -52,7 +52,7 @@ No, this is like Hoagland and Dames and Brown and everybody all put together. ev
 Yeah, but also what Hollywood did on that subject was generally big women, sometimes in leather with whips.
 
 [00:24:09] Caller 1:  
-No, this was about three years ago, and it was it was surprisingly reminiscent, like deja vu of what I've been hearing on your show for the last like three months. Was everybody talking about? No, never
+No, this was about three years ago, and it was surprisingly reminiscent, like deja vu of what I've been hearing on your show for the last like three months. Was everybody talking about? No, never
 
 [00:24:21] Art Bell:  
 Seen it.
@@ -2848,7 +2848,7 @@ My serious question.
 Good.
 
 [03:02:17] Caller 55 (Milton):  
-I was I was trying to call you last Friday when Richard was on. Caller asked him to get him a technical report R-277 from NASA.
+I was trying to call you last Friday when Richard was on. Caller asked him to get him a technical report R-277 from NASA.
 
 [03:02:27] Art Bell:  
 Yes,

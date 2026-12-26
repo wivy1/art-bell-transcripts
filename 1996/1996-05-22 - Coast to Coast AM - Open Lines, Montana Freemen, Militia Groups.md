@@ -557,7 +557,7 @@ But whose country is this anyway? Excuse me. Whose country is this anyway? Aren'
 Well, they are in the area where the crime that is alleged is supposed to have been committed, so they should be tried there.
 
 [00:53:30] Caller 9 (Steve):  
-Furthermore, I debate you on the fact that this has been a peaceful impasse. As far as I'm concerned, as a common law-abiding citizen, I feel like I'm being robbed from every day. My tax dollars are are paying the FBI and all the law enforcement officials to sit around and and have a have a barbecue at my expense, and I feel like I'm being stolen from. I don't think that's peaceful. Do you think robbery is peaceful?
+Furthermore, I debate you on the fact that this has been a peaceful impasse. As far as I'm concerned, as a common law-abiding citizen, I feel like I'm being robbed from every day. My tax dollars are are paying the FBI and all the law enforcement officials to sit around and and have a barbecue at my expense, and I feel like I'm being stolen from. I don't think that's peaceful. Do you think robbery is peaceful?
 
 [00:53:56] Caller 8 (Bob):  
 Burglary, not. And the federal government's been doing it to you for years. You probably don't even know.
@@ -1544,7 +1544,7 @@ They kept. They both were really, really out of it. I thought. I don't know if y
 I'm not sure which two you're referring to. We had a number of.
 
 [01:48:30] Caller 20:  
-Well, they were they were both about 28 years old. They were both. They were both. Let's see. They were talking about whether just before. What's their name? What's a liberal Sue? You know.
+Well, they were both about 28 years old. They were both. They were both. Let's see. They were talking about whether just before. What's their name? What's a liberal Sue? You know.
 
 [01:48:51] Art Bell:  
 You mean Elizabeth?

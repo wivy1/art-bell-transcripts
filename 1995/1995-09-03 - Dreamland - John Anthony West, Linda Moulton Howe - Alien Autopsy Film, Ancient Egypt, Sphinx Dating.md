@@ -556,7 +556,7 @@ Well, yes and no. For a while, yes. Ultimately, I'm not so sure.
 Well, maybe there is no ultimately, but in any given
 
 [01:06:17] John Anthony West:  
-For the time being, yeah. But sometimes there are periods where really it isn't just masters and slaves. You know, there are there are certain periods. Ancient Egypt, at least for quite a long period of time, Buddhist Asia for at least a few hundred years. There are periods of real civilization where it isn't all dog eat dog.
+For the time being, yeah. But sometimes there are periods where really it isn't just masters and slaves. You know, there are certain periods. Ancient Egypt, at least for quite a long period of time, Buddhist Asia for at least a few hundred years. There are periods of real civilization where it isn't all dog eat dog.
 
 [01:06:38] Art Bell:  
 All right.

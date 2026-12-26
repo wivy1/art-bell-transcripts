@@ -414,7 +414,7 @@ And we have them on photographs from two different archives, three different tec
 Yeah,
 
 [00:30:53] Richard C. Hoagland:  
-There is no doubt. The geologists of our team, most of whom had not seen what I have been working on, because I've been holding it very close to the vest. They, some of them, were able to assemble at Ohio State on Thursday night. They were absolutely blown away. They were they were boggled because they know that this is not what the geology of the Moon should look like. It just doesn't look like that, boys and girls.
+There is no doubt. The geologists of our team, most of whom had not seen what I have been working on, because I've been holding it very close to the vest. They, some of them, were able to assemble at Ohio State on Thursday night. They were absolutely blown away. They were boggled because they know that this is not what the geology of the Moon should look like. It just doesn't look like that, boys and girls.
 
 And the amazing thing to me, more so than the artifacts, is how they've kept the secret. And that, to me, is going to be the most amazing puzzle of all this because I can't imagine that we're the first to have seen this. I do know that our technology is a lot better on one desk than all of NASA had when these photographs were taken.
 

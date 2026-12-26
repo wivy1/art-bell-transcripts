@@ -928,7 +928,7 @@ How you doing?
 Fine.
 
 [01:00:12] Caller 18 (Tim):  
-Have you have you seen Contact yet?
+Have you seen Contact yet?
 
 [01:00:15] Art Bell:  
 No. Embarrassingly, no. I we have a movie theater here in Pahrump that has several screens, but it's not playing on any of them. Which means I've got to drive 120 miles to see it, and so I have not yet done that. And I'm dying to see it, dying to see it. I talked to Leonard Nimoy. I think over the weekend or prior to the weekend, he said he was going Sunday. So tomorrow night he's going to have the advantage. He will have seen it, and I will not have.

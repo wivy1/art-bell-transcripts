@@ -180,7 +180,7 @@ Why do you think that his current attorneys are begging to get off the case?
 Well, I think if I had a friend who had been blown up in the building, I probably would not want to be in the case either.
 
 [00:15:42] Art Bell:  
-Either, yeah. Well, I guess that makes sense. Do you, do you think there might be motives beyond that? In other words, I, I don't know how attorneys think. Frankly, maybe you can help me out, Douglas. I mean, when, when you represent somebody like that, oftentimes, if you do a good job and you come to their defense zealously, people treat you as their proxy.
+Either, yeah. Well, I guess that makes sense. Do you think there might be motives beyond that? In other words, I, I don't know how attorneys think. Frankly, maybe you can help me out, Douglas. I mean, when, when you represent somebody like that, oftentimes, if you do a good job and you come to their defense zealously, people treat you as their proxy.
 
 [00:16:06] Douglas Palaschak:  
 That's right.
@@ -627,7 +627,7 @@ He worked in the Social Security office, sir. He
 Worked. I'm talking about his friends who worked in the BATF and the DEA.
 
 [00:39:27] Art Bell:  
-Now, now it's okay to kill by association. Is that is that what you're saying, Douglas?
+Now, now it's okay to kill by association. Is that what you're saying, Douglas?
 
 [00:39:30] Douglas Palaschak:  
 I believe that's what they did in Waco.
@@ -763,7 +763,7 @@ You that that's okay. Explosives could have done that much damage myself.
 All right, that-that's a very, very interesting direction. Is that a direction that you would explore as a defense?
 
 [00:46:53] Douglas Palaschak:  
-Absolutely. I'll tell you why. I, I also have a background in engineering and I have been looking into explosives just from a scientific point of view, of course. And I was, I was amazed that explosives of that nature could do that much damage. I don't know for sure if they ruined the steel structure, but gosh, like was eight floors up or something? I- that really surprised me. I'm not saying it couldn't be done, but we would certainly have to have an expert witness to compute the forces and the distance and recreate it, sort of like accident reconstruction, see if it could have been done.
+Absolutely. I'll tell you why. I, I also have a background in engineering and I have been looking into explosives just from a scientific point of view, of course. And I was amazed that explosives of that nature could do that much damage. I don't know for sure if they ruined the steel structure, but gosh, like was eight floors up or something? I- that really surprised me. I'm not saying it couldn't be done, but we would certainly have to have an expert witness to compute the forces and the distance and recreate it, sort of like accident reconstruction, see if it could have been done.
 
 Well, I don't want to be an alarmist and say that the federal government was in on it. I have no evidence, but I've heard people talk about this, and it certainly is something we'd want to check out.
 
@@ -1951,7 +1951,7 @@ Oh, they do have the authority. It's got out of hand, though.
 Oh, to the degree that somebody would be justified in not putting a license plate on their car? You, you did say that too, or are you backtracking on that one now too?
 
 [01:47:34] Douglas Palaschak:  
-I think I'll backtrack a little bit on that one. There are there are reasons for and against driving rules, but I'm saying in California, it's you you can see it's getting way out of hand.
+I think I'll backtrack a little bit on that one. There are reasons for and against driving rules, but I'm saying in California, it's you you can see it's getting way out of hand.
 
 Just this year, they're towing cars left and right. I get calls every couple of weeks from somebody who's had their car towed for some silly reason, and they're using that just to make money for the police and and these fines and everything.
 
@@ -2053,7 +2053,7 @@ I don't want to talk to you. You mean you you you don't have a clue, man? You're
 All right, more pie. You want to respond to what substance there was there?
 
 [01:53:50] Douglas Palaschak:  
-Yes, his question was - oh, yes, I, I wouldn't just take any case, and I told him. I told you earlier. I took this took this case because I think I agree with his views more than obviously the lawyers that are that are representing him now. And I feel quite strongly about that same thing that motivated him to do what he did.
+Yes, his question was - oh, yes, I, I wouldn't just take any case, and I told him. I told you earlier. I took this took this case because I think I agree with his views more than obviously the lawyers that are representing him now. And I feel quite strongly about that same thing that motivated him to do what he did.
 
 [01:54:14] Art Bell:  
 Well, I think that's really sick that you agree with him. However, maybe that would qualify you as an attorney, better qualified to defend him if there is such a possible thing against this than the ones that are presently being assigned to the case. West of the Rockies, you're on the air with Douglas.
@@ -2174,7 +2174,7 @@ It absolutely is. Good morning, everybody. Wow, what a three hours! If you would
 
 So you see, he's trying to accuse me of not believing in conspiracies, and, sir, I would say to you that I do not dismiss - number one, I do not dismiss all conspiracies. I simply do not leap to them as my first line of intellectual investigation, as so many of you out there seem to do. Moreover, I consider our threat, the threat to our First Amendment rights, to be fairly substantial. I consider our threat to our Second Amendment rights to be fairly substantial. Ditto Fourth Amendment rights. So I don't think there's any conspiracy about it. Was that a long enough pause for that to sink in? I think it's just happening. And why is it happening? Well, it's the chicken and egg theory.
 
-There's a lot of lawlessness going on. There are a lot of sick, sick people out there, like Mr. McVeigh, should he be the one who committed that act, who think they're killing in the name of correcting some injustice in a government whose very basis is set up to redress those kind of things properly and within the system. So, do I leap to conspiracies? No, I don't. Do I do I take a good practical look at what's occurring? Yes, our rights are being eroded. No, it's not some grand conspiracy.
+There's a lot of lawlessness going on. There are a lot of sick, sick people out there, like Mr. McVeigh, should he be the one who committed that act, who think they're killing in the name of correcting some injustice in a government whose very basis is set up to redress those kind of things properly and within the system. So, do I leap to conspiracies? No, I don't. Do I take a good practical look at what's occurring? Yes, our rights are being eroded. No, it's not some grand conspiracy.
 
 America is not any longer a moral place. America is not any more any longer, what it once was, ladies and gentlemen. And it was once great. And if we're moving away from greatness, it's not because of what government's doing. It's because of we are government. Don't you understand? We are government. Each individual person in America, if this is going to work, is government. We are. We're all part of the same. You're all in the same pool here, you know. So we're beginning to get to the point where we're out of control. We're lawless. The government, by definition, should be stepping in. It is their job to step in and prevent the innocent, the killing of innocent civilians. Their job to prevent people from raping and robbing banks and doing things that, as a civilized society, we know we must have laws against. So the government is reacting. There's a danger it may overreact, but they're reacting properly, in my opinion. Not everything they've done is proper. That's for doggone sure, and that includes Waco and Ruby Ridge.
 

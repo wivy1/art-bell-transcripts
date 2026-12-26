@@ -1195,7 +1195,7 @@ But
 Yeah, I personally, it's strange.
 
 [01:09:58] Art Bell:  
-Do you do you actually get out and stalk the Jersey nights?
+Do you actually get out and stalk the Jersey nights?
 
 [01:10:05] Caller 11:  
 No, I wouldn't call it stalking. I like to help people. You know that

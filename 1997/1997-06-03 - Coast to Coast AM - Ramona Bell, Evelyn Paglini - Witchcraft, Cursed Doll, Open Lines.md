@@ -1217,7 +1217,7 @@ Yeah. How do you think the people in Orlando who are hearing this now, generally
 Well, Orlando can listen to such a wide variety of people. I mean, you know, we have a lot of talk shows during the daytime. Ed Hill and a couple other various.
 
 [01:39:19] Art Bell:  
-Yeah, but are they are they this weird? Probably, probably. I don't,
+Yeah, but are they this weird? Probably, probably. I don't,
 
 [01:39:25] Caller 11:  
 I don't really think the program is weird. I think it's very entertaining.

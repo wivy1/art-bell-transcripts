@@ -467,7 +467,7 @@ So valid that not only am I, but my colleagues are, as a forensic consultant, hy
 It's remarkable. One of the things, again, just for a second, I can't resist on the O.J. trial. One of the things you recall with respect to this dream, the introduction of this testimony was made possible because O.J. had said to somebody, “I had a dream of this, and so I think it would affect my lie detector test results.” Would you think that to be a valid comment?
 
 [00:49:36] Bruce Goldberg:  
-Well, actually, I think that first of all, the dream should never be. If you talk to any attorney, the dream should never be admitted. I mean, this is this is going to be automatically a case for appeal. I-
+Well, actually, I think that first of all, the dream should never be. If you talk to any attorney, the dream should never be admitted. I mean, this is going to be automatically a case for appeal. I-
 
 [00:49:45] Art Bell:  
 I agree. Ridiculous. I do agree.
@@ -625,7 +625,7 @@ It was dark out. The sun had been down for a couple of hours, and my girlfriend 
 All right, we're almost out of time.
 
 [00:59:34] Bruce Goldberg:  
-Well, basically, Rod, the fact that you gave me a history of paranoid schizophrenia is a is a problem in the sense that the actual mechanisms of your brain's functioning with the dream is going to be a little bit distorted than others. 
+Well, basically, Rod, the fact that you gave me a history of paranoid schizophrenia is a problem in the sense that the actual mechanisms of your brain's functioning with the dream is going to be a little bit distorted than others. 
 
 However, these dreams mean whatever they mean to you. Remember that these are fragments of thirty to fifty different dreams. It sounds like you're trying to make sense out of it, and what I'm saying is that enjoy the dream, or you'll go on with your life and don't put a lot of faith in it. All it is is just a dream.
 
@@ -713,7 +713,7 @@ Okay. Because you actually can sleepwalk, even as an adult. It's rare, but it do
 Well, the dream I come back to the bed, and it's a recurring dream.
 
 [01:04:14] Bruce Goldberg:  
-But do you do you have other people where you live that might have testified whether you actually did walk and leave?
+But do you have other people where you live that might have testified whether you actually did walk and leave?
 
 [01:04:20] Caller 3 (Rensel):  
 No, I don't.
@@ -949,7 +949,7 @@ Wow. All right. Before we get back to the lines, which we're going to do, I don'
 [01:18:24] Bruce Goldberg:  
 Now the light people. Remember, evolutionary-wise, the ultimate evolution of our species or of our being is really pure energy. The physical body is gorky on its best day. So you know, they say in a couple of hundred years we won't have fingers and toes because of the clothes that we wear and things like that.
 
-Well, the light people represent going back literally a couple of million years ago, in regressions that I've done, I've had these light people come up over various periods of time from places like Alpha Centauri and other systems of the galaxies. And what these people were, they were they were pure energy beings, extraterrestrials, if you will, who had no physical body. They came to the Earth and have been coming many, many times apparently. And what they did was they decided to play and say, you know, it would be kind of nice to occupy that nice physical body of a human being just to see what it's like to feel the emotions, to almost like just like just like anything else.
+Well, the light people represent going back literally a couple of million years ago, in regressions that I've done, I've had these light people come up over various periods of time from places like Alpha Centauri and other systems of the galaxies. And what these people were, they were pure energy beings, extraterrestrials, if you will, who had no physical body. They came to the Earth and have been coming many, many times apparently. And what they did was they decided to play and say, you know, it would be kind of nice to occupy that nice physical body of a human being just to see what it's like to feel the emotions, to almost like just like just like anything else.
 
 And and that is apparently one of the theories that I that I put forth in Past Lives, Future Lives, my older book, because I've had a lot of clinical evidence to support that that these people they came here and they took over the body and instead of just playing with it, just you know experiencing it, they misused the physical body. And that originally is how the karmic cycle was created, apparently. And I've done literally hundreds and hundreds of these light people regressions over the years since I've done over thirty thousand of them. And this matter, this parent, this material comes up over and over again. The chapter in Past Lives, Future Lives called Bob and the Light People, is a perfect example of how that manifested and how this man's energy frequency vibrational rate was reduced when he entered the physical body and how he had to work his way out of it in order to perfect himself, which of course he wasn't when he saw me.
 
@@ -1149,7 +1149,7 @@ Well, I'll give you this, doctor. If our government was able to keep secret the 
 [01:31:28] Bruce Goldberg:  
 Oh, surely. Well, they could always simply- What they've done is they can simply just do what they did. I'll tell you one thing: the government was very bright. I mean, I'm not very ethical, but very bright. What they did was they fed the news releases to the media and encouraged Hollywood with the '50s movies, you know, the old Space Brothers routine, because they think the more they make fun of it by Hollywood, the more money's made off of it, the less people are going to take it seriously. And in fact, they they were correct.
 
-Now, of course, they lost because now there's so much evidence cropping up, and Linda Howe’s reports and others, and the idea of things surfacing and people's experiences. When you have ex-presidents who talk about their UFO experiences, you know, what do you do now? You know, do you say it was all swamp gas in Atlanta? I mean, you know, you can't you can't keep the old scams going anymore. So now people are getting are getting a lot more sophisticated, and there are simply too many cases and too much evidence piling up. But again, apparently our society isn't ready for it.
+Now, of course, they lost because now there's so much evidence cropping up, and Linda Howe’s reports and others, and the idea of things surfacing and people's experiences. When you have ex-presidents who talk about their UFO experiences, you know, what do you do now? You know, do you say it was all swamp gas in Atlanta? I mean, you know, you can't you can't keep the old scams going anymore. So now people are getting a lot more sophisticated, and there are simply too many cases and too much evidence piling up. But again, apparently our society isn't ready for it.
 
 [01:32:16] Art Bell:  
 You sound a lot more sure these days to me of this sort of thing than you were when I first began interviewing you long ago, Doctor. Is that true?
@@ -1304,7 +1304,7 @@ Mm-hmm.
 And it was all like the house was all cleaned and everything was new. Well, I had like this girl was with me, taking me through the house, and the passageway was opened and it became a hallway.
 
 [01:41:26] Bruce Goldberg:  
-All right. So now things have changed. Now did your did your life change? Was there some major issue that you were dealing with in your life that coincided with this dream opening up now?
+All right. So now things have changed. Now did your life change? Was there some major issue that you were dealing with in your life that coincided with this dream opening up now?
 
 [01:41:34] Caller 12:  
 I'm more spiritual.
@@ -1341,7 +1341,7 @@ Well, the devil really, you know, we don't really have any evidence of a devil o
 Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of hell for eternity. I have not seen any evidence of that. So to me, the devil is is just in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
 
 [01:43:28] Art Bell:  
-All right. What about what about talk radio, Doctor? Now you didn't mention that, but I'll mention it. Talk radio concentrates mainly on the negative, because we concentrate on the news, and if you read the news, the news is mainly negative, and we talk about these things. Right. Well, then is it is it demonic?
+All right. What about what about talk radio, Doctor? Now you didn't mention that, but I'll mention it. Talk radio concentrates mainly on the negative, because we concentrate on the news, and if you read the news, the news is mainly negative, and we talk about these things. Right. Well, then is it demonic?
 
 [01:43:46] Bruce Goldberg:  
 Well, I mean, you know, I wouldn't say it's demonic. I don't think the news is trying to say take your firstborn and slit its throat, you know, things like that. But don't forget the people who write the news. If you if if you reported the news or not, you mean specifically personally you, but if the news was presented with a more shall we say equal time of positivity to negativity, then I think that would affect a lot of people.
@@ -1464,7 +1464,7 @@ Because of news reports and that though. I mean, from what I understand, she die
 Oh, this is a famous person or a person.
 
 [01:48:46] Bruce Goldberg:  
-Okay, I follow you. All right. Well, this person apparently is trying to communicate with you. Why I don't know yet. But is there is there some sort of an ending to this where something has happened recently that has changed this or completed this dream?
+Okay, I follow you. All right. Well, this person apparently is trying to communicate with you. Why I don't know yet. But is there some sort of an ending to this where something has happened recently that has changed this or completed this dream?
 
 [01:48:59] Caller 14 (Todd):  
 Well, the only thing I know is that something compelled me later that day to play to have played on a local radio station that is nearby where I live though to a song though that was by this group.

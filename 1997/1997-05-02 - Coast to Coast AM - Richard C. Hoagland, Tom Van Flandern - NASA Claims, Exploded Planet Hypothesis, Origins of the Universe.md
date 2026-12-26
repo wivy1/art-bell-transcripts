@@ -850,7 +850,7 @@ Yes.
 And before they were off, it was up, and he did a neat, brilliant job of highlighting things in color and you know putting all the URLs in and connecting the links to the NASA data. I'm sorry that those folks last night didn't exactly know what they were talking about.
 
 [01:17:47] Art Bell:  
-There is there is nobody like Keith Rowland. There's that's just a fact. Yep.
+There is nobody like Keith Rowland. There's that's just a fact. Yep.
 
 [01:17:50] Art Bell:  
 All right, look Europa. One of the things discussed last night. Now their comment was that the Europa proposals, after all, they on Nightline, NASA did. Everybody's saying, "Oh my God, there's going to be life there. There's oceans. There's probably volcanic venting. All the things you said 17 years ago. It's the most interesting place to go to, along with Cydonia. We've got to go to Europa." And somehow the two proposals to go to Europa, in their words, didn't make the cut. Now that drove a lot of people in the audience crazy, absolutely crazy. I got a lot of angry faxes about that. How could it not make the cut? Now they gave their explanation. Did you buy it?
@@ -1409,7 +1409,7 @@ Well, wouldn't bet the farm on it either. It's pretty much of a long shot. That 
 Which means you've got to want to take the pictures, otherwise you're not going to get them by accident.
 
 [01:58:14] Art Bell:  
-Can they can they get the high resolution pictures of Cydonia on purpose?
+Can they get the high resolution pictures of Cydonia on purpose?
 
 [01:58:21] Tom Van Flandern:  
 There there are ways when that the orbit could conspire against them and never overfly that area because the camera can't be pointed; it always looks down, straight down. So the spacecraft orbit has to take it over Cydonia. But the odds are that that will happen a few times during the two-year mapping mission. So they should be able to get something in the Cydonia
@@ -2655,7 +2655,7 @@ There have been some remarkable, remarkable photographs. One of the best I've ev
 Well, look at the close-ups from François Colas at Pic du Midi on the JPL Hale-Bopp site. Okay, stunning close-ups of the nucleus and what's around it.
 
 [03:12:59] Art Bell:  
-Well, listen, we apparently. Is that music again? Is that telling us something? It's telling us we've done it again. It was it was really a flyby night, no question about it. Yep. All right, look, we've got to get together again one night and devote a night to just you know what we just did for the last hour because it's a lot of fun and you get a lot of information out that way too. Absolutely. So we'll do that. And
+Well, listen, we apparently. Is that music again? Is that telling us something? It's telling us we've done it again. It was really a flyby night, no question about it. Yep. All right, look, we've got to get together again one night and devote a night to just you know what we just did for the last hour because it's a lot of fun and you get a lot of information out that way too. Absolutely. So we'll do that. And
 
 [03:13:22] Richard C. Hoagland:  
 Let me make one thing. I want to thank everybody out there who takes the time and trouble to write or fax NASA and Ted Koppel and John Holliman, and we've got lots of good reason to do it.

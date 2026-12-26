@@ -1271,7 +1271,7 @@ I'll tell you what. Do this, Elaine. He needs to write you a letter or get his t
 Thank you.
 
 [01:29:34] Art Bell:  
-It implies. Let me guess at what it implies. That these whispers in our current mind come from past or future lives. Is that is that where that came from?
+It implies. Let me guess at what it implies. That these whispers in our current mind come from past or future lives. Is that where that came from?
 
 [01:29:46] Elaine Stevens:  
 Yes. I sat up one night until midnight with a friend who's a writer, conjuring up that title, and we hit on that and loved it.

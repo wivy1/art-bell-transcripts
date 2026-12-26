@@ -764,7 +764,7 @@ I haven't heard a lot about it. Have you?
 Yes, on CBS this evening, Dan Rather reported that he's going to throw his hat in the ring next Tuesday.
 
 [01:06:23] Art Bell:  
-All right, dear. Well, we will ask people. I wasn't even aware of that, so we'll ask around and see what people think. I haven't heard much about a Lamm campaign. There are several others running. Ralph Nader is running. Harry Browne is running. There are there are quite a few others running. Lamm may be running. I hadn't heard that. What effect will it have? I don't know. Probably not much. On our international line, you're on the air. Good morning. Where are you, please?
+All right, dear. Well, we will ask people. I wasn't even aware of that, so we'll ask around and see what people think. I haven't heard much about a Lamm campaign. There are several others running. Ralph Nader is running. Harry Browne is running. There are quite a few others running. Lamm may be running. I hadn't heard that. What effect will it have? I don't know. Probably not much. On our international line, you're on the air. Good morning. Where are you, please?
 
 [01:06:56] Caller 15:  
 I'm in Melbourne, Australia. Good day, Art.
@@ -1986,7 +1986,7 @@ Well, that and the voice diffuser, I think it's got to give you something to pla
 [02:05:39] Art Bell:  
 You're right, sir. Let me do that right now. Thank you. All right, let's let's do that. We'll make it double-barreled. All right, everybody, get your cats out. Get your cats out. Is your cat there now? Is your cat listening? Come here, kitty kitty. Here, kitty kitty. Well, that's it. Lay your tail right out there, little rug rug kitty, and we're going to step on it again. Here, kitty kitty kitty kitty. Are you ready, kitty? That's it. Lay it out. No, it's not ready.
 
-See, even that isn't going right. My cat scream isn't ready to go again. Damn it! Can't even get that right. I'm convinced, by the way, that is that is a cat getting its tail stepped on, and that's why all cats in the audience. I should have given everybody a lap warning first in case you had a cat on your lap. They don't like that sound. Now, if you play it enough times, they will get used to it, and after a while, they will become immune to it. My cats have now become immune to it, but the first time that I played it for them, my cat went absolutely crazy, ballistic, running around the house. My big cat, my seventeen pounder, would come running in here at about a thousand miles an hour. All right, here we go. Kitty, kitty, here, kitty, kitty, here you go, kitty.
+See, even that isn't going right. My cat scream isn't ready to go again. Damn it! Can't even get that right. I'm convinced, by the way, that is a cat getting its tail stepped on, and that's why all cats in the audience. I should have given everybody a lap warning first in case you had a cat on your lap. They don't like that sound. Now, if you play it enough times, they will get used to it, and after a while, they will become immune to it. My cats have now become immune to it, but the first time that I played it for them, my cat went absolutely crazy, ballistic, running around the house. My big cat, my seventeen pounder, would come running in here at about a thousand miles an hour. All right, here we go. Kitty, kitty, here, kitty, kitty, here you go, kitty.
 
 [02:07:05] Art Bell:  
 Ah, you're right. That cheered me up. West of the Rockies, you're on the air. Hi.

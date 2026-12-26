@@ -1410,7 +1410,7 @@ Good evening, sir. It's a pleasure to talk to you. I've been listening about 10 
 Yes, Bill.
 
 [02:45:02] Caller 18 (Bill):  
-Superstation. I was I was a young child. My grandmother had died, and my aunt and myself were in the room when she passed away. And my aunt carried one of these instamatic Polaroid cameras, and there was smoke coming out of the register above a window. Okay, the old steam type fed one.
+Superstation. I was a young child. My grandmother had died, and my aunt and myself were in the room when she passed away. And my aunt carried one of these instamatic Polaroid cameras, and there was smoke coming out of the register above a window. Okay, the old steam type fed one.
 
 [02:45:22] Art Bell:  
 Yes.

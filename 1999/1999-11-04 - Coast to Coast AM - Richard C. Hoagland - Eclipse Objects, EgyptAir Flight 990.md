@@ -29,7 +29,7 @@ You're dealing with a crowd in Washington.
 Exactly. And in this case, we've been literally dealing with some folks in Washington, and even people who are of impeccable credentials and are plugged in, they can be part of a disinformation campaign to lead everybody else in the wrong direction. This has not been easy. Not the least of which is I have a stack of faxes and other things, up to and including from staff members of members of Congress that have come in asking where should they be on Sunday, November seventh, and it's a damn overwhelming responsibility.
 
 [00:09:04] Art Bell:  
-Have you have you written back to most of them and said Manitoba?
+Have you written back to most of them and said Manitoba?
 
 [00:09:09] Richard C. Hoagland:  
 Very funny, Art.

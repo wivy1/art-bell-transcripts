@@ -671,7 +671,7 @@ Well, he did. Yes.
 Yeah. Well, if you could not have people do that because there'll be some stupid little E1 who doesn't know any better, who doesn't understand the concept of opsec, and who might blow things. I'm only saying this because I'm in the military and.
 
 [00:35:34] Art Bell:  
-Well, are you are you then confirming what the caller said?
+Well, are you then confirming what the caller said?
 
 [00:35:38] Caller 9:  
 No,
@@ -1226,7 +1226,7 @@ In Las Vegas.
 In Las Vegas, so so so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were were there. I woke up the the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, " Did you see what happened? Yeah, and we're both sitting back going, " Wow, cool."
 
 [01:15:49] Clif High:  
-Well, I was I was particularly crushed because I lost my entire legal and patent team in the incident. They worked at Sidley Austin, which was pretty well.
+Well, I was particularly crushed because I lost my entire legal and patent team in the incident. They worked at Sidley Austin, which was pretty well.
 
 [01:16:01] Art Bell:  
 I'm so sorry, but how? And
@@ -1568,7 +1568,7 @@ Let's see. That I think that was when we were right after we did Attack on House
 That would have been November ish of two thousand and one, perhaps.
 
 [01:35:03] George Ure:  
-Yeah, yeah, right around the time of the anthrax attack, which we unfortunately, because I'm on a different computer than I was on the boat, and yada yada, we had numerous other hits along the way when we ran the bots, we picked up some aspects of attack on house or assembly. We got some some aspects of the American 587 crash, and interestingly, in February of 2003, we were we were picking up all kinds of things having to do with maritime disaster, great maritime disaster,
+Yeah, yeah, right around the time of the anthrax attack, which we unfortunately, because I'm on a different computer than I was on the boat, and yada yada, we had numerous other hits along the way when we ran the bots, we picked up some aspects of attack on house or assembly. We got some some aspects of the American 587 crash, and interestingly, in February of 2003, we were picking up all kinds of things having to do with maritime disaster, great maritime disaster,
 
 [01:35:42] Art Bell:  
 Really,
@@ -1631,7 +1631,7 @@ Yes.
 So you have run into a Chinese program emanating from a military base, looking at exactly the same kind of information you're looking at. Any any feeling on how sophisticated their code was compared to what you seem to be doing now.
 
 [01:39:03] Clif High:  
-It's very difficult to say because bear in mind, of course, all we've really seen is their gathering component. We don't know about their processing component. True, there were there were clues in the gathering component as to what they were looking for, but no clues as to what they might be doing with it once they had it.
+It's very difficult to say because bear in mind, of course, all we've really seen is their gathering component. We don't know about their processing component. True, there were clues in the gathering component as to what they were looking for, but no clues as to what they might be doing with it once they had it.
 
 [01:39:19] Art Bell:  
 Well, but any clues in the gathering section of the code that would make you would have you make a judgment about the sophistication of the program's entirety.
@@ -1814,7 +1814,7 @@ Deep
 Pocket.
 
 [01:52:20] Art Bell:  
-They are the exact people who should be interested in this. Now, have you have you had any follow up to the letter from the CIA at all, or are you going to follow up?
+They are the exact people who should be interested in this. Now, have you had any follow up to the letter from the CIA at all, or are you going to follow up?
 
 [01:52:33] Clif High:  
 We've had some follow up from them in the sense that they're still interested and they want to keep our information on file, so at least they're not round filing it.
@@ -1886,7 +1886,7 @@ Which resulted in several thousand radio companies being condensed into relative
 Right.
 
 [01:57:54] George Ure:  
-There was there was a tremendous contraction. I think it's a reasonable concern to look at the internet the same way. I mean, right now anybody can put a server up, as as both Clif and I have done, and I figure it's probably only a matter of time until government figures out that hey, we really ought to regulate the number of servers because the amount of bandwidth, yada yada.
+There was a tremendous contraction. I think it's a reasonable concern to look at the internet the same way. I mean, right now anybody can put a server up, as as both Clif and I have done, and I figure it's probably only a matter of time until government figures out that hey, we really ought to regulate the number of servers because the amount of bandwidth, yada yada.
 
 [01:58:18] Clif High:  
 Well, licensing. But again, we've already seen a huge deterioration in the internet itself, in the sense that when we began the project in the heyday of 1999 with the internet bubble really expanding to its maximum point. Since then, I have have found hundreds, literally hundreds of servers that have been taken offline as companies have gone out of business. And these servers hosted far more than just company information. Frequently, they acted as email servers, routers for news groups, etc.
@@ -2057,7 +2057,7 @@ Well, yeah, we we
 We saw it as terrorism,
 
 [02:16:02] George Ure:  
-Right? Because we were we were looking for terrorism, and and when the Northeast power outage occurred, what's the first thing that went through everyone's mind?
+Right? Because we were looking for terrorism, and and when the Northeast power outage occurred, what's the first thing that went through everyone's mind?
 
 [02:16:11] Art Bell:  
 Terrorism.
@@ -2066,7 +2066,7 @@ Terrorism.
 Oh my God! Exactly.
 
 [02:16:13] Art Bell:  
-All right. So did you did you find terrorism because that was a collective thought, or did you find it because that's what it was?
+All right. So did you find terrorism because that was a collective thought, or did you find it because that's what it was?
 
 [02:16:23] George Ure:  
 I got to defer to programming on that one.
@@ -2387,7 +2387,7 @@ More or less.
 More or less to the right individuals, right? I mean, it's good for the universe. It always comes back, art. You know, I don't worry about that.
 
 [02:41:41] George Ure:  
-Well, we're not even selling anything. I mean, that to us, this is this is really kind of like Orville and Wilbur did not set off to build a 727. You know, they they go, hey, let's make something fly. Well, we've kind of made this thing fly. We think, and we can we can describe. some of the basic aerodynamics of.
+Well, we're not even selling anything. I mean, that to us, this is really kind of like Orville and Wilbur did not set off to build a 727. You know, they they go, hey, let's make something fly. Well, we've kind of made this thing fly. We think, and we can we can describe. some of the basic aerodynamics of.
 
 [02:42:03] Art Bell:  
 So this is why you've had no real recent bot runs because you kind of came to the conclusion that you've gone as far as you can go with your resources.

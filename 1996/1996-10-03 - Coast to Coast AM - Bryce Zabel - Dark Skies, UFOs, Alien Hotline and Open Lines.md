@@ -119,7 +119,7 @@ Means that is a neat idea.
 Well, it's challenging, and it's certainly my intention to do it now. And let's knock on wood and hope that NBC will allow us to grow these characters.
 
 [00:14:30] Art Bell:  
-That's an intriguing idea. So, is it going to be linear in time, or will it will it take jumps?
+That's an intriguing idea. So, is it going to be linear in time, or will it take jumps?
 
 [00:14:37] Bryce Zabel:  
 It's not quantum leap. We're not jumping around within our time frame. We feel like what we owe the audience is a reveal, and to jump around would be to have characters knowing things that sometime that they you know they didn't know before, and it would I don't think it would be as fun for the audience to watch because I think the audience wants to figure out this big mystery about what's really going on, at the same time our characters do. So our intention is chronology.
@@ -431,7 +431,7 @@ Not particularly, no.
 Well, that's all right. You know,
 
 [00:37:00] Bryce Zabel:  
-My hard feeling was, and and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
+My hard feeling was, and and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
 
 [00:37:57] Art Bell:  
 The most successful series, Star Trek, a good example. Yes. Evolved, and I was a big Trekkie. I don't think I missed one of them. Evolved and changed, and do you anticipate that for Dark Skies having to evolve as a series?
@@ -794,13 +794,13 @@ Is all good.
 A lot of the 70 year olds may not be watching, but in that group that you really need, you've got them.
 
 [00:59:09] Bryce Zabel:  
-Well, so far, you know, it seems to be that way. And I also you know think that. Dark Skies is very friendly to multiple generations. I have, you know, young kids who enjoy watching the show because of the effects and the creatures and just the kind of the fun of the thing. But there, but a lot of my contemporaries enjoy the show because of the '60s angle. And then my father, for example, who is watching the show, is a is a history teacher who I'm sure is watching the show and probably finds certain things to be fairly problematic and other things to be very interesting. But it's fun to watch.
+Well, so far, you know, it seems to be that way. And I also you know think that. Dark Skies is very friendly to multiple generations. I have, you know, young kids who enjoy watching the show because of the effects and the creatures and just the kind of the fun of the thing. But there, but a lot of my contemporaries enjoy the show because of the '60s angle. And then my father, for example, who is watching the show, is a history teacher who I'm sure is watching the show and probably finds certain things to be fairly problematic and other things to be very interesting. But it's fun to watch.
 
 [00:59:50] Art Bell:  
 Well, as you move through the years, I think the caller made a very good point about the music. You're already utilizing it, aren't you, at every opportunity to sort of date the time along with the cars and everything else, you have to.
 
 [01:00:02] Bryce Zabel:  
-There's just nothing better art than music to set the time, and and one of the great, powerful things that Dark Skies can do to try to invoke its its time place is to is to use music, and also just our our our set decoration, the the clothes. We've got the cool sunglasses, the cool hairstyles, the cool cars, and I think that that the totality of it, all the newscast, the the this the milieu that we create every week is is at least taking you to a place that for those of you who lived in the '60s, you haven't been there for a while, and for those of us, you know, for other people who weren't, you know, conscious, I guess, in the '60s, it gives them a chance to to go there and for the first time.
+There's just nothing better art than music to set the time, and and one of the great, powerful things that Dark Skies can do to try to invoke its its time place is to use music, and also just our our our set decoration, the the clothes. We've got the cool sunglasses, the cool hairstyles, the cool cars, and I think that that the totality of it, all the newscast, the the this the milieu that we create every week is is at least taking you to a place that for those of you who lived in the '60s, you haven't been there for a while, and for those of us, you know, for other people who weren't, you know, conscious, I guess, in the '60s, it gives them a chance to to go there and for the first time.
 
 [01:00:45] Art Bell:  
 What about mini skirts?
@@ -1343,7 +1343,7 @@ Sure bomb tests all that kind of that you know Watergate Iran Contra we are harv
 I don't think it's at all over because the other day for example yesterday we went from 150 soldiers exposed to some sort of nerve agent in the Gulf War to about a hundred thousand
 
 [01:32:51] Bryce Zabel:  
-Well that's a great example of of so is it is it any more outrageous that that they would have covered up a spacecraft that crashed in Roswell. In fact, it's far less outrageous.
+Well that's a great example of of so is it any more outrageous that that they would have covered up a spacecraft that crashed in Roswell. In fact, it's far less outrageous.
 
 [01:33:03] Art Bell:  
 Clearly,
@@ -2399,7 +2399,7 @@ Yes, that's what I heard too, and that's not very far from where I'm at, maybe 3
 Really?
 
 [02:20:54] Caller 26:  
-Yeah. So it was. It was. It was unbelievable, and as a matter of fact, an hour later, I saw another one too, but it wasn't quite as bright. You know, it was just in the same area. I don't think anybody has said anything about that one. You know, it wasn't it wasn't nearly as big. But this one, oh god, this one was unbelievable. That is great. I can't believe I got through.
+Yeah. So it was. It was. It was unbelievable, and as a matter of fact, an hour later, I saw another one too, but it wasn't quite as bright. You know, it was just in the same area. I don't think anybody has said anything about that one. You know, it wasn't nearly as big. But this one, oh god, this one was unbelievable. That is great. I can't believe I got through.
 
 [02:21:15] Art Bell:  
 Well, I'm glad you made it, and I thank you for the report. All
@@ -3986,7 +3986,7 @@ Okay, we're talking we're talking the Prime Directive here, right?
 Right, and we feel interfering would really limit your creativity to build your own unique systems and intergalactic warships that would provide and leave our enemy.
 
 [03:16:21] Art Bell:  
-Did you did you say warships?
+Did you say warships?
 
 [03:16:23] Caller 51:  
 Yes.

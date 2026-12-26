@@ -1439,7 +1439,7 @@ Great.
 In other words, I could, if I know you're on the internet, I could say, share with me. I could share your printer with you and print all sorts of interesting things.
 
 [01:43:57] Pete Shipley:  
-Well, it's worse than that. It can be. It's actually said that. Well, it's that. Well, it's fact that if your system, I mean, effectively, your system relies on client security. Now, this is going to take me a little bit of explaining. Client side security states that a server trusts the client. In other words, you have a, have a computer, you have a one machine which is a server. It has a hard drive, right? And your machine wants the hard drive, so it's considered the client.
+Well, it's worse than that. It can be. It's actually said that. Well, it's that. Well, it's fact that if your system, I mean, effectively, your system relies on client security. Now, this is going to take me a little bit of explaining. Client side security states that a server trusts the client. In other words, you have a computer, you have a one machine which is a server. It has a hard drive, right? And your machine wants the hard drive, so it's considered the client.
 
 [01:44:22] Art Bell:  
 Okay.

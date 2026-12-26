@@ -1756,7 +1756,7 @@ Yeah, my question is, I'm curious if can a person, when a person dies, okay, his
 The answer to that, according to Aaron, would be absolutely no. You just finished telling us, didn't you, Aaron? No reincarnation.
 
 [02:22:33] Aaron C. Donahue:  
-No reincarnation, but there are there are matching resonances. There are genetic similarities that will allow you to transmit cellular information. For example, you get a heart transplant.
+No reincarnation, but there are matching resonances. There are genetic similarities that will allow you to transmit cellular information. For example, you get a heart transplant.
 
 [02:22:45] Art Bell:  
 Sure.

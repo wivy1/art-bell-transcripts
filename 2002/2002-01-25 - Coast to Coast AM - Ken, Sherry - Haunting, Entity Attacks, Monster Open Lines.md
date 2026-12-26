@@ -1276,7 +1276,7 @@ So I sit up in my bed and I look at them. They looked at each other, then they l
 Holy moly!
 
 [01:11:29] Caller 1 (Doug):  
-All right, this is this is the first part, so I'm freaking out.
+All right, this is the first part, so I'm freaking out.
 
 [01:11:32] Art Bell:  
 At least.
@@ -1430,7 +1430,7 @@ Yes, of course.
 But the-I heard the crew from England came over. I sent it off to him, and the crew from England came over in December and were videoing at this doctor's laboratory. And I emailed; they wouldn't email me back, and I called my friend.
 
 [01:19:53] Art Bell:  
-Can you can you tell me where this lab was?
+Can you tell me where this lab was?
 
 [01:19:56] Caller 2 (Chuck):  
 It's in Massachusetts.
@@ -2322,7 +2322,7 @@ Not much,
 No. Yeah, just kidding, buddy. All right, well, listen. I appreciate the story. Do you have any afterthoughts on what you saw, what that was?
 
 [01:59:37] Caller 9 (Albert):  
-No, but I had other phenomenon happen in the same house to where it just we we eventually just moved out of the place. But God, that was that was the most scariest one of all.
+No, but I had other phenomenon happen in the same house to where it just we we eventually just moved out of the place. But God, that was the most scariest one of all.
 
 [01:59:49] Art Bell:  
 Uh huh. Well, it did it for me. Thank you very much. I can only imagine. Of course, everything I own has antennas growing from it, you know my house, my all my cars and the RV. Oh, the RV has a lot of antennas growing from it. And if anything were crunching on my roof, I would react exactly as he did. Maybe. Wildcard line, you're on the air. Hello.
@@ -2375,7 +2375,7 @@ So it climbed out of the bag and into the grass. It made a couple of swoops arou
 [02:04:16] Art Bell:  
 Don't-I don't know if it would be a connection or or not. I, you know, who knows about these things? I-I appreciate the story. It was an odd story.
 
-My father, as you probably know, had cancer and was in the final stages of that cancer. And I had booked a flight to be leaving that day. As a matter of fact, to go be with him. I don't know if you all knew this or not. And I was I was booked on a flight that day, and I got a call in the middle of the night saying my father had had passed away. He'd had a heart attack, and they thought it was quite merciful, as opposed to going through the end stages, the very end stages of cancer. You know, he just had a heart attack and suddenly passed away. And that morning, that same morning, something really, really, really strange happened. I mean, it just doesn't happen. It's never happened before nor since. We went out to the porch, and there on our porch was a bat. This is in the summer here in the desert. Here was a bat on our porch, just sitting there. We thought it was dead, but it wasn't dead. We thought it was sick, but it wasn't even apparently sick. So my wife scooped up the bat, and we took the bat into the causeway, where there was shade because you know it gets very hot here in the summer, the desert, very hot. And the bat just remained in the causeway, and when we got up much later, after dark, the bat was just gone. That bat stayed here all day. It just stayed the day. It was odd. It was really odd. East of the Rockies, you're on the air. Hello.
+My father, as you probably know, had cancer and was in the final stages of that cancer. And I had booked a flight to be leaving that day. As a matter of fact, to go be with him. I don't know if you all knew this or not. And I was booked on a flight that day, and I got a call in the middle of the night saying my father had had passed away. He'd had a heart attack, and they thought it was quite merciful, as opposed to going through the end stages, the very end stages of cancer. You know, he just had a heart attack and suddenly passed away. And that morning, that same morning, something really, really, really strange happened. I mean, it just doesn't happen. It's never happened before nor since. We went out to the porch, and there on our porch was a bat. This is in the summer here in the desert. Here was a bat on our porch, just sitting there. We thought it was dead, but it wasn't dead. We thought it was sick, but it wasn't even apparently sick. So my wife scooped up the bat, and we took the bat into the causeway, where there was shade because you know it gets very hot here in the summer, the desert, very hot. And the bat just remained in the causeway, and when we got up much later, after dark, the bat was just gone. That bat stayed here all day. It just stayed the day. It was odd. It was really odd. East of the Rockies, you're on the air. Hello.
 
 [02:06:18] Caller 11:  
 Yeah. First, I was over at my friend's house about two years ago. I was about 15 then. He is petrified going in the woods behind his house after dark. Now I know for good reason. We were going back there, right? I like hiking. I like especially going out during the night.
@@ -2982,7 +2982,7 @@ The thing is, when I sat in the chair, it felt like somebody had, like, I don't 
 Yes.
 
 [02:38:29] Caller 15:  
-You know, it was like that. I kept assuming like I hit in my head, and then I heard a chattering, and the chattering got louder, and the chattering got louder, and it got loud. And I'm five years old, and I'm sitting in this chair, looking at these heads, and it was, it was very intense. And my father's screaming me like, "Get out of that chair!" And I snaps out of it.
+You know, it was like that. I kept assuming like I hit in my head, and then I heard a chattering, and the chattering got louder, and the chattering got louder, and it got loud. And I'm five years old, and I'm sitting in this chair, looking at these heads, and it was very intense. And my father's screaming me like, "Get out of that chair!" And I snaps out of it.
 
 [02:38:49] Art Bell:  
 You think those? Do you think those heads were chattering?
@@ -3048,7 +3048,7 @@ Was very very strange.
 So who did you tell?
 
 [02:42:08] Caller 16:  
-I haven't. I just I called to let you know that it was an energy attack, but it wasn't any type of dark being because I've seen a shadow person, and it was this was a male human in the dream state that left this scar. But this shadow person encounter that I had was very strange because I was sitting at a desk in front of a computer, and it was almost like a perspective change because I saw the back of the chair, and behind the chair crouched was the shadow person in a humanoid form, and it was it was strange because I was looking at the computer, and this was behind the chair, and I could see that myself in the chair and the shadow person.
+I haven't. I just I called to let you know that it was an energy attack, but it wasn't any type of dark being because I've seen a shadow person, and it was this was a male human in the dream state that left this scar. But this shadow person encounter that I had was very strange because I was sitting at a desk in front of a computer, and it was almost like a perspective change because I saw the back of the chair, and behind the chair crouched was the shadow person in a humanoid form, and it was strange because I was looking at the computer, and this was behind the chair, and I could see that myself in the chair and the shadow person.
 
 [02:42:49] Art Bell:  
 Well, let me try and give you an explanation of why this might be happening. This is just a stab in the dark, folks, and it could be totally wrong. But in the world of computers and the days of computers, which are these days, we have monitors, and they have scan rates, and they have very scan fast scan rates. A really good monitor has a very fast scan rate, so fast that you do not perceive with your eye the flickering of the screen. That used to be a problem; there would always be a little flicker in there, right? Well, today's modern monitors are set up so that they're moving so fast, you scan rate wise, you don't see that flicker. However, what I do believe may be occurring to you is that your eyes and your brain, because your eyes are attached to your brain, are adjusting to this different scan rate. Are you all following me? It's just a theory, folks. I believe your eyes are adjusting to this new and different scan rate, and as you spend hours in front of a computer, you slowly begin to see at a different frequency. And as you see at a different frequency, you begin to see things that exist in a different frequency. Now you've heard the Art Bell theory of why some things may be seen that heretofore have not been seen, and why it's getting so prolific and frequently. Why it seems to have to do with people who are nearby computers. Just a thought, folks. It's mine, and I've been thinking it over. Wildcard line, you're on the air. Hello.

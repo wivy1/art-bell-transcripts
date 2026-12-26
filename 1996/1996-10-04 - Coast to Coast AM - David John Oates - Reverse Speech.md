@@ -1423,7 +1423,7 @@ And that OJ just turn a tape recorder on next time because the truth that that w
 Okay.
 
 [01:18:22] David John Oates:  
-Let's Look At One more on O J. One of the implications of reverse speech is that is that everything that is contained with the within the unconscious mind has the ability to appear in reverse. And so when you are relaying an event that happened to you in the past, and if you relay this event in a false manner, in other words, you say something different happened than what actually did happen.
+Let's Look At One more on O J. One of the implications of reverse speech is that everything that is contained with the within the unconscious mind has the ability to appear in reverse. And so when you are relaying an event that happened to you in the past, and if you relay this event in a false manner, in other words, you say something different happened than what actually did happen.
 
 [01:18:48] Unknown Speaker 2:  
 Right,
@@ -1910,7 +1910,7 @@ Yes, of course.
 And and I have compiled an extensive metaphoric dictionary that contains well over a thousand different metaphors. And and in reverse speech, the metaphors are constant. Reverse speech is a universal language, constant across the board. And I by going back to the forward dialogue, I have been able to determine with great accuracy what these metaphors mean. I mean, every time you hear the word " wolf forward," someone backward, someone's talking about motivation or protection. Forward, the metaphor goddess talks every time someone mentions that backwards. They're talking about hope for the hope for the future, and and so when you look at when you look at the metaphors of reverse, when you look at some of the great prophecies, like well, let's look at Nostradamus, for example. Nostradamus himself said that his insights of vision came from the voice in limbo, to use his exact words, and I believe that is reverse speech, the voice of the unconscious. And when you go back to Nostradamus prophecies and reread them in the light of the meaning of reverse speech metaphors, and I'm going to release my dictionary in about two or three months. They all of a sudden make a whole bunch of sense. It actually reads with great precision from beginning to end. And he talks about the last time the beast known to man suddenly the the man will hear the voice of the beast, which that's not a direct quote. I hadn't come prepared to lecture on prophecy tonight, but but I believe that refers to the metaphors of the unconscious.
 
 [01:40:18] Art Bell:  
-David, are you are you comfortable with the impact this is going to have on our society?
+David, are you comfortable with the impact this is going to have on our society?
 
 [01:40:24] David John Oates:  
 Boy, what a question. Yeah, I've wrestled. It's been one of the reasons why I've taken why I waited so long to release it. It really has. I've gone through great conscious wrestlings over this, and I've hesitated so long to release this information. But ultimately, I just have to accept that I am a messenger. This is a discovery that has been made that must be heard. I think it's a greater crime of mine to not release it than it is to release it. If I believe that this is what mankind's been waiting for, if this, if I believe that it has the implications it has, then then I'm committing a greater crime by not putting it out there. Does that make sense?

@@ -886,7 +886,7 @@ Right.
 And the fact that they never rebooted the backup computer is a very important piece of circumstantial evidence. Remember, we're now in the world of circumstantial evidence. That, in fact, this weird scenario is is possibly not as weird as you might think.
 
 [00:52:35] Art Bell:  
-Well, when they when they rebooted the main computer, did it did it come back up properly?
+Well, when they when they rebooted the main computer, did it come back up properly?
 
 [00:52:40] Richard C. Hoagland:  
 No, nothing happened.
@@ -1733,7 +1733,7 @@ It was.
 Yes.
 
 [01:42:25] Art Bell:  
-Do you do you have any reason to believe the two are tied together?
+Do you have any reason to believe the two are tied together?
 
 [01:42:29] Richard C. Hoagland:  
 Only that both were federal employees. They were two days apart, three days apart. They were a few miles apart, and the statistics of that kind of suicide is so rare. I mean, you can go through the police blotter and you'll find that people don't do that, and to have it happen within a couple of days, right next door to each other, and both of them work for the federal government, and one of them works for Hubble. Given the timeframe, I'm more than casually curious.

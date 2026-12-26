@@ -2239,7 +2239,7 @@ Who Dat. I understand they had trouble with the show last night, and I take it t
 Oh yeah.
 
 [03:08:21] Art Bell:  
-Good. Perfect. Yeah, good. Yeah, it is a good book. It really is. I'm very proud of it. I guess you know the way somebody would be of a child, and it was, it was like birthing a child. It is as close as a man will ever come to birthing a child.
+Good. Perfect. Yeah, good. Yeah, it is a good book. It really is. I'm very proud of it. I guess you know the way somebody would be of a child, and it was like birthing a child. It is as close as a man will ever come to birthing a child.
 
 [03:08:40] Caller 26 (Robert):  
 I believe it must be because you put a lot of things in there I didn't think you would exactly write about.

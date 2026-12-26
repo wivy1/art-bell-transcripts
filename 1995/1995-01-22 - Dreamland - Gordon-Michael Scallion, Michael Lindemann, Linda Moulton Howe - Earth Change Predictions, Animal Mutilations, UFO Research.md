@@ -266,7 +266,7 @@ The things that are going to happen that people need to know about is that the w
 Yes.
 
 [00:24:48] Gordon-Michael Scallion:  
-These are going to increase significantly. So, so people who, especially in the the Northwest, Oregon, Washington coastal areas, and also Southern California, from L.A. down to the San Diego, those areas in particular, weather-wise, are going to go through a constant stress conditions. Rain is the is the keynote that I that I see for 1995 - massive flooding. And instead of when we had the floodings in the Mississippi, we're going to see floodings now throughout the country.
+These are going to increase significantly. So, so people who, especially in the the Northwest, Oregon, Washington coastal areas, and also Southern California, from L.A. down to the San Diego, those areas in particular, weather-wise, are going to go through a constant stress conditions. Rain is the keynote that I that I see for 1995 - massive flooding. And instead of when we had the floodings in the Mississippi, we're going to see floodings now throughout the country.
 
 We're also going to move to three seasons in many parts of the country in 1995 instead of having four seasons.
 
@@ -338,7 +338,7 @@ I'll give you an example. You know, the recent the Japan quake that occurred in 
 Yes. Yes.
 
 [00:31:40] Gordon-Michael Scallion:  
-I published and predicted that there was going to be a quake that was going to occur, and I gave the magnitude range because I in the vision I actually saw the needle swinging back and forth, and so I knew that it was going to be somewhere in the mid-seven range. And then I saw the islands of Japan, and I saw the big big sign. I saw like a map. I saw Honshu, so I knew it was somewhere in the region of Honshu. But I didn't know the timing of it. I just knew that it was there, and I looked and to see the terrain. Was there snow on the ground? Was it - was it warm? Was it cold?
+I published and predicted that there was going to be a quake that was going to occur, and I gave the magnitude range because I in the vision I actually saw the needle swinging back and forth, and so I knew that it was going to be somewhere in the mid-seven range. And then I saw the islands of Japan, and I saw the big big sign. I saw like a map. I saw Honshu, so I knew it was somewhere in the region of Honshu. But I didn't know the timing of it. I just knew that it was there, and I looked and to see the terrain. Was there snow on the ground? Was it warm? Was it cold?
 
 And and that's where the difficulty comes because with Japan, for example, I've had before December 7 when I did my predictions for '95, I probably had ten predictions for different pieces of Japan, different quakes entirely. And three of those have already occurred since December 7. I've had over twenty visions of Japan, and so there are multiple ones, and so it becomes very difficult.
 
@@ -384,7 +384,7 @@ I've been predicting for two years that we're going to have a birth of a new vol
 
 Another warning sign I've been given kind of a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the in the in the ground. So I see it much larger than that.
 
-So if this sequence starts now, this sequence may have begun, but my sense is is that at least I'm hopeful that this quake will come later in the year rather than earlier, because I haven't had any visions since the Japan quake, other than more quakes in Japan. So those are those are two scenarios to watch for that would be early warning signs. Yes, if the sequence starts of the fourth, these things will all occur within a matter of two to three weeks.
+So if this sequence starts now, this sequence may have begun, but my sense is is that at least I'm hopeful that this quake will come later in the year rather than earlier, because I haven't had any visions since the Japan quake, other than more quakes in Japan. So those are two scenarios to watch for that would be early warning signs. Yes, if the sequence starts of the fourth, these things will all occur within a matter of two to three weeks.
 
 [00:37:36] Art Bell:  
 It sure feels as though the sequence is underway now. Are you... You say you're hopeful it'll be later in the year? It would seem to me to be kind of a stretch to say this is not the sequence because it's going to have to roughly repeat itself if it's later, isn't it?
@@ -559,7 +559,7 @@ The one that I've been predicting for two years to watch for to signal this begi
 What, what advice would you have for people? And there are massive numbers of people affected by your immediate predictions. Really, all of us, but in the most affected areas, Gordon. What advice would you give them? They're listening.
 
 [00:56:16] Gordon-Michael Scallion:  
-The some of the things that that I'm saying are, you know, people will will hear this one of two ways. They'll either hear it and immediately go into a denial, and and other people will hear it and panic, and then another group will hear it and want to know what we can do. Should I should I pull up my stakes and move? Should I do this and that?
+The some of the things that that I'm saying are, you know, people will will hear this one of two ways. They'll either hear it and immediately go into a denial, and and other people will hear it and panic, and then another group will hear it and want to know what we can do. Should I pull up my stakes and move? Should I do this and that?
 
 [00:56:38] Art Bell:  
 I guess I'm asking, representing that group, and asking.
@@ -579,7 +579,7 @@ In many cities, we're going to see martial law. We'll all we'll see the National
 
 We're also going to see the best of people. We're going to see people do extraordinary things, and people open their doors. We're going to see the best and the worst of us during these conditions.
 
-Cities themselves are going to be the most difficult place to be. Rural areas are going are going to fare better. There's lower numbers. If you take a place like Los Angeles, for example, you know everything is connected by bridges. All water comes in from a long distance through aqueducts.
+Cities themselves are going to be the most difficult place to be. Rural areas are going to fare better. There's lower numbers. If you take a place like Los Angeles, for example, you know everything is connected by bridges. All water comes in from a long distance through aqueducts.
 
 [00:58:54] Gordon-Michael Scallion:  
 If you look at Manhattan themselves, And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.

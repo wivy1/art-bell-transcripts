@@ -341,7 +341,7 @@ We'd have to turn it into a project to do that. Rather, in a case like that, if 
 Did you do any work before we leave bombs altogether? Did you do any work on the the Olympic Park bombing?
 
 [00:39:37] Ed Dames:  
-No, we never have. We have not done that. It's something that would be would be worth doing probably. But again, we're dealing with the bureau, and the bureau can't talk about their association with Psi Tech for two obvious reasons. One, they're loath to do it, even though we arm twist a hand receipt out of them. And two, they really can't talk about their ongoing cases. So a Psi Tech technical remote viewing doesn't get the kind of credibility and the boost that it needs to be in the public eye if it's not if its results are not divulged to the public.
+No, we never have. We have not done that. It's something that would be worth doing probably. But again, we're dealing with the bureau, and the bureau can't talk about their association with Psi Tech for two obvious reasons. One, they're loath to do it, even though we arm twist a hand receipt out of them. And two, they really can't talk about their ongoing cases. So a Psi Tech technical remote viewing doesn't get the kind of credibility and the boost that it needs to be in the public eye if it's not if its results are not divulged to the public.
 
 [00:40:15] Art Bell:  
 Well, that is true, isn't it? In other words, they're never going to admit that's how they solved the case. They're never going to admit that. So your best bet is coming on a program like this.
@@ -389,7 +389,7 @@ We have two reasons. It's just not effective to train thirty people a year in th
 Yeah, I know. As a matter of fact, on the last several programs, people inevitably call and say, "How do I get into Ed's course?" And your answer has always been, "Sorry, we're booked through 1998 or something."
 
 [00:44:38] Ed Dames:  
-Well, what they did not know is that we were we were experimenting and beta testing tapes for years, more than a decade, to make sure that we that to to come up with effective means of guaranteeing that this could be taught using videotape, and we finally did it. It was a lot of work.
+Well, what they did not know is that we were experimenting and beta testing tapes for years, more than a decade, to make sure that we that to to come up with effective means of guaranteeing that this could be taught using videotape, and we finally did it. It was a lot of work.
 
 [00:44:53] Art Bell:  
 All right.
@@ -535,7 +535,7 @@ Of course, it would be a lot of fun.
 For you, perhaps, but somewhere down line, somebody did something awful, and you know this has, you know how the public is, Ed. Even though technically that photograph, even the hoaxing of it, had nothing to do with remote viewing, the public connects it up together in their mind.
 
 [00:56:06] Ed Dames:  
-That's why I am put in the position to defend remote viewing by default, and I'm not happy about that. And that is I've experienced a great deal of angst on the part of the so-called Farsight Institute, and and this is this is the epitome of that, I think. Yes, we can we can hunt down the perpetrators like we do any other any other source of information or any other problem source. But I would like to go after Philip Taylor Kramer first because I think that's a lot more fun. Because we've got a person, a living breathing person that we can knock whose door we can knock on or whose remains we can dig up, and and there we have. I mean, it's not as titillating as the hoax, but it's more practical, I think, and more demonstrative of how powerful these skills are and how rapidly they can be employed.
+That's why I am put in the position to defend remote viewing by default, and I'm not happy about that. And that is I've experienced a great deal of angst on the part of the so-called Farsight Institute, and and this is the epitome of that, I think. Yes, we can we can hunt down the perpetrators like we do any other any other source of information or any other problem source. But I would like to go after Philip Taylor Kramer first because I think that's a lot more fun. Because we've got a person, a living breathing person that we can knock whose door we can knock on or whose remains we can dig up, and and there we have. I mean, it's not as titillating as the hoax, but it's more practical, I think, and more demonstrative of how powerful these skills are and how rapidly they can be employed.
 
 [00:57:08] Art Bell:  
 Well, either one or both would be very important, certainly to the Kramers to know what's happened to their son.
@@ -1009,7 +1009,7 @@ I think the excitement, the absolute-it's such an incredible thing. About day th
 Far how far out were they thrown?
 
 [01:40:02] Ed Dames:  
-They were. They threw out the baby with the bathwater. It was it was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about 45 minutes in duration for a full blown problem. They if they were working a forty five minute session, they lost the target within the first five minutes, and so that's 40 minutes of imagination.
+They were. They threw out the baby with the bathwater. It was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about 45 minutes in duration for a full blown problem. They if they were working a forty five minute session, they lost the target within the first five minutes, and so that's 40 minutes of imagination.
 
 [01:40:29] Art Bell:  
 Don't you give really stern warnings about this, about adhering to the protocols? I mean, you do it on my program, so I can only imagine, in person with your students, it must be the holy grail.
@@ -1546,7 +1546,7 @@ We still there's a lot of there's a lot of folks out there. You'll see a lot mor
 Yes. Yes.
 
 [02:17:01] Ed Dames:  
-It deals with technologies that are used by extraterrestrials that are that are moving in and out of the atmosphere. We cannot, as a team, reverse engineer or describe the technology that motivates those vehicles, the ones that are manned, and I use that term loosely. We can't discern the technology; it's too advanced. But there is one thing we have been able-we think we can reconstruct-and the reasons why I'll get into in a moment. There is sort of a-if you're familiar with radar corner reflectors, when a radar, the specific bandwidth and frequency shines out, illuminates forward.
+It deals with technologies that are used by extraterrestrials that are moving in and out of the atmosphere. We cannot, as a team, reverse engineer or describe the technology that motivates those vehicles, the ones that are manned, and I use that term loosely. We can't discern the technology; it's too advanced. But there is one thing we have been able-we think we can reconstruct-and the reasons why I'll get into in a moment. There is sort of a-if you're familiar with radar corner reflectors, when a radar, the specific bandwidth and frequency shines out, illuminates forward.
 
 [02:17:42] Art Bell:  
 That's right.
@@ -2347,7 +2347,7 @@ Thank you.
 That's a really sad thing to consider.
 
 [03:00:16] Ed Dames:  
-It wasn't only sad to consider, Art. Think of me as a seventeen-year-old. I was in the army from the time I was seventeen to forty-one, with a you know four-year break to go to a university, and having served my country, I refused to believe that that anything like this could happen. I didn't want to believe it, but as a remote viewer, there it was, and there was no way. There was unequivocally that there was there was something that was fired from within the vehicle, and that means that it had to be put there.
+It wasn't only sad to consider, Art. Think of me as a seventeen-year-old. I was in the army from the time I was seventeen to forty-one, with a you know four-year break to go to a university, and having served my country, I refused to believe that that anything like this could happen. I didn't want to believe it, but as a remote viewer, there it was, and there was no way. There was unequivocally that there was something that was fired from within the vehicle, and that means that it had to be put there.
 
 [03:00:46] Art Bell:  
 A lot of my innocence is gone too. There really was a day, Ed, when I believed everything the FBI. If the FBI would come to a podium, make an announcement, boy, I'll tell you, it was good as gold for me. And I don't know exactly when that day stopped, but it was sometime after the assassination. That changed America. That was a real turning point in America for a lot of people. Whether you believe in a conspiracy or not, JFK's murder, assassination, was a turning point, wasn't it?

@@ -3577,7 +3577,7 @@ I do.
 Well, based on what?
 
 [02:29:10] Caller 40:  
-Well, at first, I wasn't really sure. I was, I was wondering for quite a while. When I was young, I was born on February 29, 1972. I live in Montana. I've come back here recently from Seattle. Have been called back, sort of.
+Well, at first, I wasn't really sure. I was wondering for quite a while. When I was young, I was born on February 29, 1972. I live in Montana. I've come back here recently from Seattle. Have been called back, sort of.
 
 [02:29:23] Art Bell:  
 Called back?
@@ -3658,7 +3658,7 @@ what your belly button is for. I mean, that's a basic thing.
 Yeah, if there's some mystical presence to anything, I thought well, I should know it, and I don't. But no, that's not true. Slowly, but slowly, I'm learning them, and they're being presented to me and taught to me. And a lot of them are frightening, and they're hard to take at first. And I'm really glad that I didn't know them as a child. I couldn't have taken it, and slowly but surely, I'm being shown it, and it's
 
 [02:31:35] Art Bell:  
-some of it. Do you do you willingly accept your lot in life?
+some of it. Do you willingly accept your lot in life?
 
 [02:31:41] Caller 40:  
 Yeah, I do. It's beautiful. It's supposed to happen. Nothing's happening by mistake. This is supposed to happen. You're living a story, and you're being taught along those lines up till this point. Do you really think that life can just go on? That that we can just that in 2,000 years they'll still be thinking of Christ and Christianity the way they are now? You have to, of course not. You have it has to evolve, and the evolution of that is slightly painful, sort of like losing your virginity. You're going to evolve mentally, and you're going to have to face suffering to do that. And something has come along to cause it.

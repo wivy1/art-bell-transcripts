@@ -650,7 +650,7 @@ So the sun then that would put sun then just below
 Below the horizon, three tenths of a degree below the horizon.
 
 [00:51:24] Art Bell:  
-All right, so then what in the hell is the story with this picture? I mean, obviously the entire eastern side of the face is lit up like it's made out of damned aluminum foil. I mean, it's impossible, or not? I guess. Has anybody has anybody toyed with this photograph in any way or so? In what way?
+All right, so then what in the hell is the story with this picture? I mean, obviously the entire eastern side of the face is lit up like it's made out of damned aluminum foil. I mean, it's impossible, or not? I guess. Has anybody toyed with this photograph in any way or so? In what way?
 
 [00:51:44] Richard C. Hoagland:  
 This is from what's called the official archive. You know, there's a whole procedure for putting things into the planetary data system, and when when they when things pop up on these websites, we're not supposed to believe the the PR versions.
@@ -1784,7 +1784,7 @@ I was astonished at how thoughtful and how probing and how big they thought, and
 Well, they snicker and giggle a lot on those morning shows,
 
 [01:44:01] Richard C. Hoagland:  
-But not on CBN. And then the radio experience-I was invited back several times. I found listeners. Now we're talking about the rank and file, the people that you're so worried about, the people who would tune in. And this was Christian. This was this was steeped in fundamental Christianity.
+But not on CBN. And then the radio experience-I was invited back several times. I found listeners. Now we're talking about the rank and file, the people that you're so worried about, the people who would tune in. And this was Christian. This was steeped in fundamental Christianity.
 
 [01:44:18] Art Bell:  
 Yes.
@@ -2066,7 +2066,7 @@ But if if if people show up and and the tapes sell out and we can get other inst
 Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
 
 [02:01:16] Michael Heiser:  
-I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
+I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
 
 [02:02:03] Richard C. Hoagland:  
 Not just the world of theology, Mike. It's the world.
@@ -2689,7 +2689,7 @@ Are the number of mainstream theologians who, as Mike has been saying all night,
 If all of this is true, then Brookings was wrong then and is wrong now. Because I don't think that much has changed.
 
 [02:40:12] Michael Heiser:  
-It's a matter of degree. I mean, Brooky, it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are there are people who would react the way Brookings does. I mean, that is a no brainer. I mean, it's just they're going to be that way.
+It's a matter of degree. I mean, Brooky, it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are people who would react the way Brookings does. I mean, that is a no brainer. I mean, it's just they're going to be that way.
 
 [02:40:29] Richard C. Hoagland:  
 All right. question is how much. If the world hasn't changed since 1950, what the heck are we doing here?

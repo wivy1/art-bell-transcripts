@@ -260,7 +260,7 @@ Yeah.
 Used to puzzle about that when I was a kid. You know, if God is good and God is loving, how can terrible things happen? Well, now I can see experiences in terms of people's lives that would suggest over a period of several lifetimes that whatever we send out, we get back. Or, as the biblical phrase, "As we sow, shall we reap."
 
 [00:26:25] Art Bell:  
-I don't want to get off on this, but I am curious how you reconcile this with Christianity's view of the of what happens to the soul. Do you find? Let me just ask: is there is there some way to reconcile the two?
+I don't want to get off on this, but I am curious how you reconcile this with Christianity's view of the of what happens to the soul. Do you find? Let me just ask: is there some way to reconcile the two?
 
 [00:26:41] Leo Sprinkle:  
 Oh yeah, a book by MacGregor is a good one. Reincarnation in Christianity. Apparently, the early Christians, like the Jews, accepted reincarnation.

@@ -749,7 +749,7 @@ Nothing. Many times the they bring in enough search and rescue people that they'
 Right?
 
 [01:21:12] David Paulides:  
-And they want they want to make sure they don't miss anything. But again, I want to take people back to the mentality, and this isn't this isn't a diss on the search and rescue people. They are not law enforcement people. When they're looking for somebody in the field, they're not looking for evidence of a crime. They're looking for a missing person. There's a big difference. They could be trampling right over evidence that may be important to me with my knowledge base, but they don't really care because they just want to find the missing persons. They're going home, and that's it.
+And they want they want to make sure they don't miss anything. But again, I want to take people back to the mentality, and this isn't a diss on the search and rescue people. They are not law enforcement people. When they're looking for somebody in the field, they're not looking for evidence of a crime. They're looking for a missing person. There's a big difference. They could be trampling right over evidence that may be important to me with my knowledge base, but they don't really care because they just want to find the missing persons. They're going home, and that's it.
 
 [01:21:43] Art Bell:  
 But they're never found. There's no bodies. There's no bones. There's no DNA. There's nothing. They're just gone. This is what's so weird about it. And in the cases where they have been found alive, you're telling me, and I'm curious, how many cases this would be where they are found and they can't remember what happened?
@@ -881,7 +881,7 @@ So, the Inspector General, to the best of my knowledge, plays no role in appeali
 All right, might as well give it a try. I mean, surely, as you have investigated these cases, tons more than we've discussed tonight thus far, you must have some personal. hunch is the right word, but I guess you probably don't want to take a shot, do you?
 
 [01:32:06] David Paulides:  
-So, as I stated earlier, what I may have thought at the end of the first book, we've run two marathons as we get to the fifth book now. So, and I have two or three spokes to the wheel. Do I do I have any any positive evidence, physical evidence of what's done? It no. Now, ladies and gentlemen, there's a group of people that are sitting on the periphery that are just waiting for me to say something so that they could pounce on and destroy the reputation of my organization.
+So, as I stated earlier, what I may have thought at the end of the first book, we've run two marathons as we get to the fifth book now. So, and I have two or three spokes to the wheel. Do I have any any positive evidence, physical evidence of what's done? It no. Now, ladies and gentlemen, there's a group of people that are sitting on the periphery that are just waiting for me to say something so that they could pounce on and destroy the reputation of my organization.
 
 [01:32:43] Art Bell:  
 Sure,
@@ -1054,7 +1054,7 @@ A couple things, Art. I could probably talk to you till you go off the air, but 
 Let me ask you a question, if I might. With the number of searches you've done, how many times have you come up? I mean, completely empty. Something that would fit the criterion that David's been talking about.
 
 [01:52:05] Caller 8:  
-We've come up empty. However, remains were eventually recovered in a body of water in one particular instance. Another instance, still missing. So, but the circumstances are much different. It's not national parks. There were there were some really disturbing issues that led up to the disappearance of a very small child.
+We've come up empty. However, remains were eventually recovered in a body of water in one particular instance. Another instance, still missing. So, but the circumstances are much different. It's not national parks. There were some really disturbing issues that led up to the disappearance of a very small child.
 
 [01:52:26] Art Bell:  
 Well, David's investigation now has gone even past the national parks and into more urban areas. So-
@@ -1090,7 +1090,7 @@ That's right.
 Nope, no more resources we're going to use. And I cannot tell you the number of times I've heard from families about it's obvious they needed more people, they needed fresh canines because their dogs were tired and they wouldn't entertain it and they wouldn't bring more people in and they acted as though they were the king of the hill. I've heard this so many times, and I know search and rescue protocol, and it doesn't make any sense why the people are acting in this manner when you're on the seventh, eighth, ninth, tenth day of a search when you need to cover a massive amount of area at that point, why you're not calling for more help?
 
 [01:55:15] Caller 8:  
-And I sometimes wonder if there there may be circumstances like I know here locally we run across a couple of those, but it was foul play. It was crying foul play. So they didn't want anybody else coming in because they thought there was going to be a crime scene for sure. There was there was a very strong possibility of foul play, and they did not want anybody else involved.
+And I sometimes wonder if there there may be circumstances like I know here locally we run across a couple of those, but it was foul play. It was crying foul play. So they didn't want anybody else coming in because they thought there was going to be a crime scene for sure. There was a very strong possibility of foul play, and they did not want anybody else involved.
 
 [01:55:35] David Paulides:  
 Well, the incidents I know about, there was never any inclination of foul play. It was a straight missing persons, and they weren't finding any evidence of where they were at, and they kept moving the perimeter and the grids out further and further and further.

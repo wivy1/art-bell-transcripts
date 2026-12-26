@@ -467,7 +467,7 @@ As prices go up, as prices go up, even if you're walking to the store.
 Yeah.
 
 [00:48:22] Art Bell:  
-Yeah. So so if it came down to it, would you would you kill or steal to feed your family?
+Yeah. So so if it came down to it, would you kill or steal to feed your family?
 
 [00:48:29] Caller 6 (Brian):  
 In the most apocalyptic kind of view of things, I could certainly see myself stealing. I sure, and having said that, I sure as hell hope that I would never have to kill. But I mean, at what point?
@@ -973,7 +973,7 @@ Yeah.
 You see, what they're waiting for? They're waiting for the world to reach a point where it's like anarchy.
 
 [01:15:51] Art Bell:  
-Yep. This is this is one of the reasons why they've they did the assault weapons ban. They want to take the weapons away with the New World Order conspiracy with the United Nations and certain elements within the government, and then they want to go into the third world and take all their resources and take all the stuff away from the poor people. Alien technology, huh? Buried in the ground, just waiting for the moment. Well, again, I hope so, but I wouldn't bet my butt on it, and I don't think you ought to bet yours either. It would be nice. It really would be nice, but I just don't think it's so, and I don't think there's any proof. In short, of that proof, we have to operate as though it's not there. West of the Rockies, you're on the air.
+Yep. This is one of the reasons why they've they did the assault weapons ban. They want to take the weapons away with the New World Order conspiracy with the United Nations and certain elements within the government, and then they want to go into the third world and take all their resources and take all the stuff away from the poor people. Alien technology, huh? Buried in the ground, just waiting for the moment. Well, again, I hope so, but I wouldn't bet my butt on it, and I don't think you ought to bet yours either. It would be nice. It really would be nice, but I just don't think it's so, and I don't think there's any proof. In short, of that proof, we have to operate as though it's not there. West of the Rockies, you're on the air.
 
 [01:16:39] Caller 14:  
 Yes, Mister Bell.

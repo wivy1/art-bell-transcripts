@@ -40,7 +40,7 @@ Goodness me. Well, it's we just got finished writing a film about the case calle
 All right. Not everybody knows what the Billy Meier case is. Give us a thumbnail sketch.
 
 [00:07:42] Sean David Morton:  
-Okay. Billy Meier is a is a Swiss farmer who began having contacts with extraterrestrials when he was about five or six years old with a race of beings originally called the Timmer, and then at about the age of 35 he had contacts with the race of beings who called themselves the Pleiadians, specifically with a woman who called herself Semjase.
+Okay. Billy Meier is a Swiss farmer who began having contacts with extraterrestrials when he was about five or six years old with a race of beings originally called the Timmer, and then at about the age of 35 he had contacts with the race of beings who called themselves the Pleiadians, specifically with a woman who called herself Semjase.
 
 The case began to be investigated by Colonel Wendell Stevens, Jim Dilettoso, Lee Elders in the late 1970s, early 1980s, and. and Mr. Meier has compiled a large composite of material, specifically three books that are all transcriptions of his conversations with these extraterrestrial beings who claim to be here to help us, or at least observe.
 
@@ -86,7 +86,7 @@ Look. Grown up version of ET.
 Yeah, look, you've been intimately involved, I guess, in this case and in some of the other major cases, and you sound like a rational person to me. How convinced are you that this is all the real thing?
 
 [00:11:36] Sean David Morton:  
-I'd say 90% of it. It's actually UFO hoaxes are very rare. I'd say 90% of what's going on. The real problem is that is that all UFO cases are ultimately like Zen koans. They're ultimately like they ultimately don't make sense.
+I'd say 90% of it. It's actually UFO hoaxes are very rare. I'd say 90% of what's going on. The real problem is that all UFO cases are ultimately like Zen koans. They're ultimately like they ultimately don't make sense.
 
 So many people find that when you're in a UFO case, you're investigating something, you eventually come to a wall. You eventually come to a the end of the maze,
 
@@ -523,7 +523,7 @@ All right, I want to know a little bit about your background. You lived in a Tib
 Well, it was it was a it was a very very long journey, and it's just always been it's always been for me a constant seeking for what I felt was spiritual truth and spiritual reality. I was raised a good Irish Catholic. My parents then became Lutherans, and then from the time I was about ten years old or so, I studied fundamentalist Christianity, basically taking apart the Bible in the original languages and actually going back to the church where I studied and completing a course to the satisfaction of the reverend there to actually get my degree in theology.
 
 [00:53:10] Sean David Morton:  
-And then I was I was in the business world for a long time, and I ran very popular nightclubs in Southern California, and I just I got really sick of it all. I just was finding that there was no that I wasn't getting the kind of spiritual fulfillment that I needed. That you know it was it was a very fast scene. It was a very fast lifestyle. A lot of beautiful women, and you know the whole Hollywood deal, which I just started to find completely vapid and vacuous.
+And then I was in the business world for a long time, and I ran very popular nightclubs in Southern California, and I just I got really sick of it all. I just was finding that there was no that I wasn't getting the kind of spiritual fulfillment that I needed. That you know it was it was a very fast scene. It was a very fast lifestyle. A lot of beautiful women, and you know the whole Hollywood deal, which I just started to find completely vapid and vacuous.
 
 [00:53:37] Art Bell:  
 And interesting, Ted Ted Ted Turner, Ted Turner, who owns CNN and a lot more, said once, "Success is actually kind of an empty bag."
@@ -540,7 +540,7 @@ And it was there that I traveled to India and I lived in India for a period of t
 You could actually see if you climb up on one of the mountains, you can you could see on a good day Mount Everest down the valley there. And I lived at this monastery for eight months, and there I specifically trained in earth healing techniques, prayer, meditation, astral travel, a lot of the things, just basically the things that they taught, the basic the basic skills of learning how to control the mind, how to quiet the spirit, how to center oneself, and once you get to that point, you can then pick up the energy and pick up the feeling of the planet.
 
 [00:55:08] Art Bell:  
-Now I'm curious, did you did you get the answers that you wanted?
+Now I'm curious, did you get the answers that you wanted?
 
 [00:55:13] Sean David Morton:  
 I think, yeah, I did. I there's a whole other story as to how it happened. I got the training that I needed to get the answers that I wanted. I suppose that's what I needed to do.
@@ -1264,7 +1264,7 @@ There were of course classes every day. Meditation was very very strict. There w
 
 The monks themselves have a magnificent sense of humor. It was actually kind of a scary situation too, because there was a lot of there were a lot of I guess what you would call Tibetan warriors that were using that valley to actually smuggle arms Tibet. I've never actually been to Tibet. I was in Nepal. I was right on the border. But the monks themselves have a wonderful sense of humor.
 
-We there's a sign over the monastery that says ten thousand monks, ten thousand religions, where it has a lot to do with your own personal development through a very very rigid aspect of meditation, learning things like astral travel, learning about not only past lives but future lives, understanding how the planet itself works. But it's rigorous. But it was it was one of the most amazing times of my life. One of the most frightening and yet one of the most enlightening.
+We there's a sign over the monastery that says ten thousand monks, ten thousand religions, where it has a lot to do with your own personal development through a very very rigid aspect of meditation, learning things like astral travel, learning about not only past lives but future lives, understanding how the planet itself works. But it's rigorous. But it was one of the most amazing times of my life. One of the most frightening and yet one of the most enlightening.
 
 [01:53:50] Art Bell:  
 While we're on the subject, there was a twenty twenty story on reincarnation, which doggone it I missed. I don't know if you happened to catch it or not. Are you a believer in reincarnation?
@@ -1907,7 +1907,7 @@ Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-61-TALK.
 Sean Morton is my guest. Hi everybody, I'm Art Bell. This is Coast to Coast AM, and yes, this is some heavy stuff-prediction, prophecy-and I don't know what to say. Just keep listening. If you're so inclined, if it scares you, turn it off. Here is a Sean, if you're there. Here is a fax. Hello, Art. Would you please ask your guest the following question: Did Lee Harvey Oswald killed Kennedy.
 
 [02:28:33] Sean David Morton:  
-No. Actually, can I can I expand on that just a bit?
+No. Actually, can I expand on that just a bit?
 
 [02:28:39] Art Bell:  
 Absolutely.

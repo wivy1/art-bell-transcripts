@@ -2445,7 +2445,7 @@ Right?
 And I was so, I mean, you're very much aware of this, and Art, I mean, you must, you must have really felt quite an exhilarating physical sensation when you were up over Paris,
 
 [02:36:47] Art Bell:  
-Right? Yes, yes. So absorbed into it that I really didn't pay attention to what was down below. I knew I was up there, right? Exactly. But it was it was far from the most important thing. I was just astounded.
+Right? Yes, yes. So absorbed into it that I really didn't pay attention to what was down below. I knew I was up there, right? Exactly. But it was far from the most important thing. I was just astounded.
 
 [02:36:58] Albert Taylor:  
 Right. It's tough to be a scientist during the experience.

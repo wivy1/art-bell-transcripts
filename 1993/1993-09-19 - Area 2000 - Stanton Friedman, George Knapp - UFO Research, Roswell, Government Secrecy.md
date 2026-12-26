@@ -539,7 +539,7 @@ So if you want to go to Zeta Reticuli, 37 light years away, at 99.9% of the spee
 Now, if you crank up the engine and go, you know, put her in sixth gear and go 99.99% of the speed of light, it will only take 6 months pilot time.
 
 [01:00:11] Art Bell:  
-Now, does that does that include acceleration and deceleration?
+Now, does that include acceleration and deceleration?
 
 [01:00:14] Stanton Friedman:  
 No, that it takes only a year at 1g to get to the speed of light.

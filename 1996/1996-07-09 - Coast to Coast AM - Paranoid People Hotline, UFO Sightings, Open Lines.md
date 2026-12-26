@@ -1909,7 +1909,7 @@ Because I think it would be infinitely cool if you could get in a little craft a
 Well, and that's what I plan to do.
 
 [01:32:21] Art Bell:  
-Well, I understand. Are you are you coming back or are you going to just keep going? Plus,
+Well, I understand. Are you coming back or are you going to just keep going? Plus,
 
 [01:32:26] Caller 25:  
 Well, I'd have to make it. I'd have to. I'm paranoid. I'd want air with me.
@@ -2118,7 +2118,7 @@ The disappearing people.
 Well, people have been known to come and go. We don't know. I've known several people. I've been here three years now.
 
 [01:39:10] Art Bell:  
-Well, would you would you walk into that particular area?
+Well, would you walk into that particular area?
 
 [01:39:13] Caller 28 (Joe):  
 I have walked in there.

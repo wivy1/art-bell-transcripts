@@ -2685,7 +2685,7 @@ Yeah.
 But I don't know of any other way of doing it. Do you?
 
 [02:05:32] Caller 41 (Joe):  
-No, I don't either. I mean, from what I hear on your show, he sounds pretty legitimate to me. That's the only reason it kind of frightens me. As I listen to it, I try to tell myself, okay, this is just speculation. Go with it. But but I'm thinking. Oh, what would I do if this happened in four years? Should I start doing all the things that I've always wanted to do now, or should I should I wait and see if it happens?
+No, I don't either. I mean, from what I hear on your show, he sounds pretty legitimate to me. That's the only reason it kind of frightens me. As I listen to it, I try to tell myself, okay, this is just speculation. Go with it. But but I'm thinking. Oh, what would I do if this happened in four years? Should I start doing all the things that I've always wanted to do now, or should I wait and see if it happens?
 
 [02:05:52] Art Bell:  
 Well, I guess it would depend on the degree of your belief. Do you have any credit cards?

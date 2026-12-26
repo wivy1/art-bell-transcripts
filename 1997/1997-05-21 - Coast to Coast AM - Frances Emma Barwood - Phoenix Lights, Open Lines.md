@@ -791,7 +791,7 @@ Yes.
 Getting ready to watch a Suns game that night. Suns were doing better. 8:30, right on the nose, and my wife is talking on the phone in the backyard. She says, "Come out and look at this. What is this?" And I look at it, and it's a V-shaped formation of lights, about six, I think, is what I saw. Two were very close together, right at the very nose of the triangle. And I was baffled. It looked huge. And I stand outside quite often and watch the air traffic go back and forth. I know what's going to Sky Harbor and what's going to the military bases. That's why she usually asks me, "Gee, this is something I haven't seen. What is it?" And I usually explain. And this time it was, I don't know what that is.
 
 [00:56:08] Art Bell:  
-Can you can you estimate altitude and size?
+Can you estimate altitude and size?
 
 [00:56:11] Caller 3 (Scott):  
 Well, I'm not very good at that, but it was you know a thousand feet or more. The lights weren't that bright, so I had had my binoculars handy. I was watching Hale-Bopp earlier, also, and grabbed the binoculars. And not only my wife, but my 13-year-old son was outside, and we're all watching this. I have the binoculars, and I'm trying to find a craft in between the lights. And I can't see any metal. I can't see anything there. Just the same color as the background. I can't say that I could see stars through it, or we're moving for one thing.
@@ -2024,7 +2024,7 @@ Um, yeah, but you're old enough that when you were younger, it wasn't cool. I me
 Yeah.
 
 [02:17:13] Art Bell:  
-It was, it was the bottom of the line all the way around.
+It was the bottom of the line all the way around.
 
 [02:17:16] Caller 18:  
 Yeah.
@@ -2150,7 +2150,7 @@ Oh yeah, what are they saying?
 They say a lot of things about you, sir. Some people think that you're a psychic. Some people think that that you've got an inside track. Some people think that we should employ you.
 
 [02:23:41] Caller 21 (Carl):  
-Well, hey, I'm not cheap. You got—you got deep pockets. Did you, did you bet that C-note like you said you were gonna?
+Well, hey, I'm not cheap. You got—you got deep pockets. Did you bet that C-note like you said you were gonna?
 
 [02:23:51] Art Bell:  
 No.
@@ -2917,7 +2917,7 @@ So they ran a TV thing on me there in Sacramento. What was the angle?
 Really, they just kind of talked about you, you know, how you like to take callers and explore, you know, the unknown, you know, Bigfoot and UFOs and stuff. When they also interviewed your wife.
 
 [02:59:37] Art Bell:  
-I know. See, I wasn't around for that. See, I was in here doing the program, and the guy with the camera and the producer went into the other room, and I had no idea they were they were doing that. So, what did my wife have to say?
+I know. See, I wasn't around for that. See, I was in here doing the program, and the guy with the camera and the producer went into the other room, and I had no idea they were doing that. So, what did my wife have to say?
 
 [02:59:53] Caller 28 (Bob):  
 She was just saying that she wishes that you could take a little more time off to relax a little bit, you know, to take a break.

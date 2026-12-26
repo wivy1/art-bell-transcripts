@@ -611,7 +611,7 @@ I don't think so. I think we are a really
 Sweet bunch.
 
 [00:43:50] Debbie Anderson:  
-A sweet bunch. Gosh, not not with some of the witches I know. We are we are a goddess loving, earth loving, spiritual people who love our mother and
+A sweet bunch. Gosh, not not with some of the witches I know. We are a goddess loving, earth loving, spiritual people who love our mother and
 
 [00:44:06] Art Bell:  
 Who love your mother.
@@ -1214,7 +1214,7 @@ All right. Now, from everything I'm getting tonight, you do not practice black m
 No, I don't practice black magic. I'm not sure that I know what black magic is, but I don't harm. I do not seek to harm anyone.
 
 [01:24:39] Caller 7:  
-Okay, and then you have you do have ethics then, right? And you're an attorney, so and you're a criminal attorney. So if you were defending someone who you know was guilty of deliberately taking someone's life, first degree murder, would you would you defend that person?
+Okay, and then you have you do have ethics then, right? And you're an attorney, so and you're a criminal attorney. So if you were defending someone who you know was guilty of deliberately taking someone's life, first degree murder, would you defend that person?
 
 [01:24:59] Art Bell:  
 Dean, I thought I had hard questions.

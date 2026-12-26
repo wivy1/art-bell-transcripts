@@ -1379,7 +1379,7 @@ I know.
 Fine. Come on, debate Stephen Bassett. I'll give you the forum.
 
 [02:36:18] Stephen Bassett:  
-I'd love to take this gentleman on, but let me go a little further. There's a little more insidiousness going on here. There are there are three other people in the background in this article that are involved. That are sort of providing the UFO underpinning
+I'd love to take this gentleman on, but let me go a little further. There's a little more insidiousness going on here. There are three other people in the background in this article that are involved. That are sort of providing the UFO underpinning
 
 [02:36:31] Art Bell:  
 Sure.

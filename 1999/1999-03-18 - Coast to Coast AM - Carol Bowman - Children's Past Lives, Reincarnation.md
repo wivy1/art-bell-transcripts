@@ -2495,7 +2495,7 @@ I had an interesting thought about this with all the talk that's been going on r
 Well, in this gel that has fallen, they certainly have identified human DNA. There's no question about that. Yes,
 
 [03:24:20] Caller 25 (Mark):  
-Right. What I was thinking was possibly maybe the government is suspecting a possible biological weapons attack from somebody, and these chemicals that are that are causing people to get sick, as far as all mixed in with the human DNA and some kind
+Right. What I was thinking was possibly maybe the government is suspecting a possible biological weapons attack from somebody, and these chemicals that are causing people to get sick, as far as all mixed in with the human DNA and some kind
 
 [03:24:40] Art Bell:  
 of mass inoculation.
@@ -2519,7 +2519,7 @@ right?
 Cancer-causing, that sort of thing. So,
 
 [03:25:12] Caller 25 (Mark):  
-I know a lot of people around here have been have been sick lately. I took sick about a month or so ago and was down for about a week and a half. Upper respiratory thing. The whole nine yards. It got so that the hospitals were telling people, you know, don't even bother coming in. Here's a prescription. Go take care of it. There's nothing we can do.
+I know a lot of people around here have been sick lately. I took sick about a month or so ago and was down for about a week and a half. Upper respiratory thing. The whole nine yards. It got so that the hospitals were telling people, you know, don't even bother coming in. Here's a prescription. Go take care of it. There's nothing we can do.
 
 [03:25:27] Art Bell:  
 I'm aware.

@@ -219,7 +219,7 @@ And it grounded itself, and it welded the shoes. So I would have exploded. It wa
 Wow.
 
 [00:25:59] Dannion Brinkley:  
-Well, I mean, you know, this is this is what happened. All of a sudden, I'm slammed back down. I've never heard of near death experience. I'm burning. I'm on fire. I don't know what to do and which way to go. And I, you know, I've never heard of near death experience, and I wouldn't have believed it if someone had told it to me. But then I had it. All of a sudden, I'm in this blue gray place from burning, searing pain, not knowing what to do, which way to go, how to react. You know, just not trying, but trying desperately to get my bearings.
+Well, I mean, you know, this is what happened. All of a sudden, I'm slammed back down. I've never heard of near death experience. I'm burning. I'm on fire. I don't know what to do and which way to go. And I, you know, I've never heard of near death experience, and I wouldn't have believed it if someone had told it to me. But then I had it. All of a sudden, I'm in this blue gray place from burning, searing pain, not knowing what to do, which way to go, how to react. You know, just not trying, but trying desperately to get my bearings.
 
 [00:26:27] Art Bell:  
 Conscious at that point?
@@ -258,7 +258,7 @@ But that's on your hospital record.
 Oh yeah, I mean, there's no question. Happened in a medical university. I have like 176 pages. My the things that happened to me weren't just you know happened in the woods somewhere. I was struck by lightning. I was dead for 28 minutes. I was completely paralyzed for six days. I was partially paralyzed for seven months. Took me two years to learn to walk and feed myself, and I lost more than 60 pounds. And there's medical records of it every day. It's not like you know. I just came up out of the woods one day with this story.
 
 [00:27:50] Art Bell:  
-Well, did you did you ask any of the medical people? I mean, after 28 minutes, Dannion, there should have been irreversible brain damage at room temperature.
+Well, did you ask any of the medical people? I mean, after 28 minutes, Dannion, there should have been irreversible brain damage at room temperature.
 
 [00:27:59] Dannion Brinkley:  
 Well, you know, it's a lot of two, and you know, a lot of times people say there's oxygen brain deprivation that causes near death experiences, and after five minutes you have brain damage. But I never argue that point because I mean that could be part of my problem. But the key is that they're resuscitating people now, aren't up to three hours. You know, the old adage of five minutes to the brain is just not true anymore because of ventilators, because of things that you can do, because of where the body is, and because we have such advancements in cardiopulmonary resuscitation that the point of death, of the moment of death, is no longer as stable as the five minute theorem that was advanced about 15 years ago. People have to remember that the near death experience art is a byproduct of the advancement of cardiopulmonary resuscitation in the world of medicine. Why people are having this is because they're being, and it's being so widespread is because of the advancement of medicine. So you know, I'm everyone knows that I am pro medicine in some aspects, and I'm very adverse to medicine in other aspects in dealing with extended life by any means necessary. I'm an advocate of free of living wills and amas because I think it's really important to the. the fact that I've been struck by lightning, I've been clinically dead. I did the standard system that would occur. I floated above myself. I watched them work on me. I watched the amazement that comes in seeing yourself as a spiritual being. I watched them load me in the ambulance. A tunnel forms. I move down this tunnel. I come into the place of the most awesome, bright, brilliant, beautiful light. What is the amazing part about it? Is people always say who've had this experience that they're always surrounded by love. The key is that's them feeling themselves again. It's not some external force. It's you feeling you. That's that love and great comfort and great peace. And why? Because all of a sudden for me, art-I began to look at the system, not so much that I was afraid of anything that was going on because it was safe, but the system of how you come into the light, that you're met by someone that you feel safe with, and a lot of people say they're met by relatives, and you hear this continuously in the process.
@@ -323,7 +323,7 @@ I'm recalling our earlier interview, Dannion. And check me if I'm wrong, and I'm
 Yeah.
 
 [00:34:51] Art Bell:  
-Now, having you know, I wrote a book, Dannion, and that was that was painful enough. That was like revisiting my whole life. It was very painful. But at the level of revisiting your early life that you're talking about, it must have been a terror.
+Now, having you know, I wrote a book, Dannion, and that was painful enough. That was like revisiting my whole life. It was very painful. But at the level of revisiting your early life that you're talking about, it must have been a terror.
 
 [00:35:07] Dannion Brinkley:  
 Well, it had its moments.

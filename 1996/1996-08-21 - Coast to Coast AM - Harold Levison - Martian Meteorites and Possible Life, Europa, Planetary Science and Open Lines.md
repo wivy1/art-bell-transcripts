@@ -2545,7 +2545,7 @@ Also on this website, we have a multiple previous Art Bell shows available.
 That's right. They are archived.
 
 [03:22:39] Caller 25 (Jason):  
-For well, these are these are available for streamed, live listening.
+For well, these are available for streamed, live listening.
 
 [03:22:43] Art Bell:  
 That's well. It's not live in the sense that it's archived. but yes.
@@ -2803,7 +2803,7 @@ Yes.
 And so she's pretty sick right now.
 
 [03:29:54] Caller 28:  
-Yes, I was I was mentioning about the time when you guys had redid your driveway. She has asthma or something. And oh yes. Yeah. My father went to Russia a few years ago, and I know that the stories he told me was pretty much pretty much like yours. And about 1970, I went to Saigon, and I remember we got off the airplane. We, in order to get through customs, we had to put a carton of cigarettes on the top of our, you know, on the top of the luggage. You know, when they opened it up,
+Yes, I was mentioning about the time when you guys had redid your driveway. She has asthma or something. And oh yes. Yeah. My father went to Russia a few years ago, and I know that the stories he told me was pretty much pretty much like yours. And about 1970, I went to Saigon, and I remember we got off the airplane. We, in order to get through customs, we had to put a carton of cigarettes on the top of our, you know, on the top of the luggage. You know, when they opened it up,
 
 [03:30:21] Art Bell:  
 Yes,

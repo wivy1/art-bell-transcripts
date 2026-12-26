@@ -287,7 +287,7 @@ Yes, and my room lit up like somebody just took a flash, and I couldn't figure o
 What did your neighbor say?
 
 [00:35:09] Caller 4 (Ron):  
-Well, they seen it also, and they don't know what it was, but it lit up. It lit up this whole north end of this valley, and it was, it was so quick.
+Well, they seen it also, and they don't know what it was, but it lit up. It lit up this whole north end of this valley, and it was so quick.
 
 [00:35:17] Art Bell:  
 You're talking about my valley, Peru.

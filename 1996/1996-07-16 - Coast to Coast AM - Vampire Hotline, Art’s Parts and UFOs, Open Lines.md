@@ -1009,7 +1009,7 @@ Now, how many? All right, let me stop you there. there's a lot of jokes about gu
 Well, there's like a mutual attraction, or on some level, you can see who's you can sense who's into that.
 
 [01:22:18] Art Bell:  
-So then there is there is an element. You say not seduction, but
+So then there is an element. You say not seduction, but
 
 [01:22:24] Caller 15:  
 It's not. It has nothing to do with that.
@@ -1897,7 +1897,7 @@ Do you believe it?
 Actually, this machine attracts essence.
 
 [01:57:53] Art Bell:  
-Essence. Do you do you believe what you've been hearing tonight?
+Essence. Do you believe what you've been hearing tonight?
 
 [01:57:58] Caller 23:  
 I would be a fool to disbelieve it. I mean, you can't believe or disbelieve it on the evidence we have right now. But essence, life essence, can be attracted by a multi-phase oscillator.
@@ -1954,7 +1954,7 @@ Um-that's true.
 Yeah, that lady that's saying it wasn't-it is. It's
 
 [02:02:02] Art Bell:  
-All that. Were you were you seduced, or were you the seducer, or both?
+All that. Were you seduced, or were you the seducer, or both?
 
 [02:02:08] Caller 24:  
 I got into it because I wanted to kill someone that hurt me, and I knew I couldn't do it on my own. So I knew the devil can help me. That's how I got into it.
@@ -2593,7 +2593,7 @@ No, this was like a while ago, not tonight.
 Oh.
 
 [02:25:14] Caller 34 (Chris):  
-Yeah, I've decided that I'm. called a while ago, and I was I was born in England, and I was shot on a ship, and they did like some weird voodoo stuff on me, and I guess I'm a vampire, but I'm actually I'd like to give your
+Yeah, I've decided that I'm. called a while ago, and I was born in England, and I was shot on a ship, and they did like some weird voodoo stuff on me, and I guess I'm a vampire, but I'm actually I'd like to give your
 
 [02:25:33] Art Bell:  
 You sound a little young.
@@ -3223,7 +3223,7 @@ Yep.
 So that's my question.
 
 [02:52:40] Art Bell:  
-All right, I'll struggle with it. Thank you. Why Bob Dole? Because the Republican Party is a conservative party. The Republican Party is a party of loyalty, and the Republican Party is being loyal to Bob Dole right now. Now look here. Don't don't ask me whether this is smart or not. I'm just giving you. I'm giving you an answer, one that you may not like, or a lot of people may not like. But in a way, Bob Dole achieved the nomination by succession, almost by succession. That's my answer. He earned it. He was tenured into the position. That's one answer. Another is, it was a setup. In other words, because of the reasons I just stated with regard to the root beliefs and values of the Republican Party. His chief opponent was allowed to be Pat Buchanan, who was able to be painted as an extremist, fairly or unfairly. It was it was always going to be a fairly easy job to do that, and he was painted as the main opposition. He grabbed the core, radical part of the party, the Republican Party, and appealed to those people, and that gave him an early running start against Bob Dole. But all along, there could not have been, and I told you this, and I'm telling you again now, there could not have been another result. Bob Dole would beat Pat Buchanan, purity, no problem. I knew that all along. So it was a done deal. Bob Dole was and is the presumptive nominee. Indeed, is going to be. I would like to believe that the Republican Party could have what would amount to an insurrection, George Will's words, and there would be an open convention. Bob Dole would politely concede to someone else, but it's not going to happen. Bob Dole is going to be the nominee, and frankly, I'm glad that I'm going to be in Europe when it happens. I'm not looking forward to this convention. Bob Dole has made so many concessions on the way that I'm not sure what's left. You know about the keynote speaker, right? Even Pat Buchanan had a nice word or two to say about the keynote speaker. Bob Dole has changed his mind on the assault weapons business and so many things now that I have no idea what he is, except as I just explained. In a sense, he has simply risen through the ranks, kind of like a private who rarely can become a general. He has risen through the ranks, and the nomination is his by right. Now that may not be smart; it may not be a winning strategy, certainly. But you asked how it happened, why it happened, and that is my answer. Wildcard line, you're on the air.
+All right, I'll struggle with it. Thank you. Why Bob Dole? Because the Republican Party is a conservative party. The Republican Party is a party of loyalty, and the Republican Party is being loyal to Bob Dole right now. Now look here. Don't don't ask me whether this is smart or not. I'm just giving you. I'm giving you an answer, one that you may not like, or a lot of people may not like. But in a way, Bob Dole achieved the nomination by succession, almost by succession. That's my answer. He earned it. He was tenured into the position. That's one answer. Another is, it was a setup. In other words, because of the reasons I just stated with regard to the root beliefs and values of the Republican Party. His chief opponent was allowed to be Pat Buchanan, who was able to be painted as an extremist, fairly or unfairly. It was always going to be a fairly easy job to do that, and he was painted as the main opposition. He grabbed the core, radical part of the party, the Republican Party, and appealed to those people, and that gave him an early running start against Bob Dole. But all along, there could not have been, and I told you this, and I'm telling you again now, there could not have been another result. Bob Dole would beat Pat Buchanan, purity, no problem. I knew that all along. So it was a done deal. Bob Dole was and is the presumptive nominee. Indeed, is going to be. I would like to believe that the Republican Party could have what would amount to an insurrection, George Will's words, and there would be an open convention. Bob Dole would politely concede to someone else, but it's not going to happen. Bob Dole is going to be the nominee, and frankly, I'm glad that I'm going to be in Europe when it happens. I'm not looking forward to this convention. Bob Dole has made so many concessions on the way that I'm not sure what's left. You know about the keynote speaker, right? Even Pat Buchanan had a nice word or two to say about the keynote speaker. Bob Dole has changed his mind on the assault weapons business and so many things now that I have no idea what he is, except as I just explained. In a sense, he has simply risen through the ranks, kind of like a private who rarely can become a general. He has risen through the ranks, and the nomination is his by right. Now that may not be smart; it may not be a winning strategy, certainly. But you asked how it happened, why it happened, and that is my answer. Wildcard line, you're on the air.
 
 [02:56:43] Caller 43 (Bill):  
 Is this Vamp-Art Bell?

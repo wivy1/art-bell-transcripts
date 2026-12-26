@@ -1869,7 +1869,7 @@ Bel Air, California.
 Bel
 
 [03:05:29] Art Bell:  
-Air, Bel Air, California. All right, so you were you were in Sedona and experienced what?
+Air, Bel Air, California. All right, so you were in Sedona and experienced what?
 
 [03:05:34] Caller 8:  
 Well, we had this woman to dinner, whose housemate claimed to be in contact with a group of aliens from the Pleiades, and spent the entire night unsolicited telling me all this interesting stuff about galactic history, how the Pleiadian splintered off of the Lyran constellation, and over periods of thousands of years, intermittently settled and genetically seeded the Earth, and have now been, you know, sort of watching over us as our technological level has become more advanced. And within the next hundred years, we'll be going out into our own solar system.

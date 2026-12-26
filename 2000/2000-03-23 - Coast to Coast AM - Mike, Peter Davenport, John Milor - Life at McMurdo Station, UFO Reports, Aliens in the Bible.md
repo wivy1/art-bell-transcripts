@@ -1601,7 +1601,7 @@ Geez, you saying we don't need the Pope?
 No, no. Why would you need a middleman when you can go right to the big?
 
 [02:12:11] Art Bell:  
-Oh, so you are you are saying we don't need the Pope?
+Oh, so you are saying we don't need the Pope?
 
 [02:12:14] John Milor:  
 No. I mean, I'm not going to downplay the Pope, and I'm.

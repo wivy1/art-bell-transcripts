@@ -164,7 +164,7 @@ They've never been able to duplicate it, and I think he was using a trick. I thi
 Well, perhaps what he was doing was he claimed, of course, to be able to transmit electricity through the air. So yeah, you're right. He could have been actually, in a sense, microwaving or its equivalent then energy from point A to point B to move the car. Yes.
 
 [00:29:53] Caller 3:  
-Yeah, because it did make any sense. He used vacuum tubes. If you if you type in a Google search, type in Tesla's electric car, and you'll get something. But I was I was calling mainly because of your atmospheric electricity.
+Yeah, because it did make any sense. He used vacuum tubes. If you if you type in a Google search, type in Tesla's electric car, and you'll get something. But I was calling mainly because of your atmospheric electricity.
 
 [00:30:07] Art Bell:  
 Oh yes.
@@ -827,7 +827,7 @@ From the High Desert, actually in the middle of the night, talking about the lit
 Hi, Art.
 
 [01:26:51] Art Bell:  
-Hi. Okay, we had a little hum on the phone, which we've now taken care of. It's all gone. That's very nice. Douglas, conceivably, hurricanes could be changed. Weather climates could be modified. Is that is that a possibility with nanotechnology?
+Hi. Okay, we had a little hum on the phone, which we've now taken care of. It's all gone. That's very nice. Douglas, conceivably, hurricanes could be changed. Weather climates could be modified. Is that a possibility with nanotechnology?
 
 [01:27:11] Douglas Mulhall:  
 Theoretically, yes. We're certainly not anywhere near that right now. We're a lot closer to being able to protect ourselves from hurricanes and natural disasters than we are from actually being able to stop them from happening.
@@ -1100,7 +1100,7 @@ Absolutely, and that's why the whole issue that you're hearing about with the so
 And so, Douglas, what then is your position on that intellectual property issue when it when when it becomes so important that it's a a virtually a question of mankind's comfort or not, or existence or not, or whatever. When it gets to be that important, then what position do you take on the person that develops all of this and/or company?
 
 [01:44:27] Douglas Mulhall:  
-Well, Art, first of all, it has to become the things that are the basis for it. Those are the building blocks, and you know the beautiful example of that is the building block of the internet, you know, what's known as HTML markup language, for example, for the World Wide Web. I'm sorry, that is you know freely available. I mean, it was it was developed and it was put out there and it's basically freely available. This is a building block that has allowed everybody to build products on top of it.
+Well, Art, first of all, it has to become the things that are the basis for it. Those are the building blocks, and you know the beautiful example of that is the building block of the internet, you know, what's known as HTML markup language, for example, for the World Wide Web. I'm sorry, that is you know freely available. I mean, it was developed and it was put out there and it's basically freely available. This is a building block that has allowed everybody to build products on top of it.
 
 [01:44:57] Art Bell:  
 Yes,
@@ -1415,7 +1415,7 @@ Okay.
 This is the real thing. Indistinguishable or anything else? It's indistinguishable, and De Beers is going up the wall, claiming it's not. But if you read more about it, and I suggest going to this Wired article that is online, you will see that they are very, very concerned.
 
 [02:19:19] Art Bell:  
-Okay. Can you can you give me any idea of, for example, what the diamond industry is saying? It can see that marks the difference. I mean, what claims are they making, or are they not?
+Okay. Can you give me any idea of, for example, what the diamond industry is saying? It can see that marks the difference. I mean, what claims are they making, or are they not?
 
 [02:19:33] Douglas Mulhall:  
 Well, they're basically saying that there are certain imperfections in natural diamonds that distinguish them from these diamondoid structures.
@@ -1454,7 +1454,7 @@ I did actually, and it's a good question because it sounds on the surface it sou
 Does. Right. Yes.
 
 [02:21:02] Douglas Mulhall:  
-Well, there are now there are roll-up LCD screens being developed that are flexible. So the theory is that you can put these things on a blanket, and they can they can just like a chameleon does, learn to mimic the background and effectively make you invisible as you move through backgrounds. They will just mimic it, and effectively replicate invisibility. So this is this is not such a crazy idea.
+Well, there are now there are roll-up LCD screens being developed that are flexible. So the theory is that you can put these things on a blanket, and they can they can just like a chameleon does, learn to mimic the background and effectively make you invisible as you move through backgrounds. They will just mimic it, and effectively replicate invisibility. So this is not such a crazy idea.
 
 [02:21:28] Art Bell:  
 Well, I've heard the Air Force is already using this technology on airplanes. That you know, sometimes you look up and you hear the sound and you can't see the airplane. Well, guess what, folks? Sometimes you can't see it because it's just presenting sky to you.

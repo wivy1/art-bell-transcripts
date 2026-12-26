@@ -663,7 +663,7 @@ Yeah, it sets forth the whole history of the human race, of humanity in general,
 And it confirms that we are a spliced job and probably ninth or tenth or fifteenth one down the line.
 
 [00:58:24] Art Bell:  
-All right, are you are you aware of this, Michael?
+All right, are you aware of this, Michael?
 
 [00:58:28] Michael Cremo:  
 I've heard similar things. I'm not aware of that exact book. No.
@@ -1137,7 +1137,7 @@ Oh, if you look at the whole history of the human race, you'll see many accounts
 All right. Well, then here's a hell of a question for you, Michael. Okay. If if everything went to hell in a handbasket in Russia, which frankly is very unstable right now, with as you know, at least 30,000 deliverable nuclear weapons, and somebody over there went out of their mind and did the unthinkable and launched their weapons against us. If there would ever be a moment for intervention, that would be it. Would you think the launch and the war would be successful, in other words, in ending the human race, or would there be intervention?
 
 [01:28:08] Michael Cremo:  
-It's a very good question, Art. Yes, and I think this is, this is something that comes up all of the time. I think there's something pretty much of a cosmic paranoia when we're confronted either with the type of event that you've described or the fears of what different kinds of alien beings might do,
+It's a very good question, Art. Yes, and I think this is something that comes up all of the time. I think there's something pretty much of a cosmic paranoia when we're confronted either with the type of event that you've described or the fears of what different kinds of alien beings might do,
 
 [01:28:31] Art Bell:  
 Michael. Any, any, any, any-
@@ -1376,7 +1376,7 @@ That's right. I'd like to ask Michael Cremo if he's if he believes that the mamm
 All right. All right. The mammals of the sea.
 
 [01:44:58] Michael Cremo:  
-Roy, I think all the living things on this planet have an extraterrestrial origin, ultimately, and this is this is an idea that the- well, the ancient Greeks had as well. For example, you had Plato talking about forms, ideal forms of all creatures originally existing on some higher dimension, and they're projected somehow down to this dimension and given physical form.
+Roy, I think all the living things on this planet have an extraterrestrial origin, ultimately, and this is an idea that the- well, the ancient Greeks had as well. For example, you had Plato talking about forms, ideal forms of all creatures originally existing on some higher dimension, and they're projected somehow down to this dimension and given physical form.
 
 [01:45:30] Art Bell:  
 That means you're a little-

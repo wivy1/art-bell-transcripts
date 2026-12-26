@@ -1889,7 +1889,7 @@ Okay.
 I really enjoy that a lot, and I was wondering if you could do that more often.
 
 [02:42:48] Art Bell:  
-Well, I could. Do you Do you have a really good truth or trash story?
+Well, I could. Do you have a really good truth or trash story?
 
 [02:42:55] Caller 18 (David):  
 Not at the moment.

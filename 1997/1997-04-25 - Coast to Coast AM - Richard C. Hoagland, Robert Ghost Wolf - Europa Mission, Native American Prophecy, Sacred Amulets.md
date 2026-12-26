@@ -410,7 +410,7 @@ Anyway. After doing the show, he did. The first thing he's going to hit him with
 Right.
 
 [00:45:18] Richard C. Hoagland:  
-When he comes back, because I'm sure he hasn't even heard about it in Hong Kong, since we can't find any stories anywhere in this country. My folks at ABC did a did a search tonight on the wires. Nothing. Nothing.
+When he comes back, because I'm sure he hasn't even heard about it in Hong Kong, since we can't find any stories anywhere in this country. My folks at ABC did a search tonight on the wires. Nothing. Nothing.
 
 [00:45:31] Art Bell:  
 Nothing. Now the story that we've got. Let's. He's from the Orlando Sentinel.
@@ -2512,7 +2512,7 @@ And that they had said that she was a witch. What kind of you know what what wha
 Well, we've got a lot of coyotes out here, and they stay as far away from people as they can. Where I am, anyway,
 
 [04:48:08] Robert Ghost Wolf:  
-Coyotes are basically very shy, and they're very they use cleverness. They're not aggressive whatsoever. There was a report about a coyote biting a child about a week ago in the Phoenix area, and it was it was a situation where most likely the animal was cornered and provoked.
+Coyotes are basically very shy, and they're very they use cleverness. They're not aggressive whatsoever. There was a report about a coyote biting a child about a week ago in the Phoenix area, and it was a situation where most likely the animal was cornered and provoked.
 
 [04:48:27] Art Bell:  
 Yeah,

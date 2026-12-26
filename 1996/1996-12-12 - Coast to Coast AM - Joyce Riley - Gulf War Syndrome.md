@@ -209,7 +209,7 @@ But it's spreading in secondhand and thirdhand now. We have a communicable illne
 Maybe they don't know how to treat it.
 
 [00:32:48] Joyce Riley:  
-Well, Dr. Garth Nicolson does, and Dr. Ed Hyman and Dr. Larry Goss of Walters, Oklahoma, know how to treat it. Now, this is this is where we have to look at what is, if there is any, criminal intent. And I to you at this point, I believe there is. Now, I have been serving as an expert witness in medical malpractice cases over the past eight years. I know what it takes to prove up a case.
+Well, Dr. Garth Nicolson does, and Dr. Ed Hyman and Dr. Larry Goss of Walters, Oklahoma, know how to treat it. Now, this is where we have to look at what is, if there is any, criminal intent. And I to you at this point, I believe there is. Now, I have been serving as an expert witness in medical malpractice cases over the past eight years. I know what it takes to prove up a case.
 
 [00:33:13] Art Bell:  
 Now, didn't wasn't there something the other day about a number of pages of a log of General Schwarzkopf coming up missing?

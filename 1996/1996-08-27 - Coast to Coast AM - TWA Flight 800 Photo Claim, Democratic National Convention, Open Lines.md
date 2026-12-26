@@ -670,7 +670,7 @@ Would you kiss a rat?
 I'm sorry.
 
 [01:15:45] Art Bell:  
-Yeah, me too. Would you would you kiss a rat?
+Yeah, me too. Would you kiss a rat?
 
 [01:15:48] Caller 16 (Chris):  
 I don't think so.
@@ -700,7 +700,7 @@ What does a rat do that indicates that it's loving? I mean, does it like to be s
 Ah, well, actually, it'll sit in the palm of your hand or in your lap, and you can rub its head. And they're actually pretty maintenance free pets.
 
 [01:16:50] Art Bell:  
-Do they do they show signs? I mean, you know, when you pet a cat, it purrs, and you know that it's liking what you're doing.
+Do they show signs? I mean, you know, when you pet a cat, it purrs, and you know that it's liking what you're doing.
 
 [01:16:58] Caller 17:  
 Right.

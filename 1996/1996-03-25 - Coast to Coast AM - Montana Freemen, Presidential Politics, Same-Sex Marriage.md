@@ -230,7 +230,7 @@ She really said some pretty outrageous things back in the '80s on that show that
 Well, Sarah McClendon, much as you may have just tried to take her down, is respected, sir, worldwide.
 
 [00:38:53] Caller 5 (Jerry):  
-Well, have you have you heard the things that she said on the Michael Jackson show?
+Well, have you heard the things that she said on the Michael Jackson show?
 
 [00:38:57] Art Bell:  
 No, I haven't heard the things she said on the Michael Jackson show. What did she say?
@@ -1104,7 +1104,7 @@ Oh, Anson.
 Yeah, Anson. I'm sorry. Maybe I'm not pronouncing it correctly.
 
 [01:30:46] Art Bell:  
-Well, you were you were really cranked up there, Anson. All right. Oh, I
+Well, you were really cranked up there, Anson. All right. Oh, I
 
 [01:30:48] Caller 17 (Anson):  
 Get
@@ -1604,7 +1604,7 @@ Well, you know, I don't know, Art. It just, it didn't, it didn't really. When I 
 No, no, no, no, nowhere close to Rush Limbaugh.
 
 [01:48:48] Caller 19 (Lance):  
-Okay. Now, in concern, well, okay, can I can I ask you a question about just something off the wall here?
+Okay. Now, in concern, well, okay, can I ask you a question about just something off the wall here?
 
 [01:48:55] Art Bell:  
 Sure.

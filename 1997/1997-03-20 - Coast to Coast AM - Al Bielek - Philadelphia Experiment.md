@@ -703,7 +703,7 @@ Well, you know something. Not not only was I think it beyond the state of the ar
 Absolutely correct, and that, of course, is what we proved, among other things, later. Now Tesla was afraid of this. He knew this would be the case. von Neumann did not consider this at first a problem.
 
 [00:49:54] Art Bell:  
-You know, I wanted to ask you, von Neumann, when he took over the project, was what was his attitude like? Was he was he totally gung ho on this thing?
+You know, I wanted to ask you, von Neumann, when he took over the project, was what was his attitude like? Was he totally gung ho on this thing?
 
 [00:50:04] Al Bielek:  
 Yes, he was. He said, " Well, now I'm in charge. Now I'm going to make take a thorough look at this. Now I'm going to make some changes and put in my own idea of the system, namely a pulsed system, 10% duty cycle, transmitter outputs. While they were rated at two megawatts each CW, he put in boosters above what Tesla had. Tesla was half a megawatt with an analog system, and he put a transmitter that was capable of two megawatts CW each, and pulsed. They could go theoretically to much higher power.

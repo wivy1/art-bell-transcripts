@@ -1434,7 +1434,7 @@ I'm sorry.
 Why did you say that Woodrow Wilson would hit that comet?
 
 [01:44:02] Art Bell:  
-Why? Well, because he may just fly off, and the comet actually would hit him. You see, it it wouldn't be wouldn't be the other way around. He's not flying out. But you said it. You did say that. Yeah, I said that. Would yeah. Okay. Okay. Does that make you happy?
+Why? Well, because he may just fly off, and the comet actually would hit him. You see, it it wouldn't be the other way around. He's not flying out. But you said it. You did say that. Yeah, I said that. Would yeah. Okay. Okay. Does that make you happy?
 
 [01:44:20] Caller 22:  
 Yeah.

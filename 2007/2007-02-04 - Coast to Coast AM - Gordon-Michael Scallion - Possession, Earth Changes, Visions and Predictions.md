@@ -746,7 +746,7 @@ But they're in different locations. It's not like it's one community or one city
 Well, if anybody knows, it would be Israel.
 
 [01:11:53] Gordon-Michael Scallion:  
-Yeah, but I see Israel as doing this, and then the next vision I saw was these - was these carriers, U.S. carriers, and I see planes just in the air constantly just constantly landing and taking off, landing and taking off, but I don't see them doing anything. That was another surprising part of this. I just saw these I just saw massive amounts of planes in the air, U.S. planes going over and coming back. I mean, you know sortie after sortie after sortie but never firing. And I - so I clearly did not understand that part of the vision and then that vision ended.
+Yeah, but I see Israel as doing this, and then the next vision I saw was these carriers, U.S. carriers, and I see planes just in the air constantly just constantly landing and taking off, landing and taking off, but I don't see them doing anything. That was another surprising part of this. I just saw these I just saw massive amounts of planes in the air, U.S. planes going over and coming back. I mean, you know sortie after sortie after sortie but never firing. And I - so I clearly did not understand that part of the vision and then that vision ended.
 
 [01:12:33] Art Bell:  
 Isn't that odd? I can't I'm trying to think what would propel us to do something of that sort? Or do you think you just saw part of the vision and you didn't see the part where they were actually doing something?

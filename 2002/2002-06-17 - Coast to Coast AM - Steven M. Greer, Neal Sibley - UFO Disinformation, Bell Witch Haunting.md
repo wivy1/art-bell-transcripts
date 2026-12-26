@@ -193,7 +193,7 @@ It is, but I think they know that they're essentially not hostile, and that this
 No, fear is fear is great motivator. Look at what 9/11 has accomplished. And my God, it's slammed the economy. It's I can't even begin to detail all it's actually done, other than bring down the buildings and hit the Pentagon. It's stunned the entire nation.
 
 [00:38:38] Steven M. Greer:  
-Well, unfortunately, there are there are people who I think would be happy to see other scenarios unfold that would be very frightening to people in the long run. I'm not saying this is going to happen next month, but it could. And when I had someone call me who is attached to one of the wealthiest media people in the world, and is that person's personal representative in the media, and say that you know we're doing a hundred, we're doing a hundred in the in the hundreds of millions of dollars thing to put out information that'll be very frightening to people on this subject of UFOs and extraterrestrials. I sat up and took notice when I then heard another person talking to me about a scenario that could be hoaxed along these lines. It became very very disconcerting to me. And I think what I say, the reason I decide to write this paper, Cosmic Deception, is to remind people to stay calm, to look very skeptically at things that happen, and to be sure and begin to look at who would benefit from scenarios that would be frightening.
+Well, unfortunately, there are people who I think would be happy to see other scenarios unfold that would be very frightening to people in the long run. I'm not saying this is going to happen next month, but it could. And when I had someone call me who is attached to one of the wealthiest media people in the world, and is that person's personal representative in the media, and say that you know we're doing a hundred, we're doing a hundred in the in the hundreds of millions of dollars thing to put out information that'll be very frightening to people on this subject of UFOs and extraterrestrials. I sat up and took notice when I then heard another person talking to me about a scenario that could be hoaxed along these lines. It became very very disconcerting to me. And I think what I say, the reason I decide to write this paper, Cosmic Deception, is to remind people to stay calm, to look very skeptically at things that happen, and to be sure and begin to look at who would benefit from scenarios that would be frightening.
 
 [00:39:46] Art Bell:  
 Without naming the witnesses, Doctor, I am curious. It is interesting. How many sources have conveyed this possibility to you separately? Separate sources.
@@ -343,7 +343,7 @@ Right, right. It's it's.
 Or victims.
 
 [00:53:08] Neal Sibley:  
-This goes on. This is this is just getting started. This this goes on for four years.
+This goes on. This is just getting started. This this goes on for four years.
 
 [00:53:13] Art Bell:  
 Four years.
@@ -409,7 +409,7 @@ Everybody was in the house.
 Everybody in the house.
 
 [00:55:42] Neal Sibley:  
-It was it was very easy to understand. And when when it began talking, it made it very clear that it was going to stay until it killed John Bell. Would never say why, but it said the mother Lucy Bell was the best woman that ever lived, and it loved her, absolutely loved her, praised her, would sing songs in the voice of an angel.
+It was very easy to understand. And when when it began talking, it made it very clear that it was going to stay until it killed John Bell. Would never say why, but it said the mother Lucy Bell was the best woman that ever lived, and it loved her, absolutely loved her, praised her, would sing songs in the voice of an angel.
 
 [00:56:04] Art Bell:  
 Ah,
@@ -918,7 +918,7 @@ Right. When Mrs. Bell would be having Bible studies at the house, and this thing
 Huh?
 
 [01:20:17] Neal Sibley:  
-It would manifest fruits for her. You know, it was it was doing this to him. You know, to sort of.
+It would manifest fruits for her. You know, it was doing this to him. You know, to sort of.
 
 [01:20:23] Art Bell:  
 And again, in front of many, many witnesses?
@@ -1026,7 +1026,7 @@ Well, it's going to make a little bit more sense tonight.
 Is it really okay? Well, let's rock then. I would love to understand how God's will is is in any way relates to that which He gave us, which is free will. Either we have free will or or we don't. So let's so anyway continue. Maybe all this will come together. You've got a lot to pull together here, partner.
 
 [01:27:32] Neal Sibley:  
-Okay. So I've seen a lot. So anyhow, it also you know it covered a lot of ground, but it also what I thought was interesting is it it interesting is that it. It demonstrated that how a spirit, such as itself, which was created as a spirit, it was never a human. It was it was created by God as a spirit. In other words, the angels, and then the fallen angels, which were demons, were all created by God as spirits.
+Okay. So I've seen a lot. So anyhow, it also you know it covered a lot of ground, but it also what I thought was interesting is it it interesting is that it. It demonstrated that how a spirit, such as itself, which was created as a spirit, it was never a human. It was created by God as a spirit. In other words, the angels, and then the fallen angels, which were demons, were all created by God as spirits.
 
 [01:28:02] Art Bell:  
 That that would imply almost that God gave the angels free free will.

@@ -41,7 +41,7 @@ Who examined this wreckage? Possible wreckage.
 Yes, and he is in a major midwestern university. He has been helping me and several other Investigators in several aspects of the phenomena for about seven years. His work is extremely good, well done, and he has been looking at the alleged Roswell UFO crash artifacts that you received last month.
 
 [00:02:30] Art Bell:  
-All right. Can you can you before we get to that tell us what kind of tests were done on the material?
+All right. Can you before we get to that tell us what kind of tests were done on the material?
 
 [00:02:36] Linda Moulton Howe:  
 Yes. The you gave him ten pieces, and the ten pieces broke down into five small what turn out to be. This is very interesting. They are perfect squares. They've been measured, and they are exactly 6 millimeters by 6 millimeters square and less than 1 millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.

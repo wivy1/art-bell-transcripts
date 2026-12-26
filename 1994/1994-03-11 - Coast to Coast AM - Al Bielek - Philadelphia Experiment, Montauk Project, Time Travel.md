@@ -71,7 +71,7 @@ Right?
 And what what would you do as president?
 
 [00:16:16] Caller 1:  
-I guess my thought in that case would be would be to tell them definitely oversee a complete election to find out if that's what the majority of the people wanted, and if so, then as one of your callers last night, let them go.
+I guess my thought in that case would be to tell them definitely oversee a complete election to find out if that's what the majority of the people wanted, and if so, then as one of your callers last night, let them go.
 
 [00:16:35] Art Bell:  
 Just let them go peacefully and quietly,
@@ -457,7 +457,7 @@ Oh, wait a minute. You're talking about the mayor of I of oh that thought the Ir
 Yeah, Boston.
 
 [00:33:41] Caller 4 (Frank):  
-Oh, I was I was thinking of the school principal that banned that.
+Oh, I was thinking of the school principal that banned that.
 
 [00:33:44] Art Bell:  
 I see. Oh, I see. All right.
@@ -761,7 +761,7 @@ Oh, bang! So there you go.
 Yes, this was on the phone without meeting me face to face, based on my voice only. Though that was rather phenomenal itself, and I've since met other people who were technically involved with the experiment in one phase or another, who remember the whole thing. They knew I was there. They knew many aspects of it in terms of the technical expertise required to produce the equipment for the experiment and what was theoretically behind it. Two of the people involved, one was on staff at the Institute of Advanced Study and has since died, and the other one, fairly recently last May, was a naval officer who who knew all about it, but he died in a nursing home. I did not ever get to see him.
 
 [00:53:19] Art Bell:  
-Boy, we are speaking with Al Bielek, who sounds as though he may be the last of those to tell the story of the Philadelphia Experiment, a story you're about to hear. Now, the Philadelphia Experiment itself. You were you were in the Navy, and how in the world did you get involved in this? And what was it?
+Boy, we are speaking with Al Bielek, who sounds as though he may be the last of those to tell the story of the Philadelphia Experiment, a story you're about to hear. Now, the Philadelphia Experiment itself. You were in the Navy, and how in the world did you get involved in this? And what was it?
 
 [00:53:38] Al Bielek:  
 Well, it's a very long story, and let's begin really at the beginning of this. Technically, the Philadelphia Experiment didn't begin with that name. It began as a research project entitled Project Invisibility, and was a private research project undertaken initially by Nikola Tesla, Dr. John Hutchinson, who was then dean of the University of Chicago, and a staff physicist, Dr. Emil Curtinauer, and this was in the year 1931.
@@ -1853,7 +1853,7 @@ Time travel has always fascinated me, probably more than any other subject. And 
 I would not be able to do that fully at this time? No, because much of that technical expertise that I knew well in the 40s, as Ed Cameron has not all come back. The basic theory I understand. The more precise mathematics, the more fine details, the finesse, if you will, of how to build that equipment is largely lost.
 
 [02:23:37] Art Bell:  
-All right, and this is speculative. Then, Al, if we had somebody who could put together the technical aspect of it, and there was enough money to do it, and you had an opportunity to be part of it, would you run away from it or run to it? In other words, would you would you become involved again or not?
+All right, and this is speculative. Then, Al, if we had somebody who could put together the technical aspect of it, and there was enough money to do it, and you had an opportunity to be part of it, would you run away from it or run to it? In other words, would you become involved again or not?
 
 [02:23:55] Al Bielek:  
 It's a good question. As far as time travel is concerned, I would probably become involved again. I would be very much interested in it.

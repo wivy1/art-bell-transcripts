@@ -866,7 +866,7 @@ Yeah.
 But so these are tremendous storms that we've seen here.
 
 [01:24:26] Art Bell:  
-And you're saying we're now in the business of manipulation of these storms. Do you do you think that Isabel was in any way manipulated?
+And you're saying we're now in the business of manipulation of these storms. Do you think that Isabel was in any way manipulated?
 
 [01:24:34] James McCanney:  
 No, no, I don't believe so. I don't believe that they're at the point where they can actually manipulate yet. But I believe.
@@ -1028,7 +1028,7 @@ Well, that causes a battery. You have separation, plus and minus charge.
 Yes, sir.
 
 [01:36:38] James McCanney:  
-Now imagine when all of a sudden you get a solar flare, and the increased pressure causes our magnetic field to reduce in size, then an increase in this separation of charge. You've got two factors that increase that battery around Earth, and it's a transverse battery. So now we were we were holding our own, so to speak. Now all of a sudden, the pressure is closer to us, and it's much more intense. The electrical pressure, you might say.
+Now imagine when all of a sudden you get a solar flare, and the increased pressure causes our magnetic field to reduce in size, then an increase in this separation of charge. You've got two factors that increase that battery around Earth, and it's a transverse battery. So now we were holding our own, so to speak. Now all of a sudden, the pressure is closer to us, and it's much more intense. The electrical pressure, you might say.
 
 [01:37:08] Art Bell:  
 Right.
@@ -1379,7 +1379,7 @@ Well, all right. But
 Yeah, it's a big operation.
 
 [02:04:58] Art Bell:  
-But what have you done in the lab? I mean, what have you have you accomplished? A situation in which you produced more output than input?
+But what have you done in the lab? I mean, what have you accomplished? A situation in which you produced more output than input?
 
 [02:05:05] James McCanney:  
 Well, let's put it this way: I've produced the discharge, yeah. But to have a sustainable system in in in the you know in a laboratory scenario, no, I cannot say that I've you know produced all of this.

@@ -302,7 +302,7 @@ So as you read, you said, "Aha! This is it. This is what's been going on."
 [00:28:30] Katharina Wilson:  
 No, I said, "Oh my God, what am I going to do?" And I actually gave the book to my fiancé and said, "You know, I want you to read this." And I just kind of, you know, put my head down and said, "You know, we'll just wait and see." 
 
-And he finished it, and we just looked at each other. We didn't really say anything, but we looked at each other, and it was it was kind of a sad, intense moment because we knew, without speaking to one another, what we needed to do, and that was to look into that.
+And he finished it, and we just looked at each other. We didn't really say anything, but we looked at each other, and it was kind of a sad, intense moment because we knew, without speaking to one another, what we needed to do, and that was to look into that.
 
 [00:29:03] Art Bell:  
 And so you did.
@@ -510,7 +510,7 @@ Mm-hmm.
 [00:46:30] Katharina Wilson:  
 I have pretty much had to experience and, you know, sort out, assimilate all the things that have happened to me and tried to figure out what's going on myself. It's- you know, I am not one of the people that get a lot of answers told to me. I mean, they don't just sit me down and tell me things. It's- I have to learn it for myself and figure it out for myself.
 
-I do believe that there is there is quite a bit of information that I am not remember- conscious- remembering consciously that I think that they probably have told me more as to the whys, you know, of what they're doing than I'm consciously remembering.
+I do believe that there is quite a bit of information that I am not remember- conscious- remembering consciously that I think that they probably have told me more as to the whys, you know, of what they're doing than I'm consciously remembering.
 
 [00:47:13] Art Bell:  
 Are you tempted to do any more regression to try to find out?
@@ -805,7 +805,7 @@ Well, I guess it occurs to me, wrong way, but if that was a human boy, Katharina
 Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than than perhaps what we were talking about.
 
 [01:10:18] Art Bell:  
-Are you are you a believer in reincarnation?
+Are you a believer in reincarnation?
 
 [01:10:21] Katharina Wilson:  
 I, yes, in that in that respect, that I believe the soul is eternal, and that that part, the life force of the individual continues, whether you're in this physical body or not.
@@ -849,7 +849,7 @@ I would definitely say be careful what you wish for because there is a lot of th
 It really is.
 
 [01:12:14] Katharina Wilson:  
-If you want to open yourself up, there are spirit beings. You know, there are there are forces out there that would gladly entertain you, and would would probably misguide you. And I would say be very careful what you wish for.
+If you want to open yourself up, there are spirit beings. You know, there are forces out there that would gladly entertain you, and would would probably misguide you. And I would say be very careful what you wish for.
 
 [01:12:27] Art Bell:  
 Yes.
@@ -1008,7 +1008,7 @@ When?
 [01:21:17] Katharina Wilson:  
 I believe there is a particular being. I- my- my experiences. I believe it's a Type One Gray. I've described this type of being as a mind prober, mind controller, and before I realized who they were, they would terrify me because their presence was just so very alien, so different from anything I've experienced. Once I realized who they were and what they look like, and that they weren't going to harm me, I was no longer afraid of them. And so when I felt that presence, you know, it didn't. I wasn't. I didn't fear it.
 
-Now there is there is another time. The part of my experience is- when you read my book, you'll realize that the actual leaving my bed is the part that terrifies me the most because you are literally placed in a different space.
+Now there is another time. The part of my experience is- when you read my book, you'll realize that the actual leaving my bed is the part that terrifies me the most because you are literally placed in a different space.
 
 [01:22:18] Art Bell:  
 Leaving not just your bed, really, but your body as well.

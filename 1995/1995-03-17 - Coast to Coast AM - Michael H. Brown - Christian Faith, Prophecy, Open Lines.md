@@ -86,7 +86,7 @@ It's a coolant. That's right, and also used in the manufacture of - was used in 
 
 And, and then in 1978, they - there was a memo that I got my hands on, it showed that benzene, which is a human cancer-causing agent, was in the air of some of the homes near Love Canal.
 
-And then I went in there and I did kind of an informal health survey in May of 1978. And I was, I was really nonplussed by how many people were claiming that their dogs were going bald, losing their fur, developing tumors allegedly, and, and all these ailments they were claiming from dizziness to epilepsy and breast cancer that seemed to afflict them once they moved near this place known as Love Canal, an old hydroelectric channel that has been filled up with, like I said, chlorinated material from years gone by.
+And then I went in there and I did kind of an informal health survey in May of 1978. And I was really nonplussed by how many people were claiming that their dogs were going bald, losing their fur, developing tumors allegedly, and, and all these ailments they were claiming from dizziness to epilepsy and breast cancer that seemed to afflict them once they moved near this place known as Love Canal, an old hydroelectric channel that has been filled up with, like I said, chlorinated material from years gone by.
 
 And, and, and I told the health department about this. The health department was planning, or from or Hennepin did plan to have a health survey of its own, which a couple months after that turned up rather hard scientific indications of miscarriages, high rates of miscarriage, and, and perhaps even birth deformities, and, and some liver enzyme indicators among those living closest to the chemicals, and issued an order of evacuation.
 
@@ -246,7 +246,7 @@ Well, geez, to me, there's so much evidence. I guess life itself is the best ind
 
 Like I said, I did a book called "A Search for Eve," which was on these theories of evolution. I went to Africa, I went to cave sites in Israel, I went to DNA laboratories in Berkeley, out in your neck of the woods, and also out to Hawaii, looking at all this evidence.
 
-And what I found, really, Art, is that is that scientists have no idea what happened or how this could happen. They all they they may pretend in some of these textbooks that they understand evolution, but they really don't. And and so I think that the miracle of life itself is the best evidence of God.
+And what I found, really, Art, is that scientists have no idea what happened or how this could happen. They all they they may pretend in some of these textbooks that they understand evolution, but they really don't. And and so I think that the miracle of life itself is the best evidence of God.
 
 [00:25:34] Art Bell:  
 How long do you think we've been on Earth? Man, that is.
@@ -546,7 +546,7 @@ Is there - isn't there a danger, Michael, that coming from the Christian perspec
 Yeah, I mean, I think that can happen. I think that anyone from any perspective is - none of us have the whole picture, and we are narrow in our own ways. And I probably have done that in cases. But I'll tell you, Art. I mean, when you when you're talking about something like the Ouija board, I've been there. I've seen it. I know what happens with that. It's not good.
 
 [00:54:38] Art Bell:  
-For example, if extraterrestrials, or what what some would think as extraterrestrials were actually to ever land, and the door opens up, and the little green or gray guys, whatever they are, walk out, I am convinced that enough Christians in this country would be would be absolutely convinced they were devils, that they'd be filled full of lead and they'd never make it to the bottom of the ramp.
+For example, if extraterrestrials, or what what some would think as extraterrestrials were actually to ever land, and the door opens up, and the little green or gray guys, whatever they are, walk out, I am convinced that enough Christians in this country would be absolutely convinced they were devils, that they'd be filled full of lead and they'd never make it to the bottom of the ramp.
 
 [00:55:02] Michael H. Brown:  
 Well, that might be. Again, my - I think I said that I don't discount the possibility of life on other planets. Matter of fact, it seems to me nearly absurd that Earth would be the only inhabited planet. But I hasten to add that when you have eight million people claiming these experiences, that -

@@ -452,7 +452,7 @@ And he's a you're like out in the middle of nowhere, huh?
 I am at a private campground at the moment, up on Mount Tamalpais in the West.
 
 [00:37:44] Art Bell:  
-Uh huh. And that is that is sort of your temporary home, I take it.
+Uh huh. And that is sort of your temporary home, I take it.
 
 [00:37:50] John Draper:  
 It's one of many places that I usually wind
@@ -1217,7 +1217,7 @@ Of a blue box.
 Of the of the equipment.
 
 [01:03:25] Art Bell:  
-Of the equipment. How much equipment did you did you have?
+Of the equipment. How much equipment did you have?
 
 [01:03:29] John Draper:  
 All I had was a small blue box.
@@ -1498,7 +1498,7 @@ Is.
 And so, it'd be surprised.
 
 [01:11:59] Art Bell:  
-I'm sure I would. Now we don't want to be charged with conspiracy here, John. So be careful if you if you have any modern techniques. Let us let us not talk about those. Oh, of course. But suffice to say, without discussing them, it is it is still possible to play if one wants to.
+I'm sure I would. Now we don't want to be charged with conspiracy here, John. So be careful if you if you have any modern techniques. Let us let us not talk about those. Oh, of course. But suffice to say, without discussing them, it is still possible to play if one wants to.
 
 [01:12:18] John Draper:  
 I'm sure it is. I'm sure it's been done, and it's you know obviously different than the way it was then.
@@ -2017,7 +2017,7 @@ Really,
 And they've and they have plans, and I'm not even sure if they've already made it for a Gold Box. Really? With all the new technology and the digital lines and stuff like that, will allow you to tap into different lines and stuff. Oh man. I don't see them any more for just boxes like.
 
 [01:34:26] Art Bell:  
-Caller, have you have you fooled with these kinds of things?
+Caller, have you fooled with these kinds of things?
 
 [01:34:29] Caller 3:  
 I've tried to play around with them, but I mean, yeah, I'm not much into that. Hi, what was that, Captain?
@@ -2386,7 +2386,7 @@ One at a time?
 I was at DEF CON conference this last weekend. Right, Captain. So was my buddy Seven. Yeah. Yeah, you know Seven.
 
 [01:46:19] Art Bell:  
-Do I do I sense we have adversaries here?
+Do I sense we have adversaries here?
 
 [01:46:23] Caller 6 (Dark Knight):  
 Yeah. Well, I guess you could say so. Hard. I'm a big listener of you, but Captain, my main thing is, why is your ego so big after 30 years? Seven and I both asked you that.
@@ -2638,7 +2638,7 @@ It's not uncommon for the phone company to monitor the operators and how they pe
 But they don't monitor the calls primarily to learn what people are talking about. They only monitor the calls along with to learn that the operator is doing her job correctly and that she's processing the calls fast enough.
 
 [01:58:20] Art Bell:  
-Right, Captain. Whoever it was who wrote earlier called you the Antichrist of the phone company. Would you would you acknowledge that title?
+Right, Captain. Whoever it was who wrote earlier called you the Antichrist of the phone company. Would you acknowledge that title?
 
 [01:58:32] John Draper:  
 I would tend to the way things are going these days. I would almost tend to believe that.

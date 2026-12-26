@@ -796,7 +796,7 @@ Well, that's true.
 Yeah, it was driven by politics. Beat the Russians. I mean, that was the whole goal of Apollo: was beat the Russians. And we got a lot of tremendous good science from Apollo, but that was not the reason it was done.
 
 [00:58:51] Art Bell:  
-There also was a news story in the last couple of days. Just in case we do happen to go back to Mars, and we're making some attempts now, and collect samples, that those samples on return would have to be quarantined because they're worried about infection of Earth by some microbial agent from Mars. Is that is that a prudent thing to do?
+There also was a news story in the last couple of days. Just in case we do happen to go back to Mars, and we're making some attempts now, and collect samples, that those samples on return would have to be quarantined because they're worried about infection of Earth by some microbial agent from Mars. Is that a prudent thing to do?
 
 [00:59:13] Alan Hale:  
 I believe it is. it? It would seem unlikely, but again, it goes back to the fact that when it comes when we're talking about life, we have a sample of one to work with, and you can't do very good statistics from a sample of one. So we really have no idea how any potential life form that would arise in another environment would interact with the life forms we have here on Earth.
@@ -874,7 +874,7 @@ You know something about our space program? If there were an object out there, a
 Probably not. If you had years of warning, you could go out and perhaps stick a little rocket engine on the thing and give it a bit of a nudge. If you give it a bit of a nudge now, fifty years from now, that nudge makes a big difference. If, on the other hand, you have a few weeks of warning, there's probably not much you can do. Theoretically, you could maybe launch a few nuclear warheads at the thing. What's going to happen is you're going to break it into a few smaller fragments. So you have a choice: you have one real big object coming at you. Do you want a half dozen smaller ones coming at you?
 
 [01:07:08] Art Bell:  
-Is there is there a big difference? In other words, would would one larger object be a total planet killer? If you divided that into six objects, then are you better off, or does it just take out more cities on more continents?
+Is there a big difference? In other words, would would one larger object be a total planet killer? If you divided that into six objects, then are you better off, or does it just take out more cities on more continents?
 
 [01:07:25] Alan Hale:  
 A large object hitting you, say, you know, six mile across object, would probably be a planet killer at least in terms of the significant life forms on the planet.
@@ -958,7 +958,7 @@ Several tons.
 I believe it. Don't quote me on that. It's somewhere around that. But of course, but by our standards, you know, you just heard me say that a comet was about as close to nothing as you can get and still be something. That's on a planetary standard. By our own standards, a comet is still a massive object, certainly something like this. So it can lose figures like that and still lose a very tiny percentage of its mass.
 
 [01:11:07] Art Bell:  
-Oh, so as it goes round and round, eventually, if it is all ice, It will. If someday it'll just be gone, or is there, is there a core to it?
+Oh, so as it goes round and round, eventually, if it is all ice, It will. If someday it'll just be gone, or is there a core to it?
 
 [01:11:20] Alan Hale:  
 No, that pretty much is the core. There's ice. There's dust. There's organic materials and all sorts of junk. It's kind of a mixture of all this junk going through space. But yes, every time a comet goes around the sun, it loses its material, loses some of it, which never comes back to it. So you give a comet going around the sun enough times, eventually it loses all its volatiles and it disintegrates. We've seen this happen several times. In fact, it happened rather dramatically with a comet that appeared last fall. We saw this comet come in. It actually came bright enough to be visible to the naked eye briefly, but apparently it was a very tiny object. And as it came around the sun, just disintegrated. That was it.
@@ -1705,7 +1705,7 @@ Yeah, good good morning. Ah, this is Jack from the Oregon coast. I'm in Folsom, 
 Good morning.
 
 [01:54:17] Caller 6 (Jack):  
-Yeah, are you are you related in any way to Hale's observatory?
+Yeah, are you related in any way to Hale's observatory?
 
 [01:54:23] Alan Hale:  
 I don't know.
@@ -2583,7 +2583,7 @@ All right. Well, let's hear what you got.
 Yeah. Okay. Here we go.
 
 [02:39:06] Art Bell:  
-That's it. You're listening to HAARP. All right, all right, all right. I'm going to hold it there because I don't want to. I don't want to give the entire message. We gave a portion of it there, and he's still going. But I very, very much appreciate that. That, ladies and gentlemen, was HAARP. Obviously heard with some background noise. Some sort of it sounded like electrical noise in the background, but it was it was quite clear, and quite obviously was indeed the transmission. Congratulations, sir. You got it.
+That's it. You're listening to HAARP. All right, all right, all right. I'm going to hold it there because I don't want to. I don't want to give the entire message. We gave a portion of it there, and he's still going. But I very, very much appreciate that. That, ladies and gentlemen, was HAARP. Obviously heard with some background noise. Some sort of it sounded like electrical noise in the background, but it was quite clear, and quite obviously was indeed the transmission. Congratulations, sir. You got it.
 
 [02:40:02] Caller 20:  
 Oh, okay.
@@ -3516,7 +3516,7 @@ Yeah, that's a good idea. Also, I sent you a fact a couple days ago concerning. 
 Uh huh. That's right. A quail. I thought that was awesome. That's incredible. Well, it's also it is true. Of course, as you mentioned, they took apparently a quail and combined it with a chicken. Yep. And the chicken makes quail sounds. Is
 
 [03:07:59] Caller 34 (Ed):  
-He can he can make the sound of a quail and he bobs his head like a quail. So he mimics animals. It's the first time animals' habitual actions have been have been able to be transplanted via this kind of surgery. It's amazing. It
+He can he can make the sound of a quail and he bobs his head like a quail. So he mimics animals. It's the first time animals' habitual actions have been able to be transplanted via this kind of surgery. It's amazing. It
 
 [03:08:17] Art Bell:  
 Is, and I think a quicken is a great name for it.

@@ -1426,7 +1426,7 @@ That is such a startling conclusion with such very important implications, Docto
 No.
 
 [01:37:17] Art Bell:  
-Do you, do you consider that to be a little more than passing strange?
+Do you consider that to be a little more than passing strange?
 
 [01:37:25] Reginald E. Alton:  
 Well, I do now. I didn't know the background circumstances to this case when I agreed to look at a questioned document. I've now heard a lot of the background circumstances, and it does look as though there are a lot of questions to be answered. I believe the investigation is still going on.
@@ -2858,7 +2858,7 @@ Listen, just a couple notes on the Vince Foster thing in media.
 Sure.
 
 [03:01:45] Caller 31 (John):  
-About I think it was a week ago Sunday, the New York Times did a real hatchet job on Chris. Chris Ruddy. Yeah. Along with 60 Minutes. Yeah, and that was just interestingly a couple of days before he was on your show with the new evidence, but also on the good side, the day before yesterday, Rush did a segment, and I know I heard it. Yeah. Well, I was, I was glad because he had so many listeners, and I thought, geez, finally catching up to Art here. So the other good thing today is that I finally did turn a regular news channel. A rather sarcastic statement from Senator D'Amato about these hearings and how it seemed rather odd that nobody in Hillary Clinton's office was able to recall any of these telephone conversations.
+About I think it was a week ago Sunday, the New York Times did a real hatchet job on Chris. Chris Ruddy. Yeah. Along with 60 Minutes. Yeah, and that was just interestingly a couple of days before he was on your show with the new evidence, but also on the good side, the day before yesterday, Rush did a segment, and I know I heard it. Yeah. Well, I was glad because he had so many listeners, and I thought, geez, finally catching up to Art here. So the other good thing today is that I finally did turn a regular news channel. A rather sarcastic statement from Senator D'Amato about these hearings and how it seemed rather odd that nobody in Hillary Clinton's office was able to recall any of these telephone conversations.
 
 [03:02:34] Art Bell:  
 Well, Senator D'Amato's sarcastic about a lot of things, but yeah, you're right.
@@ -2939,7 +2939,7 @@ Right. Well, I don't. I don't disagree with you there. My point is simply that t
 Yeah, not all her work was bad. Look, sir, we all know there's a hell of a lot that was wrong with what occurred at Waco and Ruby Ridge, but these things are being investigated. Still, we just got done with more Waco hearings. Ruby Ridge yet will produce, I feel, indictments. But the Vince... still not going after the stuff that we... But the Vince Foster case, sir, that one is like all but signed, sealed, and delivered as being a suicide.
 
 [03:07:19] Caller 32:  
-Well, did you, did you read the article that came out last week about the juror, the grand juror that, that was thrown out of the grand jury because he wanted to talk out about the larger conspiracy and the bombing? Did you hear about that?
+Well, did you read the article that came out last week about the juror, the grand juror that, that was thrown out of the grand jury because he wanted to talk out about the larger conspiracy and the bombing? Did you hear about that?
 
 [03:07:34] Art Bell:  
 No.

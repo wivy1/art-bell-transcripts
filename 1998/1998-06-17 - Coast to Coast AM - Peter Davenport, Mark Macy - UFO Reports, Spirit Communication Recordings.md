@@ -1280,7 +1280,7 @@ Now you know, of course, that there are many out there who would say, "My friend
 Yeah, that's a good question. I've talked to one experimenter who is not with our INIT group. This international network for instrumental transcommunication that we've formed is based on morals and ethics. We only operate under the guidance of these higher beings, and very carefully. And we get very high quality contacts. What kind of the other fellow I was talking to? You would like to see the? He would like to develop a an ITC device that could be sold in like Kmart or Walmart. To me, that would be to me a Ouija board approach to this work would be very dangerous. It could be. I think Ouija boards have been used in the past to draw in people's spirit guides, which can be very helpful, and they've also been used to bring in some sort of well, some very negative beings that can very seriously listen. I had such a serious experience with a Ouija board years ago that I won't even talk about it. About that, I don't.
 
 [01:43:21] Art Bell:  
-I understand completely. So, anyway, are you are you for this? I mean, a device that would literally be available at Kmart or whatever you know.
+I understand completely. So, anyway, are you for this? I mean, a device that would literally be available at Kmart or whatever you know.
 
 [01:43:33] Mark Macy:  
 Oh no, you're not. I told him I was not in favor of that.

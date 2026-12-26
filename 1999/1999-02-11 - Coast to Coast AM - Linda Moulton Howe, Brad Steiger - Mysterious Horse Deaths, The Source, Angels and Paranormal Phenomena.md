@@ -1347,7 +1347,7 @@ I think it's one of those. Certainly, there's been a lot of media attention. The
 intensely aware of it, yes,
 
 [02:03:22] Brad Steiger:  
-and all of these things-the volcanisms that are beginning, the earthquakes that are beginning-all these things are showing us that we are not in control. There are forces unseen That are natural forces that, in comparison, we're nothing but puny little little digits. We are we are focusing on this and realizing this, and then of course throwing in the mixture of many people's religious thoughts.
+and all of these things-the volcanisms that are beginning, the earthquakes that are beginning-all these things are showing us that we are not in control. There are forces unseen That are natural forces that, in comparison, we're nothing but puny little little digits. We are focusing on this and realizing this, and then of course throwing in the mixture of many people's religious thoughts.
 
 [02:04:02] Art Bell:  
 Yes,
@@ -1461,7 +1461,7 @@ Well, there may be that great getting up morning that they sing about. I. of cou
 Sure.
 
 [02:15:08] Brad Steiger:  
-Sherry, of course, is the is the Bible prophecy buff, as wouldn't surprise you, of course, with her background.
+Sherry, of course, is the Bible prophecy buff, as wouldn't surprise you, of course, with her background.
 
 [02:15:20] Art Bell:  
 The Steiger household, yes.

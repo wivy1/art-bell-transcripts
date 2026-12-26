@@ -953,7 +953,7 @@ Okay, because he his father was a Duncan Cameron and he graduated from Glasgow. 
 I'm sorry, what was that again?
 
 [01:39:04] Caller 5:  
-Your brother was he was he involved with abducted boys who were you know the Sodomy Project, the Montauk Project?
+Your brother was he involved with abducted boys who were you know the Sodomy Project, the Montauk Project?
 
 [01:39:11] Al Bielek:  
 Yes, he was involved with the Montauk Project. I was also, but as Al Bielek, and we were both involved, as well as some other people, including Preston Nichols. Duncan was heavily involved with the Montauk Project.
@@ -1157,7 +1157,7 @@ Yes, Mr. Bell. Thank you for having me on. I just caught this on my way home. Ra
 Secret knowledge.
 
 [02:01:24] Caller 9:  
-Okay. And as for going into the future, is his is his death ever solved?
+Okay. And as for going into the future, is his death ever solved?
 
 [02:01:30] Al Bielek:  
 Is his death ever resolved?

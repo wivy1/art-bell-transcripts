@@ -1609,7 +1609,7 @@ And of course, what Wolf Blitzer is is kind of coming out of the fog and realizi
 Yes.
 
 [02:27:41] Caller 22 (Bill):  
-But the reason this is is that the liberals on the media are zealots, and zealots believe things that that only sophists put out, and they believe fervently in their cause, and I don't know how people can accept what's coming across CNN, particularly as objective journalism, but all they have to do is look at the body language of these people, and they will know that these are zealots that are that are being crushed.
+But the reason this is is that the liberals on the media are zealots, and zealots believe things that that only sophists put out, and they believe fervently in their cause, and I don't know how people can accept what's coming across CNN, particularly as objective journalism, but all they have to do is look at the body language of these people, and they will know that these are zealots that are being crushed.
 
 [02:28:10] Art Bell:  
 Well, in viewing, you can be objective and observing as you have observed, you're able to draw some objectivity from it yourself. So so yes, what you have suggested is absolutely correct. The liberal media has been in a severe depression, and it's been very obvious. Very obvious. Wildcard line, you're on the air. Good morning.
@@ -2027,7 +2027,7 @@ Great. That was really interesting earlier with Linda Moulton Howe. Strange stuf
 I have an affinity, sir, for cute women. Period.
 
 [02:52:32] Caller 32 (Matt):  
-Have you Have you heard the actress Tamlyn Tomita?
+Have you heard the actress Tamlyn Tomita?
 
 [02:52:37] Art Bell:  
 I've heard the name.
@@ -2603,7 +2603,7 @@ Yeah, is is a winner, and most people I know are pretty thrilled about that. I'm
 No, absolutely not.
 
 [03:19:46] Caller 46 (Steve):  
-Have you have you heard of it?
+Have you heard of it?
 
 [03:19:47] Art Bell:  
 No.

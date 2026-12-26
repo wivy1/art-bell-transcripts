@@ -790,7 +790,7 @@ There is, I believe, turning to reality or a hard documentable reality. There is
 Yeah, it's tough to believe when you figure out what the odds are. Either the two general beliefs that we evolved from matter that fell out of a you know out of a comet and landed in the sea, and then he started off with a slime, and then something crawled up on the beach, and we eventually evolved from that. I mean, there's only that we know of. Been 18 billion years, the greatest odds that you can think of wouldn't have permitted man to have genetically come from that kind of a sequence of events. The other is that the man was made out of clay. So you can you can pick those, or as Gene Huff says, you can be an externalist and believe that we were modified by an external factor.
 
 [01:18:12] Art Bell:  
-All right, this brings me to something else, then, John. All of these abductions, these cattle mutilations, if it kind of gives credibility to what you've said, because if we are in effect an experiment, surely those conducting the experiment would, from time to time, need information to continue the experiment or decide not to, heaven help us. And so then would that would that be the reason for the abductions? Inevitably, they talk about medical exams. They were examined medically, John.
+All right, this brings me to something else, then, John. All of these abductions, these cattle mutilations, if it kind of gives credibility to what you've said, because if we are in effect an experiment, surely those conducting the experiment would, from time to time, need information to continue the experiment or decide not to, heaven help us. And so then would that be the reason for the abductions? Inevitably, they talk about medical exams. They were examined medically, John.
 
 [01:18:44] John Lear:  
 Right. That might be the very reason for these abductions. All of the abductions are kind of a medical exam. They put something here and put something there, and sometimes it's painful, sometimes it's not. But that would you know they're checking to see how their experiment is going and whether it's time to clean out the petri dish or not.
@@ -1155,7 +1155,7 @@ Okay, well, thank you very much.
 Thank you for the call, John. AIDS, AIDS, AIDS looks like it's going to end up taking an awful lot of people out, John. And I guess it is your view that AIDS, which is a unique genetic bonder of cells, I mean, so unique as to almost be impossible, you would think. Engineered, engineered by humans, engineered by aliens. Purpose? What do you know?
 
 [01:45:21] John Lear:  
-Well, it's my personal opinion that it was engineered by the government, specifically the U.S. government. Government that it was specifically wasn't no it wasn't an accidental release it was specific it was first released in Africa in I think 1975 through the smallpox vaccine that was that was laced with the AIDS virus and then it was released in the United States I think in 1978. They specifically wanted to infect a large number of people, but I don't know why, and that's just opinion.
+Well, it's my personal opinion that it was engineered by the government, specifically the U.S. government. Government that it was specifically wasn't no it wasn't an accidental release it was specific it was first released in Africa in I think 1975 through the smallpox vaccine that was laced with the AIDS virus and then it was released in the United States I think in 1978. They specifically wanted to infect a large number of people, but I don't know why, and that's just opinion.
 
 [01:45:56] Art Bell:  
 All right, pretty dark opinion. Pretty awful to imagine our own government would have done that to us and the world. Purpose unknown, population reduction possibly. Joe.
@@ -1807,7 +1807,7 @@ Well, what bothers me with the communication, and of course there must be some i
 In these disks, when they're operating, if they're in something called an omicron configuration. If you're standing underneath the disc, you can't see it. You can only see the sky above it by the way light is bent around the craft. Now, the way I understand this to envelop the craft, I can't see how radio waves can get into the craft, and that's something that puzzled me for a while. So there must be some other form of communication.
 
 [02:37:39] Art Bell:  
-Would the would the gravity amplifiers themselves possibly provide the key to the kind of communication they used? In other words, something propelled or moved through time or space or both with the same technology. In other words, each new technology, lasers, for example, can be modulated, and you can use light to pass voice. And so I wonder if their technology might have in it a key to their communications.
+Would the gravity amplifiers themselves possibly provide the key to the kind of communication they used? In other words, something propelled or moved through time or space or both with the same technology. In other words, each new technology, lasers, for example, can be modulated, and you can use light to pass voice. And so I wonder if their technology might have in it a key to their communications.
 
 [02:38:11] Bob Lazar:  
 It's quite possible, quite possible. There is something called along the lines of a gravity phone.
@@ -2128,7 +2128,7 @@ All right, thank you. It's a good question. If you dig tunnels, you end up with 
 Hey, that's been asked several times, and when they when they dug the supposed base at Dulce, I heard that they took the dirt and put it eighty miles away so that there wouldn't be any debris that would let you see if there was something built there. Apparently, according to this article that I said on the last program in Omni Magazine, 1983, and I forget what the month was. Apparently, that tunnel digger either compacts it or destroys it or turns it into some other form where they don't have to dump it somewhere else.
 
 [03:04:54] Art Bell:  
-All right. When I was a youngster, man who trained me in amateur radio got me introduced to amateur radio. Was himself a physicist. He was Polish of Polish extraction, and he was working on obtaining a nuclear reaction or a reaction of some sort from materials other than uranium. Would this would this be possible, Bob?
+All right. When I was a youngster, man who trained me in amateur radio got me introduced to amateur radio. Was himself a physicist. He was Polish of Polish extraction, and he was working on obtaining a nuclear reaction or a reaction of some sort from materials other than uranium. Would this be possible, Bob?
 
 [03:05:24] Bob Lazar:  
 A nuclear reaction.
@@ -2740,7 +2740,7 @@ And my question is, could he review again about the helicopters and the men comi
 I understand, John. I've seen black helicopters, no markings. We've talked about that before. What are they?
 
 [03:33:56] John Lear:  
-I don't know. There's plenty of them around. Apparently, there's a lot of UFO incidents in which black helicopters appear with men dressed in black jumpsuits. Whether they're ours or theirs, I don't know. There's also appearances of helicopters that are that are absolutely noiseless, like they were just images, like they weren't really helicopters at all.
+I don't know. There's plenty of them around. Apparently, there's a lot of UFO incidents in which black helicopters appear with men dressed in black jumpsuits. Whether they're ours or theirs, I don't know. There's also appearances of helicopters that are absolutely noiseless, like they were just images, like they weren't really helicopters at all.
 
 [03:34:20] Art Bell:  
 Well, exactly. The ones that I've heard are not quite silent, but not far from it. And you don't hear them very long. The moment they're gone a little bit, they are silent.
@@ -3082,7 +3082,7 @@ Yes.
 What do you think of it?
 
 [03:54:49] John Lear:  
-It was scary when I read it. Was when I first started this research and I heard about it. I was on my way to the airport. It was a flight from Las Vegas to Cleveland, and I kind of it was it was a night flight. I kind of read it on the way, and when I got to Cleveland, it was an overnighter there. I couldn't turn the light on. I mean, it was it was so real to me. Now a lot of other people have read Communion and then they think it's you know so so, but for me it struck a true note. It felt really, really real to me.
+It was scary when I read it. Was when I first started this research and I heard about it. I was on my way to the airport. It was a flight from Las Vegas to Cleveland, and I kind of it was it was a night flight. I kind of read it on the way, and when I got to Cleveland, it was an overnighter there. I couldn't turn the light on. I mean, it was so real to me. Now a lot of other people have read Communion and then they think it's you know so so, but for me it struck a true note. It felt really, really real to me.
 
 [03:55:23] Caller 38:  
 Okay, I. There's another book out called "Being" by [unclear: Michael Redson]. Have you had an opportunity to read that one?

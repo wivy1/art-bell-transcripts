@@ -203,7 +203,7 @@ And a professional shooter, when they see something in the overscan and it reall
 Okay.
 
 [00:14:42] Marshall Masters:  
-However, the third one, object B, was in fact a comet. It was something that there was no other way to explain it. It had all the characteristics of a comet, where it had the coma around the head, the horseshoe-shaped coma, and there was there was nothing in the star charts that matched up with it. So at that point, there was something that did appear during that solar eclipse, and from there, it just was. I got hooked and started liking this type of science, and stayed with it.
+However, the third one, object B, was in fact a comet. It was something that there was no other way to explain it. It had all the characteristics of a comet, where it had the coma around the head, the horseshoe-shaped coma, and there was nothing in the star charts that matched up with it. So at that point, there was something that did appear during that solar eclipse, and from there, it just was. I got hooked and started liking this type of science, and stayed with it.
 
 [00:15:21] Art Bell:  
 And so here you are. If you were to take a guess at the message that would have been, or could have been, or might have been, what do you think was coming? Any clue? Any guess?
@@ -521,7 +521,7 @@ Mhm.
 Yeah.
 
 [00:47:26] Caller 1:  
-Did he Did he say which governments knew about them?
+Did he say which governments knew about them?
 
 [00:47:30] Art Bell:  
 No, although he did say that governments did know about them.
@@ -788,7 +788,7 @@ Because I saw, I fully saw their craft. It was huge, triangular, red, glowing li
 But you went down there for this reason. You wanted contact, and now you've got it. Now you're scared.
 
 [00:59:47] Caller 4:  
-But it was not the being I saw. This was not the ship that I saw the night before. This was triangular. The night before it was circular. Understand? Okay. Now a triangle that that that means yield. The circle is life. I firmly know and believe this. We are visited, being visited by multitudes of race races. They are they are very interested in the goings on of Earth.
+But it was not the being I saw. This was not the ship that I saw the night before. This was triangular. The night before it was circular. Understand? Okay. Now a triangle that that that means yield. The circle is life. I firmly know and believe this. We are visited, being visited by multitudes of race races. They are very interested in the goings on of Earth.
 
 [01:00:12] Art Bell:  
 So why did why why didn't you go?
@@ -800,7 +800,7 @@ Why didn't I go?
 Yes,
 
 [01:00:18] Caller 4:  
-Because these I got a very I got the impression that these beings were not benevolent at all. That they were they were malignant and that they wanted to use me for some kind of like like what Whitley went through or some kind of *Island of Doctor Moreau* type of a human experimental animal thing or God knows what else.
+Because these I got a very I got the impression that these beings were not benevolent at all. That they were malignant and that they wanted to use me for some kind of like like what Whitley went through or some kind of *Island of Doctor Moreau* type of a human experimental animal thing or God knows what else.
 
 [01:00:40] Art Bell:  
 Oh shit! You felt you would have been probably you you might have been cut up, mutilated, and otherwise spindled.

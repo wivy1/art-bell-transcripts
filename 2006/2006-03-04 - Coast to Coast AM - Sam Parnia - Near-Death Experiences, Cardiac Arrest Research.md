@@ -431,7 +431,7 @@ Okay.
 It was probably about ten, eleven o'clock at night, and it was starting to snow a little bit. It was nice and nice and still, and all of a sudden we had this blinking light up above our truck.
 
 [00:36:10] Caller 7 (Eric):  
-We stopped right in the middle of the highway there and got out of the truck, and it was it was just pure quiet. But this light was up above us.
+We stopped right in the middle of the highway there and got out of the truck, and it was just pure quiet. But this light was up above us.
 
 [00:36:21] Art Bell:  
 How far?
@@ -455,7 +455,7 @@ And this this is a really tight valley going up.
 You had no experience, like missing time or anything of that sort, right?
 
 [00:36:48] Caller 7 (Eric):  
-No, but we couldn't explain what this was, and it was it was completely quiet. We thought like maybe it was a helicopter, but there was no sound whatsoever.
+No, but we couldn't explain what this was, and it was completely quiet. We thought like maybe it was a helicopter, but there was no sound whatsoever.
 
 [00:36:55] Art Bell:  
 Helicopters are inherently noisy.

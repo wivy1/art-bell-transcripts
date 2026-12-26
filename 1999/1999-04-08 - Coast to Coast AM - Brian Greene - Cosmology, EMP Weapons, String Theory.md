@@ -17,7 +17,7 @@ Just one more item that I must get in, and that is, in case you've been wonderin
 There is a man, a very special man, Peter Davenport, up in the Seattle area, who runs something called the National UFO Reporting Center, and boy, does he have news for us! Just, I want to solicit one quick opinion from him. It seems to me that if you work in the newsroom at CNN, or perhaps one of the major U.S. networks, there is a crisis in Kosovo or Yugoslavia now. If you're there, I bet it seems a whole lot like a war. What do you think, Peter?
 
 [00:07:44] Peter Davenport:  
-Yeah, I suspect it is, Art. But I am I am very sensitive to this issue of the news media and how they cover some of these issues. I won't accuse them of anything specifically, but
+Yeah, I suspect it is, Art. But I am very sensitive to this issue of the news media and how they cover some of these issues. I won't accuse them of anything specifically, but
 
 [00:07:58] Art Bell:  
 Oh, I will.
@@ -122,7 +122,7 @@ Yeah, the best way they can submit a report to us, particularly if it's a past s
 Yes.
 
 [00:18:19] Peter Davenport:  
-And I just talked to that woman again today, and she was she was citing the same lament that you were just citing a few moments ago, or same thing you were discussing. Here, they live in Los Angeles, a dramatic sighting, and they watched the newspapers for days afterwards, and were totally flummoxed by the fact that there was not a word, not a single word anywhere in the newspapers or in the television news.
+And I just talked to that woman again today, and she was citing the same lament that you were just citing a few moments ago, or same thing you were discussing. Here, they live in Los Angeles, a dramatic sighting, and they watched the newspapers for days afterwards, and were totally flummoxed by the fact that there was not a word, not a single word anywhere in the newspapers or in the television news.
 
 [00:18:43] Art Bell:  
 That's something to really ponder. Hold on, Peter. We'll be right back to you. We are at the bottom of the hour, or near the bottom of the hour, so stay right where you are. There's more. Peter has several more reports, actually, from the UFO Reporting Center in Seattle, Washington. It's Peter Davenport. From the wind-blown desert, just to the west of Las Vegas, I'm Art Bell.

@@ -615,7 +615,7 @@ What do other cultures do, and is it successful?
 [00:40:50] James R. Lewis:  
 Well, structurally, not in terms of what's said, but in terms of structure, it's not totally dissimilar from Western exorcism.
 
-In in China, you bring in your local Taoist priest traditionally, who would address the spirit, would talk to it, and would demand that spirit leaves the person. Maybe, maybe at first they would try to persuade them, and then if they refuse, they would demand, and then there's like a fight between the will of the spirit and the will of the Taoist priest, and some of the familiar phenomena, even like objects around the you know falling off shelves or moving around the room, and the person will even get very very heavy, and the bed will sink down, which is recorded in Western exorcisms, and there's all this very dramatic kind of phenomena that are that are associated with this battle of wills,
+In in China, you bring in your local Taoist priest traditionally, who would address the spirit, would talk to it, and would demand that spirit leaves the person. Maybe, maybe at first they would try to persuade them, and then if they refuse, they would demand, and then there's like a fight between the will of the spirit and the will of the Taoist priest, and some of the familiar phenomena, even like objects around the you know falling off shelves or moving around the room, and the person will even get very very heavy, and the bed will sink down, which is recorded in Western exorcisms, and there's all this very dramatic kind of phenomena that are associated with this battle of wills,
 
 [00:41:57] Art Bell:  
 Doctor. How do we even get evidence of what goes on in an exorcism, for example, does the church not hold these records very carefully and closely? How do we ever get insight?
@@ -623,7 +623,7 @@ Doctor. How do we even get evidence of what goes on in an exorcism, for example,
 [00:42:11] James R. Lewis:  
 Oh, I mean, I there there are plenty of exorcisms that are recorded. I mean, you can there's a literature, there's an exorcism literature that you can go to a good library or a good university library and look up. And it's not just confined to the Catholic Church.
 
-I mean, there are there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
+I mean, there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
 
 [00:43:29] Art Bell:  
 All right. Ah, My mother's husband, my stepdad,
@@ -1018,7 +1018,7 @@ Oh yeah, and the people who were making the movie actually got kind of spooked w
 Well, I've seen a lot of scary movies in my time, but and maybe it was was because it was the, you know, the first of the genre. Maybe it was because the church was involved. I don't know what it was, but I'll tell you this: it scared the hell out of me. The Exorcist really scared me deeply.
 
 [01:13:45] James R. Lewis:  
-Well, do you know? Now this is this is something that's very interesting. Well, then every twentieth frame had some kind of.
+Well, do you know? Now this is something that's very interesting. Well, then every twentieth frame had some kind of.
 
 [01:13:53] Art Bell:  
 Oh, oh, oh, oh, oh, oh! That's a great hook. We're at the bottom of the hour. Stay right there. Doctor Lewis is my guest, and every twentieth frame had what? We'll find out in a moment.

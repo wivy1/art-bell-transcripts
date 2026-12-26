@@ -1546,7 +1546,7 @@ Why not?
 Well, because it would be really hard to put it in the emotional human terms. I mean, I could explain a little bit of it, but one of them they they gave us a couple warnings.
 
 [01:56:55] Art Bell:  
-So it wasn't it wasn't just you.
+So it wasn't just you.
 
 [01:56:57] Caller 13:  
 No, it was me and my two of my friends that were abducted.

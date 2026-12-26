@@ -1371,7 +1371,7 @@ Yes,
 And I said, "Well, let's get down serious and consider this." And we're talking about an original context prior to the flood, which generated tremendous growth. For instance, in the today, the lycopod club moss gets only about sixteen to eighteen inches tall, but, Art, in the fossil record that very same plant got up to one hundred twenty feet in stature. So, I hold a patent on the world's first hyperbaric biosphere. After now, it's 40 years of research. I need to update some of the data. It's not just thirty years; it's forty years of research, and this technology. holds tremendous potential in deep space exploration. So, I commend deep space exploration, but I think we should guard that exploration with truth, embracement, and data.
 
 [01:58:53] Art Bell:  
-So then, from your point of view, then, Doctor, if there are reports of abductions and aliens and craft seen here on Earth, your explanation for them would have to be that they are they are probably demons of some sort.
+So then, from your point of view, then, Doctor, if there are reports of abductions and aliens and craft seen here on Earth, your explanation for them would have to be that they are probably demons of some sort.
 
 [01:59:15] Carl Edward Baugh:  
 Well, I really have not had time. You can see, I've lived a very busy life. I have not had time to give that area serious consideration.

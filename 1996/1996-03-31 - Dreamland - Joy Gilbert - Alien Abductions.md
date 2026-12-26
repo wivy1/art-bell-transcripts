@@ -79,7 +79,7 @@ See, there's no way I could work that up into a soft, loving experience.
 Well, that's because you-you know-a lot of people perceive themselves as their form. They think that they are their body. You know.
 
 [00:04:14] Art Bell:  
-Do you do you know any background? I mean, do you have any idea, for example, why was a needle put in your eye?
+Do you know any background? I mean, do you have any idea, for example, why was a needle put in your eye?
 
 [00:04:18] Joy Gilbert:  
 Yeah, I know exactly why. It had an implant on it, and it was a crystal implant that was put on my ciliary gland.
@@ -348,7 +348,7 @@ Okay, let me try this angle. I guess maybe the reason I say I don't want an expe
 I totally relate to what you're saying because I'm the same way. And when I became aware that this happening, I was truly... I went through a period of absolute devastation and shattered, and I felt literally like a moth being drawn into a flame. And I was, I went through a period of anger and resentment. And but while that was occurring, I was also experiencing the joy in absolutely profound, phenomenal experience. I mean, in the orgasms, excuse me, but I mean, I don't.
 
 [00:23:41] Art Bell:  
-As long as we're on the subject, isn't it, isn't it a little like rape?
+As long as we're on the subject, isn't it a little like rape?
 
 [00:23:48] Joy Gilbert:  
 Great. I'll tell you, those were some of the feelings that I had. And but the reality is, Art, is that we live in a culture where we perceive that we are alone and that we are intelligent and that we are the masters of ourselves and you know we are the individual, all-powerful, all-knowing and the reality is is we are only an aspect of creation. I mean, particularly Westerners have this perception that you know we create our own destiny and that everything that happens to us you know we're responsible for and we can change it and it's true. I mean, in reality, a part of that is also true, but we are also a part of a vast creation which we are integrated into. We are an integral part of that, and the will of creation is going to be sustained over what you want.
@@ -1133,7 +1133,7 @@ Well, do you think that some people go through life with no conscious or semi-co
 Yes. Absolutely.
 
 [01:03:37] Art Bell:  
-Is that is that good or a loss for them?
+Is that good or a loss for them?
 
 [01:03:39] Joy Gilbert:  
 I don't think it's one one or the other. I think that each of us have an agreed upon moment to remember who it is that we are, and how it is we came to be here, and and what our lineage is, and you know all all the things that I've shared with you tonight about my perception of what's happening here. Sure, you know each of us have an agreed upon moment in the time space continuum, and everything in creation is based on balance. Creation is tremendously efficient. You know, creation is just you know, I mean everything. Energy is completely balanced in creation all the time, and so each person has a moment in time, and that moment when it comes may be terrifying. Yes, maybe like me telling you that I felt like a moth being drawn into a flame, was that small and that insignificant, and yet moving into the light, if you will, has been-I've been immersed in a joy that overshadows and is sustained in all my life experiences, including the loss of loved ones. You know things that happen in my life, just like that happen in your life, art, or that happen in anyone else's. They just don't have any impact on me anymore. They don't have the-they don't affect me profoundly. They affect me, but I see beyond the veil of phenomenal existence, the perfection and beauty of creation.
@@ -1169,7 +1169,7 @@ Right. You would have accepted that in a New York second
 Home. Well, you know, I think that as you go through your life, Art, you'll see that there are certain instances where you'll experience a certain amount of pleasure or joy, and you can either identify with it and maintain it, like such as getting a new Mercedes or, you know, building a new home, which I've had both, and achieving a certain amount of what is considered, you know, you know, societal respect and success, and you find that the only thing in the end that really has any value is what you feel and what you think and what you know inside yourself. This, for me, is a knowing. It's not. It's a knowing. It's an understanding that goes beyond anything that I could have ever thought. It goes beyond anything that I could ever say. I could never ever really impart to somebody what it is I feel and what it is I know.
 
 [01:07:12] Art Bell:  
-Do you do you attribute any of your material success, cars and Mercedes and such, to what you have experienced?
+Do you attribute any of your material success, cars and Mercedes and such, to what you have experienced?
 
 [01:07:19] Joy Gilbert:  
 Absolutely.

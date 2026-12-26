@@ -50,7 +50,7 @@ Not a good. But I think they were the ones that showed up with purple hair and g
 Well, that's why when on the evening news you see a description of a court case, you see only artist renderings of what was going on. They sit out there and sketch what was going on because that's all they're allowed to do.
 
 [00:08:00] Peter Gersten:  
-That is correct. So, and they had some cases called before they called the CAUS case, and and they actually even admitted some attorneys into federal court right before they called the case. So I was watching the judge, and the judge was schmoozing with some of the new attorneys that were being admitted. He was asking them about what alma mater they went to, and they were talking about basketball in the NCAA. So it was it was a pretty light light atmosphere as well as high energy. So I felt pretty comfortable. And then they call the CAUS case, and there's a podium, and each of the attorneys have to get up and speak in front of the podium. You know, looking at the judge, so I couldn't see how many people were coming in, and the court I guess held about seventy eighty people, and unbeknownst to me, while I was speaking, more people were coming in, and basically it was standing room only.
+That is correct. So, and they had some cases called before they called the CAUS case, and and they actually even admitted some attorneys into federal court right before they called the case. So I was watching the judge, and the judge was schmoozing with some of the new attorneys that were being admitted. He was asking them about what alma mater they went to, and they were talking about basketball in the NCAA. So it was a pretty light light atmosphere as well as high energy. So I felt pretty comfortable. And then they call the CAUS case, and there's a podium, and each of the attorneys have to get up and speak in front of the podium. You know, looking at the judge, so I couldn't see how many people were coming in, and the court I guess held about seventy eighty people, and unbeknownst to me, while I was speaking, more people were coming in, and basically it was standing room only.
 
 [00:08:56] Art Bell:  
 Right.
@@ -80,7 +80,7 @@ No, I don't think. And what I heard afterwards, off the record, I don't think th
 Right.
 
 [00:10:55] Peter Gersten:  
-And he seemed so unprepared and so as if uncomfortable that he didn't want to be there. I was I was surprised because usually you would think that that you know central cosmic casting would send down somebody that was on an equal level so that you would rise to the occasion. Yes. And what I like. Somebody who is at least at the same level, so that I can rise to that occasion.
+And he seemed so unprepared and so as if uncomfortable that he didn't want to be there. I was surprised because usually you would think that that you know central cosmic casting would send down somebody that was on an equal level so that you would rise to the occasion. Yes. And what I like. Somebody who is at least at the same level, so that I can rise to that occasion.
 
 [00:11:19] Art Bell:  
 Yes, indeed.
@@ -95,7 +95,7 @@ He admitted that you had raised valid issues.
 Yeah, and as a matter of fact, this judge was so perfect, as I was saying that it was so well choreographed.
 
 [00:11:51] Art Bell:  
-But he was he was arguing that these issues didn't raise to the level of bad faith.
+But he was arguing that these issues didn't raise to the level of bad faith.
 
 [00:11:57] Peter Gersten:  
 Exactly. In other words, these were issues, but not issues that would change. would would be a trialable issue. Would defeat a motion for summary judgment because all I had to do is raise a trialable issue. A motion for summary judgment only exists if there are no issues in the case. In other words, if in fact they did a reasonable search, they found no documents. There's no issues.
@@ -626,7 +626,7 @@ No, no, no. I say no.
 And that's let me tell you, that's not the only type event that happened.
 
 [01:05:01] Art Bell:  
-No, no, we'll get to the others. But my answer to your question is no. A lot of things I can imagine could have happened, but to direct you next door to a trash can to get a note for a suicide for a body you were holding, no, not coincidence, definitely not. Might I ask why he decided to go early? Did he did he explain that in the note?
+No, no, we'll get to the others. But my answer to your question is no. A lot of things I can imagine could have happened, but to direct you next door to a trash can to get a note for a suicide for a body you were holding, no, not coincidence, definitely not. Might I ask why he decided to go early? Did he explain that in the note?
 
 [01:05:24] Joel Rothschild:  
 Well, he did. He he had he had lost a job. He had lost another friend of ours had just passed away, and he was tremendously fearful of losing me, and and I was very sick at the time, and got you. And he was depressed.
@@ -1328,7 +1328,7 @@ Well, there was a good year and a half of psychic events, and you know, involvin
 Wow!
 
 [01:56:00] Joel Rothschild:  
-And yeah, that was that was another one. I had actually forgotten about that story.
+And yeah, that was another one. I had actually forgotten about that story.
 
 [01:56:05] Art Bell:  
 Boy, these aren't just signals; they're like telegrams.
@@ -1367,7 +1367,7 @@ It
 May it may it may give you some. I mean, you know, it's secondhand, but it's pretty pretty close to documenting it.
 
 [01:57:19] Art Bell:  
-Do you do you think that when somebody is open to this, when you have made yourself receptive to these sorts of messages, that they are very much more likely to be received? I guess the answer to that is absolutely
+Do you think that when somebody is open to this, when you have made yourself receptive to these sorts of messages, that they are very much more likely to be received? I guess the answer to that is absolutely
 
 [01:57:35] Joel Rothschild:  
 Yes. I would assume so, but I don't know. You know, these were thrust upon me. I didn't ask for any of this to happen. I didn't expect any of this. You know, and and there's times where I wish, you know, I wish it would happen more. If something goes wrong, I'm wishing I would know. you know. I could hear Albert say what to do. It's just not something that you can turn on and off.
@@ -1484,7 +1484,7 @@ I thought you missed the perfect opportunity for a bumper bumper song by Queen. 
 Well, you're right. I got twenty five twenty five in there, but I didn't get that. You can't do it all.
 
 [02:05:45] Caller 5 (Jim):  
-No. Well, my question for him, for Josh's Joel. Joel. Joel is is is the process or what he's going through right now? Is it is it healthy for his grieving process, or is it extending maybe the grieving for this person? I know I'm married to my soulmate, and we've made kind of a similar pact, and I've been concerned, you know, that maybe it'll extend the pain. Whether then let it just go.
+No. Well, my question for him, for Josh's Joel. Joel. Joel is is is the process or what he's going through right now? Is it healthy for his grieving process, or is it extending maybe the grieving for this person? I know I'm married to my soulmate, and we've made kind of a similar pact, and I've been concerned, you know, that maybe it'll extend the pain. Whether then let it just go.
 
 [02:06:17] Art Bell:  
 Yeah, that's really old. Boy, is that a good point?
@@ -1796,7 +1796,7 @@ Hello.
 Yeah.
 
 [02:24:25] Caller 10 (Gemma):  
-Okay. Sorry. I don't want this to sound silly or flighty or anything, but I had a cat whose name was Kitten Fuzzy Paw, and I loved him a lot. Of course, he loved me. He was my kitty cat, and he was at my mom's house. I had just moved to Oregon from San Francisco, and he was at my mom's house, and I was moving into a house, a whole new town where I didn't know anyone, and I had met a few people, and I met this person, this guy, who was in my life, and but I'd only just met him. Oh God, I'm kind of embarrassed. Anyhow, he was at my mom's house, and I had had a dream. I was asleep. I had had this dream that I was holding kitten Fuzzy Paw and rubbing his stomach like I always did, and he was, he was introducing me to this guy Trace, okay? And then I woke up from the dream, and I sleep on my stomach, and I woke up on my stomach, and it was sunrise, and it was like an early summer morning, and I could see the brick wall outside my window, and I could hear birds chirping and whatever. But I had this really pleasant feeling all over, and then about 10 minutes later, I started dozing off again. And my mom called me, and she had called just about 20 minutes earlier. She had let Kit and Fuzzy Paws out to run around, and he got hit by a car and was killed. And that was like right when I was dreaming the dream. And then this person that I had met-I'm not going to say his name-but he was in my life for five and a half years, and it was a pretty intense love. And I just-I don't know. I've always-
+Okay. Sorry. I don't want this to sound silly or flighty or anything, but I had a cat whose name was Kitten Fuzzy Paw, and I loved him a lot. Of course, he loved me. He was my kitty cat, and he was at my mom's house. I had just moved to Oregon from San Francisco, and he was at my mom's house, and I was moving into a house, a whole new town where I didn't know anyone, and I had met a few people, and I met this person, this guy, who was in my life, and but I'd only just met him. Oh God, I'm kind of embarrassed. Anyhow, he was at my mom's house, and I had had a dream. I was asleep. I had had this dream that I was holding kitten Fuzzy Paw and rubbing his stomach like I always did, and he was introducing me to this guy Trace, okay? And then I woke up from the dream, and I sleep on my stomach, and I woke up on my stomach, and it was sunrise, and it was like an early summer morning, and I could see the brick wall outside my window, and I could hear birds chirping and whatever. But I had this really pleasant feeling all over, and then about 10 minutes later, I started dozing off again. And my mom called me, and she had called just about 20 minutes earlier. She had let Kit and Fuzzy Paws out to run around, and he got hit by a car and was killed. And that was like right when I was dreaming the dream. And then this person that I had met-I'm not going to say his name-but he was in my life for five and a half years, and it was a pretty intense love. And I just-I don't know. I've always-
 
 [02:26:13] Art Bell:  
 I know
@@ -2264,7 +2264,7 @@ That's good. Yeah. I got a comment about you know the flying triangles over Phoe
 Yes.
 
 [02:59:14] Caller 21 (Bill):  
-And I myself have seen one at one time. It was it was in Mesa, you know, neighboring city.
+And I myself have seen one at one time. It was in Mesa, you know, neighboring city.
 
 [02:59:25] Art Bell:  
 Right.

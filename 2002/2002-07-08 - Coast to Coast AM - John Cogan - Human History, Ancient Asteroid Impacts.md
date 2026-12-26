@@ -260,7 +260,7 @@ What did they have you doing?
 Oh well, in the institution I was at, you basically either swept up a little bit, sat on your duff, or went to school. And oh, by the way, they took the taxpayers' money so that we could go to school.
 
 [00:36:14] Art Bell:  
-So, did you did you do well?
+So, did you do well?
 
 [00:36:18] Caller 4 (Jacob):  
 Ah, yes, I did. I graduated top of my class.

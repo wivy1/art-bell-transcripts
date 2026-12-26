@@ -683,7 +683,7 @@ I chose love.
 Oh, you did. You did.
 
 [00:56:09] Aaron C. Donahue:  
-I gave up. I was I was interested in psychological, neuroimmune, endocrinology in course with my brain. I just I could pass any test. The thing is, I was heading into medical school, one of the best, and this man was going to help me get into Harvard.
+I gave up. I was interested in psychological, neuroimmune, endocrinology in course with my brain. I just I could pass any test. The thing is, I was heading into medical school, one of the best, and this man was going to help me get into Harvard.
 
 [00:56:21] Art Bell:  
 Silly me thought love was always connected with you know, the big one, God, Jesus.
@@ -1319,7 +1319,7 @@ I offer this and that, and he just he doesn't take it because he thinks he can d
 Angel is a parasite.
 
 [01:42:48] Aaron C. Donahue:  
-This is this is the world of Lucifer. This is Lucifer's planet. We want to kick the angel off this planet because look what the angel has done to us. It virtually destroyed us. It's time for the human being to leave the nest and live on its own and take its planet back. We're the sons and daughters of Lucifer. We need to take our planet back, and we can have a wonderful future if we get the right technology to reverse the damage that we caused because of our ignorance.
+This is the world of Lucifer. This is Lucifer's planet. We want to kick the angel off this planet because look what the angel has done to us. It virtually destroyed us. It's time for the human being to leave the nest and live on its own and take its planet back. We're the sons and daughters of Lucifer. We need to take our planet back, and we can have a wonderful future if we get the right technology to reverse the damage that we caused because of our ignorance.
 
 [01:43:14] Art Bell:  
 Obviously, one of the key numbers is this six six six. Now, when you remote view six six six, what do you get?
@@ -1403,7 +1403,7 @@ That's their number one target. And the reason why they did not hit us last year
 Was enough.
 
 [01:48:17] Aaron C. Donahue:  
-Was they felt that that was Allah. They thought that was that was an act of their God. Really? That that took out our oil installations in the region. And this is really what they're thinking. I've gone into their mind. I'm very good at mind probing, and I know what they're thinking. And I'm very interested in terrorism. I want to stop it. I don't like what they're doing because I don't want the economy to fail. I'm very pro economy. Maybe. Very pro government.
+Was they felt that that was Allah. They thought that was an act of their God. Really? That that took out our oil installations in the region. And this is really what they're thinking. I've gone into their mind. I'm very good at mind probing, and I know what they're thinking. And I'm very interested in terrorism. I want to stop it. I don't like what they're doing because I don't want the economy to fail. I'm very pro economy. Maybe. Very pro government.
 
 [01:48:41] Art Bell:  
 Maybe they were awed by Katrina and felt they couldn't outdo it.
@@ -1619,7 +1619,7 @@ And I never really found it, and I never felt any true, real religious experienc
 So you're not at all concerned you've made the incorrect choice.
 
 [02:02:33] Caller 11 (Dragon):  
-Oh no, absolutely not. No, this is this is the movement of the future. As soon as more and more people get turned on to this and see the light and the truth, they'll realize that the angel has been deceiving them for at least 2,000 years. Well,
+Oh no, absolutely not. No, this is the movement of the future. As soon as more and more people get turned on to this and see the light and the truth, they'll realize that the angel has been deceiving them for at least 2,000 years. Well,
 
 [02:02:51] Art Bell:  
 Indeed, angels have been known to be tricky. All right, thank you very much. Well, so far, so good, Aaron. I expected raging distemper, frankly. West of the Rockies, you're on the air with Aaron Donahue. Good morning.

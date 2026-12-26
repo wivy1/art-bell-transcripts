@@ -410,7 +410,7 @@ I hate that, and of course I don't go to bars. I don't drink. I'm not a drinker,
 I agree fully. Last time I was at a place that had a band, a friend of mine came. This is 15, 20 years ago. Wanted to go to Sunset Boulevard. Wanted to go to the Whisky a Go Go where the Doors started out, and we went there like one or two in the morning, and everybody's wearing black leather jackets, and the music was so loud. I think terrible too, but just in this heavy metal music, and I remember one woman in a black leather jacket was holding her little baby in the midst of that. I was just thinking about all that shock wave energy going into the into that young brain.
 
 [00:46:46] Art Bell:  
-There are, there are some technologies that allow you to put on some headphones. You know, they're advertised widely on TV.
+There are some technologies that allow you to put on some headphones. You know, they're advertised widely on TV.
 
 [00:46:55] Bart Kosko:  
 Yes, they are.

@@ -90,7 +90,7 @@ Yeah. Now I realized that.
 That didn't. I had the flu too, buddy. When I came over here, you can't take an international plane flight like this without coming. And I had a bad case of the flu, and then several colds. And I still crave cigarettes, so I'm sorry it didn't work for me. I'm glad it worked for you.
 
 [00:30:36] Caller 2 (Russ):  
-Well, did you did you have the flu though? I mean, I know you said you were.
+Well, did you have the flu though? I mean, I know you said you were.
 
 [00:30:38] Art Bell:  
 Oh, I had the flu. Full blown. Oh, yeah. I had a temperature for days and days. Yes, I had the flu.
@@ -318,7 +318,7 @@ Well, what about if we are able to create a black hole? Now they're working on t
 Well, it's related, but it's not the same thing. And so, in fact, if we made a black hole in the conventional way, if one can speak of such things, we waited for yeah. We don't make black holes every day, but the universe makes black holes every day. Stars explode and collapse and form black holes and what would happen if we stayed far outside, and a friend of ours zoomed in close to the black hole but didn't enter, stayed there for a while and came back, is that if from our point of view, much more time would have passed than from their point of view. So if anything, a black hole is a machine that will take you into the future even faster. So if you turn it around and you zoom close to the event horizon and you hover there for a moment and you come back, to you only a day has passed, but to the rest of the world it's been five hundred years.
 
 [00:50:06] Art Bell:  
-Are we are we sure that black holes really do exist? Are we positive about that now?
+Are we sure that black holes really do exist? Are we positive about that now?
 
 [00:50:12] Sean Carroll:  
 We're pretty close to positive. We never get to be 100% positive in science at all, and certainly not in astronomy. Our theories predict that they exist; they make certain very firm predictions for how we should be able to perceive them in terms of X-rays coming out in the vicinity of black holes and so forth. And those predictions come true. We see things that look exactly like we think black holes should look. In fact, at the center of our galaxy, the center of the Milky Way galaxy, you can see movies that have been made by people taking pictures of the stars at the center of our galaxy over a course of years, and you see that these stars are not moving in straight lines; they're moving in orbits around something that is big and dark and not shining, and you can figure out from the distance to the center of the galaxy and so forth how much mass there must be in that big dark thing, and it's a million times the mass of the sun. The only thing we know that that can be is a black hole.
@@ -749,7 +749,7 @@ On the other hand, dark energy is equally present everywhere.
 That's what we think. Yes.
 
 [01:39:16] Art Bell:  
-And are these are these the forces?
+And are these the forces?
 
 [01:39:19] Sean Carroll:  
 Yeah. Okay. Same. It's the same density as a function of time as well. As the universe expands, ordinary matter dilutes away, right? Just as if you you know take a balloon and expand it, the density inside goes down because you're creating more volume.
@@ -854,7 +854,7 @@ And does that open-mindedness include the possibility of intelligent creation?
 It includes the possibility, but as far as theories go, that's not most people's favorite theory. No, it doesn't help with anything. I mean, our universe seems to just be following rules, and it seems much more satisfying to a scientist to find rules that it obeys all the way through, even before the Big Bang.
 
 [01:48:47] Art Bell:  
-Can we ever know anything about? Can we actually get to before the Big Bang? Is it is it doable?
+Can we ever know anything about? Can we actually get to before the Big Bang? Is it doable?
 
 [01:48:55] Sean Carroll:  
 Well, strictly speaking, I have to say I don't know, since we haven't come up with a theory yet. I would not be surprised if the answer is no. I hope that's not too many negatives. It's very possible that we can never get direct experimental evidence of what happened before the Big Bang. But what is possible is that we could have a theory that, on the one hand, made testable predictions, and we tested those theories really, really well, and on the tested those predictions really, really well, and at the same time, that theory told us unambiguously what happened before the Big Bang. That's what you have to aim for. We're not there yet. We're not going to get there in the next two years. But this was my prediction for what the big breakthrough would be in the next 50 years in cosmology. That fifty years from now we would understand the Big Bang.

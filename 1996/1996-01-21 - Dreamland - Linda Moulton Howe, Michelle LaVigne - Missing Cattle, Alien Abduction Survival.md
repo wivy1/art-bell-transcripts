@@ -499,7 +499,7 @@ And so a lot of us are getting different pieces of this puzzle, and some people 
 Okay. Oh yes.
 
 [00:36:51] Michelle LaVigne:  
-But there are there are other pieces to this puzzle. Pieces that I have no concept of understanding, and that I could not explain to you. Pieces that I haven't even heard of yet. I mean, there are phenomenons. Look at Linda with her with the cattle mutilations. There's a piece of the puzzle nobody likes to look at.
+But there are other pieces to this puzzle. Pieces that I have no concept of understanding, and that I could not explain to you. Pieces that I haven't even heard of yet. I mean, there are phenomenons. Look at Linda with her with the cattle mutilations. There's a piece of the puzzle nobody likes to look at.
 
 [00:37:08] Art Bell:  
 I know.
@@ -676,7 +676,7 @@ Mm-hmm. And John's a wonderful person.
 So, you went to him and told him about all of this. I'm sure. And he did what? Did he regress you? Did he talk to you? Did he interview you? How did he handle your case?
 
 [00:46:11] Michelle LaVigne:  
-Well, actually, I was I was pre-screened by several people before I even met John.
+Well, actually, I was pre-screened by several people before I even met John.
 
 [00:46:16] Unknown Speaker 1:  
 Oh, bad.
@@ -688,7 +688,7 @@ I was screened by my the MUFON director of my state. I was screened by one of Jo
 Sure.
 
 [00:46:57] Michelle LaVigne:  
-There are there are physical things that happen dramatically. Wake up in someone else's clothing. I've had times where I've gone to bed. It is a joke in my family. I write my name whenever I have a nice nightgown that I want to keep. I write my name on the tag. You know, I know it sounds silly, but I have had times where I have gone to bed in my clothing that I've owned and woken up the next morning with something that I've never seen in my life.
+There are physical things that happen dramatically. Wake up in someone else's clothing. I've had times where I've gone to bed. It is a joke in my family. I write my name whenever I have a nice nightgown that I want to keep. I write my name on the tag. You know, I know it sounds silly, but I have had times where I have gone to bed in my clothing that I've owned and woken up the next morning with something that I've never seen in my life.
 
 [00:47:21] Art Bell:  
 It would be very disturbing.
@@ -1024,7 +1024,7 @@ Okay, would you do me? would you do me a favor?
 Yeah.
 
 [01:09:30] Caller 4:  
-Okay, and this is this is not necessarily a credibility question, but then again, it may be. This is how everybody takes it. But would you hum the A above high C?
+Okay, and this is not necessarily a credibility question, but then again, it may be. This is how everybody takes it. But would you hum the A above high C?
 
 [01:09:39] Art Bell:  
 All right.

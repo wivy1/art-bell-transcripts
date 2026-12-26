@@ -1436,7 +1436,7 @@ Oh,
 This is you're you know you're very lucky that you saw something this magnitude.
 
 [02:24:12] Caller 3 (Julia):  
-It was a once in a lifetime thing. And you know we have seen so many weird things. We followed a UFO around for 45 minutes one night, and at one point it was no higher than I would say fifteen foot above our vehicle. And we've had a lot of weird things happening, but this this on the moon was just outstanding. It was it was something that I never ever thought I'd see.
+It was a once in a lifetime thing. And you know we have seen so many weird things. We followed a UFO around for 45 minutes one night, and at one point it was no higher than I would say fifteen foot above our vehicle. And we've had a lot of weird things happening, but this this on the moon was just outstanding. It was something that I never ever thought I'd see.
 
 [02:24:38] Don Ecker:  
 Well, even if this was completely a natural process, wouldn't it make sense that the scientific talent down here on the planet would want to go up there to be able to study that?

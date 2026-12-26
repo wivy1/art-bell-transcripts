@@ -390,7 +390,7 @@ Well, I've done talk show now, this round of talk shows anyway, for about nine y
 If the news got out that indeed the ETs are here, that perhaps it leads back toward the possibility that they are, in effect, our creators or manipulators. Kevin, I'm telling you, I talk to the religious folks all across this country. They would- they'd fill these little aliens if they still existed with so much lead that they'd be nothing but a big donut hole. I'm not kidding you. There would be panic. There would be a lot of anger, and a lot of times when you talk about these topics, Kevin, there's a lot of anger from these people. So I don't discount people saying, "Oh no, there, there would be panic and social disruption."
 
 [00:35:18] Kevin Randle:  
-Well, I agree, I agree, but I think that one of the things we have to remember is if they announced that we had aliens from 1947 on, we've got a cushion of some sort. It's not affected me adversely since 1947. Why does it suddenly affect me now? If they landed at the Pentagon tomorrow, we do not have that cushion. I think the level of panic would be would be that much higher.
+Well, I agree, I agree, but I think that one of the things we have to remember is if they announced that we had aliens from 1947 on, we've got a cushion of some sort. It's not affected me adversely since 1947. Why does it suddenly affect me now? If they landed at the Pentagon tomorrow, we do not have that cushion. I think the level of panic would be that much higher.
 
 [00:35:42] Art Bell:  
 All right. Well, what- Right. But what about what about all of the years of reports of abductions? You know, if those are true, Kevin, that would seem to suggest that we are aware of what's going on, or maybe we've made a deal with the aliens or whatever it is, and they'd be very unlikely to reveal something like that.
@@ -514,7 +514,7 @@ I agree.
 Ridiculous.
 
 [00:45:44] Kevin Randle:  
-I agree. That's a ridiculous statement. But, but that was, that was his premise, and my response was that there are diseases that are very species-specific, and the fact that we didn't contract some alien bug does not prove that it did or did not happen. All it means is that it did not happen.
+I agree. That's a ridiculous statement. But, but that was his premise, and my response was that there are diseases that are very species-specific, and the fact that we didn't contract some alien bug does not prove that it did or did not happen. All it means is that it did not happen.
 
 We have no evidence that any of the diseases that are affecting human- the human race today are a result of something that happened at Roswell 47 years ago.
 
@@ -1345,7 +1345,7 @@ How you doing? I got a little story to relate, if I may.
 It's going to have to be a little one.
 
 [01:25:16] Caller 19:  
-Okay. Four boys. We were 10 years old, 1962. We were we were camping out. We were all watching the stars, counting shooting stars, and a ball of fire shot across right over the top of us, going horizontal.
+Okay. Four boys. We were 10 years old, 1962. We were camping out. We were all watching the stars, counting shooting stars, and a ball of fire shot across right over the top of us, going horizontal.
 
 We thought it was you know really crazy, but over the years I've decided that it wasn't a flying saucer, but it was something that was statically controlled. It made it it made a noise like a oh like a razor or something. It made noise and left a little trail.
 
@@ -3403,7 +3403,7 @@ Police state empowerment bill, and it will empowerment a police state quite a bi
 Well, if it dies, it's not going to die because it's a police state bill. It's going to die because there are things in it that the Republicans will not swallow and will not allow, and it will be talked to death.
 
 [03:19:33] Caller 45:  
-Well, so far, a couple of appointments have been have been made in the committee that have have they have not been able to do the committee appointments of, well, they, they just haven't met, and fortunately, and it's very good news that it's not out of committee yet.
+Well, so far, a couple of appointments have been made in the committee that have have they have not been able to do the committee appointments of, well, they, they just haven't met, and fortunately, and it's very good news that it's not out of committee yet.
 
 [03:20:05] Art Bell:  
 No, and in the way things are going, it may not get out. Thank you.

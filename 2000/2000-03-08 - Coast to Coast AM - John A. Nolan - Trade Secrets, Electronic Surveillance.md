@@ -116,7 +116,7 @@ Yes,
 And he the the show on that had the phone booth on showed an older man that was out there that did that. No, like an elderly man who who.
 
 [00:25:27] Art Bell:  
-No, this is this is absolutely going to be the right thing. His website's right on the money. It shows everything. It's all there. You can check his website out. He's real McCoy.
+No, this is absolutely going to be the right thing. His website's right on the money. It shows everything. It's all there. You can check his website out. He's real McCoy.
 
 [00:25:38] Caller 2:  
 Okay, what was his website again? Because I'd like to.
@@ -2304,7 +2304,7 @@ Good privacy, right?
 That nobody is going to be able to read what you have sent. But the probable truth of the matter is that that's bull poop, and that if our agencies had the ability to decrypt PGP, we wouldn't know about it. They obviously wouldn't tell us. True. Because now we can sit here thinking that in safety we are encrypting what we're sending, nobody can read it. I don't believe that for a second, John.
 
 [02:10:21] John A. Nolan:  
-Well, you know, I agree with you. You do? Yes, because there isn't there isn't an encryption protocol that is not susceptible to being decrypted, except for what, of course, are known throughout the trade as one-time pads.
+Well, you know, I agree with you. You do? Yes, because there isn't an encryption protocol that is not susceptible to being decrypted, except for what, of course, are known throughout the trade as one-time pads.
 
 [02:10:41] Art Bell:  
 Yeah.

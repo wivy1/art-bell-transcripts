@@ -780,7 +780,7 @@ Well, you know, that's a very serious affair, ripping apart somebody's belief sy
 Well, it just sort of happens. You know, if he hadn't sat down and laid his number on me before he even got off-
 
 [00:50:08] Art Bell:  
-Then he wouldn't have responded. I understand. It was it was only defense, self-defense.
+Then he wouldn't have responded. I understand. It was only defense, self-defense.
 
 [00:50:11] Hank Wesselman:  
 Yeah.
@@ -963,7 +963,7 @@ All right, I listen. Hold hold on. Yes, I'm sure that's absolutely true, and tha
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:00:08] Art Bell:  
-Hey everybody, they're rocking and rolling in Tokyo. A strong earthquake jolted Japan's capital Friday. There were no reports of serious damage, but one man was injured by a falling chandelier. The quake, with a preliminary magnitude of five point two, was strong enough to sway tall buildings in Tokyo and caused a temporary halt to express train service in Tokyo. That would have been something. So all the people over there for World Cup got a little taste of the Ring of Fire. Okay, we will continue that quake just occurring. We will continue with our guest, Dr. Hank Wesselman, in just a moment. Stay right there. You know, if I heard a sound like that in the middle of the night, I'd probably grab a gun. Back to our guest, Professor Wesselman. This is this is a question, or more, I guess, a statement from Bill in Illinois, who says of you, another godless scientist who can only guess at evolution, but at the same time states these myths as fact.
+Hey everybody, they're rocking and rolling in Tokyo. A strong earthquake jolted Japan's capital Friday. There were no reports of serious damage, but one man was injured by a falling chandelier. The quake, with a preliminary magnitude of five point two, was strong enough to sway tall buildings in Tokyo and caused a temporary halt to express train service in Tokyo. That would have been something. So all the people over there for World Cup got a little taste of the Ring of Fire. Okay, we will continue that quake just occurring. We will continue with our guest, Dr. Hank Wesselman, in just a moment. Stay right there. You know, if I heard a sound like that in the middle of the night, I'd probably grab a gun. Back to our guest, Professor Wesselman. This is a question, or more, I guess, a statement from Bill in Illinois, who says of you, another godless scientist who can only guess at evolution, but at the same time states these myths as fact.
 
 [01:01:20] Hank Wesselman:  
 Hey, it sounds very strong, doesn't it?
@@ -1038,7 +1038,7 @@ Yes, it is. It is, and you know, belief in the existence of this power is one of
 All right. Well, you have gone into areas, professor, where others have not been before. I mean, you have met people who have not met other people, certainly not like yourself. You know, first contact kind of stuff. And you know, what I would really like to understand a little bit of what that's like to have first contact with people who have never had contact with the outside world. What things do you find? I mean, do you find civilized behavior? Do you find organized behavior? Do you find monogamy? Do you find religion? Do you find what? What do you find, and and how do you find it out? When you walk into a village, a remote village, how do you start out?
 
 [01:06:10] Hank Wesselman:  
-Well, this is this is very interesting. You know, I grew up in New York City, and when I went into the Peace Corps in 1964, I went in because when I got out of college, I went to the University of Colorado at Boulder as an undergraduate. When I got out of college, I didn't know what I was going to do with my life, but going to Southeast Asia and shooting people was not high on my list of priorities. So I went into alternative service into the Peace Corps. I was in a training program at UCLA where they tried to prepare us for this experience. They gave us a lot of anthropology, a lot of cross-cultural stuff. They trained us in several different languages. Nigeria is a very diverse country, tribally. There are over 200 languages spoken in that country.
+Well, this is very interesting. You know, I grew up in New York City, and when I went into the Peace Corps in 1964, I went in because when I got out of college, I went to the University of Colorado at Boulder as an undergraduate. When I got out of college, I didn't know what I was going to do with my life, but going to Southeast Asia and shooting people was not high on my list of priorities. So I went into alternative service into the Peace Corps. I was in a training program at UCLA where they tried to prepare us for this experience. They gave us a lot of anthropology, a lot of cross-cultural stuff. They trained us in several different languages. Nigeria is a very diverse country, tribally. There are over 200 languages spoken in that country.
 
 [01:06:51] Art Bell:  
 Oh, brother!

@@ -897,7 +897,7 @@ Your daughter.
 Yes. She talked to her grandmother. Her grandmother has been dead for five years now.
 
 [01:03:06] Art Bell:  
-Have you, have you seen the sixth sense yet?
+Have you seen the sixth sense yet?
 
 [01:03:10] Caller 7 (Ken):  
 Yes, and it's a lot of similarities with my daughter. The first time she told me about it, I was at work, and when I got home, my roommate told me, "Call your daughter; she's real upset."

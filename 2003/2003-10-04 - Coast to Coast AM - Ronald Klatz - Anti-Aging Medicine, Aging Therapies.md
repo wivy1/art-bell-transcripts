@@ -668,7 +668,7 @@ And would I try it? You bet.
 Well, I would presume that you might be in a position to do so if you really wish to. I don't know what your relationship with him is, but that's pretty interesting. How many people do you know? How big the test is?
 
 [01:10:30] Ronald Klatz:  
-Oh well, these are these are pretty small trials. He's he's got you know you know just a couple dozen in several different trials. But his data is very interesting. But I mention this to point out that this is how anti-aging drugs are coming into the fore. It's not some guy in the basement working on a black box molecule out of nothing that's never been tested in animals or humans. We're really a conservative lot, but when we find something that works, believe me, we're going to try it, especially if the safety is there.
+Oh well, these are pretty small trials. He's he's got you know you know just a couple dozen in several different trials. But his data is very interesting. But I mention this to point out that this is how anti-aging drugs are coming into the fore. It's not some guy in the basement working on a black box molecule out of nothing that's never been tested in animals or humans. We're really a conservative lot, but when we find something that works, believe me, we're going to try it, especially if the safety is there.
 
 [01:11:02] Art Bell:  
 Well, what are the possibilities? Could a magic bullet be discovered at some point? Could there be that moment of epiphany for some scientist out there? And

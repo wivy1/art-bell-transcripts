@@ -1402,7 +1402,7 @@ Are you aware of that website that has?
 I am. That's a very that's a very good website, the Strange Haze, and I'm communicating with that person.
 
 [02:57:39] Art Bell:  
-Okay, that is that is a proper link then, Strange Haze.
+Okay, that is a proper link then, Strange Haze.
 
 [02:57:42] William Thomas:  
 I believe it to be.
@@ -1465,7 +1465,7 @@ Okay. Today, around our time, 4:30 p.m., which would be Eastern Standard Time, I
 Purple.
 
 [02:58:50] Caller 7 (Anna):  
-Yeah. It was it was a purplish color, and it was right near the sun, in that direction, just to the right of the sun, the way I was looking, and I was looking well towards the west, and then to the right of that, then there were some white contrails that were more like a, I don't know, several crossing.
+Yeah. It was a purplish color, and it was right near the sun, in that direction, just to the right of the sun, the way I was looking, and I was looking well towards the west, and then to the right of that, then there were some white contrails that were more like a, I don't know, several crossing.
 
 [02:59:20] Art Bell:  
 Well, I've never, I, I, I have never seen a purple contrail.
@@ -1870,7 +1870,7 @@ Often we would pass messages to say it's the line before, and it's Although I'm 
 I know. Okay.
 
 [03:27:29] Caller 15:  
-All right. So, so that's about it. But I was I was caught by what William had said specifically about this, and it's a scary issue. I mean, since Ed Dames, I don't think I've been this startled.
+All right. So, so that's about it. But I was caught by what William had said specifically about this, and it's a scary issue. I mean, since Ed Dames, I don't think I've been this startled.
 
 [03:27:37] Art Bell:  
 I understand how you feel. Believe me, I understand how you feel. Thanks, dear.

@@ -1264,7 +1264,7 @@ A fast walker was the term. For instance, if you were in the past to run a Freed
 Okay, again though, Ed, fast walkers were things that were traversing either the atmosphere or just outside it, at very fast speeds, like 25,000 miles an hour. Just throw out a figure. I've heard of these. 25 to 31,000 miles per hour.
 
 [02:00:12] Edward A. Dames:  
-Right, right. And you know enough, but anyway, so they were they were called fast walkers and a few other names too. So because people didn't know that name, then the government was not deceiving anybody. It just said, "Oh, here's what we have on UFOs."
+Right, right. And you know enough, but anyway, so they were called fast walkers and a few other names too. So because people didn't know that name, then the government was not deceiving anybody. It just said, "Oh, here's what we have on UFOs."
 
 [02:00:29] Art Bell:  
 So there should be people out there, or have they already done it, submitting freedom of information requests for specific references to fast walkers?
@@ -1291,7 +1291,7 @@ Because they're getting close to the real thing.
 Yes.
 
 [02:01:05] Edward A. Dames:  
-But anyway, the government doesn't know what these are. But we had to try. The psi-spy unit had to had to try its best when we were approached by our oversight committee to gain some insight into these things, as we've talked about many times on your show. Where were we?
+But anyway, the government doesn't know what these are. But we had to try. The psi-spy unit had to try its best when we were approached by our oversight committee to gain some insight into these things, as we've talked about many times on your show. Where were we?
 
 [02:01:26] Art Bell:  
 A mind is a terrible. Well, I mean, basically, we were with fast walkers, we were with contact coming in August in North America, or you know, a CE3. Oh no,

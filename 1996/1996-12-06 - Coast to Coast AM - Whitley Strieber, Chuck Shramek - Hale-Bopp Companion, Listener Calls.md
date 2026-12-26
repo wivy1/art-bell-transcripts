@@ -103,7 +103,7 @@ Yeah. There is, there is, there is a star there, but a couple, a couple of thing
 Would a star have grown in size?
 
 [00:05:12] Chuck Shramek:  
-The exposure would have would have made the image grow larger and larger as as the pixels sort of spread out there. Oh, I see.
+The exposure would have made the image grow larger and larger as as the pixels sort of spread out there. Oh, I see.
 
 [00:05:20] Whitley Strieber:  
 Yes,

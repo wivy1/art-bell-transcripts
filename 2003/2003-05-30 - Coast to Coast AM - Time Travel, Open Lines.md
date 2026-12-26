@@ -280,7 +280,7 @@ Yeah, exactly. So is this all intervention, sir?
 To me, I believe that God allows suffering and pain because we allow our free will to take hold of us, and to do the wrong thing is to do the wrong thing. To do the right thing, is to the.
 
 [00:32:23] Art Bell:  
-So then, are you are you saying that when bad things happen, it's our free will? When good things happen, it's God's hand intervening.
+So then, are you saying that when bad things happen, it's our free will? When good things happen, it's God's hand intervening.
 
 [00:32:31] Caller 2 (Mike):  
 No, not particularly, and not in good deeds or good ways. I believe that. I mean, give an example. My I have a cousin in Chicago who's on. I mean, who's been having seizures and spells for the last year, and he's been just bedridden, and there's been a lot of grief on my mom's side of the family, especially my aunt because she's the mother of my cousin.

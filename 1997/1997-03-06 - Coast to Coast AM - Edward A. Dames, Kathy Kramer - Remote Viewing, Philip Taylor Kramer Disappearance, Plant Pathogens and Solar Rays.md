@@ -457,7 +457,7 @@ Everybody has to meet the Waterloo, and I think Mr. Randi’s is coming.
 Well, a million ninety four thousand. That's that's not bad anyway, under any circumstances. All right, on to one other thing. One of the during this videotape that I got to see, there were a whole bunch of questions, really good ones, generated. I thought some of them spewed forth in a not very friendly way, I must say, but nevertheless good questions. And one that you can settle for us right now is the following, Ed. Where is the verifiable evidence that PSI TECH can predict future geophysical events with 100% accuracy or even 20% accuracy for that matter? You've never provided us any verifiable evidence of your interviews on coast goes. In other words, a lot of people have screamed, " Give us something-an earthquake, a something or another-in the not too distant future-that you know that will help establish your credibility in that area, so you can answer that any way you want.
 
 [00:49:36] Edward A. Dames:  
-Let me start with a little one, a tiny one. I mentioned several of your shows ago that I've done that anything in the developmental stages that are that are in shallow water, particularly eggs, fish eggs, frog eggs, and things like that, is are mutating and dying. In fact, dying off because of increased ultraviolet levels.
+Let me start with a little one, a tiny one. I mentioned several of your shows ago that I've done that anything in the developmental stages that are in shallow water, particularly eggs, fish eggs, frog eggs, and things like that, is are mutating and dying. In fact, dying off because of increased ultraviolet levels.
 
 [00:50:00] Art Bell:  
 Bugs, fish, frogs. You're
@@ -1453,7 +1453,7 @@ Okay.
 And one particular species of it is better. It has more proteins. So and and and I'll get into that later.
 
 [02:19:29] Caller 8:  
-Okay, I didn't know that. Also, you were you were talking earlier about an event that was going to happen between 1999 and 2001. Now, is that I take it that's before like the out years? Is that correct?
+Okay, I didn't know that. Also, you were talking earlier about an event that was going to happen between 1999 and 2001. Now, is that I take it that's before like the out years? Is that correct?
 
 [02:19:48] Edward A. Dames:  
 I think it's a midterm in terms of our in our vernacular.

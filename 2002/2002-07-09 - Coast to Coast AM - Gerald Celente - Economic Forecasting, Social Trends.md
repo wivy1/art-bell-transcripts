@@ -1195,7 +1195,7 @@ Reign of terror, by the way.
 And how far would we be? Well, yeah, the angry, an angry middle class would have the ability to really conduct a reign of terror. All right, how far from that kind of break point do you think we are?
 
 [01:31:23] Gerald Celente:  
-The break point will determine will be determined by the economy if the economy collapses into near depression level, downward spiral that kind of thing may happen, or it may be fostered again by more and more taking away of rights. You know, there's a number here: 0.5% of the population in the United States, and this was this was from my book Trends 2000, '95. Back then, they owned 40% of all assets. 0.5%.
+The break point will determine will be determined by the economy if the economy collapses into near depression level, downward spiral that kind of thing may happen, or it may be fostered again by more and more taking away of rights. You know, there's a number here: 0.5% of the population in the United States, and this was from my book Trends 2000, '95. Back then, they owned 40% of all assets. 0.5%.
 
 [01:31:58] Art Bell:  
 Yeah, and I'm told that there's a truth about our present system, and that is, and maybe you'd want to argue with this. Maybe you can argue with this that if for a day we had to become communist, and all of the people with all all small percentage of people you just talked about, with all the money, were to redistribute the money to everybody equally. That within a very short time, indeed, the same people that have the money right now would have the money again, and the same mass of middle class that would get this sudden windfall would dump it right back into the kitty for that same small percentage of people that had it before. Do you disagree with that?

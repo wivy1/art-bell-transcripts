@@ -1371,7 +1371,7 @@ Correct. Well, what the scientists found out was that after the three days that 
 Well, I would think warmer, sir, if more sunlight was reaching Earth, which would be the presumed thing that would occur if contrails were not in the sky. Then you would think it would get warmer.
 
 [01:36:56] Caller 15:  
-Well, I think they were they were testing like the smog and the jet fuel, I guess, from all the you know, like there's about four thousand jets in the air at one time.
+Well, I think they were testing like the smog and the jet fuel, I guess, from all the you know, like there's about four thousand jets in the air at one time.
 
 [01:37:07] Art Bell:  
 Oh, you bet, four or five thousand. Yes,

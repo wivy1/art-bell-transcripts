@@ -712,7 +712,7 @@ That's really eerie. I understand, sir. I understand. I really thank you for the
 Okay, Art.
 
 [01:03:04] Art Bell:  
-And so there you go. There is a mining story. A man buried almost to his head, who had died violently and quickly and unexpectedly. The worrisome part, of course, of that is, if that is to be the manner of your death or mine, would we would we be forever trapped here on Earth in such a destined to repeat such a gruesome experience again and again? Though it wasn't something that was from some deviant behavior that we had exhibited, but simply the unlucky moment of a mine caving in on us. Line one, you're on the air.
+And so there you go. There is a mining story. A man buried almost to his head, who had died violently and quickly and unexpectedly. The worrisome part, of course, of that is, if that is to be the manner of your death or mine, would we be forever trapped here on Earth in such a destined to repeat such a gruesome experience again and again? Though it wasn't something that was from some deviant behavior that we had exhibited, but simply the unlucky moment of a mine caving in on us. Line one, you're on the air.
 
 [01:03:55] Caller 13:  
 Morning, Art. I thought I'd give you a call. Been listening to these programs. I'll give you an experience. A couple of years ago, coming in on 163, I was approaching Lovell Canyon turnoff, and you know where the old Christmas tree used to be?

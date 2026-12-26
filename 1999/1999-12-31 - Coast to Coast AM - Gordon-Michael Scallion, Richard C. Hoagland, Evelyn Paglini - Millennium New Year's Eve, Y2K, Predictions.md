@@ -320,13 +320,13 @@ It was a time. It was a time of a spiritual high. Atlantis was was being destroy
 They saw this coming.
 
 [00:42:12] Gordon-Michael Scallion:  
-They knew it was coming. They didn't know when, but they knew it was coming. And migrations had already started going out to other lands. And Spain was one of the areas they went to. The Yucatan was another area they went to. United States was another area they went to. And Egypt was another area. So so migrations, slow migrations, had started. But the people who left were people who wanted to have a different lifestyle. Atlantis had become very corrupt, and there was two two factions there. There was there was those who were following a spiritual path, and the other were following a material world, not too much different than what we find today.
+They knew it was coming. They didn't know when, but they knew it was coming. And migrations had already started going out to other lands. And Spain was one of the areas they went to. The Yucatan was another area they went to. United States was another area they went to. And Egypt was another area. So so migrations, slow migrations, had started. But the people who left were people who wanted to have a different lifestyle. Atlantis had become very corrupt, and there was two two factions there. There was those who were following a spiritual path, and the other were following a material world, not too much different than what we find today.
 
 [00:42:56] Art Bell:  
 That's what I was about to say.
 
 [00:42:59] Gordon-Michael Scallion:  
-And so they wanted to construct a this temple of initiation where individuals could come and through training learn how to develop their what we would call today our higher intuitive skills. The device itself would enable communications with other worlds, not only other physical worlds such as in the Sirius sun system or the Pleiades, but other worlds in the Earth, and so an initiate would be one who would who have perfected these seven levels of consciousness. And so there were various schools of training, various temples of training, and then when you were ready, you would go with one of the priests and you would enter into this chamber. And the chamber was not in the king's chamber or the queen's chamber; those were the operating rooms where the controls were, functions and and the and the ascending and descending passageways and the grand hall. All of those were part of the machinery that was in there. But beneath the Great Pyramid were the control rooms for the operators, and when the machine functioned, and this would function at certain key times, as recorded in the Queen's Chamber. The Queen's Chamber has a has a niche in the wall, which they have not been able to figure out what it's all about. It's a it's a it's carved into the wall, and looks like it was sawed into it. It's one of those enigmas. What was this for? What it was for was to indicate the times when communications was possible. So the machine was charged with a gas, and the gas would would fill these chambers, the instrument and the Grand hall would function and tune itself, and it would then connect somebody down below, underneath the pyramid. And if you were able to achieve the right vibration, right meditative state, you would be able to enter in this time stream. And in the time stream, you would be able to know who you really were, who you were in the past life, glimpses of the future. So that was one mode of this. There were several other modes that it was used for as well. One of those was was what Carl Jung calls the collective consciousness, the universal mind.
+And so they wanted to construct a this temple of initiation where individuals could come and through training learn how to develop their what we would call today our higher intuitive skills. The device itself would enable communications with other worlds, not only other physical worlds such as in the Sirius sun system or the Pleiades, but other worlds in the Earth, and so an initiate would be one who would who have perfected these seven levels of consciousness. And so there were various schools of training, various temples of training, and then when you were ready, you would go with one of the priests and you would enter into this chamber. And the chamber was not in the king's chamber or the queen's chamber; those were the operating rooms where the controls were, functions and and the and the ascending and descending passageways and the grand hall. All of those were part of the machinery that was in there. But beneath the Great Pyramid were the control rooms for the operators, and when the machine functioned, and this would function at certain key times, as recorded in the Queen's Chamber. The Queen's Chamber has a niche in the wall, which they have not been able to figure out what it's all about. It's a it's a it's carved into the wall, and looks like it was sawed into it. It's one of those enigmas. What was this for? What it was for was to indicate the times when communications was possible. So the machine was charged with a gas, and the gas would would fill these chambers, the instrument and the Grand hall would function and tune itself, and it would then connect somebody down below, underneath the pyramid. And if you were able to achieve the right vibration, right meditative state, you would be able to enter in this time stream. And in the time stream, you would be able to know who you really were, who you were in the past life, glimpses of the future. So that was one mode of this. There were several other modes that it was used for as well. One of those was was what Carl Jung calls the collective consciousness, the universal mind.
 
 [00:45:40] Art Bell:  
 Your impression, though, is that all of this was created by beings, I guess the word is indigenous to Earth without outside help, or was there outside help?
@@ -418,7 +418,7 @@ Rome. Everybody goes through this this this point. I mean, our nation is a relat
 It's amazing.
 
 [01:01:48] Gordon-Michael Scallion:  
-It was it was like you know seeing this interconnectedness that that's possible shows us our potential. But even knowing all of that, there will be another cycle. Everything has a cycle, and it's a natural rhythmic cycle of the Earth.
+It was like you know seeing this interconnectedness that that's possible shows us our potential. But even knowing all of that, there will be another cycle. Everything has a cycle, and it's a natural rhythmic cycle of the Earth.
 
 [01:02:05] Art Bell:  
 Yes. And here's where I want to ask you a big question. You know the weather changes on Earth right now, Gordon, are obvious obvious to almost everybody. The Arctic has lost 40% of the ice depth. The Antarctica has ice fields falling off. The glaciers are melting. The signs are everywhere, and the weather-I mean, the storms that just hit Europe, for example-unbelievable storms. What would have been Category Four hurricanes that shouldn't even be developing at this time of year in the winter in Europe, and yet they slammed into Europe with horrid destruction. And our own storms, our hurricanes, our tornadoes-they're all getting bigger and more frequent. And is that a part of this cycle?
@@ -541,7 +541,7 @@ To take hold somewhere around March. We start to see some of the effects. By Apr
 Boy, you know, I was about to jump on you and say, come on, the gravitational effect, even in that sort of alignment, could not affect Earth. But I've heard so many people speak on angular momentum and the effect of the planets on the sun that that really resonates.
 
 [01:14:41] Gordon-Michael Scallion:  
-And this is this is what I what I believe will happen is that we will see sunspot count that will be you know 500 and up. We're going to see major flares, and those are the things that couple to the Earth now.
+And this is what I what I believe will happen is that we will see sunspot count that will be you know 500 and up. We're going to see major flares, and those are the things that couple to the Earth now.
 
 [01:14:56] Art Bell:  
 Boy, six meters is going to be great.
@@ -565,7 +565,7 @@ Yes, that's true.
 For a very short little time, they thought it was headed at Earth, and it scared the hell out of them. Actually, it was headed in the precise opposite direction, but they said had it been headed toward us, there there would have been quite a surprise for Earth.
 
 [01:15:28] Gordon-Michael Scallion:  
-So they were they were prepared to turn the satellites around,
+So they were prepared to turn the satellites around,
 
 [01:15:31] Art Bell:  
 Right,
@@ -825,7 +825,7 @@ That's who we are. Welcome to the new millennium on the East Coast, and they're 
 Hello, where's your guy? All right, as you well know, because I've explained it to you over a period of time, I've been I've started to take some pretty serious alternative energy steps. Traditional alternative energy. I have a lot of solar panels up and wind generators and that sort of thing. But we're facing an interesting situation in the very near future, the next forty years, the next two years aside, the next 40 years will see us run out of oil. So we've got to begin to move toward alternative energy in a really big way. I'm doing what I can right now, but that's all that's out there to be done at the moment. Gordon, what's coming in in the world of alternative energy?
 
 [01:49:54] Gordon-Michael Scallion:  
-A lot of the technology that's in the military right now, the black ops, that technology will find its way into the world. I don't see it happening in short term. But I see it coming. You know, definitely in this coming decade, it's possible that somewhere around next five years, it could be could be sooner. We're going to see it, and the technology that I talked about when I was first on your show years ago was that I saw the fuel cell as the next instrument that would come out by the turn of the century.
+A lot of the technology that's in the military right now, the black ops, that technology will find its way into the world. I don't see it happening in short term. But I see it coming. You know, definitely in this coming decade, it's possible that somewhere around next five years, it could be sooner. We're going to see it, and the technology that I talked about when I was first on your show years ago was that I saw the fuel cell as the next instrument that would come out by the turn of the century.
 
 [01:50:44] Art Bell:  
 The kind of fuel cells that we hear NASA talk about in the shuttles.
@@ -861,7 +861,7 @@ Yes.
 That, in other words, are there wars in our future? Are they going to be over oil, water? What will we fight about if we fight, or will it all stop?
 
 [01:53:13] Gordon-Michael Scallion:  
-You know, as an idealist, I would wish that this new millennium would mean that we would never have another war, we would never have another terrorist, we would never, we wouldn't see shootings in schools of our children, by children. However, I know that the speed that the planet is running right now, going faster and faster, that we're heading for some place in destiny where there'll be great changes, and wars have been have been part of our lifestyle forever. Right. In the future, however, if I look past the year 2012, I don't see that. I see a time period where there isn't this kind of wars, but I do, I still see a war. There's a screen of that war, and it's still there, and it doesn't go away. And it, you know, it starts off in Turkey and and goes to the Middle East. I don't know when. I just see it. I see it as one of those middle screens, which means that it hasn't gone away. But that could disrupt oil. But the next technology that will come after the fuel cell will be magnetic in nature. Magnetically, devices that are magnetically driven, but they're induced by an energy system contained within the Earth. It's like riding on the Earth's magnetic field. Right. Right. And so, since the magnetic field is all over the Earth, it's a simple matter of riding it and coupling to that energy.
+You know, as an idealist, I would wish that this new millennium would mean that we would never have another war, we would never have another terrorist, we would never, we wouldn't see shootings in schools of our children, by children. However, I know that the speed that the planet is running right now, going faster and faster, that we're heading for some place in destiny where there'll be great changes, and wars have been part of our lifestyle forever. Right. In the future, however, if I look past the year 2012, I don't see that. I see a time period where there isn't this kind of wars, but I do, I still see a war. There's a screen of that war, and it's still there, and it doesn't go away. And it, you know, it starts off in Turkey and and goes to the Middle East. I don't know when. I just see it. I see it as one of those middle screens, which means that it hasn't gone away. But that could disrupt oil. But the next technology that will come after the fuel cell will be magnetic in nature. Magnetically, devices that are magnetically driven, but they're induced by an energy system contained within the Earth. It's like riding on the Earth's magnetic field. Right. Right. And so, since the magnetic field is all over the Earth, it's a simple matter of riding it and coupling to that energy.
 
 [01:54:52] Art Bell:  
 Okay, well that begins to move toward what we began with tonight-Tesla technology.
@@ -897,7 +897,7 @@ I was one of those who felt that the market would would do a correction near the
 But it didn't.
 
 [01:56:57] Gordon-Michael Scallion:  
-It didn't, and it's defying things, but if you if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
+It didn't, and it's defying things, but if you if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
 
 [01:57:46] Art Bell:  
 So in other words, the interest rates probably will bump a couple of times to try.
@@ -1061,7 +1061,7 @@ Yes. Let me go back to the map for a second. In my book, I do describe the kind 
 Okay.
 
 [02:12:36] Gordon-Michael Scallion:  
-The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were that were coming in to the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were they were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the 80s. So you're
+The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were coming in to the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the 80s. So you're
 
 [02:13:31] Art Bell:  
 You're talking about an evolutionary change.
@@ -1154,7 +1154,7 @@ What is your name?
 Something has tweaked my interest in Queensland near Cooktown. I wondered if you have any impressions concerning that part of the continent.
 
 [02:22:02] Gordon-Michael Scallion:  
-One of the very in 1979, one of the first series of visions I got was from space, looking down on the Earth, was Australia. And in fact, for the first probably a month or so, all I saw was the was the South Pole, and and Australia, and so every time my vision would come up, I would write write it down, and then I had a series of dreams that told me why I was seeing New Zealand and Australia, and it was because that in the future, New Zealand in particular, was going to be a major communications hub of the world. It was going to disseminate information of a spiritual nature, not religious nature, and that areas such as Queensland were going to be come almost like sacred spaces, places.
+One of the very in 1979, one of the first series of visions I got was from space, looking down on the Earth, was Australia. And in fact, for the first probably a month or so, all I saw was the South Pole, and and Australia, and so every time my vision would come up, I would write write it down, and then I had a series of dreams that told me why I was seeing New Zealand and Australia, and it was because that in the future, New Zealand in particular, was going to be a major communications hub of the world. It was going to disseminate information of a spiritual nature, not religious nature, and that areas such as Queensland were going to be come almost like sacred spaces, places.
 
 [02:23:01] Caller 3 (John):  
 So there's speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an enigmatic pile in Queenstown called Black Mountain. It's a pile of boulders, a thousand feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might
@@ -2323,7 +2323,7 @@ And it wasn't Y2K related?
 No, they said it was just an equipment problem.
 
 [03:31:39] Art Bell:  
-Do you do you personally believe that?
+Do you personally believe that?
 
 [03:31:41] Caller 14 (Mitch):  
 No, no, no. But the power has come back on, so they fixed whatever it...

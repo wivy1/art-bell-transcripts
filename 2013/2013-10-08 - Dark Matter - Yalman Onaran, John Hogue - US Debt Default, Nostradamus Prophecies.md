@@ -1533,7 +1533,7 @@ Yeah, no kidding. Anyway, my question was about the nuclear reactor problem that
 Ooh, darn good question. Yeah, it really is a darn good question because these things last so long. These cesium one thirty seven things. John,
 
 [02:59:56] John Hogue:  
-It's a whole chapter in my future book on Fukushima, and it is it is a significant situation between November, coming November, and next November. They are moving these rods out of the pool, which is hanging exposed to the air on a derelict building that could fall over. And I don't see good things coming from that.
+It's a whole chapter in my future book on Fukushima, and it is a significant situation between November, coming November, and next November. They are moving these rods out of the pool, which is hanging exposed to the air on a derelict building that could fall over. And I don't see good things coming from that.
 
 [03:00:16] Art Bell:  
 They're going to try, John.

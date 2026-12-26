@@ -101,7 +101,7 @@ What began to happen?
 Well, first of all, I was laying in bed, had my left arm sticking out over the edge of the bed, relaxing and waiting up to sleep.
 
 [00:04:52] Art Bell:  
-May I stop you and ask you, are you are you married?
+May I stop you and ask you, are you married?
 
 [00:04:56] Lawrence Notts:  
 No, I'm divorced.
@@ -242,7 +242,7 @@ Yeah. Sort of muffled to where you couldn't couldn't understand. It sounded like
 Oh, I see. Okay, not English.
 
 [00:09:08] Lawrence Notts:  
-Not English. And and I by trial and error went along for a while. And by trial and error during the lightning storm, I realized it was it was giving me fits all night long and trying to yank me out of bed and pulling my hair and all kind of crazy stuff.
+Not English. And and I by trial and error went along for a while. And by trial and error during the lightning storm, I realized it was giving me fits all night long and trying to yank me out of bed and pulling my hair and all kind of crazy stuff.
 
 [00:09:29] Art Bell:  
 What now? Yanked you off the bed?
@@ -1538,7 +1538,7 @@ Are they literal?
 They're so literal. They're literal down to furnishings in the house. My mom, my dad, my relatives, my brothers, and I don't have brothers, by the way, in real life. I have sisters. I mean, I could go on and on and on and on. So literal that it's got me sitting here jabbering about it to you. That literal, and so I've opened up to it. Huh? Well, I don't know if that's a good thing. I don't know that I like dropping into somebody else's life like that. I felt all their, you know, some of their happiness and a lot of their pain.
 
 [01:34:12] Katia Romanoff:  
-Sure, yeah, you were you were touching all the emotional highs and lows.
+Sure, yeah, you were touching all the emotional highs and lows.
 
 [01:34:16] Art Bell:  
 Yup, yup, yup. And put bluntly, it wasn't that cool. It wasn't that much fun.
@@ -1766,7 +1766,7 @@ Uncomfortable for you. It's really weird.
 Are they still going on?
 
 [01:48:53] Art Bell:  
-Yes. May I ask you how many instances of what I have just described to you you've heard of before? Is it is it rare or common or what?
+Yes. May I ask you how many instances of what I have just described to you you've heard of before? Is it rare or common or what?
 
 [01:49:05] Katia Romanoff:  
 It's neither rare nor common. Somewhere in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to see how many have experienced it. Just two weeks ago, I had a similar report. Really? Yeah. And I thought, Wow.
@@ -1979,7 +1979,7 @@ Right,
 And that she has on a couple of occasions awakened me, you know, from that condition, and obviously didn't mention to me at the time that she woke me up because I was bawling or whatever, crying, let's specify.
 
 [01:58:53] Katia Romanoff:  
-How do you feel when she awakens you? Do you remember? Do you do you feel any of the emotion?
+How do you feel when she awakens you? Do you remember? Do you feel any of the emotion?
 
 [01:58:59] Art Bell:  
 Well, my wife is usually up before I am, so I'm used to my wife awakening me.
@@ -2804,7 +2804,7 @@ Yeah. Up here on the just off of our base.
 Right. Right.
 
 [02:55:36] Caller 8 (Missing Learjet Tim):  
-First group had a had a very easy goal. It was plus just below zero during the day. But second group, it was minus up to 37 at night.
+First group had a very easy goal. It was plus just below zero during the day. But second group, it was minus up to 37 at night.
 
 [02:55:48] Art Bell:  
 Well, they got more severe training.

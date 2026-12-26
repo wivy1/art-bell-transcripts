@@ -221,7 +221,7 @@ With about the same percentage of accuracy that I discussed earlier, yes.
 My, my, my! I've got a fax here from a listener. Please ask these gentlemen to speak about the episode they experienced when they were still active within their military unit. The episode involved eight objects entering the U.S. airspace, followed by one more type of an open airship. This story is both amazing and amusing. Gone in Peoria, Illinois.
 
 [00:31:16] Lyn Buchanan:  
-This was called the the Great Christmas Attack. At one point, we got a someone called up to DIA, and had DIA call tasking to us. Ed Dames was the monitor on this, and one by one we remote viewed. Everyone was in on this except Ted, who is is very prone to lead the viewers, and we were we were sort of doing it just just to to you know show what can happen. The first viewer went in. We got all of this on tape, by the way. The first viewer went in and started giving just simple, you know, there are are live beings here. There are eight objects in front of a an open aired vehicle and so forth. By the last viewer, by the time of the last viewer, which was me, I was describing runners instead of wheels and drawing a thing, you know, drawing the sleigh runners. I was describing bells jingling and that the pilot's uniform was red with white fuzzy trim. And when I went into the session and sat down, Ed told me that you know all the viewers supposed to get his numbers. He told me that we are experiencing an attack from over the North Pole with open aired helicopters, which are coming down over the northern Canadian border. And what we're trying to do here is to find out their exact location and exactly what their targets are, and so forth. And finally, at one point, I just said something about the pilot is speaking into his radio, saying " ho ho ho," and that's about the time. I think when I said that, everyone else who was in the monitor room where the TV monitor was laughed so loud that you could hear them through the walls, and that's about the time that Ed caught on to, to the to the Great Christmas Attack.
+This was called the the Great Christmas Attack. At one point, we got a someone called up to DIA, and had DIA call tasking to us. Ed Dames was the monitor on this, and one by one we remote viewed. Everyone was in on this except Ted, who is is very prone to lead the viewers, and we were sort of doing it just just to to you know show what can happen. The first viewer went in. We got all of this on tape, by the way. The first viewer went in and started giving just simple, you know, there are are live beings here. There are eight objects in front of a an open aired vehicle and so forth. By the last viewer, by the time of the last viewer, which was me, I was describing runners instead of wheels and drawing a thing, you know, drawing the sleigh runners. I was describing bells jingling and that the pilot's uniform was red with white fuzzy trim. And when I went into the session and sat down, Ed told me that you know all the viewers supposed to get his numbers. He told me that we are experiencing an attack from over the North Pole with open aired helicopters, which are coming down over the northern Canadian border. And what we're trying to do here is to find out their exact location and exactly what their targets are, and so forth. And finally, at one point, I just said something about the pilot is speaking into his radio, saying " ho ho ho," and that's about the time. I think when I said that, everyone else who was in the monitor room where the TV monitor was laughed so loud that you could hear them through the walls, and that's about the time that Ed caught on to, to the to the Great Christmas Attack.
 
 [00:33:59] Art Bell:  
 So all moments in Stargate were not serious, dire moments. You guys had some fun.
@@ -260,7 +260,7 @@ Sure.
 And nobody that has a political career wants to be caught dead standing next to any of those psychics. In fact, we had tremendous support from the Senate on down, and in some very important positions in government. And when those people were asked to respond, in particular to the Nightline program, without exception, all of them responded positively, but refused to go in the air or state that publicly.
 
 [00:36:53] Art Bell:  
-All right, I'm not surprised. All three of you have now turned to civilian application for remote viewing. Are there are there are there ethical and moral limits, or if I walk into one of your organizations with a whole bundle of money, and I say, look, I want to know what Mitsubishi is going to produce in the following area, what they're doing, will you do that for me? This
+All right, I'm not surprised. All three of you have now turned to civilian application for remote viewing. Are there ethical and moral limits, or if I walk into one of your organizations with a whole bundle of money, and I say, look, I want to know what Mitsubishi is going to produce in the following area, what they're doing, will you do that for me? This
 
 [00:37:19] Lyn Buchanan:  
 Is Lyn. I have very definite moral and ethical limitations. There are certain things I will not teach, and basically, during the span of the course, just learning the basics, there is so much to learn that you don't really have time to learn all of those esoteric things anyway. Now, excuse me,
@@ -455,7 +455,7 @@ Where I have a problem is where he makes claims and then attributes them to hims
 In private moments, you gentlemen have have you not referred to Ed Dames as Doctor Doom? This was a
 
 [00:52:22] Lyn Buchanan:  
-Nickname that was given to him in the unit before he came to us. He was he was called Doctor Doom over there. He's been doom, death, and destruction for years and years and years now.
+Nickname that was given to him in the unit before he came to us. He was called Doctor Doom over there. He's been doom, death, and destruction for years and years and years now.
 
 [00:52:38] Art Bell:  
 Would you say that he has seen things that the rest of you have not seen?
@@ -851,7 +851,7 @@ This is Paul. I don't think so. In my entire time with the program, I never expe
 Well, dangerous to the psyche of the remote viewer. In other words, that you might see things, for example, that would drive a person over the edge.
 
 [01:39:00] Lyn Buchanan:  
-This is Lyn. Can I jump in here for a second? Yes. For each person, when you establish a sort of contact between your conscious and subconscious mind, sometimes there are things that your subconscious and conscious have been waiting for 20 years to say to each other. And there's a period of time, generally, when a person gets very sensitive, very reactive to things, fly off the handle easily, and so forth. But that gets over with. Any real danger that comes to a person, I think, is basically caused by the fact that the subconscious is harboring a danger that is then let loose. I have never had any, or even actually known any person who has had a remote viewing session where the session itself or the target itself had a had a danger to the viewer. I think what you carry into the learning process for remote viewing may be a danger to you, but that danger has been there all along anyway.
+This is Lyn. Can I jump in here for a second? Yes. For each person, when you establish a sort of contact between your conscious and subconscious mind, sometimes there are things that your subconscious and conscious have been waiting for 20 years to say to each other. And there's a period of time, generally, when a person gets very sensitive, very reactive to things, fly off the handle easily, and so forth. But that gets over with. Any real danger that comes to a person, I think, is basically caused by the fact that the subconscious is harboring a danger that is then let loose. I have never had any, or even actually known any person who has had a remote viewing session where the session itself or the target itself had a danger to the viewer. I think what you carry into the learning process for remote viewing may be a danger to you, but that danger has been there all along anyway.
 
 [01:40:20] Joseph McMoneagle:  
 I'd like to add something to that, Lyn. I I this is Joe. I agree with what Lyn and Paula both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and
@@ -1034,7 +1034,7 @@ No, in fact, I agree very much.
 Really? In other words, the natural talent aspect of it is either very important or not very important?
 
 [02:00:39] Lyn Buchanan:  
-I, as far as this is Lyn, as far as learning to connect, to get a conscious connection to that part of your subconscious mind which knows the universe or the information that's out there, that is that is extremely teachable. How much of the out there your subconscious is able to bring in, I think, is a matter of talent. And you know, like teaching a person to play the piano, there are some people who have the same number of fingers as the virtuoso, and yet will never be in a concert hall, even though they can learn to play the piano. And this is very much true. You can't expand what's already there. I think the amazing thing is to most people, how much is there? And most people who learn the remote viewing are just astounded by the amount of ability that they have in the
+I, as far as this is Lyn, as far as learning to connect, to get a conscious connection to that part of your subconscious mind which knows the universe or the information that's out there, that is extremely teachable. How much of the out there your subconscious is able to bring in, I think, is a matter of talent. And you know, like teaching a person to play the piano, there are some people who have the same number of fingers as the virtuoso, and yet will never be in a concert hall, even though they can learn to play the piano. And this is very much true. You can't expand what's already there. I think the amazing thing is to most people, how much is there? And most people who learn the remote viewing are just astounded by the amount of ability that they have in the
 
 [02:01:49] Art Bell:  
 Space. All right, you all have moved from the military program to the civilian program, and I've not really asked you about specifics that you have targets that you have done as civilians. So let me ask about a couple. Has anybody remote viewed Flight Eight Hundred?
@@ -1451,7 +1451,7 @@ You wait a minute, please stop for a second. You're saying that you remote viewe
 Before in 1981.
 
 [02:27:06] Art Bell:  
-And that was that was on A and E.
+And that was on A and E.
 
 [02:27:08] Caller 3 (Beverly Jaegers):  
 Yeah, 1981. That was. I can send you the documentation on it if you'd like.
@@ -1502,7 +1502,7 @@ No.
 All right. Well, maybe then some of what she did was a genesis for some of what you did. That's very interesting.
 
 [02:28:07] Lyn Buchanan:  
-Very likely so. I know that when I got there, basically Joe was holding down the fort. Now this is probably something that Joe could have answered much better than I, since he was he was there from the earliest years and was a part of the beginning of the project.
+Very likely so. I know that when I got there, basically Joe was holding down the fort. Now this is probably something that Joe could have answered much better than I, since he was there from the earliest years and was a part of the beginning of the project.
 
 [02:28:30] Art Bell:  
 All right. West of the Rockies. You're on the air with Lyn Buchanan. Hi.
@@ -1616,7 +1616,7 @@ And can you tell me why you put it in that category?
 Because I don't want people hurting people.
 
 [02:35:56] Caller 5:  
-Why do you do you claim that they are hurting people? There are so many people that believe in that and go to these people looking for positive answers.
+Why do you claim that they are hurting people? There are so many people that believe in that and go to these people looking for positive answers.
 
 [02:36:04] Lyn Buchanan:  
 Well, I didn't say that they hurt people. What I said was that when I define occult, that's how I define it. Minus ten points for using hackneyed phrases here, but when it comes to the occult, I avoid it like the plague. When you
@@ -2041,7 +2041,7 @@ Oh, good one. Sure. If we talked about the presence of Jesus, and that that was 
 Absolutely. Oh, there have been times I know in my viewing when there has been just a presence of evil, but generally, the evil that I've found has been, and the people we were tasked with, the rogues gallery of our targets was was pretty severe.
 
 [03:08:20] Art Bell:  
-Did that did that get really tiresome?
+Did that get really tiresome?
 
 [03:08:23] Lyn Buchanan:  
 Extremely. One of the problems here is that as you access someone's mind, the way to enhance that access is to start agreeing with them and sort of lose your own personality in it. end of a session, you really have to detoxify, or else you wind up taking edamame home with you.
@@ -2092,7 +2092,7 @@ I'm in Paso Robles, California. KPRL.
 All right.
 
 [03:10:20] Caller 13:  
-Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our upper part of our brains now? Are we are we actually learning how to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
+Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our upper part of our brains now? Are we actually learning how to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
 
 [03:10:56] Art Bell:  
 Or I will add, are we devolving? I've wondered about that.

@@ -666,7 +666,7 @@ All right. Here's what, and I want to follow up on that. That's what I've noted,
 That's right.
 
 [01:22:21] Art Bell:  
-And so, what about it? Tell him. Am I am I crazy or what?
+And so, what about it? Tell him. Am I crazy or what?
 
 [01:22:25] Charles Watson:  
 No, I was pretty appalled with the way the major news media groups handled this. This was a major quake. This was what I call the monster quake.
@@ -907,7 +907,7 @@ Try to give a little bit of seismic history behind it. You know, if it's of sign
 All right, there's where I want to stop you and ask you what in the world is going on at Mammoth Lakes now? I get pages and pages of earthquakes. This this what do they call swarming earthquakes at Mammoth Lakes? And then all of a sudden USGS issued some sort of alert about volcanic activity. What can you tell us about what's going on there?
 
 [01:37:47] Charles Watson:  
-Mammoth Lakes is just down the road for me. I'm very familiar with what goes on down there. I know the people personally at the USGS that are that are studying it. They've got laser telemetry. They've got monitors up the yin-yang down there. They they know this thing better than any other thing, any other volcano on the planet. It seems like this is a really well monitored place. They've got tons of equipment. Anyway, all that aside, is that earthquake bursts or or surges or swarms that occur, like the one we just had a couple weeks ago, are not uncommon for Mammoth Lakes. It is a relatively active place for microseismicity. And what happens is that because it's a volcano, all right, and it hasn't erupted for seven hundred thousand years.
+Mammoth Lakes is just down the road for me. I'm very familiar with what goes on down there. I know the people personally at the USGS that are studying it. They've got laser telemetry. They've got monitors up the yin-yang down there. They they know this thing better than any other thing, any other volcano on the planet. It seems like this is a really well monitored place. They've got tons of equipment. Anyway, all that aside, is that earthquake bursts or or surges or swarms that occur, like the one we just had a couple weeks ago, are not uncommon for Mammoth Lakes. It is a relatively active place for microseismicity. And what happens is that because it's a volcano, all right, and it hasn't erupted for seven hundred thousand years.
 
 [01:38:40] Art Bell:  
 Seven hundred thousand years?
@@ -1191,7 +1191,7 @@ Precisely.
 So you say you have come to become a believer in this window that's being talked about.
 
 [02:00:58] Charles Watson:  
-Oh yeah, definitely. There is there is a clear seismic window in which earthquakes occur, and it's just the likelihood of a quake happening. Doesn't mean that it's going to happen. It just means that the likelihood of a earthquake occurring during a certain period of time is there.
+Oh yeah, definitely. There is a clear seismic window in which earthquakes occur, and it's just the likelihood of a quake happening. Doesn't mean that it's going to happen. It just means that the likelihood of a earthquake occurring during a certain period of time is there.
 
 [02:01:15] Art Bell:  
 Okay. Well, I know how Gordon comes up with his windows. He does so by the visions that he has. How does a geologist like yourself come to agree? Is it simply study?
@@ -1611,7 +1611,7 @@ He's become very personal.
 Yeah, he's talked about seeing water flow in underground, seeing ground shaking violently, seeing different colors, seeing newspaper blow by and grabbing it, trying to grab it, trying to look for signs of date, time.
 
 [02:23:22] Charles Watson:  
-That's right. Geologic or geographic regions. He's done a lot of work on how to how to channel this, and so that he's actually a participant in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was it was really taking him over. I mean, it was really causing him some physical distress.
+That's right. Geologic or geographic regions. He's done a lot of work on how to how to channel this, and so that he's actually a participant in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was really taking him over. I mean, it was really causing him some physical distress.
 
 [02:23:49] Art Bell:  
 Yes. Oh, yes.

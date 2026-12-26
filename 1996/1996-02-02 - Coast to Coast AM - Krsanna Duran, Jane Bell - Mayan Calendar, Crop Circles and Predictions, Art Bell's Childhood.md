@@ -696,7 +696,7 @@ Well, that was we what we have to look forward to from the best that I can tell 
 Yes.
 
 [00:52:27] Krsanna Duran:  
-In the last in the twenty first chapter of Revelations, and the last cycle of the Mayan calendar is is symbolized by the sun. So what we're getting is a is a shift in solar activity, and you know that solar flares affect magnetics.
+In the last in the twenty first chapter of Revelations, and the last cycle of the Mayan calendar is is symbolized by the sun. So what we're getting is a shift in solar activity, and you know that solar flares affect magnetics.
 
 [00:52:45] Art Bell:  
 Oh boy, do I look! I'm a ham radio operator. I monitor solar flares. I monitor solar storms. I monitor the the A and K index. I that that part of it I pay attention to, and I'm telling you right now it's really weird out there.
@@ -1349,7 +1349,7 @@ Four fourteen years old.
 Yes. My dad, as a matter of fact, is the administrator of the juvenile court here in Grant County, which is the county Moses Lake is at. So he's kind of dealing with this boy for the criminal proceeding.
 
 [01:37:39] Art Bell:  
-Do you Do you know of any motive?
+Do you know of any motive?
 
 [01:37:41] Caller 7 (Jake):  
 Actually, from what I've heard from people that know him,
@@ -2199,7 +2199,7 @@ And as we speak, by the way, Long Island's getting clobbered. So, in fact, the w
 Well, I know you love warm weather, and I don't blame you.
 
 [02:15:54] Art Bell:  
-I do. Yes. And so, is this is this winter substantially worse than others you've seen? Do you think the weather is changing? Put you on the spot here.
+I do. Yes. And so, is this winter substantially worse than others you've seen? Do you think the weather is changing? Put you on the spot here.
 
 [02:16:08] Jane Bell:  
 I think I think what you talk about the Quickening is here. I mean I think the weather is weird all over the country. It's the floods, the fires, the snows, the blizzards. We went through a blizzard just recently.
@@ -2797,7 +2797,7 @@ Haven't you ever heard that?
 Well, no, I've heard. I don't know whether I have or not. You know, my reception at home is not from Rochester.
 
 [02:34:29] Art Bell:  
-Really, I don't know. Let me see now. Listen. Oh no, this is this is not the one. This is one of them. Ah, that's one, but that's, that's not really the one I want you to hear. I'll do the other one here in a minute. West of the Rockies, you're on the air with Ma Bell.
+Really, I don't know. Let me see now. Listen. Oh no, this is not the one. This is one of them. Ah, that's one, but that's, that's not really the one I want you to hear. I'll do the other one here in a minute. West of the Rockies, you're on the air with Ma Bell.
 
 [02:34:46] Caller 34:  
 Hi, Miss Ma. Where do you think your son's staying up all night?

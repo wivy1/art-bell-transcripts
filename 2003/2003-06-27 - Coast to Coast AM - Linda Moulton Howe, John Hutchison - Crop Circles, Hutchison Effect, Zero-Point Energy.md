@@ -2158,13 +2158,13 @@ Okay,
 Yeah,
 
 [02:14:48] Caller 1:  
-Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today. He was he was working on a lot of the same types of items that you're working on.
+Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today. He was working on a lot of the same types of items that you're working on.
 
 [02:15:07] Art Bell:  
 He was ridiculed the same way too,
 
 [02:15:09] Caller 1:  
-Very much so. And and that that was my point. Even though that we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but but you know, basically electrical engineers or or anybody who who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I I go to the, you know, your zero point, your `rumormillnews.com`.
+Very much so. And and that that was my point. Even though that we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but but you know, basically electrical engineers or or anybody who who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I I go to the, you know, your zero point, your `rumormillnews.com`.
 
 [02:15:57] John Hutchison:  
 Oh, with the
@@ -2763,7 +2763,7 @@ Five million to develop a prototype, you mean?
 That's basically it. Yes, Congressman Berkeley. I'll just say Berkeley and leave leave the last name out. He's a friend of mine who came personally here in '98 and wrote me a letter.
 
 [02:38:57] Art Bell:  
-Well, it's actually a hell of a good question. Can you can you believe then that given five million dollars, you could develop a unit that would power a house from, for lack of a better term, the ether?
+Well, it's actually a hell of a good question. Can you believe then that given five million dollars, you could develop a unit that would power a house from, for lack of a better term, the ether?
 
 [02:39:10] John Hutchison:  
 I would think so. Yes, you need a good scientific team with an understanding of many aspects of engineering, and of microchip technology, vacuum depositing technology. It can be done. If it was done on a Manhattan-style project, art, it can be done.
@@ -2895,7 +2895,7 @@ I am indeed going to mention him, and he was a man who called this program, who 
 That's.
 
 [02:47:34] Art Bell:  
-But you've got to imagine one or two things are true, John. One that he's piled a dust on the floor right now when he tried to walk through, and all he did was electrocute himself and fry himself, but good. Or he now is at another time. He's left this time frame, and he's in another time. Nobody really knows, but it's been years, and we haven't heard from him, and that was the last, and that story as it was. But he was he was dealing with a lot of things that sounded very much like what you're talking about, John.
+But you've got to imagine one or two things are true, John. One that he's piled a dust on the floor right now when he tried to walk through, and all he did was electrocute himself and fry himself, but good. Or he now is at another time. He's left this time frame, and he's in another time. Nobody really knows, but it's been years, and we haven't heard from him, and that was the last, and that story as it was. But he was dealing with a lot of things that sounded very much like what you're talking about, John.
 
 [02:48:04] John Hutchison:  
 Well, Art, I remember another story I think was brought up by George Noory about some time traveler that went back in time and in a cylinder, and he was crushed, and there would appear to be old photographs from the 30s or something like that.

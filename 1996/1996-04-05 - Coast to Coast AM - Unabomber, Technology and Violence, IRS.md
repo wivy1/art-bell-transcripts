@@ -2484,7 +2484,7 @@ Four years. So you're a veteran stripper.
 Yes, I guess you could say that. I've been broken in.
 
 [02:34:11] Art Bell:  
-Do you do you strip completely or just mostly completely?
+Do you strip completely or just mostly completely?
 
 [02:34:19] Caller 43 (Stacy):  
 Oh, I go to a G-string.
@@ -3470,7 +3470,7 @@ Yes. And really, I mean, you swear on the Bible and the TV Guide of daytime tele
 I do, and I am a religious person, and that's why I was so amazed.
 
 [03:16:01] Art Bell:  
-Would you - would you think that there would be two souls involved?
+Would you think that there would be two souls involved?
 
 [03:16:06] Caller 57:  
 Yes, I would, because you have two two different minds, there, you know.

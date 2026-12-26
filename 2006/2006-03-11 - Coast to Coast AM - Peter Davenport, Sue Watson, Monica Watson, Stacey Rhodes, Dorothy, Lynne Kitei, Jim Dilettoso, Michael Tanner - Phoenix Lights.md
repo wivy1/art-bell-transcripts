@@ -818,7 +818,7 @@ And at that point we were just awestruck to be honest with you and we just could
 Sue, do you corroborate that? Would your impression be that it was a craft that there was something solid between the lights?
 
 [00:55:32] Sue Watson:  
-It was absolutely a craft and something solid because we were. It was right over us and we were looking up. And our two boys, my two younger children that were out there, were actually laying on their backs in the yard and just watching it. And we were just watching it, and it was it was so close. I mean, they were waving, boys. Now it was dark outside, but they were waving. It was so close, like maybe somebody up there can see us.
+It was absolutely a craft and something solid because we were. It was right over us and we were looking up. And our two boys, my two younger children that were out there, were actually laying on their backs in the yard and just watching it. And we were just watching it, and it was so close. I mean, they were waving, boys. Now it was dark outside, but they were waving. It was so close, like maybe somebody up there can see us.
 
 [00:55:59] Art Bell:  
 Holy mackerel! Yeah,

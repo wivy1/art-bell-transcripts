@@ -204,7 +204,7 @@ And so it's actually it's really seismically it's somewhat doing its normal thin
 Someone sent me. Oh, I know what it was. I remember now. Somebody sent me a piece of email that said the Hayward fault, which is normally just sort of sludging along at a slow pace, has been lunging. Do you hear anything about that?
 
 [00:14:49] Charles Watson:  
-Yeah, there was there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
+Yeah, there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
 
 [00:15:13] Art Bell:  
 Sure,
@@ -1862,7 +1862,7 @@ Thank God I didn't realize it until after he was dead. It didn't all come togeth
 No, I understand. And where where are you? What part of the South?
 
 [01:51:01] Caller 18:  
-Okay, I'm in Georgia, but at that time I was I was born and raised in North Alabama, Cullman County.
+Okay, I'm in Georgia, but at that time I was born and raised in North Alabama, Cullman County.
 
 [01:51:06] Art Bell:  
 Right.
@@ -2721,7 +2721,7 @@ Well, I don't, I don't know what. I don't even understand what your position is 
 I'm just, you know, having interest in it. I've studied it quite a bit. So,
 
 [02:30:44] Art Bell:  
-Really, are you, are you a white supremacist?
+Really, are you a white supremacist?
 
 [02:30:46] Caller 30 (Dave):  
 No, I'm not. I'm a Christian, but I think the Kingdom Identity movement is just a, it's a doctrine. It's a way of interpreting the Bible, and it's a kind of a subcurrent throughout Christianity and certain certain sects, like in certain Protestant and Catholic, you know, sects of Christianity throughout. You know, the ever since the time of Christ, really, it's been a movement, but it's not a new thing.
@@ -3481,7 +3481,7 @@ In my life, my grandfather never did believe there was a Holocaust. He was a Ger
 Well, when you believe it, when you when you embrace it, when you believe it, then you have to accept some genetic shame, I guess, and so the inclination is not to do that.
 
 [03:11:44] Caller 43 (Edward):  
-Yes, and you know, having having seen my father involved, both as you know, he was he was a a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
+Yes, and you know, having having seen my father involved, both as you know, he was a a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
 
 [03:12:29] Art Bell:  
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.

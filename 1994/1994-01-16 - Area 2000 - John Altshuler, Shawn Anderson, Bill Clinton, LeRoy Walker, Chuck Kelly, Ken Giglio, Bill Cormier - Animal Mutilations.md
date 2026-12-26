@@ -166,7 +166,7 @@ Using them for nutrition.
 If that were the intent, Doctor, would those samples be typical of what you would want for that sort of research?
 
 [00:19:00] John Altshuler:  
-That also is a is a very difficult question to answer, and the only reason I say that, not that I'm trying to be evasive, is that the genetic code, which has been described for many years, you know, 30 years anyway. Watson and Crick did that eloquently a long time ago, and there's been a great deal of additional information in the last number of years, especially the last few, regarding changes in the code. But nonetheless, the genetic code is uniform for tissue, be it from the eye, the rectum, anogenital area, chest, doesn't really matter.
+That also is a very difficult question to answer, and the only reason I say that, not that I'm trying to be evasive, is that the genetic code, which has been described for many years, you know, 30 years anyway. Watson and Crick did that eloquently a long time ago, and there's been a great deal of additional information in the last number of years, especially the last few, regarding changes in the code. But nonetheless, the genetic code is uniform for tissue, be it from the eye, the rectum, anogenital area, chest, doesn't really matter.
 
 [00:19:41] Art Bell:  
 All right,
@@ -515,7 +515,7 @@ Well, I have to behave as a creature of logic. I think you would be the one that
 
 I will tell you frankly that that if you look at the facts that we know, not that we speculate about, then one can come to a reasonable conclusion. And the facts are, first of all, that unmarked helicopters seem to predominate around these animal deaths for some unknown reason.
 
-Secondly, are these simply a figment of the imagination of subjects, or are these in fact reality? And if the airport or the government or something of that type, because all aircraft in the United States have an N number that identifies them. And if they're unmarked, why they're they're marked without marks? They have no N number to identify them. And if so, what are they doing there? Are they investigating the mutilations that are being are being done, or are they in fact with them?
+Secondly, are these simply a figment of the imagination of subjects, or are these in fact reality? And if the airport or the government or something of that type, because all aircraft in the United States have an N number that identifies them. And if they're unmarked, why they're they're marked without marks? They have no N number to identify them. And if so, what are they doing there? Are they investigating the mutilations that are being done, or are they in fact with them?
 
 I spoke to an investigator just within the last two days or three days that told me that again, there's been a tremendous number of sightings of helicopters. But in only one instance does he know that he's been involved in a lot of them. In only one instance does he know about helicopters arriving. to the time of the mutilation, they all occur afterwards, and I, you know, I can't explain that either.
 
@@ -594,7 +594,7 @@ It is on a Sunday evening. This is Area 2000. You're listening to Dr. Altshuler 
 I think somewhere in the 30 range. I haven't really made a count, but it's somewhere in there, thirty to forty.
 
 [01:05:16] Art Bell:  
-Thirty to forty. The most common aspect of them is the is the heat or the type of incision or the missing blood, and that that's the most common thread that runs through them.
+Thirty to forty. The most common aspect of them is the heat or the type of incision or the missing blood, and that that's the most common thread that runs through them.
 
 [01:05:30] John Altshuler:  
 I would say that is yes. Now, out of all these that have done, not all of them have in fact been unexplained. I mean, a number of them have shown no change whatsoever. So it's not uniformly that they're all typical. You know, a fair number of them are, but they aren't.
@@ -630,7 +630,7 @@ Indeed,
 I think I can be criticized for jumping to conclusions. I'm not going to do that.
 
 [01:08:17] Art Bell:  
-Well, what kind of a response? You know what you're writing. What kind of a response would you expect from the scientific world, from your publication? Do you do you expect it to generate more research and consultation? Do you think it'll bring a flood of that, or do you think they will simply absorb it and move on, or what kind of reaction do you think you'll get?
+Well, what kind of a response? You know what you're writing. What kind of a response would you expect from the scientific world, from your publication? Do you expect it to generate more research and consultation? Do you think it'll bring a flood of that, or do you think they will simply absorb it and move on, or what kind of reaction do you think you'll get?
 
 [01:08:44] John Altshuler:  
 I really don't know. I would hope the former. Would hope that it would inspire other investigators to be involved and to help. That would be my dream.
@@ -802,7 +802,7 @@ Gee, that's quite an action to take. I mean, one one would presume, even without
 Well, you know, the ranchers were very upset about this. Back in the early '70s, when there were quite a few of the mutilations taking place in Las Animas County, down in Colorado, the ranchers would shoot at any airplane that flew by.
 
 [01:18:28] Art Bell:  
-Yeah. Oh boy. Well, that brings on another question, Doctor. Before I let it slide, that is the frequency of these incidences with regard to geographic location. Now, obviously, there's more farming in the Midwest and West, and cattle ranching and so forth. But is there is there any one particular area more frequently plagued with this sort of thing than another?
+Yeah. Oh boy. Well, that brings on another question, Doctor. Before I let it slide, that is the frequency of these incidences with regard to geographic location. Now, obviously, there's more farming in the Midwest and West, and cattle ranching and so forth. But is there any one particular area more frequently plagued with this sort of thing than another?
 
 [01:19:00] John Altshuler:  
 You mentioned earlier there seems to be a cyclical phenomenon regarding these events. There also happens to be a geographic frequency that occurs at different times.

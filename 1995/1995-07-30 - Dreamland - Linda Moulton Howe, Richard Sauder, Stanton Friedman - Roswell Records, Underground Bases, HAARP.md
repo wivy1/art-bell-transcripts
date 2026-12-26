@@ -373,7 +373,7 @@ Yeah, just kidding.
 You know, I would like to follow up with this Project HAARP information we were discussing before the break.
 
 [00:47:09] Art Bell:  
-All right, may I may I ask one question that relates to it, Doctor? If, if, if they're not, in other words, I don't know how far into the earth they can look. But obviously, at the higher levels of government, we know already where the tunnels are that we have dug. We know where the bases are underground that we have created. So therefore, what are we looking for?
+All right, may I ask one question that relates to it, Doctor? If, if, if they're not, in other words, I don't know how far into the earth they can look. But obviously, at the higher levels of government, we know already where the tunnels are that we have dug. We know where the bases are underground that we have created. So therefore, what are we looking for?
 
 [00:47:36] Richard Sauder:  
 Well, I would like to address that first of all. I think the important thing to remember is that the government, the federal government we have, is not monolithic. I have heard it described by one observer as the most complex human institution ever devised. For that reason, I don't rule out, for example, the possibility that, given the extreme compartmentalization and the extreme degree of secrecy for covert projects in the military, the intelligence agencies, and the military-industrial complex, that there may be agencies, organizations, corporations who may have made or be making their own tunnels, shelters, or underground facilities that they may, with some degree of success, have kept secret from others.
@@ -404,7 +404,7 @@ Yes.
 I know everybody's going to sigh, but to me, Richard, the weather has seemed odd to the point of- and I know have very short mortal lives, and we get a very short look at the- we don't see the larger scheme, but it's too hot. It's just too hot in too many parts of the country. Weather patterns seem to have changed. Could HAARP have any effect on the weather?
 
 [00:51:17] Richard Sauder:  
-I'm pretty sure it could, as I understand it from what I've read in the alternative press, including some of the information that's come out through PACE, for example, the Planetary Association for Clean Energy out of Ottawa, Canada. Dr. Michrowski is the is the director of that, and by the way, would be an excellent guest for this show.
+I'm pretty sure it could, as I understand it from what I've read in the alternative press, including some of the information that's come out through PACE, for example, the Planetary Association for Clean Energy out of Ottawa, Canada. Dr. Michrowski is the director of that, and by the way, would be an excellent guest for this show.
 
 Through my readings in PACE and other alternative media outlets, it seems to me that indeed, HAARP has the capability to lift, physically lift through electrical, through electrically charging huge, huge areas of the atmosphere, physically lift vast areas of the atmosphere.
 
@@ -1038,7 +1038,7 @@ I'm calling from Phoenix, Arizona. I'm Ariel. I used to be with Military Intelli
 No kidding.
 
 [01:42:32] Caller 6 (Ariel):  
-And we used to take our little tour of duty for annual training out at a little place called Fort Irwin. I was wondering if your guest could answer a couple of questions. Sir, do you do you know about Goldstone Regional Deep Space Tracking Station and the Western Command Center? And were you aware that President Bush visited the command center at the same time that Gorbachev visited the same Southern California area?
+And we used to take our little tour of duty for annual training out at a little place called Fort Irwin. I was wondering if your guest could answer a couple of questions. Sir, do you know about Goldstone Regional Deep Space Tracking Station and the Western Command Center? And were you aware that President Bush visited the command center at the same time that Gorbachev visited the same Southern California area?
 
 [01:43:04] Richard Sauder:  
 No, I didn't know that. I, I am familiar with the Goldstone facility. Never visited, but I've read about it.

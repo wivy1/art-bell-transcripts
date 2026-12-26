@@ -654,7 +654,7 @@ Yeah, I felt that.
 In what what in what way do you see rudeness there?
 
 [00:34:11] Caller 8:  
-Well, it's your tone and your spirit, Rod. I mean, Mr. Bell, you give the impression that somehow an innocent question is a is a is a stupid thing to do.
+Well, it's your tone and your spirit, Rod. I mean, Mr. Bell, you give the impression that somehow an innocent question is a stupid thing to do.
 
 [00:34:24] Art Bell:  
 Well, I'm sorry you take it that way. I didn't feel that way about it. You took it that way, apparently. I don't feel that
@@ -1533,7 +1533,7 @@ I know,
 And that's just a shame.
 
 [01:08:54] Art Bell:  
-I know, and the Clinton administration has served up-you know-they have, in fact, cut the deficit, which is not bad; it's good. But the American people have been have been lulled into believing that means the debt situation is under control. All it means is we're piling onto the debt at roughly half the rate we were.
+I know, and the Clinton administration has served up-you know-they have, in fact, cut the deficit, which is not bad; it's good. But the American people have been lulled into believing that means the debt situation is under control. All it means is we're piling onto the debt at roughly half the rate we were.
 
 [01:09:16] Caller 22 (Bill):  
 Yep, exactly.
@@ -2919,7 +2919,7 @@ Lucifer, the cat.
 Oh, he was wonderful. He had a broken tail, and if you ever touched it, all Hades would break loose.
 
 [02:10:16] Art Bell:  
-I see. I see. But there's. Can't you can't you put a cat's tail in a splint?
+I see. I see. But there's. Can't you put a cat's tail in a splint?
 
 [02:10:24] Caller 43:  
 Well, my daughter found him in a gunny sack.
@@ -3117,7 +3117,7 @@ But very little difference between what they do,
 Right? I understand.
 
 [02:15:25] Art Bell:  
-Understand what they will do. Do you do you believe that to be correct or incorrect?
+Understand what they will do. Do you believe that to be correct or incorrect?
 
 [02:15:29] Caller 45:  
 I understand what you're saying. Okay, but issues are issues. You can't please all the people, you know, all the time. Say both of these candidates were just cheerio, Democratic or Republican. There was no scandalism, no nothing. Scandalism. Nothing in the media that's been you know tearing Clinton down and getting people you know hyped up or whatnot. Say they were both, you know.

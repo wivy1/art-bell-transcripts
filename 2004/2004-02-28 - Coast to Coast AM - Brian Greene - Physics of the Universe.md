@@ -468,7 +468,7 @@ Well, there you are.
 I'm sorry.
 
 [00:41:01] Art Bell:  
-That's all right. Okay. Anyway, so you how do you think of it? I mean, do you do you think of it as right or wrong? Is it wrong to you, morally, ethically, somehow?
+That's all right. Okay. Anyway, so you how do you think of it? I mean, do you think of it as right or wrong? Is it wrong to you, morally, ethically, somehow?
 
 [00:41:11] Caller 9:  
 Well, I feel that I feel society has a lot to do with how things are going on nowadays. Gay being around. I mean, for example, in wildlife, you don't see two male birds wanting to get together. And you know,

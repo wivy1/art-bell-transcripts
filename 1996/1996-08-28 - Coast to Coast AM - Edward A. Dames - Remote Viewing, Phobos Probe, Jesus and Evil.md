@@ -545,7 +545,7 @@ Yes.
 I find this very interesting. But what makes me wonder, if you care to comment on this, is if if and when someday we decide to send the first manned space Mars expedition, how fast should a spacecraft should be traveling for human travel, and also how long will it take to get there? And when we do get there, will there be weapons, you know, required just in case for a confrontation? You know.
 
 [00:48:52] Art Bell:  
-All right. Well, I think a lot of the questions are fairly obvious. We can get to Mars. I think they said in about a year and a half. Is that is that about right, Major?
+All right. Well, I think a lot of the questions are fairly obvious. We can get to Mars. I think they said in about a year and a half. Is that about right, Major?
 
 [00:48:59] Edward A. Dames:  
 That's about
@@ -1691,7 +1691,7 @@ All right, fair answer. Art, after reading your guest's partial resume, which wa
 Well, I remember Vint Hill Farms from my young days with ASA and NSA. So we were in the same outfit when 30 years ago. How do I get around that? It's simply that this technique, the techniques that we evolved over many, many long years of hard work were about to be thrown out by the government because of controversy, and so I took the techniques and my commission and went into the civilian world with them. That's how I got around it. If the government is not going to use these for any reason, they're such that such a powerful tool. It's in my mind as great as as significant as the discovery of fire. I've said that before. I'll say it again. Or the rediscovery of fire. In this case, we may be resurrecting things that have come and gone any number of times, and I am not about to keep that in the hands of a Department of Defense or a small coterie of people or anybody else. It's going out on the streets.
 
 [02:21:47] Art Bell:  
-Are you are you at risk for that?
+Are you at risk for that?
 
 [02:21:49] Edward A. Dames:  
 Yes, I've been at risk. I still am.

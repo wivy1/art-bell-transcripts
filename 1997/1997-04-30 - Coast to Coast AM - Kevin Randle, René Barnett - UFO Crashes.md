@@ -895,7 +895,7 @@ Kevin, I wonder, have you ever heard any kind of report, official or otherwise, 
 Palomar or other observatories?
 
 [01:26:29] Caller 4 (George):  
-Yeah, I ask that because I, gosh, when I got married in 1950, a guy named Artie Auerbach had a big reunion when my dad came out from New York to for the wedding. Artie was Mister Kitzel on the Jack Benny show. I don't know if you guys are old enough to remember that. He's a guy that had a little Yiddish accent, and he'd say hello, Mister Benny, and he'd go through these comic routines. Well, Artie, at the wedding dinner, he was telling a story that a friend of his was a was a scientist at Palomar, and that ever since we started setting off atom bombs, they were tracking large bodies that were going from one planet to another. The size of one of them, they said, was roughly three times the size of the Queen Mary, and there was one they called the Milk Run because it was a regular run that they could they could depend on to show up.
+Yeah, I ask that because I, gosh, when I got married in 1950, a guy named Artie Auerbach had a big reunion when my dad came out from New York to for the wedding. Artie was Mister Kitzel on the Jack Benny show. I don't know if you guys are old enough to remember that. He's a guy that had a little Yiddish accent, and he'd say hello, Mister Benny, and he'd go through these comic routines. Well, Artie, at the wedding dinner, he was telling a story that a friend of his was a scientist at Palomar, and that ever since we started setting off atom bombs, they were tracking large bodies that were going from one planet to another. The size of one of them, they said, was roughly three times the size of the Queen Mary, and there was one they called the Milk Run because it was a regular run that they could they could depend on to show up.
 
 [01:27:30] Art Bell:  
 All right, I think that is a good question with regard to observatories. They would be very unlikely, I think, to observe anything. For example, scooting about within the atmosphere because that's not what they're looking for. But with regard to something moving from one planet to another, yes. Observatories, what do we know, if anything, Kevin, about what observatories have seen or when they get anomalous things that they see, do they simply discard it?
@@ -1114,7 +1114,7 @@ Okay, thank you.
 All right, thank you very much, Kevin. I'm going to have two NASA guys here tomorrow night. Pretty unusual opportunity. They're both public affairs kind of guys, respectively. But if you could ask either one of them or NASA itself a question, what would you ask?
 
 [01:42:59] Kevin Randle:  
-Oh gee, there's so many things that spring to mind immediately. I think I would try to pin them down on the stories of astronaut sightings of UFOs, and are those are those stories suppressed?
+Oh gee, there's so many things that spring to mind immediately. I think I would try to pin them down on the stories of astronaut sightings of UFOs, and are those stories suppressed?
 
 [01:43:16] Art Bell:  
 All right. Well, if you or anybody else would like to submit a list of questions that you think would be fun to ask when you actually have NASA right here, feel free to do so. Fax them to me. I'll ask them.
@@ -1443,10 +1443,10 @@ Hey, Kevin Randle, this is Joseph from LA. How you doing?
 Pretty good.
 
 [02:00:51] Caller 14 (Joseph):  
-Hey, how's the other side of the parallel universe look to you? Is it is it somewhat obscure over there? All right.
+Hey, how's the other side of the parallel universe look to you? Is it somewhat obscure over there? All right.
 
 [02:01:00] Art Bell:  
-Well, I don't know what that means, but Kevin, it is a good question regarding where these things come from. Is it in your mind equally possible that instead of coming from another place through space, as we imagine transit at the speed of light or even greater, or is it is it equally possible they come from another parallel dimension of some sort?
+Well, I don't know what that means, but Kevin, it is a good question regarding where these things come from. Is it in your mind equally possible that instead of coming from another place through space, as we imagine transit at the speed of light or even greater, or is it equally possible they come from another parallel dimension of some sort?
 
 [02:01:29] Kevin Randle:  
 My personal belief is it's more likely they are from another planet in our dimension in our galaxy. I think it is less plausible, less likely that they are interdimensional. I think it's less likely than that that they might be time travelers from our future. It just seems to me the evidence seems to suggest they are from our dimension outside of our solar system. But these other answers, until we have a final explanation for what UFOs are, can't be ruled out. Can't be ruled out. They're just not as likely as the extraterrestrial hypothesis.

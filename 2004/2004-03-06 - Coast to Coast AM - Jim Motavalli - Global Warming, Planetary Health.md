@@ -607,7 +607,7 @@ We have done that. It's possible that Kyoto could go into effect without the Uni
 Right.
 
 [00:57:21] Jim Motavalli:  
-But even even with a number of nations endorsing the treaty, the actual carbon dioxide emissions from most of the industrialized countries is far above what would be necessary for them to meet Kyoto goals. If you look, for instance, at Mexico, in 2010, it's projected to be 78% above the Kyoto goals. Korea is supposed to be 233% above, Brazil 150% above. So, these are these are emerging industrial powers that are drastically increasing their carbon dioxide emissions from manufacturing, from adding cars to the road, from burning coal, all the different things that contribute to.
+But even even with a number of nations endorsing the treaty, the actual carbon dioxide emissions from most of the industrialized countries is far above what would be necessary for them to meet Kyoto goals. If you look, for instance, at Mexico, in 2010, it's projected to be 78% above the Kyoto goals. Korea is supposed to be 233% above, Brazil 150% above. So, these are emerging industrial powers that are drastically increasing their carbon dioxide emissions from manufacturing, from adding cars to the road, from burning coal, all the different things that contribute to.
 
 [00:58:04] Art Bell:  
 Well, I mean it's true. At one time, not very long ago, the United States was the leading and one of the only truly industrialized nations. And now, well, some years ago, I visited China, and that'll scare you to death. I mean, they've got 40 miles of factories I drove past, and semis going back and forth, and the air would would make our air look pristine. It was awful.
@@ -1334,7 +1334,7 @@ Yes.
 I'm less than sanguine about that.
 
 [01:53:19] Art Bell:  
-Well, is it is it true that to produce the hydrogen cells with fossil fuels or byproducts thereof would be as damaging, probably, to our ecology as what we're doing now, or pretty close?
+Well, is it true that to produce the hydrogen cells with fossil fuels or byproducts thereof would be as damaging, probably, to our ecology as what we're doing now, or pretty close?
 
 [01:53:36] Jim Motavalli:  
 Well, you could say that because we haven't yet developed the most efficient ways of generating hydrogen. The problem is not really the way the cells work; it's getting the hydrogen to power the cells.
@@ -1484,7 +1484,7 @@ Yeah, that's a pretty big undertaking.
 Yeah, it was. So we did that, and it produced an article for E Magazine in 2000, and then it seemed to me that this was too big a topic. And of course, the reports continued after we'd done the article, and I began to think that we could turn it into a book. Also, I thought we really should illustrate this as much as possible.
 
 [02:04:04] Art Bell:  
-All right, question for you: You mentioned a non-connection between different areas of science, for example, disease or the oceans' a dying off, or the phytoplankton going away, or storms, more frequent storms. In other words, all of this information that should be correlated and connected for some reason is not being connected, and and you say that's one of the reasons awareness hasn't dawned on the American people. How do we get them connected? How do we? Is it is it laziness on the part of the media which doesn't understand enough of the problem to be connecting these or what?
+All right, question for you: You mentioned a non-connection between different areas of science, for example, disease or the oceans' a dying off, or the phytoplankton going away, or storms, more frequent storms. In other words, all of this information that should be correlated and connected for some reason is not being connected, and and you say that's one of the reasons awareness hasn't dawned on the American people. How do we get them connected? How do we? Is it laziness on the part of the media which doesn't understand enough of the problem to be connecting these or what?
 
 [02:04:49] Jim Motavalli:  
 Well, the media doesn't always look at the big picture of things. For instance, they might report that fifteen thousand people died last summer in France, but they won't really speculate on the cause for that.
@@ -1681,7 +1681,7 @@ Yeah. Well, the other thing I wanted to ask you, Jim, is have you ever heard of 
 Actually, it goes even further than that. Let's let's use that as a launching point for climate control. There are certain military, I think it's the Army or the Air Force. One of them has claimed they will own the weather by the year twenty five twenty five or whatever. And so, do you suppose that there are experiments going on with trying to affect climate change using science?
 
 [02:20:15] Jim Motavalli:  
-Yeah, but I think there's a difference between changing weather and changing climate because climate is a much more macro effect. And I think we are, we are experimenting with climate right now by emitting as much carbon dioxide as ever. But yeah, I have heard people say that by pouring iron in certain parts of the ocean, you could create a new ice age. And this is the kind of thing that is largely unproven. And we're talking about what's called carbon sequestration. This is one of the answers to the carbon problem we've been looking at, where you hide carbon, you generate carbon, but you don't let it get emitted into the atmosphere, and you bury it deep in the ocean, and this is something that President Bush's plans actually call for as a way of generating hydrogen. That you would use a coal gasification instead of burning coal, which is very much aggravates the global warming. You would gasify coal and then sequester the resulting carbon under the ocean. Whether this would work or not is very speculative.
+Yeah, but I think there's a difference between changing weather and changing climate because climate is a much more macro effect. And I think we are experimenting with climate right now by emitting as much carbon dioxide as ever. But yeah, I have heard people say that by pouring iron in certain parts of the ocean, you could create a new ice age. And this is the kind of thing that is largely unproven. And we're talking about what's called carbon sequestration. This is one of the answers to the carbon problem we've been looking at, where you hide carbon, you generate carbon, but you don't let it get emitted into the atmosphere, and you bury it deep in the ocean, and this is something that President Bush's plans actually call for as a way of generating hydrogen. That you would use a coal gasification instead of burning coal, which is very much aggravates the global warming. You would gasify coal and then sequester the resulting carbon under the ocean. Whether this would work or not is very speculative.
 
 [02:21:29] Art Bell:  
 Do you know of or have you heard? I mean, the Russians made certain claims, Jim, for example, about being able to create on demand a cyclone and do other things from space. Do you think any of that's really going on?
@@ -2153,7 +2153,7 @@ I haven't heard of the Florida mountains.
 No, no, you don't.
 
 [02:49:48] Jim Motavalli:  
-But we have in the book we have a whole chapter on coral bleaching in the Florida Keys because this is this is a huge problem. It still looks beautiful off Key West and everything, but under the sea, we've had dramatic effects. And I do think Florida is one of the areas that's threatened not just by sea level rise, but particularly by an increase in storm activity. And Florida, in our book, we show pictures of how the Florida environment is very built up. It's built up right to the water's edge because of how valuable that waterfront property is, and that gives storms, it gives beach areas nowhere to go because there's nowhere to retreat to. The water can't retreat into a natural area; it goes into people's basements.
+But we have in the book we have a whole chapter on coral bleaching in the Florida Keys because this is a huge problem. It still looks beautiful off Key West and everything, but under the sea, we've had dramatic effects. And I do think Florida is one of the areas that's threatened not just by sea level rise, but particularly by an increase in storm activity. And Florida, in our book, we show pictures of how the Florida environment is very built up. It's built up right to the water's edge because of how valuable that waterfront property is, and that gives storms, it gives beach areas nowhere to go because there's nowhere to retreat to. The water can't retreat into a natural area; it goes into people's basements.
 
 [02:50:38] Art Bell:  
 Yes,

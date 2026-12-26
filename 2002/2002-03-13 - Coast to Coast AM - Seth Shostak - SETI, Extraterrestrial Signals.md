@@ -528,7 +528,7 @@ Just fine, Art.
 All right. Let me tell everybody about you. And it was so cool being able to call up and hear the Arecibo introduction in English and in Spanish. I just couldn't resist. But first two times I tried on the air, I flopped. So here, here we go. Seth is an astronomer involved with the with Project Phoenix, as you heard. He just answered the phone. Has a B.A. in physics from Princeton and a Ph.D. in astronomy from Caltech. But he's also responsible for much of the outreach activities of the institute. He edits the newsletter, oversees the website, gives talks, and writes magazine articles and books about SETI. He also teaches a half dozen informal education classes on astronomy and other topics in the Bay Area. Before coming to SETI, Seth did research work on galaxies using radio telescopes at observatories and universities in America and Europe. His avocations include photography, filmmaking, and electronics. He is also the inventor of the electric banana, a fact he claims has had little positive influence on his life. What? What's the electric banana, Seth?
 
 [00:50:59] Seth Shostak:  
-Well, all I can tell you, Art, is that it has appeal. But in fact, it was it was a present I made for someone's birthday party, and curiously, it was picked up by the media for a while. This was back when I was a student. I must confess, and it became something of a celebrity at a local rock radio station down in Los Angeles, KRLA, which they would advertise as the only radio station with an electrical banana product of Caltech research and engineering.
+Well, all I can tell you, Art, is that it has appeal. But in fact, it was a present I made for someone's birthday party, and curiously, it was picked up by the media for a while. This was back when I was a student. I must confess, and it became something of a celebrity at a local rock radio station down in Los Angeles, KRLA, which they would advertise as the only radio station with an electrical banana product of Caltech research and engineering.
 
 [00:51:28] Art Bell:  
 Seth,
@@ -1008,7 +1008,7 @@ Nope, never in that mode.
 Well, from an intellectual point of view.
 
 [01:31:48] Seth Shostak:  
-Yeah, no, it was it was a very trying time, and to be quite honest, I was sitting with the CEO of the SETI Institute in our boardroom when the Senate was taking its vote on this amendment that, in fact, killed the NASA SETI program. And we were under the impression that there was enough congressional support to keep NASA SETI going, and we were wrong about that, actually.
+Yeah, no, it was a very trying time, and to be quite honest, I was sitting with the CEO of the SETI Institute in our boardroom when the Senate was taking its vote on this amendment that, in fact, killed the NASA SETI program. And we were under the impression that there was enough congressional support to keep NASA SETI going, and we were wrong about that, actually.
 
 [01:32:13] Art Bell:  
 So it was a nasty surprise.

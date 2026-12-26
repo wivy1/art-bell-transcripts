@@ -636,7 +636,7 @@ And
 Finally, that quit about 10 or 11 years ago, and so I felt that maybe it had finally gone away. But it's one of those things that I don't think it ever goes away.
 
 [00:54:41] Art Bell:  
-Huh. When you say lifting body, can you can you give us any more than that? Lifting body, lifting body.
+Huh. When you say lifting body, can you give us any more than that? Lifting body, lifting body.
 
 [00:54:51] Dan:  
 Well, basically, I'll try to use simpler terms. A lifting body could be considered an airfoil, or something that would could be used in the atmosphere to create lift, such as in an aircraft, a powered aircraft.
@@ -2318,7 +2318,7 @@ And as I understand, when oh. Oh, can't remember the names. Bill, Bill's dad, Ma
 Yes
 
 [02:26:24] Caller 30 (Dave):  
-The wreckage, he had a young fella riding with him. They were they were checking his fences and all that next morning. And so one of the first things he did was take the kid back home. And he took some parts of the wreckage with him. And the kid was my cousin, and the parents of the kid was my dad's older sister and her husband. And they were the among the first people to see it. And my dad later saw Mac Brazel in Roswell when he was under military escort. And my dad's younger brother.
+The wreckage, he had a young fella riding with him. They were checking his fences and all that next morning. And so one of the first things he did was take the kid back home. And he took some parts of the wreckage with him. And the kid was my cousin, and the parents of the kid was my dad's older sister and her husband. And they were the among the first people to see it. And my dad later saw Mac Brazel in Roswell when he was under military escort. And my dad's younger brother.
 
 [02:26:58] Art Bell:  
 Do you possess any of those parts?

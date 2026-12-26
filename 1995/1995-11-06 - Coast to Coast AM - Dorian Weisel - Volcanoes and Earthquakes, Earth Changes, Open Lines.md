@@ -214,7 +214,7 @@ Could you could you believe in the devil without believing in God? I would think
 Well, that's what I was. My point was supposed to be is I don't see how you could say one without the other.
 
 [00:15:52] Art Bell:  
-Or is the inverse also true? So then, can we can we believe that the number of people believing in the devil is also the number of people believing in God?
+Or is the inverse also true? So then, can we believe that the number of people believing in the devil is also the number of people believing in God?
 
 [00:16:02] Caller 2:  
 I would think so, but I bet if you ask those people that they wouldn't want to admit that. It's always much easier to acknowledge the evil than it is. But you know what I mean? Like it's unpopular to say I believe in God, so people don't want to admit that. Or
@@ -2347,7 +2347,7 @@ Their motivation has not been in the long term these these earth sciences that w
 The Hawaiian Volcano Observatory is unique in that it was started privately in 1912. It was started with private donated funds, and it was taken over in the 40s by the USGS. But the whole real calling of studying volcanoes is an individual one, and you would look at the people who do it as individuals who found a way to get subsidized for the rest of their life to do something they want to do, and they're paying the piper.
 
 [02:47:43] Art Bell:  
-Is there is there in your view any way to prevent the coming Earth changes?
+Is there in your view any way to prevent the coming Earth changes?
 
 [02:47:48] Dorian Weisel:  
 Hell no, no no. I mean, I think Gordon said it really crystal clear. He said he didn't laugh. Golden light forming where people practice healthy community, practice your heart, and you can move mountains with that,

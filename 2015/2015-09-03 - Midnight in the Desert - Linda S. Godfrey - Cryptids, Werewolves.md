@@ -1016,7 +1016,7 @@ Mm.
 Putting hotels into space. He's got oh he's got contracts with NASA. He's really turned a corner. But I think with that ranch, he answered some questions, Linda, and I think the answers are amazing answers. And he just
 
 [01:44:23] Linda S. Godfrey:  
-I would like to know those answers. Did he did he share that with you?
+I would like to know those answers. Did he share that with you?
 
 [01:44:27] Art Bell:  
 Not in every case. He shared with me the things, the impossible things that happened there. He bought it because those things were happening there, and then he documented them. I believe he found out what he wanted to know and moved on. That's just my opinion.

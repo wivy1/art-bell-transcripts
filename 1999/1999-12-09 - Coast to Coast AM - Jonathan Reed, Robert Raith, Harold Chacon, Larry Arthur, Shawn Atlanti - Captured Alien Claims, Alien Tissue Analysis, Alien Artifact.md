@@ -871,7 +871,7 @@ The ninth day from day one, when I brought the creature home, I basically had be
 Right.
 
 [01:30:32] Jonathan Reed:  
-And I kept going, and then later came back early, early in the morning to my house being just completely torn apart. It was it was just as if a cyclone had gone through there.
+And I kept going, and then later came back early, early in the morning to my house being just completely torn apart. It was just as if a cyclone had gone through there.
 
 [01:30:44] Art Bell:  
 Okay, this was in the Seattle area where you lived. All right. Okay, a lot of people found that hard to believe-a kind of a men in black type story, coming to you know take away all the all the evidence. But we now know that some of it, at least, was saved thanks to the doctor. In the last hour, we now have the line, Larry Arthur. Larry, how do you know Dr. Reed?
@@ -1758,7 +1758,7 @@ Well, as I said earlier, we split everything into different lots.
 Wise move.
 
 [02:24:47] Jonathan Reed:  
-So that I could. Well, at the time we were being followed in cars. We were being. We knew that somebody's house had been gone through, and it was it was getting down to the the five minute to twelve moment, where you know if we didn't do something, we were going to lose everything.
+So that I could. Well, at the time we were being followed in cars. We were being. We knew that somebody's house had been gone through, and it was getting down to the the five minute to twelve moment, where you know if we didn't do something, we were going to lose everything.
 
 [02:25:08] Art Bell:  
 Okay.
@@ -3092,7 +3092,7 @@ But big problems, like one of the printers' building burned down.
 Oh, that's a problem.
 
 [03:28:44] Jonathan Reed:  
-See, I mean, this isn't a little thing. These are these are big issues, but people don't realize that this stuff is going on.
+See, I mean, this isn't a little thing. These are big issues, but people don't realize that this stuff is going on.
 
 [03:28:53] Caller 8:  
 I do.

@@ -1921,7 +1921,7 @@ It seems to me it has been lost in the shuffle of all the follow-up with Dr. Bro
 Yep, no question about it. The Shramek photograph, the Japanese photograph, never explained properly, and all the other anomalies associated with Hale-Bopp buried under the a landslide of public reaction to the Brown business.
 
 [02:48:52] Caller 18 (Linda):  
-Is there is there a way we can regenerate the focus back to finding out what that was?
+Is there a way we can regenerate the focus back to finding out what that was?
 
 [02:48:59] Art Bell:  
 I doubt it. I'm being honest with you. I doubt it. Yeah, it is unfortunate, and as I said with Whitley a while ago, it is the direct result of disinformation. It's the way the public is managed, and they come to a conclusion, rightly or wrongly, and ignore everything else. It's just the way it is.

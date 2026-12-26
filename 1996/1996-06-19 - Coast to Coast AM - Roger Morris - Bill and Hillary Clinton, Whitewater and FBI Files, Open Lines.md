@@ -159,7 +159,7 @@ Well, I don't think there's any way to stop this. I think she has she has to fac
 So far. Remarkable. What about Mr. Clinton's very early life? He had a very troubled family life, didn't he? And and does that tell us why he acts the way he does today?
 
 [00:31:19] Roger Morris:  
-Well, I'm not a psychohistorian, and I and I don't have a license to practice psychotherapy, so I won't draw any conclusions about this. But as an historian and and an investigative journalist, I can tell you that it was an abused childhood, severely abused, emotionally and physically. In fact, he and his younger brother Roger were often taken to pediatricians or to the emergency rooms of hospitals in Hot Springs because of the beatings they received from this alcoholic stepfather and their mother, Virginia Clinton. Really tried to cover all of this up, tried to have those records expunged, and was generally successful in doing so. It was a scandal that that was kept behind closed doors in the 1940s and 50s in Hot Springs. I interviewed people who lived next door or across the street. Often, their closest neighbors didn't know that the police were called in the middle of the night, or that there were beatings of the children or beatings of the mother. But young Bill Clinton, from almost the moment he was four or five on, witnessed brutality against his mother, shouting matches in the middle of the night. It was it was an extremely tortured childhood.
+Well, I'm not a psychohistorian, and I and I don't have a license to practice psychotherapy, so I won't draw any conclusions about this. But as an historian and and an investigative journalist, I can tell you that it was an abused childhood, severely abused, emotionally and physically. In fact, he and his younger brother Roger were often taken to pediatricians or to the emergency rooms of hospitals in Hot Springs because of the beatings they received from this alcoholic stepfather and their mother, Virginia Clinton. Really tried to cover all of this up, tried to have those records expunged, and was generally successful in doing so. It was a scandal that that was kept behind closed doors in the 1940s and 50s in Hot Springs. I interviewed people who lived next door or across the street. Often, their closest neighbors didn't know that the police were called in the middle of the night, or that there were beatings of the children or beatings of the mother. But young Bill Clinton, from almost the moment he was four or five on, witnessed brutality against his mother, shouting matches in the middle of the night. It was an extremely tortured childhood.
 
 [00:32:26] Art Bell:  
 Let me tell you why I ask. Mr. Clinton is chameleon-like. He can say anything, do anything, seemingly lie with a smile at just a moment's notice, almost like he makes it up as he goes along. And at the top of page 50, your book, the Hot Springs chapter, like many other children of alcoholics, he learned quote to lie automatically end quote as one observer put it, without any sense of guilt. Is that is that accurate?
@@ -334,7 +334,7 @@ Yeah, he's bashing Hillary too. I can't believe this. You know, it's election ti
 All right, that's a fair question, Roger. How different is the trouble that Mr. Clinton is in from what other presidents have faced? Is this more serious? Is this potentially Watergate type serious, or is this just sort of electioneering ahead of time here?
 
 [00:51:24] Roger Morris:  
-Well, your caller is quite right that at least at the beginning of the administration, I think a lot of the attacks on Hillary Rodham Clinton were were partisan attacks. They may have been gender attacks, sexist opposition to her, resentment of her as a woman, and and certainly some of the attacks against President Clinton were were partisan attacks. The Republican right didn't didn't want him as president, and they were they were bitterly opposed to him. 
+Well, your caller is quite right that at least at the beginning of the administration, I think a lot of the attacks on Hillary Rodham Clinton were were partisan attacks. They may have been gender attacks, sexist opposition to her, resentment of her as a woman, and and certainly some of the attacks against President Clinton were were partisan attacks. The Republican right didn't didn't want him as president, and they were bitterly opposed to him. 
 
 The problem, of course, is that that these ghosts of Arkansas have proved to be quite real, and this is not just old bones in the graveyard. This is not only old scandals from Arkansas. This is the cover up that the White House has been engaged in for the last three and a half years. They have lied, they've evaded, they've destroyed evidence, they've in effect obstructed justice. And even if these charges are old, they still involve crimes against the democratic process and illegalities in Arkansas. That doesn't mean we shouldn't hold them accountable.
 
@@ -581,7 +581,7 @@ But we don't have. But we don't have this history that we have in just four year
 Yes, but we have, sir, we have some history. In other words, Bob Dole as majority leader and before that minority leader, his job literally was compromised.
 
 [01:14:25] Caller 9:  
-Sure, but that's not criminal. And we have things that are that are being looked at as as has signs of crime attached to them with the Clinton administration.
+Sure, but that's not criminal. And we have things that are being looked at as as has signs of crime attached to them with the Clinton administration.
 
 [01:14:37] Roger Morris:  
 Right.
@@ -593,7 +593,7 @@ And I'm just saying that what amazes me, and in fact, Roger, here's my compromis
 All right. I, I think we get the idea. It's a fair question, Roger. What about that?
 
 [01:15:12] Roger Morris:  
-Well, I certainly am not going to vote for Bill Clinton, and I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the Dole record, there's not much to recommend it. But I think this is this is the end of this system in so many ways. I think that's why we've got to face up to the problem in both parties and reform this system from the ground up. I don't think the Clintons are are special cases at all. I think they're emblematic of that failure, and this election is a terrible choice.
+Well, I certainly am not going to vote for Bill Clinton, and I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the Dole record, there's not much to recommend it. But I think this is the end of this system in so many ways. I think that's why we've got to face up to the problem in both parties and reform this system from the ground up. I don't think the Clintons are are special cases at all. I think they're emblematic of that failure, and this election is a terrible choice.
 
 [01:15:48] Art Bell:  
 Roger, who do you like?
@@ -665,7 +665,7 @@ You know that's one of the most disturbing aspects that that the record in Arkan
 Years ago, the popular belief Roger was that the next Democrat president that we get, at that time thought, if we ever get one, would legalize marijuana or at least decriminalize it. This president could not do that, could he?
 
 [01:20:46] Roger Morris:  
-Well, he could. He was really he was crippled politically from doing that by his own involvement in drug use. He admitted, of course, that he had he had tried marijuana and didn't inhale, which was a blatant lie. There are lots of people on the record, as the book points out, who say that he was quite adept, that he had all the equipment and had knew knew quite how to use it. No, he was he was prevented from doing that, and of course that's going to be an act of Congress, not simply an act by a president. But there has been no leadership at all, I think, in confronting the drug problem, either in terms of treatment or rehabilitation or dealing with the social problems that lead to it, or least of all in law enforcement.
+Well, he could. He was really he was crippled politically from doing that by his own involvement in drug use. He admitted, of course, that he had he had tried marijuana and didn't inhale, which was a blatant lie. There are lots of people on the record, as the book points out, who say that he was quite adept, that he had all the equipment and had knew knew quite how to use it. No, he was prevented from doing that, and of course that's going to be an act of Congress, not simply an act by a president. But there has been no leadership at all, I think, in confronting the drug problem, either in terms of treatment or rehabilitation or dealing with the social problems that lead to it, or least of all in law enforcement.
 
 [01:21:29] Art Bell:  
 Well, he of recent days has been surrounding himself with the law enforcement types. A lot of pictures on the steps with police officers, that kind of thing.
@@ -677,7 +677,7 @@ Yeah, there's a new war on drugs, which is I think our thirtieth or fortieth new
 All right, Roger, your book is bestseller, so I assume people can go into their favorite bookstore and ask for Roger Morris's Partners in Power. Do you have any numbers or anything you want to give out?
 
 [01:22:00] Roger Morris:  
-No, it's a Henry Holt and Company. It should be available in every bookstore. It's available on the internet. You can order it from the publisher. If you can't find it at your local bookstore, the Partners in Power, The Clintons and Their America. It's a thoroughly documented book. We've been saying a lot of things tonight about sensational charges and sensational news. It's a thoroughly documented dual biography of the two of them with 30 pages, single space pages, of footnotes. This is this is a serious history of the making of a president, and I think ought to be read by every thinking American.
+No, it's a Henry Holt and Company. It should be available in every bookstore. It's available on the internet. You can order it from the publisher. If you can't find it at your local bookstore, the Partners in Power, The Clintons and Their America. It's a thoroughly documented book. We've been saying a lot of things tonight about sensational charges and sensational news. It's a thoroughly documented dual biography of the two of them with 30 pages, single space pages, of footnotes. This is a serious history of the making of a president, and I think ought to be read by every thinking American.
 
 [01:22:36] Art Bell:  
 All right. Having said all that, I want to thank you for being here tonight, and remind everybody you said you were a fun-loving, life-loving guy with no suicidal tendencies.
@@ -2098,7 +2098,7 @@ Yes, I did.
 That should have been right down your alley.
 
 [02:14:11] Caller 30 (Rittmeister Gerhard):  
-Well, I was I was furiously trying to get through to tell him that you know there is hope. The guy is doomed, you know, but I wasn't able to. But you know, some people are a little bit pessimistic. That's okay.
+Well, I was furiously trying to get through to tell him that you know there is hope. The guy is doomed, you know, but I wasn't able to. But you know, some people are a little bit pessimistic. That's okay.
 
 [02:14:24] Art Bell:  
 That's life. Well, listen, Hype Meister, I gotta go.

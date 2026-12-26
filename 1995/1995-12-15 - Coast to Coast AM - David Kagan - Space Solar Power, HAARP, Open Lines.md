@@ -611,7 +611,7 @@ Boy, it sure would.
 Right, but that's just one aspect of the solar power satellite as a.
 
 [00:50:49] Art Bell:  
-Would it would it cook buildings?
+Would it cook buildings?
 
 [00:50:52] David Kagan:  
 Well, no, sir. The solar power satellite as a weapon would be far more effective than the so so-called neutron bomb, which is the cleanest of all the bombs, and it was touted as you know a terrific, efficient atomic bomb because it did not destroy buildings; it killed people. However, it rendered the buildings uninhabitable for decades because of the radiation levels involved.
@@ -1172,7 +1172,7 @@ You're referring to if this satellite were to be orbiting. That's
 Correct.
 
 [01:36:12] Art Bell:  
-Or, you know, for all we know, they have some. Do what do we have up there now? Do you do you have any access to information that says? I mean, I have firm suspicions, David, that there are satellites in orbit carrying things that we don't even want to know about.
+Or, you know, for all we know, they have some. Do what do we have up there now? Do you have any access to information that says? I mean, I have firm suspicions, David, that there are satellites in orbit carrying things that we don't even want to know about.
 
 [01:36:30] David Kagan:  
 That's right. We don't want to know about, and we can't know about, except to a certain extent. I do have some contacts in aerospace. I do know what's going on at this time, and yes, there are a number, a number, of blacked out military payloads that have been lofted into orbit over these many years since the space shuttle has been in operation since 1981.
@@ -3207,7 +3207,7 @@ I just I've never been that groggy myself.
 Definitely would wake you up.
 
 [03:18:32] Caller 26 (Mike):  
-That that would wake me up, by golly. Hey, am I am I close enough to the five o'clock hour to get the honors?
+That that would wake me up, by golly. Hey, am I close enough to the five o'clock hour to get the honors?
 
 [03:18:39] Art Bell:  
 Oh,

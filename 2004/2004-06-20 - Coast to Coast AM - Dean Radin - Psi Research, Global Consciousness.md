@@ -1076,7 +1076,7 @@ So it can still be a very microscopic effect, but nevertheless, it causes a macr
 Do you recall anything unusual about your thinking processes during that time?
 
 [01:16:50] Dean Radin:  
-Not really. I was I was trying to pay close attention to the woman who never ended up bending the spoon at all. So I think, in general, I was not paying attention to what I was doing.
+Not really. I was trying to pay close attention to the woman who never ended up bending the spoon at all. So I think, in general, I was not paying attention to what I was doing.
 
 [01:17:03] Art Bell:  
 Although you were paying attention to the intended process.
@@ -1347,7 +1347,7 @@ And so we end up with a graph, and now it's been going for about 1,300 days, sta
 Gotcha.
 
 [01:32:40] Dean Radin:  
-So I went back and looked at it, and I was I was shocked to find that this big drop in the curve occurs 14 days before 9/11, goes up to 9/11, and immediately goes right back up.
+So I went back and looked at it, and I was shocked to find that this big drop in the curve occurs 14 days before 9/11, goes up to 9/11, and immediately goes right back up.
 
 [01:32:54] Art Bell:  
 Huh. You're talking about the percentage of good hits you're getting just tanked. Is that what you're saying?
@@ -2189,7 +2189,7 @@ Oh, yeah.
 That's pretty interesting. The state of the geomagnetic field.
 
 [02:28:39] Dean Radin:  
-Yeah. Well, that that's been known now for at least 30 years. It was it was first noticed many years ago when reviews of spontaneous cases were looked at in terms of the dates, and what was noticed was that spontaneous psychic events tended to occur on days that were quiet from a geomagnetic point of view.
+Yeah. Well, that that's been known now for at least 30 years. It was first noticed many years ago when reviews of spontaneous cases were looked at in terms of the dates, and what was noticed was that spontaneous psychic events tended to occur on days that were quiet from a geomagnetic point of view.
 
 [02:29:02] Art Bell:  
 Huh.

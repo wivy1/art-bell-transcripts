@@ -405,7 +405,7 @@ First of all, I started noticing that I believe that they are a species that are
 In a process, John, of evolution or creation or both, or do you not?
 
 [00:36:29] John Rhodes:  
-I think I think it's both. I think originally it was it was divine creation, and then shortly after that there was intervention of sorts. And when I started, what really clued me in on this is starting to look at the antiquity of the serpent and serpent worship around the world. There is no animal on earth that has been revered so highly and taken both ends of the spectrum, whether it's negative or positive, into the influence of man and his religion, than that of the serpent or the snake.
+I think I think it's both. I think originally it was divine creation, and then shortly after that there was intervention of sorts. And when I started, what really clued me in on this is starting to look at the antiquity of the serpent and serpent worship around the world. There is no animal on earth that has been revered so highly and taken both ends of the spectrum, whether it's negative or positive, into the influence of man and his religion, than that of the serpent or the snake.
 
 [00:37:02] Art Bell:  
 That's true. That's true.
@@ -539,7 +539,7 @@ But I think the main question here is, is that we've been so conditioned as a hu
 Yeah.
 
 [00:50:36] John Rhodes:  
-That is good as well as bad. There have got to be grays that are good as well as bad. That is that is one of the laws of nature.
+That is good as well as bad. There have got to be grays that are good as well as bad. That is one of the laws of nature.
 
 [00:50:44] Art Bell:  
 All right. I also find quite a bit of religious underpinning as you discuss your philosophy of who you believe these beings are. Is that about right?
@@ -884,7 +884,7 @@ Really?
 And when I initially read this article, I started a four-year search to see if this could possibly be. What I've discovered is that in many outlying areas of where they would have carried that same article, even in the Yuma Examiner, where this, you know, he apparently was, the microfilm is all there for every day except those two days that was printed. So there's suspicion by omission.
 
 [01:21:39] Art Bell:  
-You know, John, this is also interesting because there have been reports, rumors, myths, whatever you want to call it, some of them fairly substantial, that there's something going on in the Grand Canyon that some area of it has been cordoned off to the public. Nobody's allowed to go near it. Nobody knows what it is. Have you have you heard those reports?
+You know, John, this is also interesting because there have been reports, rumors, myths, whatever you want to call it, some of them fairly substantial, that there's something going on in the Grand Canyon that some area of it has been cordoned off to the public. Nobody's allowed to go near it. Nobody knows what it is. Have you heard those reports?
 
 [01:22:01] John Rhodes:  
 Well, they justify it by saying it's just dangerous. However, I can tell you that I mean honestly, after four years of research, I have finally located that exact same location where Kinkaid had walked into the cave and found the Egyptian mummies, the metal that nobody could explain where it came from, the hieroglyphics that were that looked like they were from central Yucatán, but not, and the cat-sized net. And then, like I said, they said that there was enough room for 50,000 people to live in.

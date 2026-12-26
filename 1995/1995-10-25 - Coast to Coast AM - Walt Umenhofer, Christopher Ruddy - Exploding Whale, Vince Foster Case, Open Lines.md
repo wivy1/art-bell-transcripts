@@ -1386,7 +1386,7 @@ Sure.
 Than I was getting out of the magazines that I was subscribing to.
 
 [01:52:29] Art Bell:  
-There are there are, sir similarities in the way the Washington Post had to doggedly pursue under criticism the story. Now that is what is happening here. Now how long has the press been in this condition? I don't know. Is it is it laziness?
+There are there are, sir similarities in the way the Washington Post had to doggedly pursue under criticism the story. Now that is what is happening here. Now how long has the press been in this condition? I don't know. Is it laziness?
 
 [01:52:46] Caller 14:  
 I don't know. Back in those days, I think you know nobody wanted to report on what Kennedy was doing because it was the zeitgeist of the the spirit of the times in those days was that we leave the president alone, the dirty things about the president alone, going all the way back to to
@@ -1823,7 +1823,7 @@ Ruddy, okay. He was totally discredited on 60 Minutes. So this guy has
 Has absolutely... He's just a young punk trying to make money, that's all. He thinks he's going to be another Bob Woodward. But anyhow, on this... he was
 
 [02:23:24] Art Bell:  
-Wait a minute. He was totally discredited on sixty minutes. You know what I thought? I thought sixty minutes was discredited when you start pulling things out of the middle of somebody's sentence in the edit room. Don't you don't you think there's a few ethical problems with that, Doc?
+Wait a minute. He was totally discredited on sixty minutes. You know what I thought? I thought sixty minutes was discredited when you start pulling things out of the middle of somebody's sentence in the edit room. Don't you think there's a few ethical problems with that, Doc?
 
 [02:23:40] Caller 20 (Doctor Democrat):  
 Hey, Mike Wallace has more credibility than anybody. Mike Wallace has been doing this since the beginning of 60 Minutes.

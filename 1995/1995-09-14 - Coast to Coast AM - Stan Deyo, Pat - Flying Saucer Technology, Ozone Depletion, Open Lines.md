@@ -49,7 +49,7 @@ You say here I was not at Roswell. I've never seen an alien, to my knowledge. No
 Let me divide it this way. Before 1952, I don't believe that any of the sightings or contacts were ours or were man-made. After that, yes, a great deal of them. But in 1958, worldwide research in over 100 companies and universities across the planet, working in those propulsion systems and publishing, I might add, in the trade journals, the electronics journals, and aerodynamics journals, stopped. Stop publishing in the same month all across the world as though some invisible hand had put a muzzle on them. Not just the U.S. government; it went across national boundaries. And after that, public information was about zilch on electrogravitic propulsion or anti-gravity.
 
 [00:15:41] Art Bell:  
-All right, is that what it is, Stan? Is it is it actually anti gravity? And I guess I've got to have you explain it again. If it's anti gravity, can you explain how it how it works? Can you again? Remember, we're just poor lay people.
+All right, is that what it is, Stan? Is it actually anti gravity? And I guess I've got to have you explain it again. If it's anti gravity, can you explain how it how it works? Can you again? Remember, we're just poor lay people.
 
 [00:15:56] Stan Deyo:  
 All right. Two things. When I first started this, I was designing an aircraft which used air that had been slightly heated in temperature, well heated a lot, and had electric current running through it over the top of the saucer shape, and this caused the air to move in a tight pattern around the craft and up to the core and swirl like a bumblebee. It's like instead of having a propeller, you have electrons moving the air around the craft. Now that's an aircraft. Later developments, or in fact the earlier developments, I didn't know about the time in the U.S. research had developed some very complex toroidal coils, ring-shaped, smoke ring-shaped, flat coils. They look somewhat like the Pharaoh's headband, if you can remember that way. They've got the little stripes running around the headband of the Pharaoh's little ring that he used to wear on his head.
@@ -226,7 +226,7 @@ All right. Well, he has predicted a series of four earthquakes that will occur b
 So. All
 
 [00:33:29] Stan Deyo:  
-Right. No. All right. Well, certainly that is a major part of it. That is that is somewhat natural disasters, and there are a lot more of those in the area of asteroids and comets over the next 10 to 12 years that are probably equally as threatening, if not more. Certainly, what Gordon is saying, I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
+Right. No. All right. Well, certainly that is a major part of it. That is somewhat natural disasters, and there are a lot more of those in the area of asteroids and comets over the next 10 to 12 years that are probably equally as threatening, if not more. Certainly, what Gordon is saying, I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
 
 [00:34:37] Art Bell:  
 All right. Well, that is very similar to what Gordon Michael Scallion has said regarding a plasma displacement deep within the Earth. So you agree on that, I guess.
@@ -604,7 +604,7 @@ Well, are we talking about the same thing now, Stan? Above the thirty-third. Thi
 I think we're discussing it, but go ahead and explain to the audience. Go ahead.
 
 [01:09:49] Caller 2 (Karen):  
-Well, something I read that had your name on it as being the author of it. It was it was a booklet kind of a thing talking about the Masonic Order and those above the thirty third level. And I have talked with a world traveler who has told me that the thirty fourth and thirty fifth are the ones who will come out and will take charge of things.
+Well, something I read that had your name on it as being the author of it. It was a booklet kind of a thing talking about the Masonic Order and those above the thirty third level. And I have talked with a world traveler who has told me that the thirty fourth and thirty fifth are the ones who will come out and will take charge of things.
 
 [01:10:11] Art Bell:  
 All right. Well, listen. Let's hold it there. I think we've got enough to know what she was the road she was going down is is.
@@ -1216,7 +1216,7 @@ I agree.
 And I think the children.
 
 [02:00:30] Art Bell:  
-But I mean, there are a lot of what ifs. I mean, are you are you suggesting there is such a thing?
+But I mean, there are a lot of what ifs. I mean, are you suggesting there is such a thing?
 
 [02:00:35] Caller 15 (Dave):  
 Yeah, I'd like to pass you some information.
@@ -1649,7 +1649,7 @@ You know what I've heard about this?
 Right. Those are the guys that did the hoax a few years ago when they ran a story that some kid in Minnesota hacked up his parents with an axe while listening to one of their songs and got Rolling Stone and all these major mass media to believe it.
 
 [02:31:23] Art Bell:  
-Well, are these are these the people that are running some of my show or what are they doing?
+Well, are these the people that are running some of my show or what are they doing?
 
 [02:31:28] Caller 22:  
 Right. Well, what they did tonight was on the alien autopsy. It was called autopsy part one, three and a half hours, and I only caught the last hour. What they did is take all kind of major mass media about the autopsies. Clips of you interviewing Santilli on the air, clips of you with Bob Shell, and the guy calls in and says, "Marsh, remember that guy? Martians? You guys are crazy. Why don't you grow up?" And you, yeah, it was that repeating again and again, and stuff from the actual show and stuff that was on other radio stations that I, you know, I don't know the source of, and kind of multiple sources kind of going at once, and different elements repeating and so on and so forth to kind of hash out the reality of it, the mythology around it, and so forth. You were a big part of it, and it was kind of interesting to just kind of tune away from you for a minute, go to KPFA, and there you were again. You know, it was like I didn't even miss you or something. So,

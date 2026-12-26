@@ -2666,7 +2666,7 @@ or maybe a couple acres across. But if you're talking about really advanced civi
 You sure would.
 
 [03:07:31] Seth Shostak:  
-You know, several billion times as much energy as the Earth intercepts. So, what he was saying is that some advanced civilizations may have done something like this, and what we ought to look for is places where there's a lot of heat, a lot of infrared coming at us, but no visible star, because they've blocked the star with a big spherical shell. And you know, that's a legitimate idea, and people have actually looked for these things and found them. But you know, people have looked. So, another suggestion is why not look for really powerful interstellar rockets that are that are using matter-antimatter drive.
+You know, several billion times as much energy as the Earth intercepts. So, what he was saying is that some advanced civilizations may have done something like this, and what we ought to look for is places where there's a lot of heat, a lot of infrared coming at us, but no visible star, because they've blocked the star with a big spherical shell. And you know, that's a legitimate idea, and people have actually looked for these things and found them. But you know, people have looked. So, another suggestion is why not look for really powerful interstellar rockets that are using matter-antimatter drive.
 
 [03:08:05] Art Bell:  
 Yes.

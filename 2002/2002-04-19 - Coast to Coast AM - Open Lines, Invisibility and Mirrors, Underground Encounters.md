@@ -1626,7 +1626,7 @@ I'm like, okay. I mean, that's actually what they came back with. That yes, yeah
 I believe it's happening. My doctor said I believe it's happening, and I'm coming home with stuff and never getting caught. So you never know. I could be lifting people's wallets.
 
 [01:47:22] Art Bell:  
-What? Well, have you have you done anything other than short term profit with it?
+What? Well, have you done anything other than short term profit with it?
 
 [01:47:30] Caller 21:  
 Oh yeah. Back when I was in school, I used to look under girls' dresses and stuff. You know, little harmless things. It's happened all my life. You know, bad stuff. That's why it's
@@ -2422,7 +2422,7 @@ Hi. How you doing? This is Jeremy from St. Louis, listening to you on KTRS.
 Yes. Oh, the monster in the Midwest there.
 
 [02:33:09] Caller 28 (Jeremy):  
-Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just had a couple quick stories. One caller brought this memory back to me. I guess I was about 13 or 14. I was at home. I went to the bathroom, and it was it was probably late afternoon. It I had the light off in the bathroom, so it was it's kind of a dark, a dim natural light was coming in. I stopped at the mirror. I was just kind of struck by the look of the light, and I don't know why, but I just stopped and decided to stare at myself in the mirror. I mean, I hadn't heard anything about mirrors before. This was a while back, and about a minute or two into it, I was literally, just kind of paralyzed-not truly paralyzed, but just really transfixed. And I was looking into my eyes, and I just saw, just like that previous gentleman said, just a whole flurry of just face after face after face. It was.
+Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just had a couple quick stories. One caller brought this memory back to me. I guess I was about 13 or 14. I was at home. I went to the bathroom, and it was probably late afternoon. It I had the light off in the bathroom, so it was it's kind of a dark, a dim natural light was coming in. I stopped at the mirror. I was just kind of struck by the look of the light, and I don't know why, but I just stopped and decided to stare at myself in the mirror. I mean, I hadn't heard anything about mirrors before. This was a while back, and about a minute or two into it, I was literally, just kind of paralyzed-not truly paralyzed, but just really transfixed. And I was looking into my eyes, and I just saw, just like that previous gentleman said, just a whole flurry of just face after face after face. It was.
 
 [02:34:05] Art Bell:  
 What faces that you recognized or not?
@@ -2799,7 +2799,7 @@ We went in, and this particular vessel was partially in the mud, submerged or bu
 And how much were you? What were you seeing of it? What shape?
 
 [02:49:54] Caller 31 (Mark):  
-What we saw was the, I would say the the rear two thirds. It was it was a triangular shape. It was wedged more
+What we saw was the, I would say the the rear two thirds. It was a triangular shape. It was wedged more
 
 [02:50:03] Art Bell:  
 Triangular.
@@ -3015,7 +3015,7 @@ I sir,
 Let me interrupt you and ask you what was your job description in all of this? What were you doing?
 
 [03:05:56] Caller 31 (Mark):  
-My job description was operate various equipment, mainly computer equipment that stored the information. I was I was trained mainly for the recognition side, and then on the rigging, I did operation of the mechanical side, mechanical arms, and devices that would be manual rigging for inflation recovery that type.
+My job description was operate various equipment, mainly computer equipment that stored the information. I was trained mainly for the recognition side, and then on the rigging, I did operation of the mechanical side, mechanical arms, and devices that would be manual rigging for inflation recovery that type.
 
 [03:06:21] Art Bell:  
 Okay, so you you were you were part of the crew and you were part of the analysis.
@@ -3171,7 +3171,7 @@ When you initially move it. But this, had no type of cockpit or no type of windo
 Was it was it aerodynamic in the sense that we understand
 
 [03:17:39] Caller 31 (Mark):  
-It was aerodynamic in the sense that it was it was triangular and it was if if the nose was flat, it did have a aerodynamic shape. It not only went up, I would describe as a porpoise head. If you go from the snout to the porpoise, it had the same pattern on the bottom. It was almost a perfect symmetric piece of metal with marking around the edge, and it was a just a triangular shape. But no glass, nothing that would appear to be a hatch or a cockpit of any type.
+It was aerodynamic in the sense that it was triangular and it was if if the nose was flat, it did have a aerodynamic shape. It not only went up, I would describe as a porpoise head. If you go from the snout to the porpoise, it had the same pattern on the bottom. It was almost a perfect symmetric piece of metal with marking around the edge, and it was a just a triangular shape. But no glass, nothing that would appear to be a hatch or a cockpit of any type.
 
 [03:18:13] Art Bell:  
 Wow!

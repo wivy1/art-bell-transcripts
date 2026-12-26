@@ -3099,7 +3099,7 @@ I
 Was Ray Ray Briem. I think had a pretty good relationship with Mr. Pozner, and and interviewed him ongoing for a number of years. And I never did get the opportunity, but I would I would I would enjoy that.
 
 [02:43:48] Caller 27 (Tim):  
-Well, I was I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've only listened to you for about a year that I know of. Pretty okay, but I thought maybe I had. No,
+Well, I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've only listened to you for about a year that I know of. Pretty okay, but I thought maybe I had. No,
 
 [02:44:03] Art Bell:  
 A pretty good chance that was Ray Briem, and for a short period of time, I I don't know how long. Ray was syndicated from KABC, and then that ended. So I bet that's what you heard.

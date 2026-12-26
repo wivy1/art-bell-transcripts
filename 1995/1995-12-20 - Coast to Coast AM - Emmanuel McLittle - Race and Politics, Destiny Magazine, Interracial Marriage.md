@@ -81,13 +81,13 @@ But Bonanza was certainly not. it was not anywhere near the black culture. It de
 And at that particular age, I didn't see color, nor did I see economic status. What I saw was a dad and sons who talked about life, who had something to say to each other that was frequently not argumentative, who put their lives on the line for each other in terms of defending each other's ideals and principles. There was a freedom there that I did not experience as a child, and I'm suggesting to you and your audience that as I grew and finally become age educated about what it means for whole happy development in a child, I can now suggest that all children have a sense of knowing about what is peaceful and what is happy and what is proper, and they don't know they have it.
 
 [00:09:42] Art Bell:  
-Is your is your father alive now?
+Is your father alive now?
 
 [00:09:44] Emmanuel McLittle:  
 My father is dead 20 years.
 
 [00:09:47] Art Bell:  
-Father is dead 20 years. Did you did you feel and do you now still feel anger toward your father?
+Father is dead 20 years. Did you feel and do you now still feel anger toward your father?
 
 [00:09:53] Emmanuel McLittle:  
 No, I didn't feel. I felt anger towards my father and everyone else because anger was one of the personality characteristics that were considered the norm where I grew up. If you didn't, if you weren't angry at 13 years old and you didn't know how to fight at fourteen and you didn't treat your girlfriend in a rough fashion, you were kind of like a punk where I grew up. And so yes, my resentment frequently was directed towards my father, who I knew had a kind of a lacking, in the sense that he was 20 years older than my mother, and I never saw anything loving in terms of their exchange with each other. I saw arguments and verbal violence more often than I saw anything else, and so I had a deep anger towards my parents because there was a sort of knowing inside of me, as there is in millions and millions of young blacks today, that there was some responsibility on their part for the difficulties that I experienced as a young man thrust into a world that was not very friendly.
@@ -1093,7 +1093,7 @@ All right, ma'am.
 Thank you. Let me let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
 
 [01:25:22] Caller 4:  
-Oh well, okay. I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
+Oh well, okay. I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in some of your responses, and and I, you know, I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
 
 [01:25:46] Emmanuel McLittle:  
 The best of luck to you, lady.
@@ -1691,7 +1691,7 @@ Yes, that's correct.
 And this is quite blunt, but many of those who are in jail who happen to be black-they're there because they committed crimes, and sadly, some of those crimes were committed because for 30 years we've actually been encouraged to, and in subliminal ways we've been given messages that it's okay to hate whites, that it's okay to rape, rob, and steal from them, and we can even make songs and rap music and movies that actually depict our hate for whites, and we've been encouraged to do this.
 
 [02:02:24] Art Bell:  
-Is that is that is that a culture, Emanuel?
+Is that a culture, Emanuel?
 
 [02:02:28] Emmanuel McLittle:  
 It's political. It's political.
@@ -1928,7 +1928,7 @@ Excuse me, in Emmanuel McLittle's a bio which he sent to me, it specifies where 
 Speaking about the apparent fixation.
 
 [02:20:39] Art Bell:  
-Yeah, it is part of the story. Well, look, I'm not fixated on it. I, if necessary, Emanuel, I would be glad to reread for you, word for word, your own words in your own bio, which stresses where you came from. Is that is that accurate?
+Yeah, it is part of the story. Well, look, I'm not fixated on it. I, if necessary, Emanuel, I would be glad to reread for you, word for word, your own words in your own bio, which stresses where you came from. Is that accurate?
 
 [02:20:57] Emmanuel McLittle:  
 No, I don't see a stress in it at all. Okay, the bio is is four or five pages, and you might be reading a line or two that mentions where I currently live.
@@ -2008,7 +2008,7 @@ Yeah.
 You may be a bit angry, and if you become,
 
 [02:23:56] Emmanuel McLittle:  
-Not usually, not usually, I do, I have not developed the ability to be truly objective with a certain kind of person, and liberal is not the word to describe them. This is this is one of the deceptions that America has swallowed. We think of them as liberals, but they're far more devious than that word would imply, and they have no problems upsetting the pillars and signposts that have guided human destinies to healthier ways of existing since the beginning. They have no problems separating separating us from that. They are experts at creating a kind of doubt and confusion in individuals and in whole groups of individuals, and it's almost like it's almost like. Do you do you have a computer, sir? Do you ever do you know? You ever had a virus? You ever seen the way a virus does a computer?
+Not usually, not usually, I do, I have not developed the ability to be truly objective with a certain kind of person, and liberal is not the word to describe them. This is this is one of the deceptions that America has swallowed. We think of them as liberals, but they're far more devious than that word would imply, and they have no problems upsetting the pillars and signposts that have guided human destinies to healthier ways of existing since the beginning. They have no problems separating separating us from that. They are experts at creating a kind of doubt and confusion in individuals and in whole groups of individuals, and it's almost like it's almost like. Do you have a computer, sir? Do you ever do you know? You ever had a virus? You ever seen the way a virus does a computer?
 
 [02:25:06] Caller 14:  
 Yeah, I knew something about it.

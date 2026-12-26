@@ -2424,7 +2424,7 @@ Well, actually, I'm not really certain. I was thinking primarily of what the Tor
 Yes.
 
 [03:13:05] Jeffrey Mishlove:  
-In terms of what is called the New Testament, I'm probably not really qualified to speak on it, but I would agree with you that there are serious issues when it comes to translating from Hebrew to Greek to English. There are serious issues as well in terms of interpolations that may have been put in at different periods by various church authorities for different reasons, and that scholars are in are in great disagreement about what the authentic text really is.
+In terms of what is called the New Testament, I'm probably not really qualified to speak on it, but I would agree with you that there are serious issues when it comes to translating from Hebrew to Greek to English. There are serious issues as well in terms of interpolations that may have been put in at different periods by various church authorities for different reasons, and that scholars are in great disagreement about what the authentic text really is.
 
 [03:13:37] Art Bell:  
 For example, the controversy about reincarnation.

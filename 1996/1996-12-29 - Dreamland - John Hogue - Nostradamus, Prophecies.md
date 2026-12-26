@@ -277,7 +277,7 @@ Or we stopped being so predictable. Because after 23 years of studying this, I'v
 You know, John, it seems when you look at our social behavior, as though race relations should be, if we're on the right track, should be improving. That the differences that mark us with skin color or religion should be disappearing, and yet they appear instead to be sharpening. Race relations, yes, we have passed laws in this country, civilized as we are, but we have not yet changed hearts. In fact, if anything, it's going the wrong way.
 
 [00:43:17] John Hogue:  
-Well, yes, because in a way, we are we are not really yet taking this seriously, fairly. Because you see, when you look at all the laws made and you look at the kind of Testimonial for change from Clinton down. What you're seeing is people who say, "Yeah, we want to build a bridge of 21st century, but we want to take all our garbage over there with us." And the problem is, we're going to have to strip bare of all that stuff when we cross that bridge. And when we get on the other side, we have to start all over again.
+Well, yes, because in a way, we are not really yet taking this seriously, fairly. Because you see, when you look at all the laws made and you look at the kind of Testimonial for change from Clinton down. What you're seeing is people who say, "Yeah, we want to build a bridge of 21st century, but we want to take all our garbage over there with us." And the problem is, we're going to have to strip bare of all that stuff when we cross that bridge. And when we get on the other side, we have to start all over again.
 
 [00:43:49] Art Bell:  
 Yes.
@@ -503,7 +503,7 @@ Out here in Antioch, California.
 All right, go ahead.
 
 [01:03:57] Caller 4:  
-Hey, I got a question for you. Hey, what would you call Nostradamus, a modern Nostradamus at this time? Would you would you call him a clairvoyant, remote viewer?
+Hey, I got a question for you. Hey, what would you call Nostradamus, a modern Nostradamus at this time? Would you call him a clairvoyant, remote viewer?
 
 [01:04:06] Art Bell:  
 All right. Well, maybe we ought to ask: Is there a modern day equivalent of Nostradamus on Earth and alive now?
@@ -734,7 +734,7 @@ Yes, sir.
 And I'm very interested in Black African spirituality and culture, and I find that it has like a lot of beauty and festivity and love to it. And I'd love to think that somehow those kind of traditions may have an important role in the future of all of us, particularly in the racial issues. And I'm wondering if there's anything in the the record of prophecies that might indicate anything like that.
 
 [01:19:00] John Hogue:  
-All the native peoples of the world talk about the return of native values. Some of them get a bit extreme and say that all technology will disappear and the buffalo will return and and what have you. And in a way, sound as extreme as other righteous religious traditions who think everything will conform to their worldview. However, if you take that bias off and look at it, one sees already the white people of America starting to take on a lot of the traditions of native peoples. You see a renaissance of that in the West here, and this is this is something that I think Ray Bradbury said really poetically in his Martian Chronicles. That at the end of the book, the human beings who colonized Mars ended up becoming the Martians that they had destroyed. They started taking on the spirit of the Martian. In the same way, one of the great crimes of humanity what the white men had done to native peoples in the world may never be reconciled. But strangely enough, the people who raped those societies may eventually take on their wisdom.
+All the native peoples of the world talk about the return of native values. Some of them get a bit extreme and say that all technology will disappear and the buffalo will return and and what have you. And in a way, sound as extreme as other righteous religious traditions who think everything will conform to their worldview. However, if you take that bias off and look at it, one sees already the white people of America starting to take on a lot of the traditions of native peoples. You see a renaissance of that in the West here, and this is something that I think Ray Bradbury said really poetically in his Martian Chronicles. That at the end of the book, the human beings who colonized Mars ended up becoming the Martians that they had destroyed. They started taking on the spirit of the Martian. In the same way, one of the great crimes of humanity what the white men had done to native peoples in the world may never be reconciled. But strangely enough, the people who raped those societies may eventually take on their wisdom.
 
 [01:20:14] Art Bell:  
 Wisdom.

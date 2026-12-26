@@ -112,7 +112,7 @@ And
 [00:10:37] Steven Schiff:  
 And they ended it. There was rather - I can find it in context - humorous, a statement in the letter that said to me from the National Archives, "You know, Congressman, we've received a lot of requests lately at the National Archives about the Roswell incident." I'm thinking, well, if the Defense Department is sending everybody to you, I'm not entirely surprised.
 
-And in fact, I found out I didn't know at the time, but a number of members of Congress had written to the Defense Department, and they also referred to the National Archives. But I knew I knew at the very least that I had been given a runaround. I mean, I knew that the military had no - that the National Archives had no information. So here I've written twice to the Defense Department, just saying what what happened, not in any hostile frame of mind, and I get sent to an agency that has no information. And at this point, I was I was not happy. Can I put it to you that way?
+And in fact, I found out I didn't know at the time, but a number of members of Congress had written to the Defense Department, and they also referred to the National Archives. But I knew I knew at the very least that I had been given a runaround. I mean, I knew that the military had no - that the National Archives had no information. So here I've written twice to the Defense Department, just saying what what happened, not in any hostile frame of mind, and I get sent to an agency that has no information. And at this point, I was not happy. Can I put it to you that way?
 
 [00:11:30] Art Bell:  
 Not happy.
@@ -211,12 +211,12 @@ Sure.
 I didn't take the 30 days after, after the time that did go by. As soon as I got it, I got it out in a couple of hours. Just wanted to read it first, and and then do a press statement, just summarizing it. So, essentially, Art, when I got it, everybody got it.
 
 [00:16:16] Art Bell:  
-All right. Well, the, the big, the big news seems to be that the records, or at least what I derive to be the big news, the records of the particular time in question, a couple of years of them, there were supposed to be permanently held records, and you stop me where I'm wrong - were unaccountably, with unknown authority, destroyed. Is that, is that right or wrong?
+All right. Well, the, the big, the big news seems to be that the records, or at least what I derive to be the big news, the records of the particular time in question, a couple of years of them, there were supposed to be permanently held records, and you stop me where I'm wrong - were unaccountably, with unknown authority, destroyed. Is that right or wrong?
 
 [00:16:41] Steven Schiff:  
 You got it right.
 
-Although, here's where I'd like to interject the correction to the Albuquerque Journal article. The the Journal article says that I concluded that this that I personally concluded that this was a was a balloon, and the balloon they're talking about it comes this way in September of 1994. This is this is several months after I've asked the GAO to do this investigation. The Air Force issued a new report, and the new report said that they admitted that this was not a weather balloon, which is interesting because that's what they've been saying for almost 50 years that it was a weather balloon.
+Although, here's where I'd like to interject the correction to the Albuquerque Journal article. The the Journal article says that I concluded that this that I personally concluded that this was a balloon, and the balloon they're talking about it comes this way in September of 1994. This is several months after I've asked the GAO to do this investigation. The Air Force issued a new report, and the new report said that they admitted that this was not a weather balloon, which is interesting because that's what they've been saying for almost 50 years that it was a weather balloon.
 
 [00:17:20] Art Bell:  
 Correct.
@@ -746,7 +746,7 @@ And is it possible that that either all these vehicles coming at the building at
 Right.
 
 [00:56:02] Steven Schiff:  
-And certainly the children weren't. And so is it is it out of the range of possibility that all of the commotion? That sounds like a weak word to me at the moment. But vehicles ramming the building, people running for cover. That lanterns couldn't have been spilled. I don't- I can't rule that out completely, but the evidence does rule out the idea that the FBI started the fire. So you can say, if you will, in the total context, that's a finding in the government's favor against that accusation. But let me go back to the issue you asked me about.
+And certainly the children weren't. And so is it out of the range of possibility that all of the commotion? That sounds like a weak word to me at the moment. But vehicles ramming the building, people running for cover. That lanterns couldn't have been spilled. I don't- I can't rule that out completely, but the evidence does rule out the idea that the FBI started the fire. So you can say, if you will, in the total context, that's a finding in the government's favor against that accusation. But let me go back to the issue you asked me about.
 
 [00:56:36] Art Bell:  
 About the Altman memo.
@@ -760,7 +760,7 @@ The Bureau of Alcohol, Tobacco, and Firearms, which did the original raid on Feb
 Yes.
 
 [00:57:23] Steven Schiff:  
-And Secretary Bentsen, whom I greatly admire in many respects, but his testimony I was I was astounded by it. His testimony was when he got that memo, he did absolutely nothing. I mean, just did nothing. Essentially threw it away. And and the reason he gave was it wasn't our problem anymore. I mean, this had been turned over to the Department of Justice, and it was no longer a Treasury responsibility. Now, that's sort of like the proverbial waiter saying, "That's not my table." I mean, it's not even
+And Secretary Bentsen, whom I greatly admire in many respects, but his testimony I was astounded by it. His testimony was when he got that memo, he did absolutely nothing. I mean, just did nothing. Essentially threw it away. And and the reason he gave was it wasn't our problem anymore. I mean, this had been turned over to the Department of Justice, and it was no longer a Treasury responsibility. Now, that's sort of like the proverbial waiter saying, "That's not my table." I mean, it's not even
 
 [00:57:56] Art Bell:  
 The polite equivalent of "We're passing this on to the archive department."
@@ -2507,7 +2507,7 @@ Well, don't give up the ship yet. This is going to be an important day.
 Why wasn't James Bovard, who we might want to have on your program someday, the journalist from the Wall Street Journal, called to testify? Why wasn't anyone from the state investigators investigating the child abuse and molestation charges called?
 
 [02:57:34] Art Bell:  
-Did you did you hear Congressman Schiff earlier?
+Did you hear Congressman Schiff earlier?
 
 [02:57:37] Caller 26 (Woody):  
 Yes, I did. And also, you know, they still haven't asked any of these agents about the missing infrared video, the missing audio recordings, and the missing ATF video. Also, you know why a Parkland hospital was notified, you know, at six o'clock in the morning, how many burn units they had in their hospital, yet there weren't any. There weren't any fire trucks there.
@@ -2612,7 +2612,7 @@ That that didn't surprise me one little bit. Not I'm not saying this because of 
 Well, it's to a point now. I care much less about them than I do the relationship between the American people and what they perceive as their government. It's getting dangerous.
 
 [03:09:02] Caller 28:  
-Well, I think it'd be a lot more dangerous if people sat around thinking that they had a government they could trust when they don't. I mean, it's a lot better if they know the truth, if they if they have a have a have a realistic appraisal of what the government is, and if they sit-
+Well, I think it'd be a lot more dangerous if people sat around thinking that they had a government they could trust when they don't. I mean, it's a lot better if they know the truth, if they if they have a realistic appraisal of what the government is, and if they sit-
 
 [03:09:16] Art Bell:  
 In other words, it's cool if we know they're liars because we'll just accept them for that. No, that's not true, sir.
@@ -2630,7 +2630,7 @@ You rather, you rather people think that these people are truthful and really li
 No, that is not better. That is not better. But the knowledge that they are liars will not be accepted quietly, and it's going to lead to something awful. Don't you understand?
 
 [03:09:39] Caller 28:  
-Well, the point- the alternative then is to is to just quietly let yourself be turned into a totalitarian state? Do you think that's preferable?
+Well, the point- the alternative then is to just quietly let yourself be turned into a totalitarian state? Do you think that's preferable?
 
 [03:09:47] Art Bell:  
 No.
@@ -2668,7 +2668,7 @@ Right?
 And there are a lot of people who've got some of that responsibility in Union, South Carolina.
 
 [03:12:00] Caller 29 (Brett):  
-Well, I agree. I agree with you as far as maybe a shared responsibility for her upbringing, but as far as what what the jury needed to decide, they were they were trying to decide actual punishment for the crime.
+Well, I agree. I agree with you as far as maybe a shared responsibility for her upbringing, but as far as what what the jury needed to decide, they were trying to decide actual punishment for the crime.
 
 [03:12:12] Art Bell:  
 Correct.
@@ -2886,7 +2886,7 @@ I was in the army about early 1970, and they did it to us in Fort Knox, Kentucky
 Sure.
 
 [03:23:45] Caller 35 (Mike):  
-There's no- to call it tear gas is a is a farce.
+There's no- to call it tear gas is a farce.
 
 [03:23:48] Art Bell:  
 Well, as Doc said, that's why they punched those convenient little holes in the side of the building.

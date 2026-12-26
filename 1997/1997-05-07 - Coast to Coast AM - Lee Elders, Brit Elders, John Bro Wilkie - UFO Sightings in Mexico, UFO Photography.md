@@ -182,7 +182,7 @@ Well, we have the proverbial ostrich with the head in the sand situation, and I 
 All right. Well, here's something I don't understand. Look, in the last week or so, we had Robin Cook's invasion on NBC, a two-night gigantic movie, which, by the way, got great ratings. We've had Independence Day, and we have had I don't know how many films, science fiction about this or about the possibility of this, and so the media is full of that. But when you try to present to them real occurrences, real things that are happening, and God knows there's a ton of footage with regard to Mexico City, nothing, nothing. I just I don't understand that. If the public is interested at one level, then why not the level of reality?
 
 [00:18:57] Brit Elders:  
-It's a fascinating question because we don't have an answer to it. We've tried to figure it out since 1991, and we really can't find an adequate response that satisfies us. We've been told that it's not close enough to the United States. It's a third world nation. All of this has been has been presented to us as an excuse for not carrying it in the media here, because the only media that is covered has been sightings, and that's all the television program. So it doesn't make any sense to us why people wouldn't want to really find out what's going on and to know what's happening in our sister country? And this is just south of our border, and it's moving north now. Now it's in Arizona, Texas, New Mexico. The same type of sightings. A pattern seems to be developing.
+It's a fascinating question because we don't have an answer to it. We've tried to figure it out since 1991, and we really can't find an adequate response that satisfies us. We've been told that it's not close enough to the United States. It's a third world nation. All of this has been presented to us as an excuse for not carrying it in the media here, because the only media that is covered has been sightings, and that's all the television program. So it doesn't make any sense to us why people wouldn't want to really find out what's going on and to know what's happening in our sister country? And this is just south of our border, and it's moving north now. Now it's in Arizona, Texas, New Mexico. The same type of sightings. A pattern seems to be developing.
 
 [00:19:49] Art Bell:  
 Huh. What? Of course, we had the recent sightings in Arizona while you all were in Mexico. I'm sure that one drove you nuts. And by now, you've probably examined some of the footage. I hope you've seen it of what was over Phoenix. What do you all make of that?
@@ -245,7 +245,7 @@ Yeah, exactly.
 So you know, I have to go back to what the Japanese call it. The Japanese say it's the most impenetrable mystery of our time. I have, I agree with that, definitely.
 
 [00:26:52] Art Bell:  
-Well, how would you suggest? I mean, I'm going to be talking to Dr. Greer from CSETI tomorrow night, but how would you suggest we proceed? Is he on the right track, or do we do we have to come up with some body or some piece of physical evidence? How do we proceed?
+Well, how would you suggest? I mean, I'm going to be talking to Dr. Greer from CSETI tomorrow night, but how would you suggest we proceed? Is he on the right track, or do we have to come up with some body or some piece of physical evidence? How do we proceed?
 
 [00:27:12] Lee Elders:  
 Well, I you know there's been stories around for over 20 years that we do have captured discs,

@@ -656,7 +656,7 @@ Went out your side.
 Yeah.
 
 [00:58:09] Art Bell:  
-And you were you were hit by three additional bullets.
+And you were hit by three additional bullets.
 
 [00:58:12] Caller 4 (Floyd Holmes):  
 Three additional bullets. Well, one bullet. Yeah, you're correct.

@@ -399,7 +399,7 @@ Basically, I like to think of myself as not really solving people's problems or 
 Exactly.
 
 [00:41:05] Bruce Goldberg:  
-You know, this is this is the thing that I said to myself, "I'm going to now devote more time to this. I'm going to check this out, and I'm going to do more and more of it." She referred a lot of her classmates to me and other people that she knew in town. Who this was Tallahassee, Florida, which was Florida State University is like one of the major industries in town, if you will. And so I had a lot of I had an instrument practice, and I had a lot of experience and a lot of people to work with, and it just got more and more interesting and more and more therapeutic.
+You know, this is the thing that I said to myself, "I'm going to now devote more time to this. I'm going to check this out, and I'm going to do more and more of it." She referred a lot of her classmates to me and other people that she knew in town. Who this was Tallahassee, Florida, which was Florida State University is like one of the major industries in town, if you will. And so I had a lot of I had an instrument practice, and I had a lot of experience and a lot of people to work with, and it just got more and more interesting and more and more therapeutic.
 
 [00:41:27] Art Bell:  
 All right, well that's how it all happened. Hold on, doctor, we'll be right back to you. My guest is Doctor Bruce Goldberg. He'll be back in a second.
@@ -1181,7 +1181,7 @@ Well, Diane in the San Diego area, listen on KOGO. You have just described my en
 
 Then she's gone to the soul plane where you choose in between lives. These higher beings she's referring to are actually her masters and guides. What she's getting is forbidden knowledge, which is why she can't remember it now. And when she comes back into the body, she's perfectly safe, of course, but doesn't remember what she's not supposed to remember. But eventually, she will get that data when she is ready for it.
 
-I mean, this is beautiful. This is a. I hope that you're listening to this, and I hope you give me a call sometime because I'd love to speak to you in person. This is this is a fantastic experience, and by the way, you can actually get this experience a lot easier, and you can actually get to the level where you can raise your energy so that you can recall this knowledge and information by using techniques like the out-of-body experience and soul plane ascension. So, using the tapes would also help you to facilitate that. But that is absolutely beautiful and a complete summary and synopsis of everything I represent.
+I mean, this is beautiful. This is a. I hope that you're listening to this, and I hope you give me a call sometime because I'd love to speak to you in person. This is a fantastic experience, and by the way, you can actually get this experience a lot easier, and you can actually get to the level where you can raise your energy so that you can recall this knowledge and information by using techniques like the out-of-body experience and soul plane ascension. So, using the tapes would also help you to facilitate that. But that is absolutely beautiful and a complete summary and synopsis of everything I represent.
 
 [01:47:40] Art Bell:  
 All right, excellent. I thought that might fit in from Joel on the Low Desert at K News. He would like to know: Do among other things, do animals have souls?
@@ -1432,7 +1432,7 @@ What's your question, ma'am?
 I've had spirits in my house. I've had them for 23 years, and now they're gone. They're just gone. Where'd they go?
 
 [02:00:04] Bruce Goldberg:  
-Are you are you going through bereavement now?
+Are you going through bereavement now?
 
 [02:00:06] Caller 16:  
 Oh no.

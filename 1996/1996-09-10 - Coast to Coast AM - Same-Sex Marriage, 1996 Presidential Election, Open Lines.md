@@ -559,7 +559,7 @@ That's because.
 Yes.
 
 [00:52:57] Caller 8 (Dave):  
-I tore open revelation seals. The crucifixion was a was a birth. If you look at it closely, and the key is three fifteen fifty nine throughout the whole scriptures.
+I tore open revelation seals. The crucifixion was a birth. If you look at it closely, and the key is three fifteen fifty nine throughout the whole scriptures.
 
 [00:53:09] Art Bell:  
 All right. Well, I appreciate that. It's Bible based, of course. He's a guy who claims he store he tore up. He this guy claims he found the seals in a library book somewhere and tore them up. You know what that means, right? In case you don't know what it means, hold on here. I've got a good reminder for you. Particularly in view of the earthquakes and the magnetic deviations, it means. On the other hand, it may not mean that at all. West of the Rockies, you're on the air.
@@ -1150,7 +1150,7 @@ No.
 And not only that.
 
 [01:36:37] Art Bell:  
-No, no, no, no. I mean, where do you get baloney like that? Well, I don't. No, hold it, hold it, hold it, hold it, hold it, hold it. Stop. Pause. That's not a good argument. I mean, if that argument works, then there are probably a lot more Catholics than other religions around, so the Catholics ought to rule. Or there are there are more people who are not Nazis than are Nazis, so then the Nazis ought not be allowed to march. Or we could go on and on and on. America is not about that. America is about a is is about freedom, supposedly.
+No, no, no, no. I mean, where do you get baloney like that? Well, I don't. No, hold it, hold it, hold it, hold it, hold it, hold it. Stop. Pause. That's not a good argument. I mean, if that argument works, then there are probably a lot more Catholics than other religions around, so the Catholics ought to rule. Or there are more people who are not Nazis than are Nazis, so then the Nazis ought not be allowed to march. Or we could go on and on and on. America is not about that. America is about a is is about freedom, supposedly.
 
 [01:37:12] Caller 17 (Italian Stallion):  
 Well, it's freedom, but marriage really was drawn up from the Bible and wasn't it? I mean,

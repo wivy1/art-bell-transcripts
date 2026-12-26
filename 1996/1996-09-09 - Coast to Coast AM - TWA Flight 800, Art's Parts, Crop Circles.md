@@ -1656,7 +1656,7 @@ Well, now she
 Refuses to go outdoors now.
 
 [01:43:38] Art Bell:  
-Well, that's not very kind. Now, your wife is she is she awake now, listening to this?
+Well, that's not very kind. Now, your wife is she awake now, listening to this?
 
 [01:43:44] Caller 22 (Cletus):  
 Yes. Well, I don't know. She's not. I'm not even at my home right now. I'm at a cousin's house. As a matter of fact, she won't even leave the house because she's afraid of those chupacabras.
@@ -2833,7 +2833,7 @@ How much that money that that I'm paying out for food is going to the big boys, 
 I don't know, but I'll tell you how much is going out in mine.
 
 [02:37:09] Caller 32 (Socialist from Kansas City):  
-These government workers, they aren't they aren't living on the big house on the hill. They're living in the little house.
+These government workers, they aren't living on the big house on the hill. They're living in the little house.
 
 [02:37:15] Caller 33 (Ben):  
 $1,800 every month with me. $1,800, and do you know how much that goes to taxes out of that gross? I bring home $800, maybe $900, and my gross is sixteen hundred, $700 of my wages go a month to taxes, and I'm just working. I'm a college student. I'm trying to earn my pay.

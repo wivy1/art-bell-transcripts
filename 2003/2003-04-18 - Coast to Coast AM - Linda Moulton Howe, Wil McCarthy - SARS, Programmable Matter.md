@@ -309,7 +309,7 @@ And are the atoms in everything different? I mean, are the atoms in the plastic 
 Yeah, absolutely. There are only 92 different kinds of atoms that are stable. There are more atoms than that on the periodic table, but they're radioactive, so we don't tend to use them for things.
 
 [00:50:36] Art Bell:  
-But I mean, there is there is some differentiation between the atom in a brick of lead and the atom in plastic of the telephone, or no?
+But I mean, there is some differentiation between the atom in a brick of lead and the atom in plastic of the telephone, or no?
 
 [00:50:43] Wil McCarthy:  
 Well, yeah. A lead atom is a lot heavier. Your plastic telephone is made out of carbon, hydrogen, oxygen, and nitrogen, and various combinations.

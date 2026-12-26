@@ -110,7 +110,7 @@ I have no-
 Yeah, we pull out here. We do this. We do that. We supply aid, all the rest of it, and that that amounts to a sort of an agreement.
 
 [00:12:40] Don McAlvany:  
-Well, yeah, I would say the leaders of the West have agreed to certain things because allegedly the communists have died and gone away. This is, this is strategic deception. Look, we need to understand that that this is not the first time in history there's been strategic deception. That the greatest master of all who wrote about this in his book, or The Art of War, was, was Sun Tzu. He wrote about it in 500 BC. He said, “We advance through retreat.” He said, “When in our pinnacle of strength, feign weakness.”
+Well, yeah, I would say the leaders of the West have agreed to certain things because allegedly the communists have died and gone away. This is strategic deception. Look, we need to understand that that this is not the first time in history there's been strategic deception. That the greatest master of all who wrote about this in his book, or The Art of War, was, was Sun Tzu. He wrote about it in 500 BC. He said, “We advance through retreat.” He said, “When in our pinnacle of strength, feign weakness.”
 
 [00:13:09] Art Bell:  
 Well, then, what is Yeltsin, a useful idiot?
@@ -128,7 +128,7 @@ What do they mean? They mean the new king.
 Okay.
 
 [00:14:28] Don McAlvany:  
-Now, the old Soviet Empire was intentionally dismantled. It wasn't working. It was creaking. It was it was totally disorganized. So they wanted to reorganize and purge from top to bottom. And so the idea was Gorbachev's task was to come in and dismantle. It didn't fall apart spontaneously. Dismantle the old Soviet Empire, but a new Russian Federation, communist federation, is being put together in its place, and it is being assembled as we speak, and it'll become very obvious to people after one of the hardliners, probably Zhirinovsky, not necessarily, but, and I would say most likely Zhirinovsky. But when the hardliners come to power, people will begin to see the form and substance of this thing. The new Russian Federation.
+Now, the old Soviet Empire was intentionally dismantled. It wasn't working. It was creaking. It was totally disorganized. So they wanted to reorganize and purge from top to bottom. And so the idea was Gorbachev's task was to come in and dismantle. It didn't fall apart spontaneously. Dismantle the old Soviet Empire, but a new Russian Federation, communist federation, is being put together in its place, and it is being assembled as we speak, and it'll become very obvious to people after one of the hardliners, probably Zhirinovsky, not necessarily, but, and I would say most likely Zhirinovsky. But when the hardliners come to power, people will begin to see the form and substance of this thing. The new Russian Federation.
 
 Remember, long live the new king. The new Russian Federation will include Russia. It may include Afghanistan. It will probably include India. It will include the new axis that Russia is putting together right now in the Middle East, which will include Iraq, Iran, Syria, Ethiopia, Sudan, radical Sudan now is under radical Islamic government, Libya, Yemen, the Marxist-Leninist Republic of South Africa. South Africa was handed by the world powers was handed over to the communists on April 27 of this year, and maybe we can come back and talk about that because that's probably the most critical loss to the West since the loss of China. China will be part of the new federation, Vietnam, South- North Korea, and so forth.
 
@@ -636,7 +636,7 @@ There's a whole lot of things you need to do if you live in the city, and you ne
 It reduces the overall quality of life.
 
 [01:15:58] Don McAlvany:  
-Absolutely, your stress level is going to be higher. You can't let your kids play out in the streets. You know when you know when I lived in Denver, the kids, the teenagers, their form of entertainment, their form of entertainment was to was to go walk around the shopping center. That was it. That was the best thing they could find to do.
+Absolutely, your stress level is going to be higher. You can't let your kids play out in the streets. You know when you know when I lived in Denver, the kids, the teenagers, their form of entertainment, their form of entertainment was to go walk around the shopping center. That was it. That was the best thing they could find to do.
 
 You know, living in the country, my kids climb mountains. They go camping. They
 

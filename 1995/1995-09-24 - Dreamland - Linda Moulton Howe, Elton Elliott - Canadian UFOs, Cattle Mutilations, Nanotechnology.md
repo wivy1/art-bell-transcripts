@@ -665,7 +665,7 @@ Minneapolis, Minnesota, and I like not to use it because it could be a cure for 
 All right, thank you. AIDS, you mentioned AIDS. We talked about AIDS. Absolutely, there is a pretty direct, immediate application for nanotechnology with regard to AIDS.
 
 [00:49:46] Elton Elliott:  
-With regard to AIDS, absolutely, I would think that should be one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
+With regard to AIDS, absolutely, I would think that should be one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
 
 [00:50:15] Art Bell:  
 I understand the AIDS virus manages to attach itself almost in a incredibly perfect manner to the cells that it destroys. It's
@@ -716,7 +716,7 @@ Statement. Our society, the way we see it, is so dysfunctional as it is. We're o
 All right. Well, there you are. Yes, it's a good point he makes.
 
 [00:55:15] Elton Elliott:  
-Yeah, absolutely. It. It. If you know, I mean, I. I don't know. I don't profess to know and profess to understand that you know the UFO phenomenon one way or the other. But if if indeed such things are reporting such things have happened, then maybe that is indeed possible. I would think that any advanced alien civilization would have would have nanotechnology or nanotechnological capabilities.
+Yeah, absolutely. It. It. If you know, I mean, I. I don't know. I don't profess to know and profess to understand that you know the UFO phenomenon one way or the other. But if if indeed such things are reporting such things have happened, then maybe that is indeed possible. I would think that any advanced alien civilization would have nanotechnology or nanotechnological capabilities.
 
 [00:55:41] Art Bell:  
 I really like the way you explained it in the beginning. Mankind, for all these years, has been taking big things and, in effect, whittling them down to make functional, smaller machines that work. Big to small, nanotechnology is the exact reverse. You say small to big. You take the molecular level and you build to big. It's creation, and that's what that's. I guess what freaks me out. To me, it's it smells like, tastes like, looks like creation.
@@ -815,7 +815,7 @@ No, absolutely, absolutely not. I think that I think one of the things one of th
 Well, explain that.
 
 [01:02:22] Elton Elliott:  
-Okay, well these are these are spacecraft that essentially have that essentially are are self repairing. I mean there was kind of a notion of this, a rather crude notion of this in Star Trek, with a race of robots called the Borg, or half robot half organic. And in this case though it's in this case it's far more subtle, but it would be it would be something that would essentially be be self repairing, so that that when you go in space at speeds near the speed of light, I mean very very very small particle, I mean very very small pieces of matter, and near the speed of light are are can do tremendous damage to any craft. So consequently, you're going to have to have capabilities of repairing yourself. You're going to have to have capabilities of generating electromagnetic fields and all these sorts of things if you're going to travel in space in a safe fashion.
+Okay, well these are spacecraft that essentially have that essentially are are self repairing. I mean there was kind of a notion of this, a rather crude notion of this in Star Trek, with a race of robots called the Borg, or half robot half organic. And in this case though it's in this case it's far more subtle, but it would be it would be something that would essentially be be self repairing, so that that when you go in space at speeds near the speed of light, I mean very very very small particle, I mean very very small pieces of matter, and near the speed of light are are can do tremendous damage to any craft. So consequently, you're going to have to have capabilities of repairing yourself. You're going to have to have capabilities of generating electromagnetic fields and all these sorts of things if you're going to travel in space in a safe fashion.
 
 [01:03:14] Art Bell:  
 The future version of the self sealing tire.
@@ -833,7 +833,7 @@ You're right where you should be. Talk 102.
 First, win the battle for understanding. In other words, if we get to the technology before we win the battle for honesty and morality, we're dead meat.
 
 [01:04:11] Elton Elliott:  
-Well, boy, I tell you something. This is this is one of the reasons why. One of the reasons why Eric Drexler, when he first came up with these notions back in the early 70s, I mean, he actually tried. I mean, 20 years ago, he came up with around that. He came up with some of these ideas. He actually sat on them for a while until it was obvious that other people began to develop some of this stuff, and then he tried to get out in front by essentially creating institutes like the Foresight Institute and others to bring some of these policy issues to the forefront. The way that the way that we begin the way that we begin thinking about moral issues is to begin thinking about them.
+Well, boy, I tell you something. This is one of the reasons why. One of the reasons why Eric Drexler, when he first came up with these notions back in the early 70s, I mean, he actually tried. I mean, 20 years ago, he came up with around that. He came up with some of these ideas. He actually sat on them for a while until it was obvious that other people began to develop some of this stuff, and then he tried to get out in front by essentially creating institutes like the Foresight Institute and others to bring some of these policy issues to the forefront. The way that the way that we begin the way that we begin thinking about moral issues is to begin thinking about them.
 
 [01:04:48] Art Bell:  
 All right. Well, I'm thinking about one right now, and I want to repeat it. It was earlier in the program. You said we now have or are about to have a computer that computes at a trillion decisions per second.
@@ -1030,7 +1030,7 @@ Thank you.
 Take care. That's Elton Elliott. Why, if man had been meant had meant fly, he'd been given wings. You all know that out there, don't you? From the high desert, that is about it. If you would like a copy of this very important program today, you need-
 
 [01:14:38] Art Bell:  
-Nevertheless, would you would you explain that term, the goo?
+Nevertheless, would you explain that term, the goo?
 
 [01:14:41] Elton Elliott:  
 The gray goo?

@@ -729,7 +729,7 @@ Oh, we actually we didn't even go to sleep. We just kind of drove around until s
 I see.
 
 [00:54:37] Caller 11 (Bugs):  
-And I would say probably oh seven thirty eight. We arrived back over there. We picked up the blood trail. bird dog was a was a tracker in Vietnam. It was very easy for him to follow the trail, and we went down. Oh, I imagine about a half a mile, something like that. Come up on a thicket, and that was when we went in after it.
+And I would say probably oh seven thirty eight. We arrived back over there. We picked up the blood trail. bird dog was a tracker in Vietnam. It was very easy for him to follow the trail, and we went down. Oh, I imagine about a half a mile, something like that. Come up on a thicket, and that was when we went in after it.
 
 [00:55:06] Art Bell:  
 All right, you're the guy. You flipped a coin to see who would go in, odd man out, right?
@@ -867,7 +867,7 @@ And we finally come to the conclusion that we might go to prison. And so we deci
 All right. Well, I'm not an attorney, but from what you've told me, you didn't commit murder. I mean, you were hunting, and clearly, I think if your description is even close to accurate, you did not kill what we think of as human beings. Let Let me ask you to stay put for just a minute. I've got commercial things I must do, and so without identifying the person, other than to say this is Bugs. We'll be back in just one moment.
 
 [01:01:35] Art Bell:  
-Back now to somebody identified only as Bugs. All right, Bugs. So you guys, you sat around, you talked about it. You figured, look, we could get charged with something. So let's bury our mistake, I guess, or bury our. Did you did you consider it a mistake at that point?
+Back now to somebody identified only as Bugs. All right, Bugs. So you guys, you sat around, you talked about it. You figured, look, we could get charged with something. So let's bury our mistake, I guess, or bury our. Did you consider it a mistake at that point?
 
 [01:01:54] Caller 11 (Bugs):  
 I don't know what I considered it. I just being cautious is more than anything. We didn't know what would happen or what would go on, and it was just better that we just bury it. We took photographs.
@@ -3169,7 +3169,7 @@ Exactly.
 What are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
 
 [03:10:14] Caller 50 (Charlie Liberal):  
-Well, yeah, I would agree with that to an extent, and I think unfortunately there are there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to make that decision. It's not a good decision.
+Well, yeah, I would agree with that to an extent, and I think unfortunately there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to make that decision. It's not a good decision.
 
 [03:10:42] Art Bell:  
 Well, some some sometimes, Charles, people in the government view as evil things that you, well, I, for example, might not.
@@ -3268,7 +3268,7 @@ Yeah. I'm shocked that I'm through. Honestly, I've been trying so long.
 Well, you're in.
 
 [03:16:25] Caller 52:  
-Great. Have you have you got any information regarding the decoding of the Beacon Stone artifact?
+Great. Have you got any information regarding the decoding of the Beacon Stone artifact?
 
 [03:16:30] Art Bell:  
 The what?

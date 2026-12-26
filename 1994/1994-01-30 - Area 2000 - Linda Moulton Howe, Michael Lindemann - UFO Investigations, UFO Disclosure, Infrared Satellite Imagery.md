@@ -227,7 +227,7 @@ I don't know. I can't speak for the Bigelow Foundation. They are. I know that th
 
 I have a man who came to me three months ago, wanted me to participate in a program he's doing with remote viewers, in which he wanted me to supply whatever I wanted to from the phenomena, for example, those Glimpses of Other Realities, whether it was crop circles, animals, or something else. So I now have some photographs that no one knows but me what they are, unless they violated and opened up the sealed envelopes, and I'm going to get a report back from remote viewers on what they interpret.
 
-So I think what what this is coming down to is is that at the end of this century, right now, and Glimpses of Other Realities is just one indication that we are we are definitely living on a planet in a universe that seems to be more complicated and has parts to it that we have not been able, as a society, a global society, to discuss in a kind of open way. That the universe may be different than we were taught.
+So I think what what this is coming down to is is that at the end of this century, right now, and Glimpses of Other Realities is just one indication that we are definitely living on a planet in a universe that seems to be more complicated and has parts to it that we have not been able, as a society, a global society, to discuss in a kind of open way. That the universe may be different than we were taught.
 
 I think we're in a revolution. We're not alone. There are other dimensions. Quantum physicists are saying that. And the next century, who knows? We may actually access some other dimensional reality.
 
@@ -572,7 +572,7 @@ But that would be, I thought, well, there's a way. They could begin opening up, 
 [00:49:08] Michael Lindemann:  
 Well, I agree. I think Roswell is the ideal venue to do this, and if anyone's going to do it, this is a good way to do it. I think we have to acknowledge where where the real problems lie.
 
-We live in a world today which is extremely shaky, and many many people are turning to very rigid belief systems to sort of protect themselves against the basic uncertainty of life, what we see above all is a is a split between sort of rationalism on the one side and religious fundamentalism on the other.
+We live in a world today which is extremely shaky, and many many people are turning to very rigid belief systems to sort of protect themselves against the basic uncertainty of life, what we see above all is a split between sort of rationalism on the one side and religious fundamentalism on the other.
 
 And I think our government knows that where the real problem lies is in a very large and growing group of believers, not just Christians, but believers literally worldwide from various religious persuasions, who will see this as the absolute proof of the end time, and that is a formula for disaster.
 
@@ -978,7 +978,7 @@ Yes, yes, I agree with you, and I agree that's the direction it would go. So the
 [01:23:27] Michael Lindemann:  
 That is right, and that is exactly what has been done. What I think there has been, however, forward movement in the fact that human beings can be gradually acclimatized to practically anything, and I think that that is the state we are currently in.
 
-Although, if you threw it at us right away, like a like a like a live grenade, you know, there'd be there'd be violence in every direction. As it is coming out step by step, little by little, we are we are laying the groundwork for more complete revelations in the future, and that is why I, who speak, you know, with a certain amount of criticism about the government and about the government handling of things, regard myself as loyal opposition. I believe I am serving a function which is in a certain relationship to the government's function of resisting revelations. I'm saying, look, we must reveal. We must reveal. This is real, and what we get is a dynamic tension which moves the social conversation forward. And I do believe that that is happening all over the country.
+Although, if you threw it at us right away, like a like a like a live grenade, you know, there'd be there'd be violence in every direction. As it is coming out step by step, little by little, we are laying the groundwork for more complete revelations in the future, and that is why I, who speak, you know, with a certain amount of criticism about the government and about the government handling of things, regard myself as loyal opposition. I believe I am serving a function which is in a certain relationship to the government's function of resisting revelations. I'm saying, look, we must reveal. We must reveal. This is real, and what we get is a dynamic tension which moves the social conversation forward. And I do believe that that is happening all over the country.
 
 But what we must do to make it work is to uplevel the credibility of the UFO argument itself, so that we have more people of the quality of a Linda Moulton Howe, for example, who does the extraordinary field work and brings a very high degree of integrity and rational effort to the subject.
 

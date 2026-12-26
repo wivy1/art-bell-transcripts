@@ -260,7 +260,7 @@ One, we collect data. We essentially provide a place for people who have seen UF
 It makes me very suspicious. Why our federal government is not ostensibly not paying any attention to this phenomenon? Because if I can collect the mound of data with one telephone line in six months that I am looking at before me, tape-recorded calls, a thick stack of written reports from credible people, from police officers, from Air Force officers, from pilots, from the FAA, air traffic controllers. If I can do it with one telephone line, our government must know about this phenomenon.
 
 [00:17:14] Art Bell:  
-Well, that's a very good question, Dave. Do they, do they come to you at all? In other words, since you are the reporting center and since they refer telephone calls to you, do they come to you at any point?
+Well, that's a very good question, Dave. Do they come to you at all? In other words, since you are the reporting center and since they refer telephone calls to you, do they come to you at any point?
 
 [00:17:27] Peter Davenport:  
 They do. It's very interesting. I have to tip my hat, for example, to the real pros we have in the FAA. They've been a delight to work with. They have been very helpful. Almost invariably, when somebody calls them, if they know about us, and most FAA facilities, it turns out, do know about us, they will direct the party to us, and we will take the report. In that respect, they are very cooperative and they are very professional.

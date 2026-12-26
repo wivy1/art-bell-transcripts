@@ -417,7 +417,7 @@ Well, within the context, and again, we talk about boxes. If you talk about, rem
 Okay,
 
 [00:45:02] Dr. Brian O'Leary:  
-And non-equilibrium thermodynamics becomes very, very, a very sticky wicket for those that that want the universe to be simple, and people like Ilya Prigogine, who won the Nobel Prize in Chemistry for chaos theory, his discovery of chaos theory, found that when systems are out of equilibrium, that there are conditions under which they can go through phase changes or enormous shifts in short amounts of time, and some of these ideas that Prigogine has come up with, John Archibald Wheeler, a Nobel laureate physicist, who also hypothesized the zero point energy field, because a lot of the concepts of quantum theory must depend on the existence of the field. There is now an emerging consensus among those mainstream physicists who have chosen to look at the question that this field doesn't it doesn't exist, and as therefore, the underlying principle for a number of things like anti gravity propulsion, nonlinear, non Newtonian motions that you see in the UFO phenomenon, and a whole it just explains a whole host of different phenomena. But the good news about all of this is that is that it can also solve our energy crisis and stop the greenhouse effect.
+And non-equilibrium thermodynamics becomes very, very, a very sticky wicket for those that that want the universe to be simple, and people like Ilya Prigogine, who won the Nobel Prize in Chemistry for chaos theory, his discovery of chaos theory, found that when systems are out of equilibrium, that there are conditions under which they can go through phase changes or enormous shifts in short amounts of time, and some of these ideas that Prigogine has come up with, John Archibald Wheeler, a Nobel laureate physicist, who also hypothesized the zero point energy field, because a lot of the concepts of quantum theory must depend on the existence of the field. There is now an emerging consensus among those mainstream physicists who have chosen to look at the question that this field doesn't it doesn't exist, and as therefore, the underlying principle for a number of things like anti gravity propulsion, nonlinear, non Newtonian motions that you see in the UFO phenomenon, and a whole it just explains a whole host of different phenomena. But the good news about all of this is that it can also solve our energy crisis and stop the greenhouse effect.
 
 [00:46:18] Art Bell:  
 All right, stop there for just a moment. We'll be right back to you. My guest is Dr. Brian O'Leary. We're talking energy. We'll be right back to Maui, Hawaii, and Dr. O'Leary. Doctor, you're saying that some of that was pretty technical stuff, and
@@ -672,13 +672,13 @@ I'm calling from Ohio.
 Yes, sir.
 
 [01:11:36] Caller 4:  
-And the question I had was, has he met met Dennis Lee, and has he had any had any experience with any of his prototypes? Dennis Lee. Yes,
+And the question I had was, has he met met Dennis Lee, and has he had any experience with any of his prototypes? Dennis Lee. Yes,
 
 [01:11:50] Dr. Brian O'Leary:  
 I have met Dennis a couple of times. Actually, I met him in Las Vegas, of all places, about three weeks ago at the Whole Life Expo. There, he was also speaking there, and he's a good man, and he's all part of this overall effort to create energy sources that make a lot of sense ecologically for the Earth in the long run, and so he's one of the many people involved in this.
 
 [01:12:12] Caller 4:  
-Have you have you seen any of his prototype? Have you seen?
+Have you seen any of his prototype? Have you seen?
 
 [01:12:15] Dr. Brian O'Leary:  
 No, I haven't personally visited him or seen his prototypes. No, I have visited Troy Reed in Oklahoma and a number of other American inventors. Some of some of whom did not want to be reported in my book at all, which which initially surprised me. But then I later discovered yes, if anybody wants to be discreet in this country, that's the way you have to be, and that's one of the reasons

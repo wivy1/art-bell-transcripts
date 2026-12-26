@@ -134,7 +134,7 @@ Well, it was a really strange kind of a sound. You know, the closer I got to it,
 You were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [00:06:16] Travis Walton:  
-I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the same object. But when it when it moved like that, I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was I was pretty scared, and I made up my mind to make a run for it. And when I when I raised up, I just felt this shock go through my body. It was just kind of a like a tingling sort of a feeling.
+I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the same object. But when it when it moved like that, I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was pretty scared, and I made up my mind to make a run for it. And when I when I raised up, I just felt this shock go through my body. It was just kind of a like a tingling sort of a feeling.
 
 [00:07:24] Art Bell:  
 Well, everybody's had electrical shocks, or yeah, it was kind of like that, was it?
@@ -236,7 +236,7 @@ And so, you know, I knew it wasn't following us, so it seemed safe to be there f
 All right, so that's when a conversation ensued, and I guess a bit of a was it an argument or just a conversation about, hey, we got to go go back, you know?
 
 [00:13:49] Mike Rogers:  
-It wasn't either one. It was it was extremely hectic. I mean, much of what some of the guys were saying, I couldn't even tell what they were saying, and maybe I wasn't so you know so articulate myself. I mean, you know, this was the most incredible thing that could ever happen to somebody, especially 20 years ago.
+It wasn't either one. It was extremely hectic. I mean, much of what some of the guys were saying, I couldn't even tell what they were saying, and maybe I wasn't so you know so articulate myself. I mean, you know, this was the most incredible thing that could ever happen to somebody, especially 20 years ago.
 
 [00:14:09] Art Bell:  
 Sure.
@@ -302,7 +302,7 @@ Was. Well, you know, in the early going, that was the case, and the script was a
 I see. All right. So anyway, there you were all in the truck. You got back to the scene. You knew where Travis, roughly where his body, where you had last seen it. So obviously you rushed over there.
 
 [00:18:10] Mike Rogers:  
-Yeah, there was there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one or the first one we'd come into from the other direction, and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out and I could see them intermittently through the sticky pine needles laying on the ground there.
+Yeah, there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one or the first one we'd come into from the other direction, and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out and I could see them intermittently through the sticky pine needles laying on the ground there.
 
 [00:18:37] Art Bell:  
 So you knew you were in the right place.
@@ -521,7 +521,7 @@ Sure,
 There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, you know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of escaping.
 
 [00:36:46] Art Bell:  
-Were these were these short Travis, or were they tall, or a combination? There.
+Were these short Travis, or were they tall, or a combination? There.
 
 [00:36:51] Travis Walton:  
 Well, they were they were small. They were very small. All of them were about the same size, around 4 foot.
@@ -695,7 +695,7 @@ Right?
 [00:51:13] Travis Walton:  
 Basically human-looking people.
 
-He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me, and they started taking me over towards this table, and they started putting me up on this table, and I I was starting to, you know, have second thoughts about was had I been rescued? You know, they weren't they weren't answering my questions, and I was of their silence was very, very upsetting. You know, so I started to resist, and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table. Although I did able, I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
+He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me, and they started taking me over towards this table, and they started putting me up on this table, and I I was starting to, you know, have second thoughts about was had I been rescued? You know, they weren't answering my questions, and I was of their silence was very, very upsetting. You know, so I started to resist, and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table. Although I did able, I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
 
 [00:52:18] Art Bell:  
 So there was some kind of anesthetic.
@@ -818,7 +818,7 @@ That's right. He did talk us into it. He talked he talked me into getting Allen 
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
 
 [00:59:00] Mike Rogers:  
-Right, and that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us 17 years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He was one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, it still had two months or so to go before it came out.
+Right, and that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us 17 years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was the best in the state at the time in '75. He was one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, it still had two months or so to go before it came out.
 
 [00:59:54] Art Bell:  
 Right.
@@ -1334,7 +1334,7 @@ Well, I attended a screening with the actors in Hollywood.
 Okay,
 
 [01:32:08] Travis Walton:  
-And it was it was a pretty intense experience.
+And it was a pretty intense experience.
 
 [01:32:10] Art Bell:  
 Well, as you sat there watching the movie, how many times did you look up and go, Ah, come on!
@@ -1358,7 +1358,7 @@ Yeah, you know, even now, I wish that they would redo certain parts of it and te
 Do you find there are many people, for example, in America now, after having seen JFK, the movie, who are absolutely convinced because it was in the movie that's the way it happened?
 
 [01:33:14] Travis Walton:  
-Well, you know, because of having a movie made about my own story, I've paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to you know make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was it was entirely their game.
+Well, you know, because of having a movie made about my own story, I've paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to you know make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was entirely their game.
 
 [01:33:45] Mike Rogers:  
 You do have to give the movie credit for one thing. Above all, it did allow the audience, the viewing audience, to live what we lived. Even though there were some departures, that it allowed the people to live what we lived through.

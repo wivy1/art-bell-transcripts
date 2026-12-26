@@ -666,7 +666,7 @@ So you're headed for an island somewhere.
 That's a good guess.
 
 [01:20:47] Art Bell:  
-God, this is this is horrible news, and it it is a how how many team how many people have with you come to these conclusions? How big is the is the team.
+God, this is horrible news, and it it is a how how many team how many people have with you come to these conclusions? How big is the team.
 
 [01:21:00] Edward A. Dames:  
 Ah, it's thirty now.
@@ -681,7 +681,7 @@ Yeah, thirty. And these people are trained at standards as good or better than t
 Well, you've I'm sure you've scared a lot of people this morning. What I guess I'd better do is ask you if on another night we can schedule a program with you at an earlier hour to begin at an earlier hour.
 
 [01:21:31] Edward A. Dames:  
-We can do that. Again, keep in mind though that these are these are in house studies. The studies will require this particular study, this environmental study, will require another year of work before we before I sign my name to the report, so we're talking about preliminary interim results here.
+We can do that. Again, keep in mind though that these are in house studies. The studies will require this particular study, this environmental study, will require another year of work before we before I sign my name to the report, so we're talking about preliminary interim results here.
 
 [01:21:50] Art Bell:  
 All right. So in other words, consider what you have just told us to be preliminary information.

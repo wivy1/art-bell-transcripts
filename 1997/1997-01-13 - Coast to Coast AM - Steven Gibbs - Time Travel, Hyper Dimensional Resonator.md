@@ -3907,7 +3907,7 @@ Okay, well, let me let me pose this: in in our everyday present life, there are 
 Sure, some Russian. Well,
 
 [03:05:02] Caller 36 (Mark):  
-No, just murdered by a gun or or by anything, you know. They would just their life was shortened. When that happens, in a sense, you change their future, because if they would have would have been murdered, no telling what that future would have been. So why are paradoxes created when that happens?
+No, just murdered by a gun or or by anything, you know. They would just their life was shortened. When that happens, in a sense, you change their future, because if they would have been murdered, no telling what that future would have been. So why are paradoxes created when that happens?
 
 [03:05:19] Art Bell:  
 Well, maybe because, sir, there are only paradoxes if the change was orchestrated from the future. Do you follow me?

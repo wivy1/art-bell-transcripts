@@ -1015,7 +1015,7 @@ Yes.
 And he stared at me, and I thought I was going to die.
 
 [01:03:56] Art Bell:  
-This is this is your backyard.
+This is your backyard.
 
 [01:04:00] Kathleen A. Keating:  
 The backyard.
@@ -1667,7 +1667,7 @@ No, you can't, and and that's the problem. I think people, you know, they hear a
 [01:41:24] Art Bell:  
 People want specifics. So let me read you what I've got, and since it's been right so far, let's see if Peter has it right. It says what to do for protection during the three three days. As soon as you perceive the disturbed signs of the very cold night, go inside, shut and lock all doors and windows, pull down the shades, keep doors and windows well covered. Go and stay away from doors and windows. Do not look out. Do not go outside for any reason. Do not talk to anyone outside. Anyone who looks or goes out will be will die immediately. The wrath of God is holy, and He does not want us to see it. 
 
-Light your blessed candles. All will be black. The only thing which will give light will be blessed wax candles. Even these will not burn in the houses of the godless and scoffers. Once lit, nothing will put them out in the houses of the believers. Be sure to keep a supply of blessed wax candles in your home. Holy water to be sprinkled freely about the house, especially the doors and windows. Bless yourself and others with it. Drink it. Anoint your senses with it. Your hands, feet, and forehead. Keep a sufficient supply of food, water, and blankets, and so forth. Is that is that what you have heard?
+Light your blessed candles. All will be black. The only thing which will give light will be blessed wax candles. Even these will not burn in the houses of the godless and scoffers. Once lit, nothing will put them out in the houses of the believers. Be sure to keep a supply of blessed wax candles in your home. Holy water to be sprinkled freely about the house, especially the doors and windows. Bless yourself and others with it. Drink it. Anoint your senses with it. Your hands, feet, and forehead. Keep a sufficient supply of food, water, and blankets, and so forth. Is that what you have heard?
 
 [01:42:44] Kathleen A. Keating:  
 Yes, I have that. Now again, that's the three days of darkness, but there are similar warnings attached to the great warning that it's due. The warning will come before the three days of darkness, and then the miracle, and then the three days. So the warning, yes, you do need to go inside. You need to lock your doors and windows. You need to cover them with plastic so that if the glass breaks, it won't fly in, and then there'll be bad dust from the comet and so forth that's highly flammable. Another thing that isn't mentioned there is that demons will start appearing during this time.
@@ -1889,7 +1889,7 @@ The end of the movie was the most interesting. She took her son's life and she t
 Right.
 
 [01:56:46] Art Bell:  
-She went to a place where she actually judged her own actions and prevented herself from going further. It was it was really an interesting movie. Look, I want to go to the line. So let's see what some of the audience has to say about all of this. All right.
+She went to a place where she actually judged her own actions and prevented herself from going further. It was really an interesting movie. Look, I want to go to the line. So let's see what some of the audience has to say about all of this. All right.
 
 [01:57:01] Kathleen A. Keating:  
 Sure.
@@ -2664,7 +2664,7 @@ No, in fact, they come off very positive.
 Exactly.
 
 [02:40:03] Kathleen A. Keating:  
-There are a lot of stories about healings and and benevolence and so forth. They they don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
+There are a lot of stories about healings and and benevolence and so forth. They they don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
 
 [02:40:35] Art Bell:  
 So it'll all be a deception.
@@ -3136,7 +3136,7 @@ I don't take it that way at all, Bill.
 [02:57:57] Caller 16 (Bill):  
 But I was my first exposure to Christianity was at an early age, and and a particular variety where the Old Testament in the King James Version, as well as the New Testament, was accepted as biblical, you know, inspired truth, and we tried to follow all of the even the Levitical laws, if you can believe that. 
 
-And I was taught in that particular form of Christianity that the Pope was the Antichrist. I'm sure this is not not new to you. I no longer have that that feeling or belief, but I'm just saying that because I think that Christianity is its own worst enemy, and that it's really not so much a separate, full-blown, standalone, no pre-history kind of a thing as it is just a heresy of Judaism. Because this God that's going to be doing all of these terrible things to people that are foolish enough to have backslidden or to have doubted or to have failed to turn on a TV and be saved, you know, that was that was the God of Abraham, who was just like the a Jewish tribal war god.
+And I was taught in that particular form of Christianity that the Pope was the Antichrist. I'm sure this is not not new to you. I no longer have that that feeling or belief, but I'm just saying that because I think that Christianity is its own worst enemy, and that it's really not so much a separate, full-blown, standalone, no pre-history kind of a thing as it is just a heresy of Judaism. Because this God that's going to be doing all of these terrible things to people that are foolish enough to have backslidden or to have doubted or to have failed to turn on a TV and be saved, you know, that was the God of Abraham, who was just like the a Jewish tribal war god.
 
 [02:59:15] Art Bell:  
 And you think he's changed? He's a different God today?

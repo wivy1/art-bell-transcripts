@@ -269,7 +269,7 @@ Now you're getting into paranormal.
 It's strange, and again, I think you can say with a degree of certainty. Any jury, I think, if they showed the video to any jury without knowing much more than this family claims they shot it, I don't think you could argue that innocent family members are in a car and they appear to be shooting it, and it's not a hoax. And again the provenance is clear. There is no issue. But what's even more amazing, and Santiago has been trying to educate me about this the last couple of weeks. I've been really busy on this other case, but sure enough, I've been hearing a lot about it. And it looks like the family had UFOs follow them back to their house in Washington State. And sure enough, they're videotaping them. So it's like the Gulf Breeze-like case down in Florida from years ago. But now it's a woman, and the UFOs seem to be following her on her trips. Now I say the woman because there seems to be some feeling that the wife in this family might be the center of it. But who knows? I mean, she was holding the video camera when the first event happened in Texas. I'm not sure if that means those whoever's on this craft. And again, you know, Art, I think it's important to start saying words clearly. You know, the term reality TV hasn't meant very much lately with shows like Survivor.
 
 [00:30:53] Art Bell:  
-Have you, have you secured this new video?
+Have you secured this new video?
 
 [00:30:55] Robert Kiviat:  
 We're now negotiating, and you know, obviously, I'm not going to start talking about money because every time...

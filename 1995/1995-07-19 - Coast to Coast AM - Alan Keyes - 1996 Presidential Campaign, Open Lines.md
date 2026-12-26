@@ -344,7 +344,7 @@ Well, but that's the point I'm making. If you if you take Clinton out, there wou
 So the Republicans would still have their best shot in a long time at controlling both the White House and the Congress, but it might be a little tougher than if you're running against a Republican.
 
 [00:30:07] Art Bell:  
-You've probably got better information than I do, and you can jump away from this one if you want. But is there is there anything in your opinion contained in what will come out in Whitewater or in the Waco hearings that would disable the president?
+You've probably got better information than I do, and you can jump away from this one if you want. But is there anything in your opinion contained in what will come out in Whitewater or in the Waco hearings that would disable the president?
 
 [00:30:28] Alan Keyes:  
 Well, I don't know that I have any better information than you do. I kind of doubt it, but I would say that my impression is that nothing that comes out in the Waco hearings is going to damage the president. I think what comes out in the Waco hearings ought to seriously damage Janet Reno, but then what has already come out should have resulted in her resignation. I think in terms of Whitewater, there - my guess is that the direct Whitewater things are not going to -
@@ -1293,7 +1293,7 @@ As much as I hate to admit that, I agree with you, Charlie, on that particular p
 [01:51:04] Caller 8 (Charles):  
 It should be the same thing. And why is that not so?
 
-The problem in the workplace is that is that what happens is that when you have certain people who decide who gets those jobs, if we don't say that some people because of the color of their skin there should be some doors open to them, they're going to say, "Hey, you know what? Maybe my uncle Charlie should get that contract. He really needs it." Okay. And you know, hold it. "You know something? I was living in the city, and two Black people mugged me the other day. So those Black people can't be trusted, so maybe they shouldn't get a job." Now you know good and well that because I'm white and I know that white people talk like that in private, don't they?
+The problem in the workplace is that what happens is that when you have certain people who decide who gets those jobs, if we don't say that some people because of the color of their skin there should be some doors open to them, they're going to say, "Hey, you know what? Maybe my uncle Charlie should get that contract. He really needs it." Okay. And you know, hold it. "You know something? I was living in the city, and two Black people mugged me the other day. So those Black people can't be trusted, so maybe they shouldn't get a job." Now you know good and well that because I'm white and I know that white people talk like that in private, don't they?
 
 [01:51:43] Caller 9 (DJ):  
 Well, that certainly is a racist thing for you to say, Charlie.

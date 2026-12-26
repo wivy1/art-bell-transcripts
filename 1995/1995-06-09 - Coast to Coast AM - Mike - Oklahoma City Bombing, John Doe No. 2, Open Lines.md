@@ -194,7 +194,7 @@ Yes, sir. I recall that report distinctly.
 Okay.
 
 [00:17:22] Mike:  
-That was that was coming directly from the FBI. We taped it. We have where police officers locally are asking, who you know, do we know if this is good information? And it's right there on the report. Says from a law enforcement official stating it was authorized by the FBI.
+That was coming directly from the FBI. We taped it. We have where police officers locally are asking, who you know, do we know if this is good information? And it's right there on the report. Says from a law enforcement official stating it was authorized by the FBI.
 
 Within a few hours after that, the the APB out for the Middle Eastern connection kind of died off. You know, inside law enforcement sources say the FBI, you know, told them specifically pull the APB from the Middle Eastern man off. Quit giving it away. Okay, quit quit asking for him.
 
@@ -1256,7 +1256,7 @@ Mike, again, we're back on the air, and I'm sorry I have to retrench so much her
 Correct.
 
 [01:36:34] Art Bell:  
-I wouldn't expect you to give your real name. You've been working with Jayna Davis since the beginning of this. The way, I haven't even asked you this yet. How did you and Jayna get together on this? Can you can you talk about that at all? In other words, how did you join forces?
+I wouldn't expect you to give your real name. You've been working with Jayna Davis since the beginning of this. The way, I haven't even asked you this yet. How did you and Jayna get together on this? Can you talk about that at all? In other words, how did you join forces?
 
 [01:36:50] Mike:  
 Well, actually, I've done work for- for- I own a detective agency, of course, here in Oklahoma City, and I've done work for Channel Four on for the last four years. So there's always been that business relationship there, and Jayna is a personal friend of my wife and I, and we've worked other stories together, and we just kind of you know she's tenacious, I'm tenacious, and that's what it takes on a case like this, and it was just natural.
@@ -1274,7 +1274,7 @@ In other words, the witnesses that Channel Four put on television, for example, 
 More than one, actually. We showed them approximately, depending on the witnesses, but on average we showed forty to fifty pictures. And out of forty to fifty pictures, there were only approximately six of those which were of our John Doe No. 2 look-alike. So the odds of them not picking him were greater than the odds of them picking him. Of course. So you know, every one of the witnesses picked him out.
 
 [01:38:46] Art Bell:  
-You're pretty confident then about that aspect of it. In other words, this is this is the same guy each one of the witnesses picked out, right?
+You're pretty confident then about that aspect of it. In other words, this is the same guy each one of the witnesses picked out, right?
 
 [01:38:55] Mike:  
 Absolutely.
@@ -1524,7 +1524,7 @@ Would that end up being a million for Jayna and a million for Mike?
 Actually, I wouldn't even fantasize. My luck never goes that way. But I would tell you, Art, we have discussed you know if that possibility? And we've already if we would get anything out of it, we've already decided that we would split it evenly amongst the witnesses that came forward. Period, and that would be that.
 
 [01:55:41] Art Bell:  
-Uh huh. There might be some. Have you already? Have you have you made the witnesses aware of that?
+Uh huh. There might be some. Have you already? Have you made the witnesses aware of that?
 
 [01:55:47] Mike:  
 Yes, sir, we have.

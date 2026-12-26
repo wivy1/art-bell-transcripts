@@ -50,7 +50,7 @@ Well, I hope it has been well for you. Are you comfortable with the decisions th
 If I ought to, I should call you Doctor. Ash.
 
 [00:06:53] Art Bell:  
-No, no, no, no. No doctorates. Anyway, Doctor, are you are you pleased with the decisions that you have made in your life? Would you change any?
+No, no, no, no. No doctorates. Anyway, Doctor, are you pleased with the decisions that you have made in your life? Would you change any?
 
 [00:07:02] Malachi Martin:  
 No, no. Life has been good to me. God has been good to me. No, no. I would not. I would leave it as it is. I might change a little thing here. You know, when you look at the old machine, you change a nut and put a little oil into this crank and power up that little flywheel. And but the overall machinery has served its purpose. I think, in my human judgment, God be my judge.
@@ -212,7 +212,7 @@ Yes, there is a thing going on, and it cannot be laughed at. I remember Freud in
 Yes.
 
 [00:23:39] Malachi Martin:  
-And of course, he made it into something else. Like a lot of other people, having found something valuable in nature, he proceeded to imagine what it was, and that was not scientific. And he went beyond the data. But there is there is a consciousness amongst us all, in spite of our differences, due everything, from sex to color to shape to race to education, that there is something big taking place. The phrase is we're passing through a window of opportunity into what we do not know, and that is confusing because the old world, the one we knew, has passed away. There's no doubt about it. We're constructing something, or something is being constructed, of us, of us, of us. We're the living stones in this new temple.
+And of course, he made it into something else. Like a lot of other people, having found something valuable in nature, he proceeded to imagine what it was, and that was not scientific. And he went beyond the data. But there is a consciousness amongst us all, in spite of our differences, due everything, from sex to color to shape to race to education, that there is something big taking place. The phrase is we're passing through a window of opportunity into what we do not know, and that is confusing because the old world, the one we knew, has passed away. There's no doubt about it. We're constructing something, or something is being constructed, of us, of us, of us. We're the living stones in this new temple.
 
 [00:24:27] Art Bell:  
 I felt as though we're past the point of no return. That doesn't mean the end of everything. It just means we're going to go on to whatever is next.
@@ -388,7 +388,7 @@ I me give you just a little background about myself as a military officer, and l
 No, nothing, but I've heard about.
 
 [00:40:27] Edward A. Dames:  
-He himself wondered when he discovered the breakthrough techniques that we use, prior to the techniques that we use, only natural psychics, very gifted individuals, could be utilized for military intelligence collection missions. Prior to his breakthrough, but he himself, when he developed these techniques, wondered, wondered aloud to me, whether or not these were associated with something that was dark or the shadow. He was he himself was concerned about this. He was concerned. He was concerned. Yes, and so that was the beginning of my concerns also. And we were a human use team, and there was a was a board that watched ostensibly watched us to see if there would be any deleterious effects on our psyches during the use and the application of these techniques, it was an experimental team. Well, the board was not that effective, and in fact, what what happened was we found that in cases where individuals were already mentally unbalanced, we did run into some serious problems. We still experience that today.
+He himself wondered when he discovered the breakthrough techniques that we use, prior to the techniques that we use, only natural psychics, very gifted individuals, could be utilized for military intelligence collection missions. Prior to his breakthrough, but he himself, when he developed these techniques, wondered, wondered aloud to me, whether or not these were associated with something that was dark or the shadow. He was he himself was concerned about this. He was concerned. He was concerned. Yes, and so that was the beginning of my concerns also. And we were a human use team, and there was a board that watched ostensibly watched us to see if there would be any deleterious effects on our psyches during the use and the application of these techniques, it was an experimental team. Well, the board was not that effective, and in fact, what what happened was we found that in cases where individuals were already mentally unbalanced, we did run into some serious problems. We still experience that today.
 
 [00:41:42] Malachi Martin:  
 You still experience that?
@@ -685,7 +685,7 @@ It's not as much a profile as a as an art, not as much a science as a feeling.
 And and it's art. What what would be a red flag to you for somebody that you wouldn't want to deal with?
 
 [01:07:59] Edward A. Dames:  
-Frenetic behavior is one. That is that is one red flag. The the individual. Another thing that we see if an individual just cannot get away from, for instance, conspiracy theories. They just conspiracy, conspiracy, conspiracy. We we sometimes that is an indication that someone is perhaps a paranoid schizophrenic, and that's the worst case. We would absolutely never want to touch a paranoid schizophrenic.
+Frenetic behavior is one. That is one red flag. The the individual. Another thing that we see if an individual just cannot get away from, for instance, conspiracy theories. They just conspiracy, conspiracy, conspiracy. We we sometimes that is an indication that someone is perhaps a paranoid schizophrenic, and that's the worst case. We would absolutely never want to touch a paranoid schizophrenic.
 
 [01:08:29] Art Bell:  
 Father, with what you've heard about remote viewing, those types of personalities aside, would there be a relatively safe way to do what Ed does?
@@ -2764,7 +2764,7 @@ Hi, Dr. Martin.
 Yes. My
 
 [02:51:21] Caller 15:  
-Question is, do you do you feel that the Ark of the Covenant is contained somewhere seven miles beneath the Vatican?
+Question is, do you feel that the Ark of the Covenant is contained somewhere seven miles beneath the Vatican?
 
 [02:51:28] Malachi Martin:  
 I'll tell you. The Ark of the Covenant did disappear when Jerusalem was captured by the Romans in 132 A.D. Now, and it appears there's an arch. The Romans had a habit when they had a big victory, they create they built an archway, you know, and the Arch of Titus is in Rome, and on the Arch of Titus there is a picture, a drawing of the Ark of the Covenant. So far, so good. There is now a story, a legend, an idea, and in fact, somebody has written a novel about it that actually the Ark survived into Christian times and is now finally in the possession of the Vatican down in the secret archives. Now I've never been through all the archives, but I know the Vatican very well, and if there was such a thing as the Ark of the Covenant there, I would know about it. I really would, because I'm a, I was one of the privileged scholars of Judaism in the Vatican itself.
@@ -2803,7 +2803,7 @@ Yes, sir. Can I ask you one more question?
 Yes.
 
 [02:53:04] Caller 15:  
-Is this is this a false report that the the Vatican is surrounded by Masonic lodges and the Vatican officials are actually controlled by the Mason, Freemasonry doctrine?
+Is this a false report that the the Vatican is surrounded by Masonic lodges and the Vatican officials are actually controlled by the Mason, Freemasonry doctrine?
 
 [02:53:14] Malachi Martin:  
 No, no, that is false. That is really false. It's no such thing. There are masons. Members of the lodge are members of the Vatican. There's no doubt about that. Just as several bishops in the United States are Freemasons.

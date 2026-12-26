@@ -292,7 +292,7 @@ Doctor, hardly anybody else is willing to stick their neck out, but you are. Why
 Because I want people to know. I think it's important for people to understand this, and not not for it to be a secret. I'm just myself, and my colleagues are so tired of us living under this so-called threat of secrecy, and that we are the only intelligence in the entire universe. This is not true. We are not. We need to. We need to reach out to whoever is out there because they're reaching out to us. But we have to do it without fear.
 
 [00:14:37] Art Bell:  
-Well, that brings me to another topic. Whatever this is headed our way, I don't think that our military community, which is a big portion of the government, is going to react to it the way we would hope they would. I'm afraid they're going to react to it in the wrong way. Is that is that a reasonable fear?
+Well, that brings me to another topic. Whatever this is headed our way, I don't think that our military community, which is a big portion of the government, is going to react to it the way we would hope they would. I'm afraid they're going to react to it in the wrong way. Is that a reasonable fear?
 
 [00:14:59] Lee Shargel:  
 It's a reasonable fear, but it will have no effect. Meaning, it's all it's expected exactly what they will do, but it will have no effect. They won't. Our military will not will be powerless to do anything other than express their fear, do a military dance, and that'll be all. But they will be ineffective in trying to do anything because this is not going to do anything to us.

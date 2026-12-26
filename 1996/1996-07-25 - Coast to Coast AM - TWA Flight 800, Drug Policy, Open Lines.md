@@ -1638,7 +1638,7 @@ Yeah.
 And I felt without that base, it just would have all gone wrong. So.
 
 [01:39:58] Caller 22 (Jake):  
-Well, has he has he done any more projects that he's talked about?
+Well, has he done any more projects that he's talked about?
 
 [01:40:03] Art Bell:  
 Oh yes. I mean, we're going to have to have Courtney Brown back. There's no question about it.
@@ -2494,7 +2494,7 @@ I did, indeed.
 What did you think of that?
 
 [02:15:13] Art Bell:  
-I thought it was it was quite incredible. I, I don't know that it explains it. I'm, I'm not sure anything does, but it makes a good stab at it.
+I thought it was quite incredible. I, I don't know that it explains it. I'm, I'm not sure anything does, but it makes a good stab at it.
 
 [02:15:21] Caller 34 (Phil):  
 Now I've done a lot of work on this theory, and I think I've got it down a lot better. If you got a couple minutes, I'd like to explain it to you.

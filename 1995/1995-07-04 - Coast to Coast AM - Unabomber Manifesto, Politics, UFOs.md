@@ -187,7 +187,7 @@ No, they're in the, in the storage room.
 Oh, I see.
 
 [00:39:30] Caller 3 (Jerry):  
-And they were, they were giving it to me, and the kids were throwing this small kitten around, you know, and throwing it around.
+And they were giving it to me, and the kids were throwing this small kitten around, you know, and throwing it around.
 
 Yeah, they were throwing it around, so I went and got him. And-
 
@@ -977,7 +977,7 @@ No, I don't think so.
 Well, that's what they say, and I don't know if it's in prophecy. I think it's in prophecy, and I don't know. It looks like Israel, you know, will be the target of that if that ever happens. But then I find that there's something else. You know, John Major was given the vote of confidence.
 
 [01:34:30] Art Bell:  
-Yeah, he he won. It was it was a gamble, but he comes out on the other side stronger.
+Yeah, he he won. It was a gamble, but he comes out on the other side stronger.
 
 [01:34:37] Caller 14:  
 I know, and I read where his kind of refusal to go along with this European one European currency kind of put him out of favor with the New World Order globalists, and they wanted to actually remove him.

@@ -120,7 +120,7 @@ I went to a training class. I'm working law enforcement, and a specialist came i
 Could be.
 
 [00:30:11] Caller 2:  
-Yeah. Well, that was that was from somebody that did an investigation on it. So I just wanted to pass that on to you.
+Yeah. Well, that was from somebody that did an investigation on it. So I just wanted to pass that on to you.
 
 [00:30:17] Art Bell:  
 Well, I appreciate that. Thank you very much. I thought the real story there, no matter how many debris fields there were, was that American citizens who are frequently maligned as not caring, American citizens who are frequently maligned as unpatriotic and uncaring and not willing to get involved, you know, allows allowing somebody to be raped without dialing nine one one. In this case, when they knew they were dead, and they did know they were dead. They made a group decision to take that airplane into the ground instead of allowing it to go and probably plow into the White House or wherever it was headed. So I thought that said a lot, a whole lot about Americans, any specific group of Americans, the Americans on that particular flight. It was an incredibly heroic act. Wildcard line, you're on the air. Hello.
@@ -392,7 +392,7 @@ Well, in the business world, Art, you've got a really a runaway train. You've ha
 Is this is this a new perversion of capitalism or has it you know has it always been this way?
 
 [00:50:53] Craig Winn:  
-It's gotten progressively worse, and the interrelationship between the accountants, the lawyers, and the investment bankers, corporate boards, and and professional managers is is incestuous and it is and it is extraordinarily corrupt and and as an investor in public companies you really ought to be very careful because the only source of information for example is the is the analysts from the investment banking firm and almost all of them got their job by getting good grades in school none of them have a clue as to how to manage a business and the accountants that keep score can tell you how many trees are in the forest but they can't tell you if any of those trees are alive or not
+It's gotten progressively worse, and the interrelationship between the accountants, the lawyers, and the investment bankers, corporate boards, and and professional managers is is incestuous and it is and it is extraordinarily corrupt and and as an investor in public companies you really ought to be very careful because the only source of information for example is the analysts from the investment banking firm and almost all of them got their job by getting good grades in school none of them have a clue as to how to manage a business and the accountants that keep score can tell you how many trees are in the forest but they can't tell you if any of those trees are alive or not
 
 [00:51:39] Art Bell:  
 Now is this a view that you held prior to your Vapor billion, or did this come to you after the slide?
@@ -428,7 +428,7 @@ I believe we're looking at an outside window of two decades.
 Two decades. That's not very long. All right. Now, for some reason, you developed an interest in terrorists in Al Qaeda after 9/11. This all occurred after post 9/11,
 
 [00:54:37] Craig Winn:  
-Or oh yes, I was like the average American watching the events of 9/11 unfold in horror. difference was that I had retired from business, so I had some free time, and I was was quite well connected in the political sense, so I had the context to do something about it. And having been, you know, the been on the cover of national magazines and in the news so much, I recognized that apart from talk radio, which is really the last bastion of intelligent, I think, discourse in America, the mainstream media is wrong on almost everything it says. So I was I was convinced that our politicians and the mainstream media would miscommunicate what is really happening and why these terrorists are killing us. We wouldn't know who they are, and we would not know why they kill, and then we, as a nation, I thought would, would have a knee-jerk reaction to go after an enemy that we do not understand. And I wanted to learn as much as I could to see if I could help prevent that from occurring.
+Or oh yes, I was like the average American watching the events of 9/11 unfold in horror. difference was that I had retired from business, so I had some free time, and I was was quite well connected in the political sense, so I had the context to do something about it. And having been, you know, the been on the cover of national magazines and in the news so much, I recognized that apart from talk radio, which is really the last bastion of intelligent, I think, discourse in America, the mainstream media is wrong on almost everything it says. So I was convinced that our politicians and the mainstream media would miscommunicate what is really happening and why these terrorists are killing us. We wouldn't know who they are, and we would not know why they kill, and then we, as a nation, I thought would, would have a knee-jerk reaction to go after an enemy that we do not understand. And I wanted to learn as much as I could to see if I could help prevent that from occurring.
 
 [00:55:45] Art Bell:  
 You actually met with Al Qaeda.
@@ -542,7 +542,7 @@ I had instructions from the Mossad, which was don't do this.
 Well, yeah, but I mean, other than that,
 
 [01:01:31] Craig Winn:  
-No. They said, you know, if if you're convinced that you were you want to do this, all you're going to be able to go in with is a is a pen and paper. That's it. So from that point on, you are you are on your own. All we can do is is hope and pray that that you are able to get out and that you get out before sunset.
+No. They said, you know, if if you're convinced that you were you want to do this, all you're going to be able to go in with is a pen and paper. That's it. So from that point on, you are you are on your own. All we can do is is hope and pray that that you are able to get out and that you get out before sunset.
 
 [01:01:53] Art Bell:  
 So, going through town, people pointing guns. Yeah,
@@ -830,7 +830,7 @@ I'm used to it. Okay. Let me do this and this and this, which is supposed to ins
 Yeah.
 
 [01:28:48] Art Bell:  
-Did you did you happen to hear it?
+Did you happen to hear it?
 
 [01:28:50] Craig Winn:  
 No, I didn't. Sorry.
@@ -983,7 +983,7 @@ Well, I suppose more of what they're doing right now-blowing us up and killing u
 Every day.
 
 [01:39:58] Craig Winn:  
-But the reason they're able to blow us up and kill us every day under the present scenario is that is that not only do they have the money and therefore the incentive, because one of the things that I learned when I talked to these terrorists and asked them why they were doing it, in addition to quoting from their scriptures,
+But the reason they're able to blow us up and kill us every day under the present scenario is that not only do they have the money and therefore the incentive, because one of the things that I learned when I talked to these terrorists and asked them why they were doing it, in addition to quoting from their scriptures,
 
 [01:40:13] Art Bell:  
 Yes,
@@ -1037,7 +1037,7 @@ We we do and and unfortunately we are not redirecting the money intelligently no
 It is,
 
 [01:43:20] Craig Winn:  
-And I and I think there are there are places where it has to be used. But
+And I and I think there are places where it has to be used. But
 
 [01:43:24] Art Bell:  
 I'm just not properly understanding your proposed course course of action. I mean, you just couldn't go take those oil fields without a fight. So we're talking about war either way.
@@ -1640,7 +1640,7 @@ West of the Rockies?
 Yeah, it's you.
 
 [02:22:49] Caller 10:  
-Yeah, Craig. Last time I heard your interview, it was it was sobering and also courageous as a to go through this. I have a couple quick points. You know, I don't think that you know, I think you're kind of hard on George Bush. I don't think that he could have said anything about their religion without alienating the whole world and not allowing us to go in there in the first place, he
+Yeah, Craig. Last time I heard your interview, it was sobering and also courageous as a to go through this. I have a couple quick points. You know, I don't think that you know, I think you're kind of hard on George Bush. I don't think that he could have said anything about their religion without alienating the whole world and not allowing us to go in there in the first place, he
 
 [02:23:16] Art Bell:  
 Does have a point there.
@@ -2006,7 +2006,7 @@ Well, 80% of mosques in America are funded by and staffed by the Fahd family fou
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?
 
 [02:45:17] Craig Winn:  
-Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that that what you'll see is that is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a grand act of martyrdom.
+Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that that what you'll see is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a grand act of martyrdom.
 
 [02:45:56] Caller 14:  
 What is this fourth political reason you mentioned? My radio faded out while ago. The main reason we went the political reason.

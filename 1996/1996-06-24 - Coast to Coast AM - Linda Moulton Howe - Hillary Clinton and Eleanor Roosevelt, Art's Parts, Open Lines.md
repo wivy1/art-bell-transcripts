@@ -2160,7 +2160,7 @@ Okay. Yeah. You're talking about about the metal and stuff that you had on there
 It was anonymously delivered from Charleston, South Carolina.
 
 [01:56:09] Caller 37:  
-From Charleston, South Carolina. Okay. Do you do you think in any way, shape, or form that it could be related to anything at the Roswell crash or the 1962 crash?
+From Charleston, South Carolina. Okay. Do you think in any way, shape, or form that it could be related to anything at the Roswell crash or the 1962 crash?
 
 [01:56:18] Art Bell:  
 Yes.

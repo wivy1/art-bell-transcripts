@@ -32,7 +32,7 @@ Well, let's talk about the old reason to have a shelter. I remember when I was a
 No, and in fact, it's very interesting that it was politically correct back in the 60s to build fallout shelters, but it's very politically incorrect in the eyes of media, the media, the mainline media today, to make any preparedness preparations. And it's kind of ironic because really, just from the nuclear standpoint, the threat factor is a hundredfold today than it was in the 60s because we have a proliferation of nuclear technology into third world countries who basically hate us and I might say for very good reasons many times and unfortunately it's not just limited to nuclear technology the thing that really frightens me equally as much as nuclear technology is the fact that we're getting a proliferation in biological warfare technology.
 
 [00:07:17] Art Bell:  
-That's right. That's right. The 12 Monkeys scenario. Would a, would a shelter protect one from a biological threat?
+That's right. That's right. The 12 Monkeys scenario. Would a shelter protect one from a biological threat?
 
 [00:07:32] Philip Hoag:  
 Well, you know, yes. In fact, a lot of the shelters that I build, when I build a shelter, I don't build it strictly to deal with a nuclear threat. I look at the biological threat, I look at the nuclear threat, and I also look at the natural disturbance threat, whether it's a massive earthquake or some of the very ethereal things that people talk about, like pole shifts and things that are kind of scientifically hard to get a grasp on in the immediate future. But you know, there are potential out there. But just looking at the biological threat, the main problem in biological is human contact. And also, depending on how it's dispersed, if it's an agent that's actually dispersed through the air through an aircraft and dusted onto a large area, the stuff is in the air and it's airborne. If you know that this is going on, of course, then you can go into your shelter, and if you have an air filtration system there, you can isolate yourself until the exposure period is over. Now, the very scary thing about biological agents are that, and many times, like in the case of anthrax, you're not going to know that you've been exposed or that an act of biological terrorism has occurred until long after the fact. In fact, when you start seeing the symptoms, it's going to be too late to treat the disease.
@@ -119,7 +119,7 @@ To a certain extent, it is treatable. Yes.
 But if there were mass exposure, not everybody would get treatment, would they?
 
 [00:13:39] Philip Hoag:  
-Yeah, that would be my assessment. And then there are there are other more deadly biological agents like the Ebola virus, and and we're already seeing mainline media preparation for that sort of event, and just some of the movies that have been out. But there's a lot of information out there that goes into the fact that there's a very good possibility that Ebola was man-made virus.
+Yeah, that would be my assessment. And then there are other more deadly biological agents like the Ebola virus, and and we're already seeing mainline media preparation for that sort of event, and just some of the movies that have been out. But there's a lot of information out there that goes into the fact that there's a very good possibility that Ebola was man-made virus.
 
 [00:14:18] Art Bell:  
 When when I was young, a lot of the thinking was if there was a nuclear war, and I suppose this might translate to a biological assault as well. You might not want to be a survivor.
@@ -677,7 +677,7 @@ And they're all gone. You see these water containers; they're using them for tra
 Oh yes.
 
 [01:05:59] Philip Hoag:  
-And so, you know, this is this is a very real concern that we don't have an anti-ballistic missile system in this country.
+And so, you know, this is a very real concern that we don't have an anti-ballistic missile system in this country.
 
 [01:06:08] Art Bell:  
 All right, another question I have, and you're right, is that almost seems to me to be treasonous. But...

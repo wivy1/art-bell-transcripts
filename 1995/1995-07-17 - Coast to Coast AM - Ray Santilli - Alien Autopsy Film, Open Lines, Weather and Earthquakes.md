@@ -2535,7 +2535,7 @@ Yes, he was the he's the Home Office pathologist that that works here in the UK.
 And while he did complain about some blurriness in the film at a couple points, he said the brain that was exposed looked to him, well his words. However, he says the appearances were not those of a human brain.
 
 [02:31:49] Ray Santilli:  
-That's right. So there there are many things about the creature that are strange. You know, it's not just the brain. You know, you have to remember that that Doctor Doctor Milroy is a is a professional and he's an academic. You know, you can't expect these people to go as far as saying you know this is an alien creature because you know their reputation is at stake. They go as far as they can. Report, although he doesn't say this creature is an ET or an alien, you know, he's gone as far as he professionally can.
+That's right. So there there are many things about the creature that are strange. You know, it's not just the brain. You know, you have to remember that that Doctor Doctor Milroy is a professional and he's an academic. You know, you can't expect these people to go as far as saying you know this is an alien creature because you know their reputation is at stake. They go as far as they can. Report, although he doesn't say this creature is an ET or an alien, you know, he's gone as far as he professionally can.
 
 [02:32:14] Art Bell:  
 Yes,
@@ -3224,7 +3224,7 @@ When I when I first saw that, I was like, wow, this is great. Yeah. And then I t
 Well, there you are. That's, I think, that's what convinced me on these, and I'm pretty convinced. I'm, it's that this met my personal expectation of what an alien really might look like, more so than the little grays or all the traditional explanations what aliens look like. I think that's why I'm interested.
 
 [03:00:59] Caller 43 (Danny):  
-Well, I, I felt it was kind of, I don't know, anticlimactic. I guess I was, I was hoping for something more, alien, more alien. Yeah, I mean, I just thought that the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens.
+Well, I, I felt it was kind of, I don't know, anticlimactic. I guess I was hoping for something more, alien, more alien. Yeah, I mean, I just thought that the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens.
 
 [03:01:23] Art Bell:  
 Well, I know, but all right, sir. Thank you. But see, first of all, it's a female, so that was not obvious in the photograph. Second of all, I would think you would find that compelling the other way around. Shouldn't there be nipples? Should the eyes be that large? They're nearly double size. No, the ear is that small. No, six digits on each hand and each foot. I mean, give me a break. I found that I, my assessment of these photographs is that. Well, I guess I guess that's what makes the world go round.

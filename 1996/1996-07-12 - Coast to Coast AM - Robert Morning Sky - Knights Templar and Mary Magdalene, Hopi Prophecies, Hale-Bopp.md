@@ -403,7 +403,7 @@ All right, what I want to understand about you, Robert, is I have all my life do
 How did I do that, sir?
 
 [00:49:08] Art Bell:  
-Well, I mean, your very words have told me that that you embrace what it is that you are telling us. You have researched that you believe it. In other words, and that is that's I guess a faith, isn't it? Or am I am I wrong?
+Well, I mean, your very words have told me that that you embrace what it is that you are telling us. You have researched that you believe it. In other words, and that is that's I guess a faith, isn't it? Or am I wrong?
 
 [00:49:25] Robert Morning Sky:  
 I'm not sure that I that I understand what I'm expressing as my faith. Well,
@@ -649,7 +649,7 @@ This is more fascinating than you realize, because everything I read-I'm pushing
 No, but that's coming. Well, he has been published with other works, yes, but with regard to this newest information, it's a good question, Robert.
 
 [01:02:57] Robert Morning Sky:  
-Well, we have taken copies of the initial. Again, it was it was in a report form that we sent to Europe, and we have the original, and we have had several people, other researchers, researchers in fact, who have called us, and if truly one wants to delve into what has got to be, I mean, the word controversial does not.
+Well, we have taken copies of the initial. Again, it was in a report form that we sent to Europe, and we have the original, and we have had several people, other researchers, researchers in fact, who have called us, and if truly one wants to delve into what has got to be, I mean, the word controversial does not.
 
 [01:03:21] Art Bell:  
 Yeah, maybe you can produce a nice easier to burn version.
@@ -676,7 +676,7 @@ And I will say that yes, effectively, the knights were supposed to have been dis
 Okay, in America we have the First Amendment, sort of, Robert. But I'll tell you, I wrote a little book about my life, very by comparison, believe me, very tame, to what you're contemplating. And I had one lady, a Christian lady, sent it back to me, said I can't have this kind of thing on my coffee table. It was fairly tame. Your book, your book, when it comes out on this topic, if there is going to be a book banning in America, this is going to be the one. So it's not going to be an easy publish. No,
 
 [01:05:11] Robert Morning Sky:  
-No, we know that, and and I cannot begin to tell you. I mean, this last month has been very, you know, agonizing for me. Not only physically, but again, do we publish this? Do we do we tell the people what the research is? And I thank you for you know the question earlier about faith. For me, it's not an article of faith. It's a matter. Here's the information. Please let us not crucify the messengers. Let us let me allow you simply to present to you the information, and then you deal with it, you know, as you wish. And certainly, I mean, I know the contents that are in here, and my wife agonized about this all month long. And and because of the content, because of the even the possibility that we would publish it and the backlash that would come out of it, that's one of the reasons that motivated us to simply say, "Look, no more in the public eye." I have been very fortunate to be with you in the past, sir, and we've talked about the BOP and prophecies.
+No, we know that, and and I cannot begin to tell you. I mean, this last month has been very, you know, agonizing for me. Not only physically, but again, do we publish this? Do we tell the people what the research is? And I thank you for you know the question earlier about faith. For me, it's not an article of faith. It's a matter. Here's the information. Please let us not crucify the messengers. Let us let me allow you simply to present to you the information, and then you deal with it, you know, as you wish. And certainly, I mean, I know the contents that are in here, and my wife agonized about this all month long. And and because of the content, because of the even the possibility that we would publish it and the backlash that would come out of it, that's one of the reasons that motivated us to simply say, "Look, no more in the public eye." I have been very fortunate to be with you in the past, sir, and we've talked about the BOP and prophecies.
 
 [01:06:08] Art Bell:  
 Sure.
@@ -2017,7 +2017,7 @@ Hi. I'm just really impressed. It's the first time I've listened to this show, a
 Oh my!
 
 [02:40:24] Caller 41 (Vicki):  
-And I can't get the radio show in my house, unfortunately, but I'm. I am going to be phoning your number, Robert, to get some more information. Because I and ask about if you have a Canadian distributor, because I do sell metaphysical books and that type of thing, and this is just right up my reader's alley. And he made a very brief reference to a couple of very brief references to the Freemasons, and I was wondering, is there is there any more of a connection there that you were trying to get through?
+And I can't get the radio show in my house, unfortunately, but I'm. I am going to be phoning your number, Robert, to get some more information. Because I and ask about if you have a Canadian distributor, because I do sell metaphysical books and that type of thing, and this is just right up my reader's alley. And he made a very brief reference to a couple of very brief references to the Freemasons, and I was wondering, is there any more of a connection there that you were trying to get through?
 
 [02:41:03] Art Bell:  
 All right, there. I'll tell you what. We are at the end of the program, hon. There's not going to be time to address this. If you call that number, I think you can get together and get the information you want. I'm truly sorry, but you know we have constraints. The program is ending. I can't help it.

@@ -1585,7 +1585,7 @@ That's that. I mean, I'd also like to know: Are they even aware? I mean, are the
 Oh, that's an awfully good question. And is there much to suggest in all of your EVPs that these people are aware they're dead. I mean, I remember a couple of EVPs where they actually said, "I'm dead" or something like that.
 
 [01:30:52] Brendan Cook:  
-Yeah, there was there was a lady that said, "I'm completely dead."
+Yeah, there was a lady that said, "I'm completely dead."
 
 [01:30:56] Art Bell:  
 Dead.

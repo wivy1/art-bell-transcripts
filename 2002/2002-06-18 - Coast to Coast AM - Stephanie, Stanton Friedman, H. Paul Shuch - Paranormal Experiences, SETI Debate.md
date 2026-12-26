@@ -418,7 +418,7 @@ Oh my God! This hole goes down forever.
 Yeah, and they dropped a brick down it, and you can hear the brick bounce off the walls, but you just never hear it end.
 
 [00:23:28] Art Bell:  
-This is this is under a street.
+This is under a street.
 
 [00:23:30] Caller 1:  
 Uh huh. So I would say that it probably disappeared because I don't see people building a street over a bottomless hole.
@@ -799,7 +799,7 @@ Usually.
 That's pretty neat.
 
 [00:36:44] Art Bell:  
-There are there are some things that you should not try at home, that are dangerous. But when one comes along that you can try and verify yourself by all means, Canada's number two privately owned national television network, according to Sammy from Ottawa, said in its six thirty newscast, the weather is Canada's number one story today. According to Canada's Canadian Broadcasting Corporation, the weather is only number six in the news. But this one, the privately owned one, is where it's listed. He says I can't blame them because in Ottawa we've already had listen to this folks three times the normal level of rainfall. Farmers near Montreal would have had more success growing rice in water paddies than the more traditional crops up here. Now, water that might well be in Colorado right now is instead to the north, where it ought not be, in Ottawa. Three times the normal rainfall in Ottawa, up in Canada. Now, isn't that exactly what we said would occur? That weather conditions would begin moving north. That appears to be a process well underway right now. West of the Rockies, you're on the air. Hello.
+There are some things that you should not try at home, that are dangerous. But when one comes along that you can try and verify yourself by all means, Canada's number two privately owned national television network, according to Sammy from Ottawa, said in its six thirty newscast, the weather is Canada's number one story today. According to Canada's Canadian Broadcasting Corporation, the weather is only number six in the news. But this one, the privately owned one, is where it's listed. He says I can't blame them because in Ottawa we've already had listen to this folks three times the normal level of rainfall. Farmers near Montreal would have had more success growing rice in water paddies than the more traditional crops up here. Now, water that might well be in Colorado right now is instead to the north, where it ought not be, in Ottawa. Three times the normal rainfall in Ottawa, up in Canada. Now, isn't that exactly what we said would occur? That weather conditions would begin moving north. That appears to be a process well underway right now. West of the Rockies, you're on the air. Hello.
 
 [00:38:08] Caller 8:  
 Hi, Art.
@@ -1141,7 +1141,7 @@ Yeah, Stan, are you you are convinced? Are you not that there's a gigantic cover
 Yeah, let me give you a specific example because it gets back to something that would appeal to Paul's people. I have twice heard completely independently, and I don't discuss what I this kind of thing in my other lecture. And the situation arises of military people being at a government facility where they've got a saucer on radar close by, sitting still, and where their radio antennas, and they don't have Arecibos all over the place either, are picking up signals, and then the military people come in, take the reel of tape. These are old stories. Leave and say it didn't happen, fellas. Forget. Even though all these people in this facility have a high-level security clearance, or they wouldn't be there. I've heard that story twice, and I'll bet there are people listening to us right now who have been in that situation and who have, on occasion, intercepted signals from alien craft within our atmosphere. Because it's not only the business of set up a beacon and hope somebody out there is listening, but how do you communicate between each other? And those are two different situations.
 
 [01:12:48] H. Paul Shuch:  
-This, incidentally, is a strong argument for the sky survey technique. If you're targeting stars, you may miss those extraterrestrial interstellar probes that are right here in our local neighborhood. The sky survey, on the other hand, has a very good chance of picking up signals from probes. And we are we are very quick to admit the possibility that there could well be intelligent autonomous probes studying our local neighborhood. With regards to government cover-ups, I'll state two things here. One is that no one has ever stolen any of my data or confiscated any of my equipment, and I'm hoping they never do. But on the other hand,
+This, incidentally, is a strong argument for the sky survey technique. If you're targeting stars, you may miss those extraterrestrial interstellar probes that are right here in our local neighborhood. The sky survey, on the other hand, has a very good chance of picking up signals from probes. And we are very quick to admit the possibility that there could well be intelligent autonomous probes studying our local neighborhood. With regards to government cover-ups, I'll state two things here. One is that no one has ever stolen any of my data or confiscated any of my equipment, and I'm hoping they never do. But on the other hand,
 
 [01:13:24] Art Bell:  
 You also said you haven't found anything yet.

@@ -301,7 +301,7 @@ Look. I don't argue a bit with that. My question remains, though, whether you th
 Personally, I feel it's the thing with God myself. But you know, the bottom line is, if it works, you know, what does it matter?
 
 [00:40:55] Art Bell:  
-Well, you're absolutely correct. I mean, there's no arguing with that. If it works, who cares? And I told you they did a double blind study on this. That is that is quite remarkable, and it appeared to show that prayer works. That the people who pray, or get this, who are prayed for, have a much much higher recovery rate than those who do not. Now that, when you think about it, it's pretty remarkable, I would say, wouldn't you? Pretty remarkable.
+Well, you're absolutely correct. I mean, there's no arguing with that. If it works, who cares? And I told you they did a double blind study on this. That is quite remarkable, and it appeared to show that prayer works. That the people who pray, or get this, who are prayed for, have a much much higher recovery rate than those who do not. Now that, when you think about it, it's pretty remarkable, I would say, wouldn't you? Pretty remarkable.
 
 All right, I'll tell you what I would like to do now. During this coming newscast, at the top of the hour, I would like to solicit some calls from the U.S. Virgin Islands. We're heard in the U.S. Virgin Islands, thankfully, and we now have two reports. One a newspaper report, and the second a hurried call I got before the program tonight, about a Caribbean island, about an eruption of a volcano in the Caribbean. So, what I would ask you to do in the U.S. Virgin Islands is to begin to ring my first-time caller line, and just keep dialing until you get through. Dial like mad, and if you have any information at all about what's going on out there in the Caribbean, I may be moved to replay the latest Gordon Michael Scallion interview because it is so relevant to recent earth movement and, of course, relevant with regard to what he had to say about the any possible volcanic action in the Caribbean. So some of this is beginning to hit pretty close to home. That is this living organism we tromp about on. Well, there's another argument. We'll be right back.
 
@@ -1725,7 +1725,7 @@ Well, maybe spiritually they absolutely loved each other. How do you know?
 That's true. I mean, you know, I keep an open mind, but I mean, I guess what she said to him just after they were married was, "Bye, honey. I'm going to Greece now," and she took off.
 
 [02:31:08] Art Bell:  
-Yeah, well, all right, I've got to take off too. In the older in the in the current or a contemporary sense, I am sexist. It's true. I believe in a lot of old-fashioned things, and I'm old-fashioned because I'm old. I'm fifty. Old. Not really. Actually, in my mind, I'm definitely not. But I was raised in a certain way, and you know, as far as I'm concerned, they can take this whole politically correct thing and place it, you know, in the orifice of their choice. I don't care. I'm not going to be part of it. Eventually, I'm going to die, and then some other politically correct guy can do a program like this, and things will be different. Until then, I am I am kind of sexist. I like men being men, and I like women being women. I like women in dresses rather than pants. I could really go on and on and on. And I have no ill feelings toward the 89-year-old who scooped up the 26-year-old ten on a scale of ten, and had a great last year. So what? That's what I say. So what? They both got out of the relationship apparently what they sought. And I don't begrudge him one moment of it-not one moment. Wildcard line, you're on the air.
+Yeah, well, all right, I've got to take off too. In the older in the in the current or a contemporary sense, I am sexist. It's true. I believe in a lot of old-fashioned things, and I'm old-fashioned because I'm old. I'm fifty. Old. Not really. Actually, in my mind, I'm definitely not. But I was raised in a certain way, and you know, as far as I'm concerned, they can take this whole politically correct thing and place it, you know, in the orifice of their choice. I don't care. I'm not going to be part of it. Eventually, I'm going to die, and then some other politically correct guy can do a program like this, and things will be different. Until then, I am kind of sexist. I like men being men, and I like women being women. I like women in dresses rather than pants. I could really go on and on and on. And I have no ill feelings toward the 89-year-old who scooped up the 26-year-old ten on a scale of ten, and had a great last year. So what? That's what I say. So what? They both got out of the relationship apparently what they sought. And I don't begrudge him one moment of it-not one moment. Wildcard line, you're on the air.
 
 [02:32:43] Caller 30 (Dan):  
 Hello, Art.
@@ -1818,7 +1818,7 @@ What's that?
 You've got to look more carefully in the Caribbean.
 
 [02:34:12] Caller 30 (Dan):  
-Are there are there other volcanoes named Etna and Vesuvius? Other than the two famous ones?
+Are there other volcanoes named Etna and Vesuvius? Other than the two famous ones?
 
 [02:34:19] Art Bell:  
 I guess I'm not a geography expert, but he named those, and then I believe two other possible active volcanic volcanoes north and south of those two.

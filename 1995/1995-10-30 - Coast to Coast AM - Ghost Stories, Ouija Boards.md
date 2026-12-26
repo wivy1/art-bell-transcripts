@@ -104,7 +104,7 @@ In Santa Maria.
 Mm-hmm.
 
 [00:29:47] Art Bell:  
-Oh, that's excellent. Okay. Are you are you presently on duty?
+Oh, that's excellent. Okay. Are you presently on duty?
 
 [00:29:52] Caller 1 (Jeff):  
 Oh no, I'm in my room.
@@ -1662,7 +1662,7 @@ Awfully big.
 Awfully big, because it took us pushing with one truck and pulling with another to get them far enough out of the way so we could get the truck and the camper out.
 
 [01:58:29] Art Bell:  
-That's an incredible story. Do you do you do you swear that's true?
+That's an incredible story. Do you swear that's true?
 
 [01:58:34] Caller 17 (Scott):  
 Oh yes, this happened in 1975 because it's when I got out of the service and all four of us got together because we used to go on camping trips when when we were in high school. And to this day, we when we get together, I mean, this you know, this is something we always talk.

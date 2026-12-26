@@ -1098,7 +1098,7 @@ And it was extremely painful. And then finally, I just realized this isn't worki
 What?
 
 [01:38:45] Walter Semkiw:  
-Yeah, my ex wife was my son, and in that lifetime, he had done some bad things, squandered money, and you know, there were there were some reasons, good reasons for me to be very upset, but what happened is I sort of basically disowned her or disowned him, rejected
+Yeah, my ex wife was my son, and in that lifetime, he had done some bad things, squandered money, and you know, there were some reasons, good reasons for me to be very upset, but what happened is I sort of basically disowned her or disowned him, rejected
 
 [01:39:05] Art Bell:  
 In a past life
@@ -1624,7 +1624,7 @@ Yeah, it's an ongoing in a way. It's an ongoing thing, and you know one thing we
 Yes,
 
 [02:19:52] Walter Semkiw:  
-Is they were written at the time you know about 60 years after, you know the crucifixion of Christ, and basically at that time, the Christian Church was being persecuted by the Romans, and basically these writings were, you know when they were talking about, you know all this evil stuff, they were they were talking about the Romans, and they were expecting or hoping that there would be like the you know second coming to, kind of free, the the early Christians from the persecution from the Romans, you know. And so I think it's kind of, you know, Christ was never kind of a guy to really come and rule the earth, you know. He was more into love, and so I think all that stuff is a little bit misinterpreted.
+Is they were written at the time you know about 60 years after, you know the crucifixion of Christ, and basically at that time, the Christian Church was being persecuted by the Romans, and basically these writings were, you know when they were talking about, you know all this evil stuff, they were talking about the Romans, and they were expecting or hoping that there would be like the you know second coming to, kind of free, the the early Christians from the persecution from the Romans, you know. And so I think it's kind of, you know, Christ was never kind of a guy to really come and rule the earth, you know. He was more into love, and so I think all that stuff is a little bit misinterpreted.
 
 [02:20:43] Art Bell:  
 All right, Wildcard Line, you're on the air with Doctor Walter Semkiw. Hi,

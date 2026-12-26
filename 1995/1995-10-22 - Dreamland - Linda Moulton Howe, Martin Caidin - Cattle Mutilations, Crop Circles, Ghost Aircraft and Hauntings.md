@@ -313,7 +313,7 @@ Yep.
 He is a commercial, was a commercial pilot, still is really, and told stories of UFOs. And one day they took him into the office and they said, "You're not serious about this, are you, John?" And John said, "Why? As a matter of fact, yes, I am." And they said, "Well, then goodbye."
 
 [00:29:57] Martin Caidin:  
-Many many of the detailed stories that John Lear had, he had pretty well on his own, and when he reported them and turned them over to the government, he was he was castigated for it. They did a hatchet job on John Lear.
+Many many of the detailed stories that John Lear had, he had pretty well on his own, and when he reported them and turned them over to the government, he was castigated for it. They did a hatchet job on John Lear.
 
 [00:30:12] Art Bell:  
 That's right.

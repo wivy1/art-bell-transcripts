@@ -1081,7 +1081,7 @@ That's right.
 Certainly, we have the Egyptians, the Mayans, the Incas, you know, who all worship the sun. And I have to wonder if it's not so much that they were worshiping the sun as it was they were worshiping the light.
 
 [01:53:39] Art Bell:  
-Do you believe that in the human brain, Doctor, that there is there is some part of our brain that virtually demands that we worship something?
+Do you believe that in the human brain, Doctor, that there is some part of our brain that virtually demands that we worship something?
 
 [01:53:50] T. Lee Baumann:  
 I think our human nature is to seek comforting thoughts, and certainly that is part of my own perspective, I prefer to live thinking that there's something positive, you know, in my future and not something negative like just dust to dust, ashes to ashes. So inwardly, I have often questioned if that's not a primary incentive that I have used. But at least I have the comfort of knowing that science, I believe, is backing my work, and that gives me comfort.

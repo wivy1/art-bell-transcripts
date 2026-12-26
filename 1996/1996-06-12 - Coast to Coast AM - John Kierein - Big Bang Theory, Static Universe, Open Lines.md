@@ -197,7 +197,7 @@ Well, it's hard to say what what really happens. I mean, the laws of physics oug
 All right, in a static universe, explain to me a couple of things. One, how time, for example, how does all of this relate to time? Would would in a static universe Time travel be more or less possible.
 
 [00:33:56] John Kierein:  
-I guess I don't know that there's that much difference. Certainly, you know, things are not getting farther and farther away from you all the time. It's easier to go from galaxy to galaxy. You know, they aren't they aren't escaping away from you in that sort of stuff. As far as regular travel is concerned, time travel. I'm not that up on you know wormhole theory and all that sort of stuff where people talk about jumping from one place to the other. And and
+I guess I don't know that there's that much difference. Certainly, you know, things are not getting farther and farther away from you all the time. It's easier to go from galaxy to galaxy. You know, they aren't escaping away from you in that sort of stuff. As far as regular travel is concerned, time travel. I'm not that up on you know wormhole theory and all that sort of stuff where people talk about jumping from one place to the other. And and
 
 [00:34:28] Art Bell:  
 Have you thought about that at all?
@@ -468,7 +468,7 @@ Sure.
 If this push effect and consistent radiation that you say accounts for gravity near mass is present, even if faster than light travel is not possible, wouldn't this energy or couldn't this energy be harnessed as a means of propulsion for space travel?
 
 [00:58:37] John Kierein:  
-Well, it might might very well be possible to tap that energy somehow. In fact, I tried to do an experiment one time, where I tried to take a superconducting material and see it go from normal to superconducting state. And the idea being that if it became a superconductor, it might interact with this long wavelength radiation more strongly than otherwise and get heavier. And so, sure enough, we did that, and it got heavier. But we were also condensing some moisture out of the air at the same time. So I don't think we really proved that that we got that effect to occur. It's not easy. At first glance, it seems like you ought to be able to tap into this energy. But it's such a persistent. energy coming from all directions. That it's not quite as easy at first glance as you might think to be able to do that. What I've basically done is just sort of derived Newton's laws, gave a reason for it. But it still would be would be tough to tap into this energy somehow. There there might be a way to do it. Maybe the Tether satellite the answer.
+Well, it might might very well be possible to tap that energy somehow. In fact, I tried to do an experiment one time, where I tried to take a superconducting material and see it go from normal to superconducting state. And the idea being that if it became a superconductor, it might interact with this long wavelength radiation more strongly than otherwise and get heavier. And so, sure enough, we did that, and it got heavier. But we were also condensing some moisture out of the air at the same time. So I don't think we really proved that that we got that effect to occur. It's not easy. At first glance, it seems like you ought to be able to tap into this energy. But it's such a persistent. energy coming from all directions. That it's not quite as easy at first glance as you might think to be able to do that. What I've basically done is just sort of derived Newton's laws, gave a reason for it. But it still would be tough to tap into this energy somehow. There there might be a way to do it. Maybe the Tether satellite the answer.
 
 [00:59:49] Art Bell:  
 All right, here is a real left field question for you. A number of weeks ago, I don't do you frequently listen to the program.
@@ -483,7 +483,7 @@ All right, I've had this material submitted to me supposedly from the crash of a
 Right.
 
 [01:00:06] Art Bell:  
-The material that is said to be the outer skin of the spacecraft, which we have sent off now and received testing results on, is a combination of many, many layers of bismuth and magnesium at the micron level. And there are there are scientists now that are speculating about this material. We've talked to lots of industries that deal in bismuth. It's kind of an unusual element. Right. And the speculation centers around the possibility that it may be either some sort of superconductor. There are I forget twelve, fifteen, twenty layers of this stuff, or it may have actually been a way of gathering energy while traveling through space. Does any of that make any remote sense to you as a plausible theory?
+The material that is said to be the outer skin of the spacecraft, which we have sent off now and received testing results on, is a combination of many, many layers of bismuth and magnesium at the micron level. And there are scientists now that are speculating about this material. We've talked to lots of industries that deal in bismuth. It's kind of an unusual element. Right. And the speculation centers around the possibility that it may be either some sort of superconductor. There are I forget twelve, fifteen, twenty layers of this stuff, or it may have actually been a way of gathering energy while traveling through space. Does any of that make any remote sense to you as a plausible theory?
 
 [01:01:06] John Kierein:  
 Isn't bismuth used as a getter to gather electrons in vacuum tubes? Didn't they use to do that in the olden days?
@@ -1306,7 +1306,7 @@ How'd you like it? Pretty funny, huh?
 Very. Extremely interesting. Yeah.
 
 [02:05:27] Caller 21 (Russell):  
-Yeah. Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was it was pretty tremendous, and the whole modern Pentecostal movement came out of that.
+Yeah. Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was pretty tremendous, and the whole modern Pentecostal movement came out of that.
 
 [02:06:02] Art Bell:  
 Well, if you look at
@@ -2371,7 +2371,7 @@ Golly, so sick of it.
 I just can't get engaged. There's nothing to grab onto.
 
 [02:50:20] Caller 36 (Eric):  
-But you know, I was I was pretty hyped up about the '92 election, and I was in college at the time. And you know, I wrote an article in the paper and all that. And my cousins and all my family out in Virginia, they're all that side of the family is like real liberal, and then my side, my mother and my father and everybody, we're all real conservative. So every time we go out there and into Virginia, it's like a big joke that oh, don't talk politics, we'll get into a big argument. Now, out there, last time we went out there in '92, we did get into a big argument about it. But last time we went out there last year, everybody was just like, "Ah, we're bored of it."
+But you know, I was pretty hyped up about the '92 election, and I was in college at the time. And you know, I wrote an article in the paper and all that. And my cousins and all my family out in Virginia, they're all that side of the family is like real liberal, and then my side, my mother and my father and everybody, we're all real conservative. So every time we go out there and into Virginia, it's like a big joke that oh, don't talk politics, we'll get into a big argument. Now, out there, last time we went out there in '92, we did get into a big argument about it. But last time we went out there last year, everybody was just like, "Ah, we're bored of it."
 
 [02:50:58] Art Bell:  
 Yeah,
@@ -2557,7 +2557,7 @@ It was a fascinating presentation.
 It was the first time that I ever heard of anybody with credibility substantiating what I have suspected and experimented with for so many years.
 
 [02:56:59] Art Bell:  
-All right, my friend, thank you very much. Yes, it was fascinating, and you know what I think it'd be fun. I think it'd be fun to get John and Richard together. I think these two men have more in common than than than might be might be apparent. And when I wonder if John's heard Richard, I should have asked him that. But as I listened to the theory, a little alarm bells began to go off with regard to a lot of what Mister Hoagland has had to say, and others, by the way, with respect to the possibility of zero point energy as well. So I may go to work on that. Wildcard line, you're on the air. Hello.
+All right, my friend, thank you very much. Yes, it was fascinating, and you know what I think it'd be fun. I think it'd be fun to get John and Richard together. I think these two men have more in common than than than might be apparent. And when I wonder if John's heard Richard, I should have asked him that. But as I listened to the theory, a little alarm bells began to go off with regard to a lot of what Mister Hoagland has had to say, and others, by the way, with respect to the possibility of zero point energy as well. So I may go to work on that. Wildcard line, you're on the air. Hello.
 
 [02:57:43] Caller 39 (Bill):  
 Yes. Good morning.
@@ -3054,7 +3054,7 @@ Yes, it is.
 I was listening to you talking about how boring politics is. I heard someone say the other day about this Lamm. Is Mister Lamm, is he a senator?
 
 [03:22:04] Art Bell:  
-Do you do you think politics is exciting right now?
+Do you think politics is exciting right now?
 
 [03:22:07] Caller 47:  
 No, I don't. But I wanted to hear more about the Mister Lamm would be running on a reform ticket. Spiro Agnew. Spiro Agnew. Spiro

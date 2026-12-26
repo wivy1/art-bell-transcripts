@@ -1162,7 +1162,7 @@ Well, sorry about that. That obviously was not an alien. So I will now await the
 Pretty close to an alien.
 
 [01:01:56] Art Bell:  
-Pretty well. How do you look? Either you're an alien or you're not. Are you are you human or alien?
+Pretty well. How do you look? Either you're an alien or you're not. Are you human or alien?
 
 [01:02:03] Caller 15:  
 I'm, I'm an alien. I drive a truck.
@@ -3309,7 +3309,7 @@ And the tail and the meteor itself, to me, where I was viewing it from, it was p
 I wonder how much- how, what size object it, it takes to produce something that spectacular.
 
 [02:29:36] Caller 38 (Ron):  
-I don't know. I've heard reports from astronomy professors that were interviewed on the news, and the woman from Erie earlier that said that an astronomy professor did witness that. That's incorrect. He was, he was called from Penn State Erie after the fact. So
+I don't know. I've heard reports from astronomy professors that were interviewed on the news, and the woman from Erie earlier that said that an astronomy professor did witness that. That's incorrect. He was called from Penn State Erie after the fact. So
 
 [02:29:58] Art Bell:  
 He was kind of a talking astronomical head on
@@ -3966,7 +3966,7 @@ Don, calling from Peoria.
 Yes, sir.
 
 [03:02:16] Caller 49 (Don):  
-Art, you, you feel like this, this autopsy viewing could be the element we need to blow the lid off this thing? I mean, can we, can we raise public awareness to a point where people start to ask the right questions?
+Art, you, you feel like this, this autopsy viewing could be the element we need to blow the lid off this thing? I mean, can we raise public awareness to a point where people start to ask the right questions?
 
 [03:02:28] Art Bell:  
 It is going to raise public awareness, absolutely. I don't know how it's going to be received. I'm really curious.

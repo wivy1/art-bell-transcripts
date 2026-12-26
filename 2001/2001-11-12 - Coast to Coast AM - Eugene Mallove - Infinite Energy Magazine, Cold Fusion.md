@@ -287,7 +287,7 @@ And they were drawing a lot of really interesting conclusions. Times of transmis
 Do they think it might be interfering with some of these planes?
 
 [00:31:18] Caller 7 (Mike):  
-Yes, they were they were drawing comparisons how it interferes with the electronic components on the planes and starts fires and overheats wires and so on and so forth.
+Yes, they were drawing comparisons how it interferes with the electronic components on the planes and starts fires and overheats wires and so on and so forth.
 
 [00:31:30] George Noory:  
 You heard Doctor Nick Begich on Art Show talking about HAARP, which is that system they have up in Alaska?
@@ -849,7 +849,7 @@ That's water over the dam. The question of the hour, as I've always said about t
 They can't be getting lots of heat. There's an incompatibility. The enemies said, but they really should have looked at it more carefully. They should have said, you know, maybe when fusion occurs on the surface of a metal or in a metal, maybe it happens in a different way. There were lots of scientists, by the way, who said that Nobel laureate Julian Schwinger, who was in favor of studying it, he said that. And but the enemies who were in hot fusion, who were had their preconceived notions of how this had to work and produce deadly radiation, they wouldn't wouldn't give it the time of day. And so we're paying for it now.
 
 [01:28:26] George Noory:  
-Are you, are you upset or are you frustrated with what's going on?
+Are you upset or are you frustrated with what's going on?
 
 [01:28:30] Eugene Mallove:  
 Well, both, of course. I mean, it's extremely frustrating to realize that our own government has, at its disposal, the data that should indicate the value of research, and that patents should be granted. For example, we've had a lot of trouble in the United States even getting patent coverage. Some companies have succeeded in various ways, but it's been a hit or miss. And many people, such as Pons and Fleischmann themselves, and other people, such as Dr. Mitch Swartz in Massachusetts, another MIT graduate who's working on cold fusion, have been really screwed by the patent process and the patent system that has had certain rotten eggs and rotten apples in it that have decided, along with the hot fusion physicists, this can't be real.
@@ -857,7 +857,7 @@ Well, both, of course. I mean, it's extremely frustrating to realize that our ow
 Therefore, we're not going to give it a patent.
 
 [01:29:23] George Noory:  
-Is this is this an effort to keep us down? To keep companies that are making a lot of money with an alternative energy, and they just don't want us to have
+Is this an effort to keep us down? To keep companies that are making a lot of money with an alternative energy, and they just don't want us to have
 
 [01:29:39] Eugene Mallove:  
 Cheaper or freer. That's possible, but I don't think it's really explained that way. I know it's appealing to think of the story as the evil oil companies suppressing this, but I don't think it really is that. I think the oil companies, frankly, are too stupid to understand the reality of this, and they're too powerful. They got plenty of money. The executives and the various companies have golden parachutes, etc. Saudi Arabia has no idea what's going to happen to it. It's dead meat, by the way. In other words, the existence of this reaction that's been proved in laboratories means today that they are finished, absolutely finished.

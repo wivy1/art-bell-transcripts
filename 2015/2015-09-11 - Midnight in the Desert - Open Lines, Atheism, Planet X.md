@@ -1359,7 +1359,7 @@ And the other thing that I wanted to tell you about is in 1963, when I was a you
 We haven't seen this thing coming in to squish us on the twenty third, have you?
 
 [01:08:25] Caller 18 (Lawrence):  
-No, no, no, no, no. This is this is my long, long gone memory. I saw. I lived in eastern Ohio in a little town called Lisbon. It's about 40 miles west of Pittsburgh.
+No, no, no, no, no. This is my long, long gone memory. I saw. I lived in eastern Ohio in a little town called Lisbon. It's about 40 miles west of Pittsburgh.
 
 [01:08:38] Art Bell:  
 Yeah,
@@ -2113,7 +2113,7 @@ I have no idea. I don't know that. I just know they talk a lot.
 I don't. I was in sixth grade. I haven't.
 
 [01:39:07] Art Bell:  
-I understand that. Are you are you married, lady? Now?
+I understand that. Are you married, lady? Now?
 
 [01:39:10] Caller 24 (Marcy):  
 Oh yes, yes. I'm married, divorced, and single again.

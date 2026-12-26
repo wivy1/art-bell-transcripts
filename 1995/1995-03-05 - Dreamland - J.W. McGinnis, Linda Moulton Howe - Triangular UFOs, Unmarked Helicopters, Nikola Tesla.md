@@ -258,7 +258,7 @@ At low current. And what, what Tesla did here is, after he had prepared his expe
 Yes.
 
 [00:26:40] J.W. McGinnis:  
-And then north of Colorado Springs, about 26 miles along one of these foothills, and I have to tell our listeners that Colorado Springs is a mountainous area, and there's a difference between the mountains and the foothills. But the foothills are the are the preceptors of the mountains themselves.
+And then north of Colorado Springs, about 26 miles along one of these foothills, and I have to tell our listeners that Colorado Springs is a mountainous area, and there's a difference between the mountains and the foothills. But the foothills are the preceptors of the mountains themselves.
 
 [00:26:57] Art Bell:  
 Okay.
@@ -306,7 +306,7 @@ Seized by the FBI upon his death in January of 1943.
 Oh my.
 
 [00:29:12] J.W. McGinnis:  
-Okay, there are- this is this is what gives so so many people so much to talk about.
+Okay, there are- this is what gives so so many people so much to talk about.
 
 [00:29:17] Art Bell:  
 Sure,
@@ -357,7 +357,7 @@ Sure. In 1943, by what regulation or law did the FBI seize all of this stuff?
 Well, this is what is strange about it, Art. I've been working on a book, and I probably won't be finished on it for a couple of years yet. But I've pretty well read everything that everybody has had to say about them, and for the most part, all of the literature seems to be pretty good. But I do think there's some areas where there is some weakness, and I hope to fill them up.
 
 [00:32:41] Art Bell:  
-Back to Mr. J.W. McGinnis, president of the International Tesla Society. So, Mr. McGinnis, let me ask you. You've studied this more thoroughly than any of us have. Do you do you believe that he did this?
+Back to Mr. J.W. McGinnis, president of the International Tesla Society. So, Mr. McGinnis, let me ask you. You've studied this more thoroughly than any of us have. Do you believe that he did this?
 
 [00:32:57] J.W. McGinnis:  
 Oh, transmitted electricity with no wires?
@@ -865,7 +865,7 @@ Oh, absolutely.
 But this thing was published before NASA had a chance to cover their tracks, but when it went back to the publisher for to be reprinted, those that had caused this controversy are no longer available through that book. But I will also-
 
 [01:09:12] Art Bell:  
-You mean, are you, are you saying the photographs that caused the controversy?
+You mean, are you saying the photographs that caused the controversy?
 
 [01:09:17] J.W. McGinnis:  
 Well, one of them looked like a tracked vehicle had gone up and through this one crater that was there. There were other figures there that could have been, and as I could have been, areas where people had shelter, Quonset huts, or some other type of building-
@@ -915,7 +915,7 @@ Well, I have been in that particular subject. covers a lot of area. goes right i
 Aurora borealis.
 
 [01:12:43] J.W. McGinnis:  
-Aurora borealis. At any rate, what you're looking at is tremendous amounts of energy that are just lying there and could be could be harvested. I don't think we have to take those dramatic steps to do it. I think there's enough energy that can be extracted from the earth. And the man who told us how to do it was Nikola Tesla. And this is part of the information that is still being withheld from us on Nikola Tesla and how he had devised this plan so that anybody, no matter where you were at, could draw out as much electricity as what you would need right from the planet itself.
+Aurora borealis. At any rate, what you're looking at is tremendous amounts of energy that are just lying there and could be harvested. I don't think we have to take those dramatic steps to do it. I think there's enough energy that can be extracted from the earth. And the man who told us how to do it was Nikola Tesla. And this is part of the information that is still being withheld from us on Nikola Tesla and how he had devised this plan so that anybody, no matter where you were at, could draw out as much electricity as what you would need right from the planet itself.
 
 [01:13:19] Caller 3 (Ray):  
 Can you discuss HAARP?

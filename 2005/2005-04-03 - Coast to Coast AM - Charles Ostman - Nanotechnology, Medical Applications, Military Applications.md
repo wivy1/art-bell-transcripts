@@ -1188,7 +1188,7 @@ And yet he also recognized that this is a two-edged sword as with all technologi
 Wait, wait, wait! I think what you're saying to me right now is, look, if something awful happens, it just might be a wonderful evolutionary leap, even though it kills millions of people.
 
 [01:32:40] Charles Ostman:  
-I didn't say a wonderful evolutionary leap. I'm saying that we are we are addressing a challenge,
+I didn't say a wonderful evolutionary leap. I'm saying that we are addressing a challenge,
 
 [01:32:45] Art Bell:  
 And
@@ -1380,7 +1380,7 @@ Correct. You're correct. That's right.
 So there's no real way to trace it as as we might nuclear devices.
 
 [01:41:00] Charles Ostman:  
-Exactly right. That was that was the point I was trying to make, and you said that very well.
+Exactly right. That was the point I was trying to make, and you said that very well.
 
 [01:41:04] Art Bell:  
 All right. The first thing you talked about was selective disassembly, or no? it was the second thing. I'm sorry. What was the first thing?
@@ -1509,7 +1509,7 @@ All right. So, it's not just internet traffic. Those who know about these kinds 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:23] Art Bell:  
-We keep coming upon these incredible things that can either save us or kill us. And we keep having these choices. Well, nanotechnology is the newest in this category of things that may save us or kill us. At the moment, we're sort of talking about the dark side. Now that's that's perhaps not something we should spend a whole lot of time on. It is a very very dark side. I'm sure you'll see movies made and all the rest about the dark side. The upside is very, very optimistic. I mean, it could do incredible things for mankind, and we're going to talk about those too. All right. In a few moments, I'm going to invite you all to ask questions of Charles Ostman. That's one good way to slow him down. Is to is to let you all ask him specific questions. This is a really fascinating topic because it's now nanotechnology is breaking out all over the place and it's for real. It's not science fiction. Some aspects of it perhaps are, but it's really underway. I mean, it's not just written about, thought about, imagined. It's actually underway right now, and it may change our world if it doesn't destroy it.
+We keep coming upon these incredible things that can either save us or kill us. And we keep having these choices. Well, nanotechnology is the newest in this category of things that may save us or kill us. At the moment, we're sort of talking about the dark side. Now that's that's perhaps not something we should spend a whole lot of time on. It is a very very dark side. I'm sure you'll see movies made and all the rest about the dark side. The upside is very, very optimistic. I mean, it could do incredible things for mankind, and we're going to talk about those too. All right. In a few moments, I'm going to invite you all to ask questions of Charles Ostman. That's one good way to slow him down. Is to let you all ask him specific questions. This is a really fascinating topic because it's now nanotechnology is breaking out all over the place and it's for real. It's not science fiction. Some aspects of it perhaps are, but it's really underway. I mean, it's not just written about, thought about, imagined. It's actually underway right now, and it may change our world if it doesn't destroy it.
 
 [01:52:57] Charles Ostman:  
 Well, this is the way of things, and you had it exactly right with your previous comment. This is just another step in our potential evolution, but we have to somehow-and this may be impossible-but in my way looking at it, we need to have a kind of a spiritual evolution in sync with our technical evolution. This may be a challenge that has seen in many other worlds, and we're just one of many worlds that goes through this trial and error process.

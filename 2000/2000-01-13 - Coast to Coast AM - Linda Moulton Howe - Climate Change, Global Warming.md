@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 But somewhat melting pole. This is Coast to Coast AM, and I'm Art Bell. Back from New York City, and I'll tell you all about it. It was a wild trip. There is no doubt
 
 [00:01:07] Art Bell:  
-About it. And I'll, boy, a bunch of stuff happened. So I'll try and give you as much as I can. Now I do have photographs, but it was it was a pretty tired day today. Needless to say, after getting back from a trip like that, and so it's going to be tomorrow until I get them up. I have both digital and 35 millimeter, and the 35s are going to be ready tomorrow. And so we'll get the photographs of the trip up tomorrow. But a lot of things happened, beginning with about a one hour interview on WABC on Sean Hannity's show on WABC in New York, which was you cannot imagine how cool for me because as you know I grew up with WABC in New York, and so meeting everybody there: Phil Boyce, Sean, Curtis. Yes, the trip to New York began with a one hour interview on Sean Hannity's show, and about halfway through that interview, they brought Curtis,
+About it. And I'll, boy, a bunch of stuff happened. So I'll try and give you as much as I can. Now I do have photographs, but it was a pretty tired day today. Needless to say, after getting back from a trip like that, and so it's going to be tomorrow until I get them up. I have both digital and 35 millimeter, and the 35s are going to be ready tomorrow. And so we'll get the photographs of the trip up tomorrow. But a lot of things happened, beginning with about a one hour interview on WABC on Sean Hannity's show on WABC in New York, which was you cannot imagine how cool for me because as you know I grew up with WABC in New York, and so meeting everybody there: Phil Boyce, Sean, Curtis. Yes, the trip to New York began with a one hour interview on Sean Hannity's show, and about halfway through that interview, they brought Curtis,
 
 [00:02:27] Art Bell:  
 The Antichrist follower, into the room, and so we had something of a discussion. And fortunately, WABC has streaming audio on the net. Somebody alerted Keith that it was going on, and about five minutes into the one-hour interview, Keith began to record the interview for posterity, and we have it up on my website now. And it did get pretty interesting, I'll tell you. So that was a lot of fun. That that began it all at WABC in New York, and it was such a thrill, and I got a lot of really really interesting photographs. In fact, let me tell you about one that I am going to put up that is inexplicable, or somebody somebody needs to do some talking about how this photograph was possible. I got a wonderful tour of WABC, and I saw the studio from which Rush broadcasts,
@@ -1881,7 +1881,7 @@ I don't think it's phasing. I think it's why they call flare drums.
 I've got a copy of Itchycoo Park here somewhere, and if I can find it, I'll put it on. I'm almost positive it's phased.
 
 [02:36:16] Caller 20:  
-Is it phased? Because I was I was told that it was it was set up somehow with how they do the at the end in a big chamber, a big tile room or something to make the drum sound that way.
+Is it phased? Because I was told that it was set up somehow with how they do the at the end in a big chamber, a big tile room or something to make the drum sound that way.
 
 [02:36:29] Art Bell:  
 I guess anything is possible. But but I really

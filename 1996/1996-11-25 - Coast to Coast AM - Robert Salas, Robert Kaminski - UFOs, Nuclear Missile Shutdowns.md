@@ -62,7 +62,7 @@ Well, Malmstrom has strategic missiles. They they're responsible. Well, they did
 Okay, well, forget what's there now. Let's talk about what was there then.
 
 [00:02:47] Robert Salas:  
-Right. Basically, the Minuteman missile system, and and that was that was the primary mission of Malmstrom Air Force Base to maintain and and monitor those weapon systems.
+Right. Basically, the Minuteman missile system, and and that was the primary mission of Malmstrom Air Force Base to maintain and and monitor those weapon systems.
 
 [00:03:06] Art Bell:  
 All right. What can you tell us about the Minuteman? I know of the Minuteman, but I don't know the details. What is the Minuteman capable of doing?
@@ -260,7 +260,7 @@ And
 Injured in what way? Just.
 
 [00:11:31] Robert Salas:  
-I you know I'm having a difficult time remembering exactly what his injury was, but it was it was relatively a minor injury. It was either a slight burn or a cut or something like that. But I guess it was serious enough where they had to get him back to the base hospital.
+I you know I'm having a difficult time remembering exactly what his injury was, but it was relatively a minor injury. It was either a slight burn or a cut or something like that. But I guess it was serious enough where they had to get him back to the base hospital.
 
 [00:11:50] Art Bell:  
 Do you know how he got that injury? In other words, as a direct result of this object, or did he bump into something?
@@ -293,7 +293,7 @@ Did
 They? It was somewhere between five and ten vessels that we lost. Then.
 
 [00:14:06] Art Bell:  
-All right. Did they did they go offline simultaneously, one after the other? Over what kind of period of time can you?
+All right. Did they go offline simultaneously, one after the other? Over what kind of period of time can you?
 
 [00:14:12] Robert Salas:  
 Yeah, a very short period of they they started shutting down sequentially, not not not numerically sequentially, but one right after another.
@@ -454,7 +454,7 @@ Yes. To me, the message seemed clear that basically, stay away from nuclear weap
 All right. Well, I'm going to raise there on the back of your neck right now because in a in a similar time frame, about two years ago, 20/20 ran a story on a Russian ICBM missile silo, an incident in which a UFO hovered over that facility and put some of their missiles into launch mode. It actually began to go into launch mode all by itself. And after the incident, it did not. It ended up not launching. The Russians had the whole, you know, all the consoles torn apart. They tore apart the entire facility and never found anything that was wrong. But this thing went into launch sequence. Now, the time frame, if not exactly the same, was very similar. And it's blood curdling enough to think about our missiles shutting down, but it's even a little more worrisome to worry about our shutting down while theirs go into launch sequence.
 
 [00:26:22] Robert Salas:  
-Yes, that is that is pretty frightening. In addition, I believe there were sightings in South Dakota.
+Yes, that is pretty frightening. In addition, I believe there were sightings in South Dakota.
 
 [00:26:34] Art Bell:  
 I got a call
@@ -730,7 +730,7 @@ In this case, they said stop. No report. They said stop. Do not submit a final r
 Holy smokes!
 
 [00:44:44] Robert Kaminski:  
-And with that, we were we were just put on hold and put on stop. Now I cover this art in a book I just released two months ago. This particular incident, in amidst a whole bunch of things, I sent you a copy. It's called *Lying Wonders*.
+And with that, we were just put on hold and put on stop. Now I cover this art in a book I just released two months ago. This particular incident, in amidst a whole bunch of things, I sent you a copy. It's called *Lying Wonders*.
 
 [00:44:58] Art Bell:  
 *Lying Wonders*.

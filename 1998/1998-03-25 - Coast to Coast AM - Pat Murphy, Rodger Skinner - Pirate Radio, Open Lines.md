@@ -1510,7 +1510,7 @@ It turns out that I ran into a friend of mine up here. Him and his family know o
 Oh.
 
 [01:09:32] Caller 14 (Eric):  
-Now I haven't seen this for myself. I'm kind of a skeptic myself. I like to have an open mind, but the stories that I've heard, and I actually went over to this guy's house, and he had about seven or ten family members out there telling stories of these experiences they had with them, and it was it was very interesting. I mean, the looks on the faces of these people and the way they were telling the story, it really made you believe that they were really telling you the truth.
+Now I haven't seen this for myself. I'm kind of a skeptic myself. I like to have an open mind, but the stories that I've heard, and I actually went over to this guy's house, and he had about seven or ten family members out there telling stories of these experiences they had with them, and it was very interesting. I mean, the looks on the faces of these people and the way they were telling the story, it really made you believe that they were really telling you the truth.
 
 [01:09:59] Art Bell:  
 Well, and there's a great probability these creatures do exist. Now, why did they cancel the expedition? I don't understand.
@@ -2453,7 +2453,7 @@ I've got it.
 PO Box 12112, Norfolk, Virginia, 23541. That's PO Box 12112, Norfolk, Virginia, 23541. Send me two first class stamps and I'll be happy to send you a copy of the bulletin.
 
 [02:01:45] Art Bell:  
-Now, what kind of stuff is in the bulletin? I mean, do you do you report on people who have SWAT teams come rushing in and pin them up against the wall, that kind of thing?
+Now, what kind of stuff is in the bulletin? I mean, do you report on people who have SWAT teams come rushing in and pin them up against the wall, that kind of thing?
 
 [02:01:54] Pat Murphy:  
 Sure. Well, the very first part of our bulletin is called Dialogs, and it is a logging much like a military log of stations that are heard, the frequency they are heard on, the strength that they're heard, programming content. In this month's bulletin, for instance, we've got close to two hundred simply short wave broadcast that were done in the past month by pirates.

@@ -116,7 +116,7 @@ Yes.
 You know, in the original movie, of course, the dress shop was key. You saw the fashions changing as time went by, and the clothes would rip on and off. And as time went by, it was so neat. And you have used that in the new film, right?
 
 [00:13:27] Arnold Leibovit:  
-That's right, and and that was something. John Logan, who wrote the script, who was a really a brilliant screenwriter. He did. He was part of Gladiator. He did RKO 281, the HBO film. He's actually going to be writing Steven Spielberg's autobiography film of Abraham Lincoln, and which is going to be upcoming down the road. But that was something a lot of people talked to him about. They said, "Now you're going to write it, but don't forget that scene with the dresses." You know. So that was the interesting thing about Pal. Remember, he was a European filmmaker. He came to America, and his sensibilities were very much of that European place. Everything was very, you know, know, charming and and filled with the types of things that we might not normally think of. He picked up on because he was he was not an American. He grew up there, and then when he came here, he learned to appreciate various things. He didn't even speak English when he came here. But but getting back to the film, I think that the decision to make it came about through various circuitous means. I was kind of trying to get it set up here and there and everywhere, and then one day Turner was merged with Warner Brothers, and I was still folded into it. Mrs. Pal let me kind of run with the property, and. Ron Howard became interested in directing the movie.
+That's right, and and that was something. John Logan, who wrote the script, who was a really a brilliant screenwriter. He did. He was part of Gladiator. He did RKO 281, the HBO film. He's actually going to be writing Steven Spielberg's autobiography film of Abraham Lincoln, and which is going to be upcoming down the road. But that was something a lot of people talked to him about. They said, "Now you're going to write it, but don't forget that scene with the dresses." You know. So that was the interesting thing about Pal. Remember, he was a European filmmaker. He came to America, and his sensibilities were very much of that European place. Everything was very, you know, know, charming and and filled with the types of things that we might not normally think of. He picked up on because he was not an American. He grew up there, and then when he came here, he learned to appreciate various things. He didn't even speak English when he came here. But but getting back to the film, I think that the decision to make it came about through various circuitous means. I was kind of trying to get it set up here and there and everywhere, and then one day Turner was merged with Warner Brothers, and I was still folded into it. Mrs. Pal let me kind of run with the property, and. Ron Howard became interested in directing the movie.
 
 [00:15:04] Art Bell:  
 Uh huh.
@@ -428,7 +428,7 @@ No. It wasn't a big smash. It was not a smash. In fact, it didn't have a big pre
 My my.
 
 [00:34:15] Arnold Leibovit:  
-To find it and see it, and he didn't even know. No, at that time you have to remember when Pal was making his movies, they were they were sort of stepchildren to westerns and musicals and the kinds of things that Hollywood was doing. Science fiction movies were considered for kids. They were B films. So when The Time Machine came out, it was a kids' film. It was a matinee movie. It wasn't given any serious attention.
+To find it and see it, and he didn't even know. No, at that time you have to remember when Pal was making his movies, they were sort of stepchildren to westerns and musicals and the kinds of things that Hollywood was doing. Science fiction movies were considered for kids. They were B films. So when The Time Machine came out, it was a kids' film. It was a matinee movie. It wasn't given any serious attention.
 
 [00:34:39] Art Bell:  
 That's amazing.
@@ -605,7 +605,7 @@ Right.
 Yet it remembers how to swim, finds food, it mates, it recognizes and evades predators. It's got a memory of what we call in science a memory of function, that is, it always remembers what to do. So if one cell will do it, think of 75 trillion cells.
 
 [00:49:28] Art Bell:  
-Is that is that genetic? In other words, even one cell has a genetic structure, doesn't it?
+Is that genetic? In other words, even one cell has a genetic structure, doesn't it?
 
 [00:49:35] Paul Pearsall:  
 Well, it does, and these simple cells can be passed. These simple memories can be passed on. It shouldn't surprise us because we all know about RNA, ribonucleic acid, and DNA.

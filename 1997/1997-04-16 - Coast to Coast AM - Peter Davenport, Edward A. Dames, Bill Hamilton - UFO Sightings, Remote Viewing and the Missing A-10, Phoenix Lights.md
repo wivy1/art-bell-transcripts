@@ -26,7 +26,7 @@ Yeah, it's been a rather exciting day, Art, and so exciting that to give our lis
 Okay. Is there any description of what he saw?
 
 [00:07:45] Peter Davenport:  
-No, but except for the fact that apparently, the pilot saw something that was very large. I'm not sure of that. We're awaiting a call, or we hope to hear from this pilot, or any other pilot for that matter, who may have seen something off the coast of California or near California last night. The second reason this federal employee called us was to ask us if we had seen or heard about the peculiar photograph that had been taken this morning at 1530 Zulu. I think that's 8:30 Pacific time this morning, 16th of April, of the object that had been photographed by U.S. Navy or National Weather Service satellites. The object sitting outside San Francisco Bay, or technically off Point Reyes. I told him I had not. He gave me a website address for getting access to that photograph. I went there, and I was, I was flabbergasted by what I saw. Frankly.
+No, but except for the fact that apparently, the pilot saw something that was very large. I'm not sure of that. We're awaiting a call, or we hope to hear from this pilot, or any other pilot for that matter, who may have seen something off the coast of California or near California last night. The second reason this federal employee called us was to ask us if we had seen or heard about the peculiar photograph that had been taken this morning at 1530 Zulu. I think that's 8:30 Pacific time this morning, 16th of April, of the object that had been photographed by U.S. Navy or National Weather Service satellites. The object sitting outside San Francisco Bay, or technically off Point Reyes. I told him I had not. He gave me a website address for getting access to that photograph. I went there, and I was flabbergasted by what I saw. Frankly.
 
 [00:08:45] Art Bell:  
 All right. So, this is an employee of what, Peter?
@@ -50,7 +50,7 @@ Took a photograph at about 15:30 Zulu this morning, and it showed what must be a
 Help me out. How high is the troposphere? Do you know?
 
 [00:10:22] Peter Davenport:  
-I don't know. Perhaps some of our callers can call in. I think that is the layer of the atmosphere that may be above the stratosphere, but I'm not sure. I am I am remiss in not having that information for our listeners, but maybe some of them can call in.
+I don't know. Perhaps some of our callers can call in. I think that is the layer of the atmosphere that may be above the stratosphere, but I'm not sure. I am remiss in not having that information for our listeners, but maybe some of them can call in.
 
 [00:10:38] Art Bell:  
 I'm sure somebody will help us. Yes,
@@ -77,7 +77,7 @@ And we have got both of those pictures up on my website right now. And what the 
 Yeah, I agree with your assessment. NORAD and the Space Command at Peterson Air Force Base and in Cheyenne Mountain, they wouldn't be in the least concerned about an A-10. If they were, they would just place fighters around there and keep an enhanced radar lookout, and they could protect anything in that area. Even if the A-10 were to fly directly into the side of the mountain, they wouldn't even know it inside. I'm reasonably certain of that.
 
 [00:14:26] Art Bell:  
-I would certainly hope so. Otherwise, we're far more vulnerable than I thought. Now, the concrete barriers. You might imagine that they're on the lookout for somebody who's going to try to drive a truck up and blow something up. But again, it seems very unlikely unless they, as a general rule, leave Cheyenne open and somebody could just drive right in. It's really hard to imagine. And NORAD concerns itself with strategic matters and with things in space. Now, we're not saying that the reason for the alert might be these photographs, but it might. Is that is that possible, Peter?
+I would certainly hope so. Otherwise, we're far more vulnerable than I thought. Now, the concrete barriers. You might imagine that they're on the lookout for somebody who's going to try to drive a truck up and blow something up. But again, it seems very unlikely unless they, as a general rule, leave Cheyenne open and somebody could just drive right in. It's really hard to imagine. And NORAD concerns itself with strategic matters and with things in space. Now, we're not saying that the reason for the alert might be these photographs, but it might. Is that possible, Peter?
 
 [00:15:11] Peter Davenport:  
 It's certainly intriguing to think about. I think right now, I feel as though I don't have enough fact to start reaching any kind of conclusion, I think we're at the stage of, principally, wanting to alert the American people, wanting to alert the listenership to the fact that something appears to be going on. And in this case, I would focus on the fact-no pun intended-I would focus on the fact that we have this photograph that appears to be anomalous. The one thing this gentleman who called me this afternoon pointed out is that the photo, the object that was photographed from the satellite, is visible by all. I believe he said five cameras that are aboard the GOES-9 satellite.
@@ -131,7 +131,7 @@ Yes,
 Was not aware of the photograph at that time.
 
 [00:18:49] Art Bell:  
-All right, and everybody should know these photographs. We have pulled off in one case a Navy military satellite that has those nine images, and in the other case, a Washington educational. website apparently both of these taken that was the infrared and the first one is the the optical so I'm beginning to be reminded of the Chuck Shramek program a little bit in that all we're saying is and I want to make this very clear here are some photographs that we have that we don't understand that don't make sense and it's worth discussing in view of the alert at NORAD A and B the fact that five cameras all sense the same object and we had a pilot reporting I wish we had the opportunity to interview that pilot. and ask him exactly what it was he saw, but I guess all you know is whatever in the hell it was, it was big. Is that is that an accurate characterization?
+All right, and everybody should know these photographs. We have pulled off in one case a Navy military satellite that has those nine images, and in the other case, a Washington educational. website apparently both of these taken that was the infrared and the first one is the the optical so I'm beginning to be reminded of the Chuck Shramek program a little bit in that all we're saying is and I want to make this very clear here are some photographs that we have that we don't understand that don't make sense and it's worth discussing in view of the alert at NORAD A and B the fact that five cameras all sense the same object and we had a pilot reporting I wish we had the opportunity to interview that pilot. and ask him exactly what it was he saw, but I guess all you know is whatever in the hell it was, it was big. Is that an accurate characterization?
 
 [00:20:00] Peter Davenport:  
 That is a tentative assessment of what the pilot had to report this morning. That's correct. We've not heard from him yet. We would love to talk to him or any other pilot who may have seen something last night or any other night for that matter.
@@ -2305,7 +2305,7 @@ Oh yeah, it's really nice. A friend of mine got some pictures of a of Hale-Bopp 
 Ah, as a matter of fact, I believe a few photographs like that appeared in the Anchorage Daily News, didn't they?
 
 [02:41:21] Caller 30 (Les):  
-Yeah, yeah. Well, I saw them. You know, our porch is just, you know, Hale-Bopp central, and and we see it all night. And the northern lights were up just a little while ago, but they weren't they weren't that bright.
+Yeah, yeah. Well, I saw them. You know, our porch is just, you know, Hale-Bopp central, and and we see it all night. And the northern lights were up just a little while ago, but they weren't that bright.
 
 [02:41:34] Art Bell:  
 Ah, they had some couple of weeks ago that were just green as could be.

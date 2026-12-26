@@ -2415,7 +2415,7 @@ Well, at that young of an age, understanding that the parents that raised me wer
 I know, but what I'm saying is, even if there are aliens here, and it's certainly possible, I too have seen some inexplicable things. But even if they're here, why does that mean there's not a creator?
 
 [02:16:46] Caller 31:  
-Ah, it depends on how you view the concept of the creator. Yes, do I do I honestly believe that some entity, whether it's extraterrestrial or whatever, created life here on Earth? Absolutely, I believe that part of the races were seeded. I believe that there, part of a couple of the core races are terrestrial, but I also believe that a couple might be.
+Ah, it depends on how you view the concept of the creator. Yes, do I honestly believe that some entity, whether it's extraterrestrial or whatever, created life here on Earth? Absolutely, I believe that part of the races were seeded. I believe that there, part of a couple of the core races are terrestrial, but I also believe that a couple might be.
 
 [02:17:10] Art Bell:  
 Maybe we're nothing but a petri dish that went bad.

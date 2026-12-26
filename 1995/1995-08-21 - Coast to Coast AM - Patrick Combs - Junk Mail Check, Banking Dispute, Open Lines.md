@@ -306,7 +306,7 @@ You know, you know. The here's the way I feel about it. I have have actually alw
 Well, you tried, didn't you?
 
 [00:49:13] Patrick Combs:  
-Yeah, I did try. You know, I was I was sitting there. I you. Another question you asked was, you wonder if I took it to a different bank and put it in a different safety deposit box.
+Yeah, I did try. You know, I was sitting there. I you. Another question you asked was, you wonder if I took it to a different bank and put it in a different safety deposit box.
 
 [00:49:21] Art Bell:  
 Yeah, that's right.
@@ -1592,7 +1592,7 @@ In other words, you're thinking they wish they'd done it.
 Yeah, that's what I think.
 
 [01:56:27] Art Bell:  
-All right. Do you do you think there's any of that in there, Patrick?
+All right. Do you think there's any of that in there, Patrick?
 
 [01:56:30] Patrick Combs:  
 I have no idea. No, I think that the I appreciate his response because to me it feels like support, and I can see that maybe some people would really like ninety-five thousand. I mean, I would like ninety-five thousand. Well,

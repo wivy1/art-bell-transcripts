@@ -376,7 +376,7 @@ Now I've got another one that came in from a Canadian radio station this morning
 Well, not quite, but enough time. Go ahead.
 
 [00:32:53] Richard C. Hoagland:  
-Bit of interesting trivia. This emailer says while listening to the radio on my way to work this morning, the morning news came on. This was this was Tuesday morning, and during the news, the subject of the failed Mars polar lander came up. During this conversation, they also mentioned the failed Mars Global Orbiter and went on further to say that yesterday on the internet, they, the two DJs who were having this discussion, had come across a story about the orbiter and the fact that one day before the orbiter was due to reach Mars, staff at NASA had noticed two people uploading new telemetry data to the orbiter. Security was called and the two men were checked out. Their IDs were verified and apparently they did check out at the time. However, according to this story, about a month later, they were investigated again and found to have never worked at NASA or JPL.
+Bit of interesting trivia. This emailer says while listening to the radio on my way to work this morning, the morning news came on. This was Tuesday morning, and during the news, the subject of the failed Mars polar lander came up. During this conversation, they also mentioned the failed Mars Global Orbiter and went on further to say that yesterday on the internet, they, the two DJs who were having this discussion, had come across a story about the orbiter and the fact that one day before the orbiter was due to reach Mars, staff at NASA had noticed two people uploading new telemetry data to the orbiter. Security was called and the two men were checked out. Their IDs were verified and apparently they did check out at the time. However, according to this story, about a month later, they were investigated again and found to have never worked at NASA or JPL.
 
 [00:33:46] Art Bell:  
 What?
@@ -586,7 +586,7 @@ And the fact is, you've got to. At the moment, I realized that we were being sno
 Well, obviously, if what you believe and you're telling us this morning is true, then the way they handled Cydonia makes all the sense in the world.
 
 [00:56:37] Richard C. Hoagland:  
-Of course, because it wasn't dumbness, it wasn't stupidity, it wasn't ignorance, it wasn't honest scientists grappling with the incomparable and trying to fight against their own unwillingness to believe. You know, remember it was it was Sagan who coined this rather bizarre, you know, rule of thumb that extraordinary claims demand extraordinary evidence.
+Of course, because it wasn't dumbness, it wasn't stupidity, it wasn't ignorance, it wasn't honest scientists grappling with the incomparable and trying to fight against their own unwillingness to believe. You know, remember it was Sagan who coined this rather bizarre, you know, rule of thumb that extraordinary claims demand extraordinary evidence.
 
 [00:56:56] Art Bell:  
 Yes.
@@ -1490,7 +1490,7 @@ Our guy from Irish Television. I mean, he was astonished. I got to get this guy 
 I know, but I'm still trying to figure out how they possibly could say where it went down when they still don't know that it is down.
 
 [02:00:13] Richard C. Hoagland:  
-Well, one would presume it was based on a trajectory plot. In other words, it was it was here at this time and it was there at that time, and the model said that it then should have landed within X number of miles of where it was supposed to.
+Well, one would presume it was based on a trajectory plot. In other words, it was here at this time and it was there at that time, and the model said that it then should have landed within X number of miles of where it was supposed to.
 
 [02:00:26] Art Bell:  
 Yeah.

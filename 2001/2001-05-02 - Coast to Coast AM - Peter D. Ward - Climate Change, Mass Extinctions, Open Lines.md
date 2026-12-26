@@ -1742,7 +1742,7 @@ you're in and out a little bit.
 Okay, well, I'll wrap it up. Saying they come out out of these tubes, they see an alien culture dumping them into a tube as the last safeguard. They know that they're going to be destroyed by the asteroids, so they dump bacteria and single-celled organisms into these volcanic tubes, hoping that they will survive the oncoming ice age by living around the vents, and then eventually they'll evolve into other creatures.
 
 [02:28:07] Art Bell:  
-Oh, that's a fascinating book. Yeah, fascinating. All the way from Busan, Korea. All right, it's sort of a doomsday plan. Would that would that be viable, Professor? If we knew that some kind of extinction was really just right about here. If we had any warning at all, would such a plan as he just described be helpful?
+Oh, that's a fascinating book. Yeah, fascinating. All the way from Busan, Korea. All right, it's sort of a doomsday plan. Would that be viable, Professor? If we knew that some kind of extinction was really just right about here. If we had any warning at all, would such a plan as he just described be helpful?
 
 [02:28:32] Peter D. Ward:  
 Well, I'm a great proponent of trying to keep stuff alive as a conservationist. Certainly, if we knew that we were in the bullseye, I'm sure our civilization would try to do something. What really spooks me is that my friend Don Brownlee, who again is this NASA University Washington scientist who works with NASA, it is his feeling that the stars are so far away that he thinks we are locked in this system. That although we have any number of star drives on movies, the practicality of it is that we may never get off. Now, although this is, many people think that sure we know nothing about technology yet. There must be ways, wormholes, this and that. But I think we seriously have to consider that this is a possibility, that we can get to Europa, we can get to Mars, but we can never get to another star quickly enough to colonize it. What does that say about how we should treat this particular planet?
@@ -1910,7 +1910,7 @@ Oh, and hey, my very first professor of geology had been an accompanist. He acco
 But basically, Professor, though he is saying to you that you live in a sort of tenuous place.
 
 [02:43:25] Peter D. Ward:  
-Well, I tell you, I was I was flying over Mount St. Helens a week afterwards. I rented a plane.
+Well, I tell you, I was flying over Mount St. Helens a week afterwards. I rented a plane.
 
 [02:43:31] Caller 9:  
 Oh boy!

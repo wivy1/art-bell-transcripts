@@ -140,7 +140,7 @@ National security threat.
 Security national security threat from reports of unidentified flying objects. In other words, the reports wouldn't be a threat to our national security. But
 
 [00:17:57] Art Bell:  
-I was always wondering how they define national security. I had people from silos, missile silos, professor, who said that their missiles were disabled. That was that was in this country, and I interviewed those fellows. Now, if disabling nuclear ICBM missiles is not a threat to security, then I would like their definition of what what security is.
+I was always wondering how they define national security. I had people from silos, missile silos, professor, who said that their missiles were disabled. That was in this country, and I interviewed those fellows. Now, if disabling nuclear ICBM missiles is not a threat to security, then I would like their definition of what what security is.
 
 [00:18:21] R. Leo Sprinkle:  
 You're welcome, call me Leo, if you wish. But yes, indeed, it seems as if the question of security is is it military security or is it our sense of personal and mental security,
@@ -449,7 +449,7 @@ And wasn't it marvelous that the scientist came back only with her experience, a
 That's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from getting a seat on the first trip.
 
 [00:51:18] R. Leo Sprinkle:  
-That's incredible. Absolutely. And this is this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
+That's incredible. Absolutely. And this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
 
 [00:52:05] Art Bell:  
 I interviewed probably for more hours than anybody else in the media, Colonel Corso. You know, I sat down on the air for maybe a total of twelve to fifteen hours on the air with him.

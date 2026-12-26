@@ -52,7 +52,7 @@ Hi, Art. Hi. Good to be with you again.
 Glad to have you. Well, so I know you've got the Paradigm Clock website still, and I'm sure we have a link to that up there. And we are about to chat with a presidential candidate. Not a lot of people know her name. She's not. She's not a Bush. She's not McCain. She's not a Gore, or Bradley. But she is a president, a real presidential candidate, a Democrat. A well, I guess, 52-year-old now. Yes,
 
 [00:13:03] Stephen Bassett:  
-And you forgot to mention probably the most important thing: she is a woman. She's well. She implies that that aspect of sexuality. But all those other names you were you were stating happen to be men. And that's very significant. Well,
+And you forgot to mention probably the most important thing: she is a woman. She's well. She implies that that aspect of sexuality. But all those other names you were stating happen to be men. And that's very significant. Well,
 
 [00:13:19] Art Bell:  
 I just said Elizabeth Dole, but she's dropped out.
@@ -973,7 +973,7 @@ Well, no, even the larger audience, Richard. I mean, what do you expect? Are the
 Well, not a hard answer.
 
 [01:42:50] Richard C. Hoagland:  
-Given the De Palma connection with us and with Enterprise, right, and with the physics and with the experiments that De Palma conducted for years that are mind-boggling in terms of actually proving in the lab that this remarkable physics is real, all these extraordinary special effects you're going to see on the widescreen are going to be hyper-dimensional effects. I mean, this is this is the $120 million infomercial for Enterprise.
+Given the De Palma connection with us and with Enterprise, right, and with the physics and with the experiments that De Palma conducted for years that are mind-boggling in terms of actually proving in the lab that this remarkable physics is real, all these extraordinary special effects you're going to see on the widescreen are going to be hyper-dimensional effects. I mean, this is the $120 million infomercial for Enterprise.
 
 [01:43:14] Art Bell:  
 All right, I've got you.

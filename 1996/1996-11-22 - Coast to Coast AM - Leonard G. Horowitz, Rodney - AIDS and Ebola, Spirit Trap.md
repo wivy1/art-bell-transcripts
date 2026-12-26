@@ -635,7 +635,7 @@ No, that's their point. Their point is the only places could have happened was i
 So you contend this too then is engineered?
 
 [00:45:13] Leonard G. Horowitz:  
-Well, exactly. And again, it could have happened through contaminated vaccines. Now this is this is fascinating because the week after it was on a Friday. You ever notice how the media, when the government has to release a story,
+Well, exactly. And again, it could have happened through contaminated vaccines. Now this is fascinating because the week after it was on a Friday. You ever notice how the media, when the government has to release a story,
 
 [00:45:27] Art Bell:  
 Always comes out at the end of the day on Friday.
@@ -1606,7 +1606,7 @@ Or the equivalent in the spirit world. In other words, it did not like that soun
 It must not have. What we've done, I got to thinking about this much later because it took me till July to finally come up with the idea and put it in place. Is we bought about five more of these units.
 
 [02:00:06] Art Bell:  
-You bought five more of them. Uh huh. Do you have to modify them, by the way, for your use, or do you do you leave them stock?
+You bought five more of them. Uh huh. Do you have to modify them, by the way, for your use, or do you leave them stock?
 
 [02:00:13] Rodney:  
 Well, at first we we left them just like they come from the manufacturer, and what we done was we set it up in a room. We made a platform in a room,
@@ -2119,7 +2119,7 @@ Mm-hmm.
 Okay.
 
 [02:14:31] Caller 11 (Tony):  
-Does the does the ghost have an electrical field of any kind that's detected, or you're not into that yet? Or
+Does the ghost have an electrical field of any kind that's detected, or you're not into that yet? Or
 
 [02:14:36] Rodney:  
 Magnetics,
@@ -2514,7 +2514,7 @@ I just wanted to talk to you about the Everett thing.
 Yeah.
 
 [02:27:24] Caller 16 (Chuck):  
-Funny thing happened to me. I was I was sitting here thinking it sounds to me like it might not really be a ghost. It might just be some old guy who's been sitting out trying to astrally. Asterly project, and he was just running around.
+Funny thing happened to me. I was sitting here thinking it sounds to me like it might not really be a ghost. It might just be some old guy who's been sitting out trying to astrally. Asterly project, and he was just running around.
 
 [02:27:43] Art Bell:  
 I never thought of that. I never. In other words, somebody who went through sleep paralysis left his body. It could be Ed Dames. And got and got trapped in Rodney's little trap. Yep. And so there's somewhere there's a body sitting there waiting for it to be snapped back, and nothing snapping back.
@@ -2862,7 +2862,7 @@ And I believe the spirit can probably leave when it wants, and it's playing game
 Well, you're not disagreeing with me. You're disagreeing with Rodney. Well, yes, you are, because I agreed with Rodney.
 
 [02:36:24] Caller 19 (Tim):  
-I mean, I don't know if this is for real or not, but if it is, this is this is what I'm saying is that I think it can probably leave when it wants, and the reason I say that is when he threw the cat in there, he have entered the cat, and when he pulled the cat out, he could have done that way.
+I mean, I don't know if this is for real or not, but if it is, this is what I'm saying is that I think it can probably leave when it wants, and the reason I say that is when he threw the cat in there, he have entered the cat, and when he pulled the cat out, he could have done that way.
 
 [02:36:41] Art Bell:  
 Yeah, you could suggest that that happened, but how how would you account for the fact there remains what a seven or seven degree temperature differential?

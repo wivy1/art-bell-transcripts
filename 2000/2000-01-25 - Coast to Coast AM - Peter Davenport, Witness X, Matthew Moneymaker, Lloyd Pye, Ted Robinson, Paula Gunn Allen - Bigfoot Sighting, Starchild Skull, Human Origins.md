@@ -296,7 +296,7 @@ Well, not that I can think of, Art.
 It was standing up, totally erect. I saw a special the other day on I don't know what it was you know one of the science channels, and there is an ape that stands on two feet, and walks on two feet, and they haven't been able to figure it out, but it does that, and other than that, apes don't do that, they don't do that. So, you saw something pretty weird. You think it's going to come back?
 
 [00:16:16] Witness X:  
-Well, I sure hope not. I last night I was I was pretty shook up last night because I was worried about him coming back. You know,
+Well, I sure hope not. I last night I was pretty shook up last night because I was worried about him coming back. You know,
 
 [00:16:28] Art Bell:  
 That's what I think. I would. That's why I asked you that because I would be worried about exactly the same thing. In other words, what
@@ -452,7 +452,7 @@ And with the organization you have, what conclusions, if any, have you actually 
 Well, we believe the evidence points in a particular direction, and that direction is that it's a either the same species or descendant of a species that was known to exist and thought to be completely extinct. And the thought is that this particular species or this line of primates never became completely extinct, but settled back into a very scattered nomadic lifestyle.
 
 [00:30:25] Art Bell:  
-Do you do you believe this is a creature that is somewhere in the lineage of a caveman to modern man, or that it is completely a separate species? Or is that too much to ask?
+Do you believe this is a creature that is somewhere in the lineage of a caveman to modern man, or that it is completely a separate species? Or is that too much to ask?
 
 [00:30:39] Matthew Moneymaker:  
 Well, we think from looking from being involved in this for many years and speaking with a lot of witnesses, many of which were very, very close range, looking you know full frontally at these things in broad daylight.
@@ -1694,7 +1694,7 @@ Thank you,
 Lloyd. You brought Dr. Allen on for an obvious reason this morning, and I don't know that I've gotten to the core of everything that you wanted to get from Dr. Allen. So why don't you ask her whatever you would like?
 
 [02:17:10] Lloyd Pye:  
-Well, the whole point of bringing her on was to show that these stories of aliens coming down to Earth and impregnating human females to produce hybrid offspring is endemic to all cultures in the world and all times that we're aware of, stretching way back into history. And she's a scholar of that body of knowledge who was willing to come forward and express that to your audience so that they would understand that it's not just me saying that it's a true and well known phenomena. It's just well known within a tight group of scholars. It isn't it isn't common knowledge.
+Well, the whole point of bringing her on was to show that these stories of aliens coming down to Earth and impregnating human females to produce hybrid offspring is endemic to all cultures in the world and all times that we're aware of, stretching way back into history. And she's a scholar of that body of knowledge who was willing to come forward and express that to your audience so that they would understand that it's not just me saying that it's a true and well known phenomena. It's just well known within a tight group of scholars. It isn't common knowledge.
 
 [02:17:49] Art Bell:  
 It's not acknowledged certainly by the mainstream archaeologists in the world or those who have any recorded paperwork of any kind. I mean, this is a this is sort of myth, but it's myth that's everywhere, and that's the inexplicable part of it. In other words, how can it be in Egypt, in Asia, in Europe, in Africa, in America? How how can we have the same myth? How could we possibly all have the same myth unless there was something to it?
@@ -1993,7 +1993,7 @@ Right.
 NIDS is particularly interested in physical evidence. Lloyd, have you approached them, or have they approached you?
 
 [02:39:32] Lloyd Pye:  
-No, I have not approached them. They have not approached me. Again, with the policy that we've tried to keep to of trying to stay away from organizations like that. Why? And well, again, there might be overtone that they are they are manipulating or would manipulate the data. If they're going to put that much money into it, they may be willing to put more money into it to manipulate the data. And just as a policy, oh, I
+No, I have not approached them. They have not approached me. Again, with the policy that we've tried to keep to of trying to stay away from organizations like that. Why? And well, again, there might be overtone that they are manipulating or would manipulate the data. If they're going to put that much money into it, they may be willing to put more money into it to manipulate the data. And just as a policy, oh, I
 
 [02:39:57] Art Bell:  
 I think that's a very unfair allegation. Well, you don't know that to be true at all.

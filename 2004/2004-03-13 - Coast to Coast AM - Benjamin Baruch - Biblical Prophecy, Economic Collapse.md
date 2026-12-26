@@ -2344,7 +2344,7 @@ CFUN 1410.
 Right.
 
 [02:21:05] Caller 15 (Sally):  
-I have two comments and then a question to Benjamin. The comment, the Benjamin's last name Baruch is blessed in Hebrew, and modern Babylon is actually Iraq. And my question to Benjamin is, Benjamin, when you speak to, when you pray to Hashem and ask him for answers to your questions, I was, I was interested to know, do you speak out loudly and audibly, or do you sort of speak silently and, and, in inwardly to yourself?
+I have two comments and then a question to Benjamin. The comment, the Benjamin's last name Baruch is blessed in Hebrew, and modern Babylon is actually Iraq. And my question to Benjamin is, Benjamin, when you speak to, when you pray to Hashem and ask him for answers to your questions, I was interested to know, do you speak out loudly and audibly, or do you sort of speak silently and, and, in inwardly to yourself?
 
 [02:21:39] Art Bell:  
 Yes, very good question. Thank you.

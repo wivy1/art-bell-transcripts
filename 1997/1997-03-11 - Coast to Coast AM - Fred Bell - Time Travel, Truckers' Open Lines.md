@@ -666,7 +666,7 @@ You know, after those experiences, you know, first of all, during this time, we 
 I remember
 
 [00:37:52] Fred Bell:  
-This was during that time. Those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it really caused me to space out and behave in a strange way for a while.
+This was during that time. Those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it really caused me to space out and behave in a strange way for a while.
 
 [00:38:20] Art Bell:  
 Well, now as you know, in the Philadelphia experiment,
@@ -843,7 +843,7 @@ Yeah, he still exists today, believe it or not.
 Huh.
 
 [00:48:43] Fred Bell:  
-And and so we were we were destroying these destroying these coils in these sealed rooms, basically vaporizing them into another dimension. That's what we were that's what we started doing in there. The only thing I could figure out I didn't have the whole scope of the experiment in my eyes, but while I was involved with it, because I was working with that and another thing called the pinch effect, which was very similar. The pinch effect evolved from that, and and and and that later on became cold fusion, what we call it in science today, is cold fusion. So out of our research, a whole bunch of things, different kinds of experiments began to take place. And then I, in my career, in my lifespan, I went and explored some of these other things. So I got off into all these side technologies, which were equally as fascinating and all involving time. So I mean, I just was doing a lot of stuff. The pinch effect. We one of the experiments we did with that, for example, was send shock waves down a tube to duplicate the shock wave from an atomic explosion and how it destroyed, you know, buildings and matter and things like that. That was one thing. Another, of course, was cold fusion, where you sustain the temperature of the sun, surface of the sun, inside of a tube held in place by a very powerful magnetic field, like we just described in the Philadelphia experiment. And that see, because when when you start when you start working with these fields, you start compressing, you know, energy down, you know, into it creates a in space. You know, for example, if a sun starts to die, it supernovas it explodes or it collapses.
+And and so we were destroying these destroying these coils in these sealed rooms, basically vaporizing them into another dimension. That's what we were that's what we started doing in there. The only thing I could figure out I didn't have the whole scope of the experiment in my eyes, but while I was involved with it, because I was working with that and another thing called the pinch effect, which was very similar. The pinch effect evolved from that, and and and and that later on became cold fusion, what we call it in science today, is cold fusion. So out of our research, a whole bunch of things, different kinds of experiments began to take place. And then I, in my career, in my lifespan, I went and explored some of these other things. So I got off into all these side technologies, which were equally as fascinating and all involving time. So I mean, I just was doing a lot of stuff. The pinch effect. We one of the experiments we did with that, for example, was send shock waves down a tube to duplicate the shock wave from an atomic explosion and how it destroyed, you know, buildings and matter and things like that. That was one thing. Another, of course, was cold fusion, where you sustain the temperature of the sun, surface of the sun, inside of a tube held in place by a very powerful magnetic field, like we just described in the Philadelphia experiment. And that see, because when when you start when you start working with these fields, you start compressing, you know, energy down, you know, into it creates a in space. You know, for example, if a sun starts to die, it supernovas it explodes or it collapses.
 
 [00:50:16] Art Bell:  
 Right.
@@ -975,7 +975,7 @@ And then he bought all the land around it and created a site six became Havasu C
 He bought the wrong bridge.
 
 [00:58:46] Fred Bell:  
-Yeah, it was it was a big joke to the people in Britain. He thought he was he thought he was buying the bridge that was in London Bridge that's falling down, you know.
+Yeah, it was a big joke to the people in Britain. He thought he was he thought he was buying the bridge that was in London Bridge that's falling down, you know.
 
 [00:58:53] Art Bell:  
 And it wasn't.

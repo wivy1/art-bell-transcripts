@@ -82,13 +82,13 @@ Well, space is huge, and we're very tiny, and this has happened before. It's jus
 Sure.
 
 [00:07:29] Richard C. Hoagland:  
-So there's been a lot of hype around this for obvious reasons. I mean, if it really had hit its broadside, the electrical effects that we described last night could be very serious. There have been satellites that have gone down the drain before because of these events. Our hyperdimensional model is predicting that even though we can breathe a sigh of relief perhaps tonight, the future does not bode well because we're going to have more of these. This is this is going to be increasingly the activity of the sun because the physics is rising. And I do want to give a plug to your book, The Quickening Art, is really the physics in disguise.
+So there's been a lot of hype around this for obvious reasons. I mean, if it really had hit its broadside, the electrical effects that we described last night could be very serious. There have been satellites that have gone down the drain before because of these events. Our hyperdimensional model is predicting that even though we can breathe a sigh of relief perhaps tonight, the future does not bode well because we're going to have more of these. This is going to be increasingly the activity of the sun because the physics is rising. And I do want to give a plug to your book, The Quickening Art, is really the physics in disguise.
 
 [00:08:05] Art Bell:  
 Oh, thank you.
 
 [00:08:06] Richard C. Hoagland:  
-And it is it is what's fueling all of this the social, the consciousness, the change in spiritual terms, the change in geophysical activity, what we're seeing in terms of the center of the solar system, the sun, all of this in this model is predicated on a rise and fall of this background hyperdimensional link to higher invisible state spaces, and we're on the increase and will be for centuries to come. So, as everyone has been saying, you know, fasten your seatbelt. It's going to be a very interesting, if somewhat bumpy, flight.
+And it is what's fueling all of this the social, the consciousness, the change in spiritual terms, the change in geophysical activity, what we're seeing in terms of the center of the solar system, the sun, all of this in this model is predicated on a rise and fall of this background hyperdimensional link to higher invisible state spaces, and we're on the increase and will be for centuries to come. So, as everyone has been saying, you know, fasten your seatbelt. It's going to be a very interesting, if somewhat bumpy, flight.
 
 [00:08:43] Art Bell:  
 All right, Richard. One last question: Is it possible that while they predicted it would hit us, and now they're saying it's going to miss us or is missing us? You know, it's a twenty-four hour event. So, could they still be wrong? Could there still be effects that we will feel in the next 24 hours?
@@ -322,7 +322,7 @@ Well, I know only you know what I've been told by Rocket Pictures and what I've 
 Okay, René, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so and so?
 
 [00:23:32] René Barnett:  
-Well, Area 51, as we know, is a is a top secret installation, and he knocked the video out of Area 51, and therefore apparently he's broken the law.
+Well, Area 51, as we know, is a top secret installation, and he knocked the video out of Area 51, and therefore apparently he's broken the law.
 
 [00:23:44] Art Bell:  
 Here, here.
@@ -751,10 +751,10 @@ That's a good point. I don't want you to reveal anything. You just heard what Wh
 Guy, when you saw this disc that you got the photograph of, was there any doubt in your mind about what you were seeing?
 
 [00:49:55] Guy Kirkwood:  
-It was perfectly clear daylight. There was there was four of us in the operation.
+It was perfectly clear daylight. There was four of us in the operation.
 
 [00:50:00] Whitley Strieber:  
-They reflected sunlight. We lost all analog instruments in the aircraft. It was it was a serious situation.
+They reflected sunlight. We lost all analog instruments in the aircraft. It was a serious situation.
 
 [00:50:07] Art Bell:  
 Guy, I want to thank you for coming on the program and be safe. Keep an eye out. Do all that sort of thing. Let them surveil as much as they want and just be safe.
@@ -862,7 +862,7 @@ Yeah, absolutely. And I sold it a second time to another publisher who published
 That's called shelving it. They do that with radio programs sometimes. For example, in a market where they don't where where they don't want the competitive edge, my program, the Art Bell program, is acquired by somebody. They sign a contract and they never run the show. They just put it up on the shelf so that nobody else can get it in the market.
 
 [00:58:23] Whitley Strieber:  
-Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was it was unrelated persecution. but there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
+Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was unrelated persecution. but there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
 
 [00:58:53] Art Bell:  
 Yeah, well, the gasoline and what we've heard so far tonight. This is really it sounds.
@@ -979,7 +979,7 @@ And you, you, would you think that'll be okay? I know. Then they had you watch i
 Yes.
 
 [01:06:15] Art Bell:  
-And then you had an opportunity to talk with the others. Yeah. So the hoax or valid question aside for a second, what was the reaction of the rest of the group? Was it was it like yours or different? Well,
+And then you had an opportunity to talk with the others. Yeah. So the hoax or valid question aside for a second, what was the reaction of the rest of the group? Was it like yours or different? Well,
 
 [01:06:26] Whitley Strieber:  
 I can't speak for the others. I don't think the others had as strong an emotional reaction. At least they didn't give any evidence, in my eyes, to it. I think that they tended to be very cautious about the video, simply because I think everybody in this community is aware of the fact that there is a very high level of hoaxing going on. Lots and lots of fakes are around.
@@ -997,7 +997,7 @@ All right, there is a designation at the bottom of the still photograph I've got
 No idea what any of that means.
 
 [01:07:30] Art Bell:  
-Was that was that present through the entire video?
+Was that present through the entire video?
 
 [01:07:33] Whitley Strieber:  
 Yes, it is, and there's also a counter reading out along the bottom. Let me get back to the description of the video, if I may.
@@ -1036,7 +1036,7 @@ Well, I think they were treating it worse than they would a prisoner of war.
 Really?
 
 [01:10:21] Whitley Strieber:  
-Yeah. It certainly it wasn't wouldn't have been they wouldn't have been treating a prisoner of war like that under the Geneva Convention. So it was, it was a lower level prisoner of war than a human being would have been. It's true that it could be that what we were looking at there was something that's incredibly dangerous to us,
+Yeah. It certainly it wasn't wouldn't have been they wouldn't have been treating a prisoner of war like that under the Geneva Convention. So it was a lower level prisoner of war than a human being would have been. It's true that it could be that what we were looking at there was something that's incredibly dangerous to us,
 
 [01:10:44] Art Bell:  
 Yeah.

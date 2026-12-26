@@ -15,7 +15,7 @@ In a moment, we will we will interview a vampire. By the way, next hour we're go
 Thank you, Art.
 
 [00:04:24] Art Bell:  
-Morgan, you understand when I get a you know an email like this? Well, I just, I just, I'm dying of curiosity. I've got a million questions. First of all, I guess are you, are you really what you say you are? This is not a put-on, a leg-pull or anything like that.
+Morgan, you understand when I get a you know an email like this? Well, I just, I just, I'm dying of curiosity. I've got a million questions. First of all, I guess are you really what you say you are? This is not a put-on, a leg-pull or anything like that.
 
 [00:04:44] Morgan:  
 No, this is a vampire lifestyle that we live. We do actually talk the talk and walk the walk.
@@ -1318,7 +1318,7 @@ And we screen the blood.
 Okay, and this is a common thing, Art. It's been going on for centuries. I mean, vampirism is bigger than you think. Just go on the internet and you'll see what I mean.
 
 [00:39:11] Art Bell:  
-Well, I did. I went and hit Google with vampire, and it was just unending. So I do admit. I'm actually admitting. I'm blown away. And were you, were you the one who said you had a friend who's a werewolf? Well, really?
+Well, I did. I went and hit Google with vampire, and it was just unending. So I do admit. I'm actually admitting. I'm blown away. And were you the one who said you had a friend who's a werewolf? Well, really?
 
 [00:39:25] Caller 9:  
 Yeah, they have what they call. Well, they have role playing groups all over the country, but a lot of these guys in the role playing groups are actually vampires and werewolves. They actually are. They're not just pretending. They really are.
@@ -1851,7 +1851,7 @@ I leave your body. But well,
 Doesn't that do you provide evidence that you continue beyond the body?
 
 [01:12:26] Art Bell:  
-It provides anecdotal evidence for me. If you're asking me, and I'll tell you why, because to me, this sure it's something that happens, but it's something that happens so far to a living, albeit perhaps sleeping, human body. Living is the key word there. Living, so yeah, I mean we may have powers of the mind that we just don't even begin to guess about yet. You said it yourself. We don't know anything about sleep. We don't know anything about our brains. Not a damn thing. Really, just very surface stuff. We know so little. So a living human brain could it do that? Well, yes, maybe. Does but then could it? Does that mean? Does that does that mean the same thing about death? I of course then there's all the OBE things out there. So I don't know.
+It provides anecdotal evidence for me. If you're asking me, and I'll tell you why, because to me, this sure it's something that happens, but it's something that happens so far to a living, albeit perhaps sleeping, human body. Living is the key word there. Living, so yeah, I mean we may have powers of the mind that we just don't even begin to guess about yet. You said it yourself. We don't know anything about sleep. We don't know anything about our brains. Not a damn thing. Really, just very surface stuff. We know so little. So a living human brain could it do that? Well, yes, maybe. Does but then could it? Does that mean? Does that mean the same thing about death? I of course then there's all the OBE things out there. So I don't know.
 
 [01:13:20] William Buhlman:  
 Well, many people feel that that gives them a verification, including myself. I've had hundreds of OBEs, and it's always a constant verification to me of my immortality, but more importantly, provides answers.

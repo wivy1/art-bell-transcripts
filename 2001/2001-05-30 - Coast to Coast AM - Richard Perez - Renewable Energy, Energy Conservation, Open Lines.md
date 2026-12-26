@@ -3299,7 +3299,7 @@ What if, at the end of it all, God punishes people who use cell phones?
 I'm sincerely sorry, but my sugar mama provided this for me on my route. I have no choice.
 
 [03:20:56] Art Bell:  
-All right, thank you very much for the call. I mean, like, I want you to all think about this. What if, at the end, there is there is actual demerits for having used a cell phone on Earth constantly? More you use it, the more demerits. West of the Rockies, you're on the air. Hello.
+All right, thank you very much for the call. I mean, like, I want you to all think about this. What if, at the end, there is actual demerits for having used a cell phone on Earth constantly? More you use it, the more demerits. West of the Rockies, you're on the air. Hello.
 
 [03:21:15] Caller 36 (Charles):  
 Art, this is Charles from Seattle. I've got a question that I want you to ask all your future guests on alien abduction.
@@ -3506,7 +3506,7 @@ If that if if that could do that because it was weird because I, because I had h
 Yes.
 
 [03:26:03] Caller 37:  
-I could feel that it was it was playing with me. At first, it came up, and it was, and I could feel that there was something else in the room. You know how like when you turn around and you know someone's behind you, you know there's something with you.
+I could feel that it was playing with me. At first, it came up, and it was, and I could feel that there was something else in the room. You know how like when you turn around and you know someone's behind you, you know there's something with you.
 
 [03:26:13] Art Bell:  
 Yes.

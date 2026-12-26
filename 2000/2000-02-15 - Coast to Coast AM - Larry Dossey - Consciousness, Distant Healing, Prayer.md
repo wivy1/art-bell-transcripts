@@ -108,7 +108,7 @@ Which sort of is like the movie Matrix, right?
 Yes, yes, indeed.
 
 [00:16:57] Art Bell:  
-In other words, we're trouncing about down here, and this is not the reality at all. That is, and we are so very rarely in touch with that other reality. Is that is that about right?
+In other words, we're trouncing about down here, and this is not the reality at all. That is, and we are so very rarely in touch with that other reality. Is that about right?
 
 [00:17:08] Larry Dossey:  
 Yes, that's right. And I know that this has been belittled by skeptics and cynics rational Western world, as being just New Age and flaky and and all of that, but I must say that you could make a very long list of venerable scientists and philosophers in the West who have believed that we have not yet finished with our understanding of time. I think this is vastly misunderstood. Most people think that science has figured out time and that we know without any doubt that it's linear, that it flows, and that it goes in one direction. That's a fallacy. One of my favorite quotations about this came from the Nobel Prize-winning physicist Richard Feynman, who once, when he was asked what is time, he says, "Don't ask me. He said it's too damn difficult."
@@ -490,7 +490,7 @@ Because I think that we have stigmatized this art, and we said that you know thi
 Wow!
 
 [00:56:21] Larry Dossey:  
-So there are there are a lot of reasons why people don't own up to this. But my experience in since writing this book has been an outpouring of letters, not just from patients about these sorts of experiences. Doctors have even begun to open up to me and share experiences like this, which they've had.
+So there are a lot of reasons why people don't own up to this. But my experience in since writing this book has been an outpouring of letters, not just from patients about these sorts of experiences. Doctors have even begun to open up to me and share experiences like this, which they've had.
 
 [00:56:41] Art Bell:  
 I'm not surprised.
@@ -1335,7 +1335,7 @@ Where there were some scientists at some midwestern university, midwestern Unite
 Okay. The only thing I'm not clear about here is you're suggesting now we can read brainwaves, right?
 
 [02:05:44] Caller 10 (Mad Max):  
-Right, what they were doing? They were they were using electromagnetic coils and placing them next to the temporal lobes, and then they were running pre-recorded brainwaves from Indian swamis, fakirs, adepts Back through these.
+Right, what they were doing? They were using electromagnetic coils and placing them next to the temporal lobes, and then they were running pre-recorded brainwaves from Indian swamis, fakirs, adepts Back through these.
 
 [02:06:00] Art Bell:  
 God, that's something to think about.

@@ -359,7 +359,7 @@ So, so, so, "Dang those vows! I'm going to talk." We have, of course, hundreds o
 Let me just stop you long enough to say, did you- you know, her report tonight was particularly interesting? I could never make the connection with the helicopters because that would mean government. But her little story about frequencies monitored and units dispatched in areas of activity, all of a sudden, that made some sense, Michael.
 
 [00:36:06] Michael Lindemann:  
-Yes, I agree. I- the, the black helicopters or the incidents of unmarked helicopters around the mutilation event has always been one of the big puzzles, and I think it still is. But I think Linda's on the right track because it seems to me that it is it is extremely improbable that we - that is to say, our military or our people, whoever they are - are conducting the mutilations per se. And yet I am quite sure they must be extremely interested, perhaps even deeply concerned about this. And yes, they would be monitoring this.
+Yes, I agree. I- the, the black helicopters or the incidents of unmarked helicopters around the mutilation event has always been one of the big puzzles, and I think it still is. But I think Linda's on the right track because it seems to me that it is extremely improbable that we - that is to say, our military or our people, whoever they are - are conducting the mutilations per se. And yet I am quite sure they must be extremely interested, perhaps even deeply concerned about this. And yes, they would be monitoring this.
 
 Now, there should be- if we understand anything at all about alien propulsion, it seems to me that one thing that we're aware of is that there are very very strong and probably characteristic microwave signatures associated with low-level UFO activity. We have lots of evidence that that's the case. Indeed, that may be directly involved in the creation of crop circles. That- it remains to be proven, but it's a possibility.
 
@@ -582,7 +582,7 @@ You may be right. That's an interesting strategy. Now, here's something happenin
 Yes.
 
 [01:00:57] Michael Lindemann:  
-And since you've got a bunch of new affiliates now, I want to say it again because the deal is still the way it was. And by the way, the last time I was on your show, Art, I got two hundred responses in the mail, and that, I think, is a tribute to you and your show. I mean, it was, it was absolutely fantastic.
+And since you've got a bunch of new affiliates now, I want to say it again because the deal is still the way it was. And by the way, the last time I was on your show, Art, I got two hundred responses in the mail, and that, I think, is a tribute to you and your show. I mean, it was absolutely fantastic.
 
 But here's the thing. There is a - there's a piece of paper called the Roswell Declaration. It is now being widely circulated around the country and in Europe, and we have just learned, I'm happy to say, that it will soon appear as a full-page spread in Omni magazine, which, of course, will present it to millions of people.
 
@@ -607,7 +607,7 @@ Okay, who's doing this, Michael? Who's behind it?
 Well, it began with the initiative of a single individual named Kent Jeffrey, and this man really deserves a huge round of applause because he took this on by himself. He wrote the declaration by himself with the help of other people, but including the Mutual UFO Network, the Center for UFO Studies, and the Fund for UFO Research, they are now all co-signers of the declaration.
 
 [01:03:20] Art Bell:  
-This is, this is really a good idea. Now give the address again, please.
+This is really a good idea. Now give the address again, please.
 
 [01:03:24] Michael Lindemann:  
 Please send a self-addressed stamped envelope to Michael Lindemann at 3463 State Street, Box 264, Santa Barbara, California 93105, and I will send you a declaration in the same day's mail.
@@ -1131,7 +1131,7 @@ All right, by holding your thumb up, I guess. Michael, there have been a lot of 
 [01:37:24] Michael Lindemann:  
 Well, Art, I would have to say it is. You know, it's very interesting. First of all, for this caller to just to know, I was born and raised in Milwaukee, Wisconsin. Sad to say, I left in 1970, in '67, and didn't hear about the great Milwaukee UFO sighting of 1972. So, if she has any newspaper clips, I'd love to have them.
 
-But I would like to point out that that period, 1972-1973, was an absolute peak period for UFO and alien contact experiences all over the country, and some very classic cases occurred roughly between '72 and '75. For example, the fantastic abduction case of in Pascagoula, Mississippi, which occurred in, I believe, 1973. The Travis Walton abduction, which occurred in 1975. Lots and lots of other events, which occurred all around the country. Of course, Linda Moulton Howe would point out that that period of time was a, was a very hot time for abductions around the country. The mid-seventies is one of the peak periods for that. So yes, we see this is one of the aggravating things about the phenomenon that it seems to come in waves, and we've seen some classic waves, and that was part of one of those waves.
+But I would like to point out that that period, 1972-1973, was an absolute peak period for UFO and alien contact experiences all over the country, and some very classic cases occurred roughly between '72 and '75. For example, the fantastic abduction case of in Pascagoula, Mississippi, which occurred in, I believe, 1973. The Travis Walton abduction, which occurred in 1975. Lots and lots of other events, which occurred all around the country. Of course, Linda Moulton Howe would point out that that period of time was a very hot time for abductions around the country. The mid-seventies is one of the peak periods for that. So yes, we see this is one of the aggravating things about the phenomenon that it seems to come in waves, and we've seen some classic waves, and that was part of one of those waves.
 
 [01:38:30] Art Bell:  
 Are we in a peak or a valley now?

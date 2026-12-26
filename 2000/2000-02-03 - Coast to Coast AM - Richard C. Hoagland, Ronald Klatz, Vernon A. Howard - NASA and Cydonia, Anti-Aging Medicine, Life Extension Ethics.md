@@ -1564,7 +1564,7 @@ practicing on yourself, huh?
 You bet. I'm my best guinea pig. But the point is, is that we routinely see age reversals from a biomarker biometrics testing analysis of about five to 10 years. And in some rare individuals who are really good responders to these therapies and who have abused themselves, quite frankly, and who get religion and you know get on these therapies, we can see reversals in aging, biological aging, at least by as much as twenty years.
 
 [02:10:05] Art Bell:  
-That's remarkable. Doctor Howard, have you have you begun to partake of this these various treatments?
+That's remarkable. Doctor Howard, have you begun to partake of this these various treatments?
 
 [02:10:13] Vernon A. Howard:  
 Well, I'm a lifelong runner. No, I'm not under under any medical supervision. I don't take much of anything except a few vitamin pills. But I've been running all my life, and I eat a low-fat diet, and in that sense, try to be reasonably observant of what my friends in the anti-aging medicine profession recommend in terms of lifestyle.

@@ -1359,7 +1359,7 @@ How do you think the people of Seattle feel about that?
 I have no idea, but I would think.
 
 [01:40:46] Art Bell:  
-Well, I'm going to find out. Are you sure it's true? Do you, do you swear on your TV guide? It's true.
+Well, I'm going to find out. Are you sure it's true? Do you swear on your TV guide? It's true.
 
 [01:40:52] Caller 18 (Shiloh):  
 I saw it on the news, not the TV guide.
@@ -1801,7 +1801,7 @@ Maybe it is turning into a Mad Max society. It sounds to me what just occurred u
 Well, I think people take this whole quickening thing a little bit too far, but I do agree with you.
 
 [02:13:04] Art Bell:  
-Do you, do you believe or not believe that they have painted the entire top of the Space Needle as the Wheel of Fortune?
+Do you believe or not believe that they have painted the entire top of the Space Needle as the Wheel of Fortune?
 
 [02:13:12] Caller 25:  
 Well, as you know, I am in Bellingham, Washington, so I'm very close, and I doubt that very much, so.

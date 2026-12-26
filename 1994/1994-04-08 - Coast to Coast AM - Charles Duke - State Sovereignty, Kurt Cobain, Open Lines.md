@@ -2218,7 +2218,7 @@ You're welcome.
 [02:34:41] Art Bell:  
 Right, that's very sad. In a lot of ways, that is very sad, isn't it? I I you know what I miss, and I don't miss it, and I'm putting up a great big old FM antenna here so I can hear the oldies station that comes from Las Vegas. Actually, comes from Boulder City. That's what I want to hear. That's the music that I miss. That's the music that I love. And God, I'm getting old. I'm absolutely getting old. But that's what I love. I love music back when it was really music, and I know I sound exactly like my dad. But I'm just not into depression, violence, lowered, diminished expectations. I remember music when it had a melody and when it was happy, and I refuse to give it up as long as there is somebody playing it. I'll put up a big enough antenna to be able to receive it.
 
-But there you go. There is there is apparently some sort of description of grunge. Well, maybe that gives you a little insight into why this young man ended his life so abruptly by his own hand.
+But there you go. There is apparently some sort of description of grunge. Well, maybe that gives you a little insight into why this young man ended his life so abruptly by his own hand.
 
 On the toll-free line, you're on the air. Hello.
 
@@ -2950,7 +2950,7 @@ Well,
 You know, I'll talk about anything, but I'm not going to spend a lot of time dwelling on it. That's what I have you for-to dwell on things that that I'm not ready to yet dwell on.
 
 [03:05:03] Caller 43:  
-This is this is a story that might bring a president down, and you're not even going to pay any attention to it. You're going to let the callers take care of it.
+This is a story that might bring a president down, and you're not even going to pay any attention to it. You're going to let the callers take care of it.
 
 [03:05:10] Art Bell:  
 Yeah, that's right. Thank you for the call. You know that that guy annoys me. He annoys me. He's annoyed me for years. You know, you call, sir, and you say what you want to say. That's what I let you do. I open these lines, but don't you tell me what to say. Don't you tell me what to do, and don't you tell me what to think. I don't tell you what to think. Don't you tell me what to think. That's the way the relationship is going to have to be, or there's going to be a divorce here.
@@ -3190,7 +3190,7 @@ What I guess the people of America are doing is deciding that these children, th
 
 You see, the United States. Every time I turn on the TV, there's some kind of man or woman which wants to fight a military combat mission. I'm not talking about landing troops there, but you see, I watched a thing on TV the other night about the Holocaust with the boxcars and stuff like that.
 
-This is this is basically what's happening. It just hasn't changed. You see, I don't know. It's all these radio talk shows that I listen to. Nobody seems to care about these children and women and stuff like that. Was being murdered and tortured and raped by the Serbs.
+This is basically what's happening. It just hasn't changed. You see, I don't know. It's all these radio talk shows that I listen to. Nobody seems to care about these children and women and stuff like that. Was being murdered and tortured and raped by the Serbs.
 
 Now, if we allow this to happen, as I mentioned, I don't know. No one would hear this. The Serbs are connected to Syria, which is connected to a whole military a military regime.
 

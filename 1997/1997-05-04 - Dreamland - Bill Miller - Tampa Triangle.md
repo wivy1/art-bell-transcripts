@@ -122,7 +122,7 @@ My final entry was coming to the dock in Long Island.
 Wow. Do you have? Was was there anything at all that you can recall that occurred before this or during the trip that was particularly unusual? I mean, had for example you went through the Bermuda Triangle? Did you get the normal compass spinning business or haze or anything like that on that trip?
 
 [00:04:30] Robert Bodell:  
-Well, there was there was one stretch there for about a three or four hours that I just felt strange.
+Well, there was one stretch there for about a three or four hours that I just felt strange.
 
 [00:04:44] Art Bell:  
 You just felt strange, yeah. in all the time, how long ago did that occur now?
@@ -1165,7 +1165,7 @@ In Nebraska.
 Oh, okay.
 
 [01:14:31] Caller 10 (Brad):  
-Yeah, here in the Big Plains. I had a had a theory on the on a spontaneous human combustion. You were saying that since the the body was 98 water, water is made up of hydrogen and oxygen. If you did have a substantial heat source, you might be able to break those down, and I believe hydrogen would be a real real goodie fuel source.
+Yeah, here in the Big Plains. I had a theory on the on a spontaneous human combustion. You were saying that since the the body was 98 water, water is made up of hydrogen and oxygen. If you did have a substantial heat source, you might be able to break those down, and I believe hydrogen would be a real real goodie fuel source.
 
 [01:14:53] Art Bell:  
 Okay, fine. But where do you get that kind of ignition temperature?
@@ -1291,7 +1291,7 @@ Yeah. I got a quicky little story, Captain Miller probably might have heard of. 
 Oh yeah. Yes. All right. Instant combustion, indeed.
 
 [01:19:21] Caller 12:  
-Okay. 1982. There was a gunpowder company. They invented something. It was for black powder enthusiasts. It was is called Golden Powder. It was 99% biodegradable ingredients. When it was ignited, it was it was pure moisture. But since then, they've been bought out, and nobody knows whatever happened to them. So they got me to thinking. You know, think about it for a second.
+Okay. 1982. There was a gunpowder company. They invented something. It was for black powder enthusiasts. It was is called Golden Powder. It was 99% biodegradable ingredients. When it was ignited, it was pure moisture. But since then, they've been bought out, and nobody knows whatever happened to them. So they got me to thinking. You know, think about it for a second.
 
 [01:19:52] Art Bell:  
 That's all right.

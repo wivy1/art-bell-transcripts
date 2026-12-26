@@ -407,7 +407,7 @@ That is about the lugubrious. The way you should state this very lugubrious fact
 Yes.
 
 [00:37:30] Malachi Martin:  
-Once upon a time, it was it was the premier monolithic organization, which withstood everything for 2,000 years. It is no longer there. We are in deep doo doo. We really are. I make a joke about it because it's a very painful fact for me.
+Once upon a time, it was the premier monolithic organization, which withstood everything for 2,000 years. It is no longer there. We are in deep doo doo. We really are. I make a joke about it because it's a very painful fact for me.
 
 [00:37:49] Art Bell:  
 Such a fast fall, such a quick change.
@@ -695,7 +695,7 @@ Unfortunately, nearly on a daily basis. All right.
 Well, and so have I in the last 76 years. That and you finally got to get away and talk to your friends and clean your mind out and get back peace and quiet because they've invaded you. You see, anybody you talk to, anybody you talk to or touch in this life, they modify you morally. Yes. What does that mean? It means they have some influence on your will and your mind. And people often say, "Give me a drink. I want to get rid of all this garbage collected from talking to that man or that woman." You know, it's a common human experience that we modify each other by our language. That's why you say about certain people. No, I don't want to meet him. I don't want to meet her. You know, I don't know why. I just don't like him.
 
 [01:00:05] Art Bell:  
-During the course of an exorcism of the kind you talked about, is it is it directly encountering this evil demon, or is it half that and half psychology and half sort of a brainwashing of the victim of this evil entity? Or how do you approach it?
+During the course of an exorcism of the kind you talked about, is it directly encountering this evil demon, or is it half that and half psychology and half sort of a brainwashing of the victim of this evil entity? Or how do you approach it?
 
 [01:00:26] Malachi Martin:  
 The essence is this: you are the possessing demon. I make you give me your name. I am now going to command you to get out. And the battle, the squabble, the fight, the struggle, is precisely in getting it to relinquish its hold. and to go. That's it's confrontation. And I often hear about people doing exorcism in the sense that they say healing prayers over somebody, and they pray a whole group of people with hands joined around somebody who's behaving in a way that suggests demonic obsession or possession. That's fine. I have nothing against prayer, healing prayer, healing prayers, a great idea. But an exorcism is a confrontation. It's a confrontation between the exorcist and the possessing demon.
@@ -1007,7 +1007,7 @@ Yeah, let me finish, Father, about this particular person.
 Yes.
 
 [01:28:06] Malachi Martin:  
-Whoever he or she is, please let them listen to this very carefully. The only reason you repel that idea, the only reason that you choose not to follow that, and you were you were offended by the mere suggestion of it in your mind, that means that the Lord Jesus is in possession of your soul. Otherwise, you couldn't reject it. Now, are you in trouble? No. Are you liable to be attacked? Yes. You are liable to be tempted, but apparently, hitherto, to this very moment we're talking, Art Bell and I and you, and we are talking together. There's always that upper-level conversation, Art, I spoke about. You are safe because apparently the grace of our Lord Jesus is with you, whoever you are, wherever you are. But watch and pray. And by the way, I don't think it will violate your your your beliefs. Your great protection against anything nefarious, anything any nether temptation, will be just to pronounce the name of Jesus, it's a it's a shield.
+Whoever he or she is, please let them listen to this very carefully. The only reason you repel that idea, the only reason that you choose not to follow that, and you were offended by the mere suggestion of it in your mind, that means that the Lord Jesus is in possession of your soul. Otherwise, you couldn't reject it. Now, are you in trouble? No. Are you liable to be attacked? Yes. You are liable to be tempted, but apparently, hitherto, to this very moment we're talking, Art Bell and I and you, and we are talking together. There's always that upper-level conversation, Art, I spoke about. You are safe because apparently the grace of our Lord Jesus is with you, whoever you are, wherever you are. But watch and pray. And by the way, I don't think it will violate your your your beliefs. Your great protection against anything nefarious, anything any nether temptation, will be just to pronounce the name of Jesus, it's a it's a shield.
 
 [01:29:19] Art Bell:  
 And I suppose if this person's life were to change around and they were to suddenly begin doing quite well,
@@ -1055,7 +1055,7 @@ Yes,
 And everybody would like words from you on this. There have, as you know, been signs. We've got a incredible comet crossing.
 
 [01:30:25] Malachi Martin:  
-I know. I know. With accompanying human events that are that are tearing our souls, really, in one sense. Yes, because the whole heavens thing is something that it steals itself into our modern minds, whether we like it or not.
+I know. I know. With accompanying human events that are tearing our souls, really, in one sense. Yes, because the whole heavens thing is something that it steals itself into our modern minds, whether we like it or not.
 
 [01:30:40] Art Bell:  
 Yes,
@@ -1091,7 +1091,7 @@ Yeah, it was.
 All right. Before we leave the topic, Art, if you can get on the subject of the mass suicide in California, please ask Malachi about the green bomb experiments. He mentioned them briefly the last time he was on your program, and there might be some similarities that would be interesting to the listeners.
 
 [01:34:37] Malachi Martin:  
-Ha! Whoever wrote that, it's not the first time they talked about this subject, and they know, I think, much more than they're putting into those simple lines. There is a programming system, ah, to put it very briefly, developed since the Second World War, based on the experiments Nazi doctors carried out at Hitler's command to achieve total mind control. There is now in vogue a system of programming. It it is I would go and say devilish in its efficiency. It is it is almost unbreakable. It is so unbreakable that when you slow program one of your programs, because you have a whole list of programs corresponding to the letters of the Greek alphabet, alpha, beta, gamma, delta, down to omega. One of the programs is a program to prevent you being to be deprogrammed. Do you understand what I'm saying?
+Ha! Whoever wrote that, it's not the first time they talked about this subject, and they know, I think, much more than they're putting into those simple lines. There is a programming system, ah, to put it very briefly, developed since the Second World War, based on the experiments Nazi doctors carried out at Hitler's command to achieve total mind control. There is now in vogue a system of programming. It it is I would go and say devilish in its efficiency. It is almost unbreakable. It is so unbreakable that when you slow program one of your programs, because you have a whole list of programs corresponding to the letters of the Greek alphabet, alpha, beta, gamma, delta, down to omega. One of the programs is a program to prevent you being to be deprogrammed. Do you understand what I'm saying?
 
 [01:35:46] Art Bell:  
 Oh yes, I do.
@@ -1334,7 +1334,7 @@ Love.
 They indulge in the most terrible and contemptuous language to show their smirking contempt and despisement of it. Every form of it, its psychophysical and its mental form,
 
 [02:06:19] Art Bell:  
-Everything. Father, every time, and there are there are many tragedies that occur. I report on them as a talk host.
+Everything. Father, every time, and there are many tragedies that occur. I report on them as a talk host.
 
 [02:06:27] Malachi Martin:  
 Yes.
@@ -1427,7 +1427,7 @@ There is this connection between her and me.
 She just knows.
 
 [02:17:30] Malachi Martin:  
-She just knows, and mothers have it sometimes for their children, and fathers for their wives, and people related by blood. But there are there are further gifts, though. There are other gifts, as telekinesis, and there's also some people have a participation in a gift which they can develop, unfortunately, of affecting physically at a distance. And we sometimes we put that as a curse.
+She just knows, and mothers have it sometimes for their children, and fathers for their wives, and people related by blood. But there are further gifts, though. There are other gifts, as telekinesis, and there's also some people have a participation in a gift which they can develop, unfortunately, of affecting physically at a distance. And we sometimes we put that as a curse.
 
 [02:17:58] Art Bell:  
 So this middle area is is is neither good nor evil, but perhaps has most things both.
@@ -2564,7 +2564,7 @@ Yeah. Well, just one more question. Sure. I was told that there's a great resurg
 No, on the contrary, it's going downhill.
 
 [03:13:55] Caller 13 (Shane):  
-It's going downhill. It's going downhill. Well, I was I was told that it's gone the other way.
+It's going downhill. It's going downhill. Well, I was told that it's gone the other way.
 
 [03:14:02] Malachi Martin:  
 As an organisation, it is collapsing completely.

@@ -455,7 +455,7 @@ Okay. About eight years ago, I lived down around San Antonio, Texas, and they ha
 Right.
 
 [00:37:20] Caller 5:  
-Did you Did you know anything about that?
+Did you know anything about that?
 
 [00:37:21] Art Bell:  
 Oh yes, of course, yes.

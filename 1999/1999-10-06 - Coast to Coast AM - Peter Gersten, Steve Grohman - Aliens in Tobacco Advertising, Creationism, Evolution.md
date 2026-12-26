@@ -932,7 +932,7 @@ A hoax.
 Yes, and it wouldn't certainly be the first time that not necessarily in that issue, on that issue, but just the evolutionist in general have built up a lot of you know hopeful examples of things.
 
 [01:09:18] Art Bell:  
-But I was, I was giving you an example that I would think would please you. In other words, well, one small mistake. God may have created not just this world, but all that is, and that may mean other intelligent life who received God's word just the way we did. Isn't that possible for you to contemplate?
+But I was giving you an example that I would think would please you. In other words, well, one small mistake. God may have created not just this world, but all that is, and that may mean other intelligent life who received God's word just the way we did. Isn't that possible for you to contemplate?
 
 [01:09:35] Steve Grohman:  
 Oh, I suppose it's always possible, but once again, it's a purely hypothetical thing at this point, and there's so much evidence that is concrete and that is solid, you know that verifies what the Bible says. That I just don't see that's really a.

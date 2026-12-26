@@ -407,7 +407,7 @@ It's incredible, isn't it? Yeah. Yes, I know.
 It's extraordinary. That that is both of those are hyper technological materials. They are beyond our technological knowledge.
 
 [00:36:23] Art Bell:  
-Do you do you think that we understand enough about them to know whether? I mean, so many people are saying that. Oh, you know, we're going to get in big trouble. Some horrible thing is going to get ready to happen. Something plowing into our planet, or the destruction by our own hand, or something. And they will step in, and save our butts. They will save us.
+Do you think that we understand enough about them to know whether? I mean, so many people are saying that. Oh, you know, we're going to get in big trouble. Some horrible thing is going to get ready to happen. Something plowing into our planet, or the destruction by our own hand, or something. And they will step in, and save our butts. They will save us.
 
 [00:36:44] Whitley Strieber:  
 I have no idea whether they would do that, or if they could, or if. See, there's another possibility. What if they're like from a what the scientists call a brane world, a B-R-A-N-E brane world, a parallel world, a universe? They are believed to exist physically right here, all around us. If they are penetrating from some other reality like that, it might explain why they're sort of part of our reality and then not part of it at the same time. And they may not be able to. They may be of limited power. Maybe if they come here from Mars, they have limited ability to do so, which is why they show up in larger numbers when Mars is close.
@@ -994,7 +994,7 @@ Okay. And so, therefore, it is true.
 It still carries symbolically its essence, but there are traditions, there are societies, there are groups and organizations out there, religious factors who do not want to use the modern symbology. They use the old ways, and they will use animal and human sacrifice. They do not do it symbolically.
 
 [01:19:56] Art Bell:  
-And that is that is a way to gain some great power.
+And that is a way to gain some great power.
 
 [01:20:02] Evelyn Paglini:  
 Yes, it is much power that is gained because of the specific deity or entity that is being called upon. There is also one religious factor or tradition out there that their own scriptures, their own documents, their own testaments call for blood sacrifice, and they are very powerful in an existence today. Just look to the Middle East; you'll know what I'm talking about.

@@ -212,7 +212,7 @@ They didn't work exactly
 Something like that. Yeah. So there are many interesting areas of investigation in space now.
 
 [00:19:02] Edgar Mitchell:  
-Oh, we are we are simply novices today. We've only been doing this thirty something years, almost forty years, and that's not very long at all.
+Oh, we are simply novices today. We've only been doing this thirty something years, almost forty years, and that's not very long at all.
 
 [00:19:11] Art Bell:  
 They just announced no manned mission to Mars. How did that settle in on you?
@@ -1574,7 +1574,7 @@ My guest is Apollo fourteen astronaut Dr. Edgar Mitchell, who by the way is goin
 It was. It had occurred about two hours earlier when we noticed a flickering abort light, which turned out to be a solder ball floating around in a switch that was intermittently shorting that circuit out, and it meant that had we started down and ignited our engine on the way down to the moon without correcting that, it would have immediately turned us around and started us back toward the command module again, aborted the mission, and so we had to deactivate that circuit. That one could have spoiled our whole day.
 
 [02:01:37] Art Bell:  
-So in other words, the even that the solder ball, just piece of solder from the work somebody had been doing, right? Shorting across that, would it would it really have done that?
+So in other words, the even that the solder ball, just piece of solder from the work somebody had been doing, right? Shorting across that, would it really have done that?
 
 [02:01:49] Edgar Mitchell:  
 Well, it had the potential to do that if it lodged in that connection and switched all the logic around. It was would have aborted. Pardon? Would have aborted. It would have aborted this, right? Or at least partially aborted this.
@@ -1598,7 +1598,7 @@ Oh,
 When we deactivated that circuit, unbeknownst us, it had caused the landing radar to not recycle or not initialize, and we had to do that manually after we discovered that it wasn't working.
 
 [02:02:37] Art Bell:  
-Was there, you know, in the beginning, I guess we had no idea. We thought there might have been a lot of dust on the moon, and that the lunar lander might have just, you know, sort of gone sinking into the dust like you would quicksand, never to be seen again. Now, not as much worry, obviously, after the first mission, but could you really know that the consistency of the moon was similar everywhere, and was there was there any worry that when you landed you might just sort of keep going?
+Was there, you know, in the beginning, I guess we had no idea. We thought there might have been a lot of dust on the moon, and that the lunar lander might have just, you know, sort of gone sinking into the dust like you would quicksand, never to be seen again. Now, not as much worry, obviously, after the first mission, but could you really know that the consistency of the moon was similar everywhere, and was there any worry that when you landed you might just sort of keep going?
 
 [02:03:03] Edgar Mitchell:  
 Well, there was initially. That's why we had nice big foot pads on the thing, but it turns out that that soil compacted very nicely, like sand on the beach. So you only sank into it just a couple of inches or so. But you didn't know that a priori. You didn't know that till we tried it.
@@ -1799,7 +1799,7 @@ Thank you. Where are you, sir?
 I'm in like the caller before. I was. I'm in mutated frog territory. Up in Minnesota.
 
 [02:14:38] Art Bell:  
-Yes. Have you Have you seen any mutated frogs?
+Yes. Have you seen any mutated frogs?
 
 [02:14:42] Caller 12:  
 No, I haven't made it out to the wetlands recently, but I've been hearing about it a lot lately. Boy,

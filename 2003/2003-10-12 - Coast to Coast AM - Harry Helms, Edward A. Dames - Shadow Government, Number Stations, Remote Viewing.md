@@ -831,7 +831,7 @@ The way they did it was to hand off hand off enigmatic photographic evidence to 
 Really
 
 [00:58:18] Edward A. Dames:  
-Outside of the Pentagon. So there was there was plausible denial. He would pass me these enigmatic photographs or events that happened. Not all of them were CIA. Some of them were from foreign countries where the departments of defense in those foreign countries.
+Outside of the Pentagon. So there was plausible denial. He would pass me these enigmatic photographs or events that happened. Not all of them were CIA. Some of them were from foreign countries where the departments of defense in those foreign countries.
 
 [00:58:35] Art Bell:  
 You mean like UFO photographs, that kind of thing?
@@ -1498,7 +1498,7 @@ All right. In the case of North Korea, about six years ago, in your program, I b
 No question, you've said it right along.
 
 [01:51:53] Edward A. Dames:  
-Yeah, and that was that was about six years ago, and
+Yeah, and that was about six years ago, and
 
 [01:51:55] Art Bell:  
 That was long before the Koreans, by the way, stepped up the pace by about 1,000% on their nuclear program. They claim to have X number of bombs now, so and probably do. So, yes, you. Oh

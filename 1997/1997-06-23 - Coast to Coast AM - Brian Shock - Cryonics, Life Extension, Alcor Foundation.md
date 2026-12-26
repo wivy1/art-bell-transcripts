@@ -1769,7 +1769,7 @@ Mm-hmm.
 One can only imagine the future shock involved in that.
 
 [02:31:04] Brian Shock:  
-Well, perhaps so. I mean, 500 years is is a huge amount of time for people. I mean, would they would they even think of us as relatives? I mean, if we look back in time now and say, well, let's see. We're do we consider people in 1497 to be our relatives? Well, I suppose we would, but I don't think we would recognize any of them. There probably would be very little family similarity and that sort of thing. So that aspect probably wouldn't be so bad.
+Well, perhaps so. I mean, 500 years is is a huge amount of time for people. I mean, would they even think of us as relatives? I mean, if we look back in time now and say, well, let's see. We're do we consider people in 1497 to be our relatives? Well, I suppose we would, but I don't think we would recognize any of them. There probably would be very little family similarity and that sort of thing. So that aspect probably wouldn't be so bad.
 
 [02:31:36] Art Bell:  
 Yeah, but the temptation to find them and meet them would be irresistible, I would think.

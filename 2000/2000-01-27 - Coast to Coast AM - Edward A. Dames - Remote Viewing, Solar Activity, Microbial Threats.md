@@ -26,7 +26,7 @@ So that's almost all the news worth reporting at the moment. Next hour, we're go
 I don't know. I don't know if I believe it. I probably put it in the same gray boxes, astrology and all the rest of that. But you know my dreams are probably like anybody else's dreams, and always have been until about two months ago, and I began to have a series of dreams that I'm still having now that are so inexplicable. I mean, normally when we dream, there is some reference to our life, right? Maybe our boss, our work, our relationships, our physical surroundings. Some our dreams, in some way, generally relate to our life in some way. Well, I've been having some pretty strange dreams, folks. These dreams have me as a completely different person in places that I've never been, with excruciatingly good detail. They've not necessarily been nightmares. It's, I mean, I can identify, for example, the school that I went to, the hallways in a place that I never. Well, I was in Mississippi for a short while in tech school in the Air Force, but I mean, otherwise, I've never been to Mississippi other than that one visit courtesy of the Air Force, and I didn't get to see much Mississippi then. And that's only one example. In dream after dream after dream, it's like I have been injected into somebody else's life completely. All of their acquaintances, all of their friends, all of the people they work for. I'm that person. Yeah, it's really it's hard to assign words to get you to understand how freaky what's going on is with me right now, but it's kind of like I'm simply dropped into somebody else's life, and the time periods vary from today, you know, current time, to the fifties, which certainly I would remember at my age, to before I was born, way before I was born, and it's kind of like in these dreams I am simply dropped into that person's body. I assume their identity. I can tell you details, specific details, and so you know, I picked up the phone earlier today and I called one of the dream interpreters that I've had on previously and I laid this all out for her, and she went. She listened to it all, and she went, "Wow, I don't know."
 
 [00:14:28] Art Bell:  
-So you know, I'm going to try to find somebody who can explain this, but it is it is pretty weird. In all my life, now coming up on 55 years in June, you know I've had the normal kind of good to bad dreams, but always they relate in some way to the life I'm living presently. Never dumping me into the middle of somebody else's life. So I thought I'd toss that out. Maybe somebody out there can explain exactly what's happening, because I sure as hell can't. Open lines east of the Rockies. You're on the air. Hi.
+So you know, I'm going to try to find somebody who can explain this, but it is pretty weird. In all my life, now coming up on 55 years in June, you know I've had the normal kind of good to bad dreams, but always they relate in some way to the life I'm living presently. Never dumping me into the middle of somebody else's life. So I thought I'd toss that out. Maybe somebody out there can explain exactly what's happening, because I sure as hell can't. Open lines east of the Rockies. You're on the air. Hi.
 
 [00:15:00] Caller 1 (Travis):  
 Hello, Art. Hello. It's good to be on the air with you.
@@ -641,7 +641,7 @@ An assistant. Let's call an assistant.
 One. One assistant. One assistant. Or one lieutenant. Yes.
 
 [00:51:00] Art Bell:  
-I have wondered since you've done that, you have been different. I think that you have been different, and people I talk to that know you think that you have been different. Now, I said, could you have been possessed? And you said, no. You thought not. Could you have been affected, as you really search deeply within yourself, Ed? Do you do you think you came away from that in some manner affected?
+I have wondered since you've done that, you have been different. I think that you have been different, and people I talk to that know you think that you have been different. Now, I said, could you have been possessed? And you said, no. You thought not. Could you have been affected, as you really search deeply within yourself, Ed? Do you think you came away from that in some manner affected?
 
 [00:51:31] Edward A. Dames:  
 Oh yes, affected. Yes, but knowledge always there's always a responsibility that knowledge imparts. I think and affected. Oh yes, I was affected. Here is the idea of Satan. We covered some of the reasons that I looked at that individual, children killing children. I wanted to look behind the scenes and see if there's something going on, on this planet in terms of a discontinuity,
@@ -717,7 +717,7 @@ Yes. Take a look at that when you get a chance.
 I will.
 
 [01:02:35] Edward A. Dames:  
-So there is there is a linkage between the sun, the sun's behavior, and the weather on Earth that I've talked about before via the Earth's ionosphere being pumped by the sun. That meteorologists have not divined yet. They're not. They don't realize how strong that linkage is.
+So there is a linkage between the sun, the sun's behavior, and the weather on Earth that I've talked about before via the Earth's ionosphere being pumped by the sun. That meteorologists have not divined yet. They're not. They don't realize how strong that linkage is.
 
 [01:02:58] Art Bell:  
 We just had four C-class flares.
@@ -758,7 +758,7 @@ Come on in and check out my map.
 That's right. So feel free, because there's nothing you can do to stop stop this from happening, and that's the way. That's the way it feels when you're in Satan's war room, so to speak. Now I've been inside of Saddam Hussein's real war room as a remote viewer in the psi-spy unit, and as a contractor for other companies years ago, who worked as a subcontractor, and it felt nothing like that. It's just cut and dry. Here's the plans. Here are the baselines and boundaries of the battle, and here's what we expect to do. Here's our hidden logistics points. Totally different feeling when you're looking at a human.
 
 [01:06:37] Art Bell:  
-Do you think what we are experiencing now on Earth with all of the changes and and they're real, and all of the bad weather, and it's as real as can be, and the worsening storms. Is that is that coming from that war room, Ed?
+Do you think what we are experiencing now on Earth with all of the changes and and they're real, and all of the bad weather, and it's as real as can be, and the worsening storms. Is that coming from that war room, Ed?
 
 [01:06:58] Edward A. Dames:  
 No, no, it's not. It's coming from outside, from a control system beyond this planet. One would think it is a natural, cyclic event, just a cyclic event, but it appears to be a modulated, orchestrated event from the control system.
@@ -803,7 +803,7 @@ We're the cancer?
 Yeah, it appears that and that's one analogy. One analogy. It's hard and cold in terms of us, but as individuals, who are we? You know, we're just you know dust specks, and the planet is is a garden. It grows a lot of souls, and these last few generations are have really have really prevented or or we're destroying the environment, and we know that we are.
 
 [01:09:45] Art Bell:  
-Can you can you tell me how this will proceed? They will. Of course, you have said they'll get much worse and much the weather much weirder, the storms much stronger. But will it culminate in some catastrophic event? Will it culminate in intervention? Will it culminate in, or will we just pass through it to another cycle of some sort?
+Can you tell me how this will proceed? They will. Of course, you have said they'll get much worse and much the weather much weirder, the storms much stronger. But will it culminate in some catastrophic event? Will it culminate in intervention? Will it culminate in, or will we just pass through it to another cycle of some sort?
 
 [01:10:12] Edward A. Dames:  
 I'm not sure, but it's a two pronged attack. That I am sure of. One is one is weather as a function of solar behavior, and the other is a microbial attack. So it's two pronged. The microbial attack is is on plants as well as animals, so food crops. It's going after the attacker is going after our food.
@@ -892,7 +892,7 @@ Then Ed, it must be true that a lot of the graduates and the really stellar perf
 [01:17:33] Edward A. Dames:  
 That's correct. That's correct.
 
-In fact, I am I am leaving PSI TECH in the next few months. I'm stepping aside. My vice president is going to take over the company. I am I have established the Technical Remote Viewing Institute this month, and I will be training again scientists and engineers and at the institutional level with a master's program so that people can teach this professionally.
+In fact, I am leaving PSI TECH in the next few months. I'm stepping aside. My vice president is going to take over the company. I am I have established the Technical Remote Viewing Institute this month, and I will be training again scientists and engineers and at the institutional level with a master's program so that people can teach this professionally.
 
 [01:18:02] Art Bell:  
 So in other words, you're going to you're going to leave the company that you have formed, PSI TECH. You're going to form a new company and you're going to begin teaching again at the master's level. That means in person, right?
@@ -1371,7 +1371,7 @@ Well, I'm not saying it would be a non-event. I am definitely
 For humanity. It would be a gigantic event, whether there was a paranormal event connected with it or not, or a spiritual event.
 
 [01:52:41] Edward A. Dames:  
-Well, there could also be the possibility that the tablets might not be taken for what they are. That they still have to be analyzed and assessed to be the real thing. So would that happen? And would that be verifiable? Would they be alleged? Would they be adjudged to be veridical or or or not? So that has to has to go through that kind of process too.
+Well, there could also be the possibility that the tablets might not be taken for what they are. That they still have to be analyzed and assessed to be the real thing. So would that happen? And would that be verifiable? Would they be alleged? Would they be adjudged to be veridical or or or not? So that has to go through that kind of process too.
 
 [01:53:09] Art Bell:  
 If you did more than put a big red X down and tell the world where it is, and you actually went to that location and found which I might
@@ -1380,7 +1380,7 @@ If you did more than put a big red X down and tell the world where it is, and yo
 Do,
 
 [01:53:16] Art Bell:  
-Which I might do. My question is, would you open the Ark of the Covenant, or would you would you consider it and do a whole lot of TRV sessions first?
+Which I might do. My question is, would you open the Ark of the Covenant, or would you consider it and do a whole lot of TRV sessions first?
 
 [01:53:31] Edward A. Dames:  
 No, I don't think I would open it because I think it's just a matter of respect. I don't feel that I should be the one, that someone like me should be the one to open that kind of significant box. I I wouldn't do it,
@@ -1552,7 +1552,7 @@ Yeah, that's better.
 Hi, Major Dames. Yeah, I guess a couple questions. One is, you mentioned something just before the New Year's about coming across. I don't know if you can talk about this yet or not. But they, you know, of course, they found the guy who was carrying some bomb equipment over from Canada over to, I guess, it was Port Orchard and or Port Angeles, right around there. And you mentioned that there was something that was going to happen, but I don't know if anything really did yet or not.
 
 [02:08:33] Edward A. Dames:  
-There was a target area that terrorists were targeting. In fact, I sent I sent something to Art Bell, and I don't want you to talk about this, please. But there was a target area, a focus, a focus for a terrorist operation, and that is what I talked about, and it was it was to come down in the month of December.
+There was a target area that terrorists were targeting. In fact, I sent I sent something to Art Bell, and I don't want you to talk about this, please. But there was a target area, a focus, a focus for a terrorist operation, and that is what I talked about, and it was to come down in the month of December.
 
 [02:08:53] Caller 8 (Lee):  
 Right, and it doesn't appear that it did.
@@ -1997,7 +1997,7 @@ I was just curious.
 I've been really tempted, and then but something has held me back. And for sure, there are some people I think who don't want to know the answer to some questions. They have their head in the sand and are happy with it there. I might be slightly in that category in some areas. It's not for everybody, is it?
 
 [02:37:09] Edward A. Dames:  
-No, no, it's not. And I agree with you. There are there are instances in my life where I did not want to know answers because either it destroyed your idea of somebody as a role model, or in the case of a, for instance, the evacuation of Saigon, the plans to evacuate, I inadvertently saw the evacuation plans, and it was something I wish I had never seen because it meant the sacrifice of almost a half a division of people. That's right. And I didn't want to see that as a young man.
+No, no, it's not. And I agree with you. There are instances in my life where I did not want to know answers because either it destroyed your idea of somebody as a role model, or in the case of a, for instance, the evacuation of Saigon, the plans to evacuate, I inadvertently saw the evacuation plans, and it was something I wish I had never seen because it meant the sacrifice of almost a half a division of people. That's right. And I didn't want to see that as a young man.
 
 [02:37:46] Art Bell:  
 So once you have learned the discipline, Ed, I mean there are things that you said you would never do with remote viewing that you've done. You said you would never remote view your own death. You did that. Is that generally is that true of most people? In other words, once you have the ability, you lose the resistance to go where you said you wouldn't go.

@@ -3606,7 +3606,7 @@ And I personally have never seen the hole, but I've heard about it.
 Oh, you've heard about it.
 
 [03:22:52] Caller 39 (Jeremy):  
-Oh yeah, through the family and stuff. I was I was born Tucson, Arizona. I moved up here to Ellensburg in '72, and lived there 17 years.
+Oh yeah, through the family and stuff. I was born Tucson, Arizona. I moved up here to Ellensburg in '72, and lived there 17 years.
 
 [03:23:02] Art Bell:  
 Now that is interesting. So you've heard the legend of the hole.

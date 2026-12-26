@@ -2316,7 +2316,7 @@ Oh yes.
 [02:02:19] Caller 26 (Johnny):  
 And my dad was working the night shift. He was a deputy sheriff in San Diego.
 
-And we'd been in this house about a week now. And I had fallen. It was the middle of the summer. I had fallen asleep in the living room watching TV. And I would say about somewhere around one, two o'clock in the morning, something came by me and whist by my shoulder and kind of woke me up out of a dead sleep. And when I lifted the covers off my head to see what was there, there was nothing, nothing there at all. But whatever was next to me or what had woken me up had scared me so bad to the point that I was I was like paralyzed. I couldn't move at all, and all I could think of was trying to get back. I was 11 years old at the time, trying to get back to where my mom's bedroom was at the time. I couldn't move at all. I was just frightened. I felt an eerie presence around me, and within about five minutes of me being woken up, the light in my mom's bedroom had went on, and my brother Jerry was in sleeping with my mom back back in the back bedroom,
+And we'd been in this house about a week now. And I had fallen. It was the middle of the summer. I had fallen asleep in the living room watching TV. And I would say about somewhere around one, two o'clock in the morning, something came by me and whist by my shoulder and kind of woke me up out of a dead sleep. And when I lifted the covers off my head to see what was there, there was nothing, nothing there at all. But whatever was next to me or what had woken me up had scared me so bad to the point that I was like paralyzed. I couldn't move at all, and all I could think of was trying to get back. I was 11 years old at the time, trying to get back to where my mom's bedroom was at the time. I couldn't move at all. I was just frightened. I felt an eerie presence around me, and within about five minutes of me being woken up, the light in my mom's bedroom had went on, and my brother Jerry was in sleeping with my mom back back in the back bedroom,
 
 [02:03:34] Art Bell:  
 Right.
@@ -2564,7 +2564,7 @@ No, actually, I was more. I was curious. My girlfriend was running away.
 That would have been me.
 
 [02:11:55] Caller 28 (Mike):  
-That would have been you. But I was I was very curious, and she seemed to be moving in slow motion, coming down the hill towards us, darting back into the trees, and then coming down a little bit further and reappearing. And although her shape was sort of, she looked torn and tattered, but she was like a green glow.
+That would have been you. But I was very curious, and she seemed to be moving in slow motion, coming down the hill towards us, darting back into the trees, and then coming down a little bit further and reappearing. And although her shape was sort of, she looked torn and tattered, but she was like a green glow.
 
 [02:12:17] Art Bell:  
 Uh huh.

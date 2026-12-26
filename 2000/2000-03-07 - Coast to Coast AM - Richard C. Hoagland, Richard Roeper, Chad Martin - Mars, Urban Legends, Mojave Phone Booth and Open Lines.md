@@ -347,7 +347,7 @@ Big time. Vietnam. Remember the the final Wayne picture.
 Yep. The Green Beret picture.
 
 [00:23:42] Art Bell:  
-Yeah, of course. Well, that was that was nothing but almost propaganda, really.
+Yeah, of course. Well, that was nothing but almost propaganda, really.
 
 [00:23:46] Richard C. Hoagland:  
 Well, and and they used to shoot on bases. They used to shoot, you know, I remember Jimmy Stewart on the B-52, the Strategic Air Command. I mean, all of these films. You have a major studio like Disney.
@@ -1034,7 +1034,7 @@ That's exactly right because hers is the most popular of these sorts of shows. I
 Has anybody ever collected these before that you wrote this book?
 
 [01:11:43] Richard Roeper:  
-There have been some some studies on urban legends. In fact, there's a you know to give credit where it's due. There's a professor named Jan Harold Brunvand who's actually an expert in the field of folklore and mythology, and he's been writing about this for some time. A lot of the urban legends I have in the book are newer ones. That's why I didn't talk too much about some of the urban legends from the 50s because I felt like they've been well documented. But especially the ones that are internet related and have either been spread on the internet or about the internet. Those are those are fairly new ones.
+There have been some some studies on urban legends. In fact, there's a you know to give credit where it's due. There's a professor named Jan Harold Brunvand who's actually an expert in the field of folklore and mythology, and he's been writing about this for some time. A lot of the urban legends I have in the book are newer ones. That's why I didn't talk too much about some of the urban legends from the 50s because I felt like they've been well documented. But especially the ones that are internet related and have either been spread on the internet or about the internet. Those are fairly new ones.
 
 [01:12:15] Art Bell:  
 Oh, there's a lot of them about the internet. Messages saying that legislation has just been passed that you will have to pay by the minute on your telephone, which they probably considered, and various other things that all are meant to scare you to death if you're an internet user.
@@ -1658,7 +1658,7 @@ It does. It does, and it's on Snopes. So that and two like urban legends, and th
 Oh my God!
 
 [01:50:28] Richard Roeper:  
-Yeah, the tainted needles in the payphones is a is a popular new, relatively new urban legend, and that's one of the rare cases where the urban legend has been copied by real life. There were a couple of pranksters in West Virginia last year who did start leaving needles, not tainted with any deadly disease, but they did think it was funny to leave some hypodermic needles in the slots of some payphones. Oh! In response to the police saying that it was an urban legend in the first place, so now it's true, but it's only true because they heard it as a rumor.
+Yeah, the tainted needles in the payphones is a popular new, relatively new urban legend, and that's one of the rare cases where the urban legend has been copied by real life. There were a couple of pranksters in West Virginia last year who did start leaving needles, not tainted with any deadly disease, but they did think it was funny to leave some hypodermic needles in the slots of some payphones. Oh! In response to the police saying that it was an urban legend in the first place, so now it's true, but it's only true because they heard it as a rumor.
 
 [01:50:58] Art Bell:  
 Now there was a movie about urban legends, in which the plot was some character acting out all the urban legends,
@@ -1694,7 +1694,7 @@ And I work in the movie industry. And about it being sort of shoddy filmmaking a
 So you're saying it's absolutely possible at times.
 
 [01:51:54] Caller 7:  
-Oh, absolutely, 100. Yeah, you get crews that are that are trying to do x number of shots a day and trying to do so many things at once, and it sometimes the little things get messed. Sure. There's actually a whole books on little flubs and right. Really famous one is Raiders of the Lost Ark when he falls down into the pit and he lands in the cobras right in front of him. You can see the reflection of the cobra in the glass that they're using to separate between him and the snake.
+Oh, absolutely, 100. Yeah, you get crews that are trying to do x number of shots a day and trying to do so many things at once, and it sometimes the little things get messed. Sure. There's actually a whole books on little flubs and right. Really famous one is Raiders of the Lost Ark when he falls down into the pit and he lands in the cobras right in front of him. You can see the reflection of the cobra in the glass that they're using to separate between him and the snake.
 
 [01:52:25] Art Bell:  
 You're kidding?

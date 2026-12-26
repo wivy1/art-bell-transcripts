@@ -963,7 +963,7 @@ Wait, listen, listen, listen to me. Stop. We have a slight delay because of the 
 Okay, Belize is south of the Yucatán and south of Mexico and west and south of Belize is Guatemala. Belize is about 50 miles wide and about 180 miles long, and they speak English down here.
 
 [01:18:00] Art Bell:  
-Well, very good. How in the world did you did you come upon the ability to hear us and give us a call?
+Well, very good. How in the world did you come upon the ability to hear us and give us a call?
 
 [01:18:08] Caller 14 (Bob):  
 Well, I've been listening to your program for a while because I've been coming down here since 1990, and I've been listening to you on a Sony Walkman and laying back in a hammock.
@@ -1461,7 +1461,7 @@ I'm an artist.
 Huh.
 
 [01:40:36] Caller 19 (Scott):  
-And it's kind of odd how how it came to me. I was I was working on a painting that really had no significance to this, but after I guess in hindsight it really did. It's basically about push and pull.
+And it's kind of odd how how it came to me. I was working on a painting that really had no significance to this, but after I guess in hindsight it really did. It's basically about push and pull.
 
 [01:40:54] Art Bell:  
 Yes.
@@ -1772,7 +1772,7 @@ Sure, there was.
 I mean, those guys.
 
 [02:13:11] Caller 22 (Mike):  
-I mean, I'm really torn because those guys they were they were causing complete danger to a lot of people on the highway.
+I mean, I'm really torn because those guys they were causing complete danger to a lot of people on the highway.
 
 [02:13:18] Art Bell:  
 Yes.

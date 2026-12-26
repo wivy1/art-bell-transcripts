@@ -44,7 +44,7 @@ A Hollywood guy. Yeah, he was.
 Hollywood. Yeah.
 
 [00:18:09] Caller 1 (Anthony):  
-And did he did he make the circuit of the talk radio? Wasn't that big 15
+And did he make the circuit of the talk radio? Wasn't that big 15
 
 [00:18:13] Art Bell:  
 Years? Well, that's really true. And you've got to remember back to the final Apollo mission.
@@ -59,7 +59,7 @@ Where at the end, where they ran the credits.
 Yes.
 
 [00:18:21] Art Bell:  
-You had to watch very carefully at the end where they ran the credits, because the whole area out here near Pahrump was mentioned. Yeah, sure. This is this is where it occurred, sir. Now we never went to the moon. Never, never, never. Only in our minds, legends in space in our own minds. I'm Art Bell. We'll be right back.
+You had to watch very carefully at the end where they ran the credits, because the whole area out here near Pahrump was mentioned. Yeah, sure. This is where it occurred, sir. Now we never went to the moon. Never, never, never. Only in our minds, legends in space in our own minds. I'm Art Bell. We'll be right back.
 
 [00:19:31] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at seven o two seven two seven one two nine five. That's seven o two seven two seven one two nine five. First time callers can reach Art Bell at seven o two seven two seven one two two two. Seven o two seven two seven one two two two. Now here again, Art Bell.
@@ -3183,7 +3183,7 @@ And last year at this time, Bill Clinton was in third place.
 However, if you look at that history more carefully, sir, you will find that at this point in the In in in the process of the campaign, it was getting more narrow. The points were narrowing; they were not expanding. Mm-hmm.
 
 [02:33:56] Caller 44 (Joe):  
-Yeah, that is that is an interesting widening of the fact, but it just it caught me by surprise actually, because being I'm 23 now and just really myself getting into politics, and I I didn't I wasn't aware of the the.
+Yeah, that is an interesting widening of the fact, but it just it caught me by surprise actually, because being I'm 23 now and just really myself getting into politics, and I I didn't I wasn't aware of the the.
 
 [02:34:11] Art Bell:  
 In my heart, I do not think Bob Dole is going to be our next president, sir.
@@ -3689,7 +3689,7 @@ Evil incarnate.
 Now
 
 [02:59:01] Art Bell:  
-Look, let's try the Limbaugh test on this, huh? Would you would you leave your daughter or son in a motel six with Charlie Manson?
+Look, let's try the Limbaugh test on this, huh? Would you leave your daughter or son in a motel six with Charlie Manson?
 
 [02:59:09] Caller 49:  
 Not at all.
@@ -4016,7 +4016,7 @@ That fits.
 And I thought it did, so thought I'd give you a call.
 
 [03:10:54] Art Bell:  
-But there are there are also degrees of evil.
+But there are also degrees of evil.
 
 [03:10:57] Caller 56 (Josh):  
 Yes.

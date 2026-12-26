@@ -533,7 +533,7 @@ Okay, on the toll free line, you're on the air with Dave Talbott.
 Good evening. This is Fritz from Phoenix. Hello there, Dave. Have you ever given thought how Velikovsky came up with his writing system here with Venus? Perhaps he was focused on by some outside intelligence. What do you think?
 
 [01:03:49] Dave Talbott:  
-Well, he was also a great scholar. We we have to give him credit for that because he moved toward his thesis about the planet Venus through a series of steps. He was he was pursuing study of the time of Moses and became fascinated by the plagues of Egypt. And he concluded that there was a great natural event that occurred and could explain those plagues. And he began to look deeper, began to notice parallels in other lands, began to realize that there is a body in the sky.
+Well, he was also a great scholar. We we have to give him credit for that because he moved toward his thesis about the planet Venus through a series of steps. He was pursuing study of the time of Moses and became fascinated by the plagues of Egypt. And he concluded that there was a great natural event that occurred and could explain those plagues. And he began to look deeper, began to notice parallels in other lands, began to realize that there is a body in the sky.
 
 [01:04:29] Art Bell:  
 Yeah, that's all fine. Well, Dave, what the caller is asking is whether there is some a suggestion or any suggestion in his work that extraterrestrials influenced it. Is that right, Fritz?
@@ -774,7 +774,7 @@ Science has always assumed in considering the planets that those bodies have mov
 Yes. Well, it would seem to me to support the biblical version of things, Dave. Yes. And you do agree with that? Now, as you know, the Bible claims that creation is not very old; that things were very different, not very long ago, cosmically, just a few thousand years. And this would tend to support that. Isn't that correct?
 
 [01:15:42] Dave Talbott:  
-Well, I don't think Velikovsky believed that he was he was supporting that kind of literal interpretation of the Old Testament and so on.
+Well, I don't think Velikovsky believed that he was supporting that kind of literal interpretation of the Old Testament and so on.
 
 [01:15:50] Art Bell:  
 Well, whether or not he thought it,
@@ -1083,9 +1083,9 @@ So it didn't- didn't you- didn't actually cover a lot of maybe what the universe
 [01:41:40] Dave Talbott:  
 The pyramid does tie in very directly with what I believe that the solar system once looked like. We experienced the cosmic mountain, even Mount Olympus and Mount Zion, but every cosmic mountain of every ancient culture was a phenomenon experienced. It was seen. It was a visible stream of literal material stretching between the earth and a body in the polar sky. So it rises along the world axis. It appears as the axle of the turning sky. It's very literal. It's very visible, and I think it's an inescapable concept once you once you see the concurrence of the myths around the world.
 
-You can explore that myth in great detail and see that it was not just regarded as a mountain, but as a stream of life, a river of a luminous river of fire, the north wind or south wind welling up beneath the land of the gods, which was the entire preoccupation of ancient man, and then that's why the words for mountain will merge with the words for north wind or south wind. It just depends on the nature of the respective languages, which means below, and and it will mean also pillar, wind and water basically are the are the concepts, and it's the it's the wind, river, mountain, pillar.
+You can explore that myth in great detail and see that it was not just regarded as a mountain, but as a stream of life, a river of a luminous river of fire, the north wind or south wind welling up beneath the land of the gods, which was the entire preoccupation of ancient man, and then that's why the words for mountain will merge with the words for north wind or south wind. It just depends on the nature of the respective languages, which means below, and and it will mean also pillar, wind and water basically are the concepts, and it's the it's the wind, river, mountain, pillar.
 
-Etymologically, the words are inseparably tied to each other in in more than one language, and that's because mythically they were they were attaching different symbols to the same celestial phenomenon.
+Etymologically, the words are inseparably tied to each other in in more than one language, and that's because mythically they were attaching different symbols to the same celestial phenomenon.
 
 [01:43:27] Caller 16 (Jamie):  
 Wow! What can I say? Sounds huge. Thanks for taking my call.

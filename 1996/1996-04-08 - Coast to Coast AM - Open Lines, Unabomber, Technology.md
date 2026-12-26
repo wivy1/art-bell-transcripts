@@ -2412,7 +2412,7 @@ In some military models they took it out.
 Well, this this is beginning to stink. I mean, this is beginning to smell like Vince Foster, who the Clintonistas also had knocked off.
 
 [02:22:21] Art Bell:  
-Well, do you do you have any proof?
+Well, do you have any proof?
 
 [02:22:24] Caller 31:  
 Well, let's just say that when somebody shoots himself in the mouth with a pistol, the gun not only does not remain in the hand.
@@ -2786,7 +2786,7 @@ A logging truck.
 I'll pull over.
 
 [02:40:56] Art Bell:  
-Do you do you own that logging truck?
+Do you own that logging truck?
 
 [02:40:59] Caller 37 (Rita):  
 Yes, I do.

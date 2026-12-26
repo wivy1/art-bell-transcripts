@@ -434,7 +434,7 @@ And we think capitals and governments are important. They're not. This is a batt
 Well, maybe that's because they know we don't know how. I mean, we have the power, obviously, perhaps not the will to use it, though. And so, what kind of power is that? Right now, politically, I think that we're in you know really big trouble. We have a president who's not acting like a president right now, and I hate to say that because I was a supporter of his. But in terms of foreign policy, he has been a disaster.
 
 [00:48:40] John Batchelor:  
-He had a vision, and it was based on premises that didn't work out. I'm being diplomatic. And the next president, the 45th president, will come to office with premises that work out or don't. I want to be positive here. I'm being too dire. I want to be positive. There is, there is a way to talk about this.
+He had a vision, and it was based on premises that didn't work out. I'm being diplomatic. And the next president, the 45th president, will come to office with premises that work out or don't. I want to be positive here. I'm being too dire. I want to be positive. There is a way to talk about this.
 
 [00:48:58] Art Bell:  
 Okay, and let's try this. Let's try this. Give me the name of anybody on either side of the aisle who might be president who would be best fitted to handle this situation for us.

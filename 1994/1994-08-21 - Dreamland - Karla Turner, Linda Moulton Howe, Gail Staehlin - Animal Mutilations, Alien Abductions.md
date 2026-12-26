@@ -508,7 +508,7 @@ Are you there?
 Yes, I sure am.
 
 [00:36:10] Art Bell:  
-Good. All right. So perhaps we are some sort of transitional generation, and we're all slowly becoming aware of this. That would also, by the way, be validated by the interest in programs like this one. And it is, it is amazing how much interest there is.
+Good. All right. So perhaps we are some sort of transitional generation, and we're all slowly becoming aware of this. That would also, by the way, be validated by the interest in programs like this one. And it is amazing how much interest there is.
 
 [00:36:27] Karla Turner:  
 Yes, there is. This is part of a lot of people's awareness as they've studied this in the last few years. You know, I think I had a real advantage not knowing anything about the entire field or history of ufology when we were thrust right into the middle of it and being able, having been trained through my academic work, to assess and gather data, to analyze trends and historical perspective and context in different areas of activity, I was able to take in rather quickly, through a great deal of work, the history that, at least, that was in print, of all the different studies and approaches to this field in a fairly short amount of time. So I was able to get an overview.

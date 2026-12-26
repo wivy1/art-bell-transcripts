@@ -134,7 +134,7 @@ Yeah, and as long as they do, there will not be a one world government, so you d
 Where do you think the quickening? I mean, when you when you talk about all of these things like the quickening, what what is your thoughts as to where it's leading?
 
 [00:26:10] Art Bell:  
-Or you know, that's a very good question. And the honest answer is, I have no idea. I am I am an observer. I am not a prophet. I am not a religious. I don't come at it from a religious angle. I don't think God's about to come down and rapture us all, or part of it. I don't. I have no idea, sir. What are you saying? I leave that to all of you. I simply observe the news, close in, close up, day in and day out for years and years and years, and I clearly see there is an acceleration.
+Or you know, that's a very good question. And the honest answer is, I have no idea. I am an observer. I am not a prophet. I am not a religious. I don't come at it from a religious angle. I don't think God's about to come down and rapture us all, or part of it. I don't. I have no idea, sir. What are you saying? I leave that to all of you. I simply observe the news, close in, close up, day in and day out for years and years and years, and I clearly see there is an acceleration.
 
 [00:26:43] Caller 2 (Gib):  
 What are your major major things that that you're following? I mean, we've been talking about, or you've been talking about earthquakes and geological movements lately, but more in terms of geopolitical developments.
@@ -551,7 +551,7 @@ The Unabomber or the federal? No,
 No, no, no. The agencies.
 
 [01:04:19] Edward A. Dames:  
-It was a was a mutual agreement.
+It was a mutual agreement.
 
 [01:04:21] Art Bell:  
 Mutual agreement. Where, Major, can this go? In other words, as these abilities continue to develop, where do you think the ceiling might be?
@@ -1011,7 +1011,7 @@ No, it wasn't. It was what I call fiction based on fact.
 That was one of the more frightening movies I'd ever seen. I thought at the time that I saw it, and I guess it is then being discovered by the people doing the kind of work the major is doing. And when they have when they looked into this collective consciousness and looked down line a little bit, they're seeing something awful.
 
 [01:42:59] Dr. Rod Lewis:  
-That's right. That's right. And in fact, there is there is a department within the CIA, and I can't mention the person's name. But if anybody would like to speak with me about it, I can give you the person's name. He is the Directorate of Science and Technology, and he is a member of this what we call the aviary. This is the
+That's right. That's right. And in fact, there is a department within the CIA, and I can't mention the person's name. But if anybody would like to speak with me about it, I can give you the person's name. He is the Directorate of Science and Technology, and he is a member of this what we call the aviary. This is the
 
 [01:43:22] Art Bell:  
 What is what is that an acronym for?
@@ -1218,7 +1218,7 @@ And it was all over in a matter of days. So science does have a habit of changin
 What is interesting to me is, and I don't mind, I've been delving into these areas for years, and colleagues, other talk show hosts, use it as a way to take shots at me. I don't care. But for somebody with you know strong academic credentials, I can understand that you might have reason to worry, John Mack, Professor Mack, of course, because of his affiliation with the institution. But still, today things are changing, Doctor, and now we've got Nightline, and we've got a million programs, and a million movies, and a million mainstream media beginning to talk about all of this. Is is this all one big orchestration?
 
 [01:57:21] Dr. Rod Lewis:  
-I don't know so much that it's orchestration. I think it's just a matter of the natural evolution of the scientific process, and I think principally because of the computer that we're able to model a lot of things that we haven't been able to model before. And I think this has been a wonderful instrument in terms of us being able to look into mathematical concepts, being able to look in sort of a multi-dimensional way. The technology is there. It's just that that our knowledge is is so far lacking because principally we're still rooted in this idea of a Newtonian universe, and that is that is radically changing. And they're calling this the new science.
+I don't know so much that it's orchestration. I think it's just a matter of the natural evolution of the scientific process, and I think principally because of the computer that we're able to model a lot of things that we haven't been able to model before. And I think this has been a wonderful instrument in terms of us being able to look into mathematical concepts, being able to look in sort of a multi-dimensional way. The technology is there. It's just that that our knowledge is is so far lacking because principally we're still rooted in this idea of a Newtonian universe, and that is radically changing. And they're calling this the new science.
 
 [01:58:03] Art Bell:  
 Beginning to crumble.
@@ -1752,7 +1752,7 @@ Yeah. What if Oswald was in the theater when Kennedy was assassinated? In other 
 Yes. I'm glad. I'd rather tackle the second question.
 
 [02:31:02] Caller 16:  
-Yeah. That was that was the one of the best I've ever seen. That was one of the things I was trying to think of. Without
+Yeah. That was the one of the best I've ever seen. That was one of the things I was trying to think of. Without
 
 [02:31:08] Art Bell:  
 Warning.
@@ -1791,7 +1791,7 @@ Well, we've already seen the first salvo. Is obviously the Waco thing was based 
 You know, it's an interesting theory, and I have said on a number of occasions that David Koresh, in a lot of ways, fulfilled his own prophecy, ensured that his own prophecy was fulfilled, and is it possible that as a society we are doing what David Koresh did?
 
 [02:33:33] Dr. Rod Lewis:  
-That's a good possibility. That is a real good possibility. That and that's what I was saying before. That that maybe if we have a belief, we may be actually creating that reality. And one of your callers earlier said something about a collapse of space, time, and Dimension. And this is this is a theory that has been proposed by a number of people, both contemporaries and historically. That basically our view of the world-I mean, reality exists because we do, and that we definitely have an influence on a reality. And our belief systems may be leading us to a collapse in our current our current view in reality of the world.
+That's a good possibility. That is a real good possibility. That and that's what I was saying before. That that maybe if we have a belief, we may be actually creating that reality. And one of your callers earlier said something about a collapse of space, time, and Dimension. And this is a theory that has been proposed by a number of people, both contemporaries and historically. That basically our view of the world-I mean, reality exists because we do, and that we definitely have an influence on a reality. And our belief systems may be leading us to a collapse in our current our current view in reality of the world.
 
 [02:34:13] Art Bell:  
 I had a guest last Sunday on my Dreamland program, Moira Timms, and she actually, she got angry, or on the edge of anger. She said there was on that night the report of an eight-point earthquake north of Japan, very very large earthquake. And I reported it. And she said, "Why are you telling people that?" And I said, "Well, because it's news." I said, "We only have about one a year of these, right?" And of course, this is in the predicted cycle of Gordon Scallions. And so I said that, and she said, "Yes, but that will put people in a mode of thinking that will drive what becomes the reality, which is exactly what we're talking about right now."

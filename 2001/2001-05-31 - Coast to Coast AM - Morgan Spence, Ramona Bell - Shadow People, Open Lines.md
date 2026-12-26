@@ -2201,7 +2201,7 @@ AT&T operator read off the number straight off your web page. It rang two or thr
 All right. All right.
 
 [03:00:58] Caller 14:  
-So it was it was smooth as butter.
+So it was smooth as butter.
 
 [03:01:00] Art Bell:  
 All right. Do it again, then. And you have something else.
@@ -2348,7 +2348,7 @@ You're an American woman married to a Spanish man, living in a Spanish, in a tot
 Very, very much a shock. And I still have certain days. It'll just be like, oh, I need to get back to the states. But in general, I think I'm pretty much accustomed to, to you know, the language, the hours. It's a different lifestyle.
 
 [03:05:19] Art Bell:  
-Are women are women treated any differently than they are here?
+Are women treated any differently than they are here?
 
 [03:05:25] Caller 15:  
 I think women get more respect here.

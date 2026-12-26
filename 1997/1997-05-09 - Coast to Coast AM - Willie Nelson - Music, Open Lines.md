@@ -47,7 +47,7 @@ Yeah, that's right. $32 million. Oh my God. what? Yeah, I saw the piece on 60 Mi
 Yeah,
 
 [00:03:27] Art Bell:  
-And it was good, by the way. Did you Did you enjoy doing that?
+And it was good, by the way. Did you enjoy doing that?
 
 [00:03:30] Willie Nelson:  
 Oh yeah, I really did. Ed Bradley is a really nice guy, and all the guys who worked on we did about three different sessions. They came to Farm Aid, and they came to a place down in Texas at Helotes, Texas, a place called John T. Floore’s Country Store, and they came down and shot the concert. And yeah, I enjoyed it.
@@ -379,7 +379,7 @@ And you stay on the bus.
 Yeah.
 
 [00:31:19] Art Bell:  
-Are you are you in your private life different than you are in your public life? I mean, you know, more private.
+Are you in your private life different than you are in your public life? I mean, you know, more private.
 
 [00:31:31] Willie Nelson:  
 I've heard about private life before, but I've never really experienced it. Because in the beginning, I didn't really want it, and you know, you start out wanting, you know, to be known and liked by everybody when you're an entertainer. And then once you get that, you start trying to figure out how to hide and get away from the people.

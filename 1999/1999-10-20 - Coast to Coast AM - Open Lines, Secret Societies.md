@@ -2384,7 +2384,7 @@ Oh, you can.
 But I can't speak for the Society of the Dragon.
 
 [01:49:45] Art Bell:  
-Are you, are you a member of the Society of the Serpent?
+Are you a member of the Society of the Serpent?
 
 [01:49:49] Caller 19:  
 No, I am not. I'm a member of an organization that's tied to them, called the Chiru. And Chiru, the

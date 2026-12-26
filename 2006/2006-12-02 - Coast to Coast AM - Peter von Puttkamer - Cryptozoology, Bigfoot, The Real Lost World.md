@@ -629,7 +629,7 @@ What you see is a narrow pathway with foliage around it. So when you're in it, y
 Oh my God! I can't even imagine bringing a camera crew, twenty, and then what, fifty people toting things for you. And did you lose anybody in this process?
 
 [01:32:38] Peter von Puttkamer:  
-No, we had a medic along. We were we were very mindful of that. We were lucky in that it didn't rain. It rains. It's incredible. You know, it's called the mother of all waters for a reason. And if you were to hit that mountain on a deluge day, I mean, it's just a part of it's just a clay face. So as you're scrambling up a steep slope. You'd be dealing with slippery red clay, and you're you'd be all over that mountain.
+No, we had a medic along. We were very mindful of that. We were lucky in that it didn't rain. It rains. It's incredible. You know, it's called the mother of all waters for a reason. And if you were to hit that mountain on a deluge day, I mean, it's just a part of it's just a clay face. So as you're scrambling up a steep slope. You'd be dealing with slippery red clay, and you're you'd be all over that mountain.
 
 [01:33:06] Art Bell:  
 How long did it take you to go from the forest canopy cover to the top?
@@ -790,7 +790,7 @@ That's life. That's not the life we understand.
 No, no, exactly. And so what we're seeing is the sediment that's deposited from the microbes eating the silica in the walls, and they're landing? It's like you know the canary in the coal mine, so to speak. The spider webs are just the outer sign of life at work, life that develops very slowly over hundreds of thousands of years. But the signs are what it leaves behind, and what it leaves behind are the fine dust particles that it's chewing away on in the walls of this ancient cave, hundred twenty-five, hundred fifty million-year-old cave.
 
 [01:48:34] Art Bell:  
-Well, we have to understand how silica can be can be used as a nutritional source for anything.
+Well, we have to understand how silica can be used as a nutritional source for anything.
 
 [01:48:41] Peter von Puttkamer:  
 I know.

@@ -1450,7 +1450,7 @@ I'm a I'm a student of comparative religion at Christopher Newport University.
 Yes.
 
 [01:51:43] Caller 14 (Chris):  
-And he made a comment about Horus and Mithra and Jesus and how these were all basically the same figure. And I actually, for a while, believe that myself. But upon doing a little bit more investigation, I found out that's not really true. That Mithras, for instance, was born of a rock and not of a virgin, and he sacrificed a bull to eat a dinner with a sun god, which is about the closest parallel you could draw. And Horus was never baptized, nor was he killed. Osiris, his father, was, but he himself was not. And these claims, I found out when I was actually doing a research paper on it last year, originate from a guy called Gerald Massey, who was a nineteenth century. Well, he was he was involved with Madame Blavatsky,
+And he made a comment about Horus and Mithra and Jesus and how these were all basically the same figure. And I actually, for a while, believe that myself. But upon doing a little bit more investigation, I found out that's not really true. That Mithras, for instance, was born of a rock and not of a virgin, and he sacrificed a bull to eat a dinner with a sun god, which is about the closest parallel you could draw. And Horus was never baptized, nor was he killed. Osiris, his father, was, but he himself was not. And these claims, I found out when I was actually doing a research paper on it last year, originate from a guy called Gerald Massey, who was a nineteenth century. Well, he was involved with Madame Blavatsky,
 
 [01:52:46] Art Bell:  
 And what do you say to an atheist? I mean, he just doesn't believe, period.

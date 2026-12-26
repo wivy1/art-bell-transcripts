@@ -1280,7 +1280,7 @@ Oh, great! Well, they can give me their best shot, but before they do, I'd like 
 Right?
 
 [01:35:19] Edward A. Dames:  
-And Charles Nungesser and François Coli, his navigator, these were these were decorated airmen. Nungesser was the number two ace in World War One, French ace. So these were not lightweights. When they took off, they took off from Paris and were out to New York to win this prize, but disappeared. And that disappearance was a great loss to the French people, sort of like the loss of Saint-Exupéry. It was a great loss to them. But they welcomed Charles Lindbergh 12 days later with open arms when he landed in Paris after having taken off from New York. What what what my team is saying is that that that flight, the Oiseau blanc flight, made it to North America. They did not. The crew did not make it to New York. We're saying that they crashed about 400 kilometers north of New York City, into the mountains in New Hampshire, just across the Maine border. Lex may have—your webmaster may have placed my map of the area near New Hampshire's Lake.
+And Charles Nungesser and François Coli, his navigator, these were decorated airmen. Nungesser was the number two ace in World War One, French ace. So these were not lightweights. When they took off, they took off from Paris and were out to New York to win this prize, but disappeared. And that disappearance was a great loss to the French people, sort of like the loss of Saint-Exupéry. It was a great loss to them. But they welcomed Charles Lindbergh 12 days later with open arms when he landed in Paris after having taken off from New York. What what what my team is saying is that that that flight, the Oiseau blanc flight, made it to North America. They did not. The crew did not make it to New York. We're saying that they crashed about 400 kilometers north of New York City, into the mountains in New Hampshire, just across the Maine border. Lex may have—your webmaster may have placed my map of the area near New Hampshire's Lake.
 
 [01:36:29] Art Bell:  
 So somebody could go and look for the remains of the aircraft.
@@ -1820,7 +1820,7 @@ All right. Well, he thinks you've got a hit there. Would you agree with that, Ed
 I'd have to study exactly the species and what's going on there to match it with our data and say whether it's a hit or not.
 
 [02:03:39] Art Bell:  
-Okay. Do you do you keep records, careful records of hits versus now known misses or what?
+Okay. Do you keep records, careful records of hits versus now known misses or what?
 
 [02:03:46] Edward A. Dames:  
 No, I keep archives of all the projects, and then we we my team and I, especially my partner Brent Brent Miller, sit down and brainstorm and go over what we did right, what we did wrong, and how to improve things. That's why we do that.
@@ -2146,7 +2146,7 @@ Mel Riley and Joe McMoneagle pinpointed a calculator, sketched a calculator. Now
 All right. Now we can't, of course, confirm that. What about your personal? I don't know if predictions are the right word.
 
 [02:17:51] Edward A. Dames:  
-I think I think one of my favorite is, and this was this was only two remote viewing sessions by myself, not my team, and that was EgyptAir Flight 990. When I said that there was an altercation in the cabin, there was actually fistfights going on in the cabin, and that's what brought brought that plane down.
+I think I think one of my favorite is, and this was only two remote viewing sessions by myself, not my team, and that was EgyptAir Flight 990. When I said that there was an altercation in the cabin, there was actually fistfights going on in the cabin, and that's what brought brought that plane down.
 
 I remember everybody laughed at me, and even you said, " Ed, you're sticking your neck out."
 

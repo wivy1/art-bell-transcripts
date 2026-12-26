@@ -313,7 +313,7 @@ And Ace is kind of like giggling, laughing. I think he's he was pretty much in s
 Well, people react in strange ways to total terror. Some laugh.
 
 [00:11:44] Dan Doty:  
-I know he was he was freaked out too, and I said, "Well, let's get back in your house real quick, okay?"
+I know he was freaked out too, and I said, "Well, let's get back in your house real quick, okay?"
 
 [00:11:49] Art Bell:  
 All right. So back in you went.

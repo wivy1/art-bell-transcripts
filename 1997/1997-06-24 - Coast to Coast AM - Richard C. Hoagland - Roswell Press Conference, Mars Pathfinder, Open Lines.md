@@ -3162,7 +3162,7 @@ The regular old C-SPAN. If you have, oh, you probably don't get that in Canada.
 I'm not sure that we do, but we get CNN.
 
 [03:10:10] Art Bell:  
-Mm-hmm. Well, it was, it was truly historic.
+Mm-hmm. Well, it was truly historic.
 
 [03:10:15] Caller 47 (Willow):  
 Well, I'm sure. Have you heard back from them yet about broadcasting it?

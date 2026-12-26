@@ -283,7 +283,7 @@ Which is crucial, and that's what I've been asking for from the start. Ken menti
 No, not at all. He is certainly just a private individual. He rents his own darkroom.
 
 [00:28:52] Richard C. Hoagland:  
-He represents the best and the brightest of ordinary folk who are properly motivated. Alex is a is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up 800% in price.
+He represents the best and the brightest of ordinary folk who are properly motivated. Alex is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up 800% in price.
 
 [00:29:31] Art Bell:  
 Yes, correct.
@@ -2126,7 +2126,7 @@ And I do American Indian craft work. Well, I know where to send letters, but whe
 Yes.
 
 [02:48:35] Caller 20 (John):  
-Right at the first of the book, he mentioned something that is a little weird even for him. That supposed, mind you, ex NASA scientist said that there are underground bases where they're mixing, where the government is mixing human parts with a kind of liquid for the grays to eat. Have you have you talked to him about that?
+Right at the first of the book, he mentioned something that is a little weird even for him. That supposed, mind you, ex NASA scientist said that there are underground bases where they're mixing, where the government is mixing human parts with a kind of liquid for the grays to eat. Have you talked to him about that?
 
 [02:49:02] Art Bell:  
 Oh, yeah. Human mush
@@ -2627,7 +2627,7 @@ Yes, Keith. WWTN.
 Yes, sir. Ah, my personal opinion, and I've got other ideals, and I don't know if I got enough time to explain into it. But religion has nothing to do with the only logical reason why NASA would want to attempt to cover up the possibility of existing life forms outside of our own solar system or within it. All got to do with who's in control of NASA and who's getting the bucks in the project itself. huh. To to subsequent the fact to give us a desire to reach beyond means we're going to have to grow, and it means we're going to have to grow beyond the means of those people who are in control of the system itself, and they don't want to let go. All comes down to like I don't know how far Peru is from Henderson, but I was stationed at Nellis in '82 when the plant that creates the propane fuel for the space shuttle program went boom.
 
 [03:15:32] Art Bell:  
-I was I was in Las Vegas. I was there when the boom went off.
+I was in Las Vegas. I was there when the boom went off.
 
 [03:15:35] Caller 28 (Keith):  
 Yeah, I was sitting in Sam's Town's parking lot.

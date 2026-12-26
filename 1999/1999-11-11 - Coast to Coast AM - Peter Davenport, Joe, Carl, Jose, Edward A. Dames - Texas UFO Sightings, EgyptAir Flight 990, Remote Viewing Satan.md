@@ -711,7 +711,7 @@ Or your my impression was they appear to be what I would characterize as as tank
 Except they weren't.
 
 [00:50:19] Captain Carl:  
-Well, who knows what they were? They started they started what appeared to me to be a left turn, and and it was it was just like what I was used to seeing in a rejoin for a refueling operation. And they just the lights just faded from view, consistent with what I've seen for years.
+Well, who knows what they were? They started they started what appeared to me to be a left turn, and and it was just like what I was used to seeing in a rejoin for a refueling operation. And they just the lights just faded from view, consistent with what I've seen for years.
 
 [00:50:38] Art Bell:  
 Wouldn't these kind of aircraft have a transponder operating in that kind of busy airspace? They
@@ -1016,7 +1016,7 @@ I would go the same way and think with that whole situation. It does awaken me a
 It might do you both good to know that the air traffic control. I asked the air traffic controller that we had on in the first hour if there was any official channel for him to report this to within the federal government. He works for the federal government. He said no. There really isn't.
 
 [01:11:01] Captain Carl:  
-Right. I think the Air Force dropped Project Blue Book, which was the memory serves, which was the official UFO reporting office, if you will, and they dropped that some years ago. whether it be for funding or whatever, but they discontinued Operation Blue Book at least, as far as I know, as far as the public is concerned, that was that was done away with some years ago.
+Right. I think the Air Force dropped Project Blue Book, which was the memory serves, which was the official UFO reporting office, if you will, and they dropped that some years ago. whether it be for funding or whatever, but they discontinued Operation Blue Book at least, as far as I know, as far as the public is concerned, that was done away with some years ago.
 
 [01:11:27] Art Bell:  
 Well, gee whiz! If for no other reason than safety, maybe we ought to have it going again. If we keep getting these reports with this kind of frequency from people like you,
@@ -1100,7 +1100,7 @@ Arthur Dames at your service.
 It's great to have you back, always, Ed. Always. Listen, there is so much going on that I almost don't know where to start. But I think I would like to start with what we just heard earlier today. I told you I give you the rough outline of what was going to be on the air tonight. You know, two commercial airline pilot crews coming on and laying out what they actually saw. And I said, if you have time, take a look at this, if you would. It occurred over the skies of Texas, and I even told you I think the airline companies, which I'm not mentioning on the air, and so you got to hear them. And I wonder if earlier today you took a look at this. I realize it's not enough time to really get into something like this, but what did you come up with?
 
 [01:24:51] Edward A. Dames:  
-It was enough time. Our technical remote viewing is a is a pretty good problem solving tool, and it's rapid. In cases like this, anybody with intermediate skills in TRV could solve a problem like this in about an hour and a half or two hours. So I did look at it, but I wanted good target reference material. I went to Peter Davenport's website and I downloaded the little paragraph on that October 26 incident, and so I looked at this anomaly. Now, when I target something like this, our our our brain is an oscillator, and our unconscious mind has access to all things as patterns of information, but I need the I need to turn my unconscious attention to the right target, so that I can I can objectify the data into my conscious awareness in terms of words or sketches and make sure I'm on the right target.
+It was enough time. Our technical remote viewing is a pretty good problem solving tool, and it's rapid. In cases like this, anybody with intermediate skills in TRV could solve a problem like this in about an hour and a half or two hours. So I did look at it, but I wanted good target reference material. I went to Peter Davenport's website and I downloaded the little paragraph on that October 26 incident, and so I looked at this anomaly. Now, when I target something like this, our our our brain is an oscillator, and our unconscious mind has access to all things as patterns of information, but I need the I need to turn my unconscious attention to the right target, so that I can I can objectify the data into my conscious awareness in terms of words or sketches and make sure I'm on the right target.
 
 [01:25:46] Art Bell:  
 Sure.
@@ -1136,7 +1136,7 @@ They observe something that they call an anomaly, and I use Peter Davenport's re
 Okay. Right. Yes. Okay. Okay.
 
 [01:26:57] Edward A. Dames:  
-That was not an alien object. We talked about alien objects before, but it was it was a real object, a single object, not three. Those were not lights. Those were control surfaces. That was an electrohydrodynamic vehicle.
+That was not an alien object. We talked about alien objects before, but it was a real object, a single object, not three. Those were not lights. Those were control surfaces. That was an electrohydrodynamic vehicle.
 
 [01:27:15] Art Bell:  
 A what?
@@ -1453,7 +1453,7 @@ If they were mounted on a missile, it would have just gone up and right back dow
 Well, in my own mind, I really have a difficult time delineating between what some people call a UFO or a glowing light, and what another person might call an angel or an entity. To me, it's a big blur together. So it could as easily be as an angel as it could be some sort of extraterrestrial craft, right?
 
 [01:55:11] Edward A. Dames:  
-As I've said, there is a technology involved. Now, the tech there appears to be a cooperation between whoever owns these technologies that are that are nominally millions of years ahead of anything that we have. In fact, I'm loath to even call them a technology, and the angelic agenda, but I will I will say this: even though there will in the future probably be a nuclear explosion, a nuclear weapon used in anger, I've talked about this. I think it will be on the part of the North Koreans. There will not be a nuclear war, and that is because, nor would there have ever been, because it's not allowed. You know, sterilized the garden.
+As I've said, there is a technology involved. Now, the tech there appears to be a cooperation between whoever owns these technologies that are nominally millions of years ahead of anything that we have. In fact, I'm loath to even call them a technology, and the angelic agenda, but I will I will say this: even though there will in the future probably be a nuclear explosion, a nuclear weapon used in anger, I've talked about this. I think it will be on the part of the North Koreans. There will not be a nuclear war, and that is because, nor would there have ever been, because it's not allowed. You know, sterilized the garden.
 
 [01:55:56] Art Bell:  
 Not allowed.
@@ -1555,7 +1555,7 @@ Yes, but there was something that there was no precedent for children killing ch
 That's right. Yes,
 
 [02:03:57] Edward A. Dames:  
-Like that. So what was making this happen? And that is why I wanted to investigate this idea that I think that Father Malachi Martin would have would have condoned of taking a look at the shadows, because good is everywhere. Good doesn't hide, and it doesn't need to be exposed. It's right out there. But this thing that we call evil, whether it's in the mind of man or whether it exists as a field force or whatever, it does best when it hides in the shadows. And what technical remote viewing can do is expose it. It can shine a light in those little shadowy nooks and corners, and that's what it does.
+Like that. So what was making this happen? And that is why I wanted to investigate this idea that I think that Father Malachi Martin would have condoned of taking a look at the shadows, because good is everywhere. Good doesn't hide, and it doesn't need to be exposed. It's right out there. But this thing that we call evil, whether it's in the mind of man or whether it exists as a field force or whatever, it does best when it hides in the shadows. And what technical remote viewing can do is expose it. It can shine a light in those little shadowy nooks and corners, and that's what it does.
 
 [02:04:37] Art Bell:  
 Kip Kinkel, who just killed his parents and then went to school and killed people, was just sentenced to life, what amounts to life in prison. And he made a statement, you know, in court the way they get to do after or prior to sentencing or whatever. And he talked about killing his parents, you know, almost calmly, and then the students calmly. And he, no doubt, said what his lawyers told him to say or what they cooked up beforehand about the regret and so forth. But it was really flat, Ed. It was like, you know, like, like eyes with. If you've ever seen somebody's eyes with nothing in them, just flat. That's the way the statement came out, kind of flat. This kid killed his parents and then killed other school children, and he's only one of many. Lately, it's been horrid. Not, as a matter of fact, not just children, but adults too. In Honolulu recently, Seattle. I think
@@ -2027,7 +2027,7 @@ There is at least one area in North America that is extremely active in terms of
 Right.
 
 [02:37:00] Edward A. Dames:  
-We were actually at one point. There was a. You know how you buzz someone with an aircraft. I've done this before too, playing around with people. Sure. They did it to us. Sure. They did. We never got. We never got one of them to. I'll use the term loosely to land ever. We were we were hoping that might happen, but it did not happen. But it we got real close.
+We were actually at one point. There was a. You know how you buzz someone with an aircraft. I've done this before too, playing around with people. Sure. They did it to us. Sure. They did. We never got. We never got one of them to. I'll use the term loosely to land ever. We were hoping that might happen, but it did not happen. But it we got real close.
 
 [02:37:21] Art Bell:  
 Well, you remember you and I were discussing the ranch that Nids sponsors and what it would take to get one to land, and you remember you mentioned a mother and a child.
@@ -2102,7 +2102,7 @@ And what's left is is a pretty small sample compared to what we carry now.
 Yes.
 
 [02:44:33] Art Bell:  
-I'm getting a number of faxes, Ed. Somebody wanted me to ask you if Flight 998, when you remote viewed this thing, did you happen to note there were early reports that it landed at Edwards Air Force Base, then later denied? Do you do you happen to know offhand, or were you not viewing that aspect?
+I'm getting a number of faxes, Ed. Somebody wanted me to ask you if Flight 998, when you remote viewed this thing, did you happen to note there were early reports that it landed at Edwards Air Force Base, then later denied? Do you happen to know offhand, or were you not viewing that aspect?
 
 [02:44:53] Edward A. Dames:  
 No, in technical remote viewing, it's extremely specific. When you qualify the search term, you think about library or internet search, you get exactly what you ask for. You don't want to become too general because you only you're only hanging in there for a 45 minute remote viewing session. You want to be able to make your search as elegant as possible so you can get the most unequivocal data in the shortest period of time. So this was pretty much cut and dried. Just I just wanted the cause of the crash. Period.

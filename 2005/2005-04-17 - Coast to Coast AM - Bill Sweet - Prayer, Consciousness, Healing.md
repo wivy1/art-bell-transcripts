@@ -1933,7 +1933,7 @@ They believed in God.
 Pardon me.
 
 [02:51:48] Bill Sweet:  
-They believed in God. Okay. They were they were spiritual people. They worked for the church. They were believing God.
+They believed in God. Okay. They were spiritual people. They worked for the church. They were believing God.
 
 [02:51:55] Caller 20:  
 Okay. Do you think they were looking for a link? Do you think they were trying to do what the Catholic Church has always denied, in order to link science and basically, I suppose, in today's life, the regular person,

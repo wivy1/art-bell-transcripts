@@ -1873,7 +1873,7 @@ Yeah, you were wondering about how the in Finland when they levitated the spider
 As a matter of fact, we've got a link on showing that on our website. Frogs, various plants, and all the rest of it levitated by large magnetic fields. Yes, sir.
 
 [02:55:08] Caller 26:  
-Yeah. Well, I was I was looking in an old chemistry book, and it says that a sodium chloride or salt is it's diamagnetic. Any magnetic field makes it repel, no matter which pole it is. But it's real weak. You need a strong magnetic field. And animals, spiders, and plants fell out of salt in them.
+Yeah. Well, I was looking in an old chemistry book, and it says that a sodium chloride or salt is it's diamagnetic. Any magnetic field makes it repel, no matter which pole it is. But it's real weak. You need a strong magnetic field. And animals, spiders, and plants fell out of salt in them.
 
 [02:55:29] Art Bell:  
 I'm sure, but I mean the content is so infinitesimal that it's honestly hard for me to imagine that it could be. But I guess you know anything could be. But but try this out for size. The scientist said, we don't know why we would do it, but we could do it with a human being. In other words, they could levitate you.

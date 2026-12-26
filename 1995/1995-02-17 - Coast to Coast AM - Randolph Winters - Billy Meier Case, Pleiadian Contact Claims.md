@@ -627,7 +627,7 @@ Did he?
 Yeah, he did.
 
 [00:55:30] Randolph Winters:  
-Well, he's probably tuning in then, because there are there are many people who have learned the ability through meditation to shift their consciousness into a neutral state, and you can draw upon events from the past and the future. It's rather a common technique taught to people, especially in the East, when they learn to meditate.
+Well, he's probably tuning in then, because there are many people who have learned the ability through meditation to shift their consciousness into a neutral state, and you can draw upon events from the past and the future. It's rather a common technique taught to people, especially in the East, when they learn to meditate.
 
 [00:55:47] Art Bell:  
 All right. Well, look. Let us begin. I know there's a lot more to tell, but there's a lot of people on the phones too that want to talk to you, and maybe they will draw us into some interesting directions. Okay. So let's go to the phone lines and see what awaits. East of the Rockies, you're on the air with Randolph Winters.

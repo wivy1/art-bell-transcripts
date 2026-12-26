@@ -380,7 +380,7 @@ No, no, no, no, no.
 And she had two little children. They were like three and four years old.
 
 [00:35:42] Art Bell:  
-I'm curious. Was it was it general knowledge in your little area that these creatures inhabit that area?
+I'm curious. Was it general knowledge in your little area that these creatures inhabit that area?
 
 [00:35:51] Elaine:  
 Very few people talk about it, Art.

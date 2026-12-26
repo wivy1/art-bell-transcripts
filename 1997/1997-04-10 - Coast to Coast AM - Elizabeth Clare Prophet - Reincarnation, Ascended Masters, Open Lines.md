@@ -152,7 +152,7 @@ Well, that's exactly what I see coming. I've got a kind of a favorite analogy, m
 I agree with you, and totally. It's frightening, and I think it starts with mothers going to work, and mothers have to be home with their children. Otherwise, they don't have that nurturing, and that sense of reverence for life.
 
 [00:19:30] Art Bell:  
-In your view, Elizabeth, is there is there any turning back, or is is our course in this acceleration of events unalterable?
+In your view, Elizabeth, is there any turning back, or is is our course in this acceleration of events unalterable?
 
 [00:19:46] Elizabeth Clare Prophet:  
 Did you say unalterable?
@@ -1403,7 +1403,7 @@ Fine, sir.
 Elizabeth, I had a question as far as in Hebrews it talks about it's the point that to man once to die and then the judgment. As far as your beliefs in reincarnation, how you take that scripture?
 
 [01:55:46] Elizabeth Clare Prophet:  
-I take that scripture to mean that we are given once to live and we are given many times to live. And when we are called home, we go through the resurrection. You see, this goes along with canceling out the Council of Nicaea. You come to the place here; it is given man once to die. Well, we know that it is it is not given to man once to die, because we know the law of reincarnation.
+I take that scripture to mean that we are given once to live and we are given many times to live. And when we are called home, we go through the resurrection. You see, this goes along with canceling out the Council of Nicaea. You come to the place here; it is given man once to die. Well, we know that it is not given to man once to die, because we know the law of reincarnation.
 
 [01:56:20] Caller 13:  
 But you, so you say that scripture is untrue then, right?
@@ -1541,7 +1541,7 @@ I'm the guy that used to post on your news group back before it was invaded abou
 I see.
 
 [02:02:36] Caller 16:  
-Anyway, it seems that you were kind of affected by her, and I was I was kind of interested in reversing your question and what we thought to like, what you thought. I've never heard you.
+Anyway, it seems that you were kind of affected by her, and I was kind of interested in reversing your question and what we thought to like, what you thought. I've never heard you.
 
 [02:02:50] Art Bell:  
 All right,

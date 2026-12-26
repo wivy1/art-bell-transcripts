@@ -184,7 +184,7 @@ All right. Now I want to. I'm a slight bit of a technical person, so I want to a
 Oh sure. The exact nature of what was in this field, for example, aside from the fact that we're they were talking about pulsing magnetic resonance. All right. And there isn't a fact I believe called refraction, or no, there's it's another name for it's a resonant something else. I can't think of it right off the top of my head right now. But anyway, what happens is it causes certain things to happen in vapors, for example, to it causes the vapor to start to have like a mirror-like effect, and it will actually reflect light back like it's on a mirror or something. And these are the kind of things that you're going to run into, which is what they were trying to do when you start messing around with things like this. So everything about the story, in terms of you know what they were trying to do, it matches up with you if you look at the physics texts about it. In fact, as a matter of fact, most of the material that backs up the story of the Philadelphia experiment, I found in a college physics book called Physics Volume One by Richard Wolfson and J. M. Pasha or Pasachoff, and you know it's pretty amazing. In fact, on the cover of this book, it has a photograph, a full color photograph from Sandia National Laboratories, and what it's showing is this particle accelerator kind of a device in that's sitting in water, and it's causing a dielectric breakdown of the air near the surface of the water, and it's and it's giving you the same effects that were supposed to be part of the first stages of the Philadelphia experiment. So we can see for our own eyes, you know, if you have this book, you know, you can you can look at this and see exactly the same kind of things that witnesses of the Philadelphia experiment claimed that they were they were seeing.
 
 [00:17:11] Art Bell:  
-All right. Well, one big part of the Philadelphia experiment, no matter how much of the rest of the time travel you either believe or don't believe, is that this incredible field produced? Maybe maybe they forgot about the biological effects, but we are we are electrical beings.
+All right. Well, one big part of the Philadelphia experiment, no matter how much of the rest of the time travel you either believe or don't believe, is that this incredible field produced? Maybe maybe they forgot about the biological effects, but we are electrical beings.
 
 [00:17:29] Marshall Barnes:  
 Yeah,
@@ -802,7 +802,7 @@ Now, see, that's that that is an outgrowth of what allegedly they were trying to
 Right?
 
 [01:09:59] Marshall Barnes:  
-And we ended up with some of the best radar stuff because we had the British help us out, and they're the ones that made most advances on radar, at least initially. The Germans were in the game too, but the British beat them out. I mean they were they were just better at it, right? So, but what you're describing is an outgrowth of what the Philadelphia experiment was trying to do, one part of it at least,
+And we ended up with some of the best radar stuff because we had the British help us out, and they're the ones that made most advances on radar, at least initially. The Germans were in the game too, but the British beat them out. I mean they were just better at it, right? So, but what you're describing is an outgrowth of what the Philadelphia experiment was trying to do, one part of it at least,
 
 [01:10:20] Caller 10 (Brian):  
 Right? And then they do they do optical stuff too, like they had a couple cranes they kept on the boats. They move out in the middle of the deck, so if it saw optically, it appeared as though it had cranes on the deck, like a cargo ship, or something like that, from a from an optical point of view, but
@@ -913,7 +913,7 @@ Fine.
 Yes, Marshall. I have two quick questions for you. A comment. Number one, what magnetic resonance field are you using?
 
 [01:15:45] Marshall Barnes:  
-Well, okay, now I'm working with that kind of material. I was I was only testing what what effects refraction would have on light and whether or not the refracted light would cause optical mirages like was described in the experiment. And it does. I have done that, but I didn't do it with electromagnetic field or anything.
+Well, okay, now I'm working with that kind of material. I was only testing what what effects refraction would have on light and whether or not the refracted light would cause optical mirages like was described in the experiment. And it does. I have done that, but I didn't do it with electromagnetic field or anything.
 
 [01:16:03] Caller 13:  
 Okay, we found through research that by generating a electromagnetic field strong enough and what we call a hiker wave, hiker,
@@ -994,7 +994,7 @@ Yeah, yeah, he's in the right ballpark. Yeah, I'm with him.
 All right.
 
 [01:18:26] Marshall Barnes:  
-Because the field the what they supposedly had was at least three fields, okay, that were rotating and they were feeding into each other. They were pulling electromagnetic fields feeding into each other, and they were they were rotating at different angles, okay. And
+Because the field the what they supposedly had was at least three fields, okay, that were rotating and they were feeding into each other. They were pulling electromagnetic fields feeding into each other, and they were rotating at different angles, okay. And
 
 [01:18:41] Caller 13:  
 And that's what
@@ -1189,7 +1189,7 @@ I was actually talking to him.
 We
 
 [01:33:10] Caller 14:  
-Were talking. We had a number sequence we went through, and and when we went when we got to twelve and a half, I looked over and he was he was not there.
+Were talking. We had a number sequence we went through, and and when we went when we got to twelve and a half, I looked over and he was not there.
 
 [01:33:20] Art Bell:  
 The number sequence, I take it, was part of
@@ -2008,7 +2008,7 @@ They're calling. I don't. To me, that sounds like a valid reason.
 Well, but I have a question here, Art. That's an Islamic ritual. We have a Jewish ritual in this country too for men.
 
 [02:13:53] Art Bell:  
-Well, look, but it's not something that you are absolutely forced to do. It's not something you're forced to do. And this is this is something that is done to adult women. I consider it to be a violation of human rights. Human rights. That's a mutilation. And that's done as an adult. So come on, don't serve me up that. Back to it we go. West of the Rockies, you’re on the air.
+Well, look, but it's not something that you are absolutely forced to do. It's not something you're forced to do. And this is something that is done to adult women. I consider it to be a violation of human rights. Human rights. That's a mutilation. And that's done as an adult. So come on, don't serve me up that. Back to it we go. West of the Rockies, you’re on the air.
 
 [02:14:26] Caller 30:  
 I heard. I wanted to throw this thought out to you and your listeners when, when and if the government comes out talking about yes, there definitely are alien beings. They're invisible to us and all this. Just think what will happen when it. Well, you look at the insurance implications. Where you see airplanes that had what they used to call mechanical or person failure. They'd say, " Oh no, that was going through like an alien village or something," and they messed with the controls. So you can't blame the people for messing around with the.
@@ -2527,7 +2527,7 @@ Really?
 Yeah.
 
 [02:36:36] Art Bell:  
-Well, can you can you send it off to me?
+Well, can you send it off to me?
 
 [02:36:39] Caller 37:  
 Ah, yeah, I can give it a try.

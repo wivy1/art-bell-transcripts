@@ -149,7 +149,7 @@ I know, and I'm ashamed to admit it. But I, for many years, when in childhood, I
 All right, let us for a second stay with flight 800, since we're using that. Okay. Does does this mean then that no matter how many explosive sniffing detectors and dogs and searches and things they do, if flight 800 was meant to come out of the sky, and take those people onward. It will happen no matter what.
 
 [00:16:36] Michael Newton:  
-Well, you know, there is there is a little bit of a variable to that. We have free will. There is an element of free will in karma. Now, there are people who were supposed to board that flight who did not board the flight for a number of reasons. Now, one could argue then that the law of karma is is is not set fully in concrete because that we have decisions that we can freely arrive at on major paths. We have offshoots of it. It would be difficult for me, Art, to tell you about the people who did not board the flight unless they unless I you know there was some reason why they didn't board the flight unless I had a chance to
+Well, you know, there is a little bit of a variable to that. We have free will. There is an element of free will in karma. Now, there are people who were supposed to board that flight who did not board the flight for a number of reasons. Now, one could argue then that the law of karma is is is not set fully in concrete because that we have decisions that we can freely arrive at on major paths. We have offshoots of it. It would be difficult for me, Art, to tell you about the people who did not board the flight unless they unless I you know there was some reason why they didn't board the flight unless I had a chance to
 
 [00:17:22] Art Bell:  
 Yes would they making make an interesting study those people who didn't board the flight
@@ -841,7 +841,7 @@ About that? You mean a physical harm or torture of the soul or something over th
 Same kind of torture goes back onto you.
 
 [01:11:49] Art Bell:  
-I follow you. Is it is it that direct?
+I follow you. Is it that direct?
 
 [01:11:52] Michael Newton:  
 No, it is not at all. Hollywood loves to shock and scare people, and the kind of thing it involves torture is not something that's really part of spiritual life at all. I pointed out earlier on the show that if you have committed wrongdoing against someone, very oftentimes you may come back as a victim in your next life, undergoing the same kinds of distress and trauma that you perpetrated on someone else, perhaps in a different form because you're in a different body, but you have volunteered to do so in order to learn that lesson. So we talked a little earlier on the show about that particular issue, but as far as torture and that kind of thing, no, that's that's not something that's a part of spiritual life.

@@ -960,7 +960,7 @@ The way we did it this time was not to. Timeline is difficult. Mind is outside o
 So you're saying that everybody's trajectory began looking at the same thing, which was being underground,
 
 [01:18:31] Edward A. Dames:  
-Except for one man. One man. One man. His trajectory was put him in terms of a very fulfilling optimum life. Put him on essentially a cruise ship, which is something he always wanted to do, and that was his trajectory. And he died six months after the course; he was eighty something years old. So his trajectory, he wasn't going to make it to see this event, and that was that was his optimum life projection, right there.
+Except for one man. One man. One man. His trajectory was put him in terms of a very fulfilling optimum life. Put him on essentially a cruise ship, which is something he always wanted to do, and that was his trajectory. And he died six months after the course; he was eighty something years old. So his trajectory, he wasn't going to make it to see this event, and that was his optimum life projection, right there.
 
 [01:18:59] Art Bell:  
 Well, how old or what age range are the people that you look at whose trajectory was common?
@@ -1426,7 +1426,7 @@ Oh man! All right, fine, fine. Go ahead.
 Now prayer is different. No, I won't do it. It's already being done anyway. Prayer is different. Prayer is is is a petition to outside agencies. For instance, if your fans really cared about your back, really cared about your back, and actually said a prayer for your back to heal, what we would call in the vernacular a miracle, that would be different because now you're evoking an outside agency.
 
 [01:54:41] Art Bell:  
-I'll tell you something, Ed. At my worst moments with my back, and it's been really, really bad, Ed. I mean, I'm not a human being anymore. I'm just a lump, unable to move, and in pain. Even stationary position can't get up. Had to use a walker for a while. I mean, it was really embarrassing, damn walker. And and it was it was the only way I could even move. And at that, there were times when I couldn't even use that. I couldn't even move. I mean, I was just dehumanized by this back problem. And there have been some of the worst times, Ed, when I thought, you know, I sure would love to be the beneficiary of that. But you know, it's selfish, and I
+I'll tell you something, Ed. At my worst moments with my back, and it's been really, really bad, Ed. I mean, I'm not a human being anymore. I'm just a lump, unable to move, and in pain. Even stationary position can't get up. Had to use a walker for a while. I mean, it was really embarrassing, damn walker. And and it was the only way I could even move. And at that, there were times when I couldn't even use that. I couldn't even move. I mean, I was just dehumanized by this back problem. And there have been some of the worst times, Ed, when I thought, you know, I sure would love to be the beneficiary of that. But you know, it's selfish, and I
 
 [01:55:24] Edward A. Dames:  
 That's right. And that's why you would not do it.
@@ -1702,7 +1702,7 @@ Hello, Ed.
 Yes,
 
 [02:16:51] Caller 8:  
-I want to ask you: could you could you remote view the singular claims that the Bible makes concerning Jesus of Nazareth? I was thinking specifically on scriptures such as that He is the only name under heaven by which men must be saved, and also John three sixteen: For God so loved the world that He gave His only begotten Son.
+I want to ask you: could you remote view the singular claims that the Bible makes concerning Jesus of Nazareth? I was thinking specifically on scriptures such as that He is the only name under heaven by which men must be saved, and also John three sixteen: For God so loved the world that He gave His only begotten Son.
 
 [02:17:10] Edward A. Dames:  
 No, we could not. It's too abstract. There's nothing we can get our teeth into. We have to. We need something that's physical, an actual. In almost all cases, we need to have something that's physically related to the target, rather than an abstract.
@@ -1896,7 +1896,7 @@ Glenn Kimball.
 Glenn Kimball emailed me, very nice email, and asked me if I might want to participate in doing that. We we don't have, we can't do it. We just didn't have the time. I'd love to do it, but we don't have the time to really dedicate to that. And I'm not, I don't know about the Mount Hood phenomenon. What's going on?
 
 [02:25:56] Art Bell:  
-Well, I don't either. Ed, is it easy to look back? Is it is easy or easier to look back than it is to look forward, or is it is it equally easy, or hard?
+Well, I don't either. Ed, is it easy to look back? Is it is easy or easier to look back than it is to look forward, or is it equally easy, or hard?
 
 [02:26:10] Edward A. Dames:  
 It's no, it's not equal. Events that haven't the sort of an event horizon that exists going forward in time for remote viewers, that doesn't exist in the past. If if we can effectively use, let's say, a team of six remote viewers to look at an and they describe an event in the future, let's say an explosion somewhere, then that event is usually a fait accompli. It's going to happen. Other otherwise, I would say that things are sometimes fuzzy in the future unless they're very big
@@ -2186,7 +2186,7 @@ Yes, we did another show, and I guess I would have to catch you up on all of tha
 Oh yes, yes there is. But we have to sit down with geologists and make sure we're on the same sheet of music about what the reference search terms are. What are they referring to? Let's say the Mohorovičić layer or something like that, the origin of it or something like that, and actually work with the experts.
 
 [02:39:42] Art Bell:  
-Or is there is there is there a core of hot lava in the earth, is it solid iron?
+Or is there a core of hot lava in the earth, is it solid iron?
 
 [02:39:49] Edward A. Dames:  
 We can give what we do in our projects is we run controls. For instance, I have a couple of international reporters and I use them as controls a lot. They have no idea of what targets they've been given. They're just tasked with a couple of random numbers, and and they're making so. We would if we were to run a project like this, which is heavily front loaded with our what we taught in school, that those ideas, we would have to use controls.

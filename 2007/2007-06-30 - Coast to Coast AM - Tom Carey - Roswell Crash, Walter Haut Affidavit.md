@@ -491,7 +491,7 @@ No, I don't. I don't think they will.
 I've got to tell you, Tom. This virtually cinches it for me. I mean, I had a big question mark over Roswell all my life, but this really does cinch it for me. It honestly does. People, they just don't. Look, I said it to the audience in the first hour, and I'll say it to you now. If he had wanted to make something of this, he was in a position where he could have written books, made a lot of money, done any TV and radio appearance he wished to do, and really just he could have done anything he wanted while he was alive with this. So the fact that he didn't, and and wrote this document, sworn affidavit, and and only to be opened after he was dead, it really does cinch it for me, Tom. What about you?
 
 [00:56:36] Tom Carey:  
-Well, Art, I was I was convinced before the sealed statement. For me, the sealed statement is sort of the icing on the cake because I already had come to the conclusion of what went down at Roswell because because of our investigation, which is ongoing.
+Well, Art, I was convinced before the sealed statement. For me, the sealed statement is sort of the icing on the cake because I already had come to the conclusion of what went down at Roswell because because of our investigation, which is ongoing.
 
 [00:56:58] Art Bell:  
 Okay, and I would like to talk about that. In other words, yes, you were convinced before this. Well, I wasn't, but I'd be very interested in hearing what did it for you. I know you've been investigating for years, so maybe you can sort of, I don't know, lead us through your investigation and get to what actually cinched it for you prior to this.
@@ -680,7 +680,7 @@ Well, that he wouldn't get back to where he came from. That he was more or less 
 How much, how much credence do you give to this report?
 
 [01:17:22] Tom Carey:  
-Well, it was told by a public official in Roswell, who was at the site, and we got it. He was he was gone by the time that the investigators came around, and we got it from a family member, and whom we believe. So, we think the credibility of the story is high. He had no reason to make this up. He didn't make any money off of it, and it was told to the family at the time, not not after the books came out. But it was told in 1947. The family was severely threatened with their lives, never to speak of this. And we got the story in the 90s, few years ago.
+Well, it was told by a public official in Roswell, who was at the site, and we got it. He was gone by the time that the investigators came around, and we got it from a family member, and whom we believe. So, we think the credibility of the story is high. He had no reason to make this up. He didn't make any money off of it, and it was told to the family at the time, not not after the books came out. But it was told in 1947. The family was severely threatened with their lives, never to speak of this. And we got the story in the 90s, few years ago.
 
 [01:18:13] Art Bell:  
 By the way, folks, this is breaking in a sense. So, if you want to read about it, `coasttocoastam.com`. We've got it up there now. Scroll down on the front page. Hot stories for Saturday, June 30th. Roswell officers' deathbed admission is the title of the story. This one from thisislondon.co.uk. So, this one's coming from Great Britain, and we've managed to get it up there.
@@ -692,7 +692,7 @@ I would like to report that they're getting their story from our book, Witness t
 Got it. Clearly, you had it ahead of seemingly everybody else. Was there anybody at all, Tom, to your knowledge, that broke this story ahead of your book?
 
 [01:18:59] Tom Carey:  
-No, because there were there were only two copies of the sealed statement: one that the family had, and one that our we had a copy. Our investigation had so no no one else.
+No, because there were only two copies of the sealed statement: one that the family had, and one that our we had a copy. Our investigation had so no no one else.
 
 [01:19:12] Art Bell:  
 I love the way the world's press operates. I just absolutely love it, Tom. Hold tight. We're a breaking news evening underway. Tom Carey is my guest. The subject is Roswell, but the news for us is brand new. All right. I've just been sent something that I'd like to authenticate, Tom. If you're there, I've got a quick question for you. If you were to hear the affidavit of Walter G. Haut, would you be able to authenticate it?
@@ -776,7 +776,7 @@ Loaned around?
 Yes, to various military bases that had facilities to examine them further. One being one that I'm aware of is Randolph Air Force Base near San Antonio, Texas. We had a story from a fellow who was a civilian there back in 1964. That's back when I was in the Air Force. That he saw one there, and Randolph has an Aero Medical Facility, which is a, you know, a medical facility, and he saw one there in 1964. We have reports of one or more being in Florida. There's three bases that I know of: Homestead, Eglin, and MacDill. I don't know which one, but certainly reports there. We know one of the flights went there out of Roswell. Well, we know one of the flights went to Florida. Whether it took one of the bodies, we don't know, but we can speculate.
 
 [01:32:14] Art Bell:  
-All right, Tom. Here's another speculative question. This was a long time ago now, 60 years ago now. Tom, do we do we do we think we understand why the government, the military, why our leaders felt it necessary for this amount of time to keep this? You know, I mean, it's the biggest story in the world. There is not a bigger story if we've been visited by beings from elsewhere. Why they felt it necessary to keep this secret for 60 years?
+All right, Tom. Here's another speculative question. This was a long time ago now, 60 years ago now. Tom, do we think we understand why the government, the military, why our leaders felt it necessary for this amount of time to keep this? You know, I mean, it's the biggest story in the world. There is not a bigger story if we've been visited by beings from elsewhere. Why they felt it necessary to keep this secret for 60 years?
 
 [01:32:55] Tom Carey:  
 We don't believe there's any logical reason today to keep it to keep it secret, because because of the discoveries of other planets in the universe.
@@ -1313,7 +1313,7 @@ No, he didn't. He didn't ever say he saw the bodies. He just saw the material be
 Okay.
 
 [02:07:29] Caller 8 (John):  
-He but Walter had Walter had talked to my dad and told him about the about the bodies and about the other things and there were there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they lived up to their oath of silence they didn't want to mess it up I mean they were they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
+He but Walter had Walter had talked to my dad and told him about the about the bodies and about the other things and there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they lived up to their oath of silence they didn't want to mess it up I mean they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
 
 [02:08:11] Art Bell:  
 Yeah, I was going to say it's a very different generation we're in now
@@ -1688,7 +1688,7 @@ Okay, I didn't know her name, but I thought is she included in your book because
 She's not only included her pictures in there too that I took.
 
 [02:33:59] Caller 15 (Ed):  
-Okay, great. If you can get a copy, if you can get a copy of that Good Morning America episode, it was pretty shocking. And Joan Lunden got fired shortly afterwards. I don't know if it was related, but it was it was pretty shocking the way it appeared because it was kind of stunted. They went to a commercial immediately.
+Okay, great. If you can get a copy, if you can get a copy of that Good Morning America episode, it was pretty shocking. And Joan Lunden got fired shortly afterwards. I don't know if it was related, but it was pretty shocking the way it appeared because it was kind of stunted. They went to a commercial immediately.
 
 [02:34:16] Art Bell:  
 Really,

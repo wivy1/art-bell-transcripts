@@ -882,7 +882,7 @@ Okay, we went over there to investigate and both our motorcycles were standing s
 And well, did you see how they did that? If you were watching,
 
 [01:17:23] Caller 4:  
-No, we didn't. We were we were hiding and behind an outcropping of rock. No, we didn't.
+No, we didn't. We were hiding and behind an outcropping of rock. No, we didn't.
 
 [01:17:29] Budd Hopkins:  
 You did kind of peek out to see what they were doing.

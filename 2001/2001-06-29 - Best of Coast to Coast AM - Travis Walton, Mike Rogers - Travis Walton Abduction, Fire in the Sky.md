@@ -210,7 +210,7 @@ I understand. Was there any noise?
 Yeah, it was a very strange sort of a sound, a kind of a high-pitched, cyclic sound, with some real deep tones. It just, you know, seemed to be so deep you couldn't, almost couldn't hear it.
 
 [00:10:26] Art Bell:  
-Would you would you describe it? Would you describe it as real loud or just there?
+Would you describe it? Would you describe it as real loud or just there?
 
 [00:10:31] Travis Walton:  
 Well, it was just there. Wasn't tremendously loud at first, but then when I got closer, and it suddenly got louder and started to move, and it rose up a little bit, and that really scared me. And they're
@@ -252,7 +252,7 @@ Mm-hmm.
 And as soon as I raised up to go, bam! That's when I went out.
 
 [00:11:56] Art Bell:  
-Just at the very moment, common sense overtook you. Now, in the movie, it showed this bolt of light that came down and literally threw you up in the air. Is that is that accurate or is that dramatic license?
+Just at the very moment, common sense overtook you. Now, in the movie, it showed this bolt of light that came down and literally threw you up in the air. Is that accurate or is that dramatic license?
 
 [00:12:12] Mike Rogers:  
 What they did there in the movie didn't quite look the way it actually happened. In fact, the movie didn't make it quite dramatic enough. The movie did some things that were a little a little exaggerated. In other places, they under-exaggerated, and that's one of the places where the movie didn't make it as dramatic as it was in real life. The thing that hit Travis, whatever it was, was so powerful that it blew him back like an explosion. It didn't it didn't gently lift him up and throw him back like that. It it was his going backwards was the result of a very hard blast of some kind. I've described it many times as like a hand grenade going off in front of him, and he was blown backwards, literally.
@@ -327,7 +327,7 @@ And you know, crashed down on its shocks real hard, and.
 All right.
 
 [00:14:51] Mike Rogers:  
-Yeah, it was it was a real crazy panicked flight.
+Yeah, it was a real crazy panicked flight.
 
 [00:14:57] Art Bell:  
 How far down the road going? I guess, still going down the mountain, right? How far down the mountain did you get? How much further away from the scene did you get before you started talking about stopping and going back?
@@ -391,7 +391,7 @@ Mile away.
 Quarter of a mile away, and you saw it lift up and streak away at this point?
 
 [00:20:16] Mike Rogers:  
-Right. It was it was so fast, and you know you couldn't see it clearly because you're looking through the trees. Remember these trees right next to us are are reaching to the sky, and there wasn't any way that that you can see anything clearly. But you can see through the foliage. You can see this light a quarter of a mile away raise up and streak away.
+Right. It was so fast, and you know you couldn't see it clearly because you're looking through the trees. Remember these trees right next to us are are reaching to the sky, and there wasn't any way that that you can see anything clearly. But you can see through the foliage. You can see this light a quarter of a mile away raise up and streak away.
 
 [00:20:36] Art Bell:  
 Wow.
@@ -457,7 +457,7 @@ And we had the one flashlight, but we walked up and down the ridge. We looked fo
 So he had to be taken.
 
 [00:27:14] Mike Rogers:  
-Yeah, well, everything put together, all this put together, made that very strong. And by the time we left there to head back down the hill to notify the authorities, we felt that he was taken. I mean, it was it was a real strong feeling. We had no other explanation. We know that he didn't walk out of there. We know that we didn't feel he was hurt in the first place. You know, he looked dead when he hit the ground, and we were certain that he had been abducted.
+Yeah, well, everything put together, all this put together, made that very strong. And by the time we left there to head back down the hill to notify the authorities, we felt that he was taken. I mean, it was a real strong feeling. We had no other explanation. We know that he didn't walk out of there. We know that we didn't feel he was hurt in the first place. You know, he looked dead when he hit the ground, and we were certain that he had been abducted.
 
 [00:27:47] Art Bell:  
 All right, so you guys drove back to town, probably half in a state of shock the whole way, and reached this cafe gas station that they showed in the movie. Is that accurate?
@@ -472,7 +472,7 @@ And because you had been the crew chief, so in certain, they would imagine that 
 Well, a guy who they even changed his name in the movie. His real name is Ken Peterson. In the movie, they called him something else. I don't remember right now what it was.
 
 [00:28:42] Art Bell:  
-Had you had you guys made a decision, all of you, that you would call? I mean, you knew.
+Had you guys made a decision, all of you, that you would call? I mean, you knew.
 
 [00:28:46] Mike Rogers:  
 No, that was the problem. I would have called normally, but I was against it. I didn't believe that that we would be believed. I thought that we should report it as a person in our crew missing. Somebody got lost, and and try to get somebody to help us search for him. In fact, I didn't even want to notify the authorities. I thought we ought to just get some people. I didn't have a deliberate plan in mind. I just
@@ -487,7 +487,7 @@ Yeah, I just knew that we needed to look for him before the authorities were not
 Yeah.
 
 [00:29:21] Mike Rogers:  
-And and that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was he was the guy in the movie that was even though they changed his name, he was depicted as the choir boy, the steadfast.
+And and that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was the guy in the movie that was even though they changed his name, he was depicted as the choir boy, the steadfast.
 
 [00:29:41] Art Bell:  
 The churchgoing fellow.
@@ -598,7 +598,7 @@ I try to avoid.
 All right, back now, Mike, to you. So, this went on. There was five days of pure hell. I mean, Travis was gone for five days. What did that? What happened? You talked to the police the first time, I guess. They arrived and you started telling them this story.
 
 [00:35:01] Mike Rogers:  
-Yeah, it was it was a very harrowing five days. Believe me, it was the worst five days of my life, and it didn't get much better the next several days after that. But yeah, they the sheriff, although he's always held held a line publicly that he's skeptical, I think he was the only one of the three police officers that we met with that that night that gave us a glimmer of hope. He partly believed, at least at least he his mind was open to the possibility that what we were saying altogether was true.
+Yeah, it was a very harrowing five days. Believe me, it was the worst five days of my life, and it didn't get much better the next several days after that. But yeah, they the sheriff, although he's always held held a line publicly that he's skeptical, I think he was the only one of the three police officers that we met with that that night that gave us a glimmer of hope. He partly believed, at least at least he his mind was open to the possibility that what we were saying altogether was true.
 
 [00:35:36] Art Bell:  
 Well, here's a guy who probably knew you. It's a pretty small town there, and he knew your character. So,
@@ -901,7 +901,7 @@ Yeah, I was lying on my back, and there was a light above me. And
 I know what you mean. You're kind of half conscious, in and out, in and out. I've been there myself. So you slowly, slowly came toward consciousness.
 
 [00:55:15] Travis Walton:  
-Yeah, and there was this thing lying across my chest. It was kind of like holding me down. I wasn't moving too much because it hurt, and I was felt really, really weak. But when I finally got where I could focus my eyes and made out these you know these faces that were standing over me, you know they were not doctors. This was this was something that just totally blew me away. Is the appearance of these creatures?
+Yeah, and there was this thing lying across my chest. It was kind of like holding me down. I wasn't moving too much because it hurt, and I was felt really, really weak. But when I finally got where I could focus my eyes and made out these you know these faces that were standing over me, you know they were not doctors. This was something that just totally blew me away. Is the appearance of these creatures?
 
 [00:55:42] Art Bell:  
 Can you describe them? Can you remember generally how they looked?
@@ -913,7 +913,7 @@ Well, they were humanoid. You know, they had. They were just large eyes, kind of
 No hair.
 
 [00:56:02] Travis Walton:  
-It was it was just such a shock. It was just you know combined with the pain and and you know not being able to breathe. I just flipped out.
+It was just such a shock. It was just you know combined with the pain and and you know not being able to breathe. I just flipped out.
 
 [00:56:11] Art Bell:  
 Were they just standing around you, or were they communicating among themselves, can you recall?
@@ -1020,7 +1020,7 @@ Wow. They left.
 I don't know whether there was some sort of time dilation or contraction effect going on here, or if I was just unconscious the rest of the time.
 
 [01:00:14] Art Bell:  
-Maybe, maybe it was your last. It was the last hour before you were actually returned. Maybe you were unconscious for a very long time. I know that in the movie they had they examined you when you got back, and they said you had not eaten or had anything to drink in five days. Is that is that accurate?
+Maybe, maybe it was your last. It was the last hour before you were actually returned. Maybe you were unconscious for a very long time. I know that in the movie they had they examined you when you got back, and they said you had not eaten or had anything to drink in five days. Is that accurate?
 
 [01:00:35] Travis Walton:  
 Well, the medical tests are kind of. I don't know. I need to look into this, perhaps. But they say that if you haven't eaten for five days, that you'll have certain chemicals in your urine that will, you know,
@@ -1289,7 +1289,7 @@ Taking a lie detector test, passed two separate tests with two separate lines of
 I was about to ask that Travis took one himself.
 
 [01:18:13] Mike Rogers:  
-Yeah, well, he Travis took one years ago, back and you know when this right after this happened and passed passed it, but you know this was this was first time that Travis had taken a test with the state police polygraph examiner.
+Yeah, well, he Travis took one years ago, back and you know when this right after this happened and passed passed it, but you know this was first time that Travis had taken a test with the state police polygraph examiner.
 
 [01:18:26] Art Bell:  
 And the new whiz bang technology.
@@ -1358,13 +1358,13 @@ No, nothing.
 Nothing like it. Wow. So what did you do, Mike? You heard he was back. You heard he was in Phoenix, and after you sighed a big sigh of relief, I'm sure, because you were accused, and your friend's back. What did you do?
 
 [01:22:24] Mike Rogers:  
-Well, obviously, I wanted to get down there and see him, you know, I wasn't able to do that for another couple of days more. It was it was like maybe three days before I was actually able to see him for the first time. And this is one area where where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet, and and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
+Well, obviously, I wanted to get down there and see him, you know, I wasn't able to do that for another couple of days more. It was like maybe three days before I was actually able to see him for the first time. And this is one area where where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet, and and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
 
 [01:22:59] Art Bell:  
 That's right.
 
 [01:23:00] Mike Rogers:  
-And in reality, this thing was a media circus. There were there were a whole team of doctors and people there, and they had him bound up for several days before I was able to ever get a first glance at him.
+And in reality, this thing was a media circus. There were a whole team of doctors and people there, and they had him bound up for several days before I was able to ever get a first glance at him.
 
 [01:23:13] Travis Walton:  
 Couldn't hardly go anywhere. Walking across the parking lot of the hospital: "Hey, there he is! There he is!"
@@ -1433,7 +1433,7 @@ Unless they have technology that doesn't require a major blood vessel.
 Yeah. There was also the possibility it was just an injury that I'd received at work right before this happened.
 
 [01:26:49] Art Bell:  
-Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it is it a major trauma to your life, or is it?
+Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it a major trauma to your life, or is it?
 
 [01:27:02] Travis Walton:  
 You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
@@ -1613,7 +1613,7 @@ Other than when some crazy person from the media, like me, comes along and talks
 Well, I work at not letting it. You know, when somebody brings it up, I never bring it up, and I just never bring up the topic of conversation.
 
 [01:36:24] Art Bell:  
-I can't blame you. Are are the two of you now close? Would you would you both say you're close since it or what?
+I can't blame you. Are are the two of you now close? Would you both say you're close since it or what?
 
 [01:36:34] Travis Walton:  
 Well, we were close, you know, prior to the incident, and you know we had a falling out in the interim, but we've kind of passed things up and we're getting, you know, to where we. More like it was before.
@@ -1685,7 +1685,7 @@ The movie did a lot for it too.
 And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the movie, you know, said the same sorts of things.
 
 [01:39:42] Art Bell:  
-Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened. All the rest of it. When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you were you amused, upset, angry?
+Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened. All the rest of it. When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you amused, upset, angry?
 
 [01:40:13] Travis Walton:  
 Well, you know, it kind of became apparent to me in a sort of a gradual way that how these departures were being made, and I was I fought against that as best I could and successfully to a certain extent. You should have seen what they wanted to do.
@@ -1972,13 +1972,13 @@ And so you know, I knew it wasn't following us, so it seemed safe to be there fo
 All right. So that's when a conversation ensued, and I guess a bit of a was it an argument or just a conversation about hey, we got to go go back, you know?
 
 [01:59:14] Mike Rogers:  
-It wasn't either one. It was it was extremely hectic. I mean, much of what some of the guys were saying, I couldn't even tell what they were saying, and maybe I wasn't so you know so articulate myself. I mean, you know, this was the most incredible thing that could ever happen to somebody, especially 20 years ago.
+It wasn't either one. It was extremely hectic. I mean, much of what some of the guys were saying, I couldn't even tell what they were saying, and maybe I wasn't so you know so articulate myself. I mean, you know, this was the most incredible thing that could ever happen to somebody, especially 20 years ago.
 
 [01:59:35] Art Bell:  
 Sure.
 
 [01:59:35] Mike Rogers:  
-You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was it was horrifying, and and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It was it was terrifying and and perplexing, and and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Kim I think brought it up first. One of us, me or Kim, that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him. And that that idea wasn't floating too well right there.
+You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was it was horrifying, and and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It was terrifying and and perplexing, and and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Kim I think brought it up first. One of us, me or Kim, that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him. And that that idea wasn't floating too well right there.
 
 [02:00:26] Art Bell:  
 What kind of a boss were you? I mean, were you the absolute word of the group, the leader of the group, or sort of the loose leader of the group?
@@ -2040,7 +2040,7 @@ I see.
 All right. So anyway, there you were all in the truck. You got back to the scene. You knew where Travis roughly where his body, where you had last seen it. So obviously you rushed over there.
 
 [02:03:36] Mike Rogers:  
-Yeah, there was there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one, or the first one we'd come into from the other direction, and and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out, and I could see them intermittently through the sticky pine needles laying on the ground there.
+Yeah, there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one, or the first one we'd come into from the other direction, and and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out, and I could see them intermittently through the sticky pine needles laying on the ground there.
 
 [02:04:02] Art Bell:  
 So you knew you were in the right place.
@@ -2112,7 +2112,7 @@ Well, I can imagine. Now, there there might have been some reason for it. In oth
 Well, well, there had been a number of incidents over the previous months. You know, we weren't all close buddies. We were just coworkers.
 
 [02:12:25] Mike Rogers:  
-Right. And Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate. But Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was he was against everybody. And he at one time or another. In fact, I'd even had a fist fight with him earlier that year, over some over a problem. But you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If if I would have been one of the sheriffs or or anybody else looking on at this thing from the outside, not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up, and every time it did, we were, you know, more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll do it. And the following Monday, the after the fourth day of searching was concluded. That was on a Sunday, and then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert, and he was right there. And we all came, and we weren't late, like in the movie showed us. We were late. We weren't late. We were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled his test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was and he walked out.
+Right. And Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate. But Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody. And he at one time or another. In fact, I'd even had a fist fight with him earlier that year, over some over a problem. But you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If if I would have been one of the sheriffs or or anybody else looking on at this thing from the outside, not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up, and every time it did, we were, you know, more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll do it. And the following Monday, the after the fourth day of searching was concluded. That was on a Sunday, and then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert, and he was right there. And we all came, and we weren't late, like in the movie showed us. We were late. We weren't late. We were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled his test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was and he walked out.
 
 [02:14:22] Art Bell:  
 Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he would would not register the truth or a lie. It was just all over the place, so they couldn't figure out.
@@ -2280,7 +2280,7 @@ Sure.
 There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it. You know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched. And abruptly, they stopped, and they had their hands outstretched like that, and then all at once, they turned, and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, I was looking around wildly, you know, trying to find, thinking, of escaping.
 
 [02:22:17] Art Bell:  
-Were these were these short Travis, or were they tall, or a combination? There.
+Were these short Travis, or were they tall, or a combination? There.
 
 [02:22:21] Travis Walton:  
 Well, they were they were small. They were very small. All of them were about the same size, around four foot.
@@ -2449,7 +2449,7 @@ Anyway, he took me down the ramp onto floor below, and I tried to look around be
 Right?
 
 [02:36:41] Travis Walton:  
-Basically human-looking people. He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me and they started taking me over towards this table, and they started putting me up on this table. And I was starting to, you know, have second thoughts about was that had I been rescued? You know, they weren't they weren't answering my questions, and I was. Their silence was very very upsetting, you know. So I started to resist, and and and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table, although I did able I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
+Basically human-looking people. He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me and they started taking me over towards this table, and they started putting me up on this table. And I was starting to, you know, have second thoughts about was that had I been rescued? You know, they weren't answering my questions, and I was. Their silence was very very upsetting, you know. So I started to resist, and and and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table, although I did able I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
 
 [02:37:46] Art Bell:  
 So there was some kind of anesthetic,
@@ -2575,7 +2575,7 @@ That's right. He did talk us into it. He talked. He talked me into getting Allen
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
 
 [02:44:28] Mike Rogers:  
-Right, and that's one of the main reasons why Jerry Black wanted us to do this. Besides the fact that we were taken in the polygraph examination, sponsored by a skeptic himself, and he had picked out Sy Gillson, who had tested us 17 years earlier. And by this time, Sy Gillson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He's best one of the best in the world three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
+Right, and that's one of the main reasons why Jerry Black wanted us to do this. Besides the fact that we were taken in the polygraph examination, sponsored by a skeptic himself, and he had picked out Sy Gillson, who had tested us 17 years earlier. And by this time, Sy Gillson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was the best in the state at the time in '75. He's best one of the best in the world three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
 
 [02:45:22] Art Bell:  
 Right.
@@ -2975,7 +2975,7 @@ Well, you know. Come on. Nah, there's nothing to say.
 Yeah, at least not in this book, right?
 
 [03:12:49] Travis Walton:  
-No, no. This is this is all I've got to say on this subject. You know what? There's going to come a time in the not too distant future where I'm not going to speak about this subject at all.
+No, no. This is all I've got to say on this subject. You know what? There's going to come a time in the not too distant future where I'm not going to speak about this subject at all.
 
 [03:12:59] Art Bell:  
 I don't blame you. Here's one for you from Fairbanks, Alaska. Please ask Travis if he has any recollection of receiving food or drink during the abduction. If not, was he hungry, thirsty when he was brought back?
@@ -3104,7 +3104,7 @@ Well, I attended a screening with the actors. Ah, Hollywood.
 Okay.
 
 [03:21:27] Travis Walton:  
-And it was it was a pretty intense experience.
+And it was a pretty intense experience.
 
 [03:21:29] Art Bell:  
 Well, as you sat there watching the movie, how many times did you look up and go, "Ah, come on"?
@@ -3128,7 +3128,7 @@ Yeah. You know, even now, I wish that they would redo certain parts of it and te
 Do you find there are many people, for example, in America now, after having seen JFK, the movie, who are absolutely convinced because it was in the movie that's the way it happened.
 
 [03:22:33] Travis Walton:  
-Well, you know, because of having a movie made about my own story, I paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to, you know, make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was it was entirely their game.
+Well, you know, because of having a movie made about my own story, I paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to, you know, make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was entirely their game.
 
 [03:23:04] Mike Rogers:  
 You do have to give the movie credit for one thing. Above all, it did allow the audience, the viewing audience, to live what we lived, even though there were some departures. That it allowed the people to live what we lived through,

@@ -56,7 +56,7 @@ How creepy is right?
 Somehow, I finally concluded after this bothered me for literally years. I finally concluded, look, God, you know, getting into heaven isn't which door do you choose kind of situation. No. So it's not going to be a trick.
 
 [00:05:09] Whitley Strieber:  
-I don't think so either. I think that that I mean, there may have been a time when my fear system that I was trapped in for so many years would have would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
+I don't think so either. I think that that I mean, there may have been a time when my fear system that I was trapped in for so many years would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
 
 [00:05:46] Art Bell:  
 I'm with you.
@@ -252,7 +252,7 @@ Can you describe? Would you describe that?
 Well, I can, sure. What it was was a was it the encounter was directly related to the end of the book and forms the last chapter of the book. Which I mean, in other words, it was a direct communication that was placed where it was placed in my life to provide me with the last chapter of the book. And the chapter was literally written the next a couple of days. It happened about I guess two weeks ago. It's about a week and a half ago. It was a week ago last Wednesday. That it that it I mean excuse me a week ago last Sunday that it took place.
 
 [00:25:26] Art Bell:  
-Are you are you a messenger?
+Are you a messenger?
 
 [00:25:28] Whitley Strieber:  
 I have no idea. I never think about that kind of stuff. I quit worrying about what the devil I am. I'm just doing it at this point. I don't even want to think about it because, you know, it might be interesting for other people to think about a thing like that. But to live in, to be in here, and not to know the answer to a question like that-it's not even something I care to speculate about. But anyway, this encounter began with a heavy-duty allergic reaction that woke me up from a dead sleep in the middle of the night, and I associate that with the close physical approach of the big, the ones with the great big eyes that people call the grays. In my life, I have a very strong allergic reaction to their presence. At the time, at the moment it was happening, I did not see anything unusual in the room, and therefore, just assumed it was an allergy attack.
@@ -464,7 +464,7 @@ And I'm pretty sure that slush fund had to do with this. And because I said to t
 You know, that's where I am, by the way, right out next to you.
 
 [00:44:31] Whitley Strieber:  
-I know you are. Well, they found out already that a lot of that thing out there isn't funded by the United States government. It's not. It's not the funding. The expenses that are that are being incurred out there are not fully covered by the U.S. Treasury, and they don't. I don't think they know yet how that money comes.
+I know you are. Well, they found out already that a lot of that thing out there isn't funded by the United States government. It's not. It's not the funding. The expenses that are being incurred out there are not fully covered by the U.S. Treasury, and they don't. I don't think they know yet how that money comes.
 
 [00:44:50] Art Bell:  
 Boy, you know about the recent autopsy video? Do the creatures depicted therein look familiar to you?
@@ -578,7 +578,7 @@ Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man
 That's right.
 
 [00:52:29] Whitley Strieber:  
-That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was this was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an 8 ton press against granite.
+That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an 8 ton press against granite.
 
 [00:53:08] Art Bell:  
 So really, a lot of what he says underscores a lot of what you're saying, and vice versa. Oh
@@ -666,7 +666,7 @@ What these people are being exposed to it. Because if they are being exposed to 
 Well, the hypothesis given by Mr. Hoagland was, put simply, you take them down the long elevator to the bottom and you show them some secrets that make their little squabble look like absolute baloney. And he was hoping that there could be some camera shots of them if there is an agreement and their faces as they come out, just to try and judge what it is they might have seen, it's a fascinating hypothesis.
 
 [01:02:19] Whitley Strieber:  
-Well, indeed, and I was I was also struck by it. I thought it was very strange that Wright-Patt had been chosen, and I even made some inquiries about it among friends who might or might not know what what the why. And the theory was that it was so secure. So I immediately started asking, " Well, why is it so secure? Why that particular airbase would be so secure?" And said, " Oh, it's the most secure facility in the United States.
+Well, indeed, and I was also struck by it. I thought it was very strange that Wright-Patt had been chosen, and I even made some inquiries about it among friends who might or might not know what what the why. And the theory was that it was so secure. So I immediately started asking, " Well, why is it so secure? Why that particular airbase would be so secure?" And said, " Oh, it's the most secure facility in the United States.
 
 [01:02:45] Art Bell:  
 Camp David's very secure too.

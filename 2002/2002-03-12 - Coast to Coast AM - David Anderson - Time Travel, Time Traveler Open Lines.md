@@ -1282,7 +1282,7 @@ You know exactly. I've asked the question everywhere, and I still am amazed. I t
 All right. You have constructed a. Where did you come up with the idea, or the design concept for a time warp field generator?
 
 [01:04:57] David Anderson:  
-Well, actually, it was it was why I was doing work in the Air Force. I my my specialty time was space time physics navigation. Why was why was a scientist in the Air Force? And we were trying to figure out why our satellites were drifting. I don't know if many of your listeners would know, but for probably about 30 years, many people there was a problem with satellites that were in orbit around the Earth, in that you know we had the models that the mathematical models that would show where the satellites should be, but at the end of every year they were off by one or two or three meters.
+Well, actually, it was why I was doing work in the Air Force. I my my specialty time was space time physics navigation. Why was why was a scientist in the Air Force? And we were trying to figure out why our satellites were drifting. I don't know if many of your listeners would know, but for probably about 30 years, many people there was a problem with satellites that were in orbit around the Earth, in that you know we had the models that the mathematical models that would show where the satellites should be, but at the end of every year they were off by one or two or three meters.
 
 [01:05:32] Art Bell:  
 Are you referring to, for example, the polar orbiters that could be tracked specifically, or the geosynchronous satellites, or all of them?

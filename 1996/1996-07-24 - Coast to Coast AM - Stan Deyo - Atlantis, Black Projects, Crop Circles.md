@@ -850,7 +850,7 @@ All right, there have been some quakes in the area in the South Forties. I'll ju
 Well, today is the today, Stan. Actually, is the 25th now, and it was the 24th yesterday. So.
 
 [01:12:30] Stan Deyo:  
-Yes, sorry, all right, sorry, all right. It's old age. I'm reading my charts here. Yes, there was there was something there. I can't quite tell the latitude from here. I'm just trying to measure by count. One, two, three, four, five, six. I think. Yeah, yeah, yeah. It would be on a line if you took to South America to the little crook where Chile is, the top of Chile, where there's a little bend in the west coast of South America. Draw a line straight across from there, over and underneath the bottom portion of the Aleutian Islands. Where those two cross, there was a probably looks like about a Richter six or so earthquake. I haven't quite got the hard charts in front of me. It's just the colored charts.
+Yes, sorry, all right, sorry, all right. It's old age. I'm reading my charts here. Yes, there was something there. I can't quite tell the latitude from here. I'm just trying to measure by count. One, two, three, four, five, six. I think. Yeah, yeah, yeah. It would be on a line if you took to South America to the little crook where Chile is, the top of Chile, where there's a little bend in the west coast of South America. Draw a line straight across from there, over and underneath the bottom portion of the Aleutian Islands. Where those two cross, there was a probably looks like about a Richter six or so earthquake. I haven't quite got the hard charts in front of me. It's just the colored charts.
 
 [01:13:14] Art Bell:  
 So in other words, that might account for four to six meter waves.
@@ -3576,7 +3576,7 @@ Yes.
 But anyway, you will not you will not get a ball of fire burning the aircraft because the ball of fire is just slightly behind it. But anyway, we thought we'd throw that in.
 
 [03:06:14] Art Bell:  
-All right. Well, I appreciate your tossing tossing that in. Thank you. Yeah. Look, I think it was it was not a natural event, as in accident. I don't believe that for a second. I think it was either a bomb or a missile, one of the two. I just hope we get word on these black boxes quickly, and I'm I just, you know that they're examining those quickly and carefully, and maybe even sometime today they're going to have something to say. I hope so. East of the Rockies, you're on the air. Good morning.
+All right. Well, I appreciate your tossing tossing that in. Thank you. Yeah. Look, I think it was not a natural event, as in accident. I don't believe that for a second. I think it was either a bomb or a missile, one of the two. I just hope we get word on these black boxes quickly, and I'm I just, you know that they're examining those quickly and carefully, and maybe even sometime today they're going to have something to say. I hope so. East of the Rockies, you're on the air. Good morning.
 
 [03:06:45] Caller 55:  
 Good morning, Mr. Bell.

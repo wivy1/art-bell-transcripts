@@ -974,7 +974,7 @@ Not even a thank you for your letter. We're forwarding this to the Department of
 No. Well, I'm crazy, you know.
 
 [01:00:15] Art Bell:  
-Yeah. Well, that is that is a problem, isn't it? In other words, Wayne Green. Oh, Wayne Green. I've heard this name. Oh, yes. Just put that letter over there. I'm sure that's what you get. All right. When we come back here from the bottom of the hour, there is something else I want to touch on. Just as incredible, it has to do with this electronic cure for AIDS. Is that right?
+Yeah. Well, that is a problem, isn't it? In other words, Wayne Green. Oh, Wayne Green. I've heard this name. Oh, yes. Just put that letter over there. I'm sure that's what you get. All right. When we come back here from the bottom of the hour, there is something else I want to touch on. Just as incredible, it has to do with this electronic cure for AIDS. Is that right?
 
 [01:00:37] Wayne Green:  
 You bet.
@@ -1730,7 +1730,7 @@ There's been a number of those. They went there in one island and looked for it 
 Well, I'll buy it. What happened to her?
 
 [01:40:31] Wayne Green:  
-Oh, she was she was on a spy mission to take photographs of Truck Island for the Navy, and our President Roosevelt had been previously the Secretary of the Navy and knew that they wanted to know what was going on on Truck Island. This is back in 1936, just before World War II.
+Oh, she was on a spy mission to take photographs of Truck Island for the Navy, and our President Roosevelt had been previously the Secretary of the Navy and knew that they wanted to know what was going on on Truck Island. This is back in 1936, just before World War II.
 
 [01:40:54] Art Bell:  
 So they commissioned her,
@@ -3628,7 +3628,7 @@ Well, the Satanism is a part of the is an occult part of the occult, I believe.
 Yeah, part of it.
 
 [02:49:45] Art Bell:  
-Mm-hmm. Are you are you into this sort of thing?
+Mm-hmm. Are you into this sort of thing?
 
 [02:49:48] Caller 27:  
 Well, I would.
@@ -3814,7 +3814,7 @@ And
 Can you imagine? Can you imagine what would be attached to that?
 
 [02:55:45] Caller 30:  
-Yeah, I could just imagine. But I was I was so scared that I was out. Actually, we got. I was driving a lowrider pickup, so I stopped just before the snow.
+Yeah, I could just imagine. But I was so scared that I was out. Actually, we got. I was driving a lowrider pickup, so I stopped just before the snow.
 
 [02:55:58] Art Bell:  
 Yeah,

@@ -1492,7 +1492,7 @@ Daniel Webb.
 Yeah, W E B B.
 
 [00:53:42] Caller 1 (Tony):  
-And did you did you videotape the Jacob's ladder and the screw disappearing?
+And did you videotape the Jacob's ladder and the screw disappearing?
 
 [00:53:49] Mike Marcum:  
 Well, I didn't expect this to happen. I didn't have one handy.

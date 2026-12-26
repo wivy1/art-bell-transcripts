@@ -464,13 +464,13 @@ Is going to ignite.
 Yes.
 
 [00:37:21] Art Bell:  
-Are we Are we feeling the precursors to that now?
+Are we feeling the precursors to that now?
 
 [00:37:25] Larry Wilson:  
 I believe so, and and the movement of the tectonic plates, as you were just mentioning with the earthquakes. You it's in New Zealand, whether it's off the coast of Australia or in New in in Mexico or in Iran or China, the movement of these plates, these great land masses, or even the sub ocean land mass, is ominous.
 
 [00:38:00] Art Bell:  
-So, how do you come at this? Do you do you think that this is written in stone? Earlier, you said this might not happen. This is kind of a qualifier. I mean, if the trumpets are blowing, the trumpets are blowing, Larry, as I understand biblical prophecy or revelations, once the tune begins to play, it's playing, isn't it?
+So, how do you come at this? Do you think that this is written in stone? Earlier, you said this might not happen. This is kind of a qualifier. I mean, if the trumpets are blowing, the trumpets are blowing, Larry, as I understand biblical prophecy or revelations, once the tune begins to play, it's playing, isn't it?
 
 [00:38:24] Larry Wilson:  
 Yes, yes. My the reason I couched my words is that there is a possibility that I can be wrong. Of course, that always is true with anything I do. My interpretation of revelation follows a series of interpretive principles or hermeneutics, as they're called, in which I try to show that this is not my attempt to take a mountain of wax and to and to mold it and to create an image that I want it to be. I try to approach the interpretation of Revelation from a scientific point of view, using, as you would in math or any science, a set of guiding principles or rules of interpretation, so that it's not just Larry Wilson.
@@ -682,7 +682,7 @@ Well, I know.
 You know, it's absurd.
 
 [00:51:59] Art Bell:  
-I feel a little the same way, and I'm even unsettled by the fact that when I come on and I do this kind of program, inevitably there's earthquakes to talk about. There's brightening, closing comets to talk about. There's and there was there was a big earthquake North L.A. The Mexican earthquake. The hurricane season that will exceed all others on record. I feel like there's a message. All right.
+I feel a little the same way, and I'm even unsettled by the fact that when I come on and I do this kind of program, inevitably there's earthquakes to talk about. There's brightening, closing comets to talk about. There's and there was a big earthquake North L.A. The Mexican earthquake. The hurricane season that will exceed all others on record. I feel like there's a message. All right.
 
 [00:52:23] Caller 2 (Keith):  
 Well, obviously we're doomed, one way or the other. Okay. I thought I'd just chime in with that. Thanks.
@@ -742,10 +742,10 @@ I know that's what the Jews called him. Yes.
 Well, it's just not the Jews. That's just yeah. That just happens to be his name. I'm a person that calls upon the name of Yahweh, and and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
 
 [00:54:19] Art Bell:  
-Well, I would say our government is somewhat beastly. Do you do you follow all that? The UN, the one world order, all that, Larry.
+Well, I would say our government is somewhat beastly. Do you follow all that? The UN, the one world order, all that, Larry.
 
 [00:54:28] Larry Wilson:  
-As a result, you see this is this is an interesting point here, Art, that Revelation not only predicts these coming catastrophic physical events, it goes to the next level and explains the response of man to these events, and were it not in the Bible, it would be a fairy tale of enormous proportion. Because it sounds unreal.
+As a result, you see this is an interesting point here, Art, that Revelation not only predicts these coming catastrophic physical events, it goes to the next level and explains the response of man to these events, and were it not in the Bible, it would be a fairy tale of enormous proportion. Because it sounds unreal.
 
 [00:55:02] Art Bell:  
 It sounds unreal is right. So bring me back to the science part of it that supports what you believe to be coming. Bring me back to that.
@@ -1039,7 +1039,7 @@ And that it is in the process now of shifting.
 Yes.
 
 [01:11:22] Art Bell:  
-And is that is that similar to what?
+And is that similar to what?
 
 [01:11:25] Larry Wilson:  
 Yes. Well, this is what the this is what the-

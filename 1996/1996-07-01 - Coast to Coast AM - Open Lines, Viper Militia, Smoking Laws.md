@@ -112,7 +112,7 @@ Well, they have sounded a little that way over the last a couple of years.
 Well, you know, and and I went through the litany of things, and I understand the Republicans desperately dislike Bill Clinton, but there's been an error made here, and that is again that in doing so much all the time, this constant pounding, when something really serious does come along, people just don't grasp it.
 
 [00:29:27] Caller 2 (American Observer):  
-Exactly, exactly. I remember when Bill Clinton was before he even got nominated, he was heard to be a favorite of the Democratic Party. There were people at my job at the time, hardcore Republicans here in Texas, who were already digging up the dirt, bringing out the political jokes. I mean, it was it was like it was highly organized. They were already berating the man.
+Exactly, exactly. I remember when Bill Clinton was before he even got nominated, he was heard to be a favorite of the Democratic Party. There were people at my job at the time, hardcore Republicans here in Texas, who were already digging up the dirt, bringing out the political jokes. I mean, it was like it was highly organized. They were already berating the man.
 
 [00:29:51] Art Bell:  
 Right.
@@ -1408,7 +1408,7 @@ It was a complete and absolute shock to hear what had happened today. Knowing th
 You don't think the people there in Phoenix? Of course, I guess it was you know all quiet, so they had no way of knowing it was going to come. But I bet it was a big surprise.
 
 [01:43:42] Caller 22 (Dave):  
-Yeah, I was I was in the car when I heard it on the radio, and I was like, I just kind of pulled over, and I was thinking about it, and it just you know like complete absolute shock. It was like getting hit in the head with a brick.
+Yeah, I was in the car when I heard it on the radio, and I was like, I just kind of pulled over, and I was thinking about it, and it just you know like complete absolute shock. It was like getting hit in the head with a brick.
 
 [01:43:56] Art Bell:  
 Well, how do you feel about it?
@@ -3019,7 +3019,7 @@ I'll probably about oh 700 miles north of the forty ninth, I believe.
 I see. Oh, that's way up. Yeah.
 
 [02:42:48] Caller 51:  
-Yeah, yeah. We're doing pretty good. Listen, now I'd really like to address, you know, the people that are that are beefing about smoking and and all that. I mean, we get forest fires, we get a lot of things that contaminate, you know, one's body. Yeah. I really have a hard time understanding how how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
+Yeah, yeah. We're doing pretty good. Listen, now I'd really like to address, you know, the people that are beefing about smoking and and all that. I mean, we get forest fires, we get a lot of things that contaminate, you know, one's body. Yeah. I really have a hard time understanding how how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
 
 [02:43:19] Art Bell:  
 Maybe that

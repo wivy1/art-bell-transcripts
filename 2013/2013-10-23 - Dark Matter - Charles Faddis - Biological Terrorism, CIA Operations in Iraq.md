@@ -332,7 +332,7 @@ Asking you to say it.
 Killed by our own people.
 
 [00:55:31] Art Bell:  
-Maybe yeah. Does that does that happen?
+Maybe yeah. Does that happen?
 
 [00:55:35] Charles Faddis:  
 You know, I think you know. All kidding aside, in order to get yourself targeted for lethal action, to use the euphemism or the antiseptic term, by the U.S. government, you would really have to put yourself you'd have to put yourself you know on the other side of with some group that is targeting Americans. You know, you'd have to join Al Qaeda or some similar group that's

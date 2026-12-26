@@ -2856,7 +2856,7 @@ Yeah, but
 Just will and take them serious.
 
 [02:23:47] Art Bell:  
-I mean, doing the Marine thing. God bless the Marines. But he was standing there stiff boy in that salute, and it was it was like the president himself was right there.
+I mean, doing the Marine thing. God bless the Marines. But he was standing there stiff boy in that salute, and it was like the president himself was right there.
 
 [02:23:55] Caller 32 (Rob):  
 Oh well, he was doing his job, wasn't he?

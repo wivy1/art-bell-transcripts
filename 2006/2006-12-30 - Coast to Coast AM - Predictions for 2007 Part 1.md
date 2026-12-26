@@ -1538,7 +1538,7 @@ Got it. No, that's a good prediction. That's right along the lines of the kind o
 Yeah, good. Okay. And happy New Year to you and your wife.
 
 [02:00:09] Art Bell:  
-And and a very happy New Year to you. I wish now. Of course, I'm going to be here on the air on New Year's Eve. I kind of wish I would have the opportunity to take Airyn into Las Vegas and see the madness, the wildness that goes on in Las Vegas on New Year's Eve. But instead, we will be here with all of you. It should be should be quite a night indeed. All right. East of the Rockies is Dottie in Missouri.
+And and a very happy New Year to you. I wish now. Of course, I'm going to be here on the air on New Year's Eve. I kind of wish I would have the opportunity to take Airyn into Las Vegas and see the madness, the wildness that goes on in Las Vegas on New Year's Eve. But instead, we will be here with all of you. It should be quite a night indeed. All right. East of the Rockies is Dottie in Missouri.
 
 [02:00:37] Caller 36 (Dottie):  
 Hi, Art.

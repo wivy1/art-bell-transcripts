@@ -798,7 +798,7 @@ What what kind of sense? Now sensations can be described. I once had the honor o
 Well, it felt like a rush, you know. It just felt like I was just propelled, but it's so instantaneous. It was awesome.
 
 [01:09:35] Art Bell:  
-I know it's really hard to find words for this kind of thing, but but a kind of a rush, as in, did you did you have a sensation of speed?
+I know it's really hard to find words for this kind of thing, but but a kind of a rush, as in, did you have a sensation of speed?
 
 [01:09:45] Robert D. Miles:  
 I had a sensation of movement,
@@ -1248,7 +1248,7 @@ You know, it's possible. If I hadn't have had the rest of the experience, and yo
 Yeah, yeah.
 
 [01:31:39] Robert D. Miles:  
-But what I know is that is that at the time this this occurred, that's what it looked like.
+But what I know is that at the time this this occurred, that's what it looked like.
 
 [01:31:47] Art Bell:  
 Okay.
@@ -1308,7 +1308,7 @@ But not overly imposing. I was met by her and several other individuals and cond
 All of these individuals appearing to be human.
 
 [01:34:07] Robert D. Miles:  
-They were they were very human in appearance, art, and they wore like a flowing robe attire.
+They were very human in appearance, art, and they wore like a flowing robe attire.
 
 [01:34:16] Art Bell:  
 All right.
