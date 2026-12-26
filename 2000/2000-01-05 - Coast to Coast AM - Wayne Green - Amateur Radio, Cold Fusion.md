@@ -443,7 +443,7 @@ It is certainly going down and down as far as newcomers are concerned. But then 
 That's right.
 
 [00:52:47] Wayne Green:  
-I give lectures at colleges on entrepreneurialism and starting small businesses and so forth. And I always ask the classes that I'm lecturing. I say, you know, how many of you here are familiar with amateur radio? And I'll have maybe fifty or sixty people there, and two hands will go up, and one will say, "That's like CB, isn't it?"
+I give lectures at colleges on entrepreneurialism and starting small businesses and so forth. And I always ask the classes that I'm lecturing. I say, you know, how many of you here are familiar with amateur radio? And I'll have maybe 50 or 60 people there, and two hands will go up, and one will say, "That's like CB, isn't it?"
 
 [00:53:11] Art Bell:  
 Yeah. Or try asking a harder question: How many of you hold licenses?

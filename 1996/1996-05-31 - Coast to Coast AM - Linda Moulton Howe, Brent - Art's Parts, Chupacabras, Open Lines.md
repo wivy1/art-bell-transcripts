@@ -845,7 +845,7 @@ Hi.
 I'm just jumping to the, if I may, the chupacabra photo. Right. I have some information for you on it. I believe it to be a hoax, in the sense that in 1980, been 80 or 81, there was a film made in Mexico called The Well Dwellers, and the creature in that movie looks exactly like the photo.
 
 [01:27:44] Art Bell:  
-Yeah, but you know, I've had at least ten or twelve people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, "No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, "Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is proven.
+Yeah, but you know, I've had at least 10 or 12 people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, "No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, "Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is proven.
 
 [01:28:19] Linda Moulton Howe:  
 I would agree, and art often meaning not you art, but the field of art, film, and and so forth.

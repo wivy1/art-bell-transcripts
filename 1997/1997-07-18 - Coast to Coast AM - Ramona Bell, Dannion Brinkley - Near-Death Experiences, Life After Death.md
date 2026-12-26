@@ -2167,7 +2167,7 @@ Well, they're clearing out a lot of debris. I mean, they just you know a lot of 
 But that ought to be in the papers. I mean,
 
 [04:38:17] Dannion Brinkley:  
-Oh, but not yet. First things, when you look at an archaeological dig, you see what you have. You don't just run out and tell the world you discovered something without, like, an archaeologist. And when you look at the mindset of Egyptology archaeologists, they're very, they're pretty painstaking about this. I mean, I've watched the way they do it and seen when they uncovered the laborers' camps and the amazement of it. First, you see what you have. You don't create wide speculation. These people who know about this were one of two groups a day that all can go there, and it can't be more than like thirty-five or forty people. And they were just one of these tourist groups, and they took photographs, and they're blowing it out of proportion.
+Oh, but not yet. First things, when you look at an archaeological dig, you see what you have. You don't just run out and tell the world you discovered something without, like, an archaeologist. And when you look at the mindset of Egyptology archaeologists, they're very, they're pretty painstaking about this. I mean, I've watched the way they do it and seen when they uncovered the laborers' camps and the amazement of it. First, you see what you have. You don't create wide speculation. These people who know about this were one of two groups a day that all can go there, and it can't be more than like 35 or 40 people. And they were just one of these tourist groups, and they took photographs, and they're blowing it out of proportion.
 
 [04:39:02] Art Bell:  
 All right,

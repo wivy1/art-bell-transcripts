@@ -1364,7 +1364,7 @@ Yeah, I mean, well, two years. I mean, this is all. I that's plenty of time for.
 So. Ah. And a lot of people did, I guess, donate, huh?
 
 [01:25:06] Michael Marcum:  
-Yeah, like like I said, probably twenty five or thirty people. So.
+Yeah, like like I said, probably 25 or 30 people. So.
 
 [01:25:11] Art Bell:  
 All right. So here you are. You're back at the warehouse, and it's empty. All your stuff is gone.

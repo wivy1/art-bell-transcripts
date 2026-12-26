@@ -1399,7 +1399,7 @@ Yeah, it is. I have two-part question. One is, are both of you aware that there 
 Yes, I've heard it's just about everywhere. The strep A bug. This is the one that melts flesh.
 
 [02:29:07] Caller 9 (Ken):  
-Yes. One person has died, and there was about thirty or forty people who got it.
+Yes. One person has died, and there was about 30 or 40 people who got it.
 
 [02:29:13] Art Bell:  
 No, I was not aware it was on Kauai.

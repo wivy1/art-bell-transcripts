@@ -1704,7 +1704,7 @@ He is, he is nuts. I spoke with a local private investigator here who investigat
 Right.
 
 [02:35:16] Caller 18 (Bill):  
-In fact, he investigated the Green River Killer here who was supposed to have been accused of killing thirty-five or forty people, and he was tried, convicted, and sentenced to jail. What he was, in fact, was a body dumper for a local satanic group.
+In fact, he investigated the Green River Killer here who was supposed to have been accused of killing 35 or 40 people, and he was tried, convicted, and sentenced to jail. What he was, in fact, was a body dumper for a local satanic group.
 
 [02:35:31] Art Bell:  
 Oh boy! All right, I've got to break it off there. Thank you very much for the call. This is CBC.

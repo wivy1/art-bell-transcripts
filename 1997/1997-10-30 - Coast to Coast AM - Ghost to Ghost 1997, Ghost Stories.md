@@ -716,7 +716,7 @@ Never stayed in any place longer than a couple of, you know, two or three months
 I know the life. Yes.
 
 [01:38:52] Caller 8:  
-Well, and we just moved into a place in Minneapolis, and it was a new apartment, and we were all sort of camped out on the floor. It was a big sort of studio apartment with the kitchen offset and a bathroom and a large sort of bedroom, living quarters, whatever. And there was my mother and I, and my father all sleep on the floor, laid out on blankets and things. And I just started to nod off, and she woke me up and she said, "Honey, look in the kitchen." And I woke up and I didn't sit up or anything. I just sort of opened my eyes and sort of peered through the blankets. And there was a party of probably somewhere between fifteen and twenty people, in cocktail outfits. I don't remember enough to remember the period or whatever, but they were well dressed. I remember women had jewelry on, men were wearing.
+Well, and we just moved into a place in Minneapolis, and it was a new apartment, and we were all sort of camped out on the floor. It was a big sort of studio apartment with the kitchen offset and a bathroom and a large sort of bedroom, living quarters, whatever. And there was my mother and I, and my father all sleep on the floor, laid out on blankets and things. And I just started to nod off, and she woke me up and she said, "Honey, look in the kitchen." And I woke up and I didn't sit up or anything. I just sort of opened my eyes and sort of peered through the blankets. And there was a party of probably somewhere between 15 and 20 people, in cocktail outfits. I don't remember enough to remember the period or whatever, but they were well dressed. I remember women had jewelry on, men were wearing.
 
 [01:39:49] Art Bell:  
 Wait, wait, wait, wait, wait, wait. This is in your private place.
@@ -743,7 +743,7 @@ Yes.
 Look what's happening." So I sat and watched for a while, and I watched a man who I will never forget how he looked. He was wearing a dark suit. He had brown, very neat hair, and he was talking to a woman. And he had a drink in his hand. She had a drink in her hand. And I watched him for a while, and he saw me, and he saw my mother, and we were awake. My dad was laying next to my mother asleep, and I was laying next to her, and she said, "Be real quiet, don't do anything." She whispered, you know, and I said, "Okay." And he made a motion to the woman, and he came right over to me, leaned right over me, and my blankets were down, sort of six inches from my chin or whatever. And he grabbed the blankets, tucked them around my shoulders, and my eyelids were like half open. I'm getting weird chills now talking about this, but and tucked them in, and walked right back to the rest of the party. It happened for a few less than several, a couple of minutes, maybe. They sort of just stopped, and I remember asking my mom what happened, and she said, "Well, I think that we just saw a cocktail party that happened here a while back."
 
 [01:41:19] Art Bell:  
-Well, when you say they just stopped, I mean, we're talking about fifteen or twenty people. You mean they just vaporize?
+Well, when you say they just stopped, I mean, we're talking about 15 or 20 people. You mean they just vaporize?
 
 [01:41:27] Caller 8:  
 That's right. Yeah, and it sounds really, really terrible and really cheesy, and I really hate to be a part of the whole cheesiness when it comes to this kind of paranormal stuff.

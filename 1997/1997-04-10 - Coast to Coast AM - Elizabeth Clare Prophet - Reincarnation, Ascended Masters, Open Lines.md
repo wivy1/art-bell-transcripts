@@ -251,7 +251,7 @@ Yes.
 Loved ones should pray for them that their souls be taken out of that mansion and to a plane of existence where they can understood they can understand where they went wrong and why suicide is never acceptable in the sight of God. They need a lot of prayers; otherwise, they're going to be stuck right where they are.
 
 [00:29:22] Art Bell:  
-Elizabeth, when say these thirty-nine, actually in America, in the last year we had stats for it. 1995, thirty thousand eight hundred people committed suicide. Now, there are a lot of records of hauntings and spirits seen or heard or felt or poltergeist, or there's a million names for them. Are these beings that, for the reasons we're talking about now, are stuck here in effect?
+Elizabeth, when say these thirty-nine, actually in America, in the last year we had stats for it. 1995, 30,800 people committed suicide. Now, there are a lot of records of hauntings and spirits seen or heard or felt or poltergeist, or there's a million names for them. Are these beings that, for the reasons we're talking about now, are stuck here in effect?
 
 [00:29:53] Elizabeth Clare Prophet:  
 The soul of the deceased is is stuck where what is the saying that goes? Wherever we are, that's where we lie. You know, in a conclusion, after a fashion.

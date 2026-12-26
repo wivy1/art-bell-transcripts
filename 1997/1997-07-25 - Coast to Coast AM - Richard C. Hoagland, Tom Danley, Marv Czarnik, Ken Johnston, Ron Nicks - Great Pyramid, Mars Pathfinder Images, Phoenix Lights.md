@@ -146,7 +146,7 @@ Good morning, Tom.
 Don't everybody speak twice. Well. Do you want to? Do you want to? We only have a couple of minutes here, a minute or so before the break. But you confirm what Richard just said-that in fact you crawled up there yourself.
 
 [00:19:21] Tom Danley:  
-Yes, I. In the process of doing the measurements, was in all of the chambers, and there is a tunnel that goes, oh gosh, I would guess about fifty feet at the time that I was there. And it's interesting that you bring up the possibility of a ceremony or something, because in two places in that tunnel, it is expanded out to be something like, well, a small room enough to get perhaps ten or twelve people in.
+Yes, I. In the process of doing the measurements, was in all of the chambers, and there is a tunnel that goes, oh gosh, I would guess about fifty feet at the time that I was there. And it's interesting that you bring up the possibility of a ceremony or something, because in two places in that tunnel, it is expanded out to be something like, well, a small room enough to get perhaps 10 or 12 people in.
 
 [00:19:52] Art Bell:  
 Really?

@@ -2394,7 +2394,7 @@ Let me check really quick.
 Well, I mean, typically.
 
 [01:54:18] Caller 26 (Sunny):  
-Oh, it's a handful. It's actually a pretty small group. But there are a few regulars. Probably about ten or twelve regulars.
+Oh, it's a handful. It's actually a pretty small group. But there are a few regulars. Probably about 10 or 12 regulars.
 
 [01:54:26] Art Bell:  
 Okay. Well, then you may grow the group.

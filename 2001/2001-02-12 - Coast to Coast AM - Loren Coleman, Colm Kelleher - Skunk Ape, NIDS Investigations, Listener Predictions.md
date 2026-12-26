@@ -2426,7 +2426,7 @@ I do. I'm number eight on your list.
 Uh huh.
 
 [03:34:11] Caller 15 (John):  
-Out of twelve thousand nine hundred twenty-nine members.
+Out of 12,929 members.
 
 [03:34:13] Art Bell:  
 Have you ever seen a signal that got you jumping up and down while you were watching it crunch?

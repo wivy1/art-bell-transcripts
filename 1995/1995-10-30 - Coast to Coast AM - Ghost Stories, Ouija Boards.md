@@ -726,7 +726,7 @@ And doing a Ouija board.
 There you go.
 
 [00:57:35] Caller 7 (Dennis):  
-Yeah. Uh huh. There were, I guess, about ten or twelve people in the room. There was only two of us on the board. The other people were, you know, standing around watching, contributing their energy, and we got something that came across as being, you know, negative. I don't necessarily want to say evil, but definitely negative oriented.
+Yeah. Uh huh. There were, I guess, about 10 or 12 people in the room. There was only two of us on the board. The other people were, you know, standing around watching, contributing their energy, and we got something that came across as being, you know, negative. I don't necessarily want to say evil, but definitely negative oriented.
 
 [00:58:00] Art Bell:  
 Do you want to tell us what it was?

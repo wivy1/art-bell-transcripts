@@ -720,7 +720,7 @@ I'm not going to tell you the end of the book. But he has a run-in with a CIA ag
 I was going to say that makes it worse.
 
 [01:14:30] David Hagberg:  
-It was. Thank you, and that nobody knows. I nobody really knows. Could be even the Osama himself does not know. His family has disowned him. He has a brother. Had a brother. I think it was a brother living here in Florida, and his brother had disowned him. In fact, they closed down their house. I think it's Lauderdale. Closed down their house and boogie back to Saudi Arabia. I don't like it. Really. Yeah. In fact, he had a brother up in I want to say somewhere in Maryland, Baltimore, something like that. Anybody understand the bin Laden family. The dad has like about fifty or sixty kids. Bin Laden himself has three wives and maybe several dozen children. And what a way to treat wives and family! They're living in caves in the mountains of Afghanistan.
+It was. Thank you, and that nobody knows. I nobody really knows. Could be even the Osama himself does not know. His family has disowned him. He has a brother. Had a brother. I think it was a brother living here in Florida, and his brother had disowned him. In fact, they closed down their house. I think it's Lauderdale. Closed down their house and boogie back to Saudi Arabia. I don't like it. Really. Yeah. In fact, he had a brother up in I want to say somewhere in Maryland, Baltimore, something like that. Anybody understand the bin Laden family. The dad has like about 50 or 60 kids. Bin Laden himself has three wives and maybe several dozen children. And what a way to treat wives and family! They're living in caves in the mountains of Afghanistan.
 
 [01:15:20] Art Bell:  
 Are we going- Are we going to be able to find them?

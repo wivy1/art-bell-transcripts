@@ -309,7 +309,7 @@ Are you one of these 9/11 people who thinks that the U.S. government did it to i
 No, sir. No, no, no, no, no, no.
 
 [00:28:15] Art Bell:  
-Well, I'm being currently bombarded by zillions of emails. Of course, as we approach the fifth anniversary, I'm getting millions of emails from people who think that we did do it to ourselves. Now, there are scientists in the fairly mainstream scientific community who are beginning to join this group, sixty or seventy scientists. So it may be that we have to take a hard look at this. But I am not somebody who believes that we did it to ourselves.
+Well, I'm being currently bombarded by zillions of emails. Of course, as we approach the fifth anniversary, I'm getting millions of emails from people who think that we did do it to ourselves. Now, there are scientists in the fairly mainstream scientific community who are beginning to join this group, 60 or 70 scientists. So it may be that we have to take a hard look at this. But I am not somebody who believes that we did it to ourselves.
 
 [00:28:42] Caller 4:  
 Now I don't believe that we did it to ourselves either. But you know because I was watching when they were falling, and I have a background as a blacksmith, and at the altitude that those planes hit, you've got a small hole going in, a big hole on the other side. When you get air moving, you know that fast at that height, you're basically you know creating a super hot forge, no, a blacksmith's forge, and steel's going to get soft. It's going to start collapsing down on itself because of the weight, and what a lot of people are saying they saw as explosions down below the damaged areas. I'm pretty sure that would be air pressure being, you know, blowing the windows outward.

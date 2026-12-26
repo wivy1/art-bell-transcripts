@@ -1912,7 +1912,7 @@ That's a good question.
 Well, being a Canadian, I have really no opinion. I just thought it would be a good question to raise.
 
 [01:40:57] Jonathan Reed:  
-It is a great question, and my answer to it is: all of us need to know this. All of us need to see what is going on. Not just people in the United States of America, but people of the world. This is happening everywhere. This is not just happening in one country. I have talked with probably twenty or thirty people in the last two years that there have been events similar to this happen to them or to friends of theirs all over the world.
+It is a great question, and my answer to it is: all of us need to know this. All of us need to see what is going on. Not just people in the United States of America, but people of the world. This is happening everywhere. This is not just happening in one country. I have talked with probably 20 or 30 people in the last two years that there have been events similar to this happen to them or to friends of theirs all over the world.
 
 [01:41:27] Caller 13 (Jim):  
 Our politicians tell us a lot of things, and we all know politicians. They can tell you that they want to get to the bottom of something, that they're really interested in it, this and that, whatnot. But most of the time,

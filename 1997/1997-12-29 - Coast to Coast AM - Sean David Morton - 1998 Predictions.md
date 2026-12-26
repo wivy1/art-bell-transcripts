@@ -1571,7 +1571,7 @@ Trying to get a sample
 Exactly and getting a sample out of the lungs so that they can regrow it because no one has an immunity to this particular Spanish influenza virus and they're trying to regrow it to supposedly look for a vaccine.
 
 [02:16:31] Art Bell:  
-Well, yeah, but if you look at the bird flu, there have been what eleven to fifteen victims so far, something like that. People have caught it.
+Well, yeah, but if you look at the bird flu, there have been what 11 to 15 victims so far, something like that. People have caught it.
 
 [02:16:39] Sean David Morton:  
 Yes,

@@ -1145,7 +1145,7 @@ Yes, he worked at Area 51.
 Right. Okay,
 
 [01:53:00] Caller 6:  
-But he's no longer with us because he didn't protect himself in the right way. If he'll play that broadcast backwards at two different speeds, which I'm not allowed to say, he'll tell you about for a moment. But this is the important thing. Remember this: Mount Seventeen. That's M O U N D Seventeen, Hopart, Nevada, is an old naval munitions depot. Also, in Area 51, four thousand seven hundred eighty-seven people were executed there in 1966.
+But he's no longer with us because he didn't protect himself in the right way. If he'll play that broadcast backwards at two different speeds, which I'm not allowed to say, he'll tell you about for a moment. But this is the important thing. Remember this: Mount Seventeen. That's M O U N D Seventeen, Hopart, Nevada, is an old naval munitions depot. Also, in Area 51, 4,787 people were executed there in 1966.
 
 [01:53:37] Art Bell:  
 Well, I'm not sure how that relates to what we're talking about. I appreciate your call, but that many people, it seems to me, would be missed. West of the Rockies, you're on the air with William Thomas.

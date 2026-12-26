@@ -244,7 +244,7 @@ It has been told to me intuitively that it's going to blow in the second week of
 Really?
 
 [00:34:40] Caller 7:  
-And I've been told that there will be very little loss of life, maybe no more than forty to eighty people total. It's going to take away 22% of the ocean front in that state.
+And I've been told that there will be very little loss of life, maybe no more than 40 to 80 people total. It's going to take away 22% of the ocean front in that state.
 
 [00:34:57] Art Bell:  
 Really?

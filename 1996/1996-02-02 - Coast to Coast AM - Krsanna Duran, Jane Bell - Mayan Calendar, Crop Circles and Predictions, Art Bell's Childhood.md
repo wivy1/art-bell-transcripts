@@ -4195,7 +4195,7 @@ Well, let's see. Where did you get it from the bulletin board?
 Yes, sir.
 
 [03:14:35] Art Bell:  
-Okay, well it is there, sir, because we've had no less than about forty or fifty people call, so it had to be there. Okay, all right. Well,
+Okay, well it is there, sir, because we've had no less than about 40 or 50 people call, so it had to be there. Okay, all right. Well,
 
 [03:14:44] Caller 55 (Tim):  
 Maybe I'll give her another shot and do her over again.
