@@ -3810,10 +3810,10 @@ So you really are opting for life, and that's most people opt for life. You know
 Right.
 
 [03:12:50] Art Bell:  
-But
+So-
 
 [03:12:51] Caller 64 (Tony):  
-When people call in and they're telling you, you know, all these people they're sick. This, they were really negative about those of us who deal with that inner turmoil, and I just wanted to let people know that for people such as me, I can't speak for everybody, but I'm sure that there are some like me that would love to be able to have some assistance, some help somewhere down the road, and it's a drag when you hear, "Dial this eight hundred number, this suicide line,"
+But when people call in and they're telling you, you know, all these people they're sick. This, they were really negative about those of us who deal with that inner turmoil, and I just wanted to let people know that for people such as me, I can't speak for everybody, but I'm sure that there are some like me that would love to be able to have some assistance, some help somewhere down the road, and it's a drag when you hear, "Dial this eight hundred number, this suicide line,"
 
 [03:13:15] Art Bell:  
 Yeah.

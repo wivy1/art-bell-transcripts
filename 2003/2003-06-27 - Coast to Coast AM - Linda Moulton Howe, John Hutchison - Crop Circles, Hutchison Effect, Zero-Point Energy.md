@@ -1009,13 +1009,13 @@ Through simple processes called little Casimir plates of metal.
 Yes.
 
 [01:20:23] John Hutchison:  
-Micro Casimir plates metal because basically the zero-point energy was discovered by Casimir using metal plates that were charged and these little plates would come together and on their own and somehow produce more energy that was given to them in the beginning so my idea was well gee okay I just had an idea what if I had ground up materials special metals that are very electrically active
+Micro Casimir plates metal, because basically the zero-point energy was discovered by Casimir using metal plates that were charged. And these little plates would come together and- on their own, and somehow produce more energy that was given to them in the beginning. So my idea was, well, gee, okay, I just had an idea. What if I had ground up materials, special metals that are very electrically active,
 
 [01:20:51] Art Bell:  
 Yes.
 
 [01:20:51] John Hutchison:  
-And mix it in with a very electrically active minerals which it did do with water and then boil out all the hydro components from this material and put in a little container, and see if I basically, if I could charge it with about 20,000 volts of direct current, give it a memory.
+and mix it in with a very electrically active minerals, which it did do, with water, and then boil out all the hydrous components from this material and put in a little container, and see if I basically, if I could charge it with about 20,000 volts of direct current, give it a memory?
 
 [01:21:11] Art Bell:  
 You really start out big, don't you?

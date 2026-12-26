@@ -406,19 +406,49 @@ The year 2001 was actually the year. Yeah, because of a calendar mix-up or somet
 Got it. All right. So, so the whole thing. Gee, I hate to think that. You know, I just really hate to think that. I'm willing to go along with. We've got a whole lot of dates wrong. I'm sure we celebrate some things on the wrong days. That kind of information slips away, but I really hate to think that those two dates are tied together. But you never know. Vince Thompson was, I guess, on with me about 11 years ago. 11 years ago, and he did have an idea, I guess, to fly a. Nobody knows what's happened to him because there is a whatever happened to Dallas Thompson thing out there. But he was apparently going to fly a helicopter into the center of the Earth. Now, that idea would take some serious thought because, if presuming there was a hole big enough, and presuming you could get a helicopter, I would think that you would run out of fuel before you ever hit the center of the Earth. I mean, way before, and that would be very disappointing. Personal point of view, anyway. I wonder what solution he'd have for that. You're on the air on Dark Matter. Hello.
 
 [00:35:59] Caller 9 (Paul):  
-Hi, Art. Yeah, my name's Paul. I'm a truck driver from the Northwest, from the Seattle area. I happened to be in Portland today, but later, earlier this afternoon, I was near Mountain Home, Idaho, and I happened to witness what appeared to me to be an ICBM launch. Oh my! It just, I came up over the horizon, shot up sky, accelerated like nothing I'd ever seen before, and shot across the sky to the east.
+Hi, Art. Yeah, my name's Paul. I'm a truck driver from the Northwest, from the Seattle area. I happened to be in Portland today, but later, earlier this afternoon, I was near Mountain Home, Idaho.
 
-[00:36:32] Art Bell:  
-I suppose you got any photography? Did you?
+[00:36:16] Art Bell:  
+Yes, sir.
+
+[00:36:16] Caller 9 (Paul):  
+And I happened to witness what appeared to me to be an ICBM launch. I-
+
+[00:36:23] Art Bell:  
+Oh my goodness.
+
+[00:36:23] Caller 9 (Paul):  
+I mean, it just, I came up over the horizon, shot up sky, accelerated like nothing I'd ever seen before, and shot across the sky to the east. Um-
+
+[00:36:33] Art Bell:  
+I don't suppose you got any photography, did you?
 
 [00:36:36] Caller 9 (Paul):  
-Oh no! Oh Lord, I wish I did. But I called a Boise television station to see if they had any information, and of course he was as shocked to hear about it as I was to see it. So, so as far as he was concerned, he had no idea about any kind of planned launch. Of course, you know, I had my fingers crossed for a while there, wondering if I was going to hear on the news about something on the other side of the world disintegrating. Fortunately, never heard anything like that. So, as far as I know, it was probably just a test launch. But you'd think that you know that they'd informed the local TV station they were going to do something like that.
+Oh no! Oh Lord, I wish I did. But I called a Boise television station to see if they had any information, and of course he was as shocked to hear about it as I was to see it. So, so as far as he was concerned, he had no idea about any kind of planned launch. Of course, you know, I had my fingers crossed for a while there, wondering if I was going to hear on the news about something on the other side of the world disintegrating.
+
+[00:37:04] Art Bell:  
+Right.
+
+[00:37:05] Caller 9 (Paul):  
+Fortunately, never heard anything like that. So, as far as I know, it was probably just a test launch. But you'd think that you know that they'd informed the local TV station they were going to do something like that.
 
 [00:37:16] Art Bell:  
-I must say that's always been one of my biggest fears. You know, some of the old Armageddon type movies where you suddenly see all these ICBMs beginning to launch in the Midwest. Oh God, that's a scary thought, isn't it? And you know what? You got about at best 25, 30 minutes or so, and then it's my baby. Yeah,
+I must say that's always been one of my biggest fears. You know, some of the old Armageddon type movies where you suddenly see all these ICBMs beginning to launch in the Midwest. Oh God, that's a scary thought, isn't it? And you know what? You got about at best 25, 30 minutes or so, and then it's-
+
+[00:37:39] Caller 9 (Paul):  
+Exactly.
+
+[00:37:39] Art Bell:  
+Bye-bye, baby. Yeah.
 
 [00:37:40] Caller 9 (Paul):  
-Yeah. I was expecting to see a forest of them start taking off if everything went awry.
+Yeah. I was expecting to see a forest of them start taking off if, uh-
+
+[00:37:45] Art Bell:  
+Oh, God.
+
+[00:37:45] Caller 9 (Paul):  
+If everything went awry. Well, I just seen a whole bunch of those contrails.
 
 [00:37:47] Art Bell:  
 That is really really really really really scary. Yeah, that's thank you very much. I, you know, we'll look for any confirmation of what you saw. It could have been who knows what it was, but yes, those movies where you expect to see them just sprouting out of the earth suddenly, and you know that in I don't know twenty thirty minutes it's all over. I think over the pole. That's about as long as it would take, right? That's what we all lived with. We were talking about that a little bit yet with yesterday's guest. But we all had to live with that-the possibility that at any moment it could all be over. And there were moments where, well, I was in the Air Force at Amarillo Air Force Base, and I remember picking up the DEFCON phone when they raised the DEFCON level over the Cuban crisis. I was a young airman, and I picked up the-you know-there was a DEFCON phone at every facility, and I picked it up, and I think all the blood drained out of my face. It was pretty freaky. Hi there, Dark Matter. You're on the air. Yes. Turn your radio off, please.

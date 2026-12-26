@@ -105,10 +105,16 @@ Oh no, no, it contracts.
 Yeah, it contracts. The opposite.
 
 [00:18:43] Art Bell:  
-It contracts, and so then the weights and the little spacers that you've got on the Levitron top may be in some way affected. So, I don't know.
+It contracts, and so then the weights and the little spacers that you've got on the Levitron top may be in some way affected.
 
-[00:18:54] Caller 1 (Scott):  
-Interesting. Temperature change really really does affect it.
+[00:18:53] Caller 1 (Scott):  
+Mm-hmm.
+
+[00:18:54] Art Bell:  
+So, I don't know. Interesting.
+
+[00:18:55] Caller 1 (Scott):  
+Yeah, temperature change really really does affect it.
 
 [00:18:57] Art Bell:  
 Well, I can imagine it would, but I'm not sure that it's for the reason that you think.

@@ -1996,7 +1996,7 @@ Right.
 But he points out that in some places in the Bible it says so-and-so begot so-and-so, but in other places it shows that there are many generations between so-and-so and so-and-so. So there may not be.
 
 [02:27:18] Art Bell:  
-So somewhere along the line there was some-
+So somewhere along the line there was some forgot-
 
 [02:27:20] Michael Cremo:  
 You could have some extra generations.

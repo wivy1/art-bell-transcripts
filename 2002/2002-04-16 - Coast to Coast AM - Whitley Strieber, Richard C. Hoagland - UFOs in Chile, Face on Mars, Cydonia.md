@@ -2078,7 +2078,7 @@ All right. One of the guys looking at the new image, a guy named Robert Harrison
 Right, right.
 
 [02:20:04] Richard C. Hoagland:  
-And what I've done is we've overlaid three views: just an ordinary view, a view with a line down the center, and then a flipped version where we where I outline basically in white the edges of the perimeter of the original pyramid that we saw in the Viking data and then the new additional material that we now see at the new sun angle taken by the Odyssey camera
+And what I've done is we've overlaid three views: just an ordinary view, a view with a line down the center, and then a flipped version where we- where I outline basically in white the edges of the perimeter of the original pyramid that we saw in the Viking data, and then the new additional material that we now see at the new sun angle taken by the Odyssey camera.
 
 [02:20:29] Art Bell:  
 Right.

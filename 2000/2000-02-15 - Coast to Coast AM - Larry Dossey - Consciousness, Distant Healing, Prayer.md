@@ -921,7 +921,13 @@ It's a pleasure to listen to you. It's a very stimulating conversation.
 Yes. Where Where are you?
 
 [01:31:16] Caller 3:  
-I'm in Roberts, Wisconsin, actually. All right. Very small town, less than thousand people.
+I'm in Roberts, Wisconsin, actually.
+
+[01:31:18] Art Bell:  
+All right.
+
+[01:31:18] Caller 3:  
+Very small town, less than thousand people.
 
 [01:31:20] Art Bell:  
 Okay.

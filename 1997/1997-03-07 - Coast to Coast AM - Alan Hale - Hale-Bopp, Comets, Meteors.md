@@ -2667,13 +2667,7 @@ Movie. The greatest movie I've ever seen. I love that movie. Just everything abo
 Yep.
 
 [02:43:11] Caller 22:  
-Really like it. And another thing, I don't know if I'm the only one who's noticed it, or maybe no one's mentioning it because it's too obvious. But am I the only person who realizes that JC is Charlie Liberal?
-
-[02:43:23] Art Bell:  
-Is that a
-
-[02:43:24] Caller 22:  
-Secret?
+Really like it. And another thing, I don't know if I'm the only one who's noticed it, or maybe no one's mentioning it because it's too obvious. But am I the only person who realizes that JC is Charlie Liberal? Or is that a secret that I need to, like, not let out?
 
 [02:43:24] Art Bell:  
 No, no. I had several people who thought the same thing, and there were similarities in the tonal qualities of the voice,

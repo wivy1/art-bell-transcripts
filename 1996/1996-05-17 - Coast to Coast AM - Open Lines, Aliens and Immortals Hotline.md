@@ -598,13 +598,13 @@ Hello. Is this the Art Bell show?
 I hope it is.
 
 [00:43:24] Caller 10:  
-Okay. Well, I got a question for you. It's
+Okay. Well, I got a question for you. Or-
 
 [00:43:25] Art Bell:  
-Not. I'm really to tell you
+It's not. I'm really-
 
 [00:43:27] Caller 10:  
-Something.
+To tell you something.
 
 [00:43:28] Art Bell:  
 Yes.
