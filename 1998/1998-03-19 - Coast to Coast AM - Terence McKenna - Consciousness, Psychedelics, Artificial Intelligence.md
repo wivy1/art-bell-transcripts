@@ -4,7 +4,7 @@
 **Guest:** Terence McKenna  
 **Topics:** Consciousness, Psychedelics, Artificial Intelligence  
 
-[00:00:06] Ross Mitchell (recording):  
+[00:00:06] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:01:26] Art Bell:  
@@ -29,7 +29,7 @@ Now, if you're carrying too much weight, which I am, which I don't need to be re
 All right, unscreened talk radio directly ahead. But first, a blonde, a brunette, and a redhead all tried out for the same job as road stripe painters. You know that stripe in the middle of the road. The boss told them they would all work for three days. It's fair, and whoever painted the most would get the job. He gave them all a bucket of paint and told them to get started. At the end of the first day, the redhead had painted three miles, brunette two point five miles, and the blonde had painted ten miles. Sounds good for the blonde, right? The boss was so excited that he told the blonde to keep it up, and boy, that job's going to be hers. Next day, though, the brunette painted five miles, the redhead five point six, and the blonde just four. He told you know he told the blonde, "Don't worry, she still had a good lead." So, on the third day, on the third day, everything went to hell in a handbasket, so to speak. The redhead had painted six miles, brunette five, and the blonde only one mile. The boss was so disappointed. So obviously, he went up to the blonde in his disappointment, saying, "What went wrong? You were doing so well." And our blonde, in this case, says, "Well, that bucket of paint just kept getting further and further away." From the high desert, this is Coast to Coast AM.
 
 [00:29:37] Ross Mitchell (recording):  
-Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222 and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222 and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:30:21] Art Bell:  
 Well, good morning. The night's alive, and we're here. I'm going to be. I'm going to try and be really good and take care of my commercial copy for you now, and then race through the rest of this half hour with open lines. The AMT Model Two night vision spotting scope is not a toy, although. That's the way I think of it. I'm sorry, but I do. You know, it's one of those things in life that is so cool, so much fun, and so neat that, yeah, it's got a million practical, important applications. It turns night into day. Yes, of course you can see prowlers or somebody skulking around outside your home, even in the dead, flat dark, and that's why a lot of people buy it, and that's why I bought it in the first place. But you know, since I've owned this night vision scope, only the military used to have it, I have had so much fun-just flat-out fun-with with it. Try remember you were a kid and you played hide and seek. Anybody with a night scope that night would just obviously. They're just I mean they're fun. You can see I go out every morning and I look at coyotes skulking across the landscape, and I don't know if they can see me or not, but they must be used to the fact that humans can't see them when it's dark, and so they don't care. They just you know they're there. Night creatures look. This scope amplifies ambient light about 33,000 times. So all you need is starlight or whatever, and that's enough. Even if it's totally overcast, you've got a built-in infrared illuminator, and that does it. Nothing you can see visually, but it lights up the landscape for you. It's an amazing thing. All glass, high quality optics, very important. We tested them all and came up with this one. Easy to use, two-year warranty, serviced in San Francisco, and people are in love with them for good reason. $349.95 includes getting it to your house. Sounds you know an expensive toy, but boy, is it worth it. $349.95 night vision, the best of the breed. At 1-800-522-8863. You can call Bob Crane in the morning; he'll talk to you about it. A 1-800-522-8863. It's not a toy, you know, but it is.
@@ -274,10 +274,16 @@ Yes.
 And it pertains to HAARP.
 
 [00:48:52] Art Bell:  
-Project HAARP,
+Project HAARP, yes.
 
 [00:48:53] Caller 4 (Kathy):  
-Yes. Yes. And there's three lines. The first it starts out where it just explains the HAARP project. Yes. And then it says, amongst its purpose was an attempt to bounce radiation off the ionosphere and hit enemy armies in order to confuse and distort their minds.
+Yes. And there's three lines. The first it starts out where it just explains the HAARP project.
+
+[00:49:00] Art Bell:  
+Yes.
+
+[00:49:01] Caller 4 (Kathy):  
+And then it says, amongst its purpose was an attempt to bounce radiation off the ionosphere and hit enemy armies in order to confuse and distort their minds.
 
 [00:49:11] Art Bell:  
 Well, that is an allegation. That is not a stated goal of.
@@ -319,19 +325,25 @@ Absolutely, I will. And if I, if we could maybe get some confirmation or somethi
 Oh, believe me, I'm going to pay particular attention to every single Reno call I get from now on.
 
 [00:50:09] Caller 4 (Kathy):  
-Oh, I'm. I'm just furious. I want to check back and look through the like the crime rate and stuff, and I'm curious.
+Oh, I'm. I'm just furious. I want to check back and look through the like the crime rate and stuff, and I'm furious.
 
 [00:50:16] Art Bell:  
-Oh, the crime rate, the everything, the abortion rate, the I mean, we need to look at everything.
+Oh, the crime rate, the-
+
+[00:50:19] Caller 4 (Kathy):  
+Everything.
+
+[00:50:19] Art Bell:  
+The abortion rate, the I mean, we need to look at everything.
 
 [00:50:24] Caller 4 (Kathy):  
-Yeah, do you believe that they did it? And you know,
+Yeah, do you believe that they did it? And you know, last year-
 
 [00:50:27] Art Bell:  
-Last number of 7-Eleven robberies. Everything.
+Number of 7-Eleven robberies?
 
-[00:50:30] Caller 4 (Kathy):  
-Last year, when they remember they said that
+[00:50:29] Caller 4 (Kathy):  
+Everything. Last year, when they remember they said that
 
 [00:50:32] Art Bell:  
 Number of babies born. I mean, you never know which way it could go.
@@ -340,7 +352,13 @@ Number of babies born. I mean, you never know which way it could go.
 No, you don't. But when they said last year that they had to give a you know notify any single official, and then they could bio test us.
 
 [00:50:43] Art Bell:  
-Yes. 30 days. Yes, you're telling me. Who did they notify, by the way?
+Yes.
+
+[00:50:43] Caller 4 (Kathy):  
+Yeah, 30 days.
+
+[00:50:44] Art Bell:  
+Yes, you're telling me. Who did they notify, by the way?
 
 [00:50:47] Caller 4 (Kathy):  
 I that's what I'm saying. Apparently, they didn't notify anybody about this.
@@ -375,8 +393,8 @@ Would it be a lingering, lifelong effect? Are we talking class action lawsuit po
 [00:51:24] Caller 4 (Kathy):  
 I would hope. I'm furious. I'm you know I've got babies here and. So, I wanted to let you know that, and I'm so glad I got through. I think that people need to know that they're doing this though.
 
-[00:51:36] Art Bell:  
-Oh my God, Kathy. Listen.
+[00:51:35] Art Bell:  
+Well, it's very important you got through. Oh my God, Kathy. Listen.
 
 [00:51:39] Caller 4 (Kathy):  
 Yes.
@@ -385,16 +403,28 @@ Yes.
 What about you? I mean, ask yourself.
 
 [00:51:43] Caller 4 (Kathy):  
-I
+I- Yeah.
 
 [00:51:43] Art Bell:  
-Yes. Same Kathy that I was prior to the testing?
+Am I the same Kathy
+
+[00:51:45] Caller 4 (Kathy):  
+Mm-hmm.
+
+[00:51:46] Art Bell:  
+That I was prior to the testing?
 
 [00:51:50] Caller 4 (Kathy):  
 I don't. I'll have to ask myself that, Art. Remember when they did announce that they were going to be doing tests some months back?
 
-[00:51:56] Art Bell:  
-Well, I mean, they we became aware of this Chapter 50 business, yeah.
+[00:51:55] Art Bell:  
+Oh. Well, I mean, they- we became aware of this
+
+[00:52:00] Caller 4 (Kathy):  
+Right.
+
+[00:52:00] Art Bell:  
+Chapter 50 business, yeah.
 
 [00:52:02] Caller 4 (Kathy):  
 But I don't know. They never notified, and the article. This is just a little itty bitty.
@@ -408,16 +438,16 @@ I will fax it to you.
 [00:52:09] Art Bell:  
 All right. Thank you. Bless your heart. Oh my goodness. I almost ought to open a separate Reno line. If I didn't have Terence McKenna coming on, I would do exactly that. We would examine in minutia the people calling from Reno. Zombies. Think of the possibilities. We'll be right back.
 
-[00:54:44] Jason Walker:  
-Radio Network News. I'm Jason Walker. The death toll now stands at least three in Southern California following the collision of two small airplanes. Both pilots are dead, and authorities say at least one person on the ground was killed in Corona, some 50 miles east of L.A. This man witnessed that collision.
+[00:55:02] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. The death toll now stands at least three in Southern California following the collision of two small airplanes. Both pilots are dead, and authorities say at least one person on the ground was killed in Corona, some 50 miles east of L.A. This man witnessed that collision.
 
-[00:55:22] Unknown Speaker 1:  
-The bigger of the plane was making a lot of noise, so I thought they were aerobatic planes or something. So I just-he wasn't doing aerobatics, but I just looked up there and glanced because I was outside of my truck in the back of the pickup. And then when I looked up and I saw the other one, and I just told another guy, "Go look at this thing, man! They're going to hit." And then sure enough, they hit.
+[00:55:22] Unknown Speaker 2 (recording):  
+The bigger of the plane was making a lot of noise, so I thought they were aerobatic planes or something. So I just-he wasn't doing aerobatics, but I just looked up there and glanced because I was outside of my truck in the back of the pickup. And then when I looked up and I saw the other one, and I just told another guy, I go, "Look at this thing, man! They're going to hit." And then sure enough, they hit.
 
 [00:55:44] Jason Walker:  
 The cause of the crash between that twin-engine Cessna 310 and a single-engine Cessna 152 is not yet known. Federal authorities are now investigating. A jury has handed the tobacco industry a victory, finding it not liable for the cancer death of a nurse. Her family had sought billions of dollars in damages on grounds she was a victim of secondhand smoke at work. Scott Ballin is a tobacco and health policy issues consultant.
 
-[00:56:10] Scott Ballin:  
+[00:56:10] Scott Ballin (recording):  
 Because this is an environmental tobacco passive lawsuit, smoking lawsuit, I think the burden of proof is much higher to show that there was that causal connection.
 
 [00:56:20] Jason Walker:  
@@ -435,16 +465,16 @@ Well, federal health officials say the suicide rate among black teenagers has mo
 [00:58:59] Jason Walker:  
 Atlanta Braves owner Ted Turner could not stop media rival Rupert Murdoch from purchasing the Los Angeles Dodgers Thursday. Major League owners approving the sale of one of professional sports' most storied franchises. U.S. trade deficit hitting its highest level in more than a decade in January, rising 10.5% to some $12 billion. David Kelly, senior economist with Primark Decision Economics.
 
-[00:59:24] David Kelly:  
+[00:59:24] David Kelly (recording):  
 I think there are definitely signs of Asia all over this report. Here we saw deterioration in our trade balance, particularly with the newly industrialized countries and also with China in the month of January. And year over year, the trade numbers are significantly worse with the Pacific Rim relative to a year ago. So I think we do see a deterioration in our trade with East Asia in these numbers.
 
 [00:59:46] Jason Walker:  
 On Wall Street Thursday, the Dow gained twenty-seven points to a record high close of 8,803. Trading once again very heavy. Jason Walker with news on the USA Radio Network.
 
-[01:00:07] Ross Mitchell (recording):  
-Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[01:00:06] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:01:29] Ross Mitchell (recording):  
+[01:01:40] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:02:03] Art Bell:  
@@ -578,8 +608,8 @@ He can tell if you've been good or bad. So be good for goodness' sake.
 [01:23:03] Art Bell:  
 And moreover, Terence, think about this. I'm on RealAudio, the AudioNet worldwide, so it's listening to me every night too. And if it's sitting out there thinking about all of this, which it might be, then the question would be: if we did get a sentient computer and it thought about us, observed us, digested us intellectually, of course. Sorry. What would it conclude? And then the next question is: what do you think it would do? We'll be right back.
 
-[01:29:48] Ross Mitchell:  
-This is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+[01:29:47] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [01:30:02] Art Bell:  
 Terence McKenna is here this morning. You're going to enjoy him. Stay right where you are. If you would like to take her breath away, you can do it with absolutely fresh flowers. That's for darn sure. Now I understand that most of you guys, like me, I look at flowers and even beautifully arranged flowers, and I go, Yeah, they're nice. But I don't react the way a woman does. So all I can tell you is, the smart guys figure out that's true, whether they appreciate the flowers in the way women do or not. Doesn't matter. Grandmas, moms, sisters, mothers, lovers, interns-they all react the same way to flowers. In fact, you know, you never know. If Bill sent flowers at the right time, we might not be in the middle of all this right now, huh? Absolutely fresh flowers is a flower farm in Southern California. All it does is grow miniature carnations. That's all, and they package them in this large triangular box with a card from you inside, your message of love, and carrying your name at the bottom. All very personal, therefore very emotional, therefore extremely effective. Next day delivery in case you have forgotten-you know-to the last minute. And actually, that's part of the price. You can either call up and specify a date for them to be delivered, or you can have them there the next day. Call today; they're there tomorrow during the week. It's $47.95. That is all inclusive, and the number is 1-800-562-6438. That's 1-800-562-6438.
@@ -700,7 +730,7 @@ USA Radio Network News. I'm Jason Walker. At least three people are dead in the 
 [01:55:11] Dale Cordier:  
 The planes went down, setting off fires in a home and a condo in Corona, about 50 miles east of Los Angeles. Hope Bennett was just one of the eyewitnesses.
 
-[01:55:20] Hope Bennett:  
+[01:55:20] Hope Bennett (recording):  
 First, there's one boom, and like the whole unit shook. There's another loud boom, and I looked up, and sure enough, this plane comes like in like circles, just down, hits the building.
 
 [01:55:31] Dale Cordier:  
@@ -709,8 +739,8 @@ Fire officials say they found a second body at one of the crash sites, bringing 
 [01:55:40] Jason Walker:  
 A stinging defeat for anti-smoking groups: an Indiana jury has found the tobacco industry not liable in the cancer death of a non-smoking nurse who was exposed to years of smoke in her workplace. However, John Banzhaf, executive director of Action on Smoking and Health, says really it's just a minor setback.
 
-[01:55:57] John Banzhaf:  
-There was a real problem as to whether or not the woman died of lung cancer or whether it was originally cancer of the pancreas which spread up to her lungs. But there are many more cases waiting in the wings where the cancer causation is very clear. In the first non-smoker case, of course, the tobacco industry did have to settle $320 million.
+[01:55:57] John Banzhaf (recording):  
+There was a real problem as to whether or not the woman died of lung cancer or whether it was originally cancer of the pancreas which spread up to her lungs. But there are many more cases waiting in the wings where the cancer causation is very clear. In the first non-smoker case, of course, the tobacco industry did have to settle $350 million.
 
 [01:56:18] Jason Walker:  
 And in Boston, the public health commission passing a measure which will limit smoking in that city's restaurants. This is USA Radio News.
@@ -718,7 +748,7 @@ And in Boston, the public health commission passing a measure which will limit s
 [01:57:28] Jason Walker:  
 A new study by the Centers for Disease Control finds the suicide rate among young black males is on the rise.
 
-[01:57:34] Tonji Durant:  
+[01:57:34] Tonji Durant (recording):  
 In 1980, the suicide rate of whites was 157% greater than the suicide rate for blacks. However, by 1995, the gap had narrowed, and the rate for whites aged 10 to 19 years was 42% greater than the rate for blacks in the same age range.
 
 [01:57:51] Jason Walker:  
@@ -727,16 +757,16 @@ Dr. Tonji Durant of the CDC. Democrats blocking a measure to create a tax-free e
 [01:58:57] Jason Walker:  
 Major League Baseball owners agreeing to the sale of the Los Angeles Dodgers to media giant Rupert Murdoch in announcing the deal, acting commissioner Bud Selig paid tribute to the former owners.
 
-[01:59:09] Bud Selig:  
+[01:59:09] Bud Selig (recording):  
 The O'Malley family has owned the Dodgers for nearly a half a century, and his tenure has been synonymous with success and class.
 
 [01:59:19] Jason Walker:  
 The Coast Guard scaling back the search for those four Cuban baseball players and a coach who set sail for the U.S. in a small boat 10 days ago. Players were stars of the Cuban national team. Meanwhile, President Clinton is set to announce later Friday that he is easing some U.S. policies toward Havana. On Wall Street Thursday, Dow Industrials gained 27 points, another record high, 8,803. Heavy trading 598 million shares, and the Nasdaq up 11 points at a record 1,799. Jason Walker with news on the USA Radio Network.
 
-[02:00:04] Ross Mitchell (recording):  
-Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[02:00:04] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:00:59] Ross Mitchell (recording):  
+[02:01:21] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [02:01:38] Art Bell:  
@@ -850,11 +880,26 @@ Because it's an issue where people can finally vote against having all this mora
 [02:22:44] Art Bell:  
 Do you have that URL?
 
-[02:22:45] Terence McKenna:  
-It's the it's no no no no. It's girls without razors.
+[02:22:47] Terence McKenna:  
+It's the- it's-
+
+[02:22:48] Art Bell:  
+No, no, no, no.
+
+[02:22:49] Terence McKenna:  
+It's girls without razors.
 
 [02:22:50] Art Bell:  
-Oh my God! All right, Terence, hold on. It's a great place to break while I try and catch my breath. Terence McKenna is my guest. You ought to see his website. I'm Art Bell. This is Coast to Coast AM. This is Art Bell inviting you to join me every weeknight for interesting and controversial talk from Area 51 in Nevada, UFOs, time travel, the paranormal. Look, if you're talking about it, possibly just even thinking about it, you can guarantee we'll be covering it. It's coast to coast with me, Art Bell. Take a flight into strange airspace. Explore a world of mystery and supernatural phenomena. Don't take a wrong turn, though; you might run into the monsters of your dreams. This week on Dreamland, Mark Smith, author of Auras: See Them in Only 60 Seconds. Hello, I'm Art Bell. I'll guide you safely through Dreamland into the Kingdom of Nye.
+Oh my God! All right, Terence, hold on. It's a great place to break while I try and catch my breath. Terence McKenna is my guest. You ought to see his website. I'm Art Bell. This is Coast to Coast AM.
+
+[02:23:56] Art Bell (recording):  
+This is Art Bell inviting you to join me every weeknight for interesting and controversial talk from Area 51 in Nevada, UFOs, time travel, the paranormal. Look, if you're talking about it, possibly just even thinking about it, you can guarantee we'll be covering it. It's coast to coast with me, Art Bell.
+
+[02:24:26] Unknown Speaker 3 (recording):  
+Take a flight into strange airspace. Explore a world of mystery and supernatural phenomena. Don't take a wrong turn, though; you might run into the monsters of your dreams. This week on Dreamland, Mark Smith, author of Auras: See Them in Only 60 Seconds.
+
+[02:24:42] Art Bell (recording):  
+Hello, I'm Art Bell. I'll guide you safely through Dreamland into the Kingdom of Nye.
 
 [02:29:35] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
@@ -991,14 +1036,14 @@ Yeah, probably so. Every time I say something like this, I get, oh you wouldn't.
 [02:54:55] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. House Speaker Newt Gingrich and Judiciary Committee Chairman Henry Hyde say they're considering options in case Special Prosecutor Kenneth Starr gives Congress a report on his probe of President Clinton. Meanwhile, Texas Republican Tom DeLay is criticizing the White House in the sex scandal.
 
-[02:55:18] Tom DeLay:  
+[02:55:18] Tom DeLay (recording):  
 These are, after all, serious charges, and premature condemnations of the president would not be fair to him or to the public. So I waited for the president to speak out, and I waited, and I waited, and I waited.
 
 [02:55:38] Jason Walker:  
 President Clinton Friday will approve a renewal of direct flights from the U.S. to Cuba for some passengers. White House spokesman Mike McCurry.
 
-[02:55:45] Mike McCurry:  
-All the central basic elements of our policy are going to remain in place. That, as Secretary Albright said in her conversation with the Pope recently, we were deeply impressed by the Pope's expression of concern for the humanitarian suffering of the people of Cuba, and there had been some efforts underway in our government to address that.
+[02:55:45] Mike McCurry (recording):  
+All the central basic elements of our policy are going to remain in place. But as Secretary Albright said in her conversation with the Pope recently, we were deeply impressed by the Pope's expression of concern for the humanitarian suffering of the people of Cuba, and there had been some efforts underway in our government to address that.
 
 [02:56:06] Jason Walker:  
 Some GOP lawmakers, though, blasting the president's decision. A new study shows cigar smokers face nearly double the risk of dying from all forms of cancer combined, and from various cardiovascular ailments, it's estimated 12 million Americans have taken up cigar smoking. This is USA Radio News.
@@ -1015,17 +1060,17 @@ Interior Secretary Bruce Babbitt, promising to cooperate with an independent cou
 [02:58:55] Jason Walker:  
 The oversight subcommittee of the House Ways and Means Panel has approved a series of proposed changes in the way the IRS treats divorced people whose former spouses have tax liabilities. Under the new rules, the IRS would have to go after the spouse who is primarily responsible for the debts under the divorce decree. Republican Nancy Johnson says there would be another a crucial change
 
-[02:59:20] Nancy Johnson:  
+[02:59:20] Nancy Johnson (recording):  
 Under current law. Your second husband or your second wife can be forced to pay the delinquent taxes of your preceding spouse. First of all, not only is this deeply unjust, but it puts that second family under risk and at risk. We prohibit that.
 
 [02:59:38] Jason Walker:  
 On Wall Street Thursday, another record day. The Dow climbing 27 points to close at 8,803. Very heavy trading. Nasdaq up 11 points to a record 1,799. Jason Walker with news on the USA Radio Network.
 
-[02:59:59] Ross Mitchell (recording):  
+[03:00:01] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[03:00:44] Ross Mitchell (recording):  
-Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+[03:01:15] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:01:59] Art Bell:  
 It is. I'm Art Bell. Terence McKenna's here, and we're about to go to the phones to who knows what, but that's part of the fun. Listen, I originally had great trepidation, as you know, about doing this, but I've decided that in libertarian spirit, I'm really a libertarian spirit, you know. Then I don't care anymore, and what you do with it is up to you. But we offer the voice changer. I've had more fun with this over the last year or two, and now you can too. Now you can use the voice changer for very practical things, like telling somebody you're not home in a voice that is absolutely not recognizable. I mean, would you know this was me had you not heard me before? No, of course not. Am I limited to the Art Bell Devil's Zone? No, I'm not. Now listen very carefully as I run my voice changer through the entire range, or at least a portion of the range of what I can do. That sounds like a roadrunner cartoon in reverse, doesn't it? That's just a little bit of number four, and then, of course, I can run the other direction. I can get myself down until I'm literally sounding like something from above or below, even deeper. That's an example of the extreme ranges of the voice changer. But with only a very small modification, you can of course, well, you can do all kinds of things. And I'm not going to moralize about it anymore. You do what you want with it. It's $69.95, and I have decided it is not my responsibility to be worried about what effect it will have unleashing this on society. $69.95. If you want one, oh by the way, they're portable. They go between the you know the handset and the telephone. So it takes about two seconds to install them, and boy, you're off and running. That's it. I'm not responsible for what you do with it. Have fun. The number to call in the morning to get one at that price, $69.95, is 1-800-522-8863. That's 1-800-522-8863, the C. Crane Company, and now North American Trading with a really good deal. The market seems to be going up without limit, and maybe it'll just keep going, 10,000, 12,000, 14,000. Maybe there is no limit to how high the market can go. I know a lot of people feel that way right now, but on the other hand, it may eventually come down, due to nothing more than law laws of gravity. Who knows? Now gold has been a traditional hedge against the market. Market goes up, price gold goes down, and it's down. It was at $400 a year ago. Now the market is bananas. It bottomed near 280, hovers now. Last I heard, around 300. David Hall's North American Trading is telling you, and I'm telling you, it's a great time to buy gold, raw gold at the daily price of gold, whatever that is, gold bullion actually, at their exact cost. They will not make a dime on the transaction, so it's a loss leader to get you interested in buying gold. But while the deal is going on, you can buy an ounce or a hundred at that price, whatever the price is on any given day. What a deal! A sale on gold, virtually. Interested? Call North American Trading at 1-800-359-4255. 1-800-359-4255.
@@ -1203,7 +1248,7 @@ Yes, I mean these journeys into these higher places, wherever they are, seem to 
 [03:23:30] Art Bell:  
 All right, we'll pick up on this. We're at the bottom of the hour, and I've got a break here. Clock says I got a break, so I got a break. We'll be right back.
 
-[03:29:14] Ross Mitchell (recording):  
+[03:29:26] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [03:29:59] Art Bell:  
@@ -1362,7 +1407,7 @@ The White House indicates President Clinton and Secretary of State Albright will
 [03:55:36] Jason Walker:  
 An Indiana jury has found the tobacco industry not liable on the lung cancer death of a non-smoking nurse who was exposed to secondhand smoke at work. Defense attorney Bill Ohlemeyer.
 
-[03:55:46] Bill Ohlemeyer:  
+[03:55:46] Bill Ohlemeyer (recording):  
 We put, I think, a very effective defense on. We did it a step at a time. It took us a few days to put all the pieces together for them, and we're very pleased that they resolved the issue that we were here to resolve, and that is the issues relating to Mrs. Wiley and the cause of the cancer.
 
 [03:56:02] Jason Walker:  
@@ -1371,7 +1416,7 @@ A supermarket tabloid editor says Kathleen Willey tried to sell her story for $3
 [03:57:24] Jason Walker:  
 Two small planes colliding in mid air yesterday over the Los Angeles suburb of Corona, killing three people. Jimmy Summers lives in that neighborhood.
 
-[03:57:33] Jimmy Summers:  
+[03:57:33] Jimmy Summers (recording):  
 I heard the boom. I guess when the two planes hit, but I didn't see them. But then I looked up and I seen the two planes coming down, and one hit just a few doors from where I live.
 
 [03:57:51] Jason Walker:  
@@ -1380,16 +1425,16 @@ Federal agents and state police in Vermont investigating the explosion yesterday
 [03:58:54] Jason Walker:  
 In Detroit, a jury in the retrial of a white cop finding him guilty of involuntary manslaughter in the beating death of a black man, former police officer Walter Budzyn, showed no expression as the verdict was announced. Labor Department says its consumer price index rose just one tenth of a percent last month. Cynthia Latta, senior economist for Standard and Poor's DRI.
 
-[03:59:16] Cynthia Latta:  
+[03:59:16] Cynthia Latta (recording):  
 Well, what we see is price increases in the areas where businesses can get away with them. Tobacco is notorious, of course, for people just simply putting up with price increases and still buying cigarettes. And airline fares, again, is the same situation because it's not quick to get new competitors into that industry. So what we see is what I call opportunistic inflation.
 
 [03:59:39] Jason Walker:  
 On Wall Street yesterday, another record day. The Dow gained 27 points, closing at 8,803. Nasdaq up 11 points at a record 1,799. Jason Walker with news on the USA Radio Network.
 
-[04:00:01] Ross Mitchell (recording):  
-To Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[04:00:01] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[04:01:29] Ross Mitchell (recording):  
+[04:01:26] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [04:02:05] Art Bell:  
@@ -1552,13 +1597,13 @@ Well, certainly, energy follows attention. You don't have to be a rocket scienti
 [04:23:21] Art Bell:  
 All right, we're going to have to hold it right there. We're at the bottom of the hour, and we'll head into the final portion in a moment. Terence McKenna, my guest this morning. I'm Art Bell. From the high desert in the middle of the night. This is Coast to Coast AM.
 
-[04:29:15] Ross Mitchell (recording):  
+[04:29:40] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [04:30:24] Art Bell:  
 It is hello and good morning, everybody. Terence McKenna is here for about another 25 minutes or so. Here's a kind of an interesting fax, a dissenting fax, and here's what it says: Computers, as we know them, will never become self-aware. They barely work. They do what I program them to do. I design the system embedded software. And if you only knew how screwed up the software is, you wouldn't be worrying about the Y2K bug. As a matter of fact, if the internet itself actually ever did become self-aware, the first thing it would do would be to delete Windows 95.
 
-[04:32:16] Unknown Speaker 2 (recording):  
+[04:32:18] Unknown Speaker 4 (recording):  
 After the sun goes down, after the stars come out, after dark, it's the world of Art Bell. Now, after dark is more than just the time beyond daylight. After Dark is the definitive chronicle of nighttime radio, the Art Bell newsletter, and a fresh, exciting copy could be delivered right to your door every month. You've listened to Art on Coast to Coast AM, and you heard him on Dreamland. Now, for those who want more, there's After Dark. Every issue is packed with interviews, news analysis, photographs, many in color, hilarious cartoons, reader contributions, and of course, Art's personal insights. That toll-free subscription number is 1-800-917-4278. That's 1-800-917-4278. The night has closed in. Art Bell is here, and so is After Dark.
 
 [04:33:16] Art Bell:  

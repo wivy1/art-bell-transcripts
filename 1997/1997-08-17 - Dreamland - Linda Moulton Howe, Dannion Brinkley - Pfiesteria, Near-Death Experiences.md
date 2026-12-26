@@ -106,14 +106,14 @@ Yep.
 [00:22:34] Art Bell:  
 Thank you, and good night, Linda Moulton Howe. Have a safe trip.
 
-[00:27:59] Ross Mitchell (recording):  
+[00:28:19] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:28:43] Art Bell:  
 Exactly what it is. Good evening, or good morning, as the case may be. I'm Art Bell coming in a moment. Dannion Brinkley, one of a kind. Dannion Brinkley. KVNA in Flagstaff, Arizona. Hey, welcome to the network. They're 10 kilowatts, six hundred on the dial in Flagstaff, Arizona. Glad to have you along. Then there would be KARN-FM in Humnoke, Arkansas. Hope I'm getting that right. Humnoke, Arkansas, I believe. One hundred one point seven on the dial there. Also, KKRN. That's KKRN. And where are they in Cabot, Arkansas? Welcome to the network. And yet one more, KTSN, in Elko, Nevada. Thirteen forty on the dial in Elko, Nevada. Glad to have you along on the network and welcome to Dreamland as well. There is some breaking news about the amazing Levitron. This, as most of you know, is the truly incredible device that actually levitates in midair. We've been advertising it now for over a year, and have the best deal anywhere, and consequently have sold more Levitrons than anyone else anywhere ever. But recently, astonishing developments concerning the Levitron that I am not quite allowed to tell you about yet are prompting a once-in-a-lifetime blowout sale. Get this, folks! While they last, the original Levitron and the exclusive instructional video at the lowest price ever-twenty-nine dollars plus shipping-until they're gone. This is half the price you'll pay anywhere else. I mean, half the price, and as a matter of fact, you still get the video. So all I can say is all I can tell you right now is call right now 1-800-275-2877 Christmas presents whatever. This is an unbelievable price and there's an unbelievable reason for it, and I can't tell you right now. Once they're gone, we will not be advertising Levitron here until further notice. So stay tuned, watch my website, call now 1-800-275-2877 Levitron. That's 1-800-275-2877.
 
 [00:31:27] Unknown Speaker 1 (recording):  
-What could be more cutting edge than Art's unique guests or his phenomenal website. The answer, you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artworks, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278 or send thirty nine ninety five four and a little more to P.O. Box thirty one thirty Central Point, Oregon nine seven five zero two. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property CDBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
+What could be more cutting edge than Art's unique guests or his phenomenal website. The answer, you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artworks, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278 or send thirty nine ninety five four and a little more to P.O. Box thirty one thirty Central Point, Oregon nine seven five zero two. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
 
 [00:32:24] Art Bell:  
 Now comes Dannion Brinkley, and I have a few things to say about Dannion before he gets on the air. Personal comments. Dannion and I have become personal friends, and there was a period of time not very long ago when I was going through a very extremely stressful time of my life, is the way I would put it. And a very interesting thing occurred. Dannion Brinkley started calling the house. Talking with my wife, who would not, without my knowledge, pass on to Dannion what was going on. But Dannion knew. Dannion knew, intuitively and psychically, and however it is, he knows these things. He knew. This is no joke, and this is no hype to get you to believe that he is something he isn't, because he is the real McCoy. Dannion Brinkley is the real McCoy. Dannion Brinkley can do things that would put a chill up your spine. Dannion Brinkley can touch things and know the story behind them. Dannion Brinkley, from thousands of miles away, can understand when something is askew, something is wrong. Dannion Brinkley knows. How does he know these things? I don't know, but I do know he's the real McCoy. I'm telling you that from first-hand experience, and there are not many times that I can report to you on first-hand experience kind of things. He's written a lot of books, At Peace in the Light. Dannion Brinkley died twice. Once when he was struck by lightning, and once with massive heart failure. As a matter of fact, Dannion has just had some difficulties of his own in the last day or two. He is presently down near home in South Carolina, I think. So I think from South Carolina, here's Dannion Brinkley. Dannion,
@@ -227,19 +227,43 @@ Absolutely.
 And so there should be contentiousness with regard to what's going on in Egypt. People continuing to ask questions and press, and it's going to result, you know, in a lot of angry words occasionally flying back and forth. But I think it's got to be there, or when whatever it is that we all know is there is discovered, it we won't know.
 
 [00:46:47] Dannion Brinkley:  
-I agree. I'm not, you know, I came into this as an outsider, and what I care about Egypt, and now is because I happen to love the people, and I'm not a person who really cares who built the pyramids. I'm just not that person. I'm amazed by the fact that they were built at all, and that someone would create such an elaborate search for to support that there is a life after death is what is so intrigues me about it. I didn't get really involved in the pyramid aspect, except from the way that the afterlife in ancient and mystical teachings of Egypt, until I ran across the Cayce readings, where Cayce said that this chamber. What really got me interested in that, because I, when I first came after the near death experience, you know, struck by lightning, completely dead for 28 minutes, completely paralyzed for six months, and partially paralyzed for seven months. I mean, completely paralyzed for six days, and partially paralyzed for seven months. Two years to learn to walk and feed myself, and never believe in one word of this crap. If you couldn't shoot it, or if you couldn't figure out how to blow it up, it wasn't important to me anyway. And then to come into this requiem where I see a story of like Edgar Cayce and the ARE people, and I look at that. What coincides with this Hall of Records to be undiscovered in the next couple of years is that Cayce also said it recognizes the return of the Christ consciousness. Now, for fundamentalist Christian that's sleeping in a trance who never knew a single word he ever said, and when he got up, he had so accurately predicted through the years so many things, and he's missed some. I'm paying attention to the return of the Christ consciousness. I don't care. I guess I do care that there is a Hall of Records or a system of records that that is supposedly dates our entire existence that makes all of history rubbish. Which, in the course of my life since I've been a part of history in the '60s, 70s, and '80s, and now into the '90s, I know how much of that stuff that we're told is not true. Much of what's revealed on this show, but when you look at it, if this is the time of the Christ consciousness and the value and the rapid unfoldment and discovery in China, in the Yucatan, and in Egypt, which is the easiest one to walk up on that we could be the most focused on, I believe that we live in the most exciting times. And I wanted to report to the people, and I wanted when I find things out that I'm there, I want to be able to report to the people like this lady just did, to report to Art Bell's people, what I see from my heart, looking at it and talking to the people and touching and being right there on the spot. Because I would ask Dr. Hawass, I said, "Look, can I come and look where I'd like to look and with within reason? You know, I'm not a scientist. I'm just a guy who comes there who's been for 20 years coming there."
+I agree. I'm not, you know, I came into this as an outsider, and what I care about Egypt, and now is because I happen to love the people, and I'm not a person who really cares who built the pyramids. I'm just not that person. I'm amazed by the fact that they were built at all, and that someone would create such an elaborate search for to support that there is a life after death is what is so intrigues me about it. I didn't get really involved in the pyramid aspect, except from the way that the afterlife in ancient and mystical teachings of Egypt, until I ran across the Cayce readings, where Cayce said that this chamber. What really got me interested in that, because I, when I first came after the near death experience, you know, struck by lightning, completely dead for 28 minutes, completely paralyzed for six months, and partially paralyzed for seven months. I mean, completely paralyzed for six days, and partially paralyzed for seven months. Two years to learn to walk and feed myself, and never believe in one word of this crap. If you couldn't shoot it, or if you couldn't figure out how to blow it up, it wasn't important to me anyway. And then to come into this requiem where I see a story of like Edgar Cayce and the ARE people, and I look at that. What coincides with this Hall of Records to be undiscovered in the next couple of years is that Cayce also said it recognizes the return of the Christ consciousness. Now, for fundamentalist Christian that's sleeping in a trance who never knew a single word he ever said, and when he got up, he had so accurately predicted through the years so many things, and he's missed some. I'm paying attention to the return of the Christ consciousness. I don't care. I guess I do care that there is a Hall of Records or a system of records that that is supposedly dates our entire existence that makes all of history rubbish. Which, in the course of my life since I've been a part of history in the '60s, 70s, and '80s, and now into the '90s, I know how much of that stuff that we're told is not true. Much of what's revealed on this show, but when you look at it, if this is the time of the Christ consciousness and the value and the rapid unfoldment and discovery in China, in the Yucatan, and in Egypt, which is the easiest one to walk up on that we could be the most focused on, I believe that we live in the most exciting times. And I wanted to report to the people, and I wanted when I find things out that I'm there, I want to be able to report to the people like this lady just did, to report to Art Bell's people, what I see from my heart, looking at it and talking to the people and touching and being right there on the spot. Because I would ask Dr. Hawass, I said, "Look, can I come and look where I'd like to look and with within reason? You know, I'm not a scientist. I'm just a guy who comes there,"
+
+[00:49:50] Art Bell:  
+All right.
+
+[00:49:50] Dannion Brinkley:  
+"Who's been for 20 years coming there."
 
 [00:49:52] Art Bell:  
 How do you respond?
 
 [00:49:53] Dannion Brinkley:  
-He said, "He said sure. He will let me come and look." So when people have all these stories, and I'll tell you something else, Art, I had never heard Robert Novak, and that is some pretty persuasive argument.
+He said- He said, "Sure."
+
+[00:49:55] Art Bell:  
+Sure.
+
+[00:49:56] Dannion Brinkley:  
+He will let me come and look. So when people have all these stories, and I'll tell you something else, Art, I had never heard Robert Bauval, and that is some pretty persuasive argument.
 
 [00:50:09] Art Bell:  
 Yes, it is.
 
 [00:50:09] Dannion Brinkley:  
-That is straight down factual persuasive argument, and I listened to it and I was amazed at because I'm not a you know a UFO person or any a person like that. I deal with dying. That's my whole life. I know. Is the quality of the final days of people who are in this world, but mostly Americans and veterans, and the quality of theirs and my mom and dad and brothers and sisters. I mean, which is everybody. But my whole mindset stays there. But you, I can't begin to tell you how much I appreciate how much being a friend of yours has helped open up my mind to look at so many wondrous events, just like this conference. This conference was amazing for me. This guy named Vincent DiPietro,
+That is straight down factual persuasive argument, and I listened to it and I was amazed at because I'm not a you know a UFO person or any a person like that. I deal with dying. That's my whole life.
+
+[00:50:23] Art Bell:  
+I know.
+
+[00:50:24] Dannion Brinkley:  
+Is the quality of the final days of people who are in this world, but mostly Americans and veterans, and the quality of theirs and my mom and dad and brothers and sisters. I mean, which is everybody. But my whole mindset stays there. But you, I can't begin to tell you how much I appreciate how much being a friend of yours has helped open up my mind to look at so many wondrous events, just like this conference. This conference was amazing for me. This guy named Pietro- No, Vincent
+
+[00:51:01] Art Bell:  
+DiPietro.
+
+[00:51:02] Dannion Brinkley:  
+Pietro.
 
 [00:51:03] Art Bell:  
 Yes.
@@ -256,56 +280,71 @@ And he is an unassuming, wondrous guy, like a normal nerd kind of person. Well, 
 [00:51:26] Art Bell:  
 Indeed. Hold tight, Dannion. We're at the top of the hour. We'll be right back. My guest is Dannion Brinkley. It's going to be a very, very interesting evening. Strap down, stay put. We'll be right back.
 
-[00:53:45] Russ Roth:  
-USA Radio This is Russ Roth. Still no word on an agreement from the contract talks between UPS and Teamsters in Washington. They have been at it since last Thursday night, and with a few breaks here or there, the marathon talks could well result in an agreement. The strike is now two weeks old, and the U.S. Postal Service is making Sunday pickups to take up the slack. Station manager Rick Cardy in New York says his troops grin and bear.
+[00:53:59] Russ Rossman:  
+USA Radio Network News. This is Russ Rossman. Still no word on an agreement from the contract talks between UPS and Teamsters in Washington. They have been at it since last Thursday night, and with a few breaks here or there, the marathon talks could well result in an agreement. The strike is now two weeks old, and the U.S. Postal Service is making Sunday pickups to take up the slack. Station manager Rick Cardy in New York says his troops grin and bear.
 
-[00:54:25] Unknown Speaker 2:  
+[00:54:25] Rick Cardy (recording):  
 This is what it reminds us of: Christmas in August. But we're doing well. Our employees have just rolled up their sleeves and done whatever we need to do.
 
-[00:54:35] Russ Roth:  
+[00:54:35] Russ Rossman:  
 A wildfire in San Bernardino County, California, is close to being contained. Seventeen hundred firefighters are battling that blaze, and spokeswoman Julie Richter says the nearby town of Wrightwood is safe.
 
-[00:54:46] Julie Richter:  
+[00:54:46] Julie Richter (recording):  
 We're at 51% containment. We have a strong perimeter around the entire fire. It's still down in the San Gabriel Canyon. It's burned about 10,000 acres plus, and we also have a strong fire break along a ridge that's protecting Wrightwood.
 
-[00:55:02] Russ Roth:  
-Meanwhile, on the east coast, different problem facing folks up in Massachusetts, coyotes, and there's word there that several dozen cats have been killed in just over a month. They love cats, you know. They love to feed on them. Cats and small dogs.
+[00:55:02] Russ Rossman:  
+Meanwhile, on the east coast, different problem facing folks up in Massachusetts, coyotes, and there's word there that several dozen cats have been killed in just over a month.
 
-[00:55:18] Unknown Speaker 3:  
-And we got one town here. I forget which town it was, but they had like 45 cats missing, and they, you know, they proved it was coyote kill.
+[00:55:13] Unknown Speaker 2 (recording):  
+They love cats, you know. They love to feed on them. Cats and small dogs. Yeah, we got one town here. I forget which town it was, but they had like 45 cats missing, and they, you know, they proved it was coyote, you know.
 
-[00:55:24] Russ Roth:  
-This is USA Radio News. New York City Police Chief Howard Safir says he believes up to five officers could have been involved in last week's arrest and gruesome beating of a Haitian immigrant who remains hospitalized in critical condition. New York's Mayor Rudolph Giuliani says the one officer who blew the whistle on the incident deserves praise.
+[00:55:24] Russ Rossman:  
+This is USA Radio News.
 
-[00:56:44] Rudolph Giuliani:  
+[00:56:27] Russ Rossman:  
+New York City Police Chief Howard Safir says he believes up to five officers could have been involved in last week's arrest and gruesome beating of a Haitian immigrant who remains hospitalized in critical condition. New York's Mayor Rudolph Giuliani says the one officer who blew the whistle on the incident deserves praise.
+
+[00:56:44] Rudolph Giuliani (recording):  
 No one's the first one that steps over the line though that is entitled to the greatest credit, and I think this police officer is entitled to a lot of praise.
 
-[00:56:51] Russ Roth:  
+[00:56:51] Russ Rossman:  
 But a group of black officers disagrees, and their spokesman Michael Graves called the mayor's comments irresponsible.
 
-[00:56:58] Michael Graves:  
-This officer's not a hero. He saw the law being broke and yet allowed a week to pass, and now maybe to save his own job, he's coming forward before somebody tells on him. That's unacceptable.
+[00:56:58] Michael Graves (recording):  
+This officer's not a hero. He saw the law being broke and yet allowed a week to pass, and now maybe to save his own job, he's coming forward before somebody tells on him.
 
-[00:57:09] Russ Roth:  
-In Washington, the chairman of the NTSB, Jim Hall, says he is disappointed that the nation's airlines have not installed smoke alarms and sprinklers in cargo holds in the aftermath of the value jet crash last year. This is USA Radio News. The Fed's open market committee meets again this week. Most analysts believe they'll again leave interest rates alone. We get more from USA's Jon Decker.
+[00:57:08] Unknown Speaker 3 (recording):  
+You-
+
+[00:57:08] Michael Graves (recording):  
+That's unacceptable.
+
+[00:57:09] Unknown Speaker 3 (recording):  
+You-
+
+[00:57:09] Russ Rossman:  
+In Washington, the chairman of the NTSB, Jim Hall, says he is disappointed that the nation's airlines have not installed smoke alarms and sprinklers in cargo holds in the aftermath of the ValuJet crash last year. This is USA Radio News.
+
+[00:57:57] Russ Rossman:  
+The Fed's open market committee meets again this week. Most analysts believe they'll again leave interest rates alone. We get more from USA's Jon Decker.
 
 [00:58:05] Jon Decker:  
 Analysts say attempts to cool off the economy by raising the cost of money may not only be unwarranted but outright dangerous, since financial markets are already on edge. The Dow Jones Industrial Average lost 247 points on Friday. Analysts almost unilaterally say rates will remain steady until at least later in the year, when growth is expected to pick up steam. The central bank last changed interest rates on March 25th. Jon Decker, USA Radio News, Washington.
 
-[00:58:31] Russ Roth:  
+[00:58:31] Russ Rossman:  
 Agriculture Secretary Dan Glickman says he's sending a special SWAT team of investigators to Hudson Foods Incorporated in Columbus, Nebraska, in an effort to help find the source of E. coli bacteria in the company's frozen ground beef. Over 1 million pounds of the hamburger had to be recalled just last week. This is Russ Rossman on the USA Radio Network.
 
 [01:00:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the Wild Card Line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [01:00:51] Art Bell:  
-Well, yes, indeed. Once again, here I am. Our guest this evening on Dreamland is Dannion Brinkley. We will get back to Dannion in a moment. The UPS strike continues. Talks continue, and my advice to all parties involved is, you had better settle it quickly for the sake of the country, for the sake of small business. You had better settle quickly, and if you need fuel to understand why, let me tell you, the C. Crane Company used primarily UPS as its shipper. The C. Crane Company has now made arrangements to ship via the U.S. Postal Service, and they can guarantee to almost all of their customers faster delivery than they had with UPS. That is not to say they may not return to UPS when all of this is over, but they may not. That will go for many, many, many, many companies. So before there's nothing left to argue about, I would suggest to the negotiators and to the company UPS, they get it together and settle this for both their sakes. In the meantime, we can now get you a Baygen Freeplay radio like that. It is one nineteen ninety-five. Now, why should you want one? Well, no matter whether you believe we're undergoing a permanent climate change, or we are about to experience the inevitable El Nino that is pressing inward, the weather is going to get bad for a period of time. Very bad. There are going to be big storms. When there are big storms, the power goes out. When the power goes out, you're going to want basics: food, water, information, including that light, by the way. The Baygen radio does not require power from the wall nor batteries to put in it. In fact, doesn't even have a place where you can put batteries in it. It has inside the Baylis clockwork generator, and outside all you see is a crank. You turn this crank for 30 seconds, and this radio plays all on its own for 30 minutes. AM, FM, shortwave, eight shortwave bands, and so obviously when the power goes out, you still get information. It's one nineteen ninety-five, and it can be on the way to you in the morning. Call them at 7:30 a.m. at 1-800-522-8863 1-800-522-8863. And my advice to the parties involved in the UPS conflict is sincere. North American Trading is doing a remarkable thing for a very short amount of time. They are offering the Saint Gaudens Double Eagle gold coin with just about one ounce of pure gold in it at their cost. Companies that sell things at their cost don't remain in business very long. So this is a short-term, one-time offer. One-time offer. These are graded coins. The Saint Gaudens Double Eagle graded MS62 by PCGS, one per family, and they're very very serious about that limitation, one per family. Four hundred and forty-five dollars each plus nine dollars shipping. The number to call is 1-800-359-4255. And by the way, I would do it soon. You saw the two hundred and forty-five point drop in the market Friday. The price of gold is going to go up if the market continues to go down. That's 1-800-359-4255 North American Trading. Give me a minute to tell you about Ruthie and Larry Brown. You know, I've given GMX my personal endorsement for a long time now. In fact, this month I think I begin my third year working with the Browns. I like their GMX water conditioner, and I guess you do too, because we've sure sold a bunch of them. But for all their success, the Browns are as real as their product. They have an office in their home in Colorado, talking to folks, sending information in GMX magnetic units all across America. GMX is the way to eliminate hard water problems. You know that ugly white buildup known as scale, calcium, alkali, whatever you want to call it. It is ugly and damaging to your plumbing. It's easy. No salt, no electricity, no ongoing costs. And GMX magnetic units come with a 90-day money-back, ironclad guarantee and a lifetime warranty. You really should give them a call at 1-800-406-0469. Once you've experienced the spectacular benefits of GMX magnetic water conditioning, you may want to go into business for yourself. And Larry and Ruthie can help you. That's 1-800-406-0469. Art Bell told you to call. That's 1-800-406-0469. All right, back now to Dannion Brinkley in Virginia Beach. That's South Carolina.
+Well, yes, indeed. Once again, here I am. Our guest this evening on Dreamland is Dannion Brinkley. We will get back to Dannion in a moment. The UPS strike continues. Talks continue, and my advice to all parties involved is, you had better settle it quickly for the sake of the country, for the sake of small business. You had better settle quickly, and if you need fuel to understand why, let me tell you, the C. Crane Company used primarily UPS as its shipper. The C. Crane Company has now made arrangements to ship via the U.S. Postal Service, and they can guarantee to almost all of their customers faster delivery than they had with UPS. That is not to say they may not return to UPS when all of this is over, but they may not. That will go for many, many, many, many companies. So before there's nothing left to argue about, I would suggest to the negotiators and to the company UPS, they get it together and settle this for both their sakes. In the meantime, we can now get you a Baygen Freeplay radio like that. It is one nineteen ninety-five. Now, why should you want one? Well, no matter whether you believe we're undergoing a permanent climate change, or we are about to experience the inevitable El Nino that is pressing inward, the weather is going to get bad for a period of time. Very bad. There are going to be big storms. When there are big storms, the power goes out. When the power goes out, you're going to want basics: food, water, information, including that light, by the way. The Baygen radio does not require power from the wall nor batteries to put in it. In fact, doesn't even have a place where you can put batteries in it. It has inside the Baylis clockwork generator, and outside all you see is a crank. You turn this crank for 30 seconds, and this radio plays all on its own for 30 minutes. AM, FM, shortwave, eight shortwave bands, and so obviously when the power goes out, you still get information. It's one nineteen ninety-five, and it can be on the way to you in the morning. Call them at 7:30 a.m. at 1-800-522-8863 1-800-522-8863. And my advice to the parties involved in the UPS conflict is sincere. North American Trading is doing a remarkable thing for a very short amount of time. They are offering the Saint Gaudens Double Eagle gold coin with just about one ounce of pure gold in it at their cost. Companies that sell things at their cost don't remain in business very long. So this is a short-term, one-time offer. One-time offer. These are graded coins. The Saint Gaudens Double Eagle graded MS62 by PCGS, one per family, and they're very very serious about that limitation, one per family. Four hundred and forty-five dollars each plus nine dollars shipping. The number to call is 1-800-359-4255. And by the way, I would do it soon. You saw the two hundred and forty-five point drop in the market Friday. The price of gold is going to go up if the market continues to go down. That's 1-800-359-4255 North American Trading. Give me a minute to tell you about Ruthie and Larry Brown. You know, I've given GMX my personal endorsement for a long time now. In fact, this month I think I begin my third year working with the Browns. I like their GMX water conditioner, and I guess you do too, because we've sure sold a bunch of them. But for all their success, the Browns are as real as their product. They have an office in their home in Colorado, talking to folks, sending information in GMX magnetic units all across America. GMX is the way to eliminate hard water problems. You know that ugly white buildup known as scale, calcium, alkali, whatever you want to call it. It is ugly and damaging to your plumbing. It's easy. No salt, no electricity, no ongoing costs. And GMX magnetic units come with a 90-day money-back, ironclad guarantee and a lifetime warranty. You really should give them a call at 1-800-406-0469. Once you've experienced the spectacular benefits of GMX magnetic water conditioning, you may want to go into business for yourself. And Larry and Ruthie can help you. That's 1-800-406-0469. Art Bell told you to call. That's 1-800-406-0469. All right, back now to Dannion Brinkley in Virginia Beach. That's South Carolina?
 
 [01:06:40] Dannion Brinkley:  
 Virginia Beach, Virginia.
 
 [01:06:41] Art Bell:  
-Oh, you're still in Virginia.
+Virgi- Oh, you're still in Virginia.
 
 [01:06:43] Dannion Brinkley:  
 Yeah, I just got finished with the program, because I'm having that, you know, a little heart problems that pressure.
@@ -445,7 +484,7 @@ I want it. I want it. If I'm going to die, I want to die fighting for something 
 [01:22:36] Art Bell:  
 Hold it there. We're at the bottom of the hour. We'll be right back. Communicating with children might seem easy on the surface, but children have limited experiences and language skills. Adults must be aware and make special adjustments. Learn more in this month's topic of the month article by Myrna Oaks. To get your free copy, send a self-addressed, stamped envelope to Topic of the Month, PO Box 3755, Central Point, Oregon 97520. Communicating with children this month. Topic of the month.
 
-[01:27:44] Ross Mitchell (recording):  
+[01:28:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wild card line at 702-727-1295. This is the CBC Radio Network.
 
 [01:28:44] Art Bell:  
@@ -608,46 +647,58 @@ Oh yes.
 Do you have knowledge have you ever seen how long you're going to be here?
 
 [01:51:09] Dannion Brinkley:  
-Oh yes. I won't miss it three weeks. When I mean my window of opportunity to get out of here. And I promise you this, son, I will be taking it.
+Oh yes.
+
+[01:51:12] Art Bell:  
+Mm.
+
+[01:51:13] Dannion Brinkley:  
+I won't miss it three weeks. When I- I mean, my window of opportunity to get out of here. And I promise you this, son, I will be taking it.
 
 [01:51:24] Art Bell:  
 All right, Dannion, hold on, rest. We'll be back after the top of the hour. My guest is Dannion Brinkley. And when we get back, I'm going to remind myself to tell you how you can get his book At Peace in the Light. I'm Art Bell, and this is Dreamland.
 
-[01:53:59] Russ Roth:  
-USA Radio Network News. This is Russ Roth. The United Parcel Service chairman Jim Kelly appeared on CBS Face the Nation and said while he's optimistic, firing the workers may be an option.
+[01:53:59] Russ Rossman:  
+USA Radio Network News. This is Russ Rossman. The United Parcel Service chairman Jim Kelly appeared on CBS Face the Nation and said while he's optimistic, firing the workers may be an option.
 
 [01:54:08] Jim Kelly (recording):  
 The last thing I want to do is replace UPS workers. We want UPS workers back on the job, and if they have the right to vote to be back on the job today, unfortunately, that's being denied. As we go further and further down the road, we'll have to consider all options, but it certainly isn't something that I want to do.
 
-[01:54:24] Russ Roth:  
+[01:54:24] Russ Rossman:  
 Also on the program, AFL-CIO president John Sweeney. He believes the labor movement is succeeding.
 
 [01:54:29] John Sweeney (recording):  
 I'm pretty confident that the labor movement has bottomed out in terms of their numbers, and with the organizing successes that we're having, and all of the other parts of our organizing program, I think that you're going to see some growth.
 
-[01:54:44] Russ Roth:  
-Those talks between UPS and Teamsters have been steady since Thursday night, with the exception of a few hours of shutoff. Elsewhere, about 10,000 acres of forest land northeast of LA is still burning. It's now 51% contained.
+[01:54:44] Russ Rossman:  
+Those talks between UPS and Teamsters have been steady since Thursday night, with the exception of a few hours of shut-eye. Elsewhere, about 10,000 acres of forest land northeast of LA is still burning. It's now 51% contained.
 
-[01:54:58] Ann Westling:  
+[01:54:58] Ann Westling (recording):  
 If you can imagine a bowl with the ridge line being the perimeter of the bowl, and the fire is actually burning down in the middle of the bowl, and the strategy is to put the fire line along the perimeter because the sides of the bowl are just too steep to get crews or equipment down to the edge of the fire.
 
-[01:55:18] Russ Roth:  
-Forest Service spokeswoman Ann Westling. You're listening to USA Radio News. Palestinian leader Yasser Arafat plans to boycott Israeli products in retaliation for travel bans and economic sanctions imposed on the Palestinians. USA Jon Decker reports.
+[01:55:18] Russ Rossman:  
+Forest Service spokeswoman Ann Westling. You're listening to USA Radio News.
+
+[01:56:27] Russ Rossman:  
+Palestinian leader Yasser Arafat plans to boycott Israeli products in retaliation for travel bans and economic sanctions imposed on the Palestinians. USA Jon Decker reports.
 
 [01:56:37] Jon Decker:  
 The Palestinian Authority said it would contact Israeli business leaders, including the local makers of Pepsi and Coca Cola. A Palestinian official said they would face a boycott if they did not help put pressure on Israel. The Palestinian Authority said about $9 million worth of Israeli goods are imported into the West Bank and Gaza Strip every day. Israeli officials accused Arafat of trying to divert attention from Israel's security concerns and failing to crack down on Islamic militants, Jon Decker, USA Radio News, Washington.
 
-[01:57:06] Russ Roth:  
-China is asking the U.S. to lift sanctions against it on the sales of nuclear equipment and high technology. The Beijing government claims it'll help reduce the U.S. trade deficit. No response yet from the White House, except to say they are considering the request. You're listening to USA Radio News. Kids in Texas schools aren't allowed to take pagers within the class. In fact, it is against state law in Corpus Christi school district. They have even imposed a fee on parents trying to get the pagers back-a $15 fee. Al Ortez heads up security for Corpus Christi schools.
+[01:57:06] Russ Rossman:  
+China is asking the U.S. to lift sanctions against it on the sales of nuclear equipment and high technology. The Beijing government claims it'll help reduce the U.S. trade deficit. No response yet from the White House, except to say they are considering the request. You're listening to USA Radio News.
 
-[01:58:13] Al Ortez:  
-In the past, we've normally just confiscated the pagers and returned them back if they had extenuating circumstances to the parent or to the paging company. But this year, we're looking to see about adding an administrative fee of $15 to cover the cost of handling these papers.
+[01:57:57] Russ Rossman:  
+Kids in Texas schools aren't allowed to take pagers within the class. In fact, it is against state law in Corpus Christi school district. They have even imposed a fee on parents trying to get the pagers back-a $15 fee. Al Ortez heads up security for Corpus Christi schools.
 
-[01:58:36] Russ Roth:  
+[01:58:13] Al Ortez (recording):  
+In the past, we've normally just confiscated the pagers and returned them back if they had extenuating circumstances to the parent or to the paging company. But this year, we're looking to see about adding an administrative fee of $15 to cover the cost of handling these pagers.
+
+[01:58:36] Russ Rossman:  
 Space shuttle Discovery preparing for its return to planet Earth Monday morning, wrapping up an 11-day mission in space. The shuttle is due to arrive at NASA's Kennedy Space Center at 7:14 a.m. Eastern Time Monday morning. Russ Rossman on the USA Radio Network.
 
-[01:59:57] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, one eight hundred six one eight T A L K. First-time callers, area code 702-727-1222, 702-727-1222, or the Wildcard line at area code 702-727-1295, seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
+[02:00:18] Ross Mitchell (recording):  
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the Wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [02:00:49] Art Bell:  
 Once again, here I am. Top of the evening or the morning, it could be either. Great to have you along, Dannion Brinkley is my guest, and we'll get back to him in a moment. I'm shortly, in about a week, about a week from now, going to Alaska, and then late in October to Egypt and Israel, and I'll be all over the place. Greece, be in Rome, Pompeii, and of course up on Giza, pyramids, and I'm going to take with me several devices. One of them, you know me in electronics, is going to be the Magellan 2000. It is a remarkable device. There are 37 satellites out there, polar orbiters, a constellation of satellites actually, and they all report to this little electronic device about the size of a big pack of cigarettes. You know the 120s, about that size, a little bit bigger, handheld. And when you turn it on, it begins acquiring satellites. Boom, boom, boom, boom. You will see the acquisition of the satellites. And when it has enough satellites, it will suddenly give you a readout of degrees, minutes, and seconds, and tell you precisely, within a few feet, exactly where you are on the face of the globe. You can do it in Alaska, Egypt, or the jungles of South America, or your living room. It's incredible. It'll tell you how far above sea level you are. It'll tell you how quick, how fast you're moving, even if you're walking. It's an odometer. It's a million things in one. It could save your life, or you can just have a lot of fun with it. It operates on four double A alkaline batteries. And if you want one, we have a very limited supply. They come from the C. Crane Company, and the C. Crane Company can get things to you now, like that. Again, I send out word to my friends at UPS and the union. Better get it settled. People are beginning to find other ways to do what they need to do. Settle your strike. So Bob Crane can get it to you quickly. Call him at 7:30 in the morning and get a Magellan 2000 on the way. The number is 1-800-522-8863. 1-800-522-8863. Let me tell you about GMX one more time. I'll give you my prime example. I have a terrible back. I fell off a pole once. Impacted on my butt, my elbow, and it impacted you know L four and L five, and it's been bad ever since. As a matter of fact, actually, I have that accident. Thank for getting back into radio, because I just can't do the kind of climbing I used to do. At any rate, I thought, well, when I get a little money, one thing I will buy is a hot tub therapy for my back. I installed it, put water in it, went out the next day, looked at it, and I was horrified. Even though I had this wonderful composite material all around the hot tub, here was this deposit of whatever you want to call it-scale, calcium, alkaline, gunk, minerals-right at the water line where it touched the composite material. I mean, it was really thick, and I thought, oh no. And I called GMX since I already had it in my home. They sent me an emergency shipment of magnetic arrays, which I then clamped around the output side of the water pump to the hot tub, and went out 24 hours later, and it was all gone, dissolved. That's what GMX does. It affects minerals in a way that will not allow them to stick to anything. So effectively, now you have conditioned water without any of the headaches of the normal ways of doing it. It comes with a 90-day money back guarantee. So if doesn't do what I say, you get your money back. Period. The number to call is 1-800-406-0469. That's 1-800-406-0469. There is breaking news about the amazing Levitron. This, as most of you know, is the truly incredible device that actually levitates in midair. We've been advertising it here for over a year, and we've got the best deal anywhere, and consequently have sold more Levitrons than anybody else anywhere. But recent astonishing developments concerning the Levitron, developments I can't quite tell you about yet, are prompting a once-in-a-lifetime blowout sale. And while they last, the original Levitron and the exclusive instructional video at the lowest price ever, $29 plus shipping, until they're gone, friends. This is half the price you'll pay elsewhere without the video. So, call and get one right now at 1-800-275-2877. Once they're gone, we're not going to be advertising Levitron until further notice. So, stay tuned. Watch my website and call now. 1-800-275-2877. That's 1-800-275-2877 Levitron. All right, back now to Dannion Brinkley. We are going to begin taking calls for Dannion here in a moment. So I want to remind everybody, east of the Rockies, if you want to get in, the number is 1-800-825-5033. Dannion, this will mean something to you, I guess. Tell Dannion his current hospice patient or one of them, Indy, is sitting up, eating well. Tell,
@@ -838,8 +889,8 @@ I'd like to get people before I take the next call, Art. There's something reall
 [02:22:10] Art Bell:  
 All right, we're at the bottom of the hour. So, Adam, just mark that down. When we come back, we'll get to that. In the meantime, if you want a book at half price, books he's held back, hardbacks. All right, it's At Peace in the Light. It's 12 bucks, including the shipping. P.O. Box 1919, Aiken, A I K E N, South Carolina, ZIP code 29802. From an area near Dreamland in the high desert, this is Dreamland. You may be paying too much for your life insurance. Most people are not aware that the premiums for the same level of coverage can be dramatically different from company to company. By shopping around, it's possible to save hundreds or even thousands of dollars. Most people don't have the time nor the expertise to do a proper job of shopping for life insurance, but the best quote organization will do the shopping for you for free. They compare rates from the country's highest rated life insurance companies, and when you call their toll-free number, they'll send you a free, no obligation comparison of the policies that represent their best value for you. Listen to this. I'm 40 years old, and Best Quote found a two hundred and fifty thousand dollar term life policy for me for only eighteen dollars a month. The other rates I've been quoted didn't even come close. Find out how tens of thousands of others have saved up to 70% on their life insurance. Get your free comparison by calling Best Quote's twenty-four-hour toll-free number now. Call at 1-800-407-4554. That's 1-800-407-4554. Coverage is available in most states.
 
-[02:27:57] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. One eight hundred six one eight two five five. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+[02:28:19] Ross Mitchell (recording):  
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [02:28:43] Art Bell:  
 It is Dannion Brinkley is our guest this evening. He'll be back in a moment. In today's world of shaky currencies, massive borrowing, and higher interest rates, it might be time to get a little old-fashioned with your money. Time to buy gold. Most investors know that gold is a good investment during times of inflation. Actually, gold is a hedge against all forms of economic uncertainty. Gold's value went up 800% during the inflationary seventies, 15% during the market crash of '87, and 70% during the Great Depression. The Swiss refer to gold as the ultimate currency since it retains its purchasing power when all else fails. Eventually, all paper currencies inflate and fail. Even the celebrated Swiss franc has lost over 50% of its buying power since 1945. No paper currency is immune. Gold, on the other hand, will buy everything today that it bought 20, 50, even 100 years ago. So, if you're uncomfortable about the ever-growing government debt, perpetual deficits, rising taxes, and their effect on your personal net worth, it's time to face facts. Call North American Trading at 1-800-359-4255 and ask for their free information on buying gold safely and privately. Remember 1-800-359-4255. Two five five North American Trading, America's trusted name in private hard assets. You don't have to be rich to own gold, just smart. All right, several things. Christopher Ruddy, a very famous newspaper columnist for the Pittsburgh Tribune Review, a man who I used to interview constantly on the radio, has done a front page review piece on me. Talk about a turnaround! A profile piece on me. Christopher Ruddy did. He actually came out here, and it appeared in today Sunday's Pittsburgh Tribune, a review on the front page of all places, on the front page, and that article is now available on my website. You can go up there and see it at `www.artbell.com`. People write me and say you talk about your web page all the time. Never tell us how to get to it. That's how you get to it. And by the way, there is a photograph also of the man we're speaking with now, Dannion Brinkley, on the website. Dannion didn't know that we took some photographs, and I've got one up on the web. Anyway, my web address is `www.artbell.com`. All right, back now to Dannion Brinkley, who had something he wanted to get out, and then I've got a question I must ask. Dannion, go ahead.
