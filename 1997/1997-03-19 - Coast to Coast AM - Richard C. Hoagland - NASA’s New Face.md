@@ -223,16 +223,16 @@ Hold and unscreened from mutations.
 [00:22:19] Art Bell:  
 All right, hold that thought. We'll pick up right there when we come back. All right, everybody, we're going to break here at the bottom of the hour. My guest is Richard C. Hoagland, advisor to NASA, science advisor to Walter Walter Cronkite, Daddy, and the winner of the Ingström Science Award. And tonight we will discuss many, many things. Stay right where you are.
 
-[00:22:54] Unknown Speaker 2:  
+[00:22:54] Unknown Speaker 2 (recording):  
 1500 KSTP.
 
-[00:23:05] Ross Mitchell (recording):  
+[00:23:07] Unknown Speaker 3 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:23:28] Unknown Speaker 2 (recording):  
 AM fifteen hundred KSTP.
 
-[00:23:29] Ross Mitchell (recording):  
+[00:23:33] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:23:58] Art Bell:  
@@ -452,13 +452,22 @@ Did you see the fax I just sent you on the STS-82 audio?
 I think it is arriving from the fax machine even as we speak.
 
 [00:42:51] Art Bell:  
-Well, you better take a look at that during the break. I've got it here. This is the Ben Gay. This is. No,
+Well, you better take a look at that during the break.
 
-[00:42:58] Unknown Speaker 3:  
-No,
+[00:42:52] Richard C. Hoagland:  
+Okay.
+
+[00:42:53] Art Bell:  
+I've got it here.
+
+[00:42:54] Richard C. Hoagland:  
+This is the Ben Gay?
+
+[00:42:56] Art Bell:  
+This is...
 
 [00:42:58] Richard C. Hoagland:  
-No. This is something. Someone is sending me something or sending you something separate.
+No, no, no. This is something. Someone is sending me something or sending you something separate.
 
 [00:43:03] Art Bell:  
 Oh, I see. No, I sent you something which starts out, "Dear Art, a satellite and communications consultant named John Locker claims to have overheard the following space shuttle NASA TV conversation on February 18th." Gives the time. The transcript follows, and it's pretty weird stuff. So look through your pile of faxes and see if you've got that.
@@ -469,8 +478,8 @@ No, I just got another one, which is kind of funny. No, I did not get the one th
 [00:43:35] Art Bell:  
 All right, well, I'll do better than that. During the break, I will get it to you. How's that? All right, all right. Hold on, Richard. We will be right back. We've got lots and lots and lots to talk about tonight. By the way, everybody, a lot of people trying to order tapes of previous programs, including Sean Morton. If you want a copy of that, or for that matter, this night's program, the number is 1-800-917-4278. That's 1-800-917-4278. And you're listening to the still independent CBC Radio Network.
 
-[00:44:33] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Well, listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222 and wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[00:44:33] Unknown Speaker 3 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222 and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:45:42] Unknown Speaker 2 (recording):  
 AM fifteen hundred KSTP.
@@ -718,11 +727,20 @@ Well, but here's the point: what they've done is to put a comparison side by sid
 [01:05:20] Art Bell:  
 All right, hold that. Hold that thought because we're at the bottom of the hour. We will be right back. Richard C. Hoagland is my guest. We have many things to talk about. Stay right where you are. This is CBC.
 
-[01:05:43] Ross Mitchell (recording):  
+[01:05:43] Unknown Speaker 3 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:05:52] Art Bell:  
-This is Art Bell. Join me at two a.m. for a very different kind of talk show. We talk about the unusual, bizarre, controversial, and you're invited to join. If you're tired of the same old political banter and mindless chatter that clutters the late night airwaves, then tune in for a listening experience that's right out of this world. It's called Coast to Coast AM with Art Bell. Late nights. This weekend on Dreamland, Paul Prather, author of *Modern-Day Miracles*. Don't you dare miss it. This is Art Bell. Just because we can't prove it yet does not mean it may not be so. Come explore the unknown, the as yet unproven. Dreamland. All right, Richard C. Hoagland, on once again. By the way, before we get started, Richard, once again, did you happen to get the fax I sent you on STS-82?
+[01:05:52] Art Bell (recording):  
+This is Art Bell. Join me at two a.m. for a very different kind of talk show. We talk about the unusual, bizarre, controversial, and you're invited to join. If you're tired of the same old political banter and mindless chatter that clutters the late night airwaves, then tune in for a listening experience that's right out of this world. It's called Coast to Coast AM with Art Bell. Late nights.
+
+[01:06:26] Unknown Speaker 4 (recording):  
+This weekend on Dreamland, Paul Prather, author of *Modern-Day Miracles*. Don't you dare miss it.
+
+[01:06:32] Art Bell (recording):  
+This is Art Bell. Just because we can't prove it yet does not mean it may not be so. Come explore the unknown, the as yet unproven. Dreamland.
+
+[01:07:03] Art Bell:  
+All right, Richard C. Hoagland, on once again. By the way, before we get started, Richard, once again, did you happen to get the fax I sent you on STS-82?
 
 [01:07:13] Richard C. Hoagland:  
 No. Did hang on a sec. Did we get a fax on STS-82?
@@ -1054,14 +1072,14 @@ Very little.
 [01:26:58] Richard C. Hoagland:  
 All right. We'll finish it after the break.
 
-[01:26:59] Unknown Speaker 4:  
-The break.
-
 [01:27:00] Art Bell:  
 All right, all right, Richard, stay right there. Interesting story. It disappears and then reappears. You know, I believe there is a statistic that says, or at least it used to be true, that you are generally robbed or killed, murdered by somebody you know. Now that may no longer be true, but at one time it was. From the High Desert, this is the truly independent CBC Radio Network.
 
-[01:27:38] Ross Mitchell:  
-Answer your call in order on the air. This is the CBC Radio Network. I love you. Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+[01:27:44] Unknown Speaker 3 (recording):  
+Answer your call in order on the air. This is the CBC Radio Network.
+
+[01:28:38] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:29:03] Art Bell:  
 Ah, it is indeed the CBC Independent Network. We own ourselves. Hey everybody. Do you know that in America right now, 20% to 30% of everybody out there who wants a cell phone can't get one because they either have bad credit or no credit at all? Now I've got a big announcement to make. If you will go to my website pronto right away and go down to the Art Bell Radio Sponsors section and click on the C. Crane Company, finally it's been a lot of work, but finally the C. Crane Company has got a full website up and all of the things that we talk about on the radio, including the BayGen Freeplay Radio, including the Sangean line and all the rest of these things, there are photographs up there for you to see. And for example, you want to see the BayGen? Fine, go take a look. Just jump right over from my website. Go to the sponsor area and click on the C. Crane Company, and over you go, and you can see the BayGen Freeplay Radio $119.95 day by day now because they're going to run out. It's a crank radio. You turn a crank on the side, and you turn it for 30 seconds, and it operates for 30 minutes. Not hyperdimensional physics, but not far off. Not free energy, but not far off. The closest thing I know of that is demonstrated in a real product. It's an amazing item. AM/FM, shortwave, eight bands. Oh boy, does it ever work! And it's the quintessential emergency radio. When the power goes out, you go get the BayGen, and you're guaranteed to be receiving radio. The number is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. Don't forget their brand new webpage. So if you want to see before you buy, go to my website and then over to theirs. That's `www.artbell.com`. This is required reading for every American who has assets to protect, and the supply is limited. Remember, 1-800-877-9799. That's 1-800-877-9799. All right, my guest is Richard C. Hoagland, Angström Science Award winner, advisor at one time to NASA, science advisor to Walter Cronkite, and we are in the middle of something which we're going to have to finish. But I have just faxed to Richard. Thank you, somebody out there. And it's very hard. These doggone web addresses have got to get better. But it looks like www.hfml.sci.kun dot something nl or something hfml forward slash levitate dot html. Oh my god! You know, so who can follow that? But I'm going to get this web address straightened out. I just talked to Keith. You remember I was talking to you about nuts and frogs and things levitating, levitating in magnetic fields. Well, finally, finally somebody sent it to me. I just faxed it to Richard C. Hoagland in Manhattan, and if Keith can find it, based on this very obscure address, we will get a link up on our website, so you too can see it. I told you this story ran on CNN. I knew it. All right, back now to Richard C. Hoagland.
@@ -1351,7 +1369,7 @@ All right, that's where we're going to hold it right now. We're at the bottom of
 [01:48:14] Art Bell:  
 They have a frog levitating. Now, how in God's name can magnetism levitate a biological organism? Well, if you want to see it, it's on my website now, under latest news and items. You go take a look. As they say in the article here, seeing is believing. And during the break, Richard can take a look himself. You're listening to the Independent CBC Radio Network.
 
-[01:48:44] Ross Mitchell (recording):  
+[01:48:53] Unknown Speaker 3 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:49:20] Ross Mitchell (recording):  
@@ -1762,7 +1780,7 @@ All right. On that note, we're going to have to end this hour, and I will take t
 [02:10:17] Unknown Speaker 5:  
 Are you comfortable?
 
-[02:10:29] Ross Mitchell (recording):  
+[02:10:56] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:11:19] Art Bell:  
@@ -2053,11 +2071,8 @@ Which is the key star in all of this, because Sirius is Isis, Sirius consort of 
 [02:28:47] Art Bell:  
 All right, and that is where the question shall remain for the moment. We'll come back and deal with more of this and what's going on in Egypt. We've got some news about Egypt that you may want to hear shortly. This is CBC.
 
-[02:29:08] Unknown Speaker 6:  
+[02:29:14] Unknown Speaker 2 (recording):  
 AM 1500 KSTP.
-
-[02:29:14] Unknown Speaker 6:  
-1500 KSTP. Hi, Rookie
 
 [02:29:27] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -2246,10 +2261,10 @@ The trouble with this whole model, to use your words, your word, is that if this
 Well, because as with all of the things human, what starts out with the noblest of principles decays in and of itself, and it becomes only empty ritual. All right. The folks who practice it have forgotten themselves what it was supposed to be for.
 
 [02:50:28] Art Bell:  
-All right, Richard, hold tight. We'll be back to you, and we are going to go to the phones next hour. Art, I managed to get to your website into the links concerning the frog and hail bomb. Yikes! The ramifications of levitation of biological beings are tremendous. I suggest you go up to the website and take a look too. This is CBC.
+All right, Richard, hold tight. We'll be back to you, and we are going to go to the phones next hour. Art, I managed to get to your website into the links concerning the frog and Hale-Bopp. Yikes! The ramifications of levitation of biological beings are tremendous. I suggest you go up to the website and take a look too. This is CBC.
 
-[02:50:59] Unknown Speaker 2 (recording):  
-1500 KSTP.
+[02:51:16] Unknown Speaker 2 (recording):  
+AM 1500 KSTP.
 
 [02:51:31] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -2536,10 +2551,10 @@ All right, hold it right there, Richard. When we come back, we are going to make
 [03:09:00] Art Bell:  
 From the high desert, you're listening to the independent CBC Radio Network. A little new bumper music for you.
 
-[03:09:47] Ross Mitchell (recording):  
+[03:09:47] Unknown Speaker 3 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[03:09:56] Unknown Speaker 7 (recording):  
+[03:09:56] Unknown Speaker 6 (recording):  
 The talk station AM 1500 KSTP.
 
 [03:10:06] Art Bell:  
@@ -2599,32 +2614,41 @@ Right.
 [03:11:07] Art Bell:  
 N-A-V-Y. All right. Hold on. Okay. We're... I'm going to try this.
 
-[03:11:13] Unknown Speaker 8 (recording):  
+[03:11:13] Unknown Speaker 7 (recording):  
 Thank you for calling Old Navy Clothing Company, and welcome to a whole new way of shopping for your family.
 
 [03:11:18] Art Bell:  
 Is that the one, Richard?
 
 [03:11:19] Richard C. Hoagland:  
-Yep. Are you recording?
+Yep.
 
-[03:11:21] Unknown Speaker 8 (recording):  
+[03:11:19] Unknown Speaker 7 (recording):  
+Paper ready.
+
+[03:11:20] Richard C. Hoagland:  
+Are you recording?
+
+[03:11:21] Unknown Speaker 7 (recording):  
 Short-sleeved plaid shirts for men are the item of the week. Just $16.50, regularly $19.50. Limited to supply on hand through March 20th.
 
 [03:11:30] Art Bell:  
 I'm doing a commercial, Richard.
 
-[03:11:31] Unknown Speaker 9 (recording):  
+[03:11:31] Unknown Speaker 8 (recording):  
 For your nearest store locations and phone numbers, press one.
 
 [03:11:34] Art Bell:  
-Okay. That's it.
+Okay.
 
-[03:11:35] Unknown Speaker 9 (recording):  
+[03:11:35] Unknown Speaker 8 (recording):  
 For information about payment methods...
 
-[03:11:37] Art Bell:  
+[03:11:35] Richard C. Hoagland:  
 That's it.
+
+[03:11:37] Art Bell:  
+That's it?
 
 [03:11:37] Richard C. Hoagland:  
 That's it.
@@ -2819,10 +2843,10 @@ What is your question, caller?
 Planets have harmonic sounds. Actually, you can hear them in space. Is that true?
 
 [03:19:23] Richard C. Hoagland:  
-No, there. Look, there is a metaphor between sound and harmonics at the hyperdimensional level of the physics, there is a wave function associated with this physics. So when you when in New Age metaphysics, a lot of times sound is supplemented, is substituted for real wave functions, which are at the level of the ether.
+No, there. Look, there is a metaphor between sound and harmonics at the hyperdimensional level of the physics, there is a wave function associated with this physics. So when you when in New Age metaphysics, a lot of times sound is supplemented, is substituted for real wave functions, which are at the level of the ether, right?
 
-[03:19:48] Unknown Speaker 10:  
-Right, right.
+[03:19:49] Art Bell:  
+Right.
 
 [03:19:49] Richard C. Hoagland:  
 But there's an equivalence, and the direction of your inquiry is in the right direction. Yeah, if you take a planet out, the tones of the rest of them will change.
