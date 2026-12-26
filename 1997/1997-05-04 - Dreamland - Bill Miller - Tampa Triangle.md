@@ -228,7 +228,7 @@ Okay, well, Tampa Triangle is the describes the atmosphere of paranormal activit
 Apparently so benign.
 
 [00:13:31] Bill Miller:  
-No, in fact, it's a relatively straight stretch of channel, and yet, in 1980, in January of 1980, a Coast Guard vessel was outbound. It was a buoy tender, the Blackthorn, and it had a head-on collision with an inbound oil tanker. This was at eight o'clock at night. It's almost unfathomable that a Coast Guard cutter would have a collision with anything, let alone a huge oil tanker.
+No, in fact, it's a relatively straight stretch of channel, and yet, in 1980, in January of 1980, a Coast Guard vessel was outbound. It was a buoy tender, the Blackthorn, and it had a head-on collision with an inbound oil tanker. This was at 8 o'clock at night. It's almost unfathomable that a Coast Guard cutter would have a collision with anything, let alone a huge oil tanker.
 
 [00:13:54] Art Bell:  
 Well, don't both ships have lights and radar and all that kind of stuff?
@@ -1117,7 +1117,7 @@ Yeah, well, you know, like I say, it's a pretty unusual story, and of course I'm
 Yes, sir.
 
 [01:12:06] Caller 9 (Jim):  
-My father died two years ago in the VA hospital in Cincinnati, Ohio. And the day before he died, I drove up there and visited him for the last time. And the next morning, I came home and my mother lives here with me at the time. And she left at 3:30 in the morning, going to work. But at five o'clock, something woke me up. I heard footsteps in my house, and I was only one here. I'd already you, my mother, had done gone to work. I'd heard her leave. I went back to sleep. At five o'clock, I heard footsteps. Somebody walking around in my house. Now, for some reason, it didn't bother me. It just it felt natural. I dozed back off, and the phone rang at twenty minutes after five, and it was the doctor at the VA hospital in Cincinnati. Called me and said my dad had died at five o'clock that morning.
+My father died two years ago in the VA hospital in Cincinnati, Ohio. And the day before he died, I drove up there and visited him for the last time. And the next morning, I came home and my mother lives here with me at the time. And she left at 3:30 in the morning, going to work. But at 5 o'clock, something woke me up. I heard footsteps in my house, and I was only one here. I'd already you, my mother, had done gone to work. I'd heard her leave. I went back to sleep. At 5 o'clock, I heard footsteps. Somebody walking around in my house. Now, for some reason, it didn't bother me. It just it felt natural. I dozed back off, and the phone rang at twenty minutes after five, and it was the doctor at the VA hospital in Cincinnati. Called me and said my dad had died at five o'clock that morning.
 
 [01:12:48] Art Bell:  
 So, I appreciate the story, sir. Thank you.
@@ -1324,7 +1324,7 @@ I'm in Addy, Washington.
 Okay.
 
 [01:21:16] Caller 13:  
-I was in high school in a suburb of Northern Chicago, Highland Park. I her parents went out of town. My girlfriend and I, you know, the parents are out of town. You know, the cat's away. We woke up four o'clock in the morning. I went to the bathroom. At seven o'clock in the morning, we woke up and the bed was in the middle of the room. And I said, Tony, what's what's going on here? She goes, It happens all the time. All kinds of. She lived in one of the oldest houses in that area, which is right along the lake shore. She says there's all kinds of stuff. She said we eat dinner, we hear people running up and down. There's only three of us in the household. We hear children and noise running up and down the hallway.
+I was in high school in a suburb of Northern Chicago, Highland Park. I her parents went out of town. My girlfriend and I, you know, the parents are out of town. You know, the cat's away. We woke up 4 o'clock in the morning. I went to the bathroom. At 7 o'clock in the morning, we woke up and the bed was in the middle of the room. And I said, Tony, what's what's going on here? She goes, It happens all the time. All kinds of. She lived in one of the oldest houses in that area, which is right along the lake shore. She says there's all kinds of stuff. She said we eat dinner, we hear people running up and down. There's only three of us in the household. We hear children and noise running up and down the hallway.
 
 [01:22:02] Art Bell:  
 I'd be out of there so fast.
