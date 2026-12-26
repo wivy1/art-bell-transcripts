@@ -2506,19 +2506,19 @@ Hello there, Art. This is Jeremiah, Evans, Colorado.
 Jeremiah, the bullfrog. Yes.
 
 [02:39:31] Caller 30 (Jeremiah):  
-Oh yes. A couple things, sir. First, I'm glad to see that Steve Forbes is showing his true colors. I think that's going to really
+Oh yes. A couple things, sir. First, I'm glad to see that Steve Forbes is showing his true colors. I think that's going to really help this election.
 
 [02:39:40] Art Bell:  
-help. Well, he he kind. I guess he did. He reminded me. He really did, Jeremiah, of the angry Bob Dole. Of you know the don't you lie about my record. He really sounded like Bob Dole in that regard. He's got a temper. We now know.
+Well, he he kind. I guess he did. He reminded me. He really did, Jeremiah, of the angry Bob Dole. Of you know the don't you lie about my record. He really sounded like Bob Dole in that regard. He's got a temper. We now know.
 
 [02:39:54] Caller 30 (Jeremiah):  
 Yes. A couple things to talk about tonight. First, a question. Who sings that song? I believe you call it your quickening theme song.
 
 [02:40:02] Art Bell:  
-No, it's not. It's not a quickening theme song. You call it
+No, it's not. It's not a quickening theme song.
 
 [02:40:05] Caller 30 (Jeremiah):  
-that one.
+Well, you called it that once.
 
 [02:40:06] Art Bell:  
 It's the well. It is sort of the you mean the Reaper?
@@ -2755,10 +2755,10 @@ Yeah, I was. I brought up something about why doesn't one of the Republican cand
 Yes. Uh huh. Sure.
 
 [02:48:58] Caller 34 (Jim):  
-What possessed you to put that man
+What possessed you to put that man on?
 
 [02:49:01] Art Bell:  
-on? Trying to get information. What possessed me to put him on? I think
+Trying to get information. What possessed me to put him on? I think
 
 [02:49:06] Caller 34 (Jim):  
 he was he was a scaremonger.
@@ -2818,10 +2818,10 @@ Call the Wild Card Lines, area 702-727-1295.
 Well, all right now, you know, sir, I've got to ask you something. I don't mind taking a tough call. All right, I don't mind taking a tough call. Thank you. But either A, you are drunk again, or B, you're not aware that you can't use that kind of language on the radio. I don't know which it is. You tell me.
 
 [02:50:12] Caller 34 (Jim):  
-I be honest with you, I felt that that I'm
+I be honest with you, I felt that that...
 
 [02:50:16] Art Bell:  
-asking you: Are you drunk, or are you simply not aware that you can't use four-letter words on the air?
+I'm asking you: Are you drunk, or are you simply not aware that you can't use four-letter words on the air?
 
 [02:50:22] Caller 34 (Jim):  
 No, I was actually angry that the man was stirring up, you know, fright out there in America. I was. That's what I was afraid of, and that's what I was concerned about.
@@ -2833,10 +2833,10 @@ I see. Well, I'm going to try it one more time, and then if you don't answer, I'
 Okay.
 
 [02:50:40] Art Bell:  
-My question is, you're not
+My question is,
 
 [02:50:42] Caller 34 (Jim):  
-drunk.
+I am not drunk.
 
 [02:50:42] Art Bell:  
 You're not drunk.

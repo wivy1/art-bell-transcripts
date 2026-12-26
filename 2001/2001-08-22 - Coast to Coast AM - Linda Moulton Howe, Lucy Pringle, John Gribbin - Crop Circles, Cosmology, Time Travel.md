@@ -1935,10 +1935,16 @@ on the face is a face. I mean, you can just by. I mean,
 you yeah, it hits you right in the face, doesn't it? There's no question about it.
 
 [02:45:37] Caller 18 (Jerry):  
-That's for sure. That thing just, I mean, you you. I zoomed back on my monitor. I have a 19-inch monitor, and I zoomed back on it, and I was just like, " Whoa,
+That's for sure. That thing just, I mean, you you. I zoomed back on my monitor. I have a 19-inch monitor, and I zoomed back on it, and I was just like, "Whoa!"
 
 [02:45:46] Art Bell:  
-whoa!" He was right. Yeah. If that is real, sir, what do you think it means?
+"Whoa" is right.
+
+[02:45:48] Caller 18 (Jerry):  
+Yeah.
+
+[02:45:48] Art Bell:  
+If that is real, sir, what do you think it means?
 
 [02:45:51] Caller 18 (Jerry):  
 I think it means that if they're not already here, they're coming. Really, that's.
@@ -1971,7 +1977,7 @@ this is Mary from Nashville.
 Nashville. I knew the South somewhere.
 
 [02:47:13] Caller 19 (Mary):  
-I don't want to embarrass. I have a question, but I'd just like to say I've been listening to you for I think seven or eight years. I used to work nights, and I kind of got addicted to you.
+I don't want to embarrass you. I have a question, but I'd just like to say I've been listening to you for I think seven or eight years. I used to work nights, and I kind of got addicted to you.
 
 [02:47:25] Art Bell:  
 Well, thank you.

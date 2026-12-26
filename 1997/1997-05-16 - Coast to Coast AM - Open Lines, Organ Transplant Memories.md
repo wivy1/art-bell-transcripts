@@ -1392,10 +1392,10 @@ Yeah, you can get us on G five, but and somebody will fax me the transponder the
 Yeah, well, that's what I need to know. All right. The other thing was your book. The second day it was on sale. I called, finally got through and ordered it, and
 
 [01:28:26] Art Bell:  
-you don't have it
+you don't have it yet?
 
 [01:28:26] Caller 18 (Mike):  
-yet. It never showed up.
+It never showed up.
 
 [01:28:28] Art Bell:  
 All right. What you need to do is to send me a fax or email or a letter stating exactly that, and I will immediately take care of it for you.
@@ -1488,10 +1488,16 @@ No, go ahead. I'm giving you special dispensation to turn your radio on because 
 Okay, I'm at 1440 now. Let me turn it up real quick here.
 
 [01:31:34] Art Bell:  
-And all right, they may or may not. They're not on the air. Sounds like static. They're not on the air. Okay, they're
+And all right, they may or may not.
+
+[01:31:37] Caller 19:  
+They're not on the air.
+
+[01:31:37] Art Bell:  
+Sounds like static. They're not on the air. Okay.
 
 [01:31:40] Caller 19:  
-not on the air.
+They're not on the air.
 
 [01:31:40] Art Bell:  
 Well, I wish them well. It's a hell of a deal to be flooded.
@@ -1776,10 +1782,25 @@ All right, my friend.
 Take care.
 
 [01:52:05] Art Bell:  
-Take care. I also have on the website tonight a worldwide exclusive. I said worldwide. It is the second photograph of an alien, alleged from Area 51. The interrogation of an alien at Area 51. Now, the photograph is there for you to see. Now, ah, there is a doctor. You can see him with his white gloves. His face has been intentionally erased, and he has got his finger and glove into the alien's mouth. God, what a photograph! And these are photographs that have been taken from about a three-minute video. Nobody has ever seen the one we've just put up there tonight. You've got to get to see it. A week from today, Victor will call the program with a voice changer, and for one hour, one hour, we're going to have the opportunity to interview Victor about exactly what happened at Area 51, what he saw. I want to, as I do with all of my guests, I want to let the story unfold as Victor will unfold it for us, and just let him tell us what happened, when it happened, how he got the video, why he got the video, and so that's a week from tonight. You don't want to miss it. In the meantime, get to my website and take a look. It's an incredible photograph. It's `www.artbell.com`. `www.artbell.com`. First time caller line, you're on the air. Art Bell. Yes, sir. Turn your radio off, please. Hold
+Take care. I also have on the website tonight a worldwide exclusive. I said worldwide. It is the second photograph of an alien, alleged from Area 51. The interrogation of an alien at Area 51. Now, the photograph is there for you to see. Now, ah, there is a doctor. You can see him with his white gloves. His face has been intentionally erased, and he has got his finger and glove into the alien's mouth. God, what a photograph! And these are photographs that have been taken from about a three-minute video. Nobody has ever seen the one we've just put up there tonight. You've got to get to see it. A week from today, Victor will call the program with a voice changer, and for one hour, one hour, we're going to have the opportunity to interview Victor about exactly what happened at Area 51, what he saw. I want to, as I do with all of my guests, I want to let the story unfold as Victor will unfold it for us, and just let him tell us what happened, when it happened, how he got the video, why he got the video, and so that's a week from tonight. You don't want to miss it. In the meantime, get to my website and take a look. It's an incredible photograph. It's `www.artbell.com`. `www.artbell.com`. First time caller line, you're on the air.
+
+[01:54:00] Caller 23 (Lee):  
+Art Bell?
+
+[01:54:01] Art Bell:  
+Yes, sir. Turn your radio off, please.
+
+[01:54:03] Caller 23 (Lee):  
+Hold on.
 
 [01:54:04] Art Bell:  
-on. Holding on while you do that. Sounds like it may be a ways away too. You see why you're going to have your radio close by, folks. Yes, sir.
+Holding on while you do that. Sounds like it may be a ways away too. You see why you're going to have your radio close by, folks.
+
+[01:54:12] Caller 23 (Lee):  
+Hello?
+
+[01:54:13] Art Bell:  
+Yes, sir.
 
 [01:54:16] Caller 23 (Lee):  
 Art.
@@ -1830,13 +1851,19 @@ I've been a fisherman about seven, eight years,
 And when did the problem begin to develop?
 
 [01:55:03] Caller 23 (Lee):  
-About two years ago. That's when everything started breaking loose here. But the red tide-that's something else I could straighten out too, because the red tide coming here about three or four years ago, and it hasn't come back. The only problem we've gotten out with this little microbe talking
+About two years ago. That's when everything started breaking loose here. But the red tide-that's something else I could straighten out too, because the red tide coming here about three or four years ago, and it hasn't come back. The only problem we've got now is with this little microbe you're talking about.
 
 [01:55:19] Art Bell:  
-about-that's right. They call it the cell from hell, and it's it's not the same, sir, as the red tide. It's much worse, and it definitely affects human beings.
+That's right. They call it the cell from hell, and it's it's not the same, sir, as the red tide.
+
+[01:55:25] Caller 23 (Lee):  
+Not the same. That's right.
+
+[01:55:25] Art Bell:  
+It's much worse, and it definitely affects human beings.
 
 [01:55:28] Caller 23 (Lee):  
-That's right. And so are my brothers. Always been a lifetime commercial fisherman here.
+That's right. And so my brother-in-law, he's been a lifetime commercial fisherman here.
 
 [01:55:34] Art Bell:  
 Yes.
@@ -1851,19 +1878,19 @@ All right. What I would like you to do is, I have nobody here that can pick up t
 I'm paying for this, so I'm willing to pay for until the break. Now, just a little bit.
 
 [01:56:27] Art Bell:  
-All right. All you've got to do, listen to me. Okay. Okay, sir. Stop and listen to me. Here's what I want you to do: either fax me, or write to me, or email me. Your son, you said, has a computer. Have him send me email at Art Bell.
+All right. All you've got to do, listen to me. Okay. Okay, sir. Stop and listen to me. Here's what I want you to do: either fax me, or write to me, or email me. Your son, you said, has a computer. Have him send me email at Art Bell at...
 
 [01:56:42] Caller 23 (Lee):  
 We've got all that. I tape every show.
 
 [01:56:44] Art Bell:  
-All right then. All right then, sir. All
+All right then. All right then, sir.
 
 [01:56:46] Caller 23 (Lee):  
-right. All right then,
+Three years I've taped every show.
 
 [01:56:47] Art Bell:  
-sir. All you've got to do is send me email with your phone number.
+Sir, all you've got to do is send me email with your phone number.
 
 [01:56:50] Caller 23 (Lee):  
 Okay, great.

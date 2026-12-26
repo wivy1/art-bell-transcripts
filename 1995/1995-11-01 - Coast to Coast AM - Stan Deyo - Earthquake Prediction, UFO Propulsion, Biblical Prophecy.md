@@ -1518,22 +1518,34 @@ Yeah, like like Art, what's going on with crimes out here in Albuquerque?
 What's going on with crime in Albuquerque?
 
 [01:23:53] Caller 17:  
-Yeah, I can tell he's talking to some of these people. We listen to KHTL about these kind of sexist crimes we go through. This Thompson. Yeah. So you're
+Yeah, I can tell he's talking to some of these people. We listen to KHTL about these kind of sexist crimes we go through. This Thompson. Yeah.
 
 [01:24:05] Art Bell:  
-not making sense to me exactly. Where? Let's start out with where are you calling from?
+Sir, you're not making sense to me exactly. Where? Let's start out with where are you calling from?
 
 [01:24:11] Caller 17:  
-Albuquerque. Albuquerque.
+Albuquerque.
+
+[01:24:12] Art Bell:  
+Albuquerque.
+
+[01:24:13] Caller 17:  
+Uh-huh.
 
 [01:24:14] Art Bell:  
-Huh. All right. We're now on KOB for part of the time in Albuquerque. Did you know that?
+All right. We're now on KOB for part of the time in Albuquerque. Did you know that?
 
 [01:24:23] Caller 17:  
 Yeah.
 
 [01:24:24] Art Bell:  
-Uh huh. And then, of course, K. I believe it's is a KHTN. Yeah. For about the last two hours of the program, or something, and then I believe Dreamland is there as well. Now you were starting to say something about crime that I wasn't quite getting.
+Uh huh. And then, of course, K. I believe it's is a KHTN?
+
+[01:24:29] Caller 17:  
+Yeah.
+
+[01:24:30] Art Bell:  
+For about the last two hours of the program, or something, and then I believe Dreamland is there as well. Now you were starting to say something about crime that I wasn't quite getting.
 
 [01:24:39] Caller 17:  
 All right. Tell me.
@@ -1698,10 +1710,10 @@ I spend a lot of time in Europe. I'm fortunate to be in business, and it relates
 Yes.
 
 [01:38:03] Caller 19 (Steve):  
-I think the attitude over there is kind of like here in the United States, we're the people farm. It's kind of like they grow people over here to take care of their problems over
+I think the attitude over there is kind of like here in the United States, we're the people farm. It's kind of like they grow people over here to take care of their problems over there.
 
 [01:38:18] Art Bell:  
-there. We're a people farm.
+We're a people farm?
 
 [01:38:19] Caller 19 (Steve):  
 Yeah, it's just like we were a colony. We were once them. They kind of there's an attitude of subjugation, and we're kind of like a less people over here.
@@ -1752,7 +1764,13 @@ Yes.
 All right.
 
 [01:39:30] Caller 20:  
-It's pertaining to, yeah, theory pertaining to Bigfoot and the Abominable Snowman. Yes. Now, in the, I got a fossil book. It's one primate is called Gigantopithecus, and he was like six hundred and two pounds.
+It's pertaining to, yeah, theory pertaining to Bigfoot and the Abominable Snowman.
+
+[01:39:35] Art Bell:  
+Yes.
+
+[01:39:36] Caller 20:  
+Now, in the, I got a fossil book. It's one primate is called Gigantopithecus, and he was like six hundred and two pounds.
 
 [01:39:45] Art Bell:  
 I bet he couldn't even say his own name.
@@ -1764,19 +1782,25 @@ Yeah, but this is like five hundred five hundred thousand years ago.
 Uh huh.
 
 [01:39:52] Caller 20:  
-And this from China originally. He probably pronounced
+And this from China originally, and at that time...
 
 [01:39:55] Art Bell:  
-he probably pronounced something
+He probably pronounced... He probably pronounced something like...
 
 [01:39:57] Caller 20:  
-like. But at that time, there was a land bridge of the between Russia and Alaska.
+But at that time, there was a land bridge of the between Russia and Alaska.
 
 [01:40:04] Art Bell:  
 And so that's how we got the majority of our NFL players.
 
 [01:40:07] Caller 20:  
-He could have migrated down, you know, through Russia, down from Alaska, and also across into Tibet, being the Abominable Snowman. Sure. You know, so I just figured that out the other day, just going through the book. You know, it's one theory to think about.
+He could have migrated down, you know, through Russia, down from Alaska, and also across into Tibet, being the Abominable Snowman.
+
+[01:40:17] Art Bell:  
+Sure.
+
+[01:40:18] Caller 20:  
+You know, so I just figured that out the other day, just going through the book. You know, it's one theory to think about.
 
 [01:40:23] Art Bell:  
 Works for me. All right, sir. Thank you. Probably a Miami Dolphin member now, or actually, I suppose they would probably first joined up with maybe the Bears, huh? Before they got that far south. Remember the Bears team a couple years ago? You know, there were a couple on there. West of the Rockies, you're on the air.
@@ -2175,10 +2199,10 @@ Yes, it comes in very good. Plus, there's no stations on either side of that, on
 because it's a big old clear channel.
 
 [01:56:17] Caller 26:  
-So nobody is squeezing you out on that side. It's
+So nobody is squeezing you out on that side.
 
 [01:56:19] Art Bell:  
-called a 1A.
+It's called a 1A.
 
 [01:56:20] Caller 26:  
 A 1A.
@@ -2190,10 +2214,10 @@ That's right.
 And then that's an old ham station too, I believe. Rochester went on the air years and years ago to sell radios.
 
 [01:56:30] Art Bell:  
-Is that
+Is that right?
 
 [01:56:31] Caller 26:  
-made up there?
+Used to be made up there.
 
 [01:56:32] Art Bell:  
 Really?

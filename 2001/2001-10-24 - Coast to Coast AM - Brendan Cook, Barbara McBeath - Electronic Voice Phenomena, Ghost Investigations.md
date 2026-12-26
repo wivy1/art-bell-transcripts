@@ -2816,16 +2816,19 @@ Okay, gis at ghostpix dot com.
 Yes.
 
 [02:39:22] Caller 17:  
-Okay. Pix with an X. Yes.
+Okay. Pix with an X.
+
+[02:39:24] Barbara McBeath:  
+Yes.
 
 [02:39:24] Art Bell:  
 Yes.
 
 [02:39:25] Caller 17:  
-Okay. Okay. I got that down, so I can do that. I can go to my local Kinko's or somewhere. Anyway, what I wanted to mention was the last recording that you had about it was saying, "Will you
+Okay. Okay. I got that down, so I can do that. I can go to my local Kinko's or somewhere. Anyway, what I wanted to mention was the last recording that you had about it was saying, "Will..."
 
 [02:39:38] Brendan Cook:  
-talk with it?"
+"You talk with it?"
 
 [02:39:39] Caller 17:  
 Right, and it reminded me of something from my childhood that my mom had told me about, and it kind of went to my gut when I heard that. And when I was about between two or three years old, I had I was running away as a child, and I packed up a little suitcase, but instead of saying I'm running away, I said it is running away, and I used to refer to myself as it.
@@ -2836,13 +2839,16 @@ Really,
 [02:40:03] Caller 17:  
 But yes, before I had a real sense of you know me, mine.
 
+[02:40:06] Barbara McBeath:  
+Of self.
+
 [02:40:06] Brendan Cook:  
 Yes.
 
 [02:40:08] Caller 17:  
 Go ahead.
 
-[02:40:09] Brendan Cook:  
+[02:40:09] Barbara McBeath:  
 I says of yourself, you had before you had a sense of self.
 
 [02:40:14] Caller 17:  
@@ -2891,10 +2897,10 @@ Yes.
 Yeah. Well, thank you for taking my call. Also, hello, Barbara and Brandon. Hello. A couple of comments here when you played that one about I believe it was Holly. My cats. I was sitting back here in the ham shack, and one of the cats sitting on the receiver jumped up and arched up his back, and he's got a big fluffy tail. And boy, that thing bloomed up.
 
 [02:41:33] Art Bell:  
-I'm trying to listen. I've got a. I couldn't
+I'm trying to listen. I've got a hundred...
 
 [02:41:36] Caller 18:  
-believe it.
+I couldn't believe it.
 
 [02:41:36] Art Bell:  
 I've got a hundred fast blasts. People all saying the same thing. There was something about that track.
@@ -2942,10 +2948,10 @@ Well, that's kind of what the conclusion I'm sort of drawn from this.
 You've got six cats.
 
 [02:43:08] Caller 18:  
-No, I have 21 right now, but you
+No, I have 21 right now, but...
 
 [02:43:10] Art Bell:  
-have 21 cats.
+You have 21 cats?
 
 [02:43:11] Caller 18:  
 Yeah, they're outside in the barn, you know, and around.
