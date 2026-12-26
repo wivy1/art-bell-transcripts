@@ -242,7 +242,7 @@ It had Marlon Brando in it.
 Maybe I'm thinking of Wild Thing.
 
 [00:28:05] Caller 3 (Jeff):  
-Well, anyway, they're supposed to be having something like two hundred thousand motorcyclists there this weekend.
+Well, anyway, they're supposed to be having something like 200,000 motorcyclists there this weekend.
 
 [00:28:10] Art Bell:  
 Really?
@@ -257,7 +257,7 @@ Well, that should be something to stay away from.
 Oh, I'm going.
 
 [00:28:16] Art Bell:  
-Two hundred? Did you say two hundred thousand motorcyclists?
+Two hundred? Did you say 200,000 motorcyclists?
 
 [00:28:19] Caller 3 (Jeff):  
 That's the estimate. Yes.

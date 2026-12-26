@@ -1258,7 +1258,7 @@ There is research going on at major universities. I believe Johns Hopkins has a 
 Would I be? Would I probably have an easier time if I booked a flight to London or whatever?
 
 [01:40:19] Ronald Klatz:  
-Yes, you would. You would because it's still controversial here. It's still a little clandestine. It's still research, and there's only probably in the United States, I would guess, less than a hundred clinicians working in this area at this time.
+Yes, you would. You would because it's still controversial here. It's still a little clandestine. It's still research, and there's only probably in the United States, I would guess, less than 100 clinicians working in this area at this time.
 
 [01:40:38] Art Bell:  
 Let's say I had had a heart attack and I had virtually killed a third of my heart. A third of my heart muscle was dead. If I were injected appropriately with stem cells, and by the way, do they inject to the exact area, or is this just something you can inject in?

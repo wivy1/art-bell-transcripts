@@ -748,7 +748,7 @@ Okay, the blue turban interpretation comes from one of the finer scholars of the
 
 But just quickly before I get into that, Nostradamus predicted three antichrists that would take us three steps towards Armageddon. The first was Napoleon. Second was Hitler or Hitler. The third is a contemporary who will make his moves shortly after, a few years after a celestial event with a comet. That's either dating 1986 or 1994 with comet Shoemaker-Levy hitting Jupiter, and the previous one being Halley's Comet. Now, so we're definitely in the time to see who that is.
 
-Now, my interpretation on this is similar to many others that it is someone from the Middle East or North Africa. But where I vary from other scholars is that I think that the person who Nostradamus calls the Mabus, M B U S, is not a major figure like the first two Antichrists, but someone more like a an Oswald or a Gavrilo Princip who assassinates Franz Ferdinand and triggers World War I. Someone who could be as minor as one of the two hundred members of Abu Nidal terrorist group who has a suitcase full of plutonium or something like that.
+Now, my interpretation on this is similar to many others that it is someone from the Middle East or North Africa. But where I vary from other scholars is that I think that the person who Nostradamus calls the Mabus, M B U S, is not a major figure like the first two Antichrists, but someone more like a an Oswald or a Gavrilo Princip who assassinates Franz Ferdinand and triggers World War I. Someone who could be as minor as one of the 200 members of Abu Nidal terrorist group who has a suitcase full of plutonium or something like that.
 
 [01:16:59] Art Bell:  
 What about the blue helmets of the UN, John?
@@ -2518,7 +2518,7 @@ I'm not saying I believe or disbelieve in that. I mean, certainly one can see a 
 Yes.
 
 [03:24:17] John Hogue:  
-The six billion people on the planet, enough CFCs to punch holes in the ozone, and all these things could be like that old straw that breaks the camel's back, as it were, and then somebody could sit back and say, "That's Judgment Day," and you don't actually need a God, a personification of the divine, to say, "Okay, we're going to bury this right now." It's our own actions.
+The 6 billion people on the planet, enough CFCs to punch holes in the ozone, and all these things could be like that old straw that breaks the camel's back, as it were, and then somebody could sit back and say, "That's Judgment Day," and you don't actually need a God, a personification of the divine, to say, "Okay, we're going to bury this right now." It's our own actions.
 
 [03:24:43] Art Bell:  
 Suicide, then.

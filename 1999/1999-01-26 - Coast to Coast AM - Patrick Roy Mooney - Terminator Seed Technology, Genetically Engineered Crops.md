@@ -603,7 +603,7 @@ That they can't afford to buy seed every year.
 You did say 1.4 billion people depend on it?
 
 [00:59:31] Patrick Roy Mooney:  
-Yeah, out of what six billion people on the planet. So they depend on being able to save their seed. And in fact, these people tend to live in kind of marginal areas where the growing conditions aren't great on hillsides and so on.
+Yeah, out of what 6 billion people on the planet. So they depend on being able to save their seed. And in fact, these people tend to live in kind of marginal areas where the growing conditions aren't great on hillsides and so on.
 
 [00:59:43] Art Bell:  
 Right.

@@ -59,7 +59,7 @@ And viewers tend to gravitate more towards cable in the summer. Well, CBS put th
 I thought Africa was also excellent. Absolutely excellent.
 
 [00:09:01] Mark Burnett:  
-Thank you so much. You know, and we've never dropped below twenty million viewers a week.
+Thank you so much. You know, and we've never dropped below 20 million viewers a week.
 
 [00:09:08] Art Bell:  
 With respect to both of the shows, you know, Eco-Challenge and Survivor to a lesser degree. Are you folks in TV concerned about either serious injury, and I've seen some fairly serious injury, or even death? I mean, that death must be a very big concern of reality television these days, all days, is it?

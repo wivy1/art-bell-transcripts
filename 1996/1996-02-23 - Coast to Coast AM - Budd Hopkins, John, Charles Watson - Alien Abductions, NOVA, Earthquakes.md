@@ -907,7 +907,7 @@ Yeah. And he and somebody said, "Have you seen that?" And they handed him my new
 Well, he's a smart cookie. Well, I mean, in more ways than one, he's a very smart cookie. So I'm not surprised that he called you. I did the same thing. I was so impressed with the I guess down to earth way you present this information when a quake occurs.
 
 [01:36:35] Charles Watson:  
-Well, you know, I have to because since I write for so many newspapers, our graphics are seen by about seven million people a week, every week, and so there's a variety of audiences out there for newspapers, and so they tell me tone it down, tone it down, don't be so scientific. And but it's really for the betterment of the public that you know I write so briefly. And what we do is we just do it in kind of a bullet item that a quake occurred here.
+Well, you know, I have to because since I write for so many newspapers, our graphics are seen by about 7 million people a week, every week, and so there's a variety of audiences out there for newspapers, and so they tell me tone it down, tone it down, don't be so scientific. And but it's really for the betterment of the public that you know I write so briefly. And what we do is we just do it in kind of a bullet item that a quake occurred here.
 
 [01:37:05] Art Bell:  
 Sure.

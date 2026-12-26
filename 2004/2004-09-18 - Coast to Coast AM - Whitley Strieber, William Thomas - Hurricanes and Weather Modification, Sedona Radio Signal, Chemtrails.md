@@ -381,7 +381,7 @@ It's on. It starts at three o'clock on Friday Pacific on Saturday afternoons, an
 Oh, that's what I was going to ask. And so, anytime they go to the website, they can click in, listen to the last show or two or whatever, and it's a freebie, right?
 
 [00:42:19] Whitley Strieber:  
-It's a freebie, yeah. And my wife Anne has a new show up there called Mysterious Powers. It's getting forty thousand listeners a week, which is sort of about all of the all of our healing powers and kind of psychic powers and stuff. It's a really fun show. And plus, if you subscribe to the website, if you pay, I think it's $11.95 for three months or something, you get all kinds of additional interviews plus the last six months of Dreamland, and it's all downloadable as well.
+It's a freebie, yeah. And my wife Anne has a new show up there called Mysterious Powers. It's getting 40,000 listeners a week, which is sort of about all of the all of our healing powers and kind of psychic powers and stuff. It's a really fun show. And plus, if you subscribe to the website, if you pay, I think it's $11.95 for three months or something, you get all kinds of additional interviews plus the last six months of Dreamland, and it's all downloadable as well.
 
 [00:42:48] Art Bell:  
 All right, listen. Thank you very much for being here, Whitley. As always, we'll see you again very soon.

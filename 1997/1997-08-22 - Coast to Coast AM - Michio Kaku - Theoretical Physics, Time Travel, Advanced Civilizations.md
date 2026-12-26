@@ -1221,7 +1221,7 @@ First of all, the Nobel Prize in Chemistry was given to those people who worked 
 No comment.
 
 [02:19:35] Michio Kaku:  
-However, as far as the Earth is concerned, okay, the person is correct. It's still a theory. However, the United Nations 2 years ago released a report endorsed by two thousand meteorologists and atmospheric scientists, saying that there is enough data now. There is enough data now to warrant action. Perhaps a carbon tax. Perhaps restriction on carbon dioxide. Not a crash program, because no one is saying that is a fact. The ozone depletion is a fact, and it has been traced to CFCs, for which the Nobel Prize was given just last year in chemistry. The global warming is still a theory.
+However, as far as the Earth is concerned, okay, the person is correct. It's still a theory. However, the United Nations 2 years ago released a report endorsed by 2,000 meteorologists and atmospheric scientists, saying that there is enough data now. There is enough data now to warrant action. Perhaps a carbon tax. Perhaps restriction on carbon dioxide. Not a crash program, because no one is saying that is a fact. The ozone depletion is a fact, and it has been traced to CFCs, for which the Nobel Prize was given just last year in chemistry. The global warming is still a theory.
 
 [02:20:43] Art Bell:  
 Here again is Art. With regard to the ozone, can they project how bad it's going to get before it begins to get better? I mean, children in Australia. I have a friend I talk to in Australia all the time. They are required to wear hats and be covered. And I would rather not have that happen here, and it seems like we're headed in that direction. In other words, CFCs still continue to deplete ozone. When will we turn the corner, or will we?

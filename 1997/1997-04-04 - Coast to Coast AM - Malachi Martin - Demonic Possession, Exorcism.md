@@ -431,7 +431,7 @@ And the result of that meeting was this sudden hurricane of change and abandonme
 Fifteen hundred years,
 
 [00:39:03] Malachi Martin:  
-And I mean, in principle, you take small things that happened. Like there was an order of nuns teaching nuns in the west coast of America. It had, I think, forty-nine or fifty-nine schools for girls. It had six hundred nuns. The effect was to disband the entire order and close all the schools. And they took to rational psychology instead of religion. And they ceased to be nuns. They abandoned their vows. They walked away.
+And I mean, in principle, you take small things that happened. Like there was an order of nuns teaching nuns in the west coast of America. It had, I think, forty-nine or fifty-nine schools for girls. It had 600 nuns. The effect was to disband the entire order and close all the schools. And they took to rational psychology instead of religion. And they ceased to be nuns. They abandoned their vows. They walked away.
 
 [00:39:32] Art Bell:  
 What, what, what in the world would lead them to that change? I mean, what internally went on? What sequence of events unfolded? That that

@@ -1831,7 +1831,7 @@ No, I'm looking all over the place in the news for some answers to this, and I d
 Yeah,
 
 [02:31:34] Caller 3 (Stephen):  
-Yeah, and and the next question associated with that, with these people on vacation, and no one's asked the FBI, and no no government statement has come out about this. In your opinion, based on everything that's been happening since nine eleven, including what you've talked about tonight, does it look to you, including the deaths of fifty microbiologists in the last four years, does it look to you like this present administration really cares about what happens to people around the world, even in this country?
+Yeah, and and the next question associated with that, with these people on vacation, and no one's asked the FBI, and no no government statement has come out about this. In your opinion, based on everything that's been happening since nine eleven, including what you've talked about tonight, does it look to you, including the deaths of 50 microbiologists in the last four years, does it look to you like this present administration really cares about what happens to people around the world, even in this country?
 
 [02:32:07] Art Bell:  
 All right, all right, all right. Hold hold that answer, Doctor, until after the break. It's a is George Bush doing it? Question. I guess. Right. So we are going to take a break. If you have a question for Dr. Klatz, we are at your disposal at those numbers.

@@ -182,7 +182,7 @@ And that's certification. Now at night they would open the back and they would r
 Right.
 
 [00:15:22] James Collier:  
-And there'd be about twelve people per precinct.
+And there'd be about 12 people per precinct.
 
 [00:15:24] Art Bell:  
 Okay.
@@ -359,7 +359,7 @@ The zeros were on the paper in it, and the numbers were already on it for nightt
 You mean they had been pre-programmed inside the machine?
 
 [00:23:43] James Collier:  
-And so four thousand precinct workers walked off the job, and the next day the Miami Herald wrote a story, September 24th, 1974, for you people who want documentation. And it said there was a big snafu when 4,000 people walked off the job, but it never said why, and it said firemen and policemen took their place, and hundreds of people went to the Miami Herald to get a story, and the Herald told them, "Go home, go away, we don't do this story." And so the TV station.
+And so 4,000 precinct workers walked off the job, and the next day the Miami Herald wrote a story, September 24th, 1974, for you people who want documentation. And it said there was a big snafu when 4,000 people walked off the job, but it never said why, and it said firemen and policemen took their place, and hundreds of people went to the Miami Herald to get a story, and the Herald told them, "Go home, go away, we don't do this story." And so the TV station.
 
 [00:24:13] Art Bell:  
 Let me take you back for one second. With respect to the election that you say you proved to the FBI's satisfaction and so forth was rigged.

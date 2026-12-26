@@ -1724,7 +1724,7 @@ All right. Well, anyway, what about?
 Well, when we started this, you had said that you were generally in agreement with that action, and I agree with the opinion you've expressed the last couple nights.
 
 [02:35:20] Art Bell:  
-I was in agreement with you know. In other words, if we could get a bomb about Sarajevo and get that kind of thing stopped, fine. But then to back it up, make them sign a peace agreement and send in eighteen thousand Americans. I'm sorry, no way.
+I was in agreement with you know. In other words, if we could get a bomb about Sarajevo and get that kind of thing stopped, fine. But then to back it up, make them sign a peace agreement and send in 18,000 Americans. I'm sorry, no way.
 
 [02:35:38] Caller 23:  
 Yeah, it's absolutely foolish. It's going to be a quagmire.

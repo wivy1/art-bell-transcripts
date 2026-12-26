@@ -1312,7 +1312,7 @@ That's right. They can't. No, because if that were the case, then what would we 
 Well, if you're Sylvia, about to get on an airplane that's going to crash, do you think that because you are a psychic, that you just stroll right on and sit down in the hot seat and be plummeting 30,000 feet an hour later?
 
 [02:00:33] Sylvia Browne:  
-Oh, maybe not, because I really have been blessed with the same, not the psychic, but the same intuition that other people have had. I mean, I haven't gone on certain trips because I knew they were dangerous. I canceled three, four years ago, a trip to Egypt. It was very strange, and at that point, I don't know if you remember, but sixty-five tourists were killed.
+Oh, maybe not, because I really have been blessed with the same, not the psychic, but the same intuition that other people have had. I mean, I haven't gone on certain trips because I knew they were dangerous. I canceled three, four years ago, a trip to Egypt. It was very strange, and at that point, I don't know if you remember, but 65 tourists were killed.
 
 [02:01:02] Art Bell:  
 Oh, I was over there at about the same time, so I remember it exceptionally well.

@@ -1056,7 +1056,7 @@ Oh man, he is such a great guy too. You know, Woody Harrelson, you, I put you gu
 All right.
 
 [01:02:09] Caller 5 (Daryl):  
-Now, oh man, we put on a little festival over here in Seattle. We gathers about sixty thousand people a year. It's called the Seattle Hempfest,
+Now, oh man, we put on a little festival over here in Seattle. We gathers about 60,000 people a year. It's called the Seattle Hempfest,
 
 [01:02:18] Willie Nelson:  
 Right?

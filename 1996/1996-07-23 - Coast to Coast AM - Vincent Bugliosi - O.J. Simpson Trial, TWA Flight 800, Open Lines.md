@@ -370,7 +370,7 @@ My guest is Vincent T. Bugliosi. His book is Outrage: The Five Reasons Why O.J. 
 All right, back now to Vincent Bugliosi. Vincent, thank you for staying. I know you've got an early interview, non-stop interviews, I guess, huh? This again relates to the Simpson trial. It's an important question. Was there anything in Clark's or Darden's track record or background that should have set off warning bells to Gil Garcetti before selecting them to do the prosecution?
 
 [00:46:24] Vincent Bugliosi:  
-Well, I had never heard of either one of them before, but that that really doesn't mean anything because we have a thousand prosecutors at the DA's office here in LA, and there's one central office and about 18 outlying offices. I have since learned that Clark was perceived to be among the top prosecutors in our DA's office. No one that I know has said that Chris Darden was perceived to be a top prosecutor. Why he was brought on the case, I don't know. He did handle the A. C. Cowlings situation in front of the grand jury when the DA was contemplating seeking an indictment against Cowlings. So he had a little background there because that was an ancillary part of this case. Whether Cowlings would be indicted for being an accessory after the fact murder,
+Well, I had never heard of either one of them before, but that that really doesn't mean anything because we have 1,000 prosecutors at the DA's office here in LA, and there's one central office and about 18 outlying offices. I have since learned that Clark was perceived to be among the top prosecutors in our DA's office. No one that I know has said that Chris Darden was perceived to be a top prosecutor. Why he was brought on the case, I don't know. He did handle the A. C. Cowlings situation in front of the grand jury when the DA was contemplating seeking an indictment against Cowlings. So he had a little background there because that was an ancillary part of this case. Whether Cowlings would be indicted for being an accessory after the fact murder,
 
 [00:47:06] Art Bell:  
 Sure.
@@ -430,7 +430,7 @@ The glove.
 Yeah.
 
 [00:54:37] Vincent Bugliosi:  
-Okay. All right. Here now. There were fourteen uniformed officers that arrived at the Bundy murder scene before Fuhrman. Before Fuhrman. Fuhrman arrived there after 2 o'clock.
+Okay. All right. Here now. There were 14 uniformed officers that arrived at the Bundy murder scene before Fuhrman. Before Fuhrman. Fuhrman arrived there after 2 o'clock.
 
 [00:54:45] Art Bell:  
 That's right.

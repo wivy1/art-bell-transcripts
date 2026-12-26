@@ -1606,7 +1606,7 @@ I think for some people it's better to be dead, and that's what's terrible about
 What is the state of leprosy in the modern world?
 
 [01:59:36] Tess Gerritsen:  
-There are over a million lepers in the world right now. There is medical treatment, but it's expensive, and not everybody can get it. I think most of the new leprosy cases are in places like you know Southeast Asia and India. But I have to tell you, my husband, who is a physician, made the diagnosis of leprosy in a blonde nurse when he was practicing.
+There are over 1 million lepers in the world right now. There is medical treatment, but it's expensive, and not everybody can get it. I think most of the new leprosy cases are in places like you know Southeast Asia and India. But I have to tell you, my husband, who is a physician, made the diagnosis of leprosy in a blonde nurse when he was practicing.
 
 [01:59:55] Art Bell:  
 Really?

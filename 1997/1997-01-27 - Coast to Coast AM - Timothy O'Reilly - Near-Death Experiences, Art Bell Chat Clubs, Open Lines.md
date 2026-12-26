@@ -182,7 +182,7 @@ No, actually, actually, it is for the general audience. My first intention, whil
 Now that is a universal statement these people seem to make.
 
 [00:26:44] Timothy O'Reilly:  
-Right. But what happens when that happens? It seems like it opens you up to love. When you lose your fear of especially death, it just opens you up. Opens you up to this unconditional love, which they experience over there on the other side, and they do take back when they come back. So I think it's a message. Some researchers, scholars talk about the global NDE, eight million people alone. There's a reason for it, I believe. I believe there's a reason for these people having this is to come back to us and to tell us, "Have no fear. Open yourselves up to love."
+Right. But what happens when that happens? It seems like it opens you up to love. When you lose your fear of especially death, it just opens you up. Opens you up to this unconditional love, which they experience over there on the other side, and they do take back when they come back. So I think it's a message. Some researchers, scholars talk about the global NDE, 8 million people alone. There's a reason for it, I believe. I believe there's a reason for these people having this is to come back to us and to tell us, "Have no fear. Open yourselves up to love."
 
 [00:27:27] Art Bell:  
 You know, a lot of people

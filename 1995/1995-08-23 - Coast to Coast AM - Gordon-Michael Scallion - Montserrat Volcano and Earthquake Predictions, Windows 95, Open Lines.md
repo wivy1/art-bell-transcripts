@@ -1288,7 +1288,7 @@ No, but I listened to two of his little meetings that he had in churches.
 Yeah.
 
 [02:07:16] Caller 23 (Kenny):  
-He was here a while back. Had fifteen thousand black men in a UNO Lakefront Arena, and what he says is he's a real God, and that blacks being forced down by white people, and that I mean, how can he say these things like black built the pyramids. Where does he get this crap from?
+He was here a while back. Had 15,000 black men in a UNO Lakefront Arena, and what he says is he's a real God, and that blacks being forced down by white people, and that I mean, how can he say these things like black built the pyramids. Where does he get this crap from?
 
 [02:07:40] Art Bell:  
 Well, when he's here, maybe you could ask him.

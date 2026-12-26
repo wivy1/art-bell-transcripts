@@ -1543,7 +1543,7 @@ Sure.
 But yeah, that was a wild night for us. It was one of those nights where you don't even believe what people are telling you. They're telling you that the object stopped over them, and they had to hold their arms out in a V, about 60 degrees out, to touch the right hand and the left hand wingtips of the object that was hovering motionless directly overhead them at an altitude. You know, we estimate, and you've probably heard this already, Art. We may have discussed this on a program in the past. The object, and we think there were several of them that night two years ago. The object that stopped just south of Camelback Mountain in Phoenix was somewhere between one and three miles in width, one and three miles, and it hovered there for an estimated four to five minutes.
 
 [01:46:38] Art Bell:  
-Now remember, folks, Phoenix is not your hick little city. There are in the Phoenix area roughly two million people or better. This is a major U.S. metropolitan area, though it's in the desert. It's a gigantic area. I have, but just a major U.S. metropolitan area.
+Now remember, folks, Phoenix is not your hick little city. There are in the Phoenix area roughly 2 million people or better. This is a major U.S. metropolitan area, though it's in the desert. It's a gigantic area. I have, but just a major U.S. metropolitan area.
 
 [01:46:58] Peter Davenport:  
 Yep, 75 miles wide, 50 miles from north to south.

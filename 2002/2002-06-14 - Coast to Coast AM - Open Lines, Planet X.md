@@ -2502,7 +2502,7 @@ To back up that statement, we have. I'm calling you from San Diego. We have a co
 Uh huh.
 
 [02:19:07] Caller 33:  
-And several years ago, when my sister was a student there, there was a serial rapist loose on the campus, and he managed to rape, if memory serves, eighteen coeds.
+And several years ago, when my sister was a student there, there was a serial rapist loose on the campus, and he managed to rape, if memory serves, 18 coeds.
 
 [02:19:17] Art Bell:  
 You know, I think I certainly remember that. Yes.

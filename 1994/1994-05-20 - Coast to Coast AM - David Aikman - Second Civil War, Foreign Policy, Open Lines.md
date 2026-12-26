@@ -458,7 +458,7 @@ Oh, I'm out here in Douglas County, Oregon.
 Douglas County, Oregon. All right.
 
 [00:37:52] Caller 5:  
-Yeah, where they're destroying the forest with illegal aliens. The Weber, the federal judge, is giving them the right to destroy the forest with illegal aliens. I don't know, but I see you're talking about this foreign policy. The problem here is that on the Korean border between North and South Korea. I've got information that they've accumulated one million armed soldiers. The information, as far as what they're doing in the nuclear plants, has been sort of scattered. It's whether they're really developing a bomb. We have enough plutonium in Texas, as where they can't figure out how to dispose of it.
+Yeah, where they're destroying the forest with illegal aliens. The Weber, the federal judge, is giving them the right to destroy the forest with illegal aliens. I don't know, but I see you're talking about this foreign policy. The problem here is that on the Korean border between North and South Korea. I've got information that they've accumulated 1 million armed soldiers. The information, as far as what they're doing in the nuclear plants, has been sort of scattered. It's whether they're really developing a bomb. We have enough plutonium in Texas, as where they can't figure out how to dispose of it.
 
 [00:38:44] Art Bell:  
 What is your question, sir?

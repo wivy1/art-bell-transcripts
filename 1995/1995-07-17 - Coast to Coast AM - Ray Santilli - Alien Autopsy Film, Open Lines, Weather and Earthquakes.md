@@ -424,7 +424,7 @@ I believe that. Really, Bosnia doesn't exist anymore. It's just a couple of safe
 That's about all that's left. It's true.
 
 [00:47:32] Caller 7:  
-And if we say, "All right, we're going to arm the the Muslims," Serbia or what's left of the Belgrade type area around there has ten million Serbians. I mean, there's no way that we could get the military supplies in there in time for them to stop the regular Serbian army.
+And if we say, "All right, we're going to arm the the Muslims," Serbia or what's left of the Belgrade type area around there has 10 million Serbians. I mean, there's no way that we could get the military supplies in there in time for them to stop the regular Serbian army.
 
 [00:47:52] Art Bell:  
 Well, that may well be true now. It may be too late. I do tend to agree with that. But so, so then, so then what, sir?

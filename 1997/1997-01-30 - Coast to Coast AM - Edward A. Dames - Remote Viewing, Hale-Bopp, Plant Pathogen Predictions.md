@@ -383,7 +383,7 @@ We have an introductory video that will show everyone that this is real and that
 Why are you doing this, Ed?
 
 [00:44:18] Ed Dames:  
-We have two reasons. It's just not effective to train thirty people a year in this. It's just you know what in the wind. That's one reason.
+We have two reasons. It's just not effective to train 30 people a year in this. It's just you know what in the wind. That's one reason.
 
 [00:44:29] Art Bell:  
 Yeah, I know. As a matter of fact, on the last several programs, people inevitably call and say, "How do I get into Ed's course?" And your answer has always been, "Sorry, we're booked through 1998 or something."

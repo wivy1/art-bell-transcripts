@@ -148,7 +148,7 @@ Well, we just passed a new law here about concealed weapons. Anyone can now carr
 If you had to make a guess, Sheriff, do you think more innocent people will die, or do you think it will reduce crime?
 
 [00:10:41] Joe Arpaio:  
-I don't think innocent people will die. I hope it does reduce crime. We have a thousand armed posse people. They're trained. Nothing has happened so far with those citizens. So I think it may work out.
+I don't think innocent people will die. I hope it does reduce crime. We have 1,000 armed posse people. They're trained. Nothing has happened so far with those citizens. So I think it may work out.
 
 [00:10:55] Art Bell:  
 Have there been many arrests by the posse?

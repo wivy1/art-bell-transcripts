@@ -609,7 +609,7 @@ But it strikes me that these people are have virtually nowhere to turn. I have a
 There certainly would be widespread panic, wouldn't there?
 
 [01:19:42] Joyce Riley:  
-Yes, and I think she's very right in what she's saying. I agree with that. I believe that is probably what happened. I would say that yes, we did train the mycoplasma scientists. The majority of them around the world. There are about eleven major mycoplasma scientists, and there was one in Baghdad who was killed for whatever reason we don't know. But we do know that these scientists were trained here. A lot of them at Fort Detrick, Maryland. We also trained the Iraqi troops in chemical munitions from 1977 to 1979.
+Yes, and I think she's very right in what she's saying. I agree with that. I believe that is probably what happened. I would say that yes, we did train the mycoplasma scientists. The majority of them around the world. There are about 11 major mycoplasma scientists, and there was one in Baghdad who was killed for whatever reason we don't know. But we do know that these scientists were trained here. A lot of them at Fort Detrick, Maryland. We also trained the Iraqi troops in chemical munitions from 1977 to 1979.
 
 [01:20:15] Art Bell:  
 Great. West of the Rockies. You're on the air with Joyce Riley. Hello.

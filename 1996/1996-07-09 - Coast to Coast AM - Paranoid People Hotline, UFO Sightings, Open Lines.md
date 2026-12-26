@@ -3219,7 +3219,7 @@ Just off the top, I'm the statistician here.
 Uh huh.
 
 [02:18:01] Caller 41 (Greg):  
-And you get roughly about ten thousand listeners a week.
+And you get roughly about 10,000 listeners a week.
 
 [02:18:06] Art Bell:  
 Holy mackerel!

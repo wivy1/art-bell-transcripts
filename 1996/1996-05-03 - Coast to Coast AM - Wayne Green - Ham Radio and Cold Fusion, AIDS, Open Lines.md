@@ -248,7 +248,7 @@ Well, I don't need the aggravation. You can reach me through Design Seventy Thre
 Don't.
 
 [00:26:46] Wayne Green:  
-No, I got involved with radio teletype back in 1949, and helped pioneer that. Published the first articles and then the first books on the subject, and that's what got me into publishing. And I, it was just like email at the time, where we had you know maybe fifty amateurs all around the greater New York City, and you could sit there with a teletype and talk to any of them at any time, day or night. And I kind of got that out of my system. It was a been there, done that thing for me.
+No, I got involved with radio teletype back in 1949, and helped pioneer that. Published the first articles and then the first books on the subject, and that's what got me into publishing. And I, it was just like email at the time, where we had you know maybe 50 amateurs all around the greater New York City, and you could sit there with a teletype and talk to any of them at any time, day or night. And I kind of got that out of my system. It was a been there, done that thing for me.
 
 [00:27:21] Art Bell:  
 You're not on the ARRL board of directors, right?

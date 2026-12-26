@@ -805,7 +805,7 @@ Rivoli says two women there walked into a bank and took hostages. Six have now b
 We have two suspects inside the bank. The number of hostages is undetermined yet. The area is cordoned off. Our hostage negotiators and the FBI are in contact with these people.
 
 [01:43:49] Sam Litzinger:  
-Police were tipped to the hostage taking by a frantic phone call from inside the bank. He may be best remembered as the Attorney General who defied Richard Nixon over the Watergate investigation. Elliot Richardson has died at age 70. In 1973, Richardson refused Nixon's order to fire Special Prosecutor Archibald Cox. Another look at our top story: the crowds going wild in New York's Times Square, where more than one million people from all around the world have gathered to say so long to 1999 and hello to a new year and a new millennium. For now, that famous square is the center of the universe. I'm Sam Litzinger CBS News.
+Police were tipped to the hostage taking by a frantic phone call from inside the bank. He may be best remembered as the Attorney General who defied Richard Nixon over the Watergate investigation. Elliot Richardson has died at age 70. In 1973, Richardson refused Nixon's order to fire Special Prosecutor Archibald Cox. Another look at our top story: the crowds going wild in New York's Times Square, where more than 1 million people from all around the world have gathered to say so long to 1999 and hello to a new year and a new millennium. For now, that famous square is the center of the universe. I'm Sam Litzinger CBS News.
 
 [01:44:28] Art Bell:  
 Good morning. The new millennium is on our shores.

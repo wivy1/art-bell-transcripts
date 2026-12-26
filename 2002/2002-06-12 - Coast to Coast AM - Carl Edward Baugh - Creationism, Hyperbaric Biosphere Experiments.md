@@ -1844,7 +1844,7 @@ Hey, Matthew.
 I first, I'd like to preface this question for Doctor Baugh saying I really like what you do on your show, Mister Bell and Doctor Baugh's show on TBN. I love that. I think that's some great stuff.
 
 [02:43:16] Carl Edward Baugh:  
-You've got about five million viewers each week worldwide on that program.
+You've got about 5 million viewers each week worldwide on that program.
 
 [02:43:22] Caller 15 (Matthew):  
 Much to Mister Bell's chagrin, I am and do believe in creation and what you're doing. But I have a couple questions.

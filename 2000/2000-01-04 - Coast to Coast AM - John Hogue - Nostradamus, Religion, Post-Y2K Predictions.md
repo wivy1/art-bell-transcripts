@@ -1063,7 +1063,7 @@ But this is the home of the free, land of the brave. Constitution, Bill of Right
 I know, but if your Bill of Rights, it'll be the home of the dead. The you know, by the dead and from the dead because it will cause wars in the 2020s with the same people in the future. If there's 2 billion more people on this planet, there are prophecies that are waiting to be fulfilled that will show that Armageddon came not because of what was going on in the Middle East, but because everybody's running out of water and food.
 
 [01:43:53] Art Bell:  
-Oh gosh, John, there's going to be two billion people more on the planet very quickly.
+Oh gosh, John, there's going to be 2 billion people more on the planet very quickly.
 
 [01:43:58] John Hogue:  
 In fact, eleven years will be seven, and another eleven, it will be eight.

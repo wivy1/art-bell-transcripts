@@ -293,7 +293,7 @@ It's a mystery to pursue. But there's another area where the SETI specialists go
 Yeah, but they're basing this on the fact that you know they're looking near the hydrogen frequency, so their thinking obviously revolves around the fact that beings like ourselves, with roughly the same stage of development, ah, would use the hydrogen frequency as a marker, and that was the psychology behind where they looked. Right.
 
 [00:33:42] Stanton T. Friedman:  
-Sure, but why would they land on the White House lawn? Does the President of the United States speak for six billion Earthlings?
+Sure, but why would they land on the White House lawn? Does the President of the United States speak for 6 billion Earthlings?
 
 [00:33:48] Art Bell:  
 Okay, then how? Oh, all right. Then how about this one? If they're so damn advanced and they don't want us to be aware of the- of the surveillance going on.

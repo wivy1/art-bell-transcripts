@@ -620,7 +620,7 @@ Well, that's what I said.
 So you're right. I mean, lupus, fibromyalgia, all of that. Not even a word about those things uttered when I was.
 
 [00:56:09] Sylvia Browne:  
-Yeah, we have non-Hodgkin's lymphoma, and we have just the an ALS is on the rise, MS is on the rise. I mean, I talk to twenty people a day. I mean, I have a large, large group of sort of having my finger on the pulse of people, and they have got illnesses that doctors are just throwing up their hands and saying, "We don't know what the hell's wrong with you."
+Yeah, we have non-Hodgkin's lymphoma, and we have just the an ALS is on the rise, MS is on the rise. I mean, I talk to 20 people a day. I mean, I have a large, large group of sort of having my finger on the pulse of people, and they have got illnesses that doctors are just throwing up their hands and saying, "We don't know what the hell's wrong with you."
 
 [00:56:30] Art Bell:  
 Yeah. So the question was, is it possible we're already under biological attack? And

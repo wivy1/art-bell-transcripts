@@ -3126,7 +3126,7 @@ I refuse to do that.
 That's true of almost every public person.
 
 [02:39:06] Richard C. Hoagland:  
-Where I draw the line is where it impacts on the larger issues that concern 260 million Americans and six billion people on this planet. And the response to this data, this trend curve, this yellow brick road we have followed from Dore and Cohen and Plan Evil Weather to the radar to the anomalies to our friend's, you know, abrupt removal from the field because of fear for his life. That, if we're not, if we're only that alone, we should take this very seriously.
+Where I draw the line is where it impacts on the larger issues that concern 260 million Americans and 6 billion people on this planet. And the response to this data, this trend curve, this yellow brick road we have followed from Dore and Cohen and Plan Evil Weather to the radar to the anomalies to our friend's, you know, abrupt removal from the field because of fear for his life. That, if we're not, if we're only that alone, we should take this very seriously.
 
 [02:39:38] Art Bell:  
 Yes, I agree.

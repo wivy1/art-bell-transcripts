@@ -781,7 +781,7 @@ And of course, Osama bin Laden came out and said, "I'm looking for volunteers to
 All right.
 
 [01:09:30] Sean David Morton:  
-And you know, and of course, this has sort of come back to bite us in the butt because a hundred thousand Afghans at that time volunteered for this terrorist jihad that Osama bin Laden then declared.
+And you know, and of course, this has sort of come back to bite us in the butt because 100,000 Afghans at that time volunteered for this terrorist jihad that Osama bin Laden then declared.
 
 [01:09:41] Art Bell:  
 I wonder what kind of advice the president was getting about specifically what he really should do when he hit that factory.

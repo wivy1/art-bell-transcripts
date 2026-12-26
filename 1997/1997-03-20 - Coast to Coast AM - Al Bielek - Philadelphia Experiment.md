@@ -946,7 +946,7 @@ Yes, they were hospitalized and they were treated. There was a man, an officer w
 Sure,
 
 [01:05:16] Al Bielek:  
-And the aftermath from test two. But be that as it may, yes, they were treated, and of course the Navy said to Doctor von Neumann, "Not to worry, we have another crew for you," because they had a selected experimental crew. They've gone throughout the Navy to get these volunteers, about thirty-three enlisted men and ten officers.
+And the aftermath from test two. But be that as it may, yes, they were treated, and of course the Navy said to Doctor von Neumann, "Not to worry, we have another crew for you," because they had a selected experimental crew. They've gone throughout the Navy to get these volunteers, about 33 enlisted men and 10 officers.
 
 [01:05:36] Art Bell:  
 I guess then these men were listed as casualties of war.

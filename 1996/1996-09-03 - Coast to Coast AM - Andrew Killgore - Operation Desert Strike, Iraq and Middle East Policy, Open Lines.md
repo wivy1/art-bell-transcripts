@@ -656,7 +656,7 @@ Oh no, we haven't. Well,
 Bush did a number on him.
 
 [01:07:02] Art Bell:  
-Look, if you want to weaken Saddam, you better talk about the forty thousand Republican Guard troops and the tanks and the armor and the artillery. You better talk about that, Doc, because you don't take out Saddam until you take out the Republican.
+Look, if you want to weaken Saddam, you better talk about the 40,000 Republican Guard troops and the tanks and the armor and the artillery. You better talk about that, Doc, because you don't take out Saddam until you take out the Republican.
 
 [01:07:17] Caller 4 (Doc Democrat):  
 Okay, my second point.
@@ -1586,7 +1586,7 @@ It's a nice phone.
 I appreciate the call, sir. Of course it is. Yeah. Of course it is. Thank God they've come out with these new phones. Then, you know what really bugs me though? They are still manufacturing the old 49 megahertz phones. Why? Why must the American public be burdened with the lousy sounding 49 megahertz phones? You would think with this new technology they would stop the manufacture of that old junk. But they're not. They're moving ahead and still selling them, and I suppose it is cheaper, and that's why, and that's the answer. But, you know, from somebody who's got to listen to these phones, I'm not a happy camper about it. East of the Rockies, you're on the air. Hi.
 
 [02:08:13] Caller 17:  
-Hi. It seems to me you're asking the question why one of the reasons that this may be going on in Iraq, and frankly, I'm only half a sees when I think that it's intended for the moral degradation. I think of this population when I listen to some of the kind of flippant attitudes that I think the corporate media is developing with all of these talks about assassination, torture, really mass murder. When you think of what the United States has done, it's been torturing that country. It killed about 200,000 Iraqi men, women, and children. The original assault dropped about the equivalent of six Hiroshima bombs. We starved about six hundred thousand children to death after that.
+Hi. It seems to me you're asking the question why one of the reasons that this may be going on in Iraq, and frankly, I'm only half a sees when I think that it's intended for the moral degradation. I think of this population when I listen to some of the kind of flippant attitudes that I think the corporate media is developing with all of these talks about assassination, torture, really mass murder. When you think of what the United States has done, it's been torturing that country. It killed about 200,000 Iraqi men, women, and children. The original assault dropped about the equivalent of six Hiroshima bombs. We starved about 600,000 children to death after that.
 
 [02:08:58] Art Bell:  
 Well, now wait a minute, and let wait a minute. Oh, sir, hold it, hold it. Slow up. I'll give you time to say what you want to say. You said we killed two hundred thousand. There's a great controversy about that, and that's what was thought originally. But I think the number's closer to about fifty thousand in reality, if you're talking about the Kuwait conflict.

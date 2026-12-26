@@ -1114,7 +1114,7 @@ They're certainly well aware of me. I've had Air Force colonel sitting next to m
 That's right.
 
 [01:46:12] Stanton Friedman:  
-I don't think so because look, I get big crowds. I've had 2,000 people at a college. Engineering Society of Detroit was sold out three weeks in advance for 1,008 people for dinner and a talk. I've had eleven hecklers in over 700 lectures, and two of them were drunk. You're going to have that many if you talk about sports, religion, politics.
+I don't think so because look, I get big crowds. I've had 2,000 people at a college. Engineering Society of Detroit was sold out three weeks in advance for 1,008 people for dinner and a talk. I've had 11 hecklers in over 700 lectures, and two of them were drunk. You're going to have that many if you talk about sports, religion, politics.
 
 [01:46:34] Art Bell:  
 Oh, sure.
