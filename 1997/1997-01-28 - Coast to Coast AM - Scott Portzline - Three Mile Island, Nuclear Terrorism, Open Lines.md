@@ -1490,19 +1490,31 @@ I just had a couple of things. He brought up diesel generators and basically men
 That's not exactly what I meant to say. The plant would have to be in trouble to some degree, and they must not have any other source of power, which could be a second or third reactor at the plant.
 
 [01:52:13] Caller 18 (Tom):  
-A second or third react. Well, they have another source of power that you haven't brought up. What's that? Batteries. Correct. They
+A second or third react- Well, they have another source of power that you haven't brought up.
+
+[01:52:18] Scott Portzline:  
+What's that? Batteries?
+
+[01:52:20] Caller 18 (Tom):  
+Correct.
 
 [01:52:20] Scott Portzline:  
-Only last for a short period of time and cannot operate the heavy pumps that would be necessary to move water contained in 12 and 14
+They only last for a short period of time and cannot operate the heavy pumps that would be necessary to move water contained in 12- and 14-inch pipes and even larger.
 
-[01:52:29] Caller 18 (Tom):  
-Inch pipes and even larger. absolutely. You're absolutely correct. The problem, my problem, is you can't wait until a diesel generator starts. You have to have batteries online so that if you do lose power from the outside, you have to have the batteries to keep the control room active. That's right. And those, actually, those batteries, they can run for up to about 12 hours on those batteries.
+[01:52:31] Caller 18 (Tom):  
+Absolutely. You're absolutely correct. The prob- My problem is you can't wait until a diesel generator starts. You have to have batteries online so that if you do lose power from the outside, you have to have the batteries to keep the control room active.
+
+[01:52:46] Scott Portzline:  
+That's right.
+
+[01:52:48] Caller 18 (Tom):  
+And those, actually, those batteries, they can run for up to about 12 hours on those batteries.
 
 [01:52:54] Art Bell:  
 Yeah, but his point was they can't supply...
 
 [01:52:56] Scott Portzline:  
-The control room can. Large pumps can't.
+The control room can. The large pumps can't.
 
 [01:52:59] Art Bell:  
 Right. His point was they can't supply enough current to, uh...

@@ -1982,10 +1982,10 @@ Although you're very far from your microphone, so if you would get close to what
 Okay, how about that?
 
 [02:14:53] Art Bell:  
-That
+That's-
 
 [02:14:53] Caller 8 (Bill):  
-Better?
+Any better?
 
 [02:14:54] Art Bell:  
 Oh, way better. Yes.

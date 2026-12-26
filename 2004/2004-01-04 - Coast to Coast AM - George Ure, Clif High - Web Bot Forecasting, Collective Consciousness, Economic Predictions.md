@@ -2012,10 +2012,28 @@ Reading the emotion of the masses. That's what they're doing, and they're gettin
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:05:03] Art Bell:  
-Very interesting, isn't it? That the information gleaned from writing these programs, these bots, and sending them out into the net, looking for response from the collective, really. That's what it is. That's certainly what we're talking about. Collective consciousness. It's predictive, and I guess it's timeless. In other words, you can look forward into the future, or perhaps to calibrate what you're doing. Like Princeton, you can look into the past as well. We'll ask about that. Okay, listen. Everything I'm hearing from these gentlemen makes absolute, absolute sense to me. And if you followed along with the Princeton story, the experiments that we've done on the air over the years, and now what George and Clif have stumbled into, and I think it's fair to say they did stumble into it based on what I've heard. I mean, they had good intentions, surely, in what they were doing. Nothing wrong with making a buck, trying to figure out what stocks or the stock market is going to do. Nothing wrong with that in the world. People have been writing programs and trying to figure out ways to take a look, see what's going to happen with stocks for a long time. So nothing wrong with trying to get rich, and that's you know what probably the motivation was, and that's cool. But then you stumble into something else, something totally unexpected like this, and it probably isn't going to make you much money, is it? yeah, yeah. In fact, it's probably going to cost you. In fact, yeah, it's going to cost you money to even get this thing off its wobbly legs and get going, isn't it? It already costs you money, I bet.
+Very interesting, isn't it? That the information gleaned from writing these programs, these bots, and sending them out into the net, looking for response from the collective, really. That's what it is. That's certainly what we're talking about. Collective consciousness. It's predictive, and I guess it's timeless. In other words, you can look forward into the future, or perhaps to calibrate what you're doing. Like Princeton, you can look into the past as well. We'll ask about that. Okay, listen. Everything I'm hearing from these gentlemen makes absolute, absolute sense to me. And if you followed along with the Princeton story, the experiments that we've done on the air over the years, and now what George and Clif have stumbled into, and I think it's fair to say they did stumble into it based on what I've heard. I mean, they had good intentions, surely, in what they were doing. Nothing wrong with making a buck, trying to figure out what stocks or the stock market is going to do. Nothing wrong with that in the world. People have been writing programs and trying to figure out ways to take a look, see what's going to happen with stocks for a long time. So nothing wrong with trying to get rich, and that's you know what probably the motivation was, and that's cool. But then you stumble into something else, something totally unexpected like this, and it probably isn't going to make you much money, is it?
+
+[02:06:46] Clif High:  
+To say the least.
+
+[02:06:46] Art Bell:  
+At this- Yeah, yeah. In fact, it's probably going to cost you. In fact, yeah, it's going to cost you money to even get this thing off its wobbly legs and get going, isn't it? It already costs you money, I bet.
 
 [02:07:01] Clif High:  
-It already has. We've been diverted because we kind of like got our focus shifted once we discovered what it was capable of, and no longer really pursued the individual stock kind of thing, and so have kind of I don't want to say abandoned that, but in another larger direction.
+It already has.
+
+[02:07:02] Art Bell:  
+Yeah, I'm sure.
+
+[02:07:02] Clif High:  
+We've been diverted because we kind of like got our focus shifted once we discovered what it was capable of, and no longer really pursued the individual stock kind of thing, and so have kind of I don't want to say abandoned that, but
+
+[02:07:16] Art Bell:  
+Right.
+
+[02:07:16] Clif High:  
+in another larger direction.
 
 [02:07:17] Art Bell:  
 Understood. All right, I want to tell the audience it's going to be perhaps problematic trying to take calls when we have two guests, so I'm going to be relying on fast blast a lot here, which is a way to send us a message on the internet. just go to `coasttocoastam.com` and look for fast blast and then fire me off one. Here is one from Richard in Toronto. He says another interesting thing about the Princeton strike on 9/11, a spike rather on 9/11, was that the chart spiked up a couple of hours before the attack hit, as if to suggest humanity might have sensed something, or the couple of hours prior was when the first terrorists began their move, or it was reacting to the terrorists. They, when I've discussed this with others, they didn't know. Were we, was this spike representative of some general collective consciousness knowing that something was about to happen, or could it have been reading the minds of the hijackers who were about to end their own lives, these would have been very strong emotions.

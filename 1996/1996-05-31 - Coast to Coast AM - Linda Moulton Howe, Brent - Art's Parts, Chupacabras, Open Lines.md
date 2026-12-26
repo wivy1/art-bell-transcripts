@@ -2589,7 +2589,13 @@ This is Chris in Farmington, Missouri.
 Sounds like you're in a tin can, Chris.
 
 [03:15:08] Caller 43 (Chris):  
-Pretty much, yes. huh. I'm sitting in front of my computer on the Grassy Knoll chat room.
+Pretty much, yes.
+
+[03:15:10] Art Bell:  
+Uh-huh.
+
+[03:15:10] Caller 43 (Chris):  
+I'm sitting in front of my computer on the Grassy Knoll chat room.
 
 [03:15:14] Art Bell:  
 Oh, all right.

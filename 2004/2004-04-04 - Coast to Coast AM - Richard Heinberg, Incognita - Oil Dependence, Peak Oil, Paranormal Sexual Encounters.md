@@ -236,7 +236,13 @@ You just sat there and waited while I said hello to you, Art.
 I'm sorry.
 
 [00:29:33] Art Bell:  
-That's all right. That's all right. All right. So anyway, what's up, Art?
+That's all right.
+
+[00:29:33] Caller 3 (Art):  
+I'm sorry.
+
+[00:29:35] Art Bell:  
+That's all right. So anyway, what's up, Art?
 
 [00:29:37] Caller 3 (Art):  
 Well, I'm a new ham.

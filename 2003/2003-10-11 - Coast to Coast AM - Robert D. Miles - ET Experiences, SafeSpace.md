@@ -1914,18 +1914,22 @@ Exactly to keep us in a state of constant turmoil, chaos, and war. Rather than w
 You talk about replicants. What is a replicant?
 
 [02:12:38] Robert D. Miles:  
-A replicant is an animatronic individual. They're an individual that is not imbued with spirit, and replicants,
+A replicant is an animatronic individual. They're an individual that is not imbued with spirit, and replicants-
 
 [02:12:49] Art Bell:  
-Otherwise known as soulless,
+Otherwise known as soulless.
 
 [02:12:52] Robert D. Miles:  
-Soulless,
+Soulless.
 
 [02:12:52] Art Bell:  
-Soulless. huh.
+Soulless.
 
-Are there replicants are with us now on Earth?
+[02:12:53] Robert D. Miles:  
+Uh-huh.
+
+[02:12:54] Art Bell:  
+Are there- Replicants are with us now on Earth?
 
 [02:12:58] Robert D. Miles:  
 Absolutely, and replicants have been in control of this planet and placed in charge for you know many, many thousands and thousands of years, and they not only control the planet, they actually control the operation of the planet in terms of its overall monetary systems and its overall distribution systems and the whole way we we live and
