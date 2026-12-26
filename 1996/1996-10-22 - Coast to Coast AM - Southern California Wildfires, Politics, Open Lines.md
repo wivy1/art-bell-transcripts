@@ -94,10 +94,10 @@ But the friendly missile theory, which was Dr. Hoagland's original idea, I belie
 It's not a doctor, just Richard
 
 [00:16:28] Caller 1:  
-Hoagland.
+Richard.
 
 [00:16:29] Art Bell:  
-Yes.
+Hoagland. Yes.
 
 [00:16:31] Caller 1:  
 Didn't you didn't you refer to him as Dr. Hoagland?
@@ -106,10 +106,10 @@ Didn't you didn't you refer to him as Dr. Hoagland?
 No, sir.
 
 [00:16:34] Caller 1:  
-Oh,
+Oh, I'm sorry.
 
 [00:16:34] Art Bell:  
-I'm sorry. You did.
+You did.
 
 [00:16:36] Caller 1:  
 Okay. Okay. I'll stand corrected.

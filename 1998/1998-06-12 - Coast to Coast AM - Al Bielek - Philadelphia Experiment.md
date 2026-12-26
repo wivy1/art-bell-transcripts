@@ -1262,19 +1262,37 @@ He has occasionally, and occasionally I've gotten him out on the lecture circuit
 Well, what about the psychological effects on you? Not just of the whole experience, but of seeing these sailors die so horribly.
 
 [01:33:10] Al Bielek:  
-Well, it had quite an effect on me at the time. I can assure you, and it was even more of an effect when I was assigned to the burial detail. They cut the plates out of the deck with the bodies, and I had to. I was in charge of the burial detail in an area at that time was open country, so even then they kept
+Well, it had quite an effect on me at the time. I can assure you, and it was even more of an effect when I was assigned to the burial detail. They cut the plates out of the deck with the bodies, and I had to. I was in charge of the burial detail in an area at that time was open country south of-
 
-[01:33:27] Art Bell:  
-Kept things compartmentalized. Listen, Al, we're out of time. You're going to speak in Atlanta tonight. Yes. At eight o'clock, which is why you've got to go now. Where is that going to be?
+[01:33:26] Art Bell:  
+Even then they keep- kept things compartmentalized. Listen, Al, we're out of time. You're going to speak in Atlanta tonight.
+
+[01:33:34] Al Bielek:  
+Yes.
+
+[01:33:35] Art Bell:  
+At 8 o'clock, which is why you've got to go now. Where is that going to be? And-
 
 [01:33:38] Al Bielek:  
-And at the Cobb Galleria Center, they're preparing the show. It's on the second floor in Hall C, and it will be open all day from 10 a.m. to 9 p.m. and will be open tomorrow also.
+At the Cobb Galleria Center, the preparedness show. It's on the second floor in Hall C, and it will be open all day from 10 a.m. to 9 p.m.
+
+[01:33:49] Art Bell:  
+All right.
+
+[01:33:49] Al Bielek:  
+And will be open tomorrow also.
 
 [01:33:51] Art Bell:  
 Can people get tickets during the day? Does it require tickets or what?
 
 [01:33:54] Al Bielek:  
-Yes, the $7 admission charge, quite reasonable. You can get all seven bucks. You can get it at the door. Right.
+Yes, the $7 admission charge, quite reasonable.
+
+[01:33:57] Art Bell:  
+You can get- oh, 7 bucks. You can get it at the door.
+
+[01:33:59] Al Bielek:  
+Right.
 
 [01:34:00] Art Bell:  
 And they can come and listen to you at 8 o'clock.

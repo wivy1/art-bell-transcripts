@@ -2943,7 +2943,19 @@ Yeah.
 Now, do either one of you or both of you suspect that there was an intentional agenda? Because you would think that they would want to sensationalize, document at least as heavily as possible what they were trying to show us in the movie. So why in the hell wouldn't they use the physical evidence?
 
 [03:06:08] Travis Walton:  
-Well, and there was plenty of that that didn't get in there, you know. And a lot of people have theorized that they were cooperating with some sort of a underhanded sort of thing to sort of discredit it. But actually, you know, I think what they were trying to do there was they were structuring the story to build from the audience's point of view the speculation that maybe they did murder me. So they had to throw in these false clues, these little conspiratorial glances and things that actually detracted from the credibility of it. In order to, you know, they have one of the guys going to the church and praying for forgiveness, you know, forgiveness for having run off and left me, not for having murdered me. But see, the audience is supposed to think that that this was a murder, up until you know a certain point. So maybe that was the reason.
+Well, and there was plenty of that that didn't get in there, you know. And a lot of people have theorized that they were cooperating with some sort of a underhanded sort of thing to sort of discredit it. But actually, you know, I think what they were trying to do there was they were structuring the story to build from the audience's point of view the speculation that maybe they did murder me. So they had to throw in these false clues, these little conspiratorial
+
+[03:06:33] Art Bell:  
+Uh-huh.
+
+[03:06:33] Travis Walton:  
+glances and things that actually detracted from the credibility of it. In order to, you know, they have one of the guys going to the church and praying for forgiveness, you know, forgiveness for having run off and left me, not for having murdered me. But
+
+[03:06:48] Art Bell:  
+Right.
+
+[03:06:48] Travis Walton:  
+see, the audience is supposed to think that that this was a murder, up until you know a certain point. So maybe that was the reason.
 
 [03:06:57] Art Bell:  
 Well, maybe it was. But leaving out the hard and physical evidence at least later, or at some point, seems to me to be very suspicious. Very, very suspicious.

@@ -2432,10 +2432,22 @@ Of course. So when something you know normally I've got like a 100-foot tower he
 Yeah, absolutely. You know, and I don't know what the wisdom would be of unplugging it. He may have saved his radio, but you know, who knows? The law, you know, who knows if you're safer leaving it connected or not? That's probably pretty hard to say.
 
 [03:16:46] Art Bell:  
-Well, he said that it was jumping to the seatbelt bolt, and that would be the that would be the vehicle ground.
+Well, he said that it was jumping to the seatbelt bolt, and that would be the-
+
+[03:16:52] Warren Faidley:  
+Wow.
+
+[03:16:52] Art Bell:  
+That would be the vehicle ground.
 
 [03:16:54] Warren Faidley:  
-Yeah, I think they were very lucky because a charge would have come in there; they could have been injured.
+Yeah, I think they were very lucky because
+
+[03:16:55] Art Bell:  
+Yeah.
+
+[03:16:56] Warren Faidley:  
+a charge would have come in there; they could have been injured.
 
 [03:16:58] Art Bell:  
 Oh my! All right, a wildcard line. You're on the air with Warren Faidley. Hi.

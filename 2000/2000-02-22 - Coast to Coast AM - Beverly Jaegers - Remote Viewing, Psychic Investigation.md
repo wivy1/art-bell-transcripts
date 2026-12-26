@@ -1582,7 +1582,19 @@ Actually, it's the other way around. Mostly, in the real world, we have these fe
 Yes.
 
 [01:30:34] Art Bell:  
-Usually, at some great cost. I might I might add. Yes. Well, well, wildcard line, you're on the air with Beverly Jaegers. Hi.
+Usually, at some great cost, I might-
+
+[01:30:36] Beverly Jaegers:  
+Yes.
+
+[01:30:36] Art Bell:  
+I might add.
+
+[01:30:37] Beverly Jaegers:  
+Yes. Well-
+
+[01:30:38] Art Bell:  
+Well, wildcard line, you're on the air with Beverly Jaegers. Hi.
 
 [01:30:42] Caller 2:  
 Hello, Art.
@@ -1591,13 +1603,25 @@ Hello, Art.
 Hello.
 
 [01:30:43] Caller 2:  
-Hello, Art and Beverly. Thanks. Thanks for doing this. I was listening to you earlier tonight. You were talking about the truck drivers and the fuel prices and all that, and I'm one of those guys who's barely making it. I just wondered if you had any more insight, or if Beverly has any insight into what she thinks the government's going to do about that. I've got three trucks, and one of them is parked right now, and the other two are on the way to being parked because, well, I can't make it, and drivers that are driving for me can't make it. You know, it's pretty scary. You know, looking at an overall implication in the whole economy, and
+Hello, Art and Beverly. Thanks. Thanks for doing this. I was listening to you earlier tonight. You were talking about the truck drivers and the fuel prices and all that, and I'm one of those guys who's barely making it. I just wondered if you had any more insight, or if Beverly has any insight into what she thinks the government's going to do about that. I've got three trucks, and one of them is parked right now, and the other two are on the way to being parked because, well, I can't make it, and drivers that are driving for me can't make it. You know, it's
+
+[01:31:16] Art Bell:  
+All right, sir, I-
+
+[01:31:16] Caller 2:  
+pretty scary. You know,
+
+[01:31:17] Art Bell:  
+Yeah.
+
+[01:31:17] Caller 2:  
+looking at an overall implication in the whole economy, and
 
 [01:31:20] Art Bell:  
-I agree
+I agree with you.
 
 [01:31:21] Caller 2:  
-With you. Kind of ties in with kind of ties in with the cataclysmic effects. You know, this the
+It kind of ties in with kind of ties in with the cataclysmic effects. You know, this the
 
 [01:31:29] Art Bell:  
 No, I couldn't agree more, sir. I agree. Thank you. He's a truck driver. Right now, they're demonstrating in Washington and everywhere else, lining their trucks up. Our nation's economy is dependent on trucking. Flat statement. That's all there is to it. And the price right now of oil is actually putting the trucks out of service.
