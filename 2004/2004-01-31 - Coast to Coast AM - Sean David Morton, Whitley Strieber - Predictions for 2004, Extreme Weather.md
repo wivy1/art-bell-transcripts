@@ -1596,7 +1596,7 @@ So no, it's not. No way, shape, or form is that going to happen. He owns the Sup
 Well, now the Supreme- I believe the Supreme Court had some argument with some aspects of the Patriot Act, didn't it?
 
 [02:38:25] Sean David Morton:  
-And not that I've seen so far. I mean, because nobody, as far as I've seen, nobody has actually brought a challenge to it. Not even the ACLU. And Part Two of the Patriot Act was put into place the weekend that they.
+And not that I've seen so far. I mean, because nobody, as far as I've seen, nobody has actually brought a challenge to it. Not even the ACLU. And Part Two of the Patriot Act was put into place the weekend that they-
 
 [02:38:34] Art Bell:  
 Maybe I'm just anticipating that. Very quickly, we got to stay with the lines. International line, you're on the air with Sean David Morton.

@@ -2062,7 +2062,7 @@ I live in Washington myself, so
 I see.
 
 [02:02:17] Caller 45:  
-And I know a girl from Oregon who went almost to the same thing, so that's why I kind of think it's.
+And I know a girl from Oregon who went almost to the same thing, so that's why I kind of think it's-
 
 [02:02:23] Art Bell:  
 That's incredible. All right, thank you very much. My God, we're cynical out there. Wildcard line, you're on the air. Hello, what do you think of Dolores's story?

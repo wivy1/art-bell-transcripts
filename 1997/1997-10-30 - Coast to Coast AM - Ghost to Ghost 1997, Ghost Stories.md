@@ -764,7 +764,7 @@ I don't know now. I mean, now the way I remember it, yes, there it was a period 
 Was there any attendant flash or other phenomena that accompanied their coming and going?
 
 [01:42:16] Caller 8:  
-Man, well, as far as their coming goes, I was woken up by my mom, and she.
+Man, well, as far as their coming goes, I was woken up by my mom, and she-
 
 [01:42:20] Art Bell:  
 So you wouldn't know.

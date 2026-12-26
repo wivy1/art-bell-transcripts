@@ -961,7 +961,7 @@ Well, I don't know that you really can prevent people because they don't know wh
 Well, if people who can write novels think about these things, and talk hosts can think about these things, I imagine these inventive terrorists have thought of it long ago. So we may face something like this in the very near future.
 
 [01:34:52] Ronald Klatz:  
-Yes, we might, and or it may. You know, it's it's.
+Yes, we might, and or it may. You know, it's it's-
 
 [01:34:57] Art Bell:  
 Let me let me open up.

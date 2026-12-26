@@ -2017,7 +2017,7 @@ There's blood in his car.
 That's a problem.
 
 [01:43:32] Caller 23 (Doctor Democrat):  
-The police said that the cuts on his hand were probably caused by a knife and not by glass, like he.
+The police said that the cuts on his hand were probably caused by a knife and not by glass, like he-
 
 [01:43:37] Art Bell:  
 That's a problem.

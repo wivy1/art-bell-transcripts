@@ -793,7 +793,7 @@ We can back up and cover slowly.
 Are these machines that have been manufactured by others. I mean, we usually think of machines as being manufactured by us, right?
 
 [01:09:08] Edward A. Dames:  
-Yes, they belong to life forms, but the life forms aren't really here too often. Maybe every million years or so they stop in, but they.
+Yes, they belong to life forms, but the life forms aren't really here too often. Maybe every million years or so they stop in, but they-
 
 [01:09:17] Art Bell:  
 So these are like they're like drones, then.

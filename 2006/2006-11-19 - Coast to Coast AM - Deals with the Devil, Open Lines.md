@@ -415,7 +415,7 @@ No.
 It's an herbal, basically a purification tonic, and it-you know-it really breaks my heart to hear people, you know, talk about wishing there was a cure for cancer. This is a cure for cancer.
 
 [01:02:35] Art Bell:  
-No, that's quite a claim to make, Maria. You should be very careful because.
+No, that's quite a claim to make, Maria. You should be very careful because-
 
 [01:02:39] Caller 10 (Maria):  
 Doctor Charles Brusch.

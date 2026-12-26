@@ -3095,7 +3095,7 @@ with bodies that I've worked with. I think my marker is probably probably near f
 Is there anything unusual in all that time, other than listening to my show and getting freaked out, that has occurred?
 
 [02:23:58] Caller 22 (Dave):  
-There have been quite a few things, actually. There have been times we—now, what happens when somebody passes on is, with some religions and some things, we have specific ways of preparing the body for, you know, cremation or to be buried or.
+There have been quite a few things, actually. There have been times we—now, what happens when somebody passes on is, with some religions and some things, we have specific ways of preparing the body for, you know, cremation or to be buried or-
 
 [02:24:16] Art Bell:  
 You're going to have to get good and close to your phone there.

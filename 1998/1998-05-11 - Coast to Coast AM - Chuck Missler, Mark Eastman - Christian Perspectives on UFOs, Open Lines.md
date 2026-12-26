@@ -2455,7 +2455,7 @@ Well, we watched some things slam into Jupiter here not long ago that would have
 Shoemaker-Levy, you bet that was quite that was impressive.
 
 [03:14:53] Mark Eastman:  
-Well, that brings up the issue of Earth changes that you spoke so much about in your book, and indeed the Bible speaks tremendously about Earth changes. We see that when Jesus spoke about the times before He would come, that the Earth, that the world would suffer tremendous earthquakes, that there would be pestilence, tremendous Earth changes that you have documented that we.
+Well, that brings up the issue of Earth changes that you spoke so much about in your book, and indeed the Bible speaks tremendously about Earth changes. We see that when Jesus spoke about the times before He would come, that the Earth, that the world would suffer tremendous earthquakes, that there would be pestilence, tremendous Earth changes that you have documented that we-
 
 [03:15:13] Art Bell:  
 I'm with you. I'm with you all the way there. I'm with you all the way there. But the problem I see is, if the Bible is accurate prophecy what we've gone through and what we are yet to go through, then there cannot be a big rock that comes along and ends it all, or the prophecy is wrong.

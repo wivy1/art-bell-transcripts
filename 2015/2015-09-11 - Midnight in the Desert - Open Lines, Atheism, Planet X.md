@@ -729,7 +729,7 @@ Well, I mean, what do you think about Ronald? He's packed up, ready to go. 23 da
 I think Ronald's crazy. I think it's a bunch of hype.
 
 [00:38:44] Art Bell:  
-Yeah, I think he.
+Yeah, I think he-
 
 [00:38:45] Caller 8:  
 And I've got many reasons why it's a bunch of hype.

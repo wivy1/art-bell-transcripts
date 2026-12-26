@@ -353,7 +353,7 @@ Not on this one. Because by the time we found out, it was too late to do a labor
 
 He called the RCMP. They took tissue samples from the porcupine or the remains of the porcupine. It was mostly a blackened area about 3 feet by 3 feet. The only thing that was left of the porcupine were the quills and the bones. It was completely blackened in sort of a soot, covered in sort of a soot. The stalks of wheat were unaffected. It was only the animal itself.
 
-They sent some samples off to laboratory to find out if there was any burning involved, as from a fire, because they did suspect it was satanic worship. The lab report came back and it was negative, and unfortunately they didn't do any more testing on it than that because.
+They sent some samples off to laboratory to find out if there was any burning involved, as from a fire, because they did suspect it was satanic worship. The lab report came back and it was negative, and unfortunately they didn't do any more testing on it than that because-
 
 [00:52:37] Art Bell:  
 So then it was as if it had been cooked again by microwave.

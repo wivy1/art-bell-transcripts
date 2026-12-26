@@ -2493,7 +2493,7 @@ I'm Ricky.
 Okay, Ricky. You're on the air.
 
 [02:44:31] Caller 35 (Ricky):  
-I was just wondering if.
+I was just wondering if-
 
 [02:44:34] Art Bell:  
 Can barely hear you, Ricky.

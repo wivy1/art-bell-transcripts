@@ -2195,7 +2195,7 @@ Yeah.
 Scientists have been able to duplicate that. Now, that might suggest that it's all in our brains; that there is nothing external. Trouble is, there's a lot of evidence to indicate there is. I'm just sort of making this argument that if scientists can duplicate this, then what's so special?
 
 [02:29:25] Neil Slade:  
-Well, it indicates that the feelings that we have, you know, certainly exist within the brain, but it doesn't really say anything about what exists outside of the brain. You know, everything that we.
+Well, it indicates that the feelings that we have, you know, certainly exist within the brain, but it doesn't really say anything about what exists outside of the brain. You know, everything that we-
 
 [02:29:44] Art Bell:  
 That's true, but most people who have this epiphany attribute it to something outside of their own brain. They think that they have seen God or the eternity or have a sudden understanding of the one-inch equation that explains it all. Yes, you know that sort of experience.

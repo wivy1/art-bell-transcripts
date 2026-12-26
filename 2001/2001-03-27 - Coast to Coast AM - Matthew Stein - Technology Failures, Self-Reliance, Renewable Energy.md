@@ -2306,7 +2306,7 @@ Are imported.
 That's correct.
 
 [02:30:17] Caller 17 (Steve):  
-I couldn't believe that. I was astounded to hear that because all these years I thought I've been eating pork, you know, produced in America, and it's.
+I couldn't believe that. I was astounded to hear that because all these years I thought I've been eating pork, you know, produced in America, and it's-
 
 [02:30:26] Art Bell:  
 I am curious. You obviously sound like an aficionado. So if you can no longer eat any beef, if it were to get to that point in the U.S. where we could not eat any beef, what would you do?

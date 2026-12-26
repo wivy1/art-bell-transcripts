@@ -1166,7 +1166,7 @@ I mean, I you know it's hard watching yourself in two-hour TV movies and things 
 Fairly representative?
 
 [01:56:00] Dannion Brinkley:  
-Yeah, it was pretty did a pretty good job. I was a lot worse than they made me out to be. I was a lot bigger jerk than even. But I was. I mean, you know, they.
+Yeah, it was pretty did a pretty good job. I was a lot worse than they made me out to be. I was a lot bigger jerk than even. But I was. I mean, you know, they-
 
 [01:56:10] Caller 5:  
 That kind of leads into my question to you, Dannion, is do you think that the way we act is mainly is the effect of past lives that we have lived? And I also wanted to ask you if you were familiar with mental procedures called Avatar.

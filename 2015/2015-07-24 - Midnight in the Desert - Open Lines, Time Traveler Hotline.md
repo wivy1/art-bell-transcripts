@@ -199,7 +199,7 @@ I would describe Anonymous as a hive mind, and possibly I would describe it as a
 Born and raised on the internet. Yes, very good point, man. That's really incredible. What a world we live in today. I'm simply amazed. And going back to a very important point that you made. You said Anonymous does not go after the media.
 
 [00:25:50] Caller 1:  
-By and large, no, they don't, because.
+By and large, no, they don't, because-
 
 [00:25:55] Art Bell:  
 I, for one, am so happy to hear that.

@@ -798,7 +798,7 @@ Yeah.
 I mean, there's really no reason to send a cover sheet.
 
 [01:32:52] Caller 6 (Dave):  
-Okay, well that's just what they.
+Okay, well that's just what they-
 
 [01:32:53] Art Bell:  
 In other words, you've got a fax ID at the top, or you put your name at the bottom.

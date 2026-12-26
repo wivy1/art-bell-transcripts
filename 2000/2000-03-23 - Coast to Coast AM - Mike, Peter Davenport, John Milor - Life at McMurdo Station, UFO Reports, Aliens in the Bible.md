@@ -917,7 +917,7 @@ Well, one key thing to keep in mind that I mention in my book is whenever you're
 All right. Well, I'm just a layman, so how would one distinguish?
 
 [01:16:38] John Milor:  
-Okay, this is a touchy subject here with a lot of people because.
+Okay, this is a touchy subject here with a lot of people because-
 
 [01:16:44] Art Bell:  
 It's all I do here is touchy stuff.

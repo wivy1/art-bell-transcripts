@@ -2292,7 +2292,7 @@ So you simply hold it, William. You simply got that wrong.
 No, Sitchin uses the 22 number plus the - there's an additional Y chromosome as well.
 
 [02:38:18] Caller 14 (Kevin):  
-You say twenty-two X's and the Y, except unless you're female, of course, in which case it's twenty-three X's or twenty-three pairs of X's. Actually, since it's pairings, it's 46 chromosomes. So twenty-two doesn't really apply, any way you cut it, unless it's.
+You say twenty-two X's and the Y, except unless you're female, of course, in which case it's twenty-three X's or twenty-three pairs of X's. Actually, since it's pairings, it's 46 chromosomes. So twenty-two doesn't really apply, any way you cut it, unless it's-
 
 [02:38:32] William Henry:  
 Take a look at Zecharia Sitchin's book, The Cosmic Code. He addresses this in great detail.

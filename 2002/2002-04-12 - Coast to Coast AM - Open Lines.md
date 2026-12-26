@@ -3334,7 +3334,7 @@ Had some really interesting things to say.
 Yeah, go right ahead.
 
 [02:43:07] Caller 31 (Debbie):  
-Well, what I have found out about doing the mirrors, I do where I look in a mirror to see past lives, and it's.
+Well, what I have found out about doing the mirrors, I do where I look in a mirror to see past lives, and it's-
 
 [02:43:19] Art Bell:  
 You can see past lives.

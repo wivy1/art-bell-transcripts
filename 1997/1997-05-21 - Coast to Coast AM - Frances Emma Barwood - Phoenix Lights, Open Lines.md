@@ -524,7 +524,7 @@ That's true. And when Extra did its follow-up story on our Channel 12 out here, 
 They saw it, but they picked up nothing on radar.
 
 [00:43:33] Frances Emma Barwood:  
-Right, and I mean they.
+Right, and I mean they-
 
 [00:43:35] Art Bell:  
 We're talking about the actual controllers here.

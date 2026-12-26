@@ -1163,7 +1163,7 @@ And I was at the law school. I was a first year student, and I was talking with 
 That invites it.
 
 [01:03:45] Caller 14 (Tom):  
-Yeah, yeah, it was kind of odd because we.
+Yeah, yeah, it was kind of odd because we-
 
 [01:03:48] Art Bell:  
 It's not odd.

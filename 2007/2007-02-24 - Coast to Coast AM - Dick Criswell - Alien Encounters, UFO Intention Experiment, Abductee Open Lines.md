@@ -255,7 +255,7 @@ Yeah, my Dwayne from Texas.
 Hello, Dwayne.
 
 [00:28:16] Caller 7 (Dwayne):  
-Yeah, I was going to agree with that caller you had before this last one. I did hear something on the news. I think I was watching Diane Sawyer the day that happened, and they.
+Yeah, I was going to agree with that caller you had before this last one. I did hear something on the news. I think I was watching Diane Sawyer the day that happened, and they-
 
 [00:28:26] Art Bell:  
 And so you also think you heard something about seven being brought down for structural weakness purposes, whatever.

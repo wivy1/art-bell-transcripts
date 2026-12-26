@@ -479,7 +479,7 @@ That's right. Well, we haven't really built any in the country in a couple of de
 I also heard recently, Richard, that we're filling our oil reserve, meaning we're taking some of the oil that would normally come in and be available off the market, right?
 
 [00:49:57] Richard Heinberg:  
-Right, the strategic national reserve, and that's of course that's a political decision and may or may not be a good one, but it's.
+Right, the strategic national reserve, and that's of course that's a political decision and may or may not be a good one, but it's-
 
 [00:50:05] Art Bell:  
 Richard, how much oil do we have in reserve when everything's full, and we have our reserve full, how much? How much is that? Is it?

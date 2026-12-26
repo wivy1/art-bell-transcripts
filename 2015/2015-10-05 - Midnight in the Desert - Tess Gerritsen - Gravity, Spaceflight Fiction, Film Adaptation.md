@@ -1367,7 +1367,7 @@ Maybe. Well, I mean, there are people. There's also a study that said people can
 Yes.
 
 [01:44:09] Tess Gerritsen:  
-And they've done that study, and it turned out people cannot. They think they can, but they.
+And they've done that study, and it turned out people cannot. They think they can, but they-
 
 [01:44:14] Art Bell:  
 I disagree. I disagree. I disagree. I disagree. Absolutely disagree.

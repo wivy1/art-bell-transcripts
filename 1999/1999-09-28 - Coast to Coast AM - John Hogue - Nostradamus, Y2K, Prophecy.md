@@ -1405,7 +1405,7 @@ And it is the first book that's coming out, and by November I'll have a book, th
 Really?
 
 [02:07:47] John Hogue:  
-But there's never actually been a book that actually looked at them all, because.
+But there's never actually been a book that actually looked at them all, because-
 
 [02:07:53] Art Bell:  
 In other words, not just the return of Jesus.

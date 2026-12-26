@@ -2325,7 +2325,7 @@ See,
 Looks.
 
 [02:24:48] Richard C. Hoagland:  
-You can't ascribe what these things are because it's.
+You can't ascribe what these things are because it's-
 
 [02:24:52] Art Bell:  
 You know, I see the pipe, Richard. I see the pipe.

@@ -494,7 +494,7 @@ No, well, the maps still work because, like, okay, you can walk around.
 They're wrong, but they still work. Okay.
 
 [00:37:59] Jon the Morgile:  
-No, no. You well, you're twisting my words. The reason that the maps are inaccurate is because they're assuming that the Earth is a globe when taking the measurements and you know measuring the relative differences in sizes of the continents, but you can, you have to study the model. I mean, I wish you would at least study the flat Earth model before assuming that it's.
+No, no. You well, you're twisting my words. The reason that the maps are inaccurate is because they're assuming that the Earth is a globe when taking the measurements and you know measuring the relative differences in sizes of the continents, but you can, you have to study the model. I mean, I wish you would at least study the flat Earth model before assuming that it's-
 
 [00:38:21] Josh Grindlay:  
 I think it would be fascinating to study because I've already pointed out to you here, and I'm not sure you've been following what I'm saying. That what your model is suggesting is already, you know, self-contradictory. We can't have the same three-hour time difference between New York and L.A. if my light bulb, the sun, is only 3,000 miles above them on a flat plane.

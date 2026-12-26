@@ -1091,7 +1091,7 @@ Okay, I'm sorry. Repeat your first question.
 Yeah, I didn't understand it.
 
 [02:13:08] Caller 3 (Jason):  
-With the government bailing out everybody, spending our tax money, are we going to be getting an income tax refund next year? I mean they.
+With the government bailing out everybody, spending our tax money, are we going to be getting an income tax refund next year? I mean they-
 
 [02:13:21] Art Bell:  
 I would imagine if you're due one, you'll get one. But are you asking about a further stimulation package of some sort, whether or what?

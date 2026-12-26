@@ -1237,7 +1237,7 @@ Which means that we would directly take on a radical fundamentalist state, which
 All right. If we are to face a world nuclear war of some sort, how bad is it? How many casualties are there? How many continents are left in ruins? Is the world covered in nuclear winter? I mean,
 
 [01:31:03] Sean David Morton:  
-No, no, no. Like I said, the nuclear exchange part of this will be the exchange. I mean, we're talking mostly ground troops, and the nuclear exchange will just be between Pakistan and India. As far as a global conflict going with the United States being involved there, you know, we're still talking about a fairly conventional war. As far as attacks here in the United States, I mean, I could say that the next major attack I see in the U.S. and I'm not talking about sabotage planes or.
+No, no, no. Like I said, the nuclear exchange part of this will be the exchange. I mean, we're talking mostly ground troops, and the nuclear exchange will just be between Pakistan and India. As far as a global conflict going with the United States being involved there, you know, we're still talking about a fairly conventional war. As far as attacks here in the United States, I mean, I could say that the next major attack I see in the U.S. and I'm not talking about sabotage planes or-
 
 [01:31:29] Art Bell:  
 I want to really qualify what you mean by world war.

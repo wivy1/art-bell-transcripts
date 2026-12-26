@@ -1836,7 +1836,7 @@ There's four DVDs, and they buy them separately. It's anywhere from about $70. I
 From $70 to $249.95, and the $70 deal gets you what?
 
 [01:54:34] Edward A. Dames:  
-Just the first DVD to see to get your feet wet to see if that's something you really want to do because.
+Just the first DVD to see to get your feet wet to see if that's something you really want to do because-
 
 [01:54:40] Art Bell:  
 Will you see enough on that DVD to decide if you really want to invest and go the whole way with this?

@@ -444,7 +444,7 @@ We stayed.
 It would sort of fade from your mind in a way that lessened the importance of what had just happened in some way, causing you to stay.
 
 [00:31:55] Sherry:  
-No, I even would have anxiety. Even I didn't want to go back to the house. I tried to stay away. We were bike riders, and we.
+No, I even would have anxiety. Even I didn't want to go back to the house. I tried to stay away. We were bike riders, and we-
 
 [00:32:05] Art Bell:  
 So it didn't fade as much for you.
@@ -1172,7 +1172,7 @@ Because when we moved from there to the other house we were at, we had several i
 Yeah.
 
 [01:02:44] Ken:  
-You know, guess what? And but that's the last thing that's happened here. It's really odd. And yeah, we've been going to church every week, and you know, it's.
+You know, guess what? And but that's the last thing that's happened here. It's really odd. And yeah, we've been going to church every week, and you know, it's-
 
 [01:02:56] Art Bell:  
 I this is one last question I want to ask, and again, you don't have to answer it. But have either one of you considered the possibility that whatever this is is coming from one of you?
@@ -3097,7 +3097,7 @@ Yes. Hi, Art. Hi. This is Bill in West Hartford, Connecticut.
 Yes, Bill.
 
 [02:44:39] Caller 17 (Bill):  
-Caller earlier asked if any atheists had ever had any paranormal or.
+Caller earlier asked if any atheists had ever had any paranormal or-
 
 [02:44:43] Art Bell:  
 And you probably just about broke a finger trying to get in from that point on. So, Bill, have you ever had an experience?

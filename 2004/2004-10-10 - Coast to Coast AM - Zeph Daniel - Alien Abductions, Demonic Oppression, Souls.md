@@ -1456,7 +1456,7 @@ No.
 All right. So this would only be the shadow government.
 
 [02:01:36] Zeph Daniel:  
-I just, you know, if you're caught up in that whole thing, boy, that's a conundrum. That again, you're in a spiritual position of evil, and who knows where all that's going to lead, and what is involved with this Dulce thing? I was given a prophecy about this about someone was talking about an alien invasion or a fake rapture with the aliens coming up, and I was shown just two days ago a vision of how of an invasion, but it was an internal invasion. It would begin in dreams. People would start having dreams now of these beings, and they would have dream abductions and dream experiences, and those could be very harsh with these entities, because.
+I just, you know, if you're caught up in that whole thing, boy, that's a conundrum. That again, you're in a spiritual position of evil, and who knows where all that's going to lead, and what is involved with this Dulce thing? I was given a prophecy about this about someone was talking about an alien invasion or a fake rapture with the aliens coming up, and I was shown just two days ago a vision of how of an invasion, but it was an internal invasion. It would begin in dreams. People would start having dreams now of these beings, and they would have dream abductions and dream experiences, and those could be very harsh with these entities, because-
 
 [02:02:21] Art Bell:  
 Only you're saying these really aren't dreams. These really are abductions.

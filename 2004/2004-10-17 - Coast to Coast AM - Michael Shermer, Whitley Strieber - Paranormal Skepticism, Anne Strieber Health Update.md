@@ -632,7 +632,7 @@ Yeah.
 You know, they have like 20 to 30 different specific arguments that they make.
 
 [00:49:08] Art Bell:  
-And so far, I'm in agreement with you. I mean, I'm sure we went to the moon. I've had very compelling, strong, impassioned arguments made by people who say we didn't, and you know, they throw out certain facts or what they think are facts, but I don't buy it. We landed on the moon. The 9/11 thing is, you know, so you're in safe territory with me so far, but there's you know there's a lot of other things. My goodness, a lot of other things that we.
+And so far, I'm in agreement with you. I mean, I'm sure we went to the moon. I've had very compelling, strong, impassioned arguments made by people who say we didn't, and you know, they throw out certain facts or what they think are facts, but I don't buy it. We landed on the moon. The 9/11 thing is, you know, so you're in safe territory with me so far, but there's you know there's a lot of other things. My goodness, a lot of other things that we-
 
 [00:49:33] Michael Shermer:  
 So you asked how you know how I became a skeptic. I actually used to believe a lot of the paranormal stuff when I was in a graduate program in experimental psychology in the mid 1970s. Uri Geller was all the rage. You know, the Israeli spoon bending psychic.

@@ -1342,7 +1342,7 @@ Some of our pilots use amphetamine to stay awake.
 Well, probably not to the extent that Hitler is using it to stay awake. Probably not. I mean, you can see it in his salute and in his voice and everything. He's definitely burning brain cells. He's destroying his brain cells. Eventually, has a stroke as a result of using these drugs, and he was combining it with heroin or opiates, if you will. So that's what happened to Hitler. He was insane, drug-induced psychosis. He was not a sociopath. He was drug induced psychotic. Probably had some sociopathic tendencies. You look at the way he dealt with his people and his government, so on, especially towards the end, but that's what happened to Hitler.
 
 [01:58:33] Art Bell:  
-Well, you know, this is a fairly a Big Brotherish world, being kind here that you're talking about right now, and I don't see how you can be welcoming all this enthusiastically if you really think it's.
+Well, you know, this is a fairly a Big Brotherish world, being kind here that you're talking about right now, and I don't see how you can be welcoming all this enthusiastically if you really think it's-
 
 [01:58:49] Aaron C. Donahue:  
 I am very, very enthusiastic about, very passionate about promoting this.

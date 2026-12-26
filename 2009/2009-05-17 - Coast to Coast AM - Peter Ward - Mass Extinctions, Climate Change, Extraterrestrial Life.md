@@ -1078,7 +1078,7 @@ And from what I understand, permafrost is like compost, and if that ice all melt
 All right, all right, here it comes. Which one do you want first?
 
 [02:21:53] Peter Ward:  
-The first one, actually, they're great questions. But the difference between the Arctic and the Antarctic, there's no plants in the Antarctic. In the Arctic, you've got muskeg and you've got all kinds of plant peat material. There's nothing in Antarctica. It's just there's no living plant material whatsoever. There's a little bit of fungus here and there. So what we have is just this dead soil without organics in it. Water goes in it and freezes. That's what we're calling permafrost. So it's.
+The first one, actually, they're great questions. But the difference between the Arctic and the Antarctic, there's no plants in the Antarctic. In the Arctic, you've got muskeg and you've got all kinds of plant peat material. There's nothing in Antarctica. It's just there's no living plant material whatsoever. There's a little bit of fungus here and there. So what we have is just this dead soil without organics in it. Water goes in it and freezes. That's what we're calling permafrost. So it's-
 
 [02:22:20] Art Bell:  
 He may have meant the North Pole and permafrost in Alaska, for example.

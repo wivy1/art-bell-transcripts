@@ -604,7 +604,7 @@ Apparently, in his 20s, 30s, and 40s, he was not such a nice guy. Maybe carrying
 Yes.
 
 [01:15:36] Caller 8 (Jessica):  
-And he came. You know, when he was getting better, he discussed with my parents how he was very freaked out and scared because when he experienced clinical death, he saw devils, fire, tortured souls, and it was just really a very scary thing for him. So he.
+And he came. You know, when he was getting better, he discussed with my parents how he was very freaked out and scared because when he experienced clinical death, he saw devils, fire, tortured souls, and it was just really a very scary thing for him. So he-
 
 [01:15:58] Art Bell:  
 So, in other words, he probably thinks he went and had a little bit of vision of hell.

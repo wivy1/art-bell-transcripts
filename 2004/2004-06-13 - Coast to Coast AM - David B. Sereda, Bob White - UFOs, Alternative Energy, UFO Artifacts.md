@@ -254,7 +254,7 @@ Oh.
 So they have to train somebody else. So I have to wait.
 
 [00:13:09] Art Bell:  
-Okay. Ah, in the meantime, you said this thing was ejected or.
+Okay. Ah, in the meantime, you said this thing was ejected or-
 
 [00:13:16] Bob White:  
 That's my theory.

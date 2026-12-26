@@ -2138,7 +2138,7 @@ Hi, Art. This is John from Bonneville, Lake, Washington.
 Yes, sir.
 
 [01:58:32] Caller 29 (John):  
-Yes, sir. I just wanted to make the statement that the Word of God is not for Sunday only, but you know it's.
+Yes, sir. I just wanted to make the statement that the Word of God is not for Sunday only, but you know it's-
 
 [01:58:39] Art Bell:  
 That's right, but it's also not for my talk show.
