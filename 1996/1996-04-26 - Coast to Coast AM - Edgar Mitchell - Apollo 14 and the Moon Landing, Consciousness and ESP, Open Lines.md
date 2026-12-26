@@ -1432,7 +1432,7 @@ Would it? Would it be? How much the the Saturn V? That's what you rode on top of
 A little over 7,000,000 pounds, about 7.3 million pounds.
 
 [01:37:07] Art Bell:  
-Seven point three million pounds. It's hard to imagine what it's like sitting on top top of giant firecracker, isn't it?
+7.3 million pounds. It's hard to imagine what it's like sitting on top top of giant firecracker, isn't it?
 
 [01:37:14] Edgar Mitchell:  
 Yeah, I compare it to the vertical subway ride, kind of shaking, rattling, and rolling as the gimbals move the vector around, and with acceleration, you're being pushed back in the seat ever ever more firmly until you reach first stage cutoff, a minute or so, about minute twenty seconds in flight.

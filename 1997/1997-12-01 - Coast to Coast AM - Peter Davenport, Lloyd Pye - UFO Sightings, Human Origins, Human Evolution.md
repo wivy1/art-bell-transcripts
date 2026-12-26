@@ -1850,7 +1850,7 @@ Yes, I have an email address for that. It's `lloydpye@lloydpye.com`. `lloydpye@l
 All right, west of the Rockies, you're on the air with Lloyd Pye on Coast to Coast AM.
 
 [03:11:59] Caller 21:  
-Yes, hello, Mr. Bell and hello, Mr. Pye. I have a quick, actually two questions. One is regarding Tiamat. If you are familiar with the size of the dinosaurs which used to live on this planet, they were roughly around 130 tons for the largest one. Presently, the largest elephant can be about eight to ten tons. Is there any possibility that the dinosaurs perhaps lived on this planet Tiamat and therefore explaining why their size was so great compared to anything which can live on the planet today?
+Yes, hello, Mr. Bell and hello, Mr. Pye. I have a quick, actually two questions. One is regarding Tiamat. If you are familiar with the size of the dinosaurs which used to live on this planet, they were roughly around 130 tons for the largest one. Presently, the largest elephant can be about 8 to 10 tons. Is there any possibility that the dinosaurs perhaps lived on this planet Tiamat and therefore explaining why their size was so great compared to anything which can live on the planet today?
 
 [03:12:32] Lloyd Pye:  
 Well, that's an original question. I've never heard it asked before, and I've really never given it much thought. My first thought is I don't think so. It's certainly not impossible. There's nothing in the Sumerian tablets that I'm aware of that would indicate any transplanting like that, of that nature. So while it's a possibility, I can't say for sure, and I have no factual basis to give you an answer.

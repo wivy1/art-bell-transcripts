@@ -377,7 +377,7 @@ Well, David Morrison calculates. David Morrison is the director out at the Ames 
 Yes, sir.
 
 [00:32:35] Larry Wilson:  
-For NASA, he and other scientists calculate that somewhere on the order of a hundred tons of space debris enters our atmosphere daily.
+For NASA, he and other scientists calculate that somewhere on the order of 100 tons of space debris enters our atmosphere daily.
 
 [00:32:48] Art Bell:  
 Mm-hmm. But very small.

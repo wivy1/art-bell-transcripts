@@ -200,7 +200,7 @@ Right. You know, there's an article on my website by Professor Lynn Eden called 
 Yeah.
 
 [00:30:01] Steven Starr:  
-But the you asked about the explosive power, so it's 15,000 tons of TNT, and when that's detonated, it will ignite an area, ignite fires simultaneously over an area of about three to five square miles, and that's opposed to the modern. They call them strategic nuclear weapons. These are the weapons that are possessed by the five recognized nuclear weapon states. But the smallest, I hate to use the word small, but the smallest yield of or explosive power of a strategic weapon is 100,000 tons of TNT, and they the U.S. ICBMs usually have somewhere between three hundred thousand tons of TNT to 475,000 tons of TNT. The Russian ones are generally a little bit bigger. They're about 800,000 tons of TNT. Our bombers, our nuclear bombers, have can carry a nuclear gravity bomb, the B-83, that has 1.3 million tons of TNT explosive power.
+But the you asked about the explosive power, so it's 15,000 tons of TNT, and when that's detonated, it will ignite an area, ignite fires simultaneously over an area of about three to five square miles, and that's opposed to the modern. They call them strategic nuclear weapons. These are the weapons that are possessed by the five recognized nuclear weapon states. But the smallest, I hate to use the word small, but the smallest yield of or explosive power of a strategic weapon is 100,000 tons of TNT, and they the U.S. ICBMs usually have somewhere between 300,000 tons of TNT to 475,000 tons of TNT. The Russian ones are generally a little bit bigger. They're about 800,000 tons of TNT. Our bombers, our nuclear bombers, have can carry a nuclear gravity bomb, the B-83, that has 1.3 million tons of TNT explosive power.
 
 [00:31:08] Art Bell:  
 What one? Excuse me.
@@ -239,7 +239,7 @@ You know, if
 You if you know about World War One, they're still digging up artillery shells that they're corroded on the outside, but they're fine on the inside. So I don't know, you know, but I mean, there are nuclear bombs scattered around the bottom of the ocean. There have been some that have fallen off aircraft carriers off the coast of Japan. That rolled off the deck. You know, it's a hell of a mess, really.
 
 [00:33:56] Art Bell:  
-Yes. All right. So we have hydrogen bombs now, and these are the ones. Well, for example, like the B eighty-three, right? That would be a hydrogen bomb with yields up to what one point three million tons.
+Yes. All right. So we have hydrogen bombs now, and these are the ones. Well, for example, like the B eighty-three, right? That would be a hydrogen bomb with yields up to what 1.3 million tons.
 
 [00:34:12] Steven Starr:  
 Yes. You know the design of nuclear weapons. So the first, the difference between the atomic bomb, then they came up with a hydrogen bomb, and that and the first hydrogen bombs were enormous, and they stayed that way for a long time. And the 1980s and '90s, they actually started making them smaller and explosive power, but this was primarily because they were able to put them on the top of ballistic missiles, and they came up with multiple independently targeted reentry vehicles. So you can put say 10 warheads on one missile.
@@ -980,7 +980,7 @@ And they tested them over, I guess, in the Atlantic with the help of Israel. And
 Right.
 
 [01:59:53] Steven Starr:  
-That was literally that was like between five and ten kilotons, from what I can see for this blast calculation.
+That was literally that was like between 5 and 10 kilotons, from what I can see for this blast calculation.
 
 [01:59:59] Art Bell:  
 Really

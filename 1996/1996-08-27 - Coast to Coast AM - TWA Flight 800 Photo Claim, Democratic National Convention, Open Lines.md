@@ -1279,7 +1279,7 @@ You know, Montana just has not had it too good this year.
 No, we had them weirdos over in Jordan.
 
 [01:52:50] Art Bell:  
-There's been some problems in Montana, and now it's rats. All right. Well, thank you very much for the call and the confirmation of that story. There you've got it, folks. A rat. I would like to see a rat as big as a cat, like my cat, Abby, seventeen pounds. Can you imagine a rat that big, or a small dog even? I can actually understand, and people have been sending faxes saying, you know, they make good pets. Maybe they do. Maybe rats are somehow loving, but the kissing part-that's really going too far. East of the Rockies, you're on the air. Hello.
+There's been some problems in Montana, and now it's rats. All right. Well, thank you very much for the call and the confirmation of that story. There you've got it, folks. A rat. I would like to see a rat as big as a cat, like my cat, Abby, 17 pounds. Can you imagine a rat that big, or a small dog even? I can actually understand, and people have been sending faxes saying, you know, they make good pets. Maybe they do. Maybe rats are somehow loving, but the kissing part-that's really going too far. East of the Rockies, you're on the air. Hello.
 
 [01:53:31] Caller 25 (Cindy):  
 Hello, Art. This is Cindy in Kansas City.

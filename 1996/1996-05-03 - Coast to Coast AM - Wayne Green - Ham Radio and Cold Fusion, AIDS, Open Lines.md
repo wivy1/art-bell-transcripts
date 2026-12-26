@@ -506,7 +506,7 @@ Just put it in a glass.
 And then apply how much voltage?
 
 [00:43:49] Wayne Green:  
-Oh, put about thirty volts on it.
+Oh, put about 30 volts on it.
 
 [00:43:50] Art Bell:  
 Thirty volts.
@@ -740,7 +740,7 @@ I can hear the stormtroopers coming here with their SWAT team tomorrow.
 Yeah, that's right. All right, and you apply about how much voltage?
 
 [00:52:43] Wayne Green:  
-Oh, about thirty volts ought to do it.
+Oh, about 30 volts ought to do it.
 
 [00:52:45] Art Bell:  
 At any particular amount of current, what will it draw?

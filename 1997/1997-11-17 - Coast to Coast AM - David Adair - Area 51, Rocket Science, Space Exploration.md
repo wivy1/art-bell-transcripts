@@ -836,7 +836,7 @@ So my dad was working with the Pettys in the late '50s when they started when th
 I remember that.
 
 [00:56:43] David Adair:  
-Right. Well, my father worked for Lee Petty. Then Lee Richard wasn't even old enough to drive then. Then they built the Charlotte Motor Speedway, and we all come to live in Randleman, North Carolina, and Salisbury, that area. So. My dad was extremely good at building engines, high performance engines, and so we were in the mechanics shop end of it. And by the time I was 12 years old, I was overhauling 426 Chrysler Hemis. Those with two four-barrels, those things have a thousand horsepower, just about.
+Right. Well, my father worked for Lee Petty. Then Lee Richard wasn't even old enough to drive then. Then they built the Charlotte Motor Speedway, and we all come to live in Randleman, North Carolina, and Salisbury, that area. So. My dad was extremely good at building engines, high performance engines, and so we were in the mechanics shop end of it. And by the time I was 12 years old, I was overhauling 426 Chrysler Hemis. Those with two four-barrels, those things have 1,000 horsepower, just about.
 
 [00:57:17] Art Bell:  
 Big, right?

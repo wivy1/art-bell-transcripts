@@ -3970,7 +3970,7 @@ Absolutely, this summer in the southern third of the bottom third of the country
 Right,
 
 [03:08:35] Caller 52 (Mark):  
-Straight straight across over towards Sydney, which would include Adelaide and Melbourne. We've had really hot, hot, hot spells. Of course, we're in Celsius, so I'll change this for you. But there have been days when there's been four or five days that reached thirty-nine, forty, forty-one, forty-two, which is thirty-nine Celsius is just a little over a hundred Fahrenheit. So it's just been extremely hot, ongoing here throughout the summer, and you know there's been really freaky things weatherwise going on down here as well.
+Straight straight across over towards Sydney, which would include Adelaide and Melbourne. We've had really hot, hot, hot spells. Of course, we're in Celsius, so I'll change this for you. But there have been days when there's been four or five days that reached thirty-nine, forty, forty-one, forty-two, which is 39 Celsius is just a little over 100 Fahrenheit. So it's just been extremely hot, ongoing here throughout the summer, and you know there's been really freaky things weatherwise going on down here as well.
 
 [03:09:13] Art Bell:  
 Well, join the crowd. I think it's worldwide. How do you manage to hear us? I take it you listen on the internet.

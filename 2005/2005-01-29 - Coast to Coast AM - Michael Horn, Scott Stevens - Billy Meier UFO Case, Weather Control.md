@@ -2543,7 +2543,7 @@ Well, of course, sir. We did bring up HAARP earlier in the program. You may have
 No, well, no. I mean, you know, you had that call regarding the. You know, you were saying the energy had to come from outer space.
 
 [02:44:59] Art Bell:  
-Yes, there are people who would say a billion watts is a lot of power, and it is as far as man is concerned. Whether it is in terms of affecting the weather or not, I can't answer that question.
+Yes, there are people who would say 1 billion watts is a lot of power, and it is as far as man is concerned. Whether it is in terms of affecting the weather or not, I can't answer that question.
 
 [02:45:10] Scott Stevens:  
 Well, and what I'm finding is that there is something like a carrier wave just rolling constantly across the earth, and then there are smaller interference points where additional waves are introduced, and you get these standing wave patterns. And you can look in the marine layer, the low clouds that are off the California coast.

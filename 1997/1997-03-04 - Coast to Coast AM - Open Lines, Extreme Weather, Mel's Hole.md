@@ -3024,7 +3024,7 @@ Oh, that's not too bad.
 That's plus seventy for you.
 
 [02:16:59] Caller 45:  
-Oh yeah, plus seventy Fahrenheit. Well, in Fahrenheit temperature, we've taken a big dip. We're down to about minus two now. And
+Oh yeah, plus 70 Fahrenheit. Well, in Fahrenheit temperature, we've taken a big dip. We're down to about minus two now. And
 
 [02:17:08] Art Bell:  
 You're minus two Fahrenheit?

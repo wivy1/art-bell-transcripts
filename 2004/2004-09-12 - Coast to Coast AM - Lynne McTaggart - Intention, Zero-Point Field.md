@@ -1186,7 +1186,7 @@ Well, it has a lot to do with the effects. I mean, there's the effects of the su
 Oh, it is.
 
 [02:05:12] Lynne McTaggart:  
-You know, it is just this violent thing, you know. Our Earth is surrounded by this geomagnetic donut. It's the geomagnetic shield, and what's happening from the sun is this: the sun is hurling at us solar flares and there's solar wind, which is 2 million miles per hour, and these coronal mass ejections, which are you know like throwing a billion tons of gaseous matter at us,
+You know, it is just this violent thing, you know. Our Earth is surrounded by this geomagnetic donut. It's the geomagnetic shield, and what's happening from the sun is this: the sun is hurling at us solar flares and there's solar wind, which is 2 million miles per hour, and these coronal mass ejections, which are you know like throwing 1 billion tons of gaseous matter at us,
 
 [02:05:39] Art Bell:  
 That's right.

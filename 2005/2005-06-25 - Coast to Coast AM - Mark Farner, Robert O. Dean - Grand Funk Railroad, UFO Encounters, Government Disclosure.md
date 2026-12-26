@@ -1109,7 +1109,7 @@ The Minuteman at that time. I don't know whether they still do or not, but it ha
 Right, MIRVed.
 
 [01:03:54] Robert O. Dean:  
-And they ran somewhere anywhere from five to ten megatons each. Now that's almost unbelievable in itself.
+And they ran somewhere anywhere from 5 to 10 megatons each. Now that's almost unbelievable in itself.
 
 [01:04:03] Art Bell:  
 Now, with

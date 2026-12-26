@@ -1161,7 +1161,7 @@ Yep.
 Yeah. But you're only talking about something that would be a regional disaster, as in, what, the northeast part of the country, for example?
 
 [01:13:47] Roy A. Tucker:  
-Yeah, something like that. Yeah. For example, a hundred-meter object would be equivalent to about oh, a hundred megatons, approximately.
+Yeah, something like that. Yeah. For example, a hundred-meter object would be equivalent to about oh, 100 megatons, approximately.
 
 [01:13:57] Art Bell:  
 Oh my.

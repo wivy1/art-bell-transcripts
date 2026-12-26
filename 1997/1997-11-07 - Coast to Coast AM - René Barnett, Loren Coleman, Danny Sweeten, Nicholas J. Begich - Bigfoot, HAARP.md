@@ -317,7 +317,7 @@ Yes, sir.
 And then at the very highest desired level, according to one of the technical memorandums we found in our research, their desired level is for 100 billion watts, which is the level of power that John Heckscher on CBC TV in Canada acknowledged would it would take to modify weather on a broad, on a very broad scale. So you're talking about unprecedented, huge amounts of energy, coherent energy that can be controlled by on the ground, manipulated in various ways, and create tremendous weapons effects, at the same time creating these side effects that we've started to.
 
 [00:44:22] Art Bell:  
-That's absolutely an unimaginable amount of power-a hundred billion watts.
+That's absolutely an unimaginable amount of power-100 billion watts.
 
 [00:44:28] Nicholas J. Begich:  
 You know, we had a physicist actually look at that and compare it to a Hiroshima-type bomb in terms of if HAARP is operating for a certain amount of time, you know, what does that equate to? And I believe that if I recall correctly, it was about an hour of operating time with HAARP would generate that kind of energy release at its you know at its upper power levels in the space.

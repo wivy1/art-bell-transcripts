@@ -1974,7 +1974,7 @@ Yes. 1%. When the Challenger blew up, some people said, "Well, right on schedule
 Yeah, you're sitting on a potential bomb.
 
 [03:12:16] Michio Kaku:  
-Yeah, I mean you know two million pounds of thrust. It could send you to kingdom come. So that's why I say wait.
+Yeah, I mean you know 2 million pounds of thrust. It could send you to kingdom come. So that's why I say wait.
 
 [03:12:22] Art Bell:  
 Wait. All right.

@@ -752,7 +752,7 @@ And he slipped. It was New Year's. It was right after New Year's. He was probabl
 Yeah, you said he was impaled by the rod itself, and it hit the ceiling. Well, then what?
 
 [01:08:14] Michio Kaku:  
-Then reactor crew safety crews went into the reactor site to find out what happened. They found that radiation levels were about a thousand rads an hour. Five hundred rads will kill you. It was a thousand rads an hour.
+Then reactor crew safety crews went into the reactor site to find out what happened. They found that radiation levels were about 1,000 rads an hour. 500 rads will kill you. It was 1,000 rads an hour.
 
 [01:08:26] Art Bell:  
 Oh.

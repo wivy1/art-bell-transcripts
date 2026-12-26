@@ -1150,7 +1150,7 @@ It is. It's you know very much like you'd get in Florida or California.
 Well, that's not bad. That's not bad at all. Maybe even a little bit better than. What's the summertime mean average, do you know?
 
 [01:20:04] Edmund Pankau:  
-Well, it's probably in the mid-80s. But the thing is, if you don't like it that hot, you just go up in the mountains a little bit, and the temperature drops eight or ten degrees.
+Well, it's probably in the mid-80s. But the thing is, if you don't like it that hot, you just go up in the mountains a little bit, and the temperature drops 8 or 10 degrees.
 
 [01:20:16] Art Bell:  
 Sounds nice. There have been rumors. Now, this may be further down in South America or other Central American countries. But a lot of Americans have a mental image of these countries, Ed, as unstable countries that are constantly going from one dictator to another, and you might not be safe. You might get kidnapped. A lot of terrible things might happen to you. So, how about crime down in Belize?

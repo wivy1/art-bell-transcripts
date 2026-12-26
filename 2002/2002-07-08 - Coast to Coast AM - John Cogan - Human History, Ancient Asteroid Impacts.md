@@ -1123,7 +1123,7 @@ Was 113 degrees here where I live today? Maybe. Why? Maybe 114.
 Wow.
 
 [01:42:57] Art Bell:  
-Yeah, I mean it. It is the desert, so it does occasionally get really warm. But I mean, this was really warm, and I'm kind of like the ice in Alaska. In other words, here where I live, we exist, but with technology. But it's right on the edge. I mean, if you were to add another five or ten degrees to our maximum temperatures here, it would be not livable.
+Yeah, I mean it. It is the desert, so it does occasionally get really warm. But I mean, this was really warm, and I'm kind of like the ice in Alaska. In other words, here where I live, we exist, but with technology. But it's right on the edge. I mean, if you were to add another 5 or 10 degrees to our maximum temperatures here, it would be not livable.
 
 [01:43:19] John Cogan:  
 Huh.

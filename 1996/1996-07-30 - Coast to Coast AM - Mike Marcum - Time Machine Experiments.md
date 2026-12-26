@@ -1781,7 +1781,7 @@ Whatever it is,
 Yeah. Basically, just went straight from basically skipped over half a second.
 
 [01:03:58] Art Bell:  
-Yeah. Okay. All right. Now, now, my question: Have you considered this possibility, Madman? I mean, there are three million volts. We're talking serious, serious stuff here. Now, there might be those who would consider you are in effect committing suicide. Okay.
+Yeah. Okay. All right. Now, now, my question: Have you considered this possibility, Madman? I mean, there are 3 million volts. We're talking serious, serious stuff here. Now, there might be those who would consider you are in effect committing suicide. Okay.
 
 [01:04:16] Mike Marcum:  
 Yeah.

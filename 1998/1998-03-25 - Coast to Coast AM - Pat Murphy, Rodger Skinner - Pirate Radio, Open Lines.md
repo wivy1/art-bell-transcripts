@@ -1928,7 +1928,7 @@ He was broadcasting rock and roll.
 Rock and roll. He had a little rock and roll station. He had a hundred watts. You could hear him probably at the most fifteen miles out from Tampa. Had a frequency that was not interfering with anyone. It was in one of those frequencies in the middle of two big giant stations and wasn't interfering with either one.
 
 [01:32:43] Art Bell:  
-All right, but let me take the broadcaster's side for a second. All right, there he is broadcasting rock and roll. Now a hundred watts, properly at a decent altitude anyway, was going to cover Tampa very well.
+All right, but let me take the broadcaster's side for a second. All right, there he is broadcasting rock and roll. Now 100 watts, properly at a decent altitude anyway, was going to cover Tampa very well.
 
 [01:32:53] Pat Murphy:  
 Yes,
@@ -2101,7 +2101,7 @@ In the meantime, there are these petitions, these rulemaking petitions in front 
 I would,
 
 [01:41:12] Pat Murphy:  
-But there's the one to fifty watt, and there's the one to twenty watt stations. These guys, if they are truly capitalist at heart, will take this and go to the small mom and pop delis, and which who can't buy the big stations. I mean, because with this consolidation, you're also getting this grid system of selling, where a commercial is costing you $100, $200, even in a market the size of Northern Virginia.
+But there's the 1 to 50 watt, and there's the 1 to 20 watt stations. These guys, if they are truly capitalist at heart, will take this and go to the small mom and pop delis, and which who can't buy the big stations. I mean, because with this consolidation, you're also getting this grid system of selling, where a commercial is costing you $100, $200, even in a market the size of Northern Virginia.
 
 [01:41:40] Art Bell:  
 Sure,
@@ -2124,7 +2124,7 @@ Yeah, I know.
 And I don't think these guys with the low power want to do that. I do think you have to give them the ability to raise revenue, but I don't think they're going to step on the toes of the bigger stations because the mom and pops can't afford to buy those big rates as it is. I just, to me, it seems like it's a win-win situation. I do think, however, that at some point, if they can't make money, that you're going to see them start to either disappear or they'll go back to the pirate ways.
 
 [01:43:01] Art Bell:  
-Well, look. Let's say that ten watts is what they decide on.
+Well, look. Let's say that 10 watts is what they decide on.
 
 [01:43:08] Pat Murphy:  
 Right?
@@ -2227,7 +2227,7 @@ If I could do it, I think I would make it one to fifty watts. Keep the height ab
 
 You know.
 
-Also, the Skinner proposal, which I do think is a good proposal, and not to denigrate the others, offers a special class of one to twenty watts for special events that would be good for 10 days, if people wanted to go out to concerts or Hamfest or to conventions like the NAB and set up a station, something like that.
+Also, the Skinner proposal, which I do think is a good proposal, and not to denigrate the others, offers a special class of 1 to 20 watts for special events that would be good for 10 days, if people wanted to go out to concerts or Hamfest or to conventions like the NAB and set up a station, something like that.
 
 [01:50:41] Art Bell:  
 Actually, you know, the NAB last year, I can tell you, had a little low power station set up in Las Vegas. Did you know that? For me.
@@ -2650,7 +2650,7 @@ Well, I propose three classes of stations. If we have the time, I'll break them 
 Yeah, go.
 
 [02:11:10] Rodger Skinner:  
-Yeah, the first and the lowest class would be what I call an LPFM-3, this would be one to twenty watts for special events. That Pat was kind enough to mention before. If you've got a boating regatta, you've got a tennis match in town.
+Yeah, the first and the lowest class would be what I call an LPFM-3, this would be 1 to 20 watts for special events. That Pat was kind enough to mention before. If you've got a boating regatta, you've got a tennis match in town.
 
 [02:11:25] Art Bell:  
 Sure,
@@ -2686,7 +2686,7 @@ The other class of station I call an LPFM-2, and this is my answer to the micro 
 Right.
 
 [02:12:33] Rodger Skinner:  
-These people, a lot want to operate non-commercial. Some want to have commercials. That's fine. We're proposing to give them from one up to fifty watts, and we're proposing to give them an antenna height up to 150 feet above average terrain. Now that would give them a coverage area of 3.6 miles to the one millivolt contour. That's the 60 dBu. That'd be out in even flat country. This is taken right from the FCC rule charts, the graphs that are part of the FCC rules.
+These people, a lot want to operate non-commercial. Some want to have commercials. That's fine. We're proposing to give them from 1 up to 50 watts, and we're proposing to give them an antenna height up to 150 feet above average terrain. Now that would give them a coverage area of 3.6 miles to the one millivolt contour. That's the 60 dBu. That'd be out in even flat country. This is taken right from the FCC rule charts, the graphs that are part of the FCC rules.
 
 [02:13:10] Art Bell:  
 All right, that would be a Class Two station.

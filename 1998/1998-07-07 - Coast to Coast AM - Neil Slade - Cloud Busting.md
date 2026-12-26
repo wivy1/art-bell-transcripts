@@ -95,7 +95,7 @@ Oh, well, we got pretty warm here too this week, starting to heat up.
 Yes.
 
 [00:15:23] Caller 2:  
-Something can be thirty-five Celsius. I don't know what that is Fahrenheit, but
+Something can be 35 Celsius. I don't know what that is Fahrenheit, but
 
 [00:15:27] Art Bell:  
 Very cool.

@@ -689,7 +689,7 @@ At a very terrific speed. I mean, the velocity was so high that I would say in a
 Gone.
 
 [00:27:31] Caller 9 (Bosco):  
-And I well I continued driving, and once more again I looked up in the skies shortly after that, and then I saw another one. This time it was like about five or ten degrees to my left, and it moved in the same direction as the first one, and also at a very terrific speed. The velocity was so high it also took off, and just like that it was gone. So I became concerned. I was really scared.
+And I well I continued driving, and once more again I looked up in the skies shortly after that, and then I saw another one. This time it was like about 5 or 10 degrees to my left, and it moved in the same direction as the first one, and also at a very terrific speed. The velocity was so high it also took off, and just like that it was gone. So I became concerned. I was really scared.
 
 [00:27:56] Art Bell:  
 What the hell, Bosco? Sounds like an invasion of Dallas.

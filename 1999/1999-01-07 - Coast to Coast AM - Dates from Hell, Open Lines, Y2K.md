@@ -1231,7 +1231,7 @@ Yeah, of course not. So you know, we went to bed, and we were actually in the be
 They both then began to tear up the house.
 
 [01:02:49] Caller 15 (Matt):  
-Yeah, I mean, you know, so I got up and got all my clothes quickly and went in there, and the house was turned upside down, you know, and so I intervened. I mean, they were both small women, and you know, six four, two hundred pounds. So you know, I stepped between them and I told the one, the roommate, I said, you know, that maybe it was none of my business, but that you know, I didn't think that she should be hitting, you know, the other one, and
+Yeah, I mean, you know, so I got up and got all my clothes quickly and went in there, and the house was turned upside down, you know, and so I intervened. I mean, they were both small women, and you know, six four, 200 pounds. So you know, I stepped between them and I told the one, the roommate, I said, you know, that maybe it was none of my business, but that you know, I didn't think that she should be hitting, you know, the other one, and
 
 [01:03:12] Art Bell:  
 It's a very rude way to come home, at the very least.

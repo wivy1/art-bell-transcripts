@@ -494,7 +494,7 @@ Exactly what we're talking about. Lasers, you know, are fairly recent invention,
 Yes, yes.
 
 [00:31:19] Seth Shostak:  
-But it turns out that if you take the most powerful lasers we've got, and probably the most powerful laser we've got is over at the Lawrence Livermore Laboratory, is not too far from where I am here in the Bay Area. That laser is really designed for, you know, thermonuclear fusion experiments. We're trying, you know, heat up a bit of hydrogen and turn it into helium, to produce some clean power. But maybe the lasers are what you need to get the whole thing going. So they've got a really powerful laser. Then this laser, when it's on, that beam is something like a thousand trillion watts. It's powerful.
+But it turns out that if you take the most powerful lasers we've got, and probably the most powerful laser we've got is over at the Lawrence Livermore Laboratory, is not too far from where I am here in the Bay Area. That laser is really designed for, you know, thermonuclear fusion experiments. We're trying, you know, heat up a bit of hydrogen and turn it into helium, to produce some clean power. But maybe the lasers are what you need to get the whole thing going. So they've got a really powerful laser. Then this laser, when it's on, that beam is something like 1,000 trillion watts. It's powerful.
 
 [00:31:54] Art Bell:  
 Thousand trillion watts?

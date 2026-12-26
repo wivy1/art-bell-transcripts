@@ -199,7 +199,7 @@ Early in life, Art, it was very confusing, and I did my best to forget it, to be
 Well, it was in my experiences in both the Earth and the space sciences, the aerospace sciences, where I began to witness firsthand, as a geologist, for example, in the early '70s up through the early '80s, that indeed Earth is going through experiences now that have never been recorded in human history. And as I went back through the geologic record, what I see is there is a precedent. We're living a rare experience in terms of geologic history that has never happened with six billion people living on the planet. And I suspect we'll spend a lot of time talking about this evening. The two key parameters that I zeroed in on in the first book, Awakening to Zero Point, are the magnetic fields of the Earth that are declining now at an unprecedented rate. And
 
 [00:18:08] Art Bell:  
-All right, well here's where we did have a little bit of a discussion earlier in the day. The day before, Gregg, I began getting faxes from people noticing magnetic deviations from true north, varying between about eight and fifteen degrees. Now these variations appear to be fairly short lived. They'll go a day or two, and then it will come back.
+All right, well here's where we did have a little bit of a discussion earlier in the day. The day before, Gregg, I began getting faxes from people noticing magnetic deviations from true north, varying between about 8 and 15 degrees. Now these variations appear to be fairly short lived. They'll go a day or two, and then it will come back.
 
 [00:18:35] Gregg Braden:  
 Yes.

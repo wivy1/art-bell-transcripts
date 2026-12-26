@@ -309,7 +309,7 @@ And it's increasing. I mean, when you look historically back the last twenty, th
 You're right.
 
 [00:44:14] Nicholas J. Begich:  
-It's getting worse and worse and worse. Now the question is: Here we are in Alaska with a with with up to one gigawatt on phase one, a billion watts, four point seven billion watts on phase two, and a desired level according to government documents that we obtained to put this book together. They want to get up to one hundred billion watts. My God! The question is: where's the straw on that camel's back?
+It's getting worse and worse and worse. Now the question is: Here we are in Alaska with a with with up to one gigawatt on phase one, 1 billion watts, 4.7 billion watts on phase two, and a desired level according to government documents that we obtained to put this book together. They want to get up to one hundred billion watts. My God! The question is: where's the straw on that camel's back?
 
 [00:44:38] Art Bell:  
 I want the average person out there, doctor, needs to understand how much power that is. Now, the strongest AM radio station that I transmit on legally in the U.S. is the big ones, you know, like KOMO, and there could be a whole list of them. Are fifty thousand watts? And you just said at the top of the project, they're going to be talking about a hundred billion watts.
@@ -423,7 +423,7 @@ Yeah, they certainly would. And when you look back on the history, and and to qu
 Well. The applications, possible applications for a weapon system, are so obvious that the question is almost not worth asking. Of course they would do it. Right. Of course they would research it, and I'm sure others are, as well. But do they? The big question is: Do they know what the hell they're doing, and do they know what the effects will be when they first detonated an atomic weapon? There were people who thought, fortunately it didn't happen, that air molecules might actually ignite, or chain react, and we could blow up our whole atmosphere. Now I'm not saying something like this will happen with HAARP, but do they really know when they start pumping a billion? What is it, a hundred billion watts?
 
 [00:55:59] Nicholas J. Begich:  
-That's the that's what they desire. What they have right now designed is for 1 billion watts. Headed on phase two, which the contract is led on, but not funded yet, four point seven billion watts, and then it's modular. It's designed to be added to continuously. Right. What what the question is, what will it do, and do they really know? I think all of the scientists involved on the front end of the project,
+That's the that's what they desire. What they have right now designed is for 1 billion watts. Headed on phase two, which the contract is led on, but not funded yet, 4.7 billion watts, and then it's modular. It's designed to be added to continuously. Right. What what the question is, what will it do, and do they really know? I think all of the scientists involved on the front end of the project,
 
 [00:56:22] Art Bell:  
 Yes,

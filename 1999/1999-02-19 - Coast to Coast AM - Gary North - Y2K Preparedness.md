@@ -325,7 +325,7 @@ On that day, the head of the bullion division admitted that the demand was so ha
 Absolutely.
 
 [00:34:17] Gary North:  
-That they could no longer meet the demand. Now we know from previous publications by the Mint on their website that in fiscal '98, ending, of course, September 30, '98, they had risen from 300,000 ounces of coins in fiscal '97 to over a million ounces of coins sold in fiscal '98. But that didn't count the last three months. Now, what happened last year? Not fiscal, but calendar '98, was unprecedented in mint history. The first six months, the head of the bullion division said, the U.S. Mint sold 96,000 ounces of coins every month on average. In the second six months of '98, the Mint sold 210,000 ounces a month, and in January of this year, 268,000 ounces of gold coins.
+That they could no longer meet the demand. Now we know from previous publications by the Mint on their website that in fiscal '98, ending, of course, September 30, '98, they had risen from 300,000 ounces of coins in fiscal '97 to over 1 million ounces of coins sold in fiscal '98. But that didn't count the last three months. Now, what happened last year? Not fiscal, but calendar '98, was unprecedented in mint history. The first six months, the head of the bullion division said, the U.S. Mint sold 96,000 ounces of coins every month on average. In the second six months of '98, the Mint sold 210,000 ounces a month, and in January of this year, 268,000 ounces of gold coins.
 
 [00:35:17] Art Bell:  
 Good Lord! I have a question.

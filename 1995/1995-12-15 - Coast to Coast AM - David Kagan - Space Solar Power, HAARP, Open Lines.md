@@ -56,13 +56,13 @@ It's going to be 3 miles wide, 6 miles long. Wow!
 Wow!
 
 [00:06:53] David Kagan:  
-With a satellite having a solar cell array of that size, we're talking about five thousand megawatts, five gigawatts, which is the equivalent to the output of five nuclear power plants. Wow! So this is the the electrical. Wow! That's
+With a satellite having a solar cell array of that size, we're talking about 5,000 megawatts, five gigawatts, which is the equivalent to the output of five nuclear power plants. Wow! So this is the the electrical. Wow! That's
 
 [00:07:11] Art Bell:  
 A lot more than I thought they could.
 
 [00:07:13] David Kagan:  
-Boy, I'll say it is. I'll say it is. But the this is what we're talking about now is the electrical output is directly proportional to the size of the solar cell array. So we'll have something like five thousand megawatts. That's going to be the output For this satellite that is under development now,
+Boy, I'll say it is. I'll say it is. But the this is what we're talking about now is the electrical output is directly proportional to the size of the solar cell array. So we'll have something like 5,000 megawatts. That's going to be the output For this satellite that is under development now,
 
 [00:07:33] Art Bell:  
 That's just incredible. Would this be a geostationary satellite?
