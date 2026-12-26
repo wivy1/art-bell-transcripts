@@ -1019,7 +1019,7 @@ Oh, there's no question about it. It happens every day. When I began hospice, wh
 Not after twice. Well, there was one. So then, how long between experience one and experience two?
 
 [02:16:20] Dannion Brinkley:  
-Fourteen years.
+14 years.
 
 [02:16:21] Art Bell:  
 14 years. And your first experience was so rare. So few people have it. And here you've had two. You, it was a hard problem.

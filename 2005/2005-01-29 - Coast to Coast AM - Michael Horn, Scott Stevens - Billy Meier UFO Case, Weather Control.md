@@ -1721,7 +1721,7 @@ Gotcha.
 And that may not be a wise baseline to use. And when we look at the Arctic or these higher latitudes and discover incredible amounts of warming, you have to wonder if it isn't because the Earth isn't allowed to do its own thing.
 
 [01:58:22] Art Bell:  
-Well, if you look at pictures of the Arctic, I don't know, 10 years ago even and now, or fifty years ago and now, it'll you'll rock right back. I mean, the amount of ice gone is astounding.
+Well, if you look at pictures of the Arctic, I don't know, 10 years ago even and now, or 50 years ago and now, it'll you'll rock right back. I mean, the amount of ice gone is astounding.
 
 [01:58:40] Scott Stevens:  
 It is, it's phenomenal.

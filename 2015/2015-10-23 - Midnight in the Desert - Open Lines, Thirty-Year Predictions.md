@@ -1711,10 +1711,10 @@ Yeah, when they pull out their ray guns, you'd probably duck anyway.
 I don't think they would. I don't think they would.
 
 [01:34:49] Art Bell:  
-You really think they would be socially advanced? In other words, along with the great technological advance, about a million years, say, ahead of us, you think they would be socially advanced too?
+You really think they would be socially advanced? In other words, along with the great technological advance, about 1 million years, say, ahead of us, you think they would be socially advanced too?
 
 [01:35:03] Caller 20 (Bernadette):  
-If they were a million years advanced to us, they would have. I don't know. They would have came here already, don't you think?
+If they were 1 million years advanced to us, they would have. I don't know. They would have came here already, don't you think?
 
 [01:35:12] Art Bell:  
 I don't know if they looked carefully and examined our behavior; they might be staying away.

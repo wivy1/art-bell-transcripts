@@ -2802,7 +2802,7 @@ I know, and you know they weren't even good representative crash dummies. I mean
 I think Steven Spielberg could have came up with a better looking crash dummy than what those wahoos at the Pentagon are trying to feed us.
 
 [02:55:39] Art Bell:  
-Well, the big thing was, I mean, you might even believe it if they could have actually shown that this was occurring in 1947, but they couldn't. This was occurring six years later to ten years later.
+Well, the big thing was, I mean, you might even believe it if they could have actually shown that this was occurring in 1947, but they couldn't. This was occurring six years later to 10 years later.
 
 [02:55:54] Caller 42 (Tom):  
 You know, I tell you, I tell you, Art, I'm a doubting Thomas, and I will be till the day I die. But It seems like the Pentagon is trying to put an umbrella on this.

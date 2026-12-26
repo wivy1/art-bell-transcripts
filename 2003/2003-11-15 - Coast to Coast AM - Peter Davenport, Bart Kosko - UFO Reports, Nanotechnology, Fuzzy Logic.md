@@ -497,7 +497,7 @@ In a heartbeat, but I'm not sure I'm going to be the very first person in line t
 But you would do it
 
 [01:19:10] Bart Kosko:  
-Absolutely. I mean, it begins with the insight that your brain is a machine. It's a sloppy machine. It carries with it all the baggage about a billion years of some form of evolution. You just would never design an information processing device like a brain or like an eye or like an ear. What are those earlobes doing there?
+Absolutely. I mean, it begins with the insight that your brain is a machine. It's a sloppy machine. It carries with it all the baggage about 1 billion years of some form of evolution. You just would never design an information processing device like a brain or like an eye or like an ear. What are those earlobes doing there?
 
 [01:19:28] Art Bell:  
 Well, I don't know. They seem to be there for a reason, but you seem to be sort of putting down the human brain. I'm told it's magical that the time, the processing time for your brain makes anything we have today in terms of computing machines look silly. Is that wrong? Aren't our neurons firing faster than a Pentium 4?

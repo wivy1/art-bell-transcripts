@@ -1307,7 +1307,7 @@ You're touching on something a lot of us expect that someday we won't live to se
 Oh, it's much more than that. It's so much more than that. Why wouldn't? Why shouldn't we be afraid, scared to death of that? Because that kind of available reality. I mean, they talk about reality TV. This would be actually being there, doing it, feeling every cut, every bruise, every bit of pain, every everything that person experienced. That would be so overwhelming and so encompassing that it would be tempting to forego life for one extreme experience after another.
 
 [01:12:52] Bart Kosko:  
-Well, again, if you jump there first, in the same way, can you imagine, Art, a hundred years ago telling someone we're going to have 200 people flying through the sky in metal boats? I mean, they'd say, "Are you kidding? I'd be terrified to do that." And we couldn't imagine society now without it. But if you get there by degrees, I think you'll find it'll be a popular form of entertainment. But there's something else going on here too, and it has.
+Well, again, if you jump there first, in the same way, can you imagine, Art, 100 years ago telling someone we're going to have 200 people flying through the sky in metal boats? I mean, they'd say, "Are you kidding? I'd be terrified to do that." And we couldn't imagine society now without it. But if you get there by degrees, I think you'll find it'll be a popular form of entertainment. But there's something else going on here too, and it has.
 
 [01:13:11] Art Bell:  
 We've got a problem now, doctor, with people watching five hours of television a day. If you offered them this, you would be offering them something that would be better than life.

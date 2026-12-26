@@ -584,7 +584,7 @@ There's an unholy look. Let's face it. There's an unholy alliance between what w
 All right. Well, then I've got another question for you, Doctor, and or Richard. Fine. That was how long ago?
 
 [01:16:00] Richard C. Hoagland:  
-Twelve years.
+12 years.
 
 [01:16:01] Art Bell:  
 12 years ago. All right. So Pons and Fleischmann, disgusted, I guess, split for Europe.

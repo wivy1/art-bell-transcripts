@@ -356,7 +356,7 @@ And the body's an image from the spirit's point of view.
 How long does one remain in such a state? Quickly, because we're about at the top of the hour here.
 
 [00:35:19] Chet Snow:  
-Anywhere, I would say anywhere from a minute to a hundred years.
+Anywhere, I would say anywhere from a minute to 100 years.
 
 [00:35:28] Art Bell:  
 That's quite a span.

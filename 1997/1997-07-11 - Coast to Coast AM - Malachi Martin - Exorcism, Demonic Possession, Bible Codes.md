@@ -770,7 +770,7 @@ There is no exorcism for the perfectly possessed. None. None. Whatever. The perf
 Ah, you said that exorcisms in the northeast, at the very least, are up 750 to 800%-that's terrifying. And what does it mean to you? What's coming?
 
 [01:16:31] Malachi Martin:  
-Oh, it means, Art, not to put a tooth in it, as they say in the English. It means that the prince has a wider kingdom than he had when we started off in 1970. Anyway, that means he has a wider clientele, and therefore does. See, Art. Then I don't know if you've noticed this, but there's a certain disturbance, perturbation of mind, equilibrium, at least a certain uncertainty in people today, there wasn't 20 years, 25 years ago, 30 years ago, forty years.
+Oh, it means, Art, not to put a tooth in it, as they say in the English. It means that the prince has a wider kingdom than he had when we started off in 1970. Anyway, that means he has a wider clientele, and therefore does. See, Art. Then I don't know if you've noticed this, but there's a certain disturbance, perturbation of mind, equilibrium, at least a certain uncertainty in people today, there wasn't 20 years, 25 years ago, 30 years ago, 40 years.
 
 [01:17:15] Art Bell:  
 I have noticed, believe me.

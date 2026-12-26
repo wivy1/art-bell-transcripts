@@ -954,7 +954,7 @@ All right, ask Joy. Can she tell us what the ships look like on the inside, and 
 Well, the next big event will be California. That's not, you know, a big surprise. And there's some other stuff going on in the Baltic Sea region.
 
 [00:54:44] Art Bell:  
-All right, I'll say this, Doing a talk show, and I do a weekday talk show that concentrates more on current events, you know, all the stuff you were talking about earlier. I've noticed over the last decade or twelve years, doing it inevitably, that events are quickening socially, economically, politically, geophysically, every area you can talk about. I call it the quickening.
+All right, I'll say this, Doing a talk show, and I do a weekday talk show that concentrates more on current events, you know, all the stuff you were talking about earlier. I've noticed over the last decade or 12 years, doing it inevitably, that events are quickening socially, economically, politically, geophysically, every area you can talk about. I call it the quickening.
 
 [00:55:06] Joy Gilbert:  
 Yeah.

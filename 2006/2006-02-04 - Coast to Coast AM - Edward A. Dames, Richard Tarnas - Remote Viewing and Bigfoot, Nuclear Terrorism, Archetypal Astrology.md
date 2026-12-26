@@ -425,7 +425,7 @@ Well, as I've said years ago, a point is going to be reached where we, for insta
 How quickly is it actually going to lead to serious agricultural problems?
 
 [00:26:59] Edward A. Dames:  
-Ten years.
+10 years.
 
 [00:27:01] Art Bell:  
 10 years. That's fast. That's very fast.

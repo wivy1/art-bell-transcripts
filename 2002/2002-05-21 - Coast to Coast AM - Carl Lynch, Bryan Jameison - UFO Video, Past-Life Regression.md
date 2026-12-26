@@ -2552,10 +2552,10 @@ Yeah, it's a real book.
 How long did it take you to write this?
 
 [02:34:24] Bryan Jameison:  
-Thirty-three years.
+33 years.
 
 [02:34:25] Art Bell:  
-Thirty-three years, 341 pages, big book.
+33 years, 341 pages, big book.
 
 [02:34:28] Bryan Jameison:  
 Yeah.

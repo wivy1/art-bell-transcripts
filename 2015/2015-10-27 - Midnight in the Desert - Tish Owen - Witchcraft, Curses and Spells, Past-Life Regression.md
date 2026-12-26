@@ -954,7 +954,7 @@ If you believe in reincarnation,
 Do you?
 
 [00:57:54] Tish Owen:  
-Yes, I think it's the only thing that logically makes sense. I think that to be created and walk this earth and all we get is a fourscore and ten, and that's it. Is not logical. A logical being who set things in motion, as I believe there is, would not. It's just not logical. And you can't learn in seventy years or eighty years or my mother's 98. So you know however many years you have, you can't learn all the things that you need to learn. You can't understand how, under all circumstances, that we treat people well-that that racism is bad-that all those things-you can't have all the experiences; you can't learn everything you need to learn in seventy years, or eighty years, or even ninety-eight years. Isn't that a waste to not come back?
+Yes, I think it's the only thing that logically makes sense. I think that to be created and walk this earth and all we get is a fourscore and ten, and that's it. Is not logical. A logical being who set things in motion, as I believe there is, would not. It's just not logical. And you can't learn in 70 years or 80 years or my mother's 98. So you know however many years you have, you can't learn all the things that you need to learn. You can't understand how, under all circumstances, that we treat people well-that that racism is bad-that all those things-you can't have all the experiences; you can't learn everything you need to learn in 70 years, or 80 years, or even 98 years. Isn't that a waste to not come back?
 
 [00:58:51] Art Bell:  
 Sure. You said that people have come to you to have a curse removed, and in most cases, you don't think there is a curse upon them. Have you found any cases where there was a curse upon them?

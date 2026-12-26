@@ -59,7 +59,7 @@ Well, right now the temperature we keep our patients at is at minus 320 degrees 
 Wow!
 
 [00:13:02] Brian Shock:  
-Yeah, that's pretty cold. It's the boiling point of liquid nitrogen, and we've estimated that at that temperature we probably have oh well at least 10,000 years to wait, and maybe more on the order of a million years or so. Hopefully, it won't take anywhere near that time.
+Yeah, that's pretty cold. It's the boiling point of liquid nitrogen, and we've estimated that at that temperature we probably have oh well at least 10,000 years to wait, and maybe more on the order of 1 million years or so. Hopefully, it won't take anywhere near that time.
 
 [00:13:23] Art Bell:  
 Not the way things are going. And we will get to some of that, but minus 320 degrees Fahrenheit. How are you able to keep anything that cold constantly?

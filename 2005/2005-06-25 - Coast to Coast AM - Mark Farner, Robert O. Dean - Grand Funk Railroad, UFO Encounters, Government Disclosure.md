@@ -626,13 +626,13 @@ It has been, hasn't it? Actually, how long, Robert?
 Oh, I think you had me on Art over 10 years ago.
 
 [00:41:28] Art Bell:  
-Ten years ago.
+10 years ago.
 
 [00:41:29] Robert O. Dean:  
 Yeah.
 
 [00:41:31] Art Bell:  
-Ten years ago.
+10 years ago.
 
 [00:41:31] Robert O. Dean:  
 '95, '96, I think.

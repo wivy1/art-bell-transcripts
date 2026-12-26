@@ -2871,7 +2871,7 @@ More to the point, whether or not it was created, does have it having a beginnin
 Then
 
 [03:17:38] Caller 45 (Mark):  
-That would mean that everything in the universe, all matter, all energy, would have to also be eternal. That would mean that the atoms and molecules that make up various parts of our very Earth, although they may have at one point come from some other source, but they would have to be eternal in age. You couldn't age them. You couldn't say they're four billion years old or they're ten billion years old.
+That would mean that everything in the universe, all matter, all energy, would have to also be eternal. That would mean that the atoms and molecules that make up various parts of our very Earth, although they may have at one point come from some other source, but they would have to be eternal in age. You couldn't age them. You couldn't say they're 4 billion years old or they're 10 billion years old.
 
 [03:17:59] Art Bell:  
 Yes,

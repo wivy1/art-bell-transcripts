@@ -809,7 +809,7 @@ But it doesn't say when, does it?
 No. And see what they have said about
 
 [01:29:07] George Noory:  
-That could be fifty years from now, a hundred years from now.
+That could be 50 years from now, 100 years from now.
 
 [01:29:09] Michael Horn:  
 It could be, but you see, then again, there's things that point to these things happening more soon because they're talking about again a third pope. You know, is it going to be 50 years that this pope? One of the things that was said that led us to believe that if this thing comes, it's coming sooner is that they state that the actual beginning of what we call the Aquarian Age or the Golden Age happens about 2029, and that most of these things would have fulfilled themselves if they're going to prior to 2029. And all the different invasions that they describe, the different forces that go into different countries, even an extraterrestrial force that would align itself against the West, championing this is where they talk about there is another race that could interfere and come on the side of the third world countries, I mean, these things are all in this material, and there's no time frame. And they stated the following as best they remember.

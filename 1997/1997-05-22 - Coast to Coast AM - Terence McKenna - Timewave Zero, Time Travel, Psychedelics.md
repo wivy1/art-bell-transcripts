@@ -1381,7 +1381,7 @@ Well, I think that we have encountered these things. I think the enormous creati
 I've got one final question I've got to pose to you with regard to our discussion on the internet. I interviewed Charles Ostman, an expert in nanotechnology. He predicts that within the next few years, or even less, we will begin to encounter sentient entities within the internet.
 
 [02:18:38] Terence McKenna:  
-Artificial intelligences. I believe that will happen. Hans Moravec has written a lot about this. He would be a guy for your show, Art, and he's talked about how these AIs, these artificial intelligences, they learn 50,000 times faster than a human being. Well, you turn one loose on the internet, where it can talk to all these computers, it can make fifty thousand years of progress in one year. Moravec thinks we're not even going to know what hit us when these things come into being.
+Artificial intelligences. I believe that will happen. Hans Moravec has written a lot about this. He would be a guy for your show, Art, and he's talked about how these AIs, these artificial intelligences, they learn 50,000 times faster than a human being. Well, you turn one loose on the internet, where it can talk to all these computers, it can make 50,000 years of progress in one year. Moravec thinks we're not even going to know what hit us when these things come into being.
 
 [02:19:12] Art Bell:  
 Listen, time as we must measure it is coming to a close. How many books have you written?

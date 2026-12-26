@@ -692,10 +692,10 @@ Ah, yeah,
 Yeah, yes,
 
 [01:06:36] Art Bell:  
-Six thousand years ago.
+6,000 years ago.
 
 [01:06:38] Carl Edward Baugh:  
-Six thousand years ago.
+6,000 years ago.
 
 [01:06:40] Art Bell:  
 Well, oh gosh, Doctor. Then all right. Well, I'll let everybody else asks you about that, and they surely will. Describe to me that what our world looked like, what our world was like before the big flood.

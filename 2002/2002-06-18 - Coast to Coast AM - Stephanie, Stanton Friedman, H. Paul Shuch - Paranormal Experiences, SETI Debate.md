@@ -1000,10 +1000,10 @@ That's true.
 There's one other point about this. These two stars are roughly 1 billion years older than the sun.
 
 [00:58:05] Art Bell:  
-A billion years.
+1 billion years.
 
 [00:58:06] Stanton Friedman:  
-A billion years. And from a planet around one, looking over at the other, it'd be 25 times brighter than Sirius is say to us. It would be awful bright, and you could directly observe planets around the other star from a planet around one looking over at the other. We have trouble right now directly observing anything useful about other stars. So you'd expect that there would be earlier interstellar travel.
+1 billion years. And from a planet around one, looking over at the other, it'd be 25 times brighter than Sirius is say to us. It would be awful bright, and you could directly observe planets around the other star from a planet around one looking over at the other. We have trouble right now directly observing anything useful about other stars. So you'd expect that there would be earlier interstellar travel.
 
 [00:58:31] H. Paul Shuch:  
 You're absolutely right, and in fact, eclipsing binaries make very, very attractive SETI candidates for several reasons. One of which, of course, is if there are planets around two nearby stars, members of a binary pair. If those planets are there, they know about the planets around their neighboring stars. There will be eventually travel between them, even before there is travel, and perhaps even after there will be communications between them. And whatever form that communication might take, if the alignment happens to be edge on toward us, we have an opportunity to observe that communication.

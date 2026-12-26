@@ -98,10 +98,10 @@ What they would do is take them out of the cooling ponds, as as I said at Calver
 And how long will this stuff have to be safely stored?
 
 [00:15:09] Harry Reid:  
-Ten thousand years, the way they have it now.
+10,000 years, the way they have it now.
 
 [00:15:11] Art Bell:  
-Ten thousand years.
+10,000 years.
 
 [00:15:12] Harry Reid:  
 10,000 years. That's why the that's why leaving it where it is and letting the scientists work on it. I mean, we have a number of very interesting proposals. Senator Menendez, a Republican from the state of New Mexico, and I do work together on the Energy and Water Subcommittee and Appropriations. We appropriate $22 billion a year every year. Some of that goes to a lot of research at the labs. New Mexico has two labs. California has one. There are a number of other ones, and we think there's some really interesting things that can be done. We had a great program at Clinch River in Tennessee during the '70s and early '80s. '80s that was knocked out because they were afraid plutonium would get in the hands of the Soviets. Had we stayed on that program, we wouldn't need a Nevada test site. I mean, I'm sorry, Yucca Mountain.
@@ -2197,10 +2197,10 @@ What they would do is take them out of the cooling ponds, as as I said at Calver
 And how long will this stuff have to be safely stored?
 
 [02:18:13] Harry Reid:  
-Ten thousand years, the way they have it now.
+10,000 years, the way they have it now.
 
 [02:18:15] Art Bell:  
-Ten thousand years.
+10,000 years.
 
 [02:18:16] Harry Reid:  
 10,000 years. That's why that's why leaving it where it is, letting the scientists work on it. I mean, we have a number of very interesting proposals. Senator Menendez, a Republican from the state of New Mexico, and I do work together on the Energy and Water Subcommittee and Appropriations. We appropriate $22 billion a year every year. Some of that goes to a lot of research at the labs. New Mexico has two labs. California has one. There are a number of other ones, and we think there's some really interesting things that can be done. We had a great program at Clinch River in Tennessee during the 70s and early 80s. 80s that was knocked out because they were afraid plutonium would get in the hands of the Soviets. Had we stayed on that program, we wouldn't even have Nevada test site. I mean, I'm sorry, the Yucca Mountain.

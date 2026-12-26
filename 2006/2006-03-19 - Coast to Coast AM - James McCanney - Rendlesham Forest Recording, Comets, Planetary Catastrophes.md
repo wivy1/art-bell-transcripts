@@ -906,7 +906,7 @@ The whole evolution of man, the story that they came out of the cradle of civili
 Living in a city along the west coast of what is now Peru.
 
 [01:03:54] Art Bell:  
-Fine. Try and explain to me, James, if you can. I've always wanted to know how a civilization, for example, ours right now, could, in I don't know, less than a million years certainly, just disappear and not leave really a trace. I mean, just
+Fine. Try and explain to me, James, if you can. I've always wanted to know how a civilization, for example, ours right now, could, in I don't know, less than 1 million years certainly, just disappear and not leave really a trace. I mean, just
 
 [01:04:15] James McCanney:  
 Oh.

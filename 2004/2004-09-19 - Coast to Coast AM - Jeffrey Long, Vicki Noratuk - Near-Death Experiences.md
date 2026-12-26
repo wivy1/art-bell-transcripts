@@ -2210,7 +2210,7 @@ Are you looking? You mentioned communication. Communication. Well, I do shows wi
 Yeah, very little. I sure don't know a whole. My plate is so full with my very busy full time practice and the you know near death experience, after death communication, out of body experience thing. I just really wouldn't be able to comment much on some of these other phenomena. You know, I've heard of them, of course, and I think they're very important and significant. I'd love to have more time to learn about them, but gosh, Art, I just don't.
 
 [02:47:59] Art Bell:  
-Right. Okay. What about follow-ups to NDE patients? Five years, eight years, ten years down from their experience, what do you find?
+Right. Okay. What about follow-ups to NDE patients? Five years, eight years, 10 years down from their experience, what do you find?
 
 [02:48:10] Jeffrey Long:  
 Yes, there was actually a very large study out of the Netherlands in which they talked to people that had coded cardiac arrest specifically.

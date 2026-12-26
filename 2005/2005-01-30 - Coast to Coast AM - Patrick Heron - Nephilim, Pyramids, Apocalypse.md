@@ -1301,7 +1301,7 @@ But it's giving the overall picture. What we spoke of earlier with the wars, fam
 But in terms of the timing being ahead of, just ahead of these events.
 
 [02:19:57] Patrick Heron:  
-Well, there's no timing for the rapture, but we're giving the broad outlook, the broad brushstrokes of the end time scenario, and that's what we're seeing now. The Jews are back in Israel. Everything is placed. The writing is on the wall. So whether that's one year, five years, or twenty-five years, I don't know. I believe it's going to happen in my lifetime.
+Well, there's no timing for the rapture, but we're giving the broad outlook, the broad brushstrokes of the end time scenario, and that's what we're seeing now. The Jews are back in Israel. Everything is placed. The writing is on the wall. So whether that's one year, five years, or 25 years, I don't know. I believe it's going to happen in my lifetime.
 
 [02:20:16] Art Bell:  
 Okay.

@@ -626,7 +626,7 @@ I have no idea. I'm you know no one generally accuses theoretical cosmologists o
 Okay,
 
 [01:24:19] Sean Carroll:  
-And the other possibility is that life happens all the time, and civilizations develop and they destroy themselves. Also very possible. Once we get to be powerful, in a certain sense of the word, we turn on all sorts of ways to destroy our own planet that we didn't have back when we were hunters and gatherers. I think that global warming and global climate change is something that is potentially disastrous, that we don't know what's going on, and who knows? It could, you know, a hundred years from now, two hundred years from now, make things really sort of disastrously bad for us.
+And the other possibility is that life happens all the time, and civilizations develop and they destroy themselves. Also very possible. Once we get to be powerful, in a certain sense of the word, we turn on all sorts of ways to destroy our own planet that we didn't have back when we were hunters and gatherers. I think that global warming and global climate change is something that is potentially disastrous, that we don't know what's going on, and who knows? It could, you know, 100 years from now, 200 years from now, make things really sort of disastrously bad for us.
 
 [01:24:55] Art Bell:  
 Oh yes.

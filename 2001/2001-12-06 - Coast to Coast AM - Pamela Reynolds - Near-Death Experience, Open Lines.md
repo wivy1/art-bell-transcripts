@@ -731,10 +731,10 @@ Yeah. So somehow, in your case, they discovered you had this. How?
 Well, I had excruciating headaches for about 10 years, and was first diagnosed with migraine syndrome.
 
 [00:45:36] Art Bell:  
-Ten years.
+10 years.
 
 [00:45:37] Pamela Reynolds:  
-Ten years.
+10 years.
 
 [00:45:38] Art Bell:  
 My God.

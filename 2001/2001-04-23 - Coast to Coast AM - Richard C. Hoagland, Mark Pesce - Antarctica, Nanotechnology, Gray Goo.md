@@ -1940,7 +1940,7 @@ We did. And now it's likely that a human being is being cloned somewhere.
 Indeed.
 
 [02:21:04] Mark Pesce:  
-And so we now are faced with all of the ethical issues that come from that. And this, we have a little bit more lead time. We have at least a good five years, probably a good ten years, before we really have to be able to say this is how we're going to approach this problem.
+And so we now are faced with all of the ethical issues that come from that. And this, we have a little bit more lead time. We have at least a good five years, probably a good 10 years, before we really have to be able to say this is how we're going to approach this problem.
 
 [02:21:21] Art Bell:  
 Yeah, but in terms of observed human social evolution, 5 or 10 years, well, I just don't know, Mark. Anyway, listen, we've got a lot of phone calls, and so let us begin. Wildcard line, you're on the air with Mark Pesce. Hi.

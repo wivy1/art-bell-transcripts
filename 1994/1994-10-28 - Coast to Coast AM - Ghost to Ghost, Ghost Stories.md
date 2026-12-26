@@ -1063,10 +1063,10 @@ Until we moved.
 Which was how long?
 
 [01:14:21] Caller 15:  
-Thirteen years.
+13 years.
 
 [01:14:22] Art Bell:  
-Thirteen years.
+13 years.
 
 [01:14:26] Caller 15:  
 After the people that came in to drive out whatever was in the house, the activities kind of slowed down a little bit for a short time, but then it started again. And I don't think anyone lives in that house for very long periods of time.
@@ -1078,7 +1078,7 @@ Is that in the state of Illinois?
 Yes, it is.
 
 [01:14:48] Art Bell:  
-Well, that's quite a story, and I'm glad you made it through it all right. I don't think I could have handled thirteen years of that, or even 13 days.
+Well, that's quite a story, and I'm glad you made it through it all right. I don't think I could have handled 13 years of that, or even 13 days.
 
 [01:14:56] Caller 15:  
 Well, now if I move into a new house, if I have any, like, if I feel any presence, there is no way that I would live there.

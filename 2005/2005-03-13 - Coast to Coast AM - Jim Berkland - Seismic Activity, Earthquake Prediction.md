@@ -1486,7 +1486,7 @@ Yes.
 Huh.
 
 [01:54:18] Art Bell:  
-Another area I want to ask you about is the sun. I watch the eruptions on the sun, and of course it has eleven-year or twenty-two-year cycles, depending on how you want to look at it. And I have, because of my hobby with ham radio, I've watched solar cycles very carefully and might see some correlation with what goes on in the sun. Anything there?
+Another area I want to ask you about is the sun. I watch the eruptions on the sun, and of course it has 11-year or 22-year cycles, depending on how you want to look at it. And I have, because of my hobby with ham radio, I've watched solar cycles very carefully and might see some correlation with what goes on in the sun. Anything there?
 
 [01:54:39] Jim Berkland:  
 Big time. And five years ago, I would have scoffed at it. How can something on sun affect earthquakes? There's no mechanism. Well, just look at the facts. We, within two days of the World Series quake, there was a huge solar flare, X13.

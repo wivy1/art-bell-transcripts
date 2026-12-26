@@ -1480,7 +1480,7 @@ Well, that's a I think that's a very interesting point. And let me discuss that 
 Sure.
 
 [01:49:51] J. Richard Gott III:  
-And so if one of them, you know, say a billion years ago and you know 500 million light-years away had produced this, then we would already be engulfed in this bubble, so we wouldn't be having this conversation. So there are some limits on that kind of catastrophe that we could set by the fact that we're still here talking about it, but many civilizations may, as you say, may blow themselves up or come to a bad end because the again because we're having this conversation on Earth, we have not yet successfully you know colonized the galaxy and so forth, and so many civilizations may the typical one may typically not get off its planet, and you wonder why that might be.
+And so if one of them, you know, say 1 billion years ago and you know 500 million light-years away had produced this, then we would already be engulfed in this bubble, so we wouldn't be having this conversation. So there are some limits on that kind of catastrophe that we could set by the fact that we're still here talking about it, but many civilizations may, as you say, may blow themselves up or come to a bad end because the again because we're having this conversation on Earth, we have not yet successfully you know colonized the galaxy and so forth, and so many civilizations may the typical one may typically not get off its planet, and you wonder why that might be.
 
 [01:50:49] Art Bell:  
 And that might be one answer. All right. A little while ago, you said something I'd like to explore. You said since the Big Bang, we've been expanding and creating more and more energy. You said that, right?

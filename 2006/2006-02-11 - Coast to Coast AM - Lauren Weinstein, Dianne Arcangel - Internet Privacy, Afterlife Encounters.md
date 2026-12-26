@@ -134,7 +134,7 @@ Which is that people according to various interpretations of the law. People hav
 Yeah, I've been reading about that lately. That the original lifetime they thought for CDs is all wet, and that they're actually going to deteriorate pretty quickly.
 
 [00:10:02] Lauren Weinstein:  
-Yeah, well, they did all those numbers they came up with originally were based on you know because obviously no one's been around for a hundred years with CDs to really sit around and see what happens.
+Yeah, well, they did all those numbers they came up with originally were based on you know because obviously no one's been around for 100 years with CDs to really sit around and see what happens.
 
 [00:10:10] Art Bell:  
 Right.

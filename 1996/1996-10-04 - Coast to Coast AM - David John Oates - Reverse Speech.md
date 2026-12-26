@@ -2220,7 +2220,7 @@ And you've been working on this for
 13 years. I started when I was twenty-seven.
 
 [01:50:02] Art Bell:  
-Thirteen years.
+13 years.
 
 [01:50:03] David John Oates:  
 Yeah.

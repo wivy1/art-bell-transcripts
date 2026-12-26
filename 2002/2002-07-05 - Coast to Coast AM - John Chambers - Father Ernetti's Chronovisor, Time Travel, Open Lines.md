@@ -537,7 +537,7 @@ And it was well written by Baird Spalding, and it's a five-volume book. And this
 Really? Mm-hmm. Sounds like the Chronovisor, doesn't it?
 
 [01:04:44] Caller 2:  
-Yeah, and he Baird Spalding worked with Dr. Steinmetz for about nine years on this, and ultimately, let's see, they were able to go back in time, and Dr. Steinmetz said they could go back to one million years.
+Yeah, and he Baird Spalding worked with Dr. Steinmetz for about nine years on this, and ultimately, let's see, they were able to go back in time, and Dr. Steinmetz said they could go back to 1 million years.
 
 [01:05:06] Art Bell:  
 My God.
@@ -546,10 +546,10 @@ My God.
 Yeah.
 
 [01:05:07] Art Bell:  
-A million years.
+1 million years.
 
 [01:05:08] Caller 2:  
-A million years, right? And so, but the first event that they tested was.
+1 million years, right? And so, but the first event that they tested was.
 
 [01:05:13] Art Bell:  
 Well, may I ask a question?

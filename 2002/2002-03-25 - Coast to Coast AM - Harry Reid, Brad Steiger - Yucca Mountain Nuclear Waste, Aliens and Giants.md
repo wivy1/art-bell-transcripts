@@ -83,7 +83,7 @@ And how long will this stuff have to be safely stored?
 10,000 years, the way they have it now.
 
 [00:12:28] Art Bell:  
-Ten thousand years.
+10,000 years.
 
 [00:12:29] Harry Reid:  
 10,000 years. That's why leaving it where it is and letting the scientists work on it. I mean, we have a number of very interesting proposals. Senator Domenici, a Republican from the state of New Mexico, and I do work together on the Energy and Water Subcommittee and Appropriations, we appropriate $22 billion a year every year. Some of that goes to a lot of research at the labs. New Mexico has two labs. California has one. There are a number of other ones, and we think there's some really interesting things that can be done. We had a great program at Clinch River in Tennessee during the '70s and early '80s. That was knocked out because they were afraid plutonium would get in the hands of the Soviets. Had we stayed on that program, we wouldn't need Nevada Test Site. I mean, I'm sorry, Yucca Mountain.

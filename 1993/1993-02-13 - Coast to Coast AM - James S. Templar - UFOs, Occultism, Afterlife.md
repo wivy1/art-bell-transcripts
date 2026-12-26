@@ -2392,7 +2392,7 @@ There's nothing. I know that I'm on the path of right, just like you believe you
 Well, that's the whole point. You see, an objective person has a threshold of evidence which he will consider before he'll draw the conclusion that he's absolutely right. You have no threshold of evidence.
 
 [02:10:17] James S. Templar:  
-I believe in investigating everything, and you believe in investigating nothing, 'cause you have a dogma that you believe in, a dogma that hasn't served this world for two thousand years.
+I believe in investigating everything, and you believe in investigating nothing, 'cause you have a dogma that you believe in, a dogma that hasn't served this world for 2,000 years.
 
 [02:10:21] Caller 44:  
 Wrong. Wrong. Read a book called Evidence That Demands a Verdict. Read a book that's entitled Evidence That Demands a Verdict, and then you can tell me that my faith is -

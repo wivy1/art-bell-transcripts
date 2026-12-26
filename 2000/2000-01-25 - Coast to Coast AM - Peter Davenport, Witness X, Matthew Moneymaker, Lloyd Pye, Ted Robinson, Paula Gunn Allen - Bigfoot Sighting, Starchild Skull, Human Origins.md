@@ -959,7 +959,7 @@ Right.
 And.
 
 [01:10:18] Lloyd Pye:  
-Nine hundred years.
+900 years.
 
 [01:10:19] Art Bell:  
 900 years old.

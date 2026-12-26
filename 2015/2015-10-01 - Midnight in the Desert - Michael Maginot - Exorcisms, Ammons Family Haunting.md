@@ -128,7 +128,7 @@ But the demon working that doesn't really want that experience. They want to int
 Right, Father, have you ever- in how long have you been a priest now? How many years?
 
 [00:22:01] Michael Maginot:  
-Thirty-two years.
+32 years.
 
 [00:22:02] Art Bell:  
 32 years. In that time, have you ever had weak moments in your own faith, or have you felt your faith challenged? That's a hard question. You can say I'd rather not answer that.

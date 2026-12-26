@@ -1280,7 +1280,7 @@ Right. So basically, we're not the. I guess it's a terminology thing that kind o
 Yes, but
 
 [02:15:52] Kevin Ryerson:  
-I think your points are very legitimately taken, and believe me, I accept the arguments that you make, in particular about the need of humankind to be to show a little humility in relationship to the age of the planet. In the sense, you know, that we have been here maybe consciously, even by esoteric history, say about a million years, which is just a drop in the bucket. And I think that humanity needs to show some humility in relationship to the awesome responsibility of being here on the planet.
+I think your points are very legitimately taken, and believe me, I accept the arguments that you make, in particular about the need of humankind to be to show a little humility in relationship to the age of the planet. In the sense, you know, that we have been here maybe consciously, even by esoteric history, say about 1 million years, which is just a drop in the bucket. And I think that humanity needs to show some humility in relationship to the awesome responsibility of being here on the planet.
 
 [02:16:23] Art Bell:  
 There you are. West of the Rockies. You're on the air with Kevin Ryerson. Hi.

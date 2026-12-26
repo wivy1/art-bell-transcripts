@@ -287,7 +287,7 @@ Yeah.
 So, really, in a way, if what you're saying about information is true, then that is a kind of immortality, isn't it?
 
 [00:58:17] Charles Seife:  
-It is. It's the only immortality there is, in some sense. As the universe changes, as the universe morphs, the our sun will expand and die. I mean, in only a billion years or so, this planet is going to be inhabitable. Our cities will be destroyed, but the information that we create and the information within us might-
+It is. It's the only immortality there is, in some sense. As the universe changes, as the universe morphs, the our sun will expand and die. I mean, in only 1 billion years or so, this planet is going to be inhabitable. Our cities will be destroyed, but the information that we create and the information within us might-
 
 [00:58:38] Art Bell:  
 Lives on. Maybe that is the only kind of immortality. All right, we're obviously at a break point. That's what the music means. So hold tight. Charles Seife is my guest, and I guess you can already kind of get a sense of what we're talking about. It's definitely right down my alley. Information, like energy, cannot be destroyed. Question mark. I'm Art Bell, and be your tomorrows very quickly. I've got an interesting angle to discuss with Charles in a moment. Medium really is one of my favorite TV shows, and a recent one will kind of demonstrate exactly what we're talking about in a moment.

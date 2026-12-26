@@ -269,7 +269,7 @@ But yeah, so it's a free download. We have some behind-the-scenes stuff posted t
 All right, staying on topic of UFOs, you've got an upcoming full theatrical release called 701. Why? What does 701 mean?
 
 [00:50:09] Tobias McGriff:  
-Well, 701 is the you know Project Blue Book. Obviously, is the government's effort to look into UFO sightings. The two main things they were looking for is to determine if UFOs were a threat to our national security, and they also wanted to scientifically analyze any data. Well, they end up collecting about oh well over 12,000 UFO cases. When they get to the end of this thing, you know, and which is what seventeen years, what '52 to '69 is when it was discontinued.
+Well, 701 is the you know Project Blue Book. Obviously, is the government's effort to look into UFO sightings. The two main things they were looking for is to determine if UFOs were a threat to our national security, and they also wanted to scientifically analyze any data. Well, they end up collecting about oh well over 12,000 UFO cases. When they get to the end of this thing, you know, and which is what 17 years, what '52 to '69 is when it was discontinued.
 
 [00:50:40] Art Bell:  
 Right.

@@ -975,7 +975,7 @@ Or in twenty years' time, a few million stars.
 Wow.
 
 [01:25:13] Seth Shostak:  
-And so that's you know such an interesting number. That's such a big sample that to me that sounds like we may you know get the jackpot. And that's not a hundred years from now. That's you know within the next one or two decades. So you know I think that to say hey now it's time to give up. It would be like pulling back, you know, Chris Columbus one week out of Spain.
+And so that's you know such an interesting number. That's such a big sample that to me that sounds like we may you know get the jackpot. And that's not 100 years from now. That's you know within the next one or two decades. So you know I think that to say hey now it's time to give up. It would be like pulling back, you know, Chris Columbus one week out of Spain.
 
 [01:25:35] Art Bell:  
 Is Arecibo keeping up with the very latest computer technology?

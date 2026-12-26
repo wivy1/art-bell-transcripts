@@ -1710,7 +1710,7 @@ Well, we're not going to be able to stop it. It's already actually the wheels ha
 Yeah.
 
 [02:49:45] Caller 17 (Kevin):  
-What we're witnessing is the manifestation of something that's taken a very long time, actually close to six thousand years to unfold. It's a prophetic legacy that we're all involved in, whether we know it or like it or care to be. What's going to happen ultimately is we're going to have a thermonuclear war.
+What we're witnessing is the manifestation of something that's taken a very long time, actually close to 6,000 years to unfold. It's a prophetic legacy that we're all involved in, whether we know it or like it or care to be. What's going to happen ultimately is we're going to have a thermonuclear war.
 
 [02:50:09] Art Bell:  
 Wow.

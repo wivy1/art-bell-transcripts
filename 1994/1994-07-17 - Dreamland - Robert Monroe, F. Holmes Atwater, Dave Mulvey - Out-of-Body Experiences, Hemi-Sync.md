@@ -649,7 +649,7 @@ Yes, sir. And they do in turn, and there is a. We have a postgraduate study on t
 I do.
 
 [00:58:35] Robert Monroe:  
-Somebody has been wandering around in 23 and not knowing what to do, and bewildered for maybe a hundred years.
+Somebody has been wandering around in 23 and not knowing what to do, and bewildered for maybe 100 years.
 
 [00:58:41] Art Bell:  
 Right. Okay. Well, that leads me to this. You discuss the concept of time being a physical, earthly phenomenon.

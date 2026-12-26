@@ -506,7 +506,7 @@ All except one.
 The only thing I can look at that really wasn't man-made was the fire down at Pendleton from live fire rounds down there. Everything else seems to be man-made.
 
 [00:39:59] Art Bell:  
-Huh? You think we've always been this way, Moody? Our society? You think it's always been this way? You think twenty years ago, thirty years ago, it happened like this?
+Huh? You think we've always been this way, Moody? Our society? You think it's always been this way? You think 20 years ago, 30 years ago, it happened like this?
 
 [00:40:11] Caller 7 (Moody):  
 No, I've been in the same neighborhood, the same house for 32 years. I've looked at fires in and out of California for many years. I've never seen anything like the firestorms we're having now. Not the multiplicity. I mean, just multiple fires and they're going off one behind the other, just enough time to get to the next site.

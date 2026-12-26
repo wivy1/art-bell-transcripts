@@ -2819,7 +2819,7 @@ But.
 But he's always been years ahead of his time.
 
 [02:47:15] Caller 19 (Ken):  
-Hindsight is 20/20. Take some twenty-year-old 73 magazines and some twenty-year-old QST magazines.
+Hindsight is 20/20. Take some 20-year-old 73 magazines and some 20-year-old QST magazines.
 
 [02:47:22] Art Bell:  
 You got it.

@@ -2718,7 +2718,7 @@ And these long-period comets are one of the aspects of the impact threat that yo
 Pretty small. That's really interesting. Now, when you say long-period comet, is it possible that a comet would begin coming toward us, a comet that we have never seen before? Doesn't mean it hadn't been around before, but maybe the last time around was, I don't know, 1 million years ago.
 
 [03:04:32] Roy A. Tucker:  
-That's not implausible. Yeah, some of these comets have huge orbits that take them out to what's called the Oort cloud, a distance of some tens of thousands of astronomical units. It's not implausible to discuss orbital periods that are tens, hundreds of thousands of years, perhaps even as much as a million years. Although that would be a bit extreme.
+That's not implausible. Yeah, some of these comets have huge orbits that take them out to what's called the Oort cloud, a distance of some tens of thousands of astronomical units. It's not implausible to discuss orbital periods that are tens, hundreds of thousands of years, perhaps even as much as 1 million years. Although that would be a bit extreme.
 
 [03:04:55] Art Bell:  
 Okay.

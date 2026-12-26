@@ -1408,7 +1408,7 @@ Yes, I think this. You know, remember this is 2004, not 1954.
 So true.
 
 [01:31:08] Steven M. Greer:  
-Fifty years later, forty years later, thirty years later, there are very few people who don't believe that there's the potential for life in the universe. I think the numbers are up 60, 70%. In some polls, the majority of Americans believe UFOs are real and the government's lying. I know more than the number of people who voted for any recent past U.S. president. So the point I make is this: there's this sort of patriarchal condescension that the masses can't take it. When in reality, that's only cover for them keeping it secret for completely old-fashioned reasons.
+50 years later, 40 years later, 30 years later, there are very few people who don't believe that there's the potential for life in the universe. I think the numbers are up 60, 70%. In some polls, the majority of Americans believe UFOs are real and the government's lying. I know more than the number of people who voted for any recent past U.S. president. So the point I make is this: there's this sort of patriarchal condescension that the masses can't take it. When in reality, that's only cover for them keeping it secret for completely old-fashioned reasons.
 
 [01:31:44] Art Bell:  
 Well, look, though, I talk to people like you know the head of SETI who says two things. One, look, Art. If we get a signal from you know 90 or 100 light years away, I think that information would be absorbed quite readily by the American people. There'd be lots of debate and shock and surprise and happiness and sadness and all of that. But we'd absorb it because they're 90 or 100 million light years away. That's one scenario. Another scenario is they decide to land.

@@ -599,7 +599,7 @@ First of all, we are talking about civilizations, trillions now, trillions of ye
 Right.
 
 [01:06:09] Michio Kaku:  
-When you see the local TV stations talk about flying saucers from outer space, you're talking about a civilization maybe a few thousand years, maybe a million years at maximum, more advanced than us. Right.
+When you see the local TV stations talk about flying saucers from outer space, you're talking about a civilization maybe a few thousand years, maybe 1 million years at maximum, more advanced than us. Right.
 
 [01:06:20] Art Bell:  
 Yes.

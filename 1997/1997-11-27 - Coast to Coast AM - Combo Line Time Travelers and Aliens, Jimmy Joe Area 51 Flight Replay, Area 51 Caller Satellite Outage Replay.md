@@ -1792,7 +1792,7 @@ Yeah. I was I'm retired. I was a I had the flu for a couple weeks, so I'm a litt
 That's all right. I we understand. Plus you're retired, so I mean you're aging now. But you were for how many years?
 
 [01:32:31] Caller 17 (Leroy Brown):  
-Twenty years.
+20 years.
 
 [01:32:32] Art Bell:  
 20 years. You were a man in black.

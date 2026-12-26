@@ -2246,7 +2246,7 @@ That's exactly right because the thing which kills us off also makes us smarter,
 A death and a birth,
 
 [02:48:11] Richard C. Hoagland:  
-And exactly, and someone has left us clues. Now, when you read Bauval and Hancock, what they have figured out from the Egyptian texts is that there is an actual body of folks, real guys, called the Followers of Horus, who, if you read the text closely, after the catastrophe, took it upon themselves to rebuild that which had been lost. Now, imagine the intestinal fortitude, the moral certainty, the level of integrity required to plan not for two years or four years, election cycle or twenty years, a generation, but for thousands of years, a small group of think of them as priests or monks or initiates or whatever, pass on from father to son or daughter to mother to daughter or whatever,
+And exactly, and someone has left us clues. Now, when you read Bauval and Hancock, what they have figured out from the Egyptian texts is that there is an actual body of folks, real guys, called the Followers of Horus, who, if you read the text closely, after the catastrophe, took it upon themselves to rebuild that which had been lost. Now, imagine the intestinal fortitude, the moral certainty, the level of integrity required to plan not for two years or four years, election cycle or 20 years, a generation, but for thousands of years, a small group of think of them as priests or monks or initiates or whatever, pass on from father to son or daughter to mother to daughter or whatever,
 
 [02:49:06] Art Bell:  
 Guardians,

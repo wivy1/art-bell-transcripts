@@ -2501,10 +2501,10 @@ Yes, sir. Yes. Can I ask you, what is the? I heard someone brought this up befor
 Gays in the military. All right. Okay. All right. Well, go ahead and answer. You were in the military for how many years?
 
 [02:37:26] David Adair:  
-Ten years.
+10 years.
 
 [02:37:27] Art Bell:  
-Ten years.
+10 years.
 
 [02:37:30] David Adair:  
 Hey, like if they keep it contained to themselves, it's their personal preference, and they don't interfere with me or any of my thought processes during my normal course of daily life and living. That is their business.

@@ -944,7 +944,7 @@ Well, Area 51 are no ETs. I've talked about what's there and at great length. It
 ETs,
 
 [01:23:33] Edward A. Dames:  
-There. The Grays appear to be real, and they appear to be probably, I'd say, nominally a hundred thousand years, or possibly a hundred million years, in advance of us. They can do virtually anything they want, and they do. In fact, we'll have more to say about what they do when we publish our report on the website on the Chupacabra and related incident events.
+There. The Grays appear to be real, and they appear to be probably, I'd say, nominally 100,000 years, or possibly 100 million years, in advance of us. They can do virtually anything they want, and they do. In fact, we'll have more to say about what they do when we publish our report on the website on the Chupacabra and related incident events.
 
 [01:23:58] Art Bell:  
 You're publishing a report on the Chupacabra. Chupacabra.

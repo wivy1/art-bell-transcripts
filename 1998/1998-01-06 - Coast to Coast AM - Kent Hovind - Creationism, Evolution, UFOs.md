@@ -410,7 +410,7 @@ No, it doesn't. The only way you're going to get six thousand is by adding up th
 So there's no scientific method of proving what you believe that the Earth is 6,000 years old.
 
 [00:36:00] Kent Hovind:  
-There are indicators. If I told you that the radio station that you work from is four thousand years old, it would be fairly easy for you to prove I'm wrong. You could, you know, look and say, "Hey, there's wiring built into the walls. Electric wiring wasn't made until a hundred years ago." So you have effectively limited it down to the last hundred years.
+There are indicators. If I told you that the radio station that you work from is 4,000 years old, it would be fairly easy for you to prove I'm wrong. You could, you know, look and say, "Hey, there's wiring built into the walls. Electric wiring wasn't made until a hundred years ago." So you have effectively limited it down to the last hundred years.
 
 [00:36:18] Art Bell:  
 Okay.
