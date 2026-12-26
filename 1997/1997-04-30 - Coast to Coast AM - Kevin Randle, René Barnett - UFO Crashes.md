@@ -161,7 +161,7 @@ And people ought to know. Every time I have somebody on, as a matter of fact, yo
 Yes.
 
 [00:11:49] Art Bell:  
-And people go absolutely nuts trying to find strange universe. I get a million faxes saying, Where is it? Where is it? Where is it? When? When? When? When? And you've got a website That's probably their best bet. Otherwise, what TV guide?
+And people go absolutely nuts trying to find Strange Universe. I get a million faxes saying, Where is it? Where is it? Where is it? When? When? When? When? And you've got a website That's probably their best bet. Otherwise, what TV guide?
 
 [00:12:05] René Barnett:  
 Yes, check your local listings. So, being syndicated, we're not on a certain network and different networks all over the place. In Los Angeles, we happen to be on the United Paramount Network, but that doesn't hold true across the board. So, the best bet is to check your local listings. Certainly, you know, check our website.

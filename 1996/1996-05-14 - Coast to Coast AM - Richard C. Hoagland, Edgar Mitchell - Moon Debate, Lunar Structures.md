@@ -44,7 +44,7 @@ I'd like to know what we're looking for.
 I will make the statement that I saw no unusual artifacts, unnatural artifacts, and so if Richard thinks that there's evidence that they're there, I need to know what he considers that evidence.
 
 [00:01:46] Art Bell:  
-All right, those photographs are on my worldwide web page, and a lot of people have them, so they can sit out there and look at them as Richard describes what you should be seeing or what he thinks is there. Richard. Okay.
+All right, those photographs are on my World Wide Web page, and a lot of people have them, so they can sit out there and look at them as Richard describes what you should be seeing or what he thinks is there. Richard. Okay.
 
 [00:02:03] Richard C. Hoagland:  
 First of all, Ed, it's nice to talk to you.

@@ -2473,7 +2473,7 @@ I mean, obviously, if we gave your last name, I guarantee.
 Well, I know that.
 
 [02:23:48] Art Bell:  
-I guarantee you would be inundated with hard copy, strange universe. They'd beat a path to your door, as would many others. Let's
+I guarantee you would be inundated with hard copy, Strange Universe. They'd beat a path to your door, as would many others. Let's
 
 [02:23:58] Rodney:  
 Pass on that for right now, Art.

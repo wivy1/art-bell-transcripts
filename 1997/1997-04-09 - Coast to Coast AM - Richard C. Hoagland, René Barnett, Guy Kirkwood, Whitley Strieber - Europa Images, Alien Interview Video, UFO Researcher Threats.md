@@ -331,7 +331,7 @@ Here, here.
 So I guess he has some concerns as to you know possible prosecution for what he's done. Plus, you know, he might be possibly in fear of his life if this is true. I would imagine he should be in fear of his life.
 
 [00:23:59] Art Bell:  
-Yes, there's a lot of strange things going on out there in the community right now with regard to threats and people have been burned out, threatening people to be burned out, and we're going to get into that a little bit next hour. All right, René, it should be a hell of a show. It's going to be Monday. It'd be a strange universe, the 14th at whatever time your local TV guide says it's on. Is that about right?
+Yes, there's a lot of strange things going on out there in the community right now with regard to threats and people have been burned out, threatening people to be burned out, and we're going to get into that a little bit next hour. All right, René, it should be a hell of a show. It's going to be Monday. It'd be a Strange Universe, the 14th at whatever time your local TV guide says it's on. Is that about right?
 
 [00:24:26] René Barnett:  
 That's right. I want to watch the following Monday also when we'll finally be showing our segment on Mel's Hole. Oh.
@@ -907,7 +907,7 @@ Yeah.
 But I do I do think there's a possibility that they will continue to act out of fear and desperation.
 
 [01:00:52] Art Bell:  
-All right, let us leave this horrible little topic for a moment and come back to the video. Finally, yes, there's going to be this video, folks. For those of you who just joined us on a strange universe, Monday the fourteenth, it is a video that supposedly came smuggled from Area 51. The interrogation is that the right word, Whitley?
+All right, let us leave this horrible little topic for a moment and come back to the video. Finally, yes, there's going to be this video, folks. For those of you who just joined us on a Strange Universe, Monday the fourteenth, it is a video that supposedly came smuggled from Area 51. The interrogation is that the right word, Whitley?
 
 [01:01:14] Whitley Strieber:  
 Well, let me. In a way, it is. It looks like an attempt at an interrogation.

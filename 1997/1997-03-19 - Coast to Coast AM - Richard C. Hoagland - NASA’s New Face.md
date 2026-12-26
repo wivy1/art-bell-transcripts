@@ -1421,7 +1421,7 @@ Well,
 But we also in this case live in a culture where at 2 a.m. Pacific in about 20 minutes the Eastern affiliates begin to lose the show. Okay. This is a little reality checker.
 
 [01:51:10] Richard C. Hoagland:  
-On the tape replay, yeah, the tapes are available. The point is that real knowledge is not handed out on a silver platter. It's not on sightings. It's not on strange universe. You have to dig for it. And part of the pattern that, after 15 years of doing this, I have discerned is that we have apparently two major forces. We have a camp that is out to suppress.
+On the tape replay, yeah, the tapes are available. The point is that real knowledge is not handed out on a silver platter. It's not on sightings. It's not on Strange Universe. You have to dig for it. And part of the pattern that, after 15 years of doing this, I have discerned is that we have apparently two major forces. We have a camp that is out to suppress.
 
 [01:51:38] Art Bell:  
 Right.

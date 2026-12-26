@@ -854,7 +854,7 @@ Right.
 R v i e w e r, r viewer and then it ends with a slash.
 
 [01:33:58] Art Bell:  
-Can any of you remote view the day when these damn worldwide web addresses will get shorter and easier? All right, we will get those up. Now, before we leave the subject of aliens or dimensional beings or whatever it is that you all sense and agree would be out there, one obvious target in this area would have been the Roswell episode. And I've got a person faxing me from Los Angeles saying somebody must have tackled that one. Has anybody looked at Roswell? And if so, what have you determined?
+Can any of you remote view the day when these damn World Wide Web addresses will get shorter and easier? All right, we will get those up. Now, before we leave the subject of aliens or dimensional beings or whatever it is that you all sense and agree would be out there, one obvious target in this area would have been the Roswell episode. And I've got a person faxing me from Los Angeles saying somebody must have tackled that one. Has anybody looked at Roswell? And if so, what have you determined?
 
 [01:34:37] Joseph McMoneagle:  
 I can I can respond to that first. I guess this is Joe.

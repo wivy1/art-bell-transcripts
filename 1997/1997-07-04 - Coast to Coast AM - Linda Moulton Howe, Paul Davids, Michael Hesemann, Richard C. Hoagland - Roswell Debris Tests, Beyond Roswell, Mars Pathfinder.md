@@ -332,7 +332,7 @@ Oh well, when was the last time that you talked to Ray Santilli?
 It was about two weeks ago.
 
 [00:41:56] Art Bell:  
-About two weeks ago, before we got the film in America, there were a couple of still photographs which I was the first one to receive, and we put them up on the worldwide web. And I also interviewed Mr. Santilli before the film ever got here. And so you've obviously had a lot more communication with Mr. Santilli, and I want to talk to you about that. And I want to talk to you about the alien autopsy film as well. But we're coming up here toward the top of the hour, so I'm going to ask you to hold on. We'll be back after the top of the hour news. All right?
+About two weeks ago, before we got the film in America, there were a couple of still photographs which I was the first one to receive, and we put them up on the World Wide Web. And I also interviewed Mr. Santilli before the film ever got here. And so you've obviously had a lot more communication with Mr. Santilli, and I want to talk to you about that. And I want to talk to you about the alien autopsy film as well. But we're coming up here toward the top of the hour, so I'm going to ask you to hold on. We'll be back after the top of the hour news. All right?
 
 [00:42:29] Michael Hesemann:  
 I'm looking forward to it.

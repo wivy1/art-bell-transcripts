@@ -3219,7 +3219,7 @@ Okay. What AudioNet is? We're basically a broadcast network that broadcasts radi
 Right.
 
 [02:17:22] Caller 41 (Greg):  
-Over the worldwide web.
+Over the World Wide Web.
 
 [02:17:25] Art Bell:  
 That's right, and people can go get the little program and go up on the internet and listen to this program either live or archived, or as a matter of fact, you can go back and listen to two weeks of programs.

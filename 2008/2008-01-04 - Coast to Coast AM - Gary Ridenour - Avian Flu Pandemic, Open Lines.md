@@ -1172,7 +1172,7 @@ I have no idea. The everyone's asking it. It was no fanfare in 2006 when he did 
 Right?
 
 [01:41:17] Gary C. Ridenour:  
-I mean, there's not going to be able to run anything. But this is-you can find this on the net on World Net Daily. U.S. under UN law in health emergency, and it's pretty scary because the they said they're just going to turn the whole thing over to the UN. Even the government, our government plan. When you read it, also it's containment-keep the flu from getting to our country. If it gets here, try to keep it from spreading, and then maintain the infrastructure. The bottom line to the plan is: you're on your own, folks. You know,
+I mean, there's not going to be able to run anything. But this is-you can find this on the net on WorldNetDaily. U.S. under UN law in health emergency, and it's pretty scary because the they said they're just going to turn the whole thing over to the UN. Even the government, our government plan. When you read it, also it's containment-keep the flu from getting to our country. If it gets here, try to keep it from spreading, and then maintain the infrastructure. The bottom line to the plan is: you're on your own, folks. You know,
 
 [01:41:54] Art Bell:  
 It's not workable. You're saying the infrastructure is going to go down very quickly.
